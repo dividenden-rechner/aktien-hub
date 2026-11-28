@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:32:43.050424+00:00",
+ "updated": "2026-11-28T23:40:38.788517+00:00",
  "items": [
   {
    "sym": "SAP.DE",
@@ -4371,17 +4371,6 @@
    "date": "2026-09-30T00:00:00+00:00",
    "text": "The automotive industry is currently undergoing the most profound transformation in its history. Geopolitical tensions, trade barriers and increasing competition, primarily from China, are impacting the entire sector and have significantly exacerbated the financial situation of Volkswagen AG in recent years.\nRead on",
    "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Führungswechsel",
-   "link": "https://www.sec.gov/Archives/edgar/data/732712/000119312526407520/d130372d8k.htm",
-   "date": "2026-09-29T20:15:46+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Führungswechsel",
-   "form": "8-K"
   }
  ],
  "errors": [
