@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:48:28.457219+00:00",
+ "updated": "2026-11-28T17:32:43.050424+00:00",
  "items": [
   {
    "sym": "SAP.DE",
@@ -4382,24 +4382,6 @@
    "quelle": "SEC",
    "kat": "Führungswechsel",
    "form": "8-K"
-  },
-  {
-   "sym": "8766.T",
-   "name": "Tokio Marine",
-   "title": "Uploaded \"Integrated Annual Report 2026\", \"Sustainability Report 2026\", \"Climate & Nature Report 2026\", and \"Human Capital Report 2026\"",
-   "link": "https://www.tokiomarinehd.com/en/ir/download/annual_report.html",
-   "date": "2026-09-29T15:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "KO",
-   "name": "Coca-Cola",
-   "title": "The Coca-Cola Company Announces Timing of Third Quarter 2026 Earnings Release",
-   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1173/the-coca-cola-company-announces-timing-of-third-quarter-2026-earnings-release",
-   "date": "2026-09-29T14:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   }
  ],
  "errors": [
