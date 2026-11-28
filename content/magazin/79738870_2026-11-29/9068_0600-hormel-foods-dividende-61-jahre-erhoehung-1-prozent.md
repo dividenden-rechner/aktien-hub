@@ -11,6 +11,10 @@ logo_name: "Hormel Foods"
 logo_symbol: HRL
 logo_domain: hormelfoods.com
 logo_file: assets/logos/hrl.png
+image: assets/magazin/hormel-hauptsitz-austin-foto.jpg
+image_alt: "Hauptsitz von Hormel Foods in Austin, Minnesota, in der Abenddämmerung"
+image_credit: "Foto: Hormel Foods (Pressematerial)"
+image_lizenz: Pressebild
 ---
 <!-- PRÜFEN: Aufmacherfoto fehlt. Unsplash-Foto auswählen (z. B. Weihnachtstisch mit Schinken oder Truthahn, Supermarktregal mit Konserven, ohne erkennbare Markenlogos) und image, image_alt, image_credit, image_source, image_lizenz ergänzen. -->
 <!-- PRÜFEN: „Whole Foods" in der Anfrage wurde als Hormel Foods gelesen (Dividendenkönig, Erhöhung am 23.11.2026). -->
