@@ -11,6 +11,55 @@
     "licence_note": "Alpha Vantage free tier; check terms before republication"
    },
    {
+    "symbol": "AAPL",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-21",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ABBNY",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-22",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ABBV",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-23",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ABNB",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-24",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ABT",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-25",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ACN",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-26",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ADBE",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-11-27",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
     "symbol": "BRBY.L",
     "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
     "as_of": "2026-11-17",
@@ -57,7 +106,7 @@
  },
  "dividends": {
   "source": "ESEF per-share dividend facts (recognised in year / proposed for year)",
-  "issuers_with_any_dps_fact": 100,
+  "issuers_with_any_dps_fact": 297,
   "per_year": {
    "2010": 0,
    "2011": 0,
@@ -68,13 +117,13 @@
    "2016": 0,
    "2017": 0,
    "2018": 0,
-   "2019": 1,
-   "2020": 8,
-   "2021": 34,
-   "2022": 79,
-   "2023": 88,
-   "2024": 89,
-   "2025": 80
+   "2019": 3,
+   "2020": 23,
+   "2021": 76,
+   "2022": 215,
+   "2023": 246,
+   "2024": 257,
+   "2025": 234
   },
   "not_available": "ex-date, payment date, gross/net and special/ordinary split are not in these facts"
  },

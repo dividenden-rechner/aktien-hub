@@ -11,8 +11,38 @@
    "issue": "mixed_currencies:['DKK', 'EUR']"
   },
   {
+   "issuer_lei": "549300APU14LQKTYCH34",
+   "fiscal_year": 2022,
+   "issue": "eps_sign_differs_from_net_income"
+  },
+  {
+   "issuer_lei": "549300KGI78MKHO38N42",
+   "fiscal_year": 2022,
+   "issue": "eps_sign_differs_from_net_income"
+  },
+  {
+   "issuer_lei": "549300W61XW8OFGBG077",
+   "fiscal_year": 2021,
+   "issue": "mixed_currencies:['EUR', 'SEK']"
+  },
+  {
    "issuer_lei": "549300X5UKJVE386ZB61",
    "fiscal_year": 2022,
+   "issue": "eps_sign_differs_from_net_income"
+  },
+  {
+   "issuer_lei": "549300Z01GJGM7D3HQ74",
+   "fiscal_year": 2020,
+   "issue": "eps_sign_differs_from_net_income"
+  },
+  {
+   "issuer_lei": "743700XJC24THUPK0S03",
+   "fiscal_year": 2023,
+   "issue": "eps_sign_differs_from_net_income"
+  },
+  {
+   "issuer_lei": "96950032TUYMW11FB530",
+   "fiscal_year": 2024,
    "issue": "eps_sign_differs_from_net_income"
   },
   {
@@ -21,10 +51,10 @@
    "issue": "equity_exceeds_assets"
   }
  ],
- "count": 4,
+ "count": 10,
  "by_issue": {
-  "mixed_currencies": 2,
-  "eps_sign_differs_from_net_income": 1,
+  "mixed_currencies": 3,
+  "eps_sign_differs_from_net_income": 6,
   "equity_exceeds_assets": 1
  }
 }
