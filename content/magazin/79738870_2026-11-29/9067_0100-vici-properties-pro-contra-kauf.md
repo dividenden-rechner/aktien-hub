@@ -19,7 +19,7 @@ image_lizenz: Unsplash
 ---
 <!-- Mieter-Anteile (Caesars 38 %, MGM 32 %) und Mietdeckung geprüft mit VICI-Supplement Q3/26, Caesars-10-Q Q3/26, Caesars-Präsentation April 2026 und MGM-Präsentation 28.10.2026. MGM-Konzernkosten (rund 425 Mio. $) sind eine Schätzung aus der Spanne der Präsentation. -->
 <!-- PRÜFEN: Zinsvergleich nutzt die Rendite zehnjähriger US-Staatsanleihen von rund 4,9 % (Stand 27.11.2026, Vorbörse). Aktuellen Wert vor Veröffentlichung prüfen. -->
-<!-- PRÜFEN: Aussagen zu Spirit, den Casino-Umsätzen und den Gesprächen mit Caesars stammen aus der Telefonkonferenz bzw. Pressestimmen. Geschichte Harrah's/Caesars/VICI aus dem Canva-Beitrag übernommen. -->
+<!-- PRÜFEN: Aussagen zu Spirit, den Casino-Umsätzen und den Gesprächen mit Caesars stammen aus der Telefonkonferenz bzw. Pressestimmen. Geschichte (Harrah's 2008, Insolvenz 2015, VICI 2017, Venetian/MGP 2022), Sphere-Grundstück und Fertitta-Übernahme am 28.11.2026 mit SEC-Unterlagen und Presseberichten geprüft. -->
 
 !!! kurz "Kurz gesagt"
     **Die Dividende:** 0,46 $ je Quartal, 2,2 % mehr als vor einem Jahr, Rendite 7,2 %. Sie kostet rund 74 % des operativen Gewinns (AFFO).
@@ -30,13 +30,11 @@ image_lizenz: Unsplash
 
 Wer in Las Vegas vor der Sphere steht, der riesigen leuchtenden Kugel neben dem Venetian, steht auf dem Grund von VICI Properties. Dem Konzern gehören Caesars Palace, der Venetian, MGM Grand und Dutzende weitere Casinos und Freizeitanlagen, insgesamt 103 Immobilien mit rund 66.000 Hotelzimmern. Betrieben werden sie von anderen, VICI kassiert die Miete und gibt einen großen Teil davon als Dividende weiter. Die Rendite von 7,2 % wirkt auf Dividendenanleger wie ein Magnet und gleichzeitig wie ein Warnschild.
 
-Denn die Miete kommt zum größten Teil von zwei Konzernen, Caesars und MGM. Beide hatten ein schwaches drittes Quartal, und Caesars wird gerade zum zweiten Mal in seiner Geschichte mit viel Fremdkapital von der Börse genommen. Beim ersten Mal endete das in der Insolvenz, und aus den Trümmern entstand VICI. Die Frage, die Anleger deshalb am häufigsten stellen, steht hier am Anfang: Können sich die Mieter die Miete leisten?
+Denn die Miete kommt zum größten Teil von zwei Konzernen, Caesars und MGM. Beide hatten ein schwaches drittes Quartal, und Caesars wird gerade mit viel Fremdkapital von der Börse genommen, nicht zum ersten Mal. Die Frage, die Anleger deshalb am häufigsten stellen, steht hier am Anfang: Können sich die Mieter die Miete leisten?
 
-## Vom Insolvenzfall zum Vermieter des Strips
+## Geboren aus einer Insolvenz
 
-Die Finanzinvestoren TPG und Apollo übernahmen 2006 den Casinokonzern Harrah's, den späteren Caesars-Konzern, für 27,8 Mrd. $. Eigenkapital brachten sie nur rund 6 Mrd. $ mit, den Rest finanzierten sie über Schulden, die beim Casinokonzern lagen. Mit der Finanzkrise brachen Besucherzahlen und Umsätze ein, 2015 musste die Betriebsgesellschaft von Caesars Insolvenz anmelden. Die Lösung war eine Aufspaltung: Caesars behielt den Casinobetrieb, die Immobilien und ein Teil der Schulden wanderten in einen neuen Immobilienkonzern, VICI, der 2018 an die Börse ging.
-
-Seitdem ist VICI gewachsen. 2022 kaufte der Konzern das Immobilienportfolio von MGM für rund 17 Mrd. $ und den Venetian, heute vermietet er an 16 Betreiber in den USA und Kanada. Caesars ist als größter Mieter aber geblieben.
+Die Finanzinvestoren Apollo und TPG kauften den Casinokonzern Harrah's, den Vorgänger von Caesars, Anfang 2008 für 27,8 Mrd. $, zum großen Teil auf Kredit. Die Schulden wurden nach der Finanzkrise untragbar, 2015 meldete die Betriebsgesellschaft Insolvenz an. Bei der Sanierung 2017 wanderten die Immobilien in einen neuen Konzern: VICI. Seitdem ist VICI gewachsen, 2022 kamen der Venetian für 4 Mrd. $ und die Immobilien von MGM für 17,2 Mrd. $ hinzu. Caesars, seit der Fusion mit Eldorado 2020 ein neu aufgestellter Konzern, blieb der größte Mieter.
 
 ## Wie VICI sein Geld verdient
 
@@ -64,7 +62,7 @@ Bei Caesars wird es eng, sobald die übrigen Pflichtzahlungen dazukommen. Von de
 
 ### Caesars wird privat, und das Polster schrumpft
 
-Dazu kommt die Übernahme. Tilman Fertitta, Unternehmer aus Houston und Eigentümer von Landry's, kauft Caesars für 31 $ je Aktie, insgesamt einschließlich der Schulden für rund 17,6 Mrd. $. Die Aktionäre haben am 22. September zugestimmt, offen sind noch die Genehmigungen der Glücksspielbehörden. Fertitta übernimmt die bestehenden Schulden und nimmt für den Kaufpreis von etwa 5,7 Mrd. $ zusätzlich Bankkredite auf. Nach dem Abschluss verschwindet Caesars von der Börse.
+Dazu kommt die Übernahme. Tilman Fertitta, Milliardär aus Houston, Eigentümer von Landry's, der Golden-Nugget-Casinos und der Houston Rockets, kauft Caesars für 31 $ je Aktie in bar, zusammen rund 5,7 Mrd. $. Dazu übernimmt er die Schulden von 11,9 Mrd. $, der Gesamtwert liegt damit bei 17,6 Mrd. $. Bezahlt wird mit eigenem Geld von Fertitta Entertainment und neuen Krediten von zehn Banken. Die Aktionäre haben am 22. September zugestimmt, offen sind noch die Prüfung durch die Kartellbehörde und die Genehmigungen der Glücksspielbehörden. Der Abschluss wird für das erste Halbjahr 2027 erwartet, danach verschwindet Caesars von der Börse.
 
 Am Mietvertrag ändert das nichts. Die Miete bleibt geschuldet, die Muttergesellschaft haftet weiter. Die zusätzlichen Schulden machen Caesars aber anfälliger, falls Las Vegas schwächer läuft. Eine Ratingagentur hat die Bonität deshalb herabgestuft, und VICI hat reagiert: Im dritten Quartal buchte der Konzern 458 Mio. $ Vorsorge für mögliche Ausfälle, davon 313 Mio. $ für Caesars, gerechnet über die gesamte Vertragslaufzeit bis 2055. Geld ist dabei nicht abgeflossen, der Gewinn nach Steuern sank dadurch aber von 762 auf 343 Mio. $. Parallel verhandelt VICI offenbar mit Caesars über den Vertrag für die regionalen Casinos, dessen Verlängerungsperioden ab 2035 beginnen. Einen Zeitplan nennt das Management nicht.
 
@@ -169,6 +167,10 @@ Das ist keine Anlageberatung.
 - [Caesars Entertainment, Quartalsbericht (10-Q) zum 30. September 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590895&type=10-Q)
 - [Caesars Entertainment, Investorenpräsentation vom 28.04.2026](https://investor.caesars.com)
 - [MGM Resorts, Investorenpräsentation vom 28.10.2026](https://investors.mgmresorts.com)
+- [Fertitta Entertainment, Definitive Agreement to Acquire Caesars Entertainment, 28.05.2026](https://www.barchart.com/story/news/2172023/fertitta-entertainment-announces-definitive-agreement-to-acquire-caesars-entertainment-in-17-6-billion-transaction)
+- [Fox 5 Las Vegas, Caesars stockholders approve $17.6 billion Fertitta buyout, 23.09.2026](https://www.fox5vegas.com/2026/09/23/caesars-stockholders-approve-merger-with-fertitta-gaming/)
+- [Harvard Law School Forum on Corporate Governance, VICI Properties: Creating Value from the Ashes of Caesar’s Demise, 07.07.2022](https://corpgov.law.harvard.edu/2022/07/07/vici-properties-creating-value-from-the-ashes-of-caesars-demise/)
+- [VICI Properties, Completes $17.2 Billion Acquisition of MGM Growth Properties, 29.04.2022](https://www.businesswire.com/news/home/20220429005444/en)
 - [The Nevada Independent, Caesars to be acquired by Fertitta Entertainment in a $17.6B transaction, 28.05.2026](https://thenevadaindependent.com/article/caesars-to-be-acquired-by-fertitta-entertainment-in-a-17-6b-transaction)
 - [Investing.com, Earnings call transcript: VICI Properties Q3 2026, 29.10.2026](https://www.investing.com/news/transcripts/earnings-call-transcript-vici-properties-posts-mixed-q3-2026-results-shares-rise-93CH-4984560)
 - [Crawford is an Analyst, VICI’s Scared. I’m Starting to Sweat (a Little), 2026](https://crawfordisananalyst.substack.com/p/vicis-scared-im-starting-to-sweat)
