@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 04:14 UTC",
+ "updated": "2026-11-28 14:29 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -406,7 +406,11 @@
    "rev_est": 1175973750.0,
    "rev_n": 8,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-28",
+   "eps_act": 4.29,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 1204440000.0
   },
   {
    "sym": "GLBE",
@@ -420,7 +424,11 @@
    "rev_est": 312577490.0,
    "rev_n": 11,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-28",
+   "eps_act": 0.3,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 314073000.0
   },
   {
    "sym": "LOW",
@@ -434,7 +442,11 @@
    "rev_est": 22359573420.0,
    "rev_n": 27,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-28",
+   "eps_act": 3.1,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 22756000000.0
   },
   {
    "sym": "P",
@@ -448,7 +460,11 @@
    "rev_est": 1331770670.0,
    "rev_n": 17,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-28",
+   "eps_act": 0.32,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 1459791000.0
   },
   {
    "sym": "PANW",
@@ -597,7 +613,7 @@
    "rev_est": 1188881000.0,
    "rev_n": 7,
    "est_stand": "2026-11-19",
-   "act_try": "2026-11-27"
+   "act_try": "2026-11-28"
   },
   {
    "sym": "ESTC",
@@ -749,7 +765,7 @@
    "zeit": "",
    "eps_est": 1.68,
    "eps_src": "kalender",
-   "act_try": "2026-11-27"
+   "act_try": "2026-11-28"
   },
   {
    "sym": "VIPS",
@@ -760,7 +776,11 @@
    "zeit": "",
    "eps_est": 0.31,
    "eps_src": "kalender",
-   "act_try": "2026-11-23"
+   "act_try": "2026-11-28",
+   "eps_act": 0.33,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-24",
+   "rev_act": 20440176726.0
   },
   {
    "sym": "WMG",
@@ -909,7 +929,7 @@
    "rev_est": 18927296580.0,
    "rev_n": 16,
    "est_stand": "2026-11-21",
-   "act_try": "2026-11-27"
+   "act_try": "2026-11-28"
   },
   {
    "sym": "ADI",
@@ -977,7 +997,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-11-27"
+   "act_try": "2026-11-28"
   },
   {
    "sym": "DELL",
@@ -1114,10 +1134,11 @@
    "rev_est": 10344259380.0,
    "rev_n": 13,
    "est_stand": "2026-11-25",
-   "act_try": "2026-11-27",
+   "act_try": "2026-11-28",
    "eps_act": 3.89,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-11-25"
+   "rep_date": "2026-11-25",
+   "rev_act": 12115000000.0
   },
   {
    "sym": "BHP",
