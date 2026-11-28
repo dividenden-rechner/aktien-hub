@@ -1,8 +1,9 @@
 ---
 title: "Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 %"
 description: "Der Dividendenkönig aus Minnesota zahlt künftig 0,295 Dollar je Quartal. Die Erhöhung ist klein, die Rendite von 5 % hoch. Wie gut die Dividende gedeckt ist und wo das Wachstum herkommen soll, bevor am Donnerstag die Zahlen kommen."
-date: 2026-11-28 15:00
+date: 2026-11-29 06:00
 vorschau: ja
+freigabe: 2026-11-29 06:00
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "Hormel Foods Corporation, Mitteilung zur Dividendenerhöhung vom 23. November 2026; Ergebnisse zum dritten Quartal vom 27. August 2026"

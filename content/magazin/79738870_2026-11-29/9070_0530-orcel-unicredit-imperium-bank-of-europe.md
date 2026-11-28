@@ -1,8 +1,9 @@
 ---
 title: "Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen"
 description: "Vom Investmentbanker bei Merrill Lynch und UBS zum Chef der UniCredit: Wie Andrea Orcel in fünf Jahren Gewinn und Börsenwert vervielfachte, die Commerzbank und mit ihr die mBank in Polen übernimmt und was er in Europa noch vorhat."
-date: 2026-11-29 10:00
+date: 2026-11-29 05:30
 vorschau: ja
+freigabe: 2026-11-29 05:30
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "UniCredit, Quartals- und Jahresberichte 2021 bis 2026"

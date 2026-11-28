@@ -3,6 +3,7 @@ title: "VICI Properties kaufen? Caesars und MGM können die Miete zahlen, sieben
 description: "Die Casino-Vermieterin zahlt 7,2 % Dividende und hängt an zwei Mietern. Können Caesars, das gerade von der Börse genommen wird, und MGM die Miete zahlen? Dazu sieben Argumente für und sieben gegen einen Kauf der VICI-Aktie."
 date: 2026-11-29 01:00
 vorschau: ja
+freigabe: 2026-11-29 01:00
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "VICI Properties, Ergebnisse zum dritten Quartal 2026; Telefonkonferenz vom 29. Oktober 2026"

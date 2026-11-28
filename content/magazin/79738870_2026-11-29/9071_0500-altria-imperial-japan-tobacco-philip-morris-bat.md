@@ -1,8 +1,9 @@
 ---
 title: "Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet"
 description: "Altria prüft ein Barangebot für Imperial Brands, Japan Tobacco soll den Rest übernehmen. Gelingt der Deal, kehrt der Marlboro-Konzern nach 18 Jahren in die Märkte zurück, die er mit der Abspaltung von Philip Morris verlassen hat. Was dahintersteckt und wer verliert."
-date: 2026-11-28 09:00
+date: 2026-11-29 05:00
 vorschau: ja
+freigabe: 2026-11-29 05:00
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "Altria, Mitteilung zu einem möglichen Angebot vom 26. November 2026; Imperial Brands, Geschäftsbericht 2026"
