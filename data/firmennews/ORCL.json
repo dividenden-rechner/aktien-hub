@@ -1,9 +1,30 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Oracle Bonds Yield a Towering 9% on Debt and Data-Center Concerns. Are They a Buy?",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzk4T3NyQWdORGpJSmNzbkwzZlVCTTEzb2V5VEM1T0VvN0FaaXFxalE5UkdGcFVzTUMzR21kbW1nQTM5SjhzYkNCWEE4UFU3YURTODY2X05fUXpVRzc0NjAta2NZVjZuLWh5aEZBMDdpcEFKdElTQ1hZUFZseTRrTklSRGNTc2Ix?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle $17 Billion VA Contract Bump Negotiated Quickly (Correct)",
+   "quelle": "Bloomberg Government News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3Y1UWI5R3ZPTVFGTXg4LTZkY1B4X2lra2c1eHQtQmM5em41dW8zNmRoUDV6cWpBc1hJeVdIS0E3bDFqQnNTQ0J4NHF4ckQ3elo4ZF9wdUp6c2YteGhSS0F3MXlscHhWMk5MVmtBUnRlb3R5WS03Q3dvaGFyRVhncEpyOTNTMWQyOWlNcE1KV1l0NHpGLXYzMUFYc0YyaXNnN2IwVnBTNkNKcmFSSWRHbA?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle co-CEO says tech made a 'classic mistake' in pitching data centers to the public",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjR5Z2xSRXcwUG9vWmFSMnhZWUZyeU8tdVFwNElwLThNRGlYa2ZqZUpmM3FQN1BPSmxLSWZJMnZIaTNmWF9nNE5RNHVlc0hIa0V0a1dZcXl2U2tidmpndHpGekFSbUNuaEhkbXBvcWVhYVZFSHhsR292R0xzMU4xcGNqNThfd1JnWXhTOWR5QUk?oc=5",
+   "datum": "2026-11-17",
+   "sprache": "en"
+  },
   {
    "titel": "HSBC Sold $300 Million Troubled Data Center Loan at Discount",
    "quelle": "Bloomberg.com",

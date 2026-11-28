@@ -1,7 +1,7 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -27,6 +27,13 @@
    "datum": "2026-11-25",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Shoppers Are Using AI Agents to Save Them from the ‘Annoyance Economy’",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXBaMll6MXRzWFRFV2trcXF6VGtXaFk2cjVSTzFqQU9oNlJCWlNlTElVdnU2Wk9wUFVRY0c0a0R0TWF2RUctTkZrOFVMbHpEbno1SmVRSG1wdnkyZ1ByVHhFbU03ckRVZDlDTzlqRlRDWTJDY0pseUJQQjFHekhCTjhhSW4wUXdwbnY4T3ZFMjUxNlFxcVZqUmI0LTA0MHhnaVg5aW1LVGhlMXV6cWNncXVZdTVmVFBya3RlYQ?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
   },
   {
    "titel": "Amazon Targets UK Car Buyers Reeled In by Chinese Brands",

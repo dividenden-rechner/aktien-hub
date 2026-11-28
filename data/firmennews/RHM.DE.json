@@ -1,13 +1,13 @@
 {
  "hub": "RHM.DE",
  "name": "Rheinmetall",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Palantir: Rheinmetall und Telekom planen deutsche Alternative",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
+   "titel": "Rheinmetall senkt Ziele: Armin Papperger will konservativer planen",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEw4YVZrRF9teDdKaEktMXFjdk1ia1JkdVg2MGdmS25vUF9lOWdRc1ZTcnQxSmlNaDBVUXlYTkJvcWt2dm9yVndCQmFGX05BYl9ORkJTa2JmX245S0k0RHlLX3ZKZVdGQ25GdVJZN3VkalFxTVl6Nk5iZUk1ZWhfeHdVdS1IU2pyRWNJdjZJTHlrLU5obUVlZktSeExuVmNBSFBZZl9SOG5vdXpCYllEVE1QUW9sN1U5cDdtUVVtS3c0WllZRWpGZUFBSQ?oc=5",
    "datum": "2026-11-27",
    "sprache": "de"
   },
@@ -17,6 +17,20 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHk4MjFOTTNSRFRBNXdRYlNBOG1ZbjB5VE1KT1RpZUNpZG5heTQtbC16djNCU2gzR21RREM4OWlYNnJmMmpMQkdqRW5LZG5yc2t1eFZ3M1dZUlk3dEtZQmlFWHNlazdyRzI5US1rWlY4SDBpQlJOeHc4cTFfakpjX3cxNnFWU3RMa0dMUzExRmVnVlZkZDF2Zm92a2ZjOEJ5ZWFpNXRMUXZqTm0ySl96dXdjTmwyQ3F1by1lLVBsSVQ4ZjM1ZHc?oc=5",
    "datum": "2026-11-27",
    "sprache": "de"
+  },
+  {
+   "titel": "Palantir: Rheinmetall und Telekom planen deutsche Alternative",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "de"
+  },
+  {
+   "titel": "Germany's Rheinmetall trims 2030 targets after project setbacks",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHc4RHhHVWNUWWRCeU1VSlVQN25XRDVIMEJxRU5TWk8zaWxmQkFHMUdJNmg1Qm45Q2gxYjFDbHlhXzA3Y1dmS1VTanhMWENaOW5fN3RpMTlLQ2NOV3VHNWVxdXc5bC1PVmNpYXNZUUpndzNXSG5ObElRZmVvZXZUV1Q3MHNLblk1WVdVdlhiSlJhUjJibENISUluTEhOUFkyT3ZwNm9Na1pqOGl6UERYb1owblMwa3RiNlBVRmlWQUx3TUdOT1E?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
   },
   {
    "titel": "Rheinmetall reins in growth ambitions as Europe's rearmament boom hits hurdles",
@@ -40,25 +54,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Germany's Rheinmetall trims 2030 targets after project setbacks",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHc4RHhHVWNUWWRCeU1VSlVQN25XRDVIMEJxRU5TWk8zaWxmQkFHMUdJNmg1Qm45Q2gxYjFDbHlhXzA3Y1dmS1VTanhMWENaOW5fN3RpMTlLQ2NOV3VHNWVxdXc5bC1PVmNpYXNZUUpndzNXSG5ObElRZmVvZXZUV1Q3MHNLblk1WVdVdlhiSlJhUjJibENISUluTEhOUFkyT3ZwNm9Na1pqOGl6UERYb1owblMwa3RiNlBVRmlWQUx3TUdOT1E?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "en"
-  },
-  {
    "titel": "Rheinmetall-Mitarbeiter in Kuwait durch Drohnenangriff getötet",
    "quelle": "Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUERoLW9LRzczMmlJb0hNalFJaVRfRW9wMHFwbG1GS2x2ZDVnUHozWURJZ05nYm95aHc2ald0N2RNTk5MZDlVaVhDSVVadU4waHRTRS1qOUZrbW42RGNnYUpGWnpsMkZKMFhITWF5VnljS2hZYWRXaTdMZ3RsQ2gxamJSRXZ1RXRocHUza0tQamdhWVV1V214LTl3ak0tYWVfRS1NajJteW9PRkh0Tm5ILWxvTHZ5bUt1b3Nyb3lGV09ydE45OW52TEVBZWhEYTk2ek9hdFpLSDliSV9rRGo3alpn?oc=5",
    "datum": "2026-11-26",
    "sprache": "de"
-  },
-  {
-   "titel": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82VmIyOXM0dFF5ZVFScjVxU0IzbUV3cU53d1JybkZ3eEJxaUFCTXR4Y0dmS3FjREhrcVZ4QW5GN3AtMHJNdWFDT1JaeWppVkZrXzkteDgzZ0MzTFk?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
   }
  ]
 }

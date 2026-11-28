@@ -1,9 +1,16 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0xaWXJoMk5iSnR5QTZlS2ZUeWNxZlVmQU9NZEs4TnpYVWRGYWdoeW1yWVdlNlUxRDZ2QmZtbVJncGxJUW5HcjBrbzFISUJKYkxGVzJmN2NvWW9QeWtmNkVOTHBpNkZBYXRwdjBOUjRyeDBHMWplZmQ4YUx0cjNMcE9naVV4bzZuSlVBZTB4WHg0RUlsZkRxLVdobWpUUFlUbmNVYkxMX3ZPQlQw?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  },
   {
    "titel": "Chile's antitrust authority seeks $80 million Apple fine over iOS",
    "quelle": "Reuters",

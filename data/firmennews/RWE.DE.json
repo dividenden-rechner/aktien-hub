@@ -1,7 +1,7 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,6 +10,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWNqdll2amllTDF2cFMxcVhuNTNPQm5UOFlrVVN0MjM1eGY1eXBhOXd4OFFNYndSSWpQZERuQll5d2xReUJvS0c2TnlmV1ZBYkxmM2FRS000MXlwNUpHaF85TFZpUHJXVGJ3VFlyazdVX1QxNlpSSWdReGRiOTI1UXFlWlRwazAzZGJINUZoaWNkUUVjS3RxaGRhRGhaTHBPZ1FwOTVnQWF1dw?oc=5",
    "datum": "2026-11-27",
    "sprache": "de"
+  },
+  {
+   "titel": "Port will play huge role in future, says minister",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uLV8xdEVfc0REWkttU2JPMzV5VVBRLXVWd3V5d0N4WXBLMUdHampZX1NOcGpSbllGSnhEMzU4alFESGV6cUhzYTMxUERMSkU4TUZUMWExY005Qm10aVE?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
   }
  ]
 }
