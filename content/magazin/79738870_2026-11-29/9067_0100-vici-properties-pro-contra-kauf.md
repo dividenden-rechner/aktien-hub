@@ -1,7 +1,7 @@
 ---
-title: "VICI Properties kaufen? Sieben Argumente dafür und sieben dagegen"
-description: "Die Casino-Vermieterin zahlt 7,2 % Dividende, hat aber wenige große Mieter und steigende Zinskosten. Was für und gegen einen Kauf der VICI-Aktie spricht, abgewogen mit den Zahlen aus dem Aktien-Hub und der aktuellen Recherche."
-date: 2026-11-29 09:00
+title: "VICI Properties kaufen? Caesars und MGM können die Miete zahlen, sieben Argumente dafür und dagegen"
+description: "Die Casino-Vermieterin zahlt 7,2 % Dividende und hängt an zwei Mietern. Können Caesars, das gerade von der Börse genommen wird, und MGM die Miete zahlen? Dazu sieben Argumente für und sieben gegen einen Kauf der VICI-Aktie."
+date: 2026-11-29 01:00
 vorschau: ja
 author: "Kilian Treß"
 category: Analyse
@@ -20,11 +20,34 @@ image_lizenz: Unsplash
 <!-- PRÜFEN: Mieteranteile, Las-Vegas-Anteil, Kreditkennzahlen und Rückstellung sind jetzt mit der Präsentation und dem 10-Q zum dritten Quartal belegt. Aussagen zu Spirit, den Casino-Umsätzen und den Gesprächen mit Caesars stammen weiter aus der Telefonkonferenz bzw. Pressestimmen. -->
 
 !!! kurz "Kurz gesagt"
+    **Die Miete:** Caesars verdient vor Miete das 2,6-Fache dessen, was an die Vermieter fließt, MGM im US-Geschäft das 1,9-Fache. Die Miete ist gedeckt, bei Caesars bleibt nach Zinsen und Investitionen aber wenig übrig.
     **Dafür:** hohe Rendite von 7,2 %, langlaufende Mietverträge mit eingebauten Erhöhungen, eine Dividende, die rund 74 % des operativen Gewinns kostet, und eine Aktie, die im Hub unter Buchwert gehandelt wird.
     **Dagegen:** Abhängigkeit von Caesars und MGM (beide können die Miete zahlen, Caesars aber mit dünnem Polster), Konzentration auf Las Vegas, teureres Geld für die Refinanzierung ab 2027 und eine Notenbank, die die Zinsen erhöht.
     **Der Kern:** Wer VICI kauft, kauft Planbarkeit und nimmt ein Klumpenrisiko in Kauf.
 
-Eine Rendite von 7,2 % wirkt auf Dividendenanleger wie ein Magnet und gleichzeitig wie ein Warnschild. Bei VICI Properties, der Vermieterin von Caesars Palace, Venetian und MGM Grand, sind beide Eindrücke begründet. Wie das Geschäft aufgebaut ist, steht in unserer [Analyse vom Samstag](../vici-properties-casino-mieten-dividende-7-prozent/). Hier geht es um die Abwägung: Was spricht für einen Kauf, was dagegen, und können die beiden großen Mieter Caesars und MGM die Miete überhaupt stemmen?
+Eine Rendite von 7,2 % wirkt auf Dividendenanleger wie ein Magnet und gleichzeitig wie ein Warnschild. Bei VICI Properties, der Vermieterin von Caesars Palace, Venetian und MGM Grand, sind beide Eindrücke begründet. Dem Konzern gehören 103 Immobilien, darunter 63 Casinos, betrieben werden sie von anderen. VICI kassiert die Miete, der Mieter trägt Steuern, Versicherung und Instandhaltung. Die Frage, die Anleger dabei am häufigsten stellen, steht deshalb am Anfang: Können sich die beiden großen Mieter die Miete leisten? Danach folgen die Argumente für und gegen einen Kauf.
+
+## Können Caesars und MGM die Miete zahlen? {#miete}
+
+Die Frage entscheidet über die Dividende, und die Antwort fällt beruhigend aus. Caesars verdiente in den zwölf Monaten bis Ende September vor Miete 3,57 Mrd. $ und zahlt an VICI und den kleineren Vermieter GLPI zusammen 1,38 Mrd. $ Miete. Die Miete ist damit 2,6-fach gedeckt. MGM kommt im US-Geschäft nach Konzernkosten auf rund 3,4 Mrd. $ Gewinn vor Miete bei 1,8 Mrd. $ Barmiete, eine 1,9-fache Deckung. Beide zahlen pünktlich, und bei beiden haftet der Mutterkonzern für die Verträge.
+
+![Gewinn vor Miete im Verhältnis zur Miete bei Caesars und MGM, zwölf Monate bis September 2026](/assets/magazin/vici-grafik-mietdeckung.png)
+
+### Caesars: gedeckt, aber mit dünnem Polster
+
+Enger wird es bei Caesars, sobald die übrigen Pflichtzahlungen dazukommen. Von den 3,57 Mrd. $ gehen 1,38 Mrd. $ an die Vermieter, 0,72 Mrd. $ an Zinsen, 0,68 Mrd. $ in Investitionen und gut 0,1 Mrd. $ an Steuern. Übrig bleiben rund 0,7 Mrd. $ im Jahr. In Las Vegas sank der Gewinn vor Miete im dritten Quartal um 9 %, die Regionalcasinos legten um 4 % zu. Dazu kommen 11,7 Mrd. $ Schulden und die Übernahme durch Tilman Fertitta für 31 $ je Aktie, die zusätzlich mit Bankkrediten bezahlt wird. Die Miete selbst ist gedeckt. Wie viel Spielraum Caesars für Schwächephasen bleibt, hängt vor allem an der Finanzierung der Übernahme.
+
+Mit der Übernahme verschwindet Caesars von der Börse. Die Aktionäre haben dem Kauf durch Fertitta Entertainment am 22. September zugestimmt, offen sind noch die Genehmigungen der Glücksspielbehörden. Fertitta übernimmt die rund 11,9 Mrd. $ Schulden und nimmt für den Kaufpreis von etwa 5,7 Mrd. $ zusätzlich Bankkredite auf. Für VICI ändert sich am Vertrag nichts, die Miete bleibt geschuldet und durch den Konzern garantiert. Die höhere Verschuldung nach dem Kauf ist auch der Grund für die Vorsorge, die VICI im dritten Quartal für Caesars gebucht hat.
+
+![Was Caesars nach Miete, Zinsen, Investitionen und Steuern übrig bleibt, in Mrd. $](/assets/magazin/vici-grafik-caesars-rest.png)
+
+### MGM: schwaches Quartal, starke Bilanz
+
+Bei MGM lief das dritte Quartal schwächer. Am Strip sank der Gewinn vor Miete um 12 % auf 531 Mio. $, im Regionalgeschäft um 18 %, ohne den verkauften Standort Northfield Park um 7 %. Die Bilanz fängt das auf: Ohne das China-Geschäft hat MGM nur rund 1,4 Mrd. $ Nettoschulden und hat seit 2021 fast die Hälfte der eigenen Aktien zurückgekauft. Für VICI ist MGM damit der solidere der beiden Großmieter.
+
+![Gewinn vor Miete von MGM am Las Vegas Strip und im Regionalgeschäft, drittes Quartal 2026 gegen Vorjahr](/assets/magazin/vici-grafik-mgm-segmente.png)
+
+
 
 ## Was für VICI spricht
 
@@ -68,7 +91,7 @@ Caesars stellt 38 % der vertraglichen Jahresmiete, MGM 32 %, zusammen also 70 %.
 
 ![Anteil der Mieter an der vertraglichen Jahresmiete von VICI, Stand Oktober 2026 (Folie 14 der Präsentation zum dritten Quartal 2026)](/assets/magazin/vici-folie-mieter-anteile.png)
 
-Das Klumpenrisiko ist damit groß, die Zahlungsfähigkeit der beiden aber derzeit gegeben. Wie gut Caesars und MGM die Miete stemmen, steht [weiter unten](#miete).
+Das Klumpenrisiko ist damit groß, die Zahlungsfähigkeit der beiden aber derzeit gegeben. Wie gut Caesars und MGM die Miete stemmen, steht [weiter oben](#miete).
 
 ### 2. Las Vegas ist fast die Hälfte der Miete
 
@@ -96,24 +119,6 @@ Im dritten Quartal schloss VICI keine neuen Geschäfte ab. Bei dem aktuellen Kur
 
 Die Aktie notierte Ende Oktober mit rund 24 $ nahe dem unteren Ende ihrer Jahresspanne von 22,43 bis 30,83 $. Dass die Rendite so hoch ist, hängt vermutlich auch damit zusammen, dass der Markt Risiken einpreist, die in den Zahlen noch nicht sichtbar sind.
 
-## Können Caesars und MGM die Miete zahlen? {#miete}
-
-Die Frage entscheidet über die Dividende, und die Antwort fällt beruhigend aus. Caesars verdiente in den zwölf Monaten bis Ende September vor Miete 3,57 Mrd. $ und zahlt an VICI und den kleineren Vermieter GLPI zusammen 1,38 Mrd. $ Miete. Die Miete ist damit 2,6-fach gedeckt. MGM kommt im US-Geschäft nach Konzernkosten auf rund 3,4 Mrd. $ Gewinn vor Miete bei 1,8 Mrd. $ Barmiete, eine 1,9-fache Deckung. Beide zahlen pünktlich, und bei beiden haftet der Mutterkonzern für die Verträge.
-
-![Gewinn vor Miete im Verhältnis zur Miete bei Caesars und MGM, zwölf Monate bis September 2026](/assets/magazin/vici-grafik-mietdeckung.png)
-
-### Caesars: gedeckt, aber mit dünnem Polster
-
-Enger wird es bei Caesars, sobald die übrigen Pflichtzahlungen dazukommen. Von den 3,57 Mrd. $ gehen 1,38 Mrd. $ an die Vermieter, 0,72 Mrd. $ an Zinsen, 0,68 Mrd. $ in Investitionen und gut 0,1 Mrd. $ an Steuern. Übrig bleiben rund 0,7 Mrd. $ im Jahr. In Las Vegas sank der Gewinn vor Miete im dritten Quartal um 9 %, die Regionalcasinos legten um 4 % zu. Dazu kommen 11,7 Mrd. $ Schulden und die Übernahme durch Tilman Fertitta für 31 $ je Aktie, die zusätzlich mit Bankkrediten bezahlt wird. Die Miete selbst ist gedeckt. Wie viel Spielraum Caesars für Schwächephasen bleibt, hängt vor allem an der Finanzierung der Übernahme.
-
-![Was Caesars nach Miete, Zinsen, Investitionen und Steuern übrig bleibt, in Mrd. $](/assets/magazin/vici-grafik-caesars-rest.png)
-
-### MGM: schwaches Quartal, starke Bilanz
-
-Bei MGM lief das dritte Quartal schwächer. Am Strip sank der Gewinn vor Miete um 12 % auf 531 Mio. $, im Regionalgeschäft um 18 %, ohne den verkauften Standort Northfield Park um 7 %. Die Bilanz fängt das auf: Ohne das China-Geschäft hat MGM nur rund 1,4 Mrd. $ Nettoschulden und hat seit 2021 fast die Hälfte der eigenen Aktien zurückgekauft. Für VICI ist MGM damit der solidere der beiden Großmieter.
-
-![Gewinn vor Miete von MGM am Las Vegas Strip und im Regionalgeschäft, drittes Quartal 2026 gegen Vorjahr](/assets/magazin/vici-grafik-mgm-segmente.png)
-
 ## So lässt sich das einordnen
 
 VICI lässt sich als Anleihe mit Wachstumsoption lesen: eine hohe laufende Zahlung, solide gedeckt, mit eingebauten Erhöhungen und einem Mieter-Klumpenrisiko. Wer die Dividende zum Einkommen braucht und das Klumpenrisiko tragen kann, findet hier eine höhere Rendite als bei Realty Income oder NNN REIT. Wer es breiter streuen möchte, ist bei Realty Income oder NNN REIT besser bedient, mit weniger Rendite, aber auch weniger Abhängigkeit von Las Vegas.
@@ -130,6 +135,7 @@ Das ist keine Anlageberatung.
 - [Caesars Entertainment, Quartalsbericht (10-Q) zum 30. September 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590895&type=10-Q)
 - [Caesars Entertainment, Investorenpräsentation vom 28.04.2026](https://investor.caesars.com)
 - [MGM Resorts, Investorenpräsentation vom 28.10.2026](https://investors.mgmresorts.com)
+- [The Nevada Independent, Caesars to be acquired by Fertitta Entertainment in a $17.6B transaction, 28.05.2026](https://thenevadaindependent.com/article/caesars-to-be-acquired-by-fertitta-entertainment-in-a-17-6b-transaction)
 - [Investing.com, Earnings call transcript: VICI Properties Q3 2026, 29.10.2026](https://www.investing.com/news/transcripts/earnings-call-transcript-vici-properties-posts-mixed-q3-2026-results-shares-rise-93CH-4984560)
 - [Crawford is an Analyst, VICI’s Scared. I’m Starting to Sweat (a Little), 2026](https://crawfordisananalyst.substack.com/p/vicis-scared-im-starting-to-sweat)
 - [xtb, Marktbericht Börse 27.11.2026](https://www.xtb.com/de/Marktanalysen/Trading-News/boerse-aktuell-nasdaq-erholt-sich-von-der-baerenmarkt-schwelle-27-11-2026)
