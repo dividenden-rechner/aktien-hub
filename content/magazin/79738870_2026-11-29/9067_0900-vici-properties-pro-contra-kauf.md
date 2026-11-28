@@ -48,7 +48,9 @@ Die Einnahmen der Spielbanken am Strip stiegen im dritten Quartal um 1,8 %, im J
 
 ### 5. Die Aktie ist günstiger als Konkurrenten
 
-Im Hub kostet die Aktie das 0,96-Fache des Buchwerts, Realty Income das 1,4-Fache, NNN REIT das 1,8-Fache. Das Kurs-Gewinn-Verhältnis liegt bei 11,5. Eine Aktie unter Buchwert ist bei einem Immobilienkonzern ein mögliches Zeichen, dass der Markt die Risiken stark einpreist.
+Im Hub kostet die Aktie das 0,96-Fache des Buchwerts, Realty Income das 1,4-Fache, NNN REIT das 1,8-Fache. Eine Aktie unter Buchwert ist bei einem Immobilienkonzern ein mögliches Zeichen, dass der Markt die Risiken stark einpreist. Beim Kurs im Verhältnis zum FFO liegt VICI mit dem 9,6-Fachen ebenfalls klar unter Realty Income (15,2) und NNN REIT (12,1).
+
+![Bewertung von VICI im Vergleich zu Realty Income und NNN REIT, Kennzahlen aus dem Aktien-Hub](/assets/magazin/vici-grafik-bewertung.png)
 
 ### 6. Das Management hat Spielraum
 
@@ -65,6 +67,10 @@ Der Umsatz stieg im Hub um 4,1 %, der Gewinn um 3,6 %. Wer eine Aktie sucht, die
 Caesars stellt 38 % der vertraglichen Jahresmiete, MGM 32 %, zusammen also 70 %. Weitere 9 % entfallen auf den Betreiber des Venetian. Fällt einer der beiden Großen aus oder verlangt niedrigere Mieten, trifft das den Konzern direkt. Mit Caesars verhandelt VICI offenbar bereits über die Zukunft des Vertrags über die regionalen Casinos, einen Zeitplan nennt das Management nicht.
 
 ![Anteil der Mieter an der vertraglichen Jahresmiete von VICI, Stand Oktober 2026 (Folie 14 der Präsentation zum dritten Quartal 2026)](/assets/magazin/vici-folie-mieter-anteile.png)
+
+Das Klumpenrisiko ist damit groß, die Zahlungsfähigkeit der beiden aber derzeit gegeben. Caesars verdient vor Miete das 2,6-Fache dessen, was an VICI und GLPI fließt, MGM im US-Geschäft das 1,9-Fache. Nach Zinsen und Investitionen bleiben Caesars allerdings nur rund 0,7 Mrd. $ im Jahr, und die Übernahme durch Tilman Fertitta wird mit zusätzlichen Krediten bezahlt. MGM hat dagegen kaum Schulden, das schwächere dritte Quartal (Strip −12 %, Regionalgeschäft −18 %) trifft dort eine starke Bilanz. Die Details stehen in unserer [Analyse vom Samstag](../vici-properties-casino-mieten-dividende-7-prozent/).
+
+![Gewinn vor Miete im Verhältnis zur Miete bei Caesars und MGM, zwölf Monate bis September 2026](/assets/magazin/vici-grafik-mietdeckung.png)
 
 ### 2. Las Vegas ist fast die Hälfte der Miete
 
@@ -105,6 +111,9 @@ Das ist keine Anlageberatung.
 - [VICI Properties, Third Quarter 2026 Results, 28.10.2026](https://investors.viciproperties.com/news-releases/news-release-details/vici-properties-inc-announces-third-quarter-2026-results)
 - [VICI Properties, Supplemental Financial & Operating Data, drittes Quartal 2026](https://investors.viciproperties.com)
 - [VICI Properties, Quartalsbericht (10-Q) zum 30. September 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001705696&type=10-Q)
+- [Caesars Entertainment, Quartalsbericht (10-Q) zum 30. September 2026](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590895&type=10-Q)
+- [Caesars Entertainment, Investorenpräsentation vom 28.04.2026](https://investor.caesars.com)
+- [MGM Resorts, Investorenpräsentation vom 28.10.2026](https://investors.mgmresorts.com)
 - [Investing.com, Earnings call transcript: VICI Properties Q3 2026, 29.10.2026](https://www.investing.com/news/transcripts/earnings-call-transcript-vici-properties-posts-mixed-q3-2026-results-shares-rise-93CH-4984560)
 - [Crawford is an Analyst, VICI’s Scared. I’m Starting to Sweat (a Little), 2026](https://crawfordisananalyst.substack.com/p/vicis-scared-im-starting-to-sweat)
 - [xtb, Marktbericht Börse 27.11.2026](https://www.xtb.com/de/Marktanalysen/Trading-News/boerse-aktuell-nasdaq-erholt-sich-von-der-baerenmarkt-schwelle-27-11-2026)
