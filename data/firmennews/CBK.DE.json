@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-11-26",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Italy’s Star Banker Scores a Big Away Win After Home Loss",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUJNTmxQSlRlb25BbXpNU1V0R1RiYUktS0FVWTcyMVVod1RDZHdhYXl4MFBTUXVDN2toSzZkLTBXVVlINlIxOGtsNWhUY3dJYzM4Yk0wUHZmLVJTOVVsQ3JRLVNEZVlIODlrQ0huZldEMmpRSC1NZENvY2xDbHFjSFpUOWxLLWN3bmR0SU41TWwza0E0c2lsT18wVk1LTUJNaFF5aHJWSlVJemFsX0tlcGx5elZ4V0RaczB6cVdzZ1lzOW5L?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  },
   {
    "titel": "UniCredit ist bei Commerzbank am Ziel – und will schnell Personal austauschen",
    "quelle": "Spiegel",
@@ -12,9 +19,9 @@
    "sprache": "de"
   },
   {
-   "titel": "UniCredit Proposes Orcel as New Commerzbank Chairman",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnIxWkJKdVpVUkNmelVIdkIyaWlscE9GREgwQVpjZG1ELU9Da1JlOTFUQXNvSWMtUExETmNBN0MyMFpDTHllZmFfbXkxNGVNUTRwSXBoVnI0Y1pvUC02OFQ4S1FYakhwM3lZZG5pUU55eWI1MG1LM2xMVnhLZnJTem56XzV2S2ZsYlFSeXpvczV0c0k4SWZXYVpYV0ptcjhYV3ZJOWhwcFRLeVlwNTRYUlNIOA?oc=5",
+   "titel": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhLQXl6czBRZVFKUlRsdjU1VlFPYW9yTkZDQzRlSFFaSGpCeFZoMU93cHdfczlKemFWaHFiS3A2aVpJcVVTS01CSUk5TXZHMWFVbi1JcWVwSzRrRFRWeksybWVRZnhRM1h1VElnLWx6Y094U253THFBZlU1bHV3WU5zOUVEbVNLT3pIdmlDalFpTWlYUWc?oc=5",
    "datum": "2026-11-26",
    "sprache": "en"
   },
@@ -26,13 +33,6 @@
    "sprache": "en"
   },
   {
-   "titel": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhLQXl6czBRZVFKUlRsdjU1VlFPYW9yTkZDQzRlSFFaSGpCeFZoMU93cHdfczlKemFWaHFiS3A2aVpJcVVTS01CSUk5TXZHMWFVbi1JcWVwSzRrRFRWeksybWVRZnhRM1h1VElnLWx6Y094U253THFBZlU1bHV3WU5zOUVEbVNLT3pIdmlDalFpTWlYUWc?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
    "titel": "UniCredit to propose Andrea Orcel as chair of Commerzbank",
    "quelle": "Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2FGcWtFVVpKRW1HQVdMeDlyMFUzYkE4TlljM0hNQ01ISk5RS2NOM2otOGd0aEhsd0JyS29ySzBTWnBYRnFFVklIeUVENXRGQzVLLWJKb2RseEtJRS1NNFdZdEx0Zl9Ud0JQN0pDRzRDQVljM2hTZk5RNE1XVFlRYlM4ZFo?oc=5",
@@ -40,24 +40,24 @@
    "sprache": "en"
   },
   {
-   "titel": "Watch UniCredit Clears Final Hurdle to Take Over Commerzbank",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzVOQXlSTnNPTGROYV80MFFkT0RQVmVDMHZIRmNXRk1fdjJhLUptbjR4bWZLTnRZMTRZXy1KNEFtdUxKV0E3aFdBS3VkQ1prN2pKNU9NTjN6TUQzSXQtcmVEVUx6dFdHdXNDckRMSWJ3YU1jM3c5OURYdlpJUEpyQmJuQ2hRTUpIYWMxV1dpS2ppTE9BRTRabWRLWXlNYjF0SXRSUFZkODV2TXk5OUJsQl9henZRNTJxX0E?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank CEO Orlopp Faces Exit as UniCredit Takes Control",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMk1vdjBWX3p1eEE4cF8yTmhuRWNpak5rckZXQWdGbHVjVGpnMVFpMmlhUEhIeE1VWkFrcmZ5QVRucGR3elVPNkpGNzhwZnRxTUlTNkQ0Xzd4dXFTNThPaFhqWlJJU3ljcFhYSTNUSVBvUFg3bEE0OWx0Q0RDM2FCMnhCVmpub2NYbHI3TmVURzNEbU5EMDhSMmxPdXNaczVjT0pzMEUwOW1jWHRfM2M4Wg?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank Weighs Partial Withdrawal From US Treasury Market",
+   "titel": "UniCredit Proposes Orcel as New Commerzbank Chairman",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlMxS1lUNTZlRFZPbjhwcTROQTlyeDdrZXVSd2tXUXp3a2h6VGwyb080MjZpbU01RTd6dlZvOERBXy00NXhWSGQtZEQ4ZG5qbVc0cFdocG1aUTV1RzFteDZ1cDFpc0FjVkg2NDRETXA1VVltdGZQRXFFSVhEMHdwTXZyT3JNck1LQTdSa2k5eWNleHI4ZHFtQTM1bnlfTjFkdVdTazdrMmRkSEpBdkF5VGt3?oc=5",
-   "datum": "2026-11-24",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnIxWkJKdVpVUkNmelVIdkIyaWlscE9GREgwQVpjZG1ELU9Da1JlOTFUQXNvSWMtUExETmNBN0MyMFpDTHllZmFfbXkxNGVNUTRwSXBoVnI0Y1pvUC02OFQ4S1FYakhwM3lZZG5pUU55eWI1MG1LM2xMVnhLZnJTem56XzV2S2ZsYlFSeXpvczV0c0k4SWZXYVpYV0ptcjhYV3ZJOWhwcFRLeVlwNTRYUlNIOA?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "en"
+  },
+  {
+   "titel": "UniCredit moves to take Commerzbank's boardroom after final Polish approval",
+   "quelle": "Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjhEdC1JR0V1WXVuaU1hcEdKX0h6VUFOb1NaX0tSMHo2SlpFRzZ2WTN0dVd6NWxQVGtJbkNyTngtNzFDOEZXRXpHM2FGSUZfeC1uZGJRZG5Sdkh0dnpFbHpZc2hzQ3VhOUFEaU13V3M4dWJVNFJHQjFOa2lBMXNRT1BUczNucWhXQ0VoUHlOSjB1M0NkYmhodlZiaUNzNDJ1X2Q1UA?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch UniCredit Clears Final Hurdle to Take Over Commerzbank",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1lyb1dxbTJTdHNSSkwySlRNWVA5dlNZYldGc3F3aXJYaW9sRVVnT1pOTFYwWGR0dU9hbUlwUUQ3Uld5aFJHWUpaZ0NjOFhIclRvMFN4R2NPR0tBMmg1eEZob2pQU1JPY3V6ZmY2d2pYeXlWbEZ4YjVEMzJoQ0xRS19JRjlOVUpLbWNSLUNaUEc4X1FrU1NtZkVHVVVYMFhHQmozNm9xUTlBd3Fxa2c?oc=5",
+   "datum": "2026-11-26",
    "sprache": "en"
   }
  ]

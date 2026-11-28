@@ -1,9 +1,16 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Siemens automation chief calls Silicon Valley’s AI jobs story “toxic and self-serving”",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
+   "datum": "2026-11-28",
+   "sprache": "en"
+  },
   {
    "titel": "Treffen der Siemens-Betriebsräte in Berlin „Es ist eine Mär, dass alle Unternehmen in Deutschland leiden“",
    "quelle": "Tagesspiegel",

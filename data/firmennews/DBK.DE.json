@@ -1,7 +1,7 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -19,6 +19,13 @@
    "sprache": "de"
   },
   {
+   "titel": "Deutsche Bank-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU01oUUJjTEVYdHAzNE16T2N4MmlhdmJFRlhGVEoyNFJpYnRGN0IzRTA2WkFBekpYVDRDWm1QcmViTzdneFh6Yk1zaHNTRjN2YjBCckhWZnZXQTByMjdsbUtlM3dzV1RGenNLU0hYNXJFMFdGbjRsNUQ2SjJOYXcwWFBSdHgzNDE4bm9Ndm9ES1BUWTJJR1RQX1R3SEhJRHZsTlplR3pQa3EyWkhKMG91R3pZWXp0UUk?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "de"
+  },
+  {
    "titel": "Börse: Deutsche Bank sieht 2027 Dax-Rekorde und Erholung bei Gold",
    "quelle": "WirtschaftsWoche",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOWVaVU9obFFzbC13dndTNFNrRUVSb0ZuT1JXVXhJeTVRdnJmc3huNGpCN3dVTFhGMWZScW03cDA2aUh0QzZsUHV2aHN2aWc1c3h6cU9xZFItcG9DajEyZjRSZU9UeWQycndsZUYwRTNPYlRFUlNqME8yUlpCM1lfeEh1QVF1dnlBbWJadDBvMW5HR2wtVVBVYW1GVzNsUjE3OGs5LVc0UzVaRVdyTFdXV2tR?oc=5",
@@ -33,11 +40,18 @@
    "sprache": "de"
   },
   {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjcwRTYzdnROZmhBNkRhc01FM2ZaaXk5MzRuS3BzR0ZfWEM1N3pDQjEyMUNNSEw0ZmNYS2MxN1ltTU5XcVdPRkZCVTZrbjhBcXozWjBjMDlNTlFXLVZIWmFmVlFST1ViYjBLeHFyZTZ3djV0OUtMMTdnLU9pOVN6VVNTc2N1M2pfMlQxTVZ1Z3YzLWc?oc=5",
+   "titel": "Forget petrodollars, 'chip-dollars' show U.S. power now flows from tech dominance, analyst says",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHR3Wk1iaUdVWDhONk5DeDQ2a1hVYnRNNWxuMGtzNmJESEx3cnRaXzdPQk8zT1JVLWxyU0MwWWRXdHJXSzVYd1RmUTJDREl5TkhKWGp6TFR3T2dGRVBrOVVvbmFfQ00tZERZM3htV0V0cHJzZnBmMTlRQ1JQTFpnQk14RERTZ0MtdWxSYzh5d3l3SGZ1a3N6WWE1XzVzYU5GVlE2cXhmcUI2NUVQVDNGZGNn?oc=5",
    "datum": "2026-11-26",
-   "sprache": "de"
+   "sprache": "en"
+  },
+  {
+   "titel": "Semiconductor chips are the new oil. Here's why",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "en"
   },
   {
    "titel": "Deutsche Bank, India's PNB sign deal to finance Indian corporate acquisitions",
@@ -45,20 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzE4SEtJMDhrSjBlUlB3MWN1RnBRUXFHbkJlNzRRSlRKOXNjazBCTXpqYXBhcl9ZRnVqdEhVa2FKMjFoSDVKNzhNRjVtRXhmQjJrX25GNlVTMkNsQkZ0RzZ6STAtT09kZFYxTTJRbkJQelFnZUd6TkZkTmdQZ0Vxc094UEtXNnljSmpvMldRc2hyUGdXcDhYZnRHTHVqNWFyNGF5ZEdibVNwc01TcFZDUHk5MVpyZG5hYmFSMQ?oc=5",
    "datum": "2026-11-25",
    "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank Is Among Biggest S&P 500 Bulls With 9,000 Target",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0ZSX0RRcTI4RGNURnJSeXk2VEZfWExCQXRoeTJUOHdTTXR6RnV2cUFJaGJzYTE5bnk5anJXUGtReWhxY3lvNl9HRUw0QVNZcmgxZ0pNbjJ0WDRwZ1VWRDZTSlRRX3hNS0dSOE9iYndPWEFfcUJxNzJZWFF1RmZFbUJaVWU0WGdhdy1hOG5McUhjdEJaUnJBa01qbWhvLUgwY2Zvd1k4NDRaT1ZtMHFvbDRVbw?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "(m+) Deutsche Bank-Leak: Unglaublicher Strüngmann-Deal - Biontech-Milliardäre holten sich Millionen",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONElFbEdqZHFBU1E3eVNUWUluUU44eFZBRklxal9fOUxvRVRHM0lNS25naDJoNGVqaFFoZVRYa3JKcV9aNWhsVXdOQ2FCUF9rUUIzMkRtZW1WRGx5djMzTTVjaU5fY1RieTMyR3RSNnpyS0swaHRaUnlZbXQ5cmlKR1NfbFhNU3I0RXdfQ0VOTzh1TlFTMi04eUxlWDNrVU9WTnBmZEN1aFh4aUN2T1pDMWZMSFBaQmM1emt6eGJrQlhsNkNsVXhZc0lRTkJ2amdxZHV5WjZoWEJOMnBsblhFazFKNjFDcFFDOEN0TDRRTWg3cmxCU3BxUkFmWTlwS2o3cDhpWmdNQ0swbUtVVldF?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "de"
   }
  ]
 }

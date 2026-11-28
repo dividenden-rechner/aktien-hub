@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-11-27",
+ "stand": "2026-11-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -28,16 +28,16 @@
    "typ": "pm"
   },
   {
-   "titel": "Deutsche Telekom: Deutsche Telekom steigt bei KI-Unternehmen Mistral ein",
-   "quelle": "DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2UzWjJHVHBpNmxvNHNzZXpBVEllLXd6RVlVSm8wX1BHTjdKNzRZdUFPNzhBSXc2QklRT1RfWGpTdU5FZUlJUWI3aVhVdjZ6cFRXOXdINDQ3UkxBZ19PZTFYbmtFa1FKSW1pelZicDR6LWpya2dtZmtBQ2NfM0lUNUFqVEpDc25SdktOSHZ2N0NIQQ?oc=5",
+   "titel": "Deutsche Telekom-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDlSX0YtTnF6YU9WRzhBelBYdGRCOE9fVlIwRjc3REZOemxLdHYtdmJXeWxId3Y3V3o5dlFLTVNxXy00ZENvRnNURGh6MDBFcVpybHlkQkVqTXR0Zll3T19nenRJV2h3RldEWllRXzZXczc1RHVjbXRpR3MzRnZjY3JMYTRvZTVSVTYzZ25ESklOYVdIVko1dGZ6aUUxSGJsNWNHOEw0RmhzQ3FRTG1uUzRlWnhTTVc4?oc=5",
    "datum": "2026-11-19",
    "sprache": "de"
   },
   {
-   "titel": "Deutsche Telekom-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDlSX0YtTnF6YU9WRzhBelBYdGRCOE9fVlIwRjc3REZOemxLdHYtdmJXeWxId3Y3V3o5dlFLTVNxXy00ZENvRnNURGh6MDBFcVpybHlkQkVqTXR0Zll3T19nenRJV2h3RldEWllRXzZXczc1RHVjbXRpR3MzRnZjY3JMYTRvZTVSVTYzZ25ESklOYVdIVko1dGZ6aUUxSGJsNWNHOEw0RmhzQ3FRTG1uUzRlWnhTTVc4?oc=5",
+   "titel": "Deutsche Telekom: Deutsche Telekom steigt bei KI-Unternehmen Mistral ein",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2UzWjJHVHBpNmxvNHNzZXpBVEllLXd6RVlVSm8wX1BHTjdKNzRZdUFPNzhBSXc2QklRT1RfWGpTdU5FZUlJUWI3aVhVdjZ6cFRXOXdINDQ3UkxBZ19PZTFYbmtFa1FKSW1pelZicDR6LWpya2dtZmtBQ2NfM0lUNUFqVEpDc25SdktOSHZ2N0NIQQ?oc=5",
    "datum": "2026-11-19",
    "sprache": "de"
   },
