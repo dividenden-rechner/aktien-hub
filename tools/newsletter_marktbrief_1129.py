@@ -12,8 +12,8 @@ items=[
  "Zu Hause verkauft Altria die Marlboro, im Rest der Welt gehört die Marke Philip Morris. Nun soll offenbar ein Zugriff auf Imperial Brands den Konzern zurück auf die Weltkarte bringen. Wer dabei mitspielen könnte und was das für Japan Tobacco und BAT bedeuten könnte, lest ihr im Artikel."),
 ("UNICREDIT","Das Imperium des Andrea Orcel","orcel-unicredit-imperium-bank-of-europe","assets/magazin/unicredit-orcel-ki-mailand-foto.jpg","Silhouette eines Bankchefs vor dem Mailänder Dom (KI-Bild)",
  "Als Andrea Orcel 2021 antrat, galt die UniCredit als Sanierungsfall. Heute greift die Bank nach Beteiligungen quer durch Europa, und die Aktie hat sich beinahe verneunfacht. Wie weit reicht der Plan, und was macht ihn so schwer zu stoppen?"),
-("VICI PROPERTIES","Können sich die Casinos ihre Miete leisten?","vici-properties-pro-contra-kauf","assets/magazin/vici-las-vegas-sphere-foto.jpg","Luftbild der Las Vegas Sphere mit violetter Beleuchtung",
- "Wer in Las Vegas spielt, zahlt am Ende auch die Miete für VICI. Den Großteil davon überweisen nur zwei Konzerne, Caesars und MGM. Beide hatten ein schwaches Quartal, Caesars steckt zudem mitten in einer Übernahme auf Pump. Reicht ihr Geld für die Miete, und wie viel Polster bleibt für die Dividende?"),
+("VICI PROPERTIES","Casinomieten mit 7 Prozent: kaufen oder nicht?","vici-properties-pro-contra-kauf","assets/magazin/vici-las-vegas-sphere-foto.jpg","Luftbild der Las Vegas Sphere mit violetter Beleuchtung",
+ "Wer in Las Vegas spielt, zahlt am Ende auch die Miete für VICI. Den Großteil überweisen nur zwei Konzerne, und einer davon, Caesars, verschwindet gerade auf Pump von der Börse. Zuerst die Frage, die alle stellen: Reicht das Geld der Mieter? Danach sieben Argumente für die Aktie und sieben dagegen."),
 ("HORMEL","Zum 61. Mal erhöht, aber nur um einen Hauch","hormel-foods-dividende-61-jahre-erhoehung-1-prozent",None,None,
  "SPAM, Planters, Jennie-O: Hormel zahlt seit 1928 ohne Pause Dividende. Die Erhöhung fällt diesmal winzig aus, der Gewinn ist geschrumpft, und am Donnerstag kommen die Zahlen. Reicht das Geschäft für die Serie?"),
 ]
