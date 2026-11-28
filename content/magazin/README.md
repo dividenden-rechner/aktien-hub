@@ -3,18 +3,18 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (7)
+### Vorschau auf der Testseite (6)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
-| 29.11.2026 10:00 | Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen | [79738870_2026-11-29/9070_1000-orcel-unicredit-imperium-bank-of-europe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_1000-orcel-unicredit-imperium-bank-of-europe.md) |
+| 29.11.2026 06:30 | Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung | [79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md) |
+| 29.11.2026 06:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
+| 29.11.2026 05:30 | Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen | [79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md) |
+| 29.11.2026 05:00 | Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet | [79738870_2026-11-29/9071_0500-altria-imperial-japan-tobacco-philip-morris-bat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9071_0500-altria-imperial-japan-tobacco-philip-morris-bat.md) |
 | 29.11.2026 01:00 | VICI Properties kaufen? Caesars und MGM können die Miete zahlen, sieben Argumente dafür und dagegen | [79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md) |
-| 28.11.2026 15:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738871_2026-11-28/9068_1500-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738871_2026-11-28/9068_1500-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
-| 28.11.2026 10:15 | Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung | [79738871_2026-11-28/9070_1015-wochenausblick-30-november-bis-4-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738871_2026-11-28/9070_1015-wochenausblick-30-november-bis-4-dezember-2026.md) |
-| 28.11.2026 09:00 | Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet | [79738871_2026-11-28/9071_0900-altria-imperial-japan-tobacco-philip-morris-bat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738871_2026-11-28/9071_0900-altria-imperial-japan-tobacco-philip-morris-bat.md) |
 
 ### Zur Freigabe: Entwürfe (10)
 
