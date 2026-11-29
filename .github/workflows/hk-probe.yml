@@ -1,0 +1,30 @@
+name: Hongkong-Probe (Kurs und Dividenden Yahoo)
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/hk_probe.py"
+      - ".github/workflows/hk-probe.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hk-probe
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/hk_probe.py
+      - name: Ergebnis committen
+        run: |
+          git config user.name "kurse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/hk-probe.json
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Hongkong-Probe"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done
