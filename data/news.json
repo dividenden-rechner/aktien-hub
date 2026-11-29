@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-28T23:40:38.788517+00:00",
+ "updated": "2026-11-29T07:26:56.042564+00:00",
  "items": [
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Hyundai Motor and Kia’s Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001312",
+   "date": "2026-11-30T00:30:00+00:00",
+   "text": "Hyundai Motor and Kia’s Robotics LAB to deliver the first mass-produced MobED mobile robot to the Korea Radioactive Waste Agency (KORAD) for deployment at its Gyeongju facility\nEquipped with thermal imaging camera and air analysis sensors, MobED will patrol the facility and monitor for hazards, including wall cracks, harmful gases and fires.\nMobED’s DnL module and four in-wheel motors help it maintain a level body while navigating uneven surfaces, while its platform supports a variety of tasks.\nRobotics LAB plans to expand MobED’s industrial applications with customer-specific solutions developed through the MobED Alliance.",
+   "quelle": "RSS"
+  },
   {
    "sym": "SAP.DE",
    "name": "SAP",
@@ -4352,24 +4361,6 @@
    "link": "https://www.porsche-se.com/en/media/press-releases/detail/german-federal-court-confirms-decision-of-the-higher-regional-court-of-celle-in-favor-of-porsche-se",
    "date": "2026-09-30T10:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "6981.T",
-   "name": "Murata",
-   "title": "Murata Begins Mass Production of World’s Smallest 0201-inch Size Three-Terminal Low-ESL MLCCs",
-   "link": "https://www.murata.com/en-global/news/capacitor/ceramiccapacitor/2026/0930",
-   "date": "2026-09-30T00:30:00+00:00",
-   "text": "Murata Manufacturing Co., Ltd. has begun mass production of the LLD series, the world’s smallest three-terminal low-equivalent series inductance multilayer ceramic capacitors.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Revision talks underway – Volkswagen AG to terminate several collective agreements at year-end",
-   "link": "https://www.volkswagen-group.com/en/press-releases/revision-talks-underway-volkswagen-ag-to-terminate-several-collective-agreements-at-year-end-20714",
-   "date": "2026-09-30T00:00:00+00:00",
-   "text": "The automotive industry is currently undergoing the most profound transformation in its history. Geopolitical tensions, trade barriers and increasing competition, primarily from China, are impacting the entire sector and have significantly exacerbated the financial situation of Volkswagen AG in recent years.\nRead on",
    "quelle": "RSS"
   }
  ],
