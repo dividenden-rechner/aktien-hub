@@ -2,8 +2,6 @@
 title: "VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht"
 description: "VICI vermietet Caesars Palace, Venetian und MGM Grand und zahlt 7,2 % Dividende. Doch 70 % der Miete kommen von nur zwei Konzernen, und Caesars wird gerade auf Kredit von der Börse genommen. Wie gut die Mieter zahlen können, wie sicher die Dividende ist und was für und gegen einen Kauf spricht."
 date: 2026-11-29 01:00
-vorschau: ja
-freigabe: 2026-11-29 01:00
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "VICI Properties, Ergebnisse zum dritten Quartal 2026; Caesars Entertainment und MGM Resorts, Quartalsunterlagen"
