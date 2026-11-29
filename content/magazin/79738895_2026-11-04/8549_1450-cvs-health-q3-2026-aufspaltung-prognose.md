@@ -97,6 +97,6 @@ Das ist eine Einordnung der Zahlen und keine Kaufempfehlung.
 - [CVS Health: Q4-/Gesamtjahr 2025](https://www.cvshealth.com/news/company-news/cvs-health-corporation-reports-fourth-quarter-and-full-year-2025-results)
 - [TIKR: Aktie und Ausblick nach Q2](https://www.tikr.com/de/blog/is-cvs-health-stock-a-buy-after-its-2027-outlook-rattled-investors)
 - [Digrin: Kurs- und Dividendenhistorie](https://www.digrin.com/stocks/detail/CVS/)
-- Aktienfinder, Stand 7.11.2026
+- Unternehmensangaben und Investor-Relations-Unterlagen, Stand 7.11.2026
 
 *Dieser Beitrag fasst Unternehmensangaben und Berichterstattung der genannten Quellen in eigenen Worten zusammen. Eigene Berechnungen sind als solche gekennzeichnet. Alle Angaben ohne Gewähr.*

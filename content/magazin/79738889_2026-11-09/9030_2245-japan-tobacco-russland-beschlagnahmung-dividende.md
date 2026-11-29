@@ -120,6 +120,6 @@ Am 13. November stand die Aktie bei 5.944 Yen, und auf dem kleineren Gewinn ents
 - Japan Tobacco, 2025 Investor Meeting, Business Plan 2026 (Präsentation, 2026)
 - Japan Tobacco, Mitteilung zum Russland-Geschäft (9.11.2026)
 - Reuters, „Japan Tobacco nach Beschlagnahmung von Einheiten in Russland den zweiten Tag in Folge am Tageslimit im Minus" (9.11.2026, übersetzt von MarketScreener)
-- Kurs 13.11.2026 und Kursverlauf: aktien.guide sowie eigene Berechnung aus Wochenkursen des ADR (Alpha Vantage) und dem Dollar-Yen-Kurs
+- Kurs 13.11.2026 und Kursverlauf: Kurs-Screenshot sowie eigene Berechnung aus Wochenkursen des ADR (Alpha Vantage) und dem Dollar-Yen-Kurs
 - Philip Morris International, Geschäftsbericht 10-K für 2025
 - Russische Verwaltung von Nestlé und Auchan: [Euronews](https://es.euronews.com/business/2026/09/18/rusia-toma-el-control-de-activos-de-nestle-y-de-empresas-francesas), [Swissinfo](https://www.swissinfo.ch/eng/russia-grabs-nestle%2c-auchan-assets-in-biggest-seizure-since-2024/92078072)

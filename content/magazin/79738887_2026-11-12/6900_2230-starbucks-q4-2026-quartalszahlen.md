@@ -24,7 +24,7 @@ logo_file: assets/logos/sbux.png
 ---
 <!-- PRÜFEN: Aufmacherfoto ist das Foto des früheren Geschäftsberichts-Artikels (Kolforn, CC BY-SA 4.0). Eine neue Fotoanfrage (Coffeehouse, Außenansicht oder Theke) ist in tools/asset.request angelegt, der Bot ergänzt sie. -->
 <!-- PRÜFEN: Veröffentlicht wurden die Zahlen am 29. Oktober 2026. Der Artikel ist auf den 12.11.2026 datiert, weil Kursbild und Dividendenstichtag (13.11.) von diesem Tag stammen. Datum bitte bestätigen. -->
-<!-- PRÜFEN: Kursangaben (97,03 EUR, –2,10 %, Stand 12.11.2026, 22:15 Uhr) stammen aus dem Screenshot von aktien.guide. Der USD-Kurs von 109,89 USD in der Kennzahlentabelle ist aus den Hub-Daten übernommen und nicht belegt. -->
+<!-- PRÜFEN: Kursangaben (97,03 EUR, –2,10 %, Stand 12.11.2026, 22:15 Uhr) stammen aus einem Kurs-Screenshot. Der USD-Kurs von 109,89 USD in der Kennzahlentabelle ist aus den Hub-Daten übernommen und nicht belegt. -->
 <!-- PRÜFEN: Foto von Brian Niccol (assets/magazin/brian-niccol-starbucks.png, aus medien/ceo): Nutzungsrecht prüfen. -->
 <!-- PRÜFEN: Der Text trennt GAAP und bereinigt (non-GAAP). Die Quote von 113 % (GAAP) und 92 % (bereinigt) ist eigene Rechnung: 2,49 USD Dividende je Aktie im Geschäftsjahr 2026 geteilt durch 2,21 USD beziehungsweise 2,72 USD Gewinn je Aktie. -->
 <!-- PRÜFEN: Folie f1 ("Earnings at a Glance") ist nur zugeschnitten. Passt der Zuschnitt? Sonst Bildzeilen löschen. -->
