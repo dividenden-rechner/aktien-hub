@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (6)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -14,7 +14,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 29.11.2026 06:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
 | 29.11.2026 05:30 | Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen | [79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md) |
 | 29.11.2026 05:00 | Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet | [79738870_2026-11-29/9071_0500-altria-imperial-japan-tobacco-philip-morris-bat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9071_0500-altria-imperial-japan-tobacco-philip-morris-bat.md) |
-| 29.11.2026 01:00 | VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht | [79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md) |
 
 ### Zur Freigabe: Entwürfe (10)
 
@@ -33,10 +32,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (563)
+### Online (564)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 29.11.2026 01:00 | VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht | [79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9067_0100-vici-properties-pro-contra-kauf.md) |
 | 27.11.2026 21:25 | Prologis: Neue Mietverträge bringen 38 % mehr Miete, der FFO je Aktie steigt um 7 % | [9200_2026-11-27/9200_2125-prologis-mieten-ffo-dividende-logistik-reit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9200_2125-prologis-mieten-ffo-dividende-logistik-reit.md) |
 | 27.11.2026 20:30 | FedEx nach dem Umbau: Bereinigter Gewinn je Aktie +28 %, Prognose für 2026 angehoben | [9200_2026-11-27/9201_2030-fedex-umbau-dividende-prognose-angehoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9201_2030-fedex-umbau-dividende-prognose-angehoben.md) |
 | 27.11.2026 10:30 | Infineon: Rechenzentren fast verdoppelt, 2027 soll der Umsatz um mehr als 20 % wachsen | [9106_2026-11-27/9610_1030-infineon-rechenzentren-hanebeck-geschaeftsjahr-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9106_2026-11-27/9610_1030-infineon-rechenzentren-hanebeck-geschaeftsjahr-2027.md) |
