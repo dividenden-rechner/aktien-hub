@@ -2,8 +2,6 @@
 title: "Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung"
 description: "Was vom 30. November bis 4. Dezember wichtig ist: Inflationszahlen aus Deutschland und der Eurozone, ISM-Indizes, Hormel und Kroger am Donnerstag, der US-Arbeitsmarkt am Freitag und die Fed am 9. Dezember."
 date: 2026-11-29 06:30
-vorschau: ja
-freigabe: 2026-11-29 06:30
 author: "Kilian Treß"
 category: Analyse
 kein_logo: ja
