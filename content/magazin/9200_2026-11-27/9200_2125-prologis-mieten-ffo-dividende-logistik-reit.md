@@ -78,7 +78,7 @@ Prologis kostet das 21-Fache des FFO je Aktie, STAG und WDP nur das 12-Fache. Se
 
 ## Was dagegen spricht
 
-Die Neuvermietungen bringen weniger Aufschlag als vor einem Jahr, und die Mieten im Bestand steigen langsamer als im Frühjahr. Die Verschuldung ist mit einer Nettoverschuldung von rund 4,9 Jahres-EBITDA im Hub vergleichsweise hoch, der Konzern selbst nennt allerdings eine Verschuldungsquote von nur 31,5 % und Liquidität von 8,8 Mrd. $. 84 % der Mieten kommen aus den USA, ein Dämpfer bei Konsum und Handel würde dort zuerst ankommen. Im Entwicklungsgeschäft fiel der Wertzuwachs aus Fertigstellungen im dritten Quartal mit 39 Mio. $ deutlich niedriger aus als ein Jahr zuvor mit 169 Mio. $, solche Beträge schwanken von Quartal zu Quartal.
+Die Neuvermietungen bringen weniger Aufschlag als vor einem Jahr, und die Mieten im Bestand steigen langsamer als im Frühjahr. Die Verschuldung ist mit einer Nettoverschuldung von rund 4,9 Jahres-EBITDA im Aktien-Hub vergleichsweise hoch, der Konzern selbst nennt allerdings eine Verschuldungsquote von nur 31,5 % und Liquidität von 8,8 Mrd. $. 84 % der Mieten kommen aus den USA, ein Dämpfer bei Konsum und Handel würde dort zuerst ankommen. Im Entwicklungsgeschäft fiel der Wertzuwachs aus Fertigstellungen im dritten Quartal mit 39 Mio. $ deutlich niedriger aus als ein Jahr zuvor mit 169 Mio. $, solche Beträge schwanken von Quartal zu Quartal.
 
 ## Was als Nächstes ansteht
 
