@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-25)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-29)
 
 Firmen mit Daten: **603** von 606. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **554**.
 
@@ -36,7 +36,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 ## Lücken bei Kernkennzahlen (49)
 
 - APA (APA CORPORATION, GJ 2025): umsatz
-- ARCC (ARES CAPITAL CORPORATION, GJ 2025): umsatz
+- ARCC (ARES CAPITAL CORP, GJ 2025): umsatz
 - ARES (ARES MANAGEMENT CORPORATION, GJ 2025): eps_verw
 - AROW (ARROW FINANCIAL CORPORATION, GJ 2025): umsatz
 - BA (THE BOEING COMPANY, GJ 2025): dividende_je_aktie
