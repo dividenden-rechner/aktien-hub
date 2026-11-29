@@ -1,42 +1,21 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdmtQWld3TjJMajBVcV94clBXS1paOTVCeXFDMWZFaVFDZjlFeW9jUnVCdmE2YzA0c0UwWG9lNGVtS1FwQUVMMWcxekk5SmpiNzBBZElybEpWa0VtbVI1Z2lCYW5iNjlsbUMtck5PN2ptZU93aTQ4Nl9xbkxiNmItc3RreFV4RmcxYVZ5bXJMNl9CYUZZRFRWSmlZY0FtRjBOQXhvNFFUOGozZVhhM2c4eFpwX3VTT0JKcE01WE1lSkRXeFdGYXdSS2l0YU4wazZPQVBIQ3RWUDlLWm94Q0duZmU2QTI0MXBPV1NSUzlZRXpOb0ZLQXprWi1aT00wZ095MTZkV1R0ZE96cEU?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
+   "titel": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+   "datum": "2026-11-29",
+   "sprache": "en"
   },
   {
    "titel": "Fast Fixes for Cyber Flaws Mean Tech Outages Likely to Continue",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlV6UG50WWI3T0o1bjB1Q0J4X0l1NUJqYTVyem5IX3VIUTBnOEgwcXNYVXNfMGItV1d3eXUzN1VzejBDZ2NfYUtvNnBlcTJVZGVQMlJHeEg1ZllSUVBCQmRIdnJ3MlBseHkzUDlHNXBHUW44Sk40cW5UQUlmXzEtQXdtN05ra0NhUTVrcUs0WXdCZGxWS1RZYTVldkw4ZEVlSVk1N3ZyV29WczR3Q0JialJrRG5qY2k0?oc=5",
    "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0REQllYUS0yODVMNDBENHdYZnN2Y0c2RllZTFV2RnAwa05iNFFXYzhmNVozOVJidGExRjVJZXduM1hxamR1dWl1aXFQY0dySjduSU15SFFBeUVnMndad2RBZE81OVRLUnNobi1GM21JdFUwUWZ2dm9BejR6RVhFaUNkYjdFVEtMZmdscmY2MmZITFhsX0ZPWElMT1FTTTBDamVTeHln?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Sees $450 Billion AI Debt Blitz in 2027 Before Plateau",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFNmdGpuQmFlbFIxS3RqWTd1V1lNcm9wQXRiNjdqdG1VUmZma3h1RzBqY1BBNHo1LVFMbHZVQ3ZjRnNJOG9oNDlxWXFjSDBJUmNDY21WZEVIV2ZPRDlaNVZzVnQ3elNmYnczZDdzR3htdjRjMVZuLVJYNDRtemNTOWRsU3VIU2RtRE5Ldk1nMGVVblRTMWFmWE1SYjJzM3RvMkt1aTlLVjQ1WFMxZlJhWTI2UQ?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "Banks Face a Tsunami of Patches and Are Racing to Fix Them",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVENrcGUxc05PTkt5Qjd0cEp2aGl3dDNIb3ZqYS1WZzhKV1oyZ1dTX0xPWTlnT3l2SHF2VzFBM2loUmd1YnZoeUlybkk0eVVQNEtSRUJTM3U4ZTNPX0t1aU0zVGJlQnJoX2F2bjRhVlNEcHl2WHEwSmVWTmRjRDFaU3lGOTVkc3FYb09rLWZDa1hlU1NlczJVYnhBME9TMG1JVkNrekN6QWhESjI0NWV1dGVxQ0ZsRktULXlxVmtlNWh0Qkk?oc=5",
-   "datum": "2026-11-25",
    "sprache": "en"
   },
   {
@@ -54,12 +33,33 @@
    "sprache": "en"
   },
   {
+   "titel": "JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV1VHOTlUSTlCVmhEY0dIdi11T2tlc2xPMG16MHhDWkl0SnlBVFl0cHNiZlVPaEtNRERzYXJGa28yUG9DSVZobFBicGFwcXBUWG1icU1RSzYtRUpNV3V4YU1uNkVkNGtQN0tJOVpTMExic1VCMWIxMzhUZm5ISjN4eWJoRFBmSzhZM0x0YlJIRjBJYWJsNlF5WUMxN3NsUE9pWndFLVhTcG1saUE?oc=5",
+   "datum": "2026-11-20",
+   "sprache": "en"
+  },
+  {
    "titel": "Führungswechsel",
    "quelle": "SEC-Meldung",
    "link": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000407/jpm-20261117.htm",
    "datum": "2026-11-17",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "JPMorgan is working on AI agent transactions that don’t involve humans",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVh4eHlLNlRjTEtRMFZKMF8wUHk1WFFNdHJhVXJVaGhIVFAweG9CUkttNG1Yakl4TExFektkSFNtcGxkazZjMGQ2ZUw1dm5meW9TME90YUlWamE4eEl3MjVianBhaVZpRFh2R1Y0Rko4bi1IWDZWRkRaeXQwazF4S1Zic9IBiAFBVV95cUxQMFZmbVZHeVo3X21XallydUV2Z1FoVGJMYWFfYVk4bXYwUFFwMEdnSG00RlNySHFqcUg1SzUwUFp4QWZPeHNzczItNHFpdUtYU2JKTXU5RWZ3TTNtaVI3dlFXVTViNHJsSGFyRWJCNGQzTmJCUU1JVnpyUUtkdkFsMTdUWTB6UzNj?oc=5",
+   "datum": "2026-11-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan says software bug slows its transactions",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmhqb0E4Q3hTMkFoVnU5d2Ffby1IUFhtMEROZ2pRZ2xva3dxZTVabklKVnJhRk9XWmxxX0hfM2ZIV1JjQ01yNXJCLXpaaXZmTmV6QkkycXcwV1pNbF91OXptLTA1QjZVM1RhOTN5WHUwTFRtRmNlbkkxc2Nod1oydmFJeV9TZkZfdjBqb1l5TWJXeUVkRVZDdjNzbW10dW80?oc=5",
+   "datum": "2026-11-16",
+   "sprache": "en"
   }
  ]
 }

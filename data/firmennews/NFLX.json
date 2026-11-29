@@ -1,9 +1,16 @@
 {
  "hub": "NFLX",
  "name": "Netflix, Inc.",
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "India Extends Pakistan Content Ban to First Netflix Series",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVlnMF9VdUw3VE9Lazh1ZnF6WmRCVWljUngtTEh5RC1rSjZMMXZPOTRqQkV5ZU1nYkI1Y2RwWkNQNW0zNnRGNThpbEhGejdPWVZHQk9vSUNHWUhJVkx5OEZkMHZ5WTB3WXJra2lreEdOTERZa0NwNHRrTDhKSWZhN2E4S2JmME1TNkR1U19WVngxeEtoN1FBcTJ3S1lIREhLQzNEWHlrQ0RZamlHN0E?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  },
   {
    "titel": "Netflix Buys Seinfeld Studio Lot After Goldman Forecloses",
    "quelle": "Bloomberg.com",

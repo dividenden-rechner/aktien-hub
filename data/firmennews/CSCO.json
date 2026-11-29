@@ -1,16 +1,7 @@
 {
  "hub": "CSCO",
  "name": "CISCO SYSTEMS, INC.",
- "stand": "2026-11-26",
+ "stand": "2026-11-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Quartalszahlen",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/csco-20261112.htm",
-   "datum": "2026-11-12",
-   "sprache": "en",
-   "typ": "pm"
-  }
- ]
+ "meldungen": []
 }
