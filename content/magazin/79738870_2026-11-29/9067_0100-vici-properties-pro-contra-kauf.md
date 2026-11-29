@@ -74,7 +74,7 @@ Bei MGM lief das dritte Quartal schwächer. Am Strip sank der Gewinn vor Miete u
 
 Die Quartalsdividende stieg auf 0,46 $ je Aktie, 2,2 % mehr als vor einem Jahr und 1,84 $ aufs Jahr gerechnet. Den Gewinn nach Steuern verzerren bei Immobilienkonzernen Abschreibungen und Bewertungseffekte, im dritten Quartal zusätzlich die Vorsorge für Caesars. Maßstab ist deshalb der operative Gewinn: 0,62 $ je Aktie standen einer Dividende von 0,46 $ gegenüber, das sind rund 74 %. Ein Viertel bleibt für Zukäufe und den Abbau von Schulden.
 
-Das Wachstum ist in die Verträge eingebaut. Bei Caesars steigt die Miete jeden November um mindestens 2 % oder um die Inflation, bei MGM und dem Venetian ebenso, gedeckelt auf 3 %. Ab November 2027 kommt bei Caesars eine Anpassung nach den Umsätzen der Casinos hinzu. Im Hub wuchs die Dividende in den vergangenen fünf Jahren um durchschnittlich 7,1 % pro Jahr, im letzten Jahr um 4,1 %. Die Erhöhungen werden also kleiner, bleiben aber die Regel.
+Das Wachstum ist in die Verträge eingebaut. Bei Caesars steigt die Miete jeden November um mindestens 2 % oder um die Inflation, bei MGM und dem Venetian ebenso, gedeckelt auf 3 %. Ab November 2027 kommt bei Caesars eine Anpassung nach den Umsätzen der Casinos hinzu. Im Aktien-Hub wuchs die Dividende in den vergangenen fünf Jahren um durchschnittlich 7,1 % pro Jahr, im letzten Jahr um 4,1 %. Die Erhöhungen werden also kleiner, bleiben aber die Regel.
 
 ![Laufzeiten und jährliche Mietsteigerungen der großen Mietverträge von VICI (Folie 19 der Präsentation zum dritten Quartal 2026)](/assets/magazin/vici-folie-mietvertraege.png)
 

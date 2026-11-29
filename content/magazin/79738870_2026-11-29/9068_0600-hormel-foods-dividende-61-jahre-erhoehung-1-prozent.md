@@ -22,8 +22,8 @@ image_lizenz: Pressebild
 
 !!! kurz "Kurz gesagt"
     **Die Erhöhung:** 1 % auf 0,295 $ je Quartal, 1,18 $ im Jahr. Es ist die 61. Erhöhung in Folge, Hormel zahlt seit 1928 ununterbrochen Dividende.
-    **Die Rendite:** 5,0 % im Hub, dazu eine Dividende, die 82 % des freien Cashflows kostet.
-    **Das Problem:** Der Gewinn ist im Hub um 41 % gefallen, der Umsatz wächst kaum, und die Dividende wächst fast nur noch symbolisch.
+    **Die Rendite:** 5,0 % im Aktien-Hub, dazu eine Dividende, die 82 % des freien Cashflows kostet.
+    **Das Problem:** Der Gewinn ist im Aktien-Hub um 41 % gefallen, der Umsatz wächst kaum, und die Dividende wächst fast nur noch symbolisch.
     **Der Termin:** Am Donnerstag, 3. Dezember, legt Hormel die Zahlen zum vierten Quartal vor.
 
 Mit einem Prozent lässt sich keine Begeisterung wecken, aber es hält die Serie am Leben. Hormel Foods hat am Montagabend angekündigt, die Quartalsdividende von rund 0,292 auf 0,295 $ anzuheben, und damit zum 61. Mal in Folge die Dividende erhöht. Nur wenige Unternehmen an der Börse können das von sich sagen, der Konzern aus Austin in Minnesota gehört zu den US-Dividendenaristokraten und mit mehr als 50 Jahren in Folge zu den Dividendenkönigen. Für Anleger stellt sich trotzdem eine unbequeme Frage: Wie lange trägt das Geschäft die Serie, wenn der Gewinn schrumpft?
@@ -34,11 +34,11 @@ Mit einem Prozent lässt sich keine Begeisterung wecken, aber es hält die Serie
 
 Die neue Quartalsdividende von 0,295 $ entspricht 1,18 $ im Jahr. Wer die Aktie bis zum 11. Januar 2027 hält, erhält sie am 16. Februar 2027. Es ist die 394. Quartalszahlung in Folge. Hormel schüttet seit dem Börsengang 1928 ohne Unterbrechung eine Dividende aus.
 
-Die Rendite liegt im Hub bei 5,0 %, bei einem Kurs von 21,50 €. Im Fünfjahresdurchschnitt wuchs die Dividende um 4,5 % pro Jahr, die jüngste Erhöhung von 1 % liegt deutlich darunter. Das passt zu einem Konzern, der die Serie bewahren will und dafür den Spielraum nicht ausreizt.
+Die Rendite liegt im Aktien-Hub bei 5,0 %, bei einem Kurs von 21,50 €. Im Fünfjahresdurchschnitt wuchs die Dividende um 4,5 % pro Jahr, die jüngste Erhöhung von 1 % liegt deutlich darunter. Das passt zu einem Konzern, der die Serie bewahren will und dafür den Spielraum nicht ausreizt.
 
 ### Wie gut sie gedeckt ist
 
-Der Hub zeigt zwei Gesichter. Gemessen am Gewinn nach Steuern liegt die Ausschüttung bei 187 %, weil der Gewinn im Geschäftsjahr 2025 um 41 % gefallen ist, vermutlich auch wegen Wertberichtigungen. Gemessen am freien Cashflow sind es 82 %. Die Prognose des Unternehmens für das laufende Geschäftsjahr nennt einen bereinigten Gewinn von 1,45 bis 1,51 $ je Aktie. Gegen diese Zahl gerechnet, nimmt die Dividende von 1,18 $ rund 78 bis 81 % in Anspruch. Die Dividende ist damit gedeckt, doch es bleibt wenig Spielraum für Rückschläge oder große Erhöhungen.
+Der Aktien-Hub zeigt zwei Gesichter. Gemessen am Gewinn nach Steuern liegt die Ausschüttung bei 187 %, weil der Gewinn im Geschäftsjahr 2025 um 41 % gefallen ist, vermutlich auch wegen Wertberichtigungen. Gemessen am freien Cashflow sind es 82 %. Die Prognose des Unternehmens für das laufende Geschäftsjahr nennt einen bereinigten Gewinn von 1,45 bis 1,51 $ je Aktie. Gegen diese Zahl gerechnet, nimmt die Dividende von 1,18 $ rund 78 bis 81 % in Anspruch. Die Dividende ist damit gedeckt, doch es bleibt wenig Spielraum für Rückschläge oder große Erhöhungen.
 
 ## Wo das Geschäft steht
 
@@ -56,7 +56,7 @@ Der Truthahn macht dem Konzern zu schaffen. Höhere Temperaturen, schwächere Fu
 
 ## Hormel im Vergleich
 
-Die Tabelle stellt Hormel anderen Nahrungsmittelkonzernen aus dem Hub gegenüber, die für Dividendenanleger interessant sind.
+Die Tabelle stellt Hormel anderen Nahrungsmittelkonzernen aus dem Aktien-Hub gegenüber, die für Dividendenanleger interessant sind.
 
 | Unternehmen | Rendite | Dividendenwachstum 5 Jahre p. a. | Dividende in % des freien Cashflows | Operative Marge |
 |---|---|---|---|---|

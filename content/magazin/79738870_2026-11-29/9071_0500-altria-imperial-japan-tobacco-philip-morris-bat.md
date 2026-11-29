@@ -118,19 +118,19 @@ Dazu kommt Afrika. Japan Tobacco baut dort bereits aus, mit Imperials Geschäft 
 
 ### Die Finanzierung
 
-Der entscheidende Punkt für Dividendenanleger ist die Finanzierung. Altria zahlt eine Quartalsdividende von 1,11 Dollar und hat sie zuletzt um 4,7 % angehoben. Im Hub liegt die Ausschüttungsquote bei 92 %, die Rendite bei 5,9 %. Zum 30. September stand die Verschuldung bei 1,9-fachem EBITDA, die liquiden Mittel beliefen sich auf 2,7 Milliarden Dollar.
+Der entscheidende Punkt für Dividendenanleger ist die Finanzierung. Altria zahlt eine Quartalsdividende von 1,11 Dollar und hat sie zuletzt um 4,7 % angehoben. Im Aktien-Hub liegt die Ausschüttungsquote bei 92 %, die Rendite bei 5,9 %. Zum 30. September stand die Verschuldung bei 1,9-fachem EBITDA, die liquiden Mittel beliefen sich auf 2,7 Milliarden Dollar.
 
 Imperial ist an der Börse rund 34 Milliarden Dollar wert. Ein Rechenbeispiel: Bei einem Aufschlag von 30 % wären es etwa 44 Milliarden Dollar, gut ein Drittel von Altrias eigenem Börsenwert von knapp 127 Milliarden Dollar. Dazu kommen Imperials Schulden von 8,8 Milliarden Pfund. Altria würde nur einen Teil des Geschäfts behalten, trägt aber bei einem Barangebot zunächst die gesamte Last, bis Japan Tobacco seinen Anteil bezahlt hat. Morningstar-Analyst Kristoffer Inton warnt, dass Altria dadurch die höchste Netto-Verschuldung ihrer Geschichte erreichen könnte und mehrere Jahre zum Abbau bräuchte, selbst wenn die Aktienrückkäufe pausieren. BTIG-Analyst Owen Bennett hält die Finanzierung für machbar, ohne die Kreditbewertung zu verändern, weil Japan Tobacco bis zu 7,4 Milliarden Dollar durch den Verkauf eigener Aktien aufbringen könnte.
 
 ### Die Dividende bei hoher Schuldenlast
 
-Bei einer Quote von 92 % bleibt wenig Luft für eine hohe Schuldenlast. Imperial zahlt für das Geschäftsjahr 2026 eine Dividende von 166,72 Pence (+4 %), schüttet im Hub 75 % aus und hat für das neue Jahr einen Rückkauf über 1,5 Milliarden Pfund angekündigt. Bei einem Eigentümerwechsel stünde beides zur Disposition. Als Gegenwert bringt Imperial einen freien Cashflow von zuletzt 2,6 Milliarden Pfund mit, aus dem sich die Zinsen auf die Übernahmeschulden bedienen ließen.
+Bei einer Quote von 92 % bleibt wenig Luft für eine hohe Schuldenlast. Imperial zahlt für das Geschäftsjahr 2026 eine Dividende von 166,72 Pence (+4 %), schüttet im Aktien-Hub 75 % aus und hat für das neue Jahr einen Rückkauf über 1,5 Milliarden Pfund angekündigt. Bei einem Eigentümerwechsel stünde beides zur Disposition. Als Gegenwert bringt Imperial einen freien Cashflow von zuletzt 2,6 Milliarden Pfund mit, aus dem sich die Zinsen auf die Übernahmeschulden bedienen ließen.
 
 ## Margen und Cashflow im Vergleich
 
 ### Wer am meisten verdient
 
-Die Margen zeigen, wie unterschiedlich die fünf Geschäfte sind. Altria erzielt im US-Markt eine operative Marge von 42,5 % und liegt damit vor Philip Morris (36,6 %) und BAT (39,0 %). Japan Tobacco kommt auf 25,0 %, was offenbar auch am noch laufenden Lebensmittelgeschäft und dem hohen Anteil an Wachstumsmärkten liegt. Imperial fällt mit 10,8 % auf den ersten Blick weit zurück. Das ist vermutlich ein Effekt der Berichtsweise: Imperial weist den Umsatz einschließlich der Tabaksteuer aus, in der Marge steckt also ein sehr großer Durchlaufposten. Rechnet man das bereinigte Betriebsergebnis der drei Tabakregionen (3,79 Mrd. £) auf den Tabak- und NGP-Umsatz von 8,51 Mrd. £, ergibt sich eine Marge von rund 44 %. Diese Zahl ist eine eigene Berechnung vor Zentralkosten und deshalb mit den Hub-Werten nur grob vergleichbar.
+Die Margen zeigen, wie unterschiedlich die fünf Geschäfte sind. Altria erzielt im US-Markt eine operative Marge von 42,5 % und liegt damit vor Philip Morris (36,6 %) und BAT (39,0 %). Japan Tobacco kommt auf 25,0 %, was offenbar auch am noch laufenden Lebensmittelgeschäft und dem hohen Anteil an Wachstumsmärkten liegt. Imperial fällt mit 10,8 % auf den ersten Blick weit zurück. Das ist vermutlich ein Effekt der Berichtsweise: Imperial weist den Umsatz einschließlich der Tabaksteuer aus, in der Marge steckt also ein sehr großer Durchlaufposten. Rechnet man das bereinigte Betriebsergebnis der drei Tabakregionen (3,79 Mrd. £) auf den Tabak- und NGP-Umsatz von 8,51 Mrd. £, ergibt sich eine Marge von rund 44 %. Diese Zahl ist eine eigene Berechnung vor Zentralkosten und deshalb mit den Aktien-Hub-Werten nur grob vergleichbar.
 
 | Unternehmen | Operative Marge | Nettomarge | Dividende in % des Gewinns | Dividende in % des freien Cashflows |
 |---|---|---|---|---|
@@ -144,7 +144,7 @@ Die Margen zeigen, wie unterschiedlich die fünf Geschäfte sind. Altria erzielt
 
 ### Altrias Cashflow wird enger
 
-Bei Altria sieht das Bild für Dividendenanleger weniger beruhigend aus, als die Marge vermuten lässt. Der Gewinn sank im Geschäftsjahr 2025 um 38 %, der Umsatz um 3,1 %. Von der Dividende wird mit 92 % fast der ganze Gewinn ausgeschüttet, und auch der freie Cashflow ist mit 78 % deutlich weniger üppig gedeckt als bei Imperial (45 %) oder Philip Morris (68 %). BAT (90 %) und Japan Tobacco (96 %) liegen allerdings noch enger. Dazu kommt die Verschuldung: Das Verhältnis von Nettoschulden zu EBITDA liegt bei Altria im Hub bei 2,1, bei Philip Morris bei 2,4, bei BAT bei 2,5 und bei Japan Tobacco bei nur 0,8. Altria hat also bei den Schulden noch Luft, aber bei einem schuldenfinanzierten Zukauf würde dieser Abstand rasch kleiner. Die Dividendenrendite von 5,9 % ist zugleich die höchste der fünf, und die Erhöhungsserie läuft seit 57 Jahren.
+Bei Altria sieht das Bild für Dividendenanleger weniger beruhigend aus, als die Marge vermuten lässt. Der Gewinn sank im Geschäftsjahr 2025 um 38 %, der Umsatz um 3,1 %. Von der Dividende wird mit 92 % fast der ganze Gewinn ausgeschüttet, und auch der freie Cashflow ist mit 78 % deutlich weniger üppig gedeckt als bei Imperial (45 %) oder Philip Morris (68 %). BAT (90 %) und Japan Tobacco (96 %) liegen allerdings noch enger. Dazu kommt die Verschuldung: Das Verhältnis von Nettoschulden zu EBITDA liegt bei Altria im Aktien-Hub bei 2,1, bei Philip Morris bei 2,4, bei BAT bei 2,5 und bei Japan Tobacco bei nur 0,8. Altria hat also bei den Schulden noch Luft, aber bei einem schuldenfinanzierten Zukauf würde dieser Abstand rasch kleiner. Die Dividendenrendite von 5,9 % ist zugleich die höchste der fünf, und die Erhöhungsserie läuft seit 57 Jahren.
 
 ## Die Konzerne im Vergleich
 
@@ -156,7 +156,7 @@ Bei Altria sieht das Bild für Dividendenanleger weniger beruhigend aus, als die
 | <img class="tlogo" src="/assets/logos/2914.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jti.com&size=64'"> Japan Tobacco | 56 Mrd € | 19,1 | 4,3 % |
 | <img class="tlogo" src="/assets/logos/imb-l.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://imperialbrandsplc.com&size=64'"> Imperial Brands | 34 Mrd € | 13,7 | 5,5 % |
 
-Die Kennzahlen stammen aus dem Hub, Stand Schlusskurse vom 26. November, bei Imperial also nach dem Kurssprung. Japan Tobacco ist mit dem Kurs vor dem Anstieg vom Freitag gerechnet, die Dividende von 234 Yen entspricht 81 % des Gewinns je Aktie von 287 Yen. Imperials KGV von 13,7 bezieht sich auf das letzte berichtete Jahr, das erwartete KGV von 8,3 (LSEG) rechnet mit den Gewinnen des laufenden Jahres.
+Die Kennzahlen stammen aus dem Aktien-Hub, Stand Schlusskurse vom 26. November, bei Imperial also nach dem Kurssprung. Japan Tobacco ist mit dem Kurs vor dem Anstieg vom Freitag gerechnet, die Dividende von 234 Yen entspricht 81 % des Gewinns je Aktie von 287 Yen. Imperials KGV von 13,7 bezieht sich auf das letzte berichtete Jahr, das erwartete KGV von 8,3 (LSEG) rechnet mit den Gewinnen des laufenden Jahres.
 
 ## Was jetzt passieren kann
 

@@ -1,6 +1,6 @@
 ---
 title: "Infineon: Warum die Aktie im November fast ein Fünftel verloren hat"
-description: "Seit dem 11. November ist der Kurs im Hub um 18,5 % gefallen, obwohl die Zahlen gut waren. Was hinter dem Rückgang steckt, was Analysten sagen und was für und gegen den Wert spricht."
+description: "Seit dem 11. November ist der Kurs im Aktien-Hub um 18,5 % gefallen, obwohl die Zahlen gut waren. Was hinter dem Rückgang steckt, was Analysten sagen und was für und gegen den Wert spricht."
 date: 2026-11-29 12:00
 vorschau: ja
 author: "Kilian Treß"
@@ -27,9 +27,9 @@ Wenn eine Aktie in zwei Wochen fast ein Fünftel verliert, suchen Anleger nach d
 
 ## Der Kursverlauf
 
-Der Hub hat die Schlusskurse seit dem 11. November gespeichert. Die Grafik zeigt einen Rückgang in Stufen: ein Absturz am 20. November, eine kurze Erholung am 23. und weitere Verluste am 24. und 25. November.
+Der Aktien-Hub hat die Schlusskurse seit dem 11. November gespeichert. Die Grafik zeigt einen Rückgang in Stufen: ein Absturz am 20. November, eine kurze Erholung am 23. und weitere Verluste am 24. und 25. November.
 
-![Infineon-Aktie: Schlusskurse im Hub vom 10. bis 26. November 2026](/assets/magazin/infineon-kurs-november-2026-grafik.png)
+![Infineon-Aktie: Schlusskurse im Aktien-Hub vom 10. bis 26. November 2026](/assets/magazin/infineon-kurs-november-2026-grafik.png)
 
 Der Tiefpunkt der Schlusskurse lag am 26. November bei 42,63 €. Am Freitag ging es nach einer Erholung am Gesamtmarkt wieder aufwärts, im frühen Handel um rund 4,8 % auf etwa 44,70 €.
 
@@ -71,11 +71,11 @@ Der Durchschnitt der Kursziele liegt bei etwa 80 €. Das ist gut 80 % über dem
 
 ## Was für Infineon spricht
 
-Der Umsatz soll im Geschäftsjahr 2027 auf rund 20 Mrd. € steigen, gut ein Fünftel mehr als 2026, getragen auch vom Geschäft mit Rechenzentren. Die Segmentmarge liegt bei knapp 24 % und soll Mitte der Zwanziger liegen. Der Hub zeigt ein Gewinnwachstum von 22,5 % pro Jahr über fünf Jahre, die Dividende wuchs über denselben Zeitraum um 9,7 % pro Jahr, und die Ausschüttung nimmt nur 32 % des freien Cashflows in Anspruch. Die Bewertung ist nach dem Rückgang gesunken: Auf Basis des Gewinns für das laufende Geschäftsjahr von rund 1,14 bis 1,15 € je Aktie ergibt sich nach eigener Rechnung ein KGV von etwa 37. Im Hub steht noch 54,7, weil dort das Geschäftsjahr 2025 zugrunde liegt.
+Der Umsatz soll im Geschäftsjahr 2027 auf rund 20 Mrd. € steigen, gut ein Fünftel mehr als 2026, getragen auch vom Geschäft mit Rechenzentren. Die Segmentmarge liegt bei knapp 24 % und soll Mitte der Zwanziger liegen. Der Aktien-Hub zeigt ein Gewinnwachstum von 22,5 % pro Jahr über fünf Jahre, die Dividende wuchs über denselben Zeitraum um 9,7 % pro Jahr, und die Ausschüttung nimmt nur 32 % des freien Cashflows in Anspruch. Die Bewertung ist nach dem Rückgang gesunken: Auf Basis des Gewinns für das laufende Geschäftsjahr von rund 1,14 bis 1,15 € je Aktie ergibt sich nach eigener Rechnung ein KGV von etwa 37. Im Aktien-Hub steht noch 54,7, weil dort das Geschäftsjahr 2025 zugrunde liegt.
 
 ## Was dagegen spricht
 
-37 ist für einen Industriewert weiterhin hoch. Das Unternehmen muss die Erwartungen für 2027 erfüllen, um diese Bewertung zu rechtfertigen. Der Hub weist für das letzte Geschäftsjahr einen Gewinnrückgang von 22 % aus, bei einer Nettomarge von 6,9 %. Die Investitionen von 3,0 bis 3,5 Mrd. € fressen einen großen Teil des operativen Cashflows, und der freie Cashflow von etwa 1 Mrd. € liegt bei einer Marktbewertung im zweistelligen Milliardenbereich nur bei 2,6 % Rendite. Dazu kommt die Abhängigkeit von der Stimmung am Markt für KI, die Infineon kaum steuern kann. Gerade der Hinweis des Konzernchefs auf Kundenzusagen zeigt, dass auch das Management die Nachfrage nicht blind fortschreibt.
+37 ist für einen Industriewert weiterhin hoch. Das Unternehmen muss die Erwartungen für 2027 erfüllen, um diese Bewertung zu rechtfertigen. Der Aktien-Hub weist für das letzte Geschäftsjahr einen Gewinnrückgang von 22 % aus, bei einer Nettomarge von 6,9 %. Die Investitionen von 3,0 bis 3,5 Mrd. € fressen einen großen Teil des operativen Cashflows, und der freie Cashflow von etwa 1 Mrd. € liegt bei einer Marktbewertung im zweistelligen Milliardenbereich nur bei 2,6 % Rendite. Dazu kommt die Abhängigkeit von der Stimmung am Markt für KI, die Infineon kaum steuern kann. Gerade der Hinweis des Konzernchefs auf Kundenzusagen zeigt, dass auch das Management die Nachfrage nicht blind fortschreibt.
 
 ## Was das für Dividendenanleger heißt
 
@@ -87,4 +87,4 @@ Das ist keine Anlageberatung.
 
 - Infineon Technologies, Ergebnisse zum vierten Quartal und Geschäftsjahr 2026, Mitte November 2026
 - Analystenmeldungen und Marktberichte zu Infineon vom 11. bis 27.11.2026 (dpa-AFX, Börse Online, finanzen.net)
-- Eigene Auswertung der Hub-Schlusskurse und Kennzahlen, Stand 26./27.11.2026
+- Eigene Auswertung der Aktien-Hub-Schlusskurse und Kennzahlen, Stand 26./27.11.2026
