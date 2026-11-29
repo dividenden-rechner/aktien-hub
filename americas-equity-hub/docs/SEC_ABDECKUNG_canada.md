@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-22)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-29)
 
 Firmen mit Daten: **265** von 610. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **163**.
 
@@ -200,7 +200,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - APXC: keine Finanzdaten (CIK 2093856)
 - AUXX: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - AYA: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- BIP: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- BIP: keine Finanzdaten (CIK 2155396)
 - BMM: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - BMMX: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - BSRT: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -302,6 +302,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - CIK1650196: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1657800: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1666782: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- CIK1670747: keine Finanzdaten (CIK 1670747)
 - CIK1678748: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1682056: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1683274: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -406,7 +407,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - CIK1921582: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1925511: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1927026: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1928722: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1930459: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1937453: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1939801: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

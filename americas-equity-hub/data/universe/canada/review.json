@@ -1613,6 +1613,12 @@
   "kandidaten": null
  },
  {
+  "issuer_id": "SEC:CIK:1670747",
+  "name": "BirchBioMed Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
   "issuer_id": "SEC:CIK:1678748",
   "name": "Intellistake Technologies Corp.",
   "grund": "ISIN offen (kein_lei)",
@@ -2860,12 +2866,6 @@
   "issuer_id": "SEC:CIK:1927026",
   "name": "One Bullion Ltd",
   "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
-  "issuer_id": "SEC:CIK:1928722",
-  "name": "PopReach Corp",
-  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
   "kandidaten": null
  },
  {

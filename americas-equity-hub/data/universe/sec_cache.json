@@ -48161,6 +48161,42 @@
    "Brookfield Infrastructure Partners Inc.",
    "4923",
    "NY"
+  ],
+  "1013462": [
+   "DE",
+   "ANSYS INC",
+   "7372",
+   "PA"
+  ],
+  "1670747": [
+   "A1",
+   "BirchBioMed Inc.",
+   "2834",
+   "A6"
+  ],
+  "2049323": [
+   "",
+   "AM PM Group Ltd",
+   "7900",
+   "K3"
+  ],
+  "2136449": [
+   "E9",
+   "Crestone Strategic Capital Acquisition Corp",
+   "6770",
+   "NY"
+  ],
+  "2136881": [
+   "DE",
+   "Zeno42 Inc.",
+   "7372",
+   "NY"
+  ],
+  "2164826": [
+   "F4",
+   "UBTECH ROBOTICS CORP LTD./ADR",
+   "",
+   ""
   ]
  },
  "gleif": {
@@ -59759,6 +59795,10 @@
    "isins": []
   },
   "CA:2155396": {
+   "lei": null,
+   "isins": []
+  },
+  "CA:1670747": {
    "lei": null,
    "isins": []
   }

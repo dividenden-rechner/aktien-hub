@@ -2948,6 +2948,17 @@
   "human_review": "pending"
  },
  {
+  "security_id": "SEC:CIK:1670747:STAMM",
+  "issuer_id": "SEC:CIK:1670747",
+  "isin": null,
+  "isin_methode": "kein_lei",
+  "isin_kandidaten": null,
+  "gattung": null,
+  "quellen": [],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
   "security_id": "SEC:CIK:1678748:STAMM",
   "issuer_id": "SEC:CIK:1678748",
   "isin": null,
@@ -5196,17 +5207,6 @@
   "issuer_id": "SEC:CIK:1927026",
   "isin": null,
   "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "security_id": "SEC:CIK:1928722:STAMM",
-  "issuer_id": "SEC:CIK:1928722",
-  "isin": null,
-  "isin_methode": "keine_aktien_isin_bei_gleif",
   "isin_kandidaten": null,
   "gattung": null,
   "quellen": [],

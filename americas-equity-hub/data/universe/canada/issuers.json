@@ -3905,6 +3905,20 @@
   "human_review": "pending"
  },
  {
+  "issuer_id": "SEC:CIK:1670747",
+  "cik": 1670747,
+  "name": "BirchBioMed Inc.",
+  "lei": null,
+  "sitz_sec_code": "A1",
+  "sitzland": "CA",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
   "issuer_id": "SEC:CIK:1678748",
   "cik": 1678748,
   "name": "Intellistake Technologies Corp.",
@@ -6899,21 +6913,6 @@
   "sic": null,
   "quellen": [
    "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "issuer_id": "SEC:CIK:1928722",
-  "cik": 1928722,
-  "name": "PopReach Corp",
-  "lei": "254900SUW7Q1PRSHTC17",
-  "sitz_sec_code": "A6",
-  "sitzland": "CA",
-  "sic": null,
-  "quellen": [
-   "sec_edgar",
-   "gleif"
   ],
   "verified": false,
   "human_review": "pending"
