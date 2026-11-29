@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 14:29 UTC",
+ "updated": "2026-11-29 14:31 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -247,7 +247,11 @@
    "rev_est": 2137782700.0,
    "rev_n": 15,
    "est_stand": "2026-11-17",
-   "act_try": "2026-11-17"
+   "act_try": "2026-11-29",
+   "eps_act": 0.42,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-17",
+   "rev_act": 2169200000.0
   },
   {
    "sym": "BHP",
@@ -478,7 +482,11 @@
    "rev_est": 3307502950.0,
    "rev_n": 45,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-29",
+   "eps_act": 0.46,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 3445000000.0
   },
   {
    "sym": "PONY",
@@ -492,7 +500,11 @@
    "rev_est": 39119100.0,
    "rev_n": 2,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-29",
+   "eps_act": -0.11,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 44692825.0
   },
   {
    "sym": "TECH",
@@ -521,7 +533,11 @@
    "rev_est": 26515057420.0,
    "rev_n": 29,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-29",
+   "eps_act": 2.15,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 27067000000.0
   },
   {
    "sym": "TJX",
@@ -535,7 +551,11 @@
    "rev_est": 15854598440.0,
    "rev_n": 17,
    "est_stand": "2026-11-18",
-   "act_try": "2026-11-18"
+   "act_try": "2026-11-29",
+   "eps_act": 1.34,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-18",
+   "rev_act": 15952000000.0
   },
   {
    "sym": "WSM",
@@ -548,7 +568,12 @@
    "eps_n": 11,
    "rev_est": 1997705000.0,
    "rev_n": 19,
-   "est_stand": "2026-11-18"
+   "est_stand": "2026-11-18",
+   "act_try": "2026-11-29",
+   "eps_act": 2.19,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-19",
+   "rev_act": 1991175000.0
   },
   {
    "sym": "BABA",
@@ -613,7 +638,7 @@
    "rev_est": 1188881000.0,
    "rev_n": 7,
    "est_stand": "2026-11-19",
-   "act_try": "2026-11-28"
+   "act_try": "2026-11-29"
   },
   {
    "sym": "ESTC",
@@ -765,7 +790,7 @@
    "zeit": "",
    "eps_est": 1.68,
    "eps_src": "kalender",
-   "act_try": "2026-11-28"
+   "act_try": "2026-11-29"
   },
   {
    "sym": "VIPS",
@@ -929,7 +954,7 @@
    "rev_est": 18927296580.0,
    "rev_n": 16,
    "est_stand": "2026-11-21",
-   "act_try": "2026-11-28"
+   "act_try": "2026-11-29"
   },
   {
    "sym": "ADI",
@@ -997,7 +1022,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-11-28"
+   "act_try": "2026-11-29"
   },
   {
    "sym": "DELL",
