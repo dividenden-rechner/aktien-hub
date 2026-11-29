@@ -588,6 +588,14 @@ def main():
     json.dump({"stand": tag, "ezb_kurs_vom": fx_tag,
                "hinweis": "Kurs: Xetra-Schluss (Deutsche Börse, 15 Min. verzögert). Kennzahlen: letztes Geschäftsjahr laut SEC-Bericht; Kurs per EZB-Referenzkurs in die Berichtswährung umgerechnet.",
                "werte": out}, open("data/kennzahlen.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    # Tagesverlauf: je Lauf ein Schnappschuss mit den Bewertungskennzahlen (fuer spaetere Verlaeufe ueber Jahre)
+    VERL = ["kurs_usd", "kurs_eur", "kgv", "kbv", "kcv", "rendite", "ausschuettung", "fcf_ausschuettung", "eps", "dividende",
+            "peg", "ev_ebitda", "kuv", "boersenwert_eur", "ffo_je_aktie", "kurs_ffo"]
+    import gzip, os as _os
+    _os.makedirs("data/verlauf", exist_ok=True)
+    snap = {t: {k: v.get(k) for k in VERL if v.get(k) is not None} for t, v in out.items()}
+    with gzip.open(f"data/verlauf/{tag}.json.gz", "wt", encoding="utf-8") as fh:
+        json.dump({"stand": tag, "werte": snap}, fh, ensure_ascii=False, separators=(",", ":"))
     print(len(out), "Aktien mit Kennzahlen, Stand", tag)
     for t in ("KO", "MSFT", "O", "SAP", "JNJ", "ASML"):
         print(t, out.get(t))
