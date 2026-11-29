@@ -2,6 +2,12 @@
   "stand": "2026-11-16",
   "hinweis": "Manuell gepflegte Werte fuer REITs, bei denen die automatische Berechnung versagt. Jeder Eintrag hat eine Quelle. Werte gelten fuer das genannte Geschaeftsjahr und ueberschreiben die automatische Berechnung in tools/kennzahlen.py.",
   "firmen": {
+    "GLPI": {
+          "ffo_je_aktie": 3.86,
+          "ffo_art": "FFO je verdünnter Aktie und OP-Einheit (NAREIT-Definition, nicht bereinigt)",
+          "geschaeftsjahr": "2025",
+          "quelle": "Gaming and Leisure Properties, Pressemitteilung vom 19.02.2026 (Jahresergebnis 2025), https://glpropinc.gcs-web.com/news-releases/news-release-details/gaming-and-leisure-properties-inc-reports-record-fourth-2"
+    },
     "ARE": {
       "ffo_je_aktie": 7.69,
       "ffo_art": "FFO je Aktie verwaessert, unbereinigt (Definition wie bei Alexandria selbst, Wertminderungen herausgerechnet)",
