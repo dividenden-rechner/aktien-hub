@@ -1,6 +1,6 @@
 # SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-29)
 
-Firmen mit Daten: **603** von 606. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **554**.
+Firmen mit Daten: **604** von 607. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **555**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -8,30 +8,30 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 
 | Kennzahl | mit Daten | davon aktuell |
 |---|---:|---:|
-| umsatz | 584 (97%) | 573 (95%) |
-| gewinn | 603 (100%) | 602 (100%) |
-| eps_verw | 585 (97%) | 574 (95%) |
-| dividende_je_aktie | 456 (76%) | 413 (68%) |
-| dividenden_gezahlt | 520 (86%) | 502 (83%) |
-| operativer_cf | 601 (100%) | 600 (100%) |
-| capex | 575 (95%) | 543 (90%) |
+| umsatz | 585 (97%) | 574 (95%) |
+| gewinn | 604 (100%) | 603 (100%) |
+| eps_verw | 586 (97%) | 575 (95%) |
+| dividende_je_aktie | 457 (76%) | 414 (69%) |
+| dividenden_gezahlt | 521 (86%) | 503 (83%) |
+| operativer_cf | 602 (100%) | 601 (100%) |
+| capex | 576 (95%) | 544 (90%) |
 | aktienrueckkauf | 560 (93%) | 478 (79%) |
-| aktien_verw | 588 (98%) | 579 (96%) |
-| schulden_lang | 547 (91%) | 518 (86%) |
-| liquide_mittel | 602 (100%) | 601 (100%) |
-| eigenkapital | 602 (100%) | 602 (100%) |
+| aktien_verw | 589 (98%) | 580 (96%) |
+| schulden_lang | 548 (91%) | 519 (86%) |
+| liquide_mittel | 603 (100%) | 602 (100%) |
+| eigenkapital | 603 (100%) | 603 (100%) |
 | bruttogewinn | 268 (44%) | 223 (37%) |
-| operatives_ergebnis | 488 (81%) | 452 (75%) |
-| abschreibungen | 580 (96%) | 573 (95%) |
-| zinsaufwand | 553 (92%) | 442 (73%) |
-| steuern | 596 (99%) | 590 (98%) |
-| bilanzsumme | 602 (100%) | 601 (100%) |
+| operatives_ergebnis | 489 (81%) | 453 (75%) |
+| abschreibungen | 581 (96%) | 574 (95%) |
+| zinsaufwand | 554 (92%) | 443 (73%) |
+| steuern | 597 (99%) | 591 (98%) |
+| bilanzsumme | 603 (100%) | 602 (100%) |
 | umlaufvermoegen | 487 (81%) | 484 (80%) |
 | kurzfr_verbindl | 487 (81%) | 484 (80%) |
-| verbindlichkeiten | 442 (73%) | 430 (71%) |
-| vorraete | 366 (61%) | 341 (57%) |
-| gewinnruecklagen | 581 (96%) | 575 (95%) |
-| schulden_kurz | 481 (80%) | 394 (65%) |
+| verbindlichkeiten | 443 (73%) | 431 (71%) |
+| vorraete | 366 (61%) | 341 (56%) |
+| gewinnruecklagen | 582 (96%) | 576 (95%) |
+| schulden_kurz | 482 (80%) | 394 (65%) |
 
 ## Lücken bei Kernkennzahlen (49)
 
@@ -85,7 +85,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - WABC (WESTAMERICA BANCORPORATION, GJ 2025): umsatz
 - XEL (XCEL ENERGY INC, GJ 2025): umsatz
 
-## Ersatz-Namen und Split-Bereinigungen (174)
+## Ersatz-Namen und Split-Bereinigungen (175)
 
 - AAPL: Split 1:4 zwischen 2017 und 2018 bereinigt
 - AAPL: Split 1:7 zwischen 2011 und 2012 bereinigt
@@ -168,6 +168,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - FTNT: Split 1:5 zwischen 2019 und 2020 bereinigt
 - GGG: Split 1:3 zwischen 2014 und 2015 bereinigt
 - GILD: Split 1:2 zwischen 2009 und 2010 bereinigt
+- GLPI capex: PaymentsToAcquireOtherPropertyPlantAndEquipment
 - GS schulden_lang: DebtLongtermAndShorttermCombinedAmount
 - HRL: Split 1:2 zwischen 2013 und 2014 bereinigt
 - HRL: Split 1:2 zwischen 2008 und 2009 bereinigt
