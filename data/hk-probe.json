@@ -1,0 +1,69 @@
+{
+ "stand": "2026-11-29T11:10:41.543274+00:00",
+ "ergebnis": {
+  "1398.HK": {
+   "name": "ICBC",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0939.HK": {
+   "name": "China Construction Bank",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "3988.HK": {
+   "name": "Bank of China",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "1288.HK": {
+   "name": "Agricultural Bank of China",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "2318.HK": {
+   "name": "Ping An Insurance",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0941.HK": {
+   "name": "China Mobile",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0700.HK": {
+   "name": "Tencent",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0883.HK": {
+   "name": "CNOOC",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "2628.HK": {
+   "name": "China Life",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "1088.HK": {
+   "name": "China Shenhua",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0388.HK": {
+   "name": "HKEX",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0005.HK": {
+   "name": "HSBC Holdings",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0002.HK": {
+   "name": "CLP Holdings",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0011.HK": {
+   "name": "Hang Seng Bank",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0857.HK": {
+   "name": "PetroChina",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  "0386.HK": {
+   "name": "Sinopec",
+   "fehler": "HTTP Error 429: Too Many Requests"
+  }
+ }
+}
