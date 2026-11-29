@@ -191,6 +191,22 @@ def land_aus_isin(isin, f):
     return l or None
 
 
+def boersenwert_normalisieren(out):
+    """Boersenwert in Landeswaehrung (Won, Yen, Rupiah) in Euro und US-Dollar umrechnen.
+    Bei Wechselkurs ueber 20 je Euro und einem Wert ueber 1 Billion gilt der Wert als Landeswaehrung."""
+    n = 0
+    for t, v in out.items():
+        b, fx = v.get("boersenwert_eur"), v.get("fx") or 1
+        if not b or fx <= 20 or b <= 1e12:
+            continue
+        u = v.get("boersenwert_usd")
+        if u and abs(u / b - 1.0957) < 0.25:
+            v["boersenwert_usd"] = round(u / fx)    # USD-Wert war ebenfalls in Landeswaehrung
+        v["boersenwert_eur"] = round(b / fx)
+        n += 1
+    print(n, "Boersenwerte aus Landeswaehrung umgerechnet")
+
+
 def main():
     CFG = {f["sym"]: f for f in (json.load(open("data/dividendenseiten.json", encoding="utf-8")).get("firmen") or [])}
     ZM = (json.load(open("data/zahlmonate.json", encoding="utf-8")).get("firmen") or {}) if os.path.exists("data/zahlmonate.json") else {}
@@ -566,6 +582,7 @@ def main():
     dividenden_korrektur(out)
     modellwerte(out)
     ohne_kurs(out, rate)
+    boersenwert_normalisieren(out)
     json.dump({"stand": tag, "hinweis": "Vergleich der Investor-Relations-Cashflow-Werte mit den SEC-Daten, sobald beide denselben Zeitraum haben. Bei Abweichung gilt der IR-Wert.", "firmen": IRPRUEF},
               open("data/ir-pruefung.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"stand": tag, "ezb_kurs_vom": fx_tag,
