@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 tools/hk_probe.py
+        env:
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
       - name: Ergebnis committen
         run: |
           git config user.name "kurse-bot"
