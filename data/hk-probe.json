@@ -1,69 +1,245 @@
 {
- "stand": "2026-11-29T11:10:41.543274+00:00",
+ "stand": "2026-11-29T11:12:44.385430+00:00",
  "ergebnis": {
   "1398.HK": {
    "name": "ICBC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0939.HK": {
    "name": "China Construction Bank",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "3988.HK": {
    "name": "Bank of China",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "1288.HK": {
    "name": "Agricultural Bank of China",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "2318.HK": {
    "name": "Ping An Insurance",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0941.HK": {
    "name": "China Mobile",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0700.HK": {
    "name": "Tencent",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0883.HK": {
    "name": "CNOOC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "2628.HK": {
    "name": "China Life",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "1088.HK": {
    "name": "China Shenhua",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0388.HK": {
    "name": "HKEX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0005.HK": {
    "name": "HSBC Holdings",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0002.HK": {
    "name": "CLP Holdings",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0011.HK": {
    "name": "Hang Seng Bank",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0857.HK": {
    "name": "PetroChina",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   },
   "0386.HK": {
    "name": "Sinopec",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fmp_quote": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "fmp_dividenden": {
+    "status": 402,
+    "daten": "Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmo"
+   },
+   "stooq": {
+    "status": 404,
+    "daten": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg height=68></a><p style=font-size:x-large>The page you request"
+   }
   }
  }
 }
