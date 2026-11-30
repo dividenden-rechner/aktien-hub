@@ -23,6 +23,11 @@ ZUSATZ.update({t: None for t in (
     "MATW PB RBCAA NWFL LARK CASS DGICA").split()})
 # Feste Zuordnung, wo die SEC-Tickerliste auf eine falsche Gesellschaft zeigt
 CIK_FEST = {"XOM": 34088}
+# S&P-400-Firmen aus data/sp400-liste.json (CIK aus der SEC-Tickerliste)
+try:
+    ZUSATZ.update({t: None for t in json.load(open("data/sp400-liste.json", encoding="utf-8"))["firmen"]})
+except Exception:
+    pass
 
 K = {
     "umsatz": ("f", "USD", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
