@@ -4,22 +4,27 @@ description: "Bars mischen Bier mit Wodka, Whiskey und Limonade und treffen dami
 date: 2026-12-06 01:00
 author: "Kilian Treß"
 category: Analyse
-quelle_name: "Wall Street Journal (30. November 2026), Molson Coors Quartalsbericht, Gallup-Umfrage 2026"
+quelle_name: "Wall Street Journal (30. November 2026), Quartalsberichte von Molson Coors und AB InBev, Gallup-Umfrage 2026"
 logo_name: "Molson Coors"
 vorschau: ja
 freigabe: 2026-12-06 01:00
 logo_file: assets/logos/tap.png
+image: assets/magazin/bier-mit-schuss-biercocktails-molson-coors-foto.jpg
+image_alt: "Corona-Flasche und zwei Bier-Cocktails mit Eis und Limette an einer Bar"
+image_credit: "Foto: Joshua Aguilar auf Unsplash"
+image_source: "https://unsplash.com/photos/r-4M9Uxh2rw?utm_source=dividenden-rechner&utm_medium=referral"
+image_lizenz: Unsplash
 ---
 <!-- PRÜFEN: Grundlage ist der A-Hed-Artikel des Wall Street Journal (Laura Cooper, 30.11.2026). Beispiele, Zahlen zur Bar (4.000 Getränke pro Woche), Gen-Z-Anteil (31 % gegen 9 %, Southern Glazer's) und Marcus Theatres stammen von dort. Im Text eigene Formulierung, Fakten unverändert. -->
 <!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
 <!-- PRÜFEN: Die Einschätzung, wer an einem Biercocktail verdient, ist eine eigene Überlegung und steht im Text als Vermutung. -->
 <!-- PRÜFEN: Carlsberg-Umsatzplus im Aktien-Hub stammt vermutlich aus der Übernahme von Britvic. Vor Veröffentlichung gegenprüfen, sonst Zusatz streichen. -->
 <!-- PRÜFEN: Aktien-Hub-Werte Stand Schlusskurse 27.11.2026; Ausschüttung auf den Free Cashflow (Jahreszahlen 2025, bei Brown-Forman Summe der letzten vier Quartale). Molson Coors fehlt im Aktien-Hub, deshalb nicht in der Tabelle. -->
-<!-- AUFMACHER: Foto per Unsplash-Anfrage (tools/asset.request), Divi wählt aus. -->
+<!-- PRÜFEN: AB-InBev-Zahlen aus dem 6-K vom 29.10.2026 (Ergebnisse zum dritten Quartal 2026, SEC). Alle Wachstumsraten organisch, Beträge in US-Dollar. -->
 
 !!! kurz "Kurz gesagt"
     **Der Trend:** Bars und Restaurants mischen Bier mit Spirituosen, Limonade oder Softdrinks. In einer Bar in Dallas gehen von einem Wodka-Bier-Mix rund 4.000 Gläser pro Woche über den Tresen.
-    **Die Lage:** Nur 54 % der US-Erwachsenen trinken Alkohol, der niedrigste Wert seit Beginn der Umfrage 1939. Molson Coors verkaufte im dritten Quartal 4,9 % weniger Bier und senkte die Prognose.
+    **Die Lage:** Nur 54 % der US-Erwachsenen trinken Alkohol, der niedrigste Wert seit Beginn der Umfrage 1939. Molson Coors verkaufte im dritten Quartal 4,9 % weniger Bier und senkte die Prognose. AB InBev hielt die Menge stabil und wuchs über Preise und Premiummarken.
     **Die Hoffnung:** Von der Generation Z bevorzugen 31 % Biercocktails, bei allen Biertrinkern sind es 9 %.
     **Der Haken:** Am Biercocktail verdienen Bar, Spirituosenmarke und Brauer. Vermutlich bleibt bei der Brauerei am wenigsten hängen.
 
@@ -55,6 +60,12 @@ Bei den Brauern kommt das an. Molson Coors, Eigentümer von Blue Moon und Miller
 
 Auffällig ist die Rolle von Blue Moon. Die Marke taucht in den Cocktails von Dallas und den Kinos von Marcus auf. Im Konzernergebnis drückte sie dagegen das Segment der höherpreisigen Biere, Molson Coors will sie neu positionieren. Bisher zeigt sich der Cocktail-Effekt in den Zahlen also noch nicht. Gewachsen ist dagegen das Geschäft jenseits des Biers: Monaco, ein Mischgetränk aus der Dose, erzielte im Quartal seinen bisher höchsten Umsatz. Die Aktie notierte nach dem Bericht bei 41,88 Dollar, vor den Zahlen waren es 43,16 Dollar.
 
+### AB InBev: Wachstum über Preis und Premium
+
+Der Weltmarktführer AB InBev zeigt, wie die andere Seite des Marktes aussieht. Im dritten Quartal stieg der Umsatz organisch um 4,9 % auf 16,5 Milliarden Dollar, das normalisierte EBITDA um 3,9 % auf knapp 6 Milliarden Dollar, die Marge lag bei 36,1 %. Die Biermenge blieb mit minus 0,1 % praktisch gleich, der Umsatz je Hektoliter stieg um 4,2 %. Gewachsen ist das Geschäft also über höhere Preise und Premiummarken. Alkoholfreies Bier legte um 35 % zu, Beyond Beer, also Mischgetränke und andere Produkte jenseits des klassischen Biers, um 19 %. Corona wuchs außerhalb Mexikos um 20 %, Michelob Ultra außerhalb der USA um 50 %.
+
+Im Heimatmarkt USA ist das Bild verhaltener. Der Umsatz sank im Quartal um 1,2 %, die Verkäufe an Händler gingen um 3,1 % zurück, das EBITDA um 4,0 %. Michelob Ultra ist trotzdem seit acht Quartalen der Marke mit dem größten Mengengewinn im Markt. Die Aktionäre bekommen mehr: Die Zwischendividende liegt bei 0,40 Euro nach 0,15 Euro im Vorjahr, und vom Aktienrückkaufprogramm über 6 Milliarden Dollar sind bis Ende Oktober 2,6 Milliarden Dollar abgeschlossen. Die Zahlen stammen aus der Quartalsmitteilung, die AB InBev als ausländischer Emittent bei der US-Börsenaufsicht SEC einreicht.
+
 ## Wer am Biercocktail verdient
 
 Ob der Trend den Brauern hilft, hängt davon ab, wer an einem Glas verdient. Ein Summer Beer besteht aus Bier, Wodka und Limonade. Das Bier ist darin vermutlich die günstigste Zutat, und der Preis des Glases wird in der Bar festgelegt. Der Brauer verkauft seine Flasche oder sein Fass zum üblichen Preis, ein Teil des Aufschlags geht an die Spirituosenmarke und den größten Teil behält die Bar. Eine Brauerei profitiert vor allem über die Menge, und die steigt nur, wenn aus Nichtbiertrinkern regelmäßige Käufer werden.
@@ -82,6 +93,7 @@ Für Anleger heißt das: Die nächsten Quartalszahlen zeigen, ob sich der Absatz
 ## Quellen
 
 - [Wall Street Journal, Laura Cooper, Um die Leute zum Bierkonsum zu animieren, mischen Bars es mit Spirituosen, 30.11.2026](https://www.wsj.com)
+- [AB InBev, Ergebnisse zum dritten Quartal 2026 (Form 6-K bei der SEC), 29.10.2026](https://www.sec.gov/Archives/edgar/data/0001668717/000119312526437051/d159047dex991.htm)
 - [Gallup, Americans' Drinking Remains at Record Low, 2026](https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx)
 - [Food Dive, Gallup poll: US alcohol drinking rate remains all-time low, 2026](https://www.fooddive.com/news/gallup-poll-us-alcohol-drinking-rate-remains-all-time-low/828821/)
 - [Vinetur, Molson Coors reports 4.9% drop in beer brand volume in third quarter, 05.11.2026](https://www.vinetur.com/en/20261105110439/molson-coors-reports-49-drop-in-beer-brand-volume-in-third-quarter.html)
