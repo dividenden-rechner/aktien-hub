@@ -6938,7 +6938,7 @@
    "land": "DE",
    "w": "EUR",
    "std": "IFRS",
-   "quelle": "Aus früherer Chat-Recherche übernommen, nicht erneut quellengeprüft",
+   "quelle": "Chat-Recherche; Geschäftsjahre 2024 und 2025 gegen Pressemitteilung vom 24.02.2026 geprüft: https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/figures-for-2025-mtu-stays-on-course-for-growth/",
    "geprueft": false,
    "k": {
     "dividende_je_aktie": [
@@ -7142,7 +7142,22 @@
      ]
     ]
    },
-   "gj": "2025-12-31"
+   "gj": "2025-12-31",
+   "geprueft_jahre": [
+    "2024-12-31",
+    "2025-12-31"
+   ],
+   "geprueft_werte": [
+    "umsatz",
+    "operatives_ergebnis",
+    "ebit_bereinigt",
+    "gewinn_gesamt",
+    "gewinn_bereinigt",
+    "dividende_je_aktie",
+    "eigenkapital",
+    "liquide_mittel"
+   ],
+   "hinweis_offen": "operativer_cf nicht belegt (Pressemitteilung nennt nur Free Cashflow 378 Mio. EUR 2025 / 183 Mio. EUR 2024); Gewinn Anteilseigner nicht belegt; Jahre 2021 bis 2023 nicht geprüft"
   }
  }
 }
