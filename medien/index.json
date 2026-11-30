@@ -1,5 +1,8 @@
 {
  "0001.HK": {
+  "aufmacher": [
+   "medien/aufmacher/0001-hk/ck-hutchison-panama-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/ckh.png",
    "name": "Victor Li",
@@ -7,6 +10,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Victor Li | Chairman und Group Co-Managing Director CK Hutchison"
   },
+  "logo": "medien/logo/0001-hk.png",
   "name": "CK Hutchison"
  },
  "000660.KS": {
@@ -97,6 +101,13 @@
   },
   "logo": "medien/logo/2318-hk.png",
   "name": "Ping An Insurance (Group) Company of China, Ltd."
+ },
+ "2914": {
+  "aufmacher": [
+   "medien/aufmacher/2914/japan-tobacco-zigaretten-foto.jpg"
+  ],
+  "logo": "medien/logo/2914.png",
+  "name": "Japan Tobacco"
  },
  "3283.T": {
   "ceo": {
@@ -262,6 +273,10 @@
   },
   "name": "Agree Realty"
  },
+ "ADI": {
+  "logo": "medien/logo/adi.png",
+  "name": "Analog Devices"
+ },
  "ADM": {
   "logo": "medien/logo/adm.png",
   "name": "Archer Daniels Midland"
@@ -284,6 +299,10 @@
   "logo": "medien/logo/aee.png",
   "name": "Ameren"
  },
+ "AES": {
+  "logo": "medien/logo/aes.png",
+  "name": "AES Corporation"
+ },
  "AFL": {
   "logo": "medien/logo/afl.png",
   "name": "Aflac"
@@ -305,6 +324,9 @@
   "name": "Align Technology"
  },
  "ALV.DE": {
+  "aufmacher": [
+   "medien/aufmacher/alv-de/allianz-q3-2026-operatives-ergebnis-prognose-angehoben-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/alv.png",
    "name": "Oliver Bäte",
@@ -312,13 +334,21 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "Oliver Bäte | CEO Allianz"
   },
+  "logo": "medien/logo/alv-de.png",
   "name": "Allianz"
+ },
+ "AMAT": {
+  "logo": "medien/logo/amat.png",
+  "name": "Applied Materials"
  },
  "AMCR": {
   "logo": "medien/logo/amcr.png",
   "name": "Amcor"
  },
  "AMD": {
+  "aufmacher": [
+   "medien/aufmacher/amd/amd-hunterbrook-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/amd.png",
    "name": "Lisa Su",
@@ -340,7 +370,12 @@
    "stand": "Story Jan 2026, vor Verwendung CEO pruefen",
    "zeile": "Robert Bradway | CEO Amgen"
   },
+  "logo": "medien/logo/amgn.png",
   "name": "Amgen"
+ },
+ "AMT": {
+  "logo": "medien/logo/amt.png",
+  "name": "American Tower"
  },
  "AMZN": {
   "aufmacher": [
@@ -432,6 +467,13 @@
   "logo": "medien/logo/azn.png",
   "name": "Astrazeneca Plc"
  },
+ "B": {
+  "aufmacher": [
+   "medien/aufmacher/b/barrick-q3-2026-foto.jpg"
+  ],
+  "logo": "medien/logo/b.png",
+  "name": "Barrick Mining"
+ },
  "BA": {
   "aufmacher": [
    "medien/aufmacher/ba/boeing-q3-ergebnis-2026-foto.jpg"
@@ -447,6 +489,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Eddie Wu | CEO Alibaba"
   },
+  "logo": "medien/logo/baba.png",
   "name": "Alibaba"
  },
  "BAS.DE": {
@@ -516,6 +559,10 @@
   },
   "name": "Bloom Energy"
  },
+ "BEN": {
+  "logo": "medien/logo/ben.png",
+  "name": "Franklin Resources"
+ },
  "BF-B": {
   "ceo": {
    "datei": "medien/ceo/bf-b.png",
@@ -534,6 +581,7 @@
    "stand": "Story Maerz 2026",
    "zeile": "Brandon Craig | CEO BHP (ab 1. Juli 2026)"
   },
+  "logo": "medien/logo/bhp.png",
   "name": "BHP Group"
  },
  "BIIB": {
@@ -584,6 +632,9 @@
   "name": "Broadridge Financial Solutions"
  },
  "BRK-B": {
+  "aufmacher": [
+   "medien/aufmacher/brk-b/berkshire-q3-2026-foto.jpg"
+  ],
   "ceo": {
    "blick": "frontal, leicht nach rechts",
    "datei": "medien/ceo/brk-b.png",
@@ -593,6 +644,7 @@
    "seite": "rechts",
    "zeile": "Greg Abel | CEO"
   },
+  "logo": "medien/logo/brk-b.png",
   "name": "Berkshire Hathaway"
  },
  "BT-A.L": {
@@ -648,6 +700,10 @@
   "logo": "medien/logo/chrw.png",
   "name": "C.H. Robinson"
  },
+ "CHTR": {
+  "logo": "medien/logo/chtr.png",
+  "name": "Charter Communications"
+ },
  "CI": {
   "logo": "medien/logo/ci.png",
   "name": "Cigna"
@@ -693,6 +749,13 @@
   "logo": "medien/logo/cor.png",
   "name": "Cencora"
  },
+ "COST": {
+  "aufmacher": [
+   "medien/aufmacher/cost/costco-sonderdividende-30-dollar-aktienrueckkauf-foto.jpg"
+  ],
+  "logo": "medien/logo/cost.png",
+  "name": "Costco"
+ },
  "CPAY": {
   "logo": "medien/logo/cpay.png",
   "name": "Corpay"
@@ -721,6 +784,17 @@
   ],
   "logo": "medien/logo/crsp.png",
   "name": "CRISPR Therapeutics"
+ },
+ "CRWD": {
+  "logo": "medien/logo/crwd.png",
+  "name": "CrowdStrike"
+ },
+ "CRWV": {
+  "aufmacher": [
+   "medien/aufmacher/crwv/coreweave-q3-2026-umsatz-backlog-zinsen-foto.jpg"
+  ],
+  "logo": "medien/logo/crwv.png",
+  "name": "CoreWeave"
  },
  "CS.PA": {
   "logo": "medien/logo/cs-pa.png",
@@ -791,6 +865,9 @@
   "name": "DoorDash"
  },
  "DB": {
+  "aufmacher": [
+   "medien/aufmacher/db/deutsche-bank-datenleak-2026-11-17-foto.jpg"
+  ],
   "logo": "medien/logo/db.png",
   "name": "Deutsche Bank Aktiengesellschaft"
  },
@@ -809,6 +886,9 @@
   "name": "Datadog"
  },
  "DE": {
+  "aufmacher": [
+   "medien/aufmacher/de/deere-q4-2026-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/de.png",
    "name": "John May",
@@ -816,9 +896,13 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "John May | CEO Deere"
   },
+  "logo": "medien/logo/de.png",
   "name": "Deere"
  },
  "DELL": {
+  "aufmacher": [
+   "medien/aufmacher/dell/dell-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/dell.png",
    "name": "Michael Dell",
@@ -826,6 +910,7 @@
    "stand": "Story Sep-Okt 2026",
    "zeile": "Michael Dell | CEO Dell Technologies"
   },
+  "logo": "medien/logo/dell.png",
   "name": "Dell Technologies"
  },
  "DEO": {
@@ -859,9 +944,17 @@
   },
   "name": "DHL Group"
  },
+ "DIS": {
+  "logo": "medien/logo/dis.png",
+  "name": "Walt Disney Company (The)"
+ },
  "DLR": {
   "logo": "medien/logo/dlr.png",
   "name": "Digital Realty"
+ },
+ "DLTR": {
+  "logo": "medien/logo/dltr.png",
+  "name": "Dollar Tree"
  },
  "DOW": {
   "ceo": {
@@ -911,6 +1004,10 @@
   },
   "name": "Daimler Truck"
  },
+ "DUK": {
+  "logo": "medien/logo/duk.png",
+  "name": "Duke Energy"
+ },
  "DXCM": {
   "logo": "medien/logo/dxcm.png",
   "name": "Dexcom"
@@ -922,6 +1019,13 @@
  "EBAY": {
   "logo": "medien/logo/ebay.png",
   "name": "eBay Inc."
+ },
+ "ECL": {
+  "aufmacher": [
+   "medien/aufmacher/ecl/ecolab-q3-2026-foto.jpg"
+  ],
+  "logo": "medien/logo/ecl.png",
+  "name": "Ecolab"
  },
  "ED": {
   "logo": "medien/logo/ed.png",
@@ -957,6 +1061,9 @@
   "name": "Enbridge"
  },
  "ENR.DE": {
+  "aufmacher": [
+   "medien/aufmacher/enr-de/siemens-energy-q4-2026-gewinn-verdreifacht-ziele-2030-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/enr.png",
    "name": "Christian Bruch",
@@ -964,9 +1071,13 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "Christian Bruch | CEO Siemens Energy"
   },
+  "logo": "medien/logo/enr-de.png",
   "name": "Siemens Energy"
  },
  "ENS": {
+  "aufmacher": [
+   "medien/aufmacher/ens/enersys-q2-fy27-zahlen-ultralife-foto.jpg"
+  ],
   "ceo": {
    "ab": "2026-11-11",
    "datei": "medien/ceo/ens.png",
@@ -977,6 +1088,7 @@
    "stand": "Story Nov 2026",
    "zeile": "Shawn O’Connell | CEO EnerSys"
   },
+  "logo": "medien/logo/ens.png",
   "name": "EnerSys"
  },
  "EOAN.DE": {
@@ -1020,6 +1132,13 @@
   "logo": "medien/logo/expd.png",
   "name": "Expeditors International"
  },
+ "EZB": {
+  "aufmacher": [
+   "medien/aufmacher/ezb/hernandez-de-cos-ezb-praesident-foto.jpg"
+  ],
+  "logo": "medien/logo/ezb.png",
+  "name": "EZB"
+ },
  "F": {
   "logo": "medien/logo/f.png",
   "name": "Ford Motor Company"
@@ -1028,6 +1147,9 @@
   "name": "Diamondback Energy"
  },
  "FDX": {
+  "aufmacher": [
+   "medien/aufmacher/fdx/fedex-lieferwagen-dampf-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/fdx.png",
    "name": "Raj Subramaniam",
@@ -1037,6 +1159,10 @@
   },
   "logo": "medien/logo/fdx.png",
   "name": "FedEx"
+ },
+ "FE": {
+  "logo": "medien/logo/fe.png",
+  "name": "FirstEnergy"
  },
  "FICO": {
   "logo": "medien/logo/fico.png",
@@ -1053,6 +1179,13 @@
  "FLEX": {
   "logo": "medien/logo/flex.png",
   "name": "Flex Ltd."
+ },
+ "FME.DE": {
+  "name": "Fresenius Medical Care"
+ },
+ "FOXA": {
+  "logo": "medien/logo/foxa.png",
+  "name": "Fox Corporation (Class A)"
  },
  "FRE.DE": {
   "aufmacher": [
@@ -1116,6 +1249,9 @@
   "name": "Glencore"
  },
  "GOOGL": {
+  "aufmacher": [
+   "medien/aufmacher/googl/google-tpu-zentrale-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/googl.png",
    "name": "Sundar Pichai",
@@ -1158,11 +1294,18 @@
   "logo": "medien/logo/gsk.png",
   "name": "GSK plc"
  },
+ "GSK.L": {
+  "logo": "medien/logo/gsk-l.png",
+  "name": "GSK"
+ },
  "GWW": {
   "logo": "medien/logo/gww.png",
   "name": "W. W. Grainger"
  },
  "HD": {
+  "aufmacher": [
+   "medien/aufmacher/hd/home-depot-mcphail-ceo.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/hd.png",
    "name": "Ted Decker",
@@ -1170,6 +1313,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Ted Decker | CEO Home Depot"
   },
+  "logo": "medien/logo/hd.png",
   "name": "Home Depot"
  },
  "HEN3.DE": {
@@ -1193,7 +1337,21 @@
   },
   "name": "Hims & Hers Health"
  },
+ "HLAG.DE": {
+  "aufmacher": [
+   "medien/aufmacher/hlag-de/hapag-lloyd-9m-2026-ergebnis-prognose-angehoben-foto.jpg"
+  ],
+  "logo": "medien/logo/hlag-de.png",
+  "name": "Hapag-Lloyd"
+ },
+ "HMC": {
+  "logo": "medien/logo/hmc.png",
+  "name": "Honda Motor Co Ltd"
+ },
  "HNR1.DE": {
+  "aufmacher": [
+   "medien/aufmacher/hnr1-de/hannover-rueck-q3-2026-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/hnr1.png",
    "name": "Clemens Jungsthöfel",
@@ -1201,17 +1359,28 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Clemens Jungsthöfel | CEO Hannover Rück"
   },
+  "logo": "medien/logo/hnr1-de.png",
   "name": "Hannover Rück"
  },
  "HONA": {
   "logo": "medien/logo/hona.png",
   "name": "Honeywell Aerospace"
  },
+ "HPE": {
+  "aufmacher": [
+   "medien/aufmacher/hpe/hpe-ki-server-cray-aufmacher.jpg"
+  ],
+  "logo": "medien/logo/hpe.png",
+  "name": "Hewlett Packard Enterprise"
+ },
  "HPQ": {
   "logo": "medien/logo/hpq.png",
   "name": "HP Inc."
  },
  "HRL": {
+  "aufmacher": [
+   "medien/aufmacher/hrl/hormel-hauptsitz-austin-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/hrl.png",
    "name": "Jeff Ettinger",
@@ -1219,7 +1388,12 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "Jeff Ettinger | CEO Hormel Foods"
   },
+  "logo": "medien/logo/hrl.png",
   "name": "Hormel Foods"
+ },
+ "HSBA.L": {
+  "logo": "medien/logo/hsba-l.png",
+  "name": "HSBC"
  },
  "HSBC": {
   "aufmacher": [
@@ -1264,6 +1438,13 @@
   },
   "name": "Hercules Capital"
  },
+ "HUM": {
+  "aufmacher": [
+   "medien/aufmacher/hum/humana-q3-2026-zahlen-prognose-foto.jpg"
+  ],
+  "logo": "medien/logo/hum.png",
+  "name": "Humana"
+ },
  "HWM": {
   "logo": "medien/logo/hwm.png",
   "name": "Howmet Aerospace"
@@ -1291,6 +1472,9 @@
   "name": "IDEX Corporation"
  },
  "IFX.DE": {
+  "aufmacher": [
+   "medien/aufmacher/ifx-de/infineon-q4-2026-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/ifx.png",
    "name": "Jochen Hanebeck",
@@ -1300,7 +1484,16 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Jochen Hanebeck | CEO Infineon"
   },
+  "logo": "medien/logo/ifx-de.png",
   "name": "Infineon"
+ },
+ "IMB": {
+  "aufmacher": [
+   "medien/aufmacher/imb/altria-hauptsitz-2026-11-26-foto.jpg",
+   "medien/aufmacher/imb/imperial-brands-blu-produkt-foto.jpg"
+  ],
+  "logo": "medien/logo/imb.png",
+  "name": "Imperial Brands"
  },
  "IMB.L": {
   "ceo_archiv": [
@@ -1325,6 +1518,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Lip-Bu Tan | CEO Intel"
   },
+  "logo": "medien/logo/intc.png",
   "name": "Intel"
  },
  "INTC.NE": {
@@ -1342,6 +1536,9 @@
   "name": "Intel Corporation"
  },
  "INTU": {
+  "aufmacher": [
+   "medien/aufmacher/intu/intuit-q1-2027-aktie-bricht-ein-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/intu.png",
    "name": "Sasan Goodarzi",
@@ -1349,7 +1546,16 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Sasan Goodarzi | CEO Intuit"
   },
+  "logo": "medien/logo/intu.png",
   "name": "Intuit"
+ },
+ "INVH": {
+  "logo": "medien/logo/invh.png",
+  "name": "Invitation Homes"
+ },
+ "IP": {
+  "logo": "medien/logo/ip.png",
+  "name": "International Paper"
  },
  "IR": {
   "logo": "medien/logo/ir.png",
@@ -1363,6 +1569,13 @@
   "logo": "medien/logo/it.png",
   "name": "Gartner"
  },
+ "JARD": {
+  "aufmacher": [
+   "medien/aufmacher/jard/jardine-matheson-hongkong-aufmacher.jpg"
+  ],
+  "logo": "medien/logo/jard.png",
+  "name": "Jardine Matheson"
+ },
  "JARJ": {
   "ceo": {
    "datei": "medien/ceo/jar.png",
@@ -1374,6 +1587,9 @@
   "name": "Jardine Matheson"
  },
  "JNJ": {
+  "aufmacher": [
+   "medien/aufmacher/jnj/jnj-caplyta-mania-studie-452-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/jnj.png",
    "name": "Joaquin Duato",
@@ -1402,6 +1618,9 @@
   "name": "Keysight Technologies"
  },
  "KHC": {
+  "aufmacher": [
+   "medien/aufmacher/khc/kraft-heinz-nyse-investor-update-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/khc.png",
    "name": "Steve Cahillane",
@@ -1431,7 +1650,8 @@
  "KO": {
   "aufmacher": [
    "medien/aufmacher/ko/coca-cola-q3-2026-ergebnisse-foto.jpg",
-   "medien/aufmacher/ko/coca-cola-q2-2026-foto.jpg"
+   "medien/aufmacher/ko/coca-cola-q2-2026-foto.jpg",
+   "medien/aufmacher/ko/coca-cola-zentrale-logo-aufmacher.jpg"
   ],
   "ceo": {
    "datei": "medien/ceo/ko.png",
@@ -1454,6 +1674,9 @@
   "name": "Kroger"
  },
  "KSS": {
+  "aufmacher": [
+   "medien/aufmacher/kss/kohls-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/kss.png",
    "name": "Michael Bender",
@@ -1461,6 +1684,7 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "Michael Bender | CEO Kohl's"
   },
+  "logo": "medien/logo/kss.png",
   "name": "Kohl's"
  },
  "L": {
@@ -1475,6 +1699,7 @@
    "stand": "Story Mai/Juni 2026",
    "zeile": "António Simões | CEO Legal & General"
   },
+  "logo": "medien/logo/lgen-l.png",
   "name": "Legal & General"
  },
  "LH": {
@@ -1507,6 +1732,10 @@
   "logo": "medien/logo/lite.png",
   "name": "Lumentum"
  },
+ "LLOY.L": {
+  "logo": "medien/logo/lloy-l.png",
+  "name": "Lloyds Banking Group"
+ },
  "LLY": {
   "ceo": {
    "datei": "medien/ceo/lly.png",
@@ -1526,6 +1755,9 @@
   "name": "Lonza"
  },
  "LOW": {
+  "aufmacher": [
+   "medien/aufmacher/low/lowes-q3-2026-zahlen-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/low.png",
    "name": "Marvin Ellison",
@@ -1533,6 +1765,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Marvin Ellison | CEO Lowe's"
   },
+  "logo": "medien/logo/low.png",
   "name": "Lowe's"
  },
  "LRCX": {
@@ -1577,6 +1810,9 @@
   "name": "Mid-America Apartment Communities"
  },
  "MAIN": {
+  "aufmacher": [
+   "medien/aufmacher/main/main-street-q3-2026-foto.jpg"
+  ],
   "ceo": {
    "blick": "frontal",
    "datei": "medien/ceo/main.png",
@@ -1664,6 +1900,7 @@
    "stand": "Story Feb 2026, vor Verwendung CEO pruefen",
    "zeile": "Geoff Martha | CEO Medtronic"
   },
+  "logo": "medien/logo/mdt.png",
   "name": "Medtronic"
  },
  "MELI": {
@@ -1681,6 +1918,9 @@
   "name": "MetLife"
  },
  "META": {
+  "aufmacher": [
+   "medien/aufmacher/meta/meta-aktienstruktur-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/meta.png",
    "name": "Mark Zuckerberg",
@@ -1688,6 +1928,7 @@
    "stand": "vom Nutzer geliefert 2026",
    "zeile": "Mark Zuckerberg | CEO Meta"
   },
+  "logo": "medien/logo/meta.png",
   "name": "Meta Platforms"
  },
  "MGM": {
@@ -1714,7 +1955,8 @@
  },
  "MO": {
   "aufmacher": [
-   "medien/aufmacher/mo/altria-q3-2026-ergebnisse-foto.jpg"
+   "medien/aufmacher/mo/altria-q3-2026-ergebnisse-foto.jpg",
+   "medien/aufmacher/mo/altria-marlboro-regal-foto.jpg"
   ],
   "logo": "medien/logo/mo.png",
   "name": "Altria"
@@ -1773,6 +2015,10 @@
   },
   "name": "Merck KGaA"
  },
+ "MRNA": {
+  "logo": "medien/logo/mrna.png",
+  "name": "Moderna"
+ },
  "MRVL": {
   "aufmacher": [
    "medien/aufmacher/mrvl/marvell-uebernahme-lumentum-2026-foto.jpg"
@@ -1819,6 +2065,13 @@
   "logo": "medien/logo/mtd.png",
   "name": "Mettler Toledo"
  },
+ "MTX.DE": {
+  "aufmacher": [
+   "medien/aufmacher/mtx-de/mtu-gtf-triebwerk-foto.jpg"
+  ],
+  "logo": "medien/logo/mtx-de.png",
+  "name": "MTU Aero Engines"
+ },
  "MU": {
   "ceo": {
    "datei": "medien/ceo/mu.png",
@@ -1829,7 +2082,14 @@
   },
   "name": "Micron Technology"
  },
+ "MUFG": {
+  "logo": "medien/logo/mufg.png",
+  "name": "Mitsubishi Ufj Financial Group Inc"
+ },
  "MUV2.DE": {
+  "aufmacher": [
+   "medien/aufmacher/muv2-de/munich-re-q3-2026-konsens-uebertroffen-prognose-6-6-mrd-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/muv2.png",
    "name": "Christoph Jurecka",
@@ -1837,7 +2097,15 @@
    "stand": "Story Juni 2026",
    "zeile": "Christoph Jurecka | CEO Munich Re"
   },
+  "logo": "medien/logo/muv2-de.png",
   "name": "Munich Re"
+ },
+ "NBIS": {
+  "aufmacher": [
+   "medien/aufmacher/nbis/nebius-q3-2026-umsatz-prognose-verzoegerungen-foto.jpg"
+  ],
+  "logo": "medien/logo/nbis.png",
+  "name": "Nebius"
  },
  "NCLH": {
   "logo": "medien/logo/nclh.png",
@@ -1863,6 +2131,10 @@
   },
   "name": "Netflix"
  },
+ "NG.L": {
+  "logo": "medien/logo/ng-l.png",
+  "name": "National Grid"
+ },
  "NI": {
   "logo": "medien/logo/ni.png",
   "name": "NiSource"
@@ -1875,7 +2147,15 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Elliott Hill | CEO Nike"
   },
+  "logo": "medien/logo/nke.png",
   "name": "Nike"
+ },
+ "NOVN": {
+  "aufmacher": [
+   "medien/aufmacher/novn/novartis-mittelfristziele-aufmacher.jpg"
+  ],
+  "logo": "medien/logo/novn.png",
+  "name": "Novartis"
  },
  "NOVN.SW": {
   "ceo": {
@@ -1885,6 +2165,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Vas Narasimhan | CEO Novartis"
   },
+  "logo": "medien/logo/novn-sw.png",
   "name": "Novartis"
  },
  "NOVO-B.CO": {
@@ -1908,6 +2189,11 @@
   "name": "Nucor"
  },
  "NVDA": {
+  "aufmacher": [
+   "medien/aufmacher/nvda/nvidia-q3-2026-aufmacher.jpg",
+   "medien/aufmacher/nvda/nvidia-huang-ruecktritt-wochenend-analyse-foto.jpg",
+   "medien/aufmacher/nvda/nvidia-huang-untersuchung-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/nvda.png",
    "name": "Colette Kress",
@@ -1915,6 +2201,7 @@
    "stand": "12.11.2026, Foto von Divi geliefert, Huang zurückgetreten",
    "zeile": "Colette Kress | Interims-CEO NVIDIA"
   },
+  "logo": "medien/logo/nvda.png",
   "name": "NVIDIA"
  },
  "NVO": {
@@ -2025,6 +2312,16 @@
   },
   "name": "Blue Owl Capital"
  },
+ "OXY": {
+  "logo": "medien/logo/oxy.png",
+  "name": "Occidental Petroleum"
+ },
+ "PAH3.DE": {
+  "aufmacher": [
+   "medien/aufmacher/pah3-de/porsche-se-neunmonatszahlen-2026-foto.jpg"
+  ],
+  "name": "Porsche SE"
+ },
  "PANW": {
   "ceo": {
    "datei": "medien/ceo/panw.png",
@@ -2033,6 +2330,7 @@
    "stand": "Story Juni 2026",
    "zeile": "Nikesh Arora | CEO Palo Alto Networks"
   },
+  "logo": "medien/logo/panw.png",
   "name": "Palo Alto Networks"
  },
  "PAYX": {
@@ -2084,6 +2382,10 @@
   },
   "name": "Procter & Gamble"
  },
+ "PGR": {
+  "logo": "medien/logo/pgr.png",
+  "name": "Progressive Corporation"
+ },
  "PH": {
   "logo": "medien/logo/ph.png",
   "name": "Parker Hannifin"
@@ -2091,6 +2393,13 @@
  "PHG": {
   "logo": "medien/logo/phg.png",
   "name": "Koninklijke Philips Nv"
+ },
+ "PLD": {
+  "aufmacher": [
+   "medien/aufmacher/pld/prologis-nyse-banner-foto.jpg"
+  ],
+  "logo": "medien/logo/pld.png",
+  "name": "Prologis"
  },
  "PLTR": {
   "aufmacher": [
@@ -2119,6 +2428,10 @@
  "PODD": {
   "logo": "medien/logo/podd.png",
   "name": "Insulet Corporation"
+ },
+ "PPL": {
+  "logo": "medien/logo/ppl.png",
+  "name": "PPL Corporation"
  },
  "PRU": {
   "logo": "medien/logo/pru.png",
@@ -2152,6 +2465,10 @@
  "PWR": {
   "logo": "medien/logo/pwr.png",
   "name": "Quanta Services"
+ },
+ "PYPL": {
+  "logo": "medien/logo/pypl.png",
+  "name": "PayPal"
  },
  "Q": {
   "logo": "medien/logo/q.png",
@@ -2248,11 +2565,27 @@
   "logo": "medien/logo/rsg.png",
   "name": "Republic Services"
  },
+ "RWE.DE": {
+  "aufmacher": [
+   "medien/aufmacher/rwe-de/rwe-9m-2026-gewinn-steigt-prognose-oberes-ende-foto.jpg"
+  ],
+  "ceo": {
+   "datei": "medien/ceo/rwe-de.png",
+   "name": "",
+   "rolle": "",
+   "zeile": ""
+  },
+  "logo": "medien/logo/rwe-de.png",
+  "name": "RWE"
+ },
  "SAN": {
   "logo": "medien/logo/san.png",
   "name": "Banco Santander, S.A."
  },
  "SAN.PA": {
+  "aufmacher": [
+   "medien/aufmacher/san-pa/sanofi-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/san.png",
    "name": "Belén Garijo",
@@ -2326,6 +2659,9 @@
   "name": "Siemens Healthineers"
  },
  "SIE.DE": {
+  "aufmacher": [
+   "medien/aufmacher/sie-de/siemens-q4-2026-auftragseingang-rekord-dividende-5-50-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/sie-de.png",
    "name": "Roland Busch",
@@ -2333,6 +2669,7 @@
    "stand": "Story Aug 2026",
    "zeile": "Roland Busch | CEO Siemens"
   },
+  "logo": "medien/logo/sie-de.png",
   "name": "Siemens"
  },
  "SJM": {
@@ -2343,11 +2680,27 @@
    "stand": "Story Aug 2026",
    "zeile": "Marc Smucker | CEO J.M. Smucker"
   },
+  "logo": "medien/logo/sjm.png",
   "name": "J.M. Smucker"
+ },
+ "SMFG": {
+  "logo": "medien/logo/smfg.png",
+  "name": "Sumitomo Mitsui Financial Group, Inc."
  },
  "SNDK": {
   "logo": "medien/logo/sndk.png",
   "name": "Sandisk"
+ },
+ "SNG.DE": {
+  "aufmacher": [
+   "medien/aufmacher/sng-de/singulus-spacex-auftrag-solarlinie-neun-monate-2026-foto.jpg"
+  ],
+  "logo": "medien/logo/sng-de.png",
+  "name": "Singulus"
+ },
+ "SNY": {
+  "logo": "medien/logo/sny.png",
+  "name": "Sanofi"
  },
  "SOJE": {
   "aufmacher": [
@@ -2385,6 +2738,10 @@
   "logo": "medien/logo/sre.png",
   "name": "Sempra"
  },
+ "SSE.L": {
+  "logo": "medien/logo/sse-l.png",
+  "name": "SSE"
+ },
  "STE": {
   "logo": "medien/logo/ste.png",
   "name": "Steris"
@@ -2400,6 +2757,9 @@
  "SWK": {
   "logo": "medien/logo/swk.png",
   "name": "Stanley Black & Decker"
+ },
+ "SY1.DE": {
+  "name": "Symrise"
  },
  "SYK": {
   "logo": "medien/logo/syk.png",
@@ -2425,11 +2785,18 @@
   },
   "name": "AT&T"
  },
+ "TDG": {
+  "logo": "medien/logo/tdg.png",
+  "name": "TransDigm Group"
+ },
  "TECH": {
   "logo": "medien/logo/tech.png",
   "name": "Bio-Techne"
  },
  "TGT": {
+  "aufmacher": [
+   "medien/aufmacher/tgt/target-q3-2026-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/tgt.png",
    "name": "Michael Fiddelke",
@@ -2437,9 +2804,13 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Michael Fiddelke | CEO Target"
   },
+  "logo": "medien/logo/tgt.png",
   "name": "Target"
  },
  "TJX": {
+  "aufmacher": [
+   "medien/aufmacher/tjx/tjx-q3-fy27-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/tjx.png",
    "name": "Ernie Herrmann",
@@ -2447,6 +2818,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Ernie Herrmann | CEO TJX"
   },
+  "logo": "medien/logo/tjx.png",
   "name": "TJX Companies"
  },
  "TKA.DE": {
@@ -2532,7 +2904,12 @@
    "stand": "vom Nutzer geliefert 2026",
    "zeile": "C. C. Wei | CEO TSMC"
   },
+  "logo": "medien/logo/tsm.png",
   "name": "TSMC"
+ },
+ "TSN": {
+  "logo": "medien/logo/tsn.png",
+  "name": "Tyson Foods"
  },
  "TT": {
   "logo": "medien/logo/tt.png",
@@ -2596,6 +2973,11 @@
   "name": "United Bankshares"
  },
  "UCG.MI": {
+  "aufmacher": [
+   "medien/aufmacher/ucg-mi/unicredit-orcel-ki-mailand-foto.jpg",
+   "medien/aufmacher/ucg-mi/unicredit-orcel-2026-11-26-foto.jpg",
+   "medien/aufmacher/ucg-mi/unicredit-commerzbank-2026-11-09-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/ucg.png",
    "name": "Andrea Orcel",
@@ -2603,6 +2985,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Andrea Orcel | CEO UniCredit"
   },
+  "logo": "medien/logo/ucg-mi.png",
   "name": "UniCredit"
  },
  "UDR": {
@@ -2611,7 +2994,8 @@
  },
  "ULVR.L": {
   "aufmacher": [
-   "medien/aufmacher/ulvr-l/unilever-q3-2026-trading-statement-foto.jpg"
+   "medien/aufmacher/ulvr-l/unilever-q3-2026-trading-statement-foto.jpg",
+   "medien/aufmacher/ulvr-l/unilever-reiner-pflegekonzern-dividende-rueckkauf-foto.jpg"
   ],
   "ceo": {
    "datei": "medien/ceo/ulvr-l.png",
@@ -2623,6 +3007,9 @@
   "name": "Unilever PLC"
  },
  "UNH": {
+  "aufmacher": [
+   "medien/aufmacher/unh/unitedhealth-cms-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/unh.png",
    "name": "Stephen Hemsley",
@@ -2630,6 +3017,7 @@
    "stand": "vom Nutzer geliefert 2026",
    "zeile": "Stephen Hemsley | CEO UnitedHealth"
   },
+  "logo": "medien/logo/unh.png",
   "name": "UnitedHealth Group"
  },
  "UNP": {
@@ -2658,6 +3046,10 @@
   "logo": "medien/logo/ups.png",
   "name": "UPS"
  },
+ "USB": {
+  "logo": "medien/logo/usb.png",
+  "name": "U.S. Bancorp"
+ },
  "V": {
   "ceo": {
    "datei": "medien/ceo/v.png",
@@ -2669,6 +3061,9 @@
   "name": "Visa"
  },
  "VICI": {
+  "aufmacher": [
+   "medien/aufmacher/vici/vici-las-vegas-sphere-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/vici.png",
    "name": "Ed Pitoniak",
@@ -2676,6 +3071,7 @@
    "stand": "Story Feb 2026, vor Verwendung CEO pruefen",
    "zeile": "Ed Pitoniak | CEO VICI Properties"
   },
+  "logo": "medien/logo/vici.png",
   "name": "VICI Properties"
  },
  "VLO": {
@@ -2695,7 +3091,8 @@
  },
  "VOD": {
   "aufmacher": [
-   "medien/aufmacher/vod/vodafone-wechsel-executive-committee-dezember-2026-foto.jpg"
+   "medien/aufmacher/vod/vodafone-wechsel-executive-committee-dezember-2026-foto.jpg",
+   "medien/aufmacher/vod/vodafone-h1-fy27-foto.jpg"
   ],
   "logo": "medien/logo/vod.png",
   "name": "Vodafone Group Public Ltd Co"
@@ -2751,6 +3148,10 @@
   "logo": "medien/logo/wat.png",
   "name": "Waters Corporation"
  },
+ "WDAY": {
+  "logo": "medien/logo/wday.png",
+  "name": "Workday, Inc."
+ },
  "WFC": {
   "ceo": {
    "datei": "medien/ceo/wfc.png",
@@ -2762,6 +3163,9 @@
   "name": "Wells Fargo"
  },
  "WMT": {
+  "aufmacher": [
+   "medien/aufmacher/wmt/walmart-q3-fy27-aufmacher.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/wmt.png",
    "name": "John Furner",
@@ -2769,7 +3173,12 @@
    "stand": "vom Nutzer geliefert 2026",
    "zeile": "John Furner | CEO Walmart"
   },
+  "logo": "medien/logo/wmt.png",
   "name": "Walmart"
+ },
+ "WSM": {
+  "logo": "medien/logo/wsm.png",
+  "name": "Williams-Sonoma, Inc."
  },
  "WST": {
   "logo": "medien/logo/wst.png",
@@ -2811,6 +3220,10 @@
  "ZBRA": {
   "logo": "medien/logo/zbra.png",
   "name": "Zebra Technologies"
+ },
+ "ZEAL": {
+  "logo": "medien/logo/zeal.png",
+  "name": "Zealand Pharma"
  },
  "ZTS": {
   "logo": "medien/logo/zts.png",
