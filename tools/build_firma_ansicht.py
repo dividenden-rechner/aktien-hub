@@ -77,7 +77,7 @@ def sec_fuer(s, sym):
 def einzeldatei(sym):
     """firmaNachladen: Einzeldatei je Firma (ESEF, Asien, Amerika) wird nur genommen, wenn der Eintrag von Deutsche Börse stammt."""
     t = sym.upper()
-    for d in ("esef", "asien", "americas"):
+    for d in ("de", "esef", "asien", "americas"):
         f = lade(f"data/{d}/firma/{t}.json")
         if f:
             return f

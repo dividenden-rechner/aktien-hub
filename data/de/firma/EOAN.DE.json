@@ -1,0 +1,82 @@
+{
+ "n": "E.ON",
+ "isin": "DE000ENAG999",
+ "land": "DE",
+ "sektor": "",
+ "gj": "2025-12-31",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Geschäftsbericht 2025 (Mehrjahresübersicht, S. 272)",
+ "url": "https://irpages2.eqs.com/download/companies/e-on/Annual Reports/DE000ENAG999-JA-2025-EQ-E-00.pdf",
+ "k": {
+  "eps_verw": [
+   [
+    "2021-12-31",
+    1.8
+   ],
+   [
+    "2022-12-31",
+    0.7
+   ],
+   [
+    "2023-12-31",
+    0.2
+   ],
+   [
+    "2024-12-31",
+    1.73
+   ],
+   [
+    "2025-12-31",
+    0.66
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.49
+   ],
+   [
+    "2022-12-31",
+    0.51
+   ],
+   [
+    "2023-12-31",
+    0.53
+   ],
+   [
+    "2024-12-31",
+    0.55
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2021-12-31",
+    17889000000.0
+   ],
+   [
+    "2022-12-31",
+    21867000000.0
+   ],
+   [
+    "2023-12-31",
+    19970000000.0
+   ],
+   [
+    "2024-12-31",
+    24166000000.0
+   ],
+   [
+    "2025-12-31",
+    25833000000.0
+   ]
+  ]
+ },
+ "belege": {
+  "eps_verw": "Earnings per share attributable to shareholders of E.ON SE (€)",
+  "dividende_je_aktie": "Dividend per share4 (€)",
+  "eigenkapital": "Equity"
+ },
+ "abgerufen": "2026-11-30",
+ "human_review": "pending"
+}

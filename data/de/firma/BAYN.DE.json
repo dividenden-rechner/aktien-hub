@@ -1,0 +1,87 @@
+{
+ "n": "Bayer",
+ "isin": "DE000BAY0017",
+ "land": "DE",
+ "sektor": "",
+ "gj": "2025-12-31",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Geschäftsbericht 2025 (Mehrjahresübersicht, S. 2)",
+ "url": "https://irpages2.eqs.com/download/companies/bayer/Annual Reports/DE000BAY0017-JA-2025-EQ-E-00.pdf",
+ "k": {
+  "umsatz": [
+   [
+    "2021-12-31",
+    44081000000.0
+   ],
+   [
+    "2022-12-31",
+    50739000000.0
+   ],
+   [
+    "2023-12-31",
+    47637000000.0
+   ],
+   [
+    "2024-12-31",
+    46606000000.0
+   ],
+   [
+    "2025-12-31",
+    45575000000.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2021-12-31",
+    7295000000.0
+   ],
+   [
+    "2022-12-31",
+    9257000000.0
+   ],
+   [
+    "2023-12-31",
+    7589000000.0
+   ],
+   [
+    "2024-12-31",
+    5436000000.0
+   ],
+   [
+    "2025-12-31",
+    5108000000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    2.0
+   ],
+   [
+    "2022-12-31",
+    2.4
+   ],
+   [
+    "2023-12-31",
+    0.11
+   ],
+   [
+    "2024-12-31",
+    0.11
+   ],
+   [
+    "2025-12-31",
+    0.11
+   ]
+  ]
+ },
+ "belege": {
+  "umsatz": "Sales",
+  "operatives_ergebnis": "EBIT before special items",
+  "fcf": "Free cash flow",
+  "dividende_je_aktie": "Dividend per share (€)"
+ },
+ "abgerufen": "2026-11-30",
+ "human_review": "pending"
+}

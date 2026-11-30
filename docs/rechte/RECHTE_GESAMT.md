@@ -18,6 +18,7 @@ Status: `erlaubt` · `eingeschränkt` (Bedingungen oder Gebühr) · `ungeklärt`
 | Hub-Livedaten, Logos, News | **FMP** (Financial Modeling Prep) | **verboten** mit Standardlizenz | verboten | abhängig vom gebuchten FMP-Tarif |
 | Seite „Märkte am Morgen“ (Futures, Indizes, Rohstoffe) | **TradingView-Widgets** (eingebettet, Daten laden im Browser direkt von TradingView) | erlaubt laut Widget-Angebot, mit sichtbarem TradingView-Hinweis | kostenlose Widgets; Bedingungen bei Bezahlbereich prüfen | Hinweis „Kursdaten von TradingView“ nicht entfernen; keine Daten abgreifen oder speichern |
 | Wechselkurse (Seite und Umrechnung) | EZB-Euro-Referenzkurse | erlaubt mit Quellenangabe | erlaubt | ok |
+| Jahreszahlen Deutschland (DAX) | Geschäftsberichte der Firmen (PDF, IR-Seiten bzw. Dienstleister EQS), nur Zahlen der Mehrjahresübersicht | Fakten aus Pflichtveröffentlichungen; keine Texte übernommen | wie öffentlich | Quelle und Seite je Firma vermerkt; ersetzt schrittweise boerse.de (fehlende Reihen noch von dort ergänzt) |
 | Jahreszahlen USA/Kanada/Mexiko/20-F | SEC EDGAR | erlaubt | erlaubt | ok |
 | Jahreszahlen Brasilien | CVM Dados Abertos | erlaubt (ODbL) | erlaubt (ODbL) | Namensnennung, Share-Alike prüfen |
 | Jahreszahlen Japan | EDINET (FSA) | erlaubt (PDL1.0) | erlaubt (PDL1.0) | Quellenangabe + Bearbeitungshinweis |

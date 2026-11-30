@@ -1,0 +1,86 @@
+{
+ "n": "Siemens",
+ "isin": "DE0007236101",
+ "land": "DE",
+ "sektor": "",
+ "gj": "2025-12-31",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Geschäftsbericht 2024 (Mehrjahresübersicht, S. 143)",
+ "url": "https://irpages2.eqs.com/download/companies/siemens/Annual Reports/DE0007236101-JA-2024-EQ-E-00.pdf",
+ "k": {
+  "gewinn": [
+   [
+    "2021-12-31",
+    6697000000.0
+   ],
+   [
+    "2022-12-31",
+    4392000000.0
+   ],
+   [
+    "2023-12-31",
+    8529000000.0
+   ],
+   [
+    "2024-12-31",
+    8992000000.0
+   ],
+   [
+    "2025-12-31",
+    10387000000.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2021-12-31",
+    48991000000.0
+   ],
+   [
+    "2022-12-31",
+    54805000000.0
+   ],
+   [
+    "2023-12-31",
+    53052000000.0
+   ],
+   [
+    "2024-12-31",
+    56231000000.0
+   ],
+   [
+    "2025-12-31",
+    68371000000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    4.0
+   ],
+   [
+    "2022-12-31",
+    4.25
+   ],
+   [
+    "2023-12-31",
+    4.7
+   ],
+   [
+    "2024-12-31",
+    5.2
+   ],
+   [
+    "2025-12-31",
+    5.35
+   ]
+  ]
+ },
+ "belege": {
+  "gewinn": "Net income",
+  "eigenkapital": "Equity (including non-controlling interests)",
+  "dividende_je_aktie": "Dividend per share³ €"
+ },
+ "abgerufen": "2026-11-30",
+ "human_review": "pending"
+}

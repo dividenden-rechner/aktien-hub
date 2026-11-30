@@ -1,0 +1,38 @@
+name: Deutschland - Geschäftsberichte (Mehrjahresübersicht)
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/de/berichte.json"
+      - "tools/de_geschaeftsberichte.py"
+      - ".github/workflows/de-geschaeftsberichte.yml"
+  schedule:
+    - cron: "23 4 3 * *"   # monatlich; neue Berichte kommen nach der Hauptversammlungssaison über die Liste dazu
+  workflow_dispatch:
+concurrency:
+  group: sec-daten
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypdf
+      - name: Mehrjahresübersichten auslesen
+        run: python3 tools/de_geschaeftsberichte.py
+      - name: Kennzahlen neu rechnen
+        run: python3 tools/kennzahlen.py || echo "Kennzahlen übersprungen"
+      - name: Ergebnis committen
+        run: |
+          git config user.name "de-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/de data/kennzahlen.json
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git commit -m "Deutschland: Geschäftsberichte ausgelesen"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done
