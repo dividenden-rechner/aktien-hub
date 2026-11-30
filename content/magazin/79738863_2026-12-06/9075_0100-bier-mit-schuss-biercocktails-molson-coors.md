@@ -15,6 +15,7 @@ image_alt: "Spaghett im Biergarten: Flasche Miller High Life, Aperol und ein Gla
 image_credit: "Spaghett: Miller High Life mit Aperol, serviert mit Zitrone. Bild: KI-generiert (Symbolbild)"
 image_source: "https://www.dividenden-rechner.de"
 image_lizenz: "KI-generiert"
+logo_file: assets/logos/tap.png
 ---
 <!-- PRÜFEN: Grundlage ist der A-Hed-Artikel des Wall Street Journal (Laura Cooper, 30.11.2026). Beispiele, Zahlen zur Bar (4.000 Getränke pro Woche), Gen-Z-Anteil (31 % gegen 9 %, Southern Glazer's) und Marcus Theatres stammen von dort. Im Text eigene Formulierung, Fakten unverändert. -->
 <!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
