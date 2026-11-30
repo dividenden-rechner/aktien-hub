@@ -1,0 +1,90 @@
+---
+title: "Bier mit Schuss: Biercocktails sollen neue Trinker gewinnen, während Molson Coors 4,9 Prozent weniger Bier verkauft"
+description: "Bars mischen Bier mit Wodka, Whiskey und Limonade und treffen damit offenbar einen Nerv. Für die Brauer bleibt die Lage schwierig: Nur 54 Prozent der US-Erwachsenen trinken noch Alkohol, Molson Coors hat die Prognose gesenkt."
+date: 2026-12-06 01:00
+author: "Kilian Treß"
+category: Analyse
+quelle_name: "Wall Street Journal (30. November 2026), Molson Coors Quartalsbericht, Gallup-Umfrage 2026"
+logo_name: "Molson Coors"
+logo_symbol: TAP
+logo_domain: molsoncoors.com
+vorschau: ja
+freigabe: 2026-12-06 01:00
+---
+<!-- PRÜFEN: Grundlage ist der A-Hed-Artikel des Wall Street Journal (Laura Cooper, 30.11.2026). Beispiele, Zahlen zur Bar (4.000 Getränke pro Woche), Gen-Z-Anteil (31 % gegen 9 %, Southern Glazer's) und Marcus Theatres stammen von dort. Im Text eigene Formulierung, Fakten unverändert. -->
+<!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
+<!-- PRÜFEN: Die Einschätzung, wer an einem Biercocktail verdient, ist eine eigene Überlegung und steht im Text als Vermutung. -->
+<!-- PRÜFEN: Carlsberg-Umsatzplus im Aktien-Hub stammt vermutlich aus der Übernahme von Britvic. Vor Veröffentlichung gegenprüfen, sonst Zusatz streichen. -->
+<!-- PRÜFEN: Aktien-Hub-Werte Stand Schlusskurse 27.11.2026, letztes Geschäftsjahr. Molson Coors fehlt im Aktien-Hub, deshalb nicht in der Tabelle. -->
+<!-- AUFMACHER: Foto per Unsplash-Anfrage (tools/asset.request), Divi wählt aus. -->
+
+!!! kurz "Kurz gesagt"
+    **Der Trend:** Bars und Restaurants mischen Bier mit Spirituosen, Limonade oder Softdrinks. In einer Bar in Dallas gehen von einem Wodka-Bier-Mix rund 4.000 Gläser pro Woche über den Tresen.
+    **Die Lage:** Nur 54 % der US-Erwachsenen trinken Alkohol, der niedrigste Wert seit Beginn der Umfrage 1939. Molson Coors verkaufte im dritten Quartal 4,9 % weniger Bier und senkte die Prognose.
+    **Die Hoffnung:** Von der Generation Z bevorzugen 31 % Biercocktails, bei allen Biertrinkern sind es 9 %.
+    **Der Haken:** Am Biercocktail verdienen Bar, Spirituosenmarke und Brauer. Vermutlich bleibt bei der Brauerei am wenigsten hängen.
+
+Liz Kennedy trinkt kein Bier. Trotzdem hat die 28-jährige Chiropraktikerin in den vergangenen fünf Jahren nach eigener Schätzung rund 300 Gläser davon geleert: Summer Beer heißt der Cocktail, gemischt aus Blue Moon, Zitronenwodka und einem Schuss Limonade. Für Puristen ist das Getränk ein Frevel. Für die amerikanische Bierbranche, die seit Jahren Kunden verliert, könnte es ein Hinweis darauf sein, wo neue herkommen. Das Wall Street Journal hat die Geschichte am Montag erzählt, und sie lohnt einen genaueren Blick, weil sie zeigt, wie ein Geschäft versucht, sich in einem schrumpfenden Markt neu zu erfinden.
+
+## Ein Cocktail als Verkaufsschlager
+
+### Dallas, 4.000 Gläser pro Woche
+
+Den Summer Beer gibt es unter anderem im Katy Trail Ice House in Dallas. Die Idee kam vom Barmanager, der beobachtet hatte, dass auffallend viele Frauen Blue Moon bestellten. Mitinhaber Buddy Cramer hielt davon zunächst wenig und rechnete nicht damit, dass jemand den Mix trinken würde. Heute ist er mit 9 Volumenprozent das meistverkaufte Getränk des Hauses, etwa 4.000 Gläser gehen pro Woche über den Tresen.
+
+### Vom Spaghett zum Wodka-Bier
+
+Als Vorreiter der Bewegung gilt in den USA der Spaghett, eine Mischung aus Miller High Life und dem italienischen Aperitif Aperol. Das Getränk verbreitete sich von Maryland aus in die Bars von New York und taucht inzwischen auf Kreidetafeln einfacher Kneipen genauso auf wie bei Hochzeiten. Seither mischen Barkeeper offenbar alles, was greifbar ist, in Bier.
+
+## Brauer, Brause und Kino
+
+Auch Konzerne springen auf. Die Restaurantkette Buffalo Wild Wings servierte im vergangenen Jahr kurze Zeit einen Radler aus Mountain Dew und Bier der Marke Goose Island, entwickelt zusammen mit PepsiCo. Das Original, der deutsche Radler, besteht aus Bier und Zitronenlimonade.
+
+Marcus Theatres, die viertgrößte Kinokette der USA, verkauft seit rund zehn Jahren einen Cocktail namens „Angry Balls“ aus Fireball-Whiskey und Apfelwein. Dazu kam jetzt der Golden Orange mit Blue Moon, der in 49 Kinos ausgeschenkt wird. Bis das Rezept stand, brauchte das Team drei bis fünf Anläufe. Zuerst kamen 90 Milliliter Jameson Orange ins Glas, das schmeckte zu stark nach Whiskey. Am Ende blieben 30 Milliliter Jameson, dazu etwas Agavendicksaft und Limettensaft.
+
+Die Branche selbst nimmt den Trend ernst. Der Getränkehändler Southern Glazer's hat ermittelt, dass 31 % der Generation Z Biercocktails bevorzugen, etwa die Michelada aus Bier, Tomatensaft und scharfer Soße. Unter allen Biertrinkern sind es 9 %. Wer junge Kunden sucht, findet sie offenbar eher mit dem Cocktail als mit dem klassischen Glas.
+
+## Warum die Branche nach neuen Wegen sucht
+
+Der Hintergrund ist ein Markt, der sich seit Jahren verkleinert. In der aktuellen Gallup-Umfrage trinken 54 % der US-Erwachsenen Alkohol. Das ist der niedrigste Wert seit Beginn der Erhebung 1939, er liegt aber auf dem Niveau des Vorjahres. Nach drei Jahren des Rückgangs scheint sich die Quote damit zu stabilisieren. Wer trinkt, hat in der Woche im Schnitt 3,2 Getränke, im Vorjahr waren es 2,8. Mehr als die Hälfte der Befragten hält ein bis zwei Drinks pro Tag für ungesund, 2001 waren es 27 %. 17 % haben im vergangenen Jahr alkoholfreies Bier, Wein oder Spirituosen als Ersatz getrunken.
+
+Bier ist unter den Trinkern weiterhin die Nummer eins, allerdings mit knappem Vorsprung.
+
+![Lieblingsgetränk der US-Trinker nach der Gallup-Umfrage 2026: Bier 36 %, Spirituosen 32 %, Wein 30 %](/assets/magazin/bier-gallup-lieblingsgetraenk-grafik.png)
+
+Bei den Brauern kommt das an. Molson Coors, Eigentümer von Blue Moon und Miller, verkaufte im dritten Quartal 4,9 % weniger Bier als ein Jahr zuvor. Der Nettoumsatz sank um 1,6 % auf 2,93 Milliarden Dollar, das bereinigte EBITDA lag bei 592 Millionen Dollar. Das Management senkte die Prognose und erwartet, dass der Gegenwind bis ins nächste Jahr anhält. Rund 40 % des Gewinnrückgangs gehen auf höhere Kosten für Fracht, Kraftstoff und Aluminium zurück. Ein Sparprogramm über 450 Millionen Dollar soll das abfedern.
+
+Auffällig ist die Rolle von Blue Moon. Die Marke taucht in den Cocktails von Dallas und den Kinos von Marcus auf. Im Konzernergebnis drückte sie dagegen das Segment der höherpreisigen Biere, Molson Coors will sie neu positionieren. Bisher zeigt sich der Cocktail-Effekt in den Zahlen also noch nicht. Gewachsen ist dagegen das Geschäft jenseits des Biers: Monaco, ein Mischgetränk aus der Dose, erzielte im Quartal seinen bisher höchsten Umsatz. Die Aktie notierte nach dem Bericht bei 41,88 Dollar, vor den Zahlen waren es 43,16 Dollar.
+
+## Wer am Biercocktail verdient
+
+Ob der Trend den Brauern hilft, hängt davon ab, wer an einem Glas verdient. Ein Summer Beer besteht aus Bier, Wodka und Limonade. Das Bier ist darin vermutlich die günstigste Zutat, und der Preis des Glases wird in der Bar festgelegt. Der Brauer verkauft seine Flasche oder sein Fass zum üblichen Preis, ein Teil des Aufschlags geht an die Spirituosenmarke und den größten Teil behält die Bar. Eine Brauerei profitiert vor allem über die Menge, und die steigt nur, wenn aus Nichtbiertrinkern regelmäßige Käufer werden.
+
+Dafür sprechen die Zahlen aus Dallas, dagegen der Gesamtmarkt. 4.000 Gläser pro Woche in einer Bar sind ein Erfolg für das Haus, im Verhältnis zu einem Markt mit Milliarden verkaufter Liter aber ein Tropfen. Hinzu kommt, dass die Mischungen mit 9 % Alkohol stärker sind als ein normales Bier. Das passt schlecht zu einer Kundschaft, die immer stärker auf ihre Gesundheit achtet.
+
+Wer in die Branche investiert, kann das auf mehreren Wegen tun. Die Zahlen aus dem Aktien-Hub zeigen, wie unterschiedlich die großen Brauer und ihre Partner dastehen.
+
+| Aktie (Aktien-Hub) | Kurs 27.11.2026 | Dividendenrendite | KGV | Ausschüttungsquote | Umsatz zum Vorjahr |
+|---|---|---|---|---|---|
+| Anheuser-Busch InBev | 71,96 € | 1,6 % | 23,3 | 37 % | −0,7 % |
+| Heineken | 84,98 € | 2,2 % | 25,1 | 56 % | −4,7 % |
+| Carlsberg | 141,50 € | 2,7 % | 23,6 | 65 % | +18,8 % |
+| Brown-Forman (Jack Daniel's) | 26,84 € | 3,1 % | 19,0 | 59 % | +0,5 % |
+| PepsiCo (Mountain Dew) | 131,60 € | 4,1 % | 18,1 | 74 % | +2,3 % |
+
+*Letztes Geschäftsjahr, Kurse in Euro. Das Umsatzplus von Carlsberg stammt vermutlich vor allem aus einem Zukauf.*
+
+## So lässt sich das einordnen
+
+Die Bierbranche steht vor einer Frage, die über einzelne Rezepte hinausgeht: Gibt es eine Generation, die Bier dauerhaft trinkt, wenn man es ihr schmackhaft macht? Der Biercocktail ist ein Versuch, die Antwort offen zu halten. Die Gallup-Zahlen geben dem Versuch etwas Rückenwind, weil der Rückgang der Trinker zum Stillstand gekommen scheint. Die Molson-Coors-Zahlen erinnern daran, dass ein Trend in einzelnen Bars noch kein Trend in der Bilanz ist.
+
+Für Anleger heißt das: Die nächsten Quartalszahlen zeigen, ob sich der Absatz stabilisiert, und ob die neuen Mischgetränke, Dosen und alkoholfreien Biere die Lücke schließen, die das klassische Bier hinterlässt.
+
+## Quellen
+
+- [Wall Street Journal, Laura Cooper, Um die Leute zum Bierkonsum zu animieren, mischen Bars es mit Spirituosen, 30.11.2026](https://www.wsj.com)
+- [Gallup, Americans' Drinking Remains at Record Low, 2026](https://news.gallup.com/poll/713534/americans-drinking-remains-record-low.aspx)
+- [Food Dive, Gallup poll: US alcohol drinking rate remains all-time low, 2026](https://www.fooddive.com/news/gallup-poll-us-alcohol-drinking-rate-remains-all-time-low/828821/)
+- [Vinetur, Molson Coors reports 4.9% drop in beer brand volume in third quarter, 05.11.2026](https://www.vinetur.com/en/20261105110439/molson-coors-reports-49-drop-in-beer-brand-volume-in-third-quarter.html)
+- [StockStory, Molson Coors Q3 2026 Deep Dive, 2026](https://stockstory.org/us/stocks/nyse/tap/news/earnings-call/tap-q3-2026-deep-dive-management-lowers-guidance-as-cost-inflation-and-category-softness-persist)
+- [Southern Glazer's, Raise the Bar Report H2 2026](https://newsroom.southernglazers.com/media-resources/Commercial-Insights-and-Trends/default.aspx)
