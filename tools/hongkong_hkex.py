@@ -159,6 +159,9 @@ def bericht_waehlen(docs):
     return (docs or [None])[0]
 
 
+HERKUNFT = {}   # HKEX-Einteilung (5-stelliger Code -> Typ), beim Start aus data/asien/hk_herkunft.json
+
+
 def firma_bauen(e, roh):
     reihen, belege, waehr = {}, {}, {}
     for jahr in sorted(roh["berichte"], key=int, reverse=True):
@@ -181,7 +184,11 @@ def firma_bauen(e, roh):
     for feld, r in reihen.items():
         ziel = {"eps_unv": "eps_ber"}.get(feld, feld)
         k[ziel] = [[f"{j}-12-31", r[j]] for j in sorted(r)]
-    return {"n": e.get("official_name") or e.get("requested_name"), "isin": (e.get("identifiers") or {}).get("isin"), "land": "HK",
+    herk = HERKUNFT.get(str(e.get("ticker") or "").split(".")[0].zfill(5))
+    land = e.get("land") or ("CN" if herk else "HK")
+    return {"n": e.get("official_name") or e.get("requested_name"), "isin": (e.get("identifiers") or {}).get("isin"), "land": land,
+            "herkunft": e.get("herkunft") or ("Festland-China" if herk else "Hongkong/sonstige"), "festland_typ": e.get("festland_typ") or herk,
+            "boerse_heimat": "HKEX",
             "gj": f"{enden[-1]}-12-31", "w": w, "std": "HKFRS/IFRS", "quelle": "HKEXnews",
             "human_review": "pending", "verified": False, "k": k, "belege": belege,
             "hinweis": "Kennzahlen aus Fünfjahresübersicht bzw. Konzernabschluss der Jahresberichte (HKEXnews); Geschäftsjahresende vereinfacht als 31.12."}
@@ -205,6 +212,7 @@ def universum_firmen(markt, jahre_rest):
         out.append({"id": None, "ticker": u["ticker"], "market": {"cn": "China", "hk": "Hongkong"}[m],
                     "requested_name": u.get("name") or u.get("name_lokal"), "official_name_local": u.get("name_lokal"),
                     "identifiers": {"isin": u.get("isin")}, "documents_by_year": {j: v for j, v in b.items() if j in jahre_rest},
+                    "land": u.get("land"), "herkunft": u.get("herkunft"), "festland_typ": u.get("festland_typ"),
                     "_rang": (u.get("isin") not in de, u["ticker"][-2:] == "BJ", u["ticker"][:3] in ("300", "688") or u.get("segment") == "GEM", u["ticker"])})
     return [x for x in sorted(out, key=lambda x: x["_rang"])]
 
@@ -248,6 +256,7 @@ def main():
                 time.sleep(6)
             if neu:
                 schreibe(p, roh)
+    HERKUNFT.update(lade(os.path.join(ROOT, "data", "asien", "hk_herkunft.json"), {}) or {})
     index_p = os.path.join(OUT, "_index.json")
     index = lade(index_p, {}) or {}
     gebaut = 0
@@ -259,7 +268,7 @@ def main():
         if not fa:
             continue
         schreibe(os.path.join(OUT, f"{q['ticker']}.json"), fa)
-        index[q["ticker"]] = [fa["n"], fa.get("isin"), "HK", fa["gj"]]
+        index[q["ticker"]] = [fa["n"], fa.get("isin"), fa["land"], fa["gj"]]
         gebaut += 1
     schreibe(index_p, dict(sorted(index.items())))
     print(f"Hongkong: {n} Berichte ausgewertet, {gebaut} Firmen gebaut, {len(fehler)} Fehler")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Universum China (Mitglieder des CSI 300; Kennung von CNINFO) und Hongkong (alle Aktien laut HKEX-Wertpapierliste) plus Suche der
+"""Universum China (Mitglieder des CSI 300; Kennung von CNINFO) und Hongkong (Aktien der HKEX-Wertpapierliste mit deutschem Kurs, Herkunft nach HKEX-Einteilung) plus Suche der
 Jahresberichte je Firma (CNINFO-Ankuendigungen bzw. HKEXnews-Titelsuche, Funktionen aus asia-equity-hub/app).
 
 Schreibt data/asien/universum_cn.json, data/asien/universum_hk.json (Ticker, Name, ISIN bei HK, Quelle, Abrufdatum)
@@ -18,6 +18,9 @@ CN_LISTE = "https://www.cninfo.com.cn/new/data/szse_stock.json"
 CSI300 = "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000300cons.xls"
 HK_LISTE = "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx"
 JAHRE = list(range(2016, 2026))
+# Amtliche Einteilung der HKEX ("China Dimension"): H-Aktien, Red Chips, sonstige Festland-Unternehmen (Non-H-Share)
+CHINA_DIMENSION = {"H-Aktie": "ListOfHShare", "Red Chip": "ListOfRedChip", "Festland-Privatunternehmen": "ListOfNonHShare"}
+CD_URL = "https://www.hkex.com.hk/eng/stat/smstat/mthbull/rpt_data_ChinaDimension_{brett}_{liste}.json"
 RUHE_TAGE = 90
 
 
@@ -65,11 +68,45 @@ def universum_cn(heute):
     return out
 
 
-def universum_hk(heute):
+def china_dimension():
+    """Boersenkuerzel (5-stellig) -> Typ der Festland-Firma laut HKEX (Hauptboerse und GEM)."""
+    typ = {}
+    for t, liste in CHINA_DIMENSION.items():
+        for brett in ("MB", "GEM"):
+            try:
+                d = json.loads(get(CD_URL.format(brett=brett, liste=liste)))
+            except Exception:
+                continue
+            for tab in d.get("tables", []):
+                kopf = {h["col"]: h["text"] for h in tab.get("header", [])}
+                spalte = next((c for c, x in kopf.items() if "Code" in x), None)
+                for zelle in tab.get("body", []):
+                    if zelle.get("col") == spalte:
+                        for code in re.findall(r"\d{4,5}", zelle.get("text") or ""):
+                            typ.setdefault(code.zfill(5), t)
+    return typ
+
+
+def universum_hk(heute, nur_mit_kurs=True):
+    """Alle Aktien der HKEX-Wertpapierliste mit deutschem Kurs; Herkunft nach HKEX-Einteilung (Festland vs. Hongkong).
+    Ohne Werte, deren ISIN schon im Hub vorkommt (keine Dopplungen)."""
     import openpyxl
     wb = openpyxl.load_workbook(io.BytesIO(get(HK_LISTE, timeout=180)))
     rows = list(wb.worksheets[0].iter_rows(values_only=True))
     stand = next((str(r[0]) for r in rows[:3] if r and r[0] and "Updated" in str(r[0])), None)
+    try:
+        de = set(json.load(open(os.path.join(ROOT, "data/kurse/xetra-letzter.json")))["k"])
+    except Exception:
+        de = set()
+    schon = set()
+    for p in ("data/kennzahlen.json",):
+        try:
+            schon |= {v.get("isin") for k, v in json.load(open(os.path.join(ROOT, p)))["werte"].items() if v.get("isin") and not k.endswith(".HK")}
+        except Exception:
+            pass
+    typ = china_dimension()
+    if typ:
+        schreibe(os.path.join(ROOT, "data", "asien", "hk_herkunft.json"), dict(sorted(typ.items())))
     out = []
     for r in rows[3:]:
         if not r or not r[0]:
@@ -77,10 +114,18 @@ def universum_hk(heute):
         kat, sub = r[2], r[3] or ""
         if not ((kat == "Equity" and ("Equity Securities" in sub or "Investment Companies" in sub)) or kat == "Real Estate Investment Trusts"):
             continue
+        isin = (r[5] or "").strip() or None
+        if nur_mit_kurs and isin not in de:
+            continue
+        if isin in schon:
+            continue
         code = str(r[0]).strip().zfill(5)
-        out.append({"ticker": f"{int(code):04d}.HK", "code": code, "name": (r[1] or "").strip(), "isin": (r[5] or "").strip() or None,
+        t = typ.get(code)
+        out.append({"ticker": f"{int(code):04d}.HK", "code": code, "name": (r[1] or "").strip(), "isin": isin,
                     "segment": "REIT" if kat == "Real Estate Investment Trusts" else sub.replace("Equity Securities ", "").strip("()") or sub,
-                    "quelle": f"HKEX List of Securities ({stand})", "abgerufen": heute, "human_review": "pending"})
+                    "herkunft": "Festland-China" if t else "Hongkong/sonstige", "festland_typ": t,
+                    "land": "CN" if t else "HK", "boerse": "HKEX",
+                    "quelle": f"HKEX List of Securities ({stand}); HKEX China Dimension", "abgerufen": heute, "human_review": "pending"})
     return out
 
 

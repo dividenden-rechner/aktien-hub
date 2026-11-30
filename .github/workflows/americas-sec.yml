@@ -1,4 +1,4 @@
-name: SEC-Universum - Kanada, Mexiko, China, Hongkong (SEC + GLEIF)
+name: Americas - Kanada und Mexiko (SEC + GLEIF)
 on:
   push:
     branches: [main, feature/china-hongkong]
@@ -29,14 +29,14 @@ jobs:
       - name: Universum Kanada und Mexiko (SEC-Stammdaten, GLEIF)
         env:
           SEC_UA: ${{ secrets.SEC_UA }}
-        run: python3 americas-equity-hub/scripts/build_sec_universe.py --land CA,MX,CN,HK --max-neu 12000
+        run: python3 americas-equity-hub/scripts/build_sec_universe.py --land CA,MX --max-neu 12000
       - name: SEC-Jahreszahlen 2010-2025
         env:
           SEC_UA: ${{ secrets.SEC_UA }}
           SEC_JAHRE: "16"
           SEC_FORMEN_EXTRA: "6-K"
         run: |
-          for l in canada mexico china hongkong; do
+          for l in canada mexico; do
             SEC_LISTE=americas-equity-hub/data/universe/$l/sec_liste.json \
             SEC_AUSGABE=americas-equity-hub/data/fundamentals/${l}_sec.json \
             SEC_ABDECKUNG=americas-equity-hub/docs/SEC_ABDECKUNG_${l}.md \
@@ -44,7 +44,7 @@ jobs:
           done
       - name: Hub-Dateien (Rechte-Gate) und Abdeckung
         run: |
-          python3 americas-equity-hub/scripts/export_hub.py --land CA,MX,CN,HK
+          python3 americas-equity-hub/scripts/export_hub.py --land CA,MX
           python3 americas-equity-hub/scripts/abdeckung.py
       - name: Tests
         run: cd americas-equity-hub && python3 -m pytest -q tests

@@ -69,6 +69,14 @@ def main():
             index[t] = [d.get("n"), d.get("isin"), land, d.get("gj")]
             n += 1
         print(f"{land}: {n} Firmen mit SEC-Jahreszahlen exportiert, davon mit ISIN {sum(1 for v in index.values() if v[2] == land and v[1])}")
+    # SEC-Laender, die nicht mehr angefordert sind (z. B. China/Hongkong: kommen ueber HKEX mit deutschem Kurs), entfernen
+    angefordert = {x.strip() for x in a.land.split(",") if x.strip()}
+    for t, v in list(index.items()):
+        if v[2] in ORDNER and v[2] not in angefordert:
+            p = os.path.join(OUT, f"{t}.json")
+            if os.path.exists(p):
+                os.remove(p)
+            del index[t]
     # Altlast: Kanada-Dateien aus dem BlackRock-Proxy (Kuerzel *.TO) entfernen
     for fn in os.listdir(OUT):
         if fn.endswith(".TO.json"):
