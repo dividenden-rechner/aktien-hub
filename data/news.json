@@ -1,6 +1,150 @@
 {
- "updated": "2026-11-30T08:32:43.847342+00:00",
+ "updated": "2026-11-30T22:34:52.750598+00:00",
  "items": [
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+   "date": "2026-11-30T17:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+   "date": "2026-11-30T15:59:04.228000+00:00",
+   "text": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+   "date": "2026-11-30T15:29:05.869000+00:00",
+   "text": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "AT&T Business and AWS Reimagine How Business Data Moves Between the Enterprise and the Cloud",
+   "link": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+   "date": "2026-11-30T15:00:00+00:00",
+   "text": "AWS Interconnect – last mile with AT&T is now generally available in Northern Virginia, bringing business-grade connectivity directly into AWS to support increasingly data-intensive AI workloads",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "date": "2026-11-30T14:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple partnerships expand access to news content in Siri AI responses",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "date": "2026-11-30T13:59:02.871000+00:00",
+   "text": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson's VARIPULSE Pro Platform Receives FDA Approval for the Treatment of Atrial Fibrillation",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnsons-VARIPULSE-Pro-Platform-Receives-FDA-Approval-for-the-Treatment-of-Atrial-Fibrillation/default.aspx",
+   "date": "2026-11-30T13:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "IRCAI and AWS Select 10 New Startups for the 2026 Compute for Climate Fellowship",
+   "link": "https://press.aboutamazon.com/aws/2026/11/ircai-and-aws-select-10-new-startups-for-the-2026-compute-for-climate-fellowship",
+   "date": "2026-11-30T13:00:00+00:00",
+   "text": "The global program supports climate-focused startups as they build proof of concepts using advanced computing to address environmental challenges.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple unveils all-new (RED) collection of products",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+   "date": "2026-11-30T12:59:11.580000+00:00",
+   "text": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-JNJ-7528-in-atopic-dermatitis/default.aspx",
+   "date": "2026-11-30T12:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Morningstar Clients Can Now Access Independent Investment Research and Data Through AWS Quick",
+   "link": "https://press.aboutamazon.com/aws/2026/11/morningstar-clients-can-now-access-independent-investment-research-and-data-through-aws-quick",
+   "date": "2026-11-30T12:30:00+00:00",
+   "text": "[MEDIA ALERT]MCP integration with AWS Quick brings Morningstar research, ratings, and portfolio analytics into licensed clients’ AI workflows",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Duco Post-Trade Reconciliation Now Connects to AWS Quick",
+   "link": "https://press.aboutamazon.com/https:/press.aboutamazon.com/aws/2026/11/duco-post-trade-reconciliation-now-connects-to-aws-quick",
+   "date": "2026-11-30T12:30:00+00:00",
+   "text": "● Using Duco's tools through its MCP endpoint,AWS Quick agents can find, investigate and resolve trade breaks across a firm's systems,● Duco's deterministic engine matches the data and applies each firm's rules, while every agent action runs under the user's existing permissions and is recorded with a full audit trail",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+   "date": "2026-11-30T12:15:00+00:00",
+   "text": "When procurement moves at the speed of the solution, the whole sales motion changes.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VOLV-B.ST",
+   "name": "Volvo",
+   "title": "New number of votes in AB Volvo",
+   "link": "https://www.volvogroup.com/en/news-and-media/news/2026/nov/new-number-of-votes-in-ab-volvo.html",
+   "date": "2026-11-30T12:00:00+00:00",
+   "text": "The number of votes in AB Volvo has changed due to the conversion of a total of 105,779 Series A shares to a total of 105,779 Series B shares. The conversions were implemented with the support of the opportunity for Series A shareholders to request conversion of Series A shares to Series B shares which was entered in the Articles of Association at the 2011 Annual General Meeting.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Can AI prepare you for professional growth?",
+   "link": "https://www.verizon.com/about/news/ai-professional-growth",
+   "date": "2026-11-30T11:31:25+00:00",
+   "text": "Learn how to use AI for professional growth, skill development and stretch assignments that help you build new skills, take on challenges and and show your impact.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "In-person digital wellness programs foster healthy tech habits for every age",
+   "link": "https://www.verizon.com/about/news/in-person-digital-wellness-programs-healthy-tech-habits",
+   "date": "2026-11-30T09:31:25+00:00",
+   "text": "Verizon hosts practical digital wellness events across the United States to help families and older adults navigate technology safely and confidently.",
+   "quelle": "RSS"
+  },
   {
    "sym": "AMZN",
    "name": "Amazon",
@@ -44,6 +188,33 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001312",
    "date": "2026-11-30T00:30:00+00:00",
    "text": "Hyundai Motor and Kia’s Robotics LAB to deliver the first mass-produced MobED mobile robot to the Korea Radioactive Waste Agency (KORAD) for deployment at its Gyeongju facility\nEquipped with thermal imaging camera and air analysis sensors, MobED will patrol the facility and monitor for hazards, including wall cracks, harmful gases and fires.\nMobED’s DnL module and four in-wheel motors help it maintain a level body while navigating uneven surfaces, while its platform supports a variety of tasks.\nRobotics LAB plans to expand MobED’s industrial applications with customer-specific solutions developed through the MobED Alliance.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VOW3.DE",
+   "name": "Volkswagen",
+   "title": "Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
+   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+   "date": "2026-11-30T00:00:00+00:00",
+   "text": "Accenture (NYSE: ACN) and Volkswagen Group today announced an agreement to transform IAV into a provider of AI-driven engineering services and solutions for software-defined products (SDPs), including software-defined vehicles (SDVs).\nRead on",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "HSBA.L",
+   "name": "HSBC",
+   "title": "The importance of Free Trade Agreements in a changing world",
+   "link": "https://www.hsbc.com/news-and-views/views/hsbc-views/the-importance-of-free-trade-agreements-in-a-changing-world",
+   "date": "2026-11-30T00:00:00+00:00",
+   "text": "As new trade corridors emerge, businesses are looking beyond traditional markets – and Free Trade Agreements have an important role to play, says Vivek Ramachandran.\nDigital innovation",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "0005.HK",
+   "name": "HSBC Holdings Asia",
+   "title": "The importance of Free Trade Agreements in a changing world",
+   "link": "https://www.hsbc.com/news-and-views/views/hsbc-views/the-importance-of-free-trade-agreements-in-a-changing-world",
+   "date": "2026-11-30T00:00:00+00:00",
+   "text": "As new trade corridors emerge, businesses are looking beyond traditional markets – and Free Trade Agreements have an important role to play, says Vivek Ramachandran.\nDigital innovation",
    "quelle": "RSS"
   },
   {
@@ -334,33 +505,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Great Ormond Street Hospital announces first-of-its-kind agentic AI programme in an NHS hospital, in collaboration with Hyland and Amazon Web Services",
-   "link": "https://press.aboutamazon.com/2026/11/great-ormond-street-hospital-announces-first-of-its-kind-agentic-ai-programme-in-an-nhs-hospital-in-collaboration-with-hyland-and-amazon-web-services",
-   "date": "2026-11-24T16:55:50+00:00",
-   "text": "Great Ormond Street Hospital (GOSH) is collaborating with Hyland and Amazon Web Services (AWS) on a first-of-its-kind programme exploring how agentic AI could be safely developed and deployed in healthcare. The programme will establish governance frameworks and evaluate the technology's ability to automate repetitive tasks while maintaining accuracy and human oversight.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more]",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7530839822152708096/",
-   "date": "2026-11-24T16:41:15+00:00",
-   "text": "The post Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more] appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Mirae Asset Securities Makes Accessing Product Information Faster and More Trustworthy with AWS",
-   "link": "https://press.aboutamazon.com/aws/2026/11/mirae-asset-securities-makes-accessing-product-information-faster-and-more-trustworthy-with-aws",
-   "date": "2026-11-24T14:40:40+00:00",
-   "text": "[MEDIA ALERT]– Ontology-based knowledge graph links financial product data with some 13,000 disclosure and research documents; AI agents built on Amazon Bedrock answer a single question with the source and as-of date– Mirae Asset Securities’ Innovative Financial Service, launched to employees in August after passing the Financial Security Institute’s AI security assessment; more than 450 employees ran over 2,000 complex queries in two months",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Working at Symrise. Do what inspires you. New employer brand connects personal inspiration with career opportunities",
@@ -498,6 +642,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-highlights-strength-breast-cancer-portfolio-new-data",
+   "date": "2026-11-23T21:30:00+00:00",
+   "text": "Phase 3 EMBER-3 data with longer follow-up, including final overall survival for Inluriyo versus standard endocrine therapy, to be featured in a late-breaking oral presentation New biomarker analysis from Phase 3 monarchE trial exploring the role of tumor subtypes in HR+, HER2 – high-risk early",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Führungswechsel",
@@ -529,30 +682,21 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "3 questions that can help universities turn AI experiments into results",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-   "date": "2026-11-23T19:37:01+00:00",
-   "text": "The post 3 questions that can help universities turn AI experiments into results appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "How Microsoft Discovery helps scientists learn from failure and find new possibilities",
-   "link": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970",
-   "date": "2026-11-23T19:32:13+00:00",
-   "text": "The post How Microsoft Discovery helps scientists learn from failure and find new possibilities appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
    "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
    "date": "2026-11-23T17:00:08+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to host Innovation Day 2026",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026",
+   "date": "2026-11-23T15:00:00+00:00",
+   "text": "INDIANAPOLIS, Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time. At the event, executive and scientific leaders will share",
    "quelle": "RSS"
   },
   {
@@ -675,15 +819,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "4 cybersecurity steps every organization should take in the age of AI",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier/",
-   "date": "2026-11-20T23:57:00+00:00",
-   "text": "The post 4 cybersecurity steps every organization should take in the age of AI appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
    "title": "MicroDevelopability, SPR & In Vitro Assays | Poster Bundle | WuXi Biologics",
@@ -729,21 +864,21 @@
    "quelle": "RSS"
   },
   {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-38th-annual-healthcare-conference",
+   "date": "2026-11-20T13:00:00+00:00",
+   "text": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time. A live audio webcast of the presentation will be",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Takeda Turns to SAP S/4HANA to Support Digital Transformation",
    "link": "https://news.sap.com/2026/11/takeda-turns-to-sap-erp-digital-transformation/",
    "date": "2026-11-20T12:15:00+00:00",
    "text": "The biotech company’s move to SAP S/4HANA supports process simplification, AI adoption, and a more connected way of working.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Oregon Has an Opportunity to Lead on Data Center Policy",
-   "link": "https://press.aboutamazon.com/2026/11/oregon-has-an-opportunity-to-lead-on-data-center-policy",
-   "date": "2026-11-20T11:36:31+00:00",
-   "text": "Amazon Web Services's VP of Public Policy outlines how Oregon can lead on data center policy with smart rules around clean energy, water use, ratepayer protection, and community investment.",
    "quelle": "RSS"
   },
   {
@@ -882,24 +1017,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "As AI agents take on more work, Microsoft makes Windows more secure",
-   "link": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
-   "date": "2026-11-20T00:44:00+00:00",
-   "text": "The post As AI agents take on more work, Microsoft makes Windows more secure appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "The future of medicine: Could AI help predict and prevent disease?",
-   "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-   "date": "2026-11-19T22:14:18+00:00",
-   "text": "The post The future of medicine: Could AI help predict and prevent disease? appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA Announces Upcoming Event for Financial Community",
@@ -944,15 +1061,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001306",
    "date": "2026-11-19T17:05:00+00:00",
    "text": "The all-new ELANTRA, Hyundai Motor's eighth-generation compact sedan, is unveiled at the LA Auto Show on November 19, 2026\nHyundai Motor redefines the compact sedan with the all-new ELANTRA, blending segment-leading style and space, hybrid performance enhanced by ‘intelligent efficiency’ and Pleos Connect's software experience\nThe all-new ELANTRA adopts Hyundai Motor's 'Art of Steel' design language with H-Edge lighting, bringing a sporty, dynamic character to the compact sedan\nLarger dimensions deliver midsize class interior space with ample rear legroom and furniture-inspired comfort, maintaining the agility and efficiency of a compact sedan\nHybrid performance is enhanced by the Intelligent Hybrid System, supported by predictive energy management and Smart Regeneration System 3.0\nPleos Connect, Hyundai Motor Group's next-generation infotainment system, drives everyday progress with a software-driven, conversational in-car experience",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Bringing Salesforce to Copilot as we build Copilot as the OS for work!",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7528885100705402880/",
-   "date": "2026-11-19T16:38:35+00:00",
-   "text": "The post Bringing Salesforce to Copilot as we build Copilot as the OS for work! appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1057,15 +1165,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon survey: Small businesses turn to social media & AI for holidays",
-   "link": "https://www.verizon.com/about/news/verizon-survey-small-businesses-social-media-ai-holidays",
-   "date": "2026-11-19T08:56:24+00:00",
-   "text": "Discover key findings from a new Verizon Business survey revealing how small business owners are utilizing social media and AI tools to navigate rising costs, streamline operations, and manage a demanding holiday season.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World",
@@ -1111,33 +1210,6 @@
    "quelle": "SEC",
    "kat": "Führungswechsel",
    "form": "8-K"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Why Microsoft is investing in recycling the rare earth metals behind modern tech",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities/",
-   "date": "2026-11-18T21:13:20+00:00",
-   "text": "The post Why Microsoft is investing in recycling the rare earth metals behind modern tech appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Microsoft unveils 7 AI models for coding, image editing, voice and more",
-   "link": "https://microsoft.ai/news/microsoft-ignite-2026/",
-   "date": "2026-11-18T20:47:44+00:00",
-   "text": "The post Microsoft unveils 7 AI models for coding, image editing, voice and more appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Cyberattacks are getting faster. Here’s how Microsoft is fighting back",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-   "date": "2026-11-18T20:36:36+00:00",
-   "text": "The post Cyberattacks are getting faster. Here’s how Microsoft is fighting back appeared first on Source.",
-   "quelle": "RSS"
   },
   {
    "sym": "005930.KS",
@@ -1212,30 +1284,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "How Bestseller Turned Fragmented Workforce Data into Trusted People Intelligence",
-   "link": "https://news.sap.com/2026/11/bestseller-turned-fragmented-workforce-data-into-trusted-people-intelligence/",
-   "date": "2026-11-18T12:15:00+00:00",
-   "text": "Now, leaders across all brands and countries at the fashion group can work from the same numbers and focus on decisions.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MMM",
    "name": "3M",
    "title": "New 3M™ Cooling Film helps fleet and rail operators keep cabin interiors cooler and improve efficiency",
    "link": "https://news.3m.com/2026-11-18-New-3M-TM-Cooling-Film-helps-fleet-and-rail-operators-keep-cabin-interiors-cooler-and-improve-efficiency",
    "date": "2026-11-18T10:13:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon Business inks technology deal with Bosch Motorsport for global race-day intelligence and connectivity",
-   "link": "https://www.verizon.com/about/news/verizon-business-bosch-motorsport-iot-deal",
-   "date": "2026-11-18T08:56:29+00:00",
-   "text": "Bosch Motorsport now relies on Verizon IoT connectivity, Verizon Global IoT Orchestration, and Verizon ThingSpace for race-day data and connectivity needs worldwide, all under centralized, consistent user profiles, no matter where races are held across the globe.",
    "quelle": "RSS"
   },
   {
@@ -1503,24 +1557,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-   "link": "https://blogs.nvidia.com/blog/lambda-photonics/",
-   "date": "2026-11-16T16:00:51+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-   "link": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-   "date": "2026-11-16T16:00:47+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM, Fermilab, and NVIDIA Announce Plans for New Co-Design Platform to Accelerate the Development of Next-Generation, Modular Quantum Computers",
@@ -1631,6 +1667,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to present new data across Zepbound, Foundayo, EloraTZP and retatrutide at ObesityWeek 2026, moving obesity care beyond the scale",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-new-data-across-zepbound-foundayo-eloratzp-and",
+   "date": "2026-11-14T17:01:00+00:00",
+   "text": "Phase 2 results showed EloraTZP, an investigational combination of eloralintide and tirzepatide, delivered substantial weight loss and A1C improvements in participants with obesity and type 2 diabetes Results from TRIUMPH-1, TRIUMPH-2 and TRIUMPH-4 demonstrated retatrutide, an investigational",
+   "quelle": "RSS"
+  },
+  {
    "sym": "T",
    "name": "AT&T",
    "title": "AT&T Makes Holiday Shopping Easy with Gifts for Everyone and Every Budget",
@@ -1714,6 +1759,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines, the latest of 10 new U.S. sites since 2020",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site",
+   "date": "2026-11-12T20:30:00+00:00",
+   "text": "Facility will manufacture injectable medicines, including retatrutide Site will create 850 high-wage jobs and 2,000 construction jobs INDIANAPOLIS, Nov. 12, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today broke ground on a $3.5 billion manufacturing facility in Pennsylvania's Lehigh",
+   "quelle": "RSS"
   },
   {
    "sym": "T",
@@ -1855,6 +1909,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "New Phase 3b data on Lilly's Taltz (ixekizumab) and Zepbound (tirzepatide) used together showed improved and durable efficacy, patient-reported and metabolic outcomes at one year in adults with psoriatic arthritis and obesity",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/new-phase-3b-data-lillys-taltz-ixekizumab-and-zepbound-1",
+   "date": "2026-11-11T14:45:00+00:00",
+   "text": "Nearly three times as many patients taking Taltz and Zepbound achieved ≥ 50% reduction in psoriatic arthritis disease activity (ACR50) at one year compared to Taltz alone in first-of-its-kind TOGETHER-PsA study Improvements in disease activity at one year follow statistically superior outcomes",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung and IOC Back Young Innovators at Africa’s First Olympic Games",
@@ -1971,6 +2034,15 @@
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-CAPLYTA-lumateperone-Shows-Significant-and-Rapid-Improvement-in-Bipolar-Mania-in-Second-Pivotal-Phase-3-Study/default.aspx",
    "date": "2026-11-10T13:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Life doesn't slow down, and Foundayo™ (orforglipron) patient Leanne Morgan is done waiting",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/life-doesnt-slow-down-and-foundayotm-orforglipron-patient-leanne",
+   "date": "2026-11-10T13:00:00+00:00",
+   "text": "After years of thinking she should be able to manage her weight on her own, Leanne shares how a conversation with her doctor led her to Foundayo, and why she encourages others to talk with their healthcare providers INDIANAPOLIS, Nov. 10, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) and",
    "quelle": "RSS"
   },
   {
@@ -2103,6 +2175,33 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-spotlight-electrification-energy-security-local-collaboration-climate",
    "date": "2026-11-09T14:54:01+00:00",
    "text": "Antalya, Türkiye (November 9, 2026) – GE Vernova will participate in the 31st United Nations Climate Change Conference (COP31), taking place in Antalya, Türkiye, from 9–20 November 2026, as an official Climate Supporter. At COP31, the company will highlight the role of electrification,",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive",
+   "date": "2026-11-09T14:30:00+00:00",
+   "text": "In adults with moderate-to-severe OSA and obesity or overweight, Foundayo reduced breathing interruptions during sleep by up to an average of 44%, with up to 32% of participants achieving remission or mild disease Foundayo also reduced sleep apnea-specific hypoxic burden by up to an average of",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
+   "date": "2026-11-09T14:00:08+00:00",
+   "text": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+   "date": "2026-11-09T13:00:00+00:00",
+   "text": "PALO ALTO, Calif., Nov. 9, 2026 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today announced it will report its fourth quarter and fiscal year 2026 financial results and business",
    "quelle": "RSS"
   },
   {
@@ -2261,6 +2360,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly and Hims & Hers expand access to FDA-approved Lilly medicines",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-and-hims-hers-expand-access-fda-approved-lilly-medicines",
+   "date": "2026-11-06T11:47:00+00:00",
+   "text": "Agreement gives patients a path to FDA-approved treatments at self-pay price through the Hims & Hers platform INDIANAPOLIS, Nov. 6, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) and Hims & Hers Health, Inc. (NYSE: HIMS) today announced an agreement to help expand access to Zepbound",
+   "quelle": "RSS"
+  },
+  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova to support India’s energy transition with 6 GW HVDC transmission project",
@@ -2306,15 +2414,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson announces U.S. FDA Approval of RYBREVANT FASPRO™ (amivantamab and hyaluronidase-lpuj) as First and Only Dual-Targeted Therapy for Advanced Head and Neck Cancer",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-U-S--FDA-Approval-of-RYBREVANT-FASPRO-amivantamab-and-hyaluronidase-lpuj-as-First-and-Only-Dual-Targeted-Therapy-for-Advanced-Head-and-Neck-Cancer/default.aspx",
-   "date": "2026-11-06T02:03:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GOOGL",
    "name": "Alphabet",
    "title": "Sonstige Ereignisse",
@@ -2324,6 +2423,15 @@
    "quelle": "SEC",
    "kat": "Sonstige Ereignisse",
    "form": "8-K"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to showcase new retatrutide, Taltz (ixekizumab) and Zepbound (tirzepatide) data at ACR Convergence 2026, advancing science at the intersection of rheumatologic conditions and obesity",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-new-retatrutide-taltz-ixekizumab-and-zepbound",
+   "date": "2026-11-05T11:45:00+00:00",
+   "text": "Pivotal results from the Phase 3 TRIUMPH-1 and TRIUMPH-4 trials showed retatrutide delivered substantial reductions in knee pain and weight in adults with knee osteoarthritis and obesity, with some experiencing no knee pain at the end of the trials Detailed Phase 3b TOGETHER-PsA data showed",
+   "quelle": "RSS"
   },
   {
    "sym": "MSFT",
@@ -2744,15 +2852,6 @@
    "form": "8-K"
   },
   {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T and AST SpaceMobile: Engineering the Connected World, One Handoff at a Time",
-   "link": "https://about.att.com/story/2026/att-ast-spacemobile-engineering-connected-world.html",
-   "date": "2026-11-02T17:11:00+00:00",
-   "text": "New milestone brings seamless connectivity between ground-based and space-based cellular broadband networks.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
@@ -2836,6 +2935,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+   "date": "2026-10-30T11:46:00+00:00",
+   "text": "Reports Third-Quarter Diluted EPS of $2.37 on a GAAP Basis, an Increase of Over 100.0 Percent; Adjusted Diluted EPS of $3.82, an Increase of Over 100.0 Percent; These Results Include an Unfavorable Impact of $0.11 Per Share Related to Acquired IPR&D and Milestones Expense Delivers Third-Quarter",
+   "quelle": "RSS"
   },
   {
    "sym": "XOM",
@@ -2934,6 +3042,15 @@
    "form": "8-K"
   },
   {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Reports Q3 2026 Results",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q3-2026-results",
+   "date": "2026-10-29T20:05:44+00:00",
+   "text": "Third Quarter Highlights1Net Revenues +2.3%, Organic Net Revenues +2.1%, Volume/Mix +1.8%Diluted EPS increased +78.9% to $1.02\nAdjusted EPS was $0.78 which increased +5.5% on a constant currency basisYear-to-date cash provided by operating activities was $2.6 billion\nand Free Cash Flow was $1.7 billionReturn of capital to shareholders was $2.8 billion through the third quarter of the year",
+   "quelle": "RSS"
+  },
+  {
    "sym": "AMZN",
    "name": "Amazon",
    "title": "AMAZON.COM ANNOUNCES THIRD QUARTER RESULTS",
@@ -2982,6 +3099,15 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Reports-Third-Quarter-Financial-Results-for-2026/default.aspx",
    "date": "2026-10-29T10:59:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly reports third-quarter 2026 financial results, raises full-year guidance and highlights regulatory progress across the portfolio",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full",
+   "date": "2026-10-29T10:45:00+00:00",
+   "text": "Revenue in Q3 2026 increased 39% to $24.4 billion driven primarily by Mounjaro and Zepbound. Q3 revenue included approximately $900 million of benefits, primarily from $410 million of Jardiance milestones (no further milestones remain) and favorable adjustments to rebate and discount estimates.",
    "quelle": "RSS"
   },
   {
@@ -3090,15 +3216,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple unveils groundbreaking MacBook Pro with PROLED XDR Display",
-   "link": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
-   "date": "2026-10-28T17:09:28.430000+00:00",
-   "text": "Apple today introduced the all-new MacBook Pro with PROLED XDR Display featuring breakthrough tandem OLED technology.",
-   "quelle": "RSS"
   },
   {
    "sym": "8766.T",
@@ -3233,39 +3350,12 @@
    "form": "8-K"
   },
   {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple introduces the new 14-inch MacBook Pro with M6",
-   "link": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
-   "date": "2026-10-27T12:59:39.082000+00:00",
-   "text": "Apple today announced the new 14-inch MacBook Pro with M6, delivering more performance, powerful on-device AI capabilities, and faster connectivity.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple unveils new iMac with M6",
-   "link": "https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
-   "date": "2026-10-27T12:59:15.245000+00:00",
-   "text": "Apple today announced the new iMac featuring the superfast M6, delivering even more performance and powerful AI capabilities.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple Creator Studio adds powerful new AI features and even more creative tools",
-   "link": "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
-   "date": "2026-10-27T12:58:45.444000+00:00",
-   "text": "Apple introduces updates to Apple Creator Studio, the collection of creative apps designed to put studio-grade tools into the hands of creators.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson to Host Enterprise Business Review",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Enterprise-Business-Review/default.aspx",
-   "date": "2026-10-27T11:30:00+00:00",
-   "text": "",
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
+   "date": "2026-10-27T13:00:57+00:00",
+   "text": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
    "quelle": "RSS"
   },
   {
@@ -3304,6 +3394,15 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-boston-celtics-announce-three-year-partnership-recognize-members-united",
    "date": "2026-10-26T22:20:19+00:00",
    "text": "CAMBRIDGE, Mass. (October 27, 2026) – GE Vernova Inc. (NYSE: GEV) and the Boston Celtics ignited a three-year partnership designed to recognize members of the United States Armed Forces at TD Garden during the team’s 20th Annual Seats for Soldiers Night. In addition to the partnership, GE",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
+   "date": "2026-10-26T20:15:00+00:00",
+   "text": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
    "quelle": "RSS"
   },
   {
@@ -3555,6 +3654,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Launches Arcot Scam Defense to Block Social Engineering Fraud",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-launches-arcot-scam-defense-block-social-engineering",
+   "date": "2026-10-21T13:00:23+00:00",
+   "text": "PALO ALTO, Calif., Oct. 21, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductors and infrastructure software, today announced the launch of Arcot Scam Defense, a groundbreaking new feature of Arcot by Broadcom,",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise presents new clinical evidence for skin and digestive health at SupplySide Global 2026",
@@ -3604,6 +3712,15 @@
    "form": "8-K"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Announces Continued Infrastructure Agreement with FedEx to Support Global Operations",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-continued-infrastructure-agreement-fedex",
+   "date": "2026-10-20T13:00:58+00:00",
+   "text": "Agreement Supports FedEx in Optimizing Infrastructure PALO ALTO, Calif., Oct. 20, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced the continuation of its",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SUNPHARMA.NS",
    "name": "Sun Pharma",
    "title": "Sun Pharma Announces UNLOXCYT® (cosibelimab-ipdl) Has Received a Category 2A Preferred Designation in the Updated NCCN Guidelines for Locally Advanced Cutaneous Squamous Cell Carcinoma",
@@ -3639,6 +3756,15 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-secures-order-aimed-strengthen-regional-energy-capacity-cote-divoire",
    "date": "2026-10-20T06:52:44+00:00",
    "text": "ABIDJAN, Côte d’Ivoire (October 20, 2026) - GE Vernova announced today that it will provide the gas power technology for the new Songon combined-cycle power plant, located in the Songon region near Abidjan, Côte d’Ivoire. Following the signing of financing agreements last June, Songon",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom to Advance NTT DOCOMO’s Private Cloud with VMware Cloud Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-advance-ntt-docomos-private-cloud-vmware-cloud",
+   "date": "2026-10-20T01:00:27+00:00",
+   "text": "Company’s First 10-year VMware Software Agreement in Japan Strengthens Infrastructure Resilience and Lays the Foundation for Next-generation Services TOKYO, Oct. 19, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor",
    "quelle": "RSS"
   },
   {
@@ -3807,6 +3933,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International to Report Q3 2026 Financial Results on October 29, 2026",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-report-q3-2026-financial-results-october",
+   "date": "2026-10-15T13:05:29+00:00",
+   "text": "CHICAGO, Oct. 15, 2026 (GLOBE NEWSWIRE) -- Mondelēz International, Inc. (Nasdaq: MDLZ) will release its third quarter 2026 financial results on Thursday, October 29, 2026, at 4:05 p.m. ET and will host a conference call at 5:00 p.m. ET that day.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "TSM",
    "name": "Taiwan Semiconductor",
    "title": "Meldung (6-K)",
@@ -3936,6 +4071,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Introduces VMware HyperArmor, Expanding Hypervisor Security and Protections for VMware Cloud Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-vmware-hyperarmor-expanding-hypervisor",
+   "date": "2026-10-13T07:00:29+00:00",
+   "text": "VMware HyperArmor offers unique, proactive zero day protection to VMware Cloud Foundation environments with no downtime, software upgrades, or in-guest agents PALO ALTO, Calif., Oct. 13, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and",
+   "quelle": "RSS"
+  },
+  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "AXA Future Risks Report 2026: Artificial Intelligence Becomes Experts’ Top Concern, Ahead of Climate Change",
@@ -4034,6 +4178,15 @@
    "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/invitation-to-press-and-analyst-conference-in-stockholm.html",
    "date": "2026-10-09T09:25:56+00:00",
    "text": "The Volvo Group report for the third quarter 2026 will be published on October 23, 2026 at 7:20 a.m. CEST.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Redefines AI Infrastructure with Industry-Leading Networking Innovations at 2026 OCP Global Summit",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking",
+   "date": "2026-10-08T16:00:15+00:00",
+   "text": "Company to Highlight OCP Rack-Based Innovations Enabling Scale-Up, Scale-Out, and Scale-Across Networks Across AI Clusters PALO ALTO, Calif., Oct. 08, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and",
    "quelle": "RSS"
   },
   {
@@ -4270,56 +4423,13 @@
    "date": "2026-10-02T08:22:41+00:00",
    "text": "BBVA has completed the first tranche of the extraordinary €2 billion share buyback programme it announced at the end of July. Between 5 August and 1 October 2026, the bank repurchased shares worth €1 billion.",
    "quelle": "RSS"
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "ex991pressreleasedatedocto.htm",
-   "link": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000086/ibm-20261001.htm",
-   "date": "2026-10-01T20:18:19+00:00",
-   "text": "EX-99.1\n3\nex991pressreleasedatedocto.htm\nEX-99.1\nDocument\nExhibit 99.1\nIBM Elects Frank Baker to its Board of Directors\nARMONK, N.Y., October 1, 2026 . . . The IBM (NYSE: IBM) board of directors has elected Frank Baker to the board, effective October 1, 2026.\nFrank Baker, 53, is a Co-founder and the Managing Partner of Siris Capital Group, LLC (“Siris”). Siris is a leading private equity firm that has deployed more than $9 billion of equity capital since inception across technology, telecommunications, and data-focused companies.\nArvind Krishna, IBM chairman, president and chief executive officer, said: “We are excited to welcome Frank Baker to our Board of Directors. I look forward to the perspective and insight Frank will bring as we advance our long-term vision and drive enterprise‑wide transformation through technology both for our clients and across IBM. His deep expertise, proven leadership, and strategy-driven mindset will strengthen our business and further deliver significant value to our shareholders.”\nMr. Baker oversees Siris’ portfolio and leads its investment strategy, driving value creation in established technology companies with mission-critical products and services that are navigating technology changes. His leadership and passion for development have been instrumental in driving the firm’s success.\nPrior to Siris, he was a Managing Director at Ripplewood Holdings and began his career in mergers and acquisitions at Goldman Sachs. He currently serves as a trustee of the University of Chicago, Chairman of the Board of the Robert & Ethel Kennedy Human Rights Center, and trustee of Deerfield Academy.\nBorn and raised near Detroit, Michigan, Mr. Baker holds an MBA from Harvard Business School and a B.A. in economics from the University of Chicago.\nContact:\nErin McElwee\n347-920-6825\nErin.McElwee@ibm.com",
-   "quelle": "SEC",
-   "kat": "Führungswechsel, Item 5.03",
-   "form": "8-K"
-  },
-  {
-   "sym": "CS.PA",
-   "name": "AXA",
-   "title": "Elimination of the dilutive impact of Shareplan 2026",
-   "link": "https://www.axa.com/en/press/press-releases/elimination-of-the-dilutive-impact-of-shareplan-2026",
-   "date": "2026-10-01T17:00:00+00:00",
-   "text": "In the context of the AXA Group’s 2026 employee share offering (Shareplan 2026)1 and in order to eliminate any associated dilutive effect, AXA has executed today a share repurchase agreement with an investment services provider, whereby AXA will buy back its own shares for cancellation for a maximum amount of Euro 470,800,000 in accordance with the terms of its share repurchase program2.\nThe price per share to be paid by AXA shall be determined on the basis of the arithmetic average of the daily volume-weighted average AXA share prices calculated over a period of 20 trading days commencing on October 2, 2026 and corresponding to the fixing period for the shares to be issued under Shareplan 20263.\nShare buyback transactions by the investment services provider conducted in relation to this agreement will not extend beyond October 29, 2026.\n1. The AXA Group’s 2026 employee share offering (Shareplan 2026) has been authorized by the General Shareholders’ Meeting of April 30, 2026. Please refer to the press release issued on September 9, 2026 for further information on Shareplan 2026.\n2. The AXA share repurchase program has been authorized by the General Shareholders’ Meeting of April 30, 2026.\n3. The purchase price will not exceed the maximum purchase price approved at the General Shareholders’ Meeting of April 30, 2026.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes and Organizational Change",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21730/21730_en.pdf",
-   "date": "2026-10-01T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Construction Begins on Grid-Scale Battery Energy Storage Facility in Namie, Fukushima",
-   "link": "http://localhost/en/jp/news/release/2026/group/21720",
-   "date": "2026-10-01T10:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BT-A.L",
-   "name": "BT Group",
-   "title": "‘AI from BT’ launched to help UK firms adopt AI with confidence, targeting £3.7 billion lost through missed calls",
-   "link": "https://newsroom.bt.com/ai-from-bt-launched-to-help-uk-firms-adopt-ai-with-confidence-targeting-37-billion-lost-through-missed-calls/",
-   "date": "2026-10-01T09:02:00+00:00",
-   "text": "The move reflects BT's ambition to help businesses unlock the benefits of AI, while overcoming the complexity, uncertainty and security concerns that continue to hold many organisations back.",
-   "quelle": "RSS"
   }
  ],
  "errors": [
+  {
+   "sym": "MSFT",
+   "fehler": "HTTP Error 502: Bad Gateway"
+  },
   {
    "sym": "PEP",
    "fehler": "HTTP Error 402: Payment Required"
@@ -4327,14 +4437,6 @@
   {
    "sym": "PG",
    "fehler": "HTTP Error 402: Payment Required"
-  },
-  {
-   "sym": "LLY",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
-   "sym": "ABBV",
-   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "PFE",
@@ -4373,16 +4475,8 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
-   "sym": "AVGO",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
    "sym": "CSCO",
    "fehler": "HTTP Error 402: Payment Required"
-  },
-  {
-   "sym": "MDLZ",
-   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "WMT",
@@ -4554,7 +4648,7 @@
   },
   {
    "sym": "CAP.PA",
-   "fehler": "not well-formed (invalid token): line 3301, column 128"
+   "fehler": "not well-formed (invalid token): line 4884, column 128"
   },
   {
    "sym": "PRX.AS",
