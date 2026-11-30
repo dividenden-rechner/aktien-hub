@@ -1,132 +1,6 @@
 {
  "termine": [
   {
-   "sym": "AKAM",
-   "name": "Akamai Technologies",
-   "art": "ergebnis",
-   "datum": "2026-11-12",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526455539/d51061dex991.htm"
-  },
-  {
-   "sym": "CSCO",
-   "name": "Cisco",
-   "art": "ergebnis",
-   "datum": "2026-11-12",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm"
-  },
-  {
-   "sym": "DHI",
-   "name": "D. R. Horton",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-12",
-   "betrag": "0.50",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm"
-  },
-  {
-   "sym": "FANG",
-   "name": "Diamondback Energy",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-12",
-   "betrag": "1.18",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/diamondbackex991-11x2x26.htm"
-  },
-  {
-   "sym": "HMC",
-   "name": "Honda Motor Co Ltd",
-   "art": "ergebnis",
-   "datum": "2026-11-12",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/715153/000119312526456637/d178380d6k.htm"
-  },
-  {
-   "sym": "MRNA",
-   "name": "Moderna",
-   "art": "ergebnis",
-   "datum": "2026-11-12",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
-  },
-  {
-   "sym": "SBAC",
-   "name": "SBA Communications",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-12",
-   "betrag": "1.25",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668dex991.htm"
-  },
-  {
-   "sym": "COR",
-   "name": "Cencora",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-13",
-   "betrag": "0.66",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000038/exhibit991-q42026.htm"
-  },
-  {
-   "sym": "DOC",
-   "name": "Healthpeak Properties",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-13",
-   "betrag": "0.10167",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/765880/000162828026068878/ex99109302026.htm"
-  },
-  {
-   "sym": "EMR",
-   "name": "Emerson Electric",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-13",
-   "betrag": "0.595",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000049/a2026q4release_ex991.htm"
-  },
-  {
-   "sym": "HSBC",
-   "name": "Hsbc Holdings Plc",
-   "art": "ergebnis",
-   "datum": "2026-11-13",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009680/a7814c.htm"
-  },
-  {
-   "sym": "MUFG",
-   "name": "Mitsubishi Ufj Financial Group Inc",
-   "art": "ergebnis",
-   "datum": "2026-11-13",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/67088/000119312526459151/d138419d6k.htm"
-  },
-  {
-   "sym": "SMFG",
-   "name": "Sumitomo Mitsui Financial Group, Inc.",
-   "art": "ergebnis",
-   "datum": "2026-11-13",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459169/d487040d6k.htm"
-  },
-  {
-   "sym": "TECH",
-   "name": "Bio-Techne",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-13",
-   "betrag": "0.08",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/842023/000110465926122283/tech-ex99d1.htm"
-  },
-  {
    "sym": "CF",
    "name": "CF Industries",
    "art": "dividende_exdatum",
@@ -1243,6 +1117,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000077/tsn2026q4exh-991.htm"
   },
   {
+   "sym": "TRGP",
+   "name": "Targa Resources",
+   "art": "ergebnis",
+   "datum": "2027-03-31",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/d77030dex991.htm"
+  },
+  {
    "sym": "TSM",
    "name": "Taiwan Semiconductor Manufacturing Co Ltd",
    "art": "dividende_zahltag",
@@ -1349,6 +1232,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm"
+  },
+  {
+   "sym": "GSK",
+   "name": "GSK plc",
+   "art": "ergebnis",
+   "datum": "2027-07-23",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010189/a0741f.htm"
   },
   {
    "sym": "GSK",

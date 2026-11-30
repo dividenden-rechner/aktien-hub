@@ -30,10 +30,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (569)
+### Online (573)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 30.11.2026 17:20 | Targa Resources übernimmt Kinetik Holdings für rund 13,3 Milliarden US-Dollar | [79738869_2026-11-30/8279_1720-targa-resources-uebernimmt-kinetik-holdings-13-3-mrd-usd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-targa-resources-uebernimmt-kinetik-holdings-13-3-mrd-usd.md) |
+| 30.11.2026 17:20 | Novartis: Gemischte Phase-III-Ergebnisse für Rhapsido bei Hauterkrankung | [79738869_2026-11-30/8279_1720-novartis-studienergebnisse-rhapsido-recharge.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-novartis-studienergebnisse-rhapsido-recharge.md) |
+| 30.11.2026 17:20 | GSK: FDA prüft Zulassungsantrag für Lungenkrebsmittel Jideytro | [79738869_2026-11-30/8279_1720-gsk-fda-zulassungsantrag-jideytro-lungenkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-gsk-fda-zulassungsantrag-jideytro-lungenkrebs.md) |
+| 30.11.2026 17:20 | BBVA setzt Aktienrückkauf fort und erreicht 47,76 Prozent des zweiten Programms | [79738869_2026-11-30/8279_1720-bbva-aktienrueckkauf-zwischenstand-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-bbva-aktienrueckkauf-zwischenstand-november-2026.md) |
 | 30.11.2026 11:30 | MTU verdoppelt das Ausschüttungsziel auf 40 Prozent: Was der Kapitalmarkttag für die Dividende bedeutet | [79738869_2026-11-30/9072_1130-mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/9072_1130-mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent.md) |
 | 29.11.2026 06:30 | Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung | [79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md) |
 | 29.11.2026 06:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
