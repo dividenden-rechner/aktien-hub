@@ -1100,17 +1100,6 @@
   "human_review": "pending"
  },
  {
-  "security_id": "SEC:CIK:1318596:STAMM",
-  "issuer_id": "SEC:CIK:1318596",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "security_id": "SEC:CIK:1319150:STAMM",
   "issuer_id": "SEC:CIK:1319150",
   "isin": null,
@@ -3091,17 +3080,6 @@
   "human_review": "pending"
  },
  {
-  "security_id": "SEC:CIK:1690639:STAMM",
-  "issuer_id": "SEC:CIK:1690639",
-  "isin": null,
-  "isin_methode": "keine_aktien_isin_bei_gleif",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "security_id": "SEC:CIK:1691710:STAMM",
   "issuer_id": "SEC:CIK:1691710",
   "isin": null,
@@ -4488,17 +4466,6 @@
   "human_review": "pending"
  },
  {
-  "security_id": "SEC:CIK:1848782:STAMM",
-  "issuer_id": "SEC:CIK:1848782",
-  "isin": null,
-  "isin_methode": "keine_aktien_isin_bei_gleif",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "security_id": "SEC:CIK:1850269:STAMM",
   "issuer_id": "SEC:CIK:1850269",
   "isin": null,
@@ -4842,17 +4809,6 @@
  {
   "security_id": "SEC:CIK:1871130:STAMM",
   "issuer_id": "SEC:CIK:1871130",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "security_id": "SEC:CIK:1872061:STAMM",
-  "issuer_id": "SEC:CIK:1872061",
   "isin": null,
   "isin_methode": "kein_lei",
   "isin_kandidaten": null,

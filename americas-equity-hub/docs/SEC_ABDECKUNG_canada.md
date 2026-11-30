@@ -1,36 +1,36 @@
 # SEC-Fundamentaldaten: Abdeckung (Stand 2026-11-30)
 
-Firmen mit Daten: **265** von 610. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **163**.
+Firmen mit Daten: **264** von 606. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **162**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
-Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Aktie nur nachgerechnet (gezahlte Dividenden / Aktien): 55.
+Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Aktie nur nachgerechnet (gezahlte Dividenden / Aktien): 54.
 
 | Kennzahl | mit Daten | davon aktuell |
 |---|---:|---:|
-| umsatz | 193 (73%) | 180 (68%) |
-| gewinn | 264 (100%) | 264 (100%) |
-| eps_verw | 241 (91%) | 218 (82%) |
+| umsatz | 192 (73%) | 179 (68%) |
+| gewinn | 263 (100%) | 263 (100%) |
+| eps_verw | 241 (91%) | 218 (83%) |
 | dividende_je_aktie | 22 (8%) | 16 (6%) |
-| dividenden_gezahlt | 81 (31%) | 68 (26%) |
-| operativer_cf | 255 (96%) | 251 (95%) |
-| capex | 217 (82%) | 186 (70%) |
+| dividenden_gezahlt | 80 (30%) | 67 (25%) |
+| operativer_cf | 254 (96%) | 250 (95%) |
+| capex | 216 (82%) | 185 (70%) |
 | aktienrueckkauf | 84 (32%) | 55 (21%) |
-| aktien_verw | 245 (92%) | 235 (89%) |
+| aktien_verw | 244 (92%) | 234 (89%) |
 | schulden_lang | 150 (57%) | 118 (45%) |
-| liquide_mittel | 259 (98%) | 255 (96%) |
-| eigenkapital | 259 (98%) | 259 (98%) |
+| liquide_mittel | 258 (98%) | 254 (96%) |
+| eigenkapital | 258 (98%) | 258 (98%) |
 | bruttogewinn | 120 (45%) | 106 (40%) |
-| operatives_ergebnis | 186 (70%) | 176 (66%) |
-| abschreibungen | 173 (65%) | 148 (56%) |
-| zinsaufwand | 205 (77%) | 165 (62%) |
-| steuern | 227 (86%) | 206 (78%) |
-| bilanzsumme | 257 (97%) | 255 (96%) |
+| operatives_ergebnis | 186 (70%) | 176 (67%) |
+| abschreibungen | 173 (66%) | 148 (56%) |
+| zinsaufwand | 204 (77%) | 164 (62%) |
+| steuern | 226 (86%) | 205 (78%) |
+| bilanzsumme | 256 (97%) | 254 (96%) |
 | umlaufvermoegen | 246 (93%) | 243 (92%) |
 | kurzfr_verbindl | 243 (92%) | 238 (90%) |
-| verbindlichkeiten | 240 (91%) | 232 (88%) |
-| vorraete | 136 (51%) | 123 (46%) |
-| gewinnruecklagen | 246 (93%) | 243 (92%) |
+| verbindlichkeiten | 239 (91%) | 231 (88%) |
+| vorraete | 136 (52%) | 123 (47%) |
+| gewinnruecklagen | 245 (93%) | 242 (92%) |
 | schulden_kurz | 100 (38%) | 61 (23%) |
 
 ## Lücken bei Kernkennzahlen (102)
@@ -226,7 +226,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - CIK1301854: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1307926: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1309167: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1318596: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1337090: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1342325: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1364252: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -369,7 +368,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - CIK1839290: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1839586: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1847706: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1848782: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1850269: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1851535: keine Finanzdaten (CIK 1851535)
 - CIK1852354: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -388,7 +386,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 148. Dividende je Akti
 - CIK1868050: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1868866: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1869137: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1872061: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1877778: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1884122: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1889352: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

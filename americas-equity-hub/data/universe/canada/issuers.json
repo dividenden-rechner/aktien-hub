@@ -1648,22 +1648,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1318596",
-  "cik": 1318596,
-  "name": "KORYX COPPER INC.",
-  "lei": null,
-  "sitz_sec_code": "A1",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": "1400",
-  "quellen": [
-   "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1319150",
   "cik": 1319150,
   "name": "Pacific Booker Minerals Inc.",
@@ -4658,23 +4642,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1690639",
-  "cik": 1690639,
-  "name": "VersaBank",
-  "lei": "549300RUBSDFVNCR7415",
-  "sitz_sec_code": "Z4",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A6",
-  "land": "CA",
-  "sic": "6029",
-  "quellen": [
-   "sec_edgar",
-   "gleif"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1691710",
   "cik": 1691710,
   "name": "Faraday Copper Corp.",
@@ -6773,23 +6740,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1848782",
-  "cik": 1848782,
-  "name": "Plurilock Security Inc.",
-  "lei": "875500O8S4L5LFS6SG39",
-  "sitz_sec_code": "A1",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": null,
-  "quellen": [
-   "sec_edgar",
-   "gleif"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1850269",
   "cik": 1850269,
   "name": "NordX Metals Corp.",
@@ -7317,22 +7267,6 @@
   "geschaeftsadresse_sec": "NY",
   "land": "CA",
   "sic": "1700",
-  "quellen": [
-   "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "issuer_id": "SEC:CIK:1872061",
-  "cik": 1872061,
-  "name": "Volt Lithium Corp.",
-  "lei": null,
-  "sitz_sec_code": "A0",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A0",
-  "land": "CA",
-  "sic": null,
   "quellen": [
    "sec_edgar"
   ],

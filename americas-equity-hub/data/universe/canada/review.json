@@ -605,12 +605,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1318596",
-  "name": "KORYX COPPER INC.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1319150",
   "name": "Pacific Booker Minerals Inc.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -1696,12 +1690,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1690639",
-  "name": "VersaBank",
-  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1691710",
   "name": "Faraday Copper Corp.",
   "grund": "ISIN offen (kein_lei)",
@@ -2458,12 +2446,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1848782",
-  "name": "Plurilock Security Inc.",
-  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1850269",
   "name": "NordX Metals Corp.",
   "grund": "ISIN offen (kein_lei)",
@@ -2664,12 +2646,6 @@
   "issuer_id": "SEC:CIK:1871130",
   "name": "Brookfield Business Holdings Corp",
   "grund": "kein Börsenkürzel laut SEC (nur Formular)"
- },
- {
-  "issuer_id": "SEC:CIK:1872061",
-  "name": "Volt Lithium Corp.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
  },
  {
   "issuer_id": "SEC:CIK:1877778",
