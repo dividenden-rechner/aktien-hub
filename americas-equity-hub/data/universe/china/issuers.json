@@ -1,0 +1,2065 @@
+[
+ {
+  "issuer_id": "SEC:CIK:721693",
+  "cik": 721693,
+  "name": "Smart Powerr Corp.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7389",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:885462",
+  "cik": 885462,
+  "name": "GULF RESOURCES, INC.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2800",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:895464",
+  "cik": 895464,
+  "name": "Yubo International Biotech Ltd",
+  "lei": null,
+  "sitz_sec_code": "NY",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3845",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:908732",
+  "cik": 908732,
+  "name": "SINOPEC SHANGHAI PETROCHEMICAL CO LTD",
+  "lei": "5299008RZ0G8ACZ8ZU65",
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2821",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:946112",
+  "cik": 946112,
+  "name": "China Dongsheng International, Inc.",
+  "lei": null,
+  "sitz_sec_code": "DE",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "1000",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1030471",
+  "cik": 1030471,
+  "name": "UTSTARCOM HOLDINGS CORP.",
+  "lei": "5299004Q5INQ39MLMZ08",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3669",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1041668",
+  "cik": 1041668,
+  "name": "CHINA SOUTHERN AIRLINES CO LTD",
+  "lei": "529900AJQ1Q18ABYVX84",
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4512",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1106644",
+  "cik": 1106644,
+  "name": "CHINA PHARMA HOLDINGS, INC.",
+  "lei": null,
+  "sitz_sec_code": "DE",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1108329",
+  "cik": 1108329,
+  "name": "PETROCHINA CO LTD",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "1311",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1123658",
+  "cik": 1123658,
+  "name": "CHINA PETROLEUM & CHEMICAL CORP",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2911",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1161611",
+  "cik": 1161611,
+  "name": "ALUMINUM CORP OF CHINA LTD",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3334",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1164009",
+  "cik": 1164009,
+  "name": "FIH Mobile Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1171326",
+  "cik": 1171326,
+  "name": "ENTREPRENEUR UNIVERSE BRIGHT GROUP",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1317295",
+  "cik": 1317295,
+  "name": "CHINA SHIPPING CONTAINER LINES CO LTD",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1321851",
+  "cik": 1321851,
+  "name": "Origin Agritech LTD",
+  "lei": null,
+  "sitz_sec_code": "D6",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "0100",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1346610",
+  "cik": 1346610,
+  "name": "SOS Ltd",
+  "lei": "213800X56PI4FB8RSU89",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6200",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1358190",
+  "cik": 1358190,
+  "name": "IT TECH PACKAGING, INC.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2670",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1381074",
+  "cik": 1381074,
+  "name": "Baijiayun Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1420529",
+  "cik": 1420529,
+  "name": "ATA Creativity Global",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1438461",
+  "cik": 1438461,
+  "name": "Yinfu Gold Corp.",
+  "lei": null,
+  "sitz_sec_code": "WY",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "1090",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1452011",
+  "cik": 1452011,
+  "name": "Tanke Biosciences Corp",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2040",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1483994",
+  "cik": 1483994,
+  "name": "H World Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7011",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1499494",
+  "cik": 1499494,
+  "name": "Eason Technology Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1499620",
+  "cik": 1499620,
+  "name": "TAL Education Group",
+  "lei": "5493003PJZS0EC085V72",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1508475",
+  "cik": 1508475,
+  "name": "VNET Group, Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7370",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1546383",
+  "cik": 1546383,
+  "name": "JX Luxventure Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "1T",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5000",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1549802",
+  "cik": 1549802,
+  "name": "JD.com, Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5990",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1588084",
+  "cik": 1588084,
+  "name": "TANTECH HOLDINGS LTD",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2860",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1597835",
+  "cik": 1597835,
+  "name": "Cheetah Mobile Inc.",
+  "lei": "529900JR51JXQWYK5B18",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1597892",
+  "cik": 1597892,
+  "name": "JRSIS HEALTH CARE Corp",
+  "lei": null,
+  "sitz_sec_code": "FL",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8060",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1625414",
+  "cik": 1625414,
+  "name": "Baozun Inc.",
+  "lei": "549300IF0HZ7T4762633",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5961",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1626745",
+  "cik": 1626745,
+  "name": "Fortune Valley Treasures, Inc.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5900",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1650101",
+  "cik": 1650101,
+  "name": "ADDENTAX GROUP CORP.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7330",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1653192",
+  "cik": 1653192,
+  "name": "Cheung Kong Property Holdings Limited/ADR",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1673504",
+  "cik": 1673504,
+  "name": "Atlantis Glory Inc.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1677250",
+  "cik": 1677250,
+  "name": "ZTO Express (Cayman) Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4210",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1684425",
+  "cik": 1684425,
+  "name": "TDH Holdings, Inc.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6531",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1687277",
+  "cik": 1687277,
+  "name": "ReTo Eco-Solutions, Inc.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3290",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1687451",
+  "cik": 1687451,
+  "name": "ZK International Group Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3490",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1700173",
+  "cik": 1700173,
+  "name": "Fuyao Glass Industry Group Co., Ltd./ADR",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1701261",
+  "cik": 1701261,
+  "name": "Farmmi, Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2033",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1702318",
+  "cik": 1702318,
+  "name": "Akso Health Group",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7389",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1725033",
+  "cik": 1725033,
+  "name": "X Financial",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1733868",
+  "cik": 1733868,
+  "name": "CNFinance Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1738758",
+  "cik": 1738758,
+  "name": "Cheer Holding, Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7374",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1743340",
+  "cik": 1743340,
+  "name": "Token Cat Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7389",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1744676",
+  "cik": 1744676,
+  "name": "Tencent Music Entertainment Group",
+  "lei": "213800XTZK2GOHQTYK41",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4832",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1750593",
+  "cik": 1750593,
+  "name": "Fangdd Network Group Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6500",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1753673",
+  "cik": 1753673,
+  "name": "Scienjoy Holding Corp",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7374",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1754581",
+  "cik": 1754581,
+  "name": "Futu Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6211",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1759136",
+  "cik": 1759136,
+  "name": "Blue Hat Interactive Entertainment Technology",
+  "lei": "549300PUYYMT986Z6J05",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5160",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1769256",
+  "cik": 1769256,
+  "name": "XChange TEC.INC",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1769768",
+  "cik": 1769768,
+  "name": "E-Home Household Service Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7600",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1780785",
+  "cik": 1780785,
+  "name": "CN ENERGY GROUP. INC.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2860",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1782309",
+  "cik": 1782309,
+  "name": "Skillful Craftsman Education Technology Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1791725",
+  "cik": 1791725,
+  "name": "Huadi International Group Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3317",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1793895",
+  "cik": 1793895,
+  "name": "CDT Environmental Technology Investment Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4950",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1803407",
+  "cik": 1803407,
+  "name": "Ostin Technology Group Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3679",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1805594",
+  "cik": 1805594,
+  "name": "Jowell Global Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5960",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1806904",
+  "cik": 1806904,
+  "name": "EZGO Technologies Ltd.",
+  "lei": "2549009THERG6TPN1N34",
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3751",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1807389",
+  "cik": 1807389,
+  "name": "Pop Culture Group Co., Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7900",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1809616",
+  "cik": 1809616,
+  "name": "Universe Pharmaceuticals INC",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1810467",
+  "cik": 1810467,
+  "name": "Sentage Holdings Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1814067",
+  "cik": 1814067,
+  "name": "Lixiang Education Holding Co. Ltd.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1816172",
+  "cik": 1816172,
+  "name": "Jiuzi Holdings, Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5500",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1816815",
+  "cik": 1816815,
+  "name": "Bon Natural Life Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2833",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1818838",
+  "cik": 1818838,
+  "name": "Adagene Inc.",
+  "lei": "875500IY38EWGFPSEV72",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1823635",
+  "cik": 1823635,
+  "name": "CXJ GROUP CO., Ltd",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3714",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1825349",
+  "cik": 1825349,
+  "name": "Chanson International Holding",
+  "lei": "254900Z22OQVOOJO5E03",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2000",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1825875",
+  "cik": 1825875,
+  "name": "Erayak Power Solution Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3621",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1834267",
+  "cik": 1834267,
+  "name": "Nongfu Spring Co. Ltd./ADR",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1835615",
+  "cik": 1835615,
+  "name": "Meihua International Medical Technologies Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3841",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1835724",
+  "cik": 1835724,
+  "name": "Zhihu Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7389",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1837821",
+  "cik": 1837821,
+  "name": "Jin Medical International Ltd.",
+  "lei": "254900PLEBMR3GBT5278",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3842",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1852440",
+  "cik": 1852440,
+  "name": "Jianzhi Education Technology Group Co Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1854545",
+  "cik": 1854545,
+  "name": "Dingdong (Cayman) Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5961",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1856084",
+  "cik": 1856084,
+  "name": "Ridgetech Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5912",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1856491",
+  "cik": 1856491,
+  "name": "Clover Biopharmaceuticals, Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1858724",
+  "cik": 1858724,
+  "name": "BingEx Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4210",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1861974",
+  "cik": 1861974,
+  "name": "ECARX Holdings Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7373",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1863218",
+  "cik": 1863218,
+  "name": "SHENGFENG DEVELOPMENT Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4210",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1872302",
+  "cik": 1872302,
+  "name": "Nano Labs Ltd",
+  "lei": "529900XW5Q2FM98M4745",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3674",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1873454",
+  "cik": 1873454,
+  "name": "Ruanyun Edai Technology Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1875016",
+  "cik": 1875016,
+  "name": "J-Star Holding Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3949",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1876766",
+  "cik": 1876766,
+  "name": "Lichen International Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1879754",
+  "cik": 1879754,
+  "name": "EShallGo Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7359",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1883437",
+  "cik": 1883437,
+  "name": "Epsium Enterprise Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5180",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1893657",
+  "cik": 1893657,
+  "name": "Rubber Leaf Inc",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3714",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1896511",
+  "cik": 1896511,
+  "name": "ZKGC New Energy Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3690",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1913749",
+  "cik": 1913749,
+  "name": "Global Mofy AI Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7370",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1933021",
+  "cik": 1933021,
+  "name": "Plutus Financial Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1935172",
+  "cik": 1935172,
+  "name": "Xiao-I Corp",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1936804",
+  "cik": 1936804,
+  "name": "SunCar Technology Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7500",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1936817",
+  "cik": 1936817,
+  "name": "Haoxin Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4210",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1941189",
+  "cik": 1941189,
+  "name": "Tian'an Technology Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3621",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1954694",
+  "cik": 1954694,
+  "name": "Lucas GC Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7370",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1958133",
+  "cik": 1958133,
+  "name": "Decent Holding Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4950",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1962738",
+  "cik": 1962738,
+  "name": "CASI Pharmaceuticals, Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1964664",
+  "cik": 1964664,
+  "name": "ORIENTAL RISE HOLDINGS Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "0100",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1964946",
+  "cik": 1964946,
+  "name": "Youxin Technology Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1965473",
+  "cik": 1965473,
+  "name": "Cheche Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1966041",
+  "cik": 1966041,
+  "name": "DSC Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7370",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1966750",
+  "cik": 1966750,
+  "name": "Zhibao Technology Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1967397",
+  "cik": 1967397,
+  "name": "LZ Technology Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7371",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1968043",
+  "cik": 1968043,
+  "name": "New Century Logistics (BVI) Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4731",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1979610",
+  "cik": 1979610,
+  "name": "WF International Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "1700",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1985139",
+  "cik": 1985139,
+  "name": "Leishen Energy Holding Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3533",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1986247",
+  "cik": 1986247,
+  "name": "Park Ha Biological Technology Co., Ltd.",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2840",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1990251",
+  "cik": 1990251,
+  "name": "Wellchange Holdings Co Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1991605",
+  "cik": 1991605,
+  "name": "Yimutian Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7374",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1995520",
+  "cik": 1995520,
+  "name": "Yuanbao Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1998284",
+  "cik": 1998284,
+  "name": "Jingrui Wang Pu Holdings Group Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5064",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1999297",
+  "cik": 1999297,
+  "name": "Big Tree Cloud Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2670",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1999860",
+  "cik": 1999860,
+  "name": "Wing Yip Food Holdings Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2013",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2000530",
+  "cik": 2000530,
+  "name": "Gamehaus Holdings Inc.",
+  "lei": "984500C68127CC088F27",
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7374",
+  "quellen": [
+   "sec_edgar",
+   "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2002453",
+  "cik": 2002453,
+  "name": "STAK Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3533",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2006960",
+  "cik": 2006960,
+  "name": "Londian Wason New Energy Tech Inc.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "3390",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2008007",
+  "cik": 2008007,
+  "name": "MaxsMaking Inc.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "2390",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2011458",
+  "cik": 2011458,
+  "name": "Zenta Group Co Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2013320",
+  "cik": 2013320,
+  "name": "Eastern International Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4731",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2013649",
+  "cik": 2013649,
+  "name": "Chagee Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5810",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2018222",
+  "cik": 2018222,
+  "name": "707 Cayman Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5600",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2028177",
+  "cik": 2028177,
+  "name": "Youlife Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "8200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2033377",
+  "cik": 2033377,
+  "name": "Mega Fortune Co Ltd",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "7371",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2039784",
+  "cik": 2039784,
+  "name": "Midea Group Co., Ltd./ADR",
+  "lei": null,
+  "sitz_sec_code": "F4",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2042320",
+  "cik": 2042320,
+  "name": "Alpha One Inc.",
+  "lei": null,
+  "sitz_sec_code": "WY",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "4899",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2050020",
+  "cik": 2050020,
+  "name": "HengHong Technology Inc.",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "CN",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": "5047",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2060217",
+  "cik": 2060217,
+  "name": "Horizon Robotics, Inc./ADR",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "F4",
+  "land": "CN",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ }
+]

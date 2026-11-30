@@ -1,0 +1,744 @@
+[
+ {
+  "issuer_id": "SEC:CIK:721693",
+  "name": "Smart Powerr Corp.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:885462",
+  "name": "GULF RESOURCES, INC.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:895464",
+  "name": "Yubo International Biotech Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:908732",
+  "name": "SINOPEC SHANGHAI PETROCHEMICAL CO LTD",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:946112",
+  "name": "China Dongsheng International, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1041668",
+  "name": "CHINA SOUTHERN AIRLINES CO LTD",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1106644",
+  "name": "CHINA PHARMA HOLDINGS, INC.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1108329",
+  "name": "PETROCHINA CO LTD",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1123658",
+  "name": "CHINA PETROLEUM & CHEMICAL CORP",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1161611",
+  "name": "ALUMINUM CORP OF CHINA LTD",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1164009",
+  "name": "FIH Mobile Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1171326",
+  "name": "ENTREPRENEUR UNIVERSE BRIGHT GROUP",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1317295",
+  "name": "CHINA SHIPPING CONTAINER LINES CO LTD",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1321851",
+  "name": "Origin Agritech LTD",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1346610",
+  "name": "SOS Ltd",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1358190",
+  "name": "IT TECH PACKAGING, INC.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1381074",
+  "name": "Baijiayun Group Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1420529",
+  "name": "ATA Creativity Global",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1438461",
+  "name": "Yinfu Gold Corp.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1452011",
+  "name": "Tanke Biosciences Corp",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1483994",
+  "name": "H World Group Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1499494",
+  "name": "Eason Technology Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1508475",
+  "name": "VNET Group, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1546383",
+  "name": "JX Luxventure Group Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1549802",
+  "name": "JD.com, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1588084",
+  "name": "TANTECH HOLDINGS LTD",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1597892",
+  "name": "JRSIS HEALTH CARE Corp",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1626745",
+  "name": "Fortune Valley Treasures, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1650101",
+  "name": "ADDENTAX GROUP CORP.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1653192",
+  "name": "Cheung Kong Property Holdings Limited/ADR",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1673504",
+  "name": "Atlantis Glory Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1677250",
+  "name": "ZTO Express (Cayman) Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1684425",
+  "name": "TDH Holdings, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1687277",
+  "name": "ReTo Eco-Solutions, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1687451",
+  "name": "ZK International Group Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1700173",
+  "name": "Fuyao Glass Industry Group Co., Ltd./ADR",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1701261",
+  "name": "Farmmi, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1702318",
+  "name": "Akso Health Group",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1725033",
+  "name": "X Financial",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1733868",
+  "name": "CNFinance Holdings Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1738758",
+  "name": "Cheer Holding, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1743340",
+  "name": "Token Cat Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1750593",
+  "name": "Fangdd Network Group Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1753673",
+  "name": "Scienjoy Holding Corp",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1754581",
+  "name": "Futu Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1769256",
+  "name": "XChange TEC.INC",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1769768",
+  "name": "E-Home Household Service Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1780785",
+  "name": "CN ENERGY GROUP. INC.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1782309",
+  "name": "Skillful Craftsman Education Technology Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1791725",
+  "name": "Huadi International Group Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1793895",
+  "name": "CDT Environmental Technology Investment Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1803407",
+  "name": "Ostin Technology Group Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1805594",
+  "name": "Jowell Global Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1806904",
+  "name": "EZGO Technologies Ltd.",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1807389",
+  "name": "Pop Culture Group Co., Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1809616",
+  "name": "Universe Pharmaceuticals INC",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1810467",
+  "name": "Sentage Holdings Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1814067",
+  "name": "Lixiang Education Holding Co. Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1816172",
+  "name": "Jiuzi Holdings, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1816815",
+  "name": "Bon Natural Life Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1818838",
+  "name": "Adagene Inc.",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1823635",
+  "name": "CXJ GROUP CO., Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1825349",
+  "name": "Chanson International Holding",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1825875",
+  "name": "Erayak Power Solution Group Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1834267",
+  "name": "Nongfu Spring Co. Ltd./ADR",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1835615",
+  "name": "Meihua International Medical Technologies Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1835724",
+  "name": "Zhihu Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1837821",
+  "name": "Jin Medical International Ltd.",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1852440",
+  "name": "Jianzhi Education Technology Group Co Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1854545",
+  "name": "Dingdong (Cayman) Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1856084",
+  "name": "Ridgetech Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1856491",
+  "name": "Clover Biopharmaceuticals, Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1858724",
+  "name": "BingEx Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1861974",
+  "name": "ECARX Holdings Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1863218",
+  "name": "SHENGFENG DEVELOPMENT Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1872302",
+  "name": "Nano Labs Ltd",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1873454",
+  "name": "Ruanyun Edai Technology Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1875016",
+  "name": "J-Star Holding Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1876766",
+  "name": "Lichen International Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1879754",
+  "name": "EShallGo Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1883437",
+  "name": "Epsium Enterprise Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1893657",
+  "name": "Rubber Leaf Inc",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1896511",
+  "name": "ZKGC New Energy Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1913749",
+  "name": "Global Mofy AI Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1933021",
+  "name": "Plutus Financial Group Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1935172",
+  "name": "Xiao-I Corp",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1936804",
+  "name": "SunCar Technology Group Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1936817",
+  "name": "Haoxin Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1941189",
+  "name": "Tian'an Technology Group Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1954694",
+  "name": "Lucas GC Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1958133",
+  "name": "Decent Holding Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1962738",
+  "name": "CASI Pharmaceuticals, Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1964664",
+  "name": "ORIENTAL RISE HOLDINGS Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1964946",
+  "name": "Youxin Technology Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1965473",
+  "name": "Cheche Group Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1966041",
+  "name": "DSC Holdings Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1966750",
+  "name": "Zhibao Technology Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1967397",
+  "name": "LZ Technology Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1968043",
+  "name": "New Century Logistics (BVI) Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1979610",
+  "name": "WF International Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1985139",
+  "name": "Leishen Energy Holding Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1986247",
+  "name": "Park Ha Biological Technology Co., Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1990251",
+  "name": "Wellchange Holdings Co Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1991605",
+  "name": "Yimutian Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1995520",
+  "name": "Yuanbao Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1998284",
+  "name": "Jingrui Wang Pu Holdings Group Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1999297",
+  "name": "Big Tree Cloud Holdings Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1999860",
+  "name": "Wing Yip Food Holdings Group Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2000530",
+  "name": "Gamehaus Holdings Inc.",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2002453",
+  "name": "STAK Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2006960",
+  "name": "Londian Wason New Energy Tech Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2008007",
+  "name": "MaxsMaking Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2008007",
+  "name": "MaxsMaking Inc.",
+  "grund": "kein Börsenkürzel laut SEC (nur Formular)"
+ },
+ {
+  "issuer_id": "SEC:CIK:2011458",
+  "name": "Zenta Group Co Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2013320",
+  "name": "Eastern International Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2013649",
+  "name": "Chagee Holdings Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2018222",
+  "name": "707 Cayman Holdings Ltd.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2028177",
+  "name": "Youlife Group Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2033377",
+  "name": "Mega Fortune Co Ltd",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2039784",
+  "name": "Midea Group Co., Ltd./ADR",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2042320",
+  "name": "Alpha One Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "cik": 2045931,
+  "name": "Aimei Health Technology II Co., Ltd.",
+  "grund": "Mantelgesellschaft (SIC 6770), nicht übernommen"
+ },
+ {
+  "issuer_id": "SEC:CIK:2050020",
+  "name": "HengHong Technology Inc.",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2060217",
+  "name": "Horizon Robotics, Inc./ADR",
+  "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ }
+]

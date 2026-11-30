@@ -1,0 +1,12 @@
+{
+ "erstellt": "2026-11-30T14:39:17+00:00",
+ "land": "HK",
+ "quelle": "SEC EDGAR + GLEIF",
+ "emittenten": 52,
+ "wertpapiere": 52,
+ "notierungen": 56,
+ "mit_lei": 0,
+ "mit_isin": 0,
+ "mit_us_notierung": 49,
+ "nicht_enthalten": "Emittenten ohne SEC-Meldung (nur Heimatbörse) – keine Quelle mit Freigabe"
+}

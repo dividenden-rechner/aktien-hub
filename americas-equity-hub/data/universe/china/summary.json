@@ -1,0 +1,12 @@
+{
+ "erstellt": "2026-11-30T14:39:17+00:00",
+ "land": "CN",
+ "quelle": "SEC EDGAR + GLEIF",
+ "emittenten": 128,
+ "wertpapiere": 128,
+ "notierungen": 141,
+ "mit_lei": 15,
+ "mit_isin": 6,
+ "mit_us_notierung": 127,
+ "nicht_enthalten": "Emittenten ohne SEC-Meldung (nur Heimatbörse) – keine Quelle mit Freigabe"
+}
