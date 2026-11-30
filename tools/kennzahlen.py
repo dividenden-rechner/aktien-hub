@@ -264,6 +264,26 @@ def main():
                 alle[t] = f
     except Exception:
         pass
+    try:   # Deutschland: Mehrjahresübersichten der Geschäftsberichte (tools/de_geschaeftsberichte.py); fehlende Reihen aus boerse.de
+        for pf in sorted(glob.glob("data/de/firma/*.json")):
+            t = os.path.basename(pf)[:-5]
+            if t.startswith("_") or t in alle:
+                continue
+            f = json.load(open(pf, encoding="utf-8"))
+            if t in BD:
+                k = dict(f["k"])
+                for kz, r in (BD[t].get("k") or {}).items():
+                    if kz not in k:
+                        k[kz] = r
+                    else:   # fehlende Jahre ergänzen
+                        da = {e[:4] for e, _ in k[kz]}
+                        k[kz] = sorted(k[kz] + [x for x in r if x[0][:4] not in da])
+                gj = max(str(f.get("gj") or ""), str(BD[t].get("gj") or ""))   # neueres Geschäftsjahr aus boerse.de, wenn der Bericht älter ist
+                f = dict(f, k=k, gj=gj, quelle=f.get("quelle", "") + "; ergänzt: boerse.de")
+            if f.get("isin"):
+                alle[t] = f
+    except Exception:
+        pass
     try:   # ganzes Europa-Universum (tools/esef_universum.py), Japan/Korea (tools/asien_jpkr.py), Kanada (americas-equity-hub): eine Datei je Firma;
         # SEC, feste ESEF-Liste und Asien-Geschäftsberichte gehen vor
         for pf in sorted(glob.glob("data/esef/firma/*.json")) + sorted(glob.glob("data/asien/firma/*.json")) + sorted(glob.glob("data/americas/firma/*.json")):
