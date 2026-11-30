@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-11-29)
+# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-11-30)
 
 452 Firmen in der Liste, mit Jahreszahlen: **399**, davon mit Börsenkurs (ISIN): **363**.
 
