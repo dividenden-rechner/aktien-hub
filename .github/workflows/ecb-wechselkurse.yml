@@ -7,8 +7,10 @@ on:
       - "tools/ecb_historie.py"
       - ".github/workflows/ecb-wechselkurse.yml"
   schedule:
-    # 17:00 Berlin (EZB veroeffentlicht ca. 16:00 CET), zweimal wegen Sommerzeit
-    - cron: "0 15,16 * * *"
+    # EZB veroeffentlicht werktags ca. 16:00 Berlin; GitHub startet geplante Laeufe oft Stunden spaeter.
+    # Darum mehrmals am Tag pruefen und nur committen, wenn ein neuer EZB-Stichtag da ist.
+    - cron: "17 15,17,20 * * 1-5"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,27 +25,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Nur um 17 Uhr Berlin laufen (ausser manuell oder bei Aenderung)
-        id: zeit
-        run: |
-          h=$(TZ=Europe/Berlin date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" != "17" ]; then
-            echo "skip=1" >> "$GITHUB_OUTPUT"
-          else
-            echo "skip=0" >> "$GITHUB_OUTPUT"
-          fi
       - name: EZB-Kurse holen
-        if: steps.zeit.outputs.skip == '0'
         run: python3 tools/ecb_wechselkurse.py
       - name: EZB-Zeitreihe (für die Wechselkurs-Seite)
-        if: steps.zeit.outputs.skip == '0'
         run: python3 tools/ecb_historie.py
       - name: Ergebnis committen
-        if: steps.zeit.outputs.skip == '0'
         run: |
           git config user.name "kurse-bot"
           git config user.email "actions@users.noreply.github.com"
+          alt=$(git show HEAD:data/wechselkurse-ezb.json 2>/dev/null | python3 -c "import json,sys;print(json.load(sys.stdin).get('datum_ezb',''))" || true)
+          neu=$(python3 -c "import json;print(json.load(open('data/wechselkurse-ezb.json'))['datum_ezb'])")
+          if [ "$alt" = "$neu" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "EZB-Stichtag $neu schon vorhanden"; exit 0; fi
           git add data/wechselkurse-ezb.json data/wechselkurse-historie.json
           if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
-          git commit -m "EZB-Wechselkurse"
+          git commit -m "EZB-Wechselkurse $neu"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done
