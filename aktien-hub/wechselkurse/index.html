@@ -59,11 +59,9 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
 <main>
 <p style="margin:0 0 6px"><a href="../">← Aktien-Hub</a></p>
 <h1>Wechselkurse</h1>
-<p class="sub">Die 10 wichtigsten Währungspaare, berechnet aus den Referenzkursen der Europäischen Zentralbank (werktags gegen 16 Uhr). Prozent: Veränderung zum Vortag, Linie: letzte 3 Monate.</p>
+<p class="sub">Referenzkurse der Europäischen Zentralbank, werktags gegen 16 Uhr</p>
 
-<div class="grid" id="top"></div>
-
-<h2 id="ph" style="margin-top:22px">EUR/USD</h2>
+<h2 id="ph" style="margin-top:8px">EUR/USD</h2>
 <div class="hero"><div class="big" id="big">–</div><div><div class="chg" id="chg"></div><div style="color:var(--mut);font-size:13px" id="stand"></div></div></div>
 <div class="ctl">
   <div class="seg" id="rng" role="group" aria-label="Zeitraum">
@@ -73,6 +71,10 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
 </div>
 <div class="chart"><svg id="svg" role="img" aria-label="Kursverlauf"></svg><div class="tip" id="tip"></div></div>
 <div class="stats" id="stats"></div>
+
+<h2>Die 10 wichtigsten Währungspaare</h2>
+<p class="sub" style="margin:-4px 0 8px;font-size:14px">Prozent: Veränderung zum Vortag, Linie: letzte 3 Monate. Klick zeigt den Verlauf oben.</p>
+<div class="grid" id="top"></div>
 
 <h2>Umrechnen</h2>
 <div class="conv">
@@ -156,7 +158,7 @@ function table(){
   $("tb").innerHTML=rows.join("");
   $("tb").onclick=e=>{const tr=e.target.closest("tr");if(tr){b="EUR";q=tr.dataset.w;upd(true)}};
 }
-function upd(scroll){try{history.replaceState(null,"","?p="+b+q)}catch(e){}draw();if(scroll)$("ph").scrollIntoView({behavior:"smooth",block:"start"})}
+function upd(scroll){try{history.replaceState(null,"","?p="+b+q)}catch(e){}draw();if(scroll)scrollTo({top:0,behavior:"smooth"})}
 fetch("../../data/wechselkurse-historie.json?v="+Math.floor(Date.now()/36e5)).then(r=>r.json()).then(j=>{
   H=j.kurse||{};if(!ok(b,q)){b="EUR";q="USD"}
   karten();draw();table();
