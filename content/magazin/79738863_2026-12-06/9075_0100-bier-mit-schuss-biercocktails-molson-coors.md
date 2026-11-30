@@ -11,16 +11,10 @@ freigabe: 2026-12-06 01:00
 logo_symbol: TAP
 logo_domain: molsoncoors.com
 image: assets/magazin/bier-mit-schuss-biercocktails-molson-coors-foto.jpg
-image_alt: "Foto zu Molson Coors: Bartender pouring beers from taps in Benchmark Brewing Company in Grantville, San Diego, California."
-image_credit: "Foto: Nehrams2020 / Wikimedia Commons, CC BY-SA 3.0"
-image_source: https://commons.wikimedia.org/wiki/File:BartenderBenchmarkBrewingMay2014.JPG
-image_artist_url: 
-logo_file: assets/logos/tap.png
-image: assets/magazin/bier-mit-schuss-biercocktails-molson-coors-foto.jpg
-image_alt: "Corona-Flasche und zwei Bier-Cocktails mit Eis und Limette an einer Bar"
-image_credit: "Foto: Joshua Aguilar auf Unsplash"
-image_source: "https://unsplash.com/photos/r-4M9Uxh2rw?utm_source=dividenden-rechner&utm_medium=referral"
-image_lizenz: Unsplash
+image_alt: "Spaghett im Biergarten: Flasche Miller High Life, Aperol und ein Glas mit Eis und Zitronenscheibe auf einem Holztisch"
+image_credit: "Spaghett: Miller High Life mit Aperol, serviert mit Zitrone. Bild: KI-generiert (Symbolbild)"
+image_source: "https://www.dividenden-rechner.de"
+image_lizenz: "KI-generiert"
 ---
 <!-- PRÜFEN: Grundlage ist der A-Hed-Artikel des Wall Street Journal (Laura Cooper, 30.11.2026). Beispiele, Zahlen zur Bar (4.000 Getränke pro Woche), Gen-Z-Anteil (31 % gegen 9 %, Southern Glazer's) und Marcus Theatres stammen von dort. Im Text eigene Formulierung, Fakten unverändert. -->
 <!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
@@ -45,7 +39,7 @@ Das bekannteste Beispiel ist der Summer Beer, gemischt aus Blue Moon, Zitronenwo
 
 ### Vom Spaghett zum Wodka-Bier
 
-Als Vorreiter der Bewegung gilt in den USA der Spaghett, eine Mischung aus Miller High Life und dem italienischen Aperitif Aperol. Das Getränk verbreitete sich von Maryland aus in die Bars von New York und taucht inzwischen auf Kreidetafeln einfacher Kneipen genauso auf wie bei Hochzeiten. Seither mischen Barkeeper offenbar alles, was greifbar ist, in Bier.
+Als Vorreiter der Bewegung gilt in den USA der Spaghett, eine Mischung aus Miller High Life und dem italienischen Aperitif Aperol. Das Lager aus Milwaukee füllt das Glas, der orangefarbene Bitterlikör gibt Farbe und Geschmack, dazu kommt oft eine Scheibe Zitrone, ein Sommergetränk im Aperol-Spritz-Stil mit einem Bier statt Prosecco. Es verbreitete sich von Maryland aus in die Bars von New York und taucht inzwischen auf Kreidetafeln einfacher Kneipen genauso auf wie bei Hochzeiten. Seither mischen Barkeeper offenbar alles, was greifbar ist, in Bier.
 
 ## Brauer, Brause und Kino
 
@@ -75,7 +69,7 @@ Im Heimatmarkt USA ist das Bild verhaltener. Der Umsatz sank im Quartal um 1,2 %
 
 ## Wer am Biercocktail verdient
 
-Ob der Trend den Brauern hilft, hängt davon ab, wer an einem Glas verdient. Ein Summer Beer besteht aus Bier, Wodka und Limonade. Das Bier ist darin vermutlich die günstigste Zutat, und der Preis des Glases wird in der Bar festgelegt. Der Brauer verkauft seine Flasche oder sein Fass zum üblichen Preis, ein Teil des Aufschlags geht an die Spirituosenmarke und den größten Teil behält die Bar. Eine Brauerei profitiert vor allem über die Menge, und die steigt nur, wenn aus Nichtbiertrinkern regelmäßige Käufer werden.
+Ob der Trend den Brauern hilft, hängt davon ab, wer an einem Glas verdient. Der Spaghett zeigt das gut: Das Bier, Miller High Life, gehört zu Molson Coors, der Aperol zur italienischen Campari-Gruppe. Das Bier ist darin vermutlich die günstigste Zutat, und der Preis des Glases wird in der Bar festgelegt. Der Brauer verkauft seine Flasche oder sein Fass zum üblichen Preis, ein Teil des Aufschlags geht an die Spirituosenmarke und den größten Teil behält die Bar. Das gilt für den Summer Beer mit Wodka und Limonade genauso. Eine Brauerei profitiert vor allem über die Menge, und die steigt nur, wenn aus Nichtbiertrinkern regelmäßige Käufer werden.
 
 Dafür sprechen die Zahlen aus Dallas, dagegen der Gesamtmarkt. 4.000 Gläser pro Woche in einer Bar sind ein Erfolg für das Haus, im Verhältnis zu einem Markt mit Milliarden verkaufter Liter aber ein Tropfen. Hinzu kommt, dass die Mischungen mit 9 % Alkohol stärker sind als ein normales Bier. Das passt schlecht zu einer Kundschaft, die immer stärker auf ihre Gesundheit achtet.
 
