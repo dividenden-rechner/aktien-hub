@@ -8282,6 +8282,23 @@
    "boerse": "Xetra",
    "slug": "zealand-pharma",
    "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+  },
+  {
+   "sym": "JAR.L",
+   "name": "Jardine Matheson",
+   "land": "HK",
+   "waehrung": "USD",
+   "isin": "BMG507361001",
+   "sektor": "Industrials",
+   "kurs": true,
+   "div": 2.2368,
+   "rend": 3.69,
+   "umsatz": 34217000000,
+   "gewinn": 1109000000,
+   "kgv": 16.1,
+   "boerse": "Tradegate",
+   "slug": "jardine-matheson",
+   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
   }
  ]
 }

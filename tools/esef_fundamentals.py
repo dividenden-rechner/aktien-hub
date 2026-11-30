@@ -89,7 +89,14 @@ FIRMEN = [
     ("SGRO.L", "Segro", "segro", "GB", "Real Estate"),
     # Schweiz (nur, wer freiwillig ESEF einreicht)
     ("ROG.SW", "Roche", "roche holding", "CH", "Healthcare"),
+    # Asien mit Hauptnotiz London (ESEF-Bericht bei der FCA): Rechtssitz Bermuda, Geschäft von Hongkong aus
+    ("JAR.L", "Jardine Matheson", "jardine matheson holdings", "HK", "Industrials"),
 ]
+# Rechtsträger, deren LEI feststeht (Namenssuche würde am Land scheitern: Bericht unter GB, Firma in Bermuda/Hongkong)
+LEI_FEST = {"JAR.L": ["2138009KENVUNWOLPK41", "JARDINE MATHESON HOLDINGS LIMITED"]}
+# Je Rechtsträger: diese Konzepte zuerst. Jardine meldet unter „an Aktionäre der Muttergesellschaft“ nur einen Teil der
+# Ausschüttung (461 Mio. USD 2025); die gesamte Dividendenzahlung (DividendsPaid, 658 Mio.) passt zu 2,25 USD je Aktie.
+KONZEPT_VORRANG = {"2138009KENVUNWOLPK41": {"dividenden_gezahlt": ["DividendsPaid"]}}
 
 # Erweiterung: weitere EU/EEA-Firmen aus data/esef/firmen-erweitert.json (ohne Doppelungen)
 try:
@@ -228,7 +235,7 @@ def auslesen(x):
     return werte
 
 
-def auswerten(werte):
+def auswerten(werte, vorrang=None):
     """Rohwerte -> {kennzahl: {ende: wert}} und Berichtswaehrung."""
     zaehl = {}
     for n in K_IFRS["umsatz"] + K_IFRS["gewinn"]:
@@ -261,6 +268,7 @@ def auswerten(werte):
 
     aus = {}
     for k, namen in K_ESEF.items():
+        namen = list((vorrang or {}).get(k, [])) + list(namen or [])
         if namen:
             aus[k] = reihe(namen, k in DAUER, k == "eps_verw")
     if not any(aus.get("capex", {}).values()):
@@ -424,7 +432,7 @@ def firma_bauen(name, rname, lei, isin, land, sektor, bs):
     bs = sorted(bs, key=lambda b: b["ende"])
     if not bs:
         return None, "keine Berichte"
-    ausw = [auswerten(b["roh"]) for b in bs]
+    ausw = [auswerten(b["roh"], KONZEPT_VORRANG.get(lei)) for b in bs]
     waehr = [x[1] for x in ausw if x[1]]
     w = waehr[-1] if waehr else "EUR"
     reihen = {}
@@ -519,6 +527,8 @@ def main():
         if sp["geprueft"].get(t) == heute:
             continue
         try:
+            if t in LEI_FEST:
+                sp["lei"][t] = LEI_FEST[t]
             if not sp["lei"].get(t):   # noch nie gesucht oder beim letzten Mal nicht gefunden
                 r = lei_suchen(name, such, land)
                 sp["lei"][t] = list(r) if r else None
