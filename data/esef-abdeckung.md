@@ -1,6 +1,6 @@
 # ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-11-30)
 
-452 Firmen in der Liste, mit Jahreszahlen: **399**, davon mit Börsenkurs (ISIN): **363**.
+453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
 | Kürzel | Name | Rechtsträger laut Bericht | Jahre | Kern | Kurs | fehlt |
 |---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@
 | KPN.AS | KPN | Koninklijke KPN N.V. | 2020–2025 (EUR) | 7/7 | ja | – |
 | NN.AS | NN Group | NN Group N.V. | 2020–2025 (EUR) | 5/7 | ja | umsatz, capex |
 | ASRNL.AS | ASR Nederland | ASR Nederland N.V. | 2020–2025 (EUR) | 6/7 | ja | umsatz |
-| AGN.AS | Aegon | Aegon Ltd. | 2019–2025 (EUR) | 5/7 | fehlt | umsatz, eps_verw |
+| AGN.AS | Aegon | Aegon Ltd. | 2019–2025 (EUR) | 5/7 | ja | umsatz, eps_verw |
 | ABN.AS | ABN Amro | ABN AMRO Bank N.V. | 2020–2025 (EUR) | 6/7 | ja | umsatz |
 | RAND.AS | Randstad | Randstad N.V. | 2020–2025 (EUR) | 6/7 | ja | capex |
 | AKZA.AS | Akzo Nobel | Akzo Nobel N.V. | 2020–2025 (EUR) | 6/7 | ja | operativer_cf |
@@ -122,6 +122,7 @@
 | PSN.L | Persimmon | PERSIMMON PUBLIC LIMITED COMPANY | 2020–2025 (GBP) | 7/7 | ja | – |
 | SGRO.L | Segro | SEGRO PUBLIC LIMITED COMPANY | 2020–2025 (GBP) | 6/7 | fehlt | capex |
 | ROG.SW | Roche | – | nicht gefunden | | | |
+| JAR.L | Jardine Matheson | JARDINE MATHESON HOLDINGS LIMITED | 2020–2025 (USD) | 7/7 | ja | – |
 | VOLV-A.ST | Aktiebolaget Volvo | Aktiebolaget Volvo | 2020–2025 (SEK) | 7/7 | ja | – |
 | HEIO.AS | Heineken Holding N.V. | Heineken N.V. | 2020–2025 (EUR) | 7/7 | ja | – |
 | AFR0.DE | AIR FRANCE - KLM | AIR FRANCE - KLM | 2020–2024 (EUR) | 6/7 | ja | capex |
@@ -459,12 +460,4 @@
 
 ## Hinweise
 
-- HU0000153937: URL can't contain control characters. '/213800R83KX5FQFGXS67/2021-12-31/ESEF/HU/0/Mol Group 2021 Fin
-- SOP.PA: URL can't contain control characters. '/96950020QIOHAAK9V551/2020-12-31/ESEF/FR/0/SOPRA STERIA GROUP
-- DIM.PA: URL can't contain control characters. '/52990006IVXY7GCSSR39/2025-12-31/ESEF/FR/0/sartoriusstedimbio
-- DOFG.OL: URL can't contain control characters. '/213800GIV9N2A714T434/2023-12-31/ESEF/NO/0/DOF Group ASA-2023
-- WWI.OL: URL can't contain control characters. '/54930050TPKOLSE1ZZ71/2021-12-31/ESEF/NO/0/Wilhelmsen Holding
-- HRPODRRA0004: URL can't contain control characters. '/549300TMC6BYESPQ7W85/2021-12-31/ESEF/HR/0/FS-101 FS Podravka
-- SCATC.OL: URL can't contain control characters. '/5967007LIEEXZXIARK36/2023-12-31/ESEF/NO/0/Scatec Annual Repo
-- HRRIVPRA0000: URL can't contain control characters. '/529900DUWS1DGNEK4C68/2021-12-31/ESEF/HR/0/HRV Godisnje izvje
-- ES0173908015: 'ascii' codec can't encode character '\xed' in position 85: ordinal not in range(128)
+- Zeitbudget erreicht, Rest im nächsten Lauf

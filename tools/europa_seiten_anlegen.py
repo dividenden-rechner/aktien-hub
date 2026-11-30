@@ -50,13 +50,15 @@ def main():
         if s and v.get("isin") and s in vorhanden:
             isin_slug.setdefault(v["isin"], s)
     lean_sym = {f["sym"] for f in lean["firmen"]}
+    esef = set((lade("data/esef/fundamentals.json", {}) or {}).get("firmen", {}))   # ESEF-Firmen außerhalb Europas (z. B. Jardine)
+    esef |= set(lade("data/esef/firma/_index.json", {}) or {})                     # ESEF-Universum (z. B. Bermuda, Singapur)
     nachgetragen = 0
     for f in lean["firmen"]:   # schlanke Seiten, deren Kürzel in der Slug-Liste fehlt (dann fehlte auch die Dividendenseite)
         if f.get("slug") and not slugs.get(f["sym"]) and os.path.isdir(os.path.join(ROOT, "aktien-hub", f["slug"])):
             slugs[f["sym"]] = f["slug"]; nachgetragen += 1
     verweis, neu = 0, 0
     for t, v in sorted(werte.items()):
-        if v.get("land") not in EUROPA or slugs.get(t) or t in lean_sym or not v.get("name"):
+        if (v.get("land") not in EUROPA and t not in esef) or slugs.get(t) or t in lean_sym or not v.get("name"):
             continue
         isin = v.get("isin")
         name = sauber(v["name"])

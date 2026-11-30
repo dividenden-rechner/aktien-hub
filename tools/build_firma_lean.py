@@ -17,7 +17,9 @@ LAND = {"US": "den USA", "GB": "Großbritannien", "DE": "Deutschland", "FR": "Fr
         "SE": "Schweden", "NO": "Norwegen", "DK": "Dänemark", "FI": "Finnland", "NL": "den Niederlanden", "BE": "Belgien",
         "AT": "Österreich", "CH": "der Schweiz", "IE": "Irland", "LU": "Luxemburg", "PT": "Portugal", "GR": "Griechenland",
         "KR": "Südkorea", "JP": "Japan", "CN": "China", "HK": "Hongkong", "SG": "Singapur", "CY": "Zypern", "JE": "Jersey",
-        "GG": "Guernsey", "CA": "Kanada", "AU": "Australien", "HR": "Kroatien", "SI": "Slowenien", "HU": "Ungarn"}
+        "GG": "Guernsey", "CA": "Kanada", "AU": "Australien", "HR": "Kroatien", "SI": "Slowenien", "HU": "Ungarn",
+        "BM": "Bermuda", "KY": "den Kaimaninseln", "VG": "den Britischen Jungferninseln", "MH": "den Marshallinseln",
+        "GI": "Gibraltar", "CW": "Curaçao", "ZA": "Südafrika", "MX": "Mexiko", "BR": "Brasilien"}
 
 
 def lade(p):
