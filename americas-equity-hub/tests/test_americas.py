@@ -218,3 +218,18 @@ def test_dmpl_bankenlayout_nicht_raten():
 
 def test_dmpl_rueckbuchung_keine_ausschuettung():
     assert br.dmpl_ausschuettungen([_z("5.04.06", "Dividendos", "54318", "Patrimônio Líquido")]) == {}
+
+
+def test_aktien_isin_china_hongkong():
+    # Alibaba: Kaiman-Stammaktie statt US-ADR
+    assert su.aktien_isin(["KYG017191142", "US01609W1027"], "CN")[0] == "KYG017191142"
+    anleihe = "HK001900AB" + "0"
+    anleihe += isin_pruefziffer(anleihe)          # Emissionsnummer (Stellen 9-10) alphanumerisch = keine Aktie
+    assert su.aktien_isin(["HK0019000162", anleihe], "HK")[0] == "HK0019000162"
+    assert su.aktien_isin(["KYG017191142", "KYG017191225"], "CN", frozenset({"KYG017191142"}))[0] == "KYG017191142"
+    assert su.aktien_isin(["US01609W1027"], "CN")[0] is None   # ADR allein: leer (Umrechnungsverhaeltnis unbekannt)
+
+
+def test_adresscodes_china_hongkong():
+    assert su.ADRESS_CODES["CN"] == {"F4"} and su.ADRESS_CODES["HK"] == {"K3"}
+    assert su.GRUENDUNG_LAND["E9"] == "KY" and su.ORDNER["HK"] == "hongkong"

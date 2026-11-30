@@ -29,6 +29,10 @@ from app.common import enthalten, get, isin_gueltig, norm_tokens, wort_passt  # 
 ROOT = os.path.dirname(BASIS)
 UNI = os.path.join(BASIS, "data", "universe")
 LAND_CODES = {"CA": {"A0", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "B0", "Z4"}, "MX": {"O5"}}
+# China/Hongkong: meist auf den Kaimaninseln/Bermuda/BVI gegruendet -> Auswahl nach Geschaeftsadresse (SEC-Code F4 / K3)
+ADRESS_CODES = {"CN": {"F4"}, "HK": {"K3"}}
+ORDNER = {"CA": "canada", "MX": "mexico", "CN": "china", "HK": "hongkong"}
+GRUENDUNG_LAND = {"E9": "KY", "D0": "BM", "D8": "VG", "F4": "CN", "K3": "HK", "O5": "MX"}
 MIC = {"NYSE": "XNYS", "Nasdaq": "XNAS", "CBOE": "BATS", "NYSE American": "XASE", "NYSE Arca": "ARCX", "OTC": "OTCM"}
 FORMEN = ("40-F", "20-F", "10-K")
 
@@ -109,7 +113,13 @@ def gleif_isins(lei):
     return out
 
 
-def aktien_isin(isins, land):
+def aktien_isin(isins, land, de=frozenset()):
+    if land in ("CN", "HK"):   # Stammaktien der Gruendungslaender; ADR-ISINs (US) nicht, wegen Umrechnungsverhaeltnis
+        k = [i for i in isins if i[:2] in ("KY", "BM", "VG", "CN", "HK") and isin_gueltig(i) and i[8:10].isdigit()]
+        if len(set(k)) > 1 and de:
+            k = [i for i in k if i in de] or k
+        k = sorted(set(k))
+        return (k[0], "gleif_lei_isin_eindeutig", k) if len(k) == 1 else (None, "mehrdeutig" if k else "keine_aktien_isin_bei_gleif", k)
     if land == "CA":
         k = [i for i in isins if i.startswith("CA") and isin_gueltig(i) and i[8:10].isdigit()]   # CUSIP-Emissionsnummer (Stellen 9-10): numerisch = Aktie
     else:
@@ -143,7 +153,7 @@ def schreibe(pfad, obj):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--land", default="CA,MX")
+    ap.add_argument("--land", default="CA,MX,CN,HK")
     ap.add_argument("--max-neu", type=int, default=12000, help="hoechstens so viele neue submissions-Abrufe je Lauf")
     a = ap.parse_args()
     laender = [x.strip() for x in a.land.split(",") if x.strip()]
@@ -182,11 +192,17 @@ def main():
             print(f"  submissions: {neu} neu, {len(cache['submissions'])} gesamt", flush=True)
     schreibe(cache_p, cache)
     vergeben = vorhandene_kuerzel()
+    try:
+        de = frozenset(json.load(open(os.path.join(ROOT, "data/kurse/xetra-letzter.json")))["k"])
+    except Exception:
+        de = frozenset()
     for land in laender:
-        codes = LAND_CODES[land]
         iss, secs, lst, review, sec_liste = [], [], [], [], {}
         for k, (staat, name, sic, adresse) in sorted(cache["submissions"].items(), key=lambda kv: int(kv[0])):
-            if staat not in codes:
+            if land in ADRESS_CODES:
+                if adresse not in ADRESS_CODES[land]:
+                    continue
+            elif staat not in LAND_CODES[land]:
                 continue
             cik = int(k)
             if sic == "6770":
@@ -196,15 +212,16 @@ def main():
                 continue
             gk = f"{land}:{cik}"
             if gk not in cache["gleif"]:
-                lei = gleif_lei(name, land)
+                lei = gleif_lei(name, GRUENDUNG_LAND.get(staat, land)) or (gleif_lei(name, land) if GRUENDUNG_LAND.get(staat, land) != land else None)
                 isins = gleif_isins(lei[0]) if lei else []
                 cache["gleif"][gk] = {"lei": lei, "isins": isins}
                 time.sleep(0.5)
             g = cache["gleif"][gk]
             lei = g["lei"][0] if g.get("lei") else None
-            isin, methode, kand = aktien_isin(g.get("isins") or [], land) if lei else (None, "kein_lei", [])
+            isin, methode, kand = aktien_isin(g.get("isins") or [], land, de) if lei else (None, "kein_lei", [])
             issuer_id = f"SEC:CIK:{cik}"
-            iss.append({"issuer_id": issuer_id, "cik": cik, "name": name, "lei": lei, "sitz_sec_code": staat, "sitzland": land,
+            iss.append({"issuer_id": issuer_id, "cik": cik, "name": name, "lei": lei, "sitz_sec_code": staat,
+                        "sitzland": GRUENDUNG_LAND.get(staat, land) if land in ADRESS_CODES else land, "geschaeftsadresse_sec": adresse, "land": land,
                         "sic": sic or None, "quellen": ["sec_edgar"] + (["gleif"] if lei else []), "verified": False, "human_review": "pending"})
             sec_id = isin or f"{issuer_id}:STAMM"
             secs.append({"security_id": sec_id, "issuer_id": issuer_id, "isin": isin, "isin_methode": methode,
@@ -225,7 +242,7 @@ def main():
                 review.append({"issuer_id": issuer_id, "name": name, "grund": f"ISIN offen ({methode})", "kandidaten": kand or None})
             if not ticks:
                 review.append({"issuer_id": issuer_id, "name": name, "grund": "kein Börsenkürzel laut SEC (nur Formular)"})
-        ziel = os.path.join(UNI, {"CA": "canada", "MX": "mexico"}[land])
+        ziel = os.path.join(UNI, ORDNER[land])
         schreibe(os.path.join(ziel, "issuers.json"), iss)
         schreibe(os.path.join(ziel, "securities.json"), secs)
         schreibe(os.path.join(ziel, "listings.json"), lst)

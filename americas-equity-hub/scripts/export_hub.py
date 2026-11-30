@@ -15,7 +15,7 @@ from app import rights  # noqa: E402
 
 ROOT = os.path.dirname(BASIS)
 OUT = os.path.join(ROOT, "data", "americas", "firma")
-ORDNER = {"CA": "canada", "MX": "mexico"}
+ORDNER = {"CA": "canada", "MX": "mexico", "CN": "china", "HK": "hongkong"}
 
 
 def lade(p, leer=None):
@@ -41,7 +41,7 @@ def firma_datensatz(f, issuer, security, land):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--land", default="CA,MX")
+    ap.add_argument("--land", default="CA,MX,CN,HK")
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     index = lade(os.path.join(OUT, "_index.json"), {}) or {}
