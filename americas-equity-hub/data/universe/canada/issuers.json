@@ -6,6 +6,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -20,6 +22,8 @@
   "lei": "L3I9ZG2KFGXZ61BMYR72",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6022",
   "quellen": [
    "sec_edgar",
@@ -35,6 +39,8 @@
   "lei": null,
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": "4011",
   "quellen": [
    "sec_edgar"
@@ -49,6 +55,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "4011",
   "quellen": [
    "sec_edgar"
@@ -63,6 +71,8 @@
   "lei": "894500XO86FKXQGPYV71",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "2911",
   "quellen": [
    "sec_edgar",
@@ -78,6 +88,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -92,6 +104,8 @@
   "lei": "984500CFC4C77EB11454",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -107,6 +121,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -121,6 +137,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -135,6 +153,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -149,6 +169,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NV",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar"
@@ -163,6 +185,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -177,6 +201,8 @@
   "lei": "549300X81X4VZEESFU46",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A2",
+  "land": "CA",
   "sic": "6311",
   "quellen": [
    "sec_edgar",
@@ -192,6 +218,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "8880",
   "quellen": [
    "sec_edgar"
@@ -206,6 +234,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -220,6 +250,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -234,6 +266,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "4812",
   "quellen": [
    "sec_edgar"
@@ -248,6 +282,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -262,6 +298,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -276,6 +314,8 @@
   "lei": "254900JLPO3JB1817948",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -291,6 +331,8 @@
   "lei": "2549001Y4RHGP88LA159",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -306,6 +348,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -320,6 +364,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2860",
   "quellen": [
    "sec_edgar"
@@ -334,6 +380,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar"
@@ -348,6 +396,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "4610",
   "quellen": [
    "sec_edgar"
@@ -362,6 +412,8 @@
   "lei": "D3O8K13PHLEXXD1DT480",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6500",
   "quellen": [
    "sec_edgar",
@@ -377,6 +429,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6331",
   "quellen": [
    "sec_edgar"
@@ -391,6 +445,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -405,6 +461,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3861",
   "quellen": [
    "sec_edgar"
@@ -419,6 +477,8 @@
   "lei": "549300JD2KR7AB9DYJ38",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "6795",
   "quellen": [
    "sec_edgar",
@@ -434,6 +494,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -448,6 +510,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -462,6 +526,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6029",
   "quellen": [
    "sec_edgar"
@@ -476,6 +542,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CA",
+  "land": "CA",
   "sic": "7812",
   "quellen": [
    "sec_edgar"
@@ -490,6 +558,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar"
@@ -504,6 +574,8 @@
   "lei": "529900TS47D23PWDP884",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -519,6 +591,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6029",
   "quellen": [
    "sec_edgar"
@@ -533,6 +607,8 @@
   "lei": "ES7IP3U3RHIGC71XBU11",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6029",
   "quellen": [
    "sec_edgar",
@@ -548,6 +624,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6512",
   "quellen": [
    "sec_edgar"
@@ -562,6 +640,8 @@
   "lei": "2549000L2B3P9LPA0G54",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -577,6 +657,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -591,6 +673,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7373",
   "quellen": [
    "sec_edgar"
@@ -605,6 +689,8 @@
   "lei": "2549001INH3V9R37PI81",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1382",
   "quellen": [
    "sec_edgar",
@@ -620,6 +706,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1381",
   "quellen": [
    "sec_edgar"
@@ -634,6 +722,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -648,6 +738,8 @@
   "lei": "549300JSC30UXM5OSU40",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -663,6 +755,8 @@
   "lei": "254900J7UJWY3AWJ8D78",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -678,6 +772,8 @@
   "lei": "529900CEN2TY03H7AQ05",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -693,6 +789,8 @@
   "lei": "549300J3CG5T6RZWLN53",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3672",
   "quellen": [
    "sec_edgar",
@@ -708,6 +806,8 @@
   "lei": "5493002H8U24DJXQ4886",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7389",
   "quellen": [
    "sec_edgar",
@@ -723,6 +823,8 @@
   "lei": "875500NEPA7JI5EOMN45",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -738,6 +840,8 @@
   "lei": "894500FMRKFUE1ZNGT26",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -753,6 +857,8 @@
   "lei": "549300SB3IBI34M00Z45",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2300",
   "quellen": [
    "sec_edgar",
@@ -768,6 +874,8 @@
   "lei": "529900JWGSW17LJK6586",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -783,6 +891,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -797,6 +907,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2741",
   "quellen": [
    "sec_edgar"
@@ -811,6 +923,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -825,6 +939,8 @@
   "lei": null,
   "sitz_sec_code": "A3",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MA",
+  "land": "CA",
   "sic": "3690",
   "quellen": [
    "sec_edgar"
@@ -839,6 +955,8 @@
   "lei": "5493005UPO8LR13JKL53",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -854,6 +972,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7371",
   "quellen": [
    "sec_edgar"
@@ -868,6 +988,8 @@
   "lei": "529900YSNVVJI7YJAG63",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -883,6 +1005,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6311",
   "quellen": [
    "sec_edgar"
@@ -897,6 +1021,8 @@
   "lei": "529900P4H71KP2EW1R83",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -912,6 +1038,8 @@
   "lei": "529900949NR8LXWUNB56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -927,6 +1055,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2844",
   "quellen": [
    "sec_edgar"
@@ -941,6 +1071,8 @@
   "lei": "391200A99MOXTV5NAC86",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -956,6 +1088,8 @@
   "lei": "9845007T999BF377B627",
   "sitz_sec_code": "A2",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -971,6 +1105,8 @@
   "lei": "529900QWPB33AJTGMU33",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -986,6 +1122,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2020",
   "quellen": [
    "sec_edgar"
@@ -1000,6 +1138,8 @@
   "lei": "529900GQ0RT063CIQG17",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3743",
   "quellen": [
    "sec_edgar",
@@ -1015,6 +1155,8 @@
   "lei": "529900HEIYP56LE0EJ17",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1030,6 +1172,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7900",
   "quellen": [
    "sec_edgar"
@@ -1044,6 +1188,8 @@
   "lei": "529900587LVZTJ2BHS60",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "UT",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1059,6 +1205,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -1073,6 +1221,8 @@
   "lei": "549300K5VIUTJXQL7X75",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "4911",
   "quellen": [
    "sec_edgar",
@@ -1088,6 +1238,8 @@
   "lei": "894500CGO6JYCUH3M189",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1103,6 +1255,8 @@
   "lei": "64885IOQ9L0N580O0U21",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1118,6 +1272,8 @@
   "lei": "894500GIHFJZW7YS9660",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1133,6 +1289,8 @@
   "lei": "2549005IRR7UHVQKP882",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -1148,6 +1306,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1162,6 +1322,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -1176,6 +1338,8 @@
   "lei": "5299003IE70ITO2CBM73",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NC",
+  "land": "CA",
   "sic": "2836",
   "quellen": [
    "sec_edgar",
@@ -1191,6 +1355,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -1205,6 +1371,8 @@
   "lei": "9845003FEO1A66376A92",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1220,6 +1388,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "4922",
   "quellen": [
    "sec_edgar"
@@ -1234,6 +1404,8 @@
   "lei": "5299006Y5CNXNMB17K63",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1249,6 +1421,8 @@
   "lei": "52990094IV5C28IVXZ02",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1264,6 +1438,8 @@
   "lei": "549300IF2E29780PPV02",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1279,6 +1455,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -1293,6 +1471,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "7374",
   "quellen": [
    "sec_edgar"
@@ -1307,6 +1487,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1321,6 +1503,8 @@
   "lei": "894500JAK75GWNIIK688",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -1336,6 +1520,8 @@
   "lei": "8945009D1HGCJC8M8A68",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar",
@@ -1351,6 +1537,8 @@
   "lei": "529900W0AOJ08CM3DI31",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1366,6 +1554,8 @@
   "lei": "254900KZTG9CB136LC63",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1381,6 +1571,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -1395,6 +1587,8 @@
   "lei": "529900PWCU5DUH1DYR51",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1410,6 +1604,8 @@
   "lei": "549300VROCXVWXFR8B83",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1425,6 +1621,8 @@
   "lei": "549300HDLRTPBQU69P29",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "4953",
   "quellen": [
    "sec_edgar",
@@ -1440,6 +1638,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7311",
   "quellen": [
    "sec_edgar"
@@ -1454,6 +1654,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar"
@@ -1468,6 +1670,8 @@
   "lei": "529900GHRDDF38A1WL51",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -1483,6 +1687,8 @@
   "lei": "549300XSFG5ZCGVYD886",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1498,6 +1704,8 @@
   "lei": "549300DITPHH8W8CK636",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar",
@@ -1513,6 +1721,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1527,6 +1737,8 @@
   "lei": "549300G4CX6EOADBKD17",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1542,6 +1754,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1556,6 +1770,8 @@
   "lei": "894500O6PMNB4TY83V17",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -1571,6 +1787,8 @@
   "lei": "52990092RT3UCQ7G3177",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1586,6 +1804,8 @@
   "lei": "5493003Q88RVK7CW4735",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1601,6 +1821,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -1615,6 +1837,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1629,6 +1853,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -1643,6 +1869,8 @@
   "lei": "254900Z9B2T6649CZP63",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -1658,6 +1886,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -1672,6 +1902,8 @@
   "lei": "529900SQMNKF5EXPGG60",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1687,6 +1919,8 @@
   "lei": "549300DQ6060LO4XGI15",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1389",
   "quellen": [
    "sec_edgar",
@@ -1702,6 +1936,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -1716,6 +1952,8 @@
   "lei": "549300TC0CSHP59S8103",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1731,6 +1969,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3510",
   "quellen": [
    "sec_edgar"
@@ -1745,6 +1985,8 @@
   "lei": "5299007HZF79F9IAXI53",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -1760,6 +2002,8 @@
   "lei": "5493004ZEMNWEC7T6X93",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "WY",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -1775,6 +2019,8 @@
   "lei": "5493001XSC6TKMBVOM15",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3674",
   "quellen": [
    "sec_edgar",
@@ -1790,6 +2036,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar"
@@ -1804,6 +2052,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -1818,6 +2068,8 @@
   "lei": "529900P0GCATXMGK8I62",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -1833,6 +2085,8 @@
   "lei": "529900DREMFUTL63R952",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1848,6 +2102,8 @@
   "lei": "254900A32I4WCT8CXB71",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1863,6 +2119,8 @@
   "lei": "549300IBTJ6ALW3N5G37",
   "sitz_sec_code": "A9",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1878,6 +2136,8 @@
   "lei": "5299004W47LXBBVGN893",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1893,6 +2153,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3569",
   "quellen": [
    "sec_edgar"
@@ -1907,6 +2169,8 @@
   "lei": "529900VY7ZZW0FTRGM33",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1922,6 +2186,8 @@
   "lei": "254900KSWUS74HLQQY34",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1937,6 +2203,8 @@
   "lei": "549300DNLDBZOCZKIM08",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -1952,6 +2220,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MN",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -1966,6 +2236,8 @@
   "lei": "5493005WD1ZK6WBVR988",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2421",
   "quellen": [
    "sec_edgar",
@@ -1981,6 +2253,8 @@
   "lei": "5299008S2TTH1BS4UF53",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -1996,6 +2270,8 @@
   "lei": "2549005S8H6WG1F3AJ62",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2011,6 +2287,8 @@
   "lei": "984500FFC0A7C080FB49",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2026,6 +2304,8 @@
   "lei": "98450093855CEDA61B27",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2041,6 +2321,8 @@
   "lei": "529900Z3P9PKMUIXCG05",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NV",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -2056,6 +2338,8 @@
   "lei": null,
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -2070,6 +2354,8 @@
   "lei": "529900CAWS92ROW03676",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2085,6 +2371,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2099,6 +2387,8 @@
   "lei": "529900LIGZ2KN00BRG56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2114,6 +2404,8 @@
   "lei": "549300KCD76O7GC42J82",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2129,6 +2421,8 @@
   "lei": "529900EXB32PBLVJKY49",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2144,6 +2438,8 @@
   "lei": "8945009WWUHDPLD37X46",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2159,6 +2455,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -2173,6 +2471,8 @@
   "lei": "254900XZVM4LORPPUR70",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2188,6 +2488,8 @@
   "lei": "5493006H6EXVTZ38UU08",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2203,6 +2505,8 @@
   "lei": "894500THSJ32CQGF4A79",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2218,6 +2522,8 @@
   "lei": "529900J04EJLZLVK3J24",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2233,6 +2539,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2247,6 +2555,8 @@
   "lei": "549300F7OK456M5NLM05",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2262,6 +2572,8 @@
   "lei": "984500A8CC57F67DJ124",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2277,6 +2589,8 @@
   "lei": "5299002I6KQDRPAT5N26",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2292,6 +2606,8 @@
   "lei": "529900HTWKO62IAAQD05",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3674",
   "quellen": [
    "sec_edgar",
@@ -2307,6 +2623,8 @@
   "lei": "5299005EP5TDEMS4AL11",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -2322,6 +2640,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "PA",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -2336,6 +2656,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "IN",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2350,6 +2672,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -2364,6 +2688,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "OR",
+  "land": "CA",
   "sic": "0100",
   "quellen": [
    "sec_edgar"
@@ -2378,6 +2704,8 @@
   "lei": "529900P86UM7268HNA31",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2393,6 +2721,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -2407,6 +2737,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -2421,6 +2753,8 @@
   "lei": "9845007DD2AD2C0E4D83",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -2436,6 +2770,8 @@
   "lei": "549300TCTLI1HK71TC48",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2451,6 +2787,8 @@
   "lei": "894500UA4G4BTB67II45",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar",
@@ -2466,6 +2804,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2480,6 +2820,8 @@
   "lei": "549300OVANI3JC4BIG07",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2495,6 +2837,8 @@
   "lei": "549300KP0BKRTNXN6733",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2510,6 +2854,8 @@
   "lei": "894500TOVTJDJJ6WSU81",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2525,6 +2871,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -2539,6 +2887,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2553,6 +2903,8 @@
   "lei": "549300A42EMV9YWGFU92",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -2568,6 +2920,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2582,6 +2936,8 @@
   "lei": "254900PJ9IVB3F1PUC04",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6221",
   "quellen": [
    "sec_edgar",
@@ -2597,6 +2953,8 @@
   "lei": "54930010QPKRBHZWKG15",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2612,6 +2970,8 @@
   "lei": "529900Q5NU24NBAEQ665",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2627,6 +2987,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2641,6 +3003,8 @@
   "lei": "5299007FNX2NVNJM3O59",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -2656,6 +3020,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2670,6 +3036,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2684,6 +3052,8 @@
   "lei": "529900H5JH55WFUXXB58",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2699,6 +3069,8 @@
   "lei": "5299001QL26XJPOD3A17",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -2714,6 +3086,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar"
@@ -2728,6 +3102,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -2742,6 +3118,8 @@
   "lei": "529900D3J6SRW92GKY67",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "AZ",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -2757,6 +3135,8 @@
   "lei": "529900QALICQ2QZHNG70",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2772,6 +3152,8 @@
   "lei": "549300B6CK5V1TDGM851",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6794",
   "quellen": [
    "sec_edgar",
@@ -2787,6 +3169,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2801,6 +3185,8 @@
   "lei": "549300U9BSUO3QQ8QJ19",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -2816,6 +3202,8 @@
   "lei": "894500A5OLGL628EIB34",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2831,6 +3219,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2845,6 +3235,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "ID",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -2859,6 +3251,8 @@
   "lei": "254900CWF4HB9YILFR36",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -2874,6 +3268,8 @@
   "lei": "529900VUTN1O3AHAB698",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2889,6 +3285,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -2903,6 +3301,8 @@
   "lei": "549300LA4BSHAKT4SL33",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2800",
   "quellen": [
    "sec_edgar",
@@ -2918,6 +3318,8 @@
   "lei": "529900GIJCD49BID8V51",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2933,6 +3335,8 @@
   "lei": "5493001ARXU0JC329006",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -2948,6 +3352,8 @@
   "lei": "25490090XESHH5AR2N96",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6221",
   "quellen": [
    "sec_edgar",
@@ -2963,6 +3369,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -2977,6 +3385,8 @@
   "lei": "549300DKX8CM6RVJBT88",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -2992,6 +3402,8 @@
   "lei": "52990084YC9OR0TUH237",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -3007,6 +3419,8 @@
   "lei": "529900ODSQ5KQA5QC015",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3022,6 +3436,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3036,6 +3452,8 @@
   "lei": "5493002HGZXH7HCCJ434",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -3051,6 +3469,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "1382",
   "quellen": [
    "sec_edgar"
@@ -3065,6 +3485,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3079,6 +3501,8 @@
   "lei": "549300KR50UPLTF0XY61",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "O5",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -3094,6 +3518,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3108,6 +3534,8 @@
   "lei": "5299006U99RGRY0E9F15",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3123,6 +3551,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3137,6 +3567,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -3151,6 +3583,8 @@
   "lei": "549300A6I7CLE0ZC0396",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6798",
   "quellen": [
    "sec_edgar",
@@ -3166,6 +3600,8 @@
   "lei": "54930008OSFWQ6KCRG64",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3181,6 +3617,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3195,6 +3633,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3209,6 +3649,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "6500",
   "quellen": [
    "sec_edgar"
@@ -3223,6 +3665,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3237,6 +3681,8 @@
   "lei": "5299002OER0M96V1R745",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3252,6 +3698,8 @@
   "lei": "254900UBFIX3DOMUIH24",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3267,6 +3715,8 @@
   "lei": "254900ABKL5YBZMSYH45",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -3282,6 +3732,8 @@
   "lei": "549300XV44Q9Z1MIPQ03",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -3297,6 +3749,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3311,6 +3765,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "3713",
   "quellen": [
    "sec_edgar"
@@ -3325,6 +3781,8 @@
   "lei": "529900TR69X5FFZ6K955",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "0100",
   "quellen": [
    "sec_edgar",
@@ -3340,6 +3798,8 @@
   "lei": "5493007R9W7KO7SJN678",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": "4210",
   "quellen": [
    "sec_edgar",
@@ -3355,6 +3815,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "7000",
   "quellen": [
    "sec_edgar"
@@ -3369,6 +3831,8 @@
   "lei": "529900ENV7GOOX5F4S47",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "DE",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar",
@@ -3384,6 +3848,8 @@
   "lei": "549300HGQ43STJLLP808",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -3399,6 +3865,8 @@
   "lei": "25490012R1OUB19WDU06",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3414,6 +3882,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar"
@@ -3428,6 +3898,8 @@
   "lei": "254900RF45UMS76CCO73",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -3443,6 +3915,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3457,6 +3931,8 @@
   "lei": "529900NQNTTXYE874283",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -3472,6 +3948,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3486,6 +3964,8 @@
   "lei": "529900X2G2T7XSIDUH63",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3501,6 +3981,8 @@
   "lei": "529900LKDWGO1K6OAN16",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "5812",
   "quellen": [
    "sec_edgar",
@@ -3516,6 +3998,8 @@
   "lei": "5299009RXTX9DN9AKJ98",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "5812",
   "quellen": [
    "sec_edgar",
@@ -3531,6 +4015,8 @@
   "lei": "529900J3EQ1VWW76L728",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -3546,6 +4032,8 @@
   "lei": "549300B2LQ6T4OJHXL41",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -3561,6 +4049,8 @@
   "lei": "2549004SP30Z0UWKH476",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3576,6 +4066,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -3590,6 +4082,8 @@
   "lei": null,
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -3604,6 +4098,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3841",
   "quellen": [
    "sec_edgar"
@@ -3618,6 +4114,8 @@
   "lei": "549300CW3VIHEJP81I30",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A5",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3633,6 +4131,8 @@
   "lei": "5299005IFA1QSHWKSL21",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3648,6 +4148,8 @@
   "lei": "529900KSI351PHFTUM55",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3663,6 +4165,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6500",
   "quellen": [
    "sec_edgar"
@@ -3677,6 +4181,8 @@
   "lei": "5299002LR0XBHE0LR167",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -3692,6 +4198,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -3706,6 +4214,8 @@
   "lei": "529900JGNM980PUGQO88",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "0100",
   "quellen": [
    "sec_edgar",
@@ -3721,6 +4231,8 @@
   "lei": "984500J6AKQA82F40848",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3736,6 +4248,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -3750,6 +4264,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "4812",
   "quellen": [
    "sec_edgar"
@@ -3764,6 +4280,8 @@
   "lei": "549300JDLMT728W4PV57",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -3779,6 +4297,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3793,6 +4313,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7371",
   "quellen": [
    "sec_edgar"
@@ -3807,6 +4329,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "1700",
   "quellen": [
    "sec_edgar"
@@ -3821,6 +4345,8 @@
   "lei": "254900J4A8UTBGYKPA90",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "2836",
   "quellen": [
    "sec_edgar",
@@ -3836,6 +4362,8 @@
   "lei": "549300CWB04E8UOTWX71",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -3851,6 +4379,8 @@
   "lei": "984500C52DF451FDAT66",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3866,6 +4396,8 @@
   "lei": "549300MQYQ9Y065XPR71",
   "sitz_sec_code": "A4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A4",
+  "land": "CA",
   "sic": "4911",
   "quellen": [
    "sec_edgar",
@@ -3881,6 +4413,8 @@
   "lei": "9845001B2B6A51ECRF36",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3896,6 +4430,8 @@
   "lei": "54930049R1BTGV5RJ021",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MT",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -3911,6 +4447,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -3925,6 +4463,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -3939,6 +4479,8 @@
   "lei": "529900DU63EUQ1UZKL30",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -3954,6 +4496,8 @@
   "lei": "5299009XJUMEBCR2ZM10",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3576",
   "quellen": [
    "sec_edgar",
@@ -3969,6 +4513,8 @@
   "lei": "894500WPVRSDR8BLH071",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3984,6 +4530,8 @@
   "lei": "529900FSUID1TAELAK69",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -3999,6 +4547,8 @@
   "lei": "5299007DVRHTY138QB98",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4014,6 +4564,8 @@
   "lei": "549300F6VHCLKCUWDT34",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -4029,6 +4581,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MI",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -4043,6 +4597,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4057,6 +4613,8 @@
   "lei": "2549002690B71OC9TE07",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4072,6 +4630,8 @@
   "lei": "52990032OJ8JW8RMRZ97",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4087,6 +4647,8 @@
   "lei": "529900891XBE6RV8JR07",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2300",
   "quellen": [
    "sec_edgar",
@@ -4102,6 +4664,8 @@
   "lei": "549300RUBSDFVNCR7415",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6029",
   "quellen": [
    "sec_edgar",
@@ -4117,6 +4681,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4131,6 +4697,8 @@
   "lei": "529900N0IXNXB3IP7F06",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -4146,6 +4714,8 @@
   "lei": "5299003L5RONUC1YCA16",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -4161,6 +4731,8 @@
   "lei": "5299008J9WHQVAXZVU55",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7374",
   "quellen": [
    "sec_edgar",
@@ -4176,6 +4748,8 @@
   "lei": "549300EXSOITGMUJOK20",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2836",
   "quellen": [
    "sec_edgar",
@@ -4191,6 +4765,8 @@
   "lei": "9845000861BC95FF9F73",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -4206,6 +4782,8 @@
   "lei": "529900LPUJAEJJNB3B78",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4221,6 +4799,8 @@
   "lei": "254900AIBGQURO1WEL09",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4236,6 +4816,8 @@
   "lei": "5299005EUEXYTIY87S41",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4251,6 +4833,8 @@
   "lei": "549300H0I7WS331TIS64",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -4266,6 +4850,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4280,6 +4866,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "4911",
   "quellen": [
    "sec_edgar"
@@ -4294,6 +4882,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -4308,6 +4898,8 @@
   "lei": "254900R0OQYXKC78JZ14",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4323,6 +4915,8 @@
   "lei": "52990096SHXS8L1NDF87",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4338,6 +4932,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -4352,6 +4948,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4366,6 +4964,8 @@
   "lei": "529900RR5LC80PRJF571",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4381,6 +4981,8 @@
   "lei": "5493004QCZ1QBI9FS784",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar",
@@ -4396,6 +4998,8 @@
   "lei": "529900RVY6B5JV08W356",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4411,6 +5015,8 @@
   "lei": "529900MC191X8CY3P306",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -4426,6 +5032,8 @@
   "lei": "549300RPR0O774QEKV20",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -4441,6 +5049,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4455,6 +5065,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4469,6 +5081,8 @@
   "lei": "549300FZ6YR4YH454R70",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -4484,6 +5098,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4498,6 +5114,8 @@
   "lei": "254900FHXDQV3OLK5P13",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4513,6 +5131,8 @@
   "lei": "5493002QQ7GD21OWF963",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A9",
+  "land": "CA",
   "sic": "2870",
   "quellen": [
    "sec_edgar",
@@ -4528,6 +5148,8 @@
   "lei": "2549009PSB1J4ER2OT64",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6221",
   "quellen": [
    "sec_edgar",
@@ -4543,6 +5165,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -4557,6 +5181,8 @@
   "lei": "5493007S3WLRTQ5XL220",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4572,6 +5198,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4586,6 +5214,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4600,6 +5230,8 @@
   "lei": "549300VA5DNHEJGHG397",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -4615,6 +5247,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "LA",
+  "land": "CA",
   "sic": "8090",
   "quellen": [
    "sec_edgar"
@@ -4629,6 +5263,8 @@
   "lei": "254900RAT3XZPF9F9350",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -4644,6 +5280,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4658,6 +5296,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4672,6 +5312,8 @@
   "lei": "254900CUYCO1Z90SIR42",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -4687,6 +5329,8 @@
   "lei": "5493008MDOMQQVYLDQ80",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4702,6 +5346,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A3",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4716,6 +5362,8 @@
   "lei": "549300KFFXPJJY1FDW42",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7370",
   "quellen": [
    "sec_edgar",
@@ -4731,6 +5379,8 @@
   "lei": "529900WQRZFQFHQ32X93",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4746,6 +5396,8 @@
   "lei": "5493001L8K97JOE7QK02",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4761,6 +5413,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7371",
   "quellen": [
    "sec_edgar"
@@ -4775,6 +5429,8 @@
   "lei": "5299006BN26A91M94E11",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4790,6 +5446,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -4804,6 +5462,8 @@
   "lei": "549300A5MOH7L55YOE77",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4819,6 +5479,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4833,6 +5495,8 @@
   "lei": "529900EPQGESIRCPY551",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3790",
   "quellen": [
    "sec_edgar",
@@ -4848,6 +5512,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "0100",
   "quellen": [
    "sec_edgar"
@@ -4862,6 +5528,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7370",
   "quellen": [
    "sec_edgar"
@@ -4876,6 +5544,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -4890,6 +5560,8 @@
   "lei": "549300122MBOJDGEZ014",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -4905,6 +5577,8 @@
   "lei": "5493005IN4V1SNP9PN75",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -4920,6 +5594,8 @@
   "lei": "529900UBH7GFAVEOKA76",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CT",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -4935,6 +5611,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -4949,6 +5627,8 @@
   "lei": null,
   "sitz_sec_code": "A2",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar"
@@ -4963,6 +5643,8 @@
   "lei": "529900XMTYATO9NK0N13",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -4978,6 +5660,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MN",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -4992,6 +5676,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "4822",
   "quellen": [
    "sec_edgar"
@@ -5006,6 +5692,8 @@
   "lei": "529900Z3CEEEN7U9B668",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -5021,6 +5709,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7370",
   "quellen": [
    "sec_edgar"
@@ -5035,6 +5725,8 @@
   "lei": "254900JO0IGNDM4G5Q74",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "AR",
+  "land": "CA",
   "sic": "6798",
   "quellen": [
    "sec_edgar",
@@ -5050,6 +5742,8 @@
   "lei": "529900Z66HBZ5381EO49",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "0100",
   "quellen": [
    "sec_edgar",
@@ -5065,6 +5759,8 @@
   "lei": "5493004YZM5JJY0QNC65",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5080,6 +5776,8 @@
   "lei": "894500E7NLBY9VZRT696",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "4953",
   "quellen": [
    "sec_edgar",
@@ -5095,6 +5793,8 @@
   "lei": "25490018MOFVHN0S8X34",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5110,6 +5810,8 @@
   "lei": "9845002DB04B3D5F0C32",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5125,6 +5827,8 @@
   "lei": "8945000VED5UFTAFEA34",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5140,6 +5844,8 @@
   "lei": "894500SZMK5WX44WHE32",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A9",
+  "land": "CA",
   "sic": "3721",
   "quellen": [
    "sec_edgar",
@@ -5155,6 +5861,8 @@
   "lei": "529900HNV6AFJ7DN2I87",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TX",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -5170,6 +5878,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "4923",
   "quellen": [
    "sec_edgar"
@@ -5184,6 +5894,8 @@
   "lei": "549300ZRO5OWUZN7NZ11",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5199,6 +5911,8 @@
   "lei": "894500WH9O8DTXEEEU61",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5214,6 +5928,8 @@
   "lei": "254900ZF529VWZDVUS82",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5229,6 +5945,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -5243,6 +5961,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "4911",
   "quellen": [
    "sec_edgar"
@@ -5257,6 +5977,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "L3",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -5271,6 +5993,8 @@
   "lei": "549300ADJF7HWIEDL366",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5286,6 +6010,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -5300,6 +6026,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5314,6 +6042,8 @@
   "lei": "5299006WP2PH3IXFQF52",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5329,6 +6059,8 @@
   "lei": "529900A1BYWUSB4XZ356",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -5344,6 +6076,8 @@
   "lei": "254900WJBWPIWBJAA645",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5359,6 +6093,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -5373,6 +6109,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5387,6 +6125,8 @@
   "lei": "984500BAD875B61ECA56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5402,6 +6142,8 @@
   "lei": "894500US4ZD5I4S32M90",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5417,6 +6159,8 @@
   "lei": "549300FVE69S1OLYQ536",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5432,6 +6176,8 @@
   "lei": "894500YCV2AF2R9ENQ12",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3730",
   "quellen": [
    "sec_edgar",
@@ -5447,6 +6193,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -5461,6 +6209,8 @@
   "lei": "254900Q3MI4357BLIO79",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5476,6 +6226,8 @@
   "lei": "529900UKY4LWS6BHUK47",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5491,6 +6243,8 @@
   "lei": "5299008AD4KNBN8PV644",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5506,6 +6260,8 @@
   "lei": "254900TPG2UIGMBT0Z76",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5521,6 +6277,8 @@
   "lei": "549300J0KOF4B3IF5I53",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5536,6 +6294,8 @@
   "lei": "529900ZN0PWN2EIUEE75",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5551,6 +6311,8 @@
   "lei": "9845009I0C867C156D63",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7370",
   "quellen": [
    "sec_edgar",
@@ -5566,6 +6328,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5580,6 +6344,8 @@
   "lei": "529900GNW8V7QAJGZ082",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -5595,6 +6361,8 @@
   "lei": "254900T8MDWRTGMFZ257",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -5610,6 +6378,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar"
@@ -5624,6 +6394,8 @@
   "lei": "549300BWX8KJOTUL4M51",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5639,6 +6411,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "IL",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -5653,6 +6427,8 @@
   "lei": "254900R7NJ1TEYIM4E61",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6795",
   "quellen": [
    "sec_edgar",
@@ -5668,6 +6444,8 @@
   "lei": "5299007I4RDS7RZ1TA02",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5683,6 +6461,8 @@
   "lei": "98450059461F12KCE754",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -5698,6 +6478,8 @@
   "lei": "5493007OLZPQQLR07728",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5713,6 +6495,8 @@
   "lei": "549300NSGBTQRF1IBL30",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "IL",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar",
@@ -5728,6 +6512,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -5742,6 +6528,8 @@
   "lei": "984500064E98R00C9724",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5757,6 +6545,8 @@
   "lei": "549300M3NELAX88AK244",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5772,6 +6562,8 @@
   "lei": "529900C4CDMRMMH35G80",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5787,6 +6579,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5801,6 +6595,8 @@
   "lei": "894500DLH6XUF3JCL484",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5816,6 +6612,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5830,6 +6628,8 @@
   "lei": "984500E8C6ME4A9FC473",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5845,6 +6645,8 @@
   "lei": "98450056568BF2A90783",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -5860,6 +6662,8 @@
   "lei": "529900I7K6S0AGKS2R30",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3690",
   "quellen": [
    "sec_edgar",
@@ -5875,6 +6679,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "4899",
   "quellen": [
    "sec_edgar"
@@ -5889,6 +6695,8 @@
   "lei": "391200LRM37HK56GAY34",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar",
@@ -5904,6 +6712,8 @@
   "lei": "529900J22WX18I890H12",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": "5990",
   "quellen": [
    "sec_edgar",
@@ -5919,6 +6729,8 @@
   "lei": "98450042FD0B96F3EL64",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5934,6 +6746,8 @@
   "lei": "529900XCIHIRYYXKJF45",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "D5",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -5949,6 +6763,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CA",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -5963,6 +6779,8 @@
   "lei": "875500O8S4L5LFS6SG39",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -5978,6 +6796,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -5992,6 +6812,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -6006,6 +6828,8 @@
   "lei": "8755009NHG7R3743SS04",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6021,6 +6845,8 @@
   "lei": "98450052DEED9G036371",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6036,6 +6862,8 @@
   "lei": "5299004BAG8BMFEGDW02",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6051,6 +6879,8 @@
   "lei": "549300KL8A21SEIO8I47",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -6066,6 +6896,8 @@
   "lei": "9845009459BDAE886F06",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6081,6 +6913,8 @@
   "lei": "549300LFFIWIGUEXPK11",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -6096,6 +6930,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "7900",
   "quellen": [
    "sec_edgar"
@@ -6110,6 +6946,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6124,6 +6962,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar"
@@ -6138,6 +6978,8 @@
   "lei": "549300K0HXTMP5JJ0E62",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -6153,6 +6995,8 @@
   "lei": "5493004COHFAKIIWW242",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -6168,6 +7012,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6182,6 +7028,8 @@
   "lei": "984500ND87A4R2K6ED80",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3760",
   "quellen": [
    "sec_edgar",
@@ -6197,6 +7045,8 @@
   "lei": "984500EE3FN41AEF0F83",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6212,6 +7062,8 @@
   "lei": "894500H2CA2HBCLENN26",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6227,6 +7079,8 @@
   "lei": "549300Q5EU337A1XCX27",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3312",
   "quellen": [
    "sec_edgar",
@@ -6242,6 +7096,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7374",
   "quellen": [
    "sec_edgar"
@@ -6256,6 +7112,8 @@
   "lei": "391200KAR9W0IEPP8I57",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6271,6 +7129,8 @@
   "lei": "254900X7DGVQ8SUIC387",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "6531",
   "quellen": [
    "sec_edgar",
@@ -6286,6 +7146,8 @@
   "lei": "984500CDD5XBB88E4636",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "2800",
   "quellen": [
    "sec_edgar",
@@ -6301,6 +7163,8 @@
   "lei": "529900JA8CCX0VD1C870",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6316,6 +7180,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3569",
   "quellen": [
    "sec_edgar"
@@ -6330,6 +7196,8 @@
   "lei": "894500HM7N3IHLPVN761",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6345,6 +7213,8 @@
   "lei": "549300NR50PFIQLXLI56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6360,6 +7230,8 @@
   "lei": "8945006YO5LN8FODQL78",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6375,6 +7247,8 @@
   "lei": "9845000EB9E6A9887Q16",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7377",
   "quellen": [
    "sec_edgar",
@@ -6390,6 +7264,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6404,6 +7280,8 @@
   "lei": "254900FL64VAN3OE0W12",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6419,6 +7297,8 @@
   "lei": "984500C89CA9F06FEE08",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6434,6 +7314,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "1700",
   "quellen": [
    "sec_edgar"
@@ -6448,6 +7330,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6462,6 +7346,8 @@
   "lei": "9845006CBA639FFD6454",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6477,6 +7363,8 @@
   "lei": "984500DA5BBD7543CZ84",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6492,6 +7380,8 @@
   "lei": "549300WWGNIP0LEI8324",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "X0",
+  "land": "CA",
   "sic": "4899",
   "quellen": [
    "sec_edgar",
@@ -6507,6 +7397,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar"
@@ -6521,6 +7413,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A0",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6535,6 +7429,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -6549,6 +7445,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar"
@@ -6563,6 +7461,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -6577,6 +7477,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "8200",
   "quellen": [
    "sec_edgar"
@@ -6591,6 +7493,8 @@
   "lei": "8945006FVE3FLKX9BN50",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -6606,6 +7510,8 @@
   "lei": "984500704E102BB6F693",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "AZ",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -6621,6 +7527,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "IL",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6635,6 +7543,8 @@
   "lei": "894500Z7TEZABHIY6J90",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CA",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6650,6 +7560,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "4953",
   "quellen": [
    "sec_edgar"
@@ -6664,6 +7576,8 @@
   "lei": "254900ACY0F2SF8XO440",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6679,6 +7593,8 @@
   "lei": "549300U586YSTEBVRM84",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6694,6 +7610,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2890",
   "quellen": [
    "sec_edgar"
@@ -6708,6 +7626,8 @@
   "lei": "54930014N7872VUS3F89",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "3560",
   "quellen": [
    "sec_edgar",
@@ -6723,6 +7643,8 @@
   "lei": "21380046J5AXII8DUO10",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6738,6 +7660,8 @@
   "lei": "5493009ZPOP6FTZAUU15",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1400",
   "quellen": [
    "sec_edgar",
@@ -6753,6 +7677,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -6767,6 +7693,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -6781,6 +7709,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6795,6 +7725,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "D5",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6809,6 +7741,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A5",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6823,6 +7757,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6837,6 +7773,8 @@
   "lei": "8945003R14WIVXX8C253",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MA",
+  "land": "CA",
   "sic": "3812",
   "quellen": [
    "sec_edgar",
@@ -6852,6 +7790,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6866,6 +7806,8 @@
   "lei": "549300SP8HCGINJ2B815",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6881,6 +7823,8 @@
   "lei": "894500E292LJ6EY5BQ44",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6896,6 +7840,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6910,6 +7856,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6924,6 +7872,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -6938,6 +7888,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "3721",
   "quellen": [
    "sec_edgar"
@@ -6952,6 +7904,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -6966,6 +7920,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar"
@@ -6980,6 +7936,8 @@
   "lei": "984500F5LU5BE9746S56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -6995,6 +7953,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "6282",
   "quellen": [
    "sec_edgar"
@@ -7009,6 +7969,8 @@
   "lei": "984500C4FLC4D6568631",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar",
@@ -7024,6 +7986,8 @@
   "lei": "984500C0001D39FB0424",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7039,6 +8003,8 @@
   "lei": "2549005410S0DTXUQ121",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7054,6 +8020,8 @@
   "lei": "894500G0GWB67ECWP750",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7069,6 +8037,8 @@
   "lei": "549300RBPPL41PIVZH67",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7084,6 +8054,8 @@
   "lei": "98450055FE5CF6E9J694",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "FL",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -7099,6 +8071,8 @@
   "lei": "549300NXT7DURHUQKA26",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7114,6 +8088,8 @@
   "lei": "98450058F667FEA56331",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -7129,6 +8105,8 @@
   "lei": "5493001GJ5TILX6L1F82",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -7144,6 +8122,8 @@
   "lei": "391200LYB0MF13ZWII58",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7159,6 +8139,8 @@
   "lei": "254900MTS0G2VGMJW059",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar",
@@ -7174,6 +8156,8 @@
   "lei": "529900Q9ENG7EHHZ5R75",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -7189,6 +8173,8 @@
   "lei": "529900ITKCAJS70SOE70",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2835",
   "quellen": [
    "sec_edgar",
@@ -7204,6 +8190,8 @@
   "lei": "894500ROYWWULKJ8NG85",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7219,6 +8207,8 @@
   "lei": "529900Z955B7N8JYSA67",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7234,6 +8224,8 @@
   "lei": "5299002EIVMNJ21B5K89",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -7249,6 +8241,8 @@
   "lei": "2549000YY74BDNRBVC95",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7264,6 +8258,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7278,6 +8274,8 @@
   "lei": "894500LQ6P3UW6ROGE68",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7293,6 +8291,8 @@
   "lei": "894500E03ZFBZSTOR041",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7308,6 +8308,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7322,6 +8324,8 @@
   "lei": "984500P80991D973B871",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2000",
   "quellen": [
    "sec_edgar",
@@ -7337,6 +8341,8 @@
   "lei": "529900NE5JFN74BYXQ13",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2836",
   "quellen": [
    "sec_edgar",
@@ -7352,6 +8358,8 @@
   "lei": "529900FDWBXG1CJJ9H06",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7367,6 +8375,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar"
@@ -7381,6 +8391,8 @@
   "lei": "98450012EO700QC74B97",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7396,6 +8408,8 @@
   "lei": "254900ZCNH1VXNBQY881",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7411,6 +8425,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7425,6 +8441,8 @@
   "lei": "5299007KZVOI8XOR9714",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7440,6 +8458,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -7454,6 +8474,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3669",
   "quellen": [
    "sec_edgar"
@@ -7468,6 +8490,8 @@
   "lei": "984500J2D0BFDF0E8414",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7483,6 +8507,8 @@
   "lei": "984500563DE3E9558204",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "PA",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -7498,6 +8524,8 @@
   "lei": "5299000RYB4XC9F7VC32",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar",
@@ -7513,6 +8541,8 @@
   "lei": "984500EC7LEQEU100570",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -7528,6 +8558,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7542,6 +8574,8 @@
   "lei": "5493007CRQGEDXDK7331",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7557,6 +8591,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": "2833",
   "quellen": [
    "sec_edgar"
@@ -7571,6 +8607,8 @@
   "lei": "529900TQDM0BH3FAGJ98",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7586,6 +8624,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7600,6 +8640,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7614,6 +8656,8 @@
   "lei": "894500BBVA1I6S137U42",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7629,6 +8673,8 @@
   "lei": "529900OC76J65Z9SYT69",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7644,6 +8690,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1700",
   "quellen": [
    "sec_edgar"
@@ -7658,6 +8706,8 @@
   "lei": "984500DB698F84ADCF60",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7673,6 +8723,8 @@
   "lei": "875500NW47V6ALTUO315",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -7688,6 +8740,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "4610",
   "quellen": [
    "sec_edgar"
@@ -7702,6 +8756,8 @@
   "lei": "9845005039E7701E8A81",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7717,6 +8773,8 @@
   "lei": "529900FZCY72N73U9N27",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A6",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7732,6 +8790,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7746,6 +8806,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7760,6 +8822,8 @@
   "lei": "98450063FDFF8UD3Q652",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "2834",
   "quellen": [
    "sec_edgar",
@@ -7775,6 +8839,8 @@
   "lei": "5299007BV6V8Y88TB245",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -7790,6 +8856,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "Z4",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar"
@@ -7804,6 +8872,8 @@
   "lei": "5299007BV6V8Y88TB245",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -7819,6 +8889,8 @@
   "lei": "549300M2DU5ORAGOIG27",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7834,6 +8906,8 @@
   "lei": "254900F6G6N9Q4WPV552",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7849,6 +8923,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7863,6 +8939,8 @@
   "lei": "529900WKB2I6AJYVHK72",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A8",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7878,6 +8956,8 @@
   "lei": "894500ROZ83UF83A8B47",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7893,6 +8973,8 @@
   "lei": "984500HAE4E9BFF4BE93",
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7908,6 +8990,8 @@
   "lei": "984500067973802A9W60",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7923,6 +9007,8 @@
   "lei": "5299008AV2CA004K1T56",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7938,6 +9024,8 @@
   "lei": "9845009036F7F4558753",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7953,6 +9041,8 @@
   "lei": "549300VXYY3J4HHZZ288",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "A1",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7968,6 +9058,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -7982,6 +9074,8 @@
   "lei": "8945004NZ8JDLRX5SA51",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -7997,6 +9091,8 @@
   "lei": "254900L4HEFQR7HP7I23",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "MT",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -8012,6 +9108,8 @@
   "lei": "8945002R5I3793F4AZ38",
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1311",
   "quellen": [
    "sec_edgar",
@@ -8027,6 +9125,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8041,6 +9141,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8055,6 +9157,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8069,6 +9173,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8083,6 +9189,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8097,6 +9205,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8111,6 +9221,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8125,6 +9237,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8139,6 +9253,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8153,6 +9269,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8167,6 +9285,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8181,6 +9301,8 @@
   "lei": null,
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8195,6 +9317,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8209,6 +9333,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8223,6 +9349,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8237,6 +9365,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8251,6 +9381,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8265,6 +9397,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8279,6 +9413,8 @@
   "lei": null,
   "sitz_sec_code": "A0",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8293,6 +9429,8 @@
   "lei": "5299005A2SH40ILB7R91",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8308,6 +9446,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "4911",
   "quellen": [
    "sec_edgar"
@@ -8322,6 +9462,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7373",
   "quellen": [
    "sec_edgar"
@@ -8336,6 +9478,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8350,6 +9494,8 @@
   "lei": "213800Q21S5JQ6WKCE70",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8365,6 +9511,8 @@
   "lei": null,
   "sitz_sec_code": "Z4",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8379,6 +9527,8 @@
   "lei": null,
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "4899",
   "quellen": [
    "sec_edgar"
@@ -8393,6 +9543,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6795",
   "quellen": [
    "sec_edgar"
@@ -8407,6 +9559,8 @@
   "lei": "254900BOSTNQM0TQXR30",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8422,6 +9576,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "CO",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -8436,6 +9592,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar"
@@ -8450,6 +9608,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8464,6 +9624,8 @@
   "lei": "5299005H6NPQJS4TRF41",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8479,6 +9641,8 @@
   "lei": "254900IZ8DD5A8NHRY07",
   "sitz_sec_code": "A2",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7500",
   "quellen": [
    "sec_edgar",
@@ -8494,6 +9658,8 @@
   "lei": "2549006KL0S7APQ74G65",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8509,6 +9675,8 @@
   "lei": "5299002GO8D95SRJRV93",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2870",
   "quellen": [
    "sec_edgar",
@@ -8524,6 +9692,8 @@
   "lei": "5299002BFQYW25WD9A95",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1000",
   "quellen": [
    "sec_edgar",
@@ -8539,6 +9709,8 @@
   "lei": "894500KCG3FBRQ8V3R46",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8554,6 +9726,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8568,6 +9742,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "3571",
   "quellen": [
    "sec_edgar"
@@ -8582,6 +9758,8 @@
   "lei": "87550016POR9X6FQGM54",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8597,6 +9775,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8611,6 +9791,8 @@
   "lei": "98450095A9470CDE2B84",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6199",
   "quellen": [
    "sec_edgar",
@@ -8626,6 +9808,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8640,6 +9824,8 @@
   "lei": "984500EE60D71C668A26",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8655,6 +9841,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "2000",
   "quellen": [
    "sec_edgar"
@@ -8669,6 +9857,8 @@
   "lei": "984500T1YCBEAFFA0495",
   "sitz_sec_code": "A8",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "7372",
   "quellen": [
    "sec_edgar",
@@ -8684,6 +9874,8 @@
   "lei": "254900RKXCDDVDQAV844",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "6221",
   "quellen": [
    "sec_edgar",
@@ -8699,6 +9891,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1090",
   "quellen": [
    "sec_edgar"
@@ -8713,6 +9907,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8727,6 +9923,8 @@
   "lei": "9845000E7C0C3D0A8U18",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8742,6 +9940,8 @@
   "lei": "894500SO89NNSB3LHL72",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8757,6 +9957,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "TN",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8771,6 +9973,8 @@
   "lei": "5299004XCRYJE1ELXS75",
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": "1040",
   "quellen": [
    "sec_edgar",
@@ -8786,6 +9990,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8800,6 +10006,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8814,6 +10022,8 @@
   "lei": null,
   "sitz_sec_code": "A6",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8828,6 +10038,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8842,6 +10054,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar"
@@ -8856,6 +10070,8 @@
   "lei": "529900MEYJAZ3YIV2819",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8871,6 +10087,8 @@
   "lei": "529900UE2ZGM35NNEO50",
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
   "sic": null,
   "quellen": [
    "sec_edgar",
@@ -8886,6 +10104,8 @@
   "lei": null,
   "sitz_sec_code": "A1",
   "sitzland": "CA",
+  "geschaeftsadresse_sec": "NY",
+  "land": "CA",
   "sic": "4923",
   "quellen": [
    "sec_edgar"

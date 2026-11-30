@@ -1,0 +1,834 @@
+[
+ {
+  "issuer_id": "SEC:CIK:1043150",
+  "cik": 1043150,
+  "name": "Eline Entertainment Group, Inc.",
+  "lei": null,
+  "sitz_sec_code": "WY",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "1520",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1094032",
+  "cik": 1094032,
+  "name": "QDM International Inc.",
+  "lei": null,
+  "sitz_sec_code": "FL",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1169760",
+  "cik": 1169760,
+  "name": "CHAODA MODERN AGRICULTURE HOLDINGS LTD /FI",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1310630",
+  "cik": 1310630,
+  "name": "China Foods Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "DE",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2833",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1329394",
+  "cik": 1329394,
+  "name": "Silicon Motion Technology CORP",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "3674",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1381640",
+  "cik": 1381640,
+  "name": "Melco Resorts & Entertainment LTD",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7011",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1433309",
+  "cik": 1433309,
+  "name": "Plastec Technologies, Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "3089",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1449664",
+  "cik": 1449664,
+  "name": "CTF Services Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1650575",
+  "cik": 1650575,
+  "name": "Borqs Technologies, Inc.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7373",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1706509",
+  "cik": 1706509,
+  "name": "Cosmos Group Holdings Inc.",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1713334",
+  "cik": 1713334,
+  "name": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7011",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1724542",
+  "cik": 1724542,
+  "name": "CLPS Inc",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1806905",
+  "cik": 1806905,
+  "name": "ALE Group Holding Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1814963",
+  "cik": 1814963,
+  "name": "Intelligent Living Application Group Inc.",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2540",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1815566",
+  "cik": 1815566,
+  "name": "Infobird Co., Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1876431",
+  "cik": 1876431,
+  "name": "Prenetics Global Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2834",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1881472",
+  "cik": 1881472,
+  "name": "Magic Empire Global Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1903995",
+  "cik": 1903995,
+  "name": "Millennium Group International Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2750",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1908705",
+  "cik": 1908705,
+  "name": "Global Engine Group Holding Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7374",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1918414",
+  "cik": 1918414,
+  "name": "Newbridge Acquisition Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1926293",
+  "cik": 1926293,
+  "name": "Green Circle Decarbonize Technology Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "3585",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1934387",
+  "cik": 1934387,
+  "name": "CGL Logistics Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "4731",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1940941",
+  "cik": 1940941,
+  "name": "mF International Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7371",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1945240",
+  "cik": 1945240,
+  "name": "Roma Green Finance Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1948436",
+  "cik": 1948436,
+  "name": "J-Long Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5600",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1951229",
+  "cik": 1951229,
+  "name": "Reitar Logtech Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6510",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1957001",
+  "cik": 1957001,
+  "name": "Fenbo Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "3634",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1958713",
+  "cik": 1958713,
+  "name": "NFT Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1967822",
+  "cik": 1967822,
+  "name": "Creative Global Technology Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5045",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1987363",
+  "cik": 1987363,
+  "name": "Waton Financial Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6200",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2000208",
+  "cik": 2000208,
+  "name": "Kepler Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6411",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2003977",
+  "cik": 2003977,
+  "name": "Cre8 Enterprise Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2750",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2004385",
+  "cik": 2004385,
+  "name": "FG Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2012096",
+  "cik": 2012096,
+  "name": "Powell Max Ltd",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7380",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2016337",
+  "cik": 2016337,
+  "name": "PTL Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5172",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2020027",
+  "cik": 2020027,
+  "name": "Click Holdings Ltd.",
+  "lei": null,
+  "sitz_sec_code": "D8",
+  "sitzland": "VG",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7361",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2020228",
+  "cik": 2020228,
+  "name": "Masonglory Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "1700",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2024876",
+  "cik": 2024876,
+  "name": "Everbright Digital Holding Ltd.",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7310",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2027265",
+  "cik": 2027265,
+  "name": "MASTERBEEF GROUP",
+  "lei": null,
+  "sitz_sec_code": "K3",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5812",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2027722",
+  "cik": 2027722,
+  "name": "Grande Group Ltd/HK",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "6199",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2032609",
+  "cik": 2032609,
+  "name": "Scientist Home Future Health Ltd",
+  "lei": null,
+  "sitz_sec_code": "NV",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "2844",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2034520",
+  "cik": 2034520,
+  "name": "GIBO HOLDINGS Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2035709",
+  "cik": 2035709,
+  "name": "Phoenix Asia Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "1700",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2035992",
+  "cik": 2035992,
+  "name": "Charming Medical Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "8090",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2038378",
+  "cik": 2038378,
+  "name": "Acco Group Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "8742",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2041338",
+  "cik": 2041338,
+  "name": "Dreamland Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "8741",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2041829",
+  "cik": 2041829,
+  "name": "ChowChow Cloud International Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7372",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2046656",
+  "cik": 2046656,
+  "name": "Happy City Holdings Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5812",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2047273",
+  "cik": 2047273,
+  "name": "BUUU Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7900",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2049187",
+  "cik": 2049187,
+  "name": "K-TECH SOLUTIONS CO LTD",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "3944",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2049323",
+  "cik": 2049323,
+  "name": "AM PM Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "",
+  "sitzland": "HK",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "7900",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2049717",
+  "cik": 2049717,
+  "name": "JM Group Ltd",
+  "lei": null,
+  "sitz_sec_code": "E9",
+  "sitzland": "KY",
+  "geschaeftsadresse_sec": "K3",
+  "land": "HK",
+  "sic": "5090",
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ }
+]

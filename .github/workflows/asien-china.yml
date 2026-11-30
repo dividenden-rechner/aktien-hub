@@ -1,0 +1,39 @@
+name: China A-Aktien - Jahresberichte (CNINFO)
+on:
+  push:
+    branches: [main, feature/china-hongkong]
+    paths:
+      - "tools/china_cninfo.py"
+      - "tools/cn_hk_universum.py"
+      - ".github/workflows/asien-china.yml"
+  schedule:
+    - cron: "11 2 * * 2"   # wöchentlich; nur die 50 Kernfirmen (A-Aktien haben meist keinen deutschen Kurs)
+  workflow_dispatch:
+concurrency:
+  group: asien-china-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pdfplumber pytest httpx openpyxl xlrd
+      - name: Jahresberichte lesen (Pflichttabelle, 2016-2025)
+        run: python3 tools/china_cninfo.py --max-minuten 115
+      - name: Tests
+        run: cd americas-equity-hub && python3 -m pytest -q tests/test_china.py
+      - name: Ergebnis committen
+        if: always()
+        run: |
+          git config user.name "asien-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/asien/roh_cn data/asien/firma
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git commit -q -m "China: Kennzahlen aus CNINFO-Jahresberichten"
+          ok=0; for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ] || { echo "Push fehlgeschlagen"; exit 1; }

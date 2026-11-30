@@ -6,6 +6,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "O5",
+  "land": "MX",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -20,6 +22,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "2086",
   "quellen": [
    "sec_edgar"
@@ -34,6 +38,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "O5",
+  "land": "MX",
   "sic": "3241",
   "quellen": [
    "sec_edgar"
@@ -48,6 +54,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "4813",
   "quellen": [
    "sec_edgar"
@@ -62,6 +70,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "4412",
   "quellen": [
    "sec_edgar"
@@ -76,6 +86,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "4581",
   "quellen": [
    "sec_edgar"
@@ -90,6 +102,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "NY",
+  "land": "MX",
   "sic": "4581",
   "quellen": [
    "sec_edgar"
@@ -104,6 +118,8 @@
   "lei": "529900BECKHBL62WD126",
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "O5",
+  "land": "MX",
   "sic": "4512",
   "quellen": [
    "sec_edgar",
@@ -119,6 +135,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "1311",
   "quellen": [
    "sec_edgar"
@@ -133,6 +151,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "",
+  "land": "MX",
   "sic": "5961",
   "quellen": [
    "sec_edgar"
@@ -147,6 +167,8 @@
   "lei": null,
   "sitz_sec_code": "O5",
   "sitzland": "MX",
+  "geschaeftsadresse_sec": "O5",
+  "land": "MX",
   "sic": "6500",
   "quellen": [
    "sec_edgar"

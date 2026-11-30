@@ -1,11 +1,12 @@
 name: Americas - Kanada und Mexiko (SEC + GLEIF)
 on:
   push:
-    branches: [main, feature/americas-rechte]
+    branches: [main, feature/china-hongkong]
     paths:
       - "americas-equity-hub/scripts/build_sec_universe.py"
       - "americas-equity-hub/scripts/export_hub.py"
       - "americas-equity-hub/data/rights/**"
+      - "americas-equity-hub/tests/**"
       - ".github/workflows/americas-sec.yml"
   schedule:
     - cron: "19 6 * * 0"   # wöchentlich
