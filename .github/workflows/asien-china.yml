@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q pdfplumber pytest httpx openpyxl
+      - run: pip install -q pdfplumber pytest httpx openpyxl xlrd
       - name: Universum und Berichtssuche (alle Firmen, inkrementell)
         run: python3 tools/cn_hk_universum.py --markt CN --max-minuten 40
       - name: Jahresberichte lesen (Pflichttabelle, 2016-2025)

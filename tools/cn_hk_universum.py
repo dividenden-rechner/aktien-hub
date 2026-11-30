@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Universum China (alle A-Aktien laut CNINFO) und Hongkong (alle Aktien laut HKEX-Wertpapierliste) plus Suche der
+"""Universum China (Mitglieder des CSI 300; Kennung von CNINFO) und Hongkong (alle Aktien laut HKEX-Wertpapierliste) plus Suche der
 Jahresberichte je Firma (CNINFO-Ankuendigungen bzw. HKEXnews-Titelsuche, Funktionen aus asia-equity-hub/app).
 
 Schreibt data/asien/universum_cn.json, data/asien/universum_hk.json (Ticker, Name, ISIN bei HK, Quelle, Abrufdatum)
@@ -14,6 +14,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "asia-equity-hub"))
 UA = {"User-Agent": "Mozilla/5.0 (dividenden-rechner.de Datensammlung)"}
 CN_LISTE = "https://www.cninfo.com.cn/new/data/szse_stock.json"
+# China: nur die Mitglieder des CSI 300 (wichtigster A-Aktien-Index, enthaelt SSE 50), Liste von China Securities Index
+CSI300 = "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/cons/000300cons.xls"
 HK_LISTE = "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx"
 JAHRE = list(range(2016, 2026))
 RUHE_TAGE = 90
@@ -47,15 +49,19 @@ def cn_ticker(code):
 
 
 def universum_cn(heute):
-    d = json.loads(get(CN_LISTE))
-    l = d.get("stockList", d)
+    """CSI-300-Mitglieder (Stichtag aus der Liste) mit CNINFO-Kennung (orgId) aus der A-Aktien-Liste."""
+    import xlrd
+    sh = xlrd.open_workbook(file_contents=get(CSI300)).sheet_by_index(0)
+    cn = {x["code"]: x for x in json.loads(get(CN_LISTE)).get("stockList", []) if x.get("code")}
     out = []
-    for x in l:
-        if x.get("category") != "A股" or not re.fullmatch(r"\d{6}", x.get("code") or ""):
-            continue
-        out.append({"ticker": cn_ticker(x["code"]), "code": x["code"], "name_lokal": x.get("zwjc"), "org_id": x.get("orgId"),
-                    "boerse": {"SS": "SSE", "SZ": "SZSE", "BJ": "BSE"}[cn_ticker(x["code"])[-2:]], "isin": None,
-                    "quelle": "CNINFO szse_stock.json", "abgerufen": heute, "human_review": "pending"})
+    for i in range(1, sh.nrows):
+        r = sh.row_values(i)
+        code = str(r[4]).strip().split(".")[0].zfill(6)
+        x = cn.get(code, {})
+        out.append({"ticker": cn_ticker(code), "code": code, "name": str(r[6]).strip() or None, "name_lokal": str(r[5]).strip() or x.get("zwjc"),
+                    "org_id": x.get("orgId"), "boerse": {"SS": "SSE", "SZ": "SZSE", "BJ": "BSE"}[cn_ticker(code)[-2:]], "isin": None,
+                    "index": "CSI 300", "index_stichtag": str(r[0])[:4] + "-" + str(r[0])[4:6] + "-" + str(r[0])[6:8],
+                    "quelle": "China Securities Index: 000300cons.xls; CNINFO szse_stock.json", "abgerufen": heute, "human_review": "pending"})
     return out
 
 
