@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-11-29)
+# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-11-30)
 
 Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell ausgelesen, ungeprüft (human_review: pending).
 
@@ -6,7 +6,7 @@ Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell au
 - davon geprüft: **2928**, offen: **0**
 - mit ESEF-Berichten: **1631**
 - im Hub (Börsenwert ab 1 Mrd. EUR): **437**; darunter: **1069**, ohne Aktienzahl: **123** (nicht angezeigt, Nachprüfung alle 90 Tage)
-- in diesem Lauf: 0 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
+- in diesem Lauf: 32 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
 
 ESEF gibt es erst ab Geschäftsjahr 2020 (teils 2021); ältere Jahre stehen nur in PDF-Berichten.
 
