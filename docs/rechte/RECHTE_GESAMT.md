@@ -82,3 +82,8 @@ Alle genannten Abläufe laufen täglich (Workflows asien-yahoo-kurse, bdc-/reit-
 2. **Vor dem Bezahlbereich:** Lizenz der Deutschen Börse für verzögerte Daten (oder deren Bestätigung, wie der Bezahlbereich auszugestalten ist).
 3. **Klären:** filings.xbrl.org (ESEF), CNINFO, SGX, SIX, ESMA/FCA FIRDS, Alpha Vantage, Google News, JPX, Deutsche-Börse-Instrumentenliste.
 4. Die Anfragetexte stehen in `docs/rechte/ANFRAGEN.md`.
+
+
+## Entscheidung des Betreibers (2026-11-30)
+
+Solange die Website kostenlos ist, werden alle Quellen weiter genutzt; zusätzlich werden Jahresberichte von **HKEXnews** (laut HKEX-Bedingungen ohne Erlaubnis untersagt) und **CNINFO** (Bedingungen ungeklärt) automatisiert ausgewertet – mit niedriger Abrufrate (HKEX: eine Datei je 6 s, CNINFO: je 2 s), ohne Speicherung der PDFs, mit Beleg je Wert. Die Anfragen in ANFRAGEN.md bleiben offen.
