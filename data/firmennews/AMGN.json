@@ -1,7 +1,15 @@
 {
  "hub": "AMGN",
  "name": "Amgen Inc.",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  }
+ ]
 }

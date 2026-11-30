@@ -1,12 +1,12 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Johnson-&-Johnson-Aktie: Lohnt sich der Einstieg nach der Rally?",
-   "quelle": "WiWo",
+   "quelle": "WirtschaftsWoche",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHpSbGZ0UmRNNWtOWG5IQ1FVMEpDTVlMaEYyeVIxUlhmVDY5eFExUGtiUG5QZTRvbVdxUy1MNDNLUk5ic2xxc1h3OVpzejF3MGlXMlBCMTI1SHAxVXotb3BKQ01pVUozNF8ySkxBYUcyZzlwNDZqSmw4OTFrNjNBdDZHOTlSb2xhT2I3XzVkeExuNVl0OHhxdnpGZ1Jwc0JlTC1pWC1fdGJmZVE4alZ3bQ?oc=5",
    "datum": "2026-11-28",
    "sprache": "de"
@@ -41,28 +41,6 @@
    "datum": "2026-11-19",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-acquire-Ollin-Biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology/default.aspx",
-   "datum": "2026-11-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson to Buy Ollin Biosciences for $2.2 Billion",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3VFMlB3aDIxS1Q1N0JpbEhDSWhHcmlXRklMdE52UzljRUF0OURHeFlpTmlnR3AxcHoyVFJ1MjJJbEdiS1FwN29WRXVXQjJTckdaQ1lvT3lfMGVZV3hLb3NlY1g3YkpPVnlXTUxDUjd5V3hTdFR3amFOZ3pPVXFoLVpNdmxFRUE3Q1RVN0NDVGRMVmZHMWJzVEY1Q1MyaXhU?oc=5",
-   "datum": "2026-11-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Johnson & Johnson buys eye disease biotech for up to $3.3bn",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWDRqWENmN2tjMWhudjdBR1NRdVVpOE5RWExub25YdTZya052VFRUWjF1UWk4cFQtcF9aakhVRVhnQVkyQjR4TUJvSEVnNk5DdERNXzFQUERZa1c1VlNiYkNHOHJ1elgxUzAxNEVvbjcya2hxYjZZeXM3REhya0JKWGtLWXg?oc=5",
-   "datum": "2026-11-16",
-   "sprache": "en"
   }
  ]
 }

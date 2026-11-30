@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -26,13 +26,6 @@
    "datum": "2026-11-19",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Deutsche Telekom’s Tech Fund Invests $110 Million in Mistral AI",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSW9wWnlNbENyd0dVQ1dBUUxZTEsycU1KcG1Eb0w4UDhkR21DUWEyTTdCbnJUdXNWcmExTExtLWdBbWZPb1hyb29kNzhlYXVHaEx0ZGlseGcwbGliTGF4V29fSXJTTUdVemRTZmJNY0xVazZOT2hpdEZoR1duRmJwcGtPbUw4Q19lZWlpSlg0M0NfOTZCcHVCbURCN3FreGNF?oc=5",
-   "datum": "2026-11-19",
-   "sprache": "en"
   },
   {
    "titel": "microagi trains AI robots at IAIC",

@@ -1,9 +1,16 @@
 {
  "hub": "BMW.DE",
  "name": "BMW",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "BMW iX3 50 Review: Performance, Range and Features",
+   "quelle": "BBC TopGear India",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDNDTGVBSER2VE9wS2EtLVJuUEktWWpyX2ZCdVBZY1RsVHJNQktDRzVZQy1OTHFucHU0cjJGRnZZR2NYSm9Bc01sbDlyY1V1Z0NvQ2RNQTRKeE1ONFZGM3VLenNtRHlHck1VLWhNeE1wMGZoVl9IcXFUSXdqeHF2RHFGTzhPd1BpeDk0dlNJWndMakVDUC1Jc1IyWDZ4ejdRWUNfMXFIUDB3LVpOa3RYWnpzMDBiYWJnejNsdmJubw?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
   {
    "titel": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
    "quelle": "Reuters",

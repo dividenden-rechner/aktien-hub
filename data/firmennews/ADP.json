@@ -1,7 +1,15 @@
 {
  "hub": "ADP",
  "name": "AUTOMATIC DATA PROCESSING, INC.",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Automatic Data Processing Inc. Company & People | ADAP",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNE0wR3k2UTIxS3A1MTZzZURXNVA5TENHX0FxS2xsUzdBTE03VGdUc1FtSDg0bVFVVm4wUlJPNkxqYXkzeFJEbG41WFdTMXg1SEp2NzY4WUJ5ZlIyM2tFTU9ycUZIakFVby1MLVY4TDJfQmlJUlNDci13QkZRRkNld1owcw?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  }
+ ]
 }

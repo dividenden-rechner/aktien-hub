@@ -1,9 +1,16 @@
 {
  "hub": "BLK",
  "name": "BlackRock, Inc.",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWxMclFtTm9lc3R4RDZsVGs5SXNVQ2VLaFhvZk40Y2tWYUl0VnR5ZDEwN3prcG5FTEJJQm1WZGdIa0wyLXdpSEhwNTdnN3AtZmtpMjhzTnBzbC1SdmZkZkd1Zm1ISnRfbXZhNF9KUXhESkpQeDdYY0ZUYlh0V091ZlRwa3lMdnQ3d3pNaDM4ZW5CbzZzckRMS1VPU1FEVjNVTnJzSTlTQ2l0R0YwYkIyTjRobnhnZw?oc=5",
+   "datum": "2026-11-29",
+   "sprache": "en"
+  },
   {
    "titel": "JPMorgan, BlackRock Bid for Slice of $543 Billion Singapore Fund",
    "quelle": "Bloomberg.com",

@@ -1,9 +1,16 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
   {
    "titel": "Bristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus",
    "quelle": "Unternehmen",
@@ -11,6 +18,13 @@
    "datum": "2026-11-25",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Bristol Myers reports mixed results for Sotyktu in lupus trials",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFGbmtHVDFkdl93QVB2QUpKcmRfcnRPTXlqMDRFUl9hYjhBYTl4dVp3M0dSZVB2OHd4VWNCdzlQN3hWX0pRd3dTTHZvYlhsMjIzbEhjSU1tWWk5dXdDR0Y2dE0zVTMtN2dmWHl1WlN5ZnZCVkZaUXlEaVdKM0tyLXRDeTMyMnR0eUsyVzU1cF9xTV9VdzA2RkNfNEhzQjE1aXdWTElEQjJGaWZkYjVISkZDUlpwYUViQmFFVDQ5MFNzV1BZZGRF?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
   },
   {
    "titel": "Führungswechsel",
