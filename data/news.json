@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-30T00:15:15.414337+00:00",
+ "updated": "2026-11-30T08:32:43.847342+00:00",
  "items": [
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Endava and AWS Expand Strategic Partnership to Accelerate AI-Enabled Transformation across Financial Services and Other Regulated Industries",
+   "link": "https://press.aboutamazon.com/aws/2026/11/Endava-and-AWS-Expand-Strategic-Partnership-to-Accelerate-AI-Enabled-Transformation-across-Financial-Services-and-Other-Regulated-Industries",
+   "date": "2026-11-30T08:00:00+00:00",
+   "text": "London, UK – 30 NOVEMBER 2026 – Endava (NYSE: DAVA), the technology-driven business transformation group, whose AI-native approach combines cutting edge technology with deep industry expertise, has announced today that it has signed a strategic collaboration agreement with Amazon Web Services (AWS) with the aim of accelerating the modernisation of mission-critical, real-time commerce systems in regulated industries, including through cloud and AI.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Chugai Files for Additional Indication of PiaSky for Atypical Hemolytic Uremic Syndrome (aHUS) in Japan",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261130153001_1304.html",
+   "date": "2026-11-30T06:30:01+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Personnel Changes",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261130153000_1305.html",
+   "date": "2026-11-30T06:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "How SAP Is Helping Accelerate India’s Growth",
+   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+   "date": "2026-11-30T05:15:00+00:00",
+   "text": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
@@ -1104,15 +1140,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Meet the Anzellans: Inside Imagineering R&D’s Newest Robotic Characters",
-   "link": "https://press.aboutamazon.com/2026/11/meet-the-anzellans-inside-imagineering-r-ds-newest-robotic-characters",
-   "date": "2026-11-18T18:09:40+00:00",
-   "text": "They’re small, they’re bold, and they’ve definitely got personality, built with AWS.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Begins One UI 9.5 Beta Program",
@@ -1191,15 +1218,6 @@
    "link": "https://news.sap.com/2026/11/bestseller-turned-fragmented-workforce-data-into-trusted-people-intelligence/",
    "date": "2026-11-18T12:15:00+00:00",
    "text": "Now, leaders across all brands and countries at the fashion group can work from the same numbers and focus on decisions.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "SAP Recognized as a Customers’ Choice in the 2026 Gartner Peer Insights™ Voice of the Customer for Talent Acquisition (Recruiting) Suites",
-   "link": "https://news.sap.com/2026/11/sap-recognized-gartner-peer-insights-talent-acquisition/",
-   "date": "2026-11-18T11:15:00+00:00",
-   "text": "The recognition captures the experiences of the teams using our solutions to hire, develop, and grow their workforce.",
    "quelle": "RSS"
   },
   {
@@ -4298,24 +4316,6 @@
    "link": "https://newsroom.bt.com/ai-from-bt-launched-to-help-uk-firms-adopt-ai-with-confidence-targeting-37-billion-lost-through-missed-calls/",
    "date": "2026-10-01T09:02:00+00:00",
    "text": "The move reflects BT's ambition to help businesses unlock the benefits of AI, while overcoming the complexity, uncertainty and security concerns that continue to hold many organisations back.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAND.ST",
-   "name": "Sandvik",
-   "title": "Invitation: Sandvik Capital Markets Day November 24-25, 2026",
-   "link": "https://www.home.sandvik/en/news-and-media/news/2026/10/invitation-sandvik-capital-markets-day-november-24-25-2026/",
-   "date": "2026-10-01T08:31:00+00:00",
-   "text": "On November 24-25, 2026, Sandvik will arrange its Capital Markets Day at Sandvik Mining’s site, in Tampere, Finland. The event will commence with lunch on November 24.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BBVA.MC",
-   "name": "BBVA",
-   "title": "BBVA shareholders to receive 37 cents per share on October 15, its highest interim dividend ever",
-   "link": "https://www.bbva.com/en/economy-and-finance/bbva-shareholders-to-receive-37-cents-per-share-on-october-15-its-highest-interim-dividend-ever/",
-   "date": "2026-10-01T07:35:09+00:00",
-   "text": "On October 15, BBVA will pay its shareholders 37 cents per share in cash as a gross interim dividend against 2026 earnings. This amount is nearly 16 percent higher than in 2025 and represents the highest interim dividend in BBVA’s history. In total, the bank will distribute approximately €2.0 billion to its shareholders¹.",
    "quelle": "RSS"
   }
  ],
