@@ -187,6 +187,28 @@ def firma_bauen(e, roh):
             "hinweis": "Kennzahlen aus Fünfjahresübersicht bzw. Konzernabschluss der Jahresberichte (HKEXnews); Geschäftsjahresende vereinfacht als 31.12."}
 
 
+def universum_firmen(markt, jahre_rest):
+    """Firmen ausserhalb des Kern-Universums: aus data/asien/universum_<m>.json mit gefundenen Berichtslinks
+    (data/asien/berichte_<m>.json). Gibt Eintraege im Format der Berichtsquellen zurueck; je Firma nur die Jahre jahre_rest."""
+    m = markt.lower()
+    uni = lade(os.path.join(ROOT, "data", "asien", f"universum_{m}.json"), []) or []
+    ber = lade(os.path.join(ROOT, "data", "asien", f"berichte_{m}.json"), {}) or {}
+    try:
+        de = set(json.load(open(os.path.join(ROOT, "data/kurse/xetra-letzter.json")))["k"])
+    except Exception:
+        de = set()
+    out = []
+    for u in uni:
+        b = (ber.get(u["ticker"]) or {}).get("jahre") or {}
+        if not b:
+            continue
+        out.append({"id": None, "ticker": u["ticker"], "market": {"cn": "China", "hk": "Hongkong"}[m],
+                    "requested_name": u.get("name") or u.get("name_lokal"), "official_name_local": u.get("name_lokal"),
+                    "identifiers": {"isin": u.get("isin")}, "documents_by_year": {j: v for j, v in b.items() if j in jahre_rest},
+                    "_rang": (u.get("isin") not in de, u["ticker"][-2:] == "BJ", u["ticker"][:3] in ("300", "688") or u.get("segment") == "GEM", u["ticker"])})
+    return [x for x in sorted(out, key=lambda x: x["_rang"])]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-minuten", type=float, default=160)
@@ -198,6 +220,8 @@ def main():
     quellen = lade(os.path.join(ROOT, "asia-equity-hub/reports/sources/annual_report_sources.json"))["entries"]
     ident = {e["id"]: e for e in lade(os.path.join(ROOT, "asia-equity-hub/reports/universe/identity_map.json"))["entries"]}
     firmen = [q for q in quellen if q["market"] == "Hongkong" and q.get("ticker")]
+    kern = {q["ticker"] for q in firmen}
+    firmen += [u for u in universum_firmen("HK", jahre) if u["ticker"] not in kern]
     fehler, n = [], 0
     if not a.nur_bauen:
         for q in firmen:
@@ -231,7 +255,7 @@ def main():
         roh = lade(os.path.join(ROH, f"{q['ticker']}.json"))
         if not roh:
             continue
-        fa = firma_bauen(ident.get(q["id"], q), roh)
+        fa = firma_bauen(ident.get(q["id"], q) if q.get("id") else q, roh)
         if not fa:
             continue
         schreibe(os.path.join(OUT, f"{q['ticker']}.json"), fa)

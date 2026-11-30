@@ -4,9 +4,10 @@ on:
     branches: [main, feature/china-hongkong]
     paths:
       - "tools/hongkong_hkex.py"
+      - "tools/cn_hk_universum.py"
       - ".github/workflows/asien-hongkong.yml"
   schedule:
-    - cron: "41 3 * * 3"   # wöchentlich; neue Jahresberichte erscheinen März/April
+    - cron: "41 3 * * *"   # täglich, bis alle Firmen einmal gelesen sind; danach nur neue Berichte
   workflow_dispatch:
 concurrency:
   group: asien-hongkong-${{ github.ref }}
@@ -22,9 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q pypdf pytest
+      - run: pip install -q pypdf pytest httpx openpyxl
+      - name: Universum und Berichtssuche (alle Firmen, inkrementell)
+        run: python3 tools/cn_hk_universum.py --markt HK --max-minuten 40
       - name: Jahresberichte lesen (Übersicht und Abschlüsse, 2016-2025)
-        run: python3 tools/hongkong_hkex.py --max-minuten 160
+        run: python3 tools/hongkong_hkex.py --max-minuten 115
       - name: Tests
         run: cd americas-equity-hub && python3 -m pytest -q tests/test_hongkong.py
       - name: Ergebnis committen
@@ -32,7 +35,7 @@ jobs:
         run: |
           git config user.name "asien-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/asien/roh_hk data/asien/firma
+          git add data/asien/roh_hk data/asien/firma data/asien/universum_hk.json data/asien/berichte_hk.json
           if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
           git commit -q -m "Hongkong: Kennzahlen aus HKEXnews-Jahresberichten"
           ok=0; for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ] || { echo "Push fehlgeschlagen"; exit 1; }
