@@ -41,7 +41,7 @@ def land_name(c):
 
 def fragen(f, name, profil, dividende_url):
     """Nur Fragen, die aus den vorhandenen Daten beantwortbar sind."""
-    out = [(f"Was macht {name}?", profil)]
+    out = [(f"Was macht {name}?", profil)] if profil else []
     if f.get("land"):
         out.append((f"Woher stammt {name}?",
                     f"{name} ist im Land {land_name(f['land'])} ansässig bzw. dort registriert." +
@@ -76,7 +76,8 @@ def seite(f, profil, dividende_url, head, kopf, fuss):
     url = f"aktien-hub/{slug}/"
     w = f.get("waehrung") or ""
     title = f"{name} Aktie: Geschäft, Kennzahlen und Fragen | Aktien-Hub"
-    desc = (profil.split(". ")[0].rstrip(".") + ". Kennzahlen und Fragen zur Aktie im Überblick.")[:300]
+    desc = ((profil.split(". ")[0].rstrip(".") + ". Kennzahlen und Fragen zur Aktie im Überblick.") if profil else
+            f"{name} Aktie: Kennzahlen, Dividende und Fragen zur Aktie aus {land_name(f.get('land') or '')} im Überblick.")[:300]
     kopfz = []
     if f.get("isin"):
         kopfz.append(f"ISIN {f['isin']}")
@@ -131,7 +132,7 @@ def seite(f, profil, dividende_url, head, kopf, fuss):
 <nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">{esc(name)}</span></nav>
 <div class="titlerow"><h1>{esc(name)} Aktie</h1></div>
 <p class="meta">{esc(" · ".join(kopfz))}</p>
-<p class="lead">{esc(profil)}</p>
+{f'<p class="lead">{esc(profil)}</p>' if profil else ""}
 {tabelle}
 {link_div}
 <h2>Fragen und Antworten</h2>
@@ -161,8 +162,8 @@ def main():
     gebaut = []
     for f in lean:
         p = prof.get(f["sym"], {}).get("text")
-        if not p or not f.get("slug"):
-            continue
+        if not f.get("slug") or (not p and not f.get("quelle")):
+            continue   # automatisch vorgemerkte Firmen (europa_seiten_anlegen.py) auch ohne Beschreibungstext
         ziel = os.path.join(ROOT, "aktien-hub", f["slug"])
         idx = os.path.join(ziel, "index.html")
         if os.path.exists(idx) and "schlanke-firmenseite" not in open(idx, encoding="utf-8").read(400):
@@ -174,6 +175,14 @@ def main():
         open(idx, "w", encoding="utf-8").write(html_)
         gebaut.append(url)
     print("Firmenseiten (schlank) gebaut:", len(gebaut))
+    if gebaut:   # neue Firmenseiten: jetzt auch deren Dividendenseiten bauen und den Link setzen
+        DA.main()
+        for f in lean:
+            p = prof.get(f["sym"], {}).get("text")
+            ziel = os.path.join(ROOT, "aktien-hub", f.get("slug") or "")
+            idx = os.path.join(ziel, "index.html")
+            if f"aktien-hub/{f.get('slug')}/" in gebaut and os.path.exists(os.path.join(ziel, "dividende", "index.html")):
+                open(idx, "w", encoding="utf-8").write(seite(f, p, "dividende/", head, kopf, fuss)[0])
     dividenden = [f"aktien-hub/{f['slug']}/dividende/" for f in lean
                   if os.path.exists(os.path.join(ROOT, "aktien-hub", f["slug"], "dividende", "index.html"))]
     DA.sitemap_aufraeumen(gebaut + dividenden)

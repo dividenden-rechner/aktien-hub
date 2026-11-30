@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "tools/esef_fundamentals.py"
+      - "tools/europa_seiten_anlegen.py"
       - ".github/workflows/esef-fundamentals.yml"
   schedule:
     - cron: "41 2 * * *"   # nachts; jede Firma wird höchstens einmal am Tag geprüft, Berichte nur einmal geladen
@@ -25,12 +26,16 @@ jobs:
       - run: python3 tools/esef_fundamentals.py
       - name: Kennzahlen mit den neuen Jahreszahlen neu rechnen
         run: python3 tools/kennzahlen.py || echo "Kennzahlen übersprungen"
+      - name: Firmen- und Dividendenseiten (neue europäische Firmen anlegen, alle neu bauen; montags oder manuell)
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date +%u)" != "1" ]; then echo "nur montags"; exit 0; fi
+          python3 tools/europa_seiten_anlegen.py && python3 tools/build_firma_lean.py | grep -v "übersprungen" || echo "Seitenbau übersprungen"
       - name: Ergebnis committen
         if: always()
         run: |
           git config user.name "esef-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/esef data/esef-abdeckung.md data/kennzahlen.json data/ir-pruefung.json
+          git add data/esef data/esef-abdeckung.md data/kennzahlen.json data/ir-pruefung.json data/firmen-lean.json data/firmen-slugs.json sitemap.xml aktien-hub
           if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
           git commit -m "ESEF-Jahreszahlen Europa aktualisiert"
           ok=0; for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ] || { echo "Push fehlgeschlagen"; git status --short | head -20; exit 1; }
