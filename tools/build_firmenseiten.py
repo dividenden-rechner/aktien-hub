@@ -295,8 +295,8 @@ def dividende_fuer(f):
             return ""   # IDX: Dividende nur geschätzt, kein Profil; ohne EZB-Kurs keine Umrechnung
         kopie = dict(eintrag)
         kopie["k"] = dict(k_e)
-        if "dividende_je_aktie" not in k_e:
-            kopie["k"]["dividende_je_aktie"] = k_e["dividende_je_aktie_ber"]
+        if "dividende_je_aktie_ber" in k_e:   # berechnete Jahre nur dort, wo kein getaggter Wert steht
+            kopie["k"]["dividende_je_aktie"] = [list(x) for x in sorted({**dict(k_e["dividende_je_aktie_ber"]), **dict(k_e.get("dividende_je_aktie") or [])}.items())]
         reg = [t for t in termine.get(sym, []) if t.get("art") == "regulaer" and t.get("waehrung", "USD") == wae]
         n = len(reg)
         rhythmus = 12 if n >= 10 else 4 if n >= 3 else 2 if n == 2 else 1 if n == 1 else 4

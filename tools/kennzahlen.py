@@ -305,6 +305,8 @@ def main():
         kurs = k_eur * (rate[w] if w != "EUR" else 1.0)   # Kurs in Berichtswaehrung
         gj = f["gj"]
         dps_r = f["k"].get("dividende_je_aktie") or f["k"].get("dividende_je_aktie_ber") or []
+        if f.get("quelle") == "ESEF":   # Europa: Luecken der getaggten Reihe aus der gezahlten Summe (getaggt geht vor)
+            dps_r = [list(x) for x in sorted({**dict(f["k"].get("dividende_je_aktie_ber") or []), **dict(f["k"].get("dividende_je_aktie") or [])}.items())]
         dps = wert_am(f, "dividende_je_aktie", gj) or wert_am(f, "dividende_je_aktie_ber", gj)
         dw = f.get("dps_w")   # Dividende in anderer Waehrung als der Bericht (ESEF, z. B. AB InBev): in Berichtswaehrung umrechnen
         if dw and dw != w and dps:

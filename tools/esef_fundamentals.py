@@ -355,6 +355,70 @@ def isin_per_name(name, rname, land, kurse):
     return best if bw >= 0.8 else None
 
 
+def aktien_ergaenzt(av, enden):
+    """Fehlende Aktienzahl eines Jahres aus dem direkt benachbarten Geschaeftsjahr, wenn die bekannten Jahre um
+    hoechstens 10 % schwanken (Aktienzahlen aendern sich langsam). Wird nur fuer die berechnete Dividende genutzt."""
+    if not av:
+        return av
+    w = list(av.values())
+    if max(w) > min(w) * 1.1:
+        return av
+    e_sort = sorted(enden)
+    out = dict(av)
+    for i, e in enumerate(e_sort):
+        if e in out:
+            continue
+        for j in (i - 1, i + 1):
+            if 0 <= j < len(e_sort) and e_sort[j] in av:
+                out[e] = av[e_sort[j]]
+                break
+    return out
+
+
+def plausibel_ber(ber, dps):
+    """Berechnete Dividenden verwerfen, die nicht zur Groessenordnung passen (Aktienzahl in Millionen, Sachdividende,
+    Sonderausschuettung): Vergleich mit dem Median der getaggten Werte, sonst mit dem Median der berechneten.
+    Erlaubt ist das 0,2- bis 5-Fache."""
+    if not ber:
+        return ber
+    ref = sorted(dps.values()) if dps else sorted(ber.values())
+    m = ref[len(ref) // 2]
+    if not m or m <= 0:
+        return {}
+    return {e: v for e, v in ber.items() if 0.2 * m <= v <= 5 * m}
+
+
+def luecken_aus_gezahlt(dps, dg, av, enden):
+    """Fehlende Jahre der getaggten Dividende je Aktie aus der gezahlten Dividendensumme (Kapitalflussrechnung) / Aktienzahl.
+    Die Summe im Jahr X gehoert je nach Firma zum Geschaeftsjahr X (Vorab-/Zwischendividenden) oder X-1 (Zahlung nach
+    der Hauptversammlung). Welche Zuordnung gilt, wird an den Jahren geprueft, in denen beides vorliegt: mindestens zwei
+    Jahre und zwei Drittel davon muessen auf 7 % passen, sonst wird nichts ergaenzt."""
+    def partner(e, off):
+        if not off:
+            return e
+        spaeter = [x for x in enden if x > e]
+        return spaeter[0] if spaeter else None
+    def je_aktie(e, p):
+        a = av.get(p) or av.get(e)
+        return dg[p] / a if p in dg and a and dg[p] > 0 else None
+    best = None
+    for off in (1, 0):
+        q = [je_aktie(e, partner(e, off)) / dps[e] for e in dps if dps[e] and je_aktie(e, partner(e, off))]
+        treffer = sum(0.93 < x < 1.07 for x in q)
+        if treffer >= 2 and treffer * 3 >= len(q) * 2 and (best is None or treffer > best[1]):
+            best = (off, treffer)
+    if not best:
+        return {}
+    out = {}
+    for e in enden:
+        if e in dps:
+            continue
+        v = je_aktie(e, partner(e, best[0]))
+        if v:
+            out[e] = round(v, 4)
+    return out
+
+
 def firma_bauen(name, rname, lei, isin, land, sektor, bs):
     """Alle Berichte eines Rechtstraegers (aelteste zuerst) -> Firmeneintrag im fundamentals-Format, oder (None, Grund)."""
     bs = sorted(bs, key=lambda b: b["ende"])
@@ -406,7 +470,11 @@ def firma_bauen(name, rname, lei, isin, land, sektor, bs):
     if dps:
         fa["k"]["dividende_je_aktie"] = [[e, round(dps[e], 4)] for e in sorted(dps)[-JAHRE:]]
     dg = reihen.get("dividenden_gezahlt", {})
+    av = aktien_ergaenzt(av, enden)   # nur fuer die Dividendenrechnung: Aktienzahl aus dem Nachbarjahr
     ber = {} if dps_w else {e: round(dg[e] / av[e], 4) for e in dg if e in av and av[e] and dg[e] and e not in dps}
+    if dps and dg and (not dps_w or dps_w == f"iso4217:{w}"):
+        ber = luecken_aus_gezahlt(dps, dg, av, sorted(enden)) or ber
+    ber = plausibel_ber(ber, dps)
     if ber:
         fa["k"]["dividende_je_aktie_ber"] = [[e, ber[e]] for e in sorted(ber)[-JAHRE:]]
     eb = {e: round(gw[e] / av[e], 4) for e in gw if e in av and av[e] and e not in eps}
