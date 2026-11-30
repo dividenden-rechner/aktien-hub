@@ -21,7 +21,7 @@ logo_file: assets/logos/tap.png
 <!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
 <!-- PRÜFEN: Die Einschätzung, wer an einem Biercocktail verdient, ist eine eigene Überlegung und steht im Text als Vermutung. -->
 <!-- PRÜFEN: Carlsberg-Umsatzplus im Aktien-Hub stammt vermutlich aus der Übernahme von Britvic. Vor Veröffentlichung gegenprüfen, sonst Zusatz streichen. -->
-<!-- PRÜFEN: Aktien-Hub-Werte Stand Schlusskurse 27.11.2026, letztes Geschäftsjahr. Molson Coors fehlt im Aktien-Hub, deshalb nicht in der Tabelle. -->
+<!-- PRÜFEN: Aktien-Hub-Werte Stand Schlusskurse 27.11.2026; Ausschüttung auf den Free Cashflow (Jahreszahlen 2025, bei Brown-Forman Summe der letzten vier Quartale). Molson Coors fehlt im Aktien-Hub, deshalb nicht in der Tabelle. -->
 <!-- AUFMACHER: Foto per Unsplash-Anfrage (tools/asset.request), Divi wählt aus. -->
 
 !!! kurz "Kurz gesagt"
@@ -30,13 +30,13 @@ logo_file: assets/logos/tap.png
     **Die Hoffnung:** Von der Generation Z bevorzugen 31 % Biercocktails, bei allen Biertrinkern sind es 9 %.
     **Der Haken:** Am Biercocktail verdienen Bar, Spirituosenmarke und Brauer. Vermutlich bleibt bei der Brauerei am wenigsten hängen.
 
-Liz Kennedy trinkt kein Bier. Trotzdem hat die 28-jährige Chiropraktikerin in den vergangenen fünf Jahren nach eigener Schätzung rund 300 Gläser davon geleert: Summer Beer heißt der Cocktail, gemischt aus Blue Moon, Zitronenwodka und einem Schuss Limonade. Für Puristen ist das Getränk ein Frevel. Für die amerikanische Bierbranche, die seit Jahren Kunden verliert, könnte es ein Hinweis darauf sein, wo neue herkommen. Das Wall Street Journal hat die Geschichte am Montag erzählt, und sie lohnt einen genaueren Blick, weil sie zeigt, wie ein Geschäft versucht, sich in einem schrumpfenden Markt neu zu erfinden.
+Die amerikanische Bierbranche sucht neue Käufer und findet manche dort, wo Puristen die Hände über dem Kopf zusammenschlagen: im Cocktailglas. Bars und Restaurants mischen Bier mit Wodka, Whiskey, Aperol oder Limonade und verkaufen davon offenbar erstaunlich viel. Das Wall Street Journal hat den Trend am Montag beschrieben. Er trifft auf einen Markt, der seit Jahren schrumpft, und die Frage lautet, ob Mischgetränke den Brauern helfen oder nur den Bars.
 
 ## Ein Cocktail als Verkaufsschlager
 
 ### Dallas, 4.000 Gläser pro Woche
 
-Den Summer Beer gibt es unter anderem im Katy Trail Ice House in Dallas. Die Idee kam vom Barmanager, der beobachtet hatte, dass auffallend viele Frauen Blue Moon bestellten. Mitinhaber Buddy Cramer hielt davon zunächst wenig und rechnete nicht damit, dass jemand den Mix trinken würde. Heute ist er mit 9 Volumenprozent das meistverkaufte Getränk des Hauses, etwa 4.000 Gläser gehen pro Woche über den Tresen.
+Das bekannteste Beispiel ist der Summer Beer, gemischt aus Blue Moon, Zitronenwodka und einem Schuss Limonade. Im Katy Trail Ice House in Dallas ist er mit 9 Volumenprozent das meistverkaufte Getränk des Hauses, etwa 4.000 Gläser gehen pro Woche über den Tresen.
 
 ### Vom Spaghett zum Wodka-Bier
 
@@ -70,15 +70,15 @@ Dafür sprechen die Zahlen aus Dallas, dagegen der Gesamtmarkt. 4.000 Gläser pr
 
 Wer in die Branche investiert, kann das auf mehreren Wegen tun. Die Zahlen aus dem Aktien-Hub zeigen, wie unterschiedlich die großen Brauer und ihre Partner dastehen.
 
-| Aktie (Aktien-Hub) | Kurs 27.11.2026 | Dividendenrendite | KGV | Ausschüttungsquote | Umsatz zum Vorjahr |
+| Aktie (Aktien-Hub) | Kurs 27.11.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
-| Anheuser-Busch InBev | 71,96 € | 1,6 % | 23,3 | 37 % | −0,7 % |
-| Heineken | 84,98 € | 2,2 % | 25,1 | 56 % | −4,7 % |
-| Carlsberg | 141,50 € | 2,7 % | 23,6 | 65 % | +18,8 % |
-| Brown-Forman (Jack Daniel's) | 26,84 € | 3,1 % | 19,0 | 59 % | +0,5 % |
-| PepsiCo (Mountain Dew) | 131,60 € | 4,1 % | 18,1 | 74 % | +2,3 % |
+| Anheuser-Busch InBev | 71,96 € | 1,6 % | 23,3 | 40 % | −0,7 % |
+| Heineken | 84,98 € | 2,2 % | 25,1 | 44 % | −4,7 % |
+| Carlsberg | 141,50 € | 2,7 % | 23,6 | 41 % | +18,8 % |
+| Brown-Forman (Jack Daniel's) | 26,84 € | 3,1 % | 19,0 | 46 % | +0,5 % |
+| PepsiCo (Mountain Dew) | 131,60 € | 4,1 % | 18,1 | 100 % | +2,3 % |
 
-*Letztes Geschäftsjahr, Kurse in Euro. Das Umsatzplus von Carlsberg stammt vermutlich vor allem aus einem Zukauf.*
+*Kurse in Euro. Das Umsatzplus von Carlsberg stammt vermutlich vor allem aus einem Zukauf.*
 
 ## So lässt sich das einordnen
 
@@ -93,4 +93,5 @@ Für Anleger heißt das: Die nächsten Quartalszahlen zeigen, ob sich der Absatz
 - [Food Dive, Gallup poll: US alcohol drinking rate remains all-time low, 2026](https://www.fooddive.com/news/gallup-poll-us-alcohol-drinking-rate-remains-all-time-low/828821/)
 - [Vinetur, Molson Coors reports 4.9% drop in beer brand volume in third quarter, 05.11.2026](https://www.vinetur.com/en/20261105110439/molson-coors-reports-49-drop-in-beer-brand-volume-in-third-quarter.html)
 - [StockStory, Molson Coors Q3 2026 Deep Dive, 2026](https://stockstory.org/us/stocks/nyse/tap/news/earnings-call/tap-q3-2026-deep-dive-management-lowers-guidance-as-cost-inflation-and-category-softness-persist)
+- Aktien-Hub, Kennzahlen Stand 27.11.2026: Dividende im Verhältnis zum Freien Cashflow, jeweils Jahreszahlen 2025 (Anheuser-Busch InBev, Heineken, Carlsberg, PepsiCo). Brown-Forman: Summe der letzten vier Quartale. KGV und Umsatzwachstum bei allen auf Basis des letzten Geschäftsjahres.
 - [Southern Glazer's, Raise the Bar Report H2 2026](https://newsroom.southernglazers.com/media-resources/Commercial-Insights-and-Trends/default.aspx)
