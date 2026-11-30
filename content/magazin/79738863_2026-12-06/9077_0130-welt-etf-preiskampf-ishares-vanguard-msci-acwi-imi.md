@@ -9,13 +9,6 @@ logo_name: "BlackRock"
 vorschau: ja
 freigabe: 2026-12-06 01:30
 image_lizenz: "Unsplash"
-logo_symbol: BLK
-logo_domain: blackrock.com
-image: assets/magazin/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi-foto.jpg
-image_alt: "Foto zu BlackRock: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
 logo_file: assets/logos/blk.png
 ---
 <!-- PRÜFEN: Aufmacher fehlt (Foto-Anfrage in tools/asset.request, Divi wählt auf Unsplash), danach image, image_alt, image_credit, image_source ergänzen. -->
