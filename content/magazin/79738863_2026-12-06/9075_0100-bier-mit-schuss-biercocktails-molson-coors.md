@@ -8,6 +8,13 @@ quelle_name: "Wall Street Journal (30. November 2026), Quartalsberichte von Mols
 logo_name: "Molson Coors"
 vorschau: ja
 freigabe: 2026-12-06 01:00
+logo_symbol: TAP
+logo_domain: molsoncoors.com
+image: assets/magazin/bier-mit-schuss-biercocktails-molson-coors-foto.jpg
+image_alt: "Foto zu Molson Coors: Bartender pouring beers from taps in Benchmark Brewing Company in Grantville, San Diego, California."
+image_credit: "Foto: Nehrams2020 / Wikimedia Commons, CC BY-SA 3.0"
+image_source: https://commons.wikimedia.org/wiki/File:BartenderBenchmarkBrewingMay2014.JPG
+image_artist_url: 
 logo_file: assets/logos/tap.png
 image: assets/magazin/bier-mit-schuss-biercocktails-molson-coors-foto.jpg
 image_alt: "Corona-Flasche und zwei Bier-Cocktails mit Eis und Limette an einer Bar"

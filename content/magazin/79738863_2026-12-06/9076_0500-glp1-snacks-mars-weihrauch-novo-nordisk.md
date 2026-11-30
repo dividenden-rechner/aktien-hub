@@ -7,6 +7,11 @@ category: Analyse
 quelle_name: "The Economist (27. November 2026), Cornell-Studie, BCG, KFF, Unternehmensberichte"
 kein_logo: ja
 vorschau: ja
+image: https://images.unsplash.com/photo-1759167632930-298bca6b4268?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2FuZHklMjBhaXNsZSUyMHN1cGVybWFya2V0fGVufDF8MHx8fDE3OTYwMzg0MjZ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Der: Shelves stocked with colorful candy and snacks"
+image_credit: "Foto: 𝕡𝕒𝕨𝕤 𝕒𝕟𝕕 𝕡𝕣𝕚𝕟𝕥𝕤 auf Unsplash"
+image_source: https://unsplash.com/photos/shelves-stocked-with-colorful-candy-and-snacks-6vmVcLvyeO0?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@paws_and_prints?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- STEHSATZ: bleibt Vorschau, keine Freigabe eingetragen. Zum Veröffentlichen die Zeile vorschau: ja löschen und das Datum anpassen. -->
 <!-- PRÜFEN: Grundlage ist der Artikel von Avantika Chilkoti im Economist (27.11.2026). Mars-Details, Studienzahlen (Cornell 5,3 %, Salzgebäck 10 %), Lindt (+16,6 % gegen +6,5 %), Weihrauch-Schätzung 20 bis 25 % und der Beobachterposten stehen dort. Text in eigener Gliederung und eigenen Worten. -->
