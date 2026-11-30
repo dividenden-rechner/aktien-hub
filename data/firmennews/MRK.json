@@ -1,9 +1,16 @@
 {
  "hub": "MRK",
  "name": "Merck & Co., Inc.",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Summit Soars After Cancer Drug Beats Keytruda in Phase 3 Study",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUdaZHF5aDAxVHk4VjJQdGFjdS1tSEZHellTZnJfbEpnSGJVcWZyZ3N1WVJtd0xBd1VGNEpWRk1nNU5JM3lNUFA2clV3UXoxX1VtT01jdFlpXzVwV2Q3cVdIUFNvQ0J3bjRmUnNPS1QzTFZMeTZzN3U1NEFQTXV4RkpSbVRxU3RRSHlxREh5WVBoZXVVajFZUkFGaFlTY29EbXRZR1dIZHptc2xVenRqVE1xaw?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
   {
    "titel": "Major deals involving US drugmakers and biotechs over the past decade",
    "quelle": "Reuters",
@@ -18,13 +25,6 @@
    "datum": "2026-11-18",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Merck stops trials of blood cancer drug after review of risks",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFlGSl82UHl6NG5yQi1WRzFuQlhLMDNHTFEyYkpNcVUyQUJ2a1NUQkRpaDRqUGRBSVBMNk11VkkzYUdnR2ZJaGFUY2NoZmtOUHUxc1I4cU4ydW9XME1hMW96NHk3ckVtYlNPVnhiamRnVGhLZEJ4MGFYS2tXa2liWnBZd0NtUUc3YzVjdjczR2FEbmJLVUI3QlJkSWhKajlSU3VLWWhES2hQZDhLYThUZHdLVVAwM2JacWRuWk1JcHVSWkE1c0QxOUln?oc=5",
-   "datum": "2026-11-18",
-   "sprache": "en"
   }
  ]
 }

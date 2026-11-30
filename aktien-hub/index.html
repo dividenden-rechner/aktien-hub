@@ -34,7 +34,7 @@
   <div id="wlsec">
   <div class="wlhead"><h2>Watchlist</h2></div>
   <div class="tiles" id="tiles"></div>
-  <p class="wlfoot"><button class="sbtn" id="wlreset">Standardliste wiederherstellen</button><button class="sbtn" id="xmk">Indizes, Krypto &amp; Forex</button><a class="sbtn" href="vergleich/" style="display:inline-block">Aktien vergleichen</a><a class="sbtn" href="wechselkurse/" style="display:inline-block">Wechselkurse</a></p>
+  <p class="wlfoot"><button class="sbtn" id="wlreset">Standardliste wiederherstellen</button><button class="sbtn" id="xmk">Indizes, Krypto &amp; Forex</button><a class="sbtn" href="vergleich/" style="display:inline-block">Aktien vergleichen</a><a class="sbtn" href="maerkte/" style="display:inline-block">Märkte am Morgen</a><a class="sbtn" href="wechselkurse/" style="display:inline-block">Wechselkurse</a></p>
   </div>
   <div id="scrsec" hidden>
     <p class="scrnote" id="scrnote"></p>
@@ -108,7 +108,7 @@ async function search(t){
   /* Kennzahlen-Liste (alle Hub-Firmen): Treffer über Kürzel oder Namen */
   if(KZS.status==="fulfilled"&&KZS.value&&KZS.value.werte&&qq){Object.entries(KZS.value.werte).filter(([k,v])=>k.toUpperCase().startsWith(qq)||String(v.name||"").toUpperCase().includes(qq)).sort((x,y)=>(y[0].toUpperCase()===qq)-(x[0].toUpperCase()===qq)||x[0].length-y[0].length).slice(0,8).forEach(([k,v])=>{if(!seen.has(k)){seen.add(k);list.push({symbol:k,name:v.name||k,exchange:v.boerse||""})}})}
   /* Firmen aus den Dateien je Firma (Europa-Universum, Japan/Korea, Kanada), auch ohne Kurs in der Kennzahlen-Liste */
-  if(FI.status==="fulfilled"&&FI.value&&qq){Object.entries(FI.value).filter(([k,v])=>k.startsWith(qq)||String(v[0]).toUpperCase().includes(qq)||v[1]===qq).sort((x,y)=>(y[0]===qq)-(x[0]===qq)||x[0].length-y[0].length).slice(0,8).forEach(([k,v])=>{if(!seen.has(k)){seen.add(k);list.push({symbol:k,name:v[0],exchange:({JP:"Jahresbericht (EDINET)",KR:"Jahresbericht (DART)",CA:"Jahresbericht (SEC)",MX:"Jahresbericht (SEC)",BR:"Jahresabschluss (CVM)"})[v[2]]||"ESEF-Bericht"})}})}
+  if(FI.status==="fulfilled"&&FI.value&&qq){Object.entries(FI.value).filter(([k,v])=>k.startsWith(qq)||String(v[0]).toUpperCase().includes(qq)||v[1]===qq).sort((x,y)=>(y[0]===qq)-(x[0]===qq)||x[0].length-y[0].length).slice(0,8).forEach(([k,v])=>{if(!seen.has(k)){seen.add(k);list.push({symbol:k,name:v[0],exchange:({JP:"Jahresbericht (EDINET)",KR:"Jahresbericht (DART)",CA:"Jahresbericht (SEC)",MX:"Jahresbericht (SEC)",BR:"Jahresabschluss (CVM)",CN:"Jahresbericht (Festland-China)",HK:"Jahresbericht (Hongkong)"})[v[2]]||"ESEF-Bericht"})}})}
   [a,b].forEach(r=>{if(r.status==="fulfilled"&&Array.isArray(r.value))r.value.forEach(x=>{if(!seen.has(x.symbol)){seen.add(x.symbol);list.push(x)}})});
   const sug=$("sug");
   sug.innerHTML=list.length?list.slice(0,10).map(x=>`<div class="sr"><button class="it" data-s="${esc(x.symbol)}">${img(x.symbol)}<span>${esc(x.name)}</span><small>${esc(x.symbol)} · ${esc(x.exchange||"")}</small></button><button class="wlp" data-wl="${esc(x.symbol)}" data-n="${esc(x.name)}" aria-label="Watchlist umschalten"></button></div>`).join(""):`<div class="it">Keine Treffer</div>`;

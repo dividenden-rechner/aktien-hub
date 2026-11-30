@@ -1,9 +1,31 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "How SAP Is Helping Accelerate India’s Growth",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+   "datum": "2026-11-30",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpOZVhmWUhvUzNMbERQa3lhdUNPUWw2WjY5ZkNVV3h5SW1ZdTZtR0lEVnpjY3pLcHJkUFlCcnM0NGVwVlpzQmwtdzgwSE5QeXYwRUowRkFSQU90b1RtQjJCMi1wT1U2aXBQcXVPX0ZwUndJUDRGaFZqb2ZxQkpfNVNPcTIxUFNBaE5wdFRsMzA3c3A3T3JWZTRmUVdrTkNPR2pMV2tDNzFMUQ?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "de"
+  },
+  {
+   "titel": "Hackerangriff auf SAP: Was der Vorfall auf GitHub für Kunden bedeutet",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnRTWEYwYld0NXhFY29YejlQckp4b3pFRFhlcXRGWTljNXlaLTZLVHg2OTg3MFhXd3ZwWnhINlptWGtYMHRIYXhSVDV0M3E5VzJ5bTBFRHRPQkVkczlPVmJQWHMzLTZCbU4xMHdMa0lzc3VQM0JINGJvcV81WEdmZllJSkJKbmRaR2kzb1dyVzhJZzFXOENkTTRaVGpaWncwcmp1UnpyRk9aNHVRTk00dFViOEF5a0h5NFpr?oc=5",
+   "datum": "2026-11-28",
+   "sprache": "de"
+  },
   {
    "titel": "SAP streicht 10.000 Stellen: Macht KI selbst Spezialisten überflüssig?",
    "quelle": "FAZ",
@@ -35,32 +57,10 @@
    "typ": "pm"
   },
   {
-   "titel": "10.000 Jobs in Gefahr: SAP plant Stellenabbau – und meldet Hackerangriff",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXVsZjFjZjBoeHpOMEFuUHEySk9td2pKdnJvcWg5dk5SOWp3QlZQNGVLMXJ1WGNnUmhRRlgxWnZ2MkxoRzFIOUlwcmt4X1dRZXJVUFMwNnFpUzd3TWo0RFNtNV9RQmx5WF8xQ05yemJRcVdfaWdrSXRNUC1NbXZodmt1cUljUGxPWjVxZTg4aTVSMUJ4UVRVb3dSOFdHY3ZqNFV4MUd0R01wR0FBUm9KZ01ZTnFMX3dEbjB2Z3pOX2lneFFBMHdwcFJnMVc1TVJTb1BQaExnQQ?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP-Stellenabbau wegen KI: Was Insider über Listen und Zeitplan sagen",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnAzUnVKdmFhUE5FbVNNN1pLN3VrRGVaaHZHSWxhbkg0X0JwYXI2MmdVdExGUnZyZHBHbGNBQ3ZOM05jS3FZUm5ialJ3a2dkN1U5OUhuRjc4UXZRTHRqRUptR2I3UGZYVXpINURfSFlwZ21iY1NucFpMY1hma0xyX0VsUnpiUVA3a25xdEpUalljbG83R0U4MDI2OUpzOVVZZS1tbUR3Wlg0aUg1Z1BHUkRLV1M5UWowTm93?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  },
-  {
    "titel": "SAP and planqc Bring Quantum Computing into Business Processes",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
    "datum": "2026-11-26",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AI Is Changing the First Job: Why Youth Employment Belongs on Every Business Agenda",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
-   "datum": "2026-11-25",
    "sprache": "en",
    "typ": "pm"
   }

@@ -1,9 +1,30 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Uniper-Verkauf: Darum hat die Bundesregierung RWE und EP Group aussortiert",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRkFoZzJYYzUyR29hNkZ5VTFOaHJvUnV0bEF5R3ZTcFVmTHlqbEptQkpEZDBxako5WHRNNTRDLUpTNi1aYV90QzNxRzFkRFFNYUZXVi0wTWs3b3JwZ1R0QUc3NU5EdE9aOGtiVmw0LXM4SW9xVW5uWXE5Vnp4V0RneVluZG9WRWVBNnA4M2hVaC1mY1oxbFgwZHZrRDJfd3F3SE5YcFZIcTQ3LVNMbDV0YV9LRzhVS2d4N1NqdnRzV1RCNUNlVlFv?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "de"
+  },
+  {
+   "titel": "COP31 gescheitert: RWE hält an Erneuerbaren fest, setzt in den USA auf Gas",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm02Z0ZCajhmeFNUam9UQnNua096bnhxdEx0LS1mQU5ITFphMzdHZUUxMzJoVzRWUkh2ZzREMjF3OHllOTJvM1V5VzM2OHRrUzI1TjFCaF9zSHFQZkxfRzRDRl91S2dvMUlIeF9iWEZGVXZObUtuZWtuVGRTWkZ4c29CRmJqNjlQSmR5Q3JoaENvcUc1WFhrUnpXQl93eHVXWTNJbzM4b0F6U0Q5WU84THFacmUyYnRWTHQwNVNlclBnTDd4dVEtbFk4YW9qOXNYYTItOVF1QXMtckU?oc=5",
+   "datum": "2026-11-29",
+   "sprache": "de"
+  },
+  {
+   "titel": "„Ein Energiesystem sollte nicht auf Kante genäht sein“",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVJcDYwZGJIbTJHamFmbTRoaUYzZ0YzVUhIYzVKWVNIMURrX3Q4aWJTRDZIbEhkLV8zX21xbThWcnpEQm5VUlNaT2tCSW5CYmZCZVV3bWFxdFR4WWVEV1RqMnM4ZWtEc0ZHSlBKQnVYZk1GVVFURk1YX0ktY1VEMXBFbjdacDYyUy10SHhuRWJ0NWY3OTk4cDJtdGIyUW8?oc=5",
+   "datum": "2026-11-29",
+   "sprache": "de"
+  },
   {
    "titel": "RWE-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

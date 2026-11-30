@@ -1,9 +1,16 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
   {
    "titel": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more]",
    "quelle": "Unternehmen",
@@ -36,13 +43,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Marlowe Raises $277 Million to Bolster Alternatives to Nvidia Chips",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWElrT0d0TWI3UG1KQjQ2WERLM3pkeG5GbzdvcTktVGNkRkNLSmFZX2JnYkJ2RnZKSE5pak5saXJNR18yTVhqUGlMeGhfX1l2b0VqNGpGd0Z5d3hCNEFaUkJEOW5vaEFlNV9JdXNyVVRMRkZEM1laUmpfTWxqVUVjSlN5UkRQdHlGMVVPTHdpeTJnbUtRdzBGVDcxUUQta0pBbmliVjQ4aVRrT1RCaV9kOE9ncjBXaXlk?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
-  },
-  {
    "titel": "4 cybersecurity steps every organization should take in the age of AI",
    "quelle": "Unternehmen",
    "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier/",
@@ -59,7 +59,7 @@
   },
   {
    "titel": "Microsoft Says Copilot Is Beating Anthropic, OpenAI on Price",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXV4cTU5RmZrd3lGNGRVS2RXYUZFU1prYmhYQzhrSnNWdkRHWmF6N2RjT3RkTkVTb0ZpQWhnZ3hXc3c4S1RzUXdsWGRJMFlVQkloZmlhSWhQcjkwNVFfWGxqR3NtbHNmLWdzRTBMb1dCdFVhUlV2SnhYSUYwZTlZZ2dMRjJadm1McGtYS29PcHhNdG9XSGlOVDFHY1FacGRDOWFuamRFdnEyLTVaWl9F?oc=5",
    "datum": "2026-11-18",
    "sprache": "en"

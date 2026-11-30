@@ -15,7 +15,7 @@ from app import rights  # noqa: E402
 
 ROOT = os.path.dirname(BASIS)
 OUT = os.path.join(ROOT, "data", "americas", "firma")
-ORDNER = {"CA": "canada", "MX": "mexico"}
+ORDNER = {"CA": "canada", "MX": "mexico", "CN": "china", "HK": "hongkong"}
 
 
 def lade(p, leer=None):
@@ -41,7 +41,7 @@ def firma_datensatz(f, issuer, security, land):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--land", default="CA,MX")
+    ap.add_argument("--land", default="CA,MX,CN,HK")
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     index = lade(os.path.join(OUT, "_index.json"), {}) or {}
@@ -69,6 +69,14 @@ def main():
             index[t] = [d.get("n"), d.get("isin"), land, d.get("gj")]
             n += 1
         print(f"{land}: {n} Firmen mit SEC-Jahreszahlen exportiert, davon mit ISIN {sum(1 for v in index.values() if v[2] == land and v[1])}")
+    # SEC-Laender, die nicht mehr angefordert sind (z. B. China/Hongkong: kommen ueber HKEX mit deutschem Kurs), entfernen
+    angefordert = {x.strip() for x in a.land.split(",") if x.strip()}
+    for t, v in list(index.items()):
+        if v[2] in ORDNER and v[2] not in angefordert:
+            p = os.path.join(OUT, f"{t}.json")
+            if os.path.exists(p):
+                os.remove(p)
+            del index[t]
     # Altlast: Kanada-Dateien aus dem BlackRock-Proxy (Kuerzel *.TO) entfernen
     for fn in os.listdir(OUT):
         if fn.endswith(".TO.json"):

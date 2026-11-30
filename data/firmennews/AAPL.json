@@ -1,21 +1,28 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Chile's antitrust authority seeks $80 million Apple fine over iOS",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkFMQmZOY0xINFg4c2ZMVEFDaG9VT0NvVjlKNXJYTWpmRDFYaTlESE50aEd5Q2RaRkg0OEZjdGlMYkpPQTFGRXcxYkZUVnFZS0IwaWV3eS02Z2lBWk96b0tvUlh3aGFlYTRrNW1iSV9XQjdFMi1FaUZ4M2ctUXNuMWN3ZTN4NDhYb1kzMmJSaU1rZUxxbUI1Q1MtazhFU1RnV0FQRTR5U2ZNQWJLTjFuUmgwVlFfc00?oc=5",
-   "datum": "2026-11-27",
+   "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   },
   {
-   "titel": "Apple to Expand India Retail Network With New Store in Hyderabad",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFNZamxkbXFUeUlVZjFEZVBCS2pKdEF1MW53ZjQzaUpPSVVwcDVpel9QRGVWM0ZZTmM3ZDQ2RE9RRTVnc2UxYUhmajVBYkV6TmwwMks2OGhIcXBvTkZzOEVuaV9wanNIU1doM3h6Xy1CSDF4ZkZSb1FMNVBjc3Q2cjJsVGw3eVJ1X19ibVluNXlvVFlOQkFUaEo4OEU0WU1TOTNvRDNnbFdueG56VTBwTFFLZlNHUQ?oc=5",
-   "datum": "2026-11-26",
+   "titel": "Apple taps news publishers to power responses from Siri AI",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEdTQVV1VUFFZUtiU0h4YUVwaUFqMXZucHZDQmZUelNIZGg5MHg0Mm8xMUVZRmwwNDEyNFdwMEVjZUtkLXZaclYyOVM5RjVZZ045YkduOWJ4c2U0M1M0em5qNERIZ2pqM1d0MjUtRy05WnFOVDN5cG52OHdtSzRNel9FZE9Gd29tUjRPQ2N2NndUUkFPdGgzeVhhZk9ockxlMGE1VjlmTVBoVVhuNllKamVwQ3I4dw?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   },
   {
@@ -39,14 +46,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
    "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple launches research study to explore the use of AI for health",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-   "datum": "2026-11-16",
    "sprache": "en",
    "typ": "pm"
   }

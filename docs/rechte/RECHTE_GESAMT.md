@@ -16,6 +16,8 @@ Status: `erlaubt` · `eingeschränkt` (Bedingungen oder Gebühr) · `ungeklärt`
 | Kurse BDC/REIT, Asien (Tokio 42, Seoul 10) über Google Sheets | **Google Finance** (`GOOGLEFINANCE`) | **verboten** | verboten | sofort betroffen |
 | Kurse Asien | **Yahoo** | **verboten** (Automatik + kommerziell) | verboten | sofort betroffen |
 | Hub-Livedaten, Logos, News | **FMP** (Financial Modeling Prep) | **verboten** mit Standardlizenz | verboten | abhängig vom gebuchten FMP-Tarif |
+| Seite „Märkte am Morgen“ (Futures, Indizes, Rohstoffe) | **TradingView-Widgets** (eingebettet, Daten laden im Browser direkt von TradingView) | erlaubt laut Widget-Angebot, mit sichtbarem TradingView-Hinweis | kostenlose Widgets; Bedingungen bei Bezahlbereich prüfen | Hinweis „Kursdaten von TradingView“ nicht entfernen; keine Daten abgreifen oder speichern |
+| Wechselkurse (Seite und Umrechnung) | EZB-Euro-Referenzkurse | erlaubt mit Quellenangabe | erlaubt | ok |
 | Jahreszahlen USA/Kanada/Mexiko/20-F | SEC EDGAR | erlaubt | erlaubt | ok |
 | Jahreszahlen Brasilien | CVM Dados Abertos | erlaubt (ODbL) | erlaubt (ODbL) | Namensnennung, Share-Alike prüfen |
 | Jahreszahlen Japan | EDINET (FSA) | erlaubt (PDL1.0) | erlaubt (PDL1.0) | Quellenangabe + Bearbeitungshinweis |
@@ -82,3 +84,10 @@ Alle genannten Abläufe laufen täglich (Workflows asien-yahoo-kurse, bdc-/reit-
 2. **Vor dem Bezahlbereich:** Lizenz der Deutschen Börse für verzögerte Daten (oder deren Bestätigung, wie der Bezahlbereich auszugestalten ist).
 3. **Klären:** filings.xbrl.org (ESEF), CNINFO, SGX, SIX, ESMA/FCA FIRDS, Alpha Vantage, Google News, JPX, Deutsche-Börse-Instrumentenliste.
 4. Die Anfragetexte stehen in `docs/rechte/ANFRAGEN.md`.
+
+
+## Entscheidung des Betreibers (2026-11-30)
+
+Solange die Website kostenlos ist, werden alle Quellen weiter genutzt; zusätzlich werden Jahresberichte von **HKEXnews** (laut HKEX-Bedingungen ohne Erlaubnis untersagt) und **CNINFO** (Bedingungen ungeklärt) automatisiert ausgewertet – mit niedriger Abrufrate (HKEX: eine Datei je 6 s, CNINFO: je 2 s), ohne Speicherung der PDFs, mit Beleg je Wert. Die Anfragen in ANFRAGEN.md bleiben offen.
+
+China wird auf die Mitglieder des **CSI 300** beschränkt; die Mitgliederliste stammt von China Securities Index (oss-ch.csindex.com.cn, 000300cons.xls) – Nutzungsbedingungen ungeklärt (Indexanbieter lizenzieren Mitgliederlisten üblicherweise).

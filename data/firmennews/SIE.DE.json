@@ -1,43 +1,36 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Ein letzter Milliarden-Auftrag für Siemens Energy vor der Umbenennung",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXhuS2dPQmhfOU1vRWRINDgwUlItNTdNak9wTUtjWEdaNEhjX2lrYnNlSmhoRFFaUzNHa3Q3QTlOa2dBSEptVERVc3hvQ0RLcG5lc0lrS0N5c0N1cC1mWEVRLXZ2UlZOM1RJOVRiamFuSjdwenFSNDczZHRxOVR0S3RUakZTdTJpYlNPWGNBODllcWEyRDdMdl9EdkxaNWtCMmZrYlh1c2NxUVo1dS11ZjZqRE1IdXZKZ3VoX2FxYw?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "de"
+  },
+  {
+   "titel": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Siemens appoints Christine Herbst-Kubitz to lead operations in Canada – Company Announcement",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalpibTVCQXE3eXllaG1KRGFkR1VpQlVITE9mQzhwa2VodTE0UlNUQUJOV3lqaWZvbGpiei1WWWFCZVNLQm1hbk1wT05fcmJ6d1YzM3dkVGVqRzdRc1hHUHpsOHF2bnBzT3MwSC03d0dIT2Vjb2lrdWNGWlhEY0JRRko4N0dKWXdWRlB4NkoxNUJyb3Y1clE?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
   {
    "titel": "Siemens automation chief calls Silicon Valley’s AI jobs story “toxic and self-serving”",
    "quelle": "Fortune",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
    "datum": "2026-11-28",
    "sprache": "en"
-  },
-  {
-   "titel": "Treffen der Siemens-Betriebsräte in Berlin „Es ist eine Mär, dass alle Unternehmen in Deutschland leiden“",
-   "quelle": "Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdnExemR1UXFmajJhakgtYlhEMkJUYUdrUWJtZDQtbTVHZjJOZm01OVYyaHRBMlVMczhIdWtweWs2a25INlJfN21FY182QVhXdGV5aWswakxHd25XQldUNWNiOTlrYTBlLTdDS2lfYkllMnk1aVlReUtsZzVNQlZUaU9PRng5YWNNNDlBYmUxN0tKalpDWWdkUmxxb01MWWxGeFQwSWxoMDBMYVhuTkVyaFpuWGw0eGVIREZOT2xlN1J6RlJJZ25LR2R4UERvVUNJNEJXVnVoU2M1M25YYWpTOUNwZUlsUHRTb1pN?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "de"
-  },
-  {
-   "titel": "Siemens Healthineers-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzlVR2VJNW5tN1NkMUFRcnhzZVdVb1BqMGZ5cVZBMUtNQVRzbTVNYjJEaWg1WkVBVTNtN3ZSS3RaZkJWdFVvWDFMVzlWY3JwLXpKWFltUVJXSmFhYkFZcHJjZVRxVlJjemxhSkFWVHI3N29jdDNMQjhvSUR6NFBCakpXZmU1RlplUms1aGI1amllQnU3bjdxVVNydkZtdFRHWWNYR0o3ZndLOWM1VWlEQnhxd0ZsTnFYWUx2RXVZYWQ?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "de"
-  },
-  {
-   "titel": "Siemens Energy-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0xibTY0UjNIYjFFRUFxclRBdVNIako5c2NPWG5FMjMwZDZhWVJjUm9IbGdHRG5KWnRONnl6cmVka250OXlBQW9hNFY4LWNCdXZ5VDJreWNKWjVsWWtubS03UlEtSUdlUzlRd2JLOERZMzBaWFktR1JWSF9Vb2tPNTZKelJmc0JoSGdPNjUxZDNYVjBDdThoemVKTFJpMGJBOVpMMFRMZHpKcTdmMkdhY0FvLTYxdw?oc=5",
-   "datum": "2026-11-20",
-   "sprache": "de"
-  },
-  {
-   "titel": "Siemens Energy-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVhvejk3bE1QcGxWNE1vTGJvU0hvTW9KM1lOenAxT1NOVWZHVHRwZkc2cDJmUkpLVWpfRmthenBwTmRaVGVTT2ZZbUFFbHF3UkhrVkg1ZVBfeXZXMHdodl9EeFFkQUNtV05xRVV6cG9COUMzTzM1VTNrR2pzYmJhX0dtME9SbFptamx4TWIzOTUyWFAtNFE3TmUxNXdOaDMtc1l0enNLZElnb1JqS0dHOHJJenRJdzJa?oc=5",
-   "datum": "2026-11-18",
-   "sprache": "de"
   }
  ]
 }

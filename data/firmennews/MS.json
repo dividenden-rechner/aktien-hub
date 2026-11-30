@@ -1,63 +1,63 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Morgan Stanley Has An Edge With Anthropic’s New Millionaires",
+   "titel": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzExVDB3cnRaRWRTbTJSOU9kVDFfRFEtUUtmNk45RFNoTXlqZ09KTDZkak5TZFJiWTFNSHhzVm1WSnNUdUVtbEhIaEdmUGZkZFlTSnNKTkVUTFlnVC1zdkhPNkhWY0hkdkttN29BeklJQll0a000NFM5VThQbkliVmEwbEdOZFhiVWx3SmxZdkFYSmJKazdNWE5GcUg0elF0TjdnYTE5MDh4Nk9yZ1hHOGUwdzI?oc=5",
-   "datum": "2026-11-26",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   },
   {
-   "titel": "Fed rate hike is driving the 'story of the year': Morgan Stanley",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUU4zMVp2UlcxZ2lGSVpCa2Z1X1RrQnFWN3RCNU92YUYta1Vpd21qemhJdkZ1MG53NGNZVVVmMUt3TjZDcHY1MENWdExtZ0k5eUt4WmNzOGtXUWdEd29lcjFXS1EwbU02VDc1Y0xpZU91X0t1SFVTRk5TQVJSRWU4Um1PdDM5Qjc3QnQtTHBybXo0NTU0aHpOeV82UmpPUU5iLXVLZTB3aUd0TVA4V0VwdHFyTWZySVBWaEE?oc=5",
-   "datum": "2026-11-25",
+   "titel": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFZzNWN4cXNQRm92LUFNdnR1M1BiQWFlS1dYdnVwVXZ5VTJBazhQT040MlhzdFJoZ0JMT2Vfc0pYMHJmVTBUYS1FVTBUTnk4cm1nUkRBUW40WUR4ZzhVR1hGdzlweDZwWHJRX0YzTmRPVVRjQTFGLXRFZ2xLbWVTZ092SEhBMVlmbmNOdG1NOXM?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGpadFBVVlprNVBUZk9TdXYtS2czNmNQY2xJTlpaWjB5SUZmUWVhNHUtU3JJbjJsOGh6T1l4aFNIZldzTG9kOXFMNkNjb1pRdmdlSTU0ZGdheFFJNlBway1qQmItUnptYTdpNkdBMkstTnBDcjlVcEdVYVEyckh6clNSMlM5d1h2bXZIRnQxSWhVcVF6MWJTSVBzVzFHbmJsWGloSkh5Rjh2a0w0Sl8wTEdCUm0?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch Morgan Stanley Wants in on Anthropic",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVpfSHI5dzJjc3k0S1NPZzEwRHVCQmpFQzJtbGxCZ2g0ZkJsdlVtR3M3NVhrN0U3VC1KSnQ0TEJwdVJXZ1NEc2dMV0g0dTZtWmdBWWVNbTAxN0oza2hNWFI2bHRuUGZBN2IyTWFJU3BJbENjemhkNW1RMjRKWWU2LVRfbHNsWE4wOE9nTFBLdDhEQmdrS1gwUG85SE9LV283?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUtqQUNmUHVQTjV1VXMweE5WYlM2Si1FOURjdzQzN3ZSWTJFdGYzNlVqOUFmZmZGQTZfb00xUUF2RTdEOTlKTjM3WHhhTDVHeVBSUjBEbnV6Z2tlcU5ielU1bDgyNnNGRC1vSGtSY0Z4SHlxVS0xUkJLSVVRVXctMFhSUFlUY1dxU0NnSk9KcTFXSVVYM0JGNXJOUE9XNndCMnNiVDF3N0t1MTdad3JvcVV4SQ?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Morgan Stanley Has An Edge With Anthropic’s New Millionaires",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzExVDB3cnRaRWRTbTJSOU9kVDFfRFEtUUtmNk45RFNoTXlqZ09KTDZkak5TZFJiWTFNSHhzVm1WSnNUdUVtbEhIaEdmUGZkZFlTSnNKTkVUTFlnVC1zdkhPNkhWY0hkdkttN29BeklJQll0a000NFM5VThQbkliVmEwbEdOZFhiVWx3SmxZdkFYSmJKazdNWE5GcUg0elF0TjdnYTE5MDh4Nk9yZ1hHOGUwdzI?oc=5",
+   "datum": "2026-11-26",
    "sprache": "en"
   },
   {
    "titel": "Gläubiger übernehmen bei Tele Columbus – Morgan Stanley steigt aus",
    "quelle": "Börsen-Zeitung",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFY3ZFVhWEtNT09GR3hua2VPZGpYaVFMZWh1aEFYSTBBUzZKMzNpN1FlcUJYOU5FWjBQcFNWbHdsWTUzNlpwV0tkVEVCSmpUcTJSbWh3M2RzTExOckp2MVZDNm9yN01pVko5Y2lJdERlMG9KNnRGUzY1c0o1R3YxRlRsWmt1SXZKRmozZjFTTkFsb3hFd3pDVFQzWmthakg0dUZ3RHV5WFB3Vkxnd0l2SHVOQzg0SnJEcnc?oc=5",
-   "datum": "2026-11-24",
+   "datum": "2026-11-25",
    "sprache": "de"
   },
   {
-   "titel": "These Vertical Software Stocks Could Be AI’s Next Winners, Morgan Stanley Says",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGtManhfdklqY0dNcnlUUWM1TWt3MUhGSDZydEZ1Ull0Sl9KWDk5bHNlN3VaaXhLOFROUElaVFNidzY5TE56T2U5UVl0T2pZSF9KNG9IdEFOekRkWTJnbzRXUHo0T1BKOWVlS0dYYndQb2JxNTlMVHBWSC0wVUJhbEVidU12UV9rSEFkeENMdFQ4ejhiRzVDZHYwa0M?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "en"
-  },
-  {
-   "titel": "Senegal Debt Rework Risks Delay on Budget, Morgan Stanley Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDhKLV9oRFFsS2ZsZ000U1loTkRSUG1ValA5STl2UEFKbHN5UUlQdm1BOXFxYUtZUl9LX1lDbUY2MzFrMDVFYmZZV1VGWnZLS3d5V0ZHYlVmTlh6WnNPM0ZwaE8xQlg0ZXRGN2ctZEtQUGRRSlFfLW9hYnhwMGo5QXlISkFhcWJSU21XU2pVTEFnU2F4azJBNUM5ZUdOYjVyeC1CNUJiNnR6cmRRalByV2Zn?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley turns most bullish on stocks since April after last week's selloff",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObC1Zdm1ObG5fMy10UDh1T3VVbnpoUzJjSHV0djd6Z3dZdXdHWTlTNUlHU1F1eGJYcUNrZjhzMWVsUFNWSERzS29HY2JVYVZCOXdWWEZqaVl6SkRoZkZQV3NaYWVDc0RmNjlvdnNYQzJ3VlBIamo3NjJpWWdvVGNoTXViYzJwYnlQVUFRYXBxdU9rN3Y2REc0UUp1eE5tbkVydklMX1A2Mkxaa3p4dVZ6S3hqdmdSbzZ2Vm1SU3JUVQ?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley says this is a big buying opportunity: ‘We’re not going to miss it’",
+   "titel": "Morgan Stanley says this is the 'ultimate off-the-grid' stock as worries about tech outages increase",
    "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUnc4VklyZU9FT3ZsXzVsX1k2M2k5RkxpeWp1dWNTVTJ5bE5vejF2MVBWRnJOZnlZN29oZ3lYU0VEanRZcUJhSGRHUi1IUE1EcDE0QVJoUk5Jd0ZGMUUyRWlqWHI2MGpzRXYyTlFFWlRuWDk1T2swN1U1djRKN09yT29TSm5XRFd0N2NyOWl6cGhqZG91QUdMY0FVV3Y4aUVxRThTaGk5VnhDM3hqMTVlQ19EaVBaQQ?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "Hedge Funds Turn Bearish on Momentum Stocks, Morgan Stanley Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN01xc0xEWlAtWWZ2T3R2S1RWVE9fWnVycUcteWJhMkFYWGt2MGRRWHlUR3AzMFE4ay01V2dBVjJvNDZNZFpPRWl2VTdzbWpRYXdCQU5QUjNwV2ZoR0tLN01PSThnX2xrWDdEMzBjc09VSUdSOHdxWklaZHp0bjBSWFhQVEd1OGRlNnRFcHpQTnhGT3RsX0haZVZZWXdoZk9hR0FaTkYwbndia0NrRGFHVFFVZXc?oc=5",
-   "datum": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPckdlNGUzRU9OX2NEX2F2bV9BWFppbkFtM0N3NldrRnFKZzhqaWZvUDFPaHgtOFpvcGtvYnFEWGk5cVZZYmZtUkdOOG1QTHVtYXVNUHktVE56UmhRRXBOYXBibDJpcWhDS245eXZHMldLWWJCWGpYeER0aC1saEFFeElaXzVCMGRSbnRER3ZYbWxTV1VlSWk2d2FDSVN3aWxYSEE?oc=5",
+   "datum": "2026-11-19",
    "sprache": "en"
   }
  ]
