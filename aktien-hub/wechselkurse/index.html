@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><script>try{if(/[?&]intro=1/.test(location.search))sessionStorage.removeItem("introSeen");if(!sessionStorage.getItem("introSeen")){var s=document.createElement("style");s.id="intro-pre";s.textContent="html::before{content:'';position:fixed;inset:0;background:#fff;z-index:99998}";document.head.appendChild(s);setTimeout(function(){var e=document.getElementById("intro-pre");if(e)e.remove()},5000)}}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wechselkurse: Euro, Dollar und mehr</title>
+<meta name="description" content="Euro gegen US-Dollar, Pfund, Franken, Yen und weitere Währungen: Referenzkurse der Europäischen Zentralbank mit Verlauf seit 2019 und Umrechner.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/wechselkurse/">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="stylesheet" href="../../assets/navigation.css?v=20261025a">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14202b;--mut:#5d6b78;--line:#dfe5ea;--card:#fff;--soft:#f4f7f9;--acc:#2f9e5b;--pos:#1a7a45;--neg:#b3372d;--line1:#2f6fdb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;margin:4px 0 2px;line-height:1.2}
+.sub{color:var(--mut);margin:0 0 18px}
+.hero{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 18px;margin-bottom:6px}
+.big{font-size:40px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.chg{font-weight:600;font-variant-numeric:tabular-nums}.chg.p{color:var(--pos)}.chg.n{color:var(--neg)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 8px}
+select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:var(--card);color:var(--ink);padding:7px 12px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chart{position:relative;border:1px solid var(--line);border-radius:10px;padding:10px 6px 4px;background:var(--card)}
+.chart svg{display:block;width:100%;height:300px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;padding:4px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-120%);display:none;font-variant-numeric:tabular-nums}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--mut);font-size:14px;margin:8px 2px 0;font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:600}
+h2{font-size:18px;margin:30px 0 10px}
+.conv{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;max-width:620px}
+.conv label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:4px}
+.conv input{font-size:18px;width:100%;font-variant-numeric:tabular-nums}
+.conv .eq{font-size:20px;color:var(--mut);padding-top:18px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;color:var(--mut);font-weight:600}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+.tw{overflow-x:auto}
+.note{color:var(--mut);font-size:13px;margin-top:26px}
+@media (max-width:560px){.big{font-size:32px}.conv{grid-template-columns:1fr}.conv .eq{display:none}.chart svg{height:240px}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<header id="hub-global-header"><div class="hub-nav-inner"><a class="hub-brand" href="../../"><img class="hub-logo" src="../../assets/logo.png" alt="" width="36" height="36"> <span class="hub-brand-name">Dividenden-Rechner <span>Aktien-Hub</span></span></a><nav class="hub-links" aria-label="Hauptmenü"><a href="../../">Rechner</a><a href="../../aktien-hub/" aria-current="page">Aktien-Hub</a><a href="../../depot/">Depot</a><a href="../../news/">News</a><a href="../../earnings/">Earnings</a><a href="../../screener/">Screener</a><a href="../../einfuehrung/">Einführung</a><a href="../../grundlagen/">Grundlagen</a><a href="../../fortgeschrittene/">Fortgeschrittene</a><a class="hub-nl" href="../../#newsletter">Newsletter</a></nav></div></header>
+<script src="../../assets/navigation.js"></script>
+<main>
+<p style="margin:0 0 6px"><a href="../">← Aktien-Hub</a></p>
+<h1>Wechselkurse</h1>
+<p class="sub">Referenzkurse der Europäischen Zentralbank, werktäglich gegen 16 Uhr</p>
+
+<div class="ctl">
+  <label for="cur" class="hide-s" style="color:var(--mut);font-size:14px">Währung</label>
+  <select id="cur" aria-label="Währung"></select>
+  <div class="seg" id="dir" role="group" aria-label="Richtung">
+    <button data-d="1" aria-pressed="true" id="d1"></button><button data-d="0" aria-pressed="false" id="d0"></button>
+  </div>
+</div>
+<div class="hero"><div class="big" id="big">–</div><div><div class="chg" id="chg"></div><div style="color:var(--mut);font-size:13px" id="stand"></div></div></div>
+
+<div class="ctl"><div class="seg" id="rng" role="group" aria-label="Zeitraum">
+  <button data-r="30">1 M</button><button data-r="182">6 M</button><button data-r="365" aria-pressed="true">1 J</button><button data-r="1095">3 J</button><button data-r="0">Max</button>
+</div></div>
+<div class="chart"><svg id="svg" role="img" aria-label="Kursverlauf"></svg><div class="tip" id="tip"></div></div>
+<div class="stats" id="stats"></div>
+
+<h2>Umrechnen</h2>
+<div class="conv">
+  <label>Euro<input id="a" inputmode="decimal" value="1000"></label>
+  <div class="eq">=</div>
+  <label id="bl">US-Dollar<input id="b" inputmode="decimal"></label>
+</div>
+
+<h2>Alle Währungen</h2>
+<div class="tw"><table><thead><tr><th>Währung</th><th>je 1 Euro</th><th class="hide-s">1 Einheit in Euro</th><th>Tag</th><th class="hide-s">1 Jahr</th></tr></thead><tbody id="tb"></tbody></table></div>
+
+<p class="note">Quelle: Europäische Zentralbank (EZB), Euro-Referenzkurse. Die Referenzkurse dienen nur zur Information; sie sind keine Handelskurse.
+Verlauf seit 2019. Bankkurse beim Umtausch weichen ab.</p>
+</main>
+<script>
+const NAMEN={USD:"US-Dollar",GBP:"Britisches Pfund",CHF:"Schweizer Franken",JPY:"Japanischer Yen",CNY:"Chinesischer Yuan",HKD:"Hongkong-Dollar",
+KRW:"Südkoreanischer Won",SGD:"Singapur-Dollar",IDR:"Indonesische Rupiah",INR:"Indische Rupie",AUD:"Australischer Dollar",CAD:"Kanadischer Dollar",
+BRL:"Brasilianischer Real",MXN:"Mexikanischer Peso",ZAR:"Südafrikanischer Rand",TRY:"Türkische Lira",SEK:"Schwedische Krone",NOK:"Norwegische Krone",
+DKK:"Dänische Krone",PLN:"Polnischer Złoty",CZK:"Tschechische Krone",HUF:"Ungarischer Forint",RON:"Rumänischer Leu"};
+const ORDER=["USD","GBP","CHF","JPY","CNY","HKD","CAD","AUD","SEK","NOK","DKK","PLN","CZK","HUF","RON","BRL","MXN","KRW","SGD","INR","IDR","ZAR","TRY"];
+const $=id=>document.getElementById(id);
+let H={},cur="USD",dir=1,rng=365;
+try{const p=new URLSearchParams(location.search);if(p.get("w"))cur=p.get("w").toUpperCase();if(p.get("r")==="1")dir=0}catch(e){}
+const fmt=(v,d)=>v.toLocaleString("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d});
+const dec=v=>v>=1000?2:v>=10?3:v>=0.1?4:6;
+const dt=s=>{const[a,b,c]=s.split("-");return c+"."+b+"."+a};
+function series(w,d){const s=H[w]||{};return Object.keys(s).sort().map(k=>[k,d?s[k]:1/s[k]])}
+function label(w,d){return d?w+" je 1 EUR":"EUR je 1 "+w}
+function draw(){
+  const all=series(cur,dir);if(!all.length)return;
+  const last=all[all.length-1],prev=all[all.length-2]||last;
+  let pts=all;if(rng){const c=new Date(last[0]);c.setDate(c.getDate()-rng);const cs=c.toISOString().slice(0,10);pts=all.filter(p=>p[0]>=cs)}
+  const dd=dec(last[1]);
+  $("big").textContent=fmt(last[1],dd);
+  const ch=(last[1]/prev[1]-1)*100;$("chg").textContent=(ch>=0?"+":"")+fmt(ch,2)+" % zum Vortag";$("chg").className="chg "+(ch>=0?"p":"n");
+  $("stand").textContent=label(cur,dir)+" · Stand "+dt(last[0]);
+  $("d1").textContent=cur+" je EUR";$("d0").textContent="EUR je "+cur;
+  [...$("dir").children].forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.d===dir)));
+  [...$("rng").children].forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.r===rng)));
+  const svg=$("svg"),W=svg.clientWidth||800,Hh=svg.clientHeight||300,L=8,R=58,T=10,B=24;
+  const vs=pts.map(p=>p[1]),mn=Math.min(...vs),mx=Math.max(...vs),pad=(mx-mn)*0.08||mx*0.01,lo=mn-pad,hi=mx+pad;
+  const x=i=>L+(W-L-R)*i/Math.max(1,pts.length-1),y=v=>T+(Hh-T-B)*(1-(v-lo)/(hi-lo));
+  let g="";for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4,yy=y(v);g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="#dfe5ea"/><text x="${W-R+6}" y="${yy+4}" font-size="11" fill="#5d6b78">${fmt(v,dec(v))}</text>`}
+  const n=pts.length,lab=Math.max(2,Math.min(6,Math.floor((W-L-R)/110))),step=Math.max(1,Math.ceil(n/lab));for(let i=step>>1;i<n;i+=step){g+=`<text x="${x(i)}" y="${Hh-6}" font-size="11" fill="#5d6b78" text-anchor="middle">${rng&&rng<=182?dt(pts[i][0]).slice(0,6):dt(pts[i][0]).slice(3)}</text>`}
+  const d=pts.map((p,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(p[1]).toFixed(1)).join("");
+  svg.setAttribute("viewBox",`0 0 ${W} ${Hh}`);
+  svg.innerHTML=g+`<path d="${d}L${x(n-1)} ${Hh-B}L${x(0)} ${Hh-B}Z" fill="#2f6fdb" opacity=".08"/><path d="${d}" fill="none" stroke="#2f6fdb" stroke-width="2"/><line id="vl" y1="${T}" y2="${Hh-B}" stroke="#5d6b78" stroke-dasharray="3 3" visibility="hidden"/><circle id="dot" r="4" fill="#2f6fdb" visibility="hidden"/>`;
+  const tip=$("tip");
+  svg.onpointermove=e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)*W/r.width;let i=Math.round((px-L)/((W-L-R)/Math.max(1,n-1)));i=Math.max(0,Math.min(n-1,i));
+    const vl=svg.querySelector("#vl"),dot=svg.querySelector("#dot");vl.setAttribute("x1",x(i));vl.setAttribute("x2",x(i));vl.setAttribute("visibility","visible");
+    dot.setAttribute("cx",x(i));dot.setAttribute("cy",y(pts[i][1]));dot.setAttribute("visibility","visible");
+    tip.style.display="block";tip.style.left=(x(i)*r.width/W+6)+"px";tip.style.top=(y(pts[i][1])*r.height/Hh+10)+"px";tip.textContent=dt(pts[i][0])+": "+fmt(pts[i][1],dd)};
+  svg.onpointerleave=()=>{tip.style.display="none";svg.querySelectorAll("#vl,#dot").forEach(e=>e.setAttribute("visibility","hidden"))};
+  const first=pts[0],chp=(last[1]/first[1]-1)*100;
+  $("stats").innerHTML=`<span>Zeitraum: <b>${(chp>=0?"+":"")+fmt(chp,2)} %</b></span><span>Hoch: <b>${fmt(mx,dd)}</b></span><span>Tief: <b>${fmt(mn,dd)}</b></span><span>Werte: ${dt(first[0])} bis ${dt(last[0])}</span>`;
+  $("bl").firstChild.textContent=NAMEN[cur]||cur;conv(1);
+}
+function num(s){return parseFloat(String(s).replace(/\./g,"").replace(",","."))}
+function conv(fromA){const s=series(cur,1),r=s.length?s[s.length-1][1]:NaN;
+  if(fromA){const v=num($("a").value);$("b").value=isFinite(v)?fmt(v*r,2):""}else{const v=num($("b").value);$("a").value=isFinite(v)?fmt(v/r,2):""}}
+function table(){
+  const rows=ORDER.filter(w=>H[w]).map(w=>{const s=series(w,1),l=s[s.length-1],p=s[s.length-2]||l;
+    const c=new Date(l[0]);c.setFullYear(c.getFullYear()-1);const cs=c.toISOString().slice(0,10);const y=s.find(q=>q[0]>=cs)||s[0];
+    const d1=(l[1]/p[1]-1)*100,dy=(l[1]/y[1]-1)*100;
+    const cl=v=>v>=0?"color:var(--pos)":"color:var(--neg)";
+    return `<tr data-w="${w}"><td><b>${w}</b> <span class="hide-s" style="color:var(--mut)">${NAMEN[w]||""}</span></td><td>${fmt(l[1],dec(l[1]))}</td><td class="hide-s">${fmt(1/l[1],dec(1/l[1]))}</td><td style="${cl(d1)}">${(d1>=0?"+":"")+fmt(d1,2)} %</td><td class="hide-s" style="${cl(dy)}">${(dy>=0?"+":"")+fmt(dy,1)} %</td></tr>`});
+  $("tb").innerHTML=rows.join("");
+  $("tb").onclick=e=>{const tr=e.target.closest("tr");if(tr){cur=tr.dataset.w;$("cur").value=cur;draw();scrollTo({top:0,behavior:"smooth"})}};
+}
+function url(){try{history.replaceState(null,"","?w="+cur+(dir?"":"&r=1"))}catch(e){}}
+fetch("../../data/wechselkurse-historie.json?v="+Math.floor(Date.now()/36e5)).then(r=>r.json()).then(j=>{
+  H=j.kurse||{};if(!H[cur])cur="USD";
+  $("cur").innerHTML=ORDER.filter(w=>H[w]).map(w=>`<option value="${w}">${w} · ${NAMEN[w]||w}</option>`).join("");$("cur").value=cur;
+  draw();table();
+}).catch(()=>{$("big").textContent="Daten nicht verfügbar"});
+$("cur").onchange=e=>{cur=e.target.value;url();draw()};
+$("dir").onclick=e=>{const b=e.target.closest("button");if(b){dir=+b.dataset.d;url();draw()}};
+$("rng").onclick=e=>{const b=e.target.closest("button");if(b){rng=+b.dataset.r;draw()}};
+$("a").oninput=()=>conv(1);$("b").oninput=()=>conv(0);
+addEventListener("resize",()=>{clearTimeout(window._rt);window._rt=setTimeout(draw,150)});
+</script>
+</body>
+</html>
