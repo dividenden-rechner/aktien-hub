@@ -96,6 +96,8 @@ FIRMEN = [
 LEI_FEST = {"JAR.L": ["2138009KENVUNWOLPK41", "JARDINE MATHESON HOLDINGS LIMITED"]}
 # Je Rechtsträger: diese Konzepte zuerst. Jardine meldet unter „an Aktionäre der Muttergesellschaft“ nur einen Teil der
 # Ausschüttung (461 Mio. USD 2025); die gesamte Dividendenzahlung (DividendsPaid, 658 Mio.) passt zu 2,25 USD je Aktie.
+# ISIN fest, wo GLEIF die neue Aktien-ISIN nicht führt (Aegon: Sitzverlegung nach Bermuda 2023, neue ISIN)
+ISIN_FEST = {"AGN.AS": "BMG0112X1056"}
 KONZEPT_VORRANG = {"2138009KENVUNWOLPK41": {"dividenden_gezahlt": ["DividendsPaid"]}}
 
 # Erweiterung: weitere EU/EEA-Firmen aus data/esef/firmen-erweitert.json (ohne Doppelungen)
@@ -545,6 +547,8 @@ def main():
                 sp["berichte"][schl] = {"lei": lei, "ende": b["period_end"], "roh": roh}
                 print(t, b["period_end"], len(roh), flush=True)
                 time.sleep(4)
+            if t in ISIN_FEST:
+                sp["isin"][t] = ISIN_FEST[t]
             if t not in sp["isin"] or sp["isin"][t] is None:
                 sp["isin"][t] = isin_holen(lei, kurse, land) or isin_per_name(name, sp["lei"][t][1], land, kurse)
                 time.sleep(1)

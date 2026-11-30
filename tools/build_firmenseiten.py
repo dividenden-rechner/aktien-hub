@@ -17,7 +17,8 @@ LAND = {"US": "USA", "JP": "Japan", "GB": "Großbritannien", "SE": "Schweden", "
         "DE": "Deutschland", "CH": "Schweiz", "AT": "Österreich", "IT": "Italien", "ES": "Spanien", "DK": "Dänemark", "NO": "Norwegen", "FI": "Finnland",
         "BE": "Belgien", "IE": "Irland", "PT": "Portugal", "AU": "Australien", "HK": "Hongkong", "SG": "Singapur", "TW": "Taiwan", "CN": "China",
         "IN": "Indien", "BR": "Brasilien", "MX": "Mexiko", "ZA": "Südafrika", "LU": "Luxemburg", "PL": "Polen", "TH": "Thailand", "MY": "Malaysia",
-        "ID": "Indonesien", "CL": "Chile", "CO": "Kolumbien", "PE": "Peru", "AR": "Argentinien", "GR": "Griechenland", "NZ": "Neuseeland", "IL": "Israel"}
+        "ID": "Indonesien", "CL": "Chile", "CO": "Kolumbien", "PE": "Peru", "AR": "Argentinien", "GR": "Griechenland", "NZ": "Neuseeland", "IL": "Israel",
+        "BM": "Bermuda", "KY": "Kaimaninseln", "VG": "Britische Jungferninseln", "MH": "Marshallinseln", "GI": "Gibraltar", "CW": "Curaçao", "JE": "Jersey", "GG": "Guernsey"}
 SUFFIX = r"\b(inc|incorporated|corp|corporation|ltd|limited|plc|se|ag|sa|nv|co|company|spa|oyj|ab|asa|as|a/s|kgaa|llc|lp|the)\b\.?"
 WAEHR = {"USD": "US-Dollar", "EUR": "Euro", "GBP": "Pfund", "GBp": "Pence", "JPY": "Yen", "SEK": "Schwedische Kronen", "CHF": "Franken", "CAD": "Kanadische Dollar",
          "KRW": "Won", "DKK": "Dänische Kronen", "NOK": "Norwegische Kronen", "AUD": "Australische Dollar", "HKD": "HK-Dollar", "TWD": "Taiwan-Dollar"}

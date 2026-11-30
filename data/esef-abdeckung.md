@@ -1,6 +1,6 @@
 # ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-11-30)
 
-453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **364**.
+453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
 | Kürzel | Name | Rechtsträger laut Bericht | Jahre | Kern | Kurs | fehlt |
 |---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@
 | KPN.AS | KPN | Koninklijke KPN N.V. | 2020–2025 (EUR) | 7/7 | ja | – |
 | NN.AS | NN Group | NN Group N.V. | 2020–2025 (EUR) | 5/7 | ja | umsatz, capex |
 | ASRNL.AS | ASR Nederland | ASR Nederland N.V. | 2020–2025 (EUR) | 6/7 | ja | umsatz |
-| AGN.AS | Aegon | Aegon Ltd. | 2019–2025 (EUR) | 5/7 | fehlt | umsatz, eps_verw |
+| AGN.AS | Aegon | Aegon Ltd. | 2019–2025 (EUR) | 5/7 | ja | umsatz, eps_verw |
 | ABN.AS | ABN Amro | ABN AMRO Bank N.V. | 2020–2025 (EUR) | 6/7 | ja | umsatz |
 | RAND.AS | Randstad | Randstad N.V. | 2020–2025 (EUR) | 6/7 | ja | capex |
 | AKZA.AS | Akzo Nobel | Akzo Nobel N.V. | 2020–2025 (EUR) | 6/7 | ja | operativer_cf |

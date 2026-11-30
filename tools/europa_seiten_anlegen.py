@@ -51,6 +51,7 @@ def main():
             isin_slug.setdefault(v["isin"], s)
     lean_sym = {f["sym"] for f in lean["firmen"]}
     esef = set((lade("data/esef/fundamentals.json", {}) or {}).get("firmen", {}))   # ESEF-Firmen außerhalb Europas (z. B. Jardine)
+    esef |= set(lade("data/esef/firma/_index.json", {}) or {})                     # ESEF-Universum (z. B. Bermuda, Singapur)
     nachgetragen = 0
     for f in lean["firmen"]:   # schlanke Seiten, deren Kürzel in der Slug-Liste fehlt (dann fehlte auch die Dividendenseite)
         if f.get("slug") and not slugs.get(f["sym"]) and os.path.isdir(os.path.join(ROOT, "aktien-hub", f["slug"])):

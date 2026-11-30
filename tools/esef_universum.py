@@ -26,6 +26,15 @@ UNI = os.path.join(ROOT, "europe-equity-hub", "data", "universe")
 SP = os.path.join(ROOT, "data", "esef", "universum")
 OUT = os.path.join(ROOT, "data", "esef", "firma")
 LAENDER = set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB JE GG IM".split())
+# Rechtssitz außerhalb Europas, aber Hauptnotiz an einem europäischen Markt (ESEF-Bericht vorhanden), z. B. Bermuda
+LAENDER |= set("BM KY VG SG MH GI CW ZA AU CA CH".split())
+# Land im Hub = Geschäftssitz, wo er eindeutig vom Rechtssitz abweicht (Rechtssitz bleibt in der Firmendatei)
+GESCHAEFTSSITZ = {"213800XCHYNRPAYGXW28": "HK",   # Hongkong Land
+                  "213800NOTG41PZVNNX48": "HK",   # DFI Retail Group
+                  "54930066UQE0B7NO1M17": "HK",   # Jinhui Shipping
+                  "O4QK7KMMK83ITNTHUG69": "NL",   # Aegon (Sitz Den Haag)
+                  "549300GSUZI1V3BEXQ36": "NL",   # Flow Traders (Amsterdam)
+                  "549300KYN3M0LSM5A413": "NO"}   # AutoStore
 SUFFIX = {"XPAR": ".PA", "ALXP": ".PA", "XAMS": ".AS", "XBRU": ".BR", "XLIS": ".LS", "XMSM": ".IR", "MTAA": ".MI", "EXGM": ".MI",
           "XMAD": ".MC", "MABX": ".MC", "XSTO": ".ST", "XNGM": ".ST", "XHEL": ".HE", "XCSE": ".CO", "XOSL": ".OL", "XICE": ".IC",
           "XETA": ".DE", "XETB": ".DE", "XLON": ".L", "AIMX": ".L", "XWAR": ".WA", "XNCO": ".WA", "WBAH": ".VI", "XATH": ".AT"}
@@ -60,6 +69,11 @@ def vorhandene():
     for t, f in (lade(os.path.join(ROOT, "data/boerse-de/fundamentals.json"), {}) or {}).get("firmen", {}).items():
         if f.get("isin"):
             bd[f["isin"]] = t
+    # SEC-Firmen tragen keine ISIN; die Zuordnung steht in kennzahlen.json (z. B. BHP über 20-F mit AU000000BHP4)
+    sec = set((lade(os.path.join(ROOT, "data/sec/fundamentals.json"), {}) or {}).get("firmen", {}))
+    for t, v in ((lade(os.path.join(ROOT, "data/kennzahlen.json"), {}) or {}).get("werte", {})).items():
+        if t in sec and v.get("isin"):
+            isins.add(v["isin"])
     leis = {v[0] for v in (lade(os.path.join(ROOT, "data/esef/speicher.json"), {}) or {}).get("lei", {}).values() if v}
     return kuerzel, isins, bd, leis
 
@@ -96,7 +110,7 @@ def auswahl(kurse):
         if not t:
             t = isin
         vergeben.add(t)
-        firmen.append({"lei": lei, "name": i.get("legal_name") or i.get("name") or lei, "land": land, "isin": isin,
+        firmen.append({"lei": lei, "name": i.get("legal_name") or i.get("name") or lei, "land": GESCHAEFTSSITZ.get(lei, land), "isin": isin,
                        "kuerzel": t, "kurs": isin in kurse})
     return firmen
 
