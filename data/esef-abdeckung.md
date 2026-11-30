@@ -32,7 +32,7 @@
 | URW.PA | Unibail-Rodamco-Westfield | UNIBAIL-RODAMCO-WESTFIELD SE | 2019–2025 (EUR) | 6/7 | fehlt | umsatz |
 | ENEL.MI | Enel | ENEL - SPA | 2020–2024 (EUR) | 7/7 | ja | – |
 | ISP.MI | Intesa Sanpaolo | INTESA SANPAOLO SPA | 2020–2022 (EUR) | 5/7 | ja | umsatz, eigenkapital |
-| G.MI | Generali | ASSICURAZIONI GENERALI SOCIETA' PER AZIONI | 2020–2025 (EUR) | 3/7 | ja | umsatz, eps_verw, dividende_je_aktie, capex |
+| G.MI | Generali | ASSICURAZIONI GENERALI SOCIETA' PER AZIONI | 2020–2025 (EUR) | 4/7 | ja | umsatz, dividende_je_aktie, capex |
 | UCG.MI | UniCredit | UNICREDIT, SOCIETA' PER AZIONI | 2020–2024 (EUR) | 5/7 | ja | umsatz, eigenkapital |
 | SRG.MI | Snam | SNAM S.P.A. | 2020–2024 (EUR) | 7/7 | ja | – |
 | TRN.MI | Terna | "TERNA - RETE ELETTRICA NAZIONALE SOCIETA' PER AZIONI" (IN FORMA ABBREVIATA "TERNA S.P.A.") | 2020–2024 (EUR) | 7/7 | ja | – |
@@ -70,7 +70,7 @@
 | NDA-FI.HE | Nordea | Nordea Bank Abp | 2019–2025 (EUR) | 5/7 | ja | umsatz, operativer_cf |
 | KNEBV.HE | Kone | KONE OYJ | 2020–2025 (EUR) | 7/7 | ja | – |
 | SAMPO.HE | Sampo | Sampo Oyj | 2019–2025 (EUR) | 6/7 | ja | umsatz |
-| FORTUM.HE | Fortum | Fortum Oyj | 2019–2025 (EUR) | 5/7 | ja | eps_verw, operativer_cf |
+| FORTUM.HE | Fortum | Fortum Oyj | 2019–2025 (EUR) | 6/7 | ja | operativer_cf |
 | UPM.HE | UPM-Kymmene | UPM-KYMMENE OYJ | 2020–2025 (EUR) | 7/7 | ja | – |
 | NESTE.HE | Neste | Neste Oyj | 2019–2025 (EUR) | 7/7 | ja | – |
 | ELISA.HE | Elisa | Elisa Oyj | 2019–2025 (EUR) | 7/7 | fehlt | – |
@@ -141,7 +141,7 @@
 | GRS298343005 | HELLENIQ ENERGY ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΣΥΜΜΕΤΟΧΩΝ | HELLENIQ ENERGY ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΣΥΜΜΕΤΟΧΩΝ | 2020–2025 (EUR) | 7/7 | ja | – |
 | GRS426003000 | ΜΟΤΟΡ ΟΙΛ (ΕΛΛΑΣ) ΔΙΥΛΙΣΤΗΡΙΑ ΚΟΡΙΝΘΟΥ Α.Ε. | – | nicht gefunden | | | |
 | TEN.MI | TENARIS S.A. | TENARIS S.A. | 2019–2024 (USD) | 7/7 | ja | – |
-| ES0105223004 | GESTAMP AUTOMOCION SA | GESTAMP AUTOMOCION SA | 2020–2025 (EUR) | 7/7 | ja | – |
+| ES0105223004 | GESTAMP AUTOMOCION SA | GESTAMP AUTOMOCION SA | 2020–2025 (EUR) | 6/7 | ja | dividende_je_aktie |
 | COLR.BR | Colruyt Group | Colruyt Group | 2020–2026 (EUR) | 7/7 | ja | – |
 | SPIE.PA | SPIE SA | SPIE SA | 2023–2025 (EUR) | 7/7 | ja | – |
 | FNAC.PA | FNAC DARTY | FNAC DARTY | 2019–2025 (EUR) | 6/7 | ja | operativer_cf |
@@ -169,7 +169,7 @@
 | ADP.PA | AEROPORTS DE PARIS | AEROPORTS DE PARIS | 2019–2024 (EUR) | 6/7 | ja | capex |
 | SI0031102153 | PETROL, Slovenska energetska družba, d.d., Ljubljana | PETROL, Slovenska energetska družba, d.d., Ljubljana | 2019–2025 (EUR) | 7/7 | ja | – |
 | AKSO.OL | AKER SOLUTIONS ASA | AKER SOLUTIONS ASA | 2020–2025 (NOK) | 7/7 | ja | – |
-| ACE1.DE | ACERINOX SA | ACERINOX SA | 2019–2025 (EUR) | 6/7 | ja | eps_verw |
+| ACE1.DE | ACERINOX SA | ACERINOX SA | 2019–2025 (EUR) | 7/7 | ja | – |
 | LIGHT.AS | SIGNIFY N.V. | SIGNIFY N.V. | 2019–2025 (EUR) | 7/7 | ja | – |
 | SOP.PA | SOPRA STERIA GROUP | SOPRA STERIA GROUP | keine Berichte | | | |
 | TA1.DE | Telekom Austria Aktiengesellschaft | Telekom Austria Aktiengesellschaft | 2019–2025 (EUR) | 6/7 | ja | operativer_cf |
@@ -206,7 +206,7 @@
 | BRE.MI | BREMBO N.V. | BREMBO N.V. | 2020–2025 (EUR) | 7/7 | ja | – |
 | FDJU.PA | LA FRANCAISE DES JEUX | LA FRANCAISE DES JEUX | 2020–2025 (EUR) | 7/7 | ja | – |
 | AUSS.OL | AUSTEVOLL SEAFOOD ASA | AUSTEVOLL SEAFOOD ASA | 2020–2025 (NOK) | 7/7 | ja | – |
-| ROCK-A.CO | ROCKWOOL A/S | ROCKWOOL A/S | 2019–2025 (EUR) | 7/7 | ja | – |
+| ROCK-A.CO | ROCKWOOL A/S | ROCKWOOL A/S | 2019–2025 (EUR) | 6/7 | ja | dividende_je_aktie |
 | GRS281003004 | EΛΒΑΛΧΑΛΚΟΡ ΕΛΛΗΝΙΚΗ ΒΙΟΜΗΧΑΝΙΑ ΧΑΛΚΟΥ ΚΑΙ ΑΛΟΥΜΙΝΙΟΥ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ | – | nicht gefunden | | | |
 | BILI-A.ST | BILIA AB | BILIA AB | 2019–2025 (SEK) | 6/7 | ja | capex |
 | IPN.PA | IPSEN | IPSEN | 2020–2024 (EUR) | 6/7 | ja | capex |
@@ -327,7 +327,7 @@
 | CMBT.BR | CMB.TECH | CMB.TECH | 2018–2024 (USD) | 7/7 | ja | – |
 | CAST.ST | Castellum Aktiebolag | Castellum Aktiebolag | 2020–2025 (SEK) | 7/7 | ja | – |
 | NEWA-B.ST | New Wave Group AB | New Wave Group AB | 2020–2024 (SEK) | 7/7 | ja | – |
-| NOLA-B.ST | Nolato Aktiebolag | Nolato Aktiebolag | 2021–2025 (SEK) | 6/7 | ja | eps_verw |
+| NOLA-B.ST | Nolato Aktiebolag | Nolato Aktiebolag | 2021–2025 (SEK) | 7/7 | ja | – |
 | AQ.ST | AQ Group AB | AQ Group AB | 2021–2025 (SEK) | 7/7 | ja | – |
 | GTT.PA | GAZTRANSPORT ET TECHNIGAZ | GAZTRANSPORT ET TECHNIGAZ | 2019–2025 (EUR) | 7/7 | ja | – |
 | ITM.MI | ITALMOBILIARE SOCIETA' PER AZIONI O IN FORMA ABBREVIATA ITALMOBILIARE SPA | ITALMOBILIARE SOCIETA' PER AZIONI O IN FORMA ABBREVIATA ITALMOBILIARE SPA | 2020–2025 (EUR) | 6/7 | ja | eps_verw |
@@ -430,7 +430,7 @@
 | INTEA-B.ST | Intea Fastigheter AB (publ) | – | nicht gefunden | | | |
 | LI.PA | KLEPIERRE | KLEPIERRE | 2020–2025 (EUR) | 5/7 | fehlt | umsatz, capex |
 | MAU.PA | ETABLISSEMENTS MAUREL ET PROM | ETABLISSEMENTS MAUREL ET PROM | 2019–2025 (USD) | 6/7 | ja | umsatz |
-| MCOV-B.ST | Medicover AB | Medicover AB | 2020–2025 (EUR) | 5/7 | ja | umsatz, eps_verw |
+| MCOV-B.ST | Medicover AB | Medicover AB | 2020–2025 (EUR) | 6/7 | ja | umsatz |
 | NCC-B.ST | NCC AKTIEBOLAG | NCC AKTIEBOLAG | 2020–2025 (SEK) | 6/7 | ja | umsatz |
 | NEXI.MI | NEXI SPA | NEXI SPA | 2020–2024 (EUR) | 6/7 | ja | umsatz |
 | NOS.LS | NOS, SGPS, S.A. | NOS, SGPS, S.A. | 2020–2025 (EUR) | 6/7 | ja | umsatz |
@@ -459,12 +459,4 @@
 
 ## Hinweise
 
-- HU0000153937: URL can't contain control characters. '/213800R83KX5FQFGXS67/2021-12-31/ESEF/HU/0/Mol Group 2021 Fin
-- SOP.PA: URL can't contain control characters. '/96950020QIOHAAK9V551/2020-12-31/ESEF/FR/0/SOPRA STERIA GROUP
-- DIM.PA: URL can't contain control characters. '/52990006IVXY7GCSSR39/2025-12-31/ESEF/FR/0/sartoriusstedimbio
-- DOFG.OL: URL can't contain control characters. '/213800GIV9N2A714T434/2023-12-31/ESEF/NO/0/DOF Group ASA-2023
-- WWI.OL: URL can't contain control characters. '/54930050TPKOLSE1ZZ71/2021-12-31/ESEF/NO/0/Wilhelmsen Holding
-- HRPODRRA0004: URL can't contain control characters. '/549300TMC6BYESPQ7W85/2021-12-31/ESEF/HR/0/FS-101 FS Podravka
-- SCATC.OL: URL can't contain control characters. '/5967007LIEEXZXIARK36/2023-12-31/ESEF/NO/0/Scatec Annual Repo
-- HRRIVPRA0000: URL can't contain control characters. '/529900DUWS1DGNEK4C68/2021-12-31/ESEF/HR/0/HRV Godisnje izvje
-- ES0173908015: 'ascii' codec can't encode character '\xed' in position 85: ordinal not in range(128)
+- Zeitbudget erreicht, Rest im nächsten Lauf

@@ -140,9 +140,13 @@ def plausibel(fa):
     av = dict(k.get("aktien_verw", []))
     for feld, gesamt, ersatz in (("dividende_je_aktie", "dividenden_gezahlt", "dividende_je_aktie_ber"), ("eps_verw", "gewinn", "eps_ber")):
         reihe, ges, ers = dict(k.get(feld, [])), dict(k.get(gesamt, [])), dict(k.get(ersatz, []))
+        werte = sorted(v for v in reihe.values() if v and v > 0)
+        med = werte[len(werte) // 2] if len(werte) >= 3 else None
         for e, v in list(reihe.items()):
             if not (av.get(e) and ges.get(e) and v):
                 continue
+            if med and 0.2 * med <= v <= 5 * med:
+                continue   # passt zu den uebrigen gemeldeten Jahren (z. B. Aktiendividende: kaum Barzahlung): behalten
             q = v / (ges[e] / av[e])
             if q > 20 or (0 < q < 0.05):
                 del reihe[e]
@@ -153,8 +157,12 @@ def plausibel(fa):
             k[feld] = [[e, reihe[e]] for e in sorted(reihe)]
         else:
             k.pop(feld, None)
+        if feld == "dividende_je_aktie":
+            ers = ef.plausibel_ber(ers, reihe)
         if ers:
             k[ersatz] = [[e, ers[e]] for e in sorted(ers)]
+        else:
+            k.pop(ersatz, None)
     if hin:
         fa["pruefhinweise"] = hin
     return fa
