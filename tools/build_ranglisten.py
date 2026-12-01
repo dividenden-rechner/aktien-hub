@@ -209,6 +209,47 @@ def f_quartal(W, ks):
     return {s: r["rendite"] for s, r in kand.items()}, kand
 
 
+BANK_NAME = re.compile(r"\bbank|banc|sparkasse|kredit|\bcredit|\bbanque|bancorp|bankinter|\bbbva|\bsantander|\bunicredit|\bintesa|\bnordea|\bswedbank|\bdnb\b|\bkbc\b|\bmufg|mitsubishi ufj|sumitomo mitsui|mizuho|\bhsbc|barclays|lloyds|natwest|commerzbank|erste|\bING\b", re.I)
+
+
+def ist_bank(r):
+    """Bank nach Name oder Sektor, ohne Versicherer, Vermoegensverwalter und Boersen."""
+    n = str(r.get("name", ""))
+    return bool(BANK_NAME.search(n)) and not re.search(r"insur|assur|versicher|asset|partners|broadridge|progressive", n, re.I)
+
+
+def banken_ausschluss(s, r):
+    grund = []
+    if not E.plausibel(r):
+        grund.append("Datenfehler")
+    if len(kuerzungen_je_firma().get(s, [])) >= 2:
+        grund.append("mehrfach gekürzt")
+    if not (3 <= (r.get("rendite") or 0) <= 9):
+        grund.append("Rendite außerhalb 3 bis 9 %")
+    if r.get("ausschuettung") is None or not (0 < r["ausschuettung"] <= 70):
+        grund.append("Ausschüttung auf Gewinn über 70 % oder unbekannt")
+    if r.get("roe") is None or r["roe"] < 8:
+        grund.append("Eigenkapitalrendite unter 8 % oder unbekannt")
+    if r.get("kbv") is None or r["kbv"] > 2.5:
+        grund.append("Kurs-Buchwert über 2,5 oder unbekannt")
+    if r.get("div_wachstum_5j") is None or r["div_wachstum_5j"] < 0:
+        grund.append("Dividende sinkt oder unbekannt")
+    if r.get("gewinn_wachstum_5j") is not None and r["gewinn_wachstum_5j"] < 0:
+        grund.append("Gewinn sinkt über fünf Jahre")
+    return grund
+
+
+def f_banken(W, ks):
+    """Beste Banken-Aktien: Rendite 3 bis 9 %, Ausschuettung auf den Gewinn bis 70 %, Eigenkapitalrendite ab 8 %, Kurs-Buchwert bis 2,5,
+    Dividende und Gewinn nicht fallend. Rangfolge: Eigenkapitalrendite 40 %, Rendite 30 %, niedrige Ausschuettung 30 %."""
+    kand = {s: r for s, r in ks.items() if ist_bank(r) and not banken_ausschluss(s, r) and not _kor().get(s, {}).get("ausschluss")}
+    if len(kand) < 5:
+        return {}, None
+    a = E.rang({s: r["roe"] for s, r in kand.items()}); b = E.rang({s: r["rendite"] for s, r in kand.items()})
+    c = E.rang({s: -r["ausschuettung"] for s, r in kand.items()})
+    return {s: 0.4 * a[s] + 0.3 * b[s] + 0.3 * c[s] for s in kand}, kand
+
+
 # Metrik: key -> (Funktion, Titelbaustein, Spalte2-Titel, Wert2, Spalte3-Titel, Wert3)
 def pct(feld):
     return lambda r: (de(r[feld]) + " %") if r.get(feld) is not None else "–"
