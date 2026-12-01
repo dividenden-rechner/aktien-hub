@@ -821,6 +821,21 @@ def build_post(p, posts, ordner="news"):
             vor = (p.get("instagram_vor") or "").strip()
             mh = re.search(r"<h2[^>]*>\s*" + re.escape(vor), body) if vor else None
             body = body[:mh.start()] + ig + body[mh.start():] if mh else body + ig
+    if p.get("pinterest"):                             # Pinterest-Pin (Video), laedt erst nach Klick (Datenschutz)
+        m_pin = re.search(r"(\d{10,})", str(p["pinterest"]))
+        if m_pin:
+            pid = m_pin.group(1)
+            pin = ('<figure class="pin-video" style="margin:1.4rem 0"><div data-pin="' + pid + '" style="max-width:420px;border:1px solid #dfe5ea;border-radius:10px;'
+                   'padding:1.1rem;text-align:center;background:#f7f9fa"><button type="button" onclick="var d=this.parentNode;d.style.padding=0;d.style.background=\'none\';'
+                   'd.innerHTML=\'<iframe src=&quot;https://assets.pinterest.com/ext/embed.html?id=\'+d.dataset.pin+\'&quot; title=&quot;Video auf Pinterest&quot; loading=&quot;lazy&quot; '
+                   'height=&quot;714&quot; width=&quot;345&quot; scrolling=&quot;no&quot; style=&quot;max-width:100%;border:0&quot;></iframe>\'" '
+                   'style="font:600 1rem/1 inherit;background:#2f9e5b;color:#fff;border:0;border-radius:999px;padding:.8rem 1.3rem;cursor:pointer">▶ Video anzeigen</button>'
+                   '<small style="display:block;margin-top:.7rem;color:#5d6b78">Beim Anzeigen wird das Video von Pinterest geladen. Dabei werden Daten an Pinterest übertragen.</small></div>'
+                   '<figcaption style="font-size:.85rem;color:#5d6b78;margin-top:.4rem">' + html.escape(p.get("pinterest_hinweis") or "Video auf Pinterest") + ' · '
+                   '<a href="https://www.pinterest.com/pin/' + pid + '/" rel="noopener" target="_blank">Auf Pinterest ansehen</a></figcaption></figure>')
+            pv = (p.get("pinterest_vor") or "").strip()
+            mp = re.search(r"<h2[^>]*>\s*" + re.escape(pv), body) if pv else None
+            body = body[:mp.start()] + pin + body[mp.start():] if mp else body + pin
     hits = glossar.analyse(p, body)                    # Stichworte -> Erklaerartikel
     body = glossar.verlinke(body, hits, pre)
     n_words = words(body); mins = max(1, round(n_words / 200))
