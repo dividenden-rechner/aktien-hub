@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 01 Dec 2026 12:51:24 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Kupfer fließt von den USA nach China zurück: Die Arbitrage dreht, die Prämie sprang von unter 160 auf 500 Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/kupfer-arbitrage-dreht-us-china-glencore-handel/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/kupfer-arbitrage-dreht-us-china-glencore-handel/</guid><pubDate>Tue, 01 Dec 2026 12:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Zwei Jahre zogen Händler wegen der Zolldrohung Kupfer in die USA, jetzt verschiffen sie es nach China. Wie die Arbitrage funktioniert, wer daran verdient und warum der Trade kippt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupfer-arbitrage-yangshan-hafen-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 01 Dec 2026 12:53:12 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Kupfer fließt von den USA nach China zurück: Die Arbitrage dreht, die Prämie sprang von unter 160 auf 500 Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/kupfer-arbitrage-dreht-usa-china-praemie-yangshan/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/kupfer-arbitrage-dreht-usa-china-praemie-yangshan/</guid><pubDate>Tue, 01 Dec 2026 12:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Zwei Jahre zogen Händler wegen der Zolldrohung Kupfer in die USA, jetzt verschiffen sie es nach China. Wie die Arbitrage funktioniert, wer daran verdient und warum der Trade kippt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupfer-arbitrage-yangshan-hafen-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <p><strong>Die Umkehr:</strong> Zwei Jahre zogen Händler Kupfer in die USA, weil Zölle drohten. Jetzt verschiffen sie es nach China, wo die Käufer deutlich mehr zahlen.</p>
 <p><strong>Der Trick:</strong> Arbitrage heißt, dasselbe Metall dort zu kaufen, wo es billig ist, und dort zu verkaufen, wo es teurer ist. Die Differenz bleibt beim Händler, abzüglich Fracht, Finanzierung und Gebühren.</p>
@@ -44,6 +44,7 @@
 <tr>
 <th>Aktie (Aktien-Hub)</th>
 <th>Kurs 30.11.2026</th>
+<th>Kurs seit 10.11.</th>
 <th>Dividendenrendite</th>
 <th>KGV</th>
 <th>Freier Cashflow 2025 (Mrd. $)</th>
@@ -54,6 +55,7 @@
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FCX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fcx.com&size=64'">Freeport-McMoRan</td>
 <td>46,59 €</td>
+<td>−13,1 %</td>
 <td>1,2 %</td>
 <td>33,2</td>
 <td>+1,1</td>
@@ -62,6 +64,7 @@
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bhp.com&size=64'">BHP</td>
 <td>33,86 €</td>
+<td>−7,0 %</td>
 <td>3,4 %</td>
 <td>20,8</td>
 <td>+9,3</td>
@@ -70,6 +73,7 @@
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/RIO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://riotinto.com&size=64'">Rio Tinto</td>
 <td>71,27 €</td>
+<td>−5,9 %</td>
 <td>4,8 %</td>
 <td>12,8</td>
 <td>+4,5</td>
@@ -78,6 +82,7 @@
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AAL.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://angloamerican.com&size=64'">Anglo American</td>
 <td>40,74 €</td>
+<td>−10,2 %</td>
 <td>0,7 %</td>
 <td>–</td>
 <td>+2,2</td>
@@ -86,6 +91,7 @@
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ANTO.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://antofagasta.co.uk&size=64'">Antofagasta</td>
 <td>34,05 €</td>
+<td>−13,7 %</td>
 <td>1,1 %</td>
 <td>27,5</td>
 <td>−0,6</td>
@@ -93,7 +99,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Die Konzerne in der Tabelle fördern Kupfer und leben vom Preis, nicht von Preisunterschieden zwischen den Börsenplätzen. BHP und Rio Tinto zahlen die höchsten Renditen (3,4 und 4,8 %) und decken sie aus dem freien Cashflow, Rio mit 137 % sogar mehr, als 2025 frei hereinkam. Freeport-McMoRan, Anglo American und Antofagasta zahlen wenig, und bei Antofagasta lag der freie Cashflow 2025 im Minus. Für sie alle ist ein stabiler Kupferpreis wichtiger als jede Prämie in Yangshan.</p>
+<p>Der fallende Kupferpreis hat die großen Produzenten mitgezogen. Seit dem 10. November verloren Freeport-McMoRan 13,1 %, Antofagasta 13,7 % und Anglo American 10,2 %. BHP gab 7,0 % ab, Rio Tinto 5,9 %. Beide breit aufgestellten Konzerne verdienen auch mit Eisenerz und fielen deshalb weniger. BHP und Rio Tinto zahlen zudem die höchsten Renditen (3,4 und 4,8 %) und decken sie aus dem freien Cashflow, Rio mit 137 % sogar mehr, als 2025 frei hereinkam. Freeport, Anglo American und Antofagasta zahlen wenig, und bei Antofagasta lag der freie Cashflow 2025 im Minus. Für alle gilt: Die Produzenten verdienen am Kupferpreis, und der ist seit dem Septemberrekord um rund ein Fünftel gefallen.</p>
 <p>Mehr zu den Aktien: <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/bhp-group/">BHP</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/rio-tinto/">Rio Tinto</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/freeport-mcmoran/">Freeport-McMoRan</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/anglo-american/">Anglo American</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/antofagasta/">Antofagasta</a>. Zur Rohstoffseite siehe auch unseren Beitrag zu <a href="https://dividenden-rechner.github.io/aktien-hub/news/bhp-erzgehalt-sinkt-kupfer-olympic-dam-block-caving/">BHP und dem Kupfer-Dilemma</a>.</p>
 <h2 id="was-fur-und-gegen-den-trade-spricht">Was für und gegen den Trade spricht</h2>
 <p>Der Trade ist eine Momentaufnahme. Die Prämie fiel binnen elf Tagen von 500 auf 340 Dollar, und die Ware, die jetzt Richtung China fährt, kommt erst in sechs bis acht Wochen an. Bis dahin kann sich der Abstand wieder schließen, oder Washington macht die Zollfrage neu auf, etwa weil es nicht zusehen will, wie das angehäufte Metall wieder abfließt. Dagegen spricht, dass Chinas Bedarf nach den Marktstudien langfristig steigt und die Lager dort leer sind. Auch die Schwäche des KI-Trades ist keine ausgemachte Sache: Die Preise sind gefallen, aber Rechenzentren, Netze und Elektroautos brauchen weiter Kupfer, und die Förderung wächst schwer nach, weil der Erzgehalt sinkt.</p>
@@ -105,7 +111,7 @@
 <li><a href="https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections" rel="noopener">Al Jazeera, Democratic Party gains US House majority in 2026 midterm elections, 04.11.2026</a></li>
 <li><a href="https://www.mordorintelligence.com/de/industry-reports/china-copper-market" rel="noopener">Mordor Intelligence, China-Kupfermarkt, Größe und Marktanteil (Stand 13.08.2026)</a></li>
 <li>Alpha Vantage, globaler Kupferpreis (Monatsdurchschnitte)</li>
-<li>Aktien-Hub, Kennzahlen Stand 30.11.2026: Geschäftsjahr 2025, Cashflow in US-Dollar. Dividende im Verhältnis zum Freien Cashflow nur bei positivem Cashflow ausgewiesen.</li>
+<li>Aktien-Hub, Schlusskurse <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/deutsche-boerse/">Deutsche Börse</a> (10.11. und 30.11.2026) und Kennzahlen Stand 30.11.2026: Geschäftsjahr 2025, Cashflow in US-Dollar. Dividende im Verhältnis zum Freien Cashflow nur bei positivem Cashflow ausgewiesen.</li>
 </ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar, berichtet waren bisher Käufe von 4,8 Milliarden</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/</guid><pubDate>Tue, 01 Dec 2026 10:20:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Interne Unterlagen zeigen Nvidia-Verträge über 13,3 Milliarden Dollar bei Megaspeed, mittendrin eine Alibaba-Tochter. Das Handelsblatt sprach dazu mit dem China-Kenner Desmond Shum, der drei Lesarten sieht: Spionage, Vermittlung und die Frage nach Nvidias eigener Rolle.</description><enclosure url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
