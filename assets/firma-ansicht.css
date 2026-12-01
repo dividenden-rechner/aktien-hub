@@ -209,6 +209,13 @@ svg text{fill:var(--mut);font-size:11px;font-family:inherit}
 main.wrap:has(.fa-view){max-width:1120px}
 article:has(.fa-view){max-width:none}
 .fa-view{max-width:100%}
+.fa-sprung{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);margin:0 -16px;padding:0 16px}
+.fa-sprung ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.fa-sprung ul::-webkit-scrollbar{display:none}
+.fa-sprung a{display:block;flex:none;padding:12px 0 10px;font-size:13px;font-weight:500;color:#5b6874;text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.fa-sprung a.on{color:#1a7a45;font-weight:700;border-bottom-color:#2f9e5b}
+.fa-sprung a:hover{color:#1a7a45}
+[id^="sec-"]{scroll-margin-top:56px}
 .fa-name{font-size:1.5rem;font-weight:700}
 .fa-ceo{display:flex;gap:14px;align-items:center;margin:24px 0 0;padding:14px;border:1px solid #d7ece0;border-radius:10px;background:#fff}
 .fa-ceo img{width:88px;height:auto;max-width:100%}

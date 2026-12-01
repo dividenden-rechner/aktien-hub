@@ -645,6 +645,18 @@ async function faHistorie(sym){
     return j.kurse.map(r=>({date:r[0],price:r[1]})).filter(x=>x.date&&isFinite(+x.price));
   }catch(e){return []}
 }
+/* Sprungmarken: haftende Leiste, der Punkt zeigt den Abschnitt, der gerade im Blick ist */
+function faSprung(){
+  const nav=document.querySelector(".fa-sprung");if(!nav)return;
+  const links=[...nav.querySelectorAll("a[data-ziel]")];
+  const setzen=id=>links.forEach(a=>{const an=a.dataset.ziel===id;a.classList.toggle("on",an);if(an)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
+  links.forEach(a=>a.addEventListener("click",e=>{const el=document.getElementById(a.dataset.ziel);if(!el)return;e.preventDefault();el.scrollIntoView({behavior:"smooth",block:"start"});history.replaceState(null,"","#"+a.dataset.ziel)}));
+  if(!("IntersectionObserver" in window))return;
+  const ziele=links.map(a=>document.getElementById(a.dataset.ziel)).filter(Boolean);
+  const beob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setzen(e.target.id)}),{rootMargin:"-70px 0px -60% 0px"});
+  ziele.forEach(z=>beob.observe(z));
+  if(links[0])setzen(links[0].dataset.ziel);
+}
 async function firmaAnsicht(sym,ceo){
   const msg=$("msg"),hub=$("hub");
   msg.className="";msg.textContent=`Lade ${sym} …`;
@@ -682,24 +694,25 @@ async function firmaAnsicht(sym,ceo){
   <div class="head"><div><small class="sub">${esc(["Stand: "+new Date().toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"}),"Kürzel "+sym.replace(/\.T$/,""),p.sector].filter(Boolean).join(" · "))}</small></div>
   </div>
   <div class="kurszeile"><span class="price">${num(price)} ${esc(p.currency||"")}<small class="${sg(chg)}">${chg==null?"":(chg>0?"+":"")+num(chg)+" % heute"}</small></span></div>
-  ${steckbrief(sym,p,r,m,inc,cf,KZ,SD)}
+  <nav class="fa-sprung" aria-label="Abschnitte der Firmenseite"><ul>${[["sec-bewertung","Bewertung"],...(pr.length>1?[["sec-kurs","Kurs"]]:[]),["sec-dividende","Dividende &amp; Cashflow"],["sec-kennzahlen","Kennzahlen"],["sec-bilanz","Bilanz"],["sec-nachrichten","Nachrichten"]].map(x=>`<li><a href="#${x[0]}" data-ziel="${x[0]}">${x[1]}</a></li>`).join("")}</ul></nav>
+  <div id="sec-bewertung">${steckbrief(sym,p,r,m,inc,cf,KZ,SD)}</div>
   <p class="dlink"><a class="dbtn" href="dividende/">Dividenden-Profil: Termine, Historie und Rechner <span aria-hidden="true">→</span></a></p>
-  ${pr.length>1?KC.html:""}
-  <div class="grid">
+  ${pr.length>1?`<div id="sec-kurs">${KC.html}</div>`:""}
+  <div class="grid" id="sec-dividende">
    ${bars("Dividende je Aktie",divNote,divs,"var(--c-gold)",v=>v===0?"keine":num(v))}
    ${combo(inc,cur)}
    ${margins(inc)}
    ${fcfChart(cf,cur,zinsInfo(SD,cur))}
   </div>
-  ${kzTabelle(KZ)}
+  <div id="sec-kennzahlen">${kzTabelle(KZ)}</div>
   ${secCharts(SD,cur,epsChart(inc,cur))}
-  <div id="fin"></div>
-  <div id="nr"></div>
-  <div id="nw"></div>
+  <div id="sec-bilanz"><div id="fin"></div></div>
+  <div id="sec-nachrichten"><div id="nr"></div><div id="nw"></div></div>
   ${img2}`;
   const st=$("start");if(st)st.hidden=true;
   hub.hidden=false;msg.textContent="";
   alignCharts();
+  faSprung();
   if(pr.length>1)try{KC.init()}catch(e){console.error(e)}
   try{initFinance(sym,p,cur,inc,cf,SD)}catch(e){console.error(e)}
   try{initReports(sym,p)}catch(e){console.error(e)}
