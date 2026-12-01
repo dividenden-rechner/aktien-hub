@@ -59,7 +59,8 @@ function kzTabelle(K){
    ["Bilanz",[["Nettoschulden / EBITDA",K.nettoschulden_ebitda!=null&&K.nettoschulden_ebitda<0?"Netto-Cash":xx(K.nettoschulden_ebitda),"In wie vielen Jahren das EBITDA die Nettoschulden tilgen würde"],
      ["Zinsdeckung",xx(K.zinsdeckung),"Operatives Ergebnis / Zinsaufwand"],["Schulden / Eigenkapital",x(K.schulden_ek,2),"Langfristige Schulden / Eigenkapital"],
      ["Current Ratio",x(K.current_ratio,2),"Umlaufvermögen / kurzfristige Verbindlichkeiten"]]],
-   ["Wachstum",[["Umsatz",wUmsatz,quelleF],["Gewinn",wGewinn,""],
+   ["Wachstum",[["Umsatz",pc(K.umsatz_wachstum),"letztes Jahr"],["",pc(K.umsatz_wachstum_5j),"pro Jahr, 5 Jahre"],...(F0.umsatz_wachstum_erwartet!=null?[["",pc(F0.umsatz_wachstum_erwartet),`${esc(F0.umsatz_jahr||"Prognose")} erwartet`+(quelleF?`. ${quelleF}`:"")]]:[]),
+     ["Gewinn",pc(K.gewinn_wachstum),"letztes Jahr"],["",pc(K.gewinn_wachstum_5j),"pro Jahr, 5 Jahre"],...(F0.eps_wachstum_erwartet!=null?[["",pc(F0.eps_wachstum_erwartet),`${esc(F0.eps_jahr||"Prognose")} erwartet`]]:[]),
      ["Gewinn je Aktie",pc(K.eps_wachstum),"letztes Jahr"],["Freier Cashflow",pc(K.fcf_wachstum),"letztes Jahr"]]],
    ["Qualität",[["Piotroski-Score",K.piotroski==null?"–":K.piotroski+" von 9","Neun Prüfungen zu Gewinn, Cashflow, Schulden und Effizienz; ab 7 gilt als stark"+(K.piotroski==null?"":`<span class="zb"><span class="zbg segs"><i class="fill" style="width:${Math.min(100,Math.max(0,K.piotroski/9*100))}%"></i></span><small><span>0</span><span>9</span></small></span>`)],
      ["Altman-Z",x(K.altman_z,2),"Insolvenzrisiko-Kennzahl; über 3 gilt als sicher, unter 1,8 als gefährdet (nicht für Banken)"+(K.altman_z==null?"":`<span class="zb"><span class="zbg"><i class="mk" style="left:${Math.min(100,Math.max(0,K.altman_z/6*100))}%"></i></span><small><span>0</span><span>1,8</span><span>3</span><span>6+</span></small></span>`)]]]];
@@ -220,14 +221,14 @@ function fcfChart(cf,cur,zi){
 }
 function epsChart(inc,cur,H0){
   const D=inc.map(x=>({y:x.y,v:first(x,"epsDiluted","eps"),u:x.epsUnverw})).filter(x=>x.v!=null&&!isNaN(x.v));if(!D.length)return nodata("Gewinn je Aktie (verwässert)");const epsT=D.some(x=>x.u)?"Gewinn je Aktie (unverwässert)":"Gewinn je Aktie (verwässert)";
-  const W=370,H=H0||150,pl=20,pr=30,top=28,bot=H-26,n=D.length,vs=D.map(x=>x.v),mx0=Math.max(...vs),mn0=Math.min(...vs),pad=((mx0-mn0)||Math.abs(mx0)||1)*.15,mx=mx0+pad*.6,mn=mn0<0?mn0-pad:Math.max(0,mn0-pad*2.5)*(mn0>0?1:0)||mn0-pad,rg=(mx-mn)||1,Y=v=>top+(mx-v)/rg*(bot-top),X=i=>pl+(W-pl-pr)*(i+.5)/n;
+  const W=370,H=H0||150,pl=20,pr=30,top=28,bot=H-26,n=D.length,vs=D.map(x=>x.v),mx0=Math.max(...vs),mn0=Math.min(...vs),pad=((mx0-mn0)||Math.abs(mx0)||1)*.15,mx=mx0+pad*.6,mn=mn0<0?mn0-pad:Math.max(0,mn0-pad*2.5)*(mn0>0?1:0)||mn0-pad,rg=(mx-mn)||1,Y=v=>top+(mx-v)/rg*(bot-top),X=i=>n>1?i/(n-1)*W:W/2;
   const pts=D.map((d,i)=>[X(i),Y(d.v)]);
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gewinn je Aktie">`;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gewinn je Aktie" style="overflow:visible">`;
   if(mn<0&&mx>0)s+=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>`;
   s+=`<polygon points="${pts.map(q=>q.join(",")).join(" ")} ${pts[n-1][0]},${bot} ${pts[0][0]},${bot}" fill="var(--c-gewinn-l)" opacity=".55"/><polyline points="${pts.map(q=>q.join(",")).join(" ")}" fill="none" stroke="var(--c-gewinn)" stroke-width="3" stroke-linejoin="round"/>`;
   pts.forEach((q,i)=>{const last=i===n-1;s+=`<circle cx="${q[0]}" cy="${q[1]}" r="${last?5.5:3.5}" fill="${D[i].v<0?"var(--neg)":"var(--c-gewinn)"}"><title>${D[i].y}: ${num(D[i].v)}</title></circle>`;
-    if(i===0||last)s+=`<text x="${q[0]}" y="${q[1]-10}" text-anchor="middle" font-size="11" font-weight="700" style="fill:${last?"var(--c-gewinn)":"var(--mut)"}">${num(D[i].v)}</text>`;
-    s+=`<text x="${q[0]}" y="${H-6}" text-anchor="middle" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${yl(D[i].y,n)}</text>`});
+    if(i===0||last)s+=`<text x="${q[0]}" y="${q[1]-10}" text-anchor="${i===0&&n>1?"start":last&&n>1?"end":"middle"}" font-size="11" font-weight="700" style="fill:${last?"var(--c-gewinn)":"var(--mut)"}">${num(D[i].v)}</text>`;
+    s+=`<text x="${i===0&&n>1?0:last&&n>1?W:q[0]}" y="${H-6}" text-anchor="${i===0&&n>1?"start":last&&n>1?"end":"middle"}" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${yl(D[i].y,n)}</text>`});
   const g=n>1&&D[n-2].v>0?D[n-1].v/D[n-2].v-1:null;
   return `<div class="card">${kern(epsT,num(D[n-1].v)+" "+esc(cur),D[n-1].v<0?"var(--neg)":"var(--c-gewinn)",g!=null?pcs(g):"")}${s}</svg></div>`;
 }
