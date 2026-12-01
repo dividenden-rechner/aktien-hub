@@ -47,9 +47,9 @@ Wie weit der Preis lief, zeigt die Monatsreihe: Der globale Kupferpreis stieg vo
 ![Kupferpreis in Dollar je Tonne, Monatsdurchschnitt Januar 2024 bis September 2026, mit LME-Wert vom 25. November 2026](/assets/magazin/kupfer-arbitrage-kupferpreis-grafik.png)
 *Kupferpreis in Dollar je Tonne: Monatsdurchschnitte bis September 2026, dazu der LME-Kurs vom 25. November (andere Quelle, daher abgesetzt). Quelle: Alpha Vantage, Reuters.*
 
-Seitdem ist er stark gefallen. Der New Yorker Kontrakt erreichte am 9. September mit 6,889 Dollar je Pfund seinen Rekordschlusskurs, gut 15.000 Dollar je Tonne. Das WSJ nennt den Rückgang seitdem rund 20 %. Am 25. November fiel er nach Reuters-Daten auf 5,25 Dollar je Pfund, den tiefsten Stand des Jahres. Das ist ein Minus von rund 24 % zum Rekord und etwa 19 % allein im November. In London notierte Kupfer am selben Tag bei 11.596 Dollar je Tonne.
+Seitdem ist er stark gefallen. Der New Yorker Kontrakt erreichte am 9. September mit 6,889 Dollar je Pfund seinen Rekordschlusskurs, gut 15.000 Dollar je Tonne. Seit dem Hoch beträgt das Minus gut 20 %. Am 25. November fiel er nach Reuters-Daten auf 5,25 Dollar je Pfund, den tiefsten Stand des Jahres. Das ist ein Minus von rund 24 % zum Rekord und etwa 19 % allein im November. In London notierte Kupfer am selben Tag bei 11.596 Dollar je Tonne.
 
-Zwei Dinge fallen auf. Erstens liegen New York und London nach diesen Zahlen fast gleichauf, die Zollprämie ist weitgehend verschwunden. Zweitens trifft der Rückgang auf eine dünne Versorgung in Asien. Das WSJ nennt als Auslöser, dass Anleger im Herbst bei den KI-Aktien auf die Bremse traten. Kupfer galt als Stellvertreter für den KI-Ausbau, weil Rechenzentren viel davon brauchen.
+Zwei Dinge fallen auf. Erstens liegen New York und London nach diesen Zahlen fast gleichauf, die Zollprämie ist weitgehend verschwunden. Zweitens trifft der Rückgang auf eine dünne Versorgung in Asien. Als Auslöser gilt, dass Anleger im Herbst bei den KI-Aktien auf die Bremse traten. Kupfer galt als Stellvertreter für den KI-Ausbau, weil Rechenzentren viel davon brauchen.
 
 ## Warum es jetzt nach China fließt
 
@@ -57,7 +57,7 @@ China verbraucht rund die Hälfte des weltweiten Kupfers und produziert zwar die
 
 Chinesische Käufer begannen zu bieten, und die Yangshan-Prämie sprang. Sie ist der Richtwert dafür, wie viel Händler verdienen, wenn sie Kupfer aus anderen Teilen der Welt nach China liefern. Am 19. November lag sie bei 500 Dollar je Tonne, am 30. November bei rund 340 Dollar. In den zehn Jahren davor hatte sie nie 160 Dollar überschritten.
 
-„Die Wirtschaftlichkeit hat sich verschoben“, sagt Ewa Manthey, Rohstoffstrategin bei ING. Selbst nach Fracht, Finanzierung und Hafengebühren könnten Händler bei den aktuellen Preisen gut verdienen, heißt es im Bericht. Wie viel Kupfer unterwegs ist, weiß niemand genau: Die Schätzungen reichen von 20.000 bis 250.000 Tonnen, das wären etwa 15 % der US-Bestände. Die CMA CGM Cassiopeia ist eines der Schiffe, sie verließ Los Angeles am 19. November und soll Anfang Dezember in China ankommen. Die Überfahrt aus den Lagern an der Golf- und Ostküste dauert sechs bis acht Wochen.
+„Die Wirtschaftlichkeit hat sich verschoben“, sagt Ewa Manthey, Rohstoffstrategin bei ING. Selbst nach Fracht, Finanzierung und Hafengebühren könnten Händler bei den aktuellen Preisen gut verdienen, sagen Händler. Wie viel Kupfer unterwegs ist, weiß niemand genau: Die Schätzungen reichen von 20.000 bis 250.000 Tonnen, das wären etwa 15 % der US-Bestände. Die CMA CGM Cassiopeia ist eines der Schiffe, sie verließ Los Angeles am 19. November und soll Anfang Dezember in China ankommen. Die Überfahrt aus den Lagern an der Golf- und Ostküste dauert sechs bis acht Wochen.
 
 ![Das Containerschiff CMA CGM Cassiopeia mit gestapelten Containern im Hafen](/assets/magazin/kupfer-arbitrage-cma-cgm-cassiopeia-foto.jpg)
 *Die CMA CGM Cassiopeia, eines der Schiffe auf der Route von der US-Westküste nach China. Foto: VesselFinder.*
