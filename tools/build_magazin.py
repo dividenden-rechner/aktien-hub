@@ -783,9 +783,13 @@ if(cp)cp.onclick=async function(){try{await navigator.clipboard.writeText(pg);m.
 if(ig){ig.onclick=function(){window.StoryShare(S,m)};if(window.StoryPrepare)setTimeout(function(){window.StoryPrepare(S)},600)}})})();</script>"""
 
 
+FESTE_WOCHENAUSBLICK = "wochenausblick"
+
+
 def build_post(p, posts, ordner="news"):
     slug = p["slug"]; depth = 2; pre = "../" * depth
     url = f"{ordner}/{slug}/"
+    url = p.get("canonical_url") or url                # feste Adresse (Wochenausblick): Canonical, Teilen, Strukturdaten
     img = p.get("image")
     if not img:
         img = f"assets/magazin/{slug}.png"
@@ -1201,6 +1205,7 @@ def patch_sitemap(posts):
     evs = [x for x in posts if x.get("typ") == "evergreen"]
     if evs: add += f"<url><loc>{BASE}ranglisten/</loc><lastmod>{evs[0]['upd'].date()}</lastmod><priority>0.7</priority></url>\n"
     for x in posts:
+        if x.get("canonical_url"): add += f"<url><loc>{BASE}{x['canonical_url']}</loc><lastmod>{x['upd'].date()}</lastmod><priority>0.8</priority></url>\n"; continue
         add += f"<url><loc>{BASE}{'ranglisten' if x.get('typ') == 'evergreen' else 'news'}/{x['slug']}/</loc><lastmod>{x['upd'].date()}</lastmod><priority>0.8</priority></url>\n"
     s = s.replace("</urlset>", add + "</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write(s)
@@ -1374,12 +1379,19 @@ def main():
     posts.sort(key=lambda x: (x["dt"], x["upd"], x["slug"]), reverse=True)
     import shutil
     for x in glob.glob("news/*/"):
-        if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") != "evergreen"]:
+        if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") != "evergreen"] + [FESTE_WOCHENAUSBLICK]:
             shutil.rmtree(x)
     for x in glob.glob("ranglisten/*/"):
         if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") == "evergreen"]:
             shutil.rmtree(x)
+    # Der neueste Wochenausblick bekommt zusaetzlich die feste Adresse /news/wochenausblick/ (immer die aktuelle Woche).
+    # Die datierte Seite der aktuellen Woche zeigt per Canonical dorthin, aeltere Wochen bleiben als Archiv unter ihrer eigenen Adresse.
+    woch = next((p for p in posts if p["slug"].startswith("wochenausblick-")), None)
+    if woch: woch["canonical_url"] = f"news/{FESTE_WOCHENAUSBLICK}/"
     posts = [build_post(p, posts, "ranglisten" if p.get("typ") == "evergreen" else "news") for p in posts]
+    if woch:
+        zw = dict(woch); zw["slug"] = FESTE_WOCHENAUSBLICK
+        build_post(zw, posts, "news")
     write_ranglisten_index([x for x in posts if x.get("typ") == "evergreen"])
     build_vorschau(vorschau, posts)
     # Evergreen-Ranglisten (typ: evergreen) sind nur fuer den Newsletter gedacht: Seiten bleiben erreichbar,
