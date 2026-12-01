@@ -1,0 +1,27 @@
+{
+  "stand": "2026-12-01",
+  "hinweis": "Manuell belegte Einmalzahlungen im operativen Cashflow. Die Regel rechnet Ausschuettung auf FCF und FCF-Wachstum wahlweise auf dem bereinigten FCF (fcf_bereinigt_usd). Jeder Eintrag braucht eine Quelle.",
+  "firmen": {
+    "KO": {
+      "name": "Coca-Cola Co",
+      "eintraege": [
+        {
+          "gj": 2024,
+          "art": "Einzahlung an den IRS im Steuerstreit",
+          "betrag_usd": 6000000000,
+          "fcf_berichtet_usd": 4741000000,
+          "fcf_bereinigt_usd": 10782000000,
+          "quelle": "Pressemitteilung Q4/Gesamtjahr 2024, https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm"
+        },
+        {
+          "gj": 2025,
+          "art": "Kaufpreiszahlung fairlife (bedingte Gegenleistung aus der Akquisition 2020)",
+          "betrag_usd": 6100000000,
+          "fcf_berichtet_usd": 5300000000,
+          "fcf_bereinigt_usd": 11400000000,
+          "quelle": "Pressemitteilung Q4/Gesamtjahr 2025, https://investors.coca-colacompany.com/news-events/press-releases/detail/1151/coca-cola-reports-fourth-quarter-and-full-year-2025-results"
+        }
+      ]
+    }
+  }
+}
