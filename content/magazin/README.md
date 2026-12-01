@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (5)
+### Vorschau auf der Testseite (4)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -12,7 +12,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 06.12.2026 05:00 | Der Snack-Konzern und die Abnehmspritze: Warum Mars-Chef Weihrauch bei Novo Nordisk mit am Tisch sitzt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:30 | Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent | [79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
-| 01.12.2026 12:30 | Kupfer fließt von den USA nach China zurück: Warum Glencores Handelssparte im Halbjahr 3,3 Milliarden Dollar verdiente | [79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-us-china-glencore-handel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-us-china-glencore-handel.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
 ### Zur Freigabe: Entwürfe (10)
@@ -32,10 +31,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (578)
+### Online (579)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 01.12.2026 12:30 | Kupfer fließt von den USA nach China zurück: Warum Glencores Handelssparte im Halbjahr 3,3 Milliarden Dollar verdiente | [79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-us-china-glencore-handel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-us-china-glencore-handel.md) |
 | 01.12.2026 10:20 | Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar, berichtet waren bisher Käufe von 4,8 Milliarden | [79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md) |
 | 01.12.2026 10:15 | RWE und TotalEnergies bündeln drei Nordsee-Felder zum 5-Gigawatt-Cluster Windbostel | [79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md) |
 | 01.12.2026 08:19 | Northrop Grumman: Ben Davies übernimmt Führung des Bereichs Aeronautics Systems | [79738798_2026-12-01/9180_0819-northrop-grumman-fuehrungswechsel-aeronautics-systems-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9180_0819-northrop-grumman-fuehrungswechsel-aeronautics-systems-2027.md) |

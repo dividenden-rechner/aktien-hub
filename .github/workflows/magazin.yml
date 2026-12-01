@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install markdown pillow
+      - run: pip install markdown pillow numpy scipy
       - name: Firmenlogos holen
         run: python3 tools/fetch_logos.py
       - name: Firmenkarten (Quartalsdaten)

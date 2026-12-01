@@ -72,8 +72,11 @@ def weisse_teile_umfaerben(im):
     """Weisse Teile eines mehrfarbigen Logos auf Transparenz (z. B. weisses 'Kraft' neben rotem 'Heinz') werden auf hellem Grund
     unsichtbar: zusammenhaengende weisse Flaechen, die an die Transparenz grenzen, bekommen ein dunkles Marineblau.
     Weisse Schrift innerhalb farbiger Flaechen bleibt weiss. Gibt (Bild, geaendert) zurueck."""
-    import numpy as np
-    from scipy import ndimage as ndi
+    try:
+        import numpy as np
+        from scipy import ndimage as ndi
+    except ImportError:
+        return im, False
     im = im.convert("RGBA")
     a = np.array(im)
     alpha = a[..., 3]
