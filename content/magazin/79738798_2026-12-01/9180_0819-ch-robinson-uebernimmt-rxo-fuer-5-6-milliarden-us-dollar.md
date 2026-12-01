@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1043277/000114036126045989/n
 quelle_name: "Pressemitteilung C.H. Robinson (SEC-Meldung)"
 logo_symbol: CHRW
 logo_name: "C.H. Robinson"
+logo_file: assets/logos/chrw.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 19,36, Einordnung: 19,36. Bitte pruefen, dann 'draft: true' loeschen. -->
 
