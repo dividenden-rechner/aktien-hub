@@ -13,6 +13,7 @@ image_alt: "Luftbild des Containerterminals im Hafen Yangshan bei Shanghai mit u
 image_credit: "Foto: Pudong News (WeChat pdnews) via Lingang-Verwaltung. Symbolbild, Containerterminal im Hafen Yangshan"
 image_source: "https://www.lingang.gov.cn/html/website/lg/English/News1630758253379031042/Updates/c1940686787977478145.html"
 image_lizenz: "Pressebild"
+logo_file: assets/logos/glen-l.png
 ---
 <!-- PRÜFEN: Aufmacherfoto von Divi geliefert: Luftbild Yangshan-Containerterminal, Quelle lingang.gov.cn (Bildzeile dort: Photo/WeChat ID: pdnews). Lizenz unklar, Pressebild-Ausnahme, vor Livegang Rechte klären oder durch Unsplash ersetzen. Das Foto zeigt den Hafen allgemein, nicht die Kupferladung. Das früher vorgesehene Schiffsfoto (CMA CGM Cassiopeia, VesselFinder) liegt als Datei bereit, ist aber nicht eingebunden. -->
 <!-- PRÜFEN: Mordor Intelligence, Bericht China-Kupfermarkt (Seite aktualisiert 13.08.2026), Bilder unter CC BY 4.0 mit Namensnennung. Zahlen sind Schätzungen des Anbieters (Abgrenzung: Raffinadekupfer und Halbzeuge, in Tonnen) und nicht mit den WSJ-Angaben zur Weltnachfrage vermischt. Fehler im Bericht (958,7 Mio. Fahrzeuge) NICHT übernommen. -->
