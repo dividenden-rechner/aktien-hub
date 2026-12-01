@@ -9,6 +9,28 @@
  "quelle": "Geschäftsbericht 2025 (Mehrjahresübersicht, S. 343)",
  "url": "https://irpages2.eqs.com/download/companies/rwe/Annual Reports/DE0007037129-JA-2025-EQ-E-00.pdf",
  "k": {
+  "gewinn": [
+   [
+    "2021-12-31",
+    721000000.0
+   ],
+   [
+    "2022-12-31",
+    2717000000.0
+   ],
+   [
+    "2023-12-31",
+    1515000000.0
+   ],
+   [
+    "2024-12-31",
+    5135000000.0
+   ],
+   [
+    "2025-12-31",
+    3131000000.0
+   ]
+  ],
   "eps_verw": [
    [
     "2021-12-31",
@@ -77,6 +99,7 @@
   ]
  },
  "belege": {
+  "gewinn": "Net income/RWE AG shareholders’ share in income € million",
   "eps_verw": "Earnings per share €",
   "operativer_cf": "Cash flows from operating activities € million",
   "fcf": "Free cash flow € million"

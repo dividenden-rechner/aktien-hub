@@ -96,13 +96,36 @@
     "2025-12-31",
     4348600000.0
    ]
+  ],
+  "aktien_verw": [
+   [
+    "2021-12-31",
+    154500000.0
+   ],
+   [
+    "2022-12-31",
+    154500000.0
+   ],
+   [
+    "2023-12-31",
+    147453837.0
+   ],
+   [
+    "2024-12-31",
+    144385372.0
+   ],
+   [
+    "2025-12-31",
+    144385372.0
+   ]
   ]
  },
  "belege": {
   "umsatz": "Sales EUR m",
   "gewinn": "Profit after tax EUR m",
   "eps_verw": "Diluted earnings per share EUR",
-  "eigenkapital": "Equity EUR m"
+  "eigenkapital": "Equity EUR m",
+  "aktien_verw": "Number of shares (unweighted)"
  },
  "abgerufen": "2026-11-30",
  "human_review": "pending"

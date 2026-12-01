@@ -53,6 +53,28 @@
     1827000000.0
    ]
   ],
+  "gewinn": [
+   [
+    "2021-12-31",
+    969000000.0
+   ],
+   [
+    "2022-12-31",
+    673000000.0
+   ],
+   [
+    "2023-12-31",
+    499000000.0
+   ],
+   [
+    "2024-12-31",
+    538000000.0
+   ],
+   [
+    "2025-12-31",
+    978000000.0
+   ]
+  ],
   "bilanzsumme": [
    [
     "2021-12-31",
@@ -145,6 +167,7 @@
  "belege": {
   "umsatz": "Revenue",
   "operatives_ergebnis": "Operating income",
+  "gewinn": "Net income (attributable to shareholders of Fresenius Medical Care AG)",
   "bilanzsumme": "Total assets",
   "eigenkapital": "Equity",
   "capex": "capital expenditures, before acquisitions and investments)",

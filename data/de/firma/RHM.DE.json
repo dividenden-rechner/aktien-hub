@@ -42,31 +42,61 @@
   "operatives_ergebnis": [
    [
     "2018-12-31",
-    8400000.0
+    491000000.0
    ],
    [
     "2019-12-31",
-    8199999.999999999
+    505000000.0
    ],
    [
     "2020-12-31",
-    7400000.0
+    446000000.0
    ],
    [
     "2021-12-31",
-    10800000.0
+    594000000.0
    ],
    [
     "2022-12-31",
-    11500000.0
+    769000000.0
    ],
    [
     "2023-12-31",
-    12500000.0
+    918000000.0
    ],
    [
     "2024-12-31",
-    13800000.0
+    1478000000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2018-12-31",
+    242000000.0
+   ],
+   [
+    "2019-12-31",
+    602000000.0
+   ],
+   [
+    "2020-12-31",
+    453000000.0
+   ],
+   [
+    "2021-12-31",
+    690000000.0
+   ],
+   [
+    "2022-12-31",
+    174000000.0
+   ],
+   [
+    "2023-12-31",
+    743000000.0
+   ],
+   [
+    "2024-12-31",
+    1720000000.0
    ]
   ],
   "eigenkapital": [
@@ -192,7 +222,8 @@
  },
  "belege": {
   "umsatz": "Sales € million",
-  "operatives_ergebnis": "EBIT margin 6 %",
+  "operatives_ergebnis": "Operating result 3, 6 € million",
+  "operativer_cf": "Cash flow from operating activities € million",
   "eigenkapital": "Equity 6 € million",
   "bilanzsumme": "Total assets 6 € million",
   "eps_verw": "Diluted earnings per share 6 €",
