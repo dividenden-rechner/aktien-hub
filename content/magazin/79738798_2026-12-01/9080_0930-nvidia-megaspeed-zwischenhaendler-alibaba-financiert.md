@@ -14,11 +14,6 @@ image_source: "https://www.dividenden-rechner.de"
 image_lizenz: "KI-generiert"
 logo_symbol: NVDA
 logo_domain: nvidia.com
-image: https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Nvidia: 3D render of AI and GPU processors"
-image_credit: "Foto: Igor Omilaev auf Unsplash"
-image_source: https://unsplash.com/photos/a-computer-chip-with-the-letter-a-on-top-of-it-eGGFZ5X2LnA?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@omilaev?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/nvda.png
 ---
 <!-- STEHSATZ: bleibt Vorschau, keine Freigabe eingetragen. Zum Veröffentlichen die Zeile vorschau: ja löschen und das Datum anpassen. Der Text ist zeitkritisch (Anhörungen im US-Repräsentantenhaus am 1.12., im Senat am 3.12.). -->
