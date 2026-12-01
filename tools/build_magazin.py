@@ -290,7 +290,8 @@ def _tl(m):
     key = m.group(1)
     for f in (f"assets/logos/{key}.png", f"assets/logos/{key}.mono.png"):
         if os.path.exists(f):
-            return f'<img class="tl" src="/{f}" alt="" width="24" height="24" loading="lazy">'
+            kc = _kachel(f)
+            return f'<img class="tl" src="/{f}" alt="" width="24" height="24" loading="lazy"' + (f' style="background:{kc};object-fit:cover"' if kc else "") + '>'
     return '<span class="tl tl-0"></span>'
 
 
@@ -599,7 +600,9 @@ def logo_html(p):
                 f'<h1>{esc(p["title"])}</h1></div>\n')
     if lf and os.path.exists(lf):
         bgc = re.sub(r"[^#0-9A-Za-z]", "", str(p.get("story_logo_bg", "")))
-        return (f'<div class="titlerow"><img class="hlogo{" dark" if (logo_is_light(lf) and not bgc) else ""}" src="../../{esc(lf)}" alt="" width="56" height="56"{f" style=background:{bgc}" if bgc else ""}>'
+        kc = None if bgc else _kachel(lf)
+        st = f' style="background:{bgc}"' if bgc else (f' style="background:{kc};padding:0;object-fit:cover;border-color:{kc}"' if kc else "")
+        return (f'<div class="titlerow"><img class="hlogo" src="../../{esc(lf)}" alt="" width="56" height="56"{st}>'
                 f'<h1>{esc(p["title"])}</h1></div>\n')
     sym = re.sub(r"[^A-Za-z0-9.\-]", "", p.get("logo_symbol", "")); dom = re.sub(r"[^a-z0-9.\-]", "", p.get("logo_domain", "").lower())
     fav = (f"https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://{dom}&size=128") if dom else ""
@@ -924,9 +927,17 @@ def logo_is_light(path):
         px = [p for p in im.getdata() if p[3] > 128]
         if not px: return False
         lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b, a in px) / len(px)
-        return lum > 215
+        return False        # keine dunkle Plakette mehr: weisse Logos werden in der Datei umgekehrt (tools/logo_check.py)
     except Exception:
         return False
+
+def _kachel(lf):
+    """Hintergrundfarbe, wenn das Logo eine dunkle Kachel mit eigenem Hintergrund ist (fuellt die Plakette ohne Rand), sonst None."""
+    try:
+        import logo_check
+        return logo_check.kachel_farbe(lf)
+    except Exception:
+        return None
 
 def card_logo(x, pre):
     if x.get("kein_logo"): return ""
@@ -938,9 +949,9 @@ def card_logo(x, pre):
         return (f'<span class="mclogo combo" style="position:absolute;left:6px;top:6px;display:block;line-height:0;width:auto;height:auto;padding:0;background:none;box-shadow:none;border-radius:0"><img src="{pre}{esc(lf)}" alt="" height="64" loading="lazy" style="display:block;height:64px;width:auto;max-width:none"></span>')
     if lf and os.path.exists(lf):
         bgc = re.sub(r"[^#0-9A-Za-z]", "", str(x.get("story_logo_bg", "")))
-        dark = logo_is_light(lf) and not bgc
-        return (f'<span class="mclogo{" dark" if dark else ""}" style="{base}padding:6px;background:{bgc or ("#14202b" if dark else "#fff")}">'
-                f'<img src="{pre}{esc(lf)}" alt="" width="40" height="40" loading="lazy" style="display:block;max-width:100%;max-height:100%;object-fit:contain"></span>')
+        kc = None if bgc else _kachel(lf)
+        return (f'<span class="mclogo" style="{base}padding:{0 if kc else 6}px;overflow:hidden;background:{bgc or kc or "#fff"}">'
+                f'<img src="{pre}{esc(lf)}" alt="" width="40" height="40" loading="lazy" style="display:block;{"width:100%;height:100%;object-fit:cover" if kc else "max-width:100%;max-height:100%;object-fit:contain"}"></span>')
     name = re.sub(r"[^A-Za-z0-9]", "", x.get("title", "?")) or "?"
     return f'<span class="mclogo mcmono" style="{base}background:#2f9e5b;color:#fff;font-weight:800;font-size:24px">{esc(name[0].upper())}</span>'
 
@@ -949,9 +960,11 @@ def mini_logo(x, pre):
     """Kleines Logo fuer die Archivliste (ohne Titelbild)."""
     lf = x.get("logo_file", "")
     if lf and os.path.exists(lf):
-        dark = logo_is_light(lf) and not os.path.basename(lf).startswith("combo-")
-        cls = "arlogo combo" if os.path.basename(lf).startswith("combo-") else ("arlogo dark" if dark else "arlogo")
-        return f'<span class="{cls}"><img src="{pre}{esc(lf)}" alt="" loading="lazy"></span>'
+        kc = None if os.path.basename(lf).startswith("combo-") else _kachel(lf)
+        cls = "arlogo combo" if os.path.basename(lf).startswith("combo-") else "arlogo"
+        st = f' style="background:{kc};border-color:{kc};padding:0;overflow:hidden"' if kc else ""
+        im = ' style="width:100%;height:100%;object-fit:cover"' if kc else ""
+        return f'<span class="{cls}"{st}><img src="{pre}{esc(lf)}" alt="" loading="lazy"{im}></span>'
     name = re.sub(r"[^A-Za-z0-9]", "", x.get("title", "?")) or "?"
     return f'<span class="arlogo mono">{esc(name[0].upper())}</span>'
 
