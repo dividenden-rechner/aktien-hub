@@ -48,3 +48,21 @@ if __name__ == "__main__":
         js = re.sub(r"/\*FOTO\*/var FOTO = \{.*?\};/\*/FOTO\*/", lambda _: "/*FOTO*/var FOTO = {" + neu + "};/*/FOTO*/", js)
         open("assets/logos.js", "w", encoding="utf-8").write(js)
     print(n, "verdaechtige Dateien")
+
+
+def weisses_logo_umkehren(im):
+    """Reines Weiss/Hellgrau auf Transparenz (unsichtbar auf hellem Grund): Farben umdrehen, Alpha bleibt.
+    Gibt (Bild, geaendert) zurueck. Kriterien: wenig deckende Flaeche, kaum Farbe, sehr hell."""
+    im = im.convert("RGBA")
+    d = [p for p in im.getdata() if p[3] > 40]
+    if not d:
+        return im, False
+    n = im.width * im.height
+    lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b, a in d) / len(d)
+    chroma = sum(max(r, g, b) - min(r, g, b) for r, g, b, a in d) / len(d)
+    if not (len(d) / n < 0.7 and chroma < 12 and lum > 205):
+        return im, False
+    out = [(max(20, 255 - r), max(25, 255 - g), max(30, 255 - b), a) for r, g, b, a in im.getdata()]
+    res = Image.new("RGBA", im.size)
+    res.putdata(out)
+    return res, True

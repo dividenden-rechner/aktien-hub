@@ -62,6 +62,8 @@ def to_logo(raw, min_side=48):
     im = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
     canvas = Image.new("RGBA", (SIZE, SIZE), (255, 255, 255, 0))
     canvas.paste(im, ((SIZE - im.width) // 2, (SIZE - im.height) // 2), im)
+    from logo_check import weisses_logo_umkehren
+    canvas, _ = weisses_logo_umkehren(canvas)      # weisse Logos wuerden auf hellem Grund verschwinden
     buf = io.BytesIO()
     canvas.save(buf, "PNG", optimize=True)
     return buf.getvalue()
