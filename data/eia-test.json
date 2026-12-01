@@ -1,0 +1,855 @@
+{
+ "stand": "2026-12-01 23:08 UTC",
+ "schluessel_vorhanden": true,
+ "tests": [
+  {
+   "name": "Rohöllager USA ohne strategische Reserve (wöchentlich)",
+   "route": "petroleum/stoc/wstk",
+   "meta": {
+    "frequenzen": [
+     "weekly"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1982-08-20",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-20",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "SAX",
+     "process-name": "Ending Stocks Excluding SPR",
+     "series": "WCESTUS1",
+     "series-description": "U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)",
+     "value": "418906",
+     "units": "MBBL"
+    },
+    {
+     "period": "2026-11-13",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "SAX",
+     "process-name": "Ending Stocks Excluding SPR",
+     "series": "WCESTUS1",
+     "series-description": "U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)",
+     "value": "417797",
+     "units": "MBBL"
+    },
+    {
+     "period": "2026-11-06",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "SAX",
+     "process-name": "Ending Stocks Excluding SPR",
+     "series": "WCESTUS1",
+     "series-description": "U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)",
+     "value": "414417",
+     "units": "MBBL"
+    },
+    {
+     "period": "2026-10-30",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "SAX",
+     "process-name": "Ending Stocks Excluding SPR",
+     "series": "WCESTUS1",
+     "series-description": "U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)",
+     "value": "409760",
+     "units": "MBBL"
+    },
+    {
+     "period": "2026-10-23",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "SAX",
+     "process-name": "Ending Stocks Excluding SPR",
+     "series": "WCESTUS1",
+     "series-description": "U.S. Ending Stocks excluding SPR of Crude Oil (Thousand Barrels)",
+     "value": "410625",
+     "units": "MBBL"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Rohölproduktion USA (wöchentlich)",
+   "route": "petroleum/sum/sndw",
+   "meta": {
+    "frequenzen": [
+     "weekly",
+     "four-week-average"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1982-08-20",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-20",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "FPF",
+     "process-name": "Field Production",
+     "series": "WCRFPUS2",
+     "series-description": "U.S. Field Production of Crude Oil (Thousand Barrels per Day)",
+     "value": "14065",
+     "units": "MBBL/D"
+    },
+    {
+     "period": "2026-11-13",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "FPF",
+     "process-name": "Field Production",
+     "series": "WCRFPUS2",
+     "series-description": "U.S. Field Production of Crude Oil (Thousand Barrels per Day)",
+     "value": "14032",
+     "units": "MBBL/D"
+    },
+    {
+     "period": "2026-11-06",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "FPF",
+     "process-name": "Field Production",
+     "series": "WCRFPUS2",
+     "series-description": "U.S. Field Production of Crude Oil (Thousand Barrels per Day)",
+     "value": "14013",
+     "units": "MBBL/D"
+    },
+    {
+     "period": "2026-10-30",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "FPF",
+     "process-name": "Field Production",
+     "series": "WCRFPUS2",
+     "series-description": "U.S. Field Production of Crude Oil (Thousand Barrels per Day)",
+     "value": "14003",
+     "units": "MBBL/D"
+    },
+    {
+     "period": "2026-10-23",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "EPC0",
+     "product-name": "Crude Oil",
+     "process": "FPF",
+     "process-name": "Field Production",
+     "series": "WCRFPUS2",
+     "series-description": "U.S. Field Production of Crude Oil (Thousand Barrels per Day)",
+     "value": "13992",
+     "units": "MBBL/D"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Raffinerieauslastung USA (wöchentlich)",
+   "route": "petroleum/sum/sndw",
+   "meta": {
+    "frequenzen": [
+     "weekly",
+     "four-week-average"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1982-08-20",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-20",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "(NA)",
+     "product-name": "Not Applicable",
+     "process": "YUP",
+     "process-name": "% Utilization Refinery Operable Capacity",
+     "series": "WPULEUS3",
+     "series-description": "U.S. Percent Utilization of Refinery Operable Capacity",
+     "value": "97.5",
+     "units": "%"
+    },
+    {
+     "period": "2026-11-13",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "(NA)",
+     "product-name": "Not Applicable",
+     "process": "YUP",
+     "process-name": "% Utilization Refinery Operable Capacity",
+     "series": "WPULEUS3",
+     "series-description": "U.S. Percent Utilization of Refinery Operable Capacity",
+     "value": "95.7",
+     "units": "%"
+    },
+    {
+     "period": "2026-11-06",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "(NA)",
+     "product-name": "Not Applicable",
+     "process": "YUP",
+     "process-name": "% Utilization Refinery Operable Capacity",
+     "series": "WPULEUS3",
+     "series-description": "U.S. Percent Utilization of Refinery Operable Capacity",
+     "value": "95.2",
+     "units": "%"
+    },
+    {
+     "period": "2026-10-30",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "(NA)",
+     "product-name": "Not Applicable",
+     "process": "YUP",
+     "process-name": "% Utilization Refinery Operable Capacity",
+     "series": "WPULEUS3",
+     "series-description": "U.S. Percent Utilization of Refinery Operable Capacity",
+     "value": "94.5",
+     "units": "%"
+    },
+    {
+     "period": "2026-10-23",
+     "duoarea": "NUS",
+     "area-name": "U.S.",
+     "product": "(NA)",
+     "product-name": "Not Applicable",
+     "process": "YUP",
+     "process-name": "% Utilization Refinery Operable Capacity",
+     "series": "WPULEUS3",
+     "series-description": "U.S. Percent Utilization of Refinery Operable Capacity",
+     "value": "92.8",
+     "units": "%"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "WTI Spotpreis (täglich)",
+   "route": "petroleum/pri/spt",
+   "meta": {
+    "frequenzen": [
+     "monthly",
+     "weekly",
+     "annual",
+     "daily"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1986-01-03",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-24",
+     "duoarea": "YCUOK",
+     "area-name": "NA",
+     "product": "EPCWTI",
+     "product-name": "WTI Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RWTC",
+     "series-description": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
+     "value": "82.24",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-23",
+     "duoarea": "YCUOK",
+     "area-name": "NA",
+     "product": "EPCWTI",
+     "product-name": "WTI Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RWTC",
+     "series-description": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
+     "value": "81.42",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-20",
+     "duoarea": "YCUOK",
+     "area-name": "NA",
+     "product": "EPCWTI",
+     "product-name": "WTI Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RWTC",
+     "series-description": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
+     "value": "87.59",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-19",
+     "duoarea": "YCUOK",
+     "area-name": "NA",
+     "product": "EPCWTI",
+     "product-name": "WTI Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RWTC",
+     "series-description": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
+     "value": "86.78",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-18",
+     "duoarea": "YCUOK",
+     "area-name": "NA",
+     "product": "EPCWTI",
+     "product-name": "WTI Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RWTC",
+     "series-description": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
+     "value": "86.81",
+     "units": "$/BBL"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Brent Spotpreis (täglich)",
+   "route": "petroleum/pri/spt",
+   "meta": {
+    "frequenzen": [
+     "monthly",
+     "weekly",
+     "annual",
+     "daily"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1986-01-03",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-24",
+     "duoarea": "ZEU",
+     "area-name": "NA",
+     "product": "EPCBRENT",
+     "product-name": "UK Brent Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RBRTE",
+     "series-description": "Europe Brent Spot Price FOB (Dollars per Barrel)",
+     "value": "91.8",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-23",
+     "duoarea": "ZEU",
+     "area-name": "NA",
+     "product": "EPCBRENT",
+     "product-name": "UK Brent Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RBRTE",
+     "series-description": "Europe Brent Spot Price FOB (Dollars per Barrel)",
+     "value": "91.2",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-20",
+     "duoarea": "ZEU",
+     "area-name": "NA",
+     "product": "EPCBRENT",
+     "product-name": "UK Brent Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RBRTE",
+     "series-description": "Europe Brent Spot Price FOB (Dollars per Barrel)",
+     "value": "92.76",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-19",
+     "duoarea": "ZEU",
+     "area-name": "NA",
+     "product": "EPCBRENT",
+     "product-name": "UK Brent Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RBRTE",
+     "series-description": "Europe Brent Spot Price FOB (Dollars per Barrel)",
+     "value": "95.17",
+     "units": "$/BBL"
+    },
+    {
+     "period": "2026-11-18",
+     "duoarea": "ZEU",
+     "area-name": "NA",
+     "product": "EPCBRENT",
+     "product-name": "UK Brent Crude Oil",
+     "process": "PF4",
+     "process-name": "Spot Price FOB",
+     "series": "RBRTE",
+     "series-description": "Europe Brent Spot Price FOB (Dollars per Barrel)",
+     "value": "92.88",
+     "units": "$/BBL"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Erdgasspeicher Lower 48 (wöchentlich)",
+   "route": "natural-gas/stor/wkly",
+   "meta": {
+    "frequenzen": [
+     "weekly"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "2010-01-01",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-20",
+     "duoarea": "R48",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "SWO",
+     "process-name": "Underground Storage - Working Gas",
+     "series": "NW2_EPG0_SWO_R48_BCF",
+     "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+     "value": "3858",
+     "units": "BCF"
+    },
+    {
+     "period": "2026-11-13",
+     "duoarea": "R48",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "SWO",
+     "process-name": "Underground Storage - Working Gas",
+     "series": "NW2_EPG0_SWO_R48_BCF",
+     "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+     "value": "3882",
+     "units": "BCF"
+    },
+    {
+     "period": "2026-11-06",
+     "duoarea": "R48",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "SWO",
+     "process-name": "Underground Storage - Working Gas",
+     "series": "NW2_EPG0_SWO_R48_BCF",
+     "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+     "value": "3862",
+     "units": "BCF"
+    },
+    {
+     "period": "2026-10-30",
+     "duoarea": "R48",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "SWO",
+     "process-name": "Underground Storage - Working Gas",
+     "series": "NW2_EPG0_SWO_R48_BCF",
+     "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+     "value": "3801",
+     "units": "BCF"
+    },
+    {
+     "period": "2026-10-23",
+     "duoarea": "R48",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "SWO",
+     "process-name": "Underground Storage - Working Gas",
+     "series": "NW2_EPG0_SWO_R48_BCF",
+     "series-description": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
+     "value": "3724",
+     "units": "BCF"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Henry Hub Erdgas Spotpreis (täglich)",
+   "route": "natural-gas/pri/fut",
+   "meta": {
+    "frequenzen": [
+     "monthly",
+     "weekly",
+     "annual",
+     "daily"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1993-12-24",
+    "ende": "2026-11-20"
+   },
+   "zeilen": [
+    {
+     "period": "2026-11-24",
+     "duoarea": "RGC",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "PS0",
+     "process-name": "Spot Price",
+     "series": "RNGWHHD",
+     "series-description": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
+     "value": "3.3",
+     "units": "$/MMBTU"
+    },
+    {
+     "period": "2026-11-23",
+     "duoarea": "RGC",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "PS0",
+     "process-name": "Spot Price",
+     "series": "RNGWHHD",
+     "series-description": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
+     "value": "3.28",
+     "units": "$/MMBTU"
+    },
+    {
+     "period": "2026-11-20",
+     "duoarea": "RGC",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "PS0",
+     "process-name": "Spot Price",
+     "series": "RNGWHHD",
+     "series-description": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
+     "value": "3.29",
+     "units": "$/MMBTU"
+    },
+    {
+     "period": "2026-11-19",
+     "duoarea": "RGC",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "PS0",
+     "process-name": "Spot Price",
+     "series": "RNGWHHD",
+     "series-description": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
+     "value": "3.31",
+     "units": "$/MMBTU"
+    },
+    {
+     "period": "2026-11-18",
+     "duoarea": "RGC",
+     "area-name": "NA",
+     "product": "EPG0",
+     "product-name": "Natural Gas",
+     "process": "PS0",
+     "process-name": "Spot Price",
+     "series": "RNGWHHD",
+     "series-description": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
+     "value": "3.24",
+     "units": "$/MMBTU"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Strompreis und Absatz USA, alle Sektoren (monatlich)",
+   "route": "electricity/retail-sales",
+   "meta": {
+    "frequenzen": [
+     "monthly",
+     "quarterly",
+     "annual"
+    ],
+    "spalten": [
+     "revenue",
+     "sales",
+     "price",
+     "customers"
+    ],
+    "start": "2001-01",
+    "ende": "2026-09"
+   },
+   "zeilen": [
+    {
+     "period": "2026-09",
+     "stateid": "US",
+     "stateDescription": "U.S. Total",
+     "sectorid": "ALL",
+     "sectorName": "all sectors",
+     "price": "14.62",
+     "price-units": "cents per kilowatt-hour"
+    },
+    {
+     "period": "2026-08",
+     "stateid": "US",
+     "stateDescription": "U.S. Total",
+     "sectorid": "ALL",
+     "sectorName": "all sectors",
+     "price": "14.87",
+     "price-units": "cents per kilowatt-hour"
+    },
+    {
+     "period": "2026-07",
+     "stateid": "US",
+     "stateDescription": "U.S. Total",
+     "sectorid": "ALL",
+     "sectorName": "all sectors",
+     "price": "14.99",
+     "price-units": "cents per kilowatt-hour"
+    },
+    {
+     "period": "2026-06",
+     "stateid": "US",
+     "stateDescription": "U.S. Total",
+     "sectorid": "ALL",
+     "sectorName": "all sectors",
+     "price": "14.47",
+     "price-units": "cents per kilowatt-hour"
+    },
+    {
+     "period": "2026-05",
+     "stateid": "US",
+     "stateDescription": "U.S. Total",
+     "sectorid": "ALL",
+     "sectorName": "all sectors",
+     "price": "13.82",
+     "price-units": "cents per kilowatt-hour"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Prognose STEO Brent (monatlich)",
+   "route": "steo",
+   "meta": {
+    "frequenzen": [
+     "annual",
+     "quarterly",
+     "monthly"
+    ],
+    "spalten": [
+     "value"
+    ],
+    "start": "1974-01",
+    "ende": "2027-12"
+   },
+   "zeilen": [
+    {
+     "period": "2027-12",
+     "seriesId": "BREPUUS",
+     "seriesDescription": "Brent crude oil spot price",
+     "value": "75",
+     "unit": "dollars per barrel"
+    },
+    {
+     "period": "2027-11",
+     "seriesId": "BREPUUS",
+     "seriesDescription": "Brent crude oil spot price",
+     "value": "77",
+     "unit": "dollars per barrel"
+    },
+    {
+     "period": "2027-10",
+     "seriesId": "BREPUUS",
+     "seriesDescription": "Brent crude oil spot price",
+     "value": "79",
+     "unit": "dollars per barrel"
+    },
+    {
+     "period": "2027-09",
+     "seriesId": "BREPUUS",
+     "seriesDescription": "Brent crude oil spot price",
+     "value": "81",
+     "unit": "dollars per barrel"
+    },
+    {
+     "period": "2027-08",
+     "seriesId": "BREPUUS",
+     "seriesDescription": "Brent crude oil spot price",
+     "value": "83",
+     "unit": "dollars per barrel"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Kernkraft-Ausfälle USA (täglich)",
+   "route": "nuclear-outages/us-nuclear-outages",
+   "meta": {
+    "frequenzen": [
+     "daily"
+    ],
+    "spalten": [
+     "capacity",
+     "outage",
+     "percentOutage"
+    ],
+    "start": "2007-01-01",
+    "ende": "2026-12-01"
+   },
+   "zeilen": [
+    {
+     "period": "2026-12-01",
+     "percentOutage": "7.14",
+     "percentOutage-units": "percent"
+    },
+    {
+     "period": "2026-11-30",
+     "percentOutage": "7.34",
+     "percentOutage-units": "percent"
+    },
+    {
+     "period": "2026-11-29",
+     "percentOutage": "7.59",
+     "percentOutage-units": "percent"
+    },
+    {
+     "period": "2026-11-28",
+     "percentOutage": "7.38",
+     "percentOutage-units": "percent"
+    },
+    {
+     "period": "2026-11-27",
+     "percentOutage": "7.41",
+     "percentOutage-units": "percent"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Kohle: Förderung USA (wöchentlich)",
+   "route": "coal/production/weekly",
+   "meta_fehler": "HTTP Error 404: Not Found",
+   "ok": false,
+   "fehler": "HTTP Error 404: Not Found"
+  }
+ ],
+ "rss": [
+  {
+   "name": "Today in Energy",
+   "url": "https://www.eia.gov/rss/todayinenergy.xml",
+   "ok": true,
+   "anzahl": 13,
+   "eintraege": [
+    {
+     "titel": "Hawaii imports fuel to supplement its lone oil refinery",
+     "datum": "Tue, 1 Dec 2026  09:00:00 EST",
+     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+     "text": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state&#8212;they also move transportation fuels between islands."
+    },
+    {
+     "titel": "California is a large and changing fuel market",
+     "datum": "Mon, 30 Nov 2026  09:00:00 EST",
+     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+     "text": "California is the anchor of the transportation fuels market for the West Coast of the United States&#8212;also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market."
+    },
+    {
+     "titel": "Global electricity generation more than doubled from 2000 to 2025",
+     "datum": "Fri, 27 Nov 2026  09:00:00 EST",
+     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+     "text": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global electricity generation is driven by increasing electricity demand from global population and economic growth, and an increase in global median household income."
+    },
+    {
+     "titel": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
+     "datum": "Wed, 25 Nov 2026  09:00:00 EST",
+     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+     "text": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses."
+    },
+    {
+     "titel": "How does EIA compare different types of energy?",
+     "datum": "Tue, 24 Nov 2026  09:00:00 EST",
+     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+     "text": "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren't combusted to create energy, we apply a constant conversion factor based on the heat content of electricity."
+    }
+   ]
+  },
+  {
+   "name": "Pressemitteilungen",
+   "url": "https://www.eia.gov/rss/press_rss.xml",
+   "ok": true,
+   "anzahl": 13,
+   "eintraege": [
+    {
+     "titel": "EIA raises November natural gas storage forecast after warm start to month",
+     "datum": "Tue, 10 Nov 2026 12:00:00 EST",
+     "link": "/pressroom/releases/press594.php",
+     "text": "The U.S. Energy Information Administration (EIA) expects almost 70 billion cubic feet more natural gas to be in U.S. storage at the end of November than it forecast in October. A warm start to the month is easing pressure on natural gas prices."
+    },
+    {
+     "titel": "EIA expects a mixed picture for winter fuel costs this year",
+     "datum": "Tue, 06 Oct 2026 12:00:00 EST",
+     "link": "/pressroom/releases/press593.php",
+     "text": "In the 2026-27 Winter Fuels Outlook, released alongside the October Short-Term Energy Outlook (STEO), the U.S. Energy Information Administration (EIA) expects U.S. households that primarily heat with natural gas or propane - about half of households - will spend less on energy expenses this winter than last winter. By contrast, households that primarily use electricity or heating oil for space heating are expected to spend more."
+    },
+    {
+     "titel": "EIA expects record electricity generation in 2026 and 2027",
+     "datum": "Wed, 09 Sep 2026 12:00:00 EST",
+     "link": "/pressroom/releases/press592.php",
+     "text": "The U.S. Energy Information Administration (EIA) expects U.S. electricity generation will grow 2.2% to a record 4,368 billion kilowatthours (BkWh) this year. EIA expects an additional 1.7% growth in electricity generation next year."
+    },
+    {
+     "titel": "EIA expects highest natural gas inventories in a decade heading into winter",
+     "datum": "Tue, 11 Aug 2026 12:00:00 EST",
+     "link": "/pressroom/releases/press591.php",
+     "text": "The U.S. Energy Information Administration expects natural gas inventories will increase to 3,985 billion cubic feet (Bcf) in October, the most gas in inventories ahead of the winter heating season since 2016."
+    },
+    {
+     "titel": "EIA increases global oil production forecast after the opening of the Strait of Hormuz",
+     "datum": "Tue, 7 Jul 2026 12:00:00 EST",
+     "link": "/pressroom/releases/press590.php",
+     "text": "The U.S. Energy Information Administration published its July Short-Term Energy Outlook (STEO), increasing its expectations for global oil production."
+    }
+   ]
+  },
+  {
+   "name": "Benzin- und Dieselpreise (wöchentlich)",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/includes/gas_diesel_rss.xml",
+   "ok": true,
+   "anzahl": 1,
+   "eintraege": [
+    {
+     "titel": "Data For 11/30/26",
+     "datum": "Tue, 01 Dec 2026 09:05:55 EST",
+     "link": "http://www.eia.gov/petroleum/gasdiesel/",
+     "text": " \t\t\r\n\t\tSummary Excerpt:\t\t\t \t \r\n\t\t \t \t\t\t\t\t\t\t \r\n\t\tRegular Gasoline Retail Price\t \r\n\t\t(Dollars per Gallon)\t \t\t\t \r\n\t\t3.505  .. U.S.  \t\t\t\t \r\n\t\t3.449  ... East Coast  \t\t \r\n\t\t3.633  .... New England  \t \r\n\t\t3.814  .... Central Atlantic\t \r\n\t\t3.177  .... Lower Atlantic\t \r\n\t\t3.187 ... Midwest\t\t\t \r\n\t\t3.065 ... Gulf Coast\t\t \r\n\t\t3.362 ... Rocky Mountain\t \r\n\t\t4.693 ... West Coast\t\t \r\n\t\t4.131 ... West Coast less California \r\n\t\t  \r\n\r\n\t\tStates \r\n\t\t5.187 .... California\t\t \r\n\t\t3.135 .... Colorado\t\t \r\n\t\t3.281 .... Florida\t\t \r\n\t\t3.585 .... Massachusetts \r\n\t\t3.252 .... Minnesota \r\n\t\t3.795 .... New York \r\n\t\t2.764 ..."
+    }
+   ]
+  }
+ ]
+}
