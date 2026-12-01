@@ -67,3 +67,16 @@ def test_dividende_aus_text_und_plausibel():
     r = H.plausibel({"umsatz": {2020: 266e9, 2021: 0.0, 2022: 262e9, 2023: 262e9, 2024: 270e9},
                      "bilanzsumme": {2020: 1081e9, 2021: 58e9, 2022: 971e9, 2023: 1000e9}})
     assert 2021 not in r["umsatz"] and 2022 not in r["umsatz"] and 2021 not in r["bilanzsumme"]
+
+
+def test_bankdividende_je_zehn_aktien_und_cent_eps():
+    import os, sys
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "tools"))
+    import hongkong_hkex as H
+    t = [(2, "The cash dividend per ten shares (including tax) for 2025 will be RMB3.887, with cash dividends totalling"),
+         (8, "Proposed final dividend for 2025 is RMB1.75 per share in cash. Full-year cash dividend will be RMB2.70 per share,")]
+    d = H.dividenden_aus_text(t)
+    assert abs(d[2025]["wert"] - 0.3887) < 1e-9 or abs(d[2025]["wert"] - 2.70) < 1e-9
+    text = "Consolidated Income Statement\nHK$ million 2025 2024\nRevenue 5 54,326.3 55,472.8\nEarnings per share – basic, HK cents 15 30.5 30.6\n"
+    r = H.seite_auswerten(text, 1)
+    assert r["felder"]["eps_unv"]["werte"][2025] == 0.305
