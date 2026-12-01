@@ -162,6 +162,28 @@
     "2025-12-31",
     19762000000.0
    ]
+  ],
+  "capex": [
+   [
+    "2021-12-31",
+    1188000000.0
+   ],
+   [
+    "2022-12-31",
+    1089000000.0
+   ],
+   [
+    "2023-12-31",
+    1001000000.0
+   ],
+   [
+    "2024-12-31",
+    804000000.0
+   ],
+   [
+    "2025-12-31",
+    692000000.0
+   ]
   ]
  },
  "belege": {
@@ -170,6 +192,7 @@
   "gewinn": "Net income",
   "eps_verw": "Earnings per share in €",
   "operativer_cf": "Operating cash flow",
+  "fcf": "Free cash flow before acquisitions, dividends and lease liabilities",
   "bilanzsumme": "Total assets",
   "eigenkapital": "Equity"
  },
