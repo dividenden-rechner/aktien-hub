@@ -16,7 +16,7 @@ kein_logo: ja
 <!-- PRÜFEN: Zollhistorie (Section-232-Untersuchung Feb. 2025, 50 % auf Halbzeuge ab 1.8.2025, Kathoden ausgenommen, Staffel 15 %/30 % 2027/2028 im Gespräch) aus Vorwissen und SMM/ScrapMonster, bitte gegenprüfen. -->
 <!-- PRÜFEN: Mordor Intelligence, Bericht China-Kupfermarkt (Seite aktualisiert 13.08.2026), Bilder unter CC BY 4.0 mit Namensnennung. Zahlen sind Schätzungen des Anbieters (Abgrenzung: Raffinadekupfer und Halbzeuge, in Tonnen) und nicht mit den WSJ-Angaben zur Weltnachfrage vermischt. Fehler im Bericht (958,7 Mio. Fahrzeuge) NICHT übernommen. -->
 <!-- PRÜFEN: Hauptquelle ist der WSJ-Artikel von Rebecca Feng vom 30.11.2026 (Bezahlquelle, von Divi geliefert). Alle Angaben zu Yangshan-Prämie (500 $ am 19.11., rund 340 $ am 30.11., zuvor nie über 160 $ in zehn Jahren), 41 % Anstieg der New Yorker Futures "im vergangenen Jahr", fast 90 % der Börsenlagerbestände in den USA, Schätzungen 20.000 bis 250.000 Tonnen, Zitate Welsh, Manthey, Cooper stammen daraus. Eigene Grafiken ohne WSJ-Daten: WSJ-Grafiken wurden nicht übernommen. -->
-<!-- PRÜFEN: Kursangaben Kupfer: Monatsdurchschnitte globaler Preis laut Alpha Vantage bis September 2026 (14.473 $/t); Oktober/November als Monatsdurchschnitt nicht verfügbar. Punktwerte 25.11.2026 (COMEX 5,25 $/lb, LME 11.596 $/t, COMEX-Rekord 6,889 $/lb am 9.9.) laut ScrapMonster/Reuters, SHFE-Bestände 359.100 t (Ende März) auf 47.100 t (24.9.) und COMEX-Lager rund 770.000 Short Tons (Sep. 2026) laut SMM-Analyse vom 29.9.2026. Bitte tagesaktuell prüfen. -->
+<!-- PRÜFEN: Kursangaben Kupfer: Monatsdurchschnitte LME-Cash und Comex Dez. 2025 bis Nov. 2026 sowie Tagespreis 30.11. (12.177 $) und Comex-Aufschlag aus thevaultreport.com/lme/copper (Seite weist Basis der Preisspalten nicht ausdrücklich aus, Abgleich mit Alpha-Vantage-Monatsreihe Jul bis Sep: Abweichung unter 0,2 %). Fremde Datenseite NICHT im Text genannt (Regel). Punktwerte 25.11.2026 (COMEX 5,25 $/lb; LME 3M 11.596 $/t laut ScrapMonster, später 12.177 $ am 30.11. laut LME-Settlement, COMEX-Rekord 6,889 $/lb am 9.9.) laut ScrapMonster/Reuters, SHFE-Bestände 359.100 t (Ende März) auf 47.100 t (24.9.) und COMEX-Lager rund 770.000 Short Tons (Sep. 2026) laut SMM-Analyse vom 29.9.2026. Bitte tagesaktuell prüfen. -->
 <!-- PRÜFEN: Zollstatus. Quellen (ScrapMonster 26.11., SMM 29.9.): Vorschlag 15 % ab 2027, 30 % ab 2028 ist unentschieden, kein offizieller Verzicht. Diese Einordnung steht so im Text. Divis Einschätzung, die Zölle seien vom Tisch, ist NICHT belegt und wurde als Marktstimmung formuliert. Demokratische Mehrheit im Repräsentantenhaus laut Al Jazeera vom 4.11.2026. Interner Link auf Divis früheren Beitrag zu Trump, Zöllen und Kupferpreis fehlt, Slug bitte nennen. -->
 
 !!! kurz "Kurz gesagt"
@@ -48,14 +48,19 @@ Für die anderen Märkte hatte das Folgen. Wo Metall in Lagerhallen in Baltimore
 
 ## Der Preis: vom Rekord zurück auf Jahrestief
 
-Wie weit der Preis lief, zeigt die Monatsreihe: Der globale Kupferpreis stieg von rund 8.900 Dollar je Tonne im Dezember 2024 auf einen Monatsschnitt von 14.473 Dollar im September 2026.
+Der Londoner Kupferpreis stieg von 11.804 Dollar je Tonne im Dezember 2025 auf 14.532 Dollar im Oktober 2026, ein Plus von 23 %. Im November gab er nach: Der Monatsschnitt lag bei 13.281 Dollar, am 30. November kostete die Tonne 12.177 Dollar.
 
-![Kupferpreis in Dollar je Tonne, Monatsdurchschnitt Januar 2024 bis September 2026, mit LME-Wert vom 25. November 2026](/assets/magazin/kupfer-arbitrage-kupferpreis-grafik.png)
-*Kupferpreis in Dollar je Tonne: Monatsdurchschnitte bis September 2026, dazu der LME-Kurs vom 25. November (andere Quelle, daher abgesetzt). Quelle: Alpha Vantage, Reuters.*
+![Kupferpreis in London (LME) in Dollar je Tonne, Monatsdurchschnitte Dezember 2025 bis November 2026 und Tagespreis vom 30. November](/assets/magazin/kupfer-arbitrage-kupferpreis-grafik.png)
+*Kupferpreis in London (LME) in Dollar je Tonne: Monatsdurchschnitte und der Tagespreis vom 30. November. Quelle: LME-Kassapreis, eigene Darstellung.*
 
-Seitdem ist er stark gefallen. Der New Yorker Kontrakt erreichte am 9. September mit 6,889 Dollar je Pfund seinen Rekordschlusskurs, gut 15.000 Dollar je Tonne. Seit dem Hoch beträgt das Minus gut 20 %. Am 25. November fiel er nach Reuters-Daten auf 5,25 Dollar je Pfund, den tiefsten Stand des Jahres. Das ist ein Minus von rund 24 % zum Rekord und etwa 19 % allein im November. In London notierte Kupfer am selben Tag bei 11.596 Dollar je Tonne.
+In New York war der Absturz größer. Der Comex-Kontrakt erreichte am 9. September mit 6,889 Dollar je Pfund seinen Rekordschlusskurs, gut 15.000 Dollar je Tonne. Am 25. November fiel er nach Reuters-Daten auf 5,25 Dollar je Pfund, den tiefsten Stand des Jahres. Das ist ein Minus von rund 24 % zum Rekord und etwa 19 % allein im November.
 
-Zwei Dinge fallen auf. Erstens liegen New York und London nach diesen Zahlen fast gleichauf, die Zollprämie ist weitgehend verschwunden. Zweitens trifft der Rückgang auf eine dünne Versorgung in Asien. Als Auslöser gilt, dass Anleger im Herbst bei den KI-Aktien auf die Bremse traten. Kupfer galt als Stellvertreter für den KI-Ausbau, weil Rechenzentren viel davon brauchen.
+Den Zolleffekt zeigt der Abstand zwischen beiden Börsen. Von Mai bis Juli 2026 lag New York im Schnitt 2,3 bis 2,7 % über London, ein Aufschlag, der das Einlagern in den USA lohnte. Seit Oktober liegt New York darunter, im November um 0,9 %.
+
+![Aufschlag des New Yorker Kupferpreises (Comex) auf den Londoner Preis (LME) in Prozent, monatlich Dezember 2025 bis November 2026](/assets/magazin/kupfer-arbitrage-comex-aufschlag-grafik.png)
+*Aufschlag der Comex auf die LME in Prozent, Monatsdurchschnitt der täglichen Differenz. Quelle: Comex-Terminkurs (nächster Kontrakt), LME-Kassapreis, eigene Darstellung.*
+
+Zwei Dinge fallen auf. Erstens ist die Zollprämie verschwunden, New York und London liegen fast gleichauf. Zweitens trifft der Rückgang auf eine dünne Versorgung in Asien. Als Auslöser gilt, dass Anleger im Herbst bei den KI-Aktien auf die Bremse traten. Kupfer galt als Stellvertreter für den KI-Ausbau, weil Rechenzentren viel davon brauchen.
 
 ## Warum es jetzt nach China fließt
 
@@ -116,5 +121,5 @@ Der Trade ist eine Momentaufnahme. Die Prämie fiel binnen elf Tagen von 500 auf
 - [SMM, The U.S. Copper Tariff Trade Is Fading, but It Isn't Over Yet, 29.09.2026](https://news.metal.com/newscontent/104139507-smm-analysis-the-us-copper-tariff-trade-is-fading-but-it-isnt-over-yet)
 - [Al Jazeera, Democratic Party gains US House majority in 2026 midterm elections, 04.11.2026](https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections)
 - [Mordor Intelligence, China-Kupfermarkt, Größe und Marktanteil (Stand 13.08.2026)](https://www.mordorintelligence.com/de/industry-reports/china-copper-market)
-- Alpha Vantage, globaler Kupferpreis (Monatsdurchschnitte)
+- LME, Kupfer-Kassapreis (Monatsdurchschnitte, Tagespreis 30.11.2026) und Comex-Terminkurse
 - Aktien-Hub, Schlusskurse Deutsche Börse (10.11. und 30.11.2026) und Kennzahlen Stand 30.11.2026: Geschäftsjahr 2025, Cashflow in US-Dollar. Dividende im Verhältnis zum Freien Cashflow nur bei positivem Cashflow ausgewiesen.
