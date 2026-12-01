@@ -23,9 +23,10 @@ story_text: "Marvell hat im dritten Quartal 3.155 Mio. Dollar umgesetzt, 52 % me
 <!-- PRÜFEN: Kursangaben (Schluss 153,67 USD, nachboerslich rund 150 USD (ca. -3 %) um 22:25 Uhr laut Divi, 52-Wochen-Spanne 70,69 bis 329,88 USD, Marktkapitalisierung 135,1 Mrd. USD) stammen aus Screenshots von Divi, Quelle nicht nennen. Kurs nach der Telefonkonferenz (22:30 Uhr) nachtragen. -->
 <!-- PRÜFEN: Lumentum-Eckdaten der Ankuendigung vom 02.11.2026 (115 Mrd. USD Unternehmenswert, 4,5 Marvell-Aktien je Lumentum-Aktie, 67/33 Beteiligung, Abschluss erstes Halbjahr 2028) aus der Unternehmensmitteilung vom 2. November. -->
 !!! kurz "Kurz gesagt"
-    **Umsatz Q3:** 3.155 Mio. Dollar (+52 %), Prognose-Mitte 3.150 Mio. Dollar
+    **Umsatz:** 3.155 Mio. Dollar (+52 %)
+    **Gewinn:** 1.025 Mio. Dollar (+56 %)
     **Rechenzentrum:** 2.650 Mio. Dollar (+75 %), 84 % vom Umsatz
-    **Bereinigter Gewinn:** 1.025 Mio. Dollar (+56 %), je Aktie 1,11 Dollar (Prognose 1,10)
+    **Prognose-Mitte Q3:** Umsatz 3.150 Mio. Dollar, Gewinn je Aktie 1,10 Dollar (Ergebnis 1,11 Dollar)
     **Ausblick Q4:** Umsatz 3,9 Mrd. Dollar (+76 % zum Vorjahr), Gewinn je Aktie 1,47 Dollar
     **Lumentum:** Antrag bei der US-Börsenaufsicht eingereicht, Abschluss nun bis Ende 2027 angepeilt
 

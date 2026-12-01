@@ -14,6 +14,7 @@ image_alt: "Firmenschild von Conagra Brands mit Logo vor blauem Himmel und Blume
 image_credit: "Foto: Conagra Brands"
 image_source: https://www.conagrabrands.com/
 image_lizenz: Pressebild
+story_image: assets/magazin/conagra-dividende-halbiert-grafik.png
 story_text: "Conagra Brands ordnet sich neu: Ab dem 31. Mai 2027 gibt es drei Bereiche, Frozen, Snacking und Staples, jeweils mit einem eigenen Chef.\nDer Umbau folgt auf ein hartes Jahr. Die Dividende wurde im Juli halbiert, der Umsatz soll im laufenden Geschäftsjahr um 1 bis 3 % sinken, die Schulden liegen beim Vierfachen des Ergebnisses.\nDie Strategie dahinter stellt der Konzern am 26. Januar 2027 auf einem Investorentag in New York vor."
 ---
 <!-- PRÜFEN: Aufmacher (Firmenschild) und Logo hat Divi geschickt; Herkunft/Lizenz des Schildfotos nicht geprueft (sieht nach Agentur-/Pressefoto aus). Markierte Pressebild-Ausnahme, bei Bedarf durch Unsplash ersetzen. Quelle des Fotos ist nicht belegt (image_source/Credit nur vorlaeufig). -->
@@ -21,10 +22,11 @@ story_text: "Conagra Brands ordnet sich neu: Ab dem 31. Mai 2027 gibt es drei Be
 <!-- PRÜFEN: S&P-Wechsel (S&P 500 zu S&P SmallCap 600, wirksam 30.06.2026) aus der S&P-Dow-Jones-Indices-Mitteilung vom 23.06.2026. Kurs 14,39 $ (Handelsschluss 01.12., vor der Mitteilung um 16:30 Uhr ET) und 52-Wochen-Spanne 12,53 bis 20,32 $ aus Marktdatenabruf bzw. Fool-Artikel. Nachbörslichen Kurs nachtragen, falls vorhanden. -->
 <!-- PRÜFEN: Eigene Rechnungen: Ausschuettung 0,70 $ / bereinigtes EPS 1,40 bis 1,50 $ = 47 bis 50 %; KGV 14,39 / 1,45 = 9,9; Rendite 0,70 / 14,39 = 4,9 %; FCF-Ausschuettung 335 Mio. $ neue Dividende / 979 Mio. $ FCF GJ2026 = 34 % (vorher rund 670 Mio. $ = 68 %). Conagra ist (noch) nicht im Aktien-Hub; Peer-Werte aus dem Hub, Stand 30.11. -->
 !!! kurz "Kurz gesagt"
+    **Dividende:** −50 % auf 0,70 Dollar
+    **Umsatz 2027:** −1 bis −3 %
     **Neue Struktur:** ab 31. Mai 2027 drei Bereiche, Frozen, Snacking und Staples
     **Führung:** drei neue Bereichsleiter, der Kundenchef geht nach 33 Jahren
-    **Dividende:** im Juli von 0,35 auf 0,175 Dollar je Quartal halbiert, Rendite aktuell etwa 4,9 %
-    **Prognose Geschäftsjahr 2027:** Umsatz organisch −1 bis −3 %, bereinigter Gewinn je Aktie 1,40 bis 1,50 Dollar (Vorjahr 1,72)
+    **Gewinn je Aktie 2027:** 1,40 bis 1,50 Dollar (Vorjahr 1,72), Rendite aktuell etwa 4,9 %
     **Termin:** Investorentag am 26. Januar 2027 in New York
 
 Conagra Brands sortiert sich neu. Der Hersteller von Birds Eye, Slim Jim und Marie Callender's hat zuletzt wenig Gutes erlebt. Der Konzern wurde Ende Juni aus dem S&P 500 in den S&P SmallCap 600 verschoben, die Quartalsdividende im Juli halbiert, und der Umsatz soll im laufenden Geschäftsjahr um 1 bis 3 % sinken. Am Dienstagabend nach Börsenschluss kündigte Conagra an, sich ab dem 31. Mai 2027 in drei Geschäftsbereiche aufzuteilen. Die Aktie hatte den Handelstag zuvor mit 14,39 Dollar beendet, 2,7 % im Minus und nahe dem unteren Ende ihrer 52-Wochen-Spanne von 12,53 bis 20,32 Dollar.
