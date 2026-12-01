@@ -28,14 +28,18 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (563)
+### Online (567)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 01.12.2026 09:00 | Beste Techaktien: Die Top 10 für 2026 | [9200_2026-11-27/9083_1201-beste-techaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9083_1201-beste-techaktien.md) |
+| 01.12.2026 09:00 | Beste Industrieaktien: Die Top 10 für 2026 | [9200_2026-11-27/9082_1201-beste-industrieaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9082_1201-beste-industrieaktien.md) |
 | 01.12.2026 09:00 | Beste Dividendenaktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9201_1127-beste-dividendenaktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9201_1127-beste-dividendenaktien-weltweit.md) |
 | 01.12.2026 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2026 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 01.12.2026 09:00 | Beste Dividendenaktien Japan: Die Top 10 für 2026 | [9200_2026-11-27/9209_1127-beste-dividendenaktien-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9209_1127-beste-dividendenaktien-japan.md) |
 | 01.12.2026 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2026 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
+| 01.12.2026 09:00 | Beste Consumer-Staples-Aktien: Die Top 10 für 2026 | [9200_2026-11-27/9084_1201-beste-consumer-staples-aktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9084_1201-beste-consumer-staples-aktien.md) |
+| 01.12.2026 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
 | 29.11.2026 06:30 | Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung | [79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md) |
 | 29.11.2026 06:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
 | 29.11.2026 05:30 | Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen | [79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md) |
