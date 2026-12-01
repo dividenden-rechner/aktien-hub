@@ -1,8 +1,8 @@
 ---
 title: "Beste Dividendenaktien USA: Die Top 10 für 2026"
-description: "Beste Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Beste Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-01 09:00
+updated: 2026-12-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,75 +11,75 @@ gruppe: "Die Besten"
 region: "USA"
 ---
 
-Stand: 27.11.2026.
+Stand: 01.12.2026.
 
-Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Diese Liste kombiniert Rendite, Dividendenwachstum und Cashflow-Deckung zu einer Punktzahl und zeigt die zehn besten Werte.
+Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.
 
-Die Rangfolge richtet sich nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Berücksichtigt werden Aktien aus den USA mit einem Börsenwert ab 10 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Die Rangfolge richtet sich nach Rendite zwischen 2 und 8 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent, keine mehrfache Kürzung und Verschuldung bis 3 mal EBITDA. Berücksichtigt werden Aktien aus den USA mit einem Börsenwert ab 10 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
 ## Die Top 10 im Überblick
 
 | Firma | Rendite | Deckung |
 |---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/AMP.png" alt="" width="30" height="30" loading="lazy" data-sym="AMP" data-ph="A"></span> [Ameriprise Financial](/aktien-hub/ameriprise-financial/) | 1,2 % | 8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 5,8 % | 54 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/fdx.png" alt="" width="30" height="30" loading="lazy" data-sym="FDX" data-ph="F"></span> [FedEx](/aktien-hub/fedex/) | 1,9 % | 27 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cf.png" alt="" width="30" height="30" loading="lazy" data-sym="CF" data-ph="C"></span> [CF Industries](/aktien-hub/cf-industries-holdings/) | 1,8 % | 16 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/mpc.png" alt="" width="30" height="30" loading="lazy" data-sym="MPC" data-ph="M"></span> [Marathon Petroleum](/aktien-hub/marathon-petroleum/) | 1,1 % | 6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 0,7 % | 5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/otis.png" alt="" width="30" height="30" loading="lazy" data-sym="OTIS" data-ph="O"></span> [Otis Worldwide](/aktien-hub/otis-worldwide/) | 2,2 % | 40 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/FANG.png" alt="" width="30" height="30" loading="lazy" data-sym="FANG" data-ph="D"></span> [Diamondback Energy](/aktien-hub/diamondback-energy/) | 2,3 % | 41 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/AXP.png" alt="" width="30" height="30" loading="lazy" data-sym="AXP" data-ph="A"></span> [American Express CO](/aktien-hub/american-express/) | 1,2 % | 18 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/SBAC.png" alt="" width="30" height="30" loading="lazy" data-sym="SBAC" data-ph="S"></span> [SBA Communications](/aktien-hub/sba-communications/) | 2,6 % | 49 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/BBY.png" alt="" width="30" height="30" loading="lazy" data-sym="BBY" data-ph="B"></span> [Best Buy Co.](/aktien-hub/best-buy/) | 3,7 % | 45 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/otis.png" alt="" width="30" height="30" loading="lazy" data-sym="OTIS" data-ph="O"></span> [Otis Worldwide](/aktien-hub/otis-worldwide/) | 2,2 % | 40 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/tgt.png" alt="" width="30" height="30" loading="lazy" data-sym="TGT" data-ph="T"></span> [Target](/aktien-hub/target/) | 2,7 % | 50 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 3,3 % | 41 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/mkc.png" alt="" width="30" height="30" loading="lazy" data-sym="MKC" data-ph="M"></span> [McCORMICK &](/aktien-hub/mccormick/) | 3,7 % | 65 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,1 % | 54 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/ppg.png" alt="" width="30" height="30" loading="lazy" data-sym="PPG" data-ph="P"></span> [PPG Industries](/aktien-hub/ppg-industries/) | 2,3 % | 49 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/syy.png" alt="" width="30" height="30" loading="lazy" data-sym="SYY" data-ph="S"></span> [Sysco](/aktien-hub/sysco/) | 2,6 % | 48 % |
 
 
 ## Die Firmen im Einzelnen
 
-### 1. Ameriprise Financial
+### 1. Best Buy Co.
 
-Ameriprise Financial berät Privatanleger in den USA und verwaltet Vermögen unter der Marke Columbia Threadneedle. Mit 1,2 % Rendite, 23,0 % Dividendenwachstum pro Jahr und einer Deckung von 8 % durch den freien Cashflow ergibt Ameriprise Financial eine ausgewogene Mischung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,6 % und der Gewinn wuchs um 18,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,5 % und beim Gewinn ein Plus von 4,8 %.
+Best Buy Co. (USA) gehört zur Branche Elektronikhandel. Die Rendite liegt bei 3,7 %, die Dividende wuchs über fünf Jahre jährlich um 11,6 %, und der freie Cashflow deckt sie zu 45 %. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,4 % und beim Gewinn ein Plus von 15,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 2,5 % und der Gewinn schrumpfte um 9,9 % pro Jahr.
 
-### 2. Progressive
-
-Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abschluss. Mit 5,8 % Rendite, 23,2 % Dividendenwachstum pro Jahr und einer Deckung von 54 % durch den freien Cashflow ergibt Progressive eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,5 % und der Gewinn wuchs um 14,7 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,3 % und beim Gewinn ein Plus von 33,3 %.
-
-### 3. FedEx
-
-FedEx betreibt Paket-, Express- und Frachtdienste mit eigener Flugzeugflotte. Mit 1,9 % Rendite, 17,4 % Dividendenwachstum pro Jahr und einer Deckung von 27 % durch den freien Cashflow ergibt FedEx eine ausgewogene Mischung. FedEx steigerte im Geschäftsjahr 2026 den Umsatz um 7,7 % und den Gewinn um 8,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,4 % und der Gewinn schrumpfte um 3,3 % jährlich.
-
-### 4. CF Industries
-
-CF Industries produziert Stickstoffdünger aus Erdgas für die Landwirtschaft in Nordamerika und Europa. Die Rendite liegt bei 1,8 %, die Dividende wuchs über fünf Jahre jährlich um 10,8 %, und der freie Cashflow deckt sie zu 16 %. Im Geschäftsjahr 2025 stieg der Umsatz um 19,3 %, der Gewinn stieg um 19,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,4 % und der Gewinn wuchs um 35,6 % pro Jahr.
-
-### 5. Marathon Petroleum
-
-Marathon Petroleum betreibt Raffinerien und Tankstellen in den USA und Pipelines über die Beteiligung MPLX. Mit 1,1 % Rendite, 10,0 % Dividendenwachstum pro Jahr und einer Deckung von 6 % durch den freien Cashflow ergibt Marathon Petroleum eine ausgewogene Mischung. Im Geschäftsjahr 2025 sank der Umsatz um 4,4 %, der Gewinn stieg um 17,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,7 % pro Jahr.
-
-### 6. Nvidia
-
-Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentren antreiben. Die Rendite liegt bei 0,7 %, die Dividende wuchs über fünf Jahre jährlich um 20,1 %, und der freie Cashflow deckt sie zu 5 %. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 65,5 % und beim Gewinn ein Plus von 64,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 66,9 % pro Jahr.
-
-### 7. Otis Worldwide
+### 2. Otis Worldwide
 
 Otis baut, wartet und modernisiert Aufzüge und Rolltreppen weltweit. Die Rendite liegt bei 2,2 %, die Dividende wuchs über fünf Jahre jährlich um 22,4 %, und der freie Cashflow deckt sie zu 40 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,5 % und der Gewinn wuchs um 8,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %, der Gewinn sank um 15,9 %.
 
-### 8. Diamondback Energy
+### 3. Target
 
-Diamondback Energy fördert Öl im Permian-Becken in Texas und New Mexico. Die Rendite liegt bei 2,3 %, die Dividende wuchs über fünf Jahre jährlich um 21,3 %, und der freie Cashflow deckt sie zu 41 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 35,8 % und beim Gewinn ein Minus von 50,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 39,8 % pro Jahr.
+Target (USA) gehört zur Branche Kaufhäuser und Discounter. Die Rendite liegt bei 2,7 %, die Dividende wuchs über fünf Jahre jährlich um 11,0 %, und der freie Cashflow deckt sie zu 50 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,3 % und der Gewinn schrumpfte um 3,2 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 1,7 % und beim Gewinn ein Minus von 9,4 %. Die Dividende wurde 56 Jahre in Folge erhöht.
 
-### 9. American Express CO
+### 4. Chevron
 
-American Express gibt Kreditkarten für gehobene Kunden aus und verdient an Gebühren, Zinsen und Händlerprovisionen. American Express CO punktet auf drei Feldern zugleich: 1,2 % Rendite, 13,8 % Dividendenplus im Schnitt und 18 % Cashflow-Deckung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,9 % und der Gewinn wuchs um 28,1 % pro Jahr. American Express CO steigerte im Geschäftsjahr 2025 den Umsatz um 9,5 % und den Gewinn um 7,0 %.
+Chevron ist einer der größten US-Ölkonzerne mit Förderung, Raffinerien und Chemie. Die Rendite liegt bei 3,3 %, die Dividende wuchs über fünf Jahre jährlich um 5,8 %, und der freie Cashflow deckt sie zu 41 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,8 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,8 % und beim Gewinn ein Minus von 30,4 %. Die Dividende wurde 39 Jahre in Folge erhöht.
 
-### 10. SBA Communications
+### 5. McCORMICK &
 
-SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Die Rendite liegt bei 2,6 %, die Dividende wuchs über fünf Jahre jährlich um 19,5 %, und der freie Cashflow deckt sie zu 49 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 5,1 %, der Gewinn stieg um 40,6 %.
+McCormick ist der weltgrößte Gewürzhersteller und verkauft Marken wie Schwartz und Frank's RedHot. McCORMICK & punktet auf drei Feldern zugleich: 3,7 % Rendite, 7,6 % Dividendenplus im Schnitt und 65 % Cashflow-Deckung. Im Geschäftsjahr 2025 stieg der Umsatz um 1,7 %, der Gewinn stieg um 0,1 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,1 % und der Gewinn wuchs um 1,1 % jährlich. Die Dividende wurde 40 Jahre in Folge erhöht.
+
+### 6. Kraft Heinz Co
+
+Kraft Heinz stellt Lebensmittel her, mit Marken wie Heinz Ketchup, Kraft Käse und Oscar Mayer. Mit 6,1 % Rendite, 0,0 % Dividendenwachstum pro Jahr und einer Deckung von 54 % durch den freien Cashflow ergibt Kraft Heinz Co eine ausgewogene Mischung. Der Umsatz lag im letzten Jahr (2025) 3,5 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 1,0 % jährlich.
+
+### 7. Cognizant Technology Solutions
+
+Cognizant Technology Solutions (USA) gehört zur Branche IT-Beratung und Services. Mit 2,0 % Rendite, 7,1 % Dividendenwachstum pro Jahr und einer Deckung von 26 % durch den freien Cashflow ergibt Cognizant Technology Solutions eine ausgewogene Mischung. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn sank um 0,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 % und der Gewinn wuchs um 9,9 % pro Jahr.
+
+### 8. PPG Industries
+
+PPG Industries (USA) gehört zur Branche Chemie. PPG Industries punktet auf drei Feldern zugleich: 2,3 % Rendite, 5,8 % Dividendenplus im Schnitt und 49 % Cashflow-Deckung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,2 % und beim Gewinn ein Plus von 41,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,8 % und der Gewinn wuchs um 8,3 % jährlich. Die Dividende wurde 56 Jahre in Folge erhöht.
+
+### 9. Automatic Data Processing
+
+Automatic Data Processing (USA) gehört zur Branche Personal und Outsourcing. Automatic Data Processing punktet auf drei Feldern zugleich: 2,1 % Rendite, 12,4 % Dividendenplus im Schnitt und 50 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und der Gewinn wuchs um 11,2 % jährlich. Automatic Data Processing steigerte im Geschäftsjahr 2026 den Umsatz um 6,7 % und den Gewinn um 8,2 %. Die Dividende wurde 51 Jahre in Folge erhöht.
+
+### 10. Sysco
+
+Sysco (USA) gehört zur Branche Lebensmittelhandel. Die Rendite liegt bei 2,6 %, die Dividende wuchs über fünf Jahre jährlich um 3,6 %, und der freie Cashflow deckt sie zu 48 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,5 % und der Gewinn wuchs um 27,4 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 3,9 % über und der Gewinn 3,9 % unter dem Vorjahr.
 
 ## Häufige Fragen
 
 ### Welche sind die besten Dividendenaktien in USA?
 
-Die Liste ordnet Dividendenaktien aus den USA nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
+Die Liste ordnet Dividendenaktien aus den USA nach Rendite zwischen 2 und 8 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent, keine mehrfache Kürzung und Verschuldung bis 3 mal EBITDA. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
 
 ### Wie wird die Liste berechnet?
 

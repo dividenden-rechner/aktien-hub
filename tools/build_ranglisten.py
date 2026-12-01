@@ -92,9 +92,74 @@ def vorzeichen(x):
 
 
 # ---------- Kennzahl-Definitionen ----------
+_KUERZ = None
+_KOR = None
+def _kor():
+    global _KOR
+    if _KOR is None:
+        _KOR = json.load(open("data/serien-korrekturen.json", encoding="utf-8"))["firmen"] if os.path.exists("data/serien-korrekturen.json") else {}
+    return _KOR
+
+
+def kuerzungen_je_firma():
+    """Zahl der Kuerzungsjahre im Datenfenster je Firma (aus der Dividendenreihe je Aktie). Manuelle Korrekturen gelten vor."""
+    global _KUERZ
+    if _KUERZ is not None:
+        return _KUERZ
+    _KUERZ = {}
+    for quelle in ("sec", "esef"):
+        try:
+            F = json.load(open(f"data/{quelle}/fundamentals.json", encoding="utf-8"))["firmen"]
+        except FileNotFoundError:
+            continue
+        for sym, v in F.items():
+            dps = {}
+            for dt, val in (v.get("k", {}).get("dividende_je_aktie") or []):
+                if val is not None:
+                    dps[int(str(dt)[:4])] = val
+            jahre = sorted(dps)
+            cuts = [b for a, b in zip(jahre, jahre[1:]) if b - a == 1 and dps[b] < dps[a] * 0.999]
+            _KUERZ.setdefault(sym, cuts)
+    try:
+        kor = json.load(open("data/serien-korrekturen.json", encoding="utf-8"))["firmen"]
+    except FileNotFoundError:
+        kor = {}
+    for sym, k in kor.items():
+        if "kuerzungen" in k:
+            _KUERZ[sym] = [c["jahr"] for c in k["kuerzungen"]]
+    return _KUERZ
+
+
+def beste_ausschluss(s, r):
+    """Gruende, warum eine Firma nicht in die Liste 'Beste Dividendenaktien' darf (leer = zulaessig)."""
+    kor = _kor()
+    grund = []
+    if r.get("sektor") in ("Financial Services", "Real Estate", "BDC") or re.search(
+            r"bank|banc|financ|insur|assur|versicher|credit|kredit|sumitomo mitsui|mitsubishi ufj|mizuho|sompo|tokio marine|dai-ichi|ms&ad|t&d|securit|propert|realty|reit\b|estate|immobil", str(r.get("name", "")), re.I):
+        grund.append("Bank, Versicherung oder Immobilien: Ausschüttung nicht über den freien Cashflow")
+    if kor.get(s, {}).get("ausschluss"):
+        grund.append("manuell ausgeschlossen")
+    if not E.plausibel(r):
+        grund.append("Datenfehler")
+    if len(kuerzungen_je_firma().get(s, [])) >= 2:
+        grund.append("mehrfach gekürzt")
+    if r.get("rendite") is None or not (2 <= r["rendite"] <= 8):
+        grund.append("Rendite außerhalb 2 bis 8 %")
+    if r.get("div_wachstum_5j") is None or r["div_wachstum_5j"] < 0:
+        grund.append("kein Dividendenwachstum")
+    if r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] > 80:
+        grund.append("Ausschüttung auf FCF über 80 % oder unbekannt")
+    if r.get("fcf_wachstum") is not None and r["fcf_wachstum"] < 0:
+        grund.append("FCF fällt")
+    if r.get("nettoschulden_ebitda") is not None and r["nettoschulden_ebitda"] > 3:
+        grund.append("Verschuldung über 3× EBITDA")
+    return grund
+
+
 def f_beste(W, ks):
-    kand = {s: r for s, r in ks.items() if 0 < r["rendite"] <= 15 and r.get("div_wachstum_5j") is not None and 0 <= r["div_wachstum_5j"] <= 25
-            and r.get("fcf_ausschuettung") is not None and 0 < r["fcf_ausschuettung"] <= 100 and E.plausibel(r)}
+    """Beste Dividendenaktien: Dividende ohne mehrfache Kuerzung, Rendite 2 bis 8 %, Wachstum ab 0 %, Ausschuettung auf FCF bis 80 %,
+    FCF nicht fallend, Verschuldung bis 3x EBITDA. Rangfolge: Rendite 35 %, Wachstum 30 %, FCF-Deckung 35 %."""
+    kand = {s: r for s, r in ks.items() if not beste_ausschluss(s, r)}
     if len(kand) < 8:
         return {}, None
     a = E.rang({s: r["rendite"] for s, r in kand.items()}); b = E.rang({s: r["div_wachstum_5j"] for s, r in kand.items()})
@@ -369,7 +434,7 @@ def faq(metrik, reg, ort_text, kriterium, lo):
 
 
 def kriterium_text(metrik):
-    return {"beste": "Rendite, Dividendenwachstum und Deckung durch den freien Cashflow", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
+    return {"beste": "Rendite zwischen 2 und 8 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent, keine mehrfache Kürzung und Verschuldung bis 3 mal EBITDA", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
             "dwachstum": "dem jährlichen Dividendenwachstum der letzten fünf Jahre (zwischen 3 und 40 Prozent)", "umsatz5": "dem durchschnittlichen Umsatzwachstum der letzten fünf Jahre",
             "umsatz1": "dem Umsatzwachstum im letzten Geschäftsjahr", "gewinn5": "dem durchschnittlichen Gewinnwachstum der letzten fünf Jahre",
             "serie": "der Zahl der Jahre mit Dividendenerhöhung in Folge", "kings": "der Zahl der Jahre mit Dividendenerhöhung in Folge (mindestens 50)",
@@ -382,7 +447,7 @@ def kriterium_text(metrik):
 
 def intro(metrik, reg, ort_text, lo, n):
     k = kriterium_text(metrik)
-    a = {"beste": f"Wer Dividendenaktien {ort_text} sucht, braucht mehr als eine hohe Rendite. Diese Liste kombiniert Rendite, Dividendenwachstum und Cashflow-Deckung zu einer Punktzahl und zeigt die zehn besten Werte.",
+    a = {"beste": f"Wer Dividendenaktien {ort_text} sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.",
          "rendite": f"Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien {ort_text} mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.",
          "dwachstum": f"Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien {ort_text}, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.",
          "umsatz5": f"Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien {ort_text}, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.",
