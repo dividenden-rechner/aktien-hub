@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "weltweit"
+image: assets/magazin/beste-dividendenaktien-weltweit-foto.jpg
+image_alt: "Foto zu Beste: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
-
 Stand: 01.12.2026.
 
 Wer Dividendenaktien aus den USA, Europa und Japan sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.

@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: assets/magazin/beste-grundstoffaktien-foto.jpg
+image_alt: "Foto zu Beste: Bingham Canyon Mine, also known as the Kennecott Copper Mine, south of Salt Lake City, Utah. This is an image of a place or building that is listed on the National Register of Historic Places in the U"
+image_credit: "Foto: Farragutful / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:2019_Bingham_Canyon_Mine_01.jpg
+image_artist_url: 
 ---
-
 Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.

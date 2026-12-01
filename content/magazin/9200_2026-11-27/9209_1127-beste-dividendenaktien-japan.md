@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Die Besten"
 region: "Japan"
 ---
-
 Stand: 01.12.2026.
 
 Wer Dividendenaktien aus Japan sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.

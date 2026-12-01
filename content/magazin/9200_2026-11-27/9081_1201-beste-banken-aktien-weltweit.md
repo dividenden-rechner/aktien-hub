@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: assets/magazin/beste-banken-aktien-weltweit-foto.jpg
+image_alt: "Foto zu Beste: A Chase Bank branch in Knoxville, Tennessee"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Chase_Bank_branch_in_Knoxville,_Tennessee.jpg
+image_artist_url: 
 ---
-
 Stand: 01.12.2026.
 
 Banken zahlen oft hohe Dividenden, aber ihr Gewinn schwankt mit Zinsen und Kreditrisiken. Diese Liste zeigt Banken aus den USA, Europa und Japan, deren Dividende nicht gekürzt wurde und die nur einen Teil ihres Gewinns ausschütten.

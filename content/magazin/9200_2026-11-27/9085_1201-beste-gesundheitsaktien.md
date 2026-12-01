@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: https://images.unsplash.com/photo-1579154204601-01588f351e67?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bWVkaWNhbCUyMHJlc2VhcmNoJTIwbGFifGVufDF8MHx8fDE3OTYxNjYzMzh8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Beste: DNA Genotyping and Sequencing. A technician works among a fleet of desktop genomic sequencing machines at the Cancer Genomics Research Laboratory, part of the National Cancer Institute's Division of C"
+image_credit: "Foto: National Cancer Institute auf Unsplash"
+image_source: https://unsplash.com/photos/woman-standing-in-front-of-the-digital-machine-oCLuFi9GYNA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.

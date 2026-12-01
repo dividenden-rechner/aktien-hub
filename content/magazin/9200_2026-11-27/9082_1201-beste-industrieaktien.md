@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: assets/magazin/beste-industrieaktien-foto.jpg
+image_alt: "Foto zu Beste: Spacious factory floor with a complex production line actively processing materials."
+image_credit: "Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0"
+image_source: https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg
+image_artist_url: 
 ---
-
 Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.

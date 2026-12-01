@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "USA"
+image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwWW9yayUyMFN0b2NrJTIwRXhjaGFuZ2V8ZW58MXwwfHx8MTc5NjE2NTQ5N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Beste: Stock Charts during a live trading session"
+image_credit: "Foto: Nicholas Cappello auf Unsplash"
+image_source: https://unsplash.com/photos/close-up-photo-of-monitor-displaying-graph-Wb63zqJ5gnE?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@bash__profile?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 01.12.2026.
 
 Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.

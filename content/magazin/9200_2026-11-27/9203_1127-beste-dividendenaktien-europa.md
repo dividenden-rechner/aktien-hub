@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "Europa"
+image: assets/magazin/beste-dividendenaktien-europa-foto.jpg
+image_alt: "Foto zu Beste: View from the Alte Brücke (Old Bridge) to the high-rise district of Frankfurt am Main, Hesse, Germany"
+image_credit: "Foto: Jörg Braukmann / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Frankfurt_Skyline_2022.jpg
+image_artist_url: 
 ---
-
 Stand: 01.12.2026.
 
 Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende nicht mehrfach gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.

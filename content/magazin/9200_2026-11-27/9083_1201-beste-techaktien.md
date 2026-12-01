@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: https://images.unsplash.com/photo-1782155789445-fe884c451d14?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c2VtaWNvbmR1Y3RvciUyMGNoaXAlMjBjbG9zZSUyMHVwfGVufDF8MHx8fDE3OTYxNjYwNTF8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Beste: A computer chip rests on a detailed circuit board"
+image_credit: "Foto: Brecht Corbeel auf Unsplash"
+image_source: https://unsplash.com/photos/a-computer-chip-rests-on-a-detailed-circuit-board-cTkE_AJXCPA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@brechtcorbeel?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.

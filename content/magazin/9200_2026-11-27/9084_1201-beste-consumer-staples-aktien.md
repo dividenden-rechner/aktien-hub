@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Branchen"
 region: "weltweit"
+image: https://images.unsplash.com/photo-1770392171407-28f7de0aa258?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8Z3JvY2VyeSUyMHN0b3JlJTIwYWlzbGV8ZW58MXwwfHx8MTc5NjE2NjEzMXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Beste: People shopping in a brightly lit supermarket aisle"
+image_credit: "Foto: JEaLiFe Pictures auf Unsplash"
+image_source: https://unsplash.com/photos/people-shopping-in-a-brightly-lit-supermarket-aisle-Y3OTP6FwocA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jealife_pictures?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.
