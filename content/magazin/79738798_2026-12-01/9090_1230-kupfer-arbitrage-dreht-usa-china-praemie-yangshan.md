@@ -13,6 +13,7 @@ image_lizenz: "Pressebild"
 kein_logo: ja
 ---
 <!-- PRÜFEN: Aufmacherfoto von Divi geliefert: Luftbild Yangshan-Containerterminal, Quelle lingang.gov.cn (Bildzeile dort: Photo/WeChat ID: pdnews). Lizenz unklar, Pressebild-Ausnahme, vor Livegang Rechte klären oder durch Unsplash ersetzen. Das Foto zeigt den Hafen allgemein, nicht die Kupferladung. Zusätzlich im Text: Schiffsfoto CMA CGM Cassiopeia (von Divi geliefert, VesselFinder, Wasserzeichen abgeschnitten), Rechte ungeklärt, ebenfalls Ausnahme. -->
+<!-- PRÜFEN: Zollhistorie (Section-232-Untersuchung Feb. 2025, 50 % auf Halbzeuge ab 1.8.2025, Kathoden ausgenommen, Staffel 15 %/30 % 2027/2028 im Gespräch) aus Vorwissen und SMM/ScrapMonster, bitte gegenprüfen. -->
 <!-- PRÜFEN: Mordor Intelligence, Bericht China-Kupfermarkt (Seite aktualisiert 13.08.2026), Bilder unter CC BY 4.0 mit Namensnennung. Zahlen sind Schätzungen des Anbieters (Abgrenzung: Raffinadekupfer und Halbzeuge, in Tonnen) und nicht mit den WSJ-Angaben zur Weltnachfrage vermischt. Fehler im Bericht (958,7 Mio. Fahrzeuge) NICHT übernommen. -->
 <!-- PRÜFEN: Hauptquelle ist der WSJ-Artikel von Rebecca Feng vom 30.11.2026 (Bezahlquelle, von Divi geliefert). Alle Angaben zu Yangshan-Prämie (500 $ am 19.11., rund 340 $ am 30.11., zuvor nie über 160 $ in zehn Jahren), 41 % Anstieg der New Yorker Futures "im vergangenen Jahr", fast 90 % der Börsenlagerbestände in den USA, Schätzungen 20.000 bis 250.000 Tonnen, Zitate Welsh, Manthey, Cooper stammen daraus. Eigene Grafiken ohne WSJ-Daten: WSJ-Grafiken wurden nicht übernommen. -->
 <!-- PRÜFEN: Kursangaben Kupfer: Monatsdurchschnitte globaler Preis laut Alpha Vantage bis September 2026 (14.473 $/t); Oktober/November als Monatsdurchschnitt nicht verfügbar. Punktwerte 25.11.2026 (COMEX 5,25 $/lb, LME 11.596 $/t, COMEX-Rekord 6,889 $/lb am 9.9.) laut ScrapMonster/Reuters, SHFE-Bestände 359.100 t (Ende März) auf 47.100 t (24.9.) und COMEX-Lager rund 770.000 Short Tons (Sep. 2026) laut SMM-Analyse vom 29.9.2026. Bitte tagesaktuell prüfen. -->
@@ -22,17 +23,19 @@ kein_logo: ja
     **Die Umkehr:** Zwei Jahre zogen Händler Kupfer in die USA, weil Zölle drohten. Jetzt verschiffen sie es nach China, wo die Käufer deutlich mehr zahlen.
     **Der Trick:** Arbitrage heißt, dasselbe Metall dort zu kaufen, wo es billig ist, und dort zu verkaufen, wo es teurer ist. Die Differenz bleibt beim Händler, abzüglich Fracht, Finanzierung und Gebühren.
     **Der Auslöser:** Die Yangshan-Prämie sprang am 19. November auf 500 Dollar je Tonne, im Jahrzehnt davor lag sie nie über 160 Dollar. Am 30. November stand sie bei rund 340 Dollar.
-    **Der Zoll:** Ein Zoll auf raffiniertes Kupfer ist weiter offen, der Markt wettet aber zunehmend nicht mehr darauf.
+    **Die Zölle:** Trumps Zolldrohung auf Kupfer lockte das Metall in die USA, denn wer dort vor dem Zoll einlagerte, kaufte billiger und verkaufte später teurer. Dass der Zoll auf raffiniertes Kupfer kommt, glaubt der Markt zunehmend nicht mehr, offiziell ist darüber aber nichts entschieden.
 
 ## Wie die Arbitrage funktioniert
 
 Arbitrage ist das älteste Geschäft der Händler: Dasselbe Gut kostet an zwei Orten verschieden viel, also kauft man es dort, wo es billig ist, und verkauft es dort, wo es teuer ist. Beim Kupfer gibt es drei Preise, den an der New Yorker Comex, den an der Londoner LME und den in Shanghai, dazu den physischen Aufschlag, den Käufer für lieferbares Metall am Hafen zahlen. Solange der Unterschied größer ist als Fracht, Versicherung, Zinsen für das gebundene Kapital und Hafengebühren, bleibt der Rest als Gewinn beim Zwischenhändler. Er trägt dafür das Risiko, dass sich der Abstand ändert, bevor die Ware ankommt. Kupfer ist dafür gut geeignet: Es ist genormt, lässt sich in Containern verschiffen und lagert verlässlich in zugelassenen Lagerhäusern.
 
-Zwischen 2025 und 2026 war der Unterschied ungewöhnlich groß, und er hatte eine politische Ursache.
+Zwischen 2025 und 2026 war der Unterschied ungewöhnlich groß, und er hatte eine politische Ursache: die Zölle von Präsident Donald Trump.
 
 ## Zwei Jahre Kupfer-Hamstern in den USA
 
-Anfang 2025 erklärte Präsident Trump Kupfer zum Metall der nationalen Sicherheit, und seine Regierung begann, Zölle zu prüfen. Auf Halbzeug aus Kupfer erhob das Weiße Haus später 50 %. Ob auch raffiniertes Kupfer, also Kathoden, verzollt wird, ließ es offen. Das war die Lücke, in der einer der einträglichsten Trades der Kupfergeschichte entstand.
+Um diese Zölle geht es: Anfang 2025 ließ Präsident Trump prüfen, ob Kupfer die nationale Sicherheit berührt, die Grundlage für Strafzölle auf Importe. Im Sommer 2025 kündigte er einen Zoll von 50 % auf Kupfer an. Er gilt seit dem 1. August 2025 für Halbzeuge wie Rohre und Drähte. Raffiniertes Kupfer, also die Kathoden, die an den Börsen gehandelt werden, blieb zunächst ausgenommen. Für sie stand eine Staffel im Raum, 15 % ab 2027 und 30 % ab 2028, entschieden wurde das nie.
+
+Damit entstand ein einfaches Kalkül. Würde der Zoll auch auf Kathoden kommen, wäre Kupfer in den USA bald deutlich teurer als anderswo. Wer sein Metall vorher ins Land brachte, solange es dort noch zollfrei war, konnte es später mit Aufschlag verkaufen. Also stieg der Preis an der New Yorker Comex über den in London, und der Aufschlag lockte Händler, Kupfer aus aller Welt in die USA zu schaffen. Allein die Angst vor dem Zoll zog das Metall über den Atlantik und den Pazifik, ohne dass er je erhoben wurde.
 
 Die USA fördern zwar Erz, schicken es aber zum Raffinieren nach Mexiko, Kanada und China und führen das fertige Metall wieder ein. Wer mit einem Zoll rechnete, kaufte das Metall vorher. Die New Yorker Terminkontrakte stiegen im vergangenen Jahr um 41 % und lagen weit über den Preisen in London und Shanghai. Händler kauften Kupfer rund um die Welt und lagerten es in Baltimore, New Orleans, Detroit und anderen Häfen ein. Nach Händlerangaben liegen fast 90 % des an Börsenlagern gelagerten Kupfers inzwischen in den USA, obwohl das Land weniger als 10 % der weltweiten Nachfrage stellt.
 
@@ -83,7 +86,7 @@ Doch die politische Lage hat sich verändert. Die Demokraten haben bei den Kongr
 
 ## Wer vom Kupferpreis lebt: Produzenten im Aktien-Hub
 
-| Aktie (Aktien-Hub) | Kurs 30.11.2026 | Kurs seit 10.11. | Dividendenrendite | KGV | Freier Cashflow 2025 (Mrd. $) | Dividende in % des Free Cashflows |
+| Aktie (Aktien-Hub) | Kurs 30.11.2026 | Kurs seit 10.11.\* | Dividendenrendite | KGV | Freier Cashflow 2025 (Mrd. $) | Dividende in % des Free Cashflows |
 |---|---|---|---|---|---|---|
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FCX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fcx.com&size=64'">Freeport-McMoRan | 46,59 € | −13,1 % | 1,2 % | 33,2 | +1,1 | 78 % |
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bhp.com&size=64'">BHP | 33,86 € | −7,0 % | 3,4 % | 20,8 | +9,3 | 69 % |
@@ -92,6 +95,8 @@ Doch die politische Lage hat sich verändert. Die Demokraten haben bei den Kongr
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ANTO.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://antofagasta.co.uk&size=64'">Antofagasta | 34,05 € | −13,7 % | 1,1 % | 27,5 | −0,6 | – |
 
 Der fallende Kupferpreis hat die großen Produzenten mitgezogen. Seit dem 10. November verloren Freeport-McMoRan 13,1 %, Antofagasta 13,7 % und Anglo American 10,2 %. BHP gab 7,0 % ab, Rio Tinto 5,9 %. Beide breit aufgestellten Konzerne verdienen auch mit Eisenerz und fielen deshalb weniger. BHP und Rio Tinto zahlen zudem die höchsten Renditen (3,4 und 4,8 %) und decken sie aus dem freien Cashflow, Rio mit 137 % sogar mehr, als 2025 frei hereinkam. Freeport, Anglo American und Antofagasta zahlen wenig, und bei Antofagasta lag der freie Cashflow 2025 im Minus. Für alle gilt: Die Produzenten verdienen am Kupferpreis, und der ist seit dem Septemberrekord um rund ein Fünftel gefallen.
+
+\* Der Aktien-Hub speichert eigene Kurse erst seit dem 10.11.2026, dem Beginn des Kursarchivs. Deshalb beginnt der Vergleich an diesem Tag.
 
 Mehr zu den Aktien: [BHP](/aktien-hub/bhp-group/), [Rio Tinto](/aktien-hub/rio-tinto/), [Freeport-McMoRan](/aktien-hub/freeport-mcmoran/), [Anglo American](/aktien-hub/anglo-american/), [Antofagasta](/aktien-hub/antofagasta/). Zur Rohstoffseite siehe auch unseren Beitrag zu [BHP und dem Kupfer-Dilemma](/news/bhp-erzgehalt-sinkt-kupfer-olympic-dam-block-caving/).
 
