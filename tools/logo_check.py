@@ -66,3 +66,78 @@ def weisses_logo_umkehren(im):
     res = Image.new("RGBA", im.size)
     res.putdata(out)
     return res, True
+
+
+def weisse_teile_umfaerben(im):
+    """Weisse Teile eines mehrfarbigen Logos auf Transparenz (z. B. weisses 'Kraft' neben rotem 'Heinz') werden auf hellem Grund
+    unsichtbar: zusammenhaengende weisse Flaechen, die an die Transparenz grenzen, bekommen ein dunkles Marineblau.
+    Weisse Schrift innerhalb farbiger Flaechen bleibt weiss. Gibt (Bild, geaendert) zurueck."""
+    import numpy as np
+    from scipy import ndimage as ndi
+    im = im.convert("RGBA")
+    a = np.array(im)
+    alpha = a[..., 3]
+    if (alpha < 40).mean() < 0.25:                      # kaum Transparenz: Kachel-Logo, nichts tun
+        return im, False
+    rgb = a[..., :3].astype(int)
+    weiss = (alpha > 40) & (rgb.min(axis=2) > 225)
+    farbig = (alpha > 40) & ~weiss
+    if weiss.sum() < 40 or farbig.sum() < 0.08 * (weiss.sum() + farbig.sum()):
+        return im, False                                 # nur weiss (anderer Fall) oder fast nur Farbe
+    lab, n = ndi.label(weiss)
+    frei = ndi.binary_dilation(alpha < 40, iterations=2)
+    ys, xs = np.where(alpha > 40)
+    ges = (ys.max() - ys.min() + 1) * (xs.max() - xs.min() + 1)
+    sl = ndi.find_objects(lab)
+    hit = []
+    for k in np.unique(lab[frei & weiss]):
+        if k <= 0:
+            continue
+        fl = (lab[sl[k - 1]] == k)
+        box = fl.shape[0] * fl.shape[1]
+        if fl.sum() / ges > 0.4 or fl.sum() / box > 0.8 and box / ges > 0.15:
+            return im, False                             # weisser Hintergrundblock im Logo: nicht anfassen
+        comp = lab == k
+        rand = ndi.binary_dilation(comp) & ~comp
+        if rand.sum() and (rand & farbig).sum() / rand.sum() > 0.3:
+            continue                                     # weisser Saum um farbige Formen: so lassen
+        hit.append(k)
+    if not hit:
+        return im, False
+    m = np.isin(lab, hit)
+    m = ndi.binary_dilation(m, iterations=1) & (alpha > 40) & (rgb.min(axis=2) > 200)   # Randpixel mitnehmen
+    if m.sum() < 40:
+        return im, False
+    b = a.copy()
+    b[m, 0], b[m, 1], b[m, 2] = 20, 32, 43
+    from PIL import Image as _I
+    return _I.fromarray(b, "RGBA"), True
+
+
+def kachel_farbe(path):
+    """Kachel-Logo (Bildflaeche mit eigenem, deckendem Hintergrund, z. B. schwarz): Hintergrundfarbe als #rrggbb, sonst None.
+    Solche Logos sollen die Plakette ganz fuellen (ohne Rand)."""
+    try:
+        im = Image.open(path).convert("RGBA")
+        bb = im.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+        if not bb:
+            return None
+        x0, y0, x1, y1 = bb
+        pts = [(x0 + 2, y0 + 2), (x1 - 3, y0 + 2), (x0 + 2, y1 - 3), (x1 - 3, y1 - 3)]
+        cs = [im.getpixel(p) for p in pts]
+        if any(c[3] < 230 for c in cs):
+            return None
+        if max(max(c[:3]) - min(c[:3]) for c in cs) > 60 and False:
+            return None
+        ref = cs[0]
+        if any(sum(abs(c[i] - ref[i]) for i in range(3)) > 60 for c in cs):
+            return None
+        al = im.crop(bb).getchannel("A")
+        if sum(1 for v in al.getdata() if v > 200) / max(1, al.width * al.height) < 0.92:
+            return None                                  # Wortmarke mit dunklen Ecken (z. B. IBM), keine Kachel
+        # nur dunkle Kacheln (helle Kacheln sehen auf dem weissen Grund ohnehin ordentlich aus)
+        if 0.299 * ref[0] + 0.587 * ref[1] + 0.114 * ref[2] > 90:
+            return None
+        return "#%02x%02x%02x" % ref[:3]
+    except Exception:
+        return None
