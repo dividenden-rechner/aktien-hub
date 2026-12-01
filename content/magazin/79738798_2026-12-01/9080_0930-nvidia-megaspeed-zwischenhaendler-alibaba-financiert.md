@@ -7,7 +7,11 @@ category: Analyse
 quelle_name: "Reuters (1. Dezember 2026), Handelsblatt (30. November 2026), US-Justizministerium und Handelsministerium (17. November 2026), New York Times, Bloomberg, Culper Research, Mitteilungen von Megaspeed und Nvidia, Analyse von Desmond Shum (10. November 2026)"
 logo_name: "Nvidia"
 vorschau: ja
-image_lizenz: "Unsplash"
+image: assets/magazin/nvidia-megaspeed-zwischenhaendler-alibaba-financiert-foto.jpg
+image_alt: "Symbolbild: Logistikhalle bei Sonnenuntergang mit dem Schriftzug Apex Enterprises, im Vordergrund ein nasser Parkplatz"
+image_credit: "Symbolbild zu Apex Enterprise Solutions, einer Singapurer Tochter von Alibaba. Das Gebäude ist frei erfunden. Bild: KI-generiert (Symbolbild)"
+image_source: "https://www.dividenden-rechner.de"
+image_lizenz: "KI-generiert"
 logo_symbol: NVDA
 logo_domain: nvidia.com
 image: https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
@@ -18,7 +22,7 @@ image_artist_url: https://unsplash.com/@omilaev?utm_source=dividenden-rechner&ut
 logo_file: assets/logos/nvda.png
 ---
 <!-- STEHSATZ: bleibt Vorschau, keine Freigabe eingetragen. Zum Veröffentlichen die Zeile vorschau: ja löschen und das Datum anpassen. Der Text ist zeitkritisch (Anhörungen im US-Repräsentantenhaus am 1.12., im Senat am 3.12.). -->
-<!-- PRÜFEN: Aufmacher fehlt (Fotoanfrage in tools/asset.request, Divi wählt auf Unsplash). Danach image, image_alt, image_credit, image_source, image_artist_url ergänzen. -->
+<!-- PRÜFEN: Aufmacher ist ein KI-Bild von Divi (Lagerhalle mit Logo „APEX Enterprises", US-Flagge), das Gebäude ist frei erfunden und zeigt nicht die Alibaba-Tochter. Bildzeile weist das aus (Symbolbild, KI-generiert). -->
 <!-- PRÜFEN: Rechtlich sensibel (Verdachtsberichterstattung über benannte Firmen und eine benannte Person). Alle Vorwürfe stehen als Berichte oder Behauptungen mit Absender, die Dementis von Megaspeed, Alibaba, Nvidia und Peking stehen im Text. Persönliche Beziehungen, Familienstand und Alter sind bewusst weggelassen, wie im früheren Nvidia-Artikel. Shums Frage, ob Nvidia selbst Alibaba und Megaspeed zusammengebracht hat, steht als seine Frage an die Ermittler, nicht als Tatsache. Seine Zuspitzung, Jensen Huang könne der Drahtzieher sein, ist bewusst nicht übernommen. Vor Freigabe noch einmal lesen. -->
 <!-- PRÜFEN: Reuters-Exklusivmeldung (Laurie Chen, 1.12.2026, 9:11 Uhr) liegt nur als Screenshots von Divi vor (Überschrift, Zusammenfassung, Abschnitte Alibaba's Billions und Megaspeed's Extensive Links, Nvidia-Stellungnahmen). Alle Zahlen daraus sind den Screenshots entnommen. -->
 <!-- PRÜFEN: Handelsblatt-Interview (Dana Heide, 30.11.2026) liegt als Text von Divi vor. Aussagen zum Zeitablauf 2023 (Übernahme von 7Road International im März, Eigentümerwechsel ab 10. November, Cloud-Partner am 14. November, neue US-Regeln ab 17. November), zu Lutnick und Cantor Fitzgerald sind Shums Darstellung, nicht unabhängig geprüft. Anhörungen: Repräsentantenhaus ab Dienstag (1.12.), Senatsbankenausschuss Donnerstag (3.12.), laut Handelsblatt. Die Überschrift „Nvidia verspricht bessere Exportkontrollen" kenne ich nur als Verweis im Handelsblatt, nicht den Text. -->
