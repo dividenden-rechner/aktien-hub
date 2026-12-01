@@ -20,6 +20,7 @@ pinterest: 242138917462014249
 pinterest_vor: Brauer, Brause und Kino
 pinterest_hinweis: "Video zum Spaghett auf Pinterest"
 ---
+<!-- PRÜFEN: Foto Mountain Dew Radler ist ein Pressebild (Mountain Dew x Buffalo Wild Wings), von Divi geliefert, als markierte Ausnahme verwendet. -->
 <!-- PRÜFEN: Grundlage ist der A-Hed-Artikel des Wall Street Journal (Laura Cooper, 30.11.2026). Beispiele, Zahlen zur Bar (4.000 Getränke pro Woche), Gen-Z-Anteil (31 % gegen 9 %, Southern Glazer's) und Marcus Theatres stammen von dort. Im Text eigene Formulierung, Fakten unverändert. -->
 <!-- PRÜFEN: Molson-Coors-Zahlen (Absatz -4,9 %, Nettoumsatz 2,93 Mrd. $, bereinigtes EBITDA 592 Mio. $, Prognose gesenkt, Kosten, Blue Moon, 450 Mio. $ Sparprogramm, Kurs 41,88 $ am 05.11.) aus Berichten zum Quartalsbericht vom 05.11.2026. Aktuellen Kurs vor Veröffentlichung prüfen. -->
 <!-- PRÜFEN: Die Einschätzung, wer an einem Biercocktail verdient, ist eine eigene Überlegung und steht im Text als Vermutung. -->
@@ -48,6 +49,8 @@ Als Vorreiter der Bewegung gilt in den USA der Spaghett, eine Mischung aus Mille
 ## Brauer, Brause und Kino
 
 Auch Konzerne springen auf. Die Restaurantkette Buffalo Wild Wings servierte im vergangenen Jahr kurze Zeit einen Radler aus Mountain Dew und Bier der Marke Goose Island, entwickelt zusammen mit PepsiCo. Das Original, der deutsche Radler, besteht aus Bier und Zitronenlimonade.
+
+![Der Mountain Dew Radler von Buffalo Wild Wings: Mountain Dew wird zu gezapftem Bier ins Glas gegossen. Foto: Mountain Dew x Buffalo Wild Wings (Pressebild)](/assets/magazin/mountain-dew-radler-buffalo-wild-wings-foto.jpg)
 
 Marcus Theatres, die viertgrößte Kinokette der USA, verkauft seit rund zehn Jahren einen Cocktail namens „Angry Balls“ aus Fireball-Whiskey und Apfelwein. Dazu kam jetzt der Golden Orange mit Blue Moon, der in 49 Kinos ausgeschenkt wird. Bis das Rezept stand, brauchte das Team drei bis fünf Anläufe. Zuerst kamen 90 Milliliter Jameson Orange ins Glas, das schmeckte zu stark nach Whiskey. Am Ende blieben 30 Milliliter Jameson, dazu etwas Agavendicksaft und Limettensaft.
 
