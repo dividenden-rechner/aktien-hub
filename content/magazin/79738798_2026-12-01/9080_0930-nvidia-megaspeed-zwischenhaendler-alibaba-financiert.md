@@ -6,11 +6,16 @@ author: "Kilian Treß"
 category: Analyse
 quelle_name: "Reuters (1. Dezember 2026), Handelsblatt (30. November 2026), US-Justizministerium und Handelsministerium (17. November 2026), New York Times, Bloomberg, Culper Research, Mitteilungen von Megaspeed und Nvidia, Analyse von Desmond Shum (10. November 2026)"
 logo_name: "Nvidia"
-logo_symbol: NVDA
-logo_domain: nvidia.com
-logo_file: assets/logos/nvda.png
 vorschau: ja
 image_lizenz: "Unsplash"
+logo_symbol: NVDA
+logo_domain: nvidia.com
+image: https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Nvidia: 3D render of AI and GPU processors"
+image_credit: "Foto: Igor Omilaev auf Unsplash"
+image_source: https://unsplash.com/photos/a-computer-chip-with-the-letter-a-on-top-of-it-eGGFZ5X2LnA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@omilaev?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/nvda.png
 ---
 <!-- STEHSATZ: bleibt Vorschau, keine Freigabe eingetragen. Zum Veröffentlichen die Zeile vorschau: ja löschen und das Datum anpassen. Der Text ist zeitkritisch (Anhörungen im US-Repräsentantenhaus am 1.12., im Senat am 3.12.). -->
 <!-- PRÜFEN: Aufmacher fehlt (Fotoanfrage in tools/asset.request, Divi wählt auf Unsplash). Danach image, image_alt, image_credit, image_source, image_artist_url ergänzen. -->

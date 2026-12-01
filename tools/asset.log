@@ -64,17 +64,7 @@ Modell-Problem -> gemini-3.8-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.8-flash: Fehler 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
-Modell-Problem -> gemini-3.7-flash: Fehler 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
-Modell-Problem -> gemini-3.6-flash: Fehler 503: {
+Modell-Problem -> gemini-3.8-flash: Fehler 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -82,12 +72,8 @@ Modell-Problem -> gemini-3.6-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.6-flash: Fehler 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
-Modell-Problem -> gemini-3.5-flash: Fehler 503: {
+Modell-Problem -> gemini-3.8-flash: The read operation timed out
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -95,7 +81,7 @@ Modell-Problem -> gemini-3.5-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.5-flash: Fehler 503: {
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -103,11 +89,91 @@ Modell-Problem -> gemini-3.5-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.5-flash: Fehler 429: {
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
-Modell: gemini-3.5-flash-lite
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell: gemini-3.6-flash
 Auswahl durch das Modell: 15
 Neues Foto: File:Stock-exchange-trading-floor.jpg -> assets/magazin/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi-foto.jpg
+Logo-Angaben gesetzt, fetch_logos holt das Logo neu.
+Foto-Kandidaten: 59 (Commons 30, Unsplash 29)
+  0: File:BalticServers data center.jpg | Server room of BalticServers
+  1: File:CERN data centre.jpg | CERN data centre from the outside
+  2: File:Data Center (UNC).jpg | Fotografías tomadas un día domingo en la ciudad universitaria de la Universidad 
+  3: File:Data Center của CMC Telecom (2).jpg | Data Center của CMC Telecom
+  4: File:Data Center of CNPC.jpg | The data center of CNPC in Changping district.
+  5: File:Data center infrastructure in the United States.jpg | Data center infrastructure in the United States
+  6: File:Data center roof.jpg | Roof of a data center featuring cooling towers and backup generators
+  7: File:Duga-1 radar data center interior server room 2018.jpg | Disclaimer of best intentions Traveling to the Chernobyl exclusion zone 'as a to
+  8: File:Le emissioni luminose notturne di un Data Center visto da lontano (800 metri).jpg | The night-time light emissions of a data center viewed from 800 meters away
+  9: File:Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg | The turrets with the vents for air cooling the servers in a data center active s
+  10: File:Microsoft Data Center Middenmeer, the Netherlands - 1.jpg | Microsoft Data Center in Middenmeer, the Netherlands in 2023
+  11: File:Microsoft Data Center Middenmeer, the Netherlands - 2.jpg | Microsoft Data Center in Middenmeer, the Netherlands in 2023
+  12: File:Una batteria di grossi generatori alimentati a gasolio in un Data Center in via di ultimazione.jpg | A bank of large diesel-powered generators at a nearly completed data center
+  13: File:Utah Data Center Panorama (cropped).jpg | The Utah Data Center located in Bluffdale, Utah.
+  14: File:Virginia Tech - data center.jpg | Virginia Tech - data center
+  15: File:Circuit Board (260854457).jpeg | 500px provided description: Circuit Board [#circuit board ,#computer chip ,#comp
+  16: File:Computers chips circuits.jpg | Image title: Computers chips circuits Image from Public domain images website, h
+  17: File:Flexible computer keyboard - case opened-9226.jpg | Flexible computer keyboard - case opened - board
+  18: File:IC circuit chip board.JPG | An IC circuit computer chip board.
+  19: File:LC-P computer keyboard - IC encapsulated on printed circuit board-3464.jpg | LC-P computer keyboard - IC encapsulated on printed circuit board
+  20: File:Labyrinthine circuit board lines - Flickr - quapan.jpg | In the center of the roundabout doesn't lurk a tarantula, a minotaur or a www-bu
+  21: File:Speedlink Verso Slim Profile USB Keyboard - controller board-4486.jpg | Speedlink Verso Slim Profile USB Keyboard - controller board with a chip-on-boar
+  22: File:Boston Financial District skyline.jpg | Skyline of Boston. Picture was taken from a whale watching ferry that left from 
+  23: File:Near Singapore - MV PRINSESA SIRENA - panoramio.jpg | Near Singapore - MV Prinsesa Sirena
+  24: File:Near Singapore - panoramio (1).jpg | Near Singapore
+  25: File:Near Singapore 14 - panoramio.jpg | Near Singapore 14
+  26: File:Near Singapore 2014 - panoramio.jpg | Near Singapore 2014
+  27: File:Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg | Thousands of shipping containers at the terminal at Port Elizabeth, New Jersey .
+  28: File:Nasipit - shipping containers at the Port of Nasipit - Oct 2024.jpg | Shipping containers belonging to the 2Go Group stacked up at the Port of Nasipit
+  29: File:Shipping container - DFDS - Port of Rotterdam - 2017 - 4.jpg | Shipping container - DFDS - Port of Rotterdam - 2017
+Verfuegbare Flash-Modelle: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3-flash-preview, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-flash-lite-latest, gemini-omni-flash-preview
+Modell-Problem -> gemini-3.8-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.8-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.8-flash: The read operation timed out
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell: gemini-3.6-flash
+Auswahl durch das Modell: 37
+Neues Foto: Unsplash eGGFZ5X2LnA -> https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
