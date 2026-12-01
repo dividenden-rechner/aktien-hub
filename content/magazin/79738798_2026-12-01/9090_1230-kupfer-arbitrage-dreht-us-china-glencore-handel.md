@@ -8,14 +8,16 @@ quelle_name: "Wall Street Journal (Rebecca Feng, 30. November 2026)"
 logo_name: "Glencore"
 logo_symbol: GLEN.L
 logo_domain: glencore.com
-image: assets/magazin/kupfer-arbitrage-cma-cgm-cassiopeia-foto.jpg
-image_alt: "Das Containerschiff CMA CGM Cassiopeia mit hoch gestapelten Containern in einem Hafen, davor das Wasser"
-image_credit: "Foto: VesselFinder. Symbolbild, das Schiff soll laut Wall Street Journal Kupfer nach China bringen"
-image_source: "https://www.vesselfinder.com/"
+image: assets/magazin/kupfer-arbitrage-yangshan-hafen-foto.jpg
+image_alt: "Luftbild des Containerterminals im Hafen Yangshan bei Shanghai mit unzähligen gestapelten Containern und roten Verladebrücken"
+image_credit: "Foto: Pudong News (WeChat pdnews) via Lingang-Verwaltung. Symbolbild, Containerterminal im Hafen Yangshan"
+image_source: "https://www.lingang.gov.cn/html/website/lg/English/News1630758253379031042/Updates/c1940686787977478145.html"
 image_lizenz: "Pressebild"
 vorschau: ja
 ---
-<!-- PRÜFEN: Aufmacherfoto von Divi geliefert (Containerschiff CMA CGM Cassiopeia, ursprünglich mit VesselFinder-Wasserzeichen). Das Wasserzeichen wurde unten abgeschnitten, Nutzungsrechte bei VesselFinder bzw. dem Fotografen NICHT geklärt. Vor Livegang Rechte klären oder durch Unsplash-Foto ersetzen. Ob die Cassiopeia tatsächlich Kupfer geladen hat, steht nur im WSJ-Text, das Foto zeigt das Schiff nur. -->
+<!-- PRÜFEN: Aufmacherfoto von Divi geliefert: Luftbild Yangshan-Containerterminal, Quelle lingang.gov.cn (Bildzeile dort: Photo/WeChat ID: pdnews). Lizenz unklar, Pressebild-Ausnahme, vor Livegang Rechte klären oder durch Unsplash ersetzen. Das Foto zeigt den Hafen allgemein, nicht die Kupferladung. Das früher vorgesehene Schiffsfoto (CMA CGM Cassiopeia, VesselFinder) liegt als Datei bereit, ist aber nicht eingebunden. -->
+<!-- PRÜFEN: Mordor Intelligence, Bericht China-Kupfermarkt (Seite aktualisiert 13.08.2026), Bilder unter CC BY 4.0 mit Namensnennung. Zahlen sind Schätzungen des Anbieters (Abgrenzung: Raffinadekupfer und Halbzeuge, in Tonnen) und nicht mit den WSJ-Angaben zur Weltnachfrage vermischt. Fehler im Bericht (958,7 Mio. Fahrzeuge) NICHT übernommen. -->
+<!-- PRÜFEN: Rio-Tinto-Glencore-Fusion: Gespräche im Januar 2026 bestätigt, Rio brach sie laut Bloomberg am 5.2.2026 wegen Preisstreit ab. Divis Instagram-Beitrag (Januar) sprach noch von möglicher Fusion, hier als abgeschlossene Episode dargestellt. Chinalco als größter Einzelaktionär von Rio Tinto laut Divis Beitrag, bitte Anteil prüfen. -->
 <!-- PRÜFEN: Hauptquelle ist der WSJ-Artikel von Rebecca Feng vom 30.11.2026 (Bezahlquelle, von Divi geliefert). Alle Angaben zu Yangshan-Prämie (500 $ am 19.11., rund 340 $ am 30.11., zuvor nie über 160 $ in zehn Jahren), 41 % Anstieg der New Yorker Futures "im vergangenen Jahr", fast 90 % der Börsenlagerbestände in den USA, Schätzungen 20.000 bis 250.000 Tonnen, Zitate Welsh, Manthey, Cooper stammen daraus. Eigene Grafiken ohne WSJ-Daten: WSJ-Grafiken wurden nicht übernommen. -->
 <!-- PRÜFEN: Kursangaben Kupfer: Monatsdurchschnitte globaler Preis laut Alpha Vantage bis September 2026 (14.473 $/t); Oktober/November als Monatsdurchschnitt nicht verfügbar. Punktwerte 25.11.2026 (COMEX 5,25 $/lb, LME 11.596 $/t, COMEX-Rekord 6,889 $/lb am 9.9.) laut ScrapMonster/Reuters, SHFE-Bestände 359.100 t (Ende März) auf 47.100 t (24.9.) und COMEX-Lager rund 770.000 Short Tons (Sep. 2026) laut SMM-Analyse vom 29.9.2026. Bitte tagesaktuell prüfen. -->
 <!-- PRÜFEN: Zollstatus. Quellen (ScrapMonster 26.11., SMM 29.9.): Vorschlag 15 % ab 2027, 30 % ab 2028 ist unentschieden, kein offizieller Verzicht. Diese Einordnung steht so im Text. Divis Einschätzung, die Zölle seien vom Tisch, ist NICHT belegt und wurde als Marktstimmung formuliert. Demokratische Mehrheit im Repräsentantenhaus laut Al Jazeera vom 4.11.2026. Interner Link auf Divis früheren Beitrag zu Trump, Zöllen und Kupferpreis fehlt, Slug bitte nennen. -->
@@ -54,6 +56,17 @@ China verbraucht rund die Hälfte des weltweiten Kupfers und produziert zwar die
 Chinesische Käufer begannen zu bieten, und die Yangshan-Prämie sprang. Sie ist der Richtwert dafür, wie viel Händler verdienen, wenn sie Kupfer aus anderen Teilen der Welt nach China liefern. Am 19. November lag sie bei 500 Dollar je Tonne, am 30. November bei rund 340 Dollar. In den zehn Jahren davor hatte sie nach WSJ-Angaben nie 160 Dollar überschritten.
 
 „Die Wirtschaftlichkeit hat sich verschoben“, sagt Ewa Manthey, Rohstoffstrategin bei ING. Selbst nach Fracht, Finanzierung und Hafengebühren könnten Händler bei den aktuellen Preisen gut verdienen, heißt es im Bericht. Wie viel Kupfer unterwegs ist, weiß niemand genau: Die Schätzungen reichen von 20.000 bis 250.000 Tonnen, das wären etwa 15 % der US-Bestände. Die CMA CGM Cassiopeia ist eines der Schiffe, sie verließ Los Angeles am 19. November und soll Anfang Dezember in China ankommen. Die Überfahrt aus den Lagern an der Golf- und Ostküste dauert sechs bis acht Wochen.
+
+## Chinas Hunger: der Markt hinter der Prämie
+
+Hinter der Prämie steckt ein Markt, der nach Schätzung von Mordor Intelligence 2026 rund 13,6 Millionen Tonnen Kupfer verbraucht, nach 12,9 Millionen im Jahr 2025. Bis 2031 rechnet der Anbieter mit 17,5 Millionen Tonnen, das entspricht einem Wachstum von 5,3 % im Jahr.
+
+![Chinas Kupfermarkt 2025, 2026 und 2031 in Millionen Tonnen](/assets/magazin/kupfer-arbitrage-china-markt-grafik.png)
+*Chinas Kupfermarkt in Millionen Tonnen: 2025, Schätzung 2026 und Prognose 2031. Quelle: Mordor Intelligence (Abgrenzung: Raffinadekupfer und wichtige Halbzeuge).*
+
+Treiber sind das Stromnetz, Elektroautos und Rechenzentren. Jeder Kilometer einer neuen Ultrahochspannungsleitung bindet etwa 6 Tonnen Raffinadekupfer, ein Elektroauto knapp 70 Kilogramm. Die Elektrik- und Elektronikbranche stand 2025 für 37,9 % des Verbrauchs, Autos und Schwermaschinen wachsen mit 6,6 % im Jahr am schnellsten. Zudem sind die Chinesen auf Importe angewiesen: Die heimischen Minen decken nur etwa 22 % des Bedarfs der Schmelzen. Die Verhüttung selbst steht unter Druck, denn die Bearbeitungsgebühren der Schmelzen fielen Ende 2024 auf einstellige Dollarbeträge je Tonne, weil Konzentrat knapp ist.
+
+Das erklärt, warum Händler dorthin liefern, wo bezahlt wird. Es erklärt auch, warum Konzerne mit eigenen Minen, Schmelzen und Handelsabteilung ein Wort mitreden. Anfang des Jahres sah es sogar so aus, als würden Glencore und Rio Tinto zusammengehen: Beide bestätigten im Januar Gespräche, Rio brach sie nach Berichten am 5. Februar wegen des Preises ab. Ein solcher Konzern wäre einer der größten Kupferproduzenten und -vermarkter der Welt gewesen, und er hätte China als größten Abnehmer und über Chinalco zugleich als größten Einzelaktionär von Rio Tinto berührt.
 
 ## Der Zoll: nicht beerdigt, aber ausgepreist
 
@@ -105,5 +118,7 @@ Der Trade ist eine Momentaufnahme. Die Prämie fiel binnen elf Tagen von 500 auf
 - [Glencore, Preliminary Results 2023](https://senspdf.jse.co.za/documents/2024/JSE/ISSE/GLN/2023-PRes.pdf)
 - [Glencore, Preliminary Results 2022](https://www.glencore.com/media-and-insights/news/preliminary-results-2022)
 - Glencore, Halbjahresbericht 2026 und Produktionsmeldung 3. Quartal 2026
+- [Mordor Intelligence, China-Kupfermarkt, Größe und Marktanteil (Stand 13.08.2026)](https://www.mordorintelligence.com/de/industry-reports/china-copper-market)
+- [Bloomberg, Rio Walks Away From Glencore Mega Merger on Price Impasse, 05.02.2026](https://www.bloomberg.com/news/articles/2026-02-05/rio-tinto-glencore-said-to-abandon-merger-talks-over-price)
 - Alpha Vantage, globaler Kupferpreis (Monatsdurchschnitte)
 - Aktien-Hub, Kennzahlen Stand 30.11.2026: Geschäftsjahr 2025, Cashflow in US-Dollar. Dividende im Verhältnis zum Freien Cashflow nur bei positivem Cashflow ausgewiesen.
