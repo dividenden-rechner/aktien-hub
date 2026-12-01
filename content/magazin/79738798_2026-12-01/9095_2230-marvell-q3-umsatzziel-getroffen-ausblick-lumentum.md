@@ -17,7 +17,7 @@ image_lizenz: Pressebild
 story_image: assets/magazin/marvell-q3-fy27-umsatz-endmarkt-folie.png
 story_text: "Marvell hat im dritten Quartal 3.155 Mio. Dollar umgesetzt, 52 % mehr als vor einem Jahr, und die eigene Prognose damit nur um 5 Millionen Dollar übertroffen. Der bereinigte Gewinn stieg um 56 % auf 1,0 Mrd. Dollar.\nDen Sprung trägt das Rechenzentrum: 2.650 Mio. Dollar Umsatz (+75 %), inzwischen 84 % vom Ganzen. Kommunikation schrumpfte um 9 %.\nFür das Schlussquartal peilt Marvell 3,9 Mrd. Dollar an, fast ein Viertel mehr als jetzt. Das Rechenzentrum soll sich im Jahresvergleich mehr als verdoppeln. Die Lumentum-Übernahme soll bis Ende 2027 stehen."
 ---
-<!-- PRÜFEN: Aufmacher (Marvell-Zentrale Santa Clara), CEO-Portrait Matt Murphy und Chipfoto 88E2180 hat Divi geschickt; vermutlich Marvell-Pressebilder, Rechte/Lizenz nicht geprueft. Markierte Pressebild-Ausnahme, bei Bedarf durch Unsplash/Commons ersetzen. -->
+<!-- PRÜFEN: Aufmacher (Marvell-Zentrale Santa Clara) und CEO-Portrait Matt Murphy hat Divi geschickt; vermutlich Marvell-Pressebilder, Rechte/Lizenz nicht geprueft. Markierte Pressebild-Ausnahme, bei Bedarf durch Unsplash/Commons ersetzen. -->
 <!-- PRÜFEN: Alle Zahlen aus Pressemitteilung und Zusatzinformationen vom 01.12.2026 (Bilanz, Gewinn- und Verlustrechnung, Cashflow, Umsatz nach Endmarkt). Freier Cashflow (OCF minus Investitionen in Sachanlagen), die Quartalsvergleiche und die bereinigten Betriebsausgaben Q3 von rund 660 Mio. USD (bereinigte Bruttomarge 58,4 % mal Umsatz minus bereinigter operativer Gewinn) sind eigene Rechnung. -->
 <!-- PRÜFEN: Prognosewerte fuer Q3 stammen aus der Pressemitteilung vom 27.08.2026 (Umsatz 3.150 Mio. +/- 5 %, bereinigte Bruttomarge 57,5 bis 58,5 %, GAAP-Bruttomarge 52,9 bis 53,9 %, bereinigtes EPS 1,10 +/- 0,05, GAAP-EPS 0,53 +/- 0,05). -->
 <!-- PRÜFEN: Kursangaben (Schluss 153,67 USD, nachboerslich rund 150 USD (ca. -3 %) um 22:25 Uhr laut Divi, 52-Wochen-Spanne 70,69 bis 329,88 USD, Marktkapitalisierung 135,1 Mrd. USD) stammen aus Screenshots von Divi, Quelle nicht nennen. Kurs nach der Telefonkonferenz (22:30 Uhr) nachtragen. -->
@@ -54,8 +54,6 @@ Der Umsatz wuchs um 52 % auf 3.155 Mio. Dollar, gegenüber dem Vorquartal um 15 
 ![Marvell: Umsatz je Quartal nach Endmarkt, Quartalsunterlagen vom 1. Dezember 2026, Seite 10](/assets/magazin/marvell-q3-fy27-umsatz-endmarkt-folie.png)
 
 ![Marvell: Umsatz je Quartal nach Endmarkt, mit Prognose für das vierte Quartal](/assets/magazin/marvell-q3-fy27-umsatz-grafik.png)
-
-![Ein Marvell-Chip vom Typ 88E2180. Foto: Marvell](/assets/magazin/marvell-88e2180-chip.jpg)
 
 Der Gewinn folgt dem Umsatz. Der bereinigte Nettogewinn betrug 1.025 Mio. Dollar nach 655 Millionen Dollar vor einem Jahr (+56 %), je Aktie waren es 1,11 Dollar nach 0,76 Dollar. Der operative Cashflow erreichte mit 775,5 Millionen Dollar einen Rekord (+33 %). Nach Investitionen in Sachanlagen von 181,5 Millionen Dollar, mehr als doppelt so viel wie vor einem Jahr, bleiben rund 594 Millionen Dollar freier Cashflow.
 
