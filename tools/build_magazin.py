@@ -189,6 +189,9 @@ def fix_kurz(t):
     t = re.sub(r"^    \*\*[^*\n]+:\*\*\s*(?:n\.\s?a\.|k\.\s?A\.|keine Angabe)\s*\n", "", t, flags=re.M | re.I)   # leere Kennzahlzeilen entfallen
     # bereits untereinander geschriebene Zeilen: Zeilenumbruch erzwingen
     t = re.sub(r"^(    \*\*(?:Umsatz|Erlöse?|Einnahmen):\*\*[^\n]*?)[ ]*\n(    \*\*(?!\s))", r"\1  \n\2", t, flags=re.M)
+    # Jede fett markierte Zeile mit Doppelpunkt ("**Der Trend:**") ist ein eigener Absatz (Kennzahlzeilen bleiben eng)
+    KZ = r"(?:Umsatz|Erlöse?|Einnahmen|Gewinn|Nettogewinn|Ergebnis|Überschuss|Jahresüberschuss|Betriebsergebnis)"
+    t = re.sub(r"(^    [^\n]*\S[^\n]*\n)(?=    \*\*(?!" + KZ + r")[^*\n]+:\*\*)", r"\1\n", t, flags=re.M)
     return t
 
 
@@ -780,9 +783,13 @@ if(cp)cp.onclick=async function(){try{await navigator.clipboard.writeText(pg);m.
 if(ig){ig.onclick=function(){window.StoryShare(S,m)};if(window.StoryPrepare)setTimeout(function(){window.StoryPrepare(S)},600)}})})();</script>"""
 
 
+FESTE_WOCHENAUSBLICK = "wochenausblick"
+
+
 def build_post(p, posts, ordner="news"):
     slug = p["slug"]; depth = 2; pre = "../" * depth
     url = f"{ordner}/{slug}/"
+    url = p.get("canonical_url") or url                # feste Adresse (Wochenausblick): Canonical, Teilen, Strukturdaten
     img = p.get("image")
     if not img:
         img = f"assets/magazin/{slug}.png"
@@ -821,6 +828,21 @@ def build_post(p, posts, ordner="news"):
             vor = (p.get("instagram_vor") or "").strip()
             mh = re.search(r"<h2[^>]*>\s*" + re.escape(vor), body) if vor else None
             body = body[:mh.start()] + ig + body[mh.start():] if mh else body + ig
+    if p.get("pinterest"):                             # Pinterest-Pin (Video), laedt erst nach Klick (Datenschutz)
+        m_pin = re.search(r"(\d{10,})", str(p["pinterest"]))
+        if m_pin:
+            pid = m_pin.group(1)
+            pin = ('<figure class="pin-video" style="margin:1.4rem 0"><div data-pin="' + pid + '" style="max-width:420px;border:1px solid #dfe5ea;border-radius:10px;'
+                   'padding:1.1rem;text-align:center;background:#f7f9fa"><button type="button" onclick="var d=this.parentNode;d.style.padding=0;d.style.background=\'none\';'
+                   'd.innerHTML=\'<iframe src=&quot;https://assets.pinterest.com/ext/embed.html?id=\'+d.dataset.pin+\'&quot; title=&quot;Video auf Pinterest&quot; loading=&quot;lazy&quot; '
+                   'height=&quot;714&quot; width=&quot;345&quot; scrolling=&quot;no&quot; style=&quot;max-width:100%;border:0&quot;></iframe>\'" '
+                   'style="font:600 1rem/1 inherit;background:#2f9e5b;color:#fff;border:0;border-radius:999px;padding:.8rem 1.3rem;cursor:pointer">▶ Video anzeigen</button>'
+                   '<small style="display:block;margin-top:.7rem;color:#5d6b78">Beim Anzeigen wird das Video von Pinterest geladen. Dabei werden Daten an Pinterest übertragen.</small></div>'
+                   '<figcaption style="font-size:.85rem;color:#5d6b78;margin-top:.4rem">' + html.escape(p.get("pinterest_hinweis") or "Video auf Pinterest") + ' · '
+                   '<a href="https://www.pinterest.com/pin/' + pid + '/" rel="noopener" target="_blank">Auf Pinterest ansehen</a></figcaption></figure>')
+            pv = (p.get("pinterest_vor") or "").strip()
+            mp = re.search(r"<h2[^>]*>\s*" + re.escape(pv), body) if pv else None
+            body = body[:mp.start()] + pin + body[mp.start():] if mp else body + pin
     hits = glossar.analyse(p, body)                    # Stichworte -> Erklaerartikel
     body = glossar.verlinke(body, hits, pre)
     n_words = words(body); mins = max(1, round(n_words / 200))
@@ -1183,6 +1205,7 @@ def patch_sitemap(posts):
     evs = [x for x in posts if x.get("typ") == "evergreen"]
     if evs: add += f"<url><loc>{BASE}ranglisten/</loc><lastmod>{evs[0]['upd'].date()}</lastmod><priority>0.7</priority></url>\n"
     for x in posts:
+        if x.get("canonical_url"): add += f"<url><loc>{BASE}{x['canonical_url']}</loc><lastmod>{x['upd'].date()}</lastmod><priority>0.8</priority></url>\n"; continue
         add += f"<url><loc>{BASE}{'ranglisten' if x.get('typ') == 'evergreen' else 'news'}/{x['slug']}/</loc><lastmod>{x['upd'].date()}</lastmod><priority>0.8</priority></url>\n"
     s = s.replace("</urlset>", add + "</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write(s)
@@ -1356,12 +1379,19 @@ def main():
     posts.sort(key=lambda x: (x["dt"], x["upd"], x["slug"]), reverse=True)
     import shutil
     for x in glob.glob("news/*/"):
-        if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") != "evergreen"]:
+        if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") != "evergreen"] + [FESTE_WOCHENAUSBLICK]:
             shutil.rmtree(x)
     for x in glob.glob("ranglisten/*/"):
         if os.path.basename(os.path.normpath(x)) not in [p["slug"] for p in posts if p.get("typ") == "evergreen"]:
             shutil.rmtree(x)
+    # Der neueste Wochenausblick bekommt zusaetzlich die feste Adresse /news/wochenausblick/ (immer die aktuelle Woche).
+    # Die datierte Seite der aktuellen Woche zeigt per Canonical dorthin, aeltere Wochen bleiben als Archiv unter ihrer eigenen Adresse.
+    woch = next((p for p in posts if p["slug"].startswith("wochenausblick-")), None)
+    if woch: woch["canonical_url"] = f"news/{FESTE_WOCHENAUSBLICK}/"
     posts = [build_post(p, posts, "ranglisten" if p.get("typ") == "evergreen" else "news") for p in posts]
+    if woch:
+        zw = dict(woch); zw["slug"] = FESTE_WOCHENAUSBLICK
+        build_post(zw, posts, "news")
     write_ranglisten_index([x for x in posts if x.get("typ") == "evergreen"])
     build_vorschau(vorschau, posts)
     # Evergreen-Ranglisten (typ: evergreen) sind nur fuer den Newsletter gedacht: Seiten bleiben erreichbar,

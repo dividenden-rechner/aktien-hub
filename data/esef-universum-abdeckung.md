@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-11-30)
+# ESEF-Jahreszahlen: ganzes Europa-Universum (Stand 2026-12-01)
 
 Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell ausgelesen, ungeprüft (human_review: pending).
 

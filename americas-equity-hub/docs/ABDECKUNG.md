@@ -1,4 +1,4 @@
-# Americas Aktien-Hub – tatsächliche Abdeckung (Stand 2026-11-30)
+# Americas Aktien-Hub – tatsächliche Abdeckung (Stand 2026-12-01)
 
 Nur Quellen, deren Nutzungsbedingungen Speicherung, öffentliche Ausgabe und kommerzielle Nutzung ausdrücklich erlauben (siehe RECHTE.md). Alle Datensätze `verified=false`, `human_review=pending`. Leere Felder = keine freigegebene Quelle.
 
