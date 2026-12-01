@@ -589,6 +589,9 @@
   "name": "Biogen"
  },
  "BLK": {
+  "aufmacher": [
+   "medien/aufmacher/blk/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi-foto.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/blk.png",
    "name": "Larry Fink",
@@ -596,6 +599,7 @@
    "stand": "Story 2025, vor Verwendung CEO pruefen",
    "zeile": "Larry Fink | CEO BlackRock"
   },
+  "logo": "medien/logo/blk.png",
   "name": "BlackRock"
  },
  "BMW.DE": {
@@ -2021,7 +2025,8 @@
  },
  "MRVL": {
   "aufmacher": [
-   "medien/aufmacher/mrvl/marvell-uebernahme-lumentum-2026-foto.jpg"
+   "medien/aufmacher/mrvl/marvell-uebernahme-lumentum-2026-foto.jpg",
+   "medien/aufmacher/mrvl/marvell-q3-fy27-foto.jpg"
   ],
   "ceo": {
    "datei": "medien/ceo/mrvl.png",
@@ -2149,6 +2154,10 @@
   },
   "logo": "medien/logo/nke.png",
   "name": "Nike"
+ },
+ "NOC": {
+  "logo": "medien/logo/noc.png",
+  "name": "Northrop Grumman"
  },
  "NOVN": {
   "aufmacher": [
@@ -2567,7 +2576,8 @@
  },
  "RWE.DE": {
   "aufmacher": [
-   "medien/aufmacher/rwe-de/rwe-9m-2026-gewinn-steigt-prognose-oberes-ende-foto.jpg"
+   "medien/aufmacher/rwe-de/rwe-9m-2026-gewinn-steigt-prognose-oberes-ende-foto.jpg",
+   "medien/aufmacher/rwe-de/rwe-totalenergies-windbostel-5-gw-offshore-cluster-foto.jpg"
   ],
   "ceo": {
    "datei": "medien/ceo/rwe-de.png",
@@ -2784,6 +2794,13 @@
    "zeile": "John Stankey | CEO AT&T"
   },
   "name": "AT&T"
+ },
+ "TAP": {
+  "aufmacher": [
+   "medien/aufmacher/tap/bier-mit-schuss-biercocktails-molson-coors-foto.jpg"
+  ],
+  "logo": "medien/logo/tap.png",
+  "name": "Molson Coors"
  },
  "TDG": {
   "logo": "medien/logo/tdg.png",
