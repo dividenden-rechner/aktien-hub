@@ -95,5 +95,13 @@
   "datei": "assets/magazin/jochen-hanebeck-infineon.png",
   "credit": "Foto: Infineon (Rechte pruefen)",
   "stand": "2026-11-27"
+ },
+ "marvell": {
+  "name": "Matt Murphy",
+  "rolle": "Chairman und CEO",
+  "unternehmen": "Marvell Technology, Inc.",
+  "datei": "assets/magazin/matt-murphy-marvell.png",
+  "credit": "Foto: Marvell",
+  "stand": "2026-12-01"
  }
 }

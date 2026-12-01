@@ -31,10 +31,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (579)
+### Online (580)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 01.12.2026 22:30 | Marvell trifft das Umsatzziel auf den Punkt, der Ausblick fürs Schlussquartal liegt dafür fast ein Viertel darüber | [79738798_2026-12-01/9095_2230-marvell-q3-umsatzziel-getroffen-ausblick-lumentum.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9095_2230-marvell-q3-umsatzziel-getroffen-ausblick-lumentum.md) |
 | 01.12.2026 12:30 | Kupfer fließt von den USA nach China zurück: Die Arbitrage dreht, die Prämie sprang von unter 160 auf 500 Dollar | [79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-usa-china-praemie-yangshan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9090_1230-kupfer-arbitrage-dreht-usa-china-praemie-yangshan.md) |
 | 01.12.2026 10:20 | Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar, berichtet waren bisher Käufe von 4,8 Milliarden | [79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md) |
 | 01.12.2026 10:15 | RWE und TotalEnergies bündeln drei Nordsee-Felder zum 5-Gigawatt-Cluster Windbostel | [79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md) |
