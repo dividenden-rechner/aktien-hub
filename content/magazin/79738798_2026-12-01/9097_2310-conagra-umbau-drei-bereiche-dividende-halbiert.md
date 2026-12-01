@@ -50,7 +50,7 @@ Das erste Quartal des neuen Geschäftsjahres (bis Ende August) zeigte den Zustan
 
 Die neue Struktur ordnet zunächst die Zuständigkeiten. Brase kündigt die „umfassendere Transformationsstrategie“ für den Investorentag am 26. Januar 2027 an der New Yorker Börse an. Was Conagra schon vorgegeben hat, sind die Eckpunkte aus dem Juli: Produktivitätsgewinne von über 4 % der Herstellungskosten, Werbeausgaben von etwa 3 % des Umsatzes (14 % mehr als im Vorjahr), Investitionen von rund 550 Millionen Dollar und eine kleinere Zahl von Produktvarianten. Der Schwerpunkt liegt auf Fleischsnacks und Tiefkühlmahlzeiten.
 
-## Dividende: gedeckt, aber nicht mehr üppig
+## Dividende
 
 Die Dividende von jetzt 0,70 Dollar im Jahr entspricht beim Kurs von 14,39 Dollar einer Rendite von etwa 4,9 %, vor der Kürzung waren es rund 10 %. Sie liegt bei etwa der Hälfte des erwarteten bereinigten Gewinns von 1,40 bis 1,50 Dollar je Aktie (47 bis 50 %) und damit knapp unter dem Zielkorridor von 50 bis 55 %, den Conagra langfristig anstrebt. Auf den freien Cashflow gerechnet sinkt die Ausschüttung von rund 68 % auf etwa 34 %, wenn man den Cashflow des Geschäftsjahres 2026 von 979 Millionen Dollar zugrunde legt. Die Dividende ist damit solide gedeckt. Der Umsatz soll 2027 dagegen weiter schrumpfen, die verkaufte Menge sogar im mittleren einstelligen Prozentbereich.
 
