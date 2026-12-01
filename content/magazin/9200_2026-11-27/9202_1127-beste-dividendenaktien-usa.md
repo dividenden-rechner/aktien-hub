@@ -19,19 +19,21 @@ Die Rangfolge richtet sich nach Rendite zwischen 2 und 8 Prozent, Dividendenwach
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/BBY.png" alt="" width="30" height="30" loading="lazy" data-sym="BBY" data-ph="B"></span> [Best Buy Co.](/aktien-hub/best-buy/) | 3,7 % | 45 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/otis.png" alt="" width="30" height="30" loading="lazy" data-sym="OTIS" data-ph="O"></span> [Otis Worldwide](/aktien-hub/otis-worldwide/) | 2,2 % | 40 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/tgt.png" alt="" width="30" height="30" loading="lazy" data-sym="TGT" data-ph="T"></span> [Target](/aktien-hub/target/) | 2,7 % | 50 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 3,3 % | 41 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/mkc.png" alt="" width="30" height="30" loading="lazy" data-sym="MKC" data-ph="M"></span> [McCORMICK &](/aktien-hub/mccormick/) | 3,7 % | 65 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,1 % | 54 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/ppg.png" alt="" width="30" height="30" loading="lazy" data-sym="PPG" data-ph="P"></span> [PPG Industries](/aktien-hub/ppg-industries/) | 2,3 % | 49 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/syy.png" alt="" width="30" height="30" loading="lazy" data-sym="SYY" data-ph="S"></span> [Sysco](/aktien-hub/sysco/) | 2,6 % | 48 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/BBY.png" alt="" width="30" height="30" loading="lazy" data-sym="BBY" data-ph="B"></span> [Best Buy Co.](/aktien-hub/best-buy/) | 3,7 % | 45 % | +1,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/otis.png" alt="" width="30" height="30" loading="lazy" data-sym="OTIS" data-ph="O"></span> [Otis Worldwide](/aktien-hub/otis-worldwide/) | 2,2 % | 40 % | +3,1 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/tgt.png" alt="" width="30" height="30" loading="lazy" data-sym="TGT" data-ph="T"></span> [Target](/aktien-hub/target/) | 2,7 % | 50 % | +9,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 3,3 % | 41 % | +3,8 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/mkc.png" alt="" width="30" height="30" loading="lazy" data-sym="MKC" data-ph="M"></span> [McCORMICK &](/aktien-hub/mccormick/) | 3,7 % | 65 % | +8,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,1 % | 54 % | +10,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % | +1,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/ppg.png" alt="" width="30" height="30" loading="lazy" data-sym="PPG" data-ph="P"></span> [PPG Industries](/aktien-hub/ppg-industries/) | 2,3 % | 49 % | +0,5 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % | +7,5 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/syy.png" alt="" width="30" height="30" loading="lazy" data-sym="SYY" data-ph="S"></span> [Sysco](/aktien-hub/sysco/) | 2,6 % | 48 % | +9,9 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 

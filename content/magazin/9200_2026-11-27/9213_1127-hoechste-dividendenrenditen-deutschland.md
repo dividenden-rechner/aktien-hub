@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Deutschland: Die Top 10 mit Deckung"
-description: "Höchste Dividendenrenditen Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Höchste Dividendenrenditen Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-01 09:00
+updated: 2026-12-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Rendite und Sicherheit"
 region: "Deutschland"
 ---
 
-Stand: 27.11.2026.
+Stand: 01.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Deutschland mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -19,19 +19,21 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 9,0 % | 33 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/VOW3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VOW3.DE" data-ph="V"></span> [Volkswagen Vz](/aktien-hub/volkswagen-vz/) | 7,7 % | – |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 7,7 % | – |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 7,1 % | – |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/PAH3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="PAH3.DE" data-ph="P"></span> [Porsche Automobil](/aktien-hub/porsche-automobil-holding/) | 6,3 % | – |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/DTG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTG.DE" data-ph="D"></span> [Daimler Truck](/aktien-hub/daimler-truck/) | 4,5 % | 45 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/HNR1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="HNR1.DE" data-ph="H"></span> [Hannover Rück](/aktien-hub/hannover-rueck/) | 4,2 % | – |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/MUV2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MUV2.DE" data-ph="M"></span> [Munich Re](/aktien-hub/munich-re/) | 4,1 % | 55 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/FME.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="FME.DE" data-ph="F"></span> [Fresenius Medical Care](/aktien-hub/fresenius-medical-care/) | 3,9 % | 24 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/CON.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="CON.DE" data-ph="C"></span> [Continental](/aktien-hub/continental/) | 3,9 % | – |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 9,0 % | 33 % | -6,1 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VOW3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VOW3.DE" data-ph="V"></span> [Volkswagen Vz](/aktien-hub/volkswagen-vz/) | 7,7 % | – | -0,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 7,5 % | – | +0,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 7,0 % | – | +3,8 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/PAH3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="PAH3.DE" data-ph="P"></span> [Porsche Automobil](/aktien-hub/porsche-automobil-holding/) | 6,2 % | – | -2,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/DTG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTG.DE" data-ph="D"></span> [Daimler Truck](/aktien-hub/daimler-truck/) | 4,5 % | 45 % | -0,4 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/HNR1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="HNR1.DE" data-ph="H"></span> [Hannover Rück](/aktien-hub/hannover-rueck/) | 4,2 % | – | -0,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/MUV2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MUV2.DE" data-ph="M"></span> [Munich Re](/aktien-hub/munich-re/) | 4,1 % | 55 % | +1,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/FME.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="FME.DE" data-ph="F"></span> [Fresenius Medical Care](/aktien-hub/fresenius-medical-care/) | 3,9 % | 24 % | -6,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/CON.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="CON.DE" data-ph="C"></span> [Continental](/aktien-hub/continental/) | 3,8 % | – | -3,7 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -45,15 +47,15 @@ Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda u
 
 ### 3. BMW
 
-BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Anleger erhalten aktuell 7,7 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,3 % und beim Gewinn ein Plus von 0,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % pro Jahr.
+BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Anleger erhalten aktuell 7,5 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,3 % und beim Gewinn ein Plus von 0,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % pro Jahr.
 
 ### 4. Vonovia
 
-Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Mit 7,1 % Rendite gehört Vonovia zu den ertragsstärksten Werten dieser Liste. Der Umsatz lag im letzten Jahr (2025) 4,9 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr.
+Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Mit 7,0 % Rendite gehört Vonovia zu den ertragsstärksten Werten dieser Liste. Der Umsatz lag im letzten Jahr (2025) 4,9 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr.
 
 ### 5. Porsche Automobil
 
-Porsche SE ist die Holding der Familien Porsche und Piëch mit Anteilen an Volkswagen und Porsche AG. Mit 6,3 % Rendite gehört Porsche Automobil zu den ertragsstärksten Werten dieser Liste. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 0,2 % und die Dividende schrumpfte um 7,3 % pro Jahr.
+Porsche SE ist die Holding der Familien Porsche und Piëch mit Anteilen an Volkswagen und Porsche AG. Mit 6,2 % Rendite gehört Porsche Automobil zu den ertragsstärksten Werten dieser Liste. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 0,2 % und die Dividende schrumpfte um 7,3 % pro Jahr.
 
 ### 6. Daimler Truck
 
@@ -73,7 +75,7 @@ Fresenius Medical Care betreibt Dialysekliniken und stellt Dialysegeräte her. M
 
 ### 10. Continental
 
-Continental stellt Autoreifen und Industrieprodukte her und hat sich von der Autozuliefersparte getrennt. Mit 3,9 % Rendite gehört Continental zu den ertragsstärksten Werten dieser Liste. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 12,2 % und die Dividende schrumpfte um 2,1 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 2,0 %.
+Continental stellt Autoreifen und Industrieprodukte her und hat sich von der Autozuliefersparte getrennt. Mit 3,8 % Rendite gehört Continental zu den ertragsstärksten Werten dieser Liste. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 12,2 % und die Dividende schrumpfte um 2,1 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 2,0 %.
 
 ## Häufige Fragen
 

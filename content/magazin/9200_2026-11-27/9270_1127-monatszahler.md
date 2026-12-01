@@ -1,8 +1,8 @@
 ---
 title: "Monatszahler: Dividendenaktien, die jeden Monat zahlen"
-description: "Monatszahler: Die Top 3 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Monatszahler: Die Top 3 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-01 09:00
+updated: 2026-12-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Zahlrhythmus"
 region: "USA"
 ---
 
-Stand: 27.11.2026.
+Stand: 01.12.2026.
 
 Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien aus den USA, die in jedem Monat zahlen.
 
@@ -19,12 +19,14 @@ Die Rangfolge richtet sich nach dem Börsenwert unter den Firmen mit zwölf Zahl
 
 ## Die Top 3 im Überblick
 
-| Firma | Zahlung | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/o.png" alt="" width="30" height="30" loading="lazy" data-sym="O" data-ph="R"></span> [Realty Income](/aktien-hub/realty-income/) | jeden Monat | 5,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/ADC.png" alt="" width="30" height="30" loading="lazy" data-sym="ADC" data-ph="A"></span> [Agree Realty](/aktien-hub/agree-realty/) | jeden Monat | 4,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/main.png" alt="" width="30" height="30" loading="lazy" data-sym="MAIN" data-ph="M"></span> [Main Street Capital](/aktien-hub/main-street-capital/) | jeden Monat | 5,5 % |
+| Firma | Zahlung | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/o.png" alt="" width="30" height="30" loading="lazy" data-sym="O" data-ph="R"></span> [Realty Income](/aktien-hub/realty-income/) | jeden Monat | 5,3 % | +3,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/ADC.png" alt="" width="30" height="30" loading="lazy" data-sym="ADC" data-ph="A"></span> [Agree Realty](/aktien-hub/agree-realty/) | jeden Monat | 4,3 % | +7,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/main.png" alt="" width="30" height="30" loading="lazy" data-sym="MAIN" data-ph="M"></span> [Main Street Capital](/aktien-hub/main-street-capital/) | jeden Monat | 5,4 % | +4,6 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -38,7 +40,7 @@ Agree Realty besitzt Einzelhandelsimmobilien, die an Händler wie Walmart, Home 
 
 ### 3. Main Street Capital
 
-Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kleine und mittlere Firmen vergibt und die Dividende monatlich zahlt. Main Street Capital zahlt in jedem Monat des Jahres eine Dividende. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 75,8 % jährlich. Im Aktien-Hub stehen KGV 14,5, Rendite 5,5 %, Börsenwert 4,7 Mrd. €.
+Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kleine und mittlere Firmen vergibt und die Dividende monatlich zahlt. Main Street Capital zahlt in jedem Monat des Jahres eine Dividende. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 75,8 % jährlich. Im Aktien-Hub stehen KGV 14,8, Rendite 5,4 %, Börsenwert 4,8 Mrd. €.
 
 ## Häufige Fragen
 

@@ -19,19 +19,21 @@ Die Rangfolge richtet sich nach Rendite zwischen 3 und 9 Prozent, Ausschüttung 
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Ausschüttung auf Gewinn |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/ing.png" alt="" width="30" height="30" loading="lazy" data-sym="ING" data-ph="I"></span> [ING Groep](/aktien-hub/ing-groep/) | 4,7 % | 47 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 4,6 % | 41 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/NDA-FI.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NDA-FI.HE" data-ph="N"></span> [Nordea](/aktien-hub/nordea/) | 5,9 % | 69 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/KBC.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="KBC.BR" data-ph="K"></span> [KBC](/aktien-hub/kbc/) | 3,7 % | 47 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/DNB.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="DNB.OL" data-ph="D"></span> [DNB](/aktien-hub/dnb/) | 5,2 % | 59 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/usb.png" alt="" width="30" height="30" loading="lazy" data-sym="USB" data-ph="U"></span> [US Bancorp \de\](/aktien-hub/us-bancorp-de/) | 3,5 % | 41 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/HBC1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="HBC1.DE" data-ph="H"></span> Hsbc | 4,2 % | 58 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/DBK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DBK.DE" data-ph="D"></span> [Deutsche Bank](/aktien-hub/deutsche-bank/) | 3,3 % | 28 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/HBAN.png" alt="" width="30" height="30" loading="lazy" data-sym="HBAN" data-ph="H"></span> [Huntington Bancshares](/aktien-hub/huntington-bancshares/) | 4,1 % | 51 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/LLOY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LLOY.L" data-ph="L"></span> Lloyds Banking | 3,4 % | 48 % |
+| Firma | Rendite | Ausschüttung auf Gewinn | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/ing.png" alt="" width="30" height="30" loading="lazy" data-sym="ING" data-ph="I"></span> [ING Groep](/aktien-hub/ing-groep/) | 4,7 % | 47 % | -7,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 4,6 % | 41 % | +1,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/NDA-FI.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NDA-FI.HE" data-ph="N"></span> [Nordea](/aktien-hub/nordea/) | 5,9 % | 69 % | -4,6 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/KBC.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="KBC.BR" data-ph="K"></span> [KBC](/aktien-hub/kbc/) | 3,7 % | 47 % | -10,0 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/DNB.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="DNB.OL" data-ph="D"></span> [DNB](/aktien-hub/dnb/) | 5,2 % | 59 % | +0,1 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/usb.png" alt="" width="30" height="30" loading="lazy" data-sym="USB" data-ph="U"></span> [US Bancorp \de\](/aktien-hub/us-bancorp-de/) | 3,5 % | 41 % | +0,4 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/HBC1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="HBC1.DE" data-ph="H"></span> Hsbc | 4,2 % | 58 % | -5,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/DBK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DBK.DE" data-ph="D"></span> [Deutsche Bank](/aktien-hub/deutsche-bank/) | 3,3 % | 28 % | -8,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/HBAN.png" alt="" width="30" height="30" loading="lazy" data-sym="HBAN" data-ph="H"></span> [Huntington Bancshares](/aktien-hub/huntington-bancshares/) | 4,1 % | 51 % | -2,5 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/LLOY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LLOY.L" data-ph="L"></span> Lloyds Banking | 3,4 % | 48 % | +0,2 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 

@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Frankreich: Top 10 Dividendenaktien"
-description: "Größtes Umsatzwachstum Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Größtes Umsatzwachstum Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-01 09:00
+updated: 2026-12-01
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "Frankreich"
 ---
 
-Stand: 27.11.2026.
+Stand: 01.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Frankreich, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -19,25 +19,27 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz 5 J. p. a. | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/RMS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RMS.PA" data-ph="H"></span> [Hermès](/aktien-hub/herms/) | 20,2 % | 1,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 15,2 % | 4,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/EDEN.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="EDEN.PA" data-ph="E"></span> [Edenred](/aktien-hub/edenred/) | 15,1 % | 5,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/FDJU.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FDJU.PA" data-ph="L"></span> [LA Francaise DES Jeux](/aktien-hub/la-francaise-des-jeux/) | 13,9 % | 9,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/SAF.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SAF.PA" data-ph="S"></span> [Safran](/aktien-hub/safran/) | 13,7 % | 1,1 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEP.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TEP.PA" data-ph="T"></span> [Teleperformance](/aktien-hub/teleperformance/) | 12,2 % | 6,6 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ELIS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ELIS.PA" data-ph="E"></span> [Elis](/aktien-hub/elis/) | 11,3 % | 2,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/RUI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RUI.PA" data-ph="R"></span> [Rubis](/aktien-hub/rubis/) | 10,9 % | 5,7 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/VIE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="VIE.PA" data-ph="V"></span> [Veolia](/aktien-hub/veolia/) | 10,5 % | 4,0 % |
+| Firma | Umsatz 5 J. p. a. | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,6 % | -7,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/RMS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RMS.PA" data-ph="H"></span> [Hermès](/aktien-hub/herms/) | 20,2 % | 1,2 % | -4,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 15,2 % | 4,2 % | +1,0 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/EDEN.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="EDEN.PA" data-ph="E"></span> [Edenred](/aktien-hub/edenred/) | 15,1 % | 5,3 % | -0,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/FDJU.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FDJU.PA" data-ph="L"></span> [LA Francaise DES Jeux](/aktien-hub/la-francaise-des-jeux/) | 13,9 % | 9,5 % | +0,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/SAF.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SAF.PA" data-ph="S"></span> [Safran](/aktien-hub/safran/) | 13,7 % | 1,1 % | -2,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEP.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TEP.PA" data-ph="T"></span> [Teleperformance](/aktien-hub/teleperformance/) | 12,2 % | 6,5 % | +0,8 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ELIS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ELIS.PA" data-ph="E"></span> [Elis](/aktien-hub/elis/) | 11,3 % | 2,0 % | -1,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/RUI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RUI.PA" data-ph="R"></span> [Rubis](/aktien-hub/rubis/) | 10,9 % | 5,6 % | +3,6 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/VIE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="VIE.PA" data-ph="V"></span> [Veolia](/aktien-hub/veolia/) | 10,5 % | 4,0 % | +2,0 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Accor
 
-Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 28,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Minus von 26,4 %. Die Hub-Kennzahlen: KGV 30,6, Rendite 2,6 %, Börsenwert 13,7 Mrd. €.
+Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 28,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Minus von 26,4 %. Die Hub-Kennzahlen: KGV 30,2, Rendite 2,6 %, Börsenwert 13,5 Mrd. €.
 
 ### 2. Hermès
 
@@ -45,7 +47,7 @@ Hermès fertigt Luxus-Lederwaren wie die Birkin Bag, Seidentücher und Mode. Der
 
 ### 3. Gaztransport ET Technigaz
 
-Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,2 % pro Jahr. Gaztransport ET Technigaz steigerte im Geschäftsjahr 2025 den Umsatz um 25,2 % und den Gewinn um 18,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 15,8 % jährlich. Im Aktien-Hub stehen KGV 16,5, Rendite 4,2 %, Börsenwert 6,8 Mrd. €.
+Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,2 % pro Jahr. Gaztransport ET Technigaz steigerte im Geschäftsjahr 2025 den Umsatz um 25,2 % und den Gewinn um 18,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 15,8 % jährlich. Im Aktien-Hub stehen KGV 16,8, Rendite 4,2 %, Börsenwert 6,9 Mrd. €.
 
 ### 4. Edenred
 
@@ -57,7 +59,7 @@ La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besi
 
 ### 6. Safran
 
-Safran baut Triebwerke, Bremsen und Ausrüstung für Flugzeuge. Der Umsatz wuchs über fünf Jahre im Schnitt um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 12,4 %. Im Aktien-Hub stehen KGV 17,5, Rendite 1,1 %, Börsenwert 125,4 Mrd. €.
+Safran baut Triebwerke, Bremsen und Ausrüstung für Flugzeuge. Der Umsatz wuchs über fünf Jahre im Schnitt um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 12,4 %. Im Aktien-Hub stehen KGV 17,8, Rendite 1,1 %, Börsenwert 127,7 Mrd. €.
 
 ### 7. Teleperformance
 

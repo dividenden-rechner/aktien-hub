@@ -15,23 +15,25 @@ Stand: 01.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.
 
-Die Rangfolge richtet sich nach Rendite, Ausschüttung auf den freien Cashflow bis 80 Prozent und keine mehrfache Kürzung. Berücksichtigt werden Aktien aus den USA, Europa und Japan mit einem Börsenwert ab 10 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Die Rangfolge richtet sich nach Rendite, Ausschüttung auf den freien Cashflow bis 80 Prozent und keine mehrfache Kürzung. Berücksichtigt werden Aktien aus den USA, Europa und Japan mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 0,7 % | 5 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NXPI.png" alt="" width="30" height="30" loading="lazy" data-sym="NXPI" data-ph="N"></span> [NXP Semiconductors](/aktien-hub/nxp-semiconductors-n-v/) | 1,6 % | 29 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/CRM.png" alt="" width="30" height="30" loading="lazy" data-sym="CRM" data-ph="S"></span> [Salesforce](/aktien-hub/salesforce/) | 0,8 % | 10 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/gen.png" alt="" width="30" height="30" loading="lazy" data-sym="GEN" data-ph="G"></span> [Gen Digital](/aktien-hub/gen-digital/) | 1,6 % | 18 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/ASM.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASM.AS" data-ph="A"></span> [ASM International](/aktien-hub/asm-international-n-v/) | 0,5 % | 17 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/IFX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="IFX.DE" data-ph="I"></span> [Infineon](/aktien-hub/infineon/) | 0,8 % | 32 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/NTAP.png" alt="" width="30" height="30" loading="lazy" data-sym="NTAP" data-ph="N"></span> [NetApp](/aktien-hub/netapp/) | 1,2 % | 25 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> Ericsson | 2,8 % | 33 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/dell.png" alt="" width="30" height="30" loading="lazy" data-sym="DELL" data-ph="D"></span> [Dell Technologies](/aktien-hub/dell-technologies/) | 0,7 % | 18 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 0,7 % | 5 % | -9,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/NXPI.png" alt="" width="30" height="30" loading="lazy" data-sym="NXPI" data-ph="N"></span> [NXP Semiconductors](/aktien-hub/nxp-semiconductors-n-v/) | 1,6 % | 29 % | -0,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/CRM.png" alt="" width="30" height="30" loading="lazy" data-sym="CRM" data-ph="S"></span> [Salesforce](/aktien-hub/salesforce/) | 0,8 % | 10 % | -4,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/gen.png" alt="" width="30" height="30" loading="lazy" data-sym="GEN" data-ph="G"></span> [Gen Digital](/aktien-hub/gen-digital/) | 1,6 % | 18 % | +4,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/ASM.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASM.AS" data-ph="A"></span> [ASM International](/aktien-hub/asm-international-n-v/) | 0,5 % | 17 % | -6,1 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/IFX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="IFX.DE" data-ph="I"></span> [Infineon](/aktien-hub/infineon/) | 0,8 % | 32 % | -12,4 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/NTAP.png" alt="" width="30" height="30" loading="lazy" data-sym="NTAP" data-ph="N"></span> [NetApp](/aktien-hub/netapp/) | 1,2 % | 25 % | +0,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % | +1,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> Ericsson | 2,8 % | 33 % | +1,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/dell.png" alt="" width="30" height="30" loading="lazy" data-sym="DELL" data-ph="D"></span> [Dell Technologies](/aktien-hub/dell-technologies/) | 0,7 % | 18 % | -2,4 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -83,7 +85,7 @@ Die Liste ordnet Dividendenaktien aus den USA, Europa und Japan nach Rendite, Au
 
 ### Wie wird die Liste berechnet?
 
-Berücksichtigt werden Dividendenaktien aus den USA, Europa und Japan mit einem Börsenwert ab 10 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
+Berücksichtigt werden Dividendenaktien aus den USA, Europa und Japan mit einem Börsenwert ab 2 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
 
 ### Ist die Liste eine Kaufempfehlung?
 

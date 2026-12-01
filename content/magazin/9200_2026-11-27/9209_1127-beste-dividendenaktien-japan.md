@@ -19,19 +19,21 @@ Die Rangfolge richtet sich nach Rendite zwischen 2 und 8 Prozent, Dividendenwach
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 5,9 % | 31 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 5,4 % | 36 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/7735.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7735.T" data-ph="S"></span> [SCREEN](/aktien-hub/screen-holdings/) | 3,8 % | 44 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/5020.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5020.T" data-ph="E"></span> [ENEOS](/aktien-hub/eneos-holdings/) | 2,9 % | 21 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/7752.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7752.T" data-ph="R"></span> [Ricoh](/aktien-hub/ricoh/) | 2,4 % | 20 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/1802.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1802.T" data-ph="O"></span> [Obayashi](/aktien-hub/obayashi/) | 2,6 % | 45 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/5201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5201.T" data-ph="A"></span> [AGC](/aktien-hub/agc/) | 4,3 % | 69 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/9532.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9532.T" data-ph="O"></span> [Osaka GAS](/aktien-hub/osaka-gas/) | 2,1 % | 41 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/4704.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4704.T" data-ph="T"></span> [Trend Micro](/aktien-hub/trend-micro/) | 2,4 % | 37 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/3407.T.png" alt="" width="30" height="30" loading="lazy" data-sym="3407.T" data-ph="A"></span> [Asahi Kasei](/aktien-hub/asahi-kasei/) | 2,7 % | 50 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 5,9 % | 31 % | +7,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 5,4 % | 36 % | +2,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/7735.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7735.T" data-ph="S"></span> [SCREEN](/aktien-hub/screen-holdings/) | 3,8 % | 44 % | -6,8 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/5020.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5020.T" data-ph="E"></span> [ENEOS](/aktien-hub/eneos-holdings/) | 2,9 % | 21 % | -2,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/7752.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7752.T" data-ph="R"></span> [Ricoh](/aktien-hub/ricoh/) | 2,4 % | 20 % | +3,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/1802.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1802.T" data-ph="O"></span> [Obayashi](/aktien-hub/obayashi/) | 2,6 % | 45 % | +11,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/5201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5201.T" data-ph="A"></span> [AGC](/aktien-hub/agc/) | 4,3 % | 69 % | +1,5 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/9532.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9532.T" data-ph="O"></span> [Osaka GAS](/aktien-hub/osaka-gas/) | 2,1 % | 41 % | +3,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/4704.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4704.T" data-ph="T"></span> [Trend Micro](/aktien-hub/trend-micro/) | 2,4 % | 37 % | +18,8 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/3407.T.png" alt="" width="30" height="30" loading="lazy" data-sym="3407.T" data-ph="A"></span> [Asahi Kasei](/aktien-hub/asahi-kasei/) | 2,7 % | 50 % | -1,3 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 

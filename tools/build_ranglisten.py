@@ -318,10 +318,47 @@ def f_sektor(sektor):
 # Metrik: key -> (Funktion, Titelbaustein, Spalte2-Titel, Wert2, Spalte3-Titel, Wert3)
 def pct(feld):
     return lambda r: (de(r[feld]) + " %") if r.get(feld) is not None else "–"
+
+
+# Eigene Schlusskurse (Deutsche Börse, unbereinigt, ohne Dividenden) seit dem ersten Archivtag
+PERF_START = "2026-11-10"
+_PERF = None
+
+
+def _perf_tabelle():
+    global _PERF
+    if _PERF is None:
+        tage = {}
+        for p in sorted(glob.glob("data/kurse/tagesschluss/*.json")):
+            for datum, werte in (json.load(open(p, encoding="utf-8")).get("tage") or {}).items():
+                for isin, v in werte.items():
+                    tage.setdefault(isin, {})[datum] = v[0]
+        _PERF = tage
+    return _PERF
+
+
+def perf_stand():
+    letzter = max(max(d) for d in _perf_tabelle().values() if d)
+    j, m, t = letzter.split("-")
+    return f"{t}.{m}.{j}"
+
+
+def perf_seit(r):
+    """Kursveraenderung in Prozent seit PERF_START, aus eigenen Daten; None wenn nicht vorhanden."""
+    isin = r.get("isin")
+    d = _perf_tabelle().get(isin) if isin else None
+    if not d or PERF_START not in d:
+        return None
+    letzter = d[max(d)]
+    start = d[PERF_START]
+    if not start:
+        return None
+    v = (letzter / start - 1) * 100
+    return ("+" if v >= 0 else "") + de(v) + " %"
 M = {
-    "beste": (f_beste, "Beste Dividendenaktien", ("Rendite", pct("rendite")), ("Deckung", lambda r: de(r["fcf_ausschuettung"], 0) + " %")),
+    "beste": (f_beste, "Beste Dividendenaktien", ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
     "banken": (f_banken, "Beste Banken-Aktien", ("Rendite", pct("rendite")), ("Ausschüttung auf Gewinn", lambda r: de(r["ausschuettung"], 0) + " %")),
-    **{f"sek_{k}": (f_sektor(v[0]), f"Beste {v[1]}", ("Rendite", pct("rendite")), ("Deckung", lambda r: de(r["fcf_ausschuettung"], 0) + " %")) for k, v in SEKTOR_LISTEN.items()},
+    **{f"sek_{k}": (f_sektor(v[0]), f"Beste {v[1]}", ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")) for k, v in SEKTOR_LISTEN.items()},
     "rendite": (einfach("rendite", lo=3, hi=15, extra=lambda r: (r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] <= 100)), "Höchste Dividendenrenditen",
                 ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
     "dwachstum": (einfach("div_wachstum_5j", lo=3, hi=40, extra=lambda r: r["rendite"] <= 15), "Stärkstes Dividendenwachstum", ("Wachstum 5 J.", pct("div_wachstum_5j")), ("Rendite", pct("rendite"))),
@@ -332,7 +369,7 @@ M = {
     "kings": (einfach("dividendenserie", lo=49), "Dividend Kings", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
     "zahler": (f_zahler, "Größte Dividendenzahler", ("Ausschüttung", lambda r: de(r["dividenden_usd"] / 1e9, 1) + " Mrd. $"), ("Rendite", pct("rendite"))),
     "guenstig": (einfach("kgv", lo=3, hi=15, extra=lambda r: r["rendite"] >= 2 and r["rendite"] <= 15, absteigend=False), "Günstige Dividendenaktien", ("KGV", lambda r: de(r["kgv"])), ("Rendite", pct("rendite"))),
-    "sicher": (einfach("fcf_ausschuettung", lo=0, hi=60, extra=lambda r: 2.5 <= r["rendite"] <= 15, absteigend=False), "Dividenden mit viel Luft", ("Deckung", lambda r: de(r["fcf_ausschuettung"], 0) + " %"), ("Rendite", pct("rendite"))),
+    "sicher": (einfach("fcf_ausschuettung", lo=0, hi=60, extra=lambda r: 2.5 <= r["rendite"] <= 15, absteigend=False), "Dividenden mit viel Luft", ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–"), ("Rendite", pct("rendite"))),
     "marge": (einfach("nettomarge", lo=10, hi=80, extra=lambda r: 2 <= r["rendite"] <= 15), "Hohe Gewinnmargen", ("Nettomarge", pct("nettomarge")), ("Rendite", pct("rendite"))),
     "fcf": (einfach("fcf_rendite", lo=4, hi=30, extra=lambda r: 2 <= r["rendite"] <= 15), "Hohe Cashflow-Rendite", ("FCF-Rendite", pct("fcf_rendite")), ("Rendite", pct("rendite"))),
     "monat": (f_monat, "Monatszahler", ("Zahlung", lambda r: "jeden Monat"), ("Rendite", pct("rendite"))),
@@ -598,7 +635,7 @@ def zahlmonate_wert(s, r):
 def erzeuge(metrik, reg, W, nr):
     fn, _, c2, c3 = M[metrik]
     name, laender, lo, ort_text = REGION[reg]
-    if metrik in ("monat", "ueber10", "halb"):
+    if metrik in ("monat", "ueber10", "halb") or metrik.startswith("sek_"):
         lo = 2e9
     ks = {s: r for s, r in W.items() if r["land"] in laender and r["boersenwert_eur"] >= lo}
     score, kand = fn(W, ks)
@@ -609,14 +646,16 @@ def erzeuge(metrik, reg, W, nr):
     if len(top) < (3 if metrik == "monat" else 5 if metrik == "ueber10" else 6):
         return None
     t, slug = titel_und_slug(metrik, reg)
-    kopf_tab = ["Firma", c2[0], c3[0]]
+    kopf_tab = ["Firma", c2[0], c3[0], "Seit 10.11.*"]
     zeilen = []
     for i, s in enumerate(top, 1):
         r = ok[s]
         v2 = c2[1](r) if c2[1] else zahlmonate_wert(s, r)
-        zeilen.append([firma_zelle(s, r, i), v2, c3[1](r)])
+        zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r) or "–"])
     body = intro(metrik, reg, ort_text, lo, len(top))
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
+    body += (f"\\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), "
+             f"Stand {perf_stand()}.\n\n")
     body += "## Die Firmen im Einzelnen\n\n"
     for i, s in enumerate(top, 1):
         body += firma_block(slug, metrik, i, s, ok[s])
