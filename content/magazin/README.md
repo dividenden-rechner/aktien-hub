@@ -32,10 +32,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (576)
+### Online (577)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 01.12.2026 10:15 | RWE und TotalEnergies bündeln drei Nordsee-Felder zum 5-Gigawatt-Cluster Windbostel | [79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9085_1015-rwe-totalenergies-windbostel-5-gw-offshore-cluster.md) |
 | 01.12.2026 08:19 | Northrop Grumman: Ben Davies übernimmt Führung des Bereichs Aeronautics Systems | [79738798_2026-12-01/9180_0819-northrop-grumman-fuehrungswechsel-aeronautics-systems-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9180_0819-northrop-grumman-fuehrungswechsel-aeronautics-systems-2027.md) |
 | 01.12.2026 08:19 | Duke Energy beantragt Tariferhöhung um 431 Millionen US-Dollar in Indiana | [79738798_2026-12-01/9180_0819-duke-energy-indiana-antrag-tarifsteigerung-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9180_0819-duke-energy-indiana-antrag-tarifsteigerung-2026.md) |
 | 01.12.2026 08:19 | C.H. Robinson übernimmt RXO für rund 5,6 Milliarden US-Dollar | [79738798_2026-12-01/9180_0819-ch-robinson-uebernimmt-rxo-fuer-5-6-milliarden-us-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9180_0819-ch-robinson-uebernimmt-rxo-fuer-5-6-milliarden-us-dollar.md) |
