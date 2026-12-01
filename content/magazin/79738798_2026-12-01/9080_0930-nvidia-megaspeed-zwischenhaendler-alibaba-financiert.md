@@ -1,7 +1,7 @@
 ---
 title: "Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar, berichtet waren bisher Käufe von 4,8 Milliarden"
 description: "Interne Unterlagen zeigen Nvidia-Verträge über 13,3 Milliarden Dollar bei Megaspeed, mittendrin eine Alibaba-Tochter. Das Handelsblatt sprach dazu mit dem China-Kenner Desmond Shum, der drei Lesarten sieht: Spionage, Vermittlung und die Frage nach Nvidias eigener Rolle."
-date: 2026-12-01 09:30
+date: 2026-12-01 10:20
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "Reuters (1. Dezember 2026), Handelsblatt (30. November 2026), US-Justizministerium und Handelsministerium (17. November 2026), New York Times, Bloomberg, Culper Research, Mitteilungen von Megaspeed und Nvidia, Analyse von Desmond Shum (10. November 2026)"
@@ -12,12 +12,10 @@ image_credit: "Foto: Igor Omilaev auf Unsplash"
 image_source: https://unsplash.com/photos/a-computer-chip-with-the-letter-a-on-top-of-it-eGGFZ5X2LnA?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@omilaev?utm_source=dividenden-rechner&utm_medium=referral
 image_lizenz: "Unsplash"
-vorschau: ja
 logo_symbol: NVDA
 logo_domain: nvidia.com
 logo_file: assets/logos/nvda.png
 ---
-<!-- STEHSATZ: bleibt Vorschau, keine Freigabe eingetragen. Zum Veröffentlichen die Zeile vorschau: ja löschen und das Datum anpassen. Der Text ist zeitkritisch (Anhörungen im US-Repräsentantenhaus am 1.12., im Senat am 3.12.). -->
 <!-- PRÜFEN: Aufmacher ist wieder das Unsplash-Foto (Igor Omilaev, Chip-Rendering) auf Divis Wunsch vom 01.12.; das KI-Bild der Lagerhalle ist entfernt. -->
 <!-- PRÜFEN: Rechtlich sensibel (Verdachtsberichterstattung über benannte Firmen und eine benannte Person). Alle Vorwürfe stehen als Berichte oder Behauptungen mit Absender, die Dementis von Megaspeed, Alibaba, Nvidia und Peking stehen im Text. Persönliche Beziehungen, Familienstand und Alter sind bewusst weggelassen, wie im früheren Nvidia-Artikel. Shums Frage, ob Nvidia selbst Alibaba und Megaspeed zusammengebracht hat, steht als seine Frage an die Ermittler, nicht als Tatsache. Seine Zuspitzung, Jensen Huang könne der Drahtzieher sein, ist bewusst nicht übernommen. Vor Freigabe noch einmal lesen. -->
 <!-- PRÜFEN: Reuters-Exklusivmeldung (Laurie Chen, 1.12.2026, 9:11 Uhr) liegt nur als Screenshots von Divi vor (Überschrift, Zusammenfassung, Abschnitte Alibaba's Billions und Megaspeed's Extensive Links, Nvidia-Stellungnahmen). Alle Zahlen daraus sind den Screenshots entnommen. -->
@@ -67,11 +65,11 @@ Die Zahlen aus dem Aktien-Hub zeigen, wie die Börse Nvidia im Vergleich zu ande
 
 | Aktie (Aktien-Hub) | Kurs 30.11.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
-| Nvidia | 140,18 € | 0,7 % | 19,3 | 5 % | +65,5 % |
-| Advanced Micro Devices | 399,05 € | – | 94,5 | – | +34,3 % |
-| Broadcom | 301,65 € | 0,7 % | 41,9 | 31 % | +23,9 % |
-| Marvell | 134,60 € | 0,2 % | 48,6 | 12 % | +42,1 % |
-| Micron | 640,20 € | 0,1 % | 9,4 | 1 % | +256,3 % |
+| {{logo:nvda}}Nvidia | 140,18 € | 0,7 % | 19,3 | 5 % | +65,5 % |
+| {{logo:amd}}Advanced Micro Devices | 399,05 € | – | 94,5 | – | +34,3 % |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AVGO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://broadcom.com&size=64'"> Broadcom | 301,65 € | 0,7 % | 41,9 | 31 % | +23,9 % |
+| {{logo:mrvl}}Marvell | 134,60 € | 0,2 % | 48,6 | 12 % | +42,1 % |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/MU.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://micron.com&size=64'"> Micron | 640,20 € | 0,1 % | 9,4 | 1 % | +256,3 % |
 
 Nvidia wird niedriger bewertet als AMD, Broadcom und Marvell, obwohl der Umsatz stärker wächst als bei diesen drei. Ein Teil des Abschlags dürfte die Unsicherheit um Exportregeln sein. Das ist eine Vermutung.
 
