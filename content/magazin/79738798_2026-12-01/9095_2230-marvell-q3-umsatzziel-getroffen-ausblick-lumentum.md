@@ -8,7 +8,7 @@ quelle_url: https://investor.marvell.com/
 quelle_name: "Marvell Technology, Inc., Pressemitteilung und Zusatzinformationen zum dritten Quartal des Geschäftsjahres 2027 vom 1. Dezember 2026"
 logo_name: "Marvell Technology, Inc."
 logo_symbol: MRVL
-logo_file: assets/logos/mrvl.png
+logo_file: assets/logos/mrvl-dunkel.png
 image: assets/magazin/marvell-q3-fy27-foto.jpg
 image_alt: "Marvell-Schriftzug und Logo vor dem Bürogebäude des Konzerns in Santa Clara, Kalifornien"
 image_credit: "Foto: Marvell"
@@ -86,7 +86,7 @@ Im Aktien-Hub zeigt sich, wie hoch der Markt die KI-Zulieferer bewertet. Marvell
 
 | Unternehmen | Börsenwert | KGV | Rendite |
 |---|---|---|---|
-| <img class="tlogo" src="/assets/logos/mrvl.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://marvell.com&size=64'"> Marvell | 128 Mrd $ | 48,6 | 0,2 % |
+| <img class="tlogo" src="/assets/logos/mrvl-dunkel.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://marvell.com&size=64'"> Marvell | 128 Mrd $ | 48,6 | 0,2 % |
 | <img class="tlogo" src="/assets/logos/nvda.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://nvidia.com&size=64'"> Nvidia | 3.744 Mrd $ | 19,3 | 0,7 % |
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AVGO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://broadcom.com&size=64'"> Broadcom | 1.595 Mrd $ | 41,9 | 0,7 % |
 | <img class="tlogo" src="/assets/logos/amd.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://amd.com&size=64'"> AMD | 711 Mrd $ | 94,5 | – |
