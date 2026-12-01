@@ -17,10 +17,10 @@ image_lizenz: Pressebild
 story_image: assets/magazin/marvell-q3-fy27-umsatz-endmarkt-folie.png
 story_text: "Marvell hat im dritten Quartal 3.155 Mio. Dollar umgesetzt, 52 % mehr als vor einem Jahr, und die eigene Prognose damit nur um 5 Millionen Dollar übertroffen. Der bereinigte Gewinn stieg um 56 % auf 1,0 Mrd. Dollar.\nDen Sprung trägt das Rechenzentrum: 2.650 Mio. Dollar Umsatz (+75 %), inzwischen 84 % vom Ganzen. Kommunikation schrumpfte um 9 %.\nFür das Schlussquartal peilt Marvell 3,9 Mrd. Dollar an, fast ein Viertel mehr als jetzt. Das Rechenzentrum soll sich im Jahresvergleich mehr als verdoppeln. Die Lumentum-Übernahme soll bis Ende 2027 stehen."
 ---
-<!-- PRÜFEN: Aufmacher (Marvell-Zentrale Santa Clara), CEO-Portrait Matt Murphy und Chipfoto 88E2180 hat Divi geschickt; vermutlich Marvell-Pressebilder, Rechte/Lizenz nicht geprueft. Markierte Pressebild-Ausnahme, bei Bedarf durch Unsplash/Commons ersetzen. -->
+<!-- PRÜFEN: Aufmacher (Marvell-Zentrale Santa Clara) und CEO-Portrait Matt Murphy hat Divi geschickt; vermutlich Marvell-Pressebilder, Rechte/Lizenz nicht geprueft. Markierte Pressebild-Ausnahme, bei Bedarf durch Unsplash/Commons ersetzen. -->
 <!-- PRÜFEN: Alle Zahlen aus Pressemitteilung und Zusatzinformationen vom 01.12.2026 (Bilanz, Gewinn- und Verlustrechnung, Cashflow, Umsatz nach Endmarkt). Freier Cashflow (OCF minus Investitionen in Sachanlagen), die Quartalsvergleiche und die bereinigten Betriebsausgaben Q3 von rund 660 Mio. USD (bereinigte Bruttomarge 58,4 % mal Umsatz minus bereinigter operativer Gewinn) sind eigene Rechnung. -->
 <!-- PRÜFEN: Prognosewerte fuer Q3 stammen aus der Pressemitteilung vom 27.08.2026 (Umsatz 3.150 Mio. +/- 5 %, bereinigte Bruttomarge 57,5 bis 58,5 %, GAAP-Bruttomarge 52,9 bis 53,9 %, bereinigtes EPS 1,10 +/- 0,05, GAAP-EPS 0,53 +/- 0,05). -->
-<!-- PRÜFEN: Kursangaben (Schluss 153,67 USD, nachboerslich 149,99 USD um 22:13 Uhr, 52-Wochen-Spanne 70,69 bis 329,88 USD, Marktkapitalisierung 135,1 Mrd. USD) stammen aus Screenshots von Divi, Quelle nicht nennen. Kurs nach der Telefonkonferenz (22:30 Uhr) nachtragen. -->
+<!-- PRÜFEN: Kursangaben (Schluss 153,67 USD, nachboerslich rund 150 USD (ca. -3 %) um 22:25 Uhr laut Divi, 52-Wochen-Spanne 70,69 bis 329,88 USD, Marktkapitalisierung 135,1 Mrd. USD) stammen aus Screenshots von Divi, Quelle nicht nennen. Kurs nach der Telefonkonferenz (22:30 Uhr) nachtragen. -->
 <!-- PRÜFEN: Lumentum-Eckdaten der Ankuendigung vom 02.11.2026 (115 Mrd. USD Unternehmenswert, 4,5 Marvell-Aktien je Lumentum-Aktie, 67/33 Beteiligung, Abschluss erstes Halbjahr 2028) aus der Unternehmensmitteilung vom 2. November. -->
 !!! kurz "Kurz gesagt"
     **Umsatz Q3:** 3.155 Mio. Dollar (+52 %), Prognose-Mitte 3.150 Mio. Dollar
@@ -29,7 +29,7 @@ story_text: "Marvell hat im dritten Quartal 3.155 Mio. Dollar umgesetzt, 52 % me
     **Ausblick Q4:** Umsatz 3,9 Mrd. Dollar (+76 % zum Vorjahr), Gewinn je Aktie 1,47 Dollar
     **Lumentum:** Antrag bei der US-Börsenaufsicht eingereicht, Abschluss nun bis Ende 2027 angepeilt
 
-Marvell-Chef Matt Murphy hat am Dienstagabend geliefert, was er im August versprochen hatte, und kaum mehr. Der Umsatz im dritten Quartal lag mit 3.155 Mio. Dollar nur 5,2 Millionen Dollar über der Mitte der eigenen Prognose von 3.150 Mio. Dollar, das bereinigte Ergebnis je Aktie übertraf mit 1,11 Dollar die angepeilten 1,10 Dollar um einen Cent. Die Aktie hatte den Handelstag mit 153,67 Dollar und einem Plus von 6,0 % beendet und gab nach Börsenschluss zuletzt um 2,4 % auf 149,99 Dollar nach (Stand 22:13 Uhr, die Telefonkonferenz beginnt um 22:30 Uhr). Der Wert liegt damit gut die Hälfte unter dem Höchststand von 329,88 Dollar innerhalb der vergangenen 52 Wochen.
+Marvell-Chef Matt Murphy hat am Dienstagabend geliefert, was er im August versprochen hatte, und kaum mehr. Der Umsatz im dritten Quartal lag mit 3.155 Mio. Dollar nur 5,2 Millionen Dollar über der Mitte der eigenen Prognose von 3.150 Mio. Dollar, das bereinigte Ergebnis je Aktie übertraf mit 1,11 Dollar die angepeilten 1,10 Dollar um einen Cent. Die Aktie hatte den Handelstag mit 153,67 Dollar und einem Plus von 6,0 % beendet und gibt nach Börsenschluss um etwa 3 % auf rund 150 Dollar nach (Stand 22:25 Uhr, die Telefonkonferenz beginnt um 22:30 Uhr). Der Wert liegt damit gut die Hälfte unter dem Höchststand von 329,88 Dollar innerhalb der vergangenen 52 Wochen.
 
 Der eigentliche Hebel steckt im Ausblick: Für das Schlussquartal rechnet Marvell mit 3,9 Mrd. Dollar Umsatz. Das sind 24 % mehr als jetzt und 76 % mehr als vor einem Jahr. Für die KI-Werte war es eine unruhige Zeit, von der [Debatte um die Nachfolge von Jensen Huang bei Nvidia](/news/nvidia-huang-ruecktritt-wochenend-analyse/) bis zu den [Megaspeed-Unterlagen](/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/). Im Aktien-Hub fiel Marvell vom 11. auf den 25. November von 152,90 auf 108,04 Euro, das sind 29 %, und erholte sich bis Monatsende auf 134,60 Euro.\*
 
@@ -54,8 +54,6 @@ Der Umsatz wuchs um 52 % auf 3.155 Mio. Dollar, gegenüber dem Vorquartal um 15 
 ![Marvell: Umsatz je Quartal nach Endmarkt, Quartalsunterlagen vom 1. Dezember 2026, Seite 10](/assets/magazin/marvell-q3-fy27-umsatz-endmarkt-folie.png)
 
 ![Marvell: Umsatz je Quartal nach Endmarkt, mit Prognose für das vierte Quartal](/assets/magazin/marvell-q3-fy27-umsatz-grafik.png)
-
-![Ein Marvell-Chip vom Typ 88E2180. Foto: Marvell](/assets/magazin/marvell-88e2180-chip.jpg)
 
 Der Gewinn folgt dem Umsatz. Der bereinigte Nettogewinn betrug 1.025 Mio. Dollar nach 655 Millionen Dollar vor einem Jahr (+56 %), je Aktie waren es 1,11 Dollar nach 0,76 Dollar. Der operative Cashflow erreichte mit 775,5 Millionen Dollar einen Rekord (+33 %). Nach Investitionen in Sachanlagen von 181,5 Millionen Dollar, mehr als doppelt so viel wie vor einem Jahr, bleiben rund 594 Millionen Dollar freier Cashflow.
 
@@ -113,6 +111,6 @@ Die Zahlen belegen, dass die Nachfrage der großen Cloud-Anbieter anhält: Der R
 - Marvell Technology, Inc., Pressemitteilung zum zweiten Quartal des Geschäftsjahres 2027 mit der Prognose für das dritte Quartal (27.8.2026)
 - Marvell Technology, Inc., Ankündigung der Lumentum-Übernahme (2.11.2026)
 - Kennzahlen aus dem Aktien-Hub von Dividenden-Rechner.de, Stand 30.11.2026 (Vorjahresvergleiche: GAAP-Zahlen aus den Quartalsunterlagen)
-- Kurs: Nasdaq-Schluss 1.12.2026, nachbörslich Stand 22:13 Uhr
+- Kurs: Nasdaq-Schluss 1.12.2026, nachbörslich Stand 22:25 Uhr
 
 *Dieser Artikel dient der Information und ist keine Anlageberatung. Alle Angaben ohne Gewähr.*
