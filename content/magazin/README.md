@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -12,6 +12,7 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 06.12.2026 05:00 | Der Snack-Konzern und die Abnehmspritze: Warum Mars-Chef Weihrauch bei Novo Nordisk mit am Tisch sitzt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:30 | Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent | [79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
+| 01.12.2026 09:30 | Nvidia-Kunde Megaspeed wuchs binnen eines Jahres von 33 Millionen auf 3 Milliarden Dollar Vermögen: Wer finanziert den Zwischenhändler? | [79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738798_2026-12-01/9080_0930-nvidia-megaspeed-zwischenhaendler-alibaba-financiert.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
 ### Zur Freigabe: Entwürfe (10)
