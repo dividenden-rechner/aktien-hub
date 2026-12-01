@@ -24,6 +24,32 @@ def get(url):
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.loads(r.read().decode("utf-8"))
 
+RSS = {
+    "Today in Energy": "https://www.eia.gov/rss/todayinenergy.xml",
+    "Pressemitteilungen": "https://www.eia.gov/rss/press_rss.xml",
+    "Benzin- und Dieselpreise (wöchentlich)": "https://www.eia.gov/petroleum/gasdiesel/includes/gas_diesel_rss.xml",
+}
+
+def rss_test():
+    import re
+    res = []
+    for name, url in RSS.items():
+        e = {"name": name, "url": url}
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 aktien-hub-bot"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                x = r.read().decode("utf-8", "replace")
+            items = re.findall(r"<item>(.*?)</item>", x, re.S)
+            def tag(t, b):
+                m = re.search(r"<%s[^>]*>(.*?)</%s>" % (t, t), b, re.S)
+                return re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)).strip() if m else ""
+            e["ok"] = bool(items); e["anzahl"] = len(items)
+            e["eintraege"] = [{"titel": tag("title", i)[:200], "datum": tag("pubDate", i), "link": tag("link", i), "text": re.sub(r"<[^>]+>", " ", tag("description", i))[:600]} for i in items[:5]]
+        except Exception as ex:
+            e["ok"] = False; e["fehler"] = str(ex)[:300]
+        res.append(e)
+    return res
+
 def main():
     out = {"stand": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "schluessel_vorhanden": bool(KEY), "tests": []}
     if not KEY:
@@ -44,6 +70,7 @@ def main():
         except Exception as ex:
             e["ok"] = False; e["fehler"] = str(ex)[:300]
         out["tests"].append(e); time.sleep(0.5)
+    out["rss"] = rss_test()
     os.makedirs("data", exist_ok=True)
     json.dump(out, open("data/eia-test.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"ok": [t["name"] for t in out["tests"] if t.get("ok")], "fehler": [t["name"] for t in out["tests"] if not t.get("ok")]}, ensure_ascii=False, indent=1))
