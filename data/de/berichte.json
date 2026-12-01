@@ -1,4 +1,10 @@
 {
+ "ADS.DE": {
+  "name": "Adidas",
+  "isin": "DE000A1EWWW0",
+  "jahr": 2025,
+  "url": "https://report.adidas-group.com/2025/en/_assets/downloads/additional-information-adidas-ar25.pdf"
+ },
  "ALV.DE": {
   "name": "Allianz",
   "isin": "DE0008404005",
@@ -23,11 +29,23 @@
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/beiersdorf/Annual Reports/DE0005200000-JA-2025-EQ-E-00.pdf"
  },
+ "BMW.DE": {
+  "name": "BMW",
+  "isin": "DE0005190003",
+  "jahr": 2025,
+  "url": "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Management-Report-2025-en.pdf"
+ },
  "BNR.DE": {
   "name": "Brenntag",
   "isin": "DE000A1DAHH0",
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/brenntag/Annual Reports/DE000A1DAHH0-JA-2025-EQ-E-00.pdf"
+ },
+ "CBK.DE": {
+  "name": "Commerzbank",
+  "isin": "DE000CBK1001",
+  "jahr": 2025,
+  "url": "https://investor-relations.commerzbank.com/media/document/630f424f-282e-4582-9276-a38357e911db/assets/Commerzbank_Group_Annual_Report_2025.pdf"
  },
  "CON.DE": {
   "name": "Continental",
@@ -47,11 +65,29 @@
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/deutschebank/Annual Reports/DE0005140008-JA-2025-EQ-E-00.pdf"
  },
+ "DHL.DE": {
+  "name": "DHL Group",
+  "isin": "DE0005552004",
+  "jahr": 2025,
+  "url": "https://www.group.dhl.com/content/dam/deutschepostdhl/en/media-center/investors/documents/annual-reports/DHL-Group-2025-Annual-Report.pdf"
+ },
  "DTE.DE": {
   "name": "Deutsche Telekom",
   "isin": "DE0005557508",
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/deutschetelekom/Annual Reports/DE0005557508-JA-2025-EQ-E-00.pdf"
+ },
+ "DTG.DE": {
+  "name": "Daimler Truck",
+  "isin": "DE000DTR0CK8",
+  "jahr": 2025,
+  "url": "https://ir-api.eqs.com/storage/ir/ea93f8/documents/d93133eb-d427-4dfa-8d6a-b430c8a18f4f/DE000DTR0CK8-JA-2025-EQ-D-00.pdf"
+ },
+ "ENR.DE": {
+  "name": "Siemens Energy",
+  "isin": "DE000ENER6Y0",
+  "jahr": 2025,
+  "url": "https://p3.aprimocdn.net/siemensenergy/32b27e9a-af91-4915-8b51-b3af012d0d98/A-Siemens_Energy_Annual_Report_2025-pdf_Original%20file.pdf"
  },
  "EOAN.DE": {
   "name": "E.ON",
@@ -113,6 +149,12 @@
   "jahr": 2024,
   "url": "https://irpages2.eqs.com/download/companies/mtu/Annual Reports/DE000A0D9PT0-JA-2024-EQ-E-00.pdf"
  },
+ "P911.DE": {
+  "name": "Porsche AG Vz",
+  "isin": "DE000PAG9113",
+  "jahr": 2025,
+  "url": "https://newsroom.porsche.com/assets/uploads/documents/Combined_Management_Report_2025_Porsche_AG.pdf"
+ },
  "RHM.DE": {
   "name": "Rheinmetall",
   "isin": "DE0007030009",
@@ -131,6 +173,12 @@
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/sap/Annual Reports/DE0007164600-JA-2025-EQ-E-00.pdf"
  },
+ "SHL.DE": {
+  "name": "Siemens Healthineers",
+  "isin": "DE000SHL1006",
+  "jahr": 2025,
+  "url": "https://corporate.webassets.siemens-healthineers.com/a364b935102e7df5/d7fdacda458e/siemens-healthineers-ir-annual-report-2025.pdf"
+ },
  "SIE.DE": {
   "name": "Siemens",
   "isin": "DE0007236101",
@@ -142,6 +190,12 @@
   "isin": "DE000SYM9999",
   "jahr": 2025,
   "url": "https://irpages2.eqs.com/download/companies/symrise/Annual Reports/DE000SYM9999-JA-2025-EQ-E-00.pdf"
+ },
+ "VNA.DE": {
+  "name": "Vonovia",
+  "isin": "DE000A1ML7J1",
+  "jahr": 2025,
+  "url": "https://report.vonovia.com/2025/q4/app/uploads/Vonovia-SE_Annual-Report_2025-Key-Figures.pdf"
  },
  "VOW3.DE": {
   "name": "Volkswagen Vz",

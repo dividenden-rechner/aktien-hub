@@ -26,7 +26,7 @@ TITEL = re.compile(r"(five|ten|multi)[- ]?year[- ]?(summary|overview|review|comp
                    r"(fünf|zehn|mehr)jahres(übersicht|vergleich)|mehrjahresübersicht|"
                    r"(five|ten)-year (financial )?(summary|overview)|group multi-year", re.I)
 JAHR = re.compile(r"(?<![\d.,])(20[012]\d)(?:/\d{2})?(?![\d.,])")
-ZAHL = re.compile(r"(?<![\w.])[–\-−(]?\d{1,3}(?:[.,  ]\d{3})*(?:[.,]\d+)?\)?(?![\w])|(?<![\w])n\.?\s?a\.?(?![\w])|NA(?![\w])|–(?=\s|$)", re.I)
+ZAHL = re.compile(r"(?<![\w.])[–\-−(]?\d{1,3}(?:[., ]\d{3})*(?:[.,]\d+)?\)?(?![\w])|(?<![\w])n\.?\s?a\.?(?![\w])|NA(?![\w])|–(?=\s|$)", re.I)
 AUSSCHLUSS = re.compile(r"non-?IFRS|adjusted|bereinigt|underlying|organic|like-for-like|comparable|ratio|margin|quote|marge|"
                         r"in %|%|growth|change|veränderung|per employee|je mitarbeiter|target|ziel|guidance", re.I)
 # Kennzahl -> (Muster für die Zeilenbezeichnung, je Aktie?) ; erstes passendes Muster gewinnt, Reihenfolge = Vorrang
@@ -107,15 +107,27 @@ def jahreskopf(zeilen):
     return None, None
 
 
-def seite_auswerten(text):
+def seite_auswerten(text, berichtsjahr=None):
     zeilen = [re.sub(r"\s+", " ", z).strip() for z in text.split("\n") if z.strip()]
     i0, jahre = jahreskopf(zeilen)
+    if not jahre and berichtsjahr:
+        # Übersicht ohne lesbaren Jahreskopf (Kopf als Grafik): Spaltenzahl der Zeilen bestimmt die Jahre, absteigend ab Berichtsjahr
+        anz = {}
+        for z in zeilen:
+            n = len(ZAHL.findall(z))
+            if n >= 5:
+                anz[n] = anz.get(n, 0) + 1
+        n = 10 if anz.get(10, 0) + anz.get(11, 0) + anz.get(12, 0) >= 5 else 5 if anz.get(5, 0) + anz.get(6, 0) + anz.get(7, 0) >= 5 else 0
+        if not n:
+            return None
+        jahre, i0 = [berichtsjahr - i for i in range(n)], 0
+        zeilen = ["Kopf (abgeleitet)"] + zeilen
     if not jahre:
         return None
     faktor = einheit(" ".join(zeilen[max(0, i0 - 3):i0 + 1]) + " " + text[:600])
     kopf = zeilen[i0]
-    letzte = list(JAHR.finditer(kopf))[-1]
-    rest_spalte = bool(re.search(r"change|veränderung|%|\+/-|Δ", kopf[letzte.end():], re.I))   # Spalte „Veränderung“ hinter den Jahren
+    js = list(JAHR.finditer(kopf))
+    rest_spalte = bool(js) and bool(re.search(r"change|veränderung|%|\+/-|Δ", kopf[js[-1].end():], re.I))   # Spalte „Veränderung“
     gefunden = {}
     for z in zeilen[i0 + 1:]:
         toks = ZAHL.findall(z)
@@ -169,7 +181,7 @@ STICHWORT = [r"revenue|sales|umsatz", r"total assets|bilanzsumme", r"per share|j
              r"cash flow|cashflow", r"net income|profit|ergebnis|überschuss", r"dividend"]
 
 
-def bericht_auswerten(pdf):
+def bericht_auswerten(pdf, berichtsjahr=None):
     """Seite(n) mit der Mehrjahresübersicht: Jahreskopf mit mindestens 5 aufeinanderfolgenden Jahren und viele
     Stichwörter (Umsatz, Bilanzsumme, je Aktie ...); Titel wie „Five-Year Summary“ zählen zusätzlich. Seiten mit
     denselben Jahren werden zusammengeführt (Übersichten über zwei, drei Seiten)."""
@@ -183,12 +195,13 @@ def bericht_auswerten(pdf):
             continue
         zl = [z for z in t.split("\n") if z.strip()]
         _, j = jahreskopf(zl)
-        if not j or len(j) < 5:
+        folge = bool(idx > 0 and berichtsjahr and any(TITEL.search((r.pages[i].extract_text() or "")[:400]) for i in range(max(0, idx - 2), idx)))
+        if (not j or len(j) < 5) and not (berichtsjahr and (TITEL.search(t[:400]) or folge)):
             continue
-        sc = sum(bool(re.search(m, t, re.I)) for m in STICHWORT) + (3 if TITEL.search(t) else 0)
+        sc = sum(bool(re.search(m, t, re.I)) for m in STICHWORT) + (3 if TITEL.search(t) or folge else 0)
         if sc < 4:
             continue
-        res = seite_auswerten(t)
+        res = seite_auswerten(t, berichtsjahr)
         if res and res["zeilen"]:
             kand.append((len(res["zeilen"]) + sc / 10, idx, res))
     if not kand:
@@ -233,7 +246,7 @@ def main():
             continue
         try:
             pdf = holen(e["url"], os.path.join(CACHE, f"{t}-{e['jahr']}.pdf"))
-            res = bericht_auswerten(pdf)
+            res = bericht_auswerten(pdf, e.get("jahr"))
         except Exception as ex:  # noqa: BLE001
             print(t, "Fehler:", str(ex)[:120], flush=True)
             continue

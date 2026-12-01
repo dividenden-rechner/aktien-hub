@@ -34,23 +34,23 @@
   "operatives_ergebnis": [
    [
     "2021-12-31",
-    7295000000.0
+    3353000000.0
    ],
    [
     "2022-12-31",
-    9257000000.0
+    7012000000.0
    ],
    [
     "2023-12-31",
-    7589000000.0
+    612000000.0
    ],
    [
     "2024-12-31",
-    5436000000.0
+    -71000000.0
    ],
    [
     "2025-12-31",
-    5108000000.0
+    -1077000000.0
    ]
   ],
   "dividende_je_aktie": [
@@ -78,7 +78,7 @@
  },
  "belege": {
   "umsatz": "Sales",
-  "operatives_ergebnis": "EBIT before special items",
+  "operatives_ergebnis": "EBIT",
   "fcf": "Free cash flow",
   "dividende_je_aktie": "Dividend per share (€)"
  },
