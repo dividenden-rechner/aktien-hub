@@ -189,6 +189,9 @@ def fix_kurz(t):
     t = re.sub(r"^    \*\*[^*\n]+:\*\*\s*(?:n\.\s?a\.|k\.\s?A\.|keine Angabe)\s*\n", "", t, flags=re.M | re.I)   # leere Kennzahlzeilen entfallen
     # bereits untereinander geschriebene Zeilen: Zeilenumbruch erzwingen
     t = re.sub(r"^(    \*\*(?:Umsatz|Erlöse?|Einnahmen):\*\*[^\n]*?)[ ]*\n(    \*\*(?!\s))", r"\1  \n\2", t, flags=re.M)
+    # Jede fett markierte Zeile mit Doppelpunkt ("**Der Trend:**") ist ein eigener Absatz (Kennzahlzeilen bleiben eng)
+    KZ = r"(?:Umsatz|Erlöse?|Einnahmen|Gewinn|Nettogewinn|Ergebnis|Überschuss|Jahresüberschuss|Betriebsergebnis)"
+    t = re.sub(r"(^    [^\n]*\S[^\n]*\n)(?=    \*\*(?!" + KZ + r")[^*\n]+:\*\*)", r"\1\n", t, flags=re.M)
     return t
 
 
