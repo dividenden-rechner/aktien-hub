@@ -23,13 +23,14 @@ ZEILEN = {   # Feld -> Regex auf den Zeilenanfang (Englisch)
     "umsatz": r"(?:Total )?(?:Revenues?|Turnover|Insurance revenue|Total operating income|Operating income)\b",
     "gewinn": r"(?:(?:Net )?(?:Profit|Earnings|Income)(?: for the year)? )?attributable to (?:the )?(?:ordinary )?(?:equity holders|owners|shareholders)(?: of (?:the )?(?:Company|Bank|Group|[A-Z][\w&.\- ]+?Limited))?\b",
     "gewinn_ersatz": r"(?:Equity holders|Owners|Shareholders) of (?:the )?(?:Company|Bank|[A-Z][\w&.\- ]+?Limited)\b",
-    "bilanzsumme": r"Total assets\b",
+    "bilanzsumme": r"Total assets\b(?!\s+less)",
     "eigenkapital": r"(?:Total )?(?:equity|Equity) attributable to (?:the )?(?:ordinary )?(?:equity holders|owners|shareholders)(?: of (?:the )?(?:Company|Bank|[A-Z][\w&.\- ]+?Limited))?\b",
     "operativer_cf": r"Net cash (?:generated from|from|inflow from|\(used in\)/generated from|generated from/\(used in\)) operating activities\b",
-    "eps_unv": r"(?:Basic(?: earnings per share)?|Earnings per share\s*[-–—]\s*basic)\b",
+    "eps_unv": r"(?:Basic(?: and diluted)?(?: earnings per share)?|Earnings per share\s*[-–—]\s*basic|[-–—]\s*[Bb]asic(?: and diluted)?)\b",
     "dividende_je_aktie": r"(?:Total )?[Dd]ividends? per (?:ordinary )?share\b",
 }
 JE_AKTIE = {"eps_unv", "dividende_je_aktie"}
+VERSION = 2   # 2: EPS „– basic“, Dividende aus dem Text, Strich = kein Wert; ältere Auswertungen werden neu gelesen
 EINHEIT = [(r"(?i)(HK\$|RMB|US\$|USD|HKD)\s*['’]?\s*(000|thousands?)", 1e3), (r"(?i)(HK\$|RMB|US\$|USD|HKD)\s*['’]?\s*(m\b|mn\b|million)", 1e6),
            (r"(?i)(HK\$|RMB|US\$|USD|HKD)\s*['’]?\s*(billion|bn\b)", 1e9)]
 
@@ -46,8 +47,8 @@ def get(url, timeout=300):
 
 
 def zahl(s):
-    if s in ("—", "–"):
-        return 0.0
+    if s in ("—", "–", "-"):
+        return None   # Strich = kein Wert (nicht 0)
     neg = s.startswith("(") and s.endswith(")")
     try:
         v = float(s.strip("()").replace(",", ""))
@@ -100,6 +101,13 @@ def seite_auswerten(text, nr):
             if len(nums) < len(jahre):
                 continue
             werte = nums[-len(jahre):]
+            n_j = len(jahre)
+            for k_ in (3, 2):   # Spaltengruppen je Jahr (fortgeführt / aufgegeben / gesamt): je Gruppe die Summe am Ende
+                if len(nums) == k_ * n_j:
+                    gr = [nums[i * k_:(i + 1) * k_] for i in range(n_j)]
+                    if all(abs(g[-1]) >= max(abs(x) for x in g) * 0.99 for g in gr):
+                        werte = [g[-1] for g in gr]
+                    break
             faktor = 1 if feld in JE_AKTIE else f
             out[feld] = {"werte": {j: v * faktor for j, v in zip(jahre, werte)}, "zeile": z.strip()[:90], "seite": nr}
             break
@@ -111,6 +119,81 @@ def seite_auswerten(text, nr):
 
 UEBERSICHT = re.compile(r"(?i)(five[- ]year|financial summary|financial highlights|ten[- ]year|key figures)")
 ABSCHLUSS = re.compile(r"(?i)(consolidated (income statement|statement of (profit or loss|comprehensive income|financial position|cash flows))|consolidated balance sheet)")
+
+
+WAEHR_TXT = r"(HK\$|HKD|RMB|US\$|USD)"
+CENT_TXT = re.compile(r"(?i)\b(final|interim|special)\s+dividends?\s+(?:of\s+)?([\d]+(?:\.\d+)?)\s*(Hong Kong|HK|US|U\.S\.)\s*cents\s+per\s+(?:ordinary\s+)?share"
+                      r"(?:[^()]{0,80}?\((\d{4})\s*:\s*([\d]+(?:\.\d+)?))?")
+DIV_TXT = re.compile(r"(?i)\b(final|interim|special)\s+dividends?\s+(?:of\s+)?" + WAEHR_TXT + r"\s?([\d]+(?:\.\d+)?)\s*(?:cents\s*)?per\s+(?:ordinary\s+)?share"
+                     r"(?:[^()]{0,80}?\((\d{4})\s*:\s*" + WAEHR_TXT + r"?\s?([\d]+(?:\.\d+)?))?")
+JAHR_TXT = re.compile(r"(?i)(?:for the year|financial year|year) ended 31 December (\d{4})")
+
+
+BERICHTSJAHR = {}
+
+
+def dividenden_aus_text(texte):
+    """Dividende je Aktie aus dem Text („final dividend of HKD5.30 per Share (2024: HKD4.50 per Share)“).
+    Jahr: aus der Vorjahresklammer (+1) oder „for the year ended 31 December JJJJ“ im selben Satz. Final + Interim
+    (+ Sonderdividende) je Jahr summiert; jede Art je Jahr nur einmal. Währung wird mitgeführt (oft anders als der Bericht)."""
+    arten = {}
+    for nr, t in texte:
+        flach = re.sub(r"\s+", " ", t)
+        for m in DIV_TXT.finditer(flach):
+            art, cur, wert, vj, cur2, vwert = m.groups()
+            cur = cur.upper().replace("$", "").replace("HKD", "HK").replace("USD", "US")
+            faktor = 0.01 if "CENTS" in cur else 1
+            w = {"HK": "HKD", "US": "USD", "RMB": "CNY", "US CENTS": "USD", "HK CENTS": "HKD"}.get(cur, cur)
+            jahr = int(vj) + 1 if vj else None
+            if not jahr:
+                mj = JAHR_TXT.search(flach[m.end():m.end() + 160]) or JAHR_TXT.search(flach[max(0, m.start() - 160):m.start()])
+                jahr = int(mj.group(1)) if mj else None
+            if not jahr:
+                continue
+            arten.setdefault((jahr, art.lower()), (float(wert) * faktor, w, nr))
+            if vj and vwert:
+                arten.setdefault((int(vj), art.lower()), (float(vwert) * faktor, w, nr))
+        for m in CENT_TXT.finditer(flach):
+            art, wert, land, vj, vwert = m.groups()
+            w = "USD" if land.upper().startswith(("US", "U.S")) else "HKD"
+            jahr = int(vj) + 1 if vj else None
+            if not jahr:
+                mj = JAHR_TXT.search(flach[m.end():m.end() + 160]) or JAHR_TXT.search(flach[max(0, m.start() - 160):m.start()])
+                jahr = int(mj.group(1)) if mj else None
+            if not jahr:
+                continue
+            arten.setdefault((jahr, art.lower()), (float(wert) / 100, w, nr))
+            if vj and vwert:
+                arten.setdefault((int(vj), art.lower()), (float(vwert) / 100, w, nr))
+        # „total dividend for 2025 to 193.08 Hong Kong cents per share“ bzw. „total dividend for the year of HK$2.53 per share“
+        for m in re.finditer(r"(?i)total (?:dividends?|distribution) (?:for|of) (?:the year )?(\d{4})?\s*(?:to|of|amounts? to|is|was)?\s*"
+                             r"(?:" + WAEHR_TXT + r"\s?)?(\d+\.\d+)\s*(Hong Kong cents|HK cents|US cents|cents)?\s+per\s+(?:ordinary\s+)?share", flach):
+            jahr_s, cur, wert, cents = m.groups()
+            jahr = int(jahr_s) if jahr_s else (lambda mj: int(mj.group(1)) if mj else None)(JAHR_TXT.search(flach[max(0, m.start() - 160):m.end() + 160]))
+            if not jahr or not (cur or cents):
+                continue
+            w = "USD" if (cents or cur or "").upper().startswith(("US", "U.S")) else "CNY" if (cur or "").upper() == "RMB" else "HKD"
+            arten.setdefault((jahr, "gesamt"), (float(wert) / (100 if cents else 1), w, nr))
+        # ohne Jahresangabe: „has recommended a final dividend of …“ = Dividende für das Berichtsjahr
+        for m in re.finditer(r"(?i)recommended (?:the payment of )?a final dividend of ([\d]+\.\d+)\s*(Hong Kong|HK|US) cents per share", flach):
+            arten.setdefault((None, "final"), (float(m.group(1)) / 100, "USD" if m.group(2).upper().startswith("US") else "HKD", nr))
+    je_jahr = {}
+    if any(j is None for j, _ in arten):
+        berichtsjahr = max((j for j, _ in arten if j), default=None) or BERICHTSJAHR.get("j")
+        for (j, art), v in list(arten.items()):
+            if j is None:
+                arten.pop((j, art))
+                if berichtsjahr:
+                    arten.setdefault((berichtsjahr, art), v)
+    for jahr in {j for j, a in arten if a == "gesamt"}:   # Gesamtdividende geht vor der Summe der Teile
+        for key in [k for k in arten if k[0] == jahr and k[1] != "gesamt"]:
+            arten.pop(key)
+    for (jahr, art), (v, w, nr) in arten.items():
+        e = je_jahr.setdefault(jahr, {"wert": 0.0, "w": w, "seite": nr, "arten": []})
+        if e["w"] == w:
+            e["wert"] = round(e["wert"] + v, 4)
+            e["arten"].append(art)
+    return je_jahr
 
 
 def bericht_auswerten(pdf_bytes):
@@ -134,6 +217,14 @@ def bericht_auswerten(pdf_bytes):
             for feld, v in s["felder"].items():
                 if feld not in ergebnis or len(v["werte"]) > len(ergebnis[feld]["werte"]):
                     ergebnis[feld] = dict(v, waehrung=s["waehrung"])
+    if "dividende_je_aktie" not in ergebnis:
+        BERICHTSJAHR["j"] = max((j for v in ergebnis.values() for j in v["werte"]), default=None)
+        dt = dividenden_aus_text(texte)
+        if dt:
+            w = max({d["w"] for d in dt.values()}, key=lambda x: sum(d["w"] == x for d in dt.values()))
+            ergebnis["dividende_je_aktie"] = {"werte": {j: d["wert"] for j, d in dt.items() if d["w"] == w},
+                                              "zeile": "Text: " + ", ".join(sorted({a for d in dt.values() for a in d["arten"]})) + " dividend",
+                                              "seite": min(d["seite"] for d in dt.values()), "waehrung": w, "aus_text": True}
     return ergebnis
 
 
@@ -162,6 +253,27 @@ def bericht_waehlen(docs):
 HERKUNFT = {}   # HKEX-Einteilung (5-stelliger Code -> Typ), beim Start aus data/asien/hk_herkunft.json
 
 
+def plausibel(reihen):
+    """Unplausible Werte entfernen statt anzeigen: Umsatz/Bilanzsumme nicht positiv, Bilanzsumme/Eigenkapital/Umsatz mehr als
+    Faktor 5 vom Median der Reihe entfernt (Seite einer Tochter oder der Muttergesellschaft erwischt), und gleiche Werte in zwei
+    aufeinanderfolgenden Jahren (Spalten verrutscht: der ältere fällt weg)."""
+    for feld in ("umsatz", "bilanzsumme", "eigenkapital", "gewinn", "operativer_cf"):
+        r = reihen.get(feld)
+        if not r:
+            continue
+        if feld in ("umsatz", "bilanzsumme"):
+            r = {j: v for j, v in r.items() if v and v > 0}
+        if feld in ("umsatz", "bilanzsumme", "eigenkapital") and len(r) >= 3:
+            m = sorted(abs(v) for v in r.values())[len(r) // 2]
+            r = {j: v for j, v in r.items() if m and m / 5 <= abs(v) <= m * 5}
+        js = sorted(r)
+        for a, b in zip(js, js[1:]):
+            if b == a + 1 and r.get(a) is not None and r.get(a) == r.get(b) and abs(r[a]) > 1e6:
+                r.pop(a, None)
+        reihen[feld] = r
+    return reihen
+
+
 def firma_bauen(e, roh):
     reihen, belege, waehr = {}, {}, {}
     for jahr in sorted(roh["berichte"], key=int, reverse=True):
@@ -175,7 +287,14 @@ def firma_bauen(e, roh):
                         continue
                     reihen[feld][j] = wert
                     belege.setdefault(feld, {})[j] = f"{b['url']} S.{v['seite']} ({v['zeile']})"
-                    waehr[v.get("waehrung")] = waehr.get(v.get("waehrung"), 0) + 1
+                    if feld != "dividende_je_aktie":   # Berichtswährung nur aus den Beträgen, nicht aus der Dividende
+                        waehr[v.get("waehrung")] = waehr.get(v.get("waehrung"), 0) + 1
+    dps_w = None
+    for jahr in sorted(roh["berichte"], key=int, reverse=True):
+        v = (roh["berichte"][jahr].get("felder") or {}).get("dividende_je_aktie")
+        if v and v.get("waehrung"):
+            dps_w = v["waehrung"]; break
+    reihen = plausibel(reihen)
     enden = sorted(set(reihen.get("umsatz", {})) | set(reihen.get("gewinn", {})))
     if not enden:
         return None
@@ -184,13 +303,16 @@ def firma_bauen(e, roh):
     for feld, r in reihen.items():
         ziel = {"eps_unv": "eps_ber"}.get(feld, feld)
         k[ziel] = [[f"{j}-12-31", r[j]] for j in sorted(r)]
+    if "dividende_je_aktie" in k and dps_w and dps_w != w:
+        k["_dps_w"] = dps_w
     herk = HERKUNFT.get(str(e.get("ticker") or "").split(".")[0].zfill(5))
     land = e.get("land") or ("CN" if herk else "HK")
     return {"n": e.get("official_name") or e.get("requested_name"), "isin": (e.get("identifiers") or {}).get("isin"), "land": land,
             "herkunft": e.get("herkunft") or ("Festland-China" if herk else "Hongkong/sonstige"), "festland_typ": e.get("festland_typ") or herk,
             "boerse_heimat": "HKEX",
             "gj": f"{enden[-1]}-12-31", "w": w, "std": "HKFRS/IFRS", "quelle": "HKEXnews",
-            "human_review": "pending", "verified": False, "k": k, "belege": belege,
+            "human_review": "pending", "verified": False, "k": {a: b for a, b in k.items() if not a.startswith("_")}, "belege": belege,
+            **({"dps_w": k["_dps_w"]} if "_dps_w" in k else {}),
             "hinweis": "Kennzahlen aus Fünfjahresübersicht bzw. Konzernabschluss der Jahresberichte (HKEXnews); Geschäftsjahresende vereinfacht als 31.12."}
 
 
@@ -221,6 +343,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-minuten", type=float, default=160)
     ap.add_argument("--nur-bauen", action="store_true")
+    ap.add_argument("--nur", default="", help="nur diese Kürzel neu lesen (Komma-getrennt)")
     ap.add_argument("--jahre", default="2025,2023,2021,2019,2017")
     a = ap.parse_args()
     start = time.time()
@@ -231,14 +354,20 @@ def main():
     kern = {q["ticker"] for q in firmen}
     firmen += [u for u in universum_firmen("HK", jahre) if u["ticker"] not in kern]
     fehler, n = [], 0
+    nur = {x.strip() for x in a.nur.split(",") if x.strip()}
+    lesen = [q for q in firmen if not nur or q["ticker"] in nur]
     if not a.nur_bauen:
-        for q in firmen:
-            t = q["ticker"]
-            p = os.path.join(ROH, f"{t}.json")
-            roh = lade(p) or {"ticker": t, "berichte": {}}
-            neu = False
-            for j in jahre:
-                if j in roh["berichte"] or time.time() - start > a.max_minuten * 60:
+        # Jahrgang für Jahrgang (erst überall den neuesten Bericht, dann ältere), damit aktuelle Kennzahlen zuerst kommen
+        roh_alle = {}
+        for j in jahre:
+            for q in lesen:
+                if time.time() - start > a.max_minuten * 60:
+                    break
+                t = q["ticker"]
+                p = os.path.join(ROH, f"{t}.json")
+                roh = roh_alle.get(t) or lade(p) or {"ticker": t, "berichte": {}}
+                roh_alle[t] = roh
+                if j in roh["berichte"] and roh["berichte"][j].get("version", 1) >= VERSION:
                     continue
                 d = bericht_waehlen((q.get("documents_by_year") or {}).get(j))
                 if not d:
@@ -247,15 +376,13 @@ def main():
                     pdf = get(d["url"])
                     felder = bericht_auswerten(pdf)
                     roh["berichte"][j] = {"url": d["url"], "titel": d.get("title"), "sha256": hashlib.sha256(pdf).hexdigest(),
-                                          "felder": felder, "abgerufen": date.today().isoformat()}
-                    neu = True
+                                          "felder": felder, "abgerufen": date.today().isoformat(), "version": VERSION}
+                    schreibe(p, roh)
                     n += 1
                     print(t, j, len(felder), "Felder", flush=True)
                 except Exception as ex:  # noqa: BLE001
                     fehler.append(f"{t} {j}: {str(ex)[:100]}")
                 time.sleep(6)
-            if neu:
-                schreibe(p, roh)
     HERKUNFT.update(lade(os.path.join(ROOT, "data", "asien", "hk_herkunft.json"), {}) or {})
     index_p = os.path.join(OUT, "_index.json")
     index = lade(index_p, {}) or {}

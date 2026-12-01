@@ -52,3 +52,18 @@ def test_prozentspalte_wird_ignoriert():
 
 def test_ohne_einheit_kein_ergebnis():
     assert h.seite_auswerten("Revenue 2024 2023\nRevenue 100 90", 1) is None
+
+
+def test_dividende_aus_text_und_plausibel():
+    import os, sys
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "tools"))
+    import hongkong_hkex as H
+    t = [(7, "The Board has recommended the payment of a final dividend of HKD5.30 per Share (2024: HKD4.50 per Share) for the year"),
+         (9, "an interim dividend of HK$0.70 per share (2024: HK$0.65 per share) for the year ended 31 December 2025")]
+    d = H.dividenden_aus_text(t)
+    assert d[2025]["wert"] == 6.0 and d[2025]["w"] == "HKD" and d[2024]["wert"] == 5.15
+    t2 = [(3, "bringing the total dividend for 2025 to 193.08 Hong Kong cents per share; final dividend of 144.08 Hong Kong cents per share (2024: 130.98)")]
+    assert H.dividenden_aus_text(t2)[2025]["wert"] == 1.9308
+    r = H.plausibel({"umsatz": {2020: 266e9, 2021: 0.0, 2022: 262e9, 2023: 262e9, 2024: 270e9},
+                     "bilanzsumme": {2020: 1081e9, 2021: 58e9, 2022: 971e9, 2023: 1000e9}})
+    assert 2021 not in r["umsatz"] and 2022 not in r["umsatz"] and 2021 not in r["bilanzsumme"]
