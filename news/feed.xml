@@ -1,6 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 01 Dec 2026 09:04:32 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 01 Dec 2026 09:09:01 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar, berichtet waren bisher Käufe von 4,8 Milliarden</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/</guid><pubDate>Tue, 01 Dec 2026 10:20:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Interne Unterlagen zeigen Nvidia-Verträge über 13,3 Milliarden Dollar bei Megaspeed, mittendrin eine Alibaba-Tochter. Das Handelsblatt sprach dazu mit dem China-Kenner Desmond Shum, der drei Lesarten sieht: Spionage, Vermittlung und die Frage nach Nvidias eigener Rolle.</description><enclosure url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y29tcHV0ZXIlMjBjaGlwcyUyMGNpcmN1aXQlMjBib2FyZHxlbnwxfDB8fHwxNzk2MTE0MjUzfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Die Daten:</strong> Reuters hat interne Unterlagen von Megaspeed ausgewertet. 110 Verträge aus 2024 und 2025 summieren sich auf 13,3 Mrd. $ für Nvidia-Technik, bisher waren Käufe von rund 4,8 Mrd. $ berichtet.</p>
+<p><strong>Die Spur:</strong> Im Zentrum steht eine Alibaba-Tochter. Endnutzer und Hardware in China zeigen die Unterlagen nicht. Alibaba und Megaspeed weisen Verstöße zurück.</p>
+<p><strong>Die Lesarten:</strong> Spionage, Vermittlung oder eine Rolle von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> selbst: Das Handelsblatt hat dazu mit Desmond Shum gesprochen.</p>
+</div>
+<p>Der Fall Megaspeed wird meist als Spionagegeschichte erzählt. Wer sich die Daten ansieht, liest eine Geschichte über Geld und Lieferwege: Ein Zwischenhändler in Singapur schließt in zwei Jahren Verträge über Milliarden für Nvidia-Technik, und ein chinesischer Konzern steht offenbar als Kunde und Geldgeber dahinter. Heute beginnen im US-Kongress die Anhörungen, am Donnerstag soll Jensen Huang vor dem Bankenausschuss des Senats aussagen.</p>
+<h2 id="was-die-unterlagen-zeigen">Was die Unterlagen zeigen</h2>
+<p>Reuters hat nach eigenen Angaben interne Unterlagen von Megaspeed eingesehen: 110 Vertragsfreigaben aus 2024 und 2025, darunter Geräteaufträge, Kundeneinlagen, Rechenzentrumsverträge und Darlehen. Sie summieren sich auf 13,3 Mrd. $, bezogen auf Nvidia-Hardware, die US-Exportkontrollen unterliegt.</p>
+<p>Im Zentrum steht Apex Enterprise Solutions, eine Singapurer Tochter von Alibaba. Ein Eintrag zeigt eine rückzahlbare Einlage von 2,1 Mrd. $ für 615 Rechensysteme, ein weiterer einen Auftrag über 1,5 Mrd. $ für 440 Systeme mit Blackwell-Chips. Kunden sollen damit moderne Chips in Rechenzentren im Ausland nutzen, ohne die Hardware zu kaufen. Zu den Lieferanten zählt Aivres Systems aus Kalifornien, ein Serverhersteller mit Eigentümerbeziehungen zu Inspur, den die USA 2023 auf die schwarze Liste gesetzt haben. Nvidia teilt mit, die Prüfung von Aivres laufe, Verkäufe seien nicht geplant.</p>
+<p>Die Unterlagen nennen weder die Endnutzer der Rechenleistung noch belegen sie, dass Hardware nach China gelangte. Die US-Behörden ermitteln seit 2024, Nvidia setzte Megaspeed im Juni 2025 auf eine interne Verkaufssperre, und am 23. November kamen Megaspeed und Apex auf die Entity List der USA. Alibaba bestreitet, je Chips unter Verstoß gegen US-Regeln umgeleitet zu haben. Megaspeed weist Fehlverhalten zurück und nennt Huangs Ausscheiden im August 2025. Singapur prüft, ob beim Kauf von Servern falsche Angaben gemacht wurden.</p>
+<h2 id="was-zur-finanzierung-berichtet-wird">Was zur Finanzierung berichtet wird</h2>
+<p>Das Vermögen von Megaspeed lag nach Berichten Ende 2023 bei etwa 33 Mio. $ und Ende 2024 bei etwa 3 Mrd. $. Der Leerverkäufer Culper Research, der auf fallende Nvidia-Kurse setzt, schrieb im Mai, Apex habe zum 31. März 2025 Vorauszahlungen von mehr als 4,1 Mrd. $ ausgewiesen. Die New York Times berichtete, Alibaba sei der wichtigste Kunde und Geldgeber und eine Megaspeed-Tochter habe in Malaysia Nvidia-Chips für Alibaba betrieben. Zwei Personen sagten der Zeitung, ein Teil der Chips sei illegal nach China geschmuggelt worden. Bloomberg berichtete von geschmuggelten Chips in einem Rechenzentrum in Schanghai, das mit Megaspeed verbunden ist. Beides ist unbestätigt.</p>
+<h2 id="drei-lesarten">Drei Lesarten</h2>
+<p>Das Handelsblatt hat gestern mit Desmond Shum gesprochen, dem früheren Investor in China und Autor von „Red Roulette". Er hat die Verbindungen zwischen Nvidia und Megaspeed in mehreren Analysen untersucht. Drei Deutungen stehen derzeit nebeneinander.</p>
+<p><strong>Spionage.</strong> US-Beamte verdächtigen die frühere Megaspeed-Chefin Alice Huang anonym, mit Chinas Geheimdienst zusammengearbeitet zu haben. Belege sind nicht veröffentlicht, ein Verfahren gibt es nicht, Peking nennt die Vorwürfe haltlos. Auch Präsident Trump zweifelt daran. Shum hält sie nicht für eine ausgebildete Spionin, aber für jemanden, der nach seiner Einschätzung im Auftrag des Staates handelte.</p>
+<p><strong>Vermittlung.</strong> Shum sieht in ihr vor allem eine Vermittlerin, im Chinesischen „qian ke", möglicherweise einen „weißen Handschuh", der in Geschäften auftritt, damit die eigentlichen Beteiligten nicht erscheinen. Das Muster kenne er aus ihren früheren Geschäften am chinesischen Kapitalmarkt: Eine Firma mit kleiner Kapitalbasis kauft Chips für Milliarden, die Geldgeber bleiben im Hintergrund.</p>
+<p><strong>Die Frage an Nvidia.</strong> Shum hält den Zeitablauf für ungewöhnlich. Nach seiner Darstellung wechselten die Anteile an Megaspeed im November 2023 auf ein neues Singapurer Unternehmen, und am 14. November sei die Firma Nvidia-Cloud-Partner geworden, drei Tage vor dem Start neuer US-Regeln. Er verweist auf Berichte von The Information und der New York Times, nach denen Nvidias Vertrieb Huang 2022 mit Alibaba zusammenbrachte, und fragt, ob Nvidia die Verbindung selbst hergestellt hat. Er fordert, das zu untersuchen. Eine Behörde hat eine solche Annahme nicht geäußert. Nvidia erklärt, die Firma halte Exportkontrollen ein, kooperiere mit dem Kongress und habe Unterlagen an Washington geliefert.</p>
+<p>Das sind Einschätzungen, belegt ist keine der drei Lesarten. Sie schließen sich teilweise nicht aus.</p>
+<h2 id="was-das-fur-anleger-bedeutet">Was das für Anleger bedeutet</h2>
+<p>Für Nvidia liegt das Risiko in den Regeln. Neue US-Vorgaben verlangen Lizenzen für bestimmte Rechenzentren im Ausland, die chinesischen Firmen Rechenleistung liefern. Im dritten Quartal gingen 37 % des Umsatzes an Kunden mit Sitz außerhalb der USA, im Vorjahr 31 %. Der Sitz der Kunden sagt nichts darüber, wo die Chips laufen, und genau diese Lücke untersuchen die Behörden und der Kongress.</p>
+<p>Die Zahlen aus dem Aktien-Hub zeigen, wie die Börse Nvidia im Vergleich zu anderen Chipwerten bewertet:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie (Aktien-Hub)</th>
+<th>Kurs 30.11.2026</th>
+<th>Dividendenrendite</th>
+<th>KGV</th>
+<th>Dividende in % des Free Cashflows</th>
+<th>Umsatz zum Vorjahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/nvda.png" alt="" width="24" height="24" loading="lazy">Nvidia</td>
+<td>140,18 €</td>
+<td>0,7 %</td>
+<td>19,3</td>
+<td>5 %</td>
+<td>+65,5 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amd.png" alt="" width="24" height="24" loading="lazy">Advanced Micro Devices</td>
+<td>399,05 €</td>
+<td>–</td>
+<td>94,5</td>
+<td>–</td>
+<td>+34,3 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AVGO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://broadcom.com&size=64'"> Broadcom</td>
+<td>301,65 €</td>
+<td>0,7 %</td>
+<td>41,9</td>
+<td>31 %</td>
+<td>+23,9 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mrvl.png" alt="" width="24" height="24" loading="lazy">Marvell</td>
+<td>134,60 €</td>
+<td>0,2 %</td>
+<td>48,6</td>
+<td>12 %</td>
+<td>+42,1 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/MU.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://micron.com&size=64'"> Micron</td>
+<td>640,20 €</td>
+<td>0,1 %</td>
+<td>9,4</td>
+<td>1 %</td>
+<td>+256,3 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nvidia wird niedriger bewertet als AMD, Broadcom und Marvell, obwohl der Umsatz stärker wächst als bei diesen drei. Ein Teil des Abschlags dürfte die Unsicherheit um Exportregeln sein. Das ist eine Vermutung.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li><a href="https://www.reuters.com" rel="noopener">Reuters, Laurie Chen, Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier, 01.12.2026</a></li>
+<li><a href="https://www.handelsblatt.com" rel="noopener">Handelsblatt, Dana Heide, „Es könnte sein, dass nicht Jensen Huang das Opfer ist": Interview mit Desmond Shum, 30.11.2026</a></li>
+<li><a href="https://desmondshum.substack.com/p/alice-huang-the-spy-narrative-misses" rel="noopener">Desmond Shum, Alice Huang: The spy narrative misses her real business, Substack, 10.11.2026</a></li>
+<li>US-Justizministerium und Handelsministerium, gemeinsame Mitteilung zu Megaspeed, 17.11.2026</li>
+<li><a href="https://www.aljazeera.com/news/2026/11/16/megaspeed-firm-at-centre-of-nvidia-scandal-says-alice-huang-left-in-2025" rel="noopener">Al Jazeera mit Reuters und AP, Megaspeed says Alice Huang left in 2025, 16.11.2026</a></li>
+<li><a href="https://thenextweb.com/news/alibaba-megaspeed-zhejiang-lab-military-nvidia-chips-nyt" rel="noopener">New York Times (18.11.2026), wiedergegeben von The Next Web, Megaspeed's backer Alibaba co-founded a military-linked lab, 19.11.2026</a></li>
+<li><a href="https://letsdatascience.com/news/banned-nvidia-chips-reportedly-installed-at-shanghai-data-ce-f12a07b6" rel="noopener">Bloomberg (13.11.2026), wiedergegeben von Let's Data Science, Banned Nvidia chips reportedly installed at Shanghai data center tied to Megaspeed</a></li>
+<li><a href="https://www.tikr.com/blog/nvidias-megaspeed-probe-leads-to-alibaba-whose-singapore-unit-made-4-1-billion-in-prepayments" rel="noopener">TIKR, Nvidia's Megaspeed probe leads to Alibaba, zum Bericht von Culper Research vom 13.05.2026</a></li>
+<li>Nvidia, Ergebnisse zum dritten Quartal, Bericht von dividenden-rechner.de vom 17.11.2026</li>
+<li>Aktien-Hub, Kennzahlen Stand 30.11.2026: Dividende im Verhältnis zum Freien Cashflow jeweils Summe der letzten vier Quartale. <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> und Umsatzwachstum auf Basis des letzten Geschäftsjahres (Nvidia, Marvell, Micron: 2026, AMD, Broadcom: 2025).</li>
+</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>RWE und TotalEnergies bündeln drei Nordsee-Felder zum 5-Gigawatt-Cluster Windbostel</title><link>https://dividenden-rechner.github.io/aktien-hub/news/rwe-totalenergies-windbostel-5-gw-offshore-cluster/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/rwe-totalenergies-windbostel-5-gw-offshore-cluster/</guid><pubDate>Tue, 01 Dec 2026 10:15:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>RWE und TotalEnergies legen drei benachbarte Offshore-Felder vor Borkum zusammen: 5 Gigawatt, 40 zu 60 Prozent. Gebaut wird frühestens ab 2028, der erste Strom fließt 2032, und die Pläne hängen am neuen deutschen Auktionsdesign.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/rwe-totalenergies-windbostel-5-gw-offshore-cluster-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <p><strong>Die Beteiligung:</strong> RWE hält 40 % und TotalEnergies 60 % an jedem der drei Felder Windbostel Ost, West und Nord mit zusammen 5 Gigawatt.</p>
@@ -37,7 +126,7 @@
 </thead>
 <tbody>
 <tr>
-<td>RWE</td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/rwe-de.png" alt="" width="24" height="24" loading="lazy">RWE</td>
 <td>58,16 €</td>
 <td>2,1 %</td>
 <td>13,5</td>
@@ -45,7 +134,7 @@
 <td>–</td>
 </tr>
 <tr>
-<td>TotalEnergies</td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/tte.png" alt="" width="24" height="24" loading="lazy">TotalEnergies</td>
 <td>79,00 €</td>
 <td>4,0 %</td>
 <td>14,5</td>
@@ -53,7 +142,7 @@
 <td>73 %</td>
 </tr>
 <tr>
-<td>Ørsted</td>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ORSTED.CO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://orsted.com&size=64'"> Ørsted</td>
 <td>18,57 €</td>
 <td>–</td>
 <td>73,0</td>
@@ -61,7 +150,7 @@
 <td>–</td>
 </tr>
 <tr>
-<td>EDP Renováveis</td>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/EDPR.LS.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://edpr.com&size=64'"> EDP Renováveis</td>
 <td>13,50 €</td>
 <td>0,9 %</td>
 <td>64,3</td>
@@ -69,7 +158,7 @@
 <td>–</td>
 </tr>
 <tr>
-<td><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/iberdrola/">Iberdrola</a></td>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/IBE.MC.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://iberdrola.com&size=64'"> <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/iberdrola/">Iberdrola</a></td>
 <td>23,45 €</td>
 <td>1,8 %</td>
 <td>–</td>
@@ -77,7 +166,7 @@
 <td>32 %</td>
 </tr>
 <tr>
-<td>E.ON</td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/eoan-de.png" alt="" width="24" height="24" loading="lazy">E.ON</td>
 <td>18,94 €</td>
 <td>3,0 %</td>
 <td>28,7</td>
@@ -1496,7 +1585,4 @@
 <h2 id="kapitaldisziplin-bei-ammoniak-uebernahme-von-mosaic">Kapitaldisziplin bei Ammoniak-Uebernahme von Mosaic</h2>
 <p>CF Industries baut seine Stellung durch den Zukauf der Faustina-Ammoniakproduktionsanlage von The Mosaic Company aus. Das Volumen belaeuft sich auf 600 Millionen US-Dollar, wovon 360 Millionen in Barmitteln finanziert werden. Das Unternehmen kann dabei auf eine starke finanzielle Basis zurueckgreifen, wie die Ergebnisse der ersten neun Monate 2026 mit einem Nettogewinn von 1,8 Milliarden US-Dollar und einem bereinigten <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ebitda-ebit/" title="EBIT und EBITDA einfach erklärt">EBITDA</a> von 3,0 Milliarden US-Dollar zeigen. CF Industries plant zusaetzliche Investitionen von rund 100 Millionen US-Dollar, um die Auslastung der Anlage zu steigern, die zuletzt im Fuenfjahresdurchschnitt bei rund 60 Prozent lag. Ein vergleichbares Vorgehen zeigte sich bereits beim Waggaman-Komplex, den das Unternehmen 2023 uebernommen hatte. Zusaetzlich soll die Option auf kohlenstoffarme Amoniakproduktion evaluiert werden.</p>
 <p>Weitere Quellen zum Hintergrund: <a href="https://www.cfindustries.com/newsroom/2026/cf-9m-2026-earnings" rel="noopener">CF Industries Holdings, Inc. Reports First Nine Months 2026 </a> · <a href="https://www.quantisnow.com/insight/cf-industries-holdings-inc-filed-sec-form-8-k-regulation-fd-6805473" rel="noopener">CF: CF Industries Holdings Inc. filed SEC Form 8-K: Regulati</a></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Insulet ernennt Todd Trapp zum neuen Finanzchef und bestätigt Prognose</title><link>https://dividenden-rechner.github.io/aktien-hub/news/insulet-ernennt-todd-trapp-zum-neuen-cfo/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/insulet-ernennt-todd-trapp-zum-neuen-cfo/</guid><pubDate>Wed, 25 Nov 2026 02:13:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>Insulet ernennt Todd Trapp zum neuen Finanzchef und bestätigt die Finanzprognose für das Gesamtjahr 2026.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/insulet-ernennt-todd-trapp-zum-neuen-cfo.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Insulet Corporation ernennt Todd Trapp mit Wirkung zum 7. Dezember 2026 zum neuen Finanzchef und Executive Vice President. Er tritt damit die Nachfolge von Flavia Pease an, die dem Unternehmen in den kommenden Monaten für einen reibungslosen Übergang beratend zur Seite steht. Trapp bringt mehr als drei Jahrzehnte Finanzerfahrung aus globalen Medizintechnik- und Industrieunternehmen mit, darunter Stationen bei Resonetics, Abiomed und Watts Water Technologies. Gleichzeitig bestätigt das Unternehmen seine am 4. November 2026 vorgegebene Finanzprognose für das Gesamtjahr 2026.</p>
-<h2 id="fuer-den-naechsten-wachstumsschritt-holt-insulet-neuen-finanzchef">Fuer den naechsten Wachstumsschritt holt Insulet neuen Finanzchef</h2>
-<p>Mit der Ernennung von Todd Trapp zum neuen Finanzchef stellt sich Insulet personell neu auf, um die naechste Phase von Wachstum und Innovation im Bereich der automatisierten Insulindosierung zu begleiten. Trapp bringt umfassende Branchenerfahrung aus frueheren Taetigkeiten bei Medizintechnikunternehmen wie Resonetics und Abiomed mit. Gleichzeitig sorgt der Wechsel an der Finanzspitze fuer Kontinuitat, da die am 4. November 2026 vorgegebene Finanzprognose fuer das Gesamtjahr unveraendert bestaetigt wurde. Die bisherige Finanzchefin Flavia Pease wird das Unternehmen in den kommenden Monaten noch beratend begleiten, um einen reibungslosen Uebergang sicherzustellen.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

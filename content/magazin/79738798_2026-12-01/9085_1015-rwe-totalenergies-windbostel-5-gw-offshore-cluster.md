@@ -59,12 +59,12 @@ Für die laufenden Ausschüttungen hat die Meldung kurzfristig kaum Folgen, denn
 
 | Aktie (Aktien-Hub) | Kurs 30.11.2026 | Dividendenrendite | KGV | Freier Cashflow 2025 (Mrd. $) | Dividende in % des Free Cashflows |
 |---|---|---|---|---|---|
-| RWE | 58,16 € | 2,1 % | 13,5 | −6,0 | – |
-| TotalEnergies | 79,00 € | 4,0 % | 14,5 | +11,6 | 73 % |
-| Ørsted | 18,57 € | – | 73,0 | −4,5 | – |
-| EDP Renováveis | 13,50 € | 0,9 % | 64,3 | −1,9 | – |
-| Iberdrola | 23,45 € | 1,8 % | – | +4,4 | 32 % |
-| E.ON | 18,94 € | 3,0 % | 28,7 | −1,0 | – |
+| {{logo:rwe-de}}RWE | 58,16 € | 2,1 % | 13,5 | −6,0 | – |
+| {{logo:tte}}TotalEnergies | 79,00 € | 4,0 % | 14,5 | +11,6 | 73 % |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ORSTED.CO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://orsted.com&size=64'"> Ørsted | 18,57 € | – | 73,0 | −4,5 | – |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/EDPR.LS.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://edpr.com&size=64'"> EDP Renováveis | 13,50 € | 0,9 % | 64,3 | −1,9 | – |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/IBE.MC.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://iberdrola.com&size=64'"> Iberdrola | 23,45 € | 1,8 % | – | +4,4 | 32 % |
+| {{logo:eoan-de}}E.ON | 18,94 € | 3,0 % | 28,7 | −1,0 | – |
 
 **TotalEnergies** zahlt seine Dividende aus dem Cashflow der Öl- und Gasgeschäfte. Im Geschäftsjahr 2025 blieb nach Investitionen von 15,8 Milliarden Dollar ein freier Cashflow von 11,6 Milliarden Dollar, die Dividende nahm davon 73 %. Der Anteil an Windbostel (rechnerisch 8,4 Milliarden Euro über mehrere Jahre, siehe oben) wäre weniger als ein Jahr freier Cashflow in heutiger Höhe. Auf die Dividende muss das nicht durchschlagen.
 
