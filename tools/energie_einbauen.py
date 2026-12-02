@@ -13,6 +13,9 @@ RE_BLOCK = re.compile(r'<section class="em energie-block">.*?</section>', re.S)
 def main():
     d = json.load(open("data/firmenseiten.json", encoding="utf-8"))
     slugs = {x["sym"]: x["slug"] for x in d.get("firmen", [])}
+    if os.path.exists("data/firmen-slugs.json"):
+        for k, v in json.load(open("data/firmen-slugs.json", encoding="utf-8")).items():
+            slugs.setdefault(k, v)
     syms = {s for k, _, _ in EB.KLASSEN for s in k}
     n = fehlt = 0
     for sym in sorted(syms):
@@ -31,7 +34,7 @@ def main():
         if RE_BLOCK.search(h):
             neu = RE_BLOCK.sub(lambda m: b, h, count=1)
         else:
-            marke = re.search(r"<h2>Aktuelle Artikel</h2>|<h2>Häufige Fragen</h2>", h)
+            marke = re.search(r"<h2>Aktuelle Artikel</h2>|<h2>Häufige Fragen</h2>|<h2>Weiterlesen</h2>|<p class=\"note\">|</article>", h)
             if not marke:
                 fehlt += 1; continue
             neu = h[:marke.start()] + b + h[marke.start():]
