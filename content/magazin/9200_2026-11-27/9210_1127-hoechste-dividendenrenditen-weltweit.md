@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "weltweit"
 ---
-
 Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus den USA, Europa und Japan mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.

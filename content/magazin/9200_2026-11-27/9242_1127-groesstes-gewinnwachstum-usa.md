@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA mit dem stärksten Gewinnwachstum der letzten fünf Jahre.

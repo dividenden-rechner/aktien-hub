@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus den USA mit dem größten Umsatzplus im letzten Geschäftsjahr.

@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Europa"
 ---
-
 Stand: 02.12.2026.
 
 Eine sichere Dividende erkennt man am Spielraum. Diese Liste zeigt Aktien aus Europa, die nur einen kleinen Teil ihres freien Cashflows ausschütten.

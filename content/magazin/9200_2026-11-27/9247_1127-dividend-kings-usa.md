@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Aristokraten und Kings"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Mehr als 50 Jahre steigende Dividenden schaffen nur wenige Firmen. Diese Liste zeigt die Dividend Kings aus den USA.

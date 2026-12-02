@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "Japan"
 ---
-
 Stand: 02.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Japan, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.

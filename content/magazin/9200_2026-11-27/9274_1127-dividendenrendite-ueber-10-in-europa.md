@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Europa"
+image: https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8ZGl2aWRlbmQlMjBtb25leSUyMGNvaW5zfGVufDF8MHx8fDE3OTYyMTcyNzV8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Dividendenrendite: a person stacking coins on top of a table"
+image_credit: "Foto: Towfiqu barbhuiya auf Unsplash"
+image_source: https://unsplash.com/photos/a-person-stacking-coins-on-top-of-a-table-jpqyfK7GB4w?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@towfiqu999999?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 02.12.2026.
 
 Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien aus Europa, die diese Marke erreichen.

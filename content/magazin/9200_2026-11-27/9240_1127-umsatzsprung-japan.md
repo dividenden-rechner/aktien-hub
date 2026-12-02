@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Japan"
+image: assets/magazin/umsatzsprung-japan-foto.jpg
+image_alt: "Foto zu Umsatzsprung: A Bealls, Inc. retail store in Murphy, North Carolina"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Bealls,_Inc._retail_store_in_Murphy,_North_Carolina_01.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Japan mit dem größten Umsatzplus im letzten Geschäftsjahr.

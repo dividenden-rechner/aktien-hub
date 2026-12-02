@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Großbritannien"
+image: assets/magazin/umsatzsprung-grossbritannien-foto.jpg
+image_alt: "Foto zu Umsatzsprung: A Lacoste retail store in Delaware, United States"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Großbritannien mit dem größten Umsatzplus im letzten Geschäftsjahr.

@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Deutschland"
+image: https://images.unsplash.com/photo-1745270917233-65e776a47547?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8aW52ZXN0b3IlMjBkaXZpZGVuZCUyMHN0b2Nrc3xlbnwxfDB8fHwxNzk2MjE4MjAzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Stärkstes: Stock chart indicates growth and potential profit"
+image_credit: "Foto: Arturo Añez auf Unsplash"
+image_source: https://unsplash.com/photos/stock-chart-indicates-growth-and-potential-profit-Q_vhJv5im-8?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@americanaez225?utm_source=dividenden-rechner&utm_medium=referral
 ---
-
 Stand: 02.12.2026.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus Deutschland, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.

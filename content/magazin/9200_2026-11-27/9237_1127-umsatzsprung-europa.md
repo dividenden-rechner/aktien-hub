@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Europa"
+image: assets/magazin/umsatzsprung-europa-foto.jpg
+image_alt: "Foto zu Umsatzsprung: A Williams Sonoma retail store at The Summit shopping mall in Birmingham, Alabama"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Williams_Sonoma_retail_store_at_The_Summit_shopping_mall_in_Birmingham,_Alabama.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Europa mit dem größten Umsatzplus im letzten Geschäftsjahr.

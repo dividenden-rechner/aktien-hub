@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "USA"
+image: assets/magazin/beste-dividendenaktien-usa-foto.jpg
+image_alt: "Foto zu Beste: The New York Stock Exchange in 2022, as seen from a vantage point inside the main trading hall."
+image_credit: "Foto: Tobias Deml / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Gaming-Wall-Street_BTS_Prodigium-266.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.

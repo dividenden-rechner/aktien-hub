@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Japan"
 ---
-
 Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Japan mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.

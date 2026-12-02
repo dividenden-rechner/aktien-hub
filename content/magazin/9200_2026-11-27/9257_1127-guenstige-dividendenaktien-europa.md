@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "Europa"
+image: assets/magazin/guenstige-dividendenaktien-europa-foto.jpg
+image_alt: "Foto zu Günstige: Fruit and vegetable stand at the weekly market on the Domplatz in Münster , North Rhine-Westphalia , Germany"
+image_credit: "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Wochenmarkt_--_2017_--_2350.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus Europa mit dem niedrigsten KGV bei solider Rendite.

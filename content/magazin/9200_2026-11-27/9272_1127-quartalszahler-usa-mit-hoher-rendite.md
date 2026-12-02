@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler aus den USA mit der höchsten Rendite.

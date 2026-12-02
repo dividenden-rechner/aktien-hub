@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Größten"
 region: "USA"
+image: assets/magazin/groesste-dividendenzahler-usa-foto.jpg
+image_alt: "Foto zu Größte: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
+image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus den USA, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.

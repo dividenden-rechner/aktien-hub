@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus den USA, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.

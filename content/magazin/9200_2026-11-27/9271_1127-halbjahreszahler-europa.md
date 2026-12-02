@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "Europa"
 ---
-
 Stand: 02.12.2026.
 
 Halbjährliche Dividenden sind in Europa verbreitet. Diese Liste zeigt Aktien aus Europa, die zweimal im Jahr im Abstand von sechs Monaten zahlen.

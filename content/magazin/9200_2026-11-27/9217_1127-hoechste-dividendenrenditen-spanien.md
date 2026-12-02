@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Spanien"
+image: assets/magazin/hoechste-dividendenrenditen-spanien-foto.jpg
+image_alt: "Foto zu Höchste: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Spanien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.

@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus den USA.

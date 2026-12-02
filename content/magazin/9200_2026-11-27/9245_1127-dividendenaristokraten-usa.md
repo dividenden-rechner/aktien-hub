@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Aristokraten und Kings"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Dividendenaristokraten gelten als Verlässlichkeitsbeweis. Diese Liste zeigt Aktien aus den USA mit den längsten Serien von Dividendenerhöhungen.

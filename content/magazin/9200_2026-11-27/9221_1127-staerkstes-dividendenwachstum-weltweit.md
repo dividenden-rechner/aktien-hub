@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
+image: assets/magazin/staerkstes-dividendenwachstum-weltweit-foto.jpg
+image_alt: "Foto zu Stärkstes: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.

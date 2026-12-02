@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "Europa"
 ---
-
 Stand: 02.12.2026.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus Europa, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.

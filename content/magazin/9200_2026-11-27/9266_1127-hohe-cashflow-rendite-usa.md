@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "USA"
+image: assets/magazin/hohe-cashflow-rendite-usa-foto.jpg
+image_alt: "Foto zu Hohe: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
+image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Der freie Cashflow ist die Quelle jeder Dividende. Diese Liste zeigt Aktien aus den USA mit der höchsten Cashflow-Rendite.

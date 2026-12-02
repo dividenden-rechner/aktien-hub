@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Frankreich"
+image: assets/magazin/groesstes-umsatzwachstum-frankreich-foto.jpg
+image_alt: "Foto zu Größtes: A Lacoste retail store in Delaware, United States"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Frankreich, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.

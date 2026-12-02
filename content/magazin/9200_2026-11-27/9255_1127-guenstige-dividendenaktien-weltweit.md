@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "weltweit"
 ---
-
 Stand: 02.12.2026.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus den USA, Europa und Japan mit dem niedrigsten KGV bei solider Rendite.

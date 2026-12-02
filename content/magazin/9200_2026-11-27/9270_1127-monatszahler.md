@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "USA"
 ---
-
 Stand: 02.12.2026.
 
 Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien aus den USA, die in jedem Monat zahlen.

@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "weltweit"
+image: assets/magazin/hohe-cashflow-rendite-weltweit-foto.jpg
+image_alt: "Foto zu Hohe: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Der freie Cashflow ist die Quelle jeder Dividende. Diese Liste zeigt Aktien aus den USA, Europa und Japan mit der höchsten Cashflow-Rendite.

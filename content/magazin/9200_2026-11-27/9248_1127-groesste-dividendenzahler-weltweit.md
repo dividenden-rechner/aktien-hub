@@ -9,8 +9,12 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Größten"
 region: "weltweit"
+image: assets/magazin/groesste-dividendenzahler-weltweit-foto.jpg
+image_alt: "Foto zu Größte: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
-
 Stand: 02.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus den USA, Europa und Japan, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.

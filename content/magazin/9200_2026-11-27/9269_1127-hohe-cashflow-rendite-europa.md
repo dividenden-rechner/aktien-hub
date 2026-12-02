@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "Europa"
 ---
-
 Stand: 02.12.2026.
 
 Der freie Cashflow ist die Quelle jeder Dividende. Diese Liste zeigt Aktien aus Europa mit der höchsten Cashflow-Rendite.

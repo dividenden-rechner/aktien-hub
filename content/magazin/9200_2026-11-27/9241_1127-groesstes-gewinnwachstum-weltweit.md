@@ -10,7 +10,6 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
 ---
-
 Stand: 02.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
