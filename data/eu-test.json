@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02 10:37 UTC",
+ "stand": "2026-12-02 11:02 UTC",
  "tests": [
   {
    "name": "SMARD Großhandelspreis Strom DE-LU (Stunde)",
@@ -191,6 +191,118 @@
     ]
    ],
    "anzahl": 96,
+   "ok": true
+  },
+  {
+   "name": "Energy-Charts Strompreis Großbritannien",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Niederlande",
+   "letzte": [
+    [
+     "2026-12-02 22:30",
+     233.53
+    ],
+    [
+     "2026-12-02 22:45",
+     229.31
+    ]
+   ],
+   "anzahl": 96,
+   "ok": true
+  },
+  {
+   "name": "Energy-Charts Strompreis Belgien",
+   "letzte": [
+    [
+     "2026-12-02 22:30",
+     233.92
+    ],
+    [
+     "2026-12-02 22:45",
+     229.54
+    ]
+   ],
+   "anzahl": 96,
+   "ok": true
+  },
+  {
+   "name": "Energy-Charts Strompreis Österreich",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Polen",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Schweiz",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Dänemark",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Norwegen",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Energy-Charts Strompreis Schweden",
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Elexon Großhandelspreis Strom Großbritannien (MID)",
+   "ok": false,
+   "fehler": "HTTP Error 400: Bad Request"
+  },
+  {
+   "name": "Carbon Intensity API Erzeugungsmix Großbritannien",
+   "mix": [
+    {
+     "fuel": "biomass",
+     "perc": 6.7
+    },
+    {
+     "fuel": "coal",
+     "perc": 0
+    },
+    {
+     "fuel": "imports",
+     "perc": 7.6
+    },
+    {
+     "fuel": "gas",
+     "perc": 50.5
+    },
+    {
+     "fuel": "nuclear",
+     "perc": 11
+    },
+    {
+     "fuel": "other",
+     "perc": 0
+    },
+    {
+     "fuel": "hydro",
+     "perc": 0
+    },
+    {
+     "fuel": "solar",
+     "perc": 2.2
+    },
+    {
+     "fuel": "wind",
+     "perc": 21.9
+    }
+   ],
    "ok": true
   },
   {
