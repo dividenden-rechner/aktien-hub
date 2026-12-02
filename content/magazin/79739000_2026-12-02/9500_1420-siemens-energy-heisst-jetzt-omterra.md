@@ -13,7 +13,7 @@ quelle_url: https://www.siemens-energy.com/global/en/home/company/omterra.html
 quelle_name: "Omterra-Unternehmensseite (Siemens Energy)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
-logo_file: assets/logos/hub/ENR.DE.png
+logo_domain: omterra.com
 vorschau: ja
 ---
 
