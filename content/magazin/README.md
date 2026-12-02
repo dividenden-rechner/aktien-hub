@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (7)
+### Vorschau auf der Testseite (6)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -12,7 +12,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 06.12.2026 05:00 | Der Snack-Konzern und die Abnehmspritze: Warum Mars-Chef Weihrauch bei Novo Nordisk mit am Tisch sitzt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:30 | Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent | [79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
-| 02.12.2026 14:20 | Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet | [79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
@@ -34,10 +33,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (592)
+### Online (593)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 02.12.2026 14:20 | Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet | [79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md) |
 | 02.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 02.12.2026 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
 | 02.12.2026 09:00 | Umsatzsprung Japan: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9240_1127-umsatzsprung-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9240_1127-umsatzsprung-japan.md) |
