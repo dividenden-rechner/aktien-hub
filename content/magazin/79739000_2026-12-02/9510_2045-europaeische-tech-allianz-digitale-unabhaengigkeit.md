@@ -25,15 +25,15 @@ Im Rahmen der Initiative bauen BMW, Mistral und Siemens spezielle Industrie-KI-M
 
 Sieben der acht Unternehmen sind an der Börse notiert, Mistral gehört nicht dazu.
 
-| Firma | Börsenwert | KGV | Rendite | Ausschüttung auf FCF | Seit 10.11.* |
-|---|---|---|---|---|---|
-| <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 36,0 Mrd. € | 4,9 | 7,5 % | – | -0,2 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> SAP | 232,7 Mrd. € | 31,0 | 1,3 % | 33 % | -9,6 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/SIE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIE.DE" data-ph="S"></span> [Siemens](/aktien-hub/siemens/) | 207,0 Mrd. € | 21,5 | 2,1 % | 38 % | -5,4 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/ASML.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASML.AS" data-ph="A"></span> ASML | 476,6 Mrd. € | 49,7 | 0,6 % | 23 % | -9,7 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/AIR.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AIR.PA" data-ph="A"></span> [Airbus](/aktien-hub/airbus/) | 151,2 Mrd. € | 29,0 | 1,7 % | 59 % | -8,7 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> Ericsson | 31,8 Mrd. € | 12,4 | 2,8 % | 33 % | +0,1 % |
-| <span class="arlogo"><img src="../../assets/logos/hub/NOKIA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NOKIA.HE" data-ph="N"></span> Nokia | 42,3 Mrd. € | 62,9 | 1,9 % | 51 % | +1,3 % |
+| Firma | Börsenwert | KGV | Rendite | Ausschüttung auf FCF |
+|---|---|---|---|---|
+| <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 36,0 Mrd. € | 4,9 | 7,5 % | – |
+| <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> [SAP](/aktien-hub/sap/) | 232,7 Mrd. € | 31,0 | 1,3 % | 33 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/SIE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIE.DE" data-ph="S"></span> [Siemens](/aktien-hub/siemens/) | 207,0 Mrd. € | 21,5 | 2,1 % | 38 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/ASML.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASML.AS" data-ph="A"></span> [ASML](/aktien-hub/asml-holding/) | 476,6 Mrd. € | 49,7 | 0,6 % | 23 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/AIR.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AIR.PA" data-ph="A"></span> [Airbus](/aktien-hub/airbus/) | 151,2 Mrd. € | 29,0 | 1,7 % | 59 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> [Ericsson](/aktien-hub/ericsson-lm-telephone/) | 31,8 Mrd. € | 12,4 | 2,8 % | 33 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/NOKIA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NOKIA.HE" data-ph="N"></span> [Nokia](/aktien-hub/nokia/) | 42,3 Mrd. € | 62,9 | 1,9 % | 51 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 01.12.2026. Kennzahlen aus dem Aktien-Hub, Jahreszahlen des letzten Geschäftsjahres; Ausschüttung auf den freien Cashflow. Für BMW liegt keine Cashflow-Quote vor.
+Kennzahlen aus dem Aktien-Hub, Jahreszahlen des letzten Geschäftsjahres; Ausschüttung auf den freien Cashflow. Für BMW liegt keine Cashflow-Quote vor.
