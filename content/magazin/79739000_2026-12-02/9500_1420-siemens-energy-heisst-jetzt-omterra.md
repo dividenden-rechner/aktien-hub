@@ -13,6 +13,7 @@ image_source: https://www.siemens-energy.com/global/en/home/company/omterra.html
 quelle_url: https://www.siemens-energy.com/global/en/home/company/omterra.html
 quelle_name: "Omterra-Unternehmensseite (Siemens Energy)"
 logo_symbol: ENR.DE
+logo_file: assets/logos/enr-de-omterra.png
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_domain: omterra.com
 logo_file: assets/logos/enr-de.png
@@ -38,5 +39,7 @@ Die Dividendenrendite liegt bei rund 0,6 Prozent. Die Ausschüttung deckt sich m
 ## Was bleibt
 
 Der Name ändert nichts an den Zahlen, wohl aber am Auftritt. Spannender sind die nächsten Monate: Am 10. Dezember veröffentlicht der Konzern den Geschäftsbericht. Danach dürfte sich zeigen, wie die Pläne für die Sparte konkret aussehen. Die Erwartungen an die neue Marke hängen weiter an Auftragseingang, Margen und dem Windgeschäft.
+
+Im Geschäft mit Gasturbinen tritt Omterra weiter gegen Mitsubishi Heavy Industries und GE Vernova an. Die drei bewerben sich um dieselben großen Aufträge für Kraftwerke und Netze, und daran wird sich der Erfolg der Sparte in den kommenden Jahren messen lassen.
 
 Der Aktien-Hub führt das Unternehmen ab sofort unter Omterra (vormals Siemens Energy). Wie sich Omterra gegenüber Mitsubishi Heavy Industries und GE Vernova schlägt, zeigt der [Peer-Vergleich im Aktien-Hub](/aktien-hub/vergleich/?s=ENR.DE&p=7011.T,GEV&m=pe).
