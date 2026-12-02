@@ -6,6 +6,7 @@ Erzeugt: dividende/<slug>/, dividende/firmen/ (A-Z), dividende/sektor/<s>/, divi
 import datetime, json, math, os, re, html as _h
 import build_dividendenseiten as B
 import build_firma_ansicht
+import energie_block
 
 ROOT, BASE = B.ROOT, B.BASE
 esc = B.esc if hasattr(B, "esc") else (lambda s: _h.escape(str(s), quote=True))
@@ -478,7 +479,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     view = build_firma_ansicht.ansicht_html(sym, stand, 2)
     div_link = '<p><a class="btn alt" href="dividende/">Zum Dividendenprofil →</a></p>'
     body = (f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym)}{(" · " + esc(kennung)) if kennung else ""}</p><p class="lead">{lead}</p>'
-            f'{view}{div_link}{peer_html}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
+            f'{view}{div_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
             f'<p class="meta">Quellen: ' + ("Tagesübersicht der Börse Indonesien (IDX), Prüfberichte der Unternehmen (IDX-XBRL), Wechselkurse der EZB. Die Dividende je Aktie ist aus den gezahlten Dividenden und der Aktienzahl geschätzt." if f["sym"].endswith(".JK") else "Börsenkurse deutscher Handelsplätze, Geschäftsberichte der Unternehmen und Behörden (SEC, ESEF, Börsenaufsichten), Wechselkurse der EZB.") + " Alle Werte stehen so in den Daten; fehlende Werte sind weggelassen.</p>")
     h1 = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym, name, "../../")}<h1>{esc(name)} Aktie</h1></div>'
     crumbs = f'<a href="../../">Start</a> › <a href="/dividende/">Dividenden</a> › <span aria-current="page">{esc(name)}</span>'
