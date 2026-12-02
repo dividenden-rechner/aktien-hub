@@ -59,6 +59,7 @@ jobs:
       - name: Seite bauen
         run: |
           python3 tools/build_energiemarkt.py
+          python3 tools/energie_einbauen.py
           python3 tools/build_magazin.py
       - name: Änderungen committen
         run: |

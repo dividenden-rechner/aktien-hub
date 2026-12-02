@@ -407,7 +407,7 @@ def nav_html(depth, cur, with_mag=True):
 def footer_html(depth):
     p = "../" * depth
     l = "".join(f'<a href="{p}{u}">{n}</a>' for k, u, n in NAV)
-    return (f'<footer class="site-footer"><div class="wrap">\n<div class="cols">\n{l}\n<a href="{p}ranglisten/">Ranglisten</a><a href="{p}ueber-uns/">Über uns</a><a href="{p}impressum/">Impressum</a><a href="{p}datenschutz/">Datenschutz</a><a href="https://www.instagram.com/dividenden.rechner" rel="noopener nofollow me" target="_blank">Instagram</a>\n</div>\n'
+    return (f'<footer class="site-footer"><div class="wrap">\n<div class="cols">\n{l}\n<a href="{p}ranglisten/">Ranglisten</a><a href="{p}aktien-hub/energie-markt/">Energiemarkt</a><a href="{p}ueber-uns/">Über uns</a><a href="{p}impressum/">Impressum</a><a href="{p}datenschutz/">Datenschutz</a><a href="https://www.instagram.com/dividenden.rechner" rel="noopener nofollow me" target="_blank">Instagram</a>\n</div>\n'
             '<p>Alle Inhalte dienen der allgemeinen Information und sind keine Anlage-, Steuer- oder Rechtsberatung. Kapitalanlagen sind mit Risiken verbunden.</p>\n</div></footer>')
 
 def _cssv():
@@ -801,6 +801,13 @@ def build_post(p, posts, ordner="news"):
     img_url = absu(img)
     body = md_to_html(p["body_md"], depth)
     body = re.sub(r'<h2 id="quellen">Quellen</h2>\s*(<ul>.*?</ul>)', r'<details class="quellen"><summary>Quellen</summary>\1</details>', body, count=1, flags=re.S)
+    try:
+        import energie_block as _EB
+        _eb = _EB.block(p.get("logo_symbol"), pre)
+    except Exception as _ex:
+        _eb = ""; print("Energie-Block:", _ex)
+    if _eb:
+        body = body.replace('<details class="quellen">', _eb + '<details class="quellen">', 1) if '<details class="quellen">' in body else body + _eb
     body += '<p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>'
     if p.get("youtube"):                               # Video vom eigenen YouTube-Kanal, lädt erst nach Klick (Datenschutz)
         vid = html.escape(p["youtube"].strip())
@@ -1214,7 +1221,9 @@ def build_feed(posts):
 def patch_sitemap(posts):
     s = open("sitemap.xml", encoding="utf-8").read()
     s = re.sub(r"<url><loc>%s(news|ranglisten)/[^<]*</loc>.*?</url>\n?" % re.escape(BASE), "", s)
+    s = re.sub(r"<url><loc>%saktien-hub/energie-markt/</loc>.*?</url>\n?" % re.escape(BASE), "", s)
     add = f"<url><loc>{BASE}news/</loc><lastmod>{posts[0]['upd'].date()}</lastmod><priority>0.8</priority></url>\n" if posts else ""
+    if os.path.exists("aktien-hub/energie-markt/index.html"): add += f"<url><loc>{BASE}aktien-hub/energie-markt/</loc><lastmod>{datetime.date.today()}</lastmod><priority>0.7</priority></url>\n"
     evs = [x for x in posts if x.get("typ") == "evergreen"]
     if evs: add += f"<url><loc>{BASE}ranglisten/</loc><lastmod>{evs[0]['upd'].date()}</lastmod><priority>0.7</priority></url>\n"
     for x in posts:
