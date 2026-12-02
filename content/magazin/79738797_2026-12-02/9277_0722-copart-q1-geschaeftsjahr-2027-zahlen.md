@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cp
 quelle_name: "Pressemitteilung Copart (SEC-Meldung)"
 logo_symbol: CPRT
 logo_name: "Copart"
+logo_file: assets/logos/cprt.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 403,7, 326,99. Bitte pruefen, dann 'draft: true' loeschen. -->
 

@@ -10,6 +10,7 @@ quelle_url: https://group.ntt/en/newsrelease/2026/12/01/261201b.html
 quelle_name: "Pressemitteilung NTT"
 logo_symbol: 9432.T
 logo_name: "NTT"
+logo_file: assets/logos/9432-t.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 24,93, 798.188.600, 129,81, 24,93, 24,93. Bitte pruefen, dann 'draft: true' loeschen. -->
 
