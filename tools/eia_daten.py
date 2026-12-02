@@ -20,6 +20,7 @@ SERIEN = [
     ("erdgas-speicher", "Erdgasspeicher USA (Lower 48)", "natural-gas/stor/wkly", "weekly", "value", {"series": ["NW2_EPG0_SWO_R48_BCF"]}, "Mrd. Kubikfuß", 1, 0, 5),
     ("henry-hub", "Erdgaspreis Henry Hub", "natural-gas/pri/fut", "daily", "value", {"series": ["RNGWHHD"]}, "US-Dollar je Mio. BTU", 1, 2, 3),
     ("strompreis", "Strompreis USA (Endkunden, alle Sektoren)", "electricity/retail-sales", "monthly", "price", {"stateid": ["US"], "sectorid": ["ALL"]}, "US-Cent je Kilowattstunde", 1, 2, 10),
+    ("haushaltsstrom-us", "Haushaltsstrompreis USA (Endkunden, Haushalte)", "electricity/retail-sales", "monthly", "price", {"stateid": ["US"], "sectorid": ["RES"]}, "US-Cent je Kilowattstunde", 1, 2, 5),
     ("kernkraft-ausfall", "Kernkraftwerke USA: Anteil der Leistung außer Betrieb", "nuclear-outages/us-nuclear-outages", "daily", "percentOutage", {}, "Prozent", 1, 1, 3),
     ("benzin", "Benzinpreis USA (Normalbenzin, Durchschnitt)", "petroleum/pri/gnd", "weekly", "value", {"series": ["EMM_EPMR_PTE_NUS_DPG"]}, "US-Dollar je Gallone", 1, 3, 5),
     ("diesel", "Dieselpreis USA (Durchschnitt)", "petroleum/pri/gnd", "weekly", "value", {"series": ["EMD_EPD2D_PTE_NUS_DPG"]}, "US-Dollar je Gallone", 1, 3, 5),
