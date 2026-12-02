@@ -21,7 +21,7 @@ def get(url, headers=None, binary=False):
                 b = r.read()
                 return b if binary else json.loads(b.decode("utf-8"))
         except Exception as ex:
-            last = ex; time.sleep(3 * (i + 1))
+            last = ex; time.sleep(25 * (i + 1) if '429' in str(ex) else 3 * (i + 1))
     raise last
 
 
@@ -63,7 +63,7 @@ def strompreis(sid, name, bzn):
         for t, v in zip(d["unix_seconds"], d["price"]):
             if v is not None:
                 tage[datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d")].append(v)
-        time.sleep(0.5)
+        time.sleep(2)
     pts = [[k, round(sum(v) / len(v), 2)] for k, v in tage.items() if len(v) >= 20]
     return speichern(sid, name, "Euro je Megawattstunde (Tagesmittel)", "daily", "Energy-Charts (Fraunhofer ISE), Börsenstrompreis Day-Ahead", pts)
 
