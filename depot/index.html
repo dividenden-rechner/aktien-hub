@@ -152,6 +152,25 @@ article.wide>:not(.tool):not(.cards){max-width:760px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 1.4rem}
 .kpi{border:1px solid #e5e7eb;border-radius:10px;padding:.8rem .9rem;background:#fff}
 .kpi b{display:block;font-size:1.25rem;color:#047857}.kpi.blue b{color:#1d4ed8}.kpi.negk b{color:#b3372d}
+.phead{margin:1.6rem 0 .4rem;padding:16px 18px;border:1px solid #e5e7eb;border-radius:10px;background:#fff}
+.phead .pbig{font-size:2.2rem;font-weight:700;line-height:1.1}.phead .pbig.pos{color:#1a7a45}.phead .pbig.neg{color:#b3372d}
+.phead .prow{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;color:#4b5563;font-size:.95rem}.phead .prow b{color:#14202b}
+.phead .ptxt{margin:10px 0 0;color:#4b5563;font-size:.92rem}
+.psplit .pbar{display:flex;height:16px;border-radius:8px;overflow:hidden;background:#f3f4f6;margin:.4rem 0 .5rem}
+.psplit .pbar span{display:block;height:100%}
+.psplit .pleg{display:flex;justify-content:space-between;font-size:.85rem;color:#4b5563;margin-bottom:.4rem}
+.psplit table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.psplit td{padding:6px 2px;border-bottom:1px solid #eef0f2}
+.psplit td.n{text-align:right}.psplit tr.sum td{font-weight:700;border-bottom:0}.psplit i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.pheat{overflow-x:auto}.pheat table{border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums;font-size:.8rem;min-width:520px}
+.pheat th{font-weight:600;color:#6b7280;padding:2px 4px}.pheat td{width:34px;height:26px;border-radius:5px;text-align:center;color:#14202b}
+.pheat td.y{width:auto;text-align:right;padding:0 8px;font-weight:700}.pheat td.j{width:auto;text-align:left;font-weight:700;padding-right:6px}
+.pheat td.leer{background:transparent}.pheat td.y.pos{color:#1a7a45}.pheat td.y.neg{color:#b3372d}
+.tool .pheat table{width:auto;border-collapse:separate;border-spacing:3px;margin:0}
+.tool .pheat th{background:none;color:#6b7280;border:0;padding:2px 4px;text-align:center;font-weight:600}
+.tool .pheat td{border:0;padding:0 2px;text-align:center}
+.tool .pheat td.y{text-align:right;padding:0 6px}.tool .pheat td.j{text-align:left;padding-right:8px}
+.tool .psplit table{margin:0}.tool .psplit td{border:0;border-bottom:1px solid #eef0f2;padding:7px 2px;text-align:left}
+.tool .psplit td.n{text-align:right}.tool .psplit tr.sum td{border-bottom:0}
 .kpi b small{font-size:.75rem;font-weight:500;color:#6b7280}
 .kpi span{font-size:.82rem;color:#4b5563}
 .cbox{position:relative;height:340px;margin:.5rem 0 1.2rem}.cbox.sm{height:280px}
@@ -307,10 +326,13 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
 <section id="p-analyse" hidden><div class="dempty">Noch kein Depot geladen. Wechsle zu <a href="#import">Import</a> und lade dein Depot oder das Beispieldepot.</div><div class="dbody">
 <div class="btnrow"><button type="button" id="an-btn-hist" class="ghost">Kursverlauf laden (genauerer TWR)</button><button type="button" id="an-btn-fund" class="ghost">Firmenkennzahlen laden</button><button type="button" id="an-btn-stop" class="ghost" hidden>Stoppen</button></div>
 <div id="an-status" class="dmsg" role="status"></div>
+<div id="an-head" class="phead"></div>
 <div id="an-kpis" class="kpis"></div>
 <p id="an-note" class="dnote"></p>
+<h3>Woher der Gewinn kommt</h3><div id="an-split" class="psplit"></div>
 <h3>Depotwert und Einzahlungen</h3><div class="cbox"><canvas id="an-chart1"></canvas></div>
 <h3>Zeitgewichtete Rendite (TWR)</h3><div class="cbox sm"><canvas id="an-chart2"></canvas></div>
+<h3>Monats- und Jahresrenditen</h3><div id="an-heat" class="pheat"></div>
 <div class="cgrid"><div><h3>Sektoren</h3><div class="cbox sm"><canvas id="an-sector"></canvas></div></div><div><h3>Länder</h3><div class="cbox sm"><canvas id="an-country"></canvas></div></div></div>
 <h3>Kennzahlen je Firma</h3><div class="tw" id="an-table"></div>
 </div></section>
@@ -1311,6 +1333,36 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
     var p = C.lastTxPrice(S.tx, k, date); if (p) return { p: p, real: false };
     var m = S.meta[k] || {}; return m.price > 0 ? { p: m.price, real: false } : null;
   }
+  /* Kopfbox, Gewinnzerlegung, größter Rückgang, Gewinner/Verlierer, Monats-/Jahresraster (alles aus den Depotdaten im Browser) */
+  function renderPerfExtra(t, irr, ser) {
+    var alle = rows(), first = S.tx.reduce(function (m, x) { return !m || x.date < m ? x.date : m; }, "");
+    var dd = 0, hoch = 1; (ser || []).forEach(function (x) { var i = 1 + x.twr; if (i > hoch) hoch = i; if (hoch > 0) dd = Math.min(dd, i / hoch - 1); });
+    var sorted = alle.filter(function (x) { return isFinite(x.total) && Math.abs(x.total) >= 1; }).sort(function (a, b) { return a.total - b.total; });
+    var neg = sorted.filter(function (x) { return x.total < 0; }).slice(0, 2), posi = sorted.filter(function (x) { return x.total > 0; }).slice(-2).reverse();
+    var lst = function (a) { return a.map(function (x) { return esc(x.name) + " (" + (x.total > 0 ? "+" : "") + eur(x.total) + ")"; }).join(" und "); };
+    var txt = (posi.length ? "Am meisten gebracht haben " + lst(posi) + ". " : "") + (neg.length ? "Am meisten gekostet haben " + lst(neg) + "." : "");
+    var simple = t.base > 0 ? t.total / t.base : null;
+    $("an-head").innerHTML = '<div style="color:#6b7280;font-size:.9rem">Performance' + (first ? " seit " + first.slice(8, 10) + "." + first.slice(5, 7) + "." + first.slice(0, 4) : "") + '</div>' +
+      '<div class="pbig ' + sg(simple) + '">' + pct(simple) + '</div>' +
+      '<div class="prow"><span><b>' + (t.total > 0 ? "+" : "") + eur(t.total) + '</b> Gewinn</span><span>XIRR <b>' + (irr == null ? "–" : pct(irr)) + '</b> p. a.</span>' +
+      '<span>Zeitgewichtet <b>' + (VAL.twr == null ? "–" : pct(VAL.twr)) + '</b>' + (VAL.annual == null ? "" : " (" + pct(VAL.annual) + " p. a.)") + '</span>' +
+      '<span>Größter Rückgang <b>' + (ser && ser.length > 1 ? pct(dd) : "–") + '</b></span></div>' + (txt ? '<p class="ptxt">' + txt + '</p>' : "");
+    var kurs = t.total - t.divs + t.fees, teile = [["Kursgewinne", kurs, "#10b981"], ["Dividenden (brutto)", t.divs, "#2563eb"], ["Gebühren", t.fees ? -t.fees : 0, "#8b5cf6"]];
+    var summeAbs = Math.abs(kurs) + Math.abs(t.divs) + Math.abs(t.fees), plus = Math.max(kurs, 0) + Math.max(t.divs, 0);
+    $("an-split").innerHTML = (summeAbs > 0 ? '<div class="pbar">' + teile.map(function (x) { return '<span style="width:' + (Math.abs(x[1]) / summeAbs * 100).toFixed(2) + '%;background:' + x[2] + '" title="' + x[0] + '"></span>'; }).join("") + '</div>' +
+      (plus > 0 ? '<div class="pleg"><span>' + pct0(Math.max(kurs, 0) / plus, 0) + ' Kurs</span><span>' + pct0(Math.max(t.divs, 0) / plus, 0) + ' Dividenden</span></div>' : "") : "") +
+      '<table>' + teile.map(function (x) { return '<tr><td><i style="background:' + x[2] + '"></i>' + x[0] + '</td><td class="n" style="' + (x[1] < 0 ? "color:#b3372d" : "") + '">' + (x[1] > 0 ? "+" : "") + eur(x[1]) + '</td></tr>'; }).join("") +
+      '<tr class="sum"><td>Gewinn</td><td class="n" style="color:' + (t.total < 0 ? "#b3372d" : "#1a7a45") + '">' + (t.total > 0 ? "+" : "") + eur(t.total) + '</td></tr></table>';
+    var jahre = {}, M = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
+    (ser || []).forEach(function (x, i) { if (i === 0) return; var y = x.date.slice(0, 4), m = +x.date.slice(5, 7) - 1; (jahre[y] = jahre[y] || {})[m] = x.r; });
+    var farbe = function (r) { var a = Math.min(Math.abs(r) / 0.08, 1); return r >= 0 ? "rgba(26,122,69," + (0.15 + a * 0.75).toFixed(2) + ")" : "rgba(179,55,45," + (0.15 + a * 0.75).toFixed(2) + ")"; };
+    var ys = Object.keys(jahre).sort().reverse();
+    $("an-heat").innerHTML = ys.length ? '<table><thead><tr><th></th>' + M.map(function (m) { return "<th>" + m + "</th>"; }).join("") + '<th style="text-align:right">Jahr</th></tr></thead><tbody>' +
+      ys.map(function (y) { var jr = 1; var zellen = M.map(function (_, m) { var r = jahre[y][m]; if (r == null) return '<td class="leer"></td>'; jr *= 1 + r;
+        return '<td style="background:' + farbe(r) + ';color:' + (Math.abs(r) > 0.05 ? "#fff" : "#14202b") + '" title="' + M[m] + " " + y + ": " + pct(r) + '">' + nf(r * 100, 1) + "</td>"; }).join("");
+        return '<tr><td class="j">' + y + "</td>" + zellen + '<td class="y ' + sg(jr - 1) + '">' + pct(jr - 1) + "</td></tr>"; }).join("") + "</tbody></table>" +
+      '<p class="dnote">Zeitgewichtete Monatsrendite in Prozent (Ein- und Auszahlungen herausgerechnet), mit Dividenden. Das Jahr ist die Verkettung der Monate. Der größte Rückgang oben wird aus diesen Monatswerten berechnet.</p>' : "";
+  }
   function renderAnalyse() {
     var t = totals(), r = rows().filter(function (x) { return !x.closed; }), d = C.divStats(S.tx, today);
     var cf = C.cashflows(S.tx, priceFn), irr = C.xirr(cf, t.value, today);
@@ -1348,6 +1400,7 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
       chart("an-chart1", { type: "line", data: { labels: ser.map(function (x) { return x.date.slice(0, 7); }), datasets: [{ label: "Depotwert", data: ser.map(function (x) { return Math.round(x.value); }), borderColor: "#10b981", backgroundColor: "rgba(16,185,129,.12)", fill: true, tension: .2, pointRadius: 0 }, { label: "Investiert (netto)", data: ser.map(function (x) { return Math.round(x.invested); }), borderColor: "#2563eb", borderDash: [6, 4], tension: .2, pointRadius: 0 }] }, options: { plugins: { tooltip: { callbacks: { label: function (c) { return c.dataset.label + ": " + eur(c.parsed.y); } } } }, scales: { y: { ticks: { callback: function (v) { return eur(v); } } } } } });
       chart("an-chart2", { type: "line", data: { labels: ser.map(function (x) { return x.date.slice(0, 7); }), datasets: [{ label: "TWR kumuliert", data: ser.map(function (x) { return Math.round(x.twr * 1000) / 10; }), borderColor: "#8b5cf6", backgroundColor: "rgba(139,92,246,.12)", fill: true, tension: .2, pointRadius: 0 }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return "TWR: " + nf(c.parsed.y, 1) + " %"; } } } }, scales: { y: { ticks: { callback: function (v) { return v + " %"; } } } } } });
     }
+    renderPerfExtra(t, irr, ser);
     var grp = function (id, f) { var g = {}; r.forEach(function (x) { var k = f(x) || "Unbekannt"; g[k] = (g[k] || 0) + x.value; }); var ks = Object.keys(g).sort(function (a, b) { return g[b] - g[a]; }); chart(id, { type: "doughnut", data: { labels: ks, datasets: [{ data: ks.map(function (k) { return g[k]; }), backgroundColor: ks.map(function (k, i) { return COL[i % COL.length]; }), borderWidth: 2, borderColor: "#fff" }] }, options: { cutout: "55%", plugins: { legend: { position: "right", labels: { generateLabels: function () { return ks.map(function (k, i) { return { text: k + "  " + pct0(g[k] / tv), fillStyle: COL[i % COL.length], strokeStyle: "#fff", index: i }; }); } } }, tooltip: { callbacks: { label: function (c) { return c.label + ": " + pct0(c.parsed / tv); } } } } } }); };
     grp("an-sector", function (x) { return x.sector; }); grp("an-country", function (x) { return x.country; });
     var th = '<table class="dt"><thead><tr><th>Name</th><th>Anteil</th><th>Div.-Rendite</th><th>Div.-Wachstum 5 J.</th><th>Jahre mit Erhöhung</th><th>KGV</th><th>Ausschüttungsquote</th><th>Umsatzwachstum</th><th>Gewinnwachstum</th></tr></thead><tbody>';
