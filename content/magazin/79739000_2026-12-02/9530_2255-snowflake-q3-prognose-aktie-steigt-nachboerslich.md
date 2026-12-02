@@ -21,8 +21,8 @@ image_artist_url: https://unsplash.com/@brechtcorbeel?utm_source=dividenden-rech
 <!-- PRÜFEN: Die Telefonkonferenz (23 Uhr deutscher Zeit) lief beim Schreiben noch nicht. Nach der Konferenz Zitate und Kursreaktion ergänzen und die Überschrift (nachbörslich plus neun Prozent) auf den Handelsschluss anpassen. -->
 <!-- PRÜFEN: Microsoft-, Oracle- und AWS-Angaben sowie die Wandelanleihen stammen aus der Pressemitteilung; Zinssatz und Wandlungspreis der neuen Anleihen sind nicht geprüft und nicht im Text. -->
 !!! kurz "Kurz gesagt"
-    **Das Quartal:** Der Produktumsatz stieg um 45 % auf 1,68 Mrd. $, der Gesamtumsatz um 43 % auf 1,74 Mrd. $. Die bereinigte operative Marge liegt bei 16,6 % (Vorjahr 10,8 %).
-    **Der Ausblick:** Die Jahresprognose für den Produktumsatz steigt von 6,07 auf 6,23 Mrd. $ (+39 %). Für das vierte Quartal erwartet Snowflake 1,72 Mrd. $, ein Plus von 40 bis 41 %.
+    **Das Quartal:** Der Produktumsatz stieg um 45 % auf 1.682 Mio. $, der Gesamtumsatz um 43 % auf 1.735 Mio. $. Die bereinigte operative Marge liegt bei 16,6 % (Vorjahr 10,8 %).
+    **Der Ausblick:** Die Jahresprognose für den Produktumsatz steigt von 6.070 auf 6.232 Mio. $ (+39 %). Für das vierte Quartal erwartet Snowflake rund 1.720 Mio. $, ein Plus von 40 bis 41 %.
     **Der Haken:** Zum Vorquartal wächst der Umsatz im vierten Quartal nur noch um rund 2 %, nach 13 % im dritten. Nach US-GAAP steht weiter ein Verlust von 229 Mio. $.
     **Die Reaktion:** Die Aktie schloss bei 298,63 $ und stieg nachbörslich auf 326,73 $ (+9,4 %).
 
@@ -30,7 +30,7 @@ Snowflake hat am Mittwochabend ein starkes drittes Quartal gemeldet und die Anle
 
 ## Das Quartal: Beschleunigung auf 45 Prozent
 
-Snowflake rechnet nach Verbrauch ab: Kunden zahlen für die Rechenleistung und den Speicher, die sie tatsächlich nutzen. Die wichtigste Zahl ist deshalb der Produktumsatz. Er stieg im dritten Quartal des Geschäftsjahres 2027 (August bis Oktober) auf 1,68 Mrd. $, ein Plus von 45 %.
+Snowflake rechnet nach Verbrauch ab: Kunden zahlen für die Rechenleistung und den Speicher, die sie tatsächlich nutzen. Die wichtigste Zahl ist deshalb der Produktumsatz. Er stieg im dritten Quartal des Geschäftsjahres 2027 (August bis Oktober) auf 1.682 Mio. $, ein Plus von 45 %.
 
 | Kennzahl | Q3 FY27 | Vorjahr | Veränderung |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Die Grafik zeigt die Bremse. Der Umsatz stieg im dritten Quartal gegenüber dem 
 
 ## Auftragslage und Kunden: Die Verträge wachsen mit
 
-Snowflake verkauft Kapazität im Voraus, meist für ein Jahr. Die offenen Aufträge (Remaining Performance Obligations) lagen Ende Oktober bei 9,57 Mrd. $, ein Plus von 21 % zum Vorjahr. Davon erwartet Snowflake 55 % innerhalb der nächsten zwölf Monate als Umsatz, vor einem Jahr waren es 48 %. Das sind rund 5,3 Mrd. $ gegen rund 3,8 Mrd. $ (+39 %, eigene Rechnung mit gerundeten Anteilen). Gegenüber Ende Januar (9,77 Mrd. $) sind die offenen Aufträge allerdings leicht gesunken.
+Snowflake verkauft Kapazität im Voraus, meist für ein Jahr. Die offenen Aufträge (Remaining Performance Obligations) lagen Ende Oktober bei 9.569 Mio. $, ein Plus von 21 % zum Vorjahr. Davon erwartet Snowflake 55 % innerhalb der nächsten zwölf Monate als Umsatz, vor einem Jahr waren es 48 %. Das sind rund 5.260 Mio. $ gegen rund 3.780 Mio. $ (+39 %, eigene Rechnung mit gerundeten Anteilen). Gegenüber Ende Januar (9.772 Mio. $) sind die offenen Aufträge allerdings leicht gesunken.
 
 - Die Netto-Umsatzbindung liegt bei 129 % (Vorquartal 126 %, Vorjahr 125 %). Bestandskunden geben also im Schnitt fast ein Drittel mehr aus als vor einem Jahr.
 - Die Zahl der Kunden stieg um 21 % auf 15.129.
@@ -78,7 +78,7 @@ Die bereinigte operative Marge steigt kräftig, die Bruttomarge im Produktgesch�
 
 ![Margen von Snowflake im dritten Quartal im Vergleich zum Vorjahr](/assets/magazin/snowflake-q3-fy27-marge-grafik.png)
 
-Der freie Cashflow stieg im Quartal um 46 % auf 165,8 Mio. $, die bereinigte Marge liegt aber mit 10,5 % unter den 11,2 % des Vorjahres. Für das Gesamtjahr plant Snowflake mit einer Marge von 23 %. Im Geschäftsjahr 2026 waren es noch 25 %. Das Wachstum kostet also Cash. Bar hat Snowflake 4,85 Mrd. $ auf dem Konto, dazu kommen 2,7 Mrd. $ in kurz- und langfristigen Anlagen.
+Der freie Cashflow stieg im Quartal um 46 % auf 165,8 Mio. $, die bereinigte Marge liegt aber mit 10,5 % unter den 11,2 % des Vorjahres. Für das Gesamtjahr plant Snowflake mit einer Marge von 23 %. Im Geschäftsjahr 2026 waren es noch 25 %. Das Wachstum kostet also Cash. Bar hat Snowflake 4.850 Mio. $ auf dem Konto, dazu kommen 2.710 Mio. $ in kurz- und langfristigen Anlagen.
 
 ## Microsoft, Oracle und neue Wandelanleihen
 
@@ -86,15 +86,15 @@ Zum Quartal gehören drei Nachrichten, die das Wachstum stützen sollen:
 
 - **Microsoft:** Beide Konzerne weiten ihre Zusammenarbeit aus. Snowflake sagt zu, über etwa fünf Jahre mehrere Milliarden Dollar für Azure auszugeben.
 - **Oracle:** Als erster der großen Cloud-Anbieter will Oracle Snowflake als eigenen Dienst in seiner Cloud (OCI) anbieten.
-- **Amazon:** Über den Marktplatz von Amazon Web Services liefen im Jahr mehr als 3 Mrd. $ an Transaktionen.
+- **Amazon:** Über den Marktplatz von Amazon Web Services liefen im Jahr mehr als 3.000 Mio. $ an Transaktionen.
 
-Auf der Finanzierungsseite hat Snowflake im Oktober neue Wandelanleihen mit Laufzeit bis 2029 und 2031 ausgegeben und daraus netto 4,24 Mrd. $ erhalten. 439,6 Mio. $ gingen in Absicherungsgeschäfte (Capped Calls) gegen die Verwässerung. Außerdem kaufte Snowflake Anleihen aus 2027 mit einem Nennwert von 261,8 Mio. $ für 548,4 Mio. $ zurück, mehr als das Doppelte des Nennwerts. Aktien kaufte Snowflake im dritten Quartal keine zurück, in den ersten neun Monaten waren es 300 Mio. $.
+Auf der Finanzierungsseite hat Snowflake im Oktober neue Wandelanleihen mit Laufzeit bis 2029 und 2031 ausgegeben und daraus netto 4.240 Mio. $ erhalten. 439,6 Mio. $ gingen in Absicherungsgeschäfte (Capped Calls) gegen die Verwässerung. Außerdem kaufte Snowflake Anleihen aus 2027 mit einem Nennwert von 261,8 Mio. $ für 548,4 Mio. $ zurück, mehr als das Doppelte des Nennwerts. Aktien kaufte Snowflake im dritten Quartal keine zurück, in den ersten neun Monaten waren es 300 Mio. $.
 
 ## Was für und gegen die Aktie spricht
 
-Für Snowflake spricht das Tempo: 45 % Wachstum bei einem Umsatz von über 6 Mrd. $ im Jahr ist selten. Die Bestandskunden bauen ihre Nutzung aus, große Kunden kommen schneller hinzu als die Mitarbeiterzahl, und mit Microsoft, Oracle und Amazon stehen alle großen Cloud-Anbieter hinter dem Produkt. Die Prognose für Umsatz und operative Marge wurde angehoben.
+Für Snowflake spricht das Tempo: 45 % Wachstum bei einem Umsatz von über 6.000 Mio. $ im Jahr ist selten. Die Bestandskunden bauen ihre Nutzung aus, große Kunden kommen schneller hinzu als die Mitarbeiterzahl, und mit Microsoft, Oracle und Amazon stehen alle großen Cloud-Anbieter hinter dem Produkt. Die Prognose für Umsatz und operative Marge wurde angehoben.
 
-Dagegen spricht die Bewertung. Laut den Schätzungen von S&P Global über Quartr lag das Kurs-Gewinn-Verhältnis vor der Zahlenmeldung bei 126 auf Basis des laufenden Geschäftsjahres und bei knapp 89 für das Geschäftsjahr 2028. Mit dem Kurssprung von 9 % steigen diese Werte um rund ein Zehntel (eigene Rechnung). Die Analysten erwarten für das Geschäftsjahr 2028 einen Umsatz von 8,2 Mrd. $ (+29,5 %) und einen Gewinn je Aktie von 3,1 $. Dazu kommen die aktienbasierte Vergütung von einem Viertel des Umsatzes, der weiter hohe GAAP-Verlust, die neuen Wandelanleihen und die auf rund 2 % je Quartal gebremste Wachstumsrate im Ausblick.
+Dagegen spricht die Bewertung. Laut den Schätzungen von S&P Global über Quartr lag das Kurs-Gewinn-Verhältnis vor der Zahlenmeldung bei 126 auf Basis des laufenden Geschäftsjahres und bei knapp 89 für das Geschäftsjahr 2028. Mit dem Kurssprung von 9 % steigen diese Werte um rund ein Zehntel (eigene Rechnung). Die Analysten erwarten für das Geschäftsjahr 2028 einen Umsatz von rund 8.200 Mio. $ (+29,5 %) und einen Gewinn je Aktie von 3,1 $. Dazu kommen die aktienbasierte Vergütung von einem Viertel des Umsatzes, der weiter hohe GAAP-Verlust, die neuen Wandelanleihen und die auf rund 2 % je Quartal gebremste Wachstumsrate im Ausblick.
 
 Als Nächstes zählen die Telefonkonferenz mit Analysten ab 23 Uhr deutscher Zeit, in der das Management die Prognose für das vierte Quartal erläutern dürfte, und der Handel am Donnerstag. Wie empfindlich Anleger auf den Ausblick reagieren, zeigt der Vergleich mit Salesforce, dessen Aktie am selben Abend nachbörslich um zehn Prozent fiel, nachdem der Konzern ein langsameres Wachstum im vierten Quartal angekündigt hatte.
 
