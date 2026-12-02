@@ -1,0 +1,111 @@
+{
+ "stand": "2026-12-02 06:50 UTC",
+ "quelle": "U.S. Energy Information Administration (EIA)",
+ "fehler": [],
+ "reihen": {
+  "rohoel-lager": {
+   "name": "Rohöllager USA (ohne strategische Reserve)",
+   "einheit": "Mio. Barrel",
+   "frequenz": "weekly",
+   "stand": "2026-11-20",
+   "letzter": 418.9,
+   "vorher": 417.8
+  },
+  "rohoel-produktion": {
+   "name": "Rohölproduktion USA",
+   "einheit": "Mio. Barrel pro Tag",
+   "frequenz": "weekly",
+   "stand": "2026-11-20",
+   "letzter": 14.06,
+   "vorher": 14.03
+  },
+  "raffinerie-auslastung": {
+   "name": "Raffinerieauslastung USA",
+   "einheit": "Prozent",
+   "frequenz": "weekly",
+   "stand": "2026-11-20",
+   "letzter": 97.5,
+   "vorher": 95.7
+  },
+  "wti": {
+   "name": "Ölpreis WTI",
+   "einheit": "US-Dollar je Barrel",
+   "frequenz": "daily",
+   "stand": "2026-11-24",
+   "letzter": 82.24,
+   "vorher": 81.42
+  },
+  "brent": {
+   "name": "Ölpreis Brent",
+   "einheit": "US-Dollar je Barrel",
+   "frequenz": "daily",
+   "stand": "2026-11-24",
+   "letzter": 91.8,
+   "vorher": 91.2
+  },
+  "erdgas-speicher": {
+   "name": "Erdgasspeicher USA (Lower 48)",
+   "einheit": "Mrd. Kubikfuß",
+   "frequenz": "weekly",
+   "stand": "2026-11-20",
+   "letzter": 3858,
+   "vorher": 3882
+  },
+  "henry-hub": {
+   "name": "Erdgaspreis Henry Hub",
+   "einheit": "US-Dollar je Mio. BTU",
+   "frequenz": "daily",
+   "stand": "2026-11-24",
+   "letzter": 3.3,
+   "vorher": 3.28
+  },
+  "strompreis": {
+   "name": "Strompreis USA (Endkunden, alle Sektoren)",
+   "einheit": "US-Cent je Kilowattstunde",
+   "frequenz": "monthly",
+   "stand": "2026-09",
+   "letzter": 14.62,
+   "vorher": 14.87
+  },
+  "kernkraft-ausfall": {
+   "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
+   "einheit": "Prozent",
+   "frequenz": "daily",
+   "stand": "2026-12-01",
+   "letzter": 7.1,
+   "vorher": 7.3
+  },
+  "benzin": {
+   "name": "Benzinpreis USA (Super, Durchschnitt)",
+   "einheit": "US-Dollar je Gallone",
+   "frequenz": "weekly",
+   "stand": "2026-11-30",
+   "letzter": 3.505,
+   "vorher": 3.642
+  },
+  "diesel": {
+   "name": "Dieselpreis USA (Durchschnitt)",
+   "einheit": "US-Dollar je Gallone",
+   "frequenz": "weekly",
+   "stand": "2026-11-30",
+   "letzter": 5.474,
+   "vorher": 5.695
+  },
+  "prognose-brent": {
+   "name": "Prognose Ölpreis Brent (EIA-Monatsprognose STEO)",
+   "einheit": "US-Dollar je Barrel",
+   "frequenz": "monthly",
+   "stand": "2027-12",
+   "letzter": 75.0,
+   "vorher": 77.0
+  },
+  "prognose-henry-hub": {
+   "name": "Prognose Erdgaspreis Henry Hub (EIA-Monatsprognose STEO)",
+   "einheit": "US-Dollar je Mio. BTU",
+   "frequenz": "monthly",
+   "stand": "2027-12",
+   "letzter": 3.68,
+   "vorher": 3.4
+  }
+ }
+}

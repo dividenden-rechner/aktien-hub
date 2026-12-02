@@ -1,0 +1,38 @@
+{
+ "coal": [
+  {
+   "id": "shipments",
+   "name": "Coal Shipments"
+  },
+  {
+   "id": "consumption-and-quality",
+   "name": "Consumption and Quality"
+  },
+  {
+   "id": "aggregate-production",
+   "name": "Aggregate Production"
+  },
+  {
+   "id": "exports-imports-quantity-price",
+   "name": "Exports\\Imports Quantity\\Price"
+  },
+  {
+   "id": "market-sales-price",
+   "name": "Market Sales Price"
+  },
+  {
+   "id": "mine-production",
+   "name": "Mine Production"
+  },
+  {
+   "id": "price-by-rank",
+   "name": "Price by Rank"
+  },
+  {
+   "id": "reserves-capacity",
+   "name": "Reserves Capacity"
+  }
+ ],
+ "total-energy": [],
+ "crude-oil-imports": []
+}
