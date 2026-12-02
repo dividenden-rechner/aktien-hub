@@ -15,6 +15,9 @@ Acht führende europäische Technologie- und Industrieunternehmen bündeln ihre 
 
 Der französische Präsident Emmanuel Macron hatte über 180 Unternehmen aus der gesamten technologischen Wertschöpfungskette in den Élysée-Palast eingeladen. Nach Schätzungen des Élysée-Palastes könnten die acht vorgestellten Kernprojekte bis zum Jahr 2035 eine zusätzliche Wirtschaftsleistung von bis zu 150 Milliarden Euro generieren. In einer gemeinsamen Erklärung mit den Staats- und Regierungschefs sowie EU-Kommissionspräsidentin Ursula von der Leyen sagte die Politik industriepolitische Unterstützung zu. Dabei sollen der Zugang zu Kapital über die geplante Kapitalmarktunion gesichert und die Nachfrage gezielt auf europäische Technologien gelenkt werden.
 
+<blockquote class="twitter-tweet" data-lang="de" data-dnt="true"><a href="https://twitter.com/EmmanuelMacron/status/2127858652015116734">Beitrag von Emmanuel Macron auf X ansehen</a></blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 Im Rahmen der Initiative bauen BMW, Mistral und Siemens spezielle Industrie-KI-Modelle für das Fahrzeugdesign und Sicherheitssimulationen auf. Mistral will zudem seine Rechenkapazitäten in Europa bis 2030 auf ein Gigawatt ausbauen und seinen Standort in München bis Ende 2027 auf rund 100 Mitarbeitende vergrößern. Auch Airbus arbeitet künftig mit Mistral zusammen, um die Entwicklung und Produktion der nächsten Flugzeuggeneration zu beschleunigen. Ein Nachfolgegipfel der im Februar 2025 gegründeten Unternehmensgruppe soll in einigen Monaten in Schweden stattfinden.
 
 ## Die börsennotierten Partner im Aktien-Hub
