@@ -1,6 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 02 Dec 2026 21:23:10 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 02 Dec 2026 21:23:49 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Snowflake steigt nachbörslich um neun Prozent: Der Produktumsatz wächst um 45 Prozent und die Jahresprognose steigt auf 6,2 Milliarden Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/snowflake-q3-prognose-aktie-steigt-nachboerslich/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/snowflake-q3-prognose-aktie-steigt-nachboerslich/</guid><pubDate>Wed, 02 Dec 2026 22:55:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Das Datenunternehmen beschleunigt sein Wachstum, hebt die Prognose um 162 Millionen Dollar an und schließt Verträge mit Microsoft und Oracle. Der Ausblick für das vierte Quartal zeigt aber, dass der Schwung nachlässt, und der Gewinn nach US-GAAP bleibt tiefrot.</description><enclosure url="https://images.unsplash.com/photo-1790746717373-1226c4697974?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2xvdWQlMjBjb21wdXRpbmclMjBkYXRhJTIwY2VudGVyfGVufDF8MHx8fDE3OTYyNDY2MTR8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Das Quartal:</strong> Der Produktumsatz stieg um 45 % auf 1,7 Mrd. $, der Gesamtumsatz um 43 % auf 1,7 Mrd. $. Die bereinigte operative Marge liegt bei 16,6 % (Vorjahr 10,8 %).</p>
+<p><strong>Der Ausblick:</strong> Die Jahresprognose für den Produktumsatz steigt von 6,07 auf 6,2 Mrd. $ (+39 %). Für das vierte Quartal erwartet Snowflake 1,7 Mrd. $, ein Plus von 40 bis 41 %.</p>
+<p><strong>Der Haken:</strong> Zum Vorquartal wächst der Umsatz im vierten Quartal nur noch um rund 2 %, nach 13 % im dritten. Nach US-GAAP steht weiter ein Verlust von 229 Mio. $.</p>
+<p><strong>Die Reaktion:</strong> Die Aktie schloss bei 298,63 $ und stieg nachbörslich auf 326,73 $ (+9,4 %).</p>
+</div>
+<p>Snowflake hat am Mittwochabend ein starkes drittes Quartal gemeldet und die Anleger damit begeistert. Der Kurs sprang nach Börsenschluss von 298,63 auf 326,73 $, ein Plus von 9,4 %. Der Anbieter von Datenplattformen für Unternehmen wächst schneller als im Vorquartal, hebt die Prognose an und meldet zwei große Partnerschaften. Wer genauer hinsieht, erkennt aber auch, dass der Konzern für das vierte Quartal mit deutlich weniger Zuwachs je Quartal plant und weiterhin hohe Kosten für aktienbasierte Vergütung trägt.</p>
+<h2 id="das-quartal-beschleunigung-auf-45-prozent">Das Quartal: Beschleunigung auf 45 Prozent</h2>
+<p>Snowflake rechnet nach Verbrauch ab: Kunden zahlen für die Rechenleistung und den Speicher, die sie tatsächlich nutzen. Die wichtigste Zahl ist deshalb der Produktumsatz. Er stieg im dritten Quartal des Geschäftsjahres 2027 (August bis Oktober) auf 1,7 Mrd. $, ein Plus von 45 %.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kennzahl</th>
+<th>Q3 FY27</th>
+<th>Vorjahr</th>
+<th>Veränderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Produktumsatz</td>
+<td>1.681,7 Mio. $</td>
+<td>1.158,4 Mio. $</td>
+<td>+45 %</td>
+</tr>
+<tr>
+<td>Gesamtumsatz</td>
+<td>1.735,4 Mio. $</td>
+<td>1.212,9 Mio. $</td>
+<td>+43 %</td>
+</tr>
+<tr>
+<td>Operatives Ergebnis, bereinigt</td>
+<td>288,2 Mio. $</td>
+<td>131,3 Mio. $</td>
+<td>+120 %</td>
+</tr>
+<tr>
+<td>Operatives Ergebnis (GAAP)</td>
+<td>-224,5 Mio. $</td>
+<td>-329,5 Mio. $</td>
+<td>Verlust sinkt</td>
+</tr>
+<tr>
+<td>Nettoverlust (GAAP)</td>
+<td>-228,8 Mio. $</td>
+<td>-291,6 Mio. $</td>
+<td>Verlust sinkt</td>
+</tr>
+<tr>
+<td>Ergebnis je Aktie, bereinigt</td>
+<td>0,57 $</td>
+<td>0,35 $</td>
+<td>+63 %</td>
+</tr>
+<tr>
+<td>Freier Cashflow</td>
+<td>165,8 Mio. $</td>
+<td>113,6 Mio. $</td>
+<td>+46 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Die bereinigte operative Marge stieg auf 16,6 %. Nach den Bilanzregeln US-GAAP liegt sie bei minus 12,9 % (Vorjahr minus 27,2 %). Der Unterschied ist die aktienbasierte Vergütung: Allein im Quartal verbuchte Snowflake 439 Mio. $ dafür, das sind gut 25 % des Umsatzes. Das ist branchenüblich hoch, belastet die Aktionäre aber über die wachsende Aktienzahl. Die durchschnittliche Aktienzahl stieg binnen eines Jahres um 4 % auf 353,5 Millionen.</p>
+<h2 id="der-ausblick-anhebung-im-jahr-bremse-im-vierten-quartal">Der Ausblick: Anhebung im Jahr, Bremse im vierten Quartal</h2>
+<p>Snowflake hebt die Prognose für das Gesamtjahr an. Die Basis ist wie üblich das obere Ende der Spanne für das vierte Quartal.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Gesamtjahr FY27</th>
+<th>Neu</th>
+<th>Bisher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Produktumsatz</td>
+<td>6.232 Mio. $ (+39 %)</td>
+<td>6.070 Mio. $ (+36 %)</td>
+</tr>
+<tr>
+<td>Operative Marge, bereinigt</td>
+<td>15,0 %</td>
+<td>14,5 %</td>
+</tr>
+<tr>
+<td>Bruttomarge Produkte, bereinigt</td>
+<td>73,5 %</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Marge des freien Cashflows, bereinigt</td>
+<td>23,0 %</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Aktienzahl, bereinigt</td>
+<td>383 Mio.</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>Die Anhebung um 162 Mio. $ ist ein Plus von 2,7 %. Für das vierte Quartal nennt Snowflake einen Produktumsatz von 1.719 bis 1.724 Mio. $ (+40 bis 41 %), eine bereinigte operative Marge von 15,5 % und 391 Millionen Aktien.</p>
+<p><img alt="Produktumsatz von Snowflake je Quartal und Prognose für das vierte Quartal" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/snowflake-q3-fy27-produktumsatz-grafik.png" /></p>
+<p>Die Grafik zeigt die Bremse. Der Umsatz stieg im dritten Quartal gegenüber dem zweiten um 12,7 %. Die Prognose für das vierte Quartal bedeutet gegenüber dem dritten nur noch ein Plus von 2,4 %. Das Jahreswachstum bleibt mit 40 bis 41 % hoch, weil die Vergleichsbasis aus dem Vorjahr steigt. Ob das Management bewusst vorsichtig plant, wird sich in der Telefonkonferenz und mit dem Blick auf frühere Prognosen zeigen. Auch die bereinigte operative Marge soll im vierten Quartal mit 15,5 % unter den 16,6 % des dritten Quartals liegen.</p>
+<h2 id="auftragslage-und-kunden-die-vertrage-wachsen-mit">Auftragslage und Kunden: Die Verträge wachsen mit</h2>
+<p>Snowflake verkauft Kapazität im Voraus, meist für ein Jahr. Die offenen Aufträge (Remaining Performance Obligations) lagen Ende Oktober bei 9,6 Mrd. $, ein Plus von 21 % zum Vorjahr. Davon erwartet Snowflake 55 % innerhalb der nächsten zwölf Monate als Umsatz, vor einem Jahr waren es 48 %. Das sind rund 5,3 Mrd. $ gegen rund 3,8 Mrd. $ (+39 %, eigene Rechnung mit gerundeten Anteilen). Gegenüber Ende Januar (9,8 Mrd. $) sind die offenen Aufträge allerdings leicht gesunken.</p>
+<ul>
+<li>Die Netto-Umsatzbindung liegt bei 129 % (Vorquartal 126 %, Vorjahr 125 %). Bestandskunden geben also im Schnitt fast ein Drittel mehr aus als vor einem Jahr.</li>
+<li>Die Zahl der Kunden stieg um 21 % auf 15.129.</li>
+<li>Kunden mit mehr als 1 Mio. $ Produktumsatz in zwölf Monaten: 906 (+32 %), ein Rekordzuwachs von 78 im Quartal.</li>
+<li>Unter den 2.000 größten börsennotierten Unternehmen der Welt (Forbes Global 2000) sind 841 Kunden, acht mehr als im Vorquartal.</li>
+<li>Die Mitarbeiterzahl stieg nur um 4 % auf 9.413, der Umsatz um 43 %.</li>
+</ul>
+<h2 id="marge-und-cashflow-mehr-gewinn-aber-keine-hohere-cash-marge">Marge und Cashflow: Mehr Gewinn, aber keine höhere Cash-Marge</h2>
+<p>Die bereinigte operative Marge steigt kräftig, die Bruttomarge im Produktgeschäft sinkt dagegen von 76 auf 73 %. Eine Begründung nennt die Mitteilung nicht.</p>
+<p><img alt="Margen von Snowflake im dritten Quartal im Vergleich zum Vorjahr" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/snowflake-q3-fy27-marge-grafik.png" /></p>
+<p>Der freie Cashflow stieg im Quartal um 46 % auf 165,8 Mio. $, die bereinigte Marge liegt aber mit 10,5 % unter den 11,2 % des Vorjahres. Für das Gesamtjahr plant Snowflake mit einer Marge von 23 %. Im Geschäftsjahr 2026 waren es noch 25 %. Das Wachstum kostet also Cash. Bar hat Snowflake 4,9 Mrd. $ auf dem Konto, dazu kommen 2,7 Mrd. $ in kurz- und langfristigen Anlagen.</p>
+<h2 id="microsoft-oracle-und-neue-wandelanleihen">Microsoft, Oracle und neue Wandelanleihen</h2>
+<p>Zum Quartal gehören drei Nachrichten, die das Wachstum stützen sollen:</p>
+<ul>
+<li><strong><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a>:</strong> Beide Konzerne weiten ihre Zusammenarbeit aus. Snowflake sagt zu, über etwa fünf Jahre mehrere Milliarden Dollar für Azure auszugeben.</li>
+<li><strong>Oracle:</strong> Als erster der großen Cloud-Anbieter will Oracle Snowflake als eigenen Dienst in seiner Cloud (OCI) anbieten.</li>
+<li><strong>Amazon:</strong> Über den Marktplatz von Amazon Web Services liefen im Jahr mehr als 3 Mrd. $ an Transaktionen.</li>
+</ul>
+<p>Auf der Finanzierungsseite hat Snowflake im Oktober neue Wandelanleihen mit Laufzeit bis 2029 und 2031 ausgegeben und daraus netto 4,2 Mrd. $ erhalten. 439,6 Mio. $ gingen in Absicherungsgeschäfte (Capped Calls) gegen die Verwässerung. Außerdem kaufte Snowflake Anleihen aus 2027 mit einem Nennwert von 261,8 Mio. $ für 548,4 Mio. $ zurück, mehr als das Doppelte des Nennwerts. Aktien kaufte Snowflake im dritten Quartal keine zurück, in den ersten neun Monaten waren es 300 Mio. $.</p>
+<h2 id="was-fur-und-gegen-die-aktie-spricht">Was für und gegen die Aktie spricht</h2>
+<p>Für Snowflake spricht das Tempo: 45 % Wachstum bei einem Umsatz von über 6 Mrd. $ im Jahr ist selten. Die Bestandskunden bauen ihre Nutzung aus, große Kunden kommen schneller hinzu als die Mitarbeiterzahl, und mit Microsoft, Oracle und Amazon stehen alle großen Cloud-Anbieter hinter dem Produkt. Die Prognose für Umsatz und operative Marge wurde angehoben.</p>
+<p>Dagegen spricht die Bewertung. Laut den Schätzungen von S&amp;P Global über Quartr lag das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> vor der Zahlenmeldung bei 126 auf Basis des laufenden Geschäftsjahres und bei knapp 89 für das Geschäftsjahr 2028. Mit dem Kurssprung von 9 % steigen diese Werte um rund ein Zehntel (eigene Rechnung). Die Analysten erwarten für das Geschäftsjahr 2028 einen Umsatz von 8,2 Mrd. $ (+29,5 %) und einen <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> von 3,1 $. Dazu kommen die aktienbasierte Vergütung von einem Viertel des Umsatzes, der weiter hohe GAAP-Verlust, die neuen Wandelanleihen und die auf rund 2 % je Quartal gebremste Wachstumsrate im Ausblick.</p>
+<p>Als Nächstes zählen die Telefonkonferenz mit Analysten ab 23 Uhr deutscher Zeit, in der das Management die Prognose für das vierte Quartal erläutern dürfte, und der Handel am Donnerstag. Wie empfindlich Anleger auf den Ausblick reagieren, zeigt der Vergleich mit Salesforce, dessen Aktie am selben Abend nachbörslich um zehn Prozent fiel, nachdem der Konzern ein langsameres Wachstum im vierten Quartal angekündigt hatte.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Snowflake, <a href="https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm" rel="noopener">Ergebnismitteilung zum dritten Quartal des Geschäftsjahres 2027 (Form 8-K)</a>, 02.12.2026</li>
+<li>Snowflake, <a href="https://www.financialcontent.com/article/bizwire-2026-12-2-snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027" rel="noopener">Pressemitteilung zu den Ergebnissen des dritten Quartals</a>, 02.12.2026</li>
+<li>Snowflake, Investorenpräsentation zum dritten Quartal des Geschäftsjahres 2027, 02.12.2026</li>
+<li>Schätzungen und Bewertungskennzahlen: S&amp;P Global über Quartr, Stand 02.12.2026</li>
+</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Salesforce hebt die Jahresprognose an und verliert nachbörslich zehn Prozent: Das Wachstum bremst im vierten Quartal auf 9 Prozent</title><link>https://dividenden-rechner.github.io/aktien-hub/news/salesforce-q3-prognose-aktie-faellt-nachboerslich/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/salesforce-q3-prognose-aktie-faellt-nachboerslich/</guid><pubDate>Wed, 02 Dec 2026 22:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Rekordquartal, höhere Ziele, und doch rutscht die Aktie: Der Ausblick auf das vierte Quartal zeigt, wie stark Informatica das Wachstum bisher gestützt hat und was bleibt, wenn der Zukauf in der Vergleichsbasis steckt.</description><enclosure url="https://images.unsplash.com/photo-1782094673136-5198a372980c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8c2VydmVyJTIwcm9vbSUyMHJhY2slMjBpbmZyYXN0cnVjdHVyZXxlbnwxfDB8fHwxNzk2MjQ2NDAzfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <p><strong>Das Quartal:</strong> Umsatz 11,6 Mrd. $ (+13 %), Abo- und Supportgeschäft 11,1 Mrd. $ (+14 %), bereinigte operative Marge 36,4 %. Die Jahresprognose steigt in der Mitte um 75 Mio. $.</p>
@@ -1034,85 +1171,5 @@
 <li>Eigene Termindaten des Aktien-Hubs (Unternehmenskalender)</li>
 <li><a href="https://www.morningstar.com/news/pr-newswire/20261103cg88297/hormel-foods-corporation-announces-fourth-quarter-earnings-call" rel="noopener">Hormel Foods, Fourth Quarter Earnings Call Announcement, 3.11.2026</a></li>
 <li>Wirtschafts- und Börsenkalender zur Woche vom 30.11. bis 4.12.2026, Marktberichte vom 25. bis 27.11.2026</li>
-</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 %</title><link>https://dividenden-rechner.github.io/aktien-hub/news/hormel-foods-dividende-61-jahre-erhoehung-1-prozent/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/hormel-foods-dividende-61-jahre-erhoehung-1-prozent/</guid><pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Der Dividendenkönig aus Minnesota zahlt künftig 0,295 Dollar je Quartal. Die Erhöhung ist klein, die Rendite von 5 % hoch. Wie gut die Dividende gedeckt ist und wo das Wachstum herkommen soll, bevor am Donnerstag die Zahlen kommen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/hormel-hauptsitz-austin-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Die Erhöhung:</strong> 1 % auf 0,295 $ je Quartal, 1,18 $ im Jahr. Es ist die 61. Erhöhung in Folge, Hormel zahlt seit 1928 ununterbrochen Dividende.</p>
-<p><strong>Die Rendite:</strong> 5,0 % im Aktien-Hub, dazu eine Dividende, die 82 % des freien Cashflows kostet.</p>
-<p><strong>Das Problem:</strong> Der Gewinn ist im Aktien-Hub um 41 % gefallen, der Umsatz wächst kaum, und die Dividende wächst fast nur noch symbolisch.</p>
-<p><strong>Der Termin:</strong> Am Donnerstag, 3. Dezember, legt Hormel die Zahlen zum vierten Quartal vor.</p>
-</div>
-<p>Mit einem Prozent lässt sich keine Begeisterung wecken, aber es hält die Serie am Leben. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/hormel-foods/">Hormel Foods</a> hat am Montagabend angekündigt, die Quartalsdividende von rund 0,292 auf 0,295 $ anzuheben, und damit zum 61. Mal in Folge die Dividende erhöht. Nur wenige Unternehmen an der Börse können das von sich sagen, der Konzern aus Austin in Minnesota gehört zu den US-Dividendenaristokraten und mit mehr als 50 Jahren in Folge zu den Dividendenkönigen. Für Anleger stellt sich trotzdem eine unbequeme Frage: Wie lange trägt das Geschäft die Serie, wenn der Gewinn schrumpft?</p>
-<h2 id="die-dividende-klein-erhoht-hoch-verzinst">Die Dividende: klein erhöht, hoch verzinst</h2>
-<h3 id="was-der-konzern-ankundigt">Was der Konzern ankündigt</h3>
-<p>Die neue Quartalsdividende von 0,295 $ entspricht 1,18 $ im Jahr. Wer die Aktie bis zum 11. Januar 2027 hält, erhält sie am 16. Februar 2027. Es ist die 394. Quartalszahlung in Folge. Hormel schüttet seit dem Börsengang 1928 ohne Unterbrechung eine Dividende aus.</p>
-<p>Die Rendite liegt im Aktien-Hub bei 5,0 %, bei einem Kurs von 21,50 €. Im Fünfjahresdurchschnitt wuchs die Dividende um 4,5 % pro Jahr, die jüngste Erhöhung von 1 % liegt deutlich darunter. Das passt zu einem Konzern, der die Serie bewahren will und dafür den Spielraum nicht ausreizt.</p>
-<h3 id="wie-gut-sie-gedeckt-ist">Wie gut sie gedeckt ist</h3>
-<p>Der Aktien-Hub zeigt zwei Gesichter. Gemessen am Gewinn nach Steuern liegt die Ausschüttung bei 187 %, weil der Gewinn im Geschäftsjahr 2025 um 41 % gefallen ist, vermutlich auch wegen Wertberichtigungen. Gemessen am freien Cashflow sind es 82 %. Die Prognose des Unternehmens für das laufende Geschäftsjahr nennt einen bereinigten Gewinn von 1,45 bis 1,51 $ je Aktie. Gegen diese Zahl gerechnet, nimmt die Dividende von 1,18 $ rund 78 bis 81 % in Anspruch. Die Dividende ist damit gedeckt, doch es bleibt wenig Spielraum für Rückschläge oder große Erhöhungen.</p>
-<h2 id="wo-das-geschaft-steht">Wo das Geschäft steht</h2>
-<h3 id="ein-konzern-im-umbau">Ein Konzern im Umbau</h3>
-<p>Das dritte Quartal zeigte, wie der Umbau aussieht. Der bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> stieg um 6 % auf 0,37 $, der operative Cashflow um 54 % auf 241 Mio. $, während der Umsatz aus eigener Kraft um 2 % sank. Im Handel mit Endkunden gingen die Mengen stark zurück, etwa die Hälfte davon durch gewollte Ausstiege: Hormel verkauft keine ganzen Truthähne mehr, keine Nüsse für Handelsmarken und weniger Lohnfertigung. Das Geschäft mit Großküchen und Gastronomie wuchs das zwölfte Quartal in Folge, mit höheren Gewinnen als Umsätzen. Die internationale Sparte litt unter dem Verkauf des Brasiliengeschäfts mit Verlust und unter einer Wertberichtigung auf eine Beteiligung in Indonesien.</p>
-<h3 id="wo-das-wachstum-herkommen-soll">Wo das Wachstum herkommen soll</h3>
-<p>Wachsen sollen die Marken, die bei Verbrauchern ankommen: Planters, Applegate und Truthahn-Hackfleisch von Jennie-O sowie Fertiggerichte der Marke Hormel Entrees legten im Konsum zu. Der Konzern hat zuletzt den Geflügelverarbeiter Brakebush Brothers übernommen. Der Umsatz insgesamt soll im Geschäftsjahr 2026 mit 12,1 bis 12,2 Mrd. $ um ein bis zwei Prozent wachsen. Das ist wenig, aber es genügt, wenn die Marge steigt: Die operative Marge im dritten Quartal lag bei 9 %, 0,6 Punkte höher als im Vorjahr.</p>
-<h3 id="die-risiken">Die Risiken</h3>
-<p>Der Truthahn macht dem Konzern zu schaffen. Höhere Temperaturen, schwächere Futterverwertung und Stromausfälle durch Unwetter verteuerten die Lieferkette, dazu kommen hohe Kosten für Fracht und Kraftstoff, teures Rindfleisch und Getreide. Billigeres Schweinefleisch hilft. Der Verbraucher bleibt vorsichtig, eine Besserung erwartet das Management nicht. Zugleich hat Hormel einen Führungswechsel vor sich: John Ghingo wird neuer Chef, bis dahin führt Jeff Ettinger das Unternehmen kommissarisch.</p>
-<h2 id="hormel-im-vergleich">Hormel im Vergleich</h2>
-<p>Die Tabelle stellt Hormel anderen Nahrungsmittelkonzernen aus dem Aktien-Hub gegenüber, die für Dividendenanleger interessant sind.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>Rendite</th>
-<th>Dividendenwachstum 5 Jahre p. a.</th>
-<th>Dividende in % des freien Cashflows</th>
-<th>Operative Marge</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hrl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/hormel-foods/">Hormel Foods</a></td>
-<td>5,0 %</td>
-<td>4,5 %</td>
-<td>82 %</td>
-<td>5,9 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gis.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/general-mills/">General Mills</a></td>
-<td>6,6 %</td>
-<td>3,9 %</td>
-<td>85 %</td>
-<td>4,8 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/sjm.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/j-m-smucker/">J. M. Smucker</a></td>
-<td>3,4 %</td>
-<td>4,1 %</td>
-<td>29 %</td>
-<td>4,0 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/khc.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kraft-heinz/">Kraft Heinz</a></td>
-<td>6,0 %</td>
-<td>0,0 %</td>
-<td>54 %</td>
-<td>-18,7 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/tsn.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/tyson-foods/">Tyson Foods</a></td>
-<td>3,1 %</td>
-<td>2,7 %</td>
-<td>42 %</td>
-<td>1,9 %</td>
-</tr>
-</tbody>
-</table></div>
-<p>Hormel hat die höchste operative Marge und das beste <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenwachstum/" title="Dividendenwachstum: Warum steigende Dividenden zählen">Dividendenwachstum</a> der fünf, zahlt aber mit 82 % des freien Cashflows mehr aus als <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/kraft-heinz/">Kraft Heinz</a>, Tyson und Smucker. Eine höhere Rendite haben nur <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/general-mills/">General Mills</a> und Kraft Heinz, bei Kraft Heinz bei einem Betriebsverlust. Auch der Hormel-Kurs gibt eine Antwort: Die Aktie notiert mit dem 37-Fachen des Gewinns, der Markt bezahlt also Beständigkeit und erwartet die Erholung.</p>
-<h2 id="was-am-donnerstag-zahlt">Was am Donnerstag zählt</h2>
-<p>Am 3. Dezember legt Hormel vor Börsenbeginn die Zahlen zum vierten Quartal und zum Geschäftsjahr vor. Das Unternehmen hatte für das Quartal einen bereinigten Gewinn von rund 0,37 $ je Aktie in Aussicht gestellt. Das Weihnachtsgeschäft mit Schinken, Truthahn und Nüssen prägt vermutlich das erste Quartal des neuen Geschäftsjahres. Entscheidend wird die Prognose für 2027: Zeigt sie ein Wachstum des Gewinns, wirkt die Dividendenserie sicher. Bleibt sie flach, dürfte die Frage nach dem Spielraum lauter werden.</p>
-<p>Das ist keine Anlageberatung.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li><a href="https://www.prnewswire.com/news-releases/hormel-foods-corporation-announces-increase-to-quarterly-dividend-marking-61st-consecutive-year-with-a-quarterly-increase-302948795.html" rel="noopener">Hormel Foods, Increase to Quarterly Dividend Marking 61st Consecutive Year, 23.11.2026</a></li>
-<li><a href="https://ca.investing.com/news/company-news/hormel-foods-corp-hrl-q3-2026-earnings-call-highlights-eps-growth-and-raised-guidance-amid--4820390" rel="noopener">Hormel Foods, Q3 2026 Earnings Call Highlights (GuruFocus via Investing.com), 27.08.2026</a></li>
-<li><a href="https://www.morningstar.com/news/pr-newswire/20261103cg88297/hormel-foods-corporation-announces-fourth-quarter-earnings-call" rel="noopener">Hormel Foods, Fourth Quarter Earnings Call Announcement, 3.11.2026</a></li>
 </ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
