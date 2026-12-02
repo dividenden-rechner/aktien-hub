@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02 11:02 UTC",
+ "stand": "2026-12-02 11:05 UTC",
  "tests": [
   {
    "name": "SMARD Großhandelspreis Strom DE-LU (Stunde)",
@@ -196,22 +196,12 @@
   {
    "name": "Energy-Charts Strompreis Großbritannien",
    "ok": false,
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 400: Bad Request"
   },
   {
    "name": "Energy-Charts Strompreis Niederlande",
-   "letzte": [
-    [
-     "2026-12-02 22:30",
-     233.53
-    ],
-    [
-     "2026-12-02 22:45",
-     229.31
-    ]
-   ],
-   "anzahl": 96,
-   "ok": true
+   "ok": false,
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Energy-Charts Strompreis Belgien",
@@ -230,8 +220,18 @@
   },
   {
    "name": "Energy-Charts Strompreis Österreich",
-   "ok": false,
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "letzte": [
+    [
+     "2026-12-02 22:30",
+     242.68
+    ],
+    [
+     "2026-12-02 22:45",
+     234.83
+    ]
+   ],
+   "anzahl": 96,
+   "ok": true
   },
   {
    "name": "Energy-Charts Strompreis Polen",
@@ -250,18 +250,55 @@
   },
   {
    "name": "Energy-Charts Strompreis Norwegen",
-   "ok": false,
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "letzte": [
+    [
+     "2026-12-02 22:30",
+     225.09
+    ],
+    [
+     "2026-12-02 22:45",
+     221.29
+    ]
+   ],
+   "anzahl": 96,
+   "ok": true
   },
   {
    "name": "Energy-Charts Strompreis Schweden",
-   "ok": false,
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "letzte": [
+    [
+     "2026-12-02 22:30",
+     103.99
+    ],
+    [
+     "2026-12-02 22:45",
+     99.1
+    ]
+   ],
+   "anzahl": 96,
+   "ok": true
   },
   {
    "name": "Elexon Großhandelspreis Strom Großbritannien (MID)",
-   "ok": false,
-   "fehler": "HTTP Error 400: Bad Request"
+   "anzahl": 95,
+   "letzte": [
+    [
+     "2026-11-30",
+     26,
+     185.54
+    ],
+    [
+     "2026-11-30",
+     25,
+     180.27
+    ],
+    [
+     "2026-11-30",
+     24,
+     177.76
+    ]
+   ],
+   "ok": true
   },
   {
    "name": "Carbon Intensity API Erzeugungsmix Großbritannien",
