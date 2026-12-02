@@ -1,6 +1,6 @@
 ---
 title: "Europäische Tech-Konzerne schmieden Allianz für digitale Unabhängigkeit"
-description: "BMW, SAP, Siemens, ASML, Airbus, Ericsson, Nokia und Mistral stellen in Paris acht Großprojekte für KI und Chips vor. Die Kennzahlen der börsennotierten Partner aus dem Aktien-Hub."
+description: "BMW, SAP, Siemens, ASML, Airbus, Ericsson, Nokia und Mistral stellen in Paris acht Großprojekte für KI und Chips vor."
 date: 2026-12-02 20:45
 author: "Kilian Treß"
 category: Märkte
