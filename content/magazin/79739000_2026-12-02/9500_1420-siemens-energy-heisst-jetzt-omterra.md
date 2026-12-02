@@ -16,7 +16,6 @@ logo_symbol: ENR.DE
 logo_file: assets/logos/enr-de-omterra.png
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_domain: omterra.com
-logo_file: assets/logos/enr-de.png
 ---
 Aus Siemens Energy wird Omterra. Der Konzern tritt seit dem 1. Dezember 2026 unter der neuen Marke auf, für Anleger ändert sich an der Aktie im Moment wenig: Die Gesellschaft heißt rechtlich weiter Siemens Energy AG, die Aktie wird unter dem Kürzel ENR gehandelt. Am 2. Dezember kostete sie rund 129 Euro.
 
