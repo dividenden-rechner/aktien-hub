@@ -115,7 +115,7 @@ Wenn relevant:
   keine Kursprognose, keine Kaufempfehlung. Schreibe nie, was der Text nicht enthaelt, und nie, was dir fehlt.
 - Deutsche Sprache und Zahlenschreibweise (Dezimalkomma, Punkt als Tausendertrenner, 'US-Dollar', 'Milliarden Kubikfuss', 'Barrel').
 - Im Fliesstext nicht dauernd sagen, von wem die Angabe stammt ('laut ...'); die Quelle steht unter dem Text. Ein Mal 'die US-Energiebehoerde EIA' ist in Ordnung.
-- Verboten ist die Satzform 'nicht X, sondern Y'. Keine Floskeln wie 'bleibt abzuwarten'.
+- Keine Fachkuerzel wie PADD; schreibe 'US-Westkueste'. Verboten ist die Satzform 'nicht X, sondern Y'. Keine Floskeln wie 'bleibt abzuwarten'.
 - Der Titel enthaelt eine Einordnung oder einen Vergleichswert (zum Beispiel Veraenderung zur Vorwoche oder zum Vorjahr), wenn der Text einen nennt, und nicht viele Zahlen.
 - grafik_serie: waehle aus der Liste eigener Datenreihen die, die das Thema am besten zeigt. Passt keine, leer lassen.
 
@@ -179,7 +179,53 @@ def chart(sid, titel, ziel):
     plt.close(fig)
 
 
+def _de(v, dez=2):
+    return f"{v:.{dez}f}".replace(".", ",")
+
+
+def _reihe(sid):
+    return json.load(open(os.path.join(ENERGIE, sid + ".json"), encoding="utf-8"))
+
+
+def _vorjahr(d):
+    """Wert rund 52 Wochen vor dem letzten Stand (Wochenreihe)."""
+    ziel = datetime.strptime(d["stand"], "%Y-%m-%d") - timedelta(days=364)
+    best = min(d["punkte"], key=lambda p: abs((datetime.strptime(p[0], "%Y-%m-%d") - ziel).days))
+    return best[1] if abs((datetime.strptime(best[0], "%Y-%m-%d") - ziel).days) <= 4 else None
+
+
+def _verb(delta):
+    return "bleibt bei" if abs(delta) < 0.0005 else ("steigt auf" if delta > 0 else "fällt auf")
+
+
+def _diff(delta):
+    return "unverändert" if abs(delta) < 0.0005 else (f"{_de(abs(delta), 3)} US-Dollar {'mehr' if delta > 0 else 'weniger'}")
+
+
+def preis_meldung():
+    """Benzin und Diesel: Text direkt aus den eigenen Reihen (die Tabelle im Feed ist fuer ein Sprachmodell zu verschachtelt)."""
+    b, d = _reihe("benzin"), _reihe("diesel")
+    tage = datetime.strptime(b["stand"], "%Y-%m-%d").strftime("%d.%m.%Y")
+    sb, sd = b["letzter"] - b["vorher"], d["letzter"] - d["vorher"]
+    teile = []
+    for nm, r, delta in (("Normalbenzin", b, sb), ("Diesel", d, sd)):
+        vj = _vorjahr(r)
+        t = f"{nm} kostet im US-Durchschnitt {_de(r['letzter'], 3)} US-Dollar je Gallone, {_diff(delta)} als in der Vorwoche"
+        if vj is not None:
+            dj = r["letzter"] - vj
+            t += f" und {_diff(dj)} als vor einem Jahr ({_de(vj, 3)} US-Dollar)"
+        teile.append(t + ".")
+    body = f"Die US-Energiebehörde EIA meldet die Tankstellenpreise zum Stichtag {tage}. " + teile[0] + "\n\n" + teile[1]
+    lead_b = f"Benzin {_verb(sb)} {_de(b['letzter'])}"
+    return {"relevant": True, "title": f"US-Spritpreise: {lead_b} US-Dollar je Gallone, Diesel {_verb(sd)} {_de(d['letzter'])}",
+            "description": f"Normalbenzin {_de(b['letzter'], 3)} und Diesel {_de(d['letzter'], 3)} US-Dollar je Gallone im US-Durchschnitt zum {tage}.",
+            "body_markdown": body, "slug": "us-spritpreise-" + b["stand"], "category": "Energiemarkt",
+            "grafik_serie": "benzin", "grafik_titel": "Benzinpreis USA (Normalbenzin)"}
+
+
 def write_post(item, out, bad, bild):
+    for k in ("title", "description", "body_markdown"):
+        out[k] = out.get(k, "").replace("\u2011", "-").replace("\u2010", "-").replace("\u00a0", " ")
     now = datetime.now(ZoneInfo("Europe/Berlin"))
     slug = km.slugify(out.get("slug") or out["title"])
     if A.find(slug):
@@ -243,13 +289,19 @@ def main():
             print("  zu wenig Text, uebersprungen"); seen["ids"][it["id"]] = it["dt"].strftime("%Y-%m-%d"); continue
         if a.dry:
             print("  (dry)", text[:160]); continue
+        if it["feed"] == "benzin-diesel" and "benzin" in reihen and "diesel" in reihen:
+            out = preis_meldung(); seen["ids"][it["id"]] = it["dt"].strftime("%Y-%m-%d"); bad = []
+        else:
+            out = None
         liste = "\n".join(f"{i}: {r['name']}, {r['letzter']} {r['einheit']} (Stand {r['stand']})" for i, r in reihen.items()) or "(keine)"
         prompt = PROMPT.format(reihen=liste, feedname=it["feedname"], datum=it["dt"].strftime("%d.%m.%Y"), titel=it["titel"], link=it["link"], text=text[:30000])
-        out = ia._generate([{"text": prompt}], schema(ids), ia.api_key())
+        if out is None:
+            out = ia._generate([{"text": prompt}], schema(ids), ia.api_key())
         seen["ids"][it["id"]] = it["dt"].strftime("%Y-%m-%d")
         if not out or not out.get("relevant") or not out.get("title"):
             print("  nicht relevant:", (out or {}).get("reason", "")[:120]); continue
-        bad = km.unverified_numbers(out["body_markdown"] + " " + out["title"], text + " " + it["titel"])
+        if it["feed"] != "benzin-diesel":
+            bad = km.unverified_numbers(out["body_markdown"] + " " + out["title"], text + " " + it["titel"])
         bild = ""
         sid = out.get("grafik_serie") or ""
         if sid and sid in reihen:
