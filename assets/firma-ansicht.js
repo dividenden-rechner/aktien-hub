@@ -32,6 +32,12 @@ function kzLoad(){const v=Math.floor(Date.now()/36e5),j=u=>fetch(u+"?v="+v).then
   return KZP||(KZP=Promise.all([j(FA_ROOT+"data/kennzahlen.json"),j(FA_ROOT+"data/asien/kennzahlen.json")]).then(([a,b])=>{
     if(!a&&!b)return null;a=a||{werte:{}};if(b&&b.werte)for(const t in b.werte)if(!a.werte[t])a.werte[t]=b.werte[t];return a}))}
 /* Eigene Kennzahlen: Schlusskurs (Deutsche Börse, verzögert) + SEC-Jahreszahlen + EZB-Kurse; Tabelle im Stil des Steckbriefs */
+/* Instagram-Story: Fakten der Firma merken und Schaltfläche liefern (firma-story.js) */
+function faStoryMerken(sec,kz,sym){
+  const isin=(kz&&kz.isin)||(sec&&sec.isin)||"";
+  window.FA_LAST={sym:String(sym).toUpperCase(),name:(kz&&kz.name)||(sec&&sec.n)||String(sym),sec,kz,isin};
+  return '<p class="dlink"><button type="button" class="dbtn" onclick="window.FirmaStory&&FirmaStory.open(window.FA_LAST)">Instagram-Story aus diesen Fakten</button></p>';
+}
 function kzTabelle(K){
   if(!K)return "";
   const pc=(v,d=1)=>v==null?"–":num(v,d)+" %",x=(v,d=1)=>v==null?"–":num(v,d),xx=(v,d=1)=>v==null?"–":num(v,d)+"×";
@@ -691,6 +697,7 @@ async function firmaAnsicht(sym,ceo){
    ${margins(inc)}
    ${fcfChart(cf,cur,zinsInfo(SD,cur))}
   </div>
+  ${faStoryMerken(SD,KZ,sym)}
   ${kzTabelle(KZ)}
   ${secCharts(SD,cur,epsChart(inc,cur))}
   <div id="fin"></div>
