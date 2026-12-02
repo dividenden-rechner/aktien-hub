@@ -8299,24 +8299,24 @@
 ]
 }
 },
-"stand": "2026-12-01",
+"stand": "2026-12-02",
 "hinweis": "Eigene Prognosen der Unternehmen aus ihren Ergebnis-Pressemitteilungen (SEC 8-K, Anlage EX-99), automatisch ausgelesen. Keine Analystenschaetzungen.",
 "letzter_lauf": {
-"zeit": "2026-12-01 16:34",
-"kandidaten": 85,
+"zeit": "2026-12-02 15:40",
+"kandidaten": 87,
 "ki_aufrufe": 0,
 "abbruch": "",
 "fehler": [
+"DCI Meldung: HTTP Error 403: Forbidden",
+"MRVL Meldung: HTTP Error 403: Forbidden",
+"NTAP Meldung: HTTP Error 403: Forbidden",
+"RGCO Meldung: HTTP Error 403: Forbidden",
 "CPRT Meldung: HTTP Error 403: Forbidden",
 "NC Meldung: HTTP Error 403: Forbidden",
 "DE Meldung: HTTP Error 403: Forbidden",
 "HPQ Meldung: HTTP Error 403: Forbidden",
 "DELL Meldung: HTTP Error 403: Forbidden",
-"ADSK Meldung: HTTP Error 403: Forbidden",
-"WDAY Meldung: HTTP Error 403: Forbidden",
-"SJM Meldung: HTTP Error 403: Forbidden",
-"ADI Meldung: HTTP Error 403: Forbidden",
-"BBY Meldung: HTTP Error 403: Forbidden"
+"ADSK Meldung: HTTP Error 403: Forbidden"
 ]
 }
 }
