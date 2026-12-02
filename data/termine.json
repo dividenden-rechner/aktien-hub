@@ -1,42 +1,6 @@
 {
  "termine": [
   {
-   "sym": "CF",
-   "name": "CF Industries",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-16",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1324404/000132440426000023/cf-11042026_ex991xearnings.htm"
-  },
-  {
-   "sym": "FME.DE",
-   "name": "Fresenius Medical Care",
-   "art": "ergebnis",
-   "datum": "2026-11-16",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://freseniusmedicalcare.com/en/media/newsroom/bond-with-a-volume-of-500-million-euros-2026/"
-  },
-  {
-   "sym": "UDR",
-   "name": "UDR, Inc.",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-16",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000084/udr-ex99d1.htm"
-  },
-  {
-   "sym": "TRGP",
-   "name": "Targa Resources",
-   "art": "dividende_zahltag",
-   "datum": "2026-11-17",
-   "betrag": "1.25",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526448401/trgp-ex99_1.htm"
-  },
-  {
    "sym": "AFL",
    "name": "Aflac",
    "art": "dividende_exdatum",
@@ -424,6 +388,33 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm"
   },
   {
+   "sym": "CPRT",
+   "name": "Copart",
+   "art": "ergebnis",
+   "datum": "2026-12-01",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm"
+  },
+  {
+   "sym": "MRVL",
+   "name": "Marvell Technology",
+   "art": "ergebnis",
+   "datum": "2026-12-01",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
+  },
+  {
+   "sym": "NTAP",
+   "name": "NetApp",
+   "art": "ergebnis",
+   "datum": "2026-12-01",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm"
+  },
+  {
    "sym": "TSN",
    "name": "Tyson Foods",
    "art": "dividende_exdatum",
@@ -467,6 +458,15 @@
    "betrag": "100",
    "waehrung": "JPY",
    "quelle": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459171/d388220d6k.htm"
+  },
+  {
+   "sym": "DEO",
+   "name": "Diageo Plc",
+   "art": "dividende_zahltag",
+   "datum": "2026-12-03",
+   "betrag": "22.75",
+   "waehrung": "GBp",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010240/a3627f.htm"
   },
   {
    "sym": "OXY",
@@ -955,6 +955,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
   },
   {
+   "sym": "NTAP",
+   "name": "NetApp",
+   "art": "dividende_exdatum",
+   "datum": "2027-01-08",
+   "betrag": "0.52",
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm"
+  },
+  {
    "sym": "BR",
    "name": "Broadridge Financial Solutions",
    "art": "dividende_zahltag",
@@ -1043,6 +1052,24 @@
    "betrag": "1.00",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm"
+  },
+  {
+   "sym": "NTAP",
+   "name": "NetApp",
+   "art": "dividende_zahltag",
+   "datum": "2027-01-27",
+   "betrag": "0.52",
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm"
+  },
+  {
+   "sym": "NOK",
+   "name": "Nokia Corp",
+   "art": "ergebnis",
+   "datum": "2027-01-28",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm"
   },
   {
    "sym": "VOD",
@@ -1144,6 +1171,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm"
   },
   {
+   "sym": "NOK",
+   "name": "Nokia Corp",
+   "art": "ergebnis",
+   "datum": "2027-04-22",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm"
+  },
+  {
    "sym": "GSK",
    "name": "GSK plc",
    "art": "ergebnis",
@@ -1234,6 +1270,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm"
   },
   {
+   "sym": "NOK",
+   "name": "Nokia Corp",
+   "art": "ergebnis",
+   "datum": "2027-07-22",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm"
+  },
+  {
    "sym": "GSK",
    "name": "GSK plc",
    "art": "ergebnis",
@@ -1295,6 +1340,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/5e845b98-a23f-44f8-a77e-aa82c6874aa8.html"
+  },
+  {
+   "sym": "NOK",
+   "name": "Nokia Corp",
+   "art": "ergebnis",
+   "datum": "2027-10-21",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm"
   },
   {
    "sym": "DHI",

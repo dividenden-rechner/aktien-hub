@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "slug": "ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028",
+   "title": "Ford Motor Company stoppt Fahrzeugproduktion in Köln-Niehl im Juni 2028",
+   "sym": "F",
+   "date": "2026-12-02T07:24:00+01:00"
+  },
+  {
+   "slug": "barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran",
+   "title": "Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein",
+   "sym": "BCS",
+   "date": "2026-12-02T07:23:00+01:00"
+  },
+  {
+   "slug": "shell-aktienrueckkauf-november-2026",
+   "title": "Shell treibt Aktienrückkaufprogramm im November 2026 voran",
+   "sym": "SHEL",
+   "date": "2026-12-02T07:22:00+01:00"
+  },
+  {
+   "slug": "jacobs-solutions-mark-fallon-coo",
+   "title": "Jacobs Solutions ernennt Mark Fallon zum neuen Praesidenten und Chief Operating Officer",
+   "sym": "J",
+   "date": "2026-12-02T07:22:00+01:00"
+  },
+  {
+   "slug": "glencore-sir-nigel-wilson-neuer-direktor-2027",
+   "title": "Glencore beruft ehemaligen Legal-&-General-Chef Sir Nigel Wilson in den Verwaltungsrat",
+   "sym": "GLEN.L",
+   "date": "2026-12-02T07:22:00+01:00"
+  },
+  {
+   "slug": "diageo-dividende-zahltag-dezember-2026",
+   "title": "Diageo benennt Pfund-Gegenwert der Schlussdividende von 22,75 Pence",
+   "sym": "DEO",
+   "date": "2026-12-02T07:22:00+01:00"
+  },
+  {
+   "slug": "netapp-q2-fiskaljahr-2027-zahlen-prognose-dividende",
+   "title": "NetApp steigert Gewinn je Aktie auf 2,84 US-Dollar und hebt Prognose an",
+   "sym": "NTAP",
+   "date": "2026-12-02T07:21:00+01:00"
+  },
+  {
+   "slug": "darden-restaurants-donny-lau-verwaltungsrat",
+   "title": "Darden Restaurants: Donny Lau zieht in den Verwaltungsrat ein",
+   "sym": "DRI",
+   "date": "2026-12-02T07:20:00+01:00"
+  },
+  {
    "slug": "conagra-umbau-drei-bereiche-dividende-halbiert",
    "title": "Conagra baut den Konzern um: Nach der halbierten Dividende folgt die neue Struktur, doch der Umsatz schrumpft weiter",
    "sym": "CAG",
