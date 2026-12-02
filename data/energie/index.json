@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02 08:39 UTC",
+ "stand": "2026-12-02 11:16 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -154,6 +154,78 @@
    "stand": "2026-12-02",
    "letzter": 264.34,
    "vorher": 245.07
+  },
+  "strom-nl": {
+   "name": "Strompreis Großhandel Niederlande",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 232.73,
+   "vorher": 202.15
+  },
+  "strom-be": {
+   "name": "Strompreis Großhandel Belgien",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 237.77,
+   "vorher": 215.92
+  },
+  "strom-at": {
+   "name": "Strompreis Großhandel Österreich",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 298.54,
+   "vorher": 248.2
+  },
+  "strom-pl": {
+   "name": "Strompreis Großhandel Polen",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 265.89,
+   "vorher": 247.05
+  },
+  "strom-ch": {
+   "name": "Strompreis Großhandel Schweiz",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 256.47,
+   "vorher": 247.21
+  },
+  "strom-dk": {
+   "name": "Strompreis Großhandel Dänemark (West)",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 233.07,
+   "vorher": 183.05
+  },
+  "strom-no": {
+   "name": "Strompreis Großhandel Norwegen (Süd)",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 218.96,
+   "vorher": 191.27
+  },
+  "strom-se": {
+   "name": "Strompreis Großhandel Schweden (Mitte)",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 129.84,
+   "vorher": 125.52
+  },
+  "strom-gb": {
+   "name": "Strompreis Großhandel Großbritannien",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 204.6,
+   "vorher": 219.73
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
