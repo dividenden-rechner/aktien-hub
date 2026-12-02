@@ -29,20 +29,20 @@
   }
 
   /* Liniendiagramm mit Beschriftung der Werte */
-  function linie(c, x, y, w, h, titel, labels, werte, fmt, farbe) {
+  function linie(c, x, y, w, h, titel, labels, werte, fmt, farbe, ohneNull) {
     c.fillStyle = INK; c.font = "700 34px " + F; c.textAlign = "left"; c.textBaseline = "top"; c.fillText(titel, x, y);
     var top = y + 56, bot = y + h - 40, pts = werte.map(function (v, i) { return v; });
     var ok = pts.filter(function (v) { return v !== null && !isNaN(v); });
     if (!ok.length) return;
-    var lo = Math.min.apply(null, ok.concat([0])), hi = Math.max.apply(null, ok), span = (hi - lo) || 1;
-    function X(i) { return x + 20 + (labels.length > 1 ? i * (w - 40) / (labels.length - 1) : 0); }
+    var lo = Math.min.apply(null, ohneNull ? ok : ok.concat([0])), hi = Math.max.apply(null, ok), span = (hi - lo) || 1;
+    function X(i) { return x + 50 + (labels.length > 1 ? i * (w - 100) / (labels.length - 1) : 0); }
     function Y(v) { return bot - (v - lo) / span * (bot - top); }
     c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot); c.lineTo(x + w - 10, bot); c.stroke();
     var pfad = ""; pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; pfad += (pfad ? "L" : "M") + X(i) + "," + Y(v); });
     c.strokeStyle = farbe || VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(new Path2D(pfad));
     c.fillStyle = farbe || VERDE;
     pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.beginPath(); c.arc(X(i), Y(v), 7, 0, Math.PI * 2); c.fill(); });
-    c.fillStyle = INK; c.font = "600 28px " + F; c.textAlign = "center";
+    c.fillStyle = INK; c.font = "600 " + (w < 600 ? 22 : 28) + "px " + F; c.textAlign = "center";
     pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.fillText(fmt(v), X(i), Y(v) - 46); });
     c.fillStyle = GRAU; c.font = "400 26px " + F;
     labels.forEach(function (l, i) { c.fillText(l, X(i), bot + 12); });
@@ -103,7 +103,7 @@
     var labels = kurs.map(function (k) { return k[0].slice(8, 10) + "." + k[0].slice(5, 7) + "."; });
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
-      linie(c, 40, y + 70, 1000, 380, "", labels, werte, function (v) { return de(v, 2) + " €"; }, VERDE);
+      linie(c, 60, y + 70, 960, 380, "", labels, werte, function (v) { return de(v, 2) + " €"; }, VERDE, true);
     } else {
       c.fillStyle = GRAU; c.font = "400 34px " + F; c.fillText("Noch zu wenig eigene Kurse für ein Diagramm.", 60, y + 90);
     }
@@ -122,14 +122,14 @@
     });
     c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 96); c.lineTo(1020, y + 3 * 96); c.stroke();
     /* Vier Diagramme in zwei Reihen */
-    var yA = 1080, yB = 1500, bw = 1000 / 2 - 20;
-    saeulen(c, 40, yA, 500, 380, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
-    linie(c, 580, yA, 460, 380, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
-    saeulen(c, 40, yB, 500, 380, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
-    linie(c, 580, yB, 460, 380, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
+    var yA = 1080, yB = 1480;
+    saeulen(c, 40, yA, 500, 360, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
+    linie(c, 580, yA, 460, 360, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
+    saeulen(c, 40, yB, 500, 360, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
+    linie(c, 580, yB, 460, 360, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
     /* Fuß */
     c.fillStyle = GRAU; c.font = "400 24px " + F; c.textAlign = "left";
-    c.fillText("Stand: " + (kz.datum ? kz.datum.split("-").reverse().join(".") : "–") + " · Quelle: Aktien-Hub (Geschäftsberichte, Xetra-Schlusskurse)", 60, 1880);
+    c.fillText("Stand: " + (kz.datum ? kz.datum.split("-").reverse().join(".") : "–") + " · Quelle: Aktien-Hub (Geschäftsberichte, Xetra-Schlusskurse)", 60, 1892);
     return new Promise(function (res) { cv.toBlob(res, "image/png"); });
   }
 
