@@ -664,7 +664,7 @@ async function firmaAnsicht(sym,ceo){
   let divs=SD&&SD.dy.length?SD.dy.map(x=>({y:x.y,v:x.v,part:false})):[];
   let divNote=SD&&SD.dy.length?"je Geschäftsjahr, "+esc(SD.cur)+(SD.dy.some(x=>x.ber)?"; teils nachgerechnet aus gezahlten Dividenden und Aktienzahl":"")+". Quelle: "+quelleText(SD.q,true):"";
   /* Belegte Jahre ohne Dividende als Null-Balken zeigen (Hauptversammlungsbeschlüsse), statt sie wegzulassen */
-  const DIV_NULL={"ENR.DE":{von:2020,bis:2025,text:"Siemens Energy zahlte für 2020 (Abspaltung im September 2020) sowie 2022, 2023 und 2024 keine Dividende (Beschlüsse der Hauptversammlungen). 2021: 0,10 €, 2025: 0,70 €."}}[sym];
+  const DIV_NULL={"ENR.DE":{von:2020,bis:2025,text:"Siemens Energy (heute Omterra) zahlte für 2020 (Abspaltung im September 2020) sowie 2022, 2023 und 2024 keine Dividende (Beschlüsse der Hauptversammlungen). 2021: 0,10 €, 2025: 0,70 €."}}[sym];
   if(DIV_NULL&&divs.length){const have=new Set(divs.map(x=>+x.y));for(let y=DIV_NULL.von;y<=DIV_NULL.bis;y++)if(!have.has(y))divs.push({y:String(y),v:0,part:false,keine:true});divs.sort((a,b)=>a.y-b.y);divNote+=". "+DIV_NULL.text}
   /* Beschlossene Dividende: blasser Balken für das Jahr nach dem letzten Geschäftsjahr */
   const thisY=String(new Date().getFullYear());

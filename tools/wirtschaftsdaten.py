@@ -11,6 +11,7 @@ import json, os, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, date
 from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "wirtschaftsdaten")
@@ -108,9 +109,10 @@ def fed_laden():
             try:
                 dt = parsedate_to_datetime(roh).astimezone(timezone.utc)
                 datum = dt.strftime("%Y-%m-%d")
+                zeit = dt.astimezone(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d %H:%M")
             except (TypeError, ValueError):
-                datum = ""
-            meldungen.append({"quelle": quelle, "titel": titel, "link": link, "datum": datum})
+                datum, zeit = "", ""
+            meldungen.append({"quelle": quelle, "titel": titel, "link": link, "datum": datum, "datum_zeit_berlin": zeit})
     # Doppelte Links entfernen (ein Dokument kann in mehreren Feeds stehen), neueste zuerst
     gesehen, liste = set(), []
     for m in sorted(meldungen, key=lambda m: m["datum"], reverse=True):
