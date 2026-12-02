@@ -10,6 +10,7 @@ logo_name: "Salesforce"
 logo_symbol: CRM
 logo_domain: salesforce.com
 image_lizenz: Unsplash
+logo_file: assets/logos/crm.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Umsatz ohne Informatica (11,63 minus 0,47 Mrd. $ gegen 10,26 Mrd. $ = +8,8 %), Abo und Support ohne Informatica (11,10 minus 0,454 gegen 9,73 = +9,5 %), Data 360/Plattform ohne Informatica (3,695 minus 0,454 gegen 2,948 = +9,9 %; die Annahme, dass der gesamte Informatica-Beitrag in diesem Bereich steckt, ist nicht belegt, die Apps wuchsen mit 9 % ohne Zukauf), Zinsdeckung 2,657 durch 0,467 = 5,7. -->
 <!-- PRÜFEN: Bereinigtes EPS 4,14 $ enthält laut Fußnote 0,47 $ aus Beteiligungsgewinnen (GAAP 0,45 $). Ohne sie rund 3,67 $; Vorjahr 3,26 $ (4,14 geteilt durch 1,27) minus 0,22 $ = 3,04 $; Plus rund 21 %. Das Vorjahres-EPS ist zurückgerechnet. -->
