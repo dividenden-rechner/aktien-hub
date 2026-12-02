@@ -26,14 +26,14 @@
 "slug": "cencora"
 },
 {
-"sym": "7203.T",
-"name": "Toyota Motor Corporation",
-"slug": "toyota-motor"
-},
-{
 "sym": "COST",
 "name": "Costco Wholesale Corp",
 "slug": "costco-wholesale"
+},
+{
+"sym": "7203.T",
+"name": "Toyota",
+"slug": "toyota"
 },
 {
 "sym": "CI",
@@ -52,7 +52,7 @@
 },
 {
 "sym": "TTE.PA",
-"name": "TotalEnergies",
+"name": "TotalEnergies SE",
 "slug": "totalenergies"
 },
 {
@@ -67,8 +67,8 @@
 },
 {
 "sym": "BP.L",
-"name": "BP",
-"slug": "bp"
+"name": "BP P.L.C.",
+"slug": "bp-p-l-c"
 },
 {
 "sym": "F",
@@ -107,8 +107,8 @@
 },
 {
 "sym": "7267.T",
-"name": "Honda Motor Co.,Ltd.",
-"slug": "honda-motor"
+"name": "Honda",
+"slug": "honda"
 },
 {
 "sym": "MU",
@@ -141,14 +141,14 @@
 "slug": "at-und-t"
 },
 {
-"sym": "CMCSA",
-"name": "Comcast Corporation",
-"slug": "comcast"
-},
-{
 "sym": "ALV.DE",
 "name": "Allianz",
 "slug": "allianz"
+},
+{
+"sym": "CMCSA",
+"name": "Comcast Corporation",
+"slug": "comcast"
 },
 {
 "sym": "VLO",
@@ -206,11 +206,6 @@
 "slug": "fedex"
 },
 {
-"sym": "8001.T",
-"name": "ITOCHU Corporation",
-"slug": "itochu"
-},
-{
 "sym": "MC.PA",
 "name": "LVMH",
 "slug": "lvmh"
@@ -221,24 +216,14 @@
 "slug": "carrefour"
 },
 {
-"sym": "8306.T",
-"name": "Mitsubishi UFJ Financial Group,Inc.",
-"slug": "mitsubishi-ufj-financial-group"
-},
-{
-"sym": "ENI.MI",
-"name": "Eni",
-"slug": "eni"
-},
-{
 "sym": "DHL.DE",
 "name": "DHL Group",
 "slug": "dhl-group"
 },
 {
-"sym": "9432.T",
-"name": "NTT,Inc.",
-"slug": "ntt"
+"sym": "ENI.MI",
+"name": "ENI S.P.A.",
+"slug": "eni-s-p-a"
 },
 {
 "sym": "UPS",
@@ -261,9 +246,14 @@
 "slug": "progressive"
 },
 {
-"sym": "8031.T",
-"name": "Mitsui & Co.,Ltd.",
-"slug": "mitsui-und"
+"sym": "8001.T",
+"name": "Itochu",
+"slug": "itochu"
+},
+{
+"sym": "5020.T",
+"name": "ENEOS",
+"slug": "eneos"
 },
 {
 "sym": "SIE.DE",
@@ -276,9 +266,19 @@
 "slug": "e-on"
 },
 {
+"sym": "8306.T",
+"name": "Mitsubishi UFJ Financial",
+"slug": "mitsubishi-ufj-financial"
+},
+{
 "sym": "C",
 "name": "Citigroup Inc",
 "slug": "citigroup"
+},
+{
+"sym": "9432.T",
+"name": "NTT",
+"slug": "ntt"
 },
 {
 "sym": "WFC",
@@ -286,9 +286,19 @@
 "slug": "wells-fargo-und"
 },
 {
+"sym": "8031.T",
+"name": "Mitsui & Co",
+"slug": "mitsui-und"
+},
+{
 "sym": "DG.PA",
 "name": "Vinci",
 "slug": "vinci"
+},
+{
+"sym": "6758.T",
+"name": "Sony Group",
+"slug": "sony-group"
 },
 {
 "sym": "ENEL.MI",
@@ -306,19 +316,9 @@
 "slug": "engie"
 },
 {
-"sym": "6758.T",
-"name": "Sony Group Corporation",
-"slug": "sony-group"
-},
-{
 "sym": "MET",
 "name": "MetLife, Inc.",
 "slug": "metlife"
-},
-{
-"sym": "HCA",
-"name": "HCA Healthcare, Inc.",
-"slug": "hca-healthcare"
 },
 {
 "sym": "ROG.SW",
@@ -326,19 +326,24 @@
 "slug": "roche"
 },
 {
+"sym": "HCA",
+"name": "HCA Healthcare, Inc.",
+"slug": "hca-healthcare"
+},
+{
 "sym": "LMT",
 "name": "Lockheed Martin Corporation",
 "slug": "lockheed-martin"
 },
 {
+"sym": "MUFG",
+"name": "Mitsubishi UFJ Financial Group, Inc.",
+"slug": "mitsubishi-ufj-financial-group"
+},
+{
 "sym": "ACN",
 "name": "Accenture plc",
 "slug": "accenture"
-},
-{
-"sym": "5020.T",
-"name": "ENEOS Holdings,Inc.",
-"slug": "eneos-holdings"
 },
 {
 "sym": "8015.T",
@@ -381,11 +386,6 @@
 "slug": "allstate"
 },
 {
-"sym": "8316.T",
-"name": "Sumitomo Mitsui Financial Group,Inc.",
-"slug": "sumitomo-mitsui-financial-group"
-},
-{
 "sym": "ORCL",
 "name": "Oracle Corp",
 "slug": "oracle"
@@ -401,14 +401,14 @@
 "slug": "seven-und-i-holdings"
 },
 {
-"sym": "LLY",
-"name": "Eli Lilly and Company",
-"slug": "eli-lilly-and"
-},
-{
 "sym": "BAS.DE",
 "name": "BASF",
 "slug": "basf"
+},
+{
+"sym": "LLY",
+"name": "Eli Lilly and Company",
+"slug": "eli-lilly-and"
 },
 {
 "sym": "MRK",
@@ -426,14 +426,14 @@
 "slug": "delta-air-lines"
 },
 {
-"sym": "CSCO",
-"name": "Cisco Systems, Inc.",
-"slug": "cisco-systems"
-},
-{
 "sym": "RNO.PA",
 "name": "RENAULT",
 "slug": "renault"
+},
+{
+"sym": "CSCO",
+"name": "Cisco Systems, Inc.",
+"slug": "cisco-systems"
 },
 {
 "sym": "MT.AS",
@@ -486,9 +486,14 @@
 "slug": "rio-tinto"
 },
 {
+"sym": "8316.T",
+"name": "Sumitomo Mitsui Financial",
+"slug": "sumitomo-mitsui-financial"
+},
+{
 "sym": "8411.T",
-"name": "Mizuho Financial Group,Inc.",
-"slug": "mizuho-financial-group"
+"name": "Mizuho Financial",
+"slug": "mizuho-financial"
 },
 {
 "sym": "NOVN.SW",
@@ -536,11 +541,6 @@
 "slug": "general-dynamics"
 },
 {
-"sym": "8002.T",
-"name": "Marubeni Corporation",
-"slug": "marubeni"
-},
-{
 "sym": "BHP",
 "name": "BHP Group",
 "slug": "bhp-group"
@@ -556,6 +556,11 @@
 "slug": "panasonic-holdings"
 },
 {
+"sym": "8002.T",
+"name": "Marubeni",
+"slug": "marubeni"
+},
+{
 "sym": "BAYN.DE",
 "name": "Bayer",
 "slug": "bayer"
@@ -566,24 +571,14 @@
 "slug": "daimler-truck"
 },
 {
-"sym": "TRV",
-"name": "Travelers Companies, Inc.",
-"slug": "travelers-companies"
-},
-{
-"sym": "9984.T",
-"name": "SoftBank Group Corp.",
-"slug": "softbank-group"
-},
-{
 "sym": "VIE.PA",
 "name": "Veolia",
 "slug": "veolia"
 },
 {
-"sym": "BMY",
-"name": "Bristol-Myers Squibb Company",
-"slug": "bristol-myers-squibb"
+"sym": "TRV",
+"name": "Travelers Companies, Inc.",
+"slug": "travelers-companies"
 },
 {
 "sym": "IBE.MC",
@@ -591,19 +586,14 @@
 "slug": "iberdrola"
 },
 {
+"sym": "BMY",
+"name": "Bristol-Myers Squibb Company",
+"slug": "bristol-myers-squibb"
+},
+{
 "sym": "OR.PA",
 "name": "L'Oréal",
 "slug": "l-oral"
-},
-{
-"sym": "8725.T",
-"name": "MS&AD Insurance Group Holdings,Inc.",
-"slug": "ms-und-ad-insurance-group-holdings"
-},
-{
-"sym": "6902.T",
-"name": "Denso Corporation",
-"slug": "denso"
 },
 {
 "sym": "VOLV-A.ST",
@@ -616,6 +606,11 @@
 "slug": "volvo-volvo-group"
 },
 {
+"sym": "8766.T",
+"name": "Tokio Marine",
+"slug": "tokio-marine"
+},
+{
 "sym": "CPG.L",
 "name": "Compass Group Plc",
 "slug": "compass-group"
@@ -624,11 +619,6 @@
 "sym": "V",
 "name": "Visa Inc.",
 "slug": "visa"
-},
-{
-"sym": "8053.T",
-"name": "Sumitomo Corporation (Sumitomo Shoji Kaisha,Ltd.)",
-"slug": "sumitomo-sumitomo-shoji-kaisha"
 },
 {
 "sym": "GE",
@@ -646,19 +636,14 @@
 "slug": "novo-nordisk"
 },
 {
+"sym": "6902.T",
+"name": "Denso",
+"slug": "denso"
+},
+{
 "sym": "TMO",
 "name": "Thermo Fisher Scientific Inc.",
 "slug": "thermo-fisher-scientific"
-},
-{
-"sym": "9434.T",
-"name": "SoftBank Corp.",
-"slug": "softbank"
-},
-{
-"sym": "SBRY.L",
-"name": "J Sainsbury Plc",
-"slug": "j-sainsbury"
 },
 {
 "sym": "ORA.PA",
@@ -666,9 +651,24 @@
 "slug": "orange"
 },
 {
+"sym": "SBRY.L",
+"name": "J Sainsbury Plc",
+"slug": "j-sainsbury"
+},
+{
+"sym": "SU.PA",
+"name": "Schneider Electric",
+"slug": "schneider-electric"
+},
+{
 "sym": "ITX.MC",
 "name": "Inditex",
 "slug": "inditex"
+},
+{
+"sym": "8053.T",
+"name": "Sumitomo Corp",
+"slug": "sumitomo"
 },
 {
 "sym": "LHA.DE",
@@ -681,6 +681,11 @@
 "slug": "qualcomm"
 },
 {
+"sym": "ENR.DE",
+"name": "Omterra",
+"slug": "siemens-energy"
+},
+{
 "sym": "DG",
 "name": "Dollar General Corp",
 "slug": "dollar-general"
@@ -689,6 +694,11 @@
 "sym": "GSK",
 "name": "GSK plc",
 "slug": "gsk"
+},
+{
+"sym": "9984.T",
+"name": "SoftBank Group",
+"slug": "softbank-group"
 },
 {
 "sym": "IMB.L",
@@ -711,9 +721,9 @@
 "slug": "salesforce"
 },
 {
-"sym": "VOD",
-"name": "Vodafone Group Public Ltd Co",
-"slug": "vodafone-group-public"
+"sym": "8725.T",
+"name": "MS&AD Insurance",
+"slug": "ms-und-ad-insurance"
 },
 {
 "sym": "PM",
@@ -756,14 +766,14 @@
 "slug": "telefnica"
 },
 {
+"sym": "9434.T",
+"name": "SoftBank Corp",
+"slug": "softbank"
+},
+{
 "sym": "GEV",
 "name": "GE Vernova Inc.",
 "slug": "ge-vernova"
-},
-{
-"sym": "9433.T",
-"name": "Kddi Corporation",
-"slug": "kddi"
 },
 {
 "sym": "SBUX",
@@ -771,14 +781,14 @@
 "slug": "starbucks"
 },
 {
-"sym": "HON",
-"name": "Honeywell International Inc",
-"slug": "honeywell-international"
-},
-{
 "sym": "HEIA.AS",
 "name": "Heineken",
 "slug": "heineken"
+},
+{
+"sym": "HON",
+"name": "Honeywell International Inc",
+"slug": "honeywell-international"
 },
 {
 "sym": "BA.L",
@@ -794,6 +804,11 @@
 "sym": "AMGN",
 "name": "Amgen Inc.",
 "slug": "amgen"
+},
+{
+"sym": "9433.T",
+"name": "KDDI",
+"slug": "kddi"
 },
 {
 "sym": "IAG.MC",
@@ -812,13 +827,18 @@
 },
 {
 "sym": "0001.HK",
-"name": "Ckh Holdings",
-"slug": "ckh-holdings"
+"name": "CK Hutchison Holdings Limited",
+"slug": "ck-hutchison-holdings"
 },
 {
 "sym": "ASML",
 "name": "ASML HOLDING NV",
 "slug": "asml-holding"
+},
+{
+"sym": "VOLCAR-B.ST",
+"name": "Volvo Cars",
+"slug": "volvo-cars"
 },
 {
 "sym": "SAF.PA",
@@ -836,11 +856,6 @@
 "slug": "hewlett-packard-enterprise"
 },
 {
-"sym": "JAR.L",
-"name": "Jardine Matheson",
-"slug": "jardine-matheson"
-},
-{
 "sym": "CMI",
 "name": "Cummins Inc.",
 "slug": "cummins"
@@ -854,6 +869,11 @@
 "sym": "BTI",
 "name": "British American Tobacco p.l.c.",
 "slug": "british-american-tobacco-p-l-c"
+},
+{
+"sym": "8630.T",
+"name": "Sompo Holdings",
+"slug": "sompo-holdings"
 },
 {
 "sym": "ABBN.SW",
@@ -886,29 +906,24 @@
 "slug": "apollo-global-management"
 },
 {
-"sym": "5802.T",
-"name": "Sumitomo Electric Industries,Ltd.",
-"slug": "sumitomo-electric-industries"
-},
-{
 "sym": "DUK",
 "name": "Duke Energy CORP",
 "slug": "duke-energy"
 },
 {
 "sym": "6367.T",
-"name": "Daikin Industries,Ltd.",
-"slug": "daikin-industries"
-},
-{
-"sym": "SW",
-"name": "Smurfit Westrock plc",
-"slug": "smurfit-westrock"
+"name": "Daikin",
+"slug": "daikin"
 },
 {
 "sym": "7011.T",
 "name": "Mitsubishi Heavy Industries,Ltd.",
 "slug": "mitsubishi-heavy-industries"
+},
+{
+"sym": "SW",
+"name": "Smurfit Westrock plc",
+"slug": "smurfit-westrock"
 },
 {
 "sym": "7261.T",
@@ -946,24 +961,19 @@
 "slug": "air-liquide"
 },
 {
+"sym": "KNIN.SW",
+"name": "Kuehne+Nagel",
+"slug": "kuehne-nagel"
+},
+{
 "sym": "GILD",
 "name": "Gilead Sciences, Inc.",
 "slug": "gilead-sciences"
 },
 {
 "sym": "SKYD",
-"name": "Skydance Corp",
+"name": "Skydance Corporation",
 "slug": "skydance"
-},
-{
-"sym": "KNIN.SW",
-"name": "Kuehne+Nagel",
-"slug": "kuehne-nagel"
-},
-{
-"sym": "7751.T",
-"name": "Canon Inc.",
-"slug": "canon"
 },
 {
 "sym": "EL.PA",
@@ -986,6 +996,11 @@
 "slug": "paccar"
 },
 {
+"sym": "ML.PA",
+"name": "Michelin",
+"slug": "michelin"
+},
+{
 "sym": "AMAT",
 "name": "Applied Materials Inc",
 "slug": "applied-materials"
@@ -996,24 +1011,19 @@
 "slug": "hartford-insurance-group"
 },
 {
-"sym": "ML.PA",
-"name": "Michelin",
-"slug": "michelin"
-},
-{
 "sym": "4502.T",
-"name": "Takeda Pharmaceutical Company Limited",
-"slug": "takeda-pharmaceutical"
-},
-{
-"sym": "LUV",
-"name": "Southwest Airlines Co",
-"slug": "southwest-airlines"
+"name": "Takeda",
+"slug": "takeda"
 },
 {
 "sym": "ING",
 "name": "ING GROEP NV",
 "slug": "ing-groep"
+},
+{
+"sym": "LUV",
+"name": "Southwest Airlines Co",
+"slug": "southwest-airlines"
 },
 {
 "sym": "5108.T",
@@ -1061,14 +1071,14 @@
 "slug": "sekisui-house"
 },
 {
-"sym": "MAR",
-"name": "Marriott International Inc",
-"slug": "marriott-international"
-},
-{
 "sym": "SW.PA",
 "name": "SODEXO",
 "slug": "sodexo"
+},
+{
+"sym": "MAR",
+"name": "Marriott International Inc",
+"slug": "marriott-international"
 },
 {
 "sym": "FCX",
@@ -1076,14 +1086,9 @@
 "slug": "freeport-mcmoran"
 },
 {
-"sym": "6301.T",
-"name": "Komatsu Ltd.",
-"slug": "komatsu"
-},
-{
-"sym": "JCI",
-"name": "Johnson Controls International Plc",
-"slug": "johnson-controls-international"
+"sym": "SHA0.DE",
+"name": "Schaeffler AG",
+"slug": "schaeffler"
 },
 {
 "sym": "BT-A.L",
@@ -1091,9 +1096,9 @@
 "slug": "bt-group"
 },
 {
-"sym": "SHA0.DE",
-"name": "Schaeffler AG",
-"slug": "schaeffler"
+"sym": "JCI",
+"name": "Johnson Controls International Plc",
+"slug": "johnson-controls-international"
 },
 {
 "sym": "ABF.L",
@@ -1116,14 +1121,14 @@
 "slug": "lloyds-banking-group"
 },
 {
-"sym": "WM",
-"name": "Waste Management, Inc.",
-"slug": "waste-management"
-},
-{
 "sym": "RAND.AS",
 "name": "Randstad",
 "slug": "randstad"
+},
+{
+"sym": "WM",
+"name": "Waste Management, Inc.",
+"slug": "waste-management"
 },
 {
 "sym": "SYK",
@@ -1144,6 +1149,11 @@
 "sym": "UNP",
 "name": "Union Pacific Corp",
 "slug": "union-pacific"
+},
+{
+"sym": "6301.T",
+"name": "Komatsu",
+"slug": "komatsu"
 },
 {
 "sym": "EXC",
@@ -1186,14 +1196,14 @@
 "slug": "richemont"
 },
 {
-"sym": "LRCX",
-"name": "Lam Research Corporation",
-"slug": "lam-research"
-},
-{
 "sym": "4188.T",
 "name": "Mitsubishi Chemical Group Corporation",
 "slug": "mitsubishi-chemical-group"
+},
+{
+"sym": "LRCX",
+"name": "Lam Research Corporation",
+"slug": "lam-research"
 },
 {
 "sym": "PNC",
@@ -1201,14 +1211,19 @@
 "slug": "pnc-financial-services-group"
 },
 {
+"sym": "NG.L",
+"name": "National Grid",
+"slug": "national-grid"
+},
+{
 "sym": "APH",
 "name": "Amphenol Corporation",
 "slug": "amphenol"
 },
 {
-"sym": "NG.L",
-"name": "National Grid",
-"slug": "national-grid"
+"sym": "MRK.DE",
+"name": "Merck KGaA",
+"slug": "merck"
 },
 {
 "sym": "ERIC",
@@ -1219,11 +1234,6 @@
 "sym": "ERIC-A.ST",
 "name": "Telefonaktiebolaget LM Ericsson",
 "slug": "telefonaktiebolaget-lm-ericsson"
-},
-{
-"sym": "MRK.DE",
-"name": "Merck KGaA",
-"slug": "merck"
 },
 {
 "sym": "ELE.MC",
@@ -1256,14 +1266,14 @@
 "slug": "marks-and-spencer-group-p-l-c"
 },
 {
-"sym": "CDW",
-"name": "Cdw Corp",
-"slug": "cdw"
-},
-{
 "sym": "6701.T",
 "name": "NEC Corporation",
 "slug": "nec"
+},
+{
+"sym": "CDW",
+"name": "Cdw Corp",
+"slug": "cdw"
 },
 {
 "sym": "HEN3.DE",
@@ -1271,14 +1281,19 @@
 "slug": "henkel-vz"
 },
 {
-"sym": "HAL",
-"name": "Halliburton Company",
-"slug": "halliburton"
-},
-{
 "sym": "9502.T",
 "name": "Chubu Electric Power Company,Incorporated",
 "slug": "chubu-electric-power"
+},
+{
+"sym": "HM-B.ST",
+"name": "H&M",
+"slug": "h-und-m"
+},
+{
+"sym": "HAL",
+"name": "Halliburton Company",
+"slug": "halliburton"
 },
 {
 "sym": "ES0125220311",
@@ -1306,19 +1321,14 @@
 "slug": "isuzu-motors"
 },
 {
-"sym": "CARR",
-"name": "CARRIER GLOBAL Corp",
-"slug": "carrier-global"
-},
-{
 "sym": "NOK",
 "name": "Nokia Corporation",
 "slug": "nokia"
 },
 {
-"sym": "2914.T",
-"name": "Japan Tobacco Inc.",
-"slug": "japan-tobacco"
+"sym": "CARR",
+"name": "CARRIER GLOBAL Corp",
+"slug": "carrier-global"
 },
 {
 "sym": "OXY",
@@ -1331,19 +1341,14 @@
 "slug": "continental"
 },
 {
-"sym": "INTU",
-"name": "Intuit Inc.",
-"slug": "intuit"
-},
-{
 "sym": "FME.DE",
 "name": "Fresenius Medical Care",
 "slug": "fresenius-medical-care"
 },
 {
-"sym": "NHY.OL",
-"name": "Norsk Hydro",
-"slug": "norsk-hydro"
+"sym": "INTU",
+"name": "Intuit Inc.",
+"slug": "intuit"
 },
 {
 "sym": "NTGY.MC",
@@ -1361,6 +1366,11 @@
 "slug": "cognizant-technology-solutions"
 },
 {
+"sym": "NHY.OL",
+"name": "Norsk Hydro",
+"slug": "norsk-hydro"
+},
+{
 "sym": "4901.T",
 "name": "FUJIFILM Holdings Corporation",
 "slug": "fujifilm-holdings"
@@ -1369,11 +1379,6 @@
 "sym": "ALO.PA",
 "name": "ALSTOM",
 "slug": "alstom"
-},
-{
-"sym": "8591.T",
-"name": "Orix Corporation",
-"slug": "orix"
 },
 {
 "sym": "NESTE.HE",
@@ -1416,14 +1421,14 @@
 "slug": "aurubis"
 },
 {
-"sym": "KKR",
-"name": "Kkr & Co. Inc.",
-"slug": "kkr-und"
-},
-{
 "sym": "PHG",
 "name": "KONINKLIJKE PHILIPS NV",
 "slug": "koninklijke-philips"
+},
+{
+"sym": "KKR",
+"name": "Kkr & Co. Inc.",
+"slug": "kkr-und"
 },
 {
 "sym": "LDO.MI",
@@ -1431,14 +1436,14 @@
 "slug": "leonardo-societa-per-azioni"
 },
 {
-"sym": "EIX",
-"name": "EDISON INTERNATIONAL",
-"slug": "edison-international"
-},
-{
 "sym": "9020.T",
 "name": "East Japan Railway Company",
 "slug": "east-japan-railway"
+},
+{
+"sym": "EIX",
+"name": "EDISON INTERNATIONAL",
+"slug": "edison-international"
 },
 {
 "sym": "3407.T",
@@ -1451,19 +1456,9 @@
 "slug": "republic-services"
 },
 {
-"sym": "AMP",
-"name": "Ameriprise Financial, Inc.",
-"slug": "ameriprise-financial"
-},
-{
 "sym": "6326.T",
 "name": "Kubota Corporation",
 "slug": "kubota"
-},
-{
-"sym": "PRY.MI",
-"name": "PRYSMIAN S.P.A.",
-"slug": "prysmian-s-p-a"
 },
 {
 "sym": "HOLN.SW",
@@ -1471,9 +1466,14 @@
 "slug": "holcim"
 },
 {
-"sym": "AAL.L",
-"name": "Anglo American Plc",
-"slug": "anglo-american"
+"sym": "AMP",
+"name": "Ameriprise Financial, Inc.",
+"slug": "ameriprise-financial"
+},
+{
+"sym": "PRY.MI",
+"name": "PRYSMIAN S.P.A.",
+"slug": "prysmian-s-p-a"
 },
 {
 "sym": "RKT.L",
@@ -1481,19 +1481,24 @@
 "slug": "reckitt"
 },
 {
+"sym": "AAL.L",
+"name": "Anglo American Plc",
+"slug": "anglo-american"
+},
+{
 "sym": "L",
 "name": "Loews Corp",
 "slug": "loews"
 },
 {
-"sym": "STLD",
-"name": "Steel Dynamics, Inc.",
-"slug": "steel-dynamics"
-},
-{
 "sym": "7211.T",
 "name": "Mitsubishi Motors Corporation",
 "slug": "mitsubishi-motors"
+},
+{
+"sym": "STLD",
+"name": "Steel Dynamics, Inc.",
+"slug": "steel-dynamics"
 },
 {
 "sym": "2502.T",
@@ -1506,6 +1511,16 @@
 "slug": "swisscom"
 },
 {
+"sym": "BARN.SW",
+"name": "Barry Callebaut",
+"slug": "barry-callebaut"
+},
+{
+"sym": "9531.T",
+"name": "Tokyo Gas Co.,Ltd.",
+"slug": "tokyo-gas"
+},
+{
 "sym": "VST",
 "name": "Vistra Corp.",
 "slug": "vistra"
@@ -1514,11 +1529,6 @@
 "sym": "D05.SI",
 "name": "DBS Group Holdings Ltd",
 "slug": "dbs-group-holdings"
-},
-{
-"sym": "9531.T",
-"name": "Tokyo Gas Co.,Ltd.",
-"slug": "tokyo-gas"
 },
 {
 "sym": "WPP.L",
@@ -1539,11 +1549,6 @@
 "sym": "CASY",
 "name": "Casey’S General Stores, Inc.",
 "slug": "caseys-general-stores"
-},
-{
-"sym": "BARN.SW",
-"name": "Barry Callebaut",
-"slug": "barry-callebaut"
 },
 {
 "sym": "RJF",
@@ -1571,14 +1576,14 @@
 "slug": "pultegroup"
 },
 {
-"sym": "OMC",
-"name": "Omnicom Group Inc.",
-"slug": "omnicom-group"
-},
-{
 "sym": "2768.T",
 "name": "Sojitz Corporation",
 "slug": "sojitz"
+},
+{
+"sym": "OMC",
+"name": "Omnicom Group Inc.",
+"slug": "omnicom-group"
 },
 {
 "sym": "SKA-B.ST",
@@ -1606,24 +1611,19 @@
 "slug": "fox"
 },
 {
-"sym": "TRGP",
-"name": "Targa Resources Corp.",
-"slug": "targa-resources"
-},
-{
 "sym": "EDP.LS",
 "name": "EDP",
 "slug": "edp"
 },
 {
+"sym": "TRGP",
+"name": "Targa Resources Corp.",
+"slug": "targa-resources"
+},
+{
 "sym": "EME",
 "name": "EMCOR Group, Inc.",
 "slug": "emcor-group"
-},
-{
-"sym": "8801.T",
-"name": "Mitsui Fudosan Co.,Ltd.",
-"slug": "mitsui-fudosan"
 },
 {
 "sym": "KMI",
@@ -1636,14 +1636,14 @@
 "slug": "kingfisher"
 },
 {
-"sym": "KDP",
-"name": "Keurig Dr Pepper Inc.",
-"slug": "keurig-dr-pepper"
-},
-{
 "sym": "AVOL.SW",
 "name": "Avolta",
 "slug": "avolta"
+},
+{
+"sym": "KDP",
+"name": "Keurig Dr Pepper Inc.",
+"slug": "keurig-dr-pepper"
 },
 {
 "sym": "BNR.DE",
@@ -1684,11 +1684,6 @@
 "sym": "3402.T",
 "name": "Toray Industries,Inc.",
 "slug": "toray-industries"
-},
-{
-"sym": "4063.T",
-"name": "Shin-Etsu Chemical Co.,Ltd.",
-"slug": "shin-etsu-chemical"
 },
 {
 "sym": "URI",
@@ -1776,14 +1771,9 @@
 "slug": "analog-devices"
 },
 {
-"sym": "9101.T",
-"name": "Nippon Yusen Kabushiki Kaisha",
-"slug": "nippon-yusen-kabushiki-kaisha"
-},
-{
-"sym": "SECU-B.ST",
-"name": "Securitas AB",
-"slug": "securitas"
+"sym": "4063.T",
+"name": "Shin-Etsu Chemical",
+"slug": "shin-etsu-chemical"
 },
 {
 "sym": "5CI.DE",
@@ -1791,9 +1781,19 @@
 "slug": "logista-integral"
 },
 {
+"sym": "SECU-B.ST",
+"name": "Securitas AB",
+"slug": "securitas"
+},
+{
 "sym": "FE",
 "name": "Firstenergy Corp",
 "slug": "firstenergy"
+},
+{
+"sym": "8801.T",
+"name": "Mitsui Fudosan",
+"slug": "mitsui-fudosan"
 },
 {
 "sym": "EL",
@@ -1806,19 +1806,24 @@
 "slug": "diamondback-energy"
 },
 {
+"sym": "9101.T",
+"name": "NYK Line",
+"slug": "nyk-line"
+},
+{
 "sym": "WMB",
 "name": "Williams Companies, Inc.",
 "slug": "williams-companies"
 },
 {
-"sym": "ASSA-B.ST",
-"name": "Assa Abloy",
-"slug": "assa-abloy"
-},
-{
 "sym": "9506.T",
 "name": "Tohoku Electric Power Company,Incorporated",
 "slug": "tohoku-electric-power"
+},
+{
+"sym": "ASSA-B.ST",
+"name": "Assa Abloy",
+"slug": "assa-abloy"
 },
 {
 "sym": "TXT",
@@ -1844,16 +1849,6 @@
 "sym": "BCS",
 "name": "Barclays Plc",
 "slug": "barclays"
-},
-{
-"sym": "7974.T",
-"name": "Nintendo Co.,Ltd.",
-"slug": "nintendo"
-},
-{
-"sym": "7012.T",
-"name": "Kawasaki Heavy Industries,Ltd.",
-"slug": "kawasaki-heavy-industries"
 },
 {
 "sym": "BX",
@@ -1889,11 +1884,6 @@
 "sym": "CSX",
 "name": "Csx Corporation",
 "slug": "csx"
-},
-{
-"sym": "DSFIR.SW",
-"name": "DSM-Firmenich AG",
-"slug": "dsm-firmenich"
 },
 {
 "sym": "LH",
@@ -1941,6 +1931,11 @@
 "slug": "kla"
 },
 {
+"sym": "SIKA.SW",
+"name": "Sika",
+"slug": "sika"
+},
+{
 "sym": "ESSITY-B.ST",
 "name": "Essity",
 "slug": "essity"
@@ -1961,34 +1956,9 @@
 "slug": "sse"
 },
 {
-"sym": "SIKA.SW",
-"name": "Sika",
-"slug": "sika"
-},
-{
-"sym": "4568.T",
-"name": "Daiichi Sankyo Company,Limited",
-"slug": "daiichi-sankyo"
-},
-{
 "sym": "DRI",
 "name": "Darden Restaurants, Inc.",
 "slug": "darden-restaurants"
-},
-{
-"sym": "BALL",
-"name": "Ball Corporation",
-"slug": "ball"
-},
-{
-"sym": "LVS",
-"name": "Las Vegas Sands Corp",
-"slug": "las-vegas-sands"
-},
-{
-"sym": "CARL-B.CO",
-"name": "Carlsberg",
-"slug": "carlsberg"
 },
 {
 "sym": "SCHP.SW",
@@ -1996,19 +1966,34 @@
 "slug": "schindler-partizipationsschein"
 },
 {
+"sym": "BALL",
+"name": "Ball Corporation",
+"slug": "ball"
+},
+{
+"sym": "CARL-B.CO",
+"name": "Carlsberg",
+"slug": "carlsberg"
+},
+{
+"sym": "LVS",
+"name": "Las Vegas Sands Corp",
+"slug": "las-vegas-sands"
+},
+{
 "sym": "ETR",
 "name": "Entergy Corp",
 "slug": "entergy"
 },
 {
-"sym": "WDC",
-"name": "Western Digital Corporation",
-"slug": "western-digital"
-},
-{
 "sym": "5201.T",
 "name": "AGC Inc.",
 "slug": "agc"
+},
+{
+"sym": "WDC",
+"name": "Western Digital Corporation",
+"slug": "western-digital"
 },
 {
 "sym": "1803.T",
@@ -2037,7 +2022,7 @@
 },
 {
 "sym": "CCH.L",
-"name": "Coca-Cola HBC AG",
+"name": "Coca-Cola HBC",
 "slug": "coca-cola-hbc"
 },
 {
@@ -2061,9 +2046,9 @@
 "slug": "central-japan-railway"
 },
 {
-"sym": "TEN.MI",
-"name": "TENARIS S.A.",
-"slug": "tenaris-s-a"
+"sym": "CBK.DE",
+"name": "Commerzbank",
+"slug": "commerzbank"
 },
 {
 "sym": "REL.L",
@@ -2071,14 +2056,19 @@
 "slug": "relx"
 },
 {
-"sym": "CBK.DE",
-"name": "Commerzbank",
-"slug": "commerzbank"
+"sym": "TEN.MI",
+"name": "TENARIS S.A.",
+"slug": "tenaris-s-a"
 },
 {
 "sym": "HII",
 "name": "Huntington Ingalls Industries, Inc.",
 "slug": "huntington-ingalls-industries"
+},
+{
+"sym": "ES0105223004",
+"name": "GESTAMP AUTOMOCION SA",
+"slug": "gestamp-automocion"
 },
 {
 "sym": "ISS.CO",
@@ -2091,14 +2081,19 @@
 "slug": "kion-group"
 },
 {
+"sym": "KNEBV.HE",
+"name": "Kone",
+"slug": "kone"
+},
+{
 "sym": "NXPI",
 "name": "NXP Semiconductors N.V.",
 "slug": "nxp-semiconductors-n-v"
 },
 {
-"sym": "KNEBV.HE",
-"name": "Kone",
-"slug": "kone"
+"sym": "AES",
+"name": "the Aes Corporation",
+"slug": "aes"
 },
 {
 "sym": "NSC",
@@ -2151,14 +2146,14 @@
 "slug": "sandvik"
 },
 {
-"sym": "MSI",
-"name": "Motorola Solutions, Inc.",
-"slug": "motorola-solutions"
-},
-{
 "sym": "3861.T",
 "name": "Oji Holdings Corporation",
 "slug": "oji-holdings"
+},
+{
+"sym": "MSI",
+"name": "Motorola Solutions, Inc.",
+"slug": "motorola-solutions"
 },
 {
 "sym": "9021.T",
@@ -2176,14 +2171,14 @@
 "slug": "colruyt-group"
 },
 {
-"sym": "6981.T",
-"name": "Murata Manufacturing Co.,Ltd.",
-"slug": "murata-manufacturing"
+"sym": "0019.HK",
+"name": "Swire Pacific Limited",
+"slug": "swire-pacific"
 },
 {
-"sym": "9104.T",
-"name": "Mitsui O.S.K.Lines,Ltd.",
-"slug": "mitsui-o-s-k-lines"
+"sym": "4568.T",
+"name": "Daiichi Sankyo",
+"slug": "daiichi-sankyo"
 },
 {
 "sym": "SPIE.PA",
@@ -2211,24 +2206,24 @@
 "slug": "westinghouse-air-brake-technologies"
 },
 {
-"sym": "SDZ.SW",
-"name": "Sandoz",
-"slug": "sandoz"
-},
-{
 "sym": "TEP.PA",
 "name": "TELEPERFORMANCE SE",
 "slug": "teleperformance"
 },
 {
-"sym": "EBAY",
-"name": "eBay Inc.",
-"slug": "ebay"
+"sym": "SDZ.SW",
+"name": "Sandoz",
+"slug": "sandoz"
 },
 {
 "sym": "AKZA.AS",
 "name": "Akzo Nobel",
 "slug": "akzo-nobel"
+},
+{
+"sym": "EBAY",
+"name": "eBay Inc.",
+"slug": "ebay"
 },
 {
 "sym": "DGX",
@@ -2251,14 +2246,14 @@
 "slug": "international-flavors-und-fragrances"
 },
 {
-"sym": "WELL",
-"name": "Welltower Inc.",
-"slug": "welltower"
-},
-{
 "sym": "RHM.DE",
 "name": "Rheinmetall",
 "slug": "rheinmetall"
+},
+{
+"sym": "WELL",
+"name": "Welltower Inc.",
+"slug": "welltower"
 },
 {
 "sym": "BEI.DE",
@@ -2269,6 +2264,11 @@
 "sym": "2587.T",
 "name": "Suntory Beverage & Food Limited",
 "slug": "suntory-beverage-und-food"
+},
+{
+"sym": "ORSTED.CO",
+"name": "ØRSTED A/S",
+"slug": "rsted"
 },
 {
 "sym": "FIS",
@@ -2301,14 +2301,19 @@
 "slug": "kao"
 },
 {
+"sym": "UPM.HE",
+"name": "UPM-Kymmene",
+"slug": "upm-kymmene"
+},
+{
 "sym": "TDG",
 "name": "TransDigm Group Incorporated",
 "slug": "transdigm-group"
 },
 {
-"sym": "UPM.HE",
-"name": "UPM-Kymmene",
-"slug": "upm-kymmene"
+"sym": "7974.T",
+"name": "Nintendo",
+"slug": "nintendo"
 },
 {
 "sym": "6479.T",
@@ -2331,6 +2336,16 @@
 "slug": "ihi"
 },
 {
+"sym": "6981.T",
+"name": "Murata",
+"slug": "murata"
+},
+{
+"sym": "0142.HK",
+"name": "First Pacific Company Limited",
+"slug": "first-pacific"
+},
+{
 "sym": "VRT",
 "name": "Vertiv Holdings Co",
 "slug": "vertiv-holdings"
@@ -2341,6 +2356,11 @@
 "slug": "stora-enso"
 },
 {
+"sym": "9104.T",
+"name": "Mitsui OSK Lines",
+"slug": "mitsui-osk-lines"
+},
+{
 "sym": "2802.T",
 "name": "Ajinomoto Co.,Inc.",
 "slug": "ajinomoto"
@@ -2349,6 +2369,11 @@
 "sym": "AKE.PA",
 "name": "ARKEMA",
 "slug": "arkema"
+},
+{
+"sym": "DSFIR.SW",
+"name": "DSM-Firmenich",
+"slug": "dsm-firmenich"
 },
 {
 "sym": "WEC",
@@ -2371,14 +2396,14 @@
 "slug": "mtu-aero-engines"
 },
 {
-"sym": "ZTS",
-"name": "Zoetis Inc.",
-"slug": "zoetis"
-},
-{
 "sym": "7912.T",
 "name": "Dai Nippon Printing Co.,Ltd.",
 "slug": "dai-nippon-printing"
+},
+{
+"sym": "ZTS",
+"name": "Zoetis Inc.",
+"slug": "zoetis"
 },
 {
 "sym": "SSAB-B.ST",
@@ -2411,14 +2436,14 @@
 "slug": "old-republic-international"
 },
 {
-"sym": "BOL.ST",
-"name": "BOLIDEN AB",
-"slug": "boliden"
-},
-{
 "sym": "FIX",
 "name": "Comfort Systems Usa, Inc.",
 "slug": "comfort-systems-usa"
+},
+{
+"sym": "BOL.ST",
+"name": "BOLIDEN AB",
+"slug": "boliden"
 },
 {
 "sym": "XYL",
@@ -2436,6 +2461,11 @@
 "slug": "next"
 },
 {
+"sym": "GIVN.SW",
+"name": "Givaudan",
+"slug": "givaudan"
+},
+{
 "sym": "PKG",
 "name": "Packaging Corp of America",
 "slug": "packaging-of-america"
@@ -2446,29 +2476,24 @@
 "slug": "rockwell-automation"
 },
 {
-"sym": "SKF-B.ST",
-"name": "SKF",
-"slug": "skf"
-},
-{
 "sym": "SK.PA",
 "name": "SEB SA",
 "slug": "seb"
 },
 {
-"sym": "GIVN.SW",
-"name": "Givaudan",
-"slug": "givaudan"
-},
-{
-"sym": "AVY",
-"name": "Avery Dennison Corporation",
-"slug": "avery-dennison"
+"sym": "SKF-B.ST",
+"name": "SKF",
+"slug": "skf"
 },
 {
 "sym": "6724.T",
 "name": "Seiko Epson Corporation",
 "slug": "seiko-epson"
+},
+{
+"sym": "AVY",
+"name": "Avery Dennison Corporation",
+"slug": "avery-dennison"
 },
 {
 "sym": "AEE",
@@ -2496,14 +2521,14 @@
 "slug": "verbund"
 },
 {
-"sym": "EQT",
-"name": "Eqt Corporation",
-"slug": "eqt"
-},
-{
 "sym": "MICC.AS",
 "name": "the Magnum Ice Cream Company N.V.",
 "slug": "magnum-ice-cream-n-v"
+},
+{
+"sym": "EQT",
+"name": "Eqt Corporation",
+"slug": "eqt"
 },
 {
 "sym": "ANTO.L",
@@ -2521,11 +2546,6 @@
 "slug": "hella-gmbh-und"
 },
 {
-"sym": "CMS",
-"name": "Cms Energy Corp",
-"slug": "cms-energy"
-},
-{
 "sym": "KBX.DE",
 "name": "Knorr-Bremse AG",
 "slug": "knorr-bremse"
@@ -2534,6 +2554,11 @@
 "sym": "NEX.PA",
 "name": "NEXANS",
 "slug": "nexans"
+},
+{
+"sym": "CMS",
+"name": "Cms Energy Corp",
+"slug": "cms-energy"
 },
 {
 "sym": "8308.T",
@@ -2551,6 +2576,11 @@
 "slug": "experian"
 },
 {
+"sym": "SGSN.SW",
+"name": "SGS",
+"slug": "sgs"
+},
+{
 "sym": "NDAQ",
 "name": "Nasdaq, Inc.",
 "slug": "nasdaq"
@@ -2566,11 +2596,6 @@
 "slug": "citizens-financial-group"
 },
 {
-"sym": "SGSN.SW",
-"name": "SGS",
-"slug": "sgs"
-},
-{
 "sym": "ZBH",
 "name": "Zimmer Biomet Holdings, Inc.",
 "slug": "zimmer-biomet-holdings"
@@ -2584,11 +2609,6 @@
 "sym": "MRVL",
 "name": "Marvell Technology, Inc",
 "slug": "marvell-technology"
-},
-{
-"sym": "5801.T",
-"name": "Furukawa Electric Co.,Ltd.",
-"slug": "furukawa-electric"
 },
 {
 "sym": "RL",
@@ -2616,24 +2636,9 @@
 "slug": "vulcan-materials"
 },
 {
-"sym": "TELIA.ST",
-"name": "Telia",
-"slug": "telia"
-},
-{
 "sym": "VIO.BR",
 "name": "VIOHALCO",
 "slug": "viohalco"
-},
-{
-"sym": "4519.T",
-"name": "Chugai Pharmaceutical Co.,Ltd.",
-"slug": "chugai-pharmaceutical"
-},
-{
-"sym": "RPM",
-"name": "RPM International Inc.",
-"slug": "rpm-international"
 },
 {
 "sym": "9735.T",
@@ -2641,19 +2646,24 @@
 "slug": "secom"
 },
 {
+"sym": "TELIA.ST",
+"name": "Telia",
+"slug": "telia"
+},
+{
 "sym": "TE.PA",
 "name": "Technip Energies N.V.",
 "slug": "technip-energies-n-v"
 },
 {
-"sym": "TEL.OL",
-"name": "Telenor",
-"slug": "telenor"
+"sym": "RPM",
+"name": "RPM International Inc.",
+"slug": "rpm-international"
 },
 {
-"sym": "WSM",
-"name": "Williams-Sonoma, Inc.",
-"slug": "williams-sonoma"
+"sym": "LONN.SW",
+"name": "Lonza",
+"slug": "lonza"
 },
 {
 "sym": "RACE.MI",
@@ -2661,9 +2671,14 @@
 "slug": "ferrari"
 },
 {
-"sym": "LONN.SW",
-"name": "Lonza",
-"slug": "lonza"
+"sym": "WSM",
+"name": "Williams-Sonoma, Inc.",
+"slug": "williams-sonoma"
+},
+{
+"sym": "TEL.OL",
+"name": "Telenor",
+"slug": "telenor"
 },
 {
 "sym": "5101.T",
@@ -2676,11 +2691,6 @@
 "slug": "moodys"
 },
 {
-"sym": "SAAB-B.ST",
-"name": "SAAB Aktiebolag",
-"slug": "saab-aktiebolag"
-},
-{
 "sym": "GPN",
 "name": "Global Payments Inc.",
 "slug": "global-payments"
@@ -2689,6 +2699,11 @@
 "sym": "6504.T",
 "name": "Fuji Electric Co.,Ltd.",
 "slug": "fuji-electric"
+},
+{
+"sym": "SAAB-B.ST",
+"name": "SAAB Aktiebolag",
+"slug": "saab-aktiebolag"
 },
 {
 "sym": "IR",
@@ -2701,24 +2716,24 @@
 "slug": "eurofins-scientific"
 },
 {
-"sym": "MAS",
-"name": "Masco Corporation",
-"slug": "masco"
-},
-{
 "sym": "KYG.IR",
 "name": "Kerry Group Public Limited Company",
 "slug": "kerry-group-public"
 },
 {
+"sym": "MAS",
+"name": "Masco Corporation",
+"slug": "masco"
+},
+{
+"sym": "UHR.SW",
+"name": "Swatch Group (Inhaberaktie)",
+"slug": "swatch-group-inhaberaktie"
+},
+{
 "sym": "KEY",
 "name": "KeyCorp",
 "slug": "keycorp"
-},
-{
-"sym": "BR",
-"name": "Broadridge Financial Solutions, Inc.",
-"slug": "broadridge-financial-solutions"
 },
 {
 "sym": "SYENS.BR",
@@ -2731,9 +2746,9 @@
 "slug": "nippon-paper-industries"
 },
 {
-"sym": "UHR.SW",
-"name": "Swatch Group (Inhaberaktie)",
-"slug": "swatch-group-inhaberaktie"
+"sym": "BR",
+"name": "Broadridge Financial Solutions, Inc.",
+"slug": "broadridge-financial-solutions"
 },
 {
 "sym": "AME",
@@ -2756,14 +2771,14 @@
 "slug": "barratt-redrow"
 },
 {
-"sym": "ORK.OL",
-"name": "Orkla",
-"slug": "orkla"
-},
-{
 "sym": "GRMN",
 "name": "Garmin Ltd",
 "slug": "garmin"
+},
+{
+"sym": "ORK.OL",
+"name": "Orkla",
+"slug": "orkla"
 },
 {
 "sym": "III.L",
@@ -2776,9 +2791,9 @@
 "slug": "united-tractors-tbk"
 },
 {
-"sym": "WYNN",
-"name": "WYNN RESORTS, LIMITED",
-"slug": "wynn-resorts"
+"sym": "DB1.DE",
+"name": "Deutsche Börse",
+"slug": "deutsche-boerse"
 },
 {
 "sym": "RUI.PA",
@@ -2786,19 +2801,24 @@
 "slug": "rubis"
 },
 {
+"sym": "WYNN",
+"name": "WYNN RESORTS, LIMITED",
+"slug": "wynn-resorts"
+},
+{
 "sym": "AMS.MC",
 "name": "Amadeus It Group Sociedad Anonima",
 "slug": "amadeus-it-group-sociedad-anonima"
 },
 {
-"sym": "CF",
-"name": "Cf Industries Holdings, Inc.",
-"slug": "cf-industries-holdings"
-},
-{
 "sym": "4543.T",
 "name": "Terumo Corporation",
 "slug": "terumo"
+},
+{
+"sym": "CF",
+"name": "Cf Industries Holdings, Inc.",
+"slug": "cf-industries-holdings"
 },
 {
 "sym": "6857.T",
@@ -2831,11 +2851,6 @@
 "slug": "bechtle"
 },
 {
-"sym": "PROX.BR",
-"name": "PROXIMUS",
-"slug": "proximus"
-},
-{
 "sym": "A",
 "name": "Agilent Technologies, Inc.",
 "slug": "agilent-technologies"
@@ -2846,6 +2861,11 @@
 "slug": "netapp"
 },
 {
+"sym": "AMRT.JK",
+"name": "PT Sumber Alfaria Trijaya Tbk.",
+"slug": "pt-sumber-alfaria-trijaya-tbk"
+},
+{
 "sym": "RTO.L",
 "name": "Rentokil Initial Plc",
 "slug": "rentokil-initial"
@@ -2854,11 +2874,6 @@
 "sym": "WY",
 "name": "Weyerhaeuser Company",
 "slug": "weyerhaeuser"
-},
-{
-"sym": "AMRT.JK",
-"name": "PT Sumber Alfaria Trijaya Tbk.",
-"slug": "pt-sumber-alfaria-trijaya-tbk"
 },
 {
 "sym": "IRM",
@@ -2876,14 +2891,14 @@
 "slug": "entain"
 },
 {
-"sym": "DD",
-"name": "Dupont De Nemours, Inc.",
-"slug": "dupont-de-nemours"
-},
-{
 "sym": "AENA.MC",
 "name": "Aena",
 "slug": "aena"
+},
+{
+"sym": "DD",
+"name": "Dupont De Nemours, Inc.",
+"slug": "dupont-de-nemours"
 },
 {
 "sym": "4902.T",
@@ -2916,14 +2931,14 @@
 "slug": "babcock-international-group"
 },
 {
-"sym": "INDF.JK",
-"name": "Indofood Sukses Makmur Tbk",
-"slug": "indofood-sukses-makmur-tbk"
-},
-{
 "sym": "ADP.PA",
 "name": "AEROPORTS DE PARIS",
 "slug": "aeroports-de-paris"
+},
+{
+"sym": "INDF.JK",
+"name": "Indofood Sukses Makmur Tbk",
+"slug": "indofood-sukses-makmur-tbk"
 },
 {
 "sym": "SI0031102153",
@@ -2936,11 +2951,6 @@
 "slug": "wolters-kluwer"
 },
 {
-"sym": "DB1.DE",
-"name": "Deutsche Börse",
-"slug": "deutsche-boerse"
-},
-{
 "sym": "NI",
 "name": "Nisource Inc.",
 "slug": "nisource"
@@ -2951,14 +2961,14 @@
 "slug": "cme-group"
 },
 {
-"sym": "PAYX",
-"name": "Paychex, Inc.",
-"slug": "paychex"
-},
-{
 "sym": "ACKB.BR",
 "name": "Ackermans & van Haaren",
 "slug": "ackermans-und-van-haaren"
+},
+{
+"sym": "PAYX",
+"name": "Paychex, Inc.",
+"slug": "paychex"
 },
 {
 "sym": "6988.T",
@@ -2986,9 +2996,9 @@
 "slug": "simon-property-group"
 },
 {
-"sym": "AKSO.OL",
-"name": "AKER SOLUTIONS ASA",
-"slug": "aker-solutions"
+"sym": "7733.T",
+"name": "Olympus Corporation",
+"slug": "olympus"
 },
 {
 "sym": "KPN.AS",
@@ -2996,14 +3006,14 @@
 "slug": "kpn"
 },
 {
-"sym": "7733.T",
-"name": "Olympus Corporation",
-"slug": "olympus"
-},
-{
 "sym": "ACE1.DE",
 "name": "ACERINOX SA",
 "slug": "acerinox"
+},
+{
+"sym": "AKSO.OL",
+"name": "AKER SOLUTIONS ASA",
+"slug": "aker-solutions"
 },
 {
 "sym": "LIGHT.AS",
@@ -3011,24 +3021,24 @@
 "slug": "signify-n-v"
 },
 {
-"sym": "IBKR",
-"name": "Interactive Brokers Group, Inc.",
-"slug": "interactive-brokers-group"
-},
-{
 "sym": "MOWI.OL",
 "name": "Mowi",
 "slug": "mowi"
 },
 {
-"sym": "SN.L",
-"name": "Smith & Nephew Plc",
-"slug": "smith-und-nephew"
+"sym": "IBKR",
+"name": "Interactive Brokers Group, Inc.",
+"slug": "interactive-brokers-group"
 },
 {
 "sym": "AC.PA",
 "name": "ACCOR",
 "slug": "accor"
+},
+{
+"sym": "SN.L",
+"name": "Smith & Nephew Plc",
+"slug": "smith-und-nephew"
 },
 {
 "sym": "MLM",
@@ -3051,14 +3061,14 @@
 "slug": "telekom-austria-aktiengesellschaft"
 },
 {
-"sym": "EFX",
-"name": "Equifax Inc",
-"slug": "equifax"
-},
-{
 "sym": "4911.T",
 "name": "Shiseido Company,Limited",
 "slug": "shiseido"
+},
+{
+"sym": "EFX",
+"name": "Equifax Inc",
+"slug": "equifax"
 },
 {
 "sym": "6861.T",
@@ -3066,14 +3076,14 @@
 "slug": "keyence"
 },
 {
-"sym": "EPI-A.ST",
-"name": "Epiroc Aktiebolag",
-"slug": "epiroc-aktiebolag"
-},
-{
 "sym": "5901.T",
 "name": "Toyo Seikan Group Holdings,Ltd.",
 "slug": "toyo-seikan-group-holdings"
+},
+{
+"sym": "EPI-A.ST",
+"name": "Epiroc Aktiebolag",
+"slug": "epiroc-aktiebolag"
 },
 {
 "sym": "GL",
@@ -3086,14 +3096,14 @@
 "slug": "outokumpu"
 },
 {
+"sym": "IDA.DE",
+"name": "INDRA SISTEMAS, S.A.",
+"slug": "indra-sistemas-s-a"
+},
+{
 "sym": "EVRG",
 "name": "Evergy, Inc.",
 "slug": "evergy"
-},
-{
-"sym": "7741.T",
-"name": "Hoya Corporation",
-"slug": "hoya"
 },
 {
 "sym": "HEXA-B.ST",
@@ -3106,6 +3116,11 @@
 "slug": "sbm-offshore-n-v"
 },
 {
+"sym": "1332.T",
+"name": "Nissui Corporation",
+"slug": "nissui"
+},
+{
 "sym": "HUBB",
 "name": "Hubbell Inc",
 "slug": "hubbell"
@@ -3116,9 +3131,9 @@
 "slug": "ventas"
 },
 {
-"sym": "1332.T",
-"name": "Nissui Corporation",
-"slug": "nissui"
+"sym": "CLARI.PA",
+"name": "CLARIANE",
+"slug": "clariane"
 },
 {
 "sym": "M4M1.DE",
@@ -3126,24 +3141,19 @@
 "slug": "millicom-international-cellular-s-a"
 },
 {
-"sym": "CLARI.PA",
-"name": "CLARIANE",
-"slug": "clariane"
-},
-{
 "sym": "METSO.HE",
 "name": "METSO OYJ",
 "slug": "metso"
 },
 {
-"sym": "PEAB-B.ST",
-"name": "Peab AB",
-"slug": "peab"
-},
-{
 "sym": "6471.T",
 "name": "NSK Ltd.",
 "slug": "nsk"
+},
+{
+"sym": "PEAB-B.ST",
+"name": "Peab AB",
+"slug": "peab"
 },
 {
 "sym": "VALMT.HE",
@@ -3156,14 +3166,14 @@
 "slug": "resmed"
 },
 {
-"sym": "VLTO",
-"name": "Veralto Corporation",
-"slug": "veralto"
-},
-{
 "sym": "ES0105777017",
 "name": "PUIG BRANDS S.A.",
 "slug": "puig-brands-s-a"
+},
+{
+"sym": "VLTO",
+"name": "Veralto Corporation",
+"slug": "veralto"
 },
 {
 "sym": "ODFL",
@@ -3176,14 +3186,14 @@
 "slug": "cyberagent"
 },
 {
-"sym": "PRX.AS",
-"name": "Prosus",
-"slug": "prosus"
-},
-{
 "sym": "3401.T",
 "name": "TEIJIN LIMITED",
 "slug": "teijin"
+},
+{
+"sym": "PRX.AS",
+"name": "Prosus",
+"slug": "prosus"
 },
 {
 "sym": "FORTUM.HE",
@@ -3201,14 +3211,14 @@
 "slug": "symrise"
 },
 {
-"sym": "HAS",
-"name": "Hasbro, Inc.",
-"slug": "hasbro"
-},
-{
 "sym": "6954.T",
 "name": "Fanuc Corporation",
 "slug": "fanuc"
+},
+{
+"sym": "HAS",
+"name": "Hasbro, Inc.",
+"slug": "hasbro"
 },
 {
 "sym": "PNW",
@@ -3226,6 +3236,11 @@
 "slug": "smc"
 },
 {
+"sym": "ELIS.PA",
+"name": "ELIS",
+"slug": "elis"
+},
+{
 "sym": "GALD.SW",
 "name": "Galderma",
 "slug": "galderma"
@@ -3236,24 +3251,19 @@
 "slug": "wallenius-wilhelmsen"
 },
 {
-"sym": "ELIS.PA",
-"name": "ELIS",
-"slug": "elis"
-},
-{
 "sym": "LII",
 "name": "Lennox International Inc",
 "slug": "lennox-international"
 },
 {
-"sym": "IHG.L",
-"name": "Intercontinental Hotels Group Plc",
-"slug": "intercontinental-hotels-group"
-},
-{
 "sym": "SOLB.BR",
 "name": "Solvay",
 "slug": "solvay"
+},
+{
+"sym": "IHG.L",
+"name": "Intercontinental Hotels Group Plc",
+"slug": "intercontinental-hotels-group"
 },
 {
 "sym": "IMCD.AS",
@@ -3306,9 +3316,19 @@
 "slug": "gen-digital"
 },
 {
-"sym": "DPZ",
-"name": "Domino’s Pizza, Inc.",
-"slug": "dominos-pizza"
+"sym": "WIE.VI",
+"name": "Wienerberger AG",
+"slug": "wienerberger"
+},
+{
+"sym": "GALE.SW",
+"name": "Galenica",
+"slug": "galenica"
+},
+{
+"sym": "7741.T",
+"name": "HOYA",
+"slug": "hoya"
 },
 {
 "sym": "BZU.MI",
@@ -3316,9 +3336,9 @@
 "slug": "buzzi"
 },
 {
-"sym": "GALE.SW",
-"name": "Galenica",
-"slug": "galenica"
+"sym": "DPZ",
+"name": "Domino’s Pizza, Inc.",
+"slug": "dominos-pizza"
 },
 {
 "sym": "7453.T",
@@ -3356,14 +3376,19 @@
 "slug": "omron"
 },
 {
-"sym": "Q",
-"name": "Qnity Electronics, Inc.",
-"slug": "qnity-electronics"
+"sym": "ES0129743318",
+"name": "ELECNOR SA",
+"slug": "elecnor"
 },
 {
 "sym": "PNDORA.CO",
 "name": "Pandora A/S",
 "slug": "pandora"
+},
+{
+"sym": "Q",
+"name": "Qnity Electronics, Inc.",
+"slug": "qnity-electronics"
 },
 {
 "sym": "CBOE",
@@ -3376,9 +3401,9 @@
 "slug": "microchip-technology"
 },
 {
-"sym": "PSON.L",
-"name": "Pearson",
-"slug": "pearson"
+"sym": "CLN.SW",
+"name": "Clariant",
+"slug": "clariant"
 },
 {
 "sym": "2801.T",
@@ -3396,9 +3421,9 @@
 "slug": "jgc-holdings"
 },
 {
-"sym": "CLN.SW",
-"name": "Clariant",
-"slug": "clariant"
+"sym": "PSON.L",
+"name": "Pearson",
+"slug": "pearson"
 },
 {
 "sym": "AZE.BR",
@@ -3421,11 +3446,6 @@
 "slug": "logitech"
 },
 {
-"sym": "HUSQ-A.ST",
-"name": "Husqvarna AB",
-"slug": "husqvarna"
-},
-{
 "sym": "NZYM-B.CO",
 "name": "NOVOZYMES A/S",
 "slug": "novozymes"
@@ -3436,9 +3456,9 @@
 "slug": "deme-group"
 },
 {
-"sym": "ITRK.L",
-"name": "Intertek Group Plc",
-"slug": "intertek-group"
+"sym": "HUSQ-A.ST",
+"name": "Husqvarna AB",
+"slug": "husqvarna"
 },
 {
 "sym": "2871.T",
@@ -3451,14 +3471,9 @@
 "slug": "alten"
 },
 {
-"sym": "4661.T",
-"name": "Oriental Land Co.,Ltd.",
-"slug": "oriental-land"
-},
-{
-"sym": "VEI.OL",
-"name": "Veidekke ASA",
-"slug": "veidekke"
+"sym": "ITRK.L",
+"name": "Intertek Group Plc",
+"slug": "intertek-group"
 },
 {
 "sym": "VK.PA",
@@ -3471,9 +3486,9 @@
 "slug": "worldline"
 },
 {
-"sym": "LNT",
-"name": "Alliant Energy Corporation",
-"slug": "alliant-energy"
+"sym": "VEI.OL",
+"name": "Veidekke ASA",
+"slug": "veidekke"
 },
 {
 "sym": "MFEA.MI",
@@ -3481,9 +3496,9 @@
 "slug": "mfe-mediaforeurope-n-v"
 },
 {
-"sym": "7456.T",
-"name": "MATSUDA SANGYO Co.,Ltd.",
-"slug": "matsuda-sangyo"
+"sym": "LNT",
+"name": "Alliant Energy Corporation",
+"slug": "alliant-energy"
 },
 {
 "sym": "SOON.SW",
@@ -3491,14 +3506,24 @@
 "slug": "sonova"
 },
 {
+"sym": "7456.T",
+"name": "MATSUDA SANGYO Co.,Ltd.",
+"slug": "matsuda-sangyo"
+},
+{
+"sym": "SUN.SW",
+"name": "Sulzer",
+"slug": "sulzer"
+},
+{
+"sym": "4661.T",
+"name": "Oriental Land",
+"slug": "oriental-land"
+},
+{
 "sym": "CCI",
 "name": "Crown Castle Inc.",
 "slug": "crown-castle"
-},
-{
-"sym": "MYM.DE",
-"name": "Mayr-Melnhof Karton Aktiengesellschaft",
-"slug": "mayr-melnhof-karton-aktiengesellschaft"
 },
 {
 "sym": "7731.T",
@@ -3506,9 +3531,9 @@
 "slug": "nikon"
 },
 {
-"sym": "SUN.SW",
-"name": "Sulzer",
-"slug": "sulzer"
+"sym": "MYM.DE",
+"name": "Mayr-Melnhof Karton Aktiengesellschaft",
+"slug": "mayr-melnhof-karton-aktiengesellschaft"
 },
 {
 "sym": "GRS145003000",
@@ -3541,6 +3566,11 @@
 "slug": "de-longhi-s-p-a"
 },
 {
+"sym": "IDL.PA",
+"name": "Id Logistics Group",
+"slug": "id-logistics-group"
+},
+{
 "sym": "COLO-B.CO",
 "name": "Coloplast",
 "slug": "coloplast"
@@ -3556,19 +3586,14 @@
 "slug": "bekaert"
 },
 {
-"sym": "BRE.MI",
-"name": "BREMBO N.V.",
-"slug": "brembo-n-v"
-},
-{
 "sym": "7004.T",
 "name": "Kanadevia Corporation",
 "slug": "kanadevia"
 },
 {
-"sym": "AUSS.OL",
-"name": "AUSTEVOLL SEAFOOD ASA",
-"slug": "austevoll-seafood"
+"sym": "BRE.MI",
+"name": "BREMBO N.V.",
+"slug": "brembo-n-v"
 },
 {
 "sym": "FDJU.PA",
@@ -3581,6 +3606,11 @@
 "slug": "vici-properties"
 },
 {
+"sym": "AUSS.OL",
+"name": "AUSTEVOLL SEAFOOD ASA",
+"slug": "austevoll-seafood"
+},
+{
 "sym": "NIBE-B.ST",
 "name": "NIBE Industrier AB",
 "slug": "nibe-industrier"
@@ -3591,14 +3621,19 @@
 "slug": "skyworks-solutions"
 },
 {
-"sym": "GL9.IR",
-"name": "Glanbia plc",
-"slug": "glanbia"
-},
-{
 "sym": "TRN.MI",
 "name": "Terna",
 "slug": "terna"
+},
+{
+"sym": "ROCK-A.CO",
+"name": "ROCKWOOL A/S",
+"slug": "rockwool"
+},
+{
+"sym": "GL9.IR",
+"name": "Glanbia plc",
+"slug": "glanbia"
 },
 {
 "sym": "BILI-A.ST",
@@ -3631,14 +3666,14 @@
 "slug": "norwegian-air-shuttle"
 },
 {
-"sym": "ATEA.OL",
-"name": "ATEA ASA",
-"slug": "atea"
-},
-{
 "sym": "WTB.L",
 "name": "Whitbread Plc",
 "slug": "whitbread"
+},
+{
+"sym": "GEBN.SW",
+"name": "Geberit",
+"slug": "geberit"
 },
 {
 "sym": "7735.T",
@@ -3651,6 +3686,11 @@
 "slug": "yokogawa-electric"
 },
 {
+"sym": "ATEA.OL",
+"name": "ATEA ASA",
+"slug": "atea"
+},
+{
 "sym": "VRLA.PA",
 "name": "VERALLIA",
 "slug": "verallia"
@@ -3659,11 +3699,6 @@
 "sym": "ROL",
 "name": "Rollins, Inc.",
 "slug": "rollins"
-},
-{
-"sym": "GEBN.SW",
-"name": "Geberit",
-"slug": "geberit"
 },
 {
 "sym": "GRS829003003",
@@ -3676,14 +3711,14 @@
 "slug": "toyo-tire"
 },
 {
-"sym": "SVT.L",
-"name": "Severn Trent",
-"slug": "severn-trent"
-},
-{
 "sym": "NK.PA",
 "name": "IMERYS",
 "slug": "imerys"
+},
+{
+"sym": "SVT.L",
+"name": "Severn Trent",
+"slug": "severn-trent"
 },
 {
 "sym": "NL0012650360",
@@ -3736,19 +3771,24 @@
 "slug": "moncler-s-p-a"
 },
 {
-"sym": "UU.L",
-"name": "United Utilities",
-"slug": "united-utilities"
-},
-{
 "sym": "3099.T",
 "name": "Isetan Mitsukoshi Holdings Ltd.",
 "slug": "isetan-mitsukoshi-holdings"
 },
 {
+"sym": "UU.L",
+"name": "United Utilities",
+"slug": "united-utilities"
+},
+{
 "sym": "GETI-B.ST",
 "name": "Getinge AB (publ)",
 "slug": "getinge-publ"
+},
+{
+"sym": "FIA1S.HE",
+"name": "FINNAIR OYJ",
+"slug": "finnair"
 },
 {
 "sym": "EXR",
@@ -3791,6 +3831,11 @@
 "slug": "af-gruppen"
 },
 {
+"sym": "DIM.PA",
+"name": "Sartorius Stedim Biotech",
+"slug": "sartorius-stedim-biotech"
+},
+{
 "sym": "EDEN.PA",
 "name": "EDENRED",
 "slug": "edenred"
@@ -3826,9 +3871,19 @@
 "slug": "howden-joinery"
 },
 {
+"sym": "4507.T",
+"name": "Shionogi & Co.,Ltd.",
+"slug": "shionogi-und"
+},
+{
 "sym": "INDT.ST",
 "name": "Indutrade Aktiebolag",
 "slug": "indutrade-aktiebolag"
+},
+{
+"sym": "STMN.SW",
+"name": "Straumann",
+"slug": "straumann"
 },
 {
 "sym": "MSCI",
@@ -3841,19 +3896,9 @@
 "slug": "dampskibsselskabet-norden"
 },
 {
-"sym": "4507.T",
-"name": "Shionogi & Co.,Ltd.",
-"slug": "shionogi-und"
-},
-{
 "sym": "4151.T",
 "name": "Kyowa Kirin Co.,Ltd.",
 "slug": "kyowa-kirin"
-},
-{
-"sym": "STMN.SW",
-"name": "Straumann",
-"slug": "straumann"
 },
 {
 "sym": "9766.T",
@@ -3861,14 +3906,19 @@
 "slug": "konami-group"
 },
 {
+"sym": "PGHN.SW",
+"name": "Partners Group",
+"slug": "partners-group"
+},
+{
 "sym": "VRSK",
 "name": "Verisk Analytics, Inc.",
 "slug": "verisk-analytics"
 },
 {
-"sym": "PGHN.SW",
-"name": "Partners Group",
-"slug": "partners-group"
+"sym": "HEIJM.AS",
+"name": "Koninklijke Heijmans N.V.",
+"slug": "koninklijke-heijmans-n-v"
 },
 {
 "sym": "ARE",
@@ -3881,9 +3931,19 @@
 "slug": "rohm"
 },
 {
+"sym": "KEMIRA.HE",
+"name": "Kemira Oyj",
+"slug": "kemira"
+},
+{
 "sym": "3659.T",
 "name": "NEXON Co.,Ltd.",
 "slug": "nexon"
+},
+{
+"sym": "8253.T",
+"name": "Credit Saison Co.,Ltd.",
+"slug": "credit-saison"
 },
 {
 "sym": "LOOMIS.ST",
@@ -3891,9 +3951,14 @@
 "slug": "loomis"
 },
 {
-"sym": "8253.T",
-"name": "Credit Saison Co.,Ltd.",
-"slug": "credit-saison"
+"sym": "7951.T",
+"name": "Yamaha Corporation",
+"slug": "yamaha"
+},
+{
+"sym": "BE0974338700",
+"name": "Titan",
+"slug": "titan"
 },
 {
 "sym": "TEL2-A.ST",
@@ -3906,14 +3971,9 @@
 "slug": "tele2-tel2-b-st"
 },
 {
-"sym": "BE0974338700",
-"name": "Titan",
-"slug": "titan"
-},
-{
-"sym": "7951.T",
-"name": "Yamaha Corporation",
-"slug": "yamaha"
+"sym": "HU0000073507",
+"name": "Magyar Telekom Távközlési Nyilvánosan Működő Részvénytársaság",
+"slug": "magyar-telekom-tvkoezlsi-nyilvnosan-mkoed-rszvnytrsasg"
 },
 {
 "sym": "EQT.ST",
@@ -3946,9 +4006,9 @@
 "slug": "l-e-lundbergfoeretagen-aktiebolag-publ"
 },
 {
-"sym": "SALM.OL",
-"name": "SALMAR ASA",
-"slug": "salmar"
+"sym": "8331.T",
+"name": "The Chiba Bank,Ltd.",
+"slug": "chiba-bank"
 },
 {
 "sym": "MPWR",
@@ -3956,9 +4016,9 @@
 "slug": "monolithic-power-systems"
 },
 {
-"sym": "8331.T",
-"name": "The Chiba Bank,Ltd.",
-"slug": "chiba-bank"
+"sym": "SALM.OL",
+"name": "SALMAR ASA",
+"slug": "salmar"
 },
 {
 "sym": "GRNG.ST",
@@ -3996,14 +4056,14 @@
 "slug": "hensoldt"
 },
 {
-"sym": "EDV.L",
-"name": "Endeavour Mining Plc",
-"slug": "endeavour-mining"
-},
-{
 "sym": "REY.MI",
 "name": "REPLY S.P.A.",
 "slug": "reply-s-p-a"
+},
+{
+"sym": "EDV.L",
+"name": "Endeavour Mining Plc",
+"slug": "endeavour-mining"
 },
 {
 "sym": "4912.T",
@@ -4026,14 +4086,19 @@
 "slug": "smiths-group"
 },
 {
+"sym": "AKRA.JK",
+"name": "PT AKR Corporindo Tbk.",
+"slug": "pt-akr-corporindo-tbk"
+},
+{
 "sym": "AFRY.ST",
 "name": "AFRY AB",
 "slug": "afry"
 },
 {
-"sym": "AKRA.JK",
-"name": "PT AKR Corporindo Tbk.",
-"slug": "pt-akr-corporindo-tbk"
+"sym": "EDPR.LS",
+"name": "EDP Renovaveis",
+"slug": "edp-renovaveis"
 },
 {
 "sym": "FDS",
@@ -4044,11 +4109,6 @@
 "sym": "WTRG",
 "name": "Essential Utilities, Inc.",
 "slug": "essential-utilities"
-},
-{
-"sym": "EDPR.LS",
-"name": "EDP Renovaveis",
-"slug": "edp-renovaveis"
 },
 {
 "sym": "LTMC.MI",
@@ -4081,14 +4141,14 @@
 "slug": "denka"
 },
 {
-"sym": "PTBA.JK",
-"name": "PT Bukit Asam (Persero) Tbk",
-"slug": "pt-bukit-asam-persero-tbk"
-},
-{
 "sym": "EMSN.SW",
 "name": "EMS-Chemie",
 "slug": "ems-chemie"
+},
+{
+"sym": "PTBA.JK",
+"name": "PT Bukit Asam (Persero) Tbk",
+"slug": "pt-bukit-asam-persero-tbk"
 },
 {
 "sym": "SEM.LS",
@@ -4111,9 +4171,9 @@
 "slug": "toho"
 },
 {
-"sym": "SPX.L",
-"name": "Spirax Group Plc",
-"slug": "spirax-group"
+"sym": "CENER.BR",
+"name": "Cenergy Holdings",
+"slug": "cenergy-holdings"
 },
 {
 "sym": "6976.T",
@@ -4121,19 +4181,24 @@
 "slug": "taiyo-yuden"
 },
 {
+"sym": "SPX.L",
+"name": "Spirax Group Plc",
+"slug": "spirax-group"
+},
+{
 "sym": "CRDA.L",
 "name": "Croda International Public Limited Company",
 "slug": "croda-international-public"
 },
 {
-"sym": "ADDT-B.ST",
-"name": "Addtech AB",
-"slug": "addtech"
-},
-{
 "sym": "MAA",
 "name": "Mid-America Apartment Communities, Inc.",
 "slug": "mid-america-apartment-communities"
+},
+{
+"sym": "ADDT-B.ST",
+"name": "Addtech AB",
+"slug": "addtech"
 },
 {
 "sym": "2413.T",
@@ -4151,14 +4216,14 @@
 "slug": "scandic-hotels-group"
 },
 {
-"sym": "HOLM-A.ST",
-"name": "Holmen Aktiebolag",
-"slug": "holmen-aktiebolag"
-},
-{
 "sym": "NVG.LS",
 "name": "the Navigator Company, S.A.",
 "slug": "navigator-s-a"
+},
+{
+"sym": "HOLM-A.ST",
+"name": "Holmen Aktiebolag",
+"slug": "holmen-aktiebolag"
 },
 {
 "sym": "KIM",
@@ -4196,6 +4261,11 @@
 "slug": "orion"
 },
 {
+"sym": "ORNAV.HE",
+"name": "Orion Oyj",
+"slug": "orion-ornav-he"
+},
+{
 "sym": "GRS495003006",
 "name": "ΑΕΡΟΠΟΡΙΑ ΑΙΓΑΙΟΥ ΑΝΩΝΥΜΗ ΑΕΡΟΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ",
 "slug": "grs495003006"
@@ -4204,6 +4274,11 @@
 "sym": "5301.T",
 "name": "Tokai Carbon Co.,Ltd.",
 "slug": "tokai-carbon"
+},
+{
+"sym": "TIETO.HE",
+"name": "Tieto Oyj",
+"slug": "tieto"
 },
 {
 "sym": "OVS.MI",
@@ -4231,19 +4306,24 @@
 "slug": "lisi"
 },
 {
+"sym": "KALMAR.HE",
+"name": "Kalmar Oyj",
+"slug": "kalmar"
+},
+{
 "sym": "REE.MC",
 "name": "Redeia",
 "slug": "redeia"
 },
 {
-"sym": "HPOL-B.ST",
-"name": "HEXPOL AB",
-"slug": "hexpol"
-},
-{
 "sym": "RLI",
 "name": "RLI Corp",
 "slug": "rli"
+},
+{
+"sym": "HPOL-B.ST",
+"name": "HEXPOL AB",
+"slug": "hexpol"
 },
 {
 "sym": "AKER.OL",
@@ -4291,14 +4371,14 @@
 "slug": "japan-steel-works"
 },
 {
-"sym": "UDR",
-"name": "UDR, Inc.",
-"slug": "udr"
-},
-{
 "sym": "9301.T",
 "name": "Mitsubishi Logistics Corporation",
 "slug": "mitsubishi-logistics"
+},
+{
+"sym": "UDR",
+"name": "UDR, Inc.",
+"slug": "udr"
 },
 {
 "sym": "WLY",
@@ -4366,24 +4446,24 @@
 "slug": "aozora-bank"
 },
 {
-"sym": "EPR.OL",
-"name": "EUROPRIS ASA",
-"slug": "europris"
-},
-{
 "sym": "TYRES.HE",
 "name": "Nokian Renkaat Oyj",
 "slug": "nokian-renkaat"
 },
 {
-"sym": "STB.OL",
-"name": "STOREBRAND ASA",
-"slug": "storebrand"
+"sym": "EPR.OL",
+"name": "EUROPRIS ASA",
+"slug": "europris"
 },
 {
 "sym": "LOTB.BR",
 "name": "LOTUS BAKERIES",
 "slug": "lotus-bakeries"
+},
+{
+"sym": "STB.OL",
+"name": "STOREBRAND ASA",
+"slug": "storebrand"
 },
 {
 "sym": "DNO.OL",
@@ -4401,14 +4481,14 @@
 "slug": "tomra-systems"
 },
 {
-"sym": "MTRS.ST",
-"name": "Munters Group AB",
-"slug": "munters-group"
-},
-{
 "sym": "MMT.PA",
 "name": "METROPOLE TELEVISION",
 "slug": "metropole-television"
+},
+{
+"sym": "MTRS.ST",
+"name": "Munters Group AB",
+"slug": "munters-group"
 },
 {
 "sym": "HAUTO.OL",
@@ -4416,9 +4496,19 @@
 "slug": "hoeegh-autoliners"
 },
 {
+"sym": "SANOMA.HE",
+"name": "Sanoma Oyj",
+"slug": "sanoma"
+},
+{
 "sym": "PLX.PA",
 "name": "PLUXEE N.V.",
 "slug": "pluxee-n-v"
+},
+{
+"sym": "VPK.AS",
+"name": "Koninklijke Vopak N.V.",
+"slug": "koninklijke-vopak-n-v"
 },
 {
 "sym": "CRBN.AS",
@@ -4436,34 +4526,14 @@
 "slug": "rational"
 },
 {
-"sym": "VIS.DE",
-"name": "VISCOFAN SA",
-"slug": "viscofan"
-},
-{
-"sym": "GRS282183003",
-"name": "JUMBO ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ",
-"slug": "jumbo"
-},
-{
 "sym": "BEAN.SW",
 "name": "Belimo",
 "slug": "belimo"
 },
 {
-"sym": "DIA.MI",
-"name": "DIASORIN S.P.A.",
-"slug": "diasorin-s-p-a"
-},
-{
 "sym": "NEM.DE",
 "name": "Nemetschek SE",
 "slug": "nemetschek"
-},
-{
-"sym": "BONHR.OL",
-"name": "Bonheur ASA",
-"slug": "bonheur"
 },
 {
 "sym": "VACN.SW",
@@ -4476,19 +4546,9 @@
 "slug": "japan-exchange-group"
 },
 {
-"sym": "SYSR.ST",
-"name": "Systemair Aktiebolag",
-"slug": "systemair-aktiebolag"
-},
-{
 "sym": "TECH",
 "name": "BIO-TECHNE Corp",
 "slug": "bio-techne"
-},
-{
-"sym": "ES0157097017",
-"name": "ALMIRALL S.A.",
-"slug": "almirall-s-a"
 },
 {
 "sym": "LAND.SW",
@@ -4496,24 +4556,9 @@
 "slug": "landis-gyr"
 },
 {
-"sym": "NORCO.OL",
-"name": "Norconsult ASA",
-"slug": "norconsult"
-},
-{
 "sym": "TEMN.SW",
-"name": "TEMENOS AG",
+"name": "Temenos",
 "slug": "temenos"
-},
-{
-"sym": "ENAV.MI",
-"name": "ENAV S.P.A.",
-"slug": "enav-s-p-a"
-},
-{
-"sym": "MAPA.JK",
-"name": "PT Map Aktif Adiperkasa Tbk",
-"slug": "pt-map-aktif-adiperkasa-tbk"
 },
 {
 "sym": "TECN.SW",
@@ -4521,9 +4566,9 @@
 "slug": "tecan"
 },
 {
-"sym": "COM.MI",
-"name": "COMER INDUSTRIES S.P.A.",
-"slug": "comer-industries-s-p-a"
+"sym": "MAPA.JK",
+"name": "PT Map Aktif Adiperkasa Tbk",
+"slug": "pt-map-aktif-adiperkasa-tbk"
 },
 {
 "sym": "BAKKA.OL",
@@ -4531,69 +4576,9 @@
 "slug": "bakkafrost"
 },
 {
-"sym": "RCO.PA",
-"name": "REMY COINTREAU",
-"slug": "remy-cointreau"
-},
-{
-"sym": "MELE.BR",
-"name": "MELEXIS",
-"slug": "melexis"
-},
-{
-"sym": "ALIF-B.ST",
-"name": "AddLife AB",
-"slug": "addlife"
-},
-{
-"sym": "ITP.PA",
-"name": "INTERPARFUMS",
-"slug": "interparfums"
-},
-{
-"sym": "TGYM.MI",
-"name": "TECHNOGYM S.P.A.",
-"slug": "technogym-s-p-a"
-},
-{
-"sym": "ES01717430J3",
-"name": "PROMOTORA DE INFORMACIONES, S.A.",
-"slug": "promotora-de-informaciones-s-a"
-},
-{
-"sym": "DNR.MI",
-"name": "INDUSTRIE DE NORA S.P.A.",
-"slug": "industrie-de-nora-s-p-a"
-},
-{
-"sym": "BE0003874915",
-"name": "FAGRON",
-"slug": "fagron"
-},
-{
 "sym": "SGRO.L",
 "name": "Segro",
 "slug": "segro"
-},
-{
-"sym": "ES0105287009",
-"name": "AEDAS HOMES SA",
-"slug": "aedas-homes"
-},
-{
-"sym": "AMBU-B.CO",
-"name": "AMBU A/S",
-"slug": "ambu"
-},
-{
-"sym": "CMBT.BR",
-"name": "CMB.TECH",
-"slug": "cmb-tech"
-},
-{
-"sym": "CAST.ST",
-"name": "Castellum Aktiebolag",
-"slug": "castellum-aktiebolag"
 },
 {
 "sym": "2432.T",
@@ -4601,34 +4586,9 @@
 "slug": "dena"
 },
 {
-"sym": "NOLA-B.ST",
-"name": "Nolato Aktiebolag",
-"slug": "nolato-aktiebolag"
-},
-{
-"sym": "AQ.ST",
-"name": "AQ Group AB",
-"slug": "aq-group"
-},
-{
-"sym": "GTT.PA",
-"name": "GAZTRANSPORT ET TECHNIGAZ",
-"slug": "gaztransport-et-technigaz"
-},
-{
 "sym": "STAG",
 "name": "STAG Industrial, Inc.",
 "slug": "stag-industrial"
-},
-{
-"sym": "ITM.MI",
-"name": "ITALMOBILIARE SOCIETA' PER AZIONI O IN FORMA ABBREVIATA ITALMOBILIARE SPA",
-"slug": "italmobiliare-societa-per-azioni-o-in-forma-abbreviata-italm"
-},
-{
-"sym": "CLA-B.ST",
-"name": "Cloetta AB",
-"slug": "cloetta"
 },
 {
 "sym": "BANB.SW",
@@ -4636,19 +4596,9 @@
 "slug": "bachem"
 },
 {
-"sym": "AT0000A21KS2",
-"name": "CPI Europe AG",
-"slug": "cpi-europe"
-},
-{
 "sym": "AUTO.L",
 "name": "Autotrader Group Plc",
 "slug": "autotrader-group"
-},
-{
-"sym": "41L.DE",
-"name": "LABORATORIOS FARMACEUTICOS ROVI SA",
-"slug": "laboratorios-farmaceuticos-rovi"
 },
 {
 "sym": "GAW.L",
@@ -4656,44 +4606,14 @@
 "slug": "games-workshop"
 },
 {
-"sym": "KBHL.CO",
-"name": "KØBENHAVNS LUFTHAVNE A/S",
-"slug": "kbenhavns-lufthavne"
-},
-{
-"sym": "KIT.OL",
-"name": "KITRON ASA",
-"slug": "kitron"
-},
-{
 "sym": "TPL",
 "name": "Texas Pacific Land Corporation",
 "slug": "texas-pacific-land"
 },
 {
-"sym": "BRG.OL",
-"name": "BORREGAARD ASA",
-"slug": "borregaard"
-},
-{
-"sym": "ES0105251005",
-"name": "NEINOR HOMES SA",
-"slug": "neinor-homes"
-},
-{
-"sym": "ES0105122024",
-"name": "METROVACESA SA",
-"slug": "metrovacesa"
-},
-{
 "sym": "ALTR.LS",
 "name": "Altri",
 "slug": "altri"
-},
-{
-"sym": "PNDX-B.ST",
-"name": "Pandox Aktiebolag",
-"slug": "pandox-aktiebolag"
 },
 {
 "sym": "TOWR.JK",
@@ -4711,19 +4631,9 @@
 "slug": "scout24"
 },
 {
-"sym": "ES0134950F36",
-"name": "FAES FARMA SA",
-"slug": "faes-farma"
-},
-{
 "sym": "SPSN.SW",
 "name": "Swiss Prime Site",
 "slug": "swiss-prime-site"
-},
-{
-"sym": "ELN.MI",
-"name": "EL.EN. - S.P.A.",
-"slug": "el-en-s-p-a"
 },
 {
 "sym": "BESI.AS",
@@ -4731,134 +4641,14 @@
 "slug": "be-semiconductor-industries-n-v"
 },
 {
-"sym": "VEND.OL",
-"name": "VEND MARKETPLACES ASA",
-"slug": "vend-marketplaces"
-},
-{
-"sym": "AVIO.MI",
-"name": "AVIO S.P.A.",
-"slug": "avio-s-p-a"
-},
-{
-"sym": "KIN.BR",
-"name": "Kinepolis Group",
-"slug": "kinepolis-group"
-},
-{
 "sym": "CMRY.JK",
 "name": "PT Cisarua Mountain Dairy Tbk",
 "slug": "pt-cisarua-mountain-dairy-tbk"
 },
 {
-"sym": "VETO.PA",
-"name": "VETOQUINOL S.A",
-"slug": "vetoquinol-s-a"
-},
-{
-"sym": "MPCC.OL",
-"name": "MPC CONTAINER SHIPS ASA",
-"slug": "mpc-container-ships"
-},
-{
-"sym": "EXENS.PA",
-"name": "EXOSENS",
-"slug": "exosens"
-},
-{
-"sym": "SKIS-B.ST",
-"name": "SkiStar Aktiebolag",
-"slug": "skistar-aktiebolag"
-},
-{
-"sym": "RF.PA",
-"name": "EURAZEO",
-"slug": "eurazeo"
-},
-{
-"sym": "SIP.BR",
-"name": "SIPEF",
-"slug": "sipef"
-},
-{
-"sym": "SPA.BR",
-"name": "SOCIÉTÉ DE SERVICES, DE PARTICIPATIONS, DE DIRECTION ET D'ELABORATION",
-"slug": "socit-de-services-de-participations-de-direction-et-d-elabor"
-},
-{
 "sym": "PSPN.SW",
 "name": "PSP Swiss Property",
 "slug": "psp-swiss-property"
-},
-{
-"sym": "FABG.ST",
-"name": "Fabege AB",
-"slug": "fabege"
-},
-{
-"sym": "SI0031101346",
-"name": "LUKA KOPER, pristaniški in logistični sistem, delniška družba",
-"slug": "luka-koper-pristaniki-in-logistini-sistem-delnika-druba"
-},
-{
-"sym": "ALTRA.ST",
-"name": "Altra Fastigheter AB",
-"slug": "altra-fastigheter"
-},
-{
-"sym": "SECT-B.ST",
-"name": "SECTRA Aktiebolag",
-"slug": "sectra-aktiebolag"
-},
-{
-"sym": "VITR.ST",
-"name": "Vitrolife AB",
-"slug": "vitrolife"
-},
-{
-"sym": "VIV.PA",
-"name": "VIVENDI SE",
-"slug": "vivendi"
-},
-{
-"sym": "HUFV-A.ST",
-"name": "HUFVUDSTADEN AB",
-"slug": "hufvudstaden"
-},
-{
-"sym": "ANTIN.PA",
-"name": "ANTIN INFRASTRUCTURE PARTNERS",
-"slug": "antin-infrastructure-partners"
-},
-{
-"sym": "HMS.ST",
-"name": "HMS Networks AB",
-"slug": "hms-networks"
-},
-{
-"sym": "CMB.MI",
-"name": "CEMBRE S.P.A.",
-"slug": "cembre-s-p-a"
-},
-{
-"sym": "JDAN.CO",
-"name": "JEUDAN A/S",
-"slug": "jeudan"
-},
-{
-"sym": "ES0169501022",
-"name": "PHARMA MAR, S.A.",
-"slug": "pharma-mar-s-a"
-},
-{
-"sym": "PLNW.PA",
-"name": "PLANISWARE",
-"slug": "planisware"
-},
-{
-"sym": "MILDEF.ST",
-"name": "MilDef Group AB",
-"slug": "mildef-group"
 },
 {
 "sym": "TMP",
@@ -4876,19 +4666,9 @@
 "slug": "pacific-metals"
 },
 {
-"sym": "MIPS.ST",
-"name": "Mips AB",
-"slug": "mips"
-},
-{
 "sym": "CPT",
 "name": "Camden Property Trust",
 "slug": "camden-property-trust"
-},
-{
-"sym": "TIP.MI",
-"name": "TAMBURI INVESTMENT PARTNERS S.P.A. IN VIA BREVE T.I.P. S.P.A. OV VERO TIP S.P.A.",
-"slug": "tamburi-investment-partners-s-p-a-in-via-breve-t-i-p-s-p-a-o"
 },
 {
 "sym": "APA",
@@ -4929,6 +4709,11 @@
 "sym": "SAN",
 "name": "Banco Santander, S.A.",
 "slug": "banco-santander-s-a"
+},
+{
+"sym": "SMFG",
+"name": "Sumitomo Mitsui Financial Group, Inc.",
+"slug": "sumitomo-mitsui-financial-group"
 },
 {
 "sym": "SNY",
@@ -5081,231 +4866,6 @@
 "slug": "natwest"
 },
 {
-"sym": "ALMB.CO",
-"name": "ALM. BRAND A/S",
-"slug": "alm-brand"
-},
-{
-"sym": "AT0000641352",
-"name": "CA Immobilien Anlagen Aktiengesellschaft",
-"slug": "ca-immobilien-anlagen-aktiengesellschaft"
-},
-{
-"sym": "AXFO.ST",
-"name": "Axfood AB",
-"slug": "axfood"
-},
-{
-"sym": "AYV.PA",
-"name": "AYVENS",
-"slug": "ayvens"
-},
-{
-"sym": "AZA.ST",
-"name": "Avanza Bank Holding AB",
-"slug": "avanza-bank-holding"
-},
-{
-"sym": "BETS-B.ST",
-"name": "Betsson AB",
-"slug": "betsson"
-},
-{
-"sym": "BILL.ST",
-"name": "Billerud Aktiebolag (publ)",
-"slug": "billerud-aktiebolag-publ"
-},
-{
-"sym": "BURE.ST",
-"name": "Bure Equity AB",
-"slug": "bure-equity"
-},
-{
-"sym": "CATE.ST",
-"name": "Catena AB",
-"slug": "catena"
-},
-{
-"sym": "CE.MI",
-"name": "CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM",
-"slug": "credito-emiliano-s-p-a-abbreviabile-in-credembanca-e-in-cred"
-},
-{
-"sym": "CLAS-B.ST",
-"name": "Clas Ohlson Aktiebolag",
-"slug": "clas-ohlson-aktiebolag"
-},
-{
-"sym": "COFA.PA",
-"name": "COFACE SA",
-"slug": "coface"
-},
-{
-"sym": "ENTRA.OL",
-"name": "ENTRA ASA",
-"slug": "entra"
-},
-{
-"sym": "ES0105546008",
-"name": "LINEA DIRECTA ASEGURADORA SOCIEDAD ANONIMA COMPAÑIA DE SEGUROS Y REASEGUROS",
-"slug": "linea-directa-aseguradora-sociedad-anonima-compaia-de-seguro"
-},
-{
-"sym": "ES0176252718",
-"name": "MELIA HOTELS INTERNATIONAL SA",
-"slug": "melia-hotels-international"
-},
-{
-"sym": "ES0180907000",
-"name": "UNICAJA BANCO SA",
-"slug": "unicaja-banco"
-},
-{
-"sym": "FLUX.BR",
-"name": "FLUXYS BELGIUM",
-"slug": "fluxys-belgium"
-},
-{
-"sym": "GIMB.BR",
-"name": "Gimv",
-"slug": "gimv"
-},
-{
-"sym": "GRS533003000",
-"name": "ΤΡΑΠΕΖΑ OPTIMA BANK A.E.",
-"slug": "optima-bank-a-e"
-},
-{
-"sym": "GRS830003000",
-"name": "ΑΛΦΑ ΤΡΑΠΕΖΑ Α.Ε.",
-"slug": "grs830003000"
-},
-{
-"sym": "HACK.ST",
-"name": "Hacksaw AB",
-"slug": "hacksaw"
-},
-{
-"sym": "HOFI.ST",
-"name": "Hoist Finance AB",
-"slug": "hoist-finance"
-},
-{
-"sym": "IG.MI",
-"name": "ITALGAS S.P.A.",
-"slug": "italgas-s-p-a"
-},
-{
-"sym": "MAU.PA",
-"name": "ETABLISSEMENTS MAUREL ET PROM",
-"slug": "etablissements-maurel-et-prom"
-},
-{
-"sym": "MCOV-B.ST",
-"name": "Medicover AB",
-"slug": "medicover"
-},
-{
-"sym": "NCC-B.ST",
-"name": "NCC AKTIEBOLAG",
-"slug": "ncc-aktiebolag"
-},
-{
-"sym": "NEXI.MI",
-"name": "NEXI SPA",
-"slug": "nexi"
-},
-{
-"sym": "NOS.LS",
-"name": "NOS, SGPS, S.A.",
-"slug": "nos-sgps-s-a"
-},
-{
-"sym": "NP3.ST",
-"name": "NP3 Fastigheter AB",
-"slug": "np3-fastigheter"
-},
-{
-"sym": "NRP.AS",
-"name": "NEPI ROCKCASTLE N.V.",
-"slug": "nepi-rockcastle-n-v"
-},
-{
-"sym": "OEM-B.ST",
-"name": "OEM International Aktiebolag",
-"slug": "oem-international-aktiebolag"
-},
-{
-"sym": "PEUG.PA",
-"name": "PEUGEOT INVEST",
-"slug": "peugeot-invest"
-},
-{
-"sym": "SAGA-A.ST",
-"name": "AB Sagax",
-"slug": "sagax"
-},
-{
-"sym": "SCR.PA",
-"name": "SCOR SE",
-"slug": "scor"
-},
-{
-"sym": "SI0021111651",
-"name": "ZAVAROVALNICA TRIGLAV, d.d.",
-"slug": "zavarovalnica-triglav-d-d"
-},
-{
-"sym": "SI0021117344",
-"name": "NOVA LJUBLJANSKA BANKA d.d., Ljubljana",
-"slug": "nova-ljubljanska-banka-d-d-ljubljana"
-},
-{
-"sym": "SOF.BR",
-"name": "SOFINA",
-"slug": "sofina"
-},
-{
-"sym": "SOMA.OL",
-"name": "SOLSTAD MARITIME ASA",
-"slug": "solstad-maritime"
-},
-{
-"sym": "THULE.ST",
-"name": "Thule Group AB",
-"slug": "thule-group"
-},
-{
-"sym": "TKO.PA",
-"name": "TIKEHAU CAPITAL",
-"slug": "tikehau-capital"
-},
-{
-"sym": "UN9.DE",
-"name": "UNIQA Insurance Group AG",
-"slug": "uniqa-insurance-group"
-},
-{
-"sym": "VAR.OL",
-"name": "VÅR ENERGI ASA",
-"slug": "vr-energi"
-},
-{
-"sym": "WALL-B.ST",
-"name": "WALLENSTAM AB",
-"slug": "wallenstam"
-},
-{
-"sym": "WIHL.ST",
-"name": "Wihlborgs Fastigheter AB",
-"slug": "wihlborgs-fastigheter"
-},
-{
-"sym": "HNR1.DE",
-"name": "Hannover Rück",
-"slug": "hannover-rueck"
-},
-{
 "sym": "ADM.L",
 "name": "Admiral Group Plc",
 "slug": "admiral-group"
@@ -5406,9 +4966,9 @@
 "slug": "warehouses-de-pauw"
 },
 {
-"sym": "8630.T",
-"name": "Sompo Holdings,Inc.",
-"slug": "sompo-holdings"
+"sym": "HNR1.DE",
+"name": "Hannover Rück",
+"slug": "hannover-rueck"
 },
 {
 "sym": "PAH3.DE",
