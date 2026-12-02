@@ -66,9 +66,23 @@ def energycharts(land, bzn):
         return {"letzte": pts[-2:], "anzahl": len(pts)}
     return probe(f"Energy-Charts Strompreis {land}", f)
 
+def elexon():
+    def f():
+        a = (datetime.datetime.utcnow() - datetime.timedelta(days=3)).strftime("%Y-%m-%dT%H:%MZ")
+        d = json.loads(get(f"https://data.elexon.co.uk/bmrs/api/v1/datasets/MID?publishDateTimeFrom={a}&format=json"))
+        rows = [r for r in d.get("data", []) if r.get("dataProvider") == "APXMIDP"] or d.get("data", [])
+        return {"anzahl": len(rows), "letzte": [[r.get("settlementDate"), r.get("settlementPeriod"), r.get("price")] for r in rows[-3:]]}
+    return probe("Elexon Großhandelspreis Strom Großbritannien (MID)", f)
+
+def carbon():
+    def f():
+        d = json.loads(get("https://api.carbonintensity.org.uk/generation"))
+        return {"mix": d["data"]["generationmix"]}
+    return probe("Carbon Intensity API Erzeugungsmix Großbritannien", f)
+
 def main():
     res = [smard(4169, "SMARD Großhandelspreis Strom DE-LU (Stunde)"), smard(1223, "SMARD Erzeugung Braunkohle (Stunde)"),
-           smard(4067, "SMARD Erzeugung Wind Onshore (Stunde)"), agsi(), entsoe(), energycharts('Frankreich','FR'), energycharts('Spanien','ES'), energycharts('Italien Nord','IT-North'), oilbulletin(), eurostat()]
+           smard(4067, "SMARD Erzeugung Wind Onshore (Stunde)"), agsi(), entsoe(), energycharts('Frankreich','FR'), energycharts('Spanien','ES'), energycharts('Italien Nord','IT-North'), energycharts('Großbritannien','GB'), energycharts('Niederlande','NL'), energycharts('Belgien','BE'), energycharts('Österreich','AT'), energycharts('Polen','PL'), energycharts('Schweiz','CH'), energycharts('Dänemark','DK1'), energycharts('Norwegen','NO2'), energycharts('Schweden','SE3'), elexon(), carbon(), oilbulletin(), eurostat()]
     out = {"stand": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "tests": res}
     json.dump(out, open("data/eu-test.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for r in res: print(r["name"], "OK" if r["ok"] else "FEHLER " + r.get("fehler", ""))
