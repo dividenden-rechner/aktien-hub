@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
+image: assets/magazin/groesstes-gewinnwachstum-weltweit-foto.jpg
+image_alt: "Foto zu Größtes: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
 Stand: 02.12.2026.
 

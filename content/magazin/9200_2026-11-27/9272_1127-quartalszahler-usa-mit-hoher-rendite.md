@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "USA"
+image: assets/magazin/quartalszahler-usa-mit-hoher-rendite-foto.jpg
+image_alt: "Foto zu Quartalszahler: Euro banknotes in wallet."
+image_credit: "Foto: Santeri Viinamäki / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Euro_banknotes_in_wallet.jpg
+image_artist_url: 
 ---
 Stand: 02.12.2026.
 

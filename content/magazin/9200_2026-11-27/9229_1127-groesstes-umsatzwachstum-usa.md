@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
+image: assets/magazin/groesstes-umsatzwachstum-usa-foto.jpg
+image_alt: "Foto zu Größtes: A Lacoste retail store in Delaware, United States"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
+image_artist_url: 
 ---
 Stand: 02.12.2026.
 
