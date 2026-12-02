@@ -4,13 +4,16 @@ description: "Rekordquartal, höhere Ziele, und doch rutscht die Aktie: Der Ausb
 date: 2026-12-02 22:30
 author: "Kilian Treß"
 category: Analyse
-draft: true
 quelle_name: "Salesforce, Inc., Ergebnismitteilung und Investorenpräsentation zum dritten Quartal des Geschäftsjahres 2027 vom 2. Dezember 2026"
 logo_name: "Salesforce"
 logo_symbol: CRM
 logo_domain: salesforce.com
 image_lizenz: Unsplash
-logo_file: assets/logos/crm.png
+image: https://images.unsplash.com/photo-1782094673136-5198a372980c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8c2VydmVyJTIwcm9vbSUyMHJhY2slMjBpbmZyYXN0cnVjdHVyZXxlbnwxfDB8fHwxNzk2MjQ2NDAzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Close-up of server cooling fans in a vibrant data center"
+image_credit: "Foto: Winston Chen auf Unsplash"
+image_source: https://unsplash.com/photos/close-up-of-server-cooling-fans-in-a-vibrant-data-center-iZe21DzHnUg?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@winstonchen?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Umsatz ohne Informatica (11,63 minus 0,47 Mrd. $ gegen 10,26 Mrd. $ = +8,8 %), Abo und Support ohne Informatica (11,10 minus 0,454 gegen 9,73 = +9,5 %), Data 360/Plattform ohne Informatica (3,695 minus 0,454 gegen 2,948 = +9,9 %; die Annahme, dass der gesamte Informatica-Beitrag in diesem Bereich steckt, ist nicht belegt, die Apps wuchsen mit 9 % ohne Zukauf), Zinsdeckung 2,657 durch 0,467 = 5,7. -->
 <!-- PRÜFEN: Bereinigtes EPS 4,14 $ enthält laut Fußnote 0,47 $ aus Beteiligungsgewinnen (GAAP 0,45 $). Ohne sie rund 3,67 $; Vorjahr 3,26 $ (4,14 geteilt durch 1,27) minus 0,22 $ = 3,04 $; Plus rund 21 %. Das Vorjahres-EPS ist zurückgerechnet. -->
