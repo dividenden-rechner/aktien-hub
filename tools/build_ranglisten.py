@@ -169,14 +169,14 @@ def beste_ausschluss(s, r):
 
 def f_beste(W, ks):
     """Beste Dividendenaktien: keine Kuerzung, Serie mind. 5 Jahre, Rendite 2 bis 7 %, Wachstum ab 0 %, Ausschuettung auf FCF bis 80 %,
-    Eigenkapitalrendite mind. 8 %, FCF nicht fallend, Verschuldung bis 3x EBITDA. Rangfolge: Serie 30 %, FCF-Deckung 25 %, Wachstum 25 %, Rendite 20 %."""
+    Eigenkapitalrendite mind. 8 %, FCF nicht fallend, Verschuldung bis 3x EBITDA. Rangfolge: FCF-Deckung 40 %, Dividendenwachstum 30 %, Serie 30 %. Die Rendite ist nur Auswahlkriterium (2 bis 7 %), keine Rangfolge."""
     kand = {s: r for s, r in ks.items() if not beste_ausschluss(s, r)}
     if len(kand) < 5:
         return {}, None
     a = E.rang({s: r["rendite"] for s, r in kand.items()}); b = E.rang({s: (r["div_wachstum_5j"] if r.get("div_wachstum_5j") is not None else 0) for s, r in kand.items()})
     c = E.rang({s: -r["fcf_ausschuettung"] for s, r in kand.items()})
     d = E.rang({s: min(r["dividendenserie"] or 0, 10) for s, r in kand.items()})
-    return {s: 0.2 * a[s] + 0.25 * b[s] + 0.25 * c[s] + 0.3 * d[s] for s in kand}, kand
+    return {s: 0.4 * c[s] + 0.3 * b[s] + 0.3 * d[s] for s in kand}, kand
 
 
 def einfach(feld, lo=None, hi=None, extra=None, absteigend=True):
@@ -600,7 +600,7 @@ def faq(metrik, reg, ort_text, kriterium, lo):
 
 
 def kriterium_text(metrik):
-    return {"beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
+    return {"beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
             "dwachstum": "dem jährlichen Dividendenwachstum der letzten fünf Jahre (zwischen 3 und 40 Prozent)", "umsatz5": "dem durchschnittlichen Umsatzwachstum der letzten fünf Jahre",
             "umsatz1": "dem Umsatzwachstum im letzten Geschäftsjahr", "gewinn5": "dem durchschnittlichen Gewinnwachstum der letzten fünf Jahre",
             "serie": "der Zahl der Jahre mit Dividendenerhöhung in Folge", "kings": "der Zahl der Jahre mit Dividendenerhöhung in Folge (mindestens 50)",
