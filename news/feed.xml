@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 02 Dec 2026 19:57:26 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 02 Dec 2026 19:58:09 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>Europäische Tech-Konzerne schmieden Allianz für digitale Unabhängigkeit</title><link>https://dividenden-rechner.github.io/aktien-hub/news/europaeische-tech-allianz-digitale-unabhaengigkeit/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/europaeische-tech-allianz-digitale-unabhaengigkeit/</guid><pubDate>Wed, 02 Dec 2026 20:45:00 +0100</pubDate><category>Märkte</category><dc:creator>Kilian Treß</dc:creator><description>BMW, SAP, Siemens, ASML, Airbus, Ericsson, Nokia und Mistral stellen in Paris acht Großprojekte für KI und Chips vor.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/europaeische-tech-allianz-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Acht führende europäische Technologie- und Industrieunternehmen bündeln ihre Kräfte, um bei Künstlicher Intelligenz und der nötigen Infrastruktur unabhängig von außereuropäischen Anbietern zu werden, wie das Handelsblatt berichtet. Zu dem Bündnis gehören BMW, SAP, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/siemens/">Siemens</a>, ASML, Airbus, Ericsson, Nokia und Mistral, die auf einem Gipfel in Paris acht Großprojekte vorgestellt haben. Neben der Entwicklung eigener Hochleistungschips für die Industrie durch BMW, Airbus, Siemens und ASML planen Mistral und ASML den Aufbau europäischer Rechenkapazitäten. Darüber hinaus wurden 30 weitere Kooperationen von 80 Unternehmen mit einem Volumen von drei Milliarden Euro angekündigt.</p>
 <p>Der französische Präsident Emmanuel Macron hatte über 180 Unternehmen aus der gesamten technologischen Wertschöpfungskette in den Élysée-Palast eingeladen. Nach Schätzungen des Élysée-Palastes könnten die acht vorgestellten Kernprojekte bis zum Jahr 2035 eine zusätzliche Wirtschaftsleistung von bis zu 150 Milliarden Euro generieren. In einer gemeinsamen Erklärung mit den Staats- und Regierungschefs sowie EU-Kommissionspräsidentin Ursula von der Leyen sagte die Politik industriepolitische Unterstützung zu. Dabei sollen der Zugang zu Kapital über die geplante Kapitalmarktunion gesichert und die Nachfrage gezielt auf europäische Technologien gelenkt werden.</p>
 <blockquote class="twitter-tweet" data-lang="de" data-dnt="true"><a href="https://twitter.com/EmmanuelMacron/status/2127858652015116734" rel="noopener">Beitrag von Emmanuel Macron auf X ansehen</a></blockquote>
@@ -17,7 +17,6 @@
 <th>KGV</th>
 <th>Rendite</th>
 <th>Ausschüttung auf FCF</th>
-<th>Seit 10.11.*</th>
 </tr>
 </thead>
 <tbody>
@@ -27,15 +26,13 @@
 <td>4,9</td>
 <td>7,5 %</td>
 <td>–</td>
-<td>-0,2 %</td>
 </tr>
 <tr>
-<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> SAP</td>
+<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/sap/">SAP</a></td>
 <td>232,7 Mrd. €</td>
 <td>31,0</td>
 <td>1,3 %</td>
 <td>33 %</td>
-<td>-9,6 %</td>
 </tr>
 <tr>
 <td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/SIE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIE.DE" data-ph="S"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/siemens/">Siemens</a></td>
@@ -43,15 +40,13 @@
 <td>21,5</td>
 <td>2,1 %</td>
 <td>38 %</td>
-<td>-5,4 %</td>
 </tr>
 <tr>
-<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/ASML.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASML.AS" data-ph="A"></span> ASML</td>
+<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/ASML.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASML.AS" data-ph="A"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/asml-holding/">ASML</a></td>
 <td>476,6 Mrd. €</td>
 <td>49,7</td>
 <td>0,6 %</td>
 <td>23 %</td>
-<td>-9,7 %</td>
 </tr>
 <tr>
 <td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/AIR.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AIR.PA" data-ph="A"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/airbus/">Airbus</a></td>
@@ -59,27 +54,24 @@
 <td>29,0</td>
 <td>1,7 %</td>
 <td>59 %</td>
-<td>-8,7 %</td>
 </tr>
 <tr>
-<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> Ericsson</td>
+<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/ERIC-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-B.ST" data-ph="E"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/ericsson-lm-telephone/">Ericsson</a></td>
 <td>31,8 Mrd. €</td>
 <td>12,4</td>
 <td>2,8 %</td>
 <td>33 %</td>
-<td>+0,1 %</td>
 </tr>
 <tr>
-<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/NOKIA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NOKIA.HE" data-ph="N"></span> Nokia</td>
+<td><span class="arlogo"><img src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hub/NOKIA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="NOKIA.HE" data-ph="N"></span> <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nokia/">Nokia</a></td>
 <td>42,3 Mrd. €</td>
 <td>62,9</td>
 <td>1,9 %</td>
 <td>51 %</td>
-<td>+1,3 %</td>
 </tr>
 </tbody>
 </table></div>
-<p>* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (<a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/deutsche-boerse/">Deutsche Börse</a>, in Euro, ohne Dividenden), Stand 01.12.2026. Kennzahlen aus dem Aktien-Hub, Jahreszahlen des letzten Geschäftsjahres; Ausschüttung auf den freien Cashflow. Für BMW liegt keine Cashflow-Quote vor.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<p>Kennzahlen aus dem Aktien-Hub, Jahreszahlen des letzten Geschäftsjahres; Ausschüttung auf den freien Cashflow. Für BMW liegt keine Cashflow-Quote vor.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet</title><link>https://dividenden-rechner.github.io/aktien-hub/news/siemens-energy-heisst-jetzt-omterra/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/siemens-energy-heisst-jetzt-omterra/</guid><pubDate>Wed, 02 Dec 2026 14:20:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Der Konzern tritt ab dem 1. Dezember 2026 als Omterra auf. Die Aktie bleibt Siemens Energy im Handel, die Ziele bleiben, der Blick richtet sich auf die Kapitalmarkt-Pläne für die Sparte.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/omterra-namenswechsel-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Aus <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/siemens/">Siemens</a> Energy wird <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/omterra/">Omterra</a>. Der Konzern tritt seit dem 1. Dezember 2026 unter der neuen Marke auf, für Anleger ändert sich an der Aktie im Moment wenig: Die Gesellschaft heißt rechtlich weiter Siemens Energy AG, die Aktie wird unter dem Kürzel ENR gehandelt. Am 2. Dezember kostete sie rund 129 Euro.</p>
 <p>Den Schritt begründet der Konzern mit einer „eigenständigen, international anschlussfähigen Marke“. Siemens Energy wurde 2020 von Siemens abgespalten, der Name ist seitdem über eine Lizenz geregelt. Diese Lizenz läuft bis 2030, sie kostet nach Konzernangaben rund 300 Millionen Euro im Jahr, gemessen am Umsatz. Der Konzern will sie nicht verlängern. Die Umbenennung bringt nach Einschätzung von Handelsblatt kaum Einsparungen. Der Konzern begründet den Schritt damit, dass er seine Profitabilität verbessert und das Vertrauen von Kunden und Kapitalmarkt gewonnen habe.</p>
 <p>Mitgemeint ist auch die Windkrafttochter Siemens Gamesa. Sie firmiert ebenfalls als Omterra. Der Übergang soll etwa eineinhalb Jahre dauern, in dieser Zeit tauchen alte Namen, E-Mail-Adressen und Bezeichnungen weiter auf. Eine Änderung des Namens der börsennotierten Gesellschaft und des Börsenkürzels folgt eigenen Verfahren.</p>
