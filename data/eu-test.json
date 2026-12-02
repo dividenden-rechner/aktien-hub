@@ -1,0 +1,94 @@
+{
+ "stand": "2026-12-02 07:58 UTC",
+ "tests": [
+  {
+   "name": "SMARD Großhandelspreis Strom DE-LU (Stunde)",
+   "letzte": [
+    [
+     "2026-12-02 20:00",
+     278.61
+    ],
+    [
+     "2026-12-02 21:00",
+     259.0
+    ],
+    [
+     "2026-12-02 22:00",
+     233.72
+    ]
+   ],
+   "anzahl": 72,
+   "ok": true
+  },
+  {
+   "name": "SMARD Erzeugung Braunkohle (Stunde)",
+   "letzte": [
+    [
+     "2026-12-02 04:00",
+     9813.71
+    ],
+    [
+     "2026-12-02 05:00",
+     9886.34
+    ],
+    [
+     "2026-12-02 06:00",
+     10604.85
+    ]
+   ],
+   "anzahl": 56,
+   "ok": true
+  },
+  {
+   "name": "SMARD Erzeugung Wind Onshore (Stunde)",
+   "letzte": [
+    [
+     "2026-12-02 04:00",
+     18495.86
+    ],
+    [
+     "2026-12-02 05:00",
+     18666.11
+    ],
+    [
+     "2026-12-02 06:00",
+     18365.97
+    ]
+   ],
+   "anzahl": 56,
+   "ok": true
+  },
+  {
+   "name": "AGSI+ Gasspeicher EU",
+   "ok": false,
+   "fehler": "AGSI_API_KEY fehlt (kostenlos auf agsi.gie.eu)"
+  },
+  {
+   "name": "ENTSO-E Strompreise",
+   "ok": false,
+   "fehler": "ENTSOE_TOKEN fehlt (kostenlos auf transparency.entsoe.eu)"
+  },
+  {
+   "name": "EU Weekly Oil Bulletin (Seite)",
+   "links": [
+    "/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202026-09-21.xlsx",
+    "/document/download/78311f92-68f8-4b82-b5cf-1293beeaae77_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20without%20taxes%20-%202024-02-19.xlsx",
+    "/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+    "/document/download/ccdc6e96-6792-40cb-b0b4-b6609f1e30d0_en?filename=Oil_Bulletin_Duties_and_taxes.xlsx"
+   ],
+   "ok": true
+  },
+  {
+   "name": "Eurostat Haushaltsstrompreis Deutschland",
+   "werte": {
+    "0": 0.3869,
+    "1": 0.3618
+   },
+   "zeit": [
+    "2025-S2",
+    "2026-S1"
+   ],
+   "ok": true
+  }
+ ]
+}
