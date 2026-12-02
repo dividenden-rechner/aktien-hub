@@ -26,8 +26,15 @@ jobs:
           EXTRA=""; if [ "${{ inputs.freigeben }}" = "ja" ]; then EXTRA="--freigeben"; fi
           python3 tools/unsplash_foto.py "${{ inputs.datei }}" "${{ inputs.fokus }}" "${{ inputs.branche }}" $EXTRA
       - name: Bauen und committen
+        env:
+          STRATO_SFTP_HOST: ${{ secrets.STRATO_SFTP_HOST }}
+          STRATO_SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
+          STRATO_SFTP_PASS: ${{ secrets.STRATO_SFTP_PASS }}
+          STRATO_SFTP_DIR: seite
         run: |
           python3 tools/build_magazin.py >/dev/null 2>&1 || true
+          # Schnellspur: nur den Artikel samt Bildern und Uebersichtsseiten auf Strato laden (der volle Deploy folgt spaeter)
+          pip install -q paramiko && python3 tools/deploy_schnell.py || echo "Schnellspur fehlgeschlagen, der volle Deploy holt es nach"
           git config user.name "asset-bot"; git config user.email "actions@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi

@@ -110,4 +110,5 @@ def main():
     print(f"{OUT}: {n_html} Seiten angepasst, versteckt: {', '.join(HID)}" + (f", Testkopie: /{TEST}/" if TEST else ""))
 
 
-main()
+if __name__ == "__main__":
+    main()

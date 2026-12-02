@@ -27,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -38,6 +40,16 @@ jobs:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: python3 tools/firmenkarten.py
       - run: python3 tools/build_magazin.py
+      - name: Schnellspur auf Strato (nur geänderte Dateien)
+        continue-on-error: true
+        env:
+          STRATO_SFTP_HOST: ${{ secrets.STRATO_SFTP_HOST }}
+          STRATO_SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
+          STRATO_SFTP_PASS: ${{ secrets.STRATO_SFTP_PASS }}
+          STRATO_SFTP_DIR: seite
+        run: |
+          pip install -q paramiko
+          python3 tools/deploy_schnell.py --seit HEAD~1
       - name: Änderungen committen
         run: |
           git config user.name "magazin-bot"
