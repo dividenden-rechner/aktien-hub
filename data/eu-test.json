@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02 08:09 UTC",
+ "stand": "2026-12-02 10:37 UTC",
  "tests": [
   {
    "name": "SMARD Großhandelspreis Strom DE-LU (Stunde)",
@@ -24,38 +24,38 @@
    "name": "SMARD Erzeugung Braunkohle (Stunde)",
    "letzte": [
     [
-     "2026-12-02 04:00",
-     9813.71
+     "2026-12-02 07:00",
+     10974.29
     ],
     [
-     "2026-12-02 05:00",
-     9886.34
+     "2026-12-02 08:00",
+     11492.6
     ],
     [
-     "2026-12-02 06:00",
-     10604.85
+     "2026-12-02 09:00",
+     11573.15
     ]
    ],
-   "anzahl": 56,
+   "anzahl": 59,
    "ok": true
   },
   {
    "name": "SMARD Erzeugung Wind Onshore (Stunde)",
    "letzte": [
     [
-     "2026-12-02 04:00",
-     18495.86
+     "2026-12-02 07:00",
+     18560.24
     ],
     [
-     "2026-12-02 05:00",
-     18666.11
+     "2026-12-02 08:00",
+     18142.96
     ],
     [
-     "2026-12-02 06:00",
-     18365.97
+     "2026-12-02 09:00",
+     17941.11
     ]
    ],
-   "anzahl": 56,
+   "anzahl": 59,
    "ok": true
   },
   {
@@ -137,9 +137,16 @@
    "ok": true
   },
   {
-   "name": "ENTSO-E Strompreise",
-   "ok": false,
-   "fehler": "ENTSOE_TOKEN fehlt (kostenlos auf transparency.entsoe.eu)"
+   "name": "ENTSO-E Strompreise Deutschland",
+   "preise": [
+    "209.4",
+    "203.78",
+    "202.08",
+    "202.31",
+    "204.41"
+   ],
+   "laenge": 86056,
+   "ok": true
   },
   {
    "name": "Energy-Charts Strompreis Frankreich",
