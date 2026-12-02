@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "aktien": [
   {
    "ticker": "ADP",
@@ -20,7 +20,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.15,
+     "wert": 2.17,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -40,13 +40,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 4.12,
+     "wert": 4.14,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 290,
-   "stand": "2026-11-30"
+   "kurs_eur": 287.7,
+   "stand": "2026-12-01"
   },
   {
    "ticker": "TJX",
@@ -67,7 +67,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 1.29,
+     "wert": 1.31,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -87,13 +87,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.71,
+     "wert": 3.76,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 129,
-   "stand": "2026-11-30"
+   "kurs_eur": 127,
+   "stand": "2026-12-01"
   },
   {
    "ticker": "MO",
@@ -114,7 +114,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 5.82,
+     "wert": 5.85,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -134,13 +134,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.06,
+     "wert": 7.1,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 70.08,
-   "stand": "2026-11-30"
+   "kurs_eur": 69.58,
+   "stand": "2026-12-01"
   }
  ]
 }
