@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "Japan"
+image: assets/magazin/beste-dividendenaktien-japan-foto.jpg
+image_alt: "Foto zu Beste: A wide-angle landscape photograph of the Tokyo skyline captured during the 'golden hour.' The image features a dense concentration of skyscrapers in the Minato ward. The iconic Tokyo Tower , a communi"
+image_credit: "Foto: David Kernan / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan.jpg
+image_artist_url: 
 ---
 Stand: 01.12.2026.
 
