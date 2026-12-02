@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1022837/000119312526482792/d
 quelle_name: "Pressemitteilung Sumitomo Mitsui Financial Group, Inc. (SEC-Meldung)"
 logo_symbol: SMFG
 logo_name: "Sumitomo Mitsui Financial Group, Inc."
+logo_file: assets/logos/smfg.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 59,25, 59,25, 59,25, Einordnung: 59,25. Bitte pruefen, dann 'draft: true' loeschen. -->
 

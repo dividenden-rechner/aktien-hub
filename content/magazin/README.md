@@ -31,11 +31,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (589)
+### Online (590)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 02.12.2026 07:24 | Ford Motor Company stoppt Fahrzeugproduktion in Köln-Niehl im Juni 2028 | [79738797_2026-12-02/9275_0724-ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9275_0724-ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028.md) |
+| 02.12.2026 07:23 | Sumitomo Mitsui Financial Group kauft im November Aktien für 59,3 Milliarden Yen zurück | [79738797_2026-12-02/9276_0723-sumitomo-mitsui-financial-group-aktienrueckkauf-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9276_0723-sumitomo-mitsui-financial-group-aktienrueckkauf-november-2026.md) |
 | 02.12.2026 07:23 | Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein | [79738797_2026-12-02/9276_0723-barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9276_0723-barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran.md) |
 | 02.12.2026 07:22 | Shell treibt Aktienrückkaufprogramm im November 2026 voran | [79738797_2026-12-02/9277_0722-shell-aktienrueckkauf-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9277_0722-shell-aktienrueckkauf-november-2026.md) |
 | 02.12.2026 07:22 | Jacobs Solutions ernennt Mark Fallon zum neuen Praesidenten und Chief Operating Officer | [79738797_2026-12-02/9277_0722-jacobs-solutions-mark-fallon-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9277_0722-jacobs-solutions-mark-fallon-coo.md) |
