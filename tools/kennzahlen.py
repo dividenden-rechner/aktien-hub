@@ -607,6 +607,10 @@ def main():
     boersenwert_normalisieren(out)
     json.dump({"stand": tag, "hinweis": "Vergleich der Investor-Relations-Cashflow-Werte mit den SEC-Daten, sobald beide denselben Zeitraum haben. Bei Abweichung gilt der IR-Wert.", "firmen": IRPRUEF},
               open("data/ir-pruefung.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    import umbenennung  # Anzeigenamen umbenannter Firmen (Omterra)
+    for _t, _v in out.items():
+        if isinstance(_v, dict) and _v.get("name"):
+            _v["name"] = umbenennung.name_fuer(_t, _v["name"])
     json.dump({"stand": tag, "ezb_kurs_vom": fx_tag,
                "hinweis": "Kurs: Xetra-Schluss (Deutsche Börse, 15 Min. verzögert). Kennzahlen: letztes Geschäftsjahr laut SEC-Bericht; Kurs per EZB-Referenzkurs in die Berichtswährung umgerechnet.",
                "werte": out}, open("data/kennzahlen.json", "w"), ensure_ascii=False, separators=(",", ":"))
