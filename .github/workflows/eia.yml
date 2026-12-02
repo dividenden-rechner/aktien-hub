@@ -12,6 +12,10 @@ on:
         description: "Höchstzahl neuer Meldungen in diesem Lauf"
         required: false
         default: "6"
+      fotos_nachholen:
+        description: "Fotos für Meldungen ohne Aufmacher nachholen (ja/nein)"
+        required: false
+        default: "nein"
       max_tage:
         description: "Beim ersten Lauf: Einträge der letzten N Tage verarbeiten"
         required: false
@@ -40,11 +44,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           VORSCHAU: ${{ github.event.inputs.vorschau || 'ja' }}
           MAX_TAGE: ${{ github.event.inputs.max_tage || '4' }}
           EIA_FEED_HEIZOEL: ${{ vars.EIA_FEED_HEIZOEL }}
         timeout-minutes: 30
-        run: python3 tools/eia_news.py --max "${{ github.event.inputs.max || '6' }}"
+        run: |
+          if [ "${{ github.event.inputs.fotos_nachholen }}" = "ja" ]; then python3 tools/eia_news.py --fotos-nachholen; fi
+          python3 tools/eia_news.py --max "${{ github.event.inputs.max || '6' }}"
       - name: Seite bauen
         run: python3 tools/build_magazin.py
       - name: Änderungen committen
