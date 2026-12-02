@@ -33,12 +33,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install markdown pillow numpy scipy matplotlib
+      - run: pip install markdown pillow numpy scipy matplotlib openpyxl
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-dejavu-core
       - name: Datenreihen holen (data/energie)
         env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: python3 tools/eia_daten.py
+      - name: Europa-Reihen holen (Gasspeicher, Strom)
+        env:
+          AGSI_API_KEY: ${{ secrets.AGSI_API_KEY }}
+        run: python3 tools/eu_daten.py
       - name: Neue EIA-Meldungen schreiben
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -53,7 +57,9 @@ jobs:
           if [ "${{ github.event.inputs.fotos_nachholen }}" = "ja" ]; then python3 tools/eia_news.py --fotos-nachholen; fi
           python3 tools/eia_news.py --max "${{ github.event.inputs.max || '6' }}"
       - name: Seite bauen
-        run: python3 tools/build_magazin.py
+        run: |
+          python3 tools/build_energiemarkt.py
+          python3 tools/build_magazin.py
       - name: Änderungen committen
         run: |
           git config user.name "eia-bot"
