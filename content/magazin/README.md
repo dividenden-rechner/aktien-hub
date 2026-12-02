@@ -33,10 +33,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (593)
+### Online (594)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 02.12.2026 20:45 | Europäische Tech-Konzerne schmieden Allianz für digitale Unabhängigkeit | [79739000_2026-12-02/9510_2045-europaeische-tech-allianz-digitale-unabhaengigkeit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79739000_2026-12-02/9510_2045-europaeische-tech-allianz-digitale-unabhaengigkeit.md) |
 | 02.12.2026 14:20 | Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet | [79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79739000_2026-12-02/9500_1420-siemens-energy-heisst-jetzt-omterra.md) |
 | 02.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 02.12.2026 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
