@@ -1,7 +1,7 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-11-29",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,38 +10,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZ2NHc2wtbmlrT1paOXdHc2tqZlB2RjJ0Q3p5dVZiNTItUjZrSUFCSjAwSDlWNk1NMnZBVE1pN1VReF91VERvRVJFSHlscTFJMzNoaVM2dC1rTEpIQl9abDV5OFd4OEVOSFRSdnNmbnBleGJVb0JVQXFtLWo2Zw?oc=5",
    "datum": "2026-11-19",
    "sprache": "en"
-  },
-  {
-   "titel": "GE Vernova CEO Scott Strazik to speak at Goldman Sachs Industrials and Materials Conference",
-   "quelle": "Unternehmen",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-ceo-scott-strazik-speak-goldman-sachs-industrials-materials-conference",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "GE Vernova's factory in Taubaté celebrates 70 years of operation in Brazil",
-   "quelle": "Unternehmen",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernovas-factory-taubate-celebrates-70-years-operation-brazil",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "GE Vernova strengthens German wind energy expansion with new order from wpd",
-   "quelle": "Unternehmen",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-strengthens-german-wind-energy-expansion-new-order-wpd",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "GE Vernova launches SF₆-free compact switchgear for space-constrained high-voltage substations",
-   "quelle": "Unternehmen",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-launches-sf6-free-compact-switchgear-space-constrained-high-voltage",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

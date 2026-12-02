@@ -1,7 +1,15 @@
 {
  "hub": "MRVL",
  "name": "MARVELL TECHNOLOGY, INC",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Marvell Gives Sales Forecast That Fails to Hit High Expectations",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlkyeG5wMU5yV1c1dXZ4a0RzdUhhZUVONFFrT1NyVnlEUFRFZEZnNlpEUjhfQlhDOFMwdk84enlkSnVlcVJzSFNub0pLaEh0a3FuTFdYTHRqckhMcG9MakptZzhVMWRWYlBSTm1qTXFOa1E0c3I5SlBRTk1CN2dWNXMtbFJIMUlxMlNMQWVJeG1iV3lxVzRkV3pJdUkxdlRyZU9ZemJvb0FMelBSeThaTFo0bV8zQQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  }
+ ]
 }

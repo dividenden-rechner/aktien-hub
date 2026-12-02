@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -28,12 +28,39 @@
    "typ": "pm"
   },
   {
-   "titel": "microagi trains AI robots at IAIC",
-   "quelle": "Unternehmen",
-   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/microagi-trains-ai-robots-at-iaic",
-   "datum": "2026-11-18",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "Deutsche Telekom: Deutsche Telekom steigt bei KI-Unternehmen Mistral ein",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2UzWjJHVHBpNmxvNHNzZXpBVEllLXd6RVlVSm8wX1BHTjdKNzRZdUFPNzhBSXc2QklRT1RfWGpTdU5FZUlJUWI3aVhVdjZ6cFRXOXdINDQ3UkxBZ19PZTFYbmtFa1FKSW1pelZicDR6LWpya2dtZmtBQ2NfM0lUNUFqVEpDc25SdktOSHZ2N0NIQQ?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "de"
+  },
+  {
+   "titel": "Mistral AI: Deutsche Telekom beteiligt sich an europäischem KI-Unternehmen",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYk1FUkh2RUN6dFNZaUs3VFZ3TXM1LXpzQzJ0U0pUMFZFc0NjS0ljZmNsVEdyNzc2aEtiVkIzb1o1TVVNUXhqMUVyV1FUdExqWG5JZlJuX3Rrdzg2OWlfSENpbTJwaHJtT1hranRzc05zcWF5X3h3Ql9IUDBEOXlzQTJYbVh4ZnQwWXlGbnNmZVB3MTUxSjNpVjNhQXp2SkZndW0yVWFqTVhCOUdBeDdibjFZUi1WV0lBNDhiYTd1YzJpQQ?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "de"
+  },
+  {
+   "titel": "Deutsche Telekom-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDlSX0YtTnF6YU9WRzhBelBYdGRCOE9fVlIwRjc3REZOemxLdHYtdmJXeWxId3Y3V3o5dlFLTVNxXy00ZENvRnNURGh6MDBFcVpybHlkQkVqTXR0Zll3T19nenRJV2h3RldEWllRXzZXczc1RHVjbXRpR3MzRnZjY3JMYTRvZTVSVTYzZ25ESklOYVdIVko1dGZ6aUUxSGJsNWNHOEw0RmhzQ3FRTG1uUzRlWnhTTVc4?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "de"
+  },
+  {
+   "titel": "Deutsche Telekom steigt bei Europas KI-Hoffnung Mistral ein",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWJfb0dmUDQzUkdfMW1FYnQxS0RnRDk2cmxFaTV2WURrdTNaUFlQakpoX2owSU9QYmhsd2otYWhMaTNIWm9yZ3FJN2FZdXBpdjlxWGJHa2RXOFphdXJiM21BckNQM2NqUXhvTzdOTWRqaVJENk9yOVdNd1ZGSFlCVFNNUzJFcS04Tmtvb1lLdzZBWTFKYUh5R3JJR1FGeGpoTEFXcWxDUHhEdTkyRlRBSTBwb1k4bnNGa1h4cjA3LVM1aW5oSC1yUFJOeG5fZ0dVYnRaMlBuWDdORFVk?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "de"
+  },
+  {
+   "titel": "Mistral: Deutsche Telekom investiert 100 Millionen Euro in KI-Start-up",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEV3SW1xRFJnbHNZQkJDTi11UE9XdTgyeDFzcm5HQnVyam5lczJZNWFZbWRFVmtkVXFldjAzYXJpcU9GZ0ZnZkpNa0tOX0ZOTnNSQzdqTVRDZUN6dFAyd0QxY09memVNZmszM1ZJMHpBc2phRndPcm5PRG5kbms4dF9oQUdjaHJkTVJqNXZPV1VlcHNxdjVJR3kzWGxEVEdGSGtuMkhheUFzQWVsbkdlR2RQV3FCYzdoTTlMWnFUNjA0WkhZMjBnMUZUY2VBSko4YmVQRm5icXpHVUEyczlV?oc=5",
+   "datum": "2026-11-19",
+   "sprache": "de"
   }
  ]
 }

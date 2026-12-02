@@ -1,9 +1,30 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "RWE und Totalenergies bündeln Offshore-Windprojekte in der Nordsee",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2lkdThuT2FGb0U4aHhvMlBVNmZXSDVON2lrQy1XYTlxWkJVck5Nc1dDQjY5YVM1a0tUa2dFUWhaSDdVZURMbVVsVEhadGZ3bWFNN2NkWkh2RnFMTmE1WnE2dnlRVTVCVWFNUlMyRkpZYkFEWE04N2cybDQxX1NLMGluRUNSR25FUGdTdkU0NmpUM2JLb3EyRUtNUGotUnE2V1dZWHpSV2liS20xWUJFZGlPaFZmYVNnRDQwbzVkSDVQMThEOWRuQmVwTk5LUQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "de"
+  },
+  {
+   "titel": "TotalEnergies and RWE to merge three German offshore wind sites",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEI1TzB5OWtUS0VaR21qOVA3YW9wSWZkVXBrUVo4Y0xkR0lZV0dCRzg0emRxeVVUSHd3YXoxR1NoT1lkV19VVVJDNm9hZHJlTURNWVZEMTI3TDZVUGRjMlhkNHN0ektCdlYtTkpmZDBzWWVva3hyT2I5Zm41UmJpQW1aLXVKUl95b1JzaTM5M3F3UnVoR0RWWm5nSjVTVU42UG94cXFnT1BfUzc1?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "TotalEnergies, RWE Team Up to Cut German Offshore Wind Hub Costs",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRV9jLUlEaEVnTi1XN2U0ODA2UGxwbU5OeFhIenJjV1BUVHg1YW5EeG9HTlNWUGtNVENYUWtRVGNJQmEzMHE4WFI2dTJLRlFaNl96NTdlNUhQUGU2ckVrYjhBakx4VUd4OVhwVE4zM2VDd3NyQ2ZRTXY3Z01tQkN6S2xCME1VV3FPZXRlVkx6ZTJxZDNKak5rNEFnYVUtYy1OTU0tMWdjZE9IZTNad2NtaUwtdHg?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
   {
    "titel": "Uniper-Verkauf: Darum hat die Bundesregierung RWE und EP Group aussortiert",
    "quelle": "WirtschaftsWoche",
@@ -12,16 +33,16 @@
    "sprache": "de"
   },
   {
-   "titel": "COP31 gescheitert: RWE hält an Erneuerbaren fest, setzt in den USA auf Gas",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm02Z0ZCajhmeFNUam9UQnNua096bnhxdEx0LS1mQU5ITFphMzdHZUUxMzJoVzRWUkh2ZzREMjF3OHllOTJvM1V5VzM2OHRrUzI1TjFCaF9zSHFQZkxfRzRDRl91S2dvMUlIeF9iWEZGVXZObUtuZWtuVGRTWkZ4c29CRmJqNjlQSmR5Q3JoaENvcUc1WFhrUnpXQl93eHVXWTNJbzM4b0F6U0Q5WU84THFacmUyYnRWTHQwNVNlclBnTDd4dVEtbFk4YW9qOXNYYTItOVF1QXMtckU?oc=5",
+   "titel": "„Ein Energiesystem sollte nicht auf Kante genäht sein“",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVJcDYwZGJIbTJHamFmbTRoaUYzZ0YzVUhIYzVKWVNIMURrX3Q4aWJTRDZIbEhkLV8zX21xbThWcnpEQm5VUlNaT2tCSW5CYmZCZVV3bWFxdFR4WWVEV1RqMnM4ZWtEc0ZHSlBKQnVYZk1GVVFURk1YX0ktY1VEMXBFbjdacDYyUy10SHhuRWJ0NWY3OTk4cDJtdGIyUW8?oc=5",
    "datum": "2026-11-29",
    "sprache": "de"
   },
   {
-   "titel": "„Ein Energiesystem sollte nicht auf Kante genäht sein“",
-   "quelle": "SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVJcDYwZGJIbTJHamFmbTRoaUYzZ0YzVUhIYzVKWVNIMURrX3Q4aWJTRDZIbEhkLV8zX21xbThWcnpEQm5VUlNaT2tCSW5CYmZCZVV3bWFxdFR4WWVEV1RqMnM4ZWtEc0ZHSlBKQnVYZk1GVVFURk1YX0ktY1VEMXBFbjdacDYyUy10SHhuRWJ0NWY3OTk4cDJtdGIyUW8?oc=5",
+   "titel": "COP31 gescheitert: RWE hält an Erneuerbaren fest, setzt in den USA auf Gas",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm02Z0ZCajhmeFNUam9UQnNua096bnhxdEx0LS1mQU5ITFphMzdHZUUxMzJoVzRWUkh2ZzREMjF3OHllOTJvM1V5VzM2OHRrUzI1TjFCaF9zSHFQZkxfRzRDRl91S2dvMUlIeF9iWEZGVXZObUtuZWtuVGRTWkZ4c29CRmJqNjlQSmR5Q3JoaENvcUc1WFhrUnpXQl93eHVXWTNJbzM4b0F6U0Q5WU84THFacmUyYnRWTHQwNVNlclBnTDd4dVEtbFk4YW9qOXNYYTItOVF1QXMtckU?oc=5",
    "datum": "2026-11-29",
    "sprache": "de"
   },

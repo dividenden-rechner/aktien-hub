@@ -1,12 +1,19 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Microsoft Exploring Mexico for Energy to Power Data Centers",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUtpUHFvaG9PbVNPbS1Wa1JwMEpVOFh6UnVVdEVBb2F5VThHaUlVZm1KS2xvRTBtcXpfaGR5RE1MZ0FYaG9CeUxKUGs3U01vbUZmRllBbTVYOW1QMnVXLVl0aGNldnhXUkt0SnNhRWFmekpBbE5COXJXZF9fdEJTSnk1a3ZmNkV3NHVVRGhScFlFOUdyeXRXRjdXS0x1dDlyM0JRMm9DQlJPZngzVlA0?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
    "titel": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
    "datum": "2026-11-30",
    "sprache": "en"
@@ -55,13 +62,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3hLaXdod0Myc1NGcVJDbHZlMEEyaS1FdzJpVmZKeEVLN3BRQzIzVDJXd1g3RXdzVHVlaXJuOWpmQ1ZwZ0IyVGJPMHVMLWhKZHluYjRmYXhQZkZWOXY3Z0ItS0NHREE0a05KUUVuUUM5MDdpb3drSzhzb2hHdjlvTHNOY2lnOXViSkdKUXI4cndxMjZocEx5LTM5TnFYRzlLY1NBdHY4VFZTdm53MHl0Rw?oc=5",
    "datum": "2026-11-20",
-   "sprache": "en"
-  },
-  {
-   "titel": "Microsoft Says Copilot Is Beating Anthropic, OpenAI on Price",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXV4cTU5RmZrd3lGNGRVS2RXYUZFU1prYmhYQzhrSnNWdkRHWmF6N2RjT3RkTkVTb0ZpQWhnZ3hXc3c4S1RzUXdsWGRJMFlVQkloZmlhSWhQcjkwNVFfWGxqR3NtbHNmLWdzRTBMb1dCdFVhUlV2SnhYSUYwZTlZZ2dMRjJadm1McGtYS29PcHhNdG9XSGlOVDFHY1FacGRDOWFuamRFdnEyLTVaWl9F?oc=5",
-   "datum": "2026-11-18",
    "sprache": "en"
   }
  ]

@@ -1,9 +1,47 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "How AI Is Reshaping the SAP S/4HANA Journey",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWxsR2toUGFISU1hVjJ4SVNOdjlQRDM1aVcxT1ZOZGZ3WkFsSGVZR3cwa01hSV9CbEpkZHhmOE9TaG1HOEU0b0dfTGlrcU1KaEdRdFpPUHNsY0VDMnpiUVpHOHFVb0Q4dEkzOC1OcjBvRzV4UVJfWVY5TlV4SS1sTU9haTBNUVY0ZzRxck1TcFA5MGZFWml0bEVLZklOSmRtQWJLdkI5QXEtUQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "de"
+  },
+  {
+   "titel": "Beendet KI die SAP-Welt? Wie Deutschlands wertvollstes Unternehmen um die Zukunft ringt",
+   "quelle": "NZZ",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHB3d2pCXzNZSUNFSXpWNnh0bWxqWXpVM044a1RQMklJVVc2ZDBvN3cwTEU4REFBX0tPOG9DUUV1SjkyUUV2alRYaHliWnZpSGRiU3ZuMUJXS0JOdG81SXp2Mk5sbzRPM0lVZ2doZDFxaUpJcTFYMEViUmx5bVpGQXI2QUFhVUR4NGktV2NMWTdVTkstMVZjS3E4QndkZl9KSEU1MlBIMFBRWTFCRHBwdjdYMnJoYVJESm5DVWI2QkpQa2M2WGs0?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "de"
+  },
+  {
+   "titel": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
+   "datum": "2026-11-30",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "How SAP Is Helping Accelerate India’s Growth",
    "quelle": "Unternehmen",
@@ -13,10 +51,10 @@
    "typ": "pm"
   },
   {
-   "titel": "SAP-Aktie: Unternehmen schwächelt",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlpOZVhmWUhvUzNMbERQa3lhdUNPUWw2WjY5ZkNVV3h5SW1ZdTZtR0lEVnpjY3pLcHJkUFlCcnM0NGVwVlpzQmwtdzgwSE5QeXYwRUowRkFSQU90b1RtQjJCMi1wT1U2aXBQcXVPX0ZwUndJUDRGaFZqb2ZxQkpfNVNPcTIxUFNBaE5wdFRsMzA3c3A3T3JWZTRmUVdrTkNPR2pMV2tDNzFMUQ?oc=5",
-   "datum": "2026-11-30",
+   "titel": "SAP streicht 10.000 Stellen: Macht KI selbst Spezialisten überflüssig?",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDk3QXdZUjByZHdiQTBfZXRjUWJlUGhMQkM0R1MwUy1SX21vQTQzNndkTHZhM0xMcUtNQTNQc3pfc1hCNkZ2dGpWRlNYRmZ4Y0V0bk5YRUNFMXd0YTRrOEM5V0wxTlU3clJPdndTSnZza0Jrd0ZOUzVDWkRsZGRLOGNaQ0Z1T25ld2tDcEFWVWZKM0VQVFIxYTllUjdySW53TlgwSXVjVjBHYkItZG5BakRIVkxWZmdvOHkwYjhFMFVHb0NKSGttLW9sZmczdVVNLUE?oc=5",
+   "datum": "2026-11-28",
    "sprache": "de"
   },
   {
@@ -25,44 +63,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnRTWEYwYld0NXhFY29YejlQckp4b3pFRFhlcXRGWTljNXlaLTZLVHg2OTg3MFhXd3ZwWnhINlptWGtYMHRIYXhSVDV0M3E5VzJ5bTBFRHRPQkVkczlPVmJQWHMzLTZCbU4xMHdMa0lzc3VQM0JINGJvcV81WEdmZllJSkJKbmRaR2kzb1dyVzhJZzFXOENkTTRaVGpaWncwcmp1UnpyRk9aNHVRTk00dFViOEF5a0h5NFpr?oc=5",
    "datum": "2026-11-28",
    "sprache": "de"
-  },
-  {
-   "titel": "SAP streicht 10.000 Stellen: Macht KI selbst Spezialisten überflüssig?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDk3QXdZUjByZHdiQTBfZXRjUWJlUGhMQkM0R1MwUy1SX21vQTQzNndkTHZhM0xMcUtNQTNQc3pfc1hCNkZ2dGpWRlNYRmZ4Y0V0bk5YRUNFMXd0YTRrOEM5V0wxTlU3clJPdndTSnZza0Jrd0ZOUzVDWkRsZGRLOGNaQ0Z1T25ld2tDcEFWVWZKM0VQVFIxYTllUjdySW53TlgwSXVjVjBHYkItZG5BakRIVkxWZmdvOHkwYjhFMFVHb0NKSGttLW9sZmczdVVNLUE?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP investigates GitHub activity as reports say source code was altered",
-   "quelle": "Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUQ0SXl2Z2xYUXZuZUdaQklRYzZhUHFyeEwtNVJfb25KV3BWNkdoN0d0OHhFQkxvRThmLUMyLUIzSVFDRklPcUlvdy00MWg5aUR0d3BMMnU2S1VsbElaeDBrQWNIbjVJTWlOM05jX3NUU0hiU1BLallyMnZsbzUzWUdWNzRsQzFxUlcyNUxheDVlaHl3TVFfQTZDTnREbWFP?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "en"
-  },
-  {
-   "titel": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-   "datum": "2026-11-27",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
-   "datum": "2026-11-27",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP and planqc Bring Quantum Computing into Business Processes",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
-   "datum": "2026-11-26",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

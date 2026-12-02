@@ -1,38 +1,29 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-11-29",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "IBM Advances Post-Quantum Protections for Clients",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Former IBM employee drops trade-secret lawsuit against company",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnNMMm5VUDR6SGFSX0NEb1UyNEEzSUQ2THZvTGw0WDNPemZsZ3NBRHhONnJ1QXJIQ1JkbWJMWlctcU5SaWlCWmJMUmhYT2M5UFEtcnR0RUItR3BQSUlCREFJT290YXZlTXYyMlRFZkdsellRYVZjakVkM1Z4OWgwTDQwNlVlMVZTTGttaDZUVnJyelI0amdCZmJERWFxcVFIQ0ZxWkJTMW4zYUlaclZlZzZEYS1OZw?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
   {
    "titel": "Meldung (8-K)",
    "quelle": "SEC-Meldung",
    "link": "https://www.sec.gov/Archives/edgar/data/51143/000110465926130189/tm2630132d1_8k.htm",
    "datum": "2026-11-19",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "We Build Software Together. Why Do We Secure It Alone?",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/blog-we-build-software-together-why-do-we-secure-it-alone",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3072",
-   "datum": "2026-11-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM and AMD accelerate quantum error correction decoding at scale",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/blog-pelagos-accelerates-quantum-error-correction-decoding-at-scale",
-   "datum": "2026-11-16",
    "sprache": "en",
    "typ": "pm"
   }

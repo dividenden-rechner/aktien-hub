@@ -1,14 +1,35 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
+   "titel": "Tesla registrations rise across Europe in November, Norway bucks trend",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla new car sales in Italy up 43% year-on-year in November",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGd1NGR6TGdfRlNvYmtwU3NjeklQZW5jWFJnN0JpMTdLNml0emdGZU94Y2tNejJPeWJqdGplWC11T19KUXZrTGpjTlVZdWtMSEkxeEJPZUhzMXo4UTNobmtWUVl4di1YajdRbEJIemI0QkxXTEpITjdtbm93RnBtRXVncG01RkV6MmtVdmpXQzZwSHNqeW4wc1JiWGVGQ3M?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTV2UG9KVElYR1hhMk5wbnF1YmNLX0lxUzV6XzFNeTdGOFA4LUZKMnNXanpCbndyODluM3FKTlpUWUhSVUo4NF8wOTE4Q2xWLVpLcDZ3RnFyaHFQLXRzY3Q2aUZselVqRE1kUXM2WlR0enU2QTUxMUZkejN4Yk5XVFRzQTlxci1kOUVnWWFzVkh5M3gzWllPcnFLeXdHMmNKLU9kZTlNaE1GR3BzNEpzQ05YaWI?oc=5",
-   "datum": "2026-11-28",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   }
  ]

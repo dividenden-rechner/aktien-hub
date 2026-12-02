@@ -1,14 +1,21 @@
 {
  "hub": "ALV.DE",
  "name": "Allianz",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Twickenham set to be half empty for Nations Championship finals opening night",
+   "titel": "Warren Buffett 'was always there for the little investor,' says Allianz' Mohamed El-Erian",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXJJNWlteXRJS293M1lCcWdYTm1xS3pUWlZySV93Nm5LeXN5RlBwRmd6MFlkZ2dYbXlxbnBMUWt3eng2d05tREV4QzlVbmhpanZ4V296XzBxNG5BNWd3Z2VReFVwWlZCMEE3clNlR0xmcjdYdzhURU1Ec2hZc1V2OWpNTlFOaWl5WDVyQ2ZLRWlTUTVVMkZ5M2VnQ1ZRTTBiY1ZoZ1pyaC03el9HbFQ4cDJSWHhLa0F3YmEwS0dxNDN3YzU1V1FZ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Wing Rees-Zammit ruled out for Wales against Japan",
    "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jWFp1cTBCTVdVZmxVMEdaeE9YMDlQakVIWDhUMnRNZWhjYjB1WXBfLXpHUElyeDlNUkxnZHdsZldDVFRpaFZOV3pqaGlaX2h4Y1BOM3pCbmgya2Q1UWJwZGROOVYwRk5tSFc4eQ?oc=5",
-   "datum": "2026-11-27",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SkJ3c19ldDZCRWlvYVl2Mzd3bmFGQjBvTDNTbnF4OE91OVVlREx6ZkV2Y0U1QWJiOElwMFRzaDEzX0U1UE92bFhPSVRqRlVhLXBWbHFtejJRWmhsMUNoMXRKaEhra2dMdkoxWQ?oc=5",
+   "datum": "2026-11-28",
    "sprache": "en"
   },
   {
@@ -17,27 +24,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWxLcTJyZDh1VmZoWnJUdk9FYUNmZ2o2Skk4YXduVVBGdXZHd25vaTlPbGh6MDZvUW12SFNQamFSaVc2Q091UnE5NUxXVEZOUzhhQ0dNeUpmZWVpaDRibU4xcXZvLS1jSVVVd3BfblNNcUZ2VDNkbEhtQXF2ZzhiMGZ1UXlhS2Q4bHBKNjJ2TWFZcko0R2pGZFp1aE5mb1lvbi1fal9oX29QUXpDY0NN?oc=5",
    "datum": "2026-11-26",
    "sprache": "de"
-  },
-  {
-   "titel": "Allianz turns tactically positive on Indian rupee, sees less need for RBI rate defence",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcC1vMm9ITzBnS1kxajl3TzU4VzZhUjNyVU9kckNLeUhsaWNNaDhPMWFETFdKZnNxSmVPUXdLaEZndGFBZjBGWDFVUWV5Wk1PSnJFR1lDNm1ZV3huN25wWUxMTFFPZERiUjBZbmZVbnJNbnZFck14dmJtWUpJbS1kRmJwOGZ5Y3FvbzVlUTNiNkN3dkVnaW56azVCbEZnakN4S093c1FrZWczQnNfWnBLb2VNUEhLMTZITEFXUnQ0aG9lTGUt?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch CNBC's full interview with Allianz's Mohamed El-Erian",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTM2amExMkUyQU1JcFJtU3o1cGJHUmlJZHVyMW8wRHRfWkFYZ0J4QVFYc1NpMFpyTmdOY05xbWRJVGFqNERkZkw4b2s4UHFPcmxqWDlSWEQyUkNUOVA3UDFta09ocURfTFN1Q3RnaHFDUHBTZ1ZuY3V5Z1RhVzBMSGRnMDJ5d0kwRHdQSU41WlRyQWNoaUhPSG04VWw5QzFuMGc?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "Here's why Allianz's Mohamed El-Erian thinks forward guidance is problematic",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2RBdkQyOU5STE5xSFM4RTlJeFdkTGdZVXBGSExBdlgzcjRXbDhRRXNQVTlhMkZJckdJRG9ZRi1tZkFSbmJiYnYzbjRyaEFhdm1TM3R5R0tLb0ZXSDN4SE9KNl8xZjlPd3BBd2VFTXZfX0pORlh5dlgyUUowd01raU50dmtwYXRpZGZGTURqLVE4ZjBnWEprdTctclJJc2NqTEw0RWZHajVvN3V2aGdVbXZRa2g2X1pw?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
   },
   {
    "titel": "Neue Prognose: Allianz-Aktie vor großem Versicherungsboom?",

@@ -1,7 +1,15 @@
 {
  "hub": "ISRG",
  "name": "Intuitive Surgical, Inc.",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Intuitive Surgical (ISRG) Q1 2026 Earnings Call Transcript",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HanJERlhBdTZPSF9vRzVoYW90Y0VNYlhFQ3Npa1NZZUlrU295MXFUUEJ0T2NpWkNVdURWQ2w1bjJ4ZjVYd0c0Nl84cnlPOTUxTjNDUDB2MGZWOVFBVFRsV2tUSFE1SmFHNjZoeTZsMzlrZw?oc=5",
+   "datum": "2026-11-28",
+   "sprache": "en"
+  }
+ ]
 }

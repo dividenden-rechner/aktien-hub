@@ -1,15 +1,40 @@
 {
  "hub": "VZ",
  "name": "Verizon Communications Inc.",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzFFM2ktMW9uTG81dUw2dGhZTkhNTV9leUNsczRQRWRGNUYyN2htRzZfeXlEQXZDRDFhaDJiSElabkVUN3ZzOG9ta2NaTlU3Q3A3empUZU11TnNXT0ZuZVpjTktYR21BdlktZWE1QXVFdTdKUVB0QS1hRnI5YUhCb183S0o?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "en"
+   "titel": "Verizon offers two months of free home internet plus holiday deals",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/home-internet-two-months-free-holidays",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Verizon to speak at upcoming UBS investor conference",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/verizon-speak-upcoming-ubs-investor-conference",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Verizon makes the holidays simple with our best deals and rewards just for being a customer",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/verizon-holiday-deals-and-rewards",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "2026 holiday iPhone 18 Pro deals: Simplicity Plan & loyalty perks for Black Friday",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/best-iphone-deals-trade-in-simplicity-loyalty",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
@@ -19,36 +44,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Verizon offers two months of free home internet plus holiday deals",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/home-internet-two-months-free-holidays",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "5 ways to improve family holiday activities this year",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/parenting/streaming-holidays-family-playlists",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Verizon makes Black Friday shopping simple with our best deals plus rewards just for being a customer",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/verizon-holiday-deals-and-rewards",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "2026 holiday iPhone 18 Pro deals: Simplicity Plan & loyalty perks for Black Friday",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/best-iphone-deals-trade-in-simplicity-loyalty",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzFFM2ktMW9uTG81dUw2dGhZTkhNTV9leUNsczRQRWRGNUYyN2htRzZfeXlEQXZDRDFhaDJiSElabkVUN3ZzOG9ta2NaTlU3Q3A3empUZU11TnNXT0ZuZVpjTktYR21BdlktZWE1QXVFdTdKUVB0QS1hRnI5YUhCb183S0o?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
   }
  ]
 }

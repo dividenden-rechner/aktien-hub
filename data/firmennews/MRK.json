@@ -1,21 +1,14 @@
 {
  "hub": "MRK",
  "name": "Merck & Co., Inc.",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Summit Soars After Cancer Drug Beats Keytruda in Phase 3 Study",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUdaZHF5aDAxVHk4VjJQdGFjdS1tSEZHellTZnJfbEpnSGJVcWZyZ3N1WVJtd0xBd1VGNEpWRk1nNU5JM3lNUFA2clV3UXoxX1VtT01jdFlpXzVwV2Q3cVdIUFNvQ0J3bjRmUnNPS1QzTFZMeTZzN3U1NEFQTXV4RkpSbVRxU3RRSHlxREh5WVBoZXVVajFZUkFGaFlTY29EbXRZR1dIZHptc2xVenRqVE1xaw?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Major deals involving US drugmakers and biotechs over the past decade",
+   "titel": "Merck's drug prolongs survival in advanced stomach, esophageal cancers in trial",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb29NeTVfdVVjWFU2clM1dlgydVpDNWhtVlVyaGpCd0dobzNiZGNES2V4UERXS0VxSTRsRUVuejFKMEttUFVGN2NMazBTMU5JQ1Byb3hjNGRnUmkzdDV2ZWhOM0t2Y0Z2d2MyZlVXVlFvQk1rNDZuMkdIUllEY0ctVDViRHMyVE51a1V6TzBPRGRpYWpvWUtieWdITU1fYWlGX1p5OWUxVzJ4RFB2TUpIT1pKVDVjd25fQy0wZEhTd0dwc0xna2VWMndTRExKQQ?oc=5",
-   "datum": "2026-11-24",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW5sR0gzTllxazYxWjhyaWMzcTRITlVEazRVT1V3NEhlYVhObmowSDJ4a3R1YllBQURteDdEYVdYR0tLUHhJMVhmRHFVRThDM1BzZkhDc0VkOEU0ZWVOVjVBc1ZWSVprNXVkZ1piaDBkOEw5aGx5dFFnZjVrZnlyMWFmLVd2NEszajR5QlRON1JyZEtBZFF2ZjBOSzVkcGFpNGtuMURMVTZaaWkxN0FYaUoxdFRsVGI4SUZ5cVlHT3R5X0xEbkdvUl8za3JENmg3Wk0zU3l4UHU2STA?oc=5",
+   "datum": "2026-11-20",
    "sprache": "en"
   },
   {
@@ -25,6 +18,13 @@
    "datum": "2026-11-18",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Merck stops trials of blood cancer drug after review of risks",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFlGSl82UHl6NG5yQi1WRzFuQlhLMDNHTFEyYkpNcVUyQUJ2a1NUQkRpaDRqUGRBSVBMNk11VkkzYUdnR2ZJaGFUY2NoZmtOUHUxc1I4cU4ydW9XME1hMW96NHk3ckVtYlNPVnhiamRnVGhLZEJ4MGFYS2tXa2liWnBZd0NtUUc3YzVjdjczR2FEbmJLVUI3QlJkSWhKajlSU3VLWWhES2hQZDhLYThUZHdLVVAwM2JacWRuWk1JcHVSWkE1c0QxOUln?oc=5",
+   "datum": "2026-11-18",
+   "sprache": "en"
   }
  ]
 }

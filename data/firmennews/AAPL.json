@@ -1,15 +1,39 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
-   "datum": "2026-11-30",
+   "titel": "Apple Alleges 481 Secrets Stolen by OpenAI Are ‘Tip’ of Iceberg",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOE9WRnNvT1hjWFVYZnYtOGhnLTdHLWpvTUNacC1kWkhPV0Q1bGdvRDRMcDRNdWhldmFoTGVNNXBRNVhwVllaTTVHcktDcXhoMXQ2eXVTVjJxaTlhMHpGVHFIYXkyTHZqZjJMMlVsd3k0QjdfSkkzeWdadlQ0UDQ2UmhHTWtMQlVQWjd2bEFGYkhyNmUyczV4Ym5NTVFEWFk5LVNMTkM2S1dUdkFTTUI4aWhR?oc=5",
+   "datum": "2026-12-01",
    "sprache": "en"
+  },
+  {
+   "titel": "Apple Music Replay launches redesigned highlight reel and all-time view",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+   "datum": "2026-11-30",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Apple partnerships expand access to news content in Siri AI responses",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "datum": "2026-11-30",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Apple unveils all-new (RED) collection of products",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+   "datum": "2026-11-30",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Apple taps news publishers to power responses from Siri AI",
@@ -19,8 +43,15 @@
    "sprache": "en"
   },
   {
+   "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
    "titel": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEdTQVV1VUFFZUtiU0h4YUVwaUFqMXZucHZDQmZUelNIZGg5MHg0Mm8xMUVZRmwwNDEyNFdwMEVjZUtkLXZaclYyOVM5RjVZZ045YkduOWJ4c2U0M1M0em5qNERIZ2pqM1d0MjUtRy05WnFOVDN5cG52OHdtSzRNel9FZE9Gd29tUjRPQ2N2NndUUkFPdGgzeVhhZk9ockxlMGE1VjlmTVBoVVhuNllKamVwQ3I4dw?oc=5",
    "datum": "2026-11-30",
    "sprache": "en"
@@ -30,22 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
    "datum": "2026-11-19",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Meet the 2026 App Store Award finalists",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
-   "datum": "2026-11-18",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
-   "datum": "2026-11-17",
    "sprache": "en",
    "typ": "pm"
   }

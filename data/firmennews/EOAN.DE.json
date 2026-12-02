@@ -1,7 +1,22 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "E.ON-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFkyR29sUTU5R29uVTkzMjV5RVJaTEw5NFlTMktkVmlVb083WGxWRmlvbjNSQXZFcFJhYzk2enN1UElwbW02SEFEMGNaWEdsZTBkNGRXTXJzUXloMUhiNHJBcU0ydjcwZ1YtSkhPcldkRjZKdGp4dWE2NE11b2tNRnVrOUVURWVzQUgzcVE4ZEsxUzFLOUVFMEdvZDg1MV8wVnVuVFVSdC0?oc=5",
+   "datum": "2026-11-24",
+   "sprache": "de"
+  },
+  {
+   "titel": "Aktie von E.On: Höhere Dividende und Sparprogramm als Kurstreiber",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTMwU01kZGdabi12RWlWVldsMWFBMEUyQ1NaSGRMdmFRM2tJM0JTLU1CdWdVeXU2aTRod3RLNEd4OXl0UEh4b2JSMnhGdjRRMldqdUdHSF82bmFmMU8wMmdnbTY1SjdQckJsVk9SNjdmZ3FxTW4yeG5Pbl9HYU5sY2R2SjlPVktJc2ZHcGFiQVpJaFI0QUtjUWpWWFpQSV8tMmhjS3dEWlNsYTRIaEpONEo4NkEyT2M?oc=5",
+   "datum": "2026-11-20",
+   "sprache": "de"
+  }
+ ]
 }

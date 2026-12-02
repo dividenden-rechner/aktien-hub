@@ -1,22 +1,29 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-11-30",
+ "stand": "2026-12-02",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Auktionen in Köln Warum stoßen Unternehmen wie Bayer oder Evonik ihre Kunstsammlungen ab?",
+   "titel": "Bayer's Monsanto to pay up to $67 million in Kansas PCB settlement",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFMwTjNtcXBZMVFjbGV6OER0RDVKbU9VSm9iYjlrSXpUWVhUOHFsU09SWVNHMDkwTEVXMDN4TmhaZFU4blhLNkJ4bXJWNkZETTNva255dEtULTNxbERhX1RuLTJyYlZtd0Rfd2paY1I5bHlkZ09seDRkMUd3eWU0NmlvVXlTX3Zta1NaME5iUDJjY1ZDVnNydk5LTFdTeUdPWXgxY0NVWHpYSk5G?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer 04 Leverkusen vs RB Leipzig: German DFB Pokal stats & head-to-head",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVUZjcGs4aGJSbmlHMWdiQnZUUUh5MWFkdm9IRkg4enViRXl2UmUwWk9ZWmZHM3RXSmFMZklabENSXzBsYXhsdWI5WWlRcllFeUVwTXFpRGRyT2NEc05nT0VqcEtFQQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Auktionen in Köln: Warum stoßen Unternehmen wie Bayer oder Evonik ihre Kunstsammlungen ab?",
    "quelle": "FAZ",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTlMUzU5NkJmZm41ZDJVd01mMkl0QS1ia19UU3V2LXRVNXpDY2d4WHd1dnVfazA0eDlkblZlQ1lNcVQ3WERJek9xWUJLU0MzVGtRMTdpUlBFakVhalp6RnpzSUE1X0VmMGVmdHpXcGJlQlpJaFU1aG1YUUZLNFhTTld2bVpqVzA4VUlTUTMtVHZsSVliSU83c2hxWk9QbFBkTE9lSTRTYTJjZjcxTUJEQkJpcVp4dktZZ1NNXzg2bHZVUHRMdnQyNXJ1YkJjYktBdVNTMU00SkNGT3d2Nno5NzlCbzFXckt1WFYw?oc=5",
    "datum": "2026-11-30",
    "sprache": "de"
-  },
-  {
-   "titel": "Borussia Dortmund vs Bayer 04 Leverkusen: German Bundesliga stats & head-to-head",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZcTVpQzduRURzSzZOTzdscEF0bk1ZWWxad1l2NTJfc245aE9uUGZOOHN6dl9XZ1Izd0NyRnJTdDlQV1d3MFVKVWIyLVhIMnVmUy1QUi1FbkQyQzhsWWlydkl4UQ?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
   },
   {
    "titel": "Leverkusen stun Dortmund with 2-1 win as Freiburg held by Leipzig",
@@ -52,13 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUnJHMmd1cWdoN2ltam5JWHRKdER1X0dBcjc2RFVxLURxNGI5bGdZRld2d1lnY2s4NHVQajdqOGw4a20ydldXYi1aUWNIZVcyVWR5a1oyOG5nVVRRNmRZU0dacEhPSWRzWl9tMkZ5QXBVMU1EYXYxZmJ4RU1wbGJMRWRZRk9yUWJFM1B1bThOZkVpNkZKSUs4Sl9hN3YyRHF3MzFRUW9oMlAwZFhod3F4a3FwNDkxMFBOejB2ZUF5UDhEeEpkZHVFN1NvQmVxNmRyT0ZOX251TGx1TW1zUUkyMHh1Yw?oc=5",
    "datum": "2026-11-24",
    "sprache": "de"
-  },
-  {
-   "titel": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "en"
   }
  ]
 }
