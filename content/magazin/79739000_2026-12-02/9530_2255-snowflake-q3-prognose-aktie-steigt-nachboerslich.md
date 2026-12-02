@@ -10,6 +10,7 @@ logo_name: "Snowflake"
 logo_symbol: SNOW
 logo_domain: snowflake.com
 image_lizenz: Unsplash
+logo_file: assets/logos/snow.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Wachstum zum Vorquartal (3. Quartal 1.681,7 gegen 1.492 Mio. $ = +12,7 %; Prognose Mitte 1.721,5 gegen 1.681,7 = +2,4 %), Marge des freien Cashflows (bereinigt 181,8 und 136,4 Mio. $ durch Umsatz 1.735,4 und 1.212,9 = 10,5 und 11,2 %), GAAP-Marge (-224,5 und -329,5 Mio. $ durch Umsatz = -12,9 und -27,2 %), Anteil aktienbasierter Vergütung am Umsatz (439,2 durch 1.735,4 = 25,3 %), offene Aufträge innerhalb von zwölf Monaten (55 % von 9,569 Mrd. $ = rund 5,26 Mrd. $ gegen 48 % von 7,881 Mrd. $ = rund 3,78 Mrd. $, +39 %; die Prozentwerte sind von Snowflake gerundet). -->
 <!-- PRÜFEN: Analystenschätzungen und Kennzahlen aus deinen Quartr-Screenshots (S&P Global, Stand 02.12.): Umsatz FY27E 6,3 Mrd. $ (+35 %), FY28E 8,2 Mrd. $ (+29,5 %), Ergebnis je Aktie FY27E 2,2 $, FY28E 3,1 $, freier Cashflow FY27E 1,4 Mrd. $, FY28E 2,0 Mrd. $, KGV 126 (FY27E) und 88,9 (FY28E). Unklar, ob die Schätzungen schon nach der Zahlenmeldung aktualisiert wurden; der Umsatz FY27E (6,3 Mrd. $) liegt unter Prognose plus Dienstleistungen (rund 6,45 Mrd. $), das spricht für Stand vor der Zahlen. Die KGV-Werte weichen von Kurs durch Ergebnis je Aktie ab (298,63 durch 2,2 ergäbe rund 136), die Basis ist unklar. -->
