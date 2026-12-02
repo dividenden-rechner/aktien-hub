@@ -962,6 +962,13 @@ WAEHR_NAME = {"USD": "US-Dollar", "EUR": "Euro", "GBP": "Pfund", "SEK": "Schwedi
 def main():
     cfg = lade("data/dividendenseiten.json")["firmen"]
     secj = lade("data/sec/fundamentals.json"); sec = secj["firmen"]
+    # Europa-Firmen (ESEF, Deutsche Börse) mit eigener Reihe ergänzen, wie auf den Firmenseiten
+    try:
+        import build_firma_ansicht as _bfa
+        for _t, _f in _bfa.sec_gesamt()["firmen"].items():
+            sec.setdefault(_t, _f)
+    except Exception as _e:
+        print("Europa-Daten nicht geladen:", _e)
     kurse = lade("data/kurse/xetra-letzter.json"); iz = lade("data/kurse/isin-zuordnung.json")
     usd_je_eur = lade("data/wechselkurse-ezb.json")["je_eur"]["USD"]
     try:
