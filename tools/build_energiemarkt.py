@@ -28,6 +28,53 @@ def zeile(sid):
     return _zeile(sid)
 
 
+LAENDER = [("strom-de", "Deutschland"), ("strom-fr", "Frankreich"), ("strom-es", "Spanien"), ("strom-it", "Italien (Norden)"), ("strom-nl", "Niederlande"),
+           ("strom-be", "Belgien"), ("strom-at", "Österreich"), ("strom-pl", "Polen"), ("strom-ch", "Schweiz"), ("strom-dk", "Dänemark (West)"),
+           ("strom-no", "Norwegen (Süd)"), ("strom-se", "Schweden (Mitte)"), ("strom-gb", "Großbritannien")]
+FARBEN = ["#2f9e5b", "#3a6ea5", "#c8553d", "#8a6fb0", "#d09b1c", "#2a9db0", "#b5527b", "#6b7b3a", "#4b5563", "#e07b39", "#1f7a8c", "#9a3b3b", "#5b8def"]
+
+
+def laendervergleich():
+    serien = []
+    for sid, land in LAENDER:
+        p = f"data/energie/{sid}.json"
+        if os.path.exists(p):
+            d = json.load(open(p, encoding="utf-8"))
+            serien.append((sid, land, d["punkte"]))
+    if len(serien) < 2:
+        return ""
+    de_pts = dict(next((x[2] for x in serien if x[0] == "strom-de"), []))
+    stand = max(x[2][-1][0] for x in serien)
+    rows, daten = [], {}
+    for i, (sid, land, pts) in enumerate(serien):
+        v = [x[1] for x in pts]
+        a = v[-1]
+        m7 = sum(v[-7:]) / len(v[-7:])
+        m30 = sum(v[-30:]) / len(v[-30:])
+        de7 = [de_pts[k] for k, _ in pts[-7:] if k in de_pts]
+        abst = (m7 - sum(de7) / len(de7)) if de7 else None
+        rows.append((land, a, m7, m30, abst, pts[-1][0]))
+        daten[sid] = {"n": land, "c": FARBEN[i % len(FARBEN)], "p": [[k, x] for k, x in pts[-120:]]}
+    rows.sort(key=lambda r: r[1])
+    t = ""
+    for land, a, m7, m30, abst, st in rows:
+        ab = "–" if abst is None else (("+" if abst > 0 else "−") + de(abs(abst), 1) if abs(abst) >= 0.05 else "±0")
+        t += (f'<tr><td class="n"><b>{html.escape(land)}</b><span class="u">Stand {datum(st)}</span></td><td class="v" data-v="{a:.2f}">{de(a, 1)}</td>'
+              f'<td class="v" data-v="{m7:.2f}">{de(m7, 1)}</td><td class="v" data-v="{m30:.2f}">{de(m30, 1)}</td>'
+              f'<td class="v" data-v="{abst if abst is not None else 0:.2f}">{ab}</td></tr>')
+    boxen = "".join(f'<label class="lb"><input type="checkbox" value="{sid}"{" checked" if sid in ("strom-de", "strom-fr", "strom-gb") else ""}><span class="dot" style="background:{daten[sid]["c"]}"></span>{html.escape(daten[sid]["n"])}</label>'
+                    for sid, _, _ in serien)
+    js = ('<script type="application/json" id="lv-data">' + json.dumps(daten, ensure_ascii=False, separators=(",", ":")) + '</script><script src="../../assets/energie-vergleich.js" defer></script>')
+    css2 = ("<style>.lv .lb{display:inline-flex;align-items:center;gap:6px;margin:4px 14px 4px 0;font-size:.88rem;cursor:pointer}.lv .dot{width:10px;height:10px;border-radius:50%;display:inline-block}"
+            ".lv svg#lv-svg{width:100%;height:auto;display:block;margin-top:8px}.lv .ax{font-size:.78rem;color:var(--mut,#5d6b78);margin:2px 0 0}.lv th[data-a=\"1\"]::after{content:\" ▲\"}</style>")
+    return (f'<div class="lv">{css2}<h2>Ländervergleich: Strompreis im Großhandel</h2><p class="mt">Euro je Megawattstunde, Tagesmittel. Länder auswählen, die Linien zeigen die letzten 120 Tage. '
+            f'Die Tabelle lässt sich über die Spaltenköpfe sortieren.</p><div id="lv-box">{boxen}</div>'
+            f'<svg id="lv-svg" viewBox="0 0 640 240" role="img" aria-label="Strompreis im Ländervergleich"></svg><p class="ax" id="lv-ax"></p>'
+            f'<table id="lv-tab"><thead><tr><th>Land</th><th>Aktuell</th><th>Ø 7 Tage</th><th>Ø 30 Tage</th><th>Abstand zu D (7 T.)</th></tr></thead><tbody>{t}</tbody></table>'
+            f'<p class="qu">Abstand: Durchschnitt der letzten 7 Tage minus Deutschland, in Euro je Megawattstunde. Börsenpreise für den Folgetag (Day-Ahead) je Gebotszone: Italien Norden, Dänemark West, Norwegen Süd, Schweden Mitte. '
+            f'Großbritannien: Market-Index-Preis von Elexon, mit EZB-Kursen von Pfund in Euro umgerechnet (kein Day-Ahead-Preis, daher nur bedingt mit den übrigen Ländern vergleichbar). Stand: {datum(stand)}.</p>{js}</div>')
+
+
 def meldungen():
     out = []
     for f in sorted(glob.glob("content/magazin/*/*.md"), reverse=True):
@@ -60,6 +107,7 @@ def main():
     css = CSS
     o = kopf + '<main class="wrap em">\n' + css + f'\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Energiemarkt</span></nav>\n'
     o += f"<h1>{html.escape(TITEL)}</h1>\n<p>Ölpreise, Lagerbestände, Gasspeicher, Strompreise und Stromerzeugung. Die Zahlen kommen aus eigenen Datenreihen, die der Aktien-Hub regelmäßig fortschreibt. Die Grafik zeigt jeweils den jüngsten Zeitraum.</p>\n"
+    o += laendervergleich()
     for _, ueber, ids in GRUPPEN:
         rows = "".join(zeile(i) for i in ids)
         if rows:
