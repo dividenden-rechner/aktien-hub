@@ -7,6 +7,7 @@ category: Geschäft
 typ: kurz
 image: assets/magazin/omterra-namenswechsel-foto.jpg
 image_alt: "Vier weiße und violette Fahnen mit dem Omterra-Schriftzug vor blauem Himmel"
+image_lizenz: "Pressebild, von Omterra bereitgestellt"
 image_credit: "Foto: Omterra"
 image_source: https://www.siemens-energy.com/global/en/home/company/omterra.html
 quelle_url: https://www.siemens-energy.com/global/en/home/company/omterra.html
