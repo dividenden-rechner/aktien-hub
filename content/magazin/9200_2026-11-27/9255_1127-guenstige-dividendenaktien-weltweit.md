@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "weltweit"
+image: https://images.unsplash.com/photo-1571907483091-fbe746bee132?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8cHJpY2UlMjB0YWclMjB2YWx1ZSUyMHNob3BwaW5nfGVufDF8MHx8fDE3OTYyMjQ4OTB8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Günstige: three assorted-color tags"
+image_credit: "Foto: Angèle Kamp auf Unsplash"
+image_source: https://unsplash.com/photos/three-assorted-color-tags-_XlhZVsKykw?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@angelekamp?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

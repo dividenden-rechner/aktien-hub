@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Europa"
+image: https://images.unsplash.com/photo-1771033834141-023d630b3965?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8c2hvcHBpbmclMjByZXRhaWwlMjBzdG9yZXxlbnwxfDB8fHwxNzk2MjI0Nzk5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Größtes: MOMA store in Soho."
+image_credit: "Foto: Zooey Li auf Unsplash"
+image_source: https://unsplash.com/photos/modern-retail-store-interior-with-display-shelves-and-products-lkDZJL5psKU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@zooeyli?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

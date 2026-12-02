@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "Europa"
+image: assets/magazin/quartalszahler-europa-mit-hoher-rendite-foto.jpg
+image_alt: "Foto zu Quartalszahler: Shaking hands with euro banknotes hidden in the hands. This photo has been released into the public domain. There are no copyrights: you can use and modify this photo without asking, and without attri"
+image_credit: "Foto: Kiwiev / Wikimedia Commons, CC0"
+image_source: https://commons.wikimedia.org/wiki/File:10_-_hands_shaking_with_euro_bank_notes_inside_handshake_-_royalty_free,_without_copyright,_public_domain_photo_image_01.JPG
+image_artist_url: 
 ---
 Stand: 02.12.2026.
 

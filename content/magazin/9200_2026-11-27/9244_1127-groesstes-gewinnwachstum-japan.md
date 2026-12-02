@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Japan"
+image: https://images.unsplash.com/photo-1554058501-f6872d688003?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8VG9reW8lMjBjaXR5JTIwc3RyZWV0fGVufDF8MHx8fDE3OTYyMjQ4MDV8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Größtes: Oden restaurant, Setagaya, Tokyo"
+image_credit: "Foto: Guus Baggermans auf Unsplash"
+image_source: https://unsplash.com/photos/woman-standing-walking-beside-red-building-oWsy_TQAScI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@guusbaggermans?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 
