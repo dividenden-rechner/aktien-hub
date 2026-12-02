@@ -1,0 +1,28 @@
+name: EU-Test (Energie-Datenquellen Europa)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: EU-Test laufen lassen
+        env:
+          AGSI_API_KEY: ${{ secrets.AGSI_API_KEY }}
+          ENTSOE_TOKEN: ${{ secrets.ENTSOE_TOKEN }}
+        run: python tools/eu_test.py
+      - name: Ergebnis committen
+        run: |
+          git config user.name "aktien-hub-bot"
+          git config user.email "bot@dividenden-rechner.de"
+          git add data/eu-test.json
+          git commit -m "EU-Test: Ergebnis" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
