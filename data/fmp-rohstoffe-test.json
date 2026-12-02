@@ -1,0 +1,335 @@
+{
+ "quote_BZUSD": [
+  {
+   "symbol": "BZUSD",
+   "name": "Brent Crude Oil",
+   "price": 95.69,
+   "changePercentage": 0.94947,
+   "change": 0.9,
+   "volume": 22898,
+   "dayLow": 94.45,
+   "dayHigh": 96.55,
+   "yearHigh": 119.4,
+   "yearLow": 58.72,
+   "marketCap": null,
+   "priceAvg50": 101.31,
+   "priceAvg200": 96.19,
+   "exchange": "COMMODITY",
+   "open": 94.66,
+   "previousClose": 94.79,
+   "timestamp": 1796245802
+  }
+ ],
+ "quote_CLUSD": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_NGUSD": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_HOUSD": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_RBUSD": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_TTFUSD": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_TTF": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_BZ=F": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_CL=F": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_NG=F": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "quote_TTF=F": {
+  "fehler": "HTTP Error 402: Payment Required"
+ },
+ "liste": [
+  {
+   "symbol": "DXUSD",
+   "name": "US Dollar",
+   "exchange": "ICE",
+   "tradeMonth": "Dec",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BZUSD",
+   "name": "Brent Crude Oil",
+   "exchange": "NYMEX",
+   "tradeMonth": "Feb",
+   "currency": "USD"
+  },
+  {
+   "symbol": "RBUSD",
+   "name": "Gasoline RBOB",
+   "exchange": "NYMEX",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "HGUSD",
+   "name": "Copper",
+   "exchange": "COMEX",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LEUSX",
+   "name": "Live Cattle Futures",
+   "exchange": "CME",
+   "tradeMonth": "Feb",
+   "currency": "USX"
+  },
+  {
+   "symbol": "RTYUSD",
+   "name": "Micro E-mini Russell 2000 Index Futures",
+   "exchange": "CME",
+   "tradeMonth": "Dec",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZFUSD",
+   "name": "Five-Year US Treasury Note",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NQUSD",
+   "name": "Nasdaq 100",
+   "exchange": "CME",
+   "tradeMonth": "Dec",
+   "currency": "USD"
+  },
+  {
+   "symbol": "SILUSD",
+   "name": "Micro Silver Futures",
+   "exchange": "COMEX",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "HEUSX",
+   "name": "Lean Hogs Futures",
+   "exchange": "CME",
+   "tradeMonth": "Feb",
+   "currency": "USX"
+  },
+  {
+   "symbol": "CLUSD",
+   "name": "Crude Oil",
+   "exchange": "NYMEX",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ALIUSD",
+   "name": "Aluminum Futures",
+   "exchange": "COMEX",
+   "tradeMonth": "Feb",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZRUSD",
+   "name": "Rough Rice Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZSUSX",
+   "name": "Soybean Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Jan",
+   "currency": "USX"
+  },
+  {
+   "symbol": "ZTUSD",
+   "name": "2-Year T-Note Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZCUSX",
+   "name": "Corn Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "SIUSD",
+   "name": "Silver Futures",
+   "exchange": "COMEX",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MGCUSD",
+   "name": "Micro Gold Futures",
+   "exchange": "COMEX",
+   "tradeMonth": "Feb",
+   "currency": "USD"
+  },
+  {
+   "symbol": "KCUSX",
+   "name": "Coffee",
+   "exchange": "ICE",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "KEUSX",
+   "name": "Wheat Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "HOUSD",
+   "name": "Heating Oil",
+   "exchange": "NYMEX",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PAUSD",
+   "name": "Palladium",
+   "exchange": "NYMEX",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CCUSD",
+   "name": "Cocoa",
+   "exchange": "ICE",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "YMUSD",
+   "name": "Mini Dow Jones Industrial Average Index",
+   "exchange": "CBOT",
+   "tradeMonth": "Dec",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZOUSX",
+   "name": "Oat Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "ZQUSD",
+   "name": "30 Day Fed Fund Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Feb",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DCUSD",
+   "name": "Class III Milk Futures",
+   "exchange": "CME",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZBUSD",
+   "name": "30 Year U.S. Treasury Bond Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GFUSX",
+   "name": "Feeder Cattle Futures",
+   "exchange": "CME",
+   "tradeMonth": "Jan",
+   "currency": "USX"
+  },
+  {
+   "symbol": "ZLUSX",
+   "name": "Soybean Oil Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Jan",
+   "currency": "USX"
+  },
+  {
+   "symbol": "ESUSD",
+   "name": "E-Mini S&P 500",
+   "exchange": "CME",
+   "tradeMonth": "Dec",
+   "currency": "USD"
+  },
+  {
+   "symbol": "SBUSX",
+   "name": "Sugar",
+   "exchange": "ICE",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "LBUSD",
+   "name": "Lumber Futures",
+   "exchange": "CME",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZMUSD",
+   "name": "Soybean Meal Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PLUSD",
+   "name": "Platinum",
+   "exchange": "NYMEX",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CTUSX",
+   "name": "Cotton",
+   "exchange": "ICE",
+   "tradeMonth": "Mar",
+   "currency": "USX"
+  },
+  {
+   "symbol": "OJUSX",
+   "name": "Orange Juice",
+   "exchange": "ICE",
+   "tradeMonth": "Jan",
+   "currency": "USX"
+  },
+  {
+   "symbol": "GCUSD",
+   "name": "Gold Futures",
+   "exchange": "COMEX",
+   "tradeMonth": "Feb",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NGUSD",
+   "name": "Natural Gas",
+   "exchange": "NYMEX",
+   "tradeMonth": "Jan",
+   "currency": "USD"
+  },
+  {
+   "symbol": "ZNUSD",
+   "name": "10-Year T-Note Futures",
+   "exchange": "CBOT",
+   "tradeMonth": "Mar",
+   "currency": "USD"
+  }
+ ]
+}
