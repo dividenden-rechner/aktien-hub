@@ -290,7 +290,7 @@ LYNCH_NAME = {"slow": "Slow Grower", "stalwart": "Stalwart", "fast": "Fast Growe
 def sektor_ausschluss(s, r):
     typ = LYNCH.get(r.get("sektor"), "stalwart")
     grund = beste_ausschluss(s, r)
-    grund = [g for g in grund if not g.startswith(("Rendite außerhalb", "Ausschüttung auf FCF", "FCF fällt", "kein Dividendenwachstum"))]
+    grund = [g for g in grund if not g.startswith(("Rendite außerhalb",))]   # FCF-Regeln gelten fuer alle Branchen
     if r.get("rendite") is None:
         return grund + ["keine Rendite"]
     if typ == "slow":
@@ -313,7 +313,7 @@ def f_sektor(sektor):
     """Beste Dividendenaktien einer Branche, mit der Regel des Lynch-Typs dieser Branche."""
     def f(W, ks):
         kand = {s: r for s, r in ks.items() if r.get("sektor") == sektor and not sektor_ausschluss(s, r)}
-        if len(kand) < 8:
+        if len(kand) < 5:
             return {}, None
         a = E.rang({s: r["rendite"] for s, r in kand.items()}); b = E.rang({s: (r.get("gewinn_wachstum_5j") or r.get("div_wachstum_5j") or 0) for s, r in kand.items()})
         c = E.rang({s: -(r.get("fcf_ausschuettung") or 100) for s, r in kand.items()})
