@@ -10,6 +10,7 @@ image_alt: "Techniker in Schutzanzügen heben ein Bauteil in einem Reinraum, im 
 image_credit: "Foto: Laurel and Michael Evans / Unsplash"
 image_source: https://unsplash.com/photos/DsC24AEuYjc
 quelle_name: "Handelsblatt"
+logo_file: assets/logos/europ-ische.mono.png
 ---
 Acht führende europäische Technologie- und Industrieunternehmen bündeln ihre Kräfte, um bei Künstlicher Intelligenz und der nötigen Infrastruktur unabhängig von außereuropäischen Anbietern zu werden, wie das Handelsblatt berichtet. Zu dem Bündnis gehören BMW, SAP, Siemens, ASML, Airbus, Ericsson, Nokia und Mistral, die auf einem Gipfel in Paris acht Großprojekte vorgestellt haben. Neben der Entwicklung eigener Hochleistungschips für die Industrie durch BMW, Airbus, Siemens und ASML planen Mistral und ASML den Aufbau europäischer Rechenkapazitäten. Darüber hinaus wurden 30 weitere Kooperationen von 80 Unternehmen mit einem Volumen von drei Milliarden Euro angekündigt.
 
