@@ -30,8 +30,8 @@
 
   /* Liniendiagramm mit Beschriftung der Werte */
   function linie(c, x, y, w, h, titel, labels, werte, fmt, farbe, ohneNull) {
-    c.fillStyle = INK; c.font = "700 34px " + F; c.textAlign = "left"; c.textBaseline = "top"; c.fillText(titel, x, y);
-    var top = y + 56, bot = y + h - 40, pts = werte.map(function (v, i) { return v; });
+    c.fillStyle = INK; c.font = "700 28px " + F; c.textAlign = "left"; c.textBaseline = "top"; c.fillText(titel, x, y);
+    var top = y + 96, bot = y + h - 36, pts = werte.map(function (v, i) { return v; });
     var ok = pts.filter(function (v) { return v !== null && !isNaN(v); });
     if (!ok.length) return;
     var lo = Math.min.apply(null, ohneNull ? ok : ok.concat([0])), hi = Math.max.apply(null, ok), span = (hi - lo) || 1;
@@ -42,94 +42,92 @@
     c.strokeStyle = farbe || VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(new Path2D(pfad));
     c.fillStyle = farbe || VERDE;
     pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.beginPath(); c.arc(X(i), Y(v), 7, 0, Math.PI * 2); c.fill(); });
-    c.fillStyle = INK; c.font = "600 " + (w < 600 ? 22 : 28) + "px " + F; c.textAlign = "center";
-    pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.fillText(fmt(v), X(i), Y(v) - 46); });
-    c.fillStyle = GRAU; c.font = "400 26px " + F;
+    c.fillStyle = INK; c.font = "600 " + (w < 600 ? 19 : 22) + "px " + F; c.textAlign = "center";
+    pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.fillText(fmt(v), X(i), Y(v) - 36); });
+    c.fillStyle = GRAU; c.font = "400 20px " + F;
     labels.forEach(function (l, i) { c.fillText(l, X(i), bot + 12); });
     c.textAlign = "left";
   }
 
   /* Säulen für Dividende und Umsatz */
   function saeulen(c, x, y, w, h, titel, labels, werte, fmt, farbe) {
-    c.fillStyle = INK; c.font = "700 34px " + F; c.textAlign = "left"; c.textBaseline = "top"; c.fillText(titel, x, y);
-    var top = y + 56, bot = y + h - 40, ok = werte.filter(function (v) { return v !== null && !isNaN(v); });
+    c.fillStyle = INK; c.font = "700 28px " + F; c.textAlign = "left"; c.textBaseline = "top"; c.fillText(titel, x, y);
+    var top = y + 56, bot = y + h - 36, ok = werte.filter(function (v) { return v !== null && !isNaN(v); });
     var hi = Math.max.apply(null, ok.concat([1])), n = werte.length, bw = (w - 40) / n * 0.55;
     c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot); c.lineTo(x + w - 10, bot); c.stroke();
     werte.forEach(function (v, i) {
       var cx = x + 20 + (i + 0.5) * (w - 40) / n;
-      if (v === null || isNaN(v)) { c.fillStyle = GRAU; c.font = "400 26px " + F; c.textAlign = "center"; c.fillText("–", cx, bot - 30); return; }
+      if (v === null || isNaN(v)) { c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center"; c.fillText("–", cx, bot - 30); return; }
       var bh = Math.max(4, v / hi * (bot - top - 60));
       c.fillStyle = farbe || VERDE; c.fillRect(cx - bw / 2, bot - bh, bw, bh);
-      c.fillStyle = INK; c.font = "600 26px " + F; c.textAlign = "center"; c.fillText(fmt(v), cx, bot - bh - 36);
+      c.fillStyle = INK; c.font = "600 20px " + F; c.textAlign = "center"; c.fillText(fmt(v), cx, bot - bh - 30);
     });
-    c.fillStyle = GRAU; c.font = "400 26px " + F; c.textAlign = "center";
+    c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center";
     labels.forEach(function (l, i) { c.fillText(l, x + 20 + (i + 0.5) * (w - 40) / n, bot + 12); });
     c.textAlign = "left";
   }
 
   function reihenAus(sec) {
-    var k = (sec && sec.k) || {};
+    sec = sec || {};
     var jahre = {};
-    function einlesen(liste, key, f) { (liste || []).forEach(function (p) { var y = jahr(p[0]); jahre[y] = jahre[y] || {}; jahre[y][key] = f ? f(p[1]) : p[1]; }); }
-    einlesen(k.umsatz, "umsatz");
-    einlesen(k.gewinn, "gewinn");
-    einlesen(k.dividende_je_aktie, "dividende");
-    einlesen(k.operativer_cf, "ocf");
-    einlesen(k.capex, "capex");
+    function ein(liste, fn) { (liste || []).forEach(function (p) { var y = String(p.y); jahre[y] = jahre[y] || {}; fn(jahre[y], p); }); }
+    ein(sec.inc, function (j, p) { j.umsatz = p.revenue; j.gewinn = p.netIncome; });
+    ein(sec.cf, function (j, p) { j.fcf = p.freeCashFlow != null ? p.freeCashFlow : (p.operatingCashFlow != null && p.capitalExpenditure != null ? p.operatingCashFlow - Math.abs(p.capitalExpenditure) : null); });
+    ein(sec.dy, function (j, p) { j.dividende = p.v; });
     var ys = Object.keys(jahre).sort().slice(-6);
+    function g(y, k) { return jahre[y][k] == null ? null : jahre[y][k]; }
     return {
       labels: ys,
-      umsatz: ys.map(function (y) { return jahre[y].umsatz == null ? null : jahre[y].umsatz / 1e9; }),
+      umsatz: ys.map(function (y) { return g(y, "umsatz") == null ? null : g(y, "umsatz") / 1e9; }),
       marge: ys.map(function (y) { var j = jahre[y]; return j.umsatz && j.gewinn != null ? j.gewinn / j.umsatz * 100 : null; }),
-      dividende: ys.map(function (y) { return jahre[y].dividende == null ? null : jahre[y].dividende; }),
-      fcf: ys.map(function (y) { var j = jahre[y]; return j.ocf == null || j.capex == null ? null : (j.ocf - Math.abs(j.capex)) / 1e9; })
+      dividende: ys.map(function (y) { return g(y, "dividende"); }),
+      fcf: ys.map(function (y) { return g(y, "fcf") == null ? null : g(y, "fcf") / 1e9; })
     };
   }
 
-  function zeichnen(D, kurs, logo) {
+  function zeichnen(D, kurs, logo, bg) {
     var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     var c = cv.getContext("2d"), kz = D.kz || {}, r = reihenAus(D.sec);
     c.fillStyle = "#ffffff"; c.fillRect(0, 0, W, H);
-    /* Kopf: Logo oben links, Name daneben */
-    var lx = 60, ly = 70, ls = 120;
+    if (bg) { c.drawImage(bg, 0, 0, W, H); }
+    /* Kopf: Logo links, Name daneben (unter dem grünen Balken der Vorlage) */
+    var lx = 60, ly = 232, ls = 100;
     if (logo) { c.drawImage(logo, lx, ly, ls, ls); }
-    else { c.fillStyle = "#e7f3ec"; c.fillRect(lx, ly, ls, ls); c.fillStyle = VERDE; c.font = "700 64px " + F; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(String(D.name || D.sym || "?").charAt(0), lx + ls / 2, ly + ls / 2); }
+    else { c.fillStyle = "#e7f3ec"; c.fillRect(lx, ly, ls, ls); c.fillStyle = VERDE; c.font = "700 54px " + F; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(String(D.name || D.sym || "?").slice(0, 1).toUpperCase(), lx + ls / 2, ly + ls / 2); }
     c.textAlign = "left"; c.textBaseline = "top";
-    c.fillStyle = INK; c.font = "700 60px " + F; c.fillText(D.name || D.sym, lx + ls + 30, ly + 14);
-    c.fillStyle = GRAU; c.font = "400 34px " + F; c.fillText(D.sym + " · Xetra", lx + ls + 30, ly + 82);
+    c.fillStyle = INK; c.font = "700 46px " + F; c.fillText(D.name || D.sym, lx + ls + 26, ly + 10);
+    c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym + " · Xetra", lx + ls + 26, ly + 66);
     /* Kurs der letzten 5 Handelstage */
-    var y = 260;
-    c.fillStyle = INK; c.font = "700 44px " + F; c.fillText("Kurs der letzten 5 Handelstage", 60, y);
+    var y = 370;
+    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kurs der letzten 5 Handelstage", 60, y);
     var labels = kurs.map(function (k) { return k[0].slice(8, 10) + "." + k[0].slice(5, 7) + "."; });
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
-      linie(c, 60, y + 70, 960, 380, "", labels, werte, function (v) { return de(v, 2) + " €"; }, VERDE, true);
+      linie(c, 60, y + 44, 960, 300, "", labels, werte, function (v) { return de(v, 2) + " €"; }, VERDE, true);
     } else {
-      c.fillStyle = GRAU; c.font = "400 34px " + F; c.fillText("Noch zu wenig eigene Kurse für ein Diagramm.", 60, y + 90);
+      c.fillStyle = GRAU; c.font = "400 26px " + F; c.fillText("Noch zu wenig eigene Kurse für ein Diagramm.", 60, y + 70);
     }
     /* Kennzahlen */
-    y = 740;
+    y = 735;
+    var fw = kz.kgv_forward != null ? kz.kgv_forward : (kz.kgv_erw != null ? kz.kgv_erw : null);
     var zeilen = [
-      ["KGV", kz.kgv != null ? de(kz.kgv, 1) : "–"],
+      ["KGV", kz.kgv != null ? de(kz.kgv, 1) + (fw != null ? "  (Forward " + de(fw, 1) + ")" : "") : "–"],
       ["Dividende je Aktie", kz.dividende != null ? de(kz.dividende, 2) + " €" + (kz.rendite != null ? "  (Rendite " + de(kz.rendite, 1) + " %)" : "") : "–"],
       ["Ausschüttung auf den Cashflow", kz.fcf_ausschuettung != null ? de(kz.fcf_ausschuettung, 1) + " %" : "–"]
     ];
     zeilen.forEach(function (z, i) {
-      var yy = y + i * 96;
+      var yy = y + i * 70;
       c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, yy); c.lineTo(1020, yy); c.stroke();
-      c.fillStyle = "#262626"; c.font = "400 38px " + F; c.fillText(z[0], 60, yy + 22);
-      c.fillStyle = INK; c.font = "700 46px " + F; c.textAlign = "right"; c.fillText(z[1], 1020, yy + 18); c.textAlign = "left";
+      c.fillStyle = "#262626"; c.font = "400 28px " + F; c.fillText(z[0], 60, yy + 20);
+      c.fillStyle = INK; c.font = "700 32px " + F; c.textAlign = "right"; c.fillText(z[1], 1020, yy + 17); c.textAlign = "left";
     });
-    c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 96); c.lineTo(1020, y + 3 * 96); c.stroke();
-    /* Vier Diagramme in zwei Reihen */
-    var yA = 1080, yB = 1480;
-    saeulen(c, 40, yA, 500, 360, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
-    linie(c, 580, yA, 460, 360, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
-    saeulen(c, 40, yB, 500, 360, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
-    linie(c, 580, yB, 460, 360, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
-    /* Fuß */
-    c.fillStyle = GRAU; c.font = "400 24px " + F; c.textAlign = "left";
-    c.fillText("Stand: " + (kz.datum ? kz.datum.split("-").reverse().join(".") : "–") + " · Quelle: Aktien-Hub (Geschäftsberichte, Xetra-Schlusskurse)", 60, 1892);
+    c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 70); c.lineTo(1020, y + 3 * 70); c.stroke();
+    /* Vier Diagramme in zwei Reihen; darunter bleibt Platz (ab etwa y = 1520) für den eigenen Text */
+    var yA = 975, yB = 1250;
+    saeulen(c, 40, yA, 500, 260, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
+    linie(c, 580, yA, 460, 260, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
+    saeulen(c, 40, yB, 500, 260, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
+    linie(c, 580, yB, 460, 260, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
     return new Promise(function (res) { cv.toBlob(res, "image/png"); });
   }
 
@@ -154,8 +152,8 @@
     }
     var img = document.getElementById("fa-story-bild"); img.removeAttribute("src");
     var dateiname = "story-" + (D.sym || "firma").replace(/[^A-Za-z0-9.-]/g, "_") + ".png";
-    Promise.all([kurse5(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png")]).then(function (v) {
-      return zeichnen(D, v[0], v[1]);
+    Promise.all([kurse5(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png"), loadImg(ROOT + "assets/story-vorlagen/daten-fakten.png")]).then(function (v) {
+      return zeichnen(D, v[0], v[1], v[2]);
     }).then(function (blob) {
       if (!blob) return;
       img.src = URL.createObjectURL(blob);
