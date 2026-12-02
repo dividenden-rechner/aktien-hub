@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2345
-Zugeordnet: **606** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 35.
+Zugeordnet: **605** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -46,6 +46,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 ## Ohne Treffer
 
 - ACGL (ARCH CAPITAL GROUP LTD.): bester Kandidat READCREST CAPITAL AG O.N. DE000A0LE3J1 (0.72)
+- AES (THE AES CORPORATION): bester Kandidat AGEAS SA/NV BE0974264930 (0.78)
 - AMCR (Amcor plc): bester Kandidat FAMICORD AG DE000A0BL849 (0.80)
 - APTV (APTIV PLC): bester Kandidat AVIVA PLC          LS-,33 GB00BPQY8M80 (0.63)
 - ARTNA (ARTESIAN RESOURCES CORPORATION): bester Kandidat VULCAN ENERGY RESOURCES AU0000066086 (0.62)

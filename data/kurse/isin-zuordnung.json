@@ -94,12 +94,6 @@
 "kuerzel": "AEP",
 "quelle": "openfigi"
 },
-"AES": {
-"isin": "US00130H1059",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "AFL": {
 "isin": "US0010551028",
 "xetra": "AFLAC INC.        DL -,10",
@@ -3677,5 +3671,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-11-30"
+"_stand": "2026-12-02"
 }
