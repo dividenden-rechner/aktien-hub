@@ -114,7 +114,13 @@ def schreiben(firmen, zielordner):
         kz = ka.get(t) or ka.get(t.replace(".", "-")) or kb.get(t) or kb.get(t.replace(".", "-"))
         ceo = ceos.get(f.get("slug", ""))
         hist = os.path.exists(os.path.join(ROOT, "data", "kurse", "historie", t + ".json"))
-        daten = {"sec": firmen_daten(s, sym), "kz": kz, "ceo": ceo, "hist": hist}
+        import umbenennung as _umb
+        sec_d = firmen_daten(s, sym)
+        if isinstance(sec_d, dict) and sec_d.get("n"):
+            sec_d = {**sec_d, "n": _umb.name_fuer(t, sec_d["n"])}
+        if kz and kz.get("name"):
+            kz = {**kz, "name": _umb.name_fuer(t, kz["name"])}
+        daten = {"sec": sec_d, "kz": kz, "ceo": ceo, "hist": hist}
         name = re.sub(r"[^A-Za-z0-9.\-]", "_", t)
         with open(os.path.join(zielordner, name + ".json"), "w", encoding="utf-8") as fh:
             json.dump(daten, fh, ensure_ascii=False, separators=(",", ":"))

@@ -86,6 +86,7 @@ def lade_firmen(vorhanden_sym):
     firmen, namen = [], {}
     for t, v in sorted((x for x in kand.values()), key=lambda x: -(x[1].get("umsatz_usd") or 0)):
         nm = sauber(v["name"])
+        import umbenennung as _umb; nm = _umb.name_fuer(t, nm)
         if nm.lower() in namen:      # gleiche Firma an zweiter Boerse
             continue
         namen[nm.lower()] = 1

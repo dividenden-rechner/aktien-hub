@@ -1,0 +1,4 @@
+{
+  "_hinweis": "Anzeigenamen von Firmen, die sich umbenannt haben. Schluessel = Ticker in data/kennzahlen.json. Gilt in Firmenseiten, Firmendaten und Ranglisten. Der Web-Pfad (Slug) bleibt, damit bestehende Links funktionieren.",
+  "ENR.DE": {"name": "Omterra", "vormals": "Siemens Energy", "seit": "2026-12-01", "quelle": "https://www.siemens-energy.com/global/en/home/company/omterra.html"}
+}

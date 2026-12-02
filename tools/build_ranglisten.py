@@ -84,6 +84,9 @@ def lade():
         if r.get("name") and (r.get("dividende") or 0) > 0 and r.get("land") in (EUROPA | {"US", "JP"}) and (r.get("rendite") or 0) > 0 \
                 and (r.get("boersenwert_eur") or 0) > 0 and r.get("kurs_eur"):
             out[s] = r
+    import umbenennung as _umb
+    for s_, r_ in out.items():
+        r_["name"] = _umb.name_fuer(s_, r_.get("name"))
     # Doppellistungen mit gleicher ISIN: nur die groesste Notierung bleibt
     beste = {}
     for s, r in out.items():

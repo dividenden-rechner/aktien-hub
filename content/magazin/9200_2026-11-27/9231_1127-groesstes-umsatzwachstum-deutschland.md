@@ -28,7 +28,7 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/IFX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="IFX.DE" data-ph="I"></span> [Infineon](/aktien-hub/infineon/) | 11,3 % | 0,8 % | -12,4 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/hub/RHM.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="RHM.DE" data-ph="R"></span> [Rheinmetall](/aktien-hub/rheinmetall/) | 11,1 % | 1,5 % | -8,5 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/VOW3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VOW3.DE" data-ph="V"></span> [Volkswagen Vz](/aktien-hub/volkswagen-vz/) | 7,6 % | 7,7 % | -0,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ENR.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ENR.DE" data-ph="S"></span> [Siemens Energy](/aktien-hub/siemens-energy/) | 7,3 % | 0,6 % | -1,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ENR.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ENR.DE" data-ph="O"></span> [Omterra](/aktien-hub/siemens-energy/) | 7,3 % | 0,6 % | -1,4 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/BEI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BEI.DE" data-ph="B"></span> [Beiersdorf](/aktien-hub/beiersdorf/) | 7,0 % | 1,2 % | -3,1 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/SY1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SY1.DE" data-ph="S"></span> [Symrise](/aktien-hub/symrise/) | 7,0 % | 1,3 % | +3,7 % |
 
@@ -65,7 +65,7 @@ Rheinmetall baut Panzer, Munition, Militärfahrzeuge und Rüstungselektronik. Se
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Der Umsatz wuchs über fünf Jahre im Schnitt um 7,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,8 % unter und der Gewinn 37,8 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % jährlich.
 
-### 8. Siemens Energy
+### 8. Omterra
 
 Siemens Energy baut Gasturbinen, Netztechnik und Windkraftanlagen über die Tochter Siemens Gamesa. Der Umsatz wuchs über fünf Jahre im Schnitt um 7,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,4 %, der Gewinn stieg um 19,4 %. Die Hub-Kennzahlen: KGV 73,1, Rendite 0,6 %, Börsenwert 103,2 Mrd. €.
 
