@@ -25,8 +25,19 @@ def get(url, headers=None, binary=False):
     raise last
 
 
+def alt_punkte(sid):
+    p = os.path.join(OUT, sid + ".json")
+    try:
+        return json.load(open(p, encoding="utf-8")).get("punkte", [])
+    except Exception:
+        return []
+
+
 def speichern(sid, name, einheit, freq, quelle, punkte, extra=None):
-    punkte = sorted(punkte, key=lambda p: p[0])
+    """Neue Werte werden mit der vorhandenen Historie zusammengefuehrt (neue ueberschreiben alte)."""
+    m = {p[0]: p[1] for p in alt_punkte(sid)}
+    m.update({p[0]: p[1] for p in punkte})
+    punkte = sorted(([k, v] for k, v in m.items()), key=lambda p: p[0])
     if len(punkte) < 2:
         raise ValueError("zu wenige Werte")
     d = {"id": sid, "name": name, "einheit": einheit, "frequenz": freq, "quelle": quelle, "stand": punkte[-1][0],
@@ -56,16 +67,47 @@ def agsi(sid, name, params):
 
 def strompreis(sid, name, bzn):
     tage = defaultdict(list)
-    for jahre_zurueck in (2, 1, 0):
-        a = datetime.date(HEUTE.year - jahre_zurueck, 1, 1)
-        b = min(datetime.date(HEUTE.year - jahre_zurueck, 12, 31), HEUTE)
+    alt = alt_punkte(sid)
+    start = HEUTE - datetime.timedelta(days=730)
+    if alt:
+        start = max(start, datetime.date.fromisoformat(alt[-1][0]) - datetime.timedelta(days=10))
+    a = start
+    while a <= HEUTE:
+        b = min(datetime.date(a.year, 12, 31), HEUTE)
         d = get(f"https://api.energy-charts.info/price?bzn={bzn}&start={a.isoformat()}&end={b.isoformat()}")
         for t, v in zip(d["unix_seconds"], d["price"]):
             if v is not None:
                 tage[datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d")].append(v)
-        time.sleep(2)
+        a = b + datetime.timedelta(days=1)
+        time.sleep(6)
     pts = [[k, round(sum(v) / len(v), 2)] for k, v in tage.items() if len(v) >= 20]
     return speichern(sid, name, "Euro je Megawattstunde (Tagesmittel)", "daily", "Energy-Charts (Fraunhofer ISE), Börsenstrompreis Day-Ahead", pts)
+
+
+def strom_gb(sid, name):
+    """Grossbritannien: Market-Index-Preis (Elexon), Tagesmittel in Pfund, mit EZB-Kursen (Frankfurter) in Euro."""
+    alt = alt_punkte(sid)
+    start = HEUTE - datetime.timedelta(days=150)
+    if alt:
+        start = max(start, datetime.date.fromisoformat(alt[-1][0]) - datetime.timedelta(days=5))
+    fx = get(f"https://api.frankfurter.app/{(start - datetime.timedelta(days=7)).isoformat()}..{HEUTE.isoformat()}?from=GBP&to=EUR")["rates"]
+    kurse = sorted((k, v["EUR"]) for k, v in fx.items())
+
+    def kurs(tag):
+        c = [v for k, v in kurse if k <= tag]
+        return c[-1] if c else kurse[0][1]
+    tage = defaultdict(list)
+    a = start
+    while a <= HEUTE:
+        b = min(a + datetime.timedelta(days=6), HEUTE)
+        u = (f"https://data.elexon.co.uk/bmrs/api/v1/datasets/MID?from={a.isoformat()}T00:00Z&to={b.isoformat()}T23:59Z&format=json")
+        for r in get(u).get("data", []):
+            if r.get("dataProvider") == "APXMIDP" and r.get("price") is not None and r.get("volume", 1):
+                tage[r["settlementDate"]].append(float(r["price"]))
+        a = b + datetime.timedelta(days=1)
+        time.sleep(1)
+    pts = [[k, round(sum(v) / len(v) * kurs(k), 2)] for k, v in tage.items() if len(v) >= 20]
+    return speichern(sid, name, "Euro je Megawattstunde (Tagesmittel)", "daily", "Elexon (Market Index, Pfund) mit EZB-Kursen in Euro", pts)
 
 
 def smard(sid, name, filt):
@@ -122,6 +164,15 @@ def main():
         ("strom-fr", lambda: strompreis("strom-fr", "Strompreis Großhandel Frankreich", "FR")),
         ("strom-es", lambda: strompreis("strom-es", "Strompreis Großhandel Spanien", "ES")),
         ("strom-it", lambda: strompreis("strom-it", "Strompreis Großhandel Italien (Norden)", "IT-North")),
+        ("strom-nl", lambda: strompreis("strom-nl", "Strompreis Großhandel Niederlande", "NL")),
+        ("strom-be", lambda: strompreis("strom-be", "Strompreis Großhandel Belgien", "BE")),
+        ("strom-at", lambda: strompreis("strom-at", "Strompreis Großhandel Österreich", "AT")),
+        ("strom-pl", lambda: strompreis("strom-pl", "Strompreis Großhandel Polen", "PL")),
+        ("strom-ch", lambda: strompreis("strom-ch", "Strompreis Großhandel Schweiz", "CH")),
+        ("strom-dk", lambda: strompreis("strom-dk", "Strompreis Großhandel Dänemark (West)", "DK1")),
+        ("strom-no", lambda: strompreis("strom-no", "Strompreis Großhandel Norwegen (Süd)", "NO2")),
+        ("strom-se", lambda: strompreis("strom-se", "Strompreis Großhandel Schweden (Mitte)", "SE3")),
+        ("strom-gb", lambda: strom_gb("strom-gb", "Strompreis Großhandel Großbritannien")),
         ("wind-de", lambda: smard("wind-de", "Stromerzeugung Deutschland: Windkraft an Land", 4067)),
         ("solar-de", lambda: smard("solar-de", "Stromerzeugung Deutschland: Photovoltaik", 4068)),
         ("braunkohle-de", lambda: smard("braunkohle-de", "Stromerzeugung Deutschland: Braunkohle", 1223)),
