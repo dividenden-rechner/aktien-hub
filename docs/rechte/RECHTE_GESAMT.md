@@ -92,3 +92,11 @@ Alle genannten Abläufe laufen täglich (Workflows asien-yahoo-kurse, bdc-/reit-
 Solange die Website kostenlos ist, werden alle Quellen weiter genutzt; zusätzlich werden Jahresberichte von **HKEXnews** (laut HKEX-Bedingungen ohne Erlaubnis untersagt) und **CNINFO** (Bedingungen ungeklärt) automatisiert ausgewertet – mit niedriger Abrufrate (HKEX: eine Datei je 6 s, CNINFO: je 2 s), ohne Speicherung der PDFs, mit Beleg je Wert. Die Anfragen in ANFRAGEN.md bleiben offen.
 
 China wird auf die Mitglieder des **CSI 300** beschränkt; die Mitgliederliste stammt von China Securities Index (oss-ch.csindex.com.cn, 000300cons.xls) – Nutzungsbedingungen ungeklärt (Indexanbieter lizenzieren Mitgliederlisten üblicherweise).
+
+
+## Entscheidung des Inhabers zu FMP (02.12.2026)
+
+FMP (Hub-Livedaten, Kursverläufe im Depot-Tracker, Firmenkennzahlen) bleibt vorerst wie bisher. Ein Tarif mit Anzeigelizenz
+wird erst gebucht, wenn die Seite genug Einnahmen bringt. Neue Funktionen werden möglichst ohne FMP gebaut (Depotdaten im
+Browser, Deutsche Börse, EZB, Geschäftsberichte). Das Risiko der Standardlizenz („keine Anzeige für Dritte“) ist damit bekannt
+und bewusst getragen.
