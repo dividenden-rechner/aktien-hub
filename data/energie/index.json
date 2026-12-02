@@ -1,9 +1,7 @@
 {
- "stand": "2026-12-02 08:25 UTC",
+ "stand": "2026-12-02 08:39 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
- "fehler": [
-  "strom-es"
- ],
+ "fehler": [],
  "reihen": {
   "rohoel-lager": {
    "name": "Rohöllager USA (ohne strategische Reserve)",
@@ -140,6 +138,14 @@
    "stand": "2026-12-02",
    "letzter": 253.11,
    "vorher": 230.11
+  },
+  "strom-es": {
+   "name": "Strompreis Großhandel Spanien",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 220.54,
+   "vorher": 226.12
   },
   "strom-it": {
    "name": "Strompreis Großhandel Italien (Norden)",
