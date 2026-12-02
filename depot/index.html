@@ -152,6 +152,15 @@ article.wide>:not(.tool):not(.cards){max-width:760px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 1.4rem}
 .kpi{border:1px solid #e5e7eb;border-radius:10px;padding:.8rem .9rem;background:#fff}
 .kpi b{display:block;font-size:1.25rem;color:#047857}.kpi.blue b{color:#1d4ed8}.kpi.negk b{color:#b3372d}
+.ccheck .ctxt{margin:.6rem 0 1rem;padding:12px 14px;background:#f8fafb;border-left:3px solid var(--primary);border-radius:6px;color:#14202b;line-height:1.55}
+.ccheck .cgrid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.ccheck .ccard{border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px;background:#fff}
+.ccheck .ccard a.cn{font-weight:700;color:#14202b;text-decoration:none}.ccheck .ccard a.cn:hover{text-decoration:underline}
+.ccheck .ccard .cs{color:#6b7280;font-size:.82rem;margin:2px 0 8px}
+.ccheck .ccard dl{display:grid;grid-template-columns:1fr auto;gap:2px 10px;margin:0;font-size:.86rem;font-variant-numeric:tabular-nums}
+.ccheck .ccard dt{color:#4b5563}.ccheck .ccard dd{margin:0;text-align:right;font-weight:600}
+.ccheck .ccard .cw{margin-top:8px;font-size:.82rem;color:#1a7a45}
+.ccheck .toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:flex-end}
 .phead{margin:1.6rem 0 .4rem;padding:16px 18px;border:1px solid #e5e7eb;border-radius:10px;background:#fff}
 .phead .pbig{font-size:2.2rem;font-weight:700;line-height:1.1}.phead .pbig.pos{color:#1a7a45}.phead .pbig.neg{color:#b3372d}
 .phead .prow{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;color:#4b5563;font-size:.95rem}.phead .prow b{color:#14202b}
@@ -329,6 +338,11 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
 <div id="an-head" class="phead"></div>
 <div id="an-kpis" class="kpis"></div>
 <p id="an-note" class="dnote"></p>
+<h3>Depot-Check</h3>
+<div class="ccheck"><div class="toolbar"><div class="form-group"><label for="ck-typ">Anlagetyp</label><select id="ck-typ"><option value="div">Dividende</option><option value="wachstum">Wachstum</option><option value="mix">Ausgewogen</option></select></div>
+<div class="form-group"><label for="ck-gr">Mindestgröße</label><select id="ck-gr"><option value="2e9">ab 2 Mrd. € Börsenwert</option><option value="1e10">ab 10 Mrd. €</option><option value="5e8">ab 0,5 Mrd. €</option></select></div>
+<div class="form-group"><label><input type="checkbox" id="ck-luecke" checked> nur Sektoren, die im Depot fehlen oder klein sind</label></div></div>
+<div id="an-check"></div></div>
 <h3>Woher der Gewinn kommt</h3><div id="an-split" class="psplit"></div>
 <h3>Depotwert und Einzahlungen</h3><div class="cbox"><canvas id="an-chart1"></canvas></div>
 <h3>Zeitgewichtete Rendite (TWR)</h3><div class="cbox sm"><canvas id="an-chart2"></canvas></div>
@@ -1333,6 +1347,91 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
     var p = C.lastTxPrice(S.tx, k, date); if (p) return { p: p, real: false };
     var m = S.meta[k] || {}; return m.price > 0 ? { p: m.price, real: false } : null;
   }
+  /* Depot-Check: drei Sätze aus Regeln (nur Fakten) und drei Screener-Treffer aus data/kennzahlen.json,
+     die Lücken bei Sektoren/Ländern füllen und zum Anlagetyp passen. Keine Empfehlung, keine Daten verlassen den Browser. */
+  var KZC = null;
+  var SEKT = { "Technology": "Technologie", "Healthcare": "Gesundheit", "Financial Services": "Finanzen", "Industrials": "Industrie", "Consumer Cyclical": "Zyklischer Konsum",
+    "Consumer Defensive": "Basiskonsum", "Utilities": "Versorger", "Basic Materials": "Grundstoffe", "Communication Services": "Kommunikation", "Real Estate": "Immobilien", "Energy": "Energie" };
+  var LANDN = { US: "USA", DE: "Deutschland", GB: "Großbritannien", FR: "Frankreich", CH: "Schweiz", NL: "Niederlande", JP: "Japan", CA: "Kanada", SE: "Schweden", IT: "Italien", ES: "Spanien", DK: "Dänemark", NO: "Norwegen", FI: "Finnland", BE: "Belgien", AT: "Österreich", IE: "Irland", AU: "Australien", HK: "Hongkong", CN: "China", KR: "Südkorea", BR: "Brasilien" };
+  function sektorDe(x) { return SEKT[x] || x || ""; }
+  function schoenerName(n) { n = String(n || ""); if (n !== n.toUpperCase()) return n;
+    return n.toLowerCase().replace(/(^|[\s\-\/(&.])([a-zäöü])/g, function (m, a, b) { return a + b.toUpperCase(); })
+      .replace(/\b(Inc|Corp|Corporation|Ltd|Plc|Co|N\.v|S\.a|Ag|Se|Spa|A\/s)\b\.?/g, function (m) { return m.length <= 4 && !/\./.test(m) ? m.toUpperCase() === "PLC" ? "plc" : m : m; }); }
+  var SEKT_EN = { "technologie": "Technology", "gesundheit": "Healthcare", "gesundheitswesen": "Healthcare", "finanzen": "Financial Services", "industrie": "Industrials",
+    "zyklischer konsum": "Consumer Cyclical", "nicht-basiskonsumgüter": "Consumer Cyclical", "basiskonsum": "Consumer Defensive", "basiskonsumgüter": "Consumer Defensive",
+    "versorger": "Utilities", "grundstoffe": "Basic Materials", "rohstoffe": "Basic Materials", "kommunikation": "Communication Services", "immobilien": "Real Estate", "energie": "Energy" };
+  function sektorEn(x) { if (!x) return ""; return SEKT[x] ? x : (SEKT_EN[String(x).toLowerCase()] || x); }
+  async function renderCheck(r, tv, income) {
+    var box = $("an-check"); if (!box) return;
+    if (!KZC) {
+      box.innerHTML = '<p class="dnote">Kennzahlen werden geladen …</p>';
+      try { var j = await fetch("../data/kennzahlen.json?v=" + Math.floor(Date.now() / 36e5)).then(function (x) { return x.ok ? x.json() : null; }); KZC = (j && j.werte) || {}; }
+      catch (e) { KZC = {}; }
+    }
+    var byIsin = {}; Object.keys(KZC).forEach(function (t) { var v = KZC[t]; if (v && v.isin && !byIsin[v.isin]) byIsin[v.isin] = Object.assign({ t: t }, v); });
+    var typ = $("ck-typ").value, minBw = +$("ck-gr").value, nurLuecke = $("ck-luecke").checked;
+    try { localStorage.setItem("depotCheck", JSON.stringify({ typ: typ, gr: $("ck-gr").value, luecke: nurLuecke })); } catch (e) { }
+    // Gewichte im Depot (Sektor/Land aus den Depotdaten, sonst aus den Kennzahlen über die ISIN)
+    var sek = {}, land = {}, imDepot = {};
+    r.forEach(function (x) { var kz = byIsin[x.key] || {}; imDepot[x.key] = 1; var m0 = S.meta[x.key] || {}, istEtf = x.type === "etf" || m0.isEtf || /^ETF/i.test(x.sector || "");
+      var sname = istEtf ? "ETF/Fonds" : (sektorEn(x.sector) || sektorEn(kz.sektor) || "Unbekannt");
+      sek[sname] = (sek[sname] || 0) + x.value; if (!istEtf) { var l = kz.land || x.country || "?"; land[l] = (land[l] || 0) + x.value; } });
+    var tvAkt = Object.keys(land).reduce(function (a, k) { return a + land[k]; }, 0);
+    var anteil = function (o, k) { return tv > 0 ? (o[k] || 0) / tv : 0; };
+    var sekSort = Object.keys(sek).sort(function (a, b) { return sek[b] - sek[a]; });
+    var haupt = Object.keys(SEKT), fehlend = haupt.filter(function (k) { return anteil(sek, k) < 0.02; });
+    var top3 = r.slice().sort(function (a, b) { return b.value - a.value; }).slice(0, 3).reduce(function (s2, x) { return s2 + x.value; }, 0);
+    var landSort = Object.keys(land).sort(function (a, b) { return land[b] - land[a]; });
+    var unbekannt = anteil(sek, "Unbekannt"), etf = anteil(sek, "ETF/Fonds");
+    if (unbekannt > 0.3) fehlend = [];   // Sektor zu oft unbekannt: keine Aussage über fehlende Sektoren
+    var s0 = unbekannt > 0.3 ? "Für " + pct0(unbekannt, 0) + " des Depots kennen wir den Sektor noch nicht (Kurse aktualisieren hilft); die Lücken-Auswertung ist daher nur grob. " : "";
+    var sekName = function (k) { return k === "ETF/Fonds" ? "ETFs und Fonds" : k === "Unbekannt" ? "Werten ohne bekannten Sektor" : sektorDe(k); };
+    var fehlTxt = fehlend.length ? fehlend.slice(0, 3).map(sektorDe).join(", ") + (fehlend.length > 3 ? " und " + (fehlend.length - 3) + " weitere Sektoren" : "") : "";
+    var s1 = s0 + (sekSort.length ? pct0(anteil(sek, sekSort[0]), 0) + " deines Depots stecken in " + sekName(sekSort[0]) +
+      (fehlTxt ? "; " + (etf > 0.2 ? "bei den Einzelaktien " : "") + "fehlen " + fehlTxt + " ganz oder fast ganz" + (etf > 0.2 ? " (ETFs werden nicht durchgeschaut)" : "") : "") + "." : "");
+    var lAnt = function (k) { return tvAkt > 0 ? (land[k] || 0) / tvAkt : 0; };
+    var s2 = "Die erwartete Dividendenrendite liegt bei " + (tv ? pct0(income / tv) : "–") + (landSort.length && landSort[0] !== "?" ? ", von den Einzelaktien entfallen " + pct0(lAnt(landSort[0]), 0) + " auf " + (LANDN[landSort[0]] || landSort[0]) : "") + ".";
+    var s3 = "Die drei größten Positionen machen " + (tv ? pct0(top3 / tv, 0) : "–") + " aus, insgesamt sind es " + r.length + " Positionen.";
+    // Kandidaten
+    var kand = [];
+    Object.keys(KZC).forEach(function (t) {
+      var v = KZC[t]; if (!v || !v.isin || imDepot[v.isin] || !(v.kurs_eur > 0) || !SEKT[v.sektor] || !((v.boersenwert_eur || 0) >= minBw)) return;
+      if (!(v.kgv > 0)) return;
+      var ok = true;
+      if (typ === "div") ok = v.rendite >= 3 && (v.ausschuettung == null || v.ausschuettung <= 80) && ((v.dividendenserie || 0) >= 5 || (v.div_wachstum_5j || 0) > 0) && v.kgv <= 25;
+      else if (typ === "wachstum") ok = (v.gewinn_wachstum_5j || 0) >= 8 && ((v.umsatz_wachstum_5j || 0) >= 6 || v.umsatz_wachstum_5j == null) && (v.roe || 0) >= 12 && v.kgv <= 40;
+      else ok = (v.rendite || 0) >= 1.5 && v.kgv <= 22 && (v.roe || 0) >= 10;
+      if (!ok) return;
+      if (v.schulden_ek != null && v.schulden_ek > 2.5 && v.sektor !== "Financial Services") return;
+      if (v.piotroski != null && v.piotroski < 5) return;
+      if (v.rendite > 8 || v.kgv < 6 || (v.modellwert_potenzial != null && v.modellwert_potenzial > 80)) return;   // auffällige Werte (oft Datenfehler) nicht vorschlagen
+      var a = anteil(sek, v.sektor);
+      if (nurLuecke && a >= 0.10) return;
+      var score = (a < 0.02 ? 3 : a < 0.05 ? 2 : a < 0.10 ? 1 : a >= 0.25 ? -3 : 0);
+      score += lAnt(v.land) < 0.05 ? 1 : lAnt(v.land) > 0.5 ? -1 : 0;
+      if (v.modellwert_potenzial != null) score += Math.max(-2, Math.min(2, v.modellwert_potenzial / 25));
+      if (v.piotroski != null) score += (v.piotroski - 5) * 0.3;
+      if (v.div_wachstum_5j != null && typ !== "wachstum") score += Math.max(-1, Math.min(1, v.div_wachstum_5j / 10));
+      if (v.gewinn_wachstum_5j != null && typ !== "div") score += Math.max(-1, Math.min(1.5, v.gewinn_wachstum_5j / 15));
+      score += Math.max(-1, Math.min(1, (18 - v.kgv) / 10));
+      var warum = [];
+      if (a < 0.02) warum.push(sektorDe(v.sektor) + " fehlt im Depot"); else if (a < 0.10) warum.push(sektorDe(v.sektor) + " nur " + pct0(a, 0) + " im Depot");
+      if (lAnt(v.land) < 0.05 && v.land) warum.push((LANDN[v.land] || v.land) + " kaum vertreten");
+      kand.push({ t: t, v: v, score: score, warum: warum });
+    });
+    kand.sort(function (a, b) { return b.score - a.score; });
+    var gew = [], seks = {};
+    kand.forEach(function (k) { if (gew.length < 3 && !seks[k.v.sektor]) { gew.push(k); seks[k.v.sektor] = 1; } });
+    var zeile = function (l, w) { return w == null ? "" : "<dt>" + l + "</dt><dd>" + w + "</dd>"; };
+    var karten = gew.map(function (k) { var v = k.v, href = "../aktien-hub/?s=" + encodeURIComponent(k.t);
+      return '<div class="ccard"><a class="cn" href="' + href + '">' + esc(schoenerName(v.name || k.t)) + '</a><div class="cs">' + esc(sektorDe(v.sektor)) + " · " + esc(LANDN[v.land] || v.land || "") + " · " + esc(k.t) + "</div><dl>" +
+        zeile("KGV", nf(v.kgv, 1)) + zeile("Dividendenrendite", v.rendite != null ? nf(v.rendite, 2) + " %" : null) + zeile("Dividendenwachstum 5 J.", v.div_wachstum_5j != null ? nf(v.div_wachstum_5j, 1) + " %" : null) +
+        zeile("Gewinnwachstum 5 J.", v.gewinn_wachstum_5j != null ? nf(v.gewinn_wachstum_5j, 1) + " %" : null) + zeile("Modellwert zum Kurs", v.modellwert_potenzial != null ? (v.modellwert_potenzial > 0 ? "+" : "") + nf(v.modellwert_potenzial, 0) + " %" : null) +
+        zeile("Piotroski-Score", v.piotroski != null ? v.piotroski + " / 9" : null) + "</dl>" + (k.warum.length ? '<div class="cw">' + esc(k.warum.join(" · ")) + "</div>" : "") + "</div>"; }).join("");
+    box.innerHTML = '<p class="ctxt">' + esc(s1) + " " + esc(s2) + " " + esc(s3) + "</p>" +
+      (gew.length ? "<h4 style=\"margin:.2rem 0 .5rem\">Diese Werte erfüllen die Filter</h4><div class=\"cgrid3\">" + karten + "</div>" : '<p class="dnote">Kein Wert erfüllt die Filter. Lockere die Mindestgröße oder den Lücken-Filter.</p>') +
+      '<p class="dnote">Screener-Treffer nach festen Regeln aus unseren Kennzahlen (Geschäftsberichte, Kurse der Deutschen Börse), sortiert nach Lücke im Depot, Bewertung und Qualität. Keine Anlageberatung und keine Kaufempfehlung; prüfe jeden Wert selbst. Deine Depotdaten verlassen den Browser nicht.</p>';
+  }
   /* Kopfbox, Gewinnzerlegung, größter Rückgang, Gewinner/Verlierer, Monats-/Jahresraster (alles aus den Depotdaten im Browser) */
   function renderPerfExtra(t, irr, ser) {
     var alle = rows(), first = S.tx.reduce(function (m, x) { return !m || x.date < m ? x.date : m; }, "");
@@ -1363,6 +1462,10 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
         return '<tr><td class="j">' + y + "</td>" + zellen + '<td class="y ' + sg(jr - 1) + '">' + pct(jr - 1) + "</td></tr>"; }).join("") + "</tbody></table>" +
       '<p class="dnote">Zeitgewichtete Monatsrendite in Prozent (Ein- und Auszahlungen herausgerechnet), mit Dividenden. Das Jahr ist die Verkettung der Monate. Der größte Rückgang oben wird aus diesen Monatswerten berechnet.</p>' : "";
   }
+  (function () {
+    var lade = function () { try { var c = JSON.parse(localStorage.getItem("depotCheck") || "null"); if (c) { if (c.typ) $("ck-typ").value = c.typ; if (c.gr) $("ck-gr").value = c.gr; $("ck-luecke").checked = c.luecke !== false; } } catch (e) { } };
+    setTimeout(function () { if (!$("ck-typ")) return; lade(); ["ck-typ", "ck-gr", "ck-luecke"].forEach(function (id) { $(id).addEventListener("change", function () { try { renderAnalyse(); } catch (e) { } }); }); }, 0);
+  })();
   function renderAnalyse() {
     var t = totals(), r = rows().filter(function (x) { return !x.closed; }), d = C.divStats(S.tx, today);
     var cf = C.cashflows(S.tx, priceFn), irr = C.xirr(cf, t.value, today);
@@ -1401,6 +1504,7 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
       chart("an-chart2", { type: "line", data: { labels: ser.map(function (x) { return x.date.slice(0, 7); }), datasets: [{ label: "TWR kumuliert", data: ser.map(function (x) { return Math.round(x.twr * 1000) / 10; }), borderColor: "#8b5cf6", backgroundColor: "rgba(139,92,246,.12)", fill: true, tension: .2, pointRadius: 0 }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return "TWR: " + nf(c.parsed.y, 1) + " %"; } } } }, scales: { y: { ticks: { callback: function (v) { return v + " %"; } } } } } });
     }
     renderPerfExtra(t, irr, ser);
+    renderCheck(r, tv, income);
     var grp = function (id, f) { var g = {}; r.forEach(function (x) { var k = f(x) || "Unbekannt"; g[k] = (g[k] || 0) + x.value; }); var ks = Object.keys(g).sort(function (a, b) { return g[b] - g[a]; }); chart(id, { type: "doughnut", data: { labels: ks, datasets: [{ data: ks.map(function (k) { return g[k]; }), backgroundColor: ks.map(function (k, i) { return COL[i % COL.length]; }), borderWidth: 2, borderColor: "#fff" }] }, options: { cutout: "55%", plugins: { legend: { position: "right", labels: { generateLabels: function () { return ks.map(function (k, i) { return { text: k + "  " + pct0(g[k] / tv), fillStyle: COL[i % COL.length], strokeStyle: "#fff", index: i }; }); } } }, tooltip: { callbacks: { label: function (c) { return c.label + ": " + pct0(c.parsed / tv); } } } } } }); };
     grp("an-sector", function (x) { return x.sector; }); grp("an-country", function (x) { return x.country; });
     var th = '<table class="dt"><thead><tr><th>Name</th><th>Anteil</th><th>Div.-Rendite</th><th>Div.-Wachstum 5 J.</th><th>Jahre mit Erhöhung</th><th>KGV</th><th>Ausschüttungsquote</th><th>Umsatzwachstum</th><th>Gewinnwachstum</th></tr></thead><tbody>';
