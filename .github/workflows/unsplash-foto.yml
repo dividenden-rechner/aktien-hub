@@ -1,0 +1,35 @@
+name: Unsplash-Foto für Artikel
+on:
+  workflow_dispatch:
+    inputs:
+      datei: {description: "Artikel (Pfad der .md)", required: true}
+      fokus: {description: "Thema/Fokus fuer die Suche", required: true}
+      branche: {description: "Branche", required: false}
+      freigeben: {description: "draft entfernen (ja/nein)", required: false, default: "nein"}
+permissions:
+  contents: write
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install markdown pillow numpy scipy matplotlib openpyxl
+      - name: Foto suchen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: |
+          EXTRA=""; if [ "${{ inputs.freigeben }}" = "ja" ]; then EXTRA="--freigeben"; fi
+          python3 tools/unsplash_foto.py "${{ inputs.datei }}" "${{ inputs.fokus }}" "${{ inputs.branche }}" $EXTRA
+      - name: Bauen und committen
+        run: |
+          python3 tools/build_magazin.py >/dev/null 2>&1 || true
+          git config user.name "asset-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Aufmacherfoto von Unsplash"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done
