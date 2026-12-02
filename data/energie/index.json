@@ -1,7 +1,9 @@
 {
- "stand": "2026-12-02 07:38 UTC",
+ "stand": "2026-12-02 08:25 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
- "fehler": [],
+ "fehler": [
+  "strom-es"
+ ],
  "reihen": {
   "rohoel-lager": {
    "name": "Rohöllager USA (ohne strategische Reserve)",
@@ -76,7 +78,7 @@
    "vorher": 7.3
   },
   "benzin": {
-   "name": "Benzinpreis USA (Super, Durchschnitt)",
+   "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
    "stand": "2026-11-30",
@@ -106,6 +108,86 @@
    "stand": "2027-12",
    "letzter": 3.68,
    "vorher": 3.4
+  },
+  "gasspeicher-eu": {
+   "name": "Gasspeicher EU: Füllstand",
+   "einheit": "Prozent gefüllt",
+   "frequenz": "daily",
+   "stand": "2026-11-30",
+   "letzter": 64.5,
+   "vorher": 65.1
+  },
+  "gasspeicher-de": {
+   "name": "Gasspeicher Deutschland: Füllstand",
+   "einheit": "Prozent gefüllt",
+   "frequenz": "daily",
+   "stand": "2026-11-30",
+   "letzter": 51.4,
+   "vorher": 52.1
+  },
+  "strom-de": {
+   "name": "Strompreis Großhandel Deutschland",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 240.05,
+   "vorher": 217.49
+  },
+  "strom-fr": {
+   "name": "Strompreis Großhandel Frankreich",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 253.11,
+   "vorher": 230.11
+  },
+  "strom-it": {
+   "name": "Strompreis Großhandel Italien (Norden)",
+   "einheit": "Euro je Megawattstunde (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-02",
+   "letzter": 264.34,
+   "vorher": 245.07
+  },
+  "wind-de": {
+   "name": "Stromerzeugung Deutschland: Windkraft an Land",
+   "einheit": "Gigawatt (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-01",
+   "letzter": 16.5,
+   "vorher": 8.4
+  },
+  "solar-de": {
+   "name": "Stromerzeugung Deutschland: Photovoltaik",
+   "einheit": "Gigawatt (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-01",
+   "letzter": 2.4,
+   "vorher": 1.3
+  },
+  "braunkohle-de": {
+   "name": "Stromerzeugung Deutschland: Braunkohle",
+   "einheit": "Gigawatt (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-01",
+   "letzter": 10.3,
+   "vorher": 10.1
+  },
+  "erdgas-strom-de": {
+   "name": "Stromerzeugung Deutschland: Erdgas",
+   "einheit": "Gigawatt (Tagesmittel)",
+   "frequenz": "daily",
+   "stand": "2026-12-01",
+   "letzter": 15.6,
+   "vorher": 15.0
+  },
+  "haushaltsstrom-de": {
+   "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
+   "einheit": "Cent je Kilowattstunde",
+   "frequenz": "semiannual",
+   "stand": "2026-S1",
+   "letzter": 36.18,
+   "vorher": 38.69
   }
  }
 }

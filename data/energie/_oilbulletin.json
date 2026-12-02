@@ -1,0 +1,136 @@
+{
+ "datei": "https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202026-09-21.xlsx",
+ "blaetter": [
+  "Sheet1"
+ ],
+ "kopf": {
+  "Sheet1": [
+   [
+    "in EUR",
+    "Euro-super 95  (I)",
+    "Gas oil automobile Automotive gas oil Di",
+    " Gas oil de chauffage Heating gas oil He",
+    " Fuel oil - Schweres Heizöl (III) Soufre",
+    " Fuel oil -Schweres Heizöl (III) Soufre ",
+    "GPL pour moteur LPG motor fuel"
+   ],
+   [
+    "2026-11-23 00:00:00",
+    "1000 l",
+    "1000 l",
+    "1000 l",
+    "t",
+    "t",
+    "1000 l"
+   ],
+   [
+    "Austria",
+    "1570",
+    "1986",
+    "1680.92",
+    null,
+    null,
+    null
+   ],
+   [
+    "Belgium",
+    "1723.32",
+    "2207.43",
+    "1320.6",
+    "555",
+    null,
+    "994"
+   ],
+   [
+    "Bulgaria",
+    "1484.1",
+    "1819.7",
+    null,
+    null,
+    null,
+    "755.6"
+   ],
+   [
+    "Croatia",
+    "1615.17",
+    "1945.38",
+    "1500",
+    "932.1",
+    null,
+    "1027"
+   ],
+   [
+    "Cyprus",
+    "1594.03",
+    "1963.24",
+    "1427.77",
+    "1179.48",
+    null,
+    null
+   ],
+   [
+    "Czechia",
+    "1568.1455735023512",
+    "1775.2606828869352",
+    "1366.182784706604",
+    null,
+    null,
+    "1076.42608873441"
+   ],
+   [
+    "Denmark",
+    "2364.006100660905",
+    "2341.2624086907663",
+    "2302.3305594948224",
+    null,
+    null,
+    null
+   ],
+   [
+    "Estonia",
+    "1709",
+    "2001",
+    "1633",
+    null,
+    null,
+    "1010"
+   ],
+   [
+    "Finland",
+    "2005.8333333333333",
+    "2393.0555555555557",
+    "1867.8569444444445",
+    null,
+    null,
+    null
+   ],
+   [
+    "France",
+    "2002.02",
+    "2098.3",
+    "1623.56",
+    null,
+    null,
+    "1057.48"
+   ],
+   [
+    "Germany",
+    "1964",
+    "2125",
+    "1549.7",
+    null,
+    null,
+    "1155.25"
+   ],
+   [
+    "Greece",
+    "1923",
+    "1995",
+    "1416",
+    "667.8",
+    null,
+    null
+   ]
+  ]
+ }
+}
