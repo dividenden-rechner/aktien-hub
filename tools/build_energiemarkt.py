@@ -28,51 +28,75 @@ def zeile(sid):
     return _zeile(sid)
 
 
-LAENDER = [("strom-de", "Deutschland"), ("strom-fr", "Frankreich"), ("strom-es", "Spanien"), ("strom-it", "Italien (Norden)"), ("strom-nl", "Niederlande"),
-           ("strom-be", "Belgien"), ("strom-at", "Österreich"), ("strom-pl", "Polen"), ("strom-ch", "Schweiz"), ("strom-dk", "Dänemark (West)"),
-           ("strom-no", "Norwegen (Süd)"), ("strom-se", "Schweden (Mitte)"), ("strom-gb", "Großbritannien")]
-FARBEN = ["#2f9e5b", "#3a6ea5", "#c8553d", "#8a6fb0", "#d09b1c", "#2a9db0", "#b5527b", "#6b7b3a", "#4b5563", "#e07b39", "#1f7a8c", "#9a3b3b", "#5b8def"]
+SPALTEN = [("DE", "Deutschland"), ("US", "USA"), ("GB", "Großbritannien"), ("FR", "Frankreich"), ("ES", "Spanien"), ("IT", "Italien"), ("NL", "Niederlande"),
+           ("BE", "Belgien"), ("AT", "Österreich"), ("PL", "Polen"), ("CH", "Schweiz"), ("DK", "Dänemark"), ("NO", "Norwegen"), ("SE", "Schweden"), ("EU", "EU gesamt")]
+FARBEN = {"DE": "#2f9e5b", "US": "#3a6ea5", "GB": "#c8553d", "FR": "#8a6fb0", "ES": "#d09b1c", "IT": "#2a9db0", "NL": "#b5527b", "BE": "#6b7b3a",
+          "AT": "#e07b39", "PL": "#9a3b3b", "CH": "#1f7a8c", "DK": "#4b5563", "NO": "#5b8def", "SE": "#a3a33a", "EU": "#14202b"}
+# Zeilen: (Kennung, Titel, Einheit-Zusatz, Reihen-Kuerzel je Land, Nachkommastellen)
+ZEILEN = [
+    ("strom-gh", "Strompreis Großhandel", "Euro je Megawattstunde, Tagesmittel", lambda c: f"strom-{c.lower()}" if c not in ("US", "EU") else None, 1),
+    ("strom-hh", "Strompreis Haushalte", "Cent je Kilowattstunde, inkl. Steuern, Halbjahr", lambda c: (f"haushaltsstrom-{c.lower()}" if c not in ("GB", "EU") else None), 1),
+    ("gas", "Gasspeicher Füllstand", "Prozent der Kapazität", lambda c: {"EU": "gasspeicher-eu"}.get(c, f"gasspeicher-{c.lower()}" if c not in ("US", "GB", "CH", "NO", "SE") else None), 1),
+]
 
 
-def laendervergleich():
-    serien = []
-    for sid, land in LAENDER:
-        p = f"data/energie/{sid}.json"
-        if os.path.exists(p):
+def vergleichsmatrix():
+    fx = {}
+    if os.path.exists("data/energie/fx.json"):
+        fx = json.load(open("data/energie/fx.json", encoding="utf-8"))
+    rows_js, tab = [], ""
+    kopf = "".join(f'<th scope="col">{html.escape(n)}</th>' for _, n in SPALTEN)
+    stand_max = ""
+    for rid, titel, einh, f, dez in ZEILEN:
+        vals, hist, stand = {}, {}, {}
+        for cc, _ in SPALTEN:
+            sid = f(cc)
+            if cc == "US" and rid == "strom-hh":
+                sid = "haushaltsstrom-us"
+            if not sid:
+                continue
+            p = f"data/energie/{sid}.json"
+            if not os.path.exists(p):
+                continue
             d = json.load(open(p, encoding="utf-8"))
-            serien.append((sid, land, d["punkte"]))
-    if len(serien) < 2:
-        return ""
-    de_pts = dict(next((x[2] for x in serien if x[0] == "strom-de"), []))
-    stand = max(x[2][-1][0] for x in serien)
-    rows, daten = [], {}
-    for i, (sid, land, pts) in enumerate(serien):
-        v = [x[1] for x in pts]
-        a = v[-1]
-        m7 = sum(v[-7:]) / len(v[-7:])
-        m30 = sum(v[-30:]) / len(v[-30:])
-        de7 = [de_pts[k] for k, _ in pts[-7:] if k in de_pts]
-        abst = (m7 - sum(de7) / len(de7)) if de7 else None
-        rows.append((land, a, m7, m30, abst, pts[-1][0]))
-        daten[sid] = {"n": land, "c": FARBEN[i % len(FARBEN)], "p": [[k, x] for k, x in pts[-120:]]}
-    rows.sort(key=lambda r: r[1])
-    t = ""
-    for land, a, m7, m30, abst, st in rows:
-        ab = "–" if abst is None else (("+" if abst > 0 else "−") + de(abs(abst), 1) if abs(abst) >= 0.05 else "±0")
-        t += (f'<tr><td class="n"><b>{html.escape(land)}</b><span class="u">Stand {datum(st)}</span></td><td class="v" data-v="{a:.2f}">{de(a, 1)}</td>'
-              f'<td class="v" data-v="{m7:.2f}">{de(m7, 1)}</td><td class="v" data-v="{m30:.2f}">{de(m30, 1)}</td>'
-              f'<td class="v" data-v="{abst if abst is not None else 0:.2f}">{ab}</td></tr>')
-    boxen = "".join(f'<label class="lb"><input type="checkbox" value="{sid}"{" checked" if sid in ("strom-de", "strom-fr", "strom-gb") else ""}><span class="dot" style="background:{daten[sid]["c"]}"></span>{html.escape(daten[sid]["n"])}</label>'
-                    for sid, _, _ in serien)
-    js = ('<script type="application/json" id="lv-data">' + json.dumps(daten, ensure_ascii=False, separators=(",", ":")) + '</script><script src="../../assets/energie-vergleich.js" defer></script>')
-    css2 = ("<style>.lv .lb{display:inline-flex;align-items:center;gap:6px;margin:4px 14px 4px 0;font-size:.88rem;cursor:pointer}.lv .dot{width:10px;height:10px;border-radius:50%;display:inline-block}"
-            ".lv svg#lv-svg{width:100%;height:auto;display:block;margin-top:8px}.lv .ax{font-size:.78rem;color:var(--mut,#5d6b78);margin:2px 0 0}.lv th[data-a=\"1\"]::after{content:\" ▲\"}</style>")
-    return (f'<div class="lv">{css2}<h2>Ländervergleich: Strompreis im Großhandel</h2><p class="mt">Euro je Megawattstunde, Tagesmittel. Länder auswählen, die Linien zeigen die letzten 120 Tage. '
-            f'Die Tabelle lässt sich über die Spaltenköpfe sortieren.</p><div id="lv-box">{boxen}</div>'
-            f'<svg id="lv-svg" viewBox="0 0 640 240" role="img" aria-label="Strompreis im Ländervergleich"></svg><p class="ax" id="lv-ax"></p>'
-            f'<table id="lv-tab"><thead><tr><th>Land</th><th>Aktuell</th><th>Ø 7 Tage</th><th>Ø 30 Tage</th><th>Abstand zu D (7 T.)</th></tr></thead><tbody>{t}</tbody></table>'
-            f'<p class="qu">Abstand: Durchschnitt der letzten 7 Tage minus Deutschland, in Euro je Megawattstunde. Börsenpreise für den Folgetag (Day-Ahead) je Gebotszone: Italien Norden, Dänemark West, Norwegen Süd, Schweden Mitte. '
-            f'Großbritannien: Market-Index-Preis von Elexon, mit EZB-Kursen von Pfund in Euro umgerechnet (kein Day-Ahead-Preis, daher nur bedingt mit den übrigen Ländern vergleichbar). Stand: {datum(stand)}.</p>{js}</div>')
+            k = fx.get("USD_EUR", 0) if (cc == "US" and rid == "strom-hh") else 1
+            if not k:
+                continue
+            pts = d["punkte"][-120:] if d["frequenz"] == "daily" else d["punkte"][-10:]
+            vals[cc] = round(d["letzter"] * k, 2)
+            hist[cc] = [[x[0], round(x[1] * k, 2)] for x in pts]
+            stand[cc] = d["stand"]
+            stand_max = max(stand_max, d["stand"]) if re.match(r"\d{4}-\d{2}-\d{2}", d["stand"]) else stand_max
+        cells = ""
+        for cc, n in SPALTEN:
+            if cc in vals:
+                note = " ¹" if (cc == "US" and rid == "strom-hh") else ""
+                cells += f'<td class="v" title="Stand {datum(stand[cc])}">{de(vals[cc], dez)}{note}</td>'
+            else:
+                cells += '<td class="v na">–</td>'
+        tab += (f'<tr class="zl" data-r="{rid}"><th scope="row" class="lh"><b>{html.escape(titel)}</b><span class="u">{html.escape(einh)}</span>'
+                f'<span class="bt"><button type="button" data-m="bar">Balken</button><button type="button" data-m="line">Verlauf</button></span></th>{cells}</tr>')
+        rows_js.append({"id": rid, "t": titel, "u": einh, "d": dez, "v": vals, "h": hist})
+    daten = {"rows": rows_js, "sp": [[c, n, FARBEN[c]] for c, n in SPALTEN]}
+    js = ('<script type="application/json" id="lv-data">' + json.dumps(daten, ensure_ascii=False, separators=(",", ":")) +
+          '</script><script src="../../assets/energie-vergleich.js" defer></script>')
+    css2 = ("<style>.lv .wrap-t{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line,#dfe5ea);border-radius:6px}"
+            ".lv table{table-layout:auto;min-width:100%;border-collapse:separate;border-spacing:0}.lv th{font-size:.74rem;text-transform:none;letter-spacing:0;white-space:nowrap;padding:8px 10px}"
+            ".lv thead th{background:#f1f7f3;color:var(--ink,#14202b);text-align:right;position:sticky;top:0}"
+            ".lv th.lh,.lv thead th:first-child{position:sticky;left:0;background:#fff;text-align:left;min-width:118px;max-width:124px;white-space:normal;z-index:2;border-right:1px solid var(--line,#dfe5ea)}"
+            ".lv thead th:first-child{background:#f1f7f3}.lv td.v{text-align:right;white-space:nowrap;min-width:84px;padding:10px;font-variant-numeric:tabular-nums}.lv td.na{color:#b0b9c1}"
+            ".lv .bt{display:flex;gap:6px;margin-top:6px}.lv .bt button{font:600 .72rem/1 inherit;border:1px solid var(--acc,#2f9e5b);background:#fff;color:var(--acc,#2f9e5b);border-radius:4px;padding:5px 8px;cursor:pointer}"
+            ".lv .bt button.on{background:var(--acc,#2f9e5b);color:#fff}.lv #lv-chart{margin-top:12px;padding:12px;border:1px solid var(--line,#dfe5ea);border-radius:6px;background:#fafcfb}.lv #lv-chart h3{margin:0 0 6px;font-size:1rem}.lv .hint{font-size:.78rem;color:var(--mut,#5d6b78);margin:6px 0 0}"
+            ".lv .chart svg{width:100%;height:auto;display:block}.lv .lg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font-size:.78rem}.lv .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}"
+            ".lv .ft{font-size:.8rem;color:var(--mut,#5d6b78);margin:4px 0 8px}</style>")
+    fn = ((f'¹ USA: Haushaltsstrom in US-Cent, mit dem EZB-Kurs {de(fx.get("USD_EUR", 0), 4)} (Stand {datum(fx.get("stand", ""))}) in Euro-Cent umgerechnet. ') if fx.get("USD_EUR") else "") + (
+          "Großbritannien: Großhandel nach Market-Index-Preis (Elexon) in Euro umgerechnet; Haushaltspreise liefert Eurostat für Großbritannien nicht. "
+          "Italien, Dänemark, Norwegen und Schweden: eine Gebotszone (Norden, West, Süd, Mitte). Fahre mit der Maus über einen Wert, um sein Datum zu sehen. "
+          "„–“: keine Reihe vorhanden.")
+    return (f'<div class="lv">{css2}<h2>Länder im Vergleich</h2><p class="ft">Links die Kennzahl, oben die Länder. Mit „Balken“ siehst du die Rangfolge, mit „Verlauf“ die Entwicklung der Länder.</p>'
+            f'<div class="wrap-t"><table id="lv-tab"><thead><tr><th scope="col">Kennzahl</th>{kopf}</tr></thead><tbody>{tab}</tbody></table></div>'
+            f'<p class="hint">Tabelle seitlich wischen, um alle Länder zu sehen.</p><div id="lv-chart" hidden><h3 id="lv-ct"></h3><div class="chart"></div></div>'
+            f'<p class="qu">{fn}</p>{js}</div>')
 
 
 def meldungen():
@@ -107,7 +131,7 @@ def main():
     css = CSS
     o = kopf + '<main class="wrap em">\n' + css + f'\n<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Aktien-Hub</a> › <span aria-current="page">Energiemarkt</span></nav>\n'
     o += f"<h1>{html.escape(TITEL)}</h1>\n<p>Ölpreise, Lagerbestände, Gasspeicher, Strompreise und Stromerzeugung. Die Zahlen kommen aus eigenen Datenreihen, die der Aktien-Hub regelmäßig fortschreibt. Die Grafik zeigt jeweils den jüngsten Zeitraum.</p>\n"
-    o += laendervergleich()
+    o += vergleichsmatrix()
     for _, ueber, ids in GRUPPEN:
         rows = "".join(zeile(i) for i in ids)
         if rows:

@@ -123,18 +123,54 @@ def smard(sid, name, filt):
     return speichern(sid, name, "Gigawatt (Tagesmittel)", "daily", "Bundesnetzagentur (SMARD)", pts)
 
 
+EUROSTAT_LAENDER = {"DE": "Deutschland", "FR": "Frankreich", "ES": "Spanien", "IT": "Italien", "NL": "Niederlande", "BE": "Belgien", "AT": "Österreich",
+                    "PL": "Polen", "CH": "Schweiz", "DK": "Dänemark", "NO": "Norwegen", "SE": "Schweden"}
+
+
 def eurostat():
-    u = ("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&lang=EN&geo=DE&currency=EUR&unit=KWH"
-         "&tax=I_TAX&nrg_cons=KWH2500-4999&lastTimePeriod=14")
+    """Haushaltsstrompreis (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch) fuer mehrere Laender in einer Abfrage."""
+    geo = "&".join(f"geo={g}" for g in EUROSTAT_LAENDER)
+    u = ("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&lang=EN&" + geo +
+         "&currency=EUR&unit=KWH&tax=I_TAX&nrg_cons=KWH2500-4999&lastTimePeriod=14")
     d = get(u)
+    ids, size = d["id"], d["size"]
+    ig, it = ids.index("geo"), ids.index("time")
+    stride_g = 1
+    for k in range(ig + 1, len(ids)):
+        stride_g *= size[k]
+    stride_t = 1
+    for k in range(it + 1, len(ids)):
+        stride_t *= size[k]
+    geos = d["dimension"]["geo"]["category"]["index"]
     zeiten = sorted(d["dimension"]["time"]["category"]["index"].items(), key=lambda x: x[1])
-    pts = []
-    for z, i in zeiten:
-        v = d["value"].get(str(i))
-        if v is not None:
-            pts.append([z, round(v * 100, 2)])
-    return speichern("haushaltsstrom-de", "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)", "Cent je Kilowattstunde",
-                     "semiannual", "Eurostat", pts)
+    erste = None
+    for g, gi in geos.items():
+        pts = []
+        for z, ti in zeiten:
+            v = d["value"].get(str(gi * stride_g + ti * stride_t))
+            if v is not None:
+                pts.append([z, round(v * 100, 2)])
+        if len(pts) >= 2:
+            sid = "haushaltsstrom-" + g.lower()
+            r = speichern(sid, f"Haushaltsstrompreis {EUROSTAT_LAENDER.get(g, g)} (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)", "Cent je Kilowattstunde",
+                          "semiannual", "Eurostat", pts)
+            if g == "DE":
+                erste = r
+            index_ergaenzen[sid] = r
+    if not erste:
+        raise ValueError("kein Wert fuer Deutschland")
+    return erste
+
+
+def wechselkurse():
+    d = get("https://api.frankfurter.app/latest?from=USD&to=EUR")
+    e = get("https://api.frankfurter.app/latest?from=GBP&to=EUR")
+    json.dump({"stand": d["date"], "USD_EUR": d["rates"]["EUR"], "GBP_EUR": e["rates"]["EUR"], "quelle": "EZB-Referenzkurse (Frankfurter)"},
+              open(os.path.join(OUT, "fx.json"), "w", encoding="utf-8"))
+    return {"stand": d["date"], "letzter": d["rates"]["EUR"]}
+
+
+index_ergaenzen = {}
 
 
 def oilbulletin():
@@ -159,6 +195,14 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     jobs = [
         ("gasspeicher-eu", lambda: agsi("gasspeicher-eu", "Gasspeicher EU: Füllstand", {"type": "eu"})),
+        ("gasspeicher-fr", lambda: agsi("gasspeicher-fr", "Gasspeicher Frankreich: Füllstand", {"country": "FR"})),
+        ("gasspeicher-it", lambda: agsi("gasspeicher-it", "Gasspeicher Italien: Füllstand", {"country": "IT"})),
+        ("gasspeicher-es", lambda: agsi("gasspeicher-es", "Gasspeicher Spanien: Füllstand", {"country": "ES"})),
+        ("gasspeicher-nl", lambda: agsi("gasspeicher-nl", "Gasspeicher Niederlande: Füllstand", {"country": "NL"})),
+        ("gasspeicher-at", lambda: agsi("gasspeicher-at", "Gasspeicher Österreich: Füllstand", {"country": "AT"})),
+        ("gasspeicher-pl", lambda: agsi("gasspeicher-pl", "Gasspeicher Polen: Füllstand", {"country": "PL"})),
+        ("gasspeicher-be", lambda: agsi("gasspeicher-be", "Gasspeicher Belgien: Füllstand", {"country": "BE"})),
+        ("gasspeicher-dk", lambda: agsi("gasspeicher-dk", "Gasspeicher Dänemark: Füllstand", {"country": "DK"})),
         ("gasspeicher-de", lambda: agsi("gasspeicher-de", "Gasspeicher Deutschland: Füllstand", {"country": "DE"})),
         ("strom-de", lambda: strompreis("strom-de", "Strompreis Großhandel Deutschland", "DE-LU")),
         ("strom-fr", lambda: strompreis("strom-fr", "Strompreis Großhandel Frankreich", "FR")),
@@ -178,6 +222,7 @@ def main():
         ("braunkohle-de", lambda: smard("braunkohle-de", "Stromerzeugung Deutschland: Braunkohle", 1223)),
         ("erdgas-strom-de", lambda: smard("erdgas-strom-de", "Stromerzeugung Deutschland: Erdgas", 4071)),
         ("haushaltsstrom-de", eurostat),
+        ("fx", wechselkurse),
     ]
     ip = os.path.join(OUT, "index.json")
     idx = json.load(open(ip, encoding="utf-8")) if os.path.exists(ip) else {"reihen": {}, "fehler": []}
@@ -190,8 +235,12 @@ def main():
             fehler.append(sid); print("FEHLER", sid, str(ex)[:200])
             p = os.path.join(OUT, sid + ".json")
             d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+        if d and sid == "fx":
+            continue
         if d:
             idx["reihen"][sid] = {k: d[k] for k in ("name", "einheit", "frequenz", "stand", "letzter", "vorher")}
+    for k, d in index_ergaenzen.items():
+        idx["reihen"][k] = {a: d[a] for a in ("name", "einheit", "frequenz", "stand", "letzter", "vorher")}
     try:
         oilbulletin(); print("ok Oil Bulletin (Erkundung)")
     except Exception as ex:
