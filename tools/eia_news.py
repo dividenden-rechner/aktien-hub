@@ -223,6 +223,39 @@ def preis_meldung():
             "grafik_serie": "benzin", "grafik_titel": "Benzinpreis USA (Normalbenzin)"}
 
 
+def foto_zeilen(titel, slug, fokus=""):
+    """Aufmacherfoto von Unsplash zum Thema (vorhandene Foto-Pipeline); liefert Front-Matter-Zeilen oder []."""
+    try:
+        key = ia.api_key()
+        ph = ia.pick_photo_topic(["US-Energiemarkt"], (fokus or titel), "Energie, Öl, Gas, Strom, Raffinerien, Tankstellen", key, only_unsplash=True)
+        if not ph:
+            return []
+        rel = ia.save_photo(ph, slug)
+        q = lambda t: '"' + str(t).replace('"', "'") + '"'
+        return [f"image: {rel}", f"image_alt: {q('Foto zum Thema: ' + (ph.get('desc') or titel))}", f"image_credit: {q(ia.photo_credit(ph))}",
+                f"image_source: {ph['page']}", f"image_artist_url: {ph.get('artist_url') or ''}"]
+    except SystemExit:
+        return []
+    except Exception as ex:
+        print("  Foto uebersprungen:", ex); return []
+
+
+def fotos_nachholen():
+    import glob
+    n = 0
+    for f in A.all_md():
+        t = open(f, encoding="utf-8").read()
+        m = re.match(r"(?s)---\n(.*?)\n---\n", t)
+        if not m or 'quelle_name: "U.S. Energy Information' not in m.group(1) or re.search(r"^image:", m.group(1), re.M):
+            continue
+        titel = re.search(r'^title:\s*"(.*)"\s*$', m.group(1), re.M).group(1)
+        slug = os.path.basename(f)[:-3].split("-", 1)[-1][:60]
+        zl = foto_zeilen(titel, slug)
+        if zl:
+            open(f, "w", encoding="utf-8").write("---\n" + m.group(1) + "\n" + "\n".join(zl) + "\n---\n" + t[m.end():]); n += 1; print("Foto:", os.path.basename(f))
+    print("Fotos nachgeholt:", n)
+
+
 def write_post(item, out, bad, bild):
     for k in ("title", "description", "body_markdown"):
         out[k] = out.get(k, "").replace("\u2011", "-").replace("\u2010", "-").replace("\u00a0", " ")
@@ -236,6 +269,7 @@ def write_post(item, out, bad, bild):
             'author: "Kilian Treß"', f'author_bio: "{km.esc_yaml(ia.CFG["author_bio"])}"', f'category: {out.get("category") or "Energiemarkt"}',
             "typ: kurz", f"quelle_url: {item['link']}", f'quelle_name: "U.S. Energy Information Administration (EIA): {km.esc_yaml(item["feedname"])}"',
             "kein_logo: ja"]
+    head += foto_zeilen(out["title"], slug, out.get("description", ""))
     if VORSCHAU:
         head.append("vorschau: ja")
     if bad:
@@ -256,7 +290,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=6)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--fotos-nachholen", action="store_true")
     a = ap.parse_args()
+    if a.fotos_nachholen:
+        return fotos_nachholen()
     os.makedirs(ENERGIE, exist_ok=True)
     seen = json.load(open(SEEN, encoding="utf-8")) if os.path.exists(SEEN) else {"ids": {}}
     erster_lauf = not seen["ids"]
