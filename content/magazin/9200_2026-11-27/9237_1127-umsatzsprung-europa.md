@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Europa: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "Europa"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Europa mit dem größten Umsatzplus im letzten Geschäftsjahr.
 

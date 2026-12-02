@@ -1,8 +1,8 @@
 ---
 title: "Monatszahler: Dividendenaktien, die jeden Monat zahlen"
 description: "Monatszahler: Die Top 3 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Zahlrhythmus"
 region: "USA"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien aus den USA, die in jedem Monat zahlen.
 

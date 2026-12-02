@@ -1,8 +1,8 @@
 ---
 title: "Dividend Kings USA: Aktien mit mehr als 50 Jahren Dividendenerhöhung"
 description: "Dividend Kings USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Aristokraten und Kings"
 region: "USA"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Mehr als 50 Jahre steigende Dividenden schaffen nur wenige Firmen. Diese Liste zeigt die Dividend Kings aus den USA.
 

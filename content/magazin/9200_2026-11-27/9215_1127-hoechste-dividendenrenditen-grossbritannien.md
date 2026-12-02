@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Großbritannien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Rendite und Sicherheit"
 region: "Großbritannien"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Großbritannien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 

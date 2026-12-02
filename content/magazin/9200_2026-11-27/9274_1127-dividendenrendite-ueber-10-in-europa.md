@@ -1,8 +1,8 @@
 ---
 title: "Dividendenrendite über 10 % in Europa: Welche Aktien es gibt"
 description: "Dividendenrendite über 10 % in Europa: Die Top 8 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Rendite und Sicherheit"
 region: "Europa"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien aus Europa, die diese Marke erreichen.
 

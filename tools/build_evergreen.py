@@ -34,9 +34,9 @@ def lade():
 
 
 def plausibel(r):
-    """Ausreißer raus: Serie über 60 Jahre, Wachstum über 30 % oder unter -10 % je Jahr, KGV über 60 (Datenfehler, Sonderfälle)."""
-    ser = r.get("dividendenserie")
-    if ser is not None and ser > 60:
+    """Ausreißer raus: Eigenkapitalrendite über 300 %, Wachstum über 30 % oder unter -10 % je Jahr, KGV über 60 (Datenfehler, Sonderfälle)."""
+    roe = r.get("roe")
+    if roe is not None and roe > 300:          # negatives oder winziges Eigenkapital: kein sinnvoller Wert
         return False
     w5 = r.get("div_wachstum_5j")
     if w5 is not None and not (-10 <= w5 <= 30):

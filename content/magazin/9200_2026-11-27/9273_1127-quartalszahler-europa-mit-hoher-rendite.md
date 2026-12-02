@@ -1,8 +1,8 @@
 ---
 title: "Quartalszahler Europa mit hoher Rendite: Die Top 10"
 description: "Quartalszahler Europa mit hoher Rendite: Die Top 8 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Zahlrhythmus"
 region: "Europa"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler aus Europa mit der höchsten Rendite.
 

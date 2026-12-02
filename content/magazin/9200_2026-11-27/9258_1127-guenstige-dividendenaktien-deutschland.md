@@ -1,8 +1,8 @@
 ---
 title: "Günstige Dividendenaktien Deutschland: Niedriges KGV und solide Rendite"
 description: "Günstige Dividendenaktien Deutschland: Die Top 10 aus Deutschland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Günstig und profitabel"
 region: "Deutschland"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus Deutschland mit dem niedrigsten KGV bei solider Rendite.
 

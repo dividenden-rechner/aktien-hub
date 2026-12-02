@@ -1,8 +1,8 @@
 ---
 title: "Halbjahreszahler Europa: Dividendenaktien mit zwei Zahlungen im Jahr"
 description: "Halbjahreszahler Europa: Die Top 6 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Zahlrhythmus"
 region: "Europa"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Halbjährliche Dividenden sind in Europa verbreitet. Diese Liste zeigt Aktien aus Europa, die zweimal im Jahr im Abstand von sechs Monaten zahlen.
 

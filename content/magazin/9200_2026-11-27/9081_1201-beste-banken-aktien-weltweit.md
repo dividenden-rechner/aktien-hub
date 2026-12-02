@@ -1,8 +1,8 @@
 ---
 title: "Beste Banken-Aktien weltweit: Die Top 10 für 2026"
 description: "Beste Banken-Aktien weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
 image_source: https://commons.wikimedia.org/wiki/File:A_Chase_Bank_branch_in_Knoxville,_Tennessee.jpg
 image_artist_url: 
 ---
-Stand: 01.12.2026.
+
+Stand: 02.12.2026.
 
 Banken zahlen oft hohe Dividenden, aber ihr Gewinn schwankt mit Zinsen und Kreditrisiken. Diese Liste zeigt Banken aus den USA, Europa und Japan, deren Dividende nicht gekürzt wurde und die nur einen Teil ihres Gewinns ausschütten.
 

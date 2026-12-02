@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum USA: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "USA"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 

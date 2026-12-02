@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum USA: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "USA"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus den USA, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 

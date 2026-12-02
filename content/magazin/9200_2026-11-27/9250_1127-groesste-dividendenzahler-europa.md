@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler Europa: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Die Größten"
 region: "Europa"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Europa, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 

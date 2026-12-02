@@ -1,8 +1,8 @@
 ---
 title: "Sichere Dividenden USA: Aktien mit viel Luft beim Cashflow"
 description: "Sichere Dividenden USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Rendite und Sicherheit"
 region: "USA"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Eine sichere Dividende erkennt man am Spielraum. Diese Liste zeigt Aktien aus den USA, die nur einen kleinen Teil ihres freien Cashflows ausschütten.
 

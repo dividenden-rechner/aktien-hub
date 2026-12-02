@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum Japan: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "Japan"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus Japan mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 

@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Frankreich: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-01 09:00
-updated: 2026-12-01
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -11,7 +11,7 @@ gruppe: "Wachstum"
 region: "Frankreich"
 ---
 
-Stand: 01.12.2026.
+Stand: 02.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Frankreich, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
