@@ -58,9 +58,17 @@ def eurostat():
         return {"werte": d.get("value"), "zeit": list(d["dimension"]["time"]["category"]["index"])}
     return probe("Eurostat Haushaltsstrompreis Deutschland", f)
 
+def energycharts(land, bzn):
+    def f():
+        d = json.loads(get(f"https://api.energy-charts.info/price?bzn={bzn}"))
+        ts, pr = d["unix_seconds"], d["price"]
+        pts = [[datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d %H:%M"), v] for t, v in zip(ts, pr) if v is not None]
+        return {"letzte": pts[-2:], "anzahl": len(pts)}
+    return probe(f"Energy-Charts Strompreis {land}", f)
+
 def main():
     res = [smard(4169, "SMARD Großhandelspreis Strom DE-LU (Stunde)"), smard(1223, "SMARD Erzeugung Braunkohle (Stunde)"),
-           smard(4067, "SMARD Erzeugung Wind Onshore (Stunde)"), agsi(), entsoe(), oilbulletin(), eurostat()]
+           smard(4067, "SMARD Erzeugung Wind Onshore (Stunde)"), agsi(), entsoe(), energycharts('Frankreich','FR'), energycharts('Spanien','ES'), energycharts('Italien Nord','IT-North'), oilbulletin(), eurostat()]
     out = {"stand": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "tests": res}
     json.dump(out, open("data/eu-test.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for r in res: print(r["name"], "OK" if r["ok"] else "FEHLER " + r.get("fehler", ""))
