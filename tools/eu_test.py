@@ -59,6 +59,7 @@ def eurostat():
     return probe("Eurostat Haushaltsstrompreis Deutschland", f)
 
 def energycharts(land, bzn):
+    time.sleep(6)
     def f():
         d = json.loads(get(f"https://api.energy-charts.info/price?bzn={bzn}"))
         ts, pr = d["unix_seconds"], d["price"]
@@ -68,8 +69,9 @@ def energycharts(land, bzn):
 
 def elexon():
     def f():
-        a = (datetime.datetime.utcnow() - datetime.timedelta(days=3)).strftime("%Y-%m-%dT%H:%MZ")
-        d = json.loads(get(f"https://data.elexon.co.uk/bmrs/api/v1/datasets/MID?publishDateTimeFrom={a}&format=json"))
+        b = datetime.datetime.utcnow().replace(second=0, microsecond=0)
+        a = (b - datetime.timedelta(days=2)).strftime("%Y-%m-%dT%H:%MZ"); b = b.strftime("%Y-%m-%dT%H:%MZ")
+        d = json.loads(get(f"https://data.elexon.co.uk/bmrs/api/v1/datasets/MID?from={a}&to={b}&format=json"))
         rows = [r for r in d.get("data", []) if r.get("dataProvider") == "APXMIDP"] or d.get("data", [])
         return {"anzahl": len(rows), "letzte": [[r.get("settlementDate"), r.get("settlementPeriod"), r.get("price")] for r in rows[-3:]]}
     return probe("Elexon Großhandelspreis Strom Großbritannien (MID)", f)
