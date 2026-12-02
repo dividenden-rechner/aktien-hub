@@ -1,17 +1,21 @@
 ---
 title: "Höchste Dividendenrenditen Skandinavien: Die Top 10 mit Deckung"
-description: "Höchste Dividendenrenditen Skandinavien: Die Top 10 aus Schweden, Norwegen, Dänemark und Finnland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Höchste Dividendenrenditen Skandinavien: Die Top 10 aus Schweden, Norwegen, Dänemark und Finnland mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Skandinavien"
+image: assets/magazin/hoechste-dividendenrenditen-skandinavien-foto.jpg
+image_alt: "Foto zu Höchste: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
+image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
+image_artist_url: 
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Schweden, Norwegen, Dänemark und Finnland mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -19,19 +23,21 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 14,4 % | 66 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/VAR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="VAR.OL" data-ph="V"></span> [VÅR Energi](/aktien-hub/vr-energi/) | 9,5 % | 54 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/SHB-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SHB-A.ST" data-ph="H"></span> [Handelsbanken](/aktien-hub/handelsbanken/) | 9,3 % | – |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/ELISA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="ELISA.HE" data-ph="E"></span> [Elisa](/aktien-hub/elisa/) | 7,5 % | 93 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/SWED-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SWED-A.ST" data-ph="S"></span> [Swedbank](/aktien-hub/swedbank/) | 7,3 % | – |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/TEL.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL.OL" data-ph="T"></span> [Telenor](/aktien-hub/telenor/) | 7,2 % | 66 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/UPM.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="UPM.HE" data-ph="U"></span> [UPM-Kymmene](/aktien-hub/upm-kymmene/) | 6,8 % | 76 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-A.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2/) | 6,8 % | 51 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-B.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2-tel2-b-st/) | 6,4 % | 58 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/DANSKE.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DANSKE.CO" data-ph="D"></span> [Danske Bank](/aktien-hub/danske-bank/) | 6,4 % | 55 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 14,4 % | 66 % | -1,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VAR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="VAR.OL" data-ph="V"></span> VÅR Energi | 9,4 % | 54 % | -10,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/SHB-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SHB-A.ST" data-ph="H"></span> [Handelsbanken](/aktien-hub/handelsbanken/) | 9,3 % | – | -3,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/ELISA.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="ELISA.HE" data-ph="E"></span> [Elisa](/aktien-hub/elisa/) | 7,5 % | 93 % | -4,8 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/SWED-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="SWED-A.ST" data-ph="S"></span> [Swedbank](/aktien-hub/swedbank/) | 7,3 % | – | -5,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/TEL.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL.OL" data-ph="T"></span> [Telenor](/aktien-hub/telenor/) | 7,2 % | 66 % | -1,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/UPM.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="UPM.HE" data-ph="U"></span> [UPM-Kymmene](/aktien-hub/upm-kymmene/) | 6,9 % | 76 % | -0,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-A.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2/) | 6,7 % | 51 % | -1,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/TEL2-B.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="TEL2-B.ST" data-ph="T"></span> [Tele2](/aktien-hub/tele2-tel2-b-st/) | 6,4 % | 58 % | -1,4 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/DANSKE.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DANSKE.CO" data-ph="D"></span> [Danske Bank](/aktien-hub/danske-bank/) | 6,4 % | 55 % | -3,7 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -41,7 +47,7 @@ Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastw
 
 ### 2. VÅR Energi
 
-Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Die Dividendenrendite beträgt 9,5 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 79,3 % pro Jahr.
+Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Die Dividendenrendite beträgt 9,4 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 79,3 % pro Jahr.
 
 ### 3. Handelsbanken
 
@@ -61,11 +67,11 @@ Telenor ist ein norwegischer Telekomkonzern mit Mobilfunk in Skandinavien und As
 
 ### 7. UPM-Kymmene
 
-UPM-Kymmene ist ein finnischer Konzern für Zellstoff, Papier, Etiketten und Biokraftstoffe. Mit 6,8 % Rendite gehört UPM-Kymmene zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 76 %. Im Geschäftsjahr 2025 sank der Umsatz um 6,6 %, der Gewinn stieg um 10,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,4 % und der Gewinn schrumpfte um 3,0 % pro Jahr.
+UPM-Kymmene ist ein finnischer Konzern für Zellstoff, Papier, Etiketten und Biokraftstoffe. Mit 6,9 % Rendite gehört UPM-Kymmene zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 76 %. Im Geschäftsjahr 2025 sank der Umsatz um 6,6 %, der Gewinn stieg um 10,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,4 % und der Gewinn schrumpfte um 3,0 % pro Jahr.
 
 ### 8. Tele2
 
-Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,8 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 % und der Gewinn schrumpfte um 9,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
+Tele2 ist ein schwedischer Mobilfunkanbieter in Nordeuropa und dem Baltikum. Anleger erhalten aktuell 6,7 % Dividendenrendite; der freie Cashflow reicht für 51 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,4 % und der Gewinn schrumpfte um 9,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,0 % und beim Gewinn ein Plus von 18,5 %.
 
 ### 9. Tele2
 

@@ -1,89 +1,96 @@
 ---
 title: "Beste Dividendenaktien weltweit: Die Top 10 für 2026"
-description: "Beste Dividendenaktien weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Beste Dividendenaktien weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "weltweit"
+image: assets/magazin/beste-dividendenaktien-weltweit-foto.jpg
+image_alt: "Foto zu Beste: Stock-exchange-trading-floor.jpg"
+image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
+image_artist_url: 
 ---
 
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
-Wer Dividendenaktien aus den USA, Europa und Japan sucht, braucht mehr als eine hohe Rendite. Diese Liste kombiniert Rendite, Dividendenwachstum und Cashflow-Deckung zu einer Punktzahl und zeigt die zehn besten Werte.
+Wer Dividendenaktien aus den USA, Europa und Japan sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.
 
-Die Rangfolge richtet sich nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Berücksichtigt werden Aktien aus den USA, Europa und Japan mit einem Börsenwert ab 10 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Die Rangfolge richtet sich nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Berücksichtigt werden Aktien aus den USA, Europa und Japan mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 9,0 % | 33 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/ALV.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ALV.DE" data-ph="A"></span> [Allianz](/aktien-hub/allianz/) | 3,7 % | 19 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/smfg.png" alt="" width="30" height="30" loading="lazy" data-sym="SMFG" data-ph="S"></span> [Sumitomo Mitsui Financial](/aktien-hub/sumitomo-mitsui-financial-group/) | 3,5 % | 14 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/8601.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8601.T" data-ph="D"></span> [Daiwa Securities](/aktien-hub/daiwa-securities-group/) | 3,9 % | 22 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 3,7 % | 23 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 5,2 % | 36 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/ERIC-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-A.ST" data-ph="T"></span> [Telefonaktiebolaget LM Ericsson](/aktien-hub/telefonaktiebolaget-lm-ericsson/) | 2,8 % | 31 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/AMP.png" alt="" width="30" height="30" loading="lazy" data-sym="AMP" data-ph="A"></span> [Ameriprise Financial](/aktien-hub/ameriprise-financial/) | 1,2 % | 8 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 5,8 % | 54 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/SHEL.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL.L" data-ph="S"></span> Shell | 3,0 % | 35 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/4503.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4503.T" data-ph="A"></span> [Astellas Pharma](/aktien-hub/astellas-pharma/) | 2,7 % | 27 % | +13,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/zts.png" alt="" width="30" height="30" loading="lazy" data-sym="ZTS" data-ph="Z"></span> [Zoetis](/aktien-hub/zoetis/) | 2,5 % | 40 % | +0,8 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 2,5 % | 36 % | -10,4 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hpq.png" alt="" width="30" height="30" loading="lazy" data-sym="HPQ" data-ph="H"></span> [HP](/aktien-hub/hp/) | 3,6 % | 28 % | +16,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/CMCSA.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 5,1 % | 24 % | +7,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/tgt.png" alt="" width="30" height="30" loading="lazy" data-sym="TGT" data-ph="T"></span> [Target](/aktien-hub/target/) | 2,7 % | 50 % | +9,3 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/5105.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5105.T" data-ph="T"></span> [Toyo Tire](/aktien-hub/toyo-tire/) | 3,4 % | 29 % | -6,8 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/avy.png" alt="" width="30" height="30" loading="lazy" data-sym="AVY" data-ph="A"></span> [Avery Dennison](/aktien-hub/avery-dennison/) | 2,0 % | 29 % | +5,8 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 2,6 % | 34 % | -2,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % | +1,4 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Mercedes-Benz
+### 1. Astellas Pharma
 
-Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Mit 9,0 % Rendite, 21,0 % Dividendenwachstum pro Jahr und einer Deckung von 33 % durch den freien Cashflow ergibt Mercedes-Benz eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,0 % und der Gewinn wuchs um 7,2 % jährlich. Im Geschäftsjahr 2025 sank der Umsatz um 9,2 %, der Gewinn sank um 49,6 %.
+Astellas Pharma entwickelt Arzneimittel, vor allem gegen Krebs und Harnwegserkrankungen, und verkauft sie in Japan, den USA und Europa. Die Rendite liegt bei 2,7 %, die Dividende wuchs über fünf Jahre jährlich um 13,2 %, und der freie Cashflow deckt sie zu 27 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,4 % und der Gewinn wuchs um 19,3 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 11,9 % über dem Vorjahr. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 2. Allianz
+### 2. Zoetis
 
-Allianz ist einer der größten Versicherer der Welt mit Schaden-, Unfall-, Lebensversicherung und der Vermögensverwaltung PIMCO. Mit 3,7 % Rendite, 12,2 % Dividendenwachstum pro Jahr und einer Deckung von 19 % durch den freien Cashflow ergibt Allianz eine ausgewogene Mischung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 8,5 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 9,6 % pro Jahr.
+Zoetis (USA) gehört zur Branche Pharma. Zoetis punktet auf drei Feldern zugleich: 2,5 % Rendite, 19,0 % Dividendenplus im Schnitt und 40 % Cashflow-Deckung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,2 % und der Gewinn wuchs um 10,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,3 %, der Gewinn stieg um 7,5 %. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 3. Sumitomo Mitsui Financial
+### 3. UnitedHealth
 
-Sumitomo Mitsui Financial Group ist eine der drei großen japanischen Bankengruppen mit Firmen- und Privatkundengeschäft. Mit 3,5 % Rendite, 11,2 % Dividendenwachstum pro Jahr und einer Deckung von 14 % durch den freien Cashflow ergibt Sumitomo Mitsui Financial eine ausgewogene Mischung. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 19,0 % pro Jahr.
+UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. Die Rendite liegt bei 2,5 %, die Dividende wuchs über fünf Jahre jährlich um 12,6 %, und der freie Cashflow deckt sie zu 36 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,8 % und beim Gewinn ein Minus von 16,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,7 % und der Gewinn schrumpfte um 4,8 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 4. Daiwa Securities
+### 4. HP
 
-Daiwa Securities ist eines der größten japanischen Wertpapierhäuser mit Wertpapierhandel, Vermögensverwaltung und Investmentbanking. Die Rendite liegt bei 3,9 %, die Dividende wuchs über fünf Jahre jährlich um 12,2 %, und der freie Cashflow deckt sie zu 22 %. Im Geschäftsjahr 2026 stieg der Umsatz um 7,0 %, der Gewinn stieg um 13,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 20,6 % und der Gewinn wuchs um 10,1 % pro Jahr.
+HP verkauft PCs, Laptops und Drucker samt Tinte und Toner. Die Rendite liegt bei 3,6 %, die Dividende wuchs über fünf Jahre jährlich um 10,6 %, und der freie Cashflow deckt sie zu 28 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 0,5 % und der Gewinn schrumpfte um 2,1 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Minus von 8,9 %. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 5. Deutsche Telekom
+### 5. Comcast
 
-Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom punktet auf drei Feldern zugleich: 3,7 % Rendite, 10,8 % Dividendenplus im Schnitt und 23 % Cashflow-Deckung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,9 % und beim Gewinn ein Minus von 14,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,4 % und der Gewinn wuchs um 18,2 % pro Jahr.
+Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Die Rendite liegt bei 5,1 %, die Dividende wuchs über fünf Jahre jährlich um 7,5 %, und der freie Cashflow deckt sie zu 24 %. Comcast steigerte im Geschäftsjahr 2025 den Umsatz um -0,0 % und den Gewinn um 23,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,6 % und der Gewinn wuchs um 13,7 % jährlich. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 6. Bridgestone
+### 6. Target
 
-Bridgestone ist einer der weltgrößten Reifenhersteller und beliefert Autobauer und den Handel auf allen Kontinenten. Die Rendite liegt bei 5,2 %, die Dividende wuchs über fünf Jahre jährlich um 15,9 %, und der freie Cashflow deckt sie zu 36 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,0 % und beim Gewinn ein Plus von 14,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,4 % pro Jahr.
+Target (USA) gehört zur Branche Kaufhäuser und Discounter. Die Rendite liegt bei 2,7 %, die Dividende wuchs über fünf Jahre jährlich um 11,0 %, und der freie Cashflow deckt sie zu 50 %. Im Geschäftsjahr 2026 lag der Umsatz 1,7 % unter und der Gewinn 9,4 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,3 % und der Gewinn schrumpfte um 3,2 % pro Jahr. Die Dividende wurde 56 Jahre in Folge erhöht.
 
-### 7. Telefonaktiebolaget LM Ericsson
+### 7. Toyo Tire
 
-Ericsson baut Mobilfunknetze und liefert Ausrüstung für 4G- und 5G-Netze an Telekomfirmen. Die Rendite liegt bei 2,8 %, die Dividende wuchs über fünf Jahre jährlich um 23,3 %, und der freie Cashflow deckt sie zu 31 %. Der Umsatz lag im letzten Jahr (2025) 4,5 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,4 % und der Gewinn wuchs um 10,2 % jährlich.
+Toyo Tire (Japan) gehört zur Branche Reifen. Toyo Tire punktet auf drei Feldern zugleich: 3,4 % Rendite, 23,6 % Dividendenplus im Schnitt und 29 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,6 % und der Gewinn wuchs um 40,3 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 5,2 % über und der Gewinn 15,0 % unter dem Vorjahr.
 
-### 8. Ameriprise Financial
+### 8. Avery Dennison
 
-Ameriprise Financial berät Privatanleger in den USA und verwaltet Vermögen unter der Marke Columbia Threadneedle. Ameriprise Financial punktet auf drei Feldern zugleich: 1,2 % Rendite, 23,0 % Dividendenplus im Schnitt und 8 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 9,6 % und der Gewinn wuchs um 18,4 % jährlich. Ameriprise Financial steigerte im Geschäftsjahr 2025 den Umsatz um 5,5 % und den Gewinn um 4,8 %.
+Avery Dennison (USA) gehört zur Branche Papier, Holz und Verpackung. Die Rendite liegt bei 2,0 %, die Dividende wuchs über fünf Jahre jährlich um 9,4 %, und der freie Cashflow deckt sie zu 29 %. Im Geschäftsjahr 2025 lag der Umsatz 1,1 % über und der Gewinn 2,4 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,9 % und der Gewinn wuchs um 4,4 % jährlich.
 
-### 9. Progressive
+### 9. Accenture
 
-Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abschluss. Progressive punktet auf drei Feldern zugleich: 5,8 % Rendite, 23,2 % Dividendenplus im Schnitt und 54 % Cashflow-Deckung. Im Geschäftsjahr 2025 stieg der Umsatz um 16,3 %, der Gewinn stieg um 33,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,5 % und der Gewinn wuchs um 14,7 % jährlich.
+Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Mit 2,6 % Rendite, 13,1 % Dividendenwachstum pro Jahr und einer Deckung von 34 % durch den freien Cashflow ergibt Accenture eine ausgewogene Mischung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 % und der Gewinn wuchs um 7,2 % pro Jahr. Accenture steigerte im Geschäftsjahr 2026 den Umsatz um 6,5 % und den Gewinn um 9,0 %. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 10. Shell
+### 10. Cognizant Technology Solutions
 
-Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Rendite liegt bei 3,0 %, die Dividende wuchs über fünf Jahre jährlich um 17,4 %, und der freie Cashflow deckt sie zu 35 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,1 %, der Gewinn stieg um 10,8 %.
+Cognizant Technology Solutions (USA) gehört zur Branche IT-Beratung und Services. Mit 2,0 % Rendite, 7,1 % Dividendenwachstum pro Jahr und einer Deckung von 26 % durch den freien Cashflow ergibt Cognizant Technology Solutions eine ausgewogene Mischung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 % und der Gewinn wuchs um 9,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,0 % und beim Gewinn ein Minus von 0,4 %.
 
 ## Häufige Fragen
 
 ### Welche sind die besten Dividendenaktien in weltweit?
 
-Die Liste ordnet Dividendenaktien aus den USA, Europa und Japan nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
+Die Liste ordnet Dividendenaktien aus den USA, Europa und Japan nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
 
 ### Wie wird die Liste berechnet?
 
-Berücksichtigt werden Dividendenaktien aus den USA, Europa und Japan mit einem Börsenwert ab 10 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
+Berücksichtigt werden Dividendenaktien aus den USA, Europa und Japan mit einem Börsenwert ab 2 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
 
 ### Ist die Liste eine Kaufempfehlung?
 

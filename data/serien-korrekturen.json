@@ -1,0 +1,126 @@
+{
+ "stand": "2026-12-01",
+ "hinweis": "Manuell belegte Erhoehungsserien, Kuerzungen und Sonderdividenden. Hat ein Eintrag 'serie_jahre', ersetzt er das Feld dividendenserie. 'ausschluss' schliesst eine Firma aus allen Listen aus. Jeder Eintrag braucht eine Quelle.",
+ "firmen": {
+  "KO": {
+   "name": "Coca-Cola",
+   "serie_jahre": 64,
+   "serie_quelle": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1152 (64. Erhoehung in Folge, 19.02.2026)",
+   "kuerzungen": []
+  },
+  "JNJ": {
+   "name": "Johnson & Johnson",
+   "serie_jahre": 64,
+   "serie_quelle": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-64th-Consecutive-Year-of-Dividend-Increase-Raises-Quarterly-Dividend-by-3-1/default.aspx",
+   "kuerzungen": []
+  },
+  "PG": {
+   "name": "Procter & Gamble",
+   "serie_jahre": 69,
+   "serie_quelle": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000002/newsreleasepgjanuary2026di.htm (69 Jahre in Folge, Jan. 2026)",
+   "kuerzungen": [],
+   "hinweis": "Unsere Daten zeigten 70 Jahre und eine Kuerzung 2018; beides nicht belegt"
+  },
+  "PEP": {
+   "name": "PepsiCo",
+   "serie_jahre": 53,
+   "serie_quelle": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-declares-quarterly-dividend (53. Erhoehung in Folge, 2025)",
+   "kuerzungen": []
+  },
+  "KMB": {
+   "name": "Kimberly-Clark",
+   "serie_jahre": 54,
+   "serie_quelle": "https://www.investor.kimberly-clark.com/news-releases/news-release-details/kimberly-clark-declares-dividend-increase-1 (54. Jahr in Folge, 27.01.2026)",
+   "kuerzungen": []
+  },
+  "GPC": {
+   "name": "Genuine Parts",
+   "serie_jahre": 70,
+   "serie_quelle": "https://www.genpt.com/2026-02-17-Genuine-Parts-Company-Reports-Fourth-Quarter-and-Full-Year-2025-Results (70. Jahr in Folge, 2026)",
+   "kuerzungen": []
+  },
+  "PH": {
+   "name": "Parker-Hannifin",
+   "serie_jahre": 70,
+   "serie_quelle": "https://investors.parker.com/news-events/press-releases/detail/505/parker-increases-quarterly-cash-dividend-11-to-2-00-per (70 Jahre in Folge)",
+   "kuerzungen": []
+  },
+  "HRL": {
+   "name": "Hormel Foods",
+   "serie_jahre": 60,
+   "serie_quelle": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2025-results/ (60 Jahre ununterbrochene Erhoehungen)",
+   "kuerzungen": []
+  },
+  "ABT": {
+   "name": "Abbott",
+   "serie_jahre": 54,
+   "serie_quelle": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000066/abt014387_arsa.pdf (Brief an die Aktionaere: 54 Jahre)",
+   "kuerzungen": []
+  },
+  "MMM": {
+   "name": "3M",
+   "serie_jahre": null,
+   "serie_quelle": "nicht belegt; 10-K 2021 nennt 64. Jahr 2022, Fortschreibung nach Solventum-Abspaltung offen",
+   "kuerzungen": [],
+   "hinweis": "Abspaltung Solventum 2024 ist keine Kuerzung; Vergleichszahlungen PFAS/CAE 2025 rund 3,4 Mrd. USD im Cashflow"
+  },
+  "BA": {
+   "name": "Boeing",
+   "serie_jahre": 0,
+   "serie_quelle": "Aussetzung der Dividende Maerz 2020: https://www.sec.gov/Archives/edgar/data/12927/000001292720000045/a202003mar3110-q.htm",
+   "kuerzungen": [
+    {
+     "jahr": 2020,
+     "grund": "Dividende ausgesetzt, seitdem keine Ausschuettung belegt",
+     "quelle": "https://www.sec.gov/Archives/edgar/data/12927/000001292720000045/a202003mar3110-q.htm"
+    }
+   ],
+   "ausschluss": true
+  },
+  "EL": {
+   "name": "Estee Lauder",
+   "serie_jahre": 0,
+   "serie_quelle": "Quartalsdividende gesenkt, siehe Kuerzungen",
+   "kuerzungen": [
+    {
+     "jahr": 2026,
+     "grund": "Quartalsdividende von 0,66 USD auf 0,35 USD gesenkt",
+     "quelle": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/investors/investor-resources/toolkit/10k-30102025.pdf"
+    }
+   ],
+   "ausschluss": true
+  },
+  "F": {
+   "name": "Ford",
+   "serie_jahre": 0,
+   "serie_quelle": "Aussetzung 2020, Wiedereinfuehrung 2021 mit 0,10 USD",
+   "kuerzungen": [
+    {
+     "jahr": 2020,
+     "grund": "Dividende ab Q2 2020 ausgesetzt",
+     "quelle": "https://www.sec.gov/Archives/edgar/data/37996/000003799622000013/f-20211231.htm"
+    }
+   ],
+   "sonderdividenden": [
+    {
+     "jahr": 2023,
+     "betrag": 0.65
+    },
+    {
+     "jahr": 2024,
+     "betrag": 0.18
+    },
+    {
+     "jahr": 2025,
+     "betrag": 0.15
+    }
+   ],
+   "hinweis": "Regulaere Quartalsdividende 0,15 USD seit Jahren unveraendert"
+  },
+  "DPZ": {
+   "name": "Domino's Pizza",
+   "ausschluss": true,
+   "hinweis": "Verschuldung im Datensatz mit -0,1x EBITDA unplausibel (Fremdkapital deutlich hoeher); bis zur Pruefung aus den Beste-Listen genommen"
+  }
+ }
+}

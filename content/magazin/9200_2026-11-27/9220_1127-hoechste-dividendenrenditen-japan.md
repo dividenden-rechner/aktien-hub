@@ -1,17 +1,21 @@
 ---
 title: "Höchste Dividendenrenditen Japan: Die Top 10 mit Deckung"
-description: "Höchste Dividendenrenditen Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Höchste Dividendenrenditen Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Japan"
+image: assets/magazin/hoechste-dividendenrenditen-japan-foto.jpg
+image_alt: "Foto zu Höchste: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
+image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
+image_artist_url: 
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Japan mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -19,57 +23,59 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/8035.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8035.T" data-ph="T"></span> [Tokyo Electron](/aktien-hub/tokyo-electron/) | 7,9 % | 82 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 5,8 % | 31 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 5,2 % | 36 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/5201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5201.T" data-ph="A"></span> [AGC](/aktien-hub/agc/) | 4,6 % | 69 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/7202.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7202.T" data-ph="I"></span> [Isuzu Motors](/aktien-hub/isuzu-motors/) | 4,5 % | 95 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/7270.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7270.T" data-ph="S"></span> [Subaru](/aktien-hub/subaru/) | 4,2 % | 73 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/9101.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9101.T" data-ph="N"></span> [NYK Line](/aktien-hub/nyk-line/) | 4,2 % | – |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/7735.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7735.T" data-ph="S"></span> [SCREEN](/aktien-hub/screen-holdings/) | 4,1 % | 44 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/1928.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1928.T" data-ph="S"></span> [Sekisui House](/aktien-hub/sekisui-house/) | 4,1 % | 62 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/9107.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9107.T" data-ph="K"></span> Kawasaki Kisen | 4,0 % | – |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/8053.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8053.T" data-ph="S"></span> [Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/) | 9,3 % | 23 % | -5,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/8035.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8035.T" data-ph="T"></span> [Tokyo Electron](/aktien-hub/tokyo-electron/) | 7,7 % | 82 % | -6,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 5,9 % | 31 % | +7,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 5,4 % | 36 % | +2,4 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/7202.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7202.T" data-ph="I"></span> [Isuzu Motors](/aktien-hub/isuzu-motors/) | 4,4 % | 95 % | -1,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/5201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5201.T" data-ph="A"></span> [AGC](/aktien-hub/agc/) | 4,3 % | 69 % | +1,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/1928.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1928.T" data-ph="S"></span> [Sekisui House](/aktien-hub/sekisui-house/) | 4,2 % | 62 % | -1,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/7270.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7270.T" data-ph="S"></span> [Subaru](/aktien-hub/subaru/) | 4,1 % | 73 % | +3,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/2914.T.png" alt="" width="30" height="30" loading="lazy" data-sym="2914.T" data-ph="J"></span> [Japan Tobacco](/aktien-hub/japan-tobacco/) | 4,1 % | 96 % | +4,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/9107.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9107.T" data-ph="K"></span> Kawasaki Kisen | 4,0 % | – | – |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Tokyo Electron
+### 1. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
-Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Anleger erhalten aktuell 7,9 % Dividendenrendite; der freie Cashflow reicht für 82 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % jährlich. Tokyo Electron steigerte im Geschäftsjahr 2026 den Umsatz um 0,5 % und den Gewinn um 5,6 %.
+Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Die Dividendenrendite beträgt 9,3 %, und der freie Cashflow deckt die Ausschüttung zu 23 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 6,8 %.
 
-### 2. Toho
+### 2. Tokyo Electron
 
-Toho betreibt Kinos, produziert und vertreibt Filme wie Godzilla und Anime und vermietet Immobilien in Tokio. Mit 5,8 % Rendite gehört Toho zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 31 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 28,7 % und die Dividende wuchs um 25,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 15,2 %, der Gewinn stieg um 19,4 %.
+Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Anleger erhalten aktuell 7,7 % Dividendenrendite; der freie Cashflow reicht für 82 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % jährlich. Tokyo Electron steigerte im Geschäftsjahr 2026 den Umsatz um 0,5 % und den Gewinn um 5,6 %.
 
-### 3. Bridgestone
+### 3. Toho
 
-Bridgestone ist einer der weltgrößten Reifenhersteller und beliefert Autobauer und den Handel auf allen Kontinenten. Die Dividendenrendite beträgt 5,2 %, und der freie Cashflow deckt die Ausschüttung zu 36 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,4 % und die Dividende wuchs um 15,9 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 14,8 %.
+Toho betreibt Kinos, produziert und vertreibt Filme wie Godzilla und Anime und vermietet Immobilien in Tokio. Mit 5,9 % Rendite gehört Toho zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 31 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 28,7 % und die Dividende wuchs um 25,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 15,2 %, der Gewinn stieg um 19,4 %.
 
-### 4. AGC
+### 4. Bridgestone
 
-AGC produziert Flachglas für Gebäude und Autos, dazu Chemikalien und Glas für Elektronik und Displays. Die Dividendenrendite beträgt 4,6 %, und der freie Cashflow deckt die Ausschüttung zu 69 %. Im Geschäftsjahr 2025 sank der Umsatz um 0,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,8 %, der Gewinn wuchs um 16,2 % und die Dividende wuchs um 11,8 % jährlich.
+Bridgestone ist einer der weltgrößten Reifenhersteller und beliefert Autobauer und den Handel auf allen Kontinenten. Die Dividendenrendite beträgt 5,4 %, und der freie Cashflow deckt die Ausschüttung zu 36 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,4 % und die Dividende wuchs um 15,9 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 14,8 %.
 
 ### 5. Isuzu Motors
 
-Isuzu Motors ist Spezialist für Lastwagen und Dieselmotoren und verkauft Pick-ups vor allem in Südostasien. Die Dividendenrendite beträgt 4,5 %, und der freie Cashflow deckt die Ausschüttung zu 95 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,8 %, der Gewinn wuchs um 25,9 % und die Dividende wuchs um 25,1 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,5 % und beim Gewinn ein Minus von 3,7 %.
+Isuzu Motors ist Spezialist für Lastwagen und Dieselmotoren und verkauft Pick-ups vor allem in Südostasien. Die Dividendenrendite beträgt 4,4 %, und der freie Cashflow deckt die Ausschüttung zu 95 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,8 %, der Gewinn wuchs um 25,9 % und die Dividende wuchs um 25,1 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,5 % und beim Gewinn ein Minus von 3,7 %.
 
-### 6. Subaru
+### 6. AGC
 
-Subaru baut Fahrzeuge mit Allradantrieb und macht den Großteil seines Geschäfts in den USA. Mit 4,2 % Rendite gehört Subaru zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 73 %. Im Geschäftsjahr 2026 lag der Umsatz 2,1 % über und der Gewinn 73,1 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,1 %, der Gewinn wuchs um 3,5 % und die Dividende wuchs um 15,6 % pro Jahr.
+AGC produziert Flachglas für Gebäude und Autos, dazu Chemikalien und Glas für Elektronik und Displays. Die Dividendenrendite beträgt 4,3 %, und der freie Cashflow deckt die Ausschüttung zu 69 %. Im Geschäftsjahr 2025 sank der Umsatz um 0,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,8 %, der Gewinn wuchs um 16,2 % und die Dividende wuchs um 11,8 % jährlich.
 
-### 7. NYK Line
+### 7. Sekisui House
 
-NYK Line ist eine der größten japanischen Reedereien mit Containerterminals, Autotransportern und Flüssiggastankern. Anleger erhalten aktuell 4,2 % Dividendenrendite.
+Sekisui House baut Fertighäuser in Japan und entwickelt Wohnanlagen, mit wachsendem Geschäft in den USA, Australien und Asien. Die Dividendenrendite beträgt 4,2 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 %, der Gewinn wuchs um 13,4 % und die Dividende wuchs um 11,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,4 % und beim Gewinn ein Plus von 6,6 %.
 
-### 8. SCREEN
+### 8. Subaru
 
-SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung und Drucktechnik. Mit 4,1 % Rendite gehört SCREEN zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 44 %. Im Geschäftsjahr 2026 sank der Umsatz um 3,1 %, der Gewinn sank um 7,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,6 %, der Gewinn wuchs um 43,4 % und die Dividende wuchs um 26,6 % pro Jahr.
+Subaru baut Fahrzeuge mit Allradantrieb und macht den Großteil seines Geschäfts in den USA. Mit 4,1 % Rendite gehört Subaru zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 73 %. Im Geschäftsjahr 2026 lag der Umsatz 2,1 % über und der Gewinn 73,1 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,1 %, der Gewinn wuchs um 3,5 % und die Dividende wuchs um 15,6 % pro Jahr.
 
-### 9. Sekisui House
+### 9. Japan Tobacco
 
-Sekisui House baut Fertighäuser in Japan und entwickelt Wohnanlagen, mit wachsendem Geschäft in den USA, Australien und Asien. Die Dividendenrendite beträgt 4,1 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 %, der Gewinn wuchs um 13,4 % und die Dividende wuchs um 11,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,4 % und beim Gewinn ein Plus von 6,6 %.
+Japan Tobacco ist ein börsennotierter Konzern aus Japan. Mit 4,1 % Rendite gehört Japan Tobacco zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 96 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 10,5 % und die Dividende wuchs um 8,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 13,4 % über dem Vorjahr.
 
 ### 10. Kawasaki Kisen
 

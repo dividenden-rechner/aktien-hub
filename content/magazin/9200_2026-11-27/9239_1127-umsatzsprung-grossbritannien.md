@@ -1,17 +1,21 @@
 ---
 title: "Umsatzsprung Großbritannien: Dividendenaktien mit dem größten Plus im letzten Jahr"
-description: "Umsatzsprung Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Umsatzsprung Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Großbritannien"
+image: assets/magazin/umsatzsprung-grossbritannien-foto.jpg
+image_alt: "Foto zu Umsatzsprung: A Lacoste retail store in Delaware, United States"
+image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
+image_artist_url: 
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Großbritannien mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -19,19 +23,21 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> [Quilter](/aktien-hub/quilter/) | 71,8 % | 3,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYZDVK82.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYZDVK82" data-ph="S"></span> [Softcat](/aktien-hub/softcat/) | 51,5 % | 3,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> [Ithaca Energy](/aktien-hub/ithaca-energy/) | 46,3 % | 9,8 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB0007366395.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007366395" data-ph="R"></span> [RIT Capital Partners](/aktien-hub/rit-capital-partners/) | 41,6 % | 1,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 5,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> [Computacenter](/aktien-hub/computacenter/) | 32,0 % | 1,7 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 30,3 % | 1,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/AAF.L.png" alt="" width="30" height="30" loading="lazy" data-sym="AAF.L" data-ph="A"></span> [Airtel Africa](/aktien-hub/airtel-africa/) | 29,5 % | 1,9 % |
+| Firma | Umsatz | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 71,8 % | 3,2 % | -1,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYZDVK82.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYZDVK82" data-ph="S"></span> Softcat | 51,5 % | 3,0 % | +0,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> Ithaca Energy | 46,3 % | 9,5 % | -5,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB0007366395.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007366395" data-ph="R"></span> RIT Capital Partners | 41,6 % | 1,8 % | -3,4 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 5,8 % | -8,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,0 % | -0,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> Computacenter | 32,0 % | 1,6 % | -8,6 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,2 % | -7,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 30,3 % | 1,1 % | -13,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/AAF.L.png" alt="" width="30" height="30" loading="lazy" data-sym="AAF.L" data-ph="A"></span> [Airtel Africa](/aktien-hub/airtel-africa/) | 29,5 % | 1,8 % | -1,6 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -41,15 +47,15 @@ Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensions
 
 ### 2. Softcat
 
-Softcat ist ein britischer IT-Händler, der Software, Hardware und Cloud-Lizenzen an Unternehmen und öffentliche Auftraggeber verkauft. Ein Umsatzplus von 51,5 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Softcat steigerte im Geschäftsjahr 2025 den Umsatz um 51,5 % und den Gewinn um 11,7 %. Im Aktien-Hub stehen KGV 23,7, Rendite 3,0 %, Börsenwert 3,8 Mrd. €.
+Softcat ist ein britischer IT-Händler, der Software, Hardware und Cloud-Lizenzen an Unternehmen und öffentliche Auftraggeber verkauft. Ein Umsatzplus von 51,5 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Softcat steigerte im Geschäftsjahr 2025 den Umsatz um 51,5 % und den Gewinn um 11,7 %. Im Aktien-Hub stehen KGV 23,8, Rendite 3,0 %, Börsenwert 3,8 Mrd. €.
 
 ### 3. Ithaca Energy
 
-Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,8 %, Börsenwert 4,6 Mrd. €.
+Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,5 %, Börsenwert 4,8 Mrd. €.
 
 ### 4. RIT Capital Partners
 
-RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 % und der Gewinn schrumpfte um 1,8 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,3, Rendite 1,8 %, Börsenwert 4,0 Mrd. €.
+RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 % und der Gewinn schrumpfte um 1,8 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,2, Rendite 1,8 %, Börsenwert 4,0 Mrd. €.
 
 ### 5. Barratt Redrow
 
@@ -65,11 +71,11 @@ Computacenter ist ein britischer IT-Dienstleister, der Hardware, Software und IT
 
 ### 8. Fresnillo
 
-Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz legte im letzten Geschäftsjahr um 30,5 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 37,8 % pro Jahr. Im Aktien-Hub stehen KGV 15,6, Rendite 4,4 %, Börsenwert 19,7 Mrd. €.
+Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz legte im letzten Geschäftsjahr um 30,5 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 37,8 % pro Jahr. Im Aktien-Hub stehen KGV 16,5, Rendite 4,2 %, Börsenwert 20,8 Mrd. €.
 
 ### 9. Antofagasta
 
-Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % pro Jahr. Im Aktien-Hub stehen KGV 24,8, Rendite 1,2 %, Börsenwert 30,1 Mrd. €.
+Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % pro Jahr. Im Aktien-Hub stehen KGV 27,7, Rendite 1,1 %, Börsenwert 33,6 Mrd. €.
 
 ### 10. Airtel Africa
 

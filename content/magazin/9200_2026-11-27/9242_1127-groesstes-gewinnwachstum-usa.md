@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum USA: Top 10 Dividendenaktien über fünf Jahre"
-description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Größtes Gewinnwachstum USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -10,8 +10,7 @@ kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus den USA mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -19,19 +18,21 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 ## Die Top 10 im Überblick
 
-| Firma | Gewinn 5 J. p. a. | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/eme.png" alt="" width="30" height="30" loading="lazy" data-sym="EME" data-ph="E"></span> [EMCOR](/aktien-hub/emcor-group/) | 57,1 % | 0,2 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 54,1 % | 0,8 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 46,8 % | 0,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 43,3 % | 5,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 42,5 % | 4,8 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hwm.png" alt="" width="30" height="30" loading="lazy" data-sym="HWM" data-ph="H"></span> [Howmet Aerospace](/aktien-hub/howmet-aerospace/) | 42,0 % | 0,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 40,8 % | 4,8 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/IBKR.png" alt="" width="30" height="30" loading="lazy" data-sym="IBKR" data-ph="I"></span> [Interactive Brokers](/aktien-hub/interactive-brokers-group/) | 38,2 % | 0,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/dis.png" alt="" width="30" height="30" loading="lazy" data-sym="DIS" data-ph="W"></span> [Walt Disney CO/](/aktien-hub/walt-disney/) | 37,8 % | 1,2 % |
+| Firma | Gewinn 5 J. p. a. | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/eme.png" alt="" width="30" height="30" loading="lazy" data-sym="EME" data-ph="E"></span> [EMCOR](/aktien-hub/emcor-group/) | 57,1 % | 0,2 % | +0,3 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 54,1 % | 0,8 % | -3,7 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 46,8 % | 0,3 % | +3,4 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/wfc.png" alt="" width="30" height="30" loading="lazy" data-sym="WFC" data-ph="W"></span> [Wells Fargo &](/aktien-hub/wells-fargo-und/) | 44,6 % | 2,2 % | -1,7 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 43,3 % | 5,5 % | +7,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/udr.png" alt="" width="30" height="30" loading="lazy" data-sym="UDR" data-ph="U"></span> [UDR](/aktien-hub/udr/) | 42,5 % | 4,7 % | +4,3 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hwm.png" alt="" width="30" height="30" loading="lazy" data-sym="HWM" data-ph="H"></span> [Howmet Aerospace](/aktien-hub/howmet-aerospace/) | 42,0 % | 0,2 % | +0,5 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 40,8 % | 4,7 % | +3,3 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/IBKR.png" alt="" width="30" height="30" loading="lazy" data-sym="IBKR" data-ph="I"></span> [Interactive Brokers](/aktien-hub/interactive-brokers-group/) | 38,2 % | 0,4 % | +2,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/dis.png" alt="" width="30" height="30" loading="lazy" data-sym="DIS" data-ph="W"></span> [Walt Disney CO/](/aktien-hub/walt-disney/) | 37,8 % | 1,2 % | +9,7 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -41,7 +42,7 @@ EMCOR plant und installiert Elektro-, Heizungs- und Klimatechnik in Gebäuden un
 
 ### 2. Broadcom
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Das Gewinnwachstum von 54,1 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,7 % und die Dividende wuchs um 12,7 % jährlich. Der Umsatz lag im letzten Jahr (2025) 23,9 % über dem Vorjahr. Zur Bewertung: KGV 38,6, Rendite 0,8 %, Börsenwert 1.339,2 Mrd. €.
+Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Das Gewinnwachstum von 54,1 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,7 % und die Dividende wuchs um 12,7 % jährlich. Der Umsatz lag im letzten Jahr (2025) 23,9 % über dem Vorjahr. Zur Bewertung: KGV 39,8, Rendite 0,8 %, Börsenwert 1.383,1 Mrd. €.
 
 ### 3. Comfort Systems Usa
 
@@ -57,11 +58,11 @@ Edison International ist der Mutterkonzern des kalifornischen Stromversorgers So
 
 ### 6. UDR
 
-UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Großstädten. Das Gewinnwachstum von 42,5 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,6 % und die Dividende wuchs um 3,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,4 %. Die Hub-Kennzahlen: KGV 17,3, Rendite 4,8 %, Börsenwert 11,1 Mrd. €.
+UDR besitzt Mehrfamilienhäuser in den USA, vor allem an den Küsten und in Großstädten. Das Gewinnwachstum von 42,5 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,6 % und die Dividende wuchs um 3,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,4 %. Die Hub-Kennzahlen: KGV 17,6, Rendite 4,7 %, Börsenwert 11,3 Mrd. €.
 
 ### 7. Howmet Aerospace
 
-Howmet Aerospace fertigt Triebwerksteile und Verbindungselemente für Flugzeuge. Das Gewinnwachstum von 42,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,1 % und beim Gewinn ein Plus von 30,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 % pro Jahr. Im Aktien-Hub stehen KGV 41,4, Rendite 0,2 %, Börsenwert 78,3 Mrd. €.
+Howmet Aerospace fertigt Triebwerksteile und Verbindungselemente für Flugzeuge. Das Gewinnwachstum von 42,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,1 % und beim Gewinn ein Plus von 30,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 % pro Jahr. Im Aktien-Hub stehen KGV 42,2, Rendite 0,2 %, Börsenwert 79,9 Mrd. €.
 
 ### 8. ONEOK
 
@@ -73,7 +74,7 @@ Interactive Brokers ist ein US-Onlinebroker mit Zugang zu Börsen in über 100 M
 
 ### 10. Walt Disney CO/
 
-Disney besitzt Filmstudios, Streaming mit Disney+, Fernsehsender und Freizeitparks. Der Gewinn wuchs über fünf Jahre im Schnitt um 37,8 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 8,4 % über und der Gewinn 20,2 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 % und die Dividende schrumpfte um 2,1 % pro Jahr. Die Hub-Kennzahlen: KGV 22,4, Rendite 1,2 %, Börsenwert 202,2 Mrd. €.
+Disney besitzt Filmstudios, Streaming mit Disney+, Fernsehsender und Freizeitparks. Der Gewinn wuchs über fünf Jahre im Schnitt um 37,8 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 8,4 % über und der Gewinn 20,2 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 % und die Dividende schrumpfte um 2,1 % pro Jahr. Die Hub-Kennzahlen: KGV 22,7, Rendite 1,2 %, Börsenwert 204,7 Mrd. €.
 
 ## Häufige Fragen
 

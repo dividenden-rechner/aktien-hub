@@ -1,8 +1,8 @@
 ---
 title: "Dividend Kings USA: Aktien mit mehr als 50 Jahren Dividendenerhöhung"
-description: "Dividend Kings USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Dividend Kings USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -10,8 +10,7 @@ kein_logo: ja
 gruppe: "Aristokraten und Kings"
 region: "USA"
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Mehr als 50 Jahre steigende Dividenden schaffen nur wenige Firmen. Diese Liste zeigt die Dividend Kings aus den USA.
 
@@ -19,25 +18,27 @@ Die Rangfolge richtet sich nach der Zahl der Jahre mit Dividendenerhöhung in Fo
 
 ## Die Top 10 im Überblick
 
-| Firma | Erhöhungen | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 99 Jahre | 0,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 99 Jahre | 0,4 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 99 Jahre | 1,9 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/ma.png" alt="" width="30" height="30" loading="lazy" data-sym="MA" data-ph="M"></span> [Mastercard](/aktien-hub/mastercard/) | 99 Jahre | 0,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/csco.png" alt="" width="30" height="30" loading="lazy" data-sym="CSCO" data-ph="C"></span> [Cisco Systems](/aktien-hub/cisco-systems/) | 99 Jahre | 1,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/bac.png" alt="" width="30" height="30" loading="lazy" data-sym="BAC" data-ph="B"></span> [BofA Finance LLC](/aktien-hub/bofa-finance/) | 99 Jahre | 2,4 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 99 Jahre | 2,6 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/mrk.png" alt="" width="30" height="30" loading="lazy" data-sym="MRK" data-ph="M"></span> [Merck & Co.](/aktien-hub/merck-und/) | 99 Jahre | 2,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 99 Jahre | 2,5 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/orcl.png" alt="" width="30" height="30" loading="lazy" data-sym="ORCL" data-ph="O"></span> [Oracle](/aktien-hub/oracle/) | 99 Jahre | 1,9 % |
+| Firma | Erhöhungen | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 99 Jahre | 0,8 % | -3,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 99 Jahre | 0,5 % | -0,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 99 Jahre | 1,9 % | -3,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/ma.png" alt="" width="30" height="30" loading="lazy" data-sym="MA" data-ph="M"></span> [Mastercard](/aktien-hub/mastercard/) | 99 Jahre | 0,5 % | +3,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/csco.png" alt="" width="30" height="30" loading="lazy" data-sym="CSCO" data-ph="C"></span> [Cisco Systems](/aktien-hub/cisco-systems/) | 99 Jahre | 1,7 % | +1,2 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/bac.png" alt="" width="30" height="30" loading="lazy" data-sym="BAC" data-ph="B"></span> [BofA Finance LLC](/aktien-hub/bofa-finance/) | 99 Jahre | 2,4 % | -1,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 99 Jahre | 2,5 % | +5,6 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/mrk.png" alt="" width="30" height="30" loading="lazy" data-sym="MRK" data-ph="M"></span> [Merck & Co.](/aktien-hub/merck-und/) | 99 Jahre | 2,4 % | -2,0 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 99 Jahre | 2,5 % | -10,4 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/orcl.png" alt="" width="30" height="30" loading="lazy" data-sym="ORCL" data-ph="O"></span> [Oracle](/aktien-hub/oracle/) | 99 Jahre | 1,9 % | -5,9 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Broadcom
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Der Umsatz lag im letzten Jahr (2025) 23,9 % über dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % jährlich. Die Hub-Kennzahlen: KGV 38,6, Rendite 0,8 %, Börsenwert 1.339,2 Mrd. €.
+Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Der Umsatz lag im letzten Jahr (2025) 23,9 % über dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % jährlich. Die Hub-Kennzahlen: KGV 39,8, Rendite 0,8 %, Börsenwert 1.383,1 Mrd. €.
 
 ### 2. ELI Lilly AND
 
@@ -45,7 +46,7 @@ Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewic
 
 ### 3. Jpmorgan Chase & CO
 
-JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Mit 99 Erhöhungen in Serie gehört Jpmorgan Chase & CO zur Spitzengruppe. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,8 %, der Gewinn sank um 2,4 %. Zur Bewertung: KGV 13,4, Rendite 1,9 %, Börsenwert 811,6 Mrd. €.
+JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Mit 99 Erhöhungen in Serie gehört Jpmorgan Chase & CO zur Spitzengruppe. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,8 %, der Gewinn sank um 2,4 %. Zur Bewertung: KGV 13,6, Rendite 1,9 %, Börsenwert 824,9 Mrd. €.
 
 ### 4. Mastercard
 
@@ -61,19 +62,19 @@ Bank of America ist eine der größten US-Banken mit Privatkunden, Firmenkunden,
 
 ### 7. Home Depot
 
-Home Depot ist die größte Baumarktkette der USA für Heimwerker und Profis. 99 Jahre in Folge mit höherer Dividende machen Home Depot zum Dividend King. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Minus von 4,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 4,5 %, der Gewinn wuchs um 1,9 % und die Dividende wuchs um 8,9 % pro Jahr. Zur Bewertung: KGV 24,9, Rendite 2,6 %, Börsenwert 324,3 Mrd. €.
+Home Depot ist die größte Baumarktkette der USA für Heimwerker und Profis. 99 Jahre in Folge mit höherer Dividende machen Home Depot zum Dividend King. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Minus von 4,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 4,5 %, der Gewinn wuchs um 1,9 % und die Dividende wuchs um 8,9 % pro Jahr. Zur Bewertung: KGV 25,2, Rendite 2,5 %, Börsenwert 329,9 Mrd. €.
 
 ### 8. Merck & Co.
 
-Merck & Co. ist ein US-Pharmakonzern mit dem Krebsmittel Keytruda und Impfstoffen. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 %, der Gewinn wuchs um 20,9 % und die Dividende wuchs um 5,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Plus von 6,6 %. Im Aktien-Hub stehen KGV 145,1, Rendite 2,4 %, Börsenwert 321,4 Mrd. €.
+Merck & Co. ist ein US-Pharmakonzern mit dem Krebsmittel Keytruda und Impfstoffen. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,4 %, der Gewinn wuchs um 20,9 % und die Dividende wuchs um 5,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Plus von 6,6 %. Im Aktien-Hub stehen KGV 145,9, Rendite 2,4 %, Börsenwert 323,9 Mrd. €.
 
 ### 9. UnitedHealth
 
-UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. 99 Jahre in Folge mit höherer Dividende machen UnitedHealth zum Dividend King. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,7 %, der Gewinn schrumpfte um 4,8 % und die Dividende wuchs um 12,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 11,8 % über und der Gewinn 16,3 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 19,9, Rendite 2,5 %, Börsenwert 289,9 Mrd. €.
+UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. 99 Jahre in Folge mit höherer Dividende machen UnitedHealth zum Dividend King. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,7 %, der Gewinn schrumpfte um 4,8 % und die Dividende wuchs um 12,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 11,8 % über und der Gewinn 16,3 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 20,1, Rendite 2,5 %, Börsenwert 293,3 Mrd. €.
 
 ### 10. Oracle
 
-Oracle verkauft Datenbanken, Unternehmenssoftware und Cloud-Rechenleistung. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,7 %, der Gewinn wuchs um 4,4 % und die Dividende wuchs um 14,0 % pro Jahr. Oracle steigerte im Geschäftsjahr 2026 den Umsatz um 17,3 % und den Gewinn um 37,3 %. Im Aktien-Hub stehen KGV 16,7, Rendite 1,9 %, Börsenwert 282,3 Mrd. €.
+Oracle verkauft Datenbanken, Unternehmenssoftware und Cloud-Rechenleistung. Über 99 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,7 %, der Gewinn wuchs um 4,4 % und die Dividende wuchs um 14,0 % pro Jahr. Oracle steigerte im Geschäftsjahr 2026 den Umsatz um 17,3 % und den Gewinn um 37,3 %. Im Aktien-Hub stehen KGV 16,9, Rendite 1,9 %, Börsenwert 286,6 Mrd. €.
 
 ## Häufige Fragen
 

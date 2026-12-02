@@ -1,89 +1,96 @@
 ---
 title: "Beste Dividendenaktien Europa: Die Top 10 für 2026"
-description: "Beste Dividendenaktien Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Beste Dividendenaktien Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Die Besten"
 region: "Europa"
+image: assets/magazin/beste-dividendenaktien-europa-foto.jpg
+image_alt: "Foto zu Beste: View from the Alte Brücke (Old Bridge) to the high-rise district of Frankfurt am Main, Hesse, Germany"
+image_credit: "Foto: Jörg Braukmann / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Frankfurt_Skyline_2022.jpg
+image_artist_url: 
 ---
 
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
-Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Diese Liste kombiniert Rendite, Dividendenwachstum und Cashflow-Deckung zu einer Punktzahl und zeigt die zehn besten Werte.
+Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.
 
-Die Rangfolge richtet sich nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Berücksichtigt werden Aktien aus Europa mit einem Börsenwert ab 5 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Die Rangfolge richtet sich nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Berücksichtigt werden Aktien aus Europa mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 9,0 % | 33 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/ALV.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ALV.DE" data-ph="A"></span> [Allianz](/aktien-hub/allianz/) | 3,7 % | 19 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 3,7 % | 23 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/ERIC-A.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="ERIC-A.ST" data-ph="T"></span> [Telefonaktiebolaget LM Ericsson](/aktien-hub/telefonaktiebolaget-lm-ericsson/) | 2,8 % | 31 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/EN.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="EN.PA" data-ph="B"></span> [Bouygues](/aktien-hub/bouygues/) | 4,9 % | 21 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/SHEL.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL.L" data-ph="S"></span> Shell | 3,0 % | 35 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/MUV2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MUV2.DE" data-ph="M"></span> [Munich Re](/aktien-hub/munich-re/) | 4,1 % | 55 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ACKB.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="ACKB.BR" data-ph="A"></span> [Ackermans & van Haaren](/aktien-hub/ackermans-und-van-haaren/) | 1,8 % | 23 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ANDR.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="ANDR.VI" data-ph="A"></span> [Andritz](/aktien-hub/andritz/) | 3,5 % | 56 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/LOGN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="LOGN.SW" data-ph="L"></span> [Logitech](/aktien-hub/logitech/) | 1,9 % | 26 % |
+| Firma | Rendite | Deckung | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 2,6 % | 34 % | -2,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/REL.L.png" alt="" width="30" height="30" loading="lazy" data-sym="REL.L" data-ph="R"></span> [Relx](/aktien-hub/relx/) | 2,1 % | 42 % | +4,3 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/UMI.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="UMI.BR" data-ph="U"></span> [Umicore](/aktien-hub/umicore/) | 3,0 % | 16 % | -11,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/NOVN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVN.SW" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 2,9 % | 51 % | -3,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/sny.png" alt="" width="30" height="30" loading="lazy" data-sym="SNY" data-ph="S"></span> [Sanofi](/aktien-hub/sanofi/) | 4,0 % | 66 % | +13,3 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | 3,0 % | 60 % | -3,9 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/GEBN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="GEBN.SW" data-ph="G"></span> [Geberit](/aktien-hub/geberit/) | 2,2 % | 60 % | +0,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 3,2 % | 1 % | -1,8 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/VALMT.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="VALMT.HE" data-ph="V"></span> [Valmet OYJ](/aktien-hub/valmet/) | 4,9 % | 52 % | -3,4 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/POST.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="POST.VI" data-ph="Ö"></span> [Österreichische Post Aktiengesellschaft](/aktien-hub/oesterreichische-post-aktiengesellschaft/) | 5,9 % | 54 % | -2,3 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Mercedes-Benz
+### 1. Accenture
 
-Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Die Rendite liegt bei 9,0 %, die Dividende wuchs über fünf Jahre jährlich um 21,0 %, und der freie Cashflow deckt sie zu 33 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 3,0 % und der Gewinn wuchs um 7,2 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 9,2 %, der Gewinn sank um 49,6 %.
+Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Die Rendite liegt bei 2,6 %, die Dividende wuchs über fünf Jahre jährlich um 13,1 %, und der freie Cashflow deckt sie zu 34 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 % und der Gewinn wuchs um 7,2 % jährlich. Accenture steigerte im Geschäftsjahr 2026 den Umsatz um 6,5 % und den Gewinn um 9,0 %.
 
-### 2. Allianz
+### 2. Relx
 
-Allianz ist einer der größten Versicherer der Welt mit Schaden-, Unfall-, Lebensversicherung und der Vermögensverwaltung PIMCO. Mit 3,7 % Rendite, 12,2 % Dividendenwachstum pro Jahr und einer Deckung von 19 % durch den freien Cashflow ergibt Allianz eine ausgewogene Mischung. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 9,6 % pro Jahr. Allianz steigerte im Geschäftsjahr 2025 den Umsatz um 2,5 % und den Gewinn um 8,5 %.
+RELX liefert Fachinformationen und Analysen für Wissenschaft, Recht und Risikomanagement. Relx punktet auf drei Feldern zugleich: 2,1 % Rendite, 7,1 % Dividendenplus im Schnitt und 42 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 % und der Gewinn wuchs um 11,0 % jährlich. Relx steigerte im Geschäftsjahr 2025 den Umsatz um 1,7 % und den Gewinn um 6,8 %.
 
-### 3. Deutsche Telekom
+### 3. Umicore
 
-Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Mit 3,7 % Rendite, 10,8 % Dividendenwachstum pro Jahr und einer Deckung von 23 % durch den freien Cashflow ergibt Deutsche Telekom eine ausgewogene Mischung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,4 % und der Gewinn wuchs um 18,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,9 %, der Gewinn sank um 14,3 %.
+Umicore (Belgien) gehört zur Branche Metallverarbeitung. Mit 3,0 % Rendite, – % Dividendenwachstum pro Jahr und einer Deckung von 16 % durch den freien Cashflow ergibt Umicore eine ausgewogene Mischung. Der Umsatz lag im letzten Jahr (2025) 30,4 % über dem Vorjahr.
 
-### 4. Telefonaktiebolaget LM Ericsson
+### 4. Novartis
 
-Ericsson baut Mobilfunknetze und liefert Ausrüstung für 4G- und 5G-Netze an Telekomfirmen. Mit 2,8 % Rendite, 23,3 % Dividendenwachstum pro Jahr und einer Deckung von 31 % durch den freien Cashflow ergibt Telefonaktiebolaget LM Ericsson eine ausgewogene Mischung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 0,4 % und der Gewinn wuchs um 10,2 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 4,5 % unter dem Vorjahr.
+Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Mit 2,9 % Rendite, 4,3 % Dividendenwachstum pro Jahr und einer Deckung von 51 % durch den freien Cashflow ergibt Novartis eine ausgewogene Mischung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 9,6 % und beim Gewinn ein Plus von 17,1 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,1 % und der Gewinn wuchs um 11,6 % pro Jahr.
 
-### 5. Bouygues
+### 5. Sanofi
 
-Bouygues ist ein französischer Konzern mit Bau, Telekom über Bouygues Telecom und dem Sender TF1. Bouygues punktet auf drei Feldern zugleich: 4,9 % Rendite, 4,3 % Dividendenplus im Schnitt und 21 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,4 % und der Gewinn wuchs um 10,3 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,2 % und beim Gewinn ein Plus von 7,6 %.
+Sanofi ist ein französischer Pharmakonzern mit Impfstoffen und dem Hautmittel Dupixent. Die Rendite liegt bei 4,0 %, die Dividende wuchs über fünf Jahre jährlich um 4,5 %, und der freie Cashflow deckt sie zu 66 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn schrumpfte um 8,7 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
 
-### 6. Shell
+### 6. Medtronic
 
-Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Mit 3,0 % Rendite, 17,4 % Dividendenwachstum pro Jahr und einer Deckung von 35 % durch den freien Cashflow ergibt Shell eine ausgewogene Mischung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,1 % und beim Gewinn ein Plus von 10,8 %.
+Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Mit 3,0 % Rendite, 4,1 % Dividendenwachstum pro Jahr und einer Deckung von 60 % durch den freien Cashflow ergibt Medtronic eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 % und der Gewinn wuchs um 5,9 % jährlich. Medtronic steigerte im Geschäftsjahr 2026 den Umsatz um 8,4 % und den Gewinn um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht.
 
-### 7. Munich Re
+### 7. Geberit
 
-Munich Re ist einer der größten Rückversicherer der Welt und versichert Versicherer gegen Großschäden. Die Rendite liegt bei 4,1 %, die Dividende wuchs über fünf Jahre jährlich um 19,6 %, und der freie Cashflow deckt sie zu 55 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 38,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,3 % und beim Gewinn ein Plus von 7,6 %.
+Geberit (Schweiz) gehört zur Branche Baustoffe. Die Rendite liegt bei 2,2 %, die Dividende wuchs über fünf Jahre jährlich um 2,5 %, und der freie Cashflow deckt sie zu 60 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 0,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 % und der Gewinn schrumpfte um 1,4 % pro Jahr.
 
-### 8. Ackermans & van Haaren
+### 8. Quilter
 
-Ackermans & van Haaren ist eine belgische Holding mit Beteiligungen an Baggerbau, Privatbanken, Immobilien und Energie. Ackermans & van Haaren punktet auf drei Feldern zugleich: 1,8 % Rendite, 14,4 % Dividendenplus im Schnitt und 23 % Cashflow-Deckung. Im Geschäftsjahr 2025 lag der Umsatz 1,3 % unter und der Gewinn 28,9 % über dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,8 % und der Gewinn wuchs um 20,9 % pro Jahr.
+Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Die Rendite liegt bei 3,2 %, die Dividende wuchs über fünf Jahre jährlich um – %, und der freie Cashflow deckt sie zu 1 %. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 22,0 % und der Gewinn wuchs um 6,4 % pro Jahr.
 
-### 9. Andritz
+### 9. Valmet OYJ
 
-Andritz baut Anlagen für Wasserkraft, Papierherstellung, Metallverarbeitung und Umwelttechnik. Andritz punktet auf drei Feldern zugleich: 3,5 % Rendite, 22,0 % Dividendenplus im Schnitt und 56 % Cashflow-Deckung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,3 % und der Gewinn wuchs um 17,1 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 5,2 % unter und der Gewinn 8,1 % unter dem Vorjahr.
+Valmet OYJ (Finnland) gehört zur Branche Maschinenbau. Die Rendite liegt bei 4,9 %, die Dividende wuchs über fünf Jahre jährlich um – %, und der freie Cashflow deckt sie zu 52 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,8 % und der Gewinn wuchs um 3,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 3,0 %, der Gewinn stieg um 0,0 %.
 
-### 10. Logitech
+### 10. Österreichische Post Aktiengesellschaft
 
-Logitech stellt Computermäuse, Tastaturen, Headsets und Webcams her. Die Rendite liegt bei 1,9 %, die Dividende wuchs über fünf Jahre jährlich um 13,7 %, und der freie Cashflow deckt sie zu 26 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,9 % und der Gewinn wuchs um 7,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 3,3 %.
+Österreichische Post Aktiengesellschaft (Österreich) gehört zur Branche Paket- und Speditionsdienste. Österreichische Post Aktiengesellschaft punktet auf drei Feldern zugleich: 5,9 % Rendite, – % Dividendenplus im Schnitt und 54 % Cashflow-Deckung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,8 % und der Gewinn wuchs um 2,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Minus von 4,1 %.
 
 ## Häufige Fragen
 
 ### Welche sind die besten Dividendenaktien in Europa?
 
-Die Liste ordnet Dividendenaktien aus Europa nach Rendite, Dividendenwachstum und Deckung durch den freien Cashflow. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
+Die Liste ordnet Dividendenaktien aus Europa nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
 
 ### Wie wird die Liste berechnet?
 
-Berücksichtigt werden Dividendenaktien aus Europa mit einem Börsenwert ab 5 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
+Berücksichtigt werden Dividendenaktien aus Europa mit einem Börsenwert ab 2 Mrd. Euro. Gleiche Firmen mit mehreren Börsenplätzen zählen nur einmal. Datengrundlage sind die letzten berichteten Geschäftszahlen und die aktuellen Kurse.
 
 ### Ist die Liste eine Kaufempfehlung?
 

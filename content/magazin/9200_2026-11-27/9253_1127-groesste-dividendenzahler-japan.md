@@ -1,17 +1,21 @@
 ---
 title: "Größte Dividendenzahler Japan: Wer am meisten ausschüttet"
-description: "Größte Dividendenzahler Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand November 2026."
-date: 2026-11-27 09:00
-updated: 2026-11-27
+description: "Größte Dividendenzahler Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-02 09:00
+updated: 2026-12-02
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
 kein_logo: ja
 gruppe: "Die Größten"
 region: "Japan"
+image: assets/magazin/groesste-dividendenzahler-japan-foto.jpg
+image_alt: "Foto zu Größte: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
+image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
+image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
+image_artist_url: 
 ---
-
-Stand: 27.11.2026.
+Stand: 02.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus Japan, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -19,61 +23,63 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 ## Die Top 10 im Überblick
 
-| Firma | Ausschüttung | Rendite |
-|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/mufg.png" alt="" width="30" height="30" loading="lazy" data-sym="MUFG" data-ph="M"></span> [Mitsubishi UFJ Financial](/aktien-hub/mitsubishi-ufj-financial-group/) | 5,3 Mrd. $ | 2,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/smfg.png" alt="" width="30" height="30" loading="lazy" data-sym="SMFG" data-ph="S"></span> [Sumitomo Mitsui Financial](/aktien-hub/sumitomo-mitsui-financial-group/) | 2,6 Mrd. $ | 3,5 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/8035.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8035.T" data-ph="T"></span> [Tokyo Electron](/aktien-hub/tokyo-electron/) | 1,7 Mrd. $ | 7,9 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/8750.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8750.T" data-ph="D"></span> [Daiichi Life](/aktien-hub/daiichi-life-group/) | 1,0 Mrd. $ | 3,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/5108.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5108.T" data-ph="B"></span> [Bridgestone](/aktien-hub/bridgestone/) | 0,9 Mrd. $ | 5,2 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/6178.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6178.T" data-ph="J"></span> [JAPAN POST](/aktien-hub/japan-post-holdings/) | 0,9 Mrd. $ | 2,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/4503.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4503.T" data-ph="A"></span> [Astellas Pharma](/aktien-hub/astellas-pharma/) | 0,9 Mrd. $ | 2,7 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/8015.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8015.T" data-ph="T"></span> [Toyota Tsusho](/aktien-hub/toyota-tsusho/) | 0,7 Mrd. $ | 2,1 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/6503.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6503.T" data-ph="M"></span> [Mitsubishi Electric](/aktien-hub/mitsubishi-electric/) | 0,7 Mrd. $ | 1,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/3382.T.png" alt="" width="30" height="30" loading="lazy" data-sym="3382.T" data-ph="S"></span> [Seven & i](/aktien-hub/seven-und-i-holdings/) | 0,7 Mrd. $ | 2,2 % |
+| Firma | Ausschüttung | Rendite | Seit 10.11.* |
+|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/7203.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7203.T" data-ph="T"></span> [Toyota Motor](/aktien-hub/toyota-motor/) | 7,8 Mrd. $ | 2,8 % | +1,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/mufg.png" alt="" width="30" height="30" loading="lazy" data-sym="MUFG" data-ph="M"></span> Mitsubishi UFJ Financial | 5,3 Mrd. $ | 2,3 % | -3,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/9432.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9432.T" data-ph="N"></span> [NTT](/aktien-hub/ntt/) | 2,7 Mrd. $ | 3,2 % | +4,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/9434.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9434.T" data-ph="S"></span> [SoftBank](/aktien-hub/softbank/) | 2,6 Mrd. $ | 3,7 % | +1,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/smfg.png" alt="" width="30" height="30" loading="lazy" data-sym="SMFG" data-ph="S"></span> Sumitomo Mitsui Financial | 2,6 Mrd. $ | 3,4 % | -2,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/8411.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8411.T" data-ph="M"></span> [Mizuho Financial](/aktien-hub/mizuho-financial-group/) | 2,3 Mrd. $ | 1,9 % | -0,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/2914.T.png" alt="" width="30" height="30" loading="lazy" data-sym="2914.T" data-ph="J"></span> [Japan Tobacco](/aktien-hub/japan-tobacco/) | 2,2 Mrd. $ | 4,1 % | +4,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/4502.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4502.T" data-ph="T"></span> [Takeda Pharmaceutical](/aktien-hub/takeda-pharmaceutical/) | 2,0 Mrd. $ | 2,7 % | +14,9 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/8031.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8031.T" data-ph="M"></span> [Mitsui &](/aktien-hub/mitsui-und/) | 1,9 Mrd. $ | 2,4 % | -2,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/9433.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9433.T" data-ph="K"></span> [Kddi](/aktien-hub/kddi/) | 1,9 Mrd. $ | 2,8 % | +0,2 % |
 
+
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Mitsubishi UFJ Financial
+### 1. Toyota Motor
+
+Toyota Motor (Japan) gehört zur Branche Autohersteller. Toyota Motor schüttete zuletzt etwa 7,8 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,5 %, der Gewinn wuchs um 11,4 % und die Dividende schrumpfte um 16,9 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 5,5 %, der Gewinn sank um 19,2 %.
+
+### 2. Mitsubishi UFJ Financial
 
 Mitsubishi UFJ ist Japans größte Bankengruppe mit Privat- und Firmenkunden in Asien und den USA. Mitsubishi UFJ Financial schüttete zuletzt etwa 5,3 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,0 %, der Gewinn wuchs um 9,1 % und die Dividende wuchs um 24,2 % pro Jahr. Mitsubishi UFJ Financial steigerte im Geschäftsjahr 2026 den Umsatz um 9,5 % und den Gewinn um 36,5 %.
 
-### 2. Sumitomo Mitsui Financial
+### 3. NTT
+
+NTT (Japan) gehört zur Branche Telekommunikation. Die Ausschüttung summiert sich auf rund 2,7 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 2,5 % und die Dividende schrumpfte um 45,0 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 3,7 %.
+
+### 4. SoftBank
+
+SoftBank (Japan) gehört zur Branche Telekommunikation. Zuletzt flossen rund 2,6 Mrd. US-Dollar an die Aktionäre. SoftBank steigerte im Geschäftsjahr 2026 den Umsatz um 7,6 % und den Gewinn um 4,7 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 2,3 % und die Dividende schrumpfte um 36,9 % jährlich.
+
+### 5. Sumitomo Mitsui Financial
 
 Sumitomo Mitsui Financial Group ist eine der drei großen japanischen Bankengruppen mit Firmen- und Privatkundengeschäft. Sumitomo Mitsui Financial schüttete zuletzt etwa 2,6 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 19,0 % und die Dividende wuchs um 11,2 % pro Jahr.
 
-### 3. Tokyo Electron
+### 6. Mizuho Financial
 
-Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Zuletzt flossen rund 1,7 Mrd. US-Dollar an die Aktionäre. Im Geschäftsjahr 2026 stieg der Umsatz um 0,5 %, der Gewinn stieg um 5,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % pro Jahr.
+Mizuho Financial (Japan) gehört zur Branche Banken. Zuletzt flossen rund 2,3 Mrd. US-Dollar an die Aktionäre. Mizuho Financial steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 41,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 23,1 %, der Gewinn wuchs um 21,5 % und die Dividende wuchs um 28,6 % jährlich. Die Hub-Kennzahlen: KGV 15,4, Rendite 1,9 %, Börsenwert 109,7 Mrd. €.
 
-### 4. Daiichi Life
+### 7. Japan Tobacco
 
-Daiichi Life ist eine der großen japanischen Lebensversicherungen und expandiert mit Zukäufen in Australien, Indien und den USA. Zuletzt flossen rund 1,0 Mrd. US-Dollar an die Aktionäre. Im Geschäftsjahr 2026 stieg der Umsatz um 14,5 %, der Gewinn sank um 4,8 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,6 %, der Gewinn wuchs um 3,7 % und die Dividende schrumpfte um 2,5 % pro Jahr. Die Hub-Kennzahlen: KGV 14,8, Rendite 3,1 %, Börsenwert 37,0 Mrd. €.
+Japan Tobacco ist ein börsennotierter Konzern aus Japan. Die Ausschüttung summiert sich auf rund 2,2 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 10,5 % und die Dividende wuchs um 8,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,4 %. Im Aktien-Hub stehen KGV 20,0, Rendite 4,1 %, Börsenwert 58,3 Mrd. €.
 
-### 5. Bridgestone
+### 8. Takeda Pharmaceutical
 
-Bridgestone ist einer der weltgrößten Reifenhersteller und beliefert Autobauer und den Handel auf allen Kontinenten. Die Ausschüttung summiert sich auf rund 0,9 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,4 % und die Dividende wuchs um 15,9 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 14,8 %.
+Takeda Pharmaceutical (Japan) gehört zur Branche Pharma. Die Ausschüttung summiert sich auf rund 2,0 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 1,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,1 % und die Dividende wuchs um 2,1 % pro Jahr. Im Aktien-Hub stehen Rendite 2,7 %, Börsenwert 67,0 Mrd. €.
 
-### 6. JAPAN POST
+### 9. Mitsui &
 
-Japan Post Holdings führt Post, Paketdienst, Sparkasse und Lebensversicherung unter einem Dach und erreicht fast jeden japanischen Haushalt. Zuletzt flossen rund 0,9 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,5 %, der Gewinn schrumpfte um 2,2 % und die Dividende wuchs um 0,0 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 0,2 %, der Gewinn stieg um 1,1 %. Die Hub-Kennzahlen: KGV 17,6, Rendite 2,2 %, Börsenwert 37,7 Mrd. €.
+Mitsui & (Japan) gehört zur Branche Handelshäuser. Die Ausschüttung summiert sich auf rund 1,9 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 20,0 % und die Dividende wuchs um 6,2 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 4,6 % und beim Gewinn ein Minus von 7,4 %. Im Aktien-Hub stehen KGV 16,3, Rendite 2,4 %, Börsenwert 77,8 Mrd. €.
 
-### 7. Astellas Pharma
+### 10. Kddi
 
-Astellas Pharma entwickelt Arzneimittel, vor allem gegen Krebs und Harnwegserkrankungen, und verkauft sie in Japan, den USA und Europa. Die Ausschüttung summiert sich auf rund 0,9 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 11,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 13,2 % pro Jahr.
-
-### 8. Toyota Tsusho
-
-Toyota Tsusho ist das Handelshaus der Toyota-Gruppe und handelt mit Autoteilen, Metallen, Chemie und Energie. Toyota Tsusho schüttete zuletzt etwa 0,7 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 %, der Gewinn wuchs um 22,4 % und die Dividende wuchs um 1,4 % pro Jahr. Toyota Tsusho steigerte im Geschäftsjahr 2026 den Umsatz um 12,1 % und den Gewinn um 2,2 %. Im Aktien-Hub stehen KGV 16,2, Rendite 2,1 %, Börsenwert 34,4 Mrd. €.
-
-### 9. Mitsubishi Electric
-
-Mitsubishi Electric baut Aufzüge, Klimaanlagen, Industrieautomation und Energietechnik und liefert Teile für Autos und Satelliten. Mitsubishi Electric schüttete zuletzt etwa 0,7 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2026 stieg der Umsatz um 6,8 %, der Gewinn stieg um 25,8 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,1 %, der Gewinn wuchs um 16,1 % und die Dividende wuchs um 8,8 % jährlich. Zur Bewertung: KGV 22,7, Rendite 1,2 %, Börsenwert 52,9 Mrd. €.
-
-### 10. Seven & i
-
-Seven & i betreibt die Convenience-Kette 7-Eleven mit Tausenden Läden in Japan und Nordamerika und hat zudem Supermärkte und Kaufhäuser. Die Ausschüttung summiert sich auf rund 0,7 Mrd. US-Dollar im Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 12,9 % und beim Gewinn ein Plus von 69,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 12,6 %, der Gewinn wuchs um 10,3 % und die Dividende schrumpfte um 12,7 % jährlich.
+Kddi (Japan) gehört zur Branche Telekommunikation. Kddi schüttete zuletzt etwa 1,9 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 1,7 % und die Dividende schrumpfte um 7,8 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 4,1 %, der Gewinn stieg um 7,9 %. Im Aktien-Hub stehen KGV 15,3, Rendite 2,8 %, Börsenwert 62,1 Mrd. €.
 
 ## Häufige Fragen
 

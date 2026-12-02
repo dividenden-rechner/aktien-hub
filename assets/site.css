@@ -195,3 +195,19 @@ article p,article li,article td{overflow-wrap:anywhere}
 .related-list{list-style:none;padding:0;margin:0 0 1rem}.related-list li{padding:.45rem 0;border-bottom:1px solid #e6ece8}
 .post table:has(.arlogo) td:first-child{white-space:normal;overflow-wrap:anywhere;min-width:0}
 .post table:has(.arlogo){table-layout:auto;width:100%}
+
+/* Ranglisten-Uebersicht: Zeilen mit Bild, schlicht, ohne Karten */
+.rl-gruppe{margin:1.6rem 0 .4rem}
+.rl-gruppe h2{font-size:1.15rem;margin:0 0 .4rem;padding-bottom:.35rem;border-bottom:2px solid var(--accd,#1f7a4d)}
+.rl-liste{list-style:none;margin:0;padding:0}
+.rl-liste li{border-bottom:1px solid #e6ece8}
+.rl-liste a{display:flex;gap:14px;align-items:center;padding:.7rem .2rem;color:inherit;text-decoration:none;min-width:0}
+.rl-liste a:hover strong{text-decoration:underline}
+.rl-bild{flex:0 0 160px;width:160px;display:block}
+.rl-bild img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid #e6ece8}
+.rl-ohne{height:90px;background:#f3f6f4;border-radius:6px}
+.rl-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rl-text strong{font-size:1rem;line-height:1.3}
+.rl-desc{font-size:.88rem;line-height:1.45;color:#5d6763}
+@media (max-width:520px){.rl-bild{flex-basis:104px;width:104px}.rl-ohne{height:58px}.rl-text strong{font-size:.95rem}.rl-desc{font-size:.82rem}}
+@media (prefers-color-scheme:dark){.rl-liste li{border-bottom-color:#2a322e}.rl-desc{color:#9aa6a0}.rl-ohne{background:#171c1a}.rl-bild img{border-color:#2a322e}}

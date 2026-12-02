@@ -1134,10 +1134,15 @@ def write_ranglisten_index(evs):
     reihenfolge = ["Die Besten", "Rendite und Sicherheit", "Wachstum", "Aristokraten und Kings", "Die Größten", "Günstig und profitabel", "Zahlrhythmus"]
     for g in reihenfolge + [k for k in gruppen if k not in reihenfolge]:
         if g not in gruppen: continue
-        o += f'<h2>{esc(g)}</h2>\n<ul class="related-list">\n'
+        o += f'<section class="rl-gruppe" aria-labelledby="rl-{esc(g).lower().replace(" ", "-")}"><h2 id="rl-{esc(g).lower().replace(" ", "-")}">{esc(g)}</h2>\n<ul class="rl-liste">\n'
         for x in sorted(gruppen[g], key=lambda y: y["file"]):
-            o += f'<li><a href="{x["slug"]}/">{esc(x["title"])}</a></li>\n'
-        o += '</ul>\n'
+            bild = (f'<span class="rl-bild"><img src="{src(pre, x["img"])}" alt="" width="160" height="90" loading="lazy"></span>' if x.get("img") else '<span class="rl-bild rl-ohne" aria-hidden="true"></span>')
+            kurz = re.sub(r"\s+", " ", str(x.get("description") or "")).strip()
+            kurz = re.sub(r"^[^:]{0,90}:\s*", "", kurz); kurz = re.sub(r"\s*Stand [A-Za-zäÄ]+ \d{4}\.?$", "", kurz)
+            if len(kurz) > 150: kurz = kurz[:147].rsplit(" ", 1)[0] + " …"
+            o += (f'<li><a href="{x["slug"]}/">{bild}<span class="rl-text"><strong>{esc(x["title"])}</strong>'
+                  f'<span class="rl-desc">{esc(kurz)}</span></span></a></li>\n')
+        o += '</ul></section>\n'
     o += HINT + "\n</main>\n" + footer_html(depth) + "\n</body>\n</html>\n"
     os.makedirs("ranglisten", exist_ok=True)
     open("ranglisten/index.html", "w", encoding="utf-8").write(o)
