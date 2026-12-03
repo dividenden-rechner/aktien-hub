@@ -34,10 +34,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (611)
+### Online (612)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 03.12.2026 16:00 | Imperial Brands legt Geschäftsbericht 2026 vor: 2.100 Stellen bereits abgebaut | [79738796_2026-12-03/9279_1600-imperial-brands-geschaeftsbericht-2026-stellenabbau-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9279_1600-imperial-brands-geschaeftsbericht-2026-stellenabbau-cashflow.md) |
 | 03.12.2026 15:30 | Hershey kauft Proteinriegel-Hersteller Built für 2,8 Milliarden Dollar | [79738796_2026-12-03/9278_1530-hershey-uebernahme-built-proteinriegel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9278_1530-hershey-uebernahme-built-proteinriegel.md) |
 | 03.12.2026 13:00 | Singtel steigert bereinigten Gewinn um 10 Prozent und hebt Ausblick an | [79738796_2026-12-03/9251_1300-singtel-halbjahr-gewinn-dividende-ausblick.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9251_1300-singtel-halbjahr-gewinn-dividende-ausblick.md) |
 | 03.12.2026 12:35 | Hormel Foods: Umsatz stagniert, Cashflow steigt um 32 Prozent | [79738796_2026-12-03/9252_1235-hormel-foods-q4-2026-geschaeftsjahr-ausblick.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9252_1235-hormel-foods-q4-2026-geschaeftsjahr-ausblick.md) |
