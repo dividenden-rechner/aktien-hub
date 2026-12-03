@@ -30,13 +30,13 @@
   "gefunden": 0
  },
  "AMGN": {
-  "status": "Seite nicht lesbar",
+  "status": "ok",
   "stand": "2026-12-03",
-  "hash": "7347d24094debffb",
+  "hash": "7141bd429d05c37c",
   "gefunden": 0
  },
  "MCD": {
-  "hash": "60268dd61bdc7b13",
+  "hash": "de9bc72e7797070e",
   "status": "ok",
   "stand": "2026-12-03",
   "gefunden": 0
@@ -48,9 +48,9 @@
   "gefunden": 0
  },
  "KMB": {
-  "status": "Seite nicht lesbar",
+  "status": "ok",
   "stand": "2026-12-03",
-  "hash": "7be99afc8796d5bd",
+  "hash": "d4b47d933f7bdd49",
   "gefunden": 0
  },
  "QCOM": {
@@ -66,7 +66,7 @@
   "gefunden": 0
  },
  "ENB": {
-  "hash": "d0997aae9b44258c",
+  "hash": "4b88bffb4fcf6251",
   "status": "ok",
   "stand": "2026-12-03",
   "gefunden": 0
