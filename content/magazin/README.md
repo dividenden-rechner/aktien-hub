@@ -33,10 +33,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (608)
+### Online (609)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 03.12.2026 13:00 | Singtel steigert bereinigten Gewinn um 10 Prozent und hebt Ausblick an | [79738796_2026-12-03/9251_1300-singtel-halbjahr-gewinn-dividende-ausblick.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9251_1300-singtel-halbjahr-gewinn-dividende-ausblick.md) |
 | 03.12.2026 12:30 | Greencore erhöht Dividende um 92 Prozent – Bakkavor-Übernahme treibt Wachstum | [79738796_2026-12-03/9250_1230-greencore-dividende-bakkavor-gewinn-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9250_1230-greencore-dividende-bakkavor-gewinn-cashflow.md) |
 | 03.12.2026 10:02 | Gewinnplus von 9 % bei sinkendem operativen Cashflow: Toyota plant massive Roboterinvestitionen | [79738796_2026-12-03/8997_1002-toyota-motor-gewinn-cashflow-roboter.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8997_1002-toyota-motor-gewinn-cashflow-roboter.md) |
 | 03.12.2026 10:02 | Geo Energy Resources: Infrastruktur-Deal im Wert von 330 Mio. USD gesichert | [79738796_2026-12-03/8997_1002-geo-energy-resources-infrastruktur-deal-330-mio-usd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8997_1002-geo-energy-resources-infrastruktur-deal-330-mio-usd.md) |
