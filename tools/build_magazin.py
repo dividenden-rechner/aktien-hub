@@ -1178,16 +1178,6 @@ def build_index(posts):
             o += (f'<li><a href="{x["slug"]}/"><span class="mag-thumb"><img src="{src(pre, x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="120" height="68" loading="lazy">{card_logo(x, pre)}<span class="kicker"><b>{esc(x["category"])}</b>{de_dt_kurz(x["dt"])}</span></span><strong>{esc(x["title"])}</strong></a></li>\n')
         o += '</ul></aside>\n'
     o += '</section>\n'
-    if kurz_posts:
-        # Kurzmeldungen kompakt (11.11.2026): sechs sichtbar, bis zu 18 weitere erst nach Antippen
-        def kurz_li(x):
-            return (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
-                    f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
-        o += '<h2 class="mag-more-h">Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_posts[:6]) + '</ul>\n'
-        mehr = kurz_posts[6:24]
-        if mehr:
-            o += ('<details class="mag-kurz-mehr"><summary>Weitere Kurzmeldungen</summary>\n<ul class="mag-archiv mag-kurz">\n'
-                  + "".join(kurz_li(x) for x in mehr) + '</ul></details>\n')
     if grid:
         o += '<h2 class="mag-more-h">Weitere Artikel</h2>\n<div class="cards magcards">\n'
         for x in grid:
@@ -1200,6 +1190,16 @@ def build_index(posts):
             o += (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
                   f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
         o += '</ul>\n'
+    if kurz_posts:
+        # Kurzmeldungen kompakt (11.11.2026): sechs sichtbar, bis zu 18 weitere erst nach Antippen
+        def kurz_li(x):
+            return (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
+                    f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
+        o += '<h2 class="mag-more-h">Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_posts[:6]) + '</ul>\n'
+        mehr = kurz_posts[6:24]
+        if mehr:
+            o += ('<details class="mag-kurz-mehr"><summary>Weitere Kurzmeldungen</summary>\n<ul class="mag-archiv mag-kurz">\n'
+                  + "".join(kurz_li(x) for x in mehr) + '</ul></details>\n')
     o += '</div>\n'
     o += ('<section class="ek-embed" aria-label="Unternehmensmeldungen"><h2 class="mag-more-h">Unternehmensmeldungen</h2>\n'
           '<p class="meta">Aktuelle Meldungen und Investorenberichte aus den Investor-Relations-Feeds. <a href="../unternehmensmeldungen/">Seite einzeln öffnen</a></p>\n'
