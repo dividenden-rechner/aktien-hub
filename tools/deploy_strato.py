@@ -65,6 +65,46 @@ def htaccess_text():
     return "\n\n".join(teile) + "\n"
 
 
+def upload_manifest(c, remote_path, data):
+    """Laedt das Manifest erst temporaer hoch und ersetzt das alte erst nach Groessenpruefung."""
+    temp_path = remote_path + ".tmp"
+    for attempt in range(3):
+        try:
+            try:
+                c.remove(temp_path)
+            except IOError:
+                pass
+            # Paramikos automatische Groessenkontrolle kann bei Strato sporadisch
+            # einen falschen SFTP-Stat-Wert melden. Deshalb selbst pruefen.
+            c.putfo(io.BytesIO(data), temp_path, confirm=False)
+            remote_size = c.stat(temp_path).st_size
+            if remote_size != len(data):
+                raise IOError(f"Manifest-Groesse stimmt nicht: erwartet {len(data)}, erhalten {remote_size}")
+            try:
+                # Atomarer Austausch, sofern der Server die OpenSSH-Erweiterung anbietet.
+                c.posix_rename(temp_path, remote_path)
+            except (IOError, OSError):
+                # Fallback fuer SFTP-Server ohne posix-rename.
+                try:
+                    c.remove(remote_path)
+                except IOError:
+                    pass
+                c.rename(temp_path, remote_path)
+            final_size = c.stat(remote_path).st_size
+            if final_size != len(data):
+                raise IOError(f"Manifest nach Umbenennung unvollstaendig: erwartet {len(data)}, erhalten {final_size}")
+            return
+        except Exception as e:
+            print(f"Manifest-Upload Versuch {attempt + 1}/3 fehlgeschlagen: {e}", flush=True)
+            try:
+                c.remove(temp_path)
+            except IOError:
+                pass
+            if attempt == 2:
+                raise
+            time.sleep(2 * (attempt + 1))
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("--trocken", action="store_true"); a = ap.parse_args()
     base = os.environ.get("STRATO_SFTP_DIR", "").rstrip("/")
@@ -149,7 +189,8 @@ def main():
         try: c.remove(rp(k))
         except IOError: pass
     neu = {k: s for k, s in sums.items() if k not in {f for f, _ in fails}}
-    c.putfo(io.BytesIO(json.dumps(neu).encode()), rp(MANIFEST))
+    payload = json.dumps(neu).encode("utf-8")
+    upload_manifest(c, rp(MANIFEST), payload)
     print(f"Fertig: {done[0]} hochgeladen, {len(gone)} geloescht, {len(fails)} Fehler")
     for k, e in fails[:10]: print("  Fehler:", k, e)
     if fails: sys.exit(1)
