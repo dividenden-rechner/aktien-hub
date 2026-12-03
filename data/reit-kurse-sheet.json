@@ -1,227 +1,227 @@
 {
- "stand": "17.11.2026 11:35 (Berlin)",
+ "stand": "03.12.2026 20:17 (Berlin)",
  "quelle": "Eigene REIT-Liste (Google Sheets)",
  "anzahl": 55,
  "kurse": {
   "WELL": {
-   "kurs": 244.65,
-   "marktkap_mrd": 179.48
+   "kurs": 248.19,
+   "marktkap_mrd": 182.16
   },
   "PLD": {
-   "kurs": 127.6,
-   "marktkap_mrd": 121.29
+   "kurs": 127.5,
+   "marktkap_mrd": 121.12
   },
   "EQIX": {
-   "kurs": 1043.06,
-   "marktkap_mrd": 103.25
+   "kurs": 1020.88,
+   "marktkap_mrd": 100.94
   },
   "AMT": {
-   "kurs": 190.74,
-   "marktkap_mrd": 88.46
+   "kurs": 182.16,
+   "marktkap_mrd": 84.48
   },
   "SPG": {
-   "kurs": 232.78,
-   "marktkap_mrd": 75.06
+   "kurs": 229.99,
+   "marktkap_mrd": 74.16
   },
   "DLR": {
-   "kurs": 178.77,
-   "marktkap_mrd": 67.63
+   "kurs": 171.24,
+   "marktkap_mrd": 64.78
   },
   "PSA": {
-   "kurs": 333.71,
-   "marktkap_mrd": 62.35
+   "kurs": 334.39,
+   "marktkap_mrd": 62.45
   },
   "O": {
-   "kurs": 58.55,
-   "marktkap_mrd": 55.68
+   "kurs": 59.37,
+   "marktkap_mrd": 56.46
   },
   "VMRK": {
-   "kurs": 64.75,
+   "kurs": 65.22,
    "marktkap_mrd": 23.87
   },
   "VTR": {
-   "kurs": 88.88,
-   "marktkap_mrd": 47.0
+   "kurs": 88.5,
+   "marktkap_mrd": 46.71
   },
   "CCI": {
-   "kurs": 89.36,
-   "marktkap_mrd": 38.02
+   "kurs": 83.28,
+   "marktkap_mrd": 35.42
   },
   "EXR": {
-   "kurs": 158.23,
-   "marktkap_mrd": 33.03
+   "kurs": 160.22,
+   "marktkap_mrd": 33.42
   },
   "IRM": {
-   "kurs": 112.57,
-   "marktkap_mrd": 33.53
+   "kurs": 107.53,
+   "marktkap_mrd": 32.03
   },
   "VICI": {
-   "kurs": 24.85,
-   "marktkap_mrd": 27.36
+   "kurs": 24.39,
+   "marktkap_mrd": 26.86
   },
   "SBAC": {
-   "kurs": 186.61,
-   "marktkap_mrd": 19.49
+   "kurs": 175.15,
+   "marktkap_mrd": 18.29
   },
   "ESS": {
-   "kurs": 273.46,
-   "marktkap_mrd": 17.59
+   "kurs": 273.29,
+   "marktkap_mrd": 17.57
   },
   "HST": {
-   "kurs": 25.72,
-   "marktkap_mrd": 17.62
+   "kurs": 25.51,
+   "marktkap_mrd": 17.48
   },
   "KIM": {
-   "kurs": 25.73,
-   "marktkap_mrd": 17.1
+   "kurs": 25.3,
+   "marktkap_mrd": 16.81
   },
   "LAMR": {
-   "kurs": 161.89,
-   "marktkap_mrd": 16.44
+   "kurs": 153.78,
+   "marktkap_mrd": 15.62
   },
   "INVH": {
-   "kurs": 27.1,
-   "marktkap_mrd": 15.61
+   "kurs": 27.59,
+   "marktkap_mrd": 15.9
   },
   "WPC": {
-   "kurs": 66.08,
-   "marktkap_mrd": 15.21
+   "kurs": 65.52,
+   "marktkap_mrd": 15.08
   },
   "WY": {
-   "kurs": 20.68,
-   "marktkap_mrd": 14.9
+   "kurs": 20.59,
+   "marktkap_mrd": 14.81
   },
   "OHI": {
-   "kurs": 47.08,
-   "marktkap_mrd": 14.33
+   "kurs": 47.28,
+   "marktkap_mrd": 14.38
   },
   "SUI": {
-   "kurs": 119.01,
-   "marktkap_mrd": 14.21
+   "kurs": 121.47,
+   "marktkap_mrd": 14.5
   },
   "REG": {
-   "kurs": 76.58,
-   "marktkap_mrd": 14.32
+   "kurs": 74.69,
+   "marktkap_mrd": 13.97
   },
   "DOC": {
-   "kurs": 19.84,
-   "marktkap_mrd": 13.68
+   "kurs": 20.51,
+   "marktkap_mrd": 14.14
   },
   "MAA": {
-   "kurs": 117.82,
-   "marktkap_mrd": 13.67
+   "kurs": 116.62,
+   "marktkap_mrd": 13.53
   },
   "NLY": {
-   "kurs": 17.51,
-   "marktkap_mrd": 13.8
+   "kurs": 17.56,
+   "marktkap_mrd": 13.83
   },
   "AMH": {
-   "kurs": 32.52,
-   "marktkap_mrd": 11.63
+   "kurs": 33.14,
+   "marktkap_mrd": 11.84
   },
   "ADC": {
-   "kurs": 69.35,
-   "marktkap_mrd": 9.02
+   "kurs": 71.65,
+   "marktkap_mrd": 9.32
   },
   "NNN": {
-   "kurs": 40.83,
-   "marktkap_mrd": 7.92
+   "kurs": 41.23,
+   "marktkap_mrd": 7.99
   },
   "EPRT": {
-   "kurs": 27.72,
-   "marktkap_mrd": 6.11
+   "kurs": 28.64,
+   "marktkap_mrd": 6.31
   },
   "BNL": {
-   "kurs": 17.55,
-   "marktkap_mrd": 3.37
+   "kurs": 17.9,
+   "marktkap_mrd": 3.44
   },
   "FCPT": {
-   "kurs": 23.18,
+   "kurs": 23.1,
    "marktkap_mrd": 2.54
   },
   "NTST": {
-   "kurs": 18.56,
-   "marktkap_mrd": 2.33
+   "kurs": 18.9,
+   "marktkap_mrd": 2.37
   },
   "GTY": {
-   "kurs": 28.76,
-   "marktkap_mrd": 1.93
+   "kurs": 28.11,
+   "marktkap_mrd": 1.88
   },
   "GNL": {
-   "kurs": 6.45,
-   "marktkap_mrd": 1.44
+   "kurs": 6.35,
+   "marktkap_mrd": 1.42
   },
   "GLPI": {
-   "kurs": 39.34,
-   "marktkap_mrd": 11.44
+   "kurs": 37.35,
+   "marktkap_mrd": 10.86
   },
   "EPR": {
-   "kurs": 60.21,
-   "marktkap_mrd": 4.61
+   "kurs": 59.91,
+   "marktkap_mrd": 4.59
   },
   "STAG": {
-   "kurs": 36.56,
-   "marktkap_mrd": 7.05
+   "kurs": 36.71,
+   "marktkap_mrd": 7.08
   },
   "REXR": {
-   "kurs": 37.43,
-   "marktkap_mrd": 7.94
+   "kurs": 36.23,
+   "marktkap_mrd": 7.68
   },
   "EGP": {
-   "kurs": 196.28,
-   "marktkap_mrd": 10.55
+   "kurs": 194.97,
+   "marktkap_mrd": 10.48
   },
   "FR": {
-   "kurs": 54.94,
-   "marktkap_mrd": 7.28
+   "kurs": 55.51,
+   "marktkap_mrd": 7.36
   },
   "COLD": {
-   "kurs": 16.65,
-   "marktkap_mrd": 4.77
+   "kurs": 15.53,
+   "marktkap_mrd": 4.58
   },
   "CUBE": {
    "kurs": 44.85,
    "marktkap_mrd": 10.02
   },
   "FRT": {
-   "kurs": 113.99,
-   "marktkap_mrd": 9.81
+   "kurs": 111.86,
+   "marktkap_mrd": 9.62
   },
   "BRX": {
-   "kurs": 30.41,
-   "marktkap_mrd": 9.33
+   "kurs": 30.36,
+   "marktkap_mrd": 9.32
   },
   "SKT": {
-   "kurs": 39.5,
-   "marktkap_mrd": 4.54
+   "kurs": 38.1,
+   "marktkap_mrd": 4.38
   },
   "ELS": {
-   "kurs": 62.35,
-   "marktkap_mrd": 12.14
+   "kurs": 63.25,
+   "marktkap_mrd": 12.32
   },
   "CPT": {
-   "kurs": 99.16,
-   "marktkap_mrd": 9.92
+   "kurs": 98.04,
+   "marktkap_mrd": 9.8
   },
   "UDR": {
-   "kurs": 36.37,
-   "marktkap_mrd": 11.53
+   "kurs": 36.89,
+   "marktkap_mrd": 11.69
   },
   "ARE": {
-   "kurs": 43.53,
-   "marktkap_mrd": 7.58
+   "kurs": 39.41,
+   "marktkap_mrd": 6.86
   },
   "BXP": {
-   "kurs": 63.91,
-   "marktkap_mrd": 10.21
+   "kurs": 63.36,
+   "marktkap_mrd": 10.12
   },
   "CTRE": {
-   "kurs": 37.39,
-   "marktkap_mrd": 9.63
+   "kurs": 37.86,
+   "marktkap_mrd": 10.5
   },
   "AGNC": {
-   "kurs": 8.11,
-   "marktkap_mrd": 10.33
+   "kurs": 7.82,
+   "marktkap_mrd": 9.95
   }
  }
 }
