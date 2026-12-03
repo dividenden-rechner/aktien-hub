@@ -1,60 +1,6 @@
 {
  "termine": [
   {
-   "sym": "AFL",
-   "name": "Aflac",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-18",
-   "betrag": "0.61",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/4977/000162828026070181/aflex991-q32026new.htm"
-  },
-  {
-   "sym": "APO",
-   "name": "Apollo Global Management",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-18",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/erex9913q2026.htm"
-  },
-  {
-   "sym": "CVX",
-   "name": "Chevron Corporation",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-18",
-   "betrag": "1.78",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
-  },
-  {
-   "sym": "EXPD",
-   "name": "Expeditors International",
-   "art": "ergebnis",
-   "datum": "2026-11-18",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/746515/000119312526444872/expd-ex99_1.htm"
-  },
-  {
-   "sym": "GSK",
-   "name": "GSK plc",
-   "art": "ergebnis",
-   "datum": "2026-11-18",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009980/a7721d.htm"
-  },
-  {
-   "sym": "PANW",
-   "name": "Palo Alto Networks",
-   "art": "ergebnis",
-   "datum": "2026-11-18",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm"
-  },
-  {
    "sym": "BABA",
    "name": "Alibaba Group Holding Ltd",
    "art": "ergebnis",
@@ -550,6 +496,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/67088/000119312526459151/d138419d6k.htm"
   },
   {
+   "sym": "VTR",
+   "name": "Ventas",
+   "art": "ergebnis",
+   "datum": "2026-12-07",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/740260/000110465926133884/tm2631117d1_ex99-1.htm"
+  },
+  {
    "sym": "HMC",
    "name": "Honda Motor Co Ltd",
    "art": "dividende_zahltag",
@@ -847,6 +802,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
   },
   {
+   "sym": "DE",
+   "name": "Deere & Company",
+   "art": "dividende_exdatum",
+   "datum": "2026-12-31",
+   "betrag": "1.70",
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
+  },
+  {
    "sym": "SPG",
    "name": "Simon Property Group",
    "art": "dividende_zahltag",
@@ -1088,6 +1052,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/1116132/000114036126042034/ef20084882_ex99-1.htm"
+  },
+  {
+   "sym": "DE",
+   "name": "Deere & Company",
+   "art": "dividende_zahltag",
+   "datum": "2027-02-08",
+   "betrag": "1.70",
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
   },
   {
    "sym": "AZN",

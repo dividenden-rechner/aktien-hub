@@ -1,156 +1,6 @@
 {
  "items": [
   {
-   "sym": "AAPL",
-   "name": "Apple",
-   "datum": "2026-11-02",
-   "eps": 2.1,
-   "eps_basis": "berichtet",
-   "revenue": 114477000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
-  },
-  {
-   "sym": "CLX",
-   "name": "Clorox",
-   "datum": "2026-11-02",
-   "eps": 1.55,
-   "eps_basis": "bereinigt",
-   "revenue": 1910000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000044/ex991-pressreleasedatednov.htm"
-  },
-  {
-   "sym": "DOC",
-   "name": "Healthpeak Properties",
-   "datum": "2026-11-02",
-   "eps": 0.44,
-   "eps_basis": "bereinigt",
-   "revenue": null,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/765880/000162828026068878/ex99109302026.htm"
-  },
-  {
-   "sym": "ETR",
-   "name": "Entergy",
-   "datum": "2026-11-02",
-   "eps": 1.98,
-   "eps_basis": "bereinigt",
-   "revenue": 940000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000322/earningsrelease3q26_ex991.htm"
-  },
-  {
-   "sym": "FANG",
-   "name": "Diamondback Energy",
-   "datum": "2026-11-02",
-   "eps": 5.69,
-   "eps_basis": "berichtet",
-   "revenue": null,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/diamondbackex991-11x2x26.htm"
-  },
-  {
-   "sym": "IDXX",
-   "name": "Idexx Laboratories",
-   "datum": "2026-11-02",
-   "eps": 4.01,
-   "eps_basis": "berichtet",
-   "revenue": 1214000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/874716/000110465926120892/tm2628647d1_ex99-1.htm"
-  },
-  {
-   "sym": "L",
-   "name": "Loews Corporation",
-   "datum": "2026-11-02",
-   "eps": 1.5,
-   "eps_basis": "berichtet",
-   "revenue": 4759000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000054/exhibit991-q32026.htm"
-  },
-  {
-   "sym": "LITE",
-   "name": "Lumentum",
-   "datum": "2026-11-02",
-   "eps": 4.57,
-   "eps_basis": "bereinigt",
-   "revenue": 1260000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm"
-  },
-  {
-   "sym": "MAR",
-   "name": "Marriott International",
-   "datum": "2026-11-02",
-   "eps": 3.04,
-   "eps_basis": "berichtet",
-   "revenue": 7005000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000040/mar-2026q3xex99earningsrel.htm"
-  },
-  {
-   "sym": "O",
-   "name": "Realty Income",
-   "datum": "2026-11-02",
-   "eps": 0.43,
-   "eps_basis": "berichtet",
-   "revenue": 1621600000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/o-991q32026.htm"
-  },
-  {
-   "sym": "ON",
-   "name": "ON Semiconductor",
-   "datum": "2026-11-02",
-   "eps": 0.9,
-   "eps_basis": "bereinigt",
-   "revenue": 1722300000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/ef20084671_ex99-1.htm"
-  },
-  {
-   "sym": "PEG",
-   "name": "Public Service Enterprise Group",
-   "datum": "2026-11-02",
-   "eps": 1.15,
-   "eps_basis": "bereinigt",
-   "revenue": 376000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/788784/000119312526442778/d175962dex991.htm"
-  },
-  {
-   "sym": "PLTR",
-   "name": "Palantir Technologies",
-   "datum": "2026-11-02",
-   "eps": 0.44,
-   "eps_basis": "berichtet",
-   "revenue": 2313000000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
-  },
-  {
-   "sym": "SBAC",
-   "name": "SBA Communications",
-   "datum": "2026-11-02",
-   "eps": 2.19,
-   "eps_basis": "berichtet",
-   "revenue": null,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668dex991.htm"
-  },
-  {
-   "sym": "UDR",
-   "name": "UDR, Inc.",
-   "datum": "2026-11-02",
-   "eps": 0.67,
-   "eps_basis": "berichtet",
-   "revenue": 3800000.0,
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000084/udr-ex99d1.htm"
-  },
-  {
    "sym": "ADM",
    "name": "Archer Daniels Midland",
    "datum": "2026-11-03",
@@ -1569,6 +1419,16 @@
    "revenue": 2300000000.0,
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm"
+  },
+  {
+   "sym": "CRM",
+   "name": "Salesforce",
+   "datum": "2026-12-02",
+   "eps": 4.14,
+   "eps_basis": "bereinigt",
+   "revenue": 11630000000.0,
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
   }
  ]
 }

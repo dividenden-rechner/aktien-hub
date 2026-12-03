@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "slug": "lloyds-banking-group-schliesst-aktienrueckkaufprogramm-ab",
+   "title": "Lloyds Banking Group schließt Aktienrückkauf von 1 Milliarde Pfund ab",
+   "sym": "LYG",
+   "date": "2026-12-03T09:26:00+01:00"
+  },
+  {
+   "slug": "aes-corporation-vollzieht-uebernahme-und-verlaesst-boerse",
+   "title": "AES Corporation vollzieht Übernahme für 10,7 Milliarden US-Dollar",
+   "sym": "AES",
+   "date": "2026-12-03T09:25:00+01:00"
+  },
+  {
+   "slug": "ventas-emission-senior-notes-dezember-2026",
+   "title": "Ventas begibt Senior Notes im Volumen von 400 Millionen kanadischen Dollar",
+   "sym": "VTR",
+   "date": "2026-12-03T09:24:00+01:00"
+  },
+  {
+   "slug": "salesforce-q3-geschaeftsjahr-2027-zahlen",
+   "title": "Salesforce steigert bereinigten Gewinn je Aktie im dritten Quartal auf 4,14 US-Dollar",
+   "sym": "CRM",
+   "date": "2026-12-03T09:24:00+01:00"
+  },
+  {
+   "slug": "merck-kgaa-schliesst-bio-techne-uebernahme-ab",
+   "title": "Bio-Techne: Merck KGaA vollzieht Uebernahme im Wert von 11,3 Milliarden US-Dollar",
+   "sym": "TECH",
+   "date": "2026-12-03T09:24:00+01:00"
+  },
+  {
+   "slug": "deere-company-erhoehnt-quartalsdividende-auf-1-70-us-dollar",
+   "title": "Deere & Company erhöht Quartalsdividende auf 1,70 US-Dollar",
+   "sym": "DE",
+   "date": "2026-12-03T09:24:00+01:00"
+  },
+  {
+   "slug": "corning-beruft-daniel-eggers-in-verwaltungsrat",
+   "title": "Corning beruft Constellation-Manager Daniel Eggers in den Verwaltungsrat",
+   "sym": "GLW",
+   "date": "2026-12-03T09:24:00+01:00"
+  },
+  {
    "slug": "safran-theon-uebernahme-mtu-rolls-royce",
    "title": "Safran kauft den Nachtsichtspezialisten Theon mit 62 Prozent Aufschlag und zahlt das Doppelte der eigenen Umsatzbewertung",
    "sym": "SAF.PA",
