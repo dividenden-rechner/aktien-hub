@@ -1,14 +1,35 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+   "titel": "You can be aggressive again with stocks, says Morgan Stanley's Mike Wilson",
    "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkpvcDBhMEVkNjhic3c5SEgyREpHS2xyS1QzMHVGNGlEcXpvSmhOZ0FzNl9abmQ3amJ5Ti12UHFzYWNmc2x4NmN0QWRoa2NtaGRJdDV1QTlDMFlkak1FRkR2X3V0LVhLTDFqWFY3aG5oQzM2RGtLVVZ1OXpfTUpZRElPV1A?oc=5",
-   "datum": "2026-12-01",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjFXQ21PYjgyN3hDM0dtU3BQaGNlMzJyYmVtUjZmUDFfSWNfNWV2M1k2M0V6T3ZKanRzUFlmU3pxTlB4X043Qi1HSlJiV1lSYjJCWjJyd2hFcTZVSWpYNUNyVDNSdHhIM2JvZ3NUanpvOTQxMlhBQVF5Q2QwUlJ1NUxOZ3JUTVh0c1NrY05ocXlJYmhnNXI0Ti1hNlZ1QjZOa1VObjQzQ0Z3d3lDOHhSWW4wTEJCQQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "A slowing AI trade is healthy, says Morgan Stanley's Lisa Shallet",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXFULUprRl9nb2JmQlJwMmVVanVzWHJIS0RBZVkwLTcteDVMTnVvSUJ4Q1ZidzdscmUwSzZ3U1VDWllqMnJ3emF1eUF2X3pyOGFVUk0xLWV3akktQWw1b3JIOTZ5eFZpbEtRNlIxZlRteW84bjd4RGJOT2gtSmJ3bV9xNXE4ZkJhLUROZC1SQjdrQndiZS1XenVuZU84NXVmYlo4ZTNUWU94dw?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "US SEC says Morgan Stanley settled charges of security-based swap reporting violations",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNDRmMm9NV3ExdFVJX1Q3MjJGaVg3UWtIeW1JaU5FY1dDTUhRRGp5WmdacFhWOGtDMVQyY0dKOG5TMWVKelN0SFRURjQ1VExvMDNBeHp1cS04Zk9mZTRSVkpEUHdkVl9jQ3FDNzNqU0N6ek9fWktOcWJRTVZsVXFNaGN2bDNqYklaa0RkT1ZFX3BSaXlPWnUzU1pmdXMtSFBvaHp1bXAxQmxjYkNWbDVHaGVWelJhTHFMSi1HcHVkb0ZQYWc?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch Buffett Legacy Will Last 'Hundreds of Years': Mike Wilson of Morgan Stanley",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnVidDV2SUF4bFM1dF9Ld2tfRjZuYnFlcGhSbnA3dmxCamZUZjdiQ0xtV21tYmRXU0JCMUFhdlhrbGF2bDVfUXVtcGpRM2MyV0dZZTR0SV9FUXRGeEM4dWdXX1RWNnZQNFRna2xRV3dXeUtnWTRtUnZzMHNJWk5RblVuVXpRR3JyUFNIMm9fNmt3ZFQ1T09hdVA4T3NKR3FhN3lZZHFRdHU0RjJRYXc?oc=5",
+   "datum": "2026-12-02",
    "sprache": "en"
   },
   {
@@ -26,37 +47,16 @@
    "sprache": "en"
   },
   {
+   "titel": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkpvcDBhMEVkNjhic3c5SEgyREpHS2xyS1QzMHVGNGlEcXpvSmhOZ0FzNl9abmQ3amJ5Ti12UHFzYWNmc2x4NmN0QWRoa2NtaGRJdDV1QTlDMFlkak1FRkR2X3V0LVhLTDFqWFY3aG5oQzM2RGtLVVZ1OXpfTUpZRElPV1A?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
    "titel": "UBS Hires $1.2 Billion Financial Advisor From Morgan Stanley",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkdkTVJYM1ZfbEdvYkc0aWliY0ZZNU5oS002b0h1ZmFHelRKOHVJSWx1U3E0aktjc1QwUlN3SUFEU25oZTB0SFdvbUphS1J6dW5yLVdXUnZrek9sbXRjSjlhcFo5Znlzb2FXWnpIbXZ0Z3p1dVhOa3owRlpobi16elJkSDRfY0t4Z0thNUtpM0VfdkRDLTJj?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "AI is propelling all types of real estate, says Morgan Stanley's Lauren Hochfelder",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLW5uSGgzWUM1ak90NzROOHpWMGU4WVpnVmJpQ2MtYnA2Zy1ac24wUFI5T2hTbzduZ2JBcHllUXoxOXhkZFpNSGJZSlhYdXNwU0VlTy1jeWE4TkhuZXhBVkxmYVp4WUpaOFQ4UFJnYmtCYUhvYlIyUFRHQ3VQbE1zN2VOVW9JV2JueC0tUDFBRHRFZ2FaLUgtNnk1RmdqSXZoaUZCcTB3b0FDX3RFQXM4NUk3cnJBUzRLVnBubTMyZFo?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Employment is the glue holding the consumer together, says Morgan Stanley's Simeon Gutman",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEoyRng5emVuVmtLWERWR1NGc1pwbk1pNS01VDQ3Q1Z2OV8yMEowQjNsS2RUZGZWY0FvNDZldFpQV0E5Ql9LN3h4TjN5QkZ1LTVieWZzcHFWQVV4cjhzdjk5U0E3ZkVyZzVUZ2JhOTEtVFhIMGhHckRMTHJoSHdBYThMOU9MVmdjZ21GZVo2WGtBaHhReXNlSVY4Q2ZlVkc5bUE5UjR6MFNYMzJjeWZHSlg0WUZDSjh3bkVCNTBINThLWVpBTFZkUVJn?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekdudjNlRWhOcDdsbkpsQmpnWVpMRXZURkJPSzZwQWNtT3JzYlhwaC1jaldoWDRjbUdNQThhZ3BDdWMtQ2w0VVlmTkxQSGhiVHcxcWZrQk5uSjhMSVNRX2hWOElQZXdrTlRnVFVxQnhTZVM1MG1pel9KTmR5NVdHSzZCUUlxY1ZZM1pZSEcxaXgzekdqRUw1UXhlNzh5MG9oMjROTUNwUl9QR3dYbGZ2eWlxMEF6TUVMZzVHcDJCTQ?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch Equity Markets Strategy: Morgan Stanley Says Europe to Be 'Great Diversifier' in 2027",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGluUkUxdmpTSzZMZjAzcUR2bGZSUXFlUEI2Y3hXWDBHa2d3TjlUZVNvMThlNkVmU0NPNnpTZVBUWjVFczJOVDFXWFZaSk9scmtTMnFzbmxSZGNZTTBWX3ZZOXlDR05FWVdMcm5kMWV2aW5Od2dHYWFmSjM4NTZxMDdXemd0SlpsdGFOVHdlMVY3SlN3TnRFbzZtelU5eVJ5WUpXS3FFV28tQUJK?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
   }

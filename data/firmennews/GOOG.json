@@ -1,28 +1,35 @@
 {
  "hub": "GOOG",
  "name": "Alphabet Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Google to invest $17 billion in new Georgia data center campus",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmFoMzZnOE0zSXQxQzVEUk1qcEc5NXhOTWFleV9QNEFkdlpJZVBaMDJhbEdQWF9qSnE5V2FJSTFUa0dkZnFQUEV5dDNVRUtXXzJ2QjBRMkhrNEdqeVk2VC1JUWRVbVRXNFoxTFFoaGhEcTQtZVlzMkZKeEVNU2liQmlQQl81TW5saU83ZUdxc1FjdDZNLThIb0I1bjM3SXJ3aUlMY2VKV1BoYm1wa0E?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Google Investing $17 Billion in New Georgia Data Center Campus",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Parents sue Google to bar Gemini AI tools from classrooms",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5",
    "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Google seeks shorter lead times for infrastructure buildout",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1JSekF6dHVQSGJ2ZjB6cTNGeUtWVHVRdWQxZ1E5cWJrVHFMT2F5Mi1aMngtaTBhdnVZMmpXWklZX2hkV0ZkUXU3TlRaRDVkb2d3dzdUa1V4VTdndUFZUExwaDE4ZmcwQVpEdHluWW1pblhkelU3ZEFsRnQwQi1SZkJ3aVN1c2Z2QVJtanc1N1JMN2szdzRIRXpqRzl3Z0NOaTdVTkhzUWVLRmpGeURFWnhmMUg?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Blackstone-Backed Crux AI Aims to Boost Chip Loan to $29 Billion",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm9tN2pwRWk0NTRKU3VzRHJJU200ZDJjYUdZQ3FGNW5mbnVQbkdURFlWTEtDdHFQamF5ajhqa2RVeGxpb2tRY1lvRGRHVTZjTG8tcWtRZlR0U2VBSHE3M2kxdmpSWTJHNmxiSXBzQ3BQbnlNdmEzczNMMGF0SFZWekNfUTVXcEVUUDFpYnY1YkZtdXBSOFIwMmROM2xpMDRNdThkZTdFSjlqSXFPWm9vZGx1Z3E?oc=5",
-   "datum": "2026-11-30",
    "sprache": "en"
   }
  ]

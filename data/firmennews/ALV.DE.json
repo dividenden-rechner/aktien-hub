@@ -1,21 +1,28 @@
 {
  "hub": "ALV.DE",
  "name": "Allianz",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblp6dzhiX0QwZi1wcnZtbXRQMDRzbXgxbG8xYk10ckRlT0pndzhSOVB5bHhrdUY0cHkxUkRteG9zWFRPMzFZRjVzY3BEdEdmYVJibnoxOG1KaVdFMUp2N1BJRG9IOEYzWm0wSWk1a3N6bVVBbXJBZFNTNXFPdl9fYmp3VzV4NzR2akdndWRmUTF0RVEtaVlZOXA4NWtwS0dKanJldURiVmNPc3ZzRGpRcm9BLUREVDY2dzNuYUpiYUJyWVRKWmhjNEUteWotYWlKTkRkc1NGSXdmTlczdXhrTmQyaUtRNDVwUDVIb0d6cHBYWWJ4WDlnZ0ItUXgzbjA?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
+  {
+   "titel": "Revamped Allianz could reignite bid to host men's Rugby World Cup",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LRHBGbXNnc29nVEdTZEdMUElITnRPaFVCRFF2SDE0Mkl2WnJWa29Gd2Z1OTYwdEtCcmZ1WGd1U3JTbGtEcUtuemFEcG5XSXRRWi1sakhxbmxnY0xqV0hWQW5Kc0lueW9pZWNiVg?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Warren Buffett 'was always there for the little investor,' says Allianz' Mohamed El-Erian",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXJJNWlteXRJS293M1lCcWdYTm1xS3pUWlZySV93Nm5LeXN5RlBwRmd6MFlkZ2dYbXlxbnBMUWt3eng2d05tREV4QzlVbmhpanZ4V296XzBxNG5BNWd3Z2VReFVwWlZCMEE3clNlR0xmcjdYdzhURU1Ec2hZc1V2OWpNTlFOaWl5WDVyQ2ZLRWlTUTVVMkZ5M2VnQ1ZRTTBiY1ZoZ1pyaC03el9HbFQ4cDJSWHhLa0F3YmEwS0dxNDN3YzU1V1FZ?oc=5",
    "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Wing Rees-Zammit ruled out for Wales against Japan",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SkJ3c19ldDZCRWlvYVl2Mzd3bmFGQjBvTDNTbnF4OE91OVVlREx6ZkV2Y0U1QWJiOElwMFRzaDEzX0U1UE92bFhPSVRqRlVhLXBWbHFtejJRWmhsMUNoMXRKaEhra2dMdkoxWQ?oc=5",
-   "datum": "2026-11-28",
    "sprache": "en"
   },
   {
@@ -26,24 +33,31 @@
    "sprache": "de"
   },
   {
+   "titel": "Watch CNBC's full interview with Allianz's Mohamed El-Erian",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTM2amExMkUyQU1JcFJtU3o1cGJHUmlJZHVyMW8wRHRfWkFYZ0J4QVFYc1NpMFpyTmdOY05xbWRJVGFqNERkZkw4b2s4UHFPcmxqWDlSWEQyUkNUOVA3UDFta09ocURfTFN1Q3RnaHFDUHBTZ1ZuY3V5Z1RhVzBMSGRnMDJ5d0kwRHdQSU41WlRyQWNoaUhPSG04VWw5QzFuMGc?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
+  },
+  {
+   "titel": "Here's why Allianz's Mohamed El-Erian thinks forward guidance is problematic",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2RBdkQyOU5STE5xSFM4RTlJeFdkTGdZVXBGSExBdlgzcjRXbDhRRXNQVTlhMkZJckdJRG9ZRi1tZkFSbmJiYnYzbjRyaEFhdm1TM3R5R0tLb0ZXSDN4SE9KNl8xZjlPd3BBd2VFTXZfX0pORlh5dlgyUUowd01raU50dmtwYXRpZGZGTURqLVE4ZjBnWEprdTctclJJc2NqTEw0RWZHajVvN3V2aGdVbXZRa2g2X1pw?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
+  },
+  {
+   "titel": "Allianz turns tactically positive on Indian rupee, sees less need for RBI rate defence",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcC1vMm9ITzBnS1kxajl3TzU4VzZhUjNyVU9kckNLeUhsaWNNaDhPMWFETFdKZnNxSmVPUXdLaEZndGFBZjBGWDFVUWV5Wk1PSnJFR1lDNm1ZV3huN25wWUxMTFFPZERiUjBZbmZVbnJNbnZFck14dmJtWUpJbS1kRmJwOGZ5Y3FvbzVlUTNiNkN3dkVnaW56azVCbEZnakN4S093c1FrZWczQnNfWnBLb2VNUEhLMTZITEFXUnQ0aG9lTGUt?oc=5",
+   "datum": "2026-11-24",
+   "sprache": "en"
+  },
+  {
    "titel": "Neue Prognose: Allianz-Aktie vor großem Versicherungsboom?",
    "quelle": "Börse Online",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2FSa3FfQ09qRHhlY2lLbHBBQjRRa3dDVW5kWUFJS1FBTEhuVk9uUnhPTF9kbC1jdk5NRmV5QWJlWm1raHMtdUM3N3BDbjZuaXhfTktnZURTY1NHdlBRbzg0bFlKRXMxVGJjUy1Lam1LeDlJSVhtN0FSazBoUGxDRHhZR2gxVmpLYUJlVWFFdk54OW1WMllzQTdTQ2RzVnZvazg2ZjlMQ3JHcjM2dGRvblhrUFJOVlpQZ0ZZ?oc=5",
    "datum": "2026-11-20",
-   "sprache": "de"
-  },
-  {
-   "titel": "Folgeschäden des Fortschritts: Allianz: KI-bedingte Schäden wachsen rasant",
-   "quelle": "Handelsblatt",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlVmV3NkTVQ5ZzkyNFhnY2ZGNFdOVFBuSDlpanMxdjFkUDA2QzBWSmZaWFFteGhjZEZzOFI0T2g5aElqY1BzcTNlMXk1b3NfRG1ubEMtenV5ZGx1bWRSYWx4Q08wTFdBa2R6OXNrVDF3MTFJYzU1bmYyWmR4VWhLYjV6clkyeHVvc1NybTNHM2l0ZEpPVFpSTV95akxNRjNUcjdtbF80emp2enRNdEN3VlB1N04wNXhRN2ktTlZKVFhuZ3FUTlYzQ3l5TERtMXYtOU92Sw?oc=5",
-   "datum": "2026-11-19",
-   "sprache": "de"
-  },
-  {
-   "titel": "KI-Schäden wachsen rasant: Allianz und Hiscox schlagen Alarm",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFN0QmExT1piTHdIbnNiS3lCYkE2VnppOW1BRTZ3YlM1N2NjLTVmTjFzaVp3X0ZmOHdnY09iZUdvbm9YdFB0TDk1NEtXQmVzOFFRZnBfLTFpVFVqcW01QU14S0NieVp1M1gzblBVeDhISGlyRzFiSU5qZ05fN2ZqVEFub2s4enVzS0tTTzFJTXczd1FRZmhHUFRFU1h4U3hfNjRCSVFDMjNubElZNzI2cnIwNnZrWWZOWGJYWWZxTDk2clli?oc=5",
-   "datum": "2026-11-19",
    "sprache": "de"
   }
  ]

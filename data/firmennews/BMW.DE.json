@@ -1,21 +1,28 @@
 {
  "hub": "BMW.DE",
  "name": "BMW",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "McIlroy battles bogeys and bugs at Australian Open",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWFUR1dXNjdzdHBBMWxjdjJSUC1UUjBTWkZMOXJJTnNRdkZQRDJBSHQtaXB1RWlGRHdXb083R2d2WVR3cTJNTW96a2RBRnhNTHZxREQxSHk5TnFnS1piZi13VTdqV2RtM2RkY0ozLVljX001bzV3X19kSGZwZjgxbEVMQXFuakJCZmh0cmVlRl9YNUl5RXc?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
+   "quelle": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzk4WG5RZ21UWl85cTctWDNqbWFibHFZcG9nMTBQWkZ0dldtTWpEV1M0djcyOXhIZFpjcmNrTmEtcjFUNlhUTnF3SGlQeEI0M2YwRnhOaWU4eG1mSzV2Q1gxQ05ITmxoel9fLWoyUG9vekVRTFNCYVl3R2cyLWVEbFZBbjY3M2doT1lSQUwzSWFXdFpZQmFyOQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTdiRE5BVWZ6SE5JVWt1Y2tzSUw4T1VRbVJ0WElJcXY2eVYxVzluTnhXVV9LNmE3eVk0MEltWklwR0h5UXozSjRBcmUxcEtrNnQ0b2RENGZlMk5oa2lrMmtQUzRwYkx4dTF1cWxBTWNUSUwyeWtlR3FlaUdFOWtIeUxPSy1IU2kxd0M1eGhMazFuVXlBSkRBaVR5MF9hWkUzZ0NPaU5zbThNOXgwbi1WXzdBVUYyRHlPWHhTV2lJWQ?oc=5",
    "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmMzM2R4OXZYcTVXODQ1TnFvVldUOGtBQmhhV1lHS29wOThxUmpDRXVBTHhfZDY3d1QxZF9rTmlVTU5PQXhVWDlSdWtTUHBCOTlVbmlRLUhpWW9aTUFURUN5WHhMOGtMV0hHUGY0QjZIbVROOExQNUlMU21YU0hYUktmcGo0RU5DNGl4Uy1RTnBkOEVYV3lSSzZYZ1lfM094U2JJTnhadm43aFlNZGtvb0MxOXFESVk?oc=5",
-   "datum": "2026-11-27",
    "sprache": "en"
   }
  ]

@@ -1,9 +1,23 @@
 {
  "hub": "C",
  "name": "Citigroup Inc",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZaX3JNRE82eDF2Nk92Y3F2TmlrNzF0WmZhYk14bzJkMXU2R0Y1SDhCZEtwREdzbk13Vzk3VlNEbVprMjFLdHdheTBiWVVpdndlelAwbTdCcHR4Ujk3WTBjM3VJMllzN0tEQXJBZXZRM1AyZ0szNzNpcjNaRGgzN01kZTNpWHNUUlVobnVIb3VJdmdvemR5MUFBNHlVZmVhZXdiSlNDQmpFaWV2MXB3UzhXZEU?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan, Citigroup Questioned by Warren About Venezuela Funds",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeGoyRUVCMkVVeDQwQmQxaEgwR2JzaFE2TGtqTVZ4U09SNGtHNW5INnlCanZQczdydnBkNlI5ZEkzWjZ4RFVsR1BZRllSMmJ4ZDBTQ0ZpT0FkaXAxSkJ5OEZuMEtFQXh4T1Nvb0tpN0EwS00tZ2VKX05penozbnlMNWpRakdfdHpBZ1ZnWUFyZUp1ajl0MzMwWnlVQVF1T3FzYmtTdnlPQjlCTnBUYnJpR3ZR?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Congratulations to Citi for winning ‘QIS house of the year’",
    "quelle": "Financial Times",

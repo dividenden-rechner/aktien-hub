@@ -1,9 +1,31 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Microsoft announces quarterly dividend",
+   "quelle": "Microsoft Source",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Microsoft, Legal Services Corp. Start Legal Aid AI Pilot Program",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW9qRG9FOFFTSHlMLTBuT1dReV85R1ZKcnB4X3phSVZfSWhfekFPVFRXY19qRHBBaFFRanIzXzJNaVBjNkJMSkpYRmlXZlVEWkNXaW9tTW9sV3BnckFMQVhtQ3pKb0R3dDJVYXJVVllJYmE0Vnd4dGR0Uml4WEFmSWU3dUY2MFR5SVlEamZNQ0EzOUxuSUdBM1lxYVV6eFM4cy15NGxvdFNtTWREaHc?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+   "quelle": "Unternehmen",
+   "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Microsoft Exploring Mexico for Energy to Power Data Centers",
    "quelle": "Bloomberg.com",
@@ -41,28 +63,6 @@
    "datum": "2026-11-23",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Microsoft Corp. Research & Ratings | MSFTUS",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnp0Snc4VXZVOHhUWHlRUF9UdUhRald0YlVXUDdzQnJNYmozNXVFeVNKX0Q5NjNYaEFLMVhuT1IwSzktWThyY3VScHNBdTBsako2cWdMRFhibWdsZHo2VXFVTWNkV3R4V3JISzR6UVNaV0hJMzFON1N2cm1ZaHltU0xMa1gtTEhV?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "4 cybersecurity steps every organization should take in the age of AI",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier/",
-   "datum": "2026-11-20",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Microsoft to Pay Top Cloud Workers More, Crack Down on Others",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3hLaXdod0Myc1NGcVJDbHZlMEEyaS1FdzJpVmZKeEVLN3BRQzIzVDJXd1g3RXdzVHVlaXJuOWpmQ1ZwZ0IyVGJPMHVMLWhKZHluYjRmYXhQZkZWOXY3Z0ItS0NHREE0a05KUUVuUUM5MDdpb3drSzhzb2hHdjlvTHNOY2lnOXViSkdKUXI4cndxMjZocEx5LTM5TnFYRzlLY1NBdHY4VFZTdm53MHl0Rw?oc=5",
-   "datum": "2026-11-20",
-   "sprache": "en"
   }
  ]
 }

@@ -1,9 +1,23 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "RWE-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEFVbW1aQ2ZEYjAzVVZvYm81TGNmWVgyU1NTdlVUYkpnZGUyRkdPUm9WY0Fqa0FHVFZIQWtjb2toalVCVV9zbzRDVy1Ja1ZUWHRvelJMd2hFWHB0TFpKdXJPRHBodVV2UXdONGFMamd4ZVdtT0lGRUNaekFPczBxTXYzYkFaMHpiZkFqdjVSckFTSnQyajhFcWc1V1VfUkNaNUdhaVhvQ0ZPUQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "de"
+  },
+  {
+   "titel": "Germany opens one-time return window for offshore wind sites",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcm9zN1VrSDYwZDdxODZoXzA2cG9oSlhPRWtMckNKX0FFX3kwcFY2c3pYdmpGYmdPZVR2eGtWanZxbDV0Z2tONkVYZEZtai1UNTU3OEZfa2VCNTl1bVdkM3BEaFpCX1NVVUlkOVZiNGxpYUlKMmxfMEE0YUU5S0lSVFlSc1o0cGVyMnpXYlFVVXZDYngtVUpvbl9XZzNNRHVVZVJDd3V3UHJMMENn?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "RWE und Totalenergies bündeln Offshore-Windprojekte in der Nordsee",
    "quelle": "FAZ",
@@ -38,27 +52,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVJcDYwZGJIbTJHamFmbTRoaUYzZ0YzVUhIYzVKWVNIMURrX3Q4aWJTRDZIbEhkLV8zX21xbThWcnpEQm5VUlNaT2tCSW5CYmZCZVV3bWFxdFR4WWVEV1RqMnM4ZWtEc0ZHSlBKQnVYZk1GVVFURk1YX0ktY1VEMXBFbjdacDYyUy10SHhuRWJ0NWY3OTk4cDJtdGIyUW8?oc=5",
    "datum": "2026-11-29",
    "sprache": "de"
-  },
-  {
-   "titel": "COP31 gescheitert: RWE hält an Erneuerbaren fest, setzt in den USA auf Gas",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm02Z0ZCajhmeFNUam9UQnNua096bnhxdEx0LS1mQU5ITFphMzdHZUUxMzJoVzRWUkh2ZzREMjF3OHllOTJvM1V5VzM2OHRrUzI1TjFCaF9zSHFQZkxfRzRDRl91S2dvMUlIeF9iWEZGVXZObUtuZWtuVGRTWkZ4c29CRmJqNjlQSmR5Q3JoaENvcUc1WFhrUnpXQl93eHVXWTNJbzM4b0F6U0Q5WU84THFacmUyYnRWTHQwNVNlclBnTDd4dVEtbFk4YW9qOXNYYTItOVF1QXMtckU?oc=5",
-   "datum": "2026-11-29",
-   "sprache": "de"
-  },
-  {
-   "titel": "RWE-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWNqdll2amllTDF2cFMxcVhuNTNPQm5UOFlrVVN0MjM1eGY1eXBhOXd4OFFNYndSSWpQZERuQll5d2xReUJvS0c2TnlmV1ZBYkxmM2FRS000MXlwNUpHaF85TFZpUHJXVGJ3VFlyazdVX1QxNlpSSWdReGRiOTI1UXFlWlRwazAzZGJINUZoaWNkUUVjS3RxaGRhRGhaTHBPZ1FwOTVnQWF1dw?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  },
-  {
-   "titel": "Port will play huge role in future, says minister",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uLV8xdEVfc0REWkttU2JPMzV5VVBRLXVWd3V5d0N4WXBLMUdHampZX1NOcGpSbllGSnhEMzU4alFESGV6cUhzYTMxUERMSkU4TUZUMWExY005Qm10aVE?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "en"
   }
  ]
 }

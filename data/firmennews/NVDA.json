@@ -1,65 +1,65 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes",
+   "titel": "Singapore-Based DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHpmM2RhOW5CSGt5VFpVMlZCZWpDUTJRbUl2Y2laWWEyUU5pT1JpRTlTZzc4QlJRZVEtaHQ0eWRpRVVXak1UWDZYaVZTVWFGQ2VOWHZtVlpCZFJKUHpYWFRER2V0a3VOREJScHpVQ21rRF82LTNvdWJZTDV1ZW15WGtFYmljN1dhbEJ5SUxJb2RLUUJKZmc2R3FnNVVrREttTWxSbWNUYU42cFFxazNVNlFWOA?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDk1RmgxYWtFVHN0RzlMa1VqYTBRbDkydFJ1YTFOVnJuRjFucjBkUHMwWENmX1Fud09xZDkxNXhiMlpHOFIyS0tPX3ZobE54eW5iUVNCcXJsYVJLX2R3ZTZHOEVhZU1FZ2k2RGpYR1A3MnpZVVRUa1hmeGNfR2lLenhOemw5RF9zRlNpX2ZJUVBfeEhpWmpLbVZOZ3dmOVJHeDlsdWg1eHNTbjduWUdoQw?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Nvidia Extols Its Economic Value While CEO Testifies to Congress",
+   "titel": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNelRaTjJydkJvTkI4Z1BmcDRPOG9fT1Zrdy1OWEVEY19VZFFXejdfdVV1a1I5eG0tUWdDNDlZYlVOM2prbGYxczRWT2hScHVMLW83dDVKNEZIUy13SlVJVzIyZlphTTUtQTJFWmhBMVFLS1F3NEYza2MzZmRmNXlfNS1RbGhPYVdGcE1xM05oQ0pCcUxMSnQwRTMyME1GOEhkSzM0V2c2a1RaUVN6VUFVVGxCSGFXZw?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDVYbTJnTVQtaDVFRmNmX0c5blBQR2VxQlpYRGJISE94clhObUNtQWJtclNNNG1WQTg2NG1xejR6Qm9iTjlQUmVfcFNWRER5Zk02dG96UzVqYzV6ZDViejZCY2ZFbVAtcGJDcDV3eDltdEFDV0xRNmJBZzB2NGduSk9penB5aUlzMlU0dTFTSUIzN1dYb1hERG40UE9POFhhTU1CNU1mZTdkVUNQZWpBRGNn?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Lutnick Won’t Testify Senate Hearing on Nvidia, Kennedy Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFwUmZIRWJzaG9LajRJT2tOMEZSal91MWlGMkE0aHdBS3kwTkhJSzJFbzhGd2hDeERLdnRYTVpldm85TFZyLU1PbzV2UWpmX1Rab3oyUmJTTTBsYmdqem4yRGRRVU5hemFOel9lSmVKX25Wdk1HZkFURnhUZkRqaWloZUNKVEJRU2FHOVNFbUtPdFBBbGlzV2hIX2hMLTBiTjFhbGFlZFFHZ3QyTjRxYQ?oc=5",
-   "datum": "2026-12-02",
+   "titel": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejgtYVFWT2syTlJhV0hqWDNBa3VIdXBGb2tCSVhJQUNvZzJ3d29PNTFfb0pFWDhRY19QdTJqaEZmNkxfU3dMczZMQnN0Rk1FMWpjbjZVTURCQUNsRHpDRGgwQzVreU9CVHlDcmlmSTgyZkFoWk02TlliaWhlNERBQtIBhgFBVV95cUxNSlN0MDFiUWkxWl8xRVhnejliLW02UEVvNFVpVTRLN2ZuRjZVQTVrd1JxaXlJcmlWcW8xRnE3YUNoYlI0bHpwS3dhMzI0ZzgyVzFFUlRtQ0NXRXB4aGlyOFlhVVNSUGJUV1pkTEYzeThXek94WGNVMmtuRGtjaldGcjRzb0tEQQ?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Pizzas Arrive at Huang’s Marathon Interview With US Lawmakers",
+   "titel": "Five Takeaways From Day Two of Nvidia’s Trip to Washington",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEZpRXNVQzBpbURJM1dVaEZuQ0JoUDJ1ak1aa0hyRWtKSWtRcFRYdkhvaklEVHpRbFNya09LVlVXNU5pWE4yaXAxMkNlVm1PYW9qVmZ4ZlRIU2hQSFQ1TjVPa2ZKdW4tVm1yZGlHWUZNWUs2Zmo5TDE5amRpb0xWOEgwNjFONFAzNERnaGJBZ3hiRjJXbFBINExpa2djYTV4QV9RWlR6X3VvSjVsak5fNDZR?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZpM3ZyTjdRUWFjYzdCYURBWXNVUHZIRi16ZGVQSGhwVXE0ZEVJSVh2elJBMkJMNGxNT3RtVWpuNGJjWW9SRVNwbFlqWVFtd2FqTndFMWd1MldlRFFfUHZ6eFAzRk4yNVAyZGp1RnJZMkZKS0VIV1NWM0RHclNBREFTVWdnbkN0N1lreXRPMVY2dmItMVB0VkJiclVVRmlBNTg0YUNZeDQwWUdhcXc?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "titel": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
    "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "datum": "2026-12-02",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
    "datum": "2026-12-01",
    "sprache": "en",
    "typ": "pm"
   },
   {
-   "titel": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "titel": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
    "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
    "datum": "2026-12-01",
    "sprache": "en",
    "typ": "pm"
   },
   {
-   "titel": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "titel": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
    "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
    "datum": "2026-12-01",
    "sprache": "en",
    "typ": "pm"

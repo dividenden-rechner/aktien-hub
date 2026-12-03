@@ -1,9 +1,23 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVFFZkVMaE16Nm5KdVpuS0IxbHdXaDl5NGZfYkdyajlDbXJzX0dMdjltMGs3Mk4zM3JRUEFaMDYxSXY5ZWNEdWhEWGJ2OWVUdzlKU1hzYkdoR011MGhiT2Rjd05vX0U1MkIzdFljczdKNzgxcm9uQmVlSEx1SGx4dkFjdVp6LUhTdm1iTFE0RTJjUGJkOEdZV0R4U0hoR2RFYVZ3VjdBY0ZlUU5NOWdpa0dWbzU0Zw?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Facebook Pushes Deeper Into Online Dating With AI, Instagram Updates",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzEtR2dqTG44Z2Y5c3BtTGpMU2dnNHpvSlpGSndFR0Q4Mm5lTnhFNzk2cFZxeFRNczVLeUhIWmthbXNoLVQxOXR2cG5JSk9VRWdSVGZEa1AzTlBEWlBHdF9qcC04Sk1JSF9xeEJlam1jY01KRklsWmRxdEdZVkNtLVR6T2JtdkdWN2dJa0hKRFdlMThkdy1UMmgybTd3MGdqSUNxS2JtWG43MnlrN1RLbjVoNGpBbnk0QW9QVmxrWUNXOHpK?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones",
    "quelle": "Bloomberg.com",
@@ -20,7 +34,7 @@
   },
   {
    "titel": "Meta Avoids EU Fine With Plan to Streamline User Complaints",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORTNMUTZCY3l5Q0VJSlRjbmdRY0R1MFA0Zm5NSkNMM0xjZEU4ZEZ5QUk1RGxFUnZDdzlKYUt0NDEtcmxBR0hoQ200RHVxN0k5ZERPejBFa055MVdiZHo3VVV4MEF3OXNObDVoNFhCTm8tYWVxZ3o3RjRCN3BzTWp3U1J0c09Vc0c0MXJGVEVod2ZnSm92Mk51WXdhYjFQZ3pPY3JKRjJ5dm9SWUU2Q2R2MjhoM2ZJUQ?oc=5",
    "datum": "2026-11-30",
    "sprache": "en"
@@ -30,13 +44,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUtqQUNmUHVQTjV1VXMweE5WYlM2Si1FOURjdzQzN3ZSWTJFdGYzNlVqOUFmZmZGQTZfb00xUUF2RTdEOTlKTjM3WHhhTDVHeVBSUjBEbnV6Z2tlcU5ielU1bDgyNnNGRC1vSGtSY0Z4SHlxVS0xUkJLSVVRVXctMFhSUFlUY1dxU0NnSk9KcTFXSVVYM0JGNXJOUE9XNndCMnNiVDF3N0t1MTdad3JvcVV4SQ?oc=5",
    "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Indian police disperse protest outside Meta offices with water cannon",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
-   "datum": "2026-11-28",
    "sprache": "en"
   }
  ]

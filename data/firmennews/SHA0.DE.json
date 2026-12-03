@@ -1,7 +1,15 @@
 {
  "hub": "SHA0.DE",
  "name": "Schaeffler AG",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Schaeffler senkt Verschuldung dank Aktienverkauf in Indien",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNm4yc19qMWRCOERNR1FuaVVFdkFUSmlGZEx3UTZmaEJKSEtlTHF4N1ZhRmljUV9lNWtFQ1FBdlZScFRZRlc4LUZrRE5relJpQV9nODZFVjdsZk1sdi1XVHFReE1kWENIWVg1SDBPenNKOWkzdUk2N3h0YndFOW9ialZjOU54ZVRzWC1zcVJ2OXdHLVRGM24zV01nanRVZGdoTHV2aUM1SlpaZFBwM0E?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "de"
+  }
+ ]
 }

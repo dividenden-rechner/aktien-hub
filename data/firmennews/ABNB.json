@@ -1,7 +1,15 @@
 {
  "hub": "ABNB",
  "name": "Airbnb, Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Airbnb Expands ResortPass Deal to 100+ Markets, No Stay Needed: Exclusive",
+   "quelle": "Skift",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3RDd0FoUXg2RlhKTVhvdVk0ZUVtMHJXZzFNT3VoczN0SGVUd2diZjJHYkZlV3lCMUNwTkZlaHR2S0puVFFOWVZINTNhb2hUX183UUlCQjZSelNJeHEzWmEtZUw4SDVCTVJ2WElxSVZrTFZrMWNVbVIxOVVXeGlHSUtWZUtCRHpleEdQNTYtTlp2NUNsenpPM0ZuV1lydGx3OFE?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  }
+ ]
 }

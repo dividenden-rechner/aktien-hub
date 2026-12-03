@@ -1,15 +1,16 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "GE Vernova Stock Is a Buy. Not for AI, but for Services.",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZ2NHc2wtbmlrT1paOXdHc2tqZlB2RjJ0Q3p5dVZiNTItUjZrSUFCSjAwSDlWNk1NMnZBVE1pN1VReF91VERvRVJFSHlscTFJMzNoaVM2dC1rTEpIQl9abDV5OFd4OEVOSFRSdnNmbnBleGJVb0JVQXFtLWo2Zw?oc=5",
-   "datum": "2026-11-19",
-   "sprache": "en"
+   "titel": "GE Vernova to Host Innovators Play Land at Boston’s Museum of Science on December 8",
+   "quelle": "Unternehmen",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-host-innovators-play-land-bostons-museum-science-december-8",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
   }
  ]
 }

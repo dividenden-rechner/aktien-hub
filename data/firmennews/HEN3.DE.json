@@ -1,9 +1,25 @@
 {
  "hub": "HEN3.DE",
  "name": "Henkel Vz",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Henkel expands European hub for non-PSA hot melts",
+   "quelle": "Unternehmen",
+   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-expands-european-hub-for-non-psa-hot-melts-2283008",
+   "datum": "2026-12-02",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Henkel advances cost-efficient printed electronics with silver-plated copper ink technology",
+   "quelle": "Unternehmen",
+   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-advances-cost-efficient-printed-electronics-with-silver-plated-copper-ink-technology-2282344",
+   "datum": "2026-12-01",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Ceresit presents its broad portfolio for professional users and building materials retailers at BAU 2027",
    "quelle": "Unternehmen",
@@ -17,14 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-26-henkel-and-wwf-germany-enter-into-partnership-to-advance-packaging-circularity-2280772",
    "datum": "2026-11-25",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Henkel Adhesive Technologies recognizes outstanding supplier partnerships",
-   "quelle": "Unternehmen",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-24-henkel-adhesive-technologies-recognizes-outstanding-supplier-partnerships-2279288",
-   "datum": "2026-11-23",
    "sprache": "en",
    "typ": "pm"
   }

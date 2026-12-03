@@ -1,15 +1,7 @@
 {
  "hub": "DELL",
  "name": "Dell Technologies Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Dell Raises Annual Sales Forecast Again on AI Server Demand",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlktLXNFZFFZMnhsdFNfbU8wZnFzeGNPNkVyX0VQdHN6cGVqUmgxYkxXdHFta1NGMDgzU19FeXktakdNbWJTMWZLd04xaVZEZXdDTW1Kc0s5VEZtaC1pQWhFUXl4ZUlSWDdZQzJITFQ0SWw1c3Z4dFF4SEdxeGt6ZFotSnE5US0zZkJHWWphY1BBNnRUaDBycS12bFFKUmlhMGw5NDNIWXVFV0ZoOTdMTC1JYUE?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

@@ -1,21 +1,14 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-11-30",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHIzQmY0YkhDY1hPZHpLTEpEVUU4MEZXMXVoMVQ2M05YQmJVU1ZHWEZmQ2lOUkV5WWVfc3A5aEw2cFBqTUhkN0RlenpzVmk1NXE3Z3pqMHBqSjhMdVdrNGNqMGh2cDUtZllPOUJQb0ZMQUg0M0tXRS1VbUxVclo2YVFRdENNZ0pXTjNEaVpwZFlSZGs?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
-  },
-  {
-   "titel": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1BUNmZPU0E1N01NeloydURXTjVDRFlXNEVTNzZtUGZiNm1uRlZPd24wWmVzWW8tclRTYklRczRiMHVUMVU2WG1jVkkzeldySXRBb2ZTcjg4VFdLek1zUTJRUGZIc1RBLXB1NUZYekt1Smw3WTRDX0FmVTlFUHZSalVMMFpsRWcxMkN5TVF4QjgySDBrOEZrWWt2Y1NUaHhST2o5cy0yelNLeDVvRjZKZFZ4ZkZkcW5CcXNVbm01Vm9uVkxFWVE?oc=5",
-   "datum": "2026-11-30",
+   "titel": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNURoVGRmN2oxM29keG42bjRQSWp5R3J0TUZCSEZzc1hIT1FJOUdDX29aSnFQNnVvclNNQ280Q3ZpYWJtUG84dkZLdVV1MVhQZmVsR2NPNWdVVXJ6M3kwQ0NWbnlCTUpjTDladVBmV1pWYklJbUE?oc=5",
+   "datum": "2026-12-01",
    "sprache": "en"
   },
   {
@@ -23,41 +16,6 @@
    "quelle": "The Guardian",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
    "datum": "2026-11-29",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank, India's PNB sign deal to finance Indian corporate acquisitions",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzE4SEtJMDhrSjBlUlB3MWN1RnBRUXFHbkJlNzRRSlRKOXNjazBCTXpqYXBhcl9ZRnVqdEhVa2FKMjFoSDVKNzhNRjVtRXhmQjJrX25GNlVTMkNsQkZ0RzZ6STAtT09kZFYxTTJRbkJQelFnZUd6TkZkTmdQZ0Vxc094UEtXNnljSmpvMldRc2hyUGdXcDhYZnRHTHVqNWFyNGF5ZEdibVNwc01TcFZDUHk5MVpyZG5hYmFSMQ?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "The dead hand of history weighs on Deutsche Bank",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96MHJkaGVUUUluYVAxZi1UWEJvUC1lQUEzVmg1LUlGNkdyT2NfR1FtNlVrclV6bVB6OG05UUQ0enMwTXVsZ1FnZE9VNUZTal9xd0xFOE1FU0M4ME5jN1ZfYWoyTElneXVIakhuSlRxUmI?oc=5",
-   "datum": "2026-11-20",
-   "sprache": "en"
-  },
-  {
-   "titel": "Leaked Files Show Deutsche Bank Protected Russian Profits Despite Warnings",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORnNyU2FWSTVxZEFydWh0bmk5MEc2aVJpRWJ6ckNNYXZEaXQ3U0pTM2RuWFRIQmJMZllRQ2FWOVJjdVJCZ2tGWkZfU1hFMGN4NW5qUE1KR1dkb3V5TjZFVnNla2cyc0FWOGJlcnJkREpIYThNcEdQZ3kzMHBiUzdKSzFPTjE1LVFYM1FaMHhqWVFReFNpeE5PTU5rSWZrUXhibWc?oc=5",
-   "datum": "2026-11-19",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank leaks test CEO Sewing's pledge to reform",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGkzOUtobHd0eVZMTGxUT3d1VC1aSGRIeW8tRDRmTGtTY3JsQTlOdGFMVk9NVFdpLUhjZk9Qb3NUX3dPelJLSVJPVkhZVnAzUFh3c2tVREhtYXFNWWtSS3FMU1lSOEt0RXRjajZSbzc3RFdGQXNTZjNBN19BV2dya0tEMTJYWkk0SEpkazZOMDRjMW5vMVV5NThRNGRWUnJPaF8wbmhn?oc=5",
-   "datum": "2026-11-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank’s Italian unit hid up to €800mn of mortgage lending losses",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS21KNWtDUTRJc0FBSUpxU2tIbm03Q1ZlQThQMG9hU0FnOHVTby1vU0RVbGFOSjBubXl6WjRTNE1xa09Hd3Q2VnltQy1yMGRSa1ZhSkpBQl9kUW4yVk5lMzhMZ1V1VnhPakFyaUVhOUhoaGpGbEhXNFV3TDBKWVU1ZnB1MDU?oc=5",
-   "datum": "2026-11-18",
    "sprache": "en"
   }
  ]

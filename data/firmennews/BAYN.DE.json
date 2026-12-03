@@ -1,20 +1,27 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bayer: PCB-Klagen könnten das nächste Millionen-Risiko werden",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1FGbF8wcWtLdmNaNjIxeVBFTEp0eHk1T1ZtcFBrMGJsM1hnNV9leC1qaEFSUkV6aFZmTEw4ellONjNpSDZ6bERfVEo0UVJxZGdsZGxMenBwbldVT00zZ0tSU2Rib3BqU3RzMll1WUpiVUV2Ukt0VUJlb2NNeno5cE1aWTJqUUZQaG1KQ2R1OGZLeEEyYlRZZGZrV214ZXJsS2ZlNl9BRXdvNFEtd2xEQmRpUVoxM3lFU3hV?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "de"
+  },
+  {
+   "titel": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Bayer's Monsanto to pay up to $67 million in Kansas PCB settlement",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFMwTjNtcXBZMVFjbGV6OER0RDVKbU9VSm9iYjlrSXpUWVhUOHFsU09SWVNHMDkwTEVXMDN4TmhaZFU4blhLNkJ4bXJWNkZETTNva255dEtULTNxbERhX1RuLTJyYlZtd0Rfd2paY1I5bHlkZ09seDRkMUd3eWU0NmlvVXlTX3Zta1NaME5iUDJjY1ZDVnNydk5LTFdTeUdPWXgxY0NVWHpYSk5G?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer 04 Leverkusen vs RB Leipzig: German DFB Pokal stats & head-to-head",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVUZjcGs4aGJSbmlHMWdiQnZUUUh5MWFkdm9IRkg4enViRXl2UmUwWk9ZWmZHM3RXSmFMZklabENSXzBsYXhsdWI5WWlRcllFeUVwTXFpRGRyT2NEc05nT0VqcEtFQQ?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
   },
@@ -26,39 +33,32 @@
    "sprache": "de"
   },
   {
-   "titel": "Leverkusen stun Dortmund with 2-1 win as Freiburg held by Leipzig",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1JzS2RZMFVuV2pBQllTWW4xOXVWNU9Od3Y4dmh3d2pRRTBfb3BFdWNPcnZBbEJuR3VLa0Voc2hLSGVQZTY0ZEdmTXZPM29zclFfbnhCWHlRWkVEUTQtaVpxQ2NnU1hrQkNWbFo1TjFUNk5Od3E0WktCZENoZExqMEtHWXdqbDR0bDZsTXhJNDdxUGoyQUxxYzd0ZXYzS1FFVF9qN082RDk1U0dfVjE3UHdR?oc=5",
+   "titel": "How to watch Bayer Leverkusen vs. Borussia Dortmund in the U.S.: TV channel and streaming options for November 29",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFN0SUFUWjFqT0NZamdDbTFXZjU2RExIZUh3YmdfY0llTGlnVWljZmFlcjluLWwzMGtseGEyeXNRSGllWWVZVHpiWXUtWXlCSUx4RlZ6cFh3ekpMTUNLaEpxOThxMmtlczlsaldFY1pSNDFRY2ctS2hrYUh3N25vMjRSUlJxNU8xYk0ySUlDT3FfWUc3TGE5cEpFNkpzcU93UHNjV0ZUUDRXcGg5dklpdTFVT2duQXFKam5pRlVfcjR6Sk8tZXhn?oc=5",
    "datum": "2026-11-29",
    "sprache": "en"
   },
   {
-   "titel": "Bayer-Chef Bill Anderson und sein Zitat aus dem Westernroman",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHVmWTVQb0hXMUpRWXpCQ2RPdFNZSmVJbEtDVWdBeXdjMUhOYUN0WnV1ZDA4RDk5dHFBaFhGYXJ4aEJPZWZSQWhZT25YUjFWNVFYNGpBQV9HbDdkelJla3VwRm1pSmstbHEzVmtFc19oVXZuV2ZVajNNQnVDb2JuTFVzekNWNUZybnluZnhTTzk5R21jaVNhR1lSTG12SkpubFQ4bEN0RHdJOHYzTFpud09ON0NLTldzdll0X0NodzBNWTVv?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
+   "titel": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2lGUXJtbXVGNFdzMV85Njc3TVV4cXZBRkhEWHVJd3pRb0lBcDZpUnhTX1h6ZTE0TkNrTlJDVUVWTGxkbGkzYXVwN1c0anFNbHdkVTBhaXo4MkRJT18wemV2ckN3QXBZS1h3b1kxWm1HazRxbzk3S0JYS2dzQjNBa1NSODJxbUVuZ0k0d242eHlRR0kyWmF2ekFROFg2NDVKa2htVjgtVXNxMXM2a3llMVpqUUNDWXE2SWwwY2FIUXZBTTVnOUR2YnJhQQ?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
   },
   {
-   "titel": "Monsantos Milliarden: Wie Bayer aus dem Glyphosat-Albtraum erwacht",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmdxS3I3TmkxSHNaNVgyd1AzUXdGemcyWHp0TXAtX1lEQ2FyU04zUFBlVWliOFdMb1ZnZlE0SmRBRktQY3VGcEZqQlQ1cjhTOGZwbE0tZEdpbmpyOFcwZ01ScVRKYUhUclAzbnVNNzNkck5qNzFjWUxlNlVsNjV4NXRkNVFINmU1VUF2ZWtvelVLbHNfS3BKTUdmaHVkdmlHbGpIcGxGVkZxSThXc2k3MmE5elNfVjVQOGJFdVFWOUJNUzhDd3hEYzVaaw?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  },
-  {
-   "titel": "„Europa wird abgekoppelt“: Warum Bayer in China investiert",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1RvUklsSE5INGhkaHJYQUVMeHJBTlhRci1CZWI5aFNIQ2ZKeVktYjdzdm9wR0RTb1ZTQkpPRlcwdjllelVRWXlidW1ETXp1Z2Z6ZjFFVktNckRFdjRSUFBVbVpYSEpIYldveTNuMGJrLVVHdkc0SlROQUljbzFaMlBmT21vZDN5VWFyTFZnd3RObHNEVHFiWXI5TzJlNVNDM0gwemVjOUNuWjdTdkpmTHpMQ0M4V2habUdoX21RSzNjTmVs?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "de"
-  },
-  {
-   "titel": "Deutsche Arznei nicht für den deutschen Markt: Bayer probt den Medikamenten-Boykott",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUnJHMmd1cWdoN2ltam5JWHRKdER1X0dBcjc2RFVxLURxNGI5bGdZRld2d1lnY2s4NHVQajdqOGw4a20ydldXYi1aUWNIZVcyVWR5a1oyOG5nVVRRNmRZU0dacEhPSWRzWl9tMkZ5QXBVMU1EYXYxZmJ4RU1wbGJMRWRZRk9yUWJFM1B1bThOZkVpNkZKSUs4Sl9hN3YyRHF3MzFRUW9oMlAwZFhod3F4a3FwNDkxMFBOejB2ZUF5UDhEeEpkZHVFN1NvQmVxNmRyT0ZOX251TGx1TW1zUUkyMHh1Yw?oc=5",
+   "titel": "Bayer to withdraw kidney drug Kerendia from Germany",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWpZZDVzYWlsQ3I4RW5RRDlEM2wzWHhodjNyNmNlR3N0SEpxbVFqbmx6WUpPZXRXc0RobTdxSkd4b0tXbUVYNnBVWXlUNVNqMU5rNGpSZ0FRMHk0SmxGSXBzeTJiWm1lTzhYV2R2SzVMeG1fU2ozMDlBQ1lFOFZvZk9kQndFOU9QNU1zMWVaNlB1TVJ6Qzllcy1pN2Y?oc=5",
    "datum": "2026-11-24",
-   "sprache": "de"
+   "sprache": "en"
+  },
+  {
+   "titel": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
+   "datum": "2026-11-24",
+   "sprache": "en"
   }
  ]
 }

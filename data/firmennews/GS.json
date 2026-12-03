@@ -1,14 +1,28 @@
 {
  "hub": "GS",
  "name": "The Goldman Sachs Group, Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2tVeHBXcXE2NThwRExtWDl5ZnVLNWhrNUk3eUtMc2llaHZCQzNMM2gzTjJ6VTZscHVwQV9qbnM2enZmTGVPUUd6RjZkSHotWWwxWjEzR1BnRzZteVUwTmM0TzJmSEFtWlp4ZlVSczNldXdQY01xak94T0RQaFVqSGc1WG9oX0YwUEdaTnIyTGU4SXZXWlg0M3RYWjFJRWFTeXFIYm1kcUJmZFEwRVEybE53?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "Goldman’s New AI Trade: Buy SpaceX Chip Debt, Sell Data Centers",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUk8zVjc1aFVVVi1CdHlDa2VGNHE0WktWOThoWHFETVJZZGtQSjBaYXc2c1VmcXhaU1hMZUtqakJJelZIcVgxRzExZkVXeC02WmFPY0ZGcXVzTzREV0wyT3NoVU5CaWpuTDEzSDllbjdoQzM0QUhIeVNGRFFfZk1kV1hyVVFmU0JSdnpJLThKYXNIM2tHRkQ1VU1HUTNsVEZpZV96M3FOM3BINEF6a3FOYVp3?oc=5",
-   "datum": "2026-12-01",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Goldman Sachs Hires Morgan Stanley’s Kelly for Data Center Power Push",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLS0xdmlELVd6UmgwSkoza2VXMG1UTnphMldzRVlBbmFjR0hsNEZOZ3VWNXpmcThSZm53SDVrd1hYVFBiM1pSV3U1WElsOGstc0NLcHljQjJhVmUwYmZtVUg2aVZ2QzNmRGpiUUpwRTMwanpIb0VNcU10RmtoQ0lhY1I4cUl4OEoxV3BVLUJGbEdlTTlNVUZEaGJsV2Myb0pkazFWak5uWldaeGw3VWVQU01tOGI5SEhWYW52MQ?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   }
  ]

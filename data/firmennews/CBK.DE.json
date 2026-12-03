@@ -1,9 +1,23 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Comdirect: Das Null-Kunden-Problem der einstigen Vorzeigebank",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdHlmOHNDTVU0QlZjTmk0anBlNldoV0ZGaWJiLVppVlBsMjVTMkM4TGYwYUFabmw1RFNDM3pPSHNnMFVvemhYLTBBUEgtMlJLWGFIbFlueE5QRkx0YjJyR2c3YVdqUkRuNFhSeFBDMWRXMlR3dER4VGtLam1nSE5HNi1CdUltYjZtUnZKMmZXUFRlc29mZzVfcVA4WGNTdVVIbXI0dlBHUXRoR2k4QXN0YVF2a1E?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
+  {
+   "titel": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhLQXl6czBRZVFKUlRsdjU1VlFPYW9yTkZDQzRlSFFaSGpCeFZoMU93cHdfczlKemFWaHFiS3A2aVpJcVVTS01CSUk5TXZHMWFVbi1JcWVwSzRrRFRWeksybWVRZnhRM1h1VElnLWx6Y094U253THFBZlU1bHV3WU5zOUVEbVNLT3pIdmlDalFpTWlYUWc?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  },
   {
    "titel": "Italy’s Star Banker Scores a Big Away Win After Home Loss",
    "quelle": "Bloomberg.com",
@@ -19,16 +33,16 @@
    "sprache": "en"
   },
   {
+   "titel": "UniCredit ist bei Commerzbank am Ziel – und will schnell Personal austauschen",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZUlIMml4ZjlMMUFGNmFuUDdPaVFwQ0V2ZHdNRW1TanZ4a08zOFJGWEc0Qy1YRGRxOVV6UU9hRjZkRmtFNnpaUWlhbER6S1BzRnhidzlxRGp1c29HdkRmUDdVQlplbHlEMDNYRXFJWmh4TzhVaUk1ejJJSUZhdXh0Z1ZPenVHVktkUUxaN2VoN01lbHZ4Z1NfSXJ4NmZrY05CdU4yQmNFdGQxT3h6TWpSc2FjMVNYYUxibjhPQTZhWDkxbGZuMkh1TVFHNDUyY2lOelY2ZHo0d3FvR3lOZGI0NV9UU0Y3emtrUHVCZTFid1g0Zw?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "de"
+  },
+  {
    "titel": "UniCredit pushes for Commerzbank management shake-up with CEO Orcel as chair",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRXbVhwRnhIbGh0ejRmbDZSVTR2SjZPcFdkdWZZMk9tcGJtRjFFcWdNN2dfZUJJRllqZ0VsamlWcXNGdlpBSFFsdmx2QXJuVG91aDZYaGlyQVk0OC1BUGRzTVBRb1E4dFhKRGtGRjBIdGFhWTE1ejB2a1ZOWFEwM05EYkhXVkF4UXpibVJwRmV0Qk5SSnE4YXM3VmZnd1F0MDhkTHczclVEY0pYeG5JN1kzeUVPZ2dkNTQ1Nm8wT1JDend3bTIxT2owWQ?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhLQXl6czBRZVFKUlRsdjU1VlFPYW9yTkZDQzRlSFFaSGpCeFZoMU93cHdfczlKemFWaHFiS3A2aVpJcVVTS01CSUk5TXZHMWFVbi1JcWVwSzRrRFRWeksybWVRZnhRM1h1VElnLWx6Y094U253THFBZlU1bHV3WU5zOUVEbVNLT3pIdmlDalFpTWlYUWc?oc=5",
    "datum": "2026-11-26",
    "sprache": "en"
   },
@@ -43,20 +57,6 @@
    "titel": "UniCredit Proposes Orcel as New Commerzbank Chairman",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnIxWkJKdVpVUkNmelVIdkIyaWlscE9GREgwQVpjZG1ELU9Da1JlOTFUQXNvSWMtUExETmNBN0MyMFpDTHllZmFfbXkxNGVNUTRwSXBoVnI0Y1pvUC02OFQ4S1FYakhwM3lZZG5pUU55eWI1MG1LM2xMVnhLZnJTem56XzV2S2ZsYlFSeXpvczV0c0k4SWZXYVpYV0ptcjhYV3ZJOWhwcFRLeVlwNTRYUlNIOA?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch UniCredit Clears Final Hurdle to Take Over Commerzbank",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzVOQXlSTnNPTGROYV80MFFkT0RQVmVDMHZIRmNXRk1fdjJhLUptbjR4bWZLTnRZMTRZXy1KNEFtdUxKV0E3aFdBS3VkQ1prN2pKNU9NTjN6TUQzSXQtcmVEVUx6dFdHdXNDckRMSWJ3YU1jM3c5OURYdlpJUEpyQmJuQ2hRTUpIYWMxV1dpS2ppTE9BRTRabWRLWXlNYjF0SXRSUFZkODV2TXk5OUJsQl9henZRNTJxX0E?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank CEO Orlopp Faces Exit as UniCredit Takes Control",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMk1vdjBWX3p1eEE4cF8yTmhuRWNpak5rckZXQWdGbHVjVGpnMVFpMmlhUEhIeE1VWkFrcmZ5QVRucGR3elVPNkpGNzhwZnRxTUlTNkQ0Xzd4dXFTNThPaFhqWlJJU3ljcFhYSTNUSVBvUFg3bEE0OWx0Q0RDM2FCMnhCVmpub2NYbHI3TmVURzNEbU5EMDhSMmxPdXNaczVjT0pzMEUwOW1jWHRfM2M4Wg?oc=5",
    "datum": "2026-11-26",
    "sprache": "en"
   }

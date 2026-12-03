@@ -1,9 +1,16 @@
 {
  "hub": "DTG.DE",
  "name": "Daimler Truck",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Warum Daimler Truck Azubis aus Ghana holt",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxwLWg5RFBWZ2c4SXd3MnpnZlVobmxJdEpvYjZULXVkdGk1TXowcDZYUzZCMmh1d0czZkZ3VFdTcVlFblpGd0xrQjJiZ0hQRktMakNxNDdrLVNodE9JSHRhOXllN05uNl9qcEptNUFCR0tFTmk3YUZtTmRtTGotOEprTDBoRUZvU2NBU3FGSnFIQW5FdVFTNFByWTB0UVFEU05GMnRuVWFtam1hdVE?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
   {
    "titel": "Daimler Truck-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",
