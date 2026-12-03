@@ -1,171 +1,175 @@
 {
- "stand": "17.11.2026 11:35 (Berlin)",
+ "stand": "03.12.2026 20:25 (Berlin)",
  "quelle": "Eigene BDC-Liste (Google Sheets)",
- "anzahl": 41,
+ "anzahl": 42,
  "kurse": {
   "ARCC": {
-   "kurs": 19.08,
-   "marktkap_mrd": 13.779
+   "kurs": 19.03,
+   "marktkap_mrd": 13.74
   },
   "OBDC": {
-   "kurs": 10.83,
-   "marktkap_mrd": 5.307
+   "kurs": 10.82,
+   "marktkap_mrd": 5.293
   },
   "BXSL": {
-   "kurs": 23.75,
-   "marktkap_mrd": 5.541
+   "kurs": 22.72,
+   "marktkap_mrd": 5.3
   },
   "MAIN": {
-   "kurs": 56.18,
-   "marktkap_mrd": 5.272
+   "kurs": 57.83,
+   "marktkap_mrd": 5.427
   },
   "FSK": {
-   "kurs": 11.57,
-   "marktkap_mrd": 3.147
+   "kurs": 11.42,
+   "marktkap_mrd": 3.105
   },
   "GBDC": {
-   "kurs": 12.4,
-   "marktkap_mrd": 3.22
+   "kurs": 12.34,
+   "marktkap_mrd": 3.185
   },
   "HTGC": {
-   "kurs": 15.77,
-   "marktkap_mrd": 2.989
+   "kurs": 15.78,
+   "marktkap_mrd": 2.991
   },
   "TSLX": {
-   "kurs": 17.44,
-   "marktkap_mrd": 1.669
+   "kurs": 17.16,
+   "marktkap_mrd": 1.642
   },
   "MSDL": {
-   "kurs": 13.7,
-   "marktkap_mrd": 1.141
+   "kurs": 13.04,
+   "marktkap_mrd": 1.086
   },
   "PSEC": {
-   "kurs": 1.35,
-   "marktkap_mrd": 0.752
+   "kurs": 1.26,
+   "marktkap_mrd": 0.7
   },
   "OCSL": {
-   "kurs": 12.03,
-   "marktkap_mrd": 1.06
+   "kurs": 11.78,
+   "marktkap_mrd": 1.038
   },
   "SFW": {
-   "kurs": 20.94,
-   "marktkap_mrd": 1.543
+   "kurs": 22.04,
+   "marktkap_mrd": 1.576
   },
   "GSBD": {
-   "kurs": 8.03,
-   "marktkap_mrd": 0.892
+   "kurs": 7.47,
+   "marktkap_mrd": 0.83
   },
   "MFIC": {
    "kurs": 10.14,
-   "marktkap_mrd": 0.835
+   "marktkap_mrd": 0.834
   },
   "NMFC": {
-   "kurs": 6.64,
-   "marktkap_mrd": 0.627
+   "kurs": 6.7,
+   "marktkap_mrd": 0.633
   },
   "BBDC": {
-   "kurs": 8.56,
-   "marktkap_mrd": 0.896
+   "kurs": 8.24,
+   "marktkap_mrd": 0.862
   },
   "BCSF": {
-   "kurs": 10.87,
-   "marktkap_mrd": 0.705
+   "kurs": 10.37,
+   "marktkap_mrd": 0.673
   },
   "CGBD": {
-   "kurs": 10.92,
-   "marktkap_mrd": 0.743
+   "kurs": 10.73,
+   "marktkap_mrd": 0.729
+  },
+  "PFLT": {
+   "kurs": 6.53,
+   "marktkap_mrd": 0.644
   },
   "SLRC": {
-   "kurs": 11.39,
-   "marktkap_mrd": 0.611
+   "kurs": 10.77,
+   "marktkap_mrd": 0.578
   },
   "FDUS": {
-   "kurs": 19.27,
-   "marktkap_mrd": 0.766
+   "kurs": 19.13,
+   "marktkap_mrd": 0.761
   },
   "NCDL": {
-   "kurs": 11.64,
-   "marktkap_mrd": 0.572
+   "kurs": 11.31,
+   "marktkap_mrd": 0.555
   },
   "MSIF": {
-   "kurs": 12.33,
-   "marktkap_mrd": 0.556
+   "kurs": 11.74,
+   "marktkap_mrd": 0.53
   },
   "GAIN": {
-   "kurs": 14.61,
-   "marktkap_mrd": 0.582
+   "kurs": 13.87,
+   "marktkap_mrd": 0.552
   },
   "CCAP": {
-   "kurs": 10.08,
-   "marktkap_mrd": 0.371
+   "kurs": 9.74,
+   "marktkap_mrd": 0.359
   },
   "CION": {
-   "kurs": 5.99,
-   "marktkap_mrd": 0.295
+   "kurs": 5.95,
+   "marktkap_mrd": 0.293
   },
   "TCPC": {
    "kurs": 4.09,
-   "marktkap_mrd": 0.343
+   "marktkap_mrd": 0.342
   },
   "GLAD": {
-   "kurs": 19.15,
-   "marktkap_mrd": 0.433
+   "kurs": 18.17,
+   "marktkap_mrd": 0.41
   },
   "PNNT": {
-   "kurs": 3.11,
-   "marktkap_mrd": 0.203
+   "kurs": 2.97,
+   "marktkap_mrd": 0.194
   },
   "PSBD": {
-   "kurs": 9.69,
-   "marktkap_mrd": 0.292
+   "kurs": 9.49,
+   "marktkap_mrd": 0.285
   },
   "RWAY": {
-   "kurs": 6.66,
-   "marktkap_mrd": 0.274
+   "kurs": 6.32,
+   "marktkap_mrd": 0.26
   },
   "SAR": {
-   "kurs": 10.9,
-   "marktkap_mrd": 0.17
+   "kurs": 10.15,
+   "marktkap_mrd": 0.158
   },
   "SCM": {
-   "kurs": 6.63,
-   "marktkap_mrd": 0.187
+   "kurs": 6.04,
+   "marktkap_mrd": 0.17
   },
   "HRZN": {
-   "kurs": 3.43,
-   "marktkap_mrd": 0.223
+   "kurs": 3.41,
+   "marktkap_mrd": 0.222
   },
   "LIEN": {
-   "kurs": 8.99,
-   "marktkap_mrd": 0.205
+   "kurs": 8.52,
+   "marktkap_mrd": 0.194
   },
   "TPVG": {
-   "kurs": 3.78,
-   "marktkap_mrd": 0.154
+   "kurs": 4.0,
+   "marktkap_mrd": 0.163
   },
   "WHF": {
-   "kurs": 8.12,
-   "marktkap_mrd": 0.174
+   "kurs": 7.97,
+   "marktkap_mrd": 0.17
   },
   "OXSQ": {
-   "kurs": 0.62,
-   "marktkap_mrd": 0.075
+   "kurs": 0.75,
+   "marktkap_mrd": 0.092
   },
   "GECC": {
-   "kurs": 4.92,
-   "marktkap_mrd": 0.067
+   "kurs": 5.15,
+   "marktkap_mrd": 0.07
   },
   "OFS": {
-   "kurs": 3.62,
-   "marktkap_mrd": 0.048
+   "kurs": 3.4,
+   "marktkap_mrd": 0.046
   },
   "ICMB": {
-   "kurs": 1.04,
+   "kurs": 1.03,
    "marktkap_mrd": 0.015
   },
   "RAND": {
-   "kurs": 9.71,
-   "marktkap_mrd": 0.029
+   "kurs": 9.19,
+   "marktkap_mrd": 0.027
   }
  }
 }
