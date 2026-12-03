@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:50 UTC",
+ "updated": "2026-12-03 05:33 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1307,7 +1307,7 @@
    "eps_n": 16,
    "rev_est": 1067935900.0,
    "rev_n": 15,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "DG",
@@ -1320,7 +1320,7 @@
    "eps_n": 26,
    "rev_est": 11138118020.0,
    "rev_n": 24,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "HRL",
@@ -1333,7 +1333,7 @@
    "eps_n": 8,
    "rev_est": 3129594950.0,
    "rev_n": 6,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "KR",
@@ -1346,7 +1346,7 @@
    "eps_n": 20,
    "rev_est": 34580717230.0,
    "rev_n": 16,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "ULTA",
@@ -1359,7 +1359,7 @@
    "eps_n": 16,
    "rev_est": 2999489630.0,
    "rev_n": 23,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "VEEV",
@@ -1372,7 +1372,7 @@
    "eps_n": 25,
    "rev_est": 935197610.0,
    "rev_n": 24,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "AZO",
@@ -1385,7 +1385,7 @@
    "eps_n": 23,
    "rev_est": 4948484700.0,
    "rev_n": 22,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "CASY",
@@ -1398,7 +1398,7 @@
    "eps_n": 18,
    "rev_est": 5550812120.0,
    "rev_n": 18,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "LULU",
@@ -1411,17 +1411,20 @@
    "eps_n": 21,
    "rev_est": 2313505530.0,
    "rev_n": 26,
-   "est_stand": "2026-12-02"
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "SNPS",
    "datum": "2026-12-08",
-   "eps_est": 3.09,
-   "eps_src": "kalender",
+   "eps_est": 4.1293,
    "name": "SYNOPSYS INCORPORATED",
    "fiscal": "2026-10-31",
    "cur": "USD",
-   "zeit": "nach"
+   "zeit": "nach",
+   "eps_n": 17,
+   "rev_est": 2561772130.0,
+   "rev_n": 16,
+   "est_stand": "2026-12-03"
   },
   {
    "sym": "ADBE",
@@ -1512,6 +1515,66 @@
    "fiscal": "2026-11-30",
    "cur": "USD",
    "zeit": ""
+  },
+  {
+   "sym": "ACN",
+   "datum": "2026-12-17",
+   "eps_est": 3.91,
+   "eps_src": "kalender",
+   "name": "ACCENTURE PUBLIC LIMITED COMPANY",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "vor"
+  },
+  {
+   "sym": "CTAS",
+   "datum": "2026-12-17",
+   "eps_est": 1.36,
+   "eps_src": "kalender",
+   "name": "CINTAS CORPORATION",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": ""
+  },
+  {
+   "sym": "FDS",
+   "datum": "2026-12-17",
+   "eps_est": 5.03,
+   "eps_src": "kalender",
+   "name": "FACTSET RESEARCH SYSTEMS INCORPORATED",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "vor"
+  },
+  {
+   "sym": "GIS",
+   "datum": "2026-12-17",
+   "eps_est": 0.96,
+   "eps_src": "kalender",
+   "name": "GENERAL MILLS INCORPORATED",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "vor"
+  },
+  {
+   "sym": "MU",
+   "datum": "2026-12-17",
+   "eps_est": 37.95,
+   "eps_src": "kalender",
+   "name": "MICRON TECHNOLOGY INCORPORATED",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "nach"
+  },
+  {
+   "sym": "NKE",
+   "datum": "2026-12-17",
+   "eps_est": 0.34,
+   "eps_src": "kalender",
+   "name": "NIKE INCORPORATED",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "nach"
   }
  ]
 }
