@@ -8,12 +8,10 @@ quelle_name: "Snowflake Inc., Ergebnismitteilung (Form 8-K) und Investorenpräse
 logo_name: "Snowflake"
 logo_symbol: SNOW
 logo_domain: snowflake.com
-image_lizenz: Unsplash
-image: https://images.unsplash.com/photo-1790746717373-1226c4697974?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2xvdWQlMjBjb21wdXRpbmclMjBkYXRhJTIwY2VudGVyfGVufDF8MHx8fDE3OTYyNDY2MTR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: A miniature server architecture sits inside an organic glazed vault, revealing racks, cooling fins and layered infrastructure. This conceptual 3D cutaway brings the geometry of digital systems into a "
-image_credit: "Foto: Brecht Corbeel auf Unsplash"
-image_source: https://unsplash.com/photos/server-towers-under-translucent-dome-dF-W2RVhnQo?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@brechtcorbeel?utm_source=dividenden-rechner&utm_medium=referral
+image_lizenz: Pressefoto Snowflake
+image: assets/magazin/snowflake-aufmacher.jpg
+image_alt: "Glasfassade der Snowflake-Zentrale unter blauem Himmel"
+image_credit: "Foto: Snowflake"
 logo_file: assets/logos/snow.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Wachstum zum Vorquartal (3. Quartal 1.681,7 gegen 1.492 Mio. $ = +12,7 %; Prognose Mitte 1.721,5 gegen 1.681,7 = +2,4 %), Marge des freien Cashflows (bereinigt 181,8 und 136,4 Mio. $ durch Umsatz 1.735,4 und 1.212,9 = 10,5 und 11,2 %), GAAP-Marge (-224,5 und -329,5 Mio. $ durch Umsatz = -12,9 und -27,2 %), Anteil aktienbasierter Vergütung am Umsatz (439,2 durch 1.735,4 = 25,3 %), offene Aufträge innerhalb von zwölf Monaten (55 % von 9,569 Mrd. $ = rund 5,26 Mrd. $ gegen 48 % von 7,881 Mrd. $ = rund 3,78 Mrd. $, +39 %; die Prozentwerte sind von Snowflake gerundet). -->
