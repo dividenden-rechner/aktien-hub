@@ -25,6 +25,18 @@ image_lizenz: Pressebild
 
 Imperial Brands hat am 17. November 2026 die Zahlen zum Geschäftsjahr bis 30. September 2026 vorgelegt. Es ist das sechste Jahr in Folge mit Wachstum bei Tabak- und Neuprodukt-Umsatz (NGP) sowie beim bereinigten Betriebsergebnis. Der Konzern verkauft Zigaretten und Zigarillos und baut zugleich E-Zigaretten, erhitzte Tabakprodukte und Nikotinbeutel auf. Die Zahlen sind damit auch ein Test, wie weit dieser Umbau trägt.
 
+Die von Imperial ausgewiesenen Pfundwerte entsprechen einem Plus von 2,3 % beim bereinigten Nettoumsatz und 3,6 % beim bereinigten operativen Ergebnis. Die Tabelle darunter zeigt die Veränderung zu konstanten Wechselkursen (+2,1 % beziehungsweise +3,7 %).
+
+
+<section class="imb-video" aria-labelledby="imb-video-title">
+<h2 id="imb-video-title">Video: CEO Lukas Paravicini zu den Jahreszahlen 2026</h2>
+<p>In diesem kurzen Video fasst Konzernchef Lukas Paravicini die wichtigsten Zahlen und Entwicklungen aus dem Geschäftsjahr 2026 zusammen.</p>
+<div style="position:relative;aspect-ratio:16/9;max-width:100%;background:#000;border-radius:12px;overflow:hidden">
+<iframe src="https://www.youtube-nocookie.com/embed/xyPiPZ-wZTY?rel=0" title="Imperial Brands: CEO Lukas Paravicini zu den Ergebnissen des Geschäftsjahres 2026" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+</div>
+</section>
+
+
 ## Die Kennzahlen im Überblick
 
 | Kennzahl | FY26 (Veränderung) |
@@ -95,5 +107,21 @@ Zum Jahresende tritt Thérèse Esperdy als Vorsitzende zurück. Ihr Nachfolger w
 Die Zahlen zeigen einen Konzern, der seine Preismacht im Tabakgeschäft nutzt, die Dividende jährlich um rund 4 % erhöht und den Umbau in Richtung NGP vorantreibt. Dagegen stehen ein rückläufiges Volumen, ein berichtetes Ergebnis, das deutlich fällt, und ein Cashflow-Ausblick, der unter dem Vorjahr liegt. Wer die Aktie beurteilen will, sollte vor allem den freien Cashflow nach Rechtskosten und Strategiekosten verfolgen.
 
 Umgerechnet mit dem EZB-Referenzkurs vom 16. November 2026 (1 € = 0,83450 £) entspricht die Dividende von 166,72 p rund 2,00 €. Bezogen auf den Kurs von 35,65 € (aktien.guide, 17.11.2026) ergibt sich eine Dividendenrendite von rund 5,6 %. Das ist eine Rechnung auf Basis der Dividende des Geschäftsjahres 2026, keine Prognose, und der Kurs schwankt täglich. Dieser Artikel ist keine Anlageberatung.
+
+<section class="imb-kurs-section" aria-labelledby="imb-kurs-title">
+<h2 id="imb-kurs-title">Imperial-Brands-Aktie: Kursentwicklung der letzten zwei Wochen</h2>
+<p>Die Schlusskurse zeigen die Entwicklung vom 18. November bis zum letzten im Kursarchiv enthaltenen Handelstag. Alle Werte in Euro.</p>
+<div id="imb-kurschart" data-source="../../data/firma-kurse/IMB.L.json" aria-live="polite"><p class="meta">Kursdaten werden geladen …</p></div>
+<p class="meta">Quelle: eigenes Kursarchiv auf Basis von Deutsche-Börse-Schlusskursen. Datenstand des Archivs: 2. Dezember 2026; letzter enthaltener Schlusskurs: 1. Dezember 2026.</p>
+<script src="../../assets/imb-kurschart.js" defer></script>
+</section>
+<section class="related" aria-labelledby="imb-related-title">
+<h2 id="imb-related-title">Weiterlesen: Imperial, Altria und Japan Tobacco</h2>
+<ul>
+<li><a href="../../news/altria-prueft-uebernahme-imperial-brands/">Altria prüft ein Barangebot für Imperial Brands</a></li>
+<li><a href="../../news/altria-imperial-japan-tobacco-philip-morris-bat/">Altria, Imperial Brands und Japan Tobacco: Was hinter dem möglichen Deal steckt</a></li>
+<li><a href="../../news/japan-tobacco-russland-beschlagnahmung-dividende/">Japan Tobacco und das Russland-Risiko</a></li>
+</ul>
+</section>
 
 *Quellen: Imperial Brands PLC, Full Year Results Statement für das am 30. September 2026 endende Geschäftsjahr (17.11.2026); Präsentation „Full Year Results“ vom 17.11.2026.*
