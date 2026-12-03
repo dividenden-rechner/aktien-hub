@@ -12,7 +12,7 @@ image_credit: "Foto: Architect of the Capitol / Wikimedia Commons (Public Domain
 image_source: https://commons.wikimedia.org/wiki/File:Hart_Senate_Office_Building_Hearing_Room.jpg
 ---
 
-<!-- Anlass: Öffentliche Anhörung des Senate Banking Committee am 3. Dezember 2026. Grundlage unter anderem: Wall Street Journal, 3. Dezember 2026. -->
+<!-- Anlass: Öffentliche Anhörung des Senate Banking Committee am 3. Dezember 2026. Ergänzt um die anschließende politische Einordnung in US-Medien. -->
 
 !!! kurz "Kurz gesagt"
     1. Nvidia-Chef Jensen Huang musste sich mehr als drei Stunden lang Fragen des US-Senats stellen. Im Mittelpunkt standen die nationale Sicherheit und der Schmuggel leistungsfähiger Chips nach China.
@@ -24,6 +24,10 @@ image_source: https://commons.wikimedia.org/wiki/File:Hart_Senate_Office_Buildin
 Jensen Huang ist große Auftritte gewohnt. Noch am Vortag war der Nvidia-Chef bei einer Veranstaltung in Washington mit Applaus empfangen worden und hatte sich gewohnt locker präsentiert. Vor dem Senate Banking Committee war davon am Donnerstag deutlich weniger zu sehen. Während der mehr als dreistündigen öffentlichen Anhörung wirkte Huang zeitweise zurückhaltend und angespannt. Senatoren unterbrachen ihn, stellten seine Antworten infrage und konfrontierten ihn mit früheren Aussagen.
 
 Auffällig war, dass die Kritik nicht nur aus einem politischen Lager kam. Republikanische und demokratische Mitglieder des Ausschusses stellten die bisherigen Kontrollen des Chipkonzerns infrage. Im Zentrum stand die Frage, ob Nvidia ausreichend dafür sorgt, dass seine leistungsfähigen KI-Chips nicht über Umwege nach China gelangen.
+
+Auch in den sozialen Netzwerken wird der Auftritt intensiv diskutiert. Ein Instagram-Reel greift die Vorgänge rund um Huang und Nvidia auf:
+
+<iframe src="https://www.instagram.com/reel/DggBL43zycx/embed/" width="400" height="600" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true" title="Instagram-Reel zur Nvidia-Anhörung"></iframe>
 
 ## Huang bestätigt Schmuggel von Nvidia-Chips nach China
 
@@ -47,6 +51,16 @@ Ein weiterer Schwerpunkt war Huangs Verhältnis zu US-Präsident Donald Trump. T
 
 Huang verneinte das ausdrücklich. Er habe mit Trump kein einziges Mal über dessen persönliche Aktienbestände gesprochen. Während der Anhörung veröffentlichte Trump eine Stellungnahme auf Truth Social. Darin lobte er Huang als herausragende Persönlichkeit der Chipbranche, sprach sich aber zugleich für eine gründliche Untersuchung von Nvidia und seiner Führung aus.
 
+## Trumps Rückendeckung bekommt erkennbare Grenzen
+
+Noch vor wenigen Tagen hatte Trump entscheidend dazu beigetragen, dass Huang an die Spitze von Nvidia zurückkehren konnte. Nun klingt seine Unterstützung vorsichtiger. In einem Interview mit der *New York Times* sagte der Präsident, republikanische Abgeordnete sollten frei entscheiden können, wie sie Huang und Nvidia untersuchen. Sie sollten tun, was nötig sei, um sich mit dem Vorgang wohlzufühlen.
+
+Das ist keine vollständige Abkehr von Huang: Trump verteidigte den Nvidia-Chef während der Anhörung weiterhin öffentlich und betonte dessen Bedeutung für die amerikanische KI-Industrie. Gleichzeitig macht seine Aussage deutlich, dass er die Untersuchung nicht einfach abwürgen will. Die *New York Times* beschreibt damit eine Unterstützung, die Grenzen hat – und die politisch zunehmend schwieriger werden könnte.
+
+In den US-amerikanischen Medien ist der Fall seit Tagen eines der dominierenden politischen und wirtschaftlichen Themen. Entsprechend umfangreich ist die Kommentierung. Dabei geht es längst nicht mehr nur um die Beziehung Huangs zu Alice Huang oder um mögliche Umleitungen von KI-Chips nach China. Hinzu kommen Fragen zur Rolle der Trump-Regierung, zu möglichen Interessenkonflikten, zur nationalen Sicherheit und zum Umgang mit dem Nvidia-Management. Auch die *New York Times* stellt inzwischen deutlich heraus, dass Trump gegenüber Huang auf Distanz gehen könnte, sollte die Untersuchung neue belastende Erkenntnisse liefern.
+
+Die politische Brisanz reicht damit weit über Nvidia hinaus: Es geht auch darum, wie eng die US-Regierung mit einem Konzern verbunden sein sollte, dessen Chips für die amerikanische KI-Strategie zentral sind.
+
 ## Senatoren zweifeln an Huangs Glaubwürdigkeit
 
 Mehrfach zeigten sich die Abgeordneten unzufrieden mit Huangs Antworten. Sie fragten, wie ein Vorstandschef eines der wichtigsten Technologieunternehmen der Welt nicht über Vorgänge informiert sein könne, die öffentlich diskutiert wurden und das eigene Geschäft betreffen.
@@ -63,8 +77,9 @@ Für Anleger ist entscheidend, ob aus der politischen Kritik konkrete Maßnahmen
 
 Die Anhörung hat noch keine neuen Sanktionen oder konkreten gesetzlichen Änderungen beschlossen. Sie erhöht jedoch den Druck auf das Management. Für Nvidia geht es damit nicht nur um die Nachfrage nach KI-Chips, sondern auch darum, das Vertrauen von Politik, Behörden und Geschäftspartnern in die eigenen Kontrollsysteme zu erhalten.
 
-## Quelle
+## Weiterführende Berichte
 
-- The Wall Street Journal: „The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling“, Anissa Gardizy und Neil Mehta, 3. Dezember 2026. [Zum Originalbericht](https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4)
+- *The New York Times*: „Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits“, 3. Dezember 2026. [Zum Bericht](https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html)
+- *The Washington Post*: „Trump has Nvidia CEO Jensen Huang’s back — for now“, 3. Dezember 2026. [Zum Bericht](https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/)
 
-*Dieser Beitrag fasst die Berichterstattung des Wall Street Journal in eigenen Worten zusammen. Vorwürfe und Anschuldigungen werden als solche gekennzeichnet und nicht als erwiesene Tatsachen dargestellt. Keine Anlageberatung.*
+*Dieser Beitrag fasst aktuelle öffentliche Berichte und die im Artikel verlinkten Quellen in eigenen Worten zusammen. Vorwürfe und Anschuldigungen werden als solche gekennzeichnet und nicht als erwiesene Tatsachen dargestellt. Keine Anlageberatung.*
