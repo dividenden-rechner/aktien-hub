@@ -4,11 +4,13 @@ description: "Der französische Triebwerkskonzern zahlt 3,9 Milliarden Euro für
 date: 2026-12-03 07:50
 author: "Kilian Treß"
 category: Analyse
-draft: true
 quelle_name: "Safran und Theon, Pressemitteilung vom 3. Dezember 2026"
 logo_name: "Safran"
 logo_symbol: SAF.PA
-image_lizenz: Unsplash
+image: assets/magazin/safran-theon-aufmacher.jpg
+image_alt: "Triebwerksmodell mit lila beleuchteten Fan-Schaufeln am Safran-Stand auf einer Messe, davor verschwommen vorbeigehende Besucher"
+image_credit: "Foto: Safran"
+image_lizenz: Pressefoto Safran
 logo_file: assets/logos/saf-pa.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Unternehmenswert 3.920 Mio. € durch Umsatz 2025 (443 Mio. €) = 8,8x, durch Prognose 2026 (rund 600 Mio. €) = 6,5x; Anteil der Summe am Börsenwert (Aktien-Hub, 01.12.): Safran 126.653 Mio. € = 3,1 %, Rolls-Royce 135.609 Mio. € = 2,9 %, MTU 18.460 Mio. € = 21,2 %; Barmittel in Euro mit dem Kurs aus den Hub-Daten umgerechnet (1 € = 1,0907 $): Safran 7.405 Mio. $ = rund 6.790 Mio. €, Rolls-Royce 8.152 Mio. $ = rund 7.470 Mio. €, MTU 1.370 Mio. $ = rund 1.260 Mio. € bei Schulden von 2.647 Mio. $ = rund 2.430 Mio. €; Abbruchgebühr 5 bis 7 % von 3.650 Mio. € = rund 183 bis 256 Mio. €. -->
