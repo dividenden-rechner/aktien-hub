@@ -10,7 +10,6 @@ image: https://images.unsplash.com/photo-1612547945519-215715c19336?fm=jpg&ixid=
 image_alt: "Hershey-Milchschokoladentafel auf einem grauen Holztisch"
 image_credit: "Foto: Logan Jeffrey auf Unsplash"
 image_source: https://unsplash.com/photos/hersheys-chocolate-bar-on-gray-wooden-table-CywV3XjPTzM?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@logan jeffrey
 ---
 <!-- Anlass: Wall Street Journal, 3. Dezember 2026. Übernahmevereinbarung; Unternehmenszahlen aus den jeweils genannten Berichtszeiträumen. -->
 
