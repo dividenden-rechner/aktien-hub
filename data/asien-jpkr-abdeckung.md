@@ -1,4 +1,4 @@
-# Japan (EDINET) und Korea (DART): Abdeckung (Stand 2026-12-01)
+# Japan (EDINET) und Korea (DART): Abdeckung (Stand 2026-12-03)
 
 Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: pending).
 
