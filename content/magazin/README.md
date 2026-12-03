@@ -33,11 +33,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (605)
+### Online (607)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 03.12.2026 10:02 | Gewinnplus von 9 % bei sinkendem operativen Cashflow: Toyota plant massive Roboterinvestitionen | [79738796_2026-12-03/8997_1002-toyota-motor-gewinn-cashflow-roboter.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8997_1002-toyota-motor-gewinn-cashflow-roboter.md) |
+| 03.12.2026 10:02 | Geo Energy Resources: Infrastruktur-Deal im Wert von 330 Mio. USD gesichert | [79738796_2026-12-03/8997_1002-geo-energy-resources-infrastruktur-deal-330-mio-usd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8997_1002-geo-energy-resources-infrastruktur-deal-330-mio-usd.md) |
+| 03.12.2026 10:02 | +4,2 % im November: BYD steigert Auslieferungen dank starker Nachfrage | [79738796_2026-12-03/8997_1002-byd-absatz-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8997_1002-byd-absatz-november-2026.md) |
 | 03.12.2026 09:26 | Lloyds Banking Group schließt Aktienrückkauf von 1 Milliarde Pfund ab | [79738796_2026-12-03/9073_0926-lloyds-banking-group-schliesst-aktienrueckkaufprogramm-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9073_0926-lloyds-banking-group-schliesst-aktienrueckkaufprogramm-ab.md) |
 | 03.12.2026 09:25 | AES Corporation vollzieht Übernahme für 10,7 Milliarden US-Dollar | [79738796_2026-12-03/9074_0925-aes-corporation-vollzieht-uebernahme-und-verlaesst-boerse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9074_0925-aes-corporation-vollzieht-uebernahme-und-verlaesst-boerse.md) |
 | 03.12.2026 09:24 | Ventas begibt Senior Notes im Volumen von 400 Millionen kanadischen Dollar | [79738796_2026-12-03/9075_0924-ventas-emission-senior-notes-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9075_0924-ventas-emission-senior-notes-dezember-2026.md) |
