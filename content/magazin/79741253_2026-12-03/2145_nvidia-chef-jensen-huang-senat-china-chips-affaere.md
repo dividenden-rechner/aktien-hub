@@ -6,7 +6,7 @@ author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmen
 kein_logo: ja
-image: https://upload.wikimedia.org/wikipedia/commons/3/3f/Hart_Senate_Office_Building_Hearing_Room.jpg
+image: https://upload.wikimedia.org/wikipedia/commons/4/41/Hart_Senate_Office_Building_Hearing_Room.jpg
 image_alt: "Blick in einen Sitzungssaal des Hart Senate Office Building in Washington"
 image_credit: "Foto: Architect of the Capitol / Wikimedia Commons (Public Domain)"
 image_source: https://commons.wikimedia.org/wiki/File:Hart_Senate_Office_Building_Hearing_Room.jpg
