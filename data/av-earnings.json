@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 05:33 UTC",
+ "updated": "2026-12-03 21:48 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1200,7 +1200,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-02"
+   "act_try": "2026-12-03"
   },
   {
    "sym": "CPRT",
@@ -1214,10 +1214,11 @@
    "rev_est": 1190079620.0,
    "rev_n": 8,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-02",
+   "act_try": "2026-12-03",
    "eps_act": 0.37,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-12-01"
+   "rep_date": "2026-12-01",
+   "rev_act": 1210944000.0
   },
   {
    "sym": "CRWD",
@@ -1249,10 +1250,11 @@
    "rev_est": 3152214940.0,
    "rev_n": 31,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-02",
+   "act_try": "2026-12-03",
    "eps_act": 1.11,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-12-01"
+   "rep_date": "2026-12-01",
+   "rev_act": 3155200000.0
   },
   {
    "sym": "NTAP",
@@ -1294,7 +1296,11 @@
    "rev_est": 11462939140.0,
    "rev_n": 40,
    "est_stand": "2026-12-02",
-   "act_try": "2026-12-02"
+   "act_try": "2026-12-03",
+   "eps_act": 4.14,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-02",
+   "rev_act": 11630000000.0
   },
   {
    "sym": "COO",
@@ -1307,7 +1313,8 @@
    "eps_n": 16,
    "rev_est": 1067935900.0,
    "rev_n": 15,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "DG",
@@ -1320,7 +1327,8 @@
    "eps_n": 26,
    "rev_est": 11138118020.0,
    "rev_n": 24,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "HRL",
@@ -1333,7 +1341,8 @@
    "eps_n": 8,
    "rev_est": 3129594950.0,
    "rev_n": 6,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "KR",
@@ -1346,7 +1355,8 @@
    "eps_n": 20,
    "rev_est": 34580717230.0,
    "rev_n": 16,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "ULTA",
@@ -1359,7 +1369,8 @@
    "eps_n": 16,
    "rev_est": 2999489630.0,
    "rev_n": 23,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "VEEV",
@@ -1372,7 +1383,8 @@
    "eps_n": 25,
    "rev_est": 935197610.0,
    "rev_n": 24,
-   "est_stand": "2026-12-03"
+   "est_stand": "2026-12-03",
+   "act_try": "2026-12-03"
   },
   {
    "sym": "AZO",
