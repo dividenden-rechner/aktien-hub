@@ -9,6 +9,7 @@ quelle_name: "Safran und Theon, Pressemitteilung vom 3. Dezember 2026"
 logo_name: "Safran"
 logo_symbol: SAF.PA
 image_lizenz: Unsplash
+logo_file: assets/logos/saf-pa.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen: Unternehmenswert 3.920 Mio. € durch Umsatz 2025 (443 Mio. €) = 8,8x, durch Prognose 2026 (rund 600 Mio. €) = 6,5x; Anteil der Summe am Börsenwert (Aktien-Hub, 01.12.): Safran 126.653 Mio. € = 3,1 %, Rolls-Royce 135.609 Mio. € = 2,9 %, MTU 18.460 Mio. € = 21,2 %; Barmittel in Euro mit dem Kurs aus den Hub-Daten umgerechnet (1 € = 1,0907 $): Safran 7.405 Mio. $ = rund 6.790 Mio. €, Rolls-Royce 8.152 Mio. $ = rund 7.470 Mio. €, MTU 1.370 Mio. $ = rund 1.260 Mio. € bei Schulden von 2.647 Mio. $ = rund 2.430 Mio. €; Abbruchgebühr 5 bis 7 % von 3.650 Mio. € = rund 183 bis 256 Mio. €. -->
 <!-- PRÜFEN: Vergleichsdaten Aktien-Hub, Stand 01.12.2026, Geschäftsjahr 2025, Börsenwert und Umsatz in Dollar umgerechnet; Safran-Hub-Zahlen (KGV 17,6, Rendite 1,1 %, Ausschüttung auf FCF 22 %), MTU (18,2; 1,1 %; 28 %), Rolls-Royce (19,4; 0,8 %; 22 %). Safran weist im Hub keine operative Marge aus, deshalb fehlt der Margenvergleich mit Theon (26 % bereinigt) nur für Safran; MTU 13,9 %, Rolls-Royce 21,1 % stehen im Text. -->

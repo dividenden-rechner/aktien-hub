@@ -16,12 +16,13 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
-### Zur Freigabe: Entwürfe (10)
+### Zur Freigabe: Entwürfe (11)
 
 Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, dann geht der Artikel online.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 03.12.2026 07:50 | Safran kauft den Nachtsichtspezialisten Theon mit 62 Prozent Aufschlag und zahlt das Doppelte der eigenen Umsatzbewertung | [79738796_2026-12-03/9249_0750-safran-theon-uebernahme-mtu-rolls-royce.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/9249_0750-safran-theon-uebernahme-mtu-rolls-royce.md) |
 | 19.11.2026 08:00 | Novartis vor dem größten Patentverlust: Trägt die Pipeline das Wachstum bis 2031? | [79738883_2026-11-18/9300_0800-novartis-analyse-bis-2031.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738883_2026-11-18/9300_0800-novartis-analyse-bis-2031.md) |
 | 18.11.2026 22:00 | UnitedHealth und die Peers: Warum die ganze Managed-Care-Branche gemeinsam fällt | [79738883_2026-11-18/9270_2200-unitedhealth-peers-branche.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738883_2026-11-18/9270_2200-unitedhealth-peers-branche.md) |
 | 18.11.2026 10:30 | Altersvorsorgedepot: Was sich ab 2027 ändert und was mit dem Riester-Vertrag passiert | [79738883_2026-11-18/9200_1030-altersvorsorgedepot-erklaert.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738883_2026-11-18/9200_1030-altersvorsorgedepot-erklaert.md) |
