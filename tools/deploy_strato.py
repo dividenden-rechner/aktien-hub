@@ -61,6 +61,21 @@ def htaccess_text():
                 continue
             neu = neu.replace("/magazin/", "/news/", 1) if neu.startswith("/magazin/") else neu
             zeilen.append(f"RewriteRule ^{re.escape(alt.strip('/'))}/?$ {neu} [R=301,L,NE]")
+    # Alte Firmen-Adressen /dividende/<slug>/ sind heute Weiterleitungsseiten (noindex + meta refresh, von
+    # build_dividendenseiten.py): für Google echte 301-Weiterleitungen auf dieselbe Zieladresse
+    import glob
+    n = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, "dividende", "*", "index.html"))):
+        try:
+            t = open(f, encoding="utf-8").read(800)
+        except OSError:
+            continue
+        m = re.search(r'http-equiv="refresh" content="0; url=(/[^"]+)"', t)
+        if "<title>Weiterleitung</title>" not in t or not m:
+            continue
+        slug = os.path.basename(os.path.dirname(f))
+        zeilen.append(f"RewriteRule ^dividende/{re.escape(slug)}/?$ {m.group(1)} [R=301,L,NE]")
+        n += 1
     teile.append("\n".join(zeilen))
     return "\n\n".join(teile) + "\n"
 
