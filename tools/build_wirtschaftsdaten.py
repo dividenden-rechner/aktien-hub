@@ -11,6 +11,7 @@ SEITE = os.path.join(ROOT, "aktien-hub", "wirtschaftsdaten", "index.html")
 VORLAGE = os.path.join(ROOT, "ueber-uns", "methodik", "index.html")
 GRUEN = "#1f7a4d"
 GRAU = "#7a8b99"
+ROT = "#b42318"
 TITEL = "Wirtschaftsdaten: Zinsen, Inflation und Arbeitsmarkt in den USA"
 BESCHREIBUNG = ("Leitzins der Fed, Inflation, Arbeitslosenquote und die neuesten Mitteilungen der US-Notenbank, "
                 "mit Diagrammen aus FRED und den Fed-Feeds.")
@@ -106,6 +107,43 @@ def svg(linien, titel_y, nachkomma=1, jahre_schritt=2, hoehe=260):
     return "".join(teile)
 
 
+def balken(werte, titel_y, hoehe=260):
+    """Säulendiagramm für Monatswerte [[datum, wert], ...]; negative Werte rot."""
+    if not werte:
+        return ""
+    alle = [w for _, w in werte] + [0]
+    lo, hi = min(alle), max(alle)
+    pad = (hi - lo) * 0.08 or 1
+    lo, hi = lo - pad, hi + pad
+    breite, links, rechts, oben, unten = 720, 52, 14, 14, 34
+    n = len(werte)
+    feld = (breite - links - rechts) / n
+
+    def y(v):
+        return oben + (1 - (v - lo) / (hi - lo)) * (hoehe - oben - unten)
+
+    teile = [f'<svg class="wd-chart" viewBox="0 0 {breite} {hoehe}" role="img" aria-label="{html.escape(titel_y)}" '
+             f'preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;display:block">']
+    for k in range(5):
+        wert = lo + (hi - lo) * k / 4
+        yy = y(wert)
+        teile.append(f'<line x1="{links}" x2="{breite - rechts}" y1="{yy:.1f}" y2="{yy:.1f}" stroke="currentColor" stroke-opacity=".15"/>')
+        teile.append(f'<text x="{links - 6}" y="{yy + 4:.1f}" text-anchor="end" font-size="11" fill="currentColor" fill-opacity=".7">{de(wert, 0)}</text>')
+    y0 = y(0)
+    for i, (d, w) in enumerate(werte):
+        xx = links + i * feld + feld * 0.15
+        top, h = (y(w), y0 - y(w)) if w >= 0 else (y0, y(w) - y0)
+        farbe = GRUEN if w >= 0 else ROT
+        teile.append(f'<rect x="{xx:.1f}" y="{top:.1f}" width="{feld * 0.7:.1f}" height="{max(h, 0.5):.1f}" fill="{farbe}">'
+                     f'<title>{monat_de(d)}: {de(w, 0)} Tsd.</title></rect>')
+        if d[5:7] in ("01", "07"):
+            teile.append(f'<text x="{xx + feld * 0.35:.1f}" y="{hoehe - 10}" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity=".7">'
+                         f'{MONATE[int(d[5:7]) - 1][:3]} {d[2:4]}</text>')
+    teile.append(f'<line x1="{links}" x2="{breite - rechts}" y1="{y0:.1f}" y2="{y0:.1f}" stroke="currentColor" stroke-opacity=".5"/>')
+    teile.append("</svg>")
+    return "".join(teile)
+
+
 def legende(linien):
     return ('<p class="wd-legende" style="font-size:.85em;margin:.25em 0 .75em">' +
             " &nbsp; ".join(f'<span style="color:{f}">&#9632;</span> {html.escape(n)}' for n, f, _ in linien) + "</p>")
@@ -148,6 +186,9 @@ def main():
     inflation = yoy(reihe(fred, "CPIAUCSL"))
     arbeitslos = reihe(fred, "UNRATE")
     erst = reihe(fred, "ICSA")[-104:]
+    beschaeftigte = reihe(fred, "PAYEMS")
+    stellen = [[beschaeftigte[i][0], beschaeftigte[i][1] - beschaeftigte[i - 1][1]] for i in range(1, len(beschaeftigte))][-24:]
+    lohn = yoy(reihe(fred, "CES0500000003"))
 
     teile = []
     teile.append('<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › '
@@ -186,9 +227,19 @@ def main():
 
     # Arbeitsmarkt
     arb_inhalt = ""
+    if stellen:
+        l = letzter(stellen)
+        schnitt = sum(w for _, w in stellen[-3:]) / len(stellen[-3:])
+        verb = (f"kamen {de(l[1], 0)} Tausend Stellen hinzu" if l[1] > 0 else
+                f"gingen {de(-l[1], 0)} Tausend Stellen verloren" if l[1] < 0 else "blieb die Zahl der Stellen gleich")
+        arb_inhalt += (f"<p>Im {monat_de(l[0])} {verb} (Beschäftigte außerhalb der Landwirtschaft, erste Schätzung des "
+                       f"Bureau of Labor Statistics). Im Schnitt der letzten drei Monate waren es {de(schnitt, 0)} Tausend pro Monat. "
+                       "Die Vormonate werden oft noch korrigiert.</p>"
+                       + balken(stellen, "Neue Stellen pro Monat in Tausend (USA)")
+                       + legende([("Stellenaufbau (Tausend)", GRUEN, stellen), ("Stellenabbau (Tausend)", ROT, stellen)]))
     if arbeitslos:
         l = letzter(arbeitslos)
-        arb_inhalt += (f"<p>Die Arbeitslosenquote in den USA liegt bei {de(l[1])} Prozent (Stand {monat_de(l[0])}).</p>"
+        arb_inhalt += (f"<p>Die Arbeitslosenquote in den USA liegt bei {de(l[1], 1)} Prozent (Stand {monat_de(l[0])}).</p>"
                        + svg([("Arbeitslosenquote", GRUEN, arbeitslos)], "Arbeitslosenquote USA in Prozent")
                        + legende([("Arbeitslosenquote", GRUEN, arbeitslos)]))
     if erst:
@@ -197,6 +248,16 @@ def main():
                        f"(Stand {datum_de(l[0])}).</p>"
                        + svg([("Erstanträge (Tausend)", GRAU, [[d, w / 1000] for d, w in erst])], "Erstanträge auf Arbeitslosengeld in Tausend", nachkomma=0, jahre_schritt=1)
                        + legende([("Erstanträge (Tausend)", GRAU, erst)]))
+    if lohn:
+        l = letzter(lohn)
+        lohn_roh = letzter(reihe(fred, "CES0500000003"))
+        linien = [("Stundenlohn zum Vorjahresmonat", GRUEN, lohn)]
+        if inflation:
+            linien.append(("Inflation zum Vorjahresmonat", GRAU, [p for p in inflation if p[0] >= lohn[0][0]]))
+        arb_inhalt += (f"<p>Der durchschnittliche Stundenlohn lag bei {de(lohn_roh[1])} US-Dollar, {de(l[1], 1)} Prozent mehr "
+                       f"als ein Jahr zuvor (Stand {monat_de(l[0])}). Liegt die Linie über der Inflation, steigen die Löhne real.</p>"
+                       + svg(linien, "Stundenlohn und Inflation USA in Prozent zum Vorjahresmonat")
+                       + legende(linien))
     teile.append(abschnitt("Arbeitsmarkt", arb_inhalt or "<p>Keine Daten.</p>", "arbeitsmarkt"))
 
     # Fed-Meldungen
@@ -214,9 +275,9 @@ def main():
     teile.append('<details class="wd-quellen" style="font-size:.85em;color:' + GRUEN + ';margin-top:1.5em">'
                  '<summary>Quellen</summary>'
                  '<ul><li>FRED, Federal Reserve Bank of St. Louis: <a href="https://fred.stlouisfed.org/" rel="noopener">fred.stlouisfed.org</a> '
-                 '(Zielspanne DFEDTARU/DFEDTARL, Tagesgeldsatz DFF, Verbraucherpreise CPIAUCSL, Arbeitslosenquote UNRATE, Erstanträge ICSA)</li>'
+                 '(Zielspanne DFEDTARU/DFEDTARL, Tagesgeldsatz DFF, Verbraucherpreise CPIAUCSL, Arbeitslosenquote UNRATE, Erstanträge ICSA, Beschäftigte PAYEMS, Stundenlohn CES0500000003)</li>'
                  '<li>Board of Governors der Federal Reserve: <a href="https://www.federalreserve.gov/feeds/feeds.htm" rel="noopener">RSS-Feeds</a></li></ul>'
-                 '<p>Inflation ist die Veränderung zum Vorjahresmonat, berechnet aus dem Verbraucherpreisindex.</p></details>')
+                 '<p>Inflation ist die Veränderung zum Vorjahresmonat, berechnet aus dem Verbraucherpreisindex. Der Stellenaufbau ist die Veränderung der Beschäftigtenzahl zum Vormonat.</p></details>')
     teile.append('<p class="note"><strong>Hinweis:</strong> Diese Seite dient der allgemeinen Information und ist keine Anlage-, Steuer- oder Rechtsberatung.</p>')
 
     kopf, fuss = kopf_und_fuss()
