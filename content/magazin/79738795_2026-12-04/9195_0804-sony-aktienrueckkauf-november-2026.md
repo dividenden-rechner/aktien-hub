@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/313838/000110465926134157/tm
 quelle_name: "Pressemitteilung Sony Group Corp (SEC-Meldung)"
 logo_symbol: SONY
 logo_name: "Sony Group Corp"
+logo_file: assets/logos/sony.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 58,2, 58,2, Einordnung: 367. Bitte pruefen, dann 'draft: true' loeschen. -->
 

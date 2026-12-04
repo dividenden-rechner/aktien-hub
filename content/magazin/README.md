@@ -34,11 +34,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (624)
+### Online (625)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 04.12.2026 08:06 | The Hershey Company kauft BUILT Brands für 2,8 Milliarden US-Dollar | [79738795_2026-12-04/9193_0806-hershey-uebernimmt-built-brands.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9193_0806-hershey-uebernimmt-built-brands.md) |
+| 04.12.2026 08:04 | Sony Group kauft im November Aktien für 58,2 Milliarden Yen zurück | [79738795_2026-12-04/9195_0804-sony-aktienrueckkauf-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-sony-aktienrueckkauf-november-2026.md) |
 | 04.12.2026 08:04 | Old Dominion Freight Line steigert November-Umsatz pro Tag um 20,6 Prozent | [79738795_2026-12-04/9195_0804-old-dominion-freight-line-update-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-old-dominion-freight-line-update-november-2026.md) |
 | 04.12.2026 08:04 | Genuine Parts Company bestätigt Ausblick 2026 und treibt Motion-Abspaltung voran | [79738795_2026-12-04/9195_0804-genuine-parts-bestaetigt-prognose-und-treibt-motion-abspaltung-voran.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-genuine-parts-bestaetigt-prognose-und-treibt-motion-abspaltung-voran.md) |
 | 04.12.2026 08:04 | BP errichtet 6,1-Mrd.-US-Dollar-Trust für Deepwater-Horizon-Verpflichtungen | [79738795_2026-12-04/9195_0804-bp-trust-deepwater-horizon-schuldenabbau-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-bp-trust-deepwater-horizon-schuldenabbau-2026.md) |
