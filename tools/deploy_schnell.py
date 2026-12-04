@@ -7,7 +7,7 @@ Es wird nichts geloescht, das macht der volle Deploy.
 Aufruf (im Workflow nach dem Bauen, vor dem Commit):  python3 tools/deploy_schnell.py [--seit <commit>] [--trocken]
 Dateiliste = geaenderte und neue Dateien im Arbeitsverzeichnis (git) plus alles seit <commit>.
 Noetig: STRATO_SFTP_HOST, STRATO_SFTP_USER, STRATO_SFTP_PASS, STRATO_SFTP_DIR (wie deploy_strato.py)."""
-import argparse, io, json, os, posixpath, re, shutil, subprocess, sys
+import argparse, io, json, os, posixpath, re, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -17,15 +17,22 @@ import deploy_strato as ds
 sys.argv = _argv
 
 TMP = "_schnell"
+ZEITLIMIT = 240      # Sekunden fuer den Upload; der Rest bleibt dem vollen Deploy
+MAX_ALT = 60         # geaenderte, schon bekannte Seiten: bei mehr als so vielen nur Uebersichten und Feeds mitnehmen
 
 
 def geaendert(seit):
     out = set()
     def git(*a):
         return subprocess.run(["git", *a], capture_output=True, text=True, cwd=ROOT).stdout.split("\0")
-    out.update(git("ls-files", "-m", "-o", "--exclude-standard", "-z"))
+    neu = set(git("ls-files", "-o", "--exclude-standard", "-z"))
+    alt = set(git("ls-files", "-m", "-z"))
     if seit and not set(seit) <= {"0"}:
-        out.update(git("diff", "--name-only", "-z", seit, "HEAD"))
+        alt.update(git("diff", "--name-only", "-z", seit, "HEAD"))
+    alt -= neu
+    if len([x for x in alt if x]) > MAX_ALT:    # Seitenleisten aller Artikel aendern sich: nur Uebersichten, Feeds, Sitemap
+        alt = {x for x in alt if "/" not in x or x.startswith(("magazin/feed", "news/index", "magazin/index", "data/"))}
+    out.update(neu); out.update(alt)
     res = []
     for p in sorted(x for x in out if x):
         top = p.split("/")[0]
@@ -83,7 +90,10 @@ def main():
     print(f"Hochladen: {len(todo)}, unveraendert: {len(liste) - len(todo)}")
     made = set(); ds.mkdirs(c, base, made)
     fehler = []
+    t0 = time.time(); offen = []
     for p in todo:
+        if time.time() - t0 > ZEITLIMIT:
+            offen.append(p); continue
         try:
             ds.mkdirs(c, posixpath.dirname(rp(p)), made); c.put(os.path.join(TMP, p), rp(p))
         except Exception as e:
@@ -91,7 +101,9 @@ def main():
             except Exception as e2: fehler.append((p, str(e2)[:100]))
     try: neu = json.load(c.open(rp(ds.MANIFEST)))     # frisch lesen, falls der volle Deploy inzwischen schrieb
     except Exception: neu = old
-    neu.update({p: s for p, s in sums.items() if p not in {f for f, _ in fehler}})
+    ausgelassen = {f for f, _ in fehler} | set(offen)
+    if offen: print(f"Zeitlimit erreicht, {len(offen)} Dateien bleiben dem vollen Deploy")
+    neu.update({p: s for p, s in sums.items() if p not in ausgelassen})
     c.putfo(io.BytesIO(json.dumps(neu).encode()), rp(ds.MANIFEST)); c.close()
     seiten = [p[: -len("index.html")] for p in todo if p.endswith("index.html")]
     open(os.path.join(ROOT, "_geaendert.txt"), "w", encoding="utf-8").write("\n".join(seiten))
