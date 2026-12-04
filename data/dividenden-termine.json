@@ -1398,22 +1398,22 @@
 "stand": "2026-12-04",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-04 02:07",
-"kandidaten": 295,
+"zeit": "2026-12-04 14:33",
+"kandidaten": 300,
 "abgerufen": 0,
 "mit_dividende": 0,
 "ki_aufrufe": 0,
 "fehler": [
+"AMT: HTTP Error 403: Forbidden",
+"FFIV: HTTP Error 403: Forbidden",
+"NWS: HTTP Error 403: Forbidden",
+"NWSA: HTTP Error 403: Forbidden",
+"KMI: HTTP Error 403: Forbidden",
 "CTAS: HTTP Error 403: Forbidden",
 "HAL: HTTP Error 403: Forbidden",
 "IDXX: HTTP Error 403: Forbidden",
 "COO: HTTP Error 403: Forbidden",
-"DIS: HTTP Error 403: Forbidden",
-"ULTA: HTTP Error 403: Forbidden",
-"VEEV: HTTP Error 403: Forbidden",
-"RGCO: HTTP Error 403: Forbidden",
-"GPC: HTTP Error 403: Forbidden",
-"AXP: HTTP Error 403: Forbidden"
+"DIS: HTTP Error 403: Forbidden"
 ]
 }
 }
