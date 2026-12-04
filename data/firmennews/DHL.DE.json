@@ -1,14 +1,21 @@
 {
  "hub": "DHL.DE",
  "name": "DHL Group",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "DHL Group-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0Y3UGdOZVQ1OUNYSldndmZJNXVOSUY2bHRYRzRHb1lnWTIyaEpsWnBOSHo5ckE1dk1KS0tPT1ZVZzhPbTljR1ZoSjdBRFBMY2dJTGJjNlIxYzczSHRuOEY5LU5NSzhCcXlWX3VYYXkzODBTLXhHaWowY0h0Mk4zbFo0NXpKbEIwYnNpZjEtYTIyanpEMnNuNF9RNnBKYXA2cjBvLVdTZEZUaGRLQ292TXZ3?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
+  {
    "titel": "DHL Group-Aktie: Gleichbleibend",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3NtNjV6V3FyMkZCaVNUSjh1cGYtREV0LUpjdHA2LTJZTGRNMUwzNHVKTFc5VXcxaTBUbHJxLUNaX0o1WWZKX0hlSGMxY2ZvNGtfdVdUNnM4dnd0a1lUNHVKXy1XVlg1ME9ocWZBMFVCSTJWVVQ0Rm8wWWZBLUxFTGhnVC0zUHFobGtyREpLeVlHRGg1S0tkSWJhRzJVMUp6emYtMjVn?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR25kLXhqR1BuS0VvQlYydlZDTUZwQkp1dm9IY3pZTUpjb2tTM1BkWFFuLWlvei1UcndocFYyMV9XNHVhTW5MWnRzMGx4ODdmMmFlQnl2R1RPQ0swQzBsWlZWQVJ1NFlMbVlLakgtZktNOWxnUjJQUWZQOE5aa3JzajJzLTUxUzdtSTJaZE9ZNWNxdHhDdGc5Yjc5X0FneDNSck41enhn?oc=5",
+   "datum": "2026-12-03",
    "sprache": "de"
   },
   {
@@ -16,27 +23,6 @@
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaS03Z0M2Z0pJanZFbC13d0paTmhEVG5hM19DaDY3ZGxxR3ozTjM1aHpZejZXeUdnUGY0bmpGMDdJVHQ4aE9CeDNUV1RrdS0yd3VIWHBtQldKbHdiUnVrb0pCOEE3ZDk4bnp3eWdFVkhwQ0FFZW81RVNoYnhrNUg1cXQ0aGJ3Q3ZWcWNPblJHRjFuWHd2OVlXblVGU1doeTVnQVhhaVlCOEMwdw?oc=5",
    "datum": "2026-12-02",
-   "sprache": "de"
-  },
-  {
-   "titel": "DHL Group-Aktie: Es geht wieder stark bergauf",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVG8tNHRoNkVTekF0T3BGYm1tS2VwWGJjU1dQdUVyUUdOUFRoMmgtWW9OcEZGUlp5SG9nNVpRWF9Ub1l5UWdicW9QTFE2MDZ3dUFmVVBZaWI4WDVPWmVvOUFCVVpoQVZaZktndDRGSDFxZkpVOEo3R01HWVZNMDFtdDdqX0JWamgtYXJRdGxYVldUd1VFVG1XOUxZQWtENDNhVktoUDVVS3lNR3ZnU1BUVWhEVldMR2lw?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "de"
-  },
-  {
-   "titel": "DHL Group-Aktie: Mit leichtem Plus",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUYwM1BUVjE5eDc2VlR6d1ZEa1plX2RyLUE5WU82WDZya2wxZ0NHZ3doYmpIYjhhTTRjMklaM1JXQmtiTUZNR01rbmZjTUk3MG40M2ZienNvZnhWU2MxWGZwUkNPakVobDhEc1A2M2pJQXQ2NUQ4c2l6YUV6TzZ3RzlnclF2dmxObnFtaEVfLWVsX216UVlJd1JLdFIyTF82M0RZY1g3eGg4Zw?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
-  },
-  {
-   "titel": "DHL Group-Aktie: Es geht wieder bergauf",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHB3aWkxMS1zN244NDJDR01WX1Q2WGFyZkltNkZCVDZRd0JQNFJ2SUlTVmZRd3VmSHVWb090NXNQWHA0eXFYcENQTVNyUE5zeWZuSTdQVnZOOG84QUdqNjdlc1NMMl9MYUpHdzJzQWNFa1lNS0doRzkzUWVEeTUwcGJBVEJYT2hrdElEZ2VWYm9Uc3FLRFlVZmM3c1FERWFIMllXbGhUblJzLTlidFZGRg?oc=5",
-   "datum": "2026-11-27",
    "sprache": "de"
   }
  ]

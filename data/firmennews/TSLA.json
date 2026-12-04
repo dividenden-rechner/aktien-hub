@@ -1,9 +1,44 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla, SpaceX yet to agree on mega merger",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
+   "titel": "France to support authorisation of Tesla's assisted driving technology at EU level",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla Chair Steers Clear of SpaceX Deal at Shareholder Meeting",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
    "quelle": "Reuters",
@@ -12,52 +47,17 @@
    "sprache": "en"
   },
   {
-   "titel": "California Judge Likely to Rule Against Tesla in Racism Case",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla's November China-made EV sales fall 1.1% year on year",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla registrations rise across Europe in November, Norway bucks trend",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla new car sales in Italy up 43% year-on-year in November",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGd1NGR6TGdfRlNvYmtwU3NjeklQZW5jWFJnN0JpMTdLNml0emdGZU94Y2tNejJPeWJqdGplWC11T19KUXZrTGpjTlVZdWtMSEkxeEJPZUhzMXo4UTNobmtWUVl4di1YajdRbEJIemI0QkxXTEpITjdtbm93RnBtRXVncG01RkV6MmtVdmpXQzZwSHNqeW4wc1JiWGVGQ3M?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla Shares Rise on Report SpaceX Takeover Is Drawing Near",
+   "titel": "Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVBCc2V5SU5sMTdPX1g2UlBzcHlRd1hWSVUtZUNjUi1xcHZKUHFFNjVyUHI4MzlFeGVhQmg1MHBpSVk5c0VnekxuTzdoLXNQdkxteWpaT2t2WW9mbWR1ZzRjd2VyblRISTEyQ2dxMVl6eXRXOGhteDA0cU9YLUxHU1E2Vkg5M21oVm94SkxEd1hyTEFaMldGT19qSzZDdGd6NnlRbTNJR1ZtWGVnb01r?oc=5",
-   "datum": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlwVTVpbmtaZ2RTZzYzamtLQmptQ0RwVmZ5YUdCRnpIeW8yRVJYRjl3UmRaS1g0TG4wX2tUVUJHZVlUYndPY1JBZV9YSGVicE1peFBsTHFiRE0wWHYxRWQ1Z0NTLThiSm0yXy1PNlZIdDJ2UWhGUndHeXpEWGFieWxTd2ROM2tGVXJob3JuYWNaYXJqb3M2N09rZGYwM0tDWWpVVHBOalFhYkxlTG50cXhDQVc?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-   "datum": "2026-11-29",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla Makes an Unsafe Pitch to Senior Drivers Clinging to Car Keys",
+   "titel": "Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTFqWDlJckJlUzdNWVY2N01ZV05SQ0kyczVJbUxJV1BBaEhhaXNuRDBoN0JaVWxqbFZ4alNYeTFEbkp4d2FCSDgzRlRJNFNLVE5BZGZQX2tsRE42aHBHa05lVGlpY3hwa1JvdzA5R3hGRVJzXzI1VjBoWldiRkxyYWFLSV9NQkpmdFBydGhkNXhfOG5IamdkZWY4SUxTQU16S2ljdmZzcEdKMjU1M21GTzItSDBmUEkxc2dn?oc=5",
-   "datum": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNm1wOTlWSi1oeFk5XzBIcnRYYlhEUzZxUTNPQk5VTWJMMFJheEVnY0lNX1BwSFYwTUhRM1BnN244NTVsSEdQaFY1bmg1dTVvQzAzOXJsaGxuc1c1V2YwYWR0X1Y0UmZETUd6cWg5VkVoX3piZzgxWF9qX1A5Q0V3RTJPZTYxVmoyV2VwQkpYV0JhVEg5WkgwV2xYc0EzSndXRHZUU0Zad3FEcUkyUTY3V2tGaHlydw?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   }
  ]

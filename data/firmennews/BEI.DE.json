@@ -1,9 +1,16 @@
 {
  "hub": "BEI.DE",
  "name": "Beiersdorf",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Wolfram wird Deutschlandchef von Beiersdorf",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVFyZURzNlZGYWpqT01xSTZKTnFWVEpzeGhvd1puY0xqdm54MHg5NWhBbkpxQ25USjZqSm9xSTZoaWJkUHFlZ09vZHJsTWVuWDNid0lxRTA2RmhZZ1RJN3B2aXY0UC16OEdlVWNPMlFYblFFcUJ6Vk5XNEFvV3VhemFlZXgyS21RMzdv?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
   {
    "titel": "(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert",
    "quelle": "Manager Magazin",

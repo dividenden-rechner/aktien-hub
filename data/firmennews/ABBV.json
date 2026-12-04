@@ -1,9 +1,16 @@
 {
  "hub": "ABBV",
  "name": "AbbVie Inc.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "AbbVie to move psychedelic depression drug to late-stage trial after mixed data",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTGlnM1JxVXFYd3lCLW91eVJQckhFVFVWM1NVS1hnb3VUbE5sa1hZNndHMUprSWlTdTJiMFZMQ2dYN3ZRbEpPY0lDSDcxdmlLSzJ5NzRjUVNFQ2lDZnItME1GYk8xVFR3a3hHYjg3TF9mQTMza3ZWd01FMGtOb1FQWV9RYUJuMGJDcU9peFVpelIxV3lPaXMyaVdQcEhxN1VGN24zRzRabGEzZDVOdlpMLW5GSmhvN0hCdG1rY3lCT0M3V1dYc1ZnSVlQZTdOaEJ6VHhadmNB?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  },
   {
    "titel": "AbbVie Advances Psychedelic Drug on Promising Depression Results",
    "quelle": "Bloomberg.com",

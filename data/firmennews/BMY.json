@@ -1,9 +1,17 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bristol Myers Squibb Opens New Flagship Science Facility in San Diego",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Opens-New-Flagship-Science-Facility-in-San-Diego/default.aspx",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar",
    "quelle": "Reuters",
@@ -32,14 +40,6 @@
    "quelle": "Unternehmen",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Planned-Chief-Financial-Officer-Transition/default.aspx",
    "datum": "2026-11-23",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Demonstrates-Breadth-and-Clinical-Momentum-Across-Blood-Cancers-and-Rare-Hematologic-Disorders-at-ASH-2026/default.aspx",
-   "datum": "2026-11-19",
    "sprache": "en",
    "typ": "pm"
   }

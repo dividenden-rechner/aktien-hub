@@ -1,23 +1,36 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-02",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Walmart Offers to Buy Flipkart Employees’ Stock as IPO Delayed",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzdtQ3lyRE1Pck5LM3NrWUV0QWJrRWRITHd0ZlpxSzJiTjJkZzZ4SjZpa1NnYTRiYkJESktWXzNNajItSEdERDgtbTJXaWlQcGFEOXc3RGdnYnl6WFBIQjJ3S3BFR3F5WjVSUVJ2bUs1bDNoZURrd1d4ZUFnYzd3N1pXOGtQcTVjS0JxWHpLcUNCclFHSFN0LXZodGl3RDdyVFowZThXbnJFR3JIMmtZRkF3?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
+   "titel": "Walmart's Flipkart names former BlackRock exec as new CEO",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Walmart Names Former BlackRock Director as CEO of Flipkart",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzVJa1JMTnhQUnY4TDJVMUtkZnctbTFLV2dEM2VzdTV1b2FzMzFIaDhObXI0ZWtYcGtNYkJhWVJiQWxlYzh4ZGlUbXZ3cFBfLVA1a1U3Qk14YmRtc0pSbmowSmlqYVYxZjBySUE0TVVmbDdBampfVTRvVVVFNEhFSjdfMGlJWHJHNVFyMUowNzBSSWhOVWlVcFoxZnF2Q2JKUUpLVGxqcFA3ZHZybkE?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
    "datum": "2026-11-30",
    "sprache": "en"
-  },
-  {
-   "titel": "Quartalszahlen",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm",
-   "datum": "2026-11-19",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

@@ -1,22 +1,38 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+   "titel": "3M expands its collaboration with AWS to scale enterprise AI",
    "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
-   "datum": "2026-12-02",
+   "link": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
+   "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
   },
   {
-   "titel": "From Chatbot to AI Workspace: How AllianzGPT Evolved into the Group's Standard AI Platform",
+   "titel": "IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
    "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/from-chatbot-to-ai-workspace-how-allianzgpt-evolved-into-the-groups-standard-ai-platform",
-   "datum": "2026-12-02",
+   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "PixelWerks™and AWS Collaborate to Establish the Luxury Personal Mobility Category",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Dhan launches 'TradingCharts', real-time charting platform for traders, built with Kiro and powered by AWS",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/dhan-launches-tradingcharts-real-time-charting-platform-for-traders-built-with-kiro-and-powered-by-aws",
+   "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
   },
@@ -24,44 +40,28 @@
    "titel": "Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWNkZ0JobWZ2cE1uejVUMmx4MU5RSm1CeWpOLVJQdldzYU5HNHBMc2kweHM4OHpxN0ZkLTRVem1Zc0tvcEd3eFpGbkZFZFlMNTdvTXd4M0Vqb0FMbmpONjhCY1lVbndDSTZwcnpTdGwySTgtRHJFMXo1QlMweVRQaTRmeGNDSTl2UTlHX2VMdmRKRzA1NnZZNXludWNSQVkxZm9Wb2V5RkhVQm52X180NzBCUW8?oc=5",
-   "datum": "2026-12-02",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
+   "titel": "Blue Owl Sells $400 Million CMBS on Amazon-Leased Data Center",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWNGbFE5ZTZqdTljN1dJTU4zNkY4SEtWUEpBM1lST2xlMDBTcTNxazdBZGtqU0tJb0p4TWo5REc0T1Q3Y1hCenFmdU5GOC1yU0x5a1pDUm9EWTdxdWhYZEp6YUlyUEFHWHZrVVVjZTZGMmRZaG1aY3hpY1FQanN3dWtFbl9ZaDNyaVp0RHoyRzBTYjVZWGNzZWltVC02Ui1WeW16RXUxdFJXQUlaWlpCcEppczc?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUZKXzBWT3FfRFhJVjlHREpQdk1ZQXZ3cTFrSDR4QUFSZmxraTJGcW1RUmhxX3JSVFIyN2QtaENOa2ljUmthT1hhcU1TazhxQVp3NXlfLUpIT2t4VU9Ub1ZJcHJxdUU4bGVqX0szS2l5SXlXajYtQ0t4ZDZXbklVNy1hVG9jZU5FSHdXZW5xWTZtOFlsak03TU5PV1F4SXVBMzJ6eDJIdkw2Smx1anRObA?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Amazon Is Removing AI-Enabled Toys After Advocates’ Criticism",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR0taNmFTWGVIdlFOeUpXVTYzYTd5cUpncDkzejJ5bzQ4blA3UWdGUmZmRmxIN3hraUhKcmhKUXAzamI2QU0ya2xfVFBNalhIWW5yRVdkeUFxNVUzSWI3ZW9DVWNpRzBycjBzczNQdXJscmJnNE1kSkdKQWt5NXBZbm5TVXdSb2k4d0pjUXdhcmNEVmdJMVhBOWhpaGlaejZWWVJHQmNuTmNLNHdENDhLY1lqdDNrajZjWVBBZDJETW4?oc=5",
-   "datum": "2026-12-02",
+   "titel": "Amazon Buys 120 More Rocket Launches From Bezos’ Blue Origin",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTAtcWw3anlxVk5qdlAycFBZVENiQkZqcHNmOFhyWGlKZk1PRWJsdnFua1hJalpmZnFlckdhamdWRTRhclRma0VSTFJFbUVtRmF6cFNjZnRBNmtEbHlaUmVyaXpmU1JQdnFiRTNwVHliM19pbTZ3T3dIQUFRT2NCYVZTeENHbWJTUmRLTm5WeUZzaU1qdFBjTzAtaGIxM0JxeEMyaWhlSnFPV0xfNkgw?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Amazon Launches Discovery Labs to Find New Materials Faster",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Amazon reaches settlement with California over waste disposal",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-reaches-settlement-with-california-over-disposal-of-household-goods-and-other-waste",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
-   "datum": "2026-12-01",
+   "titel": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3Bhb2dwbkt4OFEtb29PcDJIcElPSmcyZVVQc2VaWmVRXzNYUDU3enM4RHZYX2VfMlprbGNnUXJYUlVVTDVsX1M0cUF4WXJESWN5V0V3NGFKZzY4LXRHejFLcE5jUDBsQ3I4VFR5aTFBck45SHMwc0Rndi10dG1UR1FnY1NxU0gyVF9kalB4TUZNc0ppVWhFdVN2aHFYZk9iUUdFSU5VbC1iZw?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   }
  ]

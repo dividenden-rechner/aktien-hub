@@ -1,9 +1,40 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-iDRS-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer/default.aspx",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Launches-MONARCH-Platform-for-Urology-in-the-U-S--First-Commercial-Cases-Completed/default.aspx",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-24-month-data-for-INLEXZO-gemcitabine-intravesical-system-in-BCG-unresponsive-papillary-only-high-risk-NMIBC/default.aspx",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "J&J's treatment delays bladder cancer return in late-stage trial",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFhjNFJjdjFhcnppSFZwVmh1NlEtM216RWVILVRZN3NVSGRfeGl5b0I1bDJ0Uy0yU0gyRG1FYjNYaEZhNU1tS2JIM013ZElQV0hqZHdlYk1QQk8xMUNOLVI1M0tjYUNvYnh3UlBTUWdjcDZybTVhYkp2ZlFWM0xBR3Q5a04taF85MTR0a0hWd1puRlFzazA1eHd3TUQ3d3VQTkc3dUZ2LTNjX2ptUnhjbXktZWpNZW84dzN0SWdOc0hUZWpNZ0lfYlFLS0kycEdyN3ZNbWZxTm1adkF5?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Inaugural TIME + Johnson & Johnson Healthcare Champion of the Year Announced",
    "quelle": "Unternehmen",
@@ -13,40 +44,9 @@
    "typ": "pm"
   },
   {
-   "titel": "Mitteilung (Reg FD)",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-ICOTYDE-icotrokinra-study-met-primary-endpoint-in-first-Crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-Week-12/default.aspx",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-New-Manufacturing-and-RD-Investments-as-Part-of-its-Unprecedented-55B-U-S--Commitment/default.aspx",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG9nWS1kRVB5ZWdRblNrdGxjTlJUa0hqaUVFdnNRUXpqZUM1bjJISHVIMjJrNEhfWEJXQ3JGeEFKQnkxRTFtcUFjbmlmTjJ3cF9odFZ2N29NaHY0ZnYySFlPbG9RdFNpb3c4VFl0dTU0UVEtVVRWbUlJOVl6Q1pTZkNPTENyVzVsWlN3SG4xeVRUM0pEQTZYZE1Uejc0RHlIYXIxNVZENGdRZFF6elB6elJqS3VuN3FfdXJQczliQWNKbmlHZXR0UA?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "J&J's bowel disease drug improves symptoms in mid-stage study",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ214MmRxOHhCS2FJckQ3MVVjRU9zaFpCT3hHR0oxdVdEQmwxaXNPUGNWSkFGRmVObEtJZzVuLUVOeUpMV0ZBam16aEUyTVJnMGtXM3J5QVFPSENoWU9PT19iM25xc3ZoNjA2SmMteEhFeWhNUnFVZWV1MXFXUFhZYmNiU0N6M0NEb3c0dy16SEp6VHp5elh3bndqWjFMeEVMNlA1Z3FFM3FSNmJQUG5oVGpXUEdGWjVjTWI4NTFwUnI1cFBWb0t6ZDFXQWJNQ2FfSV9ZbUlPckhxSHFBM0dQak9n?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
   },

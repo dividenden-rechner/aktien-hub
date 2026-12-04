@@ -1,20 +1,35 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple reveals the winners of the 2026 App Store Awards",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Meta Says ‘One-Sided Rivalry’ With Apple Is Thawing Amid AI Challenges",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORURjRmIwZWhpVm9haXBBWU15RTAzTUpZdEtldkpBRlN6VkVnWjBzc3V4clVnQlpFc1VOTWJlSEhCcG5pWkJrTzlGMUJBd2VsRnZoSG55QW8yNnZBWmd6ODhyU2c1NHR6ODZLR0s3WmFKOEcxSldYNGtKODhCSFZTNmFrQ2R1anFleklhZWtXUzB0eEdWSGZsenh6cFc1MFZVR2NzNGxnMUtPR1p2TVIyRlpQd3NXM1QtY09fSWFqZDRMVDFac2xn?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "HSBC rolls out Apple Pay for credit card customers in India",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYks4WXdvdUpEbGpKcl82TjVmU1JHaGJNanAzMmpKUkhXZFBNUEZDSWxCd3hjWkMwb0JwMXA2STlpZVVfY2hILVJibkYzWUh6bHZvUm5ScjlGZ3lpcWVrNDNZUlozR25aaERINmxXSFVySVNjNS1rRDl1cE55bGpOWmY4WktTWlBHUjRzS3RkQjliTFQ2U0JONEdzWS1DNExHV1E?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
   },
@@ -46,21 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
    "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple taps news publishers to power responses from Siri AI",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-   "datum": "2026-11-19",
    "sprache": "en",
    "typ": "pm"
   }

@@ -1,9 +1,16 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
   {
    "titel": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
    "quelle": "Unternehmen",
@@ -27,13 +34,6 @@
    "datum": "2026-11-23",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Coca-Cola HBC Rises in JSE Debut Ahead of $2.6 Billion Deal",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzVpUlFENHhESW1xaERMZXFWRS1Pcmcxanc2dkVKemhMenBMU2xYaUZQM2ttS21NLUdJdjV0ZWVkTkNWVTJ5aER0WFBhVC1zZ2JFVFpVSkEtRW85bjdNWUctcHdvM1cxaVR1TGpVVGl2QmlVU3dUTDRzVkZjZjBiUnBDVEd0VnJHeDk0cklUU19hckhaNWFFOFE5aVJnWFZZNnlEME9aZXo2SFZqWkE?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
   }
  ]
 }

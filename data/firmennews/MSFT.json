@@ -1,15 +1,31 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Microsoft announces quarterly dividend",
-   "quelle": "Microsoft Source",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
-   "datum": "2026-12-02",
+   "titel": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "quelle": "Unternehmen",
+   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Norway Fund Backs Microsoft Shareholder Vote on AI and Climate",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
+  },
+  {
+   "titel": "Microsoft announces quarterly dividend",
+   "quelle": "Unternehmen",
+   "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+   "datum": "2026-12-02",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Microsoft, Legal Services Corp. Start Legal Aid AI Pilot Program",
@@ -34,33 +50,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
+   "titel": "A Malaysian park is becoming an outdoor classroom as its wetlands recover",
+   "quelle": "Unternehmen",
+   "link": "https://news.microsoft.com/source/asia/features/community-stewardship-helps-restore-cyberjayas-green-lung/",
    "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more]",
-   "quelle": "Unternehmen",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7530839822152708096/",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "3 questions that can help universities turn AI experiments into results",
-   "quelle": "Unternehmen",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-   "datum": "2026-11-23",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "How Microsoft Discovery helps scientists learn from failure and find new possibilities",
-   "quelle": "Unternehmen",
-   "link": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970",
-   "datum": "2026-11-23",
    "sprache": "en",
    "typ": "pm"
   }

@@ -1,9 +1,16 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcy1LQnRZbGhYZF9VLXEyNVQ5QklqVlZQcUJkV2c5bS1LdmRERTh2UExodjhYR1hDRldHd2RLQTQ2WnhackJKWU9tdFR0U1Mwa3pQZ1ktMkRBcDFBdVBQMHlvTHdkQldGRmhaQ2tUSUtZM2Z0VDNfbGpNZkZ4MHJGTjVFcjZkTGZmTDRROWpjdEQxQ0hpTUdvQW9SelZfTURXNERvMXoybHRyb2kxeVE?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
    "quelle": "Bloomberg.com",

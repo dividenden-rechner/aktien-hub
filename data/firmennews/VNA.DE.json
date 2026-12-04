@@ -1,9 +1,16 @@
 {
  "hub": "VNA.DE",
  "name": "Vonovia",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Vonovia-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUpxMnQ3Z0l5bHo1Mkl1TFlxZWRJeDcxcjgyV2VsVm9pSlRRNTk0OEpjaUhRU3UyN2w2UGpxa2prd3JTZEtlN1p2U3dSUGJxZU5xZ0d1QlV3eXFlc0p3QXVCMDkxTXpSY1AyQ3BLaDBManJCN0wxdDVzZTBLTU1BWldmNUlkc21taW9rZUVjd3N5aGpoZ0lMZkRvdHhhZ0o1ei16Z1FORnZ1cm9hSS04?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
   {
    "titel": "Vonovia is building in Bavaria — Groundbreaking Ceremony",
    "quelle": "Reuters Connect",
@@ -12,11 +19,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Vonovia-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXkxUXRpd1V2bnpDcWx1RlliY2NtY2pHNG5ISzllcmdhXzlONDJKWDkyREotWXRMT0s1UDhVU2F3ZGk5SGxUcUZpR3NjSzNLbXd3ZEJIZnZIVEk5enp1dGt5VHdXbW51dTBhT3dNN3d2cUU3NTZ1dkJGTDlpUlVlcWV3WmdNU3BIVllhWGtiaEZndVlsTkFlVFBINUV6RzUzZFBSVHhNS2FBU3dsS0x3?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "de"
+   "titel": "Licensable picture: Vonovia is building in Bavaria - Groundbreaking Ceremony",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQamV5aldnMUw2eFRFeHpQTERneXRNS29lWTNFTnNkUzhwenJwY0ZrMUJKM2h2bHkzVXVUMHgySzhXdXdHaC1pZktoLWFTQWR3cktXNE9KU21FWjVTcjBJeHdLNklxcDJrUGhsUVZ5NVhSLWpOS0R6NDN1R2JrN25hOFFqajQ0YmRzcUY5Rk1LVDhjZEdiU0FQOFNVelZubVowTGtvdmtwdzd1WU9QMUNlWGZyQjBtUXFyT3c3V2F3cmtGRDNkMTZjN2c5T2ZuTngyM3VmOTdhLTNCTjkxV24tcGExZkFnNlVmUnB6RzNWZ2c?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "en"
   }
  ]
 }

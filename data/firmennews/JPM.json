@@ -1,56 +1,35 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "JPMorgan, Citigroup Questioned by Warren About Venezuela Funds",
+   "titel": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVZzaUVVTU1kWFJzQzRXdGlBcGJLdTZ6S0hRRW9fbmdWU25acExJczlMTWNEUWtWZUpMV2JzZmVDNDUtbzJOd2d4b2ZvbUtBcjhjLXk4UVV2UGpfNmFNTlhZcXMxTEd5S1lXcmlLbEJ5a1h6b0ZqXzhZWjZHM3ZrZnlqdG9aMEVYX1JVNDF3Nm9NNmh1T0RzOGwzYUplTGFyYXBxTWtsSEJPamR4ZlZJ?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Charlie Javice Legal Fees Put on Hold Pending JPMorgan Gambit",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWtoRzNfamdHRDlQSWhNMG9TYnpVN0N6ZWhiU2lpVERJMEczbDh3MUt0RV9WVzl0cHBGZkZqTC1ucGEwWDMzdkhlZXBiY29sc0w5V2hlWmVqbmVOR1ZOSk9TVGN3cE9fVm5UdUx4ekp5a2o3clI5QlBSXzdCbVVYTDNJTlhVb2RNbm5kNEhWY1hDX0tPRldGdklkYw?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Warren Questions JPMorgan, Citigroup About Venezuela Funds",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeGoyRUVCMkVVeDQwQmQxaEgwR2JzaFE2TGtqTVZ4U09SNGtHNW5INnlCanZQczdydnBkNlI5ZEkzWjZ4RFVsR1BZRllSMmJ4ZDBTQ0ZpT0FkaXAxSkJ5OEZuMEtFQXh4T1Nvb0tpN0EwS00tZ2VKX05penozbnlMNWpRakdfdHpBZ1ZnWUFyZUp1ajl0MzMwWnlVQVF1T3FzYmtTdnlPQjlCTnBUYnJpR3ZR?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan’s Hanson Joins Mizuho to Lead US Economic Research",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUVPdnRWSjRmSlVCU0tubkhDZ3ZTdVhudVRya25vVkVtV25aQ3d6TlYxNFdlOTZ5UllNVUZwZFVkOGNrTXV6aDlkTk1UNjlHbUFVempiQmhzVnJEMWJmWnVSQmwwZUxmZE5WT3oyRmYxMWRjX2pnaWl4QmlaWmdjZzZqaGY2M0U3WTJBaE1HRjVoc0FYUnVrWmo0b0ZxUGVYT3M1NFA4dGRYS0RhbFhz?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Channels $10 Billion Into UK Defense in Security Push",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGdkMUlMaHVWOVZXUk1XeXRlS1RMNTdfNFJ3YUlUdlZQZG5PNU5vN3F5RURMbXRyaHAzUEx2QzV4bHE0OEtRZmZYWGw3VmF5RHlGMlRla3JKNlJtekRZSzFZR09XRDV6cU14ejM4YnVNVW1MZlRfTXAzT3g1Wkg5QUduS3hZRE5lMmdmeXZzZEhfX19UTUoyYTNhNHphZ3VQS25ueUlfN1AwTVl0QmN0cmdn?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "ASML’s 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmpSNjQ3cmpBMXZzMnZETE91cE93TmxvbzBIZ3Atb1hMTHBZOHNHUTB4LURROHItdW1uVmdsQU1CMXA2TjJuM2Vla2VUVE03aW9nSFpacFdNcXJhSzdyVy1FS2Zsd0V0NER6alI1M0NIc2R2TXJ6Qlk1M1ptS2NYZi1NXzFPT2JTWDgwLUxSSWZ0c3QwV0lud3hHdEtNN1hLTlRaMUhqNE50b0VvV2xv?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
    "titel": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0REQllYUS0yODVMNDBENHdYZnN2Y0c2RllZTFV2RnAwa05iNFFXYzhmNVozOVJidGExRjVJZXduM1hxamR1dWl1aXFQY0dySjduSU15SFFBeUVnMndad2RBZE81OVRLUnNobi1GM21JdFUwUWZ2dm9BejR6RVhFaUNkYjdFVEtMZmdscmY2MmZITFhsX0ZPWElMT1FTTTBDamVTeHln?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Traders Drop Bullish View on Stocks After Selloff",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHRqaTl2S0o0UVl3YVlUQzh0MFh2VzhLbWhFVi05aGRqc0E5WnNMWkMtdk9ueVE4eXdyTHhOLUFVVFkxYklTQ1UxQXBPSm1HSklrNHZUUDY2S1pUTnJJUTVtd25hWU9jeEdtVkd4SFRPNnVDM21qUTdndnpNQmtVX0Q3a0syUlgzSS1NVURmcVpqTExfZU5KTGtRYnhZc1VpVEZNNk9qNm01QnpxTGc?oc=5",
-   "datum": "2026-11-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV1VHOTlUSTlCVmhEY0dIdi11T2tlc2xPMG16MHhDWkl0SnlBVFl0cHNiZlVPaEtNRERzYXJGa28yUG9DSVZobFBicGFwcXBUWG1icU1RSzYtRUpNV3V4YU1uNkVkNGtQN0tJOVpTMExic1VCMWIxMzhUZm5ISjN4eWJoRFBmSzhZM0x0YlJIRjBJYWJsNlF5WUMxN3NsUE9pWndFLVhTcG1saUE?oc=5",
-   "datum": "2026-11-20",
+   "datum": "2026-11-25",
    "sprache": "en"
   }
  ]

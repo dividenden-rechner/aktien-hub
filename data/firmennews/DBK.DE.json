@@ -1,9 +1,30 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Bank-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFvS05tZ1I3cGJ3YWJkT0VFSm5PU0ZyaHctZE93ZUJMQmg4UkRpRnYwWmJRMHItVDJJVHRMMG02YjBNX2NXbmJpT2tVclE3akpjWWJ5aERWc21LNXJETkZQcTgyQXF2azVWZ2Y3UENjSXVQWkVMaUJuejNwdTNlclpoRVpDbkZ1elJRenNkTUI5NG83d0hkRUdTRHU3UE5hVzFEdnkxZzFUbWJTWHZldjloel8?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
+  {
+   "titel": "Sell Moderna Stock, Says Deutsche Bank. It Hasn’t Said That Since the Pandemic.",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWxSbkRjSWhud3hhYUFZeHl5aF9Da19PSHJIVHE1NFJDNVV1cmdxUElBX2U4T2FDMlVBaFdpMm1ZRVlzOWlrWjYyOUNWdDB3MVZCU2g4VFYtSVdycVM0ZEM1UXR0aEx5blJrTGhXdjU0LVIzNG1EWHkxYXdQYVBxUE9ack5sQnpa?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Deutsche Bank’s DWS Caps Redemptions at Another Property Fund",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGc0QTMtU0RSMHlvb3RMV0NWMTRla1pURVNBUUZSa25Sek91VC1RTFktYko4c0hrdnlhRXMybWdBX3h3djUxbzBuYU93MGItaWxTcWs0dS1lTmtMV3N1SG9CWmhXUm9QYnlsdDV5U094QzNhS2xkWS1KRTZ4TXFIc0pjTHV1R3lkeVdJSDdjTENEakhrNXhxbV9vYlZvckFEMWJwMjhjSXh1U2huVU1SbHVwZFgyaThzTW1MTHE4d3ZMcjF1elBSZA?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
    "quelle": "CNBC",
@@ -16,6 +37,13 @@
    "quelle": "The Guardian",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
    "datum": "2026-11-29",
+   "sprache": "en"
+  },
+  {
+   "titel": "Deutsche Bank, India's PNB sign deal to finance Indian corporate acquisitions",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzE4SEtJMDhrSjBlUlB3MWN1RnBRUXFHbkJlNzRRSlRKOXNjazBCTXpqYXBhcl9ZRnVqdEhVa2FKMjFoSDVKNzhNRjVtRXhmQjJrX25GNlVTMkNsQkZ0RzZ6STAtT09kZFYxTTJRbkJQelFnZUd6TkZkTmdQZ0Vxc094UEtXNnljSmpvMldRc2hyUGdXcDhYZnRHTHVqNWFyNGF5ZEdibVNwc01TcFZDUHk5MVpyZG5hYmFSMQ?oc=5",
+   "datum": "2026-11-25",
    "sprache": "en"
   }
  ]

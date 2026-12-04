@@ -1,15 +1,45 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "COP31: After Antalya, the Economy Leads",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+   "datum": "2026-12-03",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
    "quelle": "Manager Magazin",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblp6dzhiX0QwZi1wcnZtbXRQMDRzbXgxbG8xYk10ckRlT0pndzhSOVB5bHhrdUY0cHkxUkRteG9zWFRPMzFZRjVzY3BEdEdmYVJibnoxOG1KaVdFMUp2N1BJRG9IOEYzWm0wSWk1a3N6bVVBbXJBZFNTNXFPdl9fYmp3VzV4NzR2akdndWRmUTF0RVEtaVlZOXA4NWtwS0dKanJldURiVmNPc3ZzRGpRcm9BLUREVDY2dzNuYUpiYUJyWVRKWmhjNEUteWotYWlKTkRkc1NGSXdmTlczdXhrTmQyaUtRNDVwUDVIb0d6cHBYWWJ4WDlnZ0ItUXgzbjA?oc=5",
    "datum": "2026-12-03",
    "sprache": "de"
+  },
+  {
+   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGRHYm5qVzhEbldKa0JjNGFKMDVmaXZIOHREUy1wRkdHamdRTXM4LWotNzl5YWsySW1aeHpCZzF3SlB3ZC1vUTQ3ZTAxeW9kRkh0azRYd1ZpejJINXVQYlJydE5pRXlFZnRNdVNFTGg0WjFPT25MbGR6dDk0ZWIxcG1UeVFJSmF3TG1KSUVfR0Y5UmNCUFA3bEd1TWJJbUZhbnY4U1owa1ZzMWpITmZpN1FGNDVMTzhTaEh0SE9oX3BiTWZEM3Y4?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
   },
   {
    "titel": "Colleagues on Four Paws: Assistance Dogs at SAP",
@@ -28,40 +58,10 @@
    "typ": "pm"
   },
   {
-   "titel": "How AI Is Reshaping the SAP S/4HANA Journey",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Beendet KI die SAP-Welt? Wie Deutschlands wertvollstes Unternehmen um die Zukunft ringt",
    "quelle": "NZZ",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHB3d2pCXzNZSUNFSXpWNnh0bWxqWXpVM044a1RQMklJVVc2ZDBvN3cwTEU4REFBX0tPOG9DUUV1SjkyUUV2alRYaHliWnZpSGRiU3ZuMUJXS0JOdG81SXp2Mk5sbzRPM0lVZ2doZDFxaUpJcTFYMEViUmx5bVpGQXI2QUFhVUR4NGktV2NMWTdVTkstMVZjS3E4QndkZl9KSEU1MlBIMFBRWTFCRHBwdjdYMnJoYVJESm5DVWI2QkpQa2M2WGs0?oc=5",
    "datum": "2026-12-01",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP-Aktie: Unternehmen schwächelt",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWxsR2toUGFISU1hVjJ4SVNOdjlQRDM1aVcxT1ZOZGZ3WkFsSGVZR3cwa01hSV9CbEpkZHhmOE9TaG1HOEU0b0dfTGlrcU1KaEdRdFpPUHNsY0VDMnpiUVpHOHFVb0Q4dEkzOC1OcjBvRzV4UVJfWVY5TlV4SS1sTU9haTBNUVY0ZzRxck1TcFA5MGZFWml0bEVLZklOSmRtQWJLdkI5QXEtUQ?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "de"
-  },
-  {
-   "titel": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
-   "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP streicht 10.000 Stellen: Macht KI selbst Spezialisten überflüssig?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDk3QXdZUjByZHdiQTBfZXRjUWJlUGhMQkM0R1MwUy1SX21vQTQzNndkTHZhM0xMcUtNQTNQc3pfc1hCNkZ2dGpWRlNYRmZ4Y0V0bk5YRUNFMXd0YTRrOEM5V0wxTlU3clJPdndTSnZza0Jrd0ZOUzVDWkRsZGRLOGNaQ0Z1T25ld2tDcEFWVWZKM0VQVFIxYTllUjdySW53TlgwSXVjVjBHYkItZG5BakRIVkxWZmdvOHkwYjhFMFVHb0NKSGttLW9sZmczdVVNLUE?oc=5",
-   "datum": "2026-11-28",
    "sprache": "de"
   }
  ]

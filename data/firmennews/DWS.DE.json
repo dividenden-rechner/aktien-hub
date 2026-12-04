@@ -1,7 +1,15 @@
 {
  "hub": "DWS.DE",
  "name": "DWS Group GmbH & Co. KGaA",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Deutsche Bank’s DWS Caps Redemptions at Another Property Fund",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGc0QTMtU0RSMHlvb3RMV0NWMTRla1pURVNBUUZSa25Sek91VC1RTFktYko4c0hrdnlhRXMybWdBX3h3djUxbzBuYU93MGItaWxTcWs0dS1lTmtMV3N1SG9CWmhXUm9QYnlsdDV5U094QzNhS2xkWS1KRTZ4TXFIc0pjTHV1R3lkeVdJSDdjTENEakhrNXhxbV9vYlZvckFEMWJwMjhjSXh1U2huVU1SbHVwZFgyaThzTW1MTHE4d3ZMcjF1elBSZA?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  }
+ ]
 }

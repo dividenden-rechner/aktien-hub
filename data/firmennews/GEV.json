@@ -1,9 +1,16 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "GE Vernova sees backlog topping $250 billion in 2027, CEO says",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWViUmNWT201VkNRS2JJTVB3NnlpcUpYQTBPM2dKQWxOck0yVFlvbmRNek80Tmh2dlJfRVFsbHh5dmVEV2NpZjBTMEt3M2JUWVRLS2VKQmtBR1YzM1hPQWV2bWpPaVBLdlk1T1FUb0RnMmpOZnlIcng3N29ieGpYaC1sN3docnZxM2xzTExPZHZCMlFQWXZXZU5tTDJnaW95LVpZUHFiSXJQMUF5VFE?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "GE Vernova to Host Innovators Play Land at Boston’s Museum of Science on December 8",
    "quelle": "Unternehmen",
