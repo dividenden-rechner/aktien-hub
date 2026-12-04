@@ -19,7 +19,7 @@ image_artist_url: https://unsplash.com/@paws_and_prints?utm_source=dividenden-re
 <!-- PRÜFEN: Grundlage der Weihrauch-Teile ist der Artikel von Avantika Chilkoti im Economist (27.11.2026). Mars-Details, Studienzahlen (Cornell 5,3 %, Salzgebäck 10 %), Lindt (+16,6 % gegen +6,5 %), Weihrauch-Schätzung 20 bis 25 % und der Beobachterposten stehen dort. Text in eigener Gliederung und eigenen Worten. -->
 <!-- PRÜFEN: Beobachterposten bei Novo: Just Food vom 30.03.2026 (Amtszeit 2026/27, Vorschlag zur Wahl in den Verwaltungsrat bei der Hauptversammlung 2027). Alles, was Weihrauch dort suchen könnte, ist eine Vermutung und im Text so gekennzeichnet. -->
 <!-- PRÜFEN: Mondelez-Zitat (nur minimaler Effekt auf die Mengen) stammt aus einem Food-Dive-Bericht vom 25.02.2026, nicht aus dem Q3-Call vom 29.10.2026. Zitat vor Veröffentlichung gegen aktuelle Aussage prüfen. -->
-<!-- PRÜFEN: Aktien-Hub-Tabelle Stand 3.12.2026 (neu aktualisiert, vorher 27.11.). Hershey: Dividendenrendite, KGV und Börsenwert fehlen im Aktien-Hub, deshalb kein Vergleich des Kaufpreises mit dem Börsenwert. Mars ist nicht börsennotiert. -->
+<!-- PRÜFEN: Aktien-Hub-Tabelle Stand 3.12.2026 (neu aktualisiert, vorher 27.11.). Hershey ist seit 4.12. im Aktien-Hub (Dividende 5,808 USD = 4 x 1,452, KGV 19,7 aus Gewinn je Aktie 8,84 USD der letzten vier Quartale, Börsenwert rund 35 Mrd. USD; Kaufpreis BUILT 2,8 Mrd. USD wären rund 8 Prozent davon, falls im Text gewünscht). Mars ist nicht börsennotiert. -->
 <!-- AUFMACHER: Foto vorhanden (Unsplash), unverändert gelassen. -->
 
 !!! kurz "Kurz gesagt"
@@ -98,7 +98,7 @@ Mars ist nicht börsennotiert, vergleichbar sind aber die großen Konkurrenten. 
 
 | Aktie (Aktien-Hub) | Kurs 3.12.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
-| <span class="arlogo"><img src="../../assets/logos/hub/HSY.png" alt="" width="30" height="30" loading="lazy" data-sym="HSY" data-ph="H"></span> Hershey | 161,30 € | – | – | 53 % | +4,4 % |
+| <span class="arlogo"><img src="../../assets/logos/hub/HSY.png" alt="" width="30" height="30" loading="lazy" data-sym="HSY" data-ph="H"></span> [Hershey](/aktien-hub/hershey/) | 161,30 € | 3,3 % | 19,7 | 53 % | +4,4 % |
 | <span class="arlogo"><img src="../../assets/logos/hub/MDLZ.png" alt="" width="30" height="30" loading="lazy" data-sym="MDLZ" data-ph="M"></span> [Mondelez](/aktien-hub/mondelez-international/) | 61,30 € | 3,0 % | 20,9 | 70 % | +5,8 % |
 | <span class="arlogo"><img src="../../assets/logos/hub/GIS.png" alt="" width="30" height="30" loading="lazy" data-sym="GIS" data-ph="G"></span> [General Mills](/aktien-hub/general-mills/) | 30,42 € | 7,4 % | – | 85 % | −5,4 % |
 | <span class="arlogo"><img src="../../assets/logos/hub/KHC.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz](/aktien-hub/kraft-heinz/) | 23,17 € | 6,4 % | – | 54 % | −3,5 % |
