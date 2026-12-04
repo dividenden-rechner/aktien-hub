@@ -230,10 +230,10 @@ def main():
     if stellen:
         l = letzter(stellen)
         schnitt = sum(w for _, w in stellen[-3:]) / len(stellen[-3:])
-        verb = (f"kamen {de(l[1], 0)} Tausend Stellen hinzu" if l[1] > 0 else
-                f"gingen {de(-l[1], 0)} Tausend Stellen verloren" if l[1] < 0 else "blieb die Zahl der Stellen gleich")
+        verb = (f"kamen {de(l[1] * 1000, 0)} Stellen hinzu" if l[1] > 0 else
+                f"gingen {de(-l[1] * 1000, 0)} Stellen verloren" if l[1] < 0 else "blieb die Zahl der Stellen gleich")
         arb_inhalt += (f"<p>Im {monat_de(l[0])} {verb} (Beschäftigte außerhalb der Landwirtschaft, erste Schätzung des "
-                       f"Bureau of Labor Statistics). Im Schnitt der letzten drei Monate waren es {de(schnitt, 0)} Tausend pro Monat. "
+                       f"Bureau of Labor Statistics). Im Schnitt der letzten drei Monate waren es {de(round(schnitt) * 1000, 0)} Stellen pro Monat. "
                        "Die Vormonate werden oft noch korrigiert.</p>"
                        + balken(stellen, "Neue Stellen pro Monat in Tausend (USA)")
                        + legende([("Stellenaufbau (Tausend)", GRUEN, stellen), ("Stellenabbau (Tausend)", ROT, stellen)]))
@@ -244,7 +244,7 @@ def main():
                        + legende([("Arbeitslosenquote", GRUEN, arbeitslos)]))
     if erst:
         l = letzter(erst)
-        arb_inhalt += (f"<p>Die Erstanträge auf Arbeitslosengeld lagen in der letzten Woche bei {de(l[1] / 1000, 0)} Tausend "
+        arb_inhalt += (f"<p>Die Erstanträge auf Arbeitslosengeld lagen in der letzten Woche bei {de(l[1], 0)} "
                        f"(Stand {datum_de(l[0])}).</p>"
                        + svg([("Erstanträge (Tausend)", GRAU, [[d, w / 1000] for d, w in erst])], "Erstanträge auf Arbeitslosengeld in Tausend", nachkomma=0, jahre_schritt=1)
                        + legende([("Erstanträge (Tausend)", GRAU, erst)]))
