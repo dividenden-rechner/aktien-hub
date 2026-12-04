@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-03T17:18:21.214982+00:00",
+ "updated": "2026-12-04T09:41:26.635135+00:00",
  "items": [
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "24-Week Data from Japanese Phase I/II Study of ranibizumab (Port Delivery Platform with ranibizumab) Presented at the JRVS Annual Meeting",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261204153000_1308.html",
+   "date": "2026-12-04T06:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT DATA Recognized as a Leader in IDC MarketScape for Worldwide AI-Driven Digital Strategy and Consulting Services for Oil and Gas Companies 2026",
+   "link": "https://www.nttdata.com/global/en/news/press-release/2026/december/120400",
+   "date": "2026-12-04T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "7741.T",
+   "name": "HOYA",
+   "title": "HOYA Group’s GHG Emissions Reduction Targets Validated by the SBTi",
+   "link": "https://www.hoya.com/en/news/20261204/",
+   "date": "2026-12-04T01:50:25+00:00",
+   "text": "HOYA Corporation announces that the HOYA Group’s greenhouse gas (GHG) emissions reduction targets have been validated by the Science Based Targets initiative (SBTi) as near-term science-based targets. The validated targets are as follows: Scope 1 and 2: Reduce absolute Scope 1 and 2 GHG emissions by 49% by FY2030 from a FY2024 base year, aligned with a 1.5°C pathway. Scope 3: Reduce absolute Scope 3 GHG emissions from Categories 1, 3 and 10 by 18% by FY2030 from a FY2024 base year. Approach to Target Setting For Scope 1 and 2, as part of the SBTi target submission process, we changed the base year from FY2021 to […]\n投稿 HOYA Group’s GHG Emissions Reduction Targets Validated by the SBTi は HOYA Corporation に最初に表示されました。",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Bristol Myers Squibb Opens New Flagship Science Facility in San Diego",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Opens-New-Flagship-Science-Facility-in-San-Diego/default.aspx",
+   "date": "2026-12-04T01:28:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "date": "2026-12-03T23:53:06+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "date": "2026-12-03T23:41:53+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "3M expands its collaboration with AWS to scale enterprise AI",
+   "link": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
+   "date": "2026-12-03T23:41:47+00:00",
+   "text": "AWS Quick, an AI solution designed for the workplace, to reach 30,000 3M employees",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
+   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+   "date": "2026-12-03T22:32:16+00:00",
+   "text": "New Center combines IBM Consulting industry expertise backed by more than 24,000 AWS certifications, with AWS AI services to help organizations move AI from pilots into production",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MMM",
+   "name": "3M",
+   "title": "3M expands its collaboration with AWS to scale enterprise AI",
+   "link": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+   "date": "2026-12-03T21:15:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "PixelWerks™and AWS Collaborate to Establish the Luxury Personal Mobility Category",
+   "link": "https://press.aboutamazon.com/aws/2026/12/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category",
+   "date": "2026-12-03T19:36:31+00:00",
+   "text": "Debuting during AWS re:Invent, the PixelWerks One™ (PW1) platform unites automotive design from Designworks, a BMW Group Company, race-proven vehicle dynamics, and AWS cloud intelligence to expand human independence, without compromise.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+   "link": "https://newsroom.ibm.com/campaign?item=3080",
+   "date": "2026-12-03T18:47:00+00:00",
+   "text": "IBM (NYSE: IBM) strongly supports the NSA’s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "SPR-Guided Antibody Discovery | Webinars | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/webinars/spr-guided-antibody-discovery-recording/",
+   "date": "2026-12-03T18:25:21+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Dhan launches 'TradingCharts', real-time charting platform for traders, built with Kiro and powered by AWS",
+   "link": "https://press.aboutamazon.com/aws/2026/12/dhan-launches-tradingcharts-real-time-charting-platform-for-traders-built-with-kiro-and-powered-by-aws",
+   "date": "2026-12-03T18:22:42+00:00",
+   "text": "Spec-driven development with Kiro helps Dhan build TradingCharts, a differentiated trading tool for Indian traders, and extend AI-assisted engineering to its team",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "date": "2026-12-03T18:08:41+00:00",
+   "text": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "date": "2026-12-03T17:43:50+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Insta360 Users Turn Hours of Footage into Finished Videos in Under a Minute with AWS Agentic AI Technology",
+   "link": "https://press.aboutamazon.com/aws/2026/12/insta360-users-turn-hours-of-footage-into-finished-videos-in-under-a-minute-with-aws-agentic-ai-technology",
+   "date": "2026-12-03T17:15:30+00:00",
+   "text": "[MEDIA ALERT]",
+   "quelle": "RSS"
+  },
   {
    "sym": "CS.PA",
    "name": "AXA",
@@ -137,6 +281,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Verizon declares quarterly dividend on December 3, 2026",
+   "link": "https://www.verizon.com/about/news/verizon-declares-quarterly-dividend-december-3-2026",
+   "date": "2026-12-03T02:39:56+00:00",
+   "text": "Verizon’s Board of Directors declared a quarterly dividend of 70.75 cents per share, payable on February 1, 2027 to shareholders of record.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "4519.T",
    "name": "Chugai Pharma",
    "title": "Chugai Awarded Highest A-Ratings by CDP in Climate Change and Water Security",
@@ -191,6 +344,24 @@
    "quelle": "RSS"
   },
   {
+   "sym": "DTE.DE",
+   "name": "Deutsche Telekom",
+   "title": "Telekom partners with Vanea Defence",
+   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/telekom-and-vanea-defence-use-ai-supported-dazzling-technology-to-counter-drones",
+   "date": "2026-12-03T00:00:00+00:00",
+   "text": "T-Systems and Vanea Defence plan to defend against drones together. A new technology dazzles drones and pilots.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "DTE.DE",
+   "name": "Deutsche Telekom",
+   "title": "New multiband antenna adjusts automatically",
+   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/staying-aligned-in-wind-and-heat-new-multiband-antenna-adjusts-automatically",
+   "date": "2026-12-03T00:00:00+00:00",
+   "text": "Deutsche Telekom and Nokia have successfully completed a pilot test of an auto-tracking multiband microwave antenna.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "MSFT",
    "name": "Microsoft",
    "title": "Microsoft announces quarterly dividend",
@@ -213,7 +384,7 @@
    "name": "MediaTek",
    "title": "Ayar Labs and MediaTek Collaborate to Tape Out Portfolio of Optical Engines on TSMC’s COUPE Platform",
    "link": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
-   "date": "2026-12-02T20:59:59+00:00",
+   "date": "2026-12-02T21:00:00+00:00",
    "text": "SAN JOSE, Calif. and HSINCHU, Taiwan — Dec. 2, 2026 — Ayar Labs and MediaTek announced the successful tape-out of a jointly developed portfolio of optical engines on TSMC’s COUPE™ (Compact Universal Photonic Engine) platform, marking a significant milestone toward delivering first silicon for customer evaluations. The portfolio spans multiple generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA) specification and includes 200 Gbps per wavelength variants, giving developers of custom AI silicon a range of optical interface options on a common, high-volume manufacturing platform.",
    "quelle": "RSS"
   },
@@ -245,30 +416,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Central Department Store Reinvents Beauty Retail with AI Skin Analysis on AWS",
-   "link": "https://press.aboutamazon.com/aws/2026/12/central-department-store-reinvents-beauty-retail-with-ai-skin-analysis-on-aws",
-   "date": "2026-12-02T17:00:00+00:00",
-   "text": "Thousands of shoppers have used CENTRAL SKIN AI at Central Chidlom since launch, with 41.8% engaging with its recommendations",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
    "link": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
    "date": "2026-12-02T17:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "In the skies and on the road, companies are putting AI agents to work where trust and accuracy are non-negotiable",
-   "link": "https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable",
-   "date": "2026-12-02T16:30:00+00:00",
-   "text": "Cox Automotive, Delta Air Lines, and Marriott are putting AI agents to work in high-stakes operations, built on AWS with safeguards from the first line of code",
    "quelle": "RSS"
   },
   {
@@ -344,24 +497,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
-   "date": "2026-12-02T03:38:00+00:00",
-   "text": "SEATTLE--(BUSINESS WIRE)-- Amazon.com, Inc. (NASDAQ:AMZN) today announced the pricing of its private offering of $13.0 billion aggregate principal amount of 0.75% Convertible Senior Notes due 2030 (the “notes”) at a premium of approximately 30% over the last reported sale price of Amazon’s common stock (the “common stock”) of $262.48 per share on December 1, 2026. The notes were offered only to persons reasonably believed to be qualified institutional buyers in accordance with Rule 144A under the Securities Act of 1933, as amended (the “Securities Act”). Amazon has also granted to the initial purchasers of the notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date on which the notes are first issued, up to an additional $2.0 billion aggregate principal amount of the notes. The offering of the notes and the capped call transactions, in each case as described below, are expected to close on December 4, 2026, subject to customary closing conditions.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "From Chatbot to AI Workspace: How AllianzGPT Evolved into the Group's Standard AI Platform",
-   "link": "https://press.aboutamazon.com/aws/2026/12/from-chatbot-to-ai-workspace-how-allianzgpt-evolved-into-the-groups-standard-ai-platform",
-   "date": "2026-12-02T01:33:33+00:00",
-   "text": "When ChatGPT launched in late 2022, Allianz decided to build its own chatbot: a secure, internal environment where people across the Group could try generative AI with company content without that content leaving Allianz’s control. That environment was AllianzGPT built on AWS Quick. Three years on, it has become the Group’s standard AI platform for personal productivity.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -386,15 +521,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001314",
    "date": "2026-12-02T00:00:00+00:00",
    "text": "Hyundai Motor Group received the inaugural U.S.-Korea Business Alliance Award from the American Chamber of Commerce in Korea\nThe award recognizes the Group’s contribution to U.S.-Korea economic partnership, including its expanded $26 billion U.S. investment for 2025–2028\nThe investment spans mobility, steel and robotics, supporting U.S. manufacturing, jobs and supply chain localization",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
-   "date": "2026-12-01T23:44:00+00:00",
-   "text": "New scientific initiative to help Amazon find better coolants, lower-emission fuels, recyclable packaging, and give other companies a way to speed up their own research",
    "quelle": "RSS"
   },
   {
@@ -598,33 +724,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-   "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-   "date": "2026-12-01T10:00:08+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "date": "2026-12-01T10:00:05+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-   "date": "2026-12-01T10:00:04+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM Advances Post-Quantum Protections for Clients",
@@ -757,6 +856,15 @@
    "link": "https://about.att.com/story/2026/q4-earnings-reminder.html",
    "date": "2026-11-30T21:30:00+00:00",
    "text": "AT&T will host a conference call on Wednesday, Jan. 27, 2027, at 8:30 a.m. ET to discuss the results.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "A Malaysian park is becoming an outdoor classroom as its wetlands recover",
+   "link": "https://news.microsoft.com/source/asia/features/community-stewardship-helps-restore-cyberjayas-green-lung/",
+   "date": "2026-11-30T17:58:00+00:00",
+   "text": "The post A Malaysian park is becoming an outdoor classroom as its wetlands recover appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1093,6 +1201,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "How AI could support radiologists without replacing their expertise",
+   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
+   "date": "2026-11-25T22:25:54+00:00",
+   "text": "The post How AI could support radiologists without replacing their expertise appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "MDLZ",
    "name": "Mondelez",
    "title": "Führungswechsel",
@@ -1233,15 +1350,6 @@
    "link": "https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/",
    "date": "2026-11-24T12:15:00+00:00",
    "text": "Becoming a skills-enabled organization starts with the way you think about talent.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "5 ways to improve family holiday activities this year",
-   "link": "https://www.verizon.com/about/parenting/streaming-holidays-family-playlists",
-   "date": "2026-11-24T11:30:11+00:00",
-   "text": "See how you can use tech for family holiday activities from kid-friendly movie nights and AI music playlists to sharing holiday photos and making memories together.",
    "quelle": "RSS"
   },
   {
@@ -1604,30 +1712,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics Receives PSS Procurement Success Awards 2026",
-   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-receives-pss-procurement-success-awards-2026/",
-   "date": "2026-11-20T01:43:53+00:00",
-   "text": "SHANGHAI, China, November 20, 2026 – WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), today announced that it has received the Category Strategy Award at the Procurement Success Awards 2026, organized by Procurement Success Summit (PSS). The award recognizes WuXi Biologics’ innovative approach to embedding procurement within its corporate digital […]",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MSFT",
    "name": "Microsoft",
    "title": "As AI agents take on more work, Microsoft makes Windows more secure",
    "link": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
    "date": "2026-11-20T00:44:00+00:00",
    "text": "The post As AI agents take on more work, Microsoft makes Windows more secure appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "The future of medicine: Could AI help predict and prevent disease?",
-   "link": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-   "date": "2026-11-19T22:14:18+00:00",
-   "text": "The post The future of medicine: Could AI help predict and prevent disease? appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1657,15 +1747,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001306",
    "date": "2026-11-19T17:05:00+00:00",
    "text": "The all-new ELANTRA, Hyundai Motor's eighth-generation compact sedan, is unveiled at the LA Auto Show on November 19, 2026\nHyundai Motor redefines the compact sedan with the all-new ELANTRA, blending segment-leading style and space, hybrid performance enhanced by ‘intelligent efficiency’ and Pleos Connect's software experience\nThe all-new ELANTRA adopts Hyundai Motor's 'Art of Steel' design language with H-Edge lighting, bringing a sporty, dynamic character to the compact sedan\nLarger dimensions deliver midsize class interior space with ample rear legroom and furniture-inspired comfort, maintaining the agility and efficiency of a compact sedan\nHybrid performance is enhanced by the Intelligent Hybrid System, supported by predictive energy management and Smart Regeneration System 3.0\nPleos Connect, Hyundai Motor Group's next-generation infotainment system, drives everyday progress with a software-driven, conversational in-car experience",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Bringing Salesforce to Copilot as we build Copilot as the OS for work!",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7528885100705402880/",
-   "date": "2026-11-19T16:38:35+00:00",
-   "text": "The post Bringing Salesforce to Copilot as we build Copilot as the OS for work! appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1772,15 +1853,6 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Why Microsoft is investing in recycling the rare earth metals behind modern tech",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities/",
-   "date": "2026-11-18T21:13:20+00:00",
-   "text": "The post Why Microsoft is investing in recycling the rare earth metals behind modern tech appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Begins One UI 9.5 Beta Program",
@@ -1801,19 +1873,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
@@ -2051,15 +2123,6 @@
    "link": "https://newsroom.ibm.com/blog-pelagos-accelerates-quantum-error-correction-decoding-at-scale",
    "date": "2026-11-16T16:07:00+00:00",
    "text": "New open-source tool from IBM and AMD helps researchers evaluate quantum error-correction decoders at scale for future fault-tolerant quantum systems. Key takeaways: IBM and AMD released Pelagos,...",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM, Fermilab, and NVIDIA Announce Plans for New Co-Design Platform to Accelerate the Development of Next-Generation, Modular Quantum Computers",
-   "link": "https://newsroom.ibm.com/campaign?item=3068",
-   "date": "2026-11-16T16:00:00+00:00",
-   "text": "IBM (NYSE: IBM) today announced plans to collaborate with NVIDIA and Fermi National Accelerator Laboratory (Fermilab) to advance the integration of quantum and classical computing and explore how these technologies can scale together in the modular architectures that will define fault-tolerant quantum computers.",
    "quelle": "RSS"
   },
   {
@@ -2699,15 +2762,6 @@
    "name": "NTT",
    "title": "Toward the Realization of an Optical Communication Infrastructure That Seamlessly Connects Space and Earth NTT and Safran DS Collaborate on Next-Generation Multi-Orbit Optical Ground Communications",
    "link": "https://group.ntt/en/newsrelease/2026/11/06/261106a.html",
-   "date": "2026-11-06T04:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "Announcing the Exhibition Digital × Hokusai in Collaboration with the Smithsonian's National Museum of Asian Art - Works by Katsushika Hokusai That Cannot Be Seen in Japan Return Home in Digital Form",
-   "link": "https://www.ntt-east.co.jp/en/release/detail/20261106_01.html",
    "date": "2026-11-06T04:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3420,24 +3474,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "title": "AI agents at Banco Sabadell",
-   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/ai-agents-at-banco-sabadell",
-   "date": "2026-10-28T00:00:00+00:00",
-   "text": "Banco Sabadell and T-Systems are working together to expand the use of agentic AI across the banking group. The two companies have entered into an agreement to this end.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "title": "Automated vehicle logistics put to the test: Volkswagen, Telekom, Unikie and BIBA conclude innovation project in Emden",
-   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/automated-vehicle-logistics-put-to-the-test-volkswagen-telekom",
-   "date": "2026-10-28T00:00:00+00:00",
-   "text": "How can vehicles be moved automatically within logistics areas and integrated safely into existing processes?",
-   "quelle": "RSS"
-  },
-  {
    "sym": "AVGO",
    "name": "Broadcom",
    "title": "Neue Schulden",
@@ -3726,15 +3762,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "MMM",
-   "name": "3M",
-   "title": "3M and AWS collaborate to advance optical connectivity innovation",
-   "link": "https://news.3m.com/2026-10-21-3M-and-AWS-collaborate-to-advance-optical-connectivity-innovation",
-   "date": "2026-10-21T14:28:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   },
   {
    "sym": "SY1.DE",
@@ -4082,15 +4109,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AIR.PA",
-   "name": "Airbus",
-   "title": "Link in bio",
-   "link": "https://www.airbus.com/en/careers/link-in-bio",
-   "date": "2026-10-13T10:26:58+00:00",
-   "text": "Link in bio\nrobert.r.marti…\nTue, 10/13/2026 - 10:26\nLink in bio\nLinks in our bio\nOur latest stories\nDigital and IT Careers\nCareers\nWorking at Airbus in India\nCareers\nApprenticeships in the United Kingdom\nCareers\nInternships in France\nCareers\nUK Industry Placement\nCareers\nMeet #TeamAirbus\nOur people\nMeet Yichen\nMeet Yichen, Invitation Projects Manager at Airbus in Suzhou, China\nMeet Lorena\nMeet Lorena, Dock Chief at Airbus Helicopters in Donauwörth, Germany\nMeet Miguel\nMeet Miguel, HO A350 Chief Engineer at Airbus in Toulouse, France\nMeet Ying Ying\nMeet Ying Ying, Planning Analyst at Airbus Helicopters in Santiago, Chile\nMeet Pablo\nMeet Pablo, Maintenance, Repair and Overhaul Supervisor at Airbus Helicopters in Santiago, Chile\nMeet Beatriz\nMeet Beatriz, Data Analyst at Airbus in Coimbra, Portugal\nMeet Ashwin\nMeet Ashwin, Repair Engineer at Airbus in Bangalore, India\nMeet Ghayah\nMeet Ghayah, Project Buyer at Airbus Defence and Space in Riyadh, Saudi Arabia\nMeet Verónica\nMeet Verónica, Head of Comms Systems Architecture at Airbu Defence and Space in Getafe, Spain\nMeet Mohamad\nMeet Mohamad, Senior Technical Solution Manager and Security Solution Lead at Airbus Defence and Space in Dubai, UAE\nMeet Oria & Antoine\nMeet Oria, Aircraft Performance Engineer & Antoine, Vibration Test Engineer at Airbus in Toulouse, France\nMeet Sjoerd\nMeet Sjoerd, Functional Specialist at Airbus Defence and Space in Leiden, Netherlands",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise opens new Scent Creative Center in Singapore to accelerate growth in Asia",
@@ -4207,15 +4225,6 @@
    "link": "/newsroom/article/from-foresight-to-flavor-symrise-advances-symvision-aitm-into-an-end-to-end-innovation-platform/",
    "date": "2026-10-08T13:42:21+00:00",
    "text": "– Expands Symvision AI™ from foresight into a four-pillar end-to-end platform\n– Combines proprietary sensory and consumer intelligence with Symrise expertise and AI\n– Creates the foundation for a broader ONE Symrise cross-divisional approach over time",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Announces ZENBEXUS (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) Demonstrates Superior Progression-Free Survival vs. Standard of Care in Relapsed and Refractory Multiple Myeloma in Phase 3...",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-ZENBEXUSTM-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-Demonstrates-Superior-Progression-Free-Survival-vs--Standard-of-Care-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3---/default.aspx",
-   "date": "2026-10-08T10:59:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -4398,24 +4407,6 @@
    "date": "2026-10-05T11:00:00+00:00",
    "text": "Sandvik will publish its third quarter results on Thursday, October 22, 2026, at approximately 08:00 AM CEST.",
    "quelle": "RSS"
-  },
-  {
-   "sym": "CS.PA",
-   "name": "AXA",
-   "title": "From Take-up to Impact: A Call to Action",
-   "link": "https://www.axa.com/en/press/publications/from-take-up-to-impact-a-call-to-action",
-   "date": "2026-10-05T00:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "title": "Deutsche Telekom boosts growth, efficiency and quality through the use of AI",
-   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/deutsche-telekom-boosts-growth-efficiency-and-quality-through-t",
-   "date": "2026-10-05T00:00:00+00:00",
-   "text": "How does artificial intelligence translate into a measurable contribution to the business? Deutsche Telekom will demonstrate this at its AI Investor Day in Bonn.",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4556,6 +4547,10 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "AIR.PA",
+   "fehler": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "sym": "SU.PA",
    "fehler": "HTTP Error 402: Payment Required"
   },
@@ -4669,7 +4664,7 @@
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AAL.L",
@@ -4677,7 +4672,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
