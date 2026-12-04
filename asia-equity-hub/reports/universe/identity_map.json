@@ -6,52 +6,52 @@
    "file": "hkex.xlsx",
    "url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
    "publisher": "Hong Kong Exchanges and Clearing",
-   "sha256": "08ff25936432b97ad533f3733a830fe2ab68a6c2449a5c3c1177d1be48f67799",
-   "bytes": 1362398,
-   "rows": 17355,
-   "retrieved_at": "2026-11-18T14:07:51.385263+00:00"
+   "sha256": "5ab63d9fefdbf3452dd64e0fa01599d343bc814a4c7504ed8fa851800a845316",
+   "bytes": 1343225,
+   "rows": 17097,
+   "retrieved_at": "2026-12-04T04:41:26.407385+00:00"
   },
   "sgx": {
    "file": "sgx.json",
    "url": "https://api.sgx.com/securities/v1.1?excludetypes=bonds&params=nc,n,type,ls,m,sc",
    "publisher": "Singapore Exchange (data feed of sgx.com)",
-   "sha256": "395572bfdf9474d0b0ad87166d83e417c1b6b0f45ea8ab1d27a27387f1f83efe",
-   "bytes": 157333,
-   "rows": 616,
-   "retrieved_at": "2026-11-18T14:07:51.937770+00:00"
+   "sha256": "1fda1929c074e382c9bcb980a5658d13a619ff3ddc384a141f757d53294cd868",
+   "bytes": 160497,
+   "rows": 617,
+   "retrieved_at": "2026-12-04T04:41:26.885214+00:00"
   },
   "cninfo": {
    "file": "cninfo_szse.json",
    "url": "https://www.cninfo.com.cn/new/data/szse_stock.json",
    "publisher": "CNINFO (CSRC-designated disclosure platform)",
-   "sha256": "7c99bd9b5bd2a7bbfeed9ab57a5dd13a2aeb1958238f49e5d3b3090e9ef1a317",
-   "bytes": 593251,
-   "rows": 6267,
-   "retrieved_at": "2026-11-18T14:07:55.104023+00:00"
+   "sha256": "e91f0ba35424a767afe3cbf9848dad4bdb8d06b7a88cfc785d13eb6e0a8d45de",
+   "bytes": 593441,
+   "rows": 6269,
+   "retrieved_at": "2026-12-04T04:41:30.504357+00:00"
   },
   "jpx": {
    "file": "jpx_e.xlsx",
    "url": "https://www.jpx.co.jp/english/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_e.xlsx",
    "publisher": "Japan Exchange Group",
-   "sha256": "2285b7c995ec4b296571261ddec1ea4c365230356a6ff9e30f13d323ace20345",
-   "bytes": 261183,
-   "rows": 4444,
-   "retrieved_at": "2026-11-18T14:07:55.493518+00:00"
+   "sha256": "2bbea694d4cc51f6678550527c956f5b8f62fb3da1155dc251fa515d0fa1b5a3",
+   "bytes": 228639,
+   "rows": 4450,
+   "retrieved_at": "2026-12-04T04:41:31.033793+00:00"
   },
   "edinet": {
    "file": "edinet.zip",
    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
    "publisher": "Financial Services Agency Japan (EDINET)",
-   "sha256": "4c850163e0208f034d5b79be01c2ccee69f5eb7b8b36c1e5aadbe59ac68a24f9",
-   "bytes": 575526,
-   "rows": 11471,
-   "retrieved_at": "2026-11-18T14:07:56.932878+00:00"
+   "sha256": "08bc468f6a86999b9b3cd670b2bf02284d960d498758c832c5c8ff2778fc94b8",
+   "bytes": 575809,
+   "rows": 11473,
+   "retrieved_at": "2026-12-04T04:41:32.049904+00:00"
   },
   "dart": {
    "url": "https://opendart.fss.or.kr/api/corpCode.xml",
    "publisher": "Financial Supervisory Service Korea (OpenDART)",
-   "rows": 4018,
-   "retrieved_at": "2026-11-18T14:14:18.169359+00:00"
+   "rows": 4024,
+   "retrieved_at": "2026-12-04T04:47:31.566307+00:00"
   }
  },
  "counts": {
@@ -5529,7 +5529,7 @@
    "ticker": "8566.T",
    "exchange_code": "8566",
    "official_name": "RICOH LEASING COMPANY,LTD.",
-   "official_name_local": "リコーリース株式会社",
+   "official_name_local": "リトレス株式会社",
    "listing_section": "Prime Market (Domestic)",
    "identifiers": {
     "jpx_code": "8566",
@@ -8584,6 +8584,6 @@
   }
  ],
  "note": "Identity mapping only. No financial data. human_review pending for every entry.",
- "generated_at": "2026-11-18T14:07:59.121940+00:00",
- "regulator_update_at": "2026-11-18T14:14:18.169359+00:00"
+ "generated_at": "2026-12-04T04:41:33.499356+00:00",
+ "regulator_update_at": "2026-12-04T04:47:31.566307+00:00"
 }

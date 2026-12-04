@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T14:14:17.914381+00:00",
+ "generated_at": "2026-12-04T04:47:31.373677+00:00",
  "fiscal_years": [
   2016,
   2017,
@@ -5486,14 +5486,7 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2017": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2018-03-27/1204520795.PDF",
-      "title": "2017年年度报告",
-      "published_at": 1522080000000,
-      "source": "CNINFO public announcements"
-     }
-    ],
+    "2017": [],
     "2018": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2019-03-30/1205969651.PDF",
@@ -5565,7 +5558,6 @@
    "source_status": "cninfo_queried",
    "years_with_candidates": [
     2016,
-    2017,
     2018,
     2019,
     2020,
@@ -5588,7 +5580,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2017-03-24/1203189438.PDF",
       "title": "2016年年度报告",
       "published_at": 1490284800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2017": [
@@ -5596,7 +5588,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-23/1204507132.PDF",
       "title": "2017年年度报告",
       "published_at": 1521734400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2018": [
@@ -5629,7 +5621,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-28/1216237464.PDF",
       "title": "2022年年度报告",
       "published_at": 1679932800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -5693,7 +5685,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-04-10/1204594698.PDF",
       "title": "2017年年度报告",
       "published_at": 1523289600000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2018": [
@@ -5725,7 +5717,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213210388.PDF",
       "title": "宝钢股份2021年年度报告全文",
       "published_at": 1651161600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -5733,7 +5725,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216644445.PDF",
       "title": "宝钢股份2022年年度报告全文",
       "published_at": 1682611200000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2023": [
@@ -5741,7 +5733,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219853660.PDF",
       "title": "宝钢股份2023年年度报告全文",
       "published_at": 1714147200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -5757,7 +5749,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225257227.PDF",
       "title": "宝钢股份2025年年度报告全文",
       "published_at": 1777478400000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ]
    },
@@ -5927,18 +5919,62 @@
       "title": "H股公告-2021年度企业年度报告书",
       "published_at": 1661875200000,
       "source": "CNINFO full-text title search (fallback)"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-30/1212727433.PDF",
+      "title": "中国银行股份有限公司2021年年度报告",
+      "published_at": 1648569600000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-30/1212727430.PDF",
+      "title": "H股公告-2021年年度报告",
+      "published_at": 1648569600000,
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
-    "2022": [],
+    "2022": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216276306.PDF",
+      "title": "H股公告-2022年年度报告",
+      "published_at": 1680192000000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216276300.PDF",
+      "title": "中国银行股份有限公司2022年年度报告",
+      "published_at": 1680192000000,
+      "source": "CNINFO full-text title search (fallback)"
+     }
+    ],
     "2023": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219445784.PDF",
       "title": "H股公告-2023年年度报告",
       "published_at": 1711641600000,
       "source": "CNINFO full-text title search (fallback)"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-29/1219445780.PDF",
+      "title": "中国银行股份有限公司2023年年度报告",
+      "published_at": 1711641600000,
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
-    "2024": [],
+    "2024": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-27/1222911381.PDF",
+      "title": "H股公告-2024年年度报告",
+      "published_at": 1743004800000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-27/1222911241.PDF",
+      "title": "中国银行股份有限公司2024年年度报告",
+      "published_at": 1743004800000,
+      "source": "CNINFO full-text title search (fallback)"
+     }
+    ],
     "2025": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225058594.PDF",
@@ -5958,7 +5994,9 @@
     2019,
     2020,
     2021,
+    2022,
     2023,
+    2024,
     2025
    ]
   },
@@ -6014,6 +6052,12 @@
      }
     ],
     "2020": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-04-23/1209772472.PDF",
+      "title": "交通银行H股公告-2020年度报告",
+      "published_at": 1619107200000,
+      "source": "CNINFO public announcements"
+     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-27/1209465385.PDF",
       "title": "交通银行2020年度报告",
@@ -6127,7 +6171,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-04-22/1207552329.PDF",
       "title": "2019年年度报告",
       "published_at": 1587484800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [
@@ -6135,7 +6179,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-30/1209476375.PDF",
       "title": "2020年年度报告",
       "published_at": 1617033600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2021": [
@@ -6151,7 +6195,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF",
       "title": "2022年年度报告",
       "published_at": 1680019200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -6175,7 +6219,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
       "title": "2025年年度报告",
       "published_at": 1774627200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -6216,7 +6260,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-30/1204557748.PDF",
       "title": "2017年年度报告",
       "published_at": 1522339200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2018": [
@@ -6232,7 +6276,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-04-01/1207441638.PDF",
       "title": "2019年年度报告",
       "published_at": 1585670400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
@@ -6279,7 +6323,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225062556.PDF",
       "title": "中国交建2025年年度报告",
       "published_at": 1774886400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -6306,7 +6350,14 @@
    "ticker": "601818.SS",
    "portal": "https://www.cninfo.com.cn/",
    "documents_by_year": {
-    "2016": [],
+    "2016": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2017-03-31/1203242006.PDF",
+      "title": "2016年年度报告",
+      "published_at": 1490889600000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2017": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-29/1204534126.PDF",
@@ -6331,28 +6382,42 @@
     ],
     "2019": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2020-08-29/1208326275.PDF",
-      "title": "2019年度报告补充公告",
-      "published_at": 1598630400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "url": "https://static.cninfo.com.cn/finalpage/2020-03-28/1207418539.PDF",
+      "title": "2019年年度报告",
+      "published_at": 1585324800000,
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2021-08-31/1210927289.PDF",
-      "title": "中国光大银行股份有限公司2020年度报告补充公告",
-      "published_at": 1630339200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-27/1209464797.PDF",
+      "title": "中国光大银行股份有限公司2020年年度报告",
+      "published_at": 1616774400000,
+      "source": "CNINFO public announcements"
      }
     ],
-    "2021": [],
-    "2022": [],
+    "2021": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-26/1212687507.PDF",
+      "title": "中国光大银行股份有限公司2021年年度报告",
+      "published_at": 1648224000000,
+      "source": "CNINFO public announcements"
+     }
+    ],
+    "2022": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-25/1216221055.PDF",
+      "title": "中国光大银行股份有限公司2022年年度报告",
+      "published_at": 1679673600000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2023": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2024-12-18/1222049267.PDF",
-      "title": "中国光大银行股份有限公司2023年度报告补充公告",
-      "published_at": 1734451200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219427340.PDF",
+      "title": "中国光大银行股份有限公司2023年年度报告",
+      "published_at": 1711555200000,
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -6363,19 +6428,30 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2025": []
+    "2025": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225068417.PDF",
+      "title": "中国光大银行股份有限公司2025年年度报告",
+      "published_at": 1774886400000,
+      "source": "CNINFO public announcements"
+     }
+    ]
    },
    "verification_status": "candidates_unverified",
    "cninfo_org_id": "9900006246",
    "query_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
    "source_status": "cninfo_queried",
    "years_with_candidates": [
+    2016,
     2017,
     2018,
     2019,
     2020,
+    2021,
+    2022,
     2023,
-    2024
+    2024,
+    2025
    ]
   },
   {
@@ -6423,14 +6499,7 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2020": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2021-10-29/1211419198.PDF",
-      "title": "中国人寿2020年年度报告补充公告",
-      "published_at": 1635436800000,
-      "source": "CNINFO full-text title search (fallback)"
-     }
-    ],
+    "2020": [],
     "2021": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2022-03-25/1212669927.PDF",
@@ -6481,7 +6550,6 @@
     2017,
     2018,
     2019,
-    2020,
     2021,
     2022,
     2023,
@@ -6819,13 +6887,20 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2018": [],
+    "2018": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2019-03-25/1205932972.PDF",
+      "title": "2018年年度报告",
+      "published_at": 1553443200000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2019": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2020-03-30/1207423623.PDF",
       "title": "2019年年度报告",
       "published_at": 1585497600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
@@ -6834,7 +6909,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-03-28/1212698707.PDF",
       "title": "中国石化2021年年度报告",
       "published_at": 1648396800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -6842,7 +6917,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-27/1216226068.PDF",
       "title": "中国石化2022年年度报告",
       "published_at": 1679846400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -6850,7 +6925,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-25/1219392152.PDF",
       "title": "中国石化2023年年度报告",
       "published_at": 1711296000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -6858,7 +6933,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-03-24/1222873281.PDF",
       "title": "中国石化2024年年度报告",
       "published_at": 1742745600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2025": [
@@ -6866,7 +6941,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-23/1225024063.PDF",
       "title": "中国石化2025年度报告",
       "published_at": 1774195200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -6877,6 +6952,7 @@
    "years_with_candidates": [
     2016,
     2017,
+    2018,
     2019,
     2021,
     2022,
@@ -7099,7 +7175,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-24/1204513630.PDF",
       "title": "2017年年度报告",
       "published_at": 1521820800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2018": [
@@ -7140,7 +7216,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-23/1219390021.PDF",
       "title": "中国神华2023年度报告",
       "published_at": 1711123200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -7148,7 +7224,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-03-22/1222870380.PDF",
       "title": "中国神华2024年度报告",
       "published_at": 1742572800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2025": [
@@ -7421,7 +7497,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216273938.PDF",
       "title": "2022年年度报告",
       "published_at": 1680192000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [],
@@ -7430,7 +7506,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222974139.PDF",
       "title": "2024年年度报告",
       "published_at": 1743436800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2025": [
@@ -7465,7 +7541,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2017-04-29/1203425603.PDF",
       "title": "2016年年度报告",
       "published_at": 1493395200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2017": [
@@ -7506,7 +7582,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664110.PDF",
       "title": "长江电力2022年年度报告",
       "published_at": 1682611200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -7514,7 +7590,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219922588.PDF",
       "title": "长江电力2023年年度报告",
       "published_at": 1714406400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -7530,7 +7606,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262036.PDF",
       "title": "长江电力2025年年度报告",
       "published_at": 1777478400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -7573,22 +7649,8 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2018": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2019-03-22/1205924023.PDF",
-      "title": "2018年年度报告",
-      "published_at": 1553184000000,
-      "source": "CNINFO public announcements"
-     }
-    ],
-    "2019": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2020-03-20/1207386678.PDF",
-      "title": "2019年年度报告",
-      "published_at": 1584633600000,
-      "source": "CNINFO public announcements"
-     }
-    ],
+    "2018": [],
+    "2019": [],
     "2020": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-19/1209411091.PDF",
@@ -7629,14 +7691,7 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2025": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225036081.PDF",
-      "title": "中信证券股份有限公司2025年年度报告",
-      "published_at": 1774540800000,
-      "source": "CNINFO public announcements"
-     }
-    ]
+    "2025": []
    },
    "verification_status": "candidates_unverified",
    "cninfo_org_id": "gssh0600030",
@@ -7645,14 +7700,11 @@
    "years_with_candidates": [
     2016,
     2017,
-    2018,
-    2019,
     2020,
     2021,
     2022,
     2023,
-    2024,
-    2025
+    2024
    ]
   },
   {
@@ -7761,13 +7813,20 @@
    "documents_by_year": {
     "2016": [],
     "2017": [],
-    "2018": [],
+    "2018": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2019-03-30/1205969663.PDF",
+      "title": "2018年年度报告",
+      "published_at": 1553875200000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2019": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2020-03-31/1207432131.PDF",
       "title": "2019年年度报告",
       "published_at": 1585584000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
@@ -7776,7 +7835,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-03-23/1212644396.PDF",
       "title": "富士康工业互联网股份有限公司2021年年度报告",
       "published_at": 1647964800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -7784,7 +7843,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-15/1216116689.PDF",
       "title": "富士康工业互联网股份有限公司2022年年度报告",
       "published_at": 1678809600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -7800,21 +7859,30 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421561.PDF",
       "title": "富士康工业互联网股份有限公司2024年年度报告",
       "published_at": 1745942400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
-    "2025": []
+    "2025": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-11/1225004420.PDF",
+      "title": "富士康工业互联网股份有限公司2025年年度报告",
+      "published_at": 1773158400000,
+      "source": "CNINFO public announcements"
+     }
+    ]
    },
    "verification_status": "candidates_unverified",
    "cninfo_org_id": "9900036731",
    "query_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
    "source_status": "cninfo_queried",
    "years_with_candidates": [
+    2018,
     2019,
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
    ]
   },
   {
@@ -7838,14 +7906,7 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2017": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2018-08-18/1205303879.PDF",
-      "title": "2017年年度报告（更新后）",
-      "published_at": 1534521600000,
-      "source": "CNINFO public announcements"
-     }
-    ],
+    "2017": [],
     "2018": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2019-04-29/1206125365.PDF",
@@ -7869,12 +7930,6 @@
      }
     ],
     "2020": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2021-05-15/1209983305.PDF",
-      "title": "2020年年度报告（英文版）",
-      "published_at": 1621008000000,
-      "source": "CNINFO public announcements"
-     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2021-04-29/1209855305.PDF",
       "title": "2020年年度报告",
@@ -7944,12 +7999,6 @@
       "title": "2025年年度报告（英文版）",
       "published_at": 1781625600000,
       "source": "CNINFO public announcements"
-     },
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225250396.PDF",
-      "title": "2025年年度报告",
-      "published_at": 1777392000000,
-      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -7959,7 +8008,6 @@
    "source_status": "cninfo_queried",
    "years_with_candidates": [
     2016,
-    2017,
     2018,
     2019,
     2020,
@@ -8190,7 +8238,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-04-29/1207656417.PDF",
       "title": "2019年年度报告",
       "published_at": 1588089600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [
@@ -8198,7 +8246,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-31/1209488787.PDF",
       "title": "兴业银行2020年年度报告",
       "published_at": 1617120000000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2021": [
@@ -8214,7 +8262,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216279418.PDF",
       "title": "兴业银行2022年年度报告",
       "published_at": 1680192000000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2023": [
@@ -8274,14 +8322,7 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2017": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2018-03-28/1204526743.PDF",
-      "title": "2017年年度报告",
-      "published_at": 1522166400000,
-      "source": "CNINFO public announcements"
-     }
-    ],
+    "2017": [],
     "2018": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2019-03-29/1205958883.PDF",
@@ -8295,21 +8336,27 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-04-25/1207611540.PDF",
       "title": "H股公告-2019年度报告",
       "published_at": 1587744000000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2020-03-28/1207419811.PDF",
       "title": "2019年年度报告",
       "published_at": 1585324800000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2020": [
      {
+      "url": "https://static.cninfo.com.cn/finalpage/2021-04-24/1209791172.PDF",
+      "title": "工商银行H股公告-2020年度报告",
+      "published_at": 1619193600000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
+     {
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-27/1209464439.PDF",
       "title": "工商银行2020年度报告",
       "published_at": 1616774400000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2021": [
@@ -8318,6 +8365,12 @@
       "title": "工商银行H股公告-2021年度报告",
       "published_at": 1651075200000,
       "source": "CNINFO public announcements"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-03-31/1212753509.PDF",
+      "title": "工商银行2021年度报告",
+      "published_at": 1648656000000,
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -8325,21 +8378,27 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-27/1216613647.PDF",
       "title": "工商银行H股公告-2022年度报告",
       "published_at": 1682524800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216282265.PDF",
       "title": "工商银行2022年度报告",
       "published_at": 1680192000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
      {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219878086.PDF",
+      "title": "工商银行H股公告-2023年度报告",
+      "published_at": 1714147200000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
+     {
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429144.PDF",
       "title": "工商银行2023年度报告",
       "published_at": 1711555200000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2024": [
@@ -8365,7 +8424,6 @@
    "source_status": "cninfo_queried",
    "years_with_candidates": [
     2016,
-    2017,
     2018,
     2019,
     2020,
@@ -8383,7 +8441,14 @@
    "ticker": "600887.SS",
    "portal": "https://www.cninfo.com.cn/",
    "documents_by_year": {
-    "2016": [],
+    "2016": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2017-03-31/1203242634.PDF",
+      "title": "2016年年度报告",
+      "published_at": 1490889600000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2017": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2018-04-27/1204807797.PDF",
@@ -8433,7 +8498,14 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2024": [],
+    "2024": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-30/1223421123.PDF",
+      "title": "内蒙古伊利实业集团股份有限公司2024年年度报告",
+      "published_at": 1745942400000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2025": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225259562.PDF",
@@ -8448,12 +8520,14 @@
    "query_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
    "source_status": "cninfo_queried",
    "years_with_candidates": [
+    2016,
     2017,
     2018,
     2019,
     2021,
     2022,
     2023,
+    2024,
     2025
    ]
   },
@@ -8509,7 +8583,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-04-23/1213053755.PDF",
       "title": "恒瑞医药2021年年度报告",
       "published_at": 1650643200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -8709,7 +8783,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-29/1204534942.PDF",
       "title": "2017年年度报告",
       "published_at": 1522252800000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2018": [
@@ -8725,7 +8799,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-04-23/1207555547.PDF",
       "title": "2019年年度报告",
       "published_at": 1587571200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
@@ -8734,7 +8808,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-04-28/1213161635.PDF",
       "title": "隆基股份2021年年度报告",
       "published_at": 1651075200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -8742,7 +8816,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216664294.PDF",
       "title": "2022年年度报告",
       "published_at": 1682611200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -8750,7 +8824,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219925312.PDF",
       "title": "2023年年度报告",
       "published_at": 1714406400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -8766,7 +8840,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251647.PDF",
       "title": "2025年年度报告",
       "published_at": 1777392000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -8941,13 +9015,13 @@
       "url": "https://static.cninfo.com.cn/finalpage/2019-06-06/1206335965.PDF",
       "title": "2018年年度报告（英文版）",
       "published_at": 1559750400000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2019-04-26/1206098272.PDF",
       "title": "2018年年度报告",
       "published_at": 1556208000000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2019": [
@@ -8970,22 +9044,16 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-05-18/1213381061.PDF",
       "title": "2021年年度报告（英文版）",
       "published_at": 1652803200000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2022-04-29/1213196184.PDF",
       "title": "2021年年度报告",
       "published_at": 1651161600000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2022": [
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2023-05-19/1216850340.PDF",
-      "title": "2022年年度报告（英文版）",
-      "published_at": 1684425600000,
-      "source": "CNINFO public announcements"
-     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216686514.PDF",
       "title": "2022年年度报告",
@@ -9027,12 +9095,6 @@
       "title": "2025年年度报告（英文）",
       "published_at": 1778860800000,
       "source": "CNINFO public announcements"
-     },
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225240660.PDF",
-      "title": "2025年年度报告",
-      "published_at": 1777392000000,
-      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -9061,13 +9123,19 @@
    "documents_by_year": {
     "2016": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2017-03-31/1203240657.PDF",
-      "title": "2016年年度报告",
-      "published_at": 1490889600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "url": "https://static.cninfo.com.cn/finalpage/2017-04-25/1203371946.PDF",
+      "title": "2016年年度报告（英文版）",
+      "published_at": 1493049600000,
+      "source": "CNINFO public announcements"
      }
     ],
     "2017": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2018-04-24/1204702051.PDF",
+      "title": "2017年年度报告（英文版）",
+      "published_at": 1524499200000,
+      "source": "CNINFO public announcements"
+     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-31/1204557296.PDF",
       "title": "2017年年度报告",
@@ -9091,23 +9159,42 @@
     ],
     "2019": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2020-04-30/1207684807.PDF",
-      "title": "2019年年度报告（英文版）",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-30/1207684829.PDF",
+      "title": "2019年年度报告",
       "published_at": 1588176000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
-    "2021": [],
+    "2021": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-05-06/1213284360.PDF",
+      "title": "2021年年度报告全文（英文）",
+      "published_at": 1651766400000,
+      "source": "CNINFO public announcements"
+     },
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213264815.PDF",
+      "title": "2021年年度报告",
+      "published_at": 1651248000000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2022": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216694996.PDF",
-      "title": "2022年年度报告（英文版）",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216695045.PDF",
+      "title": "2022年年度报告",
       "published_at": 1682697600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-17/1219636027.PDF",
+      "title": "2023年年度报告（英文版）",
+      "published_at": 1713283200000,
+      "source": "CNINFO public announcements"
+     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-28/1219429374.PDF",
       "title": "2023年年度报告",
@@ -9141,6 +9228,7 @@
     2017,
     2018,
     2019,
+    2021,
     2022,
     2023,
     2024,
@@ -9154,9 +9242,30 @@
    "ticker": "002714.SZ",
    "portal": "https://www.cninfo.com.cn/",
    "documents_by_year": {
-    "2016": [],
-    "2017": [],
-    "2018": [],
+    "2016": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2017-04-26/1203388322.PDF",
+      "title": "2016年年度报告",
+      "published_at": 1493136000000,
+      "source": "CNINFO public announcements"
+     }
+    ],
+    "2017": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2018-02-10/1204411631.PDF",
+      "title": "2017年年度报告",
+      "published_at": 1518192000000,
+      "source": "CNINFO public announcements"
+     }
+    ],
+    "2018": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2019-03-27/1205942697.PDF",
+      "title": "2018年年度报告",
+      "published_at": 1553616000000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2019": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2020-02-27/1207325910.PDF",
@@ -9179,7 +9288,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216647248.PDF",
       "title": "2022年年度报告",
       "published_at": 1682611200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -9195,7 +9304,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-03-20/1222845025.PDF",
       "title": "2024年年度报告",
       "published_at": 1742400000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2025": [
@@ -9203,7 +9312,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225042507.PDF",
       "title": "2025年年度报告",
       "published_at": 1774627200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -9212,6 +9321,9 @@
    "query_url": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
    "source_status": "cninfo_queried",
    "years_with_candidates": [
+    2016,
+    2017,
+    2018,
     2019,
     2021,
     2022,
@@ -9235,7 +9347,14 @@
       "source": "CNINFO public announcements"
      }
     ],
-    "2017": [],
+    "2017": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2018-03-21/1204495849.PDF",
+      "title": "2017年年度报告",
+      "published_at": 1521561600000,
+      "source": "CNINFO public announcements"
+     }
+    ],
     "2018": [
      {
       "url": "https://static.cninfo.com.cn/finalpage/2019-03-21/1205920784.PDF",
@@ -9255,30 +9374,18 @@
     "2020": [],
     "2021": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2022-12-24/1215440873.PDF",
-      "title": "新华保险2021年年度报告补充公告",
-      "published_at": 1671811200000,
-      "source": "CNINFO full-text title search (fallback)"
-     },
-     {
       "url": "https://static.cninfo.com.cn/finalpage/2022-03-30/1212729848.PDF",
       "title": "新华保险2021年年度报告",
       "published_at": 1648569600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
      {
-      "url": "https://static.cninfo.com.cn/finalpage/2023-12-23/1218703403.PDF",
-      "title": "新华保险2022年年度报告补充公告",
-      "published_at": 1703260800000,
-      "source": "CNINFO full-text title search (fallback)"
-     },
-     {
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-31/1216276235.PDF",
       "title": "新华保险2022年年度报告",
       "published_at": 1680192000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -9294,7 +9401,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222924627.PDF",
       "title": "新华保险2024年年度报告",
       "published_at": 1743091200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2025": [
@@ -9312,6 +9419,7 @@
    "source_status": "cninfo_queried",
    "years_with_candidates": [
     2016,
+    2017,
     2018,
     2019,
     2021,
@@ -9428,15 +9536,15 @@
       "title": "平安银行股份有限公司2021年年度报告补充公告",
       "published_at": 1660320000000,
       "source": "CNINFO full-text title search (fallback)"
-     },
-     {
-      "url": "https://static.cninfo.com.cn/finalpage/2022-03-10/1212533413.PDF",
-      "title": "2021年年度报告",
-      "published_at": 1646841600000,
-      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2022": [
+     {
+      "url": "https://static.cninfo.com.cn/finalpage/2023-08-05/1217468402.PDF",
+      "title": "2022年年度报告补充公告",
+      "published_at": 1691164800000,
+      "source": "CNINFO full-text title search (fallback)"
+     },
      {
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-09/1216072952.PDF",
       "title": "2022年年度报告",
@@ -9828,7 +9936,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2018-03-30/1204544406.PDF",
       "title": "2017年年度报告",
       "published_at": 1522339200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2018": [
@@ -9860,7 +9968,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213268172.PDF",
       "title": "上汽集团2021年年度报告",
       "published_at": 1651248000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -9876,7 +9984,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2024-03-30/1219463815.PDF",
       "title": "上汽集团2023年年度报告",
       "published_at": 1711728000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2024": [
@@ -9892,7 +10000,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-04-02/1225071780.PDF",
       "title": "上汽集团2025年年度报告",
       "published_at": 1775059200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ]
    },
@@ -10159,7 +10267,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2021-03-16/1209385146.PDF",
       "title": "万华化学2020年度报告",
       "published_at": 1615824000000,
-      "source": "CNINFO public announcements"
+      "source": "CNINFO full-text title search (fallback)"
      }
     ],
     "2021": [
@@ -10264,7 +10372,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2019-03-23/1205932512.PDF",
       "title": "2018年年度报告",
       "published_at": 1553270400000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2019": [
@@ -10272,7 +10380,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2020-03-25/1207401736.PDF",
       "title": "2019年年度报告",
       "published_at": 1585065600000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2020": [],
@@ -10281,7 +10389,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2022-03-24/1212651601.PDF",
       "title": "2021年年度报告",
       "published_at": 1648051200000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2022": [
@@ -10289,7 +10397,7 @@
       "url": "https://static.cninfo.com.cn/finalpage/2023-03-21/1216167817.PDF",
       "title": "2022年年度报告",
       "published_at": 1679328000000,
-      "source": "CNINFO full-text title search (fallback)"
+      "source": "CNINFO public announcements"
      }
     ],
     "2023": [
@@ -17332,7 +17440,21 @@
       "source": "EDINET API v2 documents.json (docTypeCode 120/130)"
      }
     ],
-    "2025": []
+    "2025": [
+     {
+      "edinet_code": "E03217",
+      "doc_id": "S100ZKET",
+      "title": "有価証券報告書－第65期(2025/09/01－2026/08/31)",
+      "published_at": "2026-11-27 13:00",
+      "period_start": "2025-09-01",
+      "period_end": "2026-08-31",
+      "fiscal_year": 2025,
+      "fiscal_year_basis": "period_start_year",
+      "is_amendment": false,
+      "url": "https://api.edinet-fsa.go.jp/api/v2/documents/S100ZKET?type=2",
+      "source": "EDINET API v2 documents.json (docTypeCode 120/130)"
+     }
+    ]
    },
    "verification_status": "candidates_unverified",
    "edinet_code": "E03217",
@@ -17346,7 +17468,8 @@
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
    ]
   },
   {
@@ -37648,7 +37771,21 @@
       "source": "EDINET API v2 documents.json (docTypeCode 120/130)"
      }
     ],
-    "2025": []
+    "2025": [
+     {
+      "edinet_code": "E03248",
+      "doc_id": "S100ZIZT",
+      "title": "有価証券報告書－第48期(2025/09/01－2026/08/31)",
+      "published_at": "2026-11-20 10:10",
+      "period_start": "2025-09-01",
+      "period_end": "2026-08-31",
+      "fiscal_year": 2025,
+      "fiscal_year_basis": "period_start_year",
+      "is_amendment": false,
+      "url": "https://api.edinet-fsa.go.jp/api/v2/documents/S100ZIZT?type=2",
+      "source": "EDINET API v2 documents.json (docTypeCode 120/130)"
+     }
+    ]
    },
    "verification_status": "candidates_unverified",
    "edinet_code": "E03248",
@@ -37662,7 +37799,8 @@
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
    ]
   },
   {
@@ -61879,12 +62017,12 @@
  ],
  "note": "Candidate documents only: not downloaded, not hashed, not extracted. Verify issuer, year and report type before import.",
  "edinet_scan": {
-  "days_scanned": 2578,
+  "days_scanned": 2590,
   "days_failed": 0,
   "range": [
    "2017-01-01",
-   "2026-11-18"
+   "2026-12-04"
   ]
  },
- "regulator_update_at": "2026-11-18T14:14:18.169359+00:00"
+ "regulator_update_at": "2026-12-04T04:47:31.566307+00:00"
 }
