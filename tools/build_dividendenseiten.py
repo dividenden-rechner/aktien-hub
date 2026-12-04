@@ -812,13 +812,28 @@ def aristokraten(rs, kopf_links, kopf, fuss, jahr):
 ''', title, desc
 
 
+def sitemap_eindeutig(s):
+    """Jede Adresse nur einmal (der erste Eintrag mit seinem Datum bleibt)."""
+    kopf = s[:s.find("<url>")] if "<url>" in s else s
+    gesehen, bloecke = set(), []
+    for b in re.findall(r"<url>.*?</url>\n?", s, flags=re.S):
+        m = re.search(r"<loc>([^<]*)</loc>", b)
+        if not m or m.group(1) in gesehen:
+            continue
+        gesehen.add(m.group(1)); bloecke.append(b if b.endswith("\n") else b + "\n")
+    return kopf + "".join(bloecke) + "</urlset>\n"
+
+
 def sitemap_llms(eintraege, extra=()):
     f = os.path.join(ROOT, "sitemap.xml"); s = open(f, encoding="utf-8").read()
     s = re.sub(r"<url><loc>" + re.escape(BASE) + r"dividende/[^<]*</loc>.*?</url>\n?", "", s)
     heute = datetime.date.today().isoformat()
-    add = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{heute}</lastmod><priority>{'0.8' if u == 'dividende/' else '0.7'}</priority></url>\n" for u, _, _ in eintraege)
-    add += "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{heute}</lastmod><priority>0.5</priority></url>\n" for u, _, _ in extra)
-    open(f, "w", encoding="utf-8").write(s.replace("</urlset>", add + "</urlset>"))
+    # Nur Adressen anhängen, die noch nicht in der Sitemap stehen (sonst doppelte Einträge mit täglich neuem Datum)
+    da = set(re.findall(r"<loc>([^<]+)</loc>", s))
+    add = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{heute}</lastmod><priority>{'0.8' if u == 'dividende/' else '0.7'}</priority></url>\n" for u, _, _ in eintraege if BASE + u not in da)
+    add += "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{heute}</lastmod><priority>0.5</priority></url>\n" for u, _, _ in extra if BASE + u not in da)
+    s = s.replace("</urlset>", add + "</urlset>")
+    open(f, "w", encoding="utf-8").write(sitemap_eindeutig(s))
     f = os.path.join(ROOT, "llms.txt"); s = open(f, encoding="utf-8").read()
     s = re.sub(r"- \[[^\]]*\]\(" + re.escape(BASE) + r"dividende/[^)]*\)[^\n]*\n", "", s)
     add = "".join(f"- [{t}]({BASE}{u}): {d}\n" for u, t, d in eintraege)

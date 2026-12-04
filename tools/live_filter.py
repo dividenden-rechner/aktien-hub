@@ -97,7 +97,15 @@ def main():
             elif f == "sitemap.xml":
                 s = open(p, encoding="utf-8").read()
                 s = re.sub(r"<url><loc>" + re.escape(ALT) + r"(?:" + hid_alt() + r")/[^<]*</loc>.*?</url>\n?", "", s, flags=re.S)
-                open(p, "w", encoding="utf-8").write(neu(s))
+                s = neu(s)
+                gesehen, bloecke = set(), []   # jede Adresse nur einmal (nach dem Domain-Tausch können Duplikate entstehen)
+                for b in re.findall(r"<url>.*?</url>\n?", s, flags=re.S):
+                    m = re.search(r"<loc>([^<]*)</loc>", b)
+                    if m and m.group(1) not in gesehen:
+                        gesehen.add(m.group(1)); bloecke.append(b if b.endswith("\n") else b + "\n")
+                if "<url>" in s:
+                    s = s[:s.find("<url>")] + "".join(bloecke) + "</urlset>\n"
+                open(p, "w", encoding="utf-8").write(s)
             elif f in ("llms.txt", "robots.txt"):
                 lines = [l for l in open(p, encoding="utf-8").read().split("\n") if not re.search(r"(?:^|[\s(<\"])(?:" + re.escape(ALT) + r"|/)(?:" + hid_alt() + r")/", l)]
                 s = "\n".join(lines)
