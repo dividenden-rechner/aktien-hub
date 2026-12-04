@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2345
-Zugeordnet: **605** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
+Instrumente nach Filter: 2346
+Zugeordnet: **604** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -78,6 +78,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - SRCE (1st Source Corp): bester Kandidat FIRST SENSOR AG O.N. DE0007201907 (0.58)
 - STE (STERIS plc): bester Kandidat TENARIS S.A. DL 1 LU2598331598 (0.80)
 - STX (Seagate Technology Holdings plc): bester Kandidat SEAGATE TEC.HLD.DL-,00001 IE00BKVD2N49 (0.67)
+- TECH (BIO-TECHNE Corp): bester Kandidat BB BIOTECH NAM.   SF 0,20 CH0038389992 (0.73)
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)
 - TT (TRANE TECHNOLOGIES PLC): bester Kandidat BERTRANDT AG O.N. DE0005232805 (0.60)

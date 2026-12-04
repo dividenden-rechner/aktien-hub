@@ -2888,12 +2888,6 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"TECH": {
-"isin": "US09073M1045",
-"xetra": "BIO-TECHNE CORP.   DL-,01",
-"kuerzel": "TE1",
-"quelle": "openfigi"
-},
 "TEL": {
 "isin": "IE000IVNQZ81",
 "xetra": "TE CONNECTIVITY   DL-,01",
@@ -3671,5 +3665,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-02"
+"_stand": "2026-12-04"
 }
