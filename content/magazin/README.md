@@ -34,7 +34,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (625)
+### Online (626)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -46,6 +46,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 04.12.2026 08:03 | Veeva Systems übertrifft im dritten Quartal mit 953,4 Millionen US-Dollar Umsatz die Erwartungen | [79738795_2026-12-04/9196_0803-veeva-systems-quartalszahlen-q3-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9196_0803-veeva-systems-quartalszahlen-q3-2027.md) |
 | 04.12.2026 08:03 | Imperial Brands: Bereinigter Gewinn je Aktie steigt 2026 auf 341,0 Pence | [79738795_2026-12-04/9196_0803-imperial-brands-geschaeftsbericht-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9196_0803-imperial-brands-geschaeftsbericht-2026.md) |
 | 04.12.2026 08:02 | Walt Disney Company holt Ex-Walmart-Chef Doug McMillon in den Verwaltungsrat | [79738795_2026-12-04/9197_0802-walt-disney-beruft-doug-mcmillon-in-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9197_0802-walt-disney-beruft-doug-mcmillon-in-verwaltungsrat.md) |
+| 04.12.2026 08:02 | Ulta Beauty erhöht Gewinn je Aktie im dritten Quartal auf 5,90 US-Dollar | [79738795_2026-12-04/9197_0802-ulta-beauty-q3-zahlen-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9197_0802-ulta-beauty-q3-zahlen-2026.md) |
 | 04.12.2026 08:02 | Idexx Laboratories stockt Aktienrückkauf um 5 Millionen Aktien auf | [79738795_2026-12-04/9197_0802-idexx-laboratories-erhoeht-aktienrueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9197_0802-idexx-laboratories-erhoeht-aktienrueckkauf.md) |
 | 04.12.2026 08:01 | Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest | [79738795_2026-12-04/9198_0801-cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9198_0801-cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme.md) |
 | 04.12.2026 08:00 | AXA schließt Mitarbeiteraktienprogramm im Wert von 424 Millionen Euro ab | [79738795_2026-12-04/9199_0800-axa-schliesst-mitarbeiteraktienprogramm-2026-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9199_0800-axa-schliesst-mitarbeiteraktienprogramm-2026-ab.md) |

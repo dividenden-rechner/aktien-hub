@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/u
 quelle_name: "Pressemitteilung Ulta Beauty (SEC-Meldung)"
 logo_symbol: ULTA
 logo_name: "Ulta Beauty"
+logo_file: assets/logos/ulta.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 3,08. Bitte pruefen, dann 'draft: true' loeschen. -->
 
