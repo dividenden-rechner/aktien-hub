@@ -4,7 +4,12 @@ description: "Der erste Stellenabbau seit Juli, dazu kräftige Korrekturen für 
 date: 2026-12-04 18:30
 author: "Kilian Treß"
 category: Analyse
-draft: true
+image_lizenz: Unsplash
+image: https://images.unsplash.com/photo-1604043705156-f448129cd111?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8aGVscCUyMHdhbnRlZCUyMHNpZ24lMjB3aW5kb3d8ZW58MXwwfHx8MTc5NjQwNTY2OXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Schild mit der Aufschrift Help Wanted"
+image_credit: "Foto: Tim Mossholder auf Unsplash"
+image_source: https://unsplash.com/photos/text-vdhNO4mGQ14?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@timmossholder?utm_source=dividenden-rechner&utm_medium=referral
 kein_logo: ja
 quelle_name: "U.S. Bureau of Labor Statistics, Employment Situation, November 2026 (4.12.2026)"
 quelle_url: https://www.bls.gov/news.release/empsit.nr0.htm
