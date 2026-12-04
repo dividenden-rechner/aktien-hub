@@ -1,0 +1,17 @@
+{
+ "hinweis": "Handgepflegte Werte fuer Firmen, bei denen die SEC-Abfrage (XBRL companyfacts) Gewinn und Dividende je Aktie nicht liefert, z.B. weil zwei Aktiengattungen getrennt ausgewiesen werden. k = Reihen wie in fundamentals.json (ersetzen die automatischen), entfernen = Reihen, die verworfen werden, ttm = Werte der letzten vier Quartale. Jeder Eintrag braucht eine Quelle.",
+ "firmen": {
+  "HSY": {
+   "name": "The Hershey Company",
+   "k": {
+    "dividende_je_aktie": [["2014-12-31", 2.04], ["2015-12-31", 2.236], ["2016-12-31", 2.402], ["2017-12-31", 2.548], ["2018-12-31", 2.756], ["2019-12-31", 2.99], ["2020-12-31", 3.154], ["2021-12-31", 3.41], ["2022-12-31", 3.874], ["2023-12-31", 4.456], ["2024-12-31", 5.48], ["2025-12-31", 5.48]],
+    "eps_verw": [["2014-12-31", 3.77], ["2015-12-31", 2.32], ["2016-12-31", 3.34], ["2017-12-31", 3.66], ["2018-12-31", 5.58], ["2019-12-31", 5.46], ["2020-12-31", 6.11], ["2024-12-31", 10.92], ["2025-12-31", 4.34]],
+    "aktien_verw": [["2025-12-31", 202690952]]
+   },
+   "entfernen": ["dividende_je_aktie_ber", "eps_ber"],
+   "ttm": {"eps_verw": 8.84},
+   "quelle": "Hershey 10-K 2018 (Selected Financial Data 2014 bis 2018), 10-K 2020 (2018 bis 2020), 10-K 2021 bis 2025 (jaehrliche Dividendenrate je Stammaktie: 2021 3,410, 2022 3,874, 2023 4,456, 2024 und 2025 5,480), Ergebnismeldung Q4 2025 (EPS 4,34 und 10,92), Ergebnismeldung Q3 2026 (EPS neun Monate 7,27 gegen 2,77: letzte vier Quartale 4,34 + 7,27 - 2,77 = 8,84). Aktien: 148.077.438 Stammaktien + 54.613.514 Class B (12.02.2026, 10-K 2025). Dividende je Aktie gilt fuer Stammaktien, Class B erhaelt 1,320 statt 1,452 je Quartal.",
+   "stand": "2026-12-04"
+  }
+ }
+}

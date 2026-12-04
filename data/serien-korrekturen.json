@@ -121,6 +121,12 @@
    "name": "Domino's Pizza",
    "ausschluss": true,
    "hinweis": "Verschuldung im Datensatz mit -0,1x EBITDA unplausibel (Fremdkapital deutlich hoeher); bis zur Pruefung aus den Beste-Listen genommen"
+  },
+  "HSY": {
+   "name": "Hershey",
+   "serie_jahre": 1,
+   "serie_quelle": "Ausschüttungshistorie (Alpha Vantage): Erhöhungen im Februar 2024 und Februar 2026, 2025 unverändert bei 1,37 USD je Quartal",
+   "kuerzungen": []
   }
  }
 }
