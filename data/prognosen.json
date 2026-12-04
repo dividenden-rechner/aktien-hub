@@ -8299,24 +8299,24 @@
 ]
 }
 },
-"stand": "2026-12-03",
+"stand": "2026-12-04",
 "hinweis": "Eigene Prognosen der Unternehmen aus ihren Ergebnis-Pressemitteilungen (SEC 8-K, Anlage EX-99), automatisch ausgelesen. Keine Analystenschaetzungen.",
 "letzter_lauf": {
-"zeit": "2026-12-03 17:51",
-"kandidaten": 92,
+"zeit": "2026-12-04 10:15",
+"kandidaten": 95,
 "ki_aufrufe": 0,
 "abbruch": "",
 "fehler": [
+"COO Meldung: HTTP Error 403: Forbidden",
+"ULTA Meldung: HTTP Error 403: Forbidden",
+"VEEV Meldung: HTTP Error 403: Forbidden",
 "BF-B Meldung: HTTP Error 403: Forbidden",
 "KR Meldung: HTTP Error 403: Forbidden",
 "DG Meldung: HTTP Error 403: Forbidden",
 "HRL Meldung: HTTP Error 403: Forbidden",
 "CRM Meldung: HTTP Error 403: Forbidden",
 "DCI Meldung: HTTP Error 403: Forbidden",
-"MRVL Meldung: HTTP Error 403: Forbidden",
-"NTAP Meldung: HTTP Error 403: Forbidden",
-"RGCO Meldung: HTTP Error 403: Forbidden",
-"CPRT Meldung: HTTP Error 403: Forbidden"
+"MRVL Meldung: HTTP Error 403: Forbidden"
 ]
 }
 }
