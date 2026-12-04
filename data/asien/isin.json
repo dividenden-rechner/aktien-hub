@@ -656,6 +656,14 @@
   "in_de_gehandelt": true,
   "human_review": "pending"
  },
+ "3626.T": {
+  "isin": "JP3104890003",
+  "lei": "35380064HYEZXBQHDF07",
+  "methode": "gleif_lei_isin",
+  "gleif_name": "TISI株式会社",
+  "in_de_gehandelt": true,
+  "human_review": "pending"
+ },
  "3635.T": {
   "lei": "353800RQ25FIYLPYXP11",
   "methode": "gleif_lei_ohne_aktien_isin",

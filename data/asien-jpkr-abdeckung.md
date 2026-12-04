@@ -1,9 +1,9 @@
-# Japan (EDINET) und Korea (DART): Abdeckung (Stand 2026-12-03)
+# Japan (EDINET) und Korea (DART): Abdeckung (Stand 2026-12-04)
 
 Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: pending).
 
 - Firmen (bestätigt in der offiziellen Liste): 307, mit Jahreszahlen: **307**
-- in diesem Lauf: 73 Abrufe, 0 Fehler
+- in diesem Lauf: 75 Abrufe, 0 Fehler
 
 | Ticker | Name | Jahre | Umfang | Kurs in DE |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: p
 | 5020.T | ENEOS Holdings,Inc. | 2017–2026 (10) | 24 Reihen | ja |
 | 7278.T | EXEDY Corporation | 2017–2026 (10) | 23 Reihen | nein |
 | 6954.T | FANUC CORPORATION | 2017–2026 (10) | 19 Reihen | ja |
-| 9983.T | FAST RETAILING CO.,LTD. | 2016–2025 (10) | 21 Reihen | nein |
+| 9983.T | FAST RETAILING CO.,LTD. | 2017–2026 (10) | 21 Reihen | nein |
 | 6504.T | FUJI ELECTRIC CO.,LTD. | 2017–2026 (10) | 22 Reihen | ja |
 | 4901.T | FUJIFILM Holdings Corporation | 2017–2026 (10) | 9 Reihen | ja |
 | 6702.T | Fujitsu Limited | 2017–2026 (10) | 20 Reihen | ja |
@@ -163,7 +163,7 @@ Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: p
 | 8566.T | RICOH LEASING COMPANY,LTD. | 2017–2026 (10) | 20 Reihen | nein |
 | 5947.T | RINNAI CORPORATION | 2017–2026 (10) | 21 Reihen | nein |
 | 6963.T | ROHM COMPANY LIMITED | 2017–2026 (10) | 22 Reihen | ja |
-| 7453.T | RYOHIN KEIKAKU CO.,LTD. | 2017–2025 (9) | 22 Reihen | ja |
+| 7453.T | RYOHIN KEIKAKU CO.,LTD. | 2018–2026 (9) | 22 Reihen | ja |
 | 9039.T | Sakai Moving Service Co.,Ltd. | 2017–2026 (10) | 22 Reihen | nein |
 | 2501.T | SAPPORO BREWERIES LIMITED | 2016–2025 (10) | 23 Reihen | nein |
 | 7735.T | SCREEN Holdings Co.,Ltd. | 2017–2026 (10) | 22 Reihen | ja |
@@ -207,7 +207,7 @@ Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: p
 | 6762.T | TDK Corporation | 2017–2026 (10) | 22 Reihen | ja |
 | 3401.T | TEIJIN LIMITED | 2017–2026 (10) | 23 Reihen | ja |
 | 4543.T | TERUMO CORPORATION | 2017–2026 (10) | 23 Reihen | ja |
-| 3626.T | TISI Inc. | 2017–2026 (10) | 22 Reihen | nein |
+| 3626.T | TISI Inc. | 2017–2026 (10) | 22 Reihen | ja |
 | 9602.T | TOHO CO.,LTD | 2017–2026 (10) | 23 Reihen | ja |
 | 5707.T | Toho Zinc Co.,Ltd. | 2017–2026 (10) | 22 Reihen | ja |
 | 9506.T | Tohoku Electric Power Company,Incorporated | 2017–2026 (10) | 21 Reihen | ja |
