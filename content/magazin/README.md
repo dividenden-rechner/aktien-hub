@@ -35,10 +35,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (626)
+### Online (627)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 04.12.2026 18:30 | US-Wirtschaft baut im November 6.000 Stellen ab, erwartet waren 90.000 neue, und doch sinkt die Arbeitslosenquote auf 4,0 Prozent | [79738795_2026-12-04/8169_1830-us-arbeitsmarkt-november-2026-stellenabbau.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/8169_1830-us-arbeitsmarkt-november-2026-stellenabbau.md) |
 | 04.12.2026 08:06 | The Hershey Company kauft BUILT Brands für 2,8 Milliarden US-Dollar | [79738795_2026-12-04/9193_0806-hershey-uebernimmt-built-brands.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9193_0806-hershey-uebernimmt-built-brands.md) |
 | 04.12.2026 08:04 | Sony Group kauft im November Aktien für 58,2 Milliarden Yen zurück | [79738795_2026-12-04/9195_0804-sony-aktienrueckkauf-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-sony-aktienrueckkauf-november-2026.md) |
 | 04.12.2026 08:04 | Old Dominion Freight Line steigert November-Umsatz pro Tag um 20,6 Prozent | [79738795_2026-12-04/9195_0804-old-dominion-freight-line-update-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9195_0804-old-dominion-freight-line-update-november-2026.md) |
