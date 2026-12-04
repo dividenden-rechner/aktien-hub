@@ -10,6 +10,12 @@ on:
   schedule:
     # FRED und die Fed-Feeds aendern sich unregelmaessig; GitHub startet geplante Laeufe oft spaeter.
     - cron: "7 */3 * * *"
+    # US-Arbeitsmarkt- und Inflationsberichte erscheinen werktags um 8:30 Uhr New York (12:30 bzw. 13:30 UTC):
+    # zusaetzliche Laeufe kurz danach, damit neue Werte nicht bis zum naechsten (oft ausgelassenen) Lauf warten.
+    - cron: "47 12 * * 1-5"
+    - cron: "47 13 * * 1-5"
+    - cron: "23 14 * * 1-5"
+    - cron: "53 15 * * 1-5"
   workflow_dispatch:
 permissions:
   contents: write

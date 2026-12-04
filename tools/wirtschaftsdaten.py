@@ -25,6 +25,8 @@ FRED_REIHEN = {
     "CPIAUCSL": ("Verbraucherpreisindex USA (Index)", "Indexpunkte"),
     "UNRATE": ("Arbeitslosenquote USA", "Prozent"),
     "ICSA": ("Erstanträge auf Arbeitslosengeld USA (wöchentlich)", "Anzahl"),
+    "PAYEMS": ("Beschäftigte außerhalb der Landwirtschaft USA", "Tausend"),
+    "CES0500000003": ("Durchschnittlicher Stundenlohn USA", "US-Dollar"),
 }
 
 # Fed-Feeds: Quelle -> URL
