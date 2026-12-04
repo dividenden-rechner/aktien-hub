@@ -1,105 +1,6 @@
 {
  "termine": [
   {
-   "sym": "BABA",
-   "name": "Alibaba Group Holding Ltd",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926123545/tm2629189d1_ex99-1.htm"
-  },
-  {
-   "sym": "CPAY",
-   "name": "Corpay",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000066/ex991billacquisitionnovemb.htm"
-  },
-  {
-   "sym": "DHI",
-   "name": "D. R. Horton",
-   "art": "dividende_zahltag",
-   "datum": "2026-11-19",
-   "betrag": "0.50",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000119/a9302026exhibit991.htm"
-  },
-  {
-   "sym": "FANG",
-   "name": "Diamondback Energy",
-   "art": "dividende_zahltag",
-   "datum": "2026-11-19",
-   "betrag": "1.18",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/diamondbackex991-11x2x26.htm"
-  },
-  {
-   "sym": "HSBA.L",
-   "name": "HSBC",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/5461c3b9-33af-43b3-bbd5-209ed36f8d7b.html"
-  },
-  {
-   "sym": "HSBC",
-   "name": "Hsbc Holdings Plc",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009573/a1496c.htm"
-  },
-  {
-   "sym": "KEYS",
-   "name": "Keysight Technologies",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000038/exhibit991keystransitionpr.htm"
-  },
-  {
-   "sym": "NG.L",
-   "name": "National Grid",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-19",
-   "betrag": "16.97",
-   "waehrung": "GBp",
-   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/e60ad6e7-d845-493e-a636-2216ec855801.html"
-  },
-  {
-   "sym": "SNDK",
-   "name": "Sandisk",
-   "art": "dividende_zahltag",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
-  },
-  {
-   "sym": "VOD",
-   "name": "Vodafone Group Public Ltd Co",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009641/a4345c.htm"
-  },
-  {
-   "sym": "WSM",
-   "name": "Williams-Sonoma, Inc.",
-   "art": "ergebnis",
-   "datum": "2026-11-19",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000244/exhibit991fy2026q3earnings.htm"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "art": "ergebnis",
@@ -415,6 +316,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010240/a3627f.htm"
   },
   {
+   "sym": "HSY",
+   "name": "Hershey Company (The)",
+   "art": "ergebnis",
+   "datum": "2026-12-03",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm"
+  },
+  {
    "sym": "OXY",
    "name": "Occidental Petroleum",
    "art": "ergebnis",
@@ -431,6 +341,24 @@
    "betrag": "0.94",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/exhibit991q32026.htm"
+  },
+  {
+   "sym": "ULTA",
+   "name": "Ulta Beauty",
+   "art": "ergebnis",
+   "datum": "2026-12-03",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm"
+  },
+  {
+   "sym": "VEEV",
+   "name": "Veeva Systems",
+   "art": "ergebnis",
+   "datum": "2026-12-03",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm"
   },
   {
    "sym": "CRH",
@@ -505,6 +433,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/740260/000110465926133884/tm2631117d1_ex99-1.htm"
   },
   {
+   "sym": "GPC",
+   "name": "Genuine Parts Company",
+   "art": "ergebnis",
+   "datum": "2026-12-08",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm"
+  },
+  {
    "sym": "HMC",
    "name": "Honda Motor Co Ltd",
    "art": "dividende_zahltag",
@@ -530,6 +467,15 @@
    "betrag": "0.24",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000076/a1152026tsco-ex991.htm"
+  },
+  {
+   "sym": "GPC",
+   "name": "Genuine Parts Company",
+   "art": "ergebnis",
+   "datum": "2026-12-09",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm"
   },
   {
    "sym": "HPE",
@@ -1018,6 +964,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm"
   },
   {
+   "sym": "IMB.L",
+   "name": "Imperial Brands",
+   "art": "ergebnis",
+   "datum": "2027-01-27",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/b6eb64ce-f2d4-4c74-803e-71c3fb6036f6.html"
+  },
+  {
    "sym": "NTAP",
    "name": "NetApp",
    "art": "dividende_zahltag",
@@ -1090,6 +1045,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm"
   },
   {
+   "sym": "IMB.L",
+   "name": "Imperial Brands",
+   "art": "dividende_exdatum",
+   "datum": "2027-02-18",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000155714/NI-000155714.pdf"
+  },
+  {
    "sym": "TSN",
    "name": "Tyson Foods",
    "art": "dividende_exdatum",
@@ -1115,6 +1079,15 @@
    "betrag": "0.52",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000077/tsn2026q4exh-991.htm"
+  },
+  {
+   "sym": "IMB.L",
+   "name": "Imperial Brands",
+   "art": "dividende_zahltag",
+   "datum": "2027-03-31",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000155714/NI-000155714.pdf"
   },
   {
    "sym": "TRGP",

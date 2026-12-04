@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "slug": "hershey-uebernimmt-built-brands",
+   "title": "The Hershey Company kauft BUILT Brands für 2,8 Milliarden US-Dollar",
+   "sym": "HSY",
+   "date": "2026-12-04T08:06:00+01:00"
+  },
+  {
+   "slug": "old-dominion-freight-line-update-november-2026",
+   "title": "Old Dominion Freight Line steigert November-Umsatz pro Tag um 20,6 Prozent",
+   "sym": "ODFL",
+   "date": "2026-12-04T08:04:00+01:00"
+  },
+  {
+   "slug": "genuine-parts-bestaetigt-prognose-und-treibt-motion-abspaltung-voran",
+   "title": "Genuine Parts Company bestätigt Ausblick 2026 und treibt Motion-Abspaltung voran",
+   "sym": "GPC",
+   "date": "2026-12-04T08:04:00+01:00"
+  },
+  {
+   "slug": "bp-trust-deepwater-horizon-schuldenabbau-2026",
+   "title": "BP errichtet 6,1-Mrd.-US-Dollar-Trust für Deepwater-Horizon-Verpflichtungen",
+   "sym": "BP",
+   "date": "2026-12-04T08:04:00+01:00"
+  },
+  {
+   "slug": "veeva-systems-quartalszahlen-q3-2027",
+   "title": "Veeva Systems übertrifft im dritten Quartal mit 953,4 Millionen US-Dollar Umsatz die Erwartungen",
+   "sym": "VEEV",
+   "date": "2026-12-04T08:03:00+01:00"
+  },
+  {
+   "slug": "imperial-brands-geschaeftsbericht-2026",
+   "title": "Imperial Brands: Bereinigter Gewinn je Aktie steigt 2026 auf 341,0 Pence",
+   "sym": "IMB.L",
+   "date": "2026-12-04T08:03:00+01:00"
+  },
+  {
+   "slug": "walt-disney-beruft-doug-mcmillon-in-verwaltungsrat",
+   "title": "Walt Disney Company holt Ex-Walmart-Chef Doug McMillon in den Verwaltungsrat",
+   "sym": "DIS",
+   "date": "2026-12-04T08:02:00+01:00"
+  },
+  {
+   "slug": "idexx-laboratories-erhoeht-aktienrueckkauf",
+   "title": "Idexx Laboratories stockt Aktienrückkauf um 5 Millionen Aktien auf",
+   "sym": "IDXX",
+   "date": "2026-12-04T08:02:00+01:00"
+  },
+  {
+   "slug": "cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme",
+   "title": "Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest",
+   "sym": "CTAS",
+   "date": "2026-12-04T08:01:00+01:00"
+  },
+  {
+   "slug": "axa-schliesst-mitarbeiteraktienprogramm-2026-ab",
+   "title": "AXA schließt Mitarbeiteraktienprogramm im Wert von 424 Millionen Euro ab",
+   "sym": "CS.PA",
+   "date": "2026-12-04T08:00:00+01:00"
+  },
+  {
+   "slug": "american-express-kathryn-mikells-verwaltungsrat",
+   "title": "American Express beruft Ex-ExxonMobil-Finanzchefin Kathryn A. Mikells in den Verwaltungsrat",
+   "sym": "AXP",
+   "date": "2026-12-04T08:00:00+01:00"
+  },
+  {
    "slug": "nvidia-huang-senat-chip-schmuggel",
    "title": "So war die Nvidia-Grillparty: Senatoren nehmen Jensen Huang ins Kreuzverhör",
    "sym": "",
