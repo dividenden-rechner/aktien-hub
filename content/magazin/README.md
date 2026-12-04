@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (7)
+### Vorschau auf der Testseite (8)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -12,6 +12,7 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 06.12.2026 05:00 | Der Snack-Konzern und die Abnehmspritze: Warum Mars-Chef Weihrauch bei Novo Nordisk mit am Tisch sitzt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:30 | Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent | [79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
+| 04.12.2026 21:00 | Cloudflare-Chef warnt vor KI und Verschlüsselung, und Bitcoin verliert in zwei Tagen 16 Prozent auf unter 46.000 Euro | [79738795_2026-12-04/7899_2100-bitcoin-verschluesselung-ki-cloudflare-warnung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/7899_2100-bitcoin-verschluesselung-ki-cloudflare-warnung.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
