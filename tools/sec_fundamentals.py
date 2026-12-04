@@ -319,6 +319,8 @@ def main():
         if i % 50 == 0:
             print(i, t, flush=True)
 
+    import sec_manuell
+    sec_manuell.fundamentals(firmen)      # handgepflegte Werte (zwei Aktiengattungen u. a.)
     os.makedirs(os.path.dirname(SEC_AUSGABE) or ".", exist_ok=True)
     json.dump({"stand": heute.isoformat(), "quelle": "SEC EDGAR companyfacts (XBRL), US-Behördendaten",
                "einheiten": {k: v[1] for k, v in K.items()}, "firmen": firmen},

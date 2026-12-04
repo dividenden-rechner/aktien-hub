@@ -901,6 +901,7 @@ def og_bild(r):
     d.text((x0, 290), "Dividende, Rendite, Termine und Historie", font=font(34, False), fill=(93, 107, 120), anchor="lm")
     d.line([48, 400, W - 48, 400], fill=(223, 229, 234), width=2)
     d.text((48, 470), kennung, font=font(32, False), fill=(20, 32, 43), anchor="lm")
+    os.makedirs(os.path.dirname(ziel), exist_ok=True)
     im.save(ziel, optimize=True)
     OG_MERK[f["slug"]] = kennung
     r["og_bild"] = True

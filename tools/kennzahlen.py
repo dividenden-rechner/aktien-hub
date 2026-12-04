@@ -227,6 +227,10 @@ def main():
     except Exception:
         TTM = {}
     try:
+        import sec_manuell; sec_manuell.ttm(TTM)          # handgepflegte TTM-Werte (data/sec/manuell.json)
+    except Exception:
+        pass
+    try:
         PFLEGE = json.load(open("data/reit-pflege.json", encoding="utf-8")).get("firmen", {})   # manuelle Werte fuer einzelne REITs
     except Exception:
         PFLEGE = {}

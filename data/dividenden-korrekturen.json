@@ -33,6 +33,13 @@
   },
   "KO": {
    "fcf_hinweis": "Der operative Cashflow sank 2024 auf 6,8 Mrd. USD (Vorjahr 11,6 Mrd. USD). Dieser Einbruch fließt in den Dreijahresdurchschnitt ein und treibt die Quote nach oben."
+  },
+  "HSY": {
+   "regulaer": 1.452,
+   "rhythmus": 4,
+   "text": "Quartalsdividende 1,452 USD je Stammaktie (Class B: 1,320 USD), seit der Erhöhung im Februar 2026",
+   "quelle": "https://hershey.gcs-web.com/news-releases/news-release-details/hershey-declares-quarterly-dividends-70",
+   "stand": "2026-12-04"
   }
  }
 }

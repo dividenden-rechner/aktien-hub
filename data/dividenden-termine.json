@@ -1,5 +1,18 @@
 {
 "firmen": {
+"HSY": [
+{
+"betrag": 1.452,
+"waehrung": "USD",
+"zahltag": "2026-12-15",
+"stichtag": "2026-11-16",
+"art": "regulaer",
+"beleg": "Quartalsdividende 1,452 USD je Stammaktie, beschlossen am 28.10.2026, Ex-Tag 16.11.2026, Zahltag 15.12.2026 (handgepflegt aus der Ausschüttungshistorie, Alpha Vantage)",
+"ex_tag": "2026-11-16",
+"meldung": "2026-10-28",
+"quelle": "https://hershey.gcs-web.com/news-releases/news-release-details/hershey-declares-quarterly-dividends-70"
+}
+],
 "COST": [
 {
 "betrag": 1.47,
