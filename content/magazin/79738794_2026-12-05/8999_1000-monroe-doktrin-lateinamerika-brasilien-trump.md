@@ -36,6 +36,8 @@ Venezuela zeigt die zweite Seite. Die Übergangspräsidentin Delcy Rodríguez, z
 
 ## Peru: Der Hafen, den Washington nicht bekommt
 
+![Der Hafen Chancay nördlich von Lima mit einem Containerschiff der chinesischen Reederei Cosco Shipping (Foto: Cosco)](/assets/magazin/monroe-chancay-cosco.jpg)
+
 Am deutlichsten zeigt sich die Grenze der Karte in Peru. Fujimori hat Washington eine engere Sicherheitszusammenarbeit zugesagt, die Handelsbeziehung zu China stellt sie nicht infrage. In ihrer ersten Rede vor dem Kongress nannte sie Peru eine „Brücke“ zwischen Lateinamerika und Asien. China ist seit über zehn Jahren Perus größter Handelspartner und kauft etwa ein Drittel der Exporte, chinesische Firmen sind im Bergbau, in der Energie und im Verkehr stark vertreten und kontrollieren Limas Stromverteilung.
 
 Das Symbol ist der Hafen Chancay nördlich von Lima. Der Staatskonzern Cosco hält 60 Prozent an der 1,3 Milliarden Dollar teuren Anlage, die Xi Jinping im November 2024 einweihte. Die Fahrzeit nach China sank von bis zu 40 auf 23 Tage, der Anteil am peruanischen Containerverkehr stieg von 5,6 auf 10,1 Prozent. Im Februar warnte das US-Außenministerium öffentlich, billiges chinesisches Geld koste Peru die Souveränität, nachdem ein Gericht die Aufsicht der Hafenbehörde über Chancay untersagt hatte. Im Juli stellte ein Berufungsgericht die Aufsicht wieder her, Cosco zog vor das Verfassungsgericht, und im September entzogen die USA dem Richter das Visum. Perus Außenminister Carlos Espa sagt, sein Land werde sich nicht zwischen den USA und China entscheiden.
