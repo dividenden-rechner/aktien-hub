@@ -22,14 +22,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q faster-whisper
+      - run: pip install -q faster-whisper soundfile
+      - run: ffmpeg -loglevel error -y -i "${{ inputs.datei }}" -ac 1 -ar 16000 aufnahme.wav
       - name: Transkribieren
         run: |
           python3 - <<'PY'
           import json
           from faster_whisper import WhisperModel
+          import soundfile as sf, numpy as np
           m = WhisperModel("small", device="cpu", compute_type="int8")
-          segs, info = m.transcribe("${{ inputs.datei }}", language="de", word_timestamps=True, vad_filter=False)
+          audio, sr = sf.read("aufnahme.wav", dtype="float32")
+          segs, info = m.transcribe(audio, language="de", word_timestamps=True, vad_filter=False)
           out = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
                   "words": [{"w": w.word.strip(), "s": round(w.start, 2), "e": round(w.end, 2)} for w in s.words]} for s in segs]
           json.dump(out, open("transkript.json", "w"), ensure_ascii=False, indent=1)
