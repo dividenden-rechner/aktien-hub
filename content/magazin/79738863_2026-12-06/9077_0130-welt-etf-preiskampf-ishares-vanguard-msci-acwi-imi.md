@@ -6,17 +6,15 @@ author: "Kilian Treß"
 category: Analyse
 quelle_name: "iShares/BlackRock, Vanguard, Xtrackers, MSCI- und FTSE-Russell-Factsheets (Oktober 2026), BlackRock Global ETP Flows"
 logo_name: "BlackRock"
-image_lizenz: "Unsplash"
+image_lizenz: "KI-generiert"
 logo_symbol: BLK
 logo_domain: blackrock.com
-image: assets/magazin/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi-foto.jpg
-image_alt: "Foto zu BlackRock: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
+image: assets/magazin/welt-etf-preiskampf-vanguard-blackrock-aufmacher.jpg
+image_alt: "Yin-Yang-Symbol aus den Logos von Vanguard (rot) und BlackRock (schwarz) über einer Weltkarte vor dem Börsenparkett der New Yorker Börse"
+image_credit: "Bild: KI-generiert (Symbolbild), Logos: Vanguard und BlackRock"
+image_source: "https://www.dividenden-rechner.de"
 logo_file: assets/logos/blk.png
 ---
-<!-- PRÜFEN: Aufmacher fehlt (Foto-Anfrage in tools/asset.request, Divi wählt auf Unsplash), danach image, image_alt, image_credit, image_source ergänzen. -->
 <!-- PRÜFEN: Start des iShares MSCI ACWI IMI Swap UCITS ETF am 30.11.2026, TER 0,07 %, WKN A42MJY/A42MJZ, das Zitat von Brett Pybus (Co-Head of European iShares) und die Kosten des SPDR-ETFs (0,17 %) stammen aus Berichten zum Produktstart, nicht aus dem Fondsdokument. Vor Veröffentlichung gegen die iShares-Produktseite prüfen. -->
 <!-- PRÜFEN: Indexzahlen (8.017 Titel, USA 63,51 %, Top 3, 1,66 % Dividendenrendite, KGV 21,04) aus dem MSCI-Factsheet vom 30.10.2026. FTSE-Global-All-Cap-Zahlen (10.211 Titel, 2.615 chinesische Titel mit 2,5 %) aus dem FTSE-Russell-Factsheet vom 30.10.2026. Vor Veröffentlichung kurz gegenlesen. -->
 <!-- PRÜFEN: Vanguard FTSE Global All-Cap: Start August 2026, rund 1 Mrd. $ nach zwei Wochen, rund 2 Mrd. $ nach einem Monat. Xtrackers FTSE All-World: Start April 2026, Senkung auf 0,07 % im Juni, Volumen rund 78 Mio. €. Stand der Volumina aktualisieren. -->
