@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T20:51:07.776436+00:00",
+ "updated": "2026-12-05T02:54:32.974394+00:00",
  "items": [
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm",
+   "date": "2026-12-04T22:07:47+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "AMAZON.COM, INC. ANNOUNCES PROPOSED OFFERING",
+   "link": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "date": "2026-12-04T22:05:07+00:00",
+   "text": "EX-99.1\n3\ntm2631152d1_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nAMAZON.COM, INC. ANNOUNCES PROPOSED OFFERING\nOF $13 BILLION CONVERTIBLE SENIOR NOTES\nSEATTLE—(BUSINESS WIRE) December 1,\n2026—Amazon.com, Inc. (NASDAQ:AMZN) today announced that it intends to offer, subject to market and other conditions, $13.0\nbillion aggregate principal amount of Convertible Senior Notes due 2030 (the “notes”) in a private offering. The notes will\nbe offered only to persons reasonably believed to be qualified institutional buyers in accordance with Rule 144A under the Securities\nAct of 1933, as amended (the “Securities Act”). Amazon also expects to grant the initial purchasers of the notes an option\nto purchase up to an additional $2.0 billion aggregate principal amount of the notes.\nAmazon intends to use a portion of the net proceeds\nfrom the offering to pay the cost of the capped call transactions it plans to enter into in connection with the offering, as described\nbelow. Amazon intends to use the remainder of the net proceeds from the offering for general corporate purposes, which may include, but\nare not limited to, repayment of debt, acquisitions, investments, working capital, investments in its subsidiaries, and capital expenditures.\nThe notes will be Amazon’s senior unsecured\nobligations and will rank senior in right of payment to any of its indebtedness that is expressly subordinated in right of payment to\nthe notes; equal in right of payment to any of its unsecured indebtedness that is not so subordinated; effectively junior in right of\npayment to any of its secured indebtedness to the extent of the value of the assets securing such indebtedness; and structurally junior\nto all indebtedness and other liabilities (including trade payables) of its subsidiaries. The notes are expected to pay interest semiannually\nin arrears and to mature on January 15, 2030, unless earlier converted, redeemed, or repurchased. The initial conversion rate and\nother terms of the notes will be determined by negotiations between Amazon and the initial purchasers of the notes.\nIn connection with the pricing of the notes, Amazon\nexpects to enter into privately negotiated capped call transactions with one or more of the initial purchasers, their respective affiliates,\nand/or certain other financial institutions (the “option counterparties”). The capped call transactions will cover, subject\nto anti-dilution adjustments substantially similar to those applicable to the notes, the same number of shares of Amazon’s common\nstock (the “common stock”) initially underlying the notes.\nThe capped call transactions are expected generally\nto reduce potential dilution to the common stock upon any conversion of notes and/or offset any cash payments Amazon is required to make\nin excess of the principal amount of converted notes, as the case may be, with such reduction and/or offset subject to a cap. If the initial\npurchasers exercise their option to purchase additional notes, Amazon expects to enter into additional capped call transactions with the\noption counterparties.\nIn connection with establishing their initial\nhedges of the capped call transactions, the option counterparties or their respective affiliates expect to enter into various derivative\ntransactions with respect to the common stock concurrently with or shortly after the pricing of the notes. This activity could increase\n(or reduce the size of any decrease in) the market price of the common stock or the notes at that time. In addition, the option counterparties\nor their respective affiliates may modify their hedge positions by entering into or unwinding various derivatives with respect to the\ncommon stock and/or purchasing or selling the common stock or other securities of Amazon in secondary market transactions following the\npricing of the notes and prior to the maturity of the notes (and are likely to do so (i) during any observation period related to\na conversion of notes or following any repurchase of notes in connection with any fundamental change or cleanup redemption and (ii) following\nany other repurchase of notes if Amazon elects to unwind a portion of the capped call transactions in connection with such repurchase).\nThis activity could also cause or avoid an increase or a decrease in the market price of the common stock or the notes, which could affect\nholders’ ability to convert the notes and, to the extent the activity occurs during any observation period related to a conversion\nof notes, it could also affect the amount and value of the consideration that holders will receive upon conversion of the notes.\nThe notes and any shares of the common stock issuable\nupon conversion of the notes have not been registered under the Securities Act or under any U.S. state securities laws or in any other\njurisdiction and may not be offered or sold in the United States absent registration or an applicable exemption from registration requirements.\nThis press release is neither an offer to sell\nnor a solicitation of an offer to buy any of these securities nor shall there be any sale of these securities in any state or jurisdiction\nin which such an offer, solicitation, or sale would be unlawful prior to the registration or qualification under the securities laws of\nany such state or jurisdiction.\nAbout Amazon\nAmazon is guided by four principles: customer\nobsession rather than competitor focus, passion for invention, commitment to operational excellence, and long-term thinking. Amazon strives\nto be Earth’s Most Customer-Centric Company, Earth’s Best Employer, and Earth’s Safest Place to Work. Customer reviews,\n1-Click shopping, personalized recommendations, Prime, Fulfillment by Amazon, AWS, Kindle Direct Publishing, Kindle, Career Choice, Fire\ntablets, Fire TV, Amazon Echo, Alexa, Just Walk Out technology, Amazon Studios, and The Climate Pledge are some of the things pioneered\nby Amazon.\nForward-Looking Statements\nThis press release includes forward-looking statements\nwithin the meaning of",
+   "quelle": "SEC",
+   "kat": "Sonstige Ereignisse",
+   "form": "8-K"
+  },
+  {
+   "sym": "MRK",
+   "name": "Merck & Co.",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+   "date": "2026-12-04T21:11:44+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
   {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
@@ -380,6 +413,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "7 legal aid groups test whether AI can help them serve more people",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "date": "2026-12-03T00:10:00+00:00",
+   "text": "The post 7 legal aid groups test whether AI can help them serve more people appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
@@ -422,6 +464,15 @@
    "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
    "date": "2026-12-02T22:42:36+00:00",
    "text": "The post Microsoft announces quarterly dividend appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+   "date": "2026-12-02T22:11:08+00:00",
+   "text": "The post Who controls AI in the classroom? What families and schools can expect from Microsoft appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1512,15 +1563,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "How Microsoft Discovery helps scientists learn from failure and find new possibilities",
-   "link": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970",
-   "date": "2026-11-23T19:32:13+00:00",
-   "text": "The post How Microsoft Discovery helps scientists learn from failure and find new possibilities appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil: Announces Pricing Terms, Expiration and Results of Cash Tender Offers for Outstanding 2030 1.900% Senior Notes, 2031 2.150% Senior Notes, 2030 3.482% Notes and 2040 4.227% Notes",
@@ -1583,15 +1625,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001307",
    "date": "2026-11-22T23:30:00+00:00",
    "text": "Held in Seoul from Nov. 24 to Dec. 11, Dreams that Resonate exhibition presents the creative journey of the Group’s Chief Design Officer and Chief Creative Officer Luc Donckerwolke\nFeatures rare archive material, including sketches, scale models, personal collections, photographs and original comics\nSpread across four floors at Sinsa House in Gangnam, the exhibition will be open to the public with free admission",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "4 cybersecurity steps every organization should take in the age of AI",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/11/19/security-fundamentals-to-enable-the-frontier/",
-   "date": "2026-11-20T23:57:00+00:00",
-   "text": "The post 4 cybersecurity steps every organization should take in the age of AI appeared first on Source.",
    "quelle": "RSS"
   },
   {
