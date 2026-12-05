@@ -19,6 +19,7 @@ image_artist_url: https://unsplash.com/@seteph?utm_source=dividenden-rechner&utm
 <!-- PRÜFEN: Studien: AJCN 2013 (Belza u. a., Protein erhöht dosisabhängig Sättigung und GLP-1, PYY); Gegenbefund Alltagsportionen: Blatt u. a. 2011 (PMC3042728). Muskelverlust: Übersichtsarbeit 2025 (PubMed 40401903, bis zu 40 % fettfreie Masse), häufig genannt rund ein Viertel. Ernährungsrichtlinien vom 7.1.2026: 1,2 bis 1,6 g je kg, 50 bis 100 % mehr als bisher (Harvard Nutrition Source). Mondelez State of Snacking 2026 (21.8.2026): 41 % essen Snacks statt einer Mahlzeit, 69 % der Riegelkäufer halten Riegel für einen Ersatz fürs Mittagessen. -->
 <!-- PRÜFEN: Mars-, Weihrauch-, Lindt- und Studien-Details (Cornell) aus dem Economist vom 27.11.2026 in eigener Gliederung und eigenen Worten. Beobachterposten: Just Food vom 30.03.2026. Mondelez-Aussage (minimaler Effekt) aus Food Dive vom 25.02.2026. -->
 <!-- PRÜFEN: Aktien-Hub-Tabelle Stand 3.12.2026, unverändert übernommen. -->
+<!-- BILD: Ernährungspyramide von Divi geschickt (realfood.gov, Werk der US-Regierung, gemeinfrei), auf 1200x675 verkleinert. -->
 <!-- AUFMACHER: Foto von Divi ausgewählt (Allef Vinicius, Unsplash), am 5.12.2026 auf 1200x675 zugeschnitten. -->
 
 !!! kurz "Kurz gesagt"
@@ -49,7 +50,12 @@ Der Preis ist stolz, Hershey zahlt mehr als das Fünffache des erwarteten Jahres
 
 Dass Eiweiß stärker sättigt als Kohlenhydrate oder Fett, ist in der Ernährungsforschung seit Jahrzehnten gut belegt. Eine Studie im American Journal of Clinical Nutrition von 2013 zeigte, warum: Je mehr Protein eine Mahlzeit enthielt, desto satter fühlten sich die Teilnehmer, und desto stärker stiegen die Sättigungshormone im Blut. Eines davon ist GLP-1, genau das Hormon, das Wegovy und Ozempic nachahmen. Wer eiweißreich isst, nutzt also in kleinem Maßstab denselben Mechanismus, den die Abnehmspritze um ein Vielfaches verstärkt. Ganz so eindeutig ist das Bild im Alltag allerdings nicht. In Studien mit üblichen Portionen, in denen die Teilnehmer frei essen durften, fiel der Effekt deutlich kleiner aus und war teils gar nicht messbar.
 
-Für das Marketing reicht der Ruf. Und seit Januar hat Protein einen mächtigen Fürsprecher. Die neuen Ernährungsrichtlinien der US-Regierung stellen eine umgedrehte Pyramide mit Fleisch, Milch und Eiern an die Spitze und empfehlen Eiweiß zu jeder Mahlzeit, je nach Körpergewicht anderthalb- bis zweimal so viel wie bisher. Ernährungsforscher der Harvard University sprechen von einem Protein-Hype und kritisieren, dass die Pyramide Steak, Butter und Vollmilch so prominent zeigt. An der Wirkung im Supermarkt ändert die Kritik wenig. Wenn der Staat Eiweiß empfiehlt und gleichzeitig vor Zucker warnt, ist ein Schokoriegel mit 20 Gramm Protein das Produkt, das beides zu versöhnen scheint.
+Für das Marketing reicht der Ruf. Und seit Januar hat Protein einen mächtigen Fürsprecher. Die neuen Ernährungsrichtlinien der US-Regierung rücken in einer auf den Kopf gestellten Pyramide Fleisch, Fisch, Milch und Eier gleichrangig mit Gemüse und Obst ganz nach oben, Vollkorn landet in der schmalen Spitze. Sie empfehlen Eiweiß zu jeder Mahlzeit, je nach Körpergewicht anderthalb- bis zweimal so viel wie bisher.
+
+![Die neue US-Ernährungspyramide von 2026: Protein, Milchprodukte und gesunde Fette sowie Gemüse und Obst oben, Vollkorn unten an der Spitze](/assets/magazin/us-ernaehrungspyramide-2026-realfood.jpg)
+*Grafik: US-Landwirtschafts- und Gesundheitsministerium (USDA/HHS), realfood.gov*
+
+Ernährungsforscher der Harvard University sprechen von einem Protein-Hype und kritisieren, dass die Pyramide Steak, Butter und Vollmilch so prominent zeigt. An der Wirkung im Supermarkt ändert die Kritik wenig. Wenn der Staat Eiweiß empfiehlt und gleichzeitig vor Zucker warnt, ist ein Schokoriegel mit 20 Gramm Protein das Produkt, das beides zu versöhnen scheint.
 
 Der dritte Treiber ist der Alltag. Mondelez, der Hersteller von Milka und Oreo, ließ in diesem Jahr Verbraucher in mehr als 13 Ländern befragen. Vier von zehn Snack-Käufern gaben an, Snacks anstelle einer regulären Mahlzeit zu essen, und mehr als zwei Drittel der Riegelkäufer halten einen Riegel für einen brauchbaren Ersatz für das Mittagessen. Damit tritt der Riegel gegen das Sandwich an. Wer ihn mittags isst, erwartet, dass er bis zum Abend trägt, und genau das verspricht Eiweiß.
 
