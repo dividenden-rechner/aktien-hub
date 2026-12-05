@@ -1,13 +1,11 @@
 ---
 title: "Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent"
 description: "Nach Vanguard bringt auch BlackRock einen Welt-ETF für fast den gesamten Aktienmarkt zu 0,07 Prozent Jahreskosten. Für Sparer zählt jetzt weniger der Preis als Index, Bauart und Erfahrung."
-date: 2026-12-06 01:30
+date: 2026-12-05 11:50
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "iShares/BlackRock, Vanguard, Xtrackers, MSCI- und FTSE-Russell-Factsheets (Oktober 2026), BlackRock Global ETP Flows"
 logo_name: "BlackRock"
-vorschau: ja
-freigabe: 2026-12-06 01:30
 image_lizenz: "Unsplash"
 logo_symbol: BLK
 logo_domain: blackrock.com
