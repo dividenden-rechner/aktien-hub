@@ -23,7 +23,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q faster-whisper soundfile
-      - run: ffmpeg -loglevel error -y -i "${{ inputs.datei }}" -ac 1 -ar 16000 aufnahme.wav
+      - name: Audio als WAV bereitstellen
+        run: |
+          D="${{ inputs.datei }}"
+          if [[ "$D" == *.wav ]]; then cp "$D" aufnahme.wav
+          else sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && ffmpeg -loglevel error -y -i "$D" -ac 1 -ar 16000 aufnahme.wav; fi
       - name: Transkribieren
         run: |
           python3 - <<'PY'
