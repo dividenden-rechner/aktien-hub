@@ -1,42 +1,6 @@
 {
  "termine": [
   {
-   "sym": "9432.T",
-   "name": "NTT",
-   "art": "ergebnis",
-   "datum": "2026-11-20",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.nttdata-strategy.com/en/newsrelease/261120-en/"
-  },
-  {
-   "sym": "EVRG",
-   "name": "Evergy",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-20",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1711269/000119312526448521/d193466dex991.htm"
-  },
-  {
-   "sym": "PYPL",
-   "name": "PayPal",
-   "art": "ergebnis",
-   "datum": "2026-11-20",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713dex991.htm"
-  },
-  {
-   "sym": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-20",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/exhibit991q32026.htm"
-  },
-  {
    "sym": "BP",
    "name": "Bp Plc",
    "art": "ergebnis",
@@ -368,6 +332,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/849395/000119312526446496/d141767dex991.htm"
+  },
+  {
+   "sym": "OXY",
+   "name": "Occidental Petroleum",
+   "art": "ergebnis",
+   "datum": "2026-12-04",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex99-1.htm"
   },
   {
    "sym": "SONY",
