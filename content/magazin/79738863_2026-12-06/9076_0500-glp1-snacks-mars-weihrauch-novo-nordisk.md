@@ -1,6 +1,6 @@
 ---
-title: "Hershey zahlt 2,8 Milliarden Dollar für Protein, und Mars-Chef Weihrauch sitzt bei Novo Nordisk am Tisch: Wie die Snack-Konzerne auf die Abnehmspritze antworten"
-description: "Hershey kauft den Proteinriegel-Hersteller BUILT, dessen Umsatz sich seit 2022 fast verdreißigfacht hat. Der Zukauf zeigt, wohin die Branche steuert, während Haushalte mit GLP-1-Nutzern 5,3 Prozent weniger für Lebensmittel ausgeben und Mars-Chef Weihrauch den Hersteller der Wegovy-Spritze von innen beobachtet."
+title: "Amerika kauft Protein: Was hinter Hersheys Milliarden-Zukauf steckt"
+description: "Hershey kauft für 2,8 Milliarden Dollar den Proteinriegel-Hersteller BUILT, dessen Umsatz sich seit 2022 fast verdreißigfacht hat. Dahinter steht ein Wandel im Supermarktregal: Wer Abnehmspritzen nimmt, kauft weniger Süßes und greift öfter zu Protein."
 date: 2026-12-06 05:00
 author: "Kilian Treß"
 category: Analyse
@@ -8,11 +8,11 @@ quelle_name: "Hershey (Pressemitteilung und Präsentation vom 3. Dezember 2026),
 kein_logo: ja
 vorschau: ja
 freigabe: 2026-12-06 05:00
-image: https://images.unsplash.com/photo-1759167632930-298bca6b4268?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2FuZHklMjBhaXNsZSUyMHN1cGVybWFya2V0fGVufDF8MHx8fDE3OTYwMzg0MjZ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Der: Shelves stocked with colorful candy and snacks"
-image_credit: "Foto: 𝕡𝕒𝕨𝕤 𝕒𝕟𝕕 𝕡𝕣𝕚𝕟𝕥𝕤 auf Unsplash"
-image_source: https://unsplash.com/photos/shelves-stocked-with-colorful-candy-and-snacks-6vmVcLvyeO0?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@paws_and_prints?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/glp1-snacks-protein-supermarkt-foto.jpg
+image_alt: "Frau greift im Supermarkt nach Schokolade im Süßwarenregal"
+image_credit: "Foto: Allef Vinicius auf Unsplash"
+image_source: https://unsplash.com/photos/U3rUX-UtmTQ?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@seteph?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Hershey/BUILT (3.12.2026): Kaufpreis 2,8 Mrd. $ (netto rund 2,3 Mrd. $ nach Steuervorteilen von etwa 500 Mio. $), bis zu 400 Mio. $ bedingte Zahlung, Abschluss erwartet im ersten Quartal 2027, Prognose 2026 unverändert, Nettoumsatz BUILT 2026 rund 500 Mio. $ (+17 %): Pressemitteilung bei der SEC (Form 8-K). Folienzahlen (Circana-Einzelhandelsumsatz 523 Mio. $, 62 % Wiederkaufrate, 6 % gegen 47 % Haushaltsdurchdringung, Marktanteil 8,4 %, 33 % auf über 40 %) aus deinen Quartr-Screenshots. -->
 <!-- PRÜFEN: Eigene Rechnungen: 2,8 Mrd. geteilt durch 500 Mio. = 5,6-facher Jahresumsatz (netto 4,6-fach, mit der bedingten Zahlung 6,4-fach); Einzelhandelsumsatz 523 gegen 18 Mio. $ = fast das 30-Fache; 523 gegen 357 Mio. $ = plus 46 %. Einzelhandelsumsatz (Circana, 52 Wochen bis 27.9.) und Nettoumsatz von Hershey sind verschiedene Größen, deshalb unterscheiden sich die Wachstumsraten (46 % gegen 17 %). Ich erkläre den Unterschied im Text nicht. -->
@@ -20,7 +20,7 @@ image_artist_url: https://unsplash.com/@paws_and_prints?utm_source=dividenden-re
 <!-- PRÜFEN: Beobachterposten bei Novo: Just Food vom 30.03.2026 (Amtszeit 2026/27, Vorschlag zur Wahl in den Verwaltungsrat bei der Hauptversammlung 2027). Alles, was Weihrauch dort suchen könnte, ist eine Vermutung und im Text so gekennzeichnet. -->
 <!-- PRÜFEN: Mondelez-Zitat (nur minimaler Effekt auf die Mengen) stammt aus einem Food-Dive-Bericht vom 25.02.2026, nicht aus dem Q3-Call vom 29.10.2026. Zitat vor Veröffentlichung gegen aktuelle Aussage prüfen. -->
 <!-- PRÜFEN: Aktien-Hub-Tabelle Stand 3.12.2026 (neu aktualisiert, vorher 27.11.). Hershey ist seit 4.12. im Aktien-Hub (Dividende 5,808 USD = 4 x 1,452, KGV 19,7 aus Gewinn je Aktie 8,84 USD der letzten vier Quartale, Börsenwert rund 35 Mrd. USD; Kaufpreis BUILT 2,8 Mrd. USD wären rund 8 Prozent davon, falls im Text gewünscht). Mars ist nicht börsennotiert. -->
-<!-- AUFMACHER: Foto vorhanden (Unsplash), unverändert gelassen. -->
+<!-- AUFMACHER: Foto von Divi ausgewählt (Allef Vinicius, Unsplash), am 5.12.2026 auf 1200x675 zugeschnitten. -->
 
 !!! kurz "Kurz gesagt"
     **Der Zukauf:** Hershey kauft den Proteinriegel-Hersteller BUILT für 2,8 Milliarden Dollar, das 5,6-Fache des erwarteten Jahresumsatzes. BUILT ist in den USA die Nummer zwei bei Proteinriegeln, der Einzelhandelsumsatz stieg von 18 Millionen Dollar 2022 auf 523 Millionen Dollar.
