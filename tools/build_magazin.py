@@ -853,6 +853,22 @@ def build_post(p, posts, ordner="news"):
             pv = (p.get("pinterest_vor") or "").strip()
             mp = re.search(r"<h2[^>]*>\s*" + re.escape(pv), body) if pv else None
             body = body[:mp.start()] + pin + body[mp.start():] if mp else body + pin
+    if p.get("x_beitrag"):                             # Beitrag auf X, laedt erst nach Klick (Datenschutz)
+        m_x = re.search(r"x\.com/([A-Za-z0-9_]+)/status/(\d+)|twitter\.com/([A-Za-z0-9_]+)/status/(\d+)", str(p["x_beitrag"]))
+        if m_x:
+            x_user = html.escape(m_x.group(1) or m_x.group(3)); x_id = m_x.group(2) or m_x.group(4)
+            x_url = "https://x.com/" + x_user + "/status/" + x_id
+            xb = ('<figure class="x-post" style="margin:1.4rem 0"><div data-x="' + x_id + '" style="max-width:520px;border:1px solid #dfe5ea;border-radius:10px;'
+                  'padding:1.1rem;text-align:center;background:#f7f9fa"><button type="button" onclick="var d=this.parentNode;d.style.padding=0;d.style.background=\'none\';'
+                  'd.innerHTML=\'<iframe src=&quot;https://platform.twitter.com/embed/Tweet.html?id=\'+d.dataset.x+\'&amp;lang=de&amp;dnt=true&quot; title=&quot;Beitrag auf X&quot; loading=&quot;lazy&quot; '
+                  'style=&quot;width:100%;height:560px;border:0;border-radius:10px&quot; allowfullscreen></iframe>\'" '
+                  'style="font:600 1rem/1 inherit;background:#2f9e5b;color:#fff;border:0;border-radius:999px;padding:.8rem 1.3rem;cursor:pointer">Beitrag auf X anzeigen</button>'
+                  '<small style="display:block;margin-top:.7rem;color:#5d6b78">Beim Anzeigen wird der Beitrag von X geladen. Dabei werden Daten an X übertragen.</small></div>'
+                  '<figcaption style="font-size:.85rem;color:#5d6b78;margin-top:.4rem">' + html.escape(p.get("x_hinweis") or "Beitrag auf X") + ' · '
+                  '<a href="' + x_url + '" rel="noopener" target="_blank">Auf X ansehen</a></figcaption></figure>')
+            xv = (p.get("x_vor") or "").strip()
+            mx = re.search(r"<h2[^>]*>\s*" + re.escape(xv), body) if xv else None
+            body = body[:mx.start()] + xb + body[mx.start():] if mx else body + xb
     hits = glossar.analyse(p, body)                    # Stichworte -> Erklaerartikel
     body = glossar.verlinke(body, hits, pre)
     n_words = words(body); mins = max(1, round(n_words / 200))
