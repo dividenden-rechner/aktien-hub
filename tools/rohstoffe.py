@@ -58,9 +58,7 @@ def yahoo(ticker, faktor):
                 d = json.loads(r.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as e:
-            if e.code != 429 or versuch == 3:
-                raise
-            time.sleep(5 * (versuch + 1))
+            raise
     res = d["chart"]["result"][0]
     zeiten, kurse = res["timestamp"], res["indicators"]["quote"][0]["close"]
     tage = {}
@@ -101,7 +99,10 @@ def main():
     reihen = dict(alt)
     meldungen = []
     gelungen = set()
+    gesperrt = False
     for k, (tk, name, einheit, faktor) in YAHOO.items():
+        if gesperrt:
+            break
         try:
             w = yahoo(tk, faktor)
             if len(w) > 30:
@@ -109,6 +110,8 @@ def main():
                 gelungen.add(k)
         except Exception as ex:
             meldungen.append(f"yahoo {k}: {str(ex)[:120]}")
+            if "429" in str(ex):      # Adresse gesperrt: nicht weiter versuchen, die uebrigen Quellen uebernehmen
+                gesperrt = True
         time.sleep(1)
     if FRED:
         for k, (sid, name, einheit, freq) in FRED_REIHEN.items():
