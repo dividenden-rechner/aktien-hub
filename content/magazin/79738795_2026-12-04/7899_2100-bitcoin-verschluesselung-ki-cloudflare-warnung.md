@@ -1,11 +1,9 @@
 ---
-title: "Cloudflare-Chef warnt vor KI und Verschlüsselung, und Bitcoin verliert in zwei Tagen 16 Prozent auf unter 46.000 Euro"
+title: "Cloudflare-Chef warnt vor KI und Verschlüsselung, und Bitcoin verliert in drei Tagen 26 Prozent auf rund 40.000 Euro"
 description: "Acht Tech-Konzerne und US-Behörden drängen auf neue Verschlüsselung, der Bitcoin fällt auf den tiefsten Stand seit über zwei Jahren. Was bekannt ist, was nicht, und warum die Sorge berechtigt bleibt, auch wenn ein Angriff heute noch nicht möglich ist."
-date: 2026-12-04 21:00
+date: 2026-12-05 13:20
 author: "Kilian Treß"
 category: Analyse
-vorschau: ja
-freigabe: 2026-12-06 01:00
 kein_logo: ja
 quelle_name: "NSA, CISA und Office of the National Cyber Director, gemeinsame Erklärung vom 2. Dezember 2026"
 image_lizenz: "Eigene Grafik"
@@ -13,19 +11,16 @@ image: assets/magazin/bitcoin-freier-fall-kurs-aufmacher.jpg
 image_alt: "Bitcoin im freien Fall: Kurs von 40.094 Euro am 5. Dezember 2026, minus 26 Prozent seit dem 2. Dezember, Kurslinie seit dem 5. November"
 image_credit: "Grafik: Dividenden-Rechner.de"
 ---
-<!-- PRÜFEN: Aufmacher ist eine eigene Grafik mit dem Kurs vom 5.12.2026, 13 Uhr (40.094 €, Tagesschlusskurse in Euro, letzter Wert aktuell). Der Text nennt noch den Stand vom 4.12. (unter 46.000 €), vor der Veröffentlichung abgleichen. -->
 <!-- PRÜFEN: Prince-Zitate sind ins Deutsche übersetzt. Original laut Fortune: "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal." Der Zusatz "Und nein, wir dürfen nicht alle Details teilen" stammt aus dem Handelsblatt (4.12.), den X-Beitrag selbst konnte ich nicht abrufen. -->
-<!-- PRÜFEN: Bitcoin-Kurse: 54.294 € (Schluss 2.12.), 48.806 € (Schluss 3.12.), 45.517 € / 49.302 $ am 4.12. um 19:27 UTC, jeweils aus Tageskursen (UTC). Eigene Rechnungen: minus 16,2 % gegenüber dem 2.12., minus 24,2 % vom 4.11. (71.612 €) bis 2.12., minus 45,3 % gegenüber dem Januar-Hoch 83.266 €, minus 61 % gegenüber dem Rekord von rund 126.000 $ im Oktober 2025 (49.302 / 126.000). Beim Erscheinen am Sonntag den Kurs prüfen und im Einstieg anpassen. -->
+<!-- PRÜFEN: Bitcoin-Kurse in Euro aus Tageskursen (UTC): 54.294 € (Schluss 2.12.), 48.806 € (Schluss 3.12.), 42.054 € (Schluss 4.12., Tagestief 38.579 €), 40.094 € am 5.12. um 12:03 UTC. Eigene Rechnungen: minus 26,2 % gegenüber dem 2.12., minus 24,2 % vom 4.11. (71.612 €) bis 2.12. Die Dollar-Angaben und der Vergleich mit dem Rekord von 126.000 $ stammen aus dem Stand vom 4.12. (49.302 $), im Text steht daher nur noch "mehr als die Hälfte". -->
 <!-- PRÜFEN: Die Abgrenzung "mutmaßlich KI" beim SAP-Vorfall stammt aus dem Handelsblatt (drei Personen mit Einblick); SAP selbst hat sich dazu nicht geäußert. -->
 <!-- PRÜFEN: Der Absatz mit der eigenen Einschätzung des Dividenden-Rechners ist deine Aussage aus dem Auftrag, bitte gegenlesen. -->
 !!! kurz "Kurz gesagt"
     **Der Auslöser:** Am 2. Dezember warnten NSA, CISA und das Weiße Haus, dass KI-Firmen Erkenntnisse gemeldet haben, die die Sicherheit mancher heutiger Verschlüsselung betreffen. Acht Tech-Konzerne schlossen sich an. Welche Verfahren gemeint sind, bleibt offen.
-    **Der Markt:** Bitcoin fiel am Freitagabend auf 45.500 Euro (49.300 Dollar), 16 Prozent unter dem Stand vom 2. Dezember und der tiefste Kurs seit über zwei Jahren.
+    **Der Markt:** Bitcoin fiel am Freitag zwischenzeitlich unter 39.000 Euro und kostet am Samstagmittag rund 40.100 Euro, 26 Prozent weniger als am 2. Dezember und der tiefste Kurs seit über zwei Jahren.
     **Die Einordnung:** Die Behörden sehen keine unmittelbare und weitverbreitete Gefahr, ein Angriff auf Bitcoins Signaturen bräuchte nach Schätzung von Analysten etwa 1.200 fehlerkorrigierte Qubits, heutige Maschinen schaffen ein paar Dutzend. Der Dividenden-Rechner geht davon aus, dass Verschlüsselung nie für immer sicher bleibt.
 
-„Ignoriert das nicht. Unterschätzt das nicht. Ja, wir wurden über etwas unterrichtet. Ja, es ist eine große Sache. Und nein, wir dürfen nicht alle Details teilen.“ Mit diesen Sätzen hat Matthew Prince, der Chef des Internetdienstleisters Cloudflare, am Mittwoch auf X eine Debatte ausgelöst, die an den Märkten sofort ankam. Binnen zwei Tagen verlor der Bitcoin 16 Prozent und notiert am Freitagabend bei 45.500 Euro, das sind 49.300 Dollar und der tiefste Stand seit über zwei Jahren.
-
-![Bitcoin in Euro seit Dezember 2025, Absturz auf 45.500 Euro am 4. Dezember 2026](/assets/magazin/bitcoin-verschluesselung-ki-kurs-grafik.png)
+„Ignoriert das nicht. Unterschätzt das nicht. Ja, wir wurden über etwas unterrichtet. Ja, es ist eine große Sache. Und nein, wir dürfen nicht alle Details teilen.“ Mit diesen Sätzen hat Matthew Prince, der Chef des Internetdienstleisters Cloudflare, am Mittwoch auf X eine Debatte ausgelöst, die an den Märkten sofort ankam. Binnen drei Tagen verlor der Bitcoin 26 Prozent und notiert am Samstagmittag bei rund 40.100 Euro, dem tiefsten Stand seit über zwei Jahren.
 
 ## Was passiert ist
 
@@ -37,7 +32,7 @@ Prince selbst sagte in einem Interview, man habe sich auf eine Kryptografie nach
 
 ## Warum der Bitcoin so scharf reagiert
 
-Der Bitcoin beruht auf Signaturverfahren, die beweisen, wem eine Adresse gehört. Fällt die Annahme, dass sich diese Schlüssel nicht berechnen lassen, steht der Wert der Coins infrage. Der Kurs hatte schon vor dieser Woche stark nachgegeben: Vom 4. November bis zum 2. Dezember sank er von 71.600 auf 54.300 Euro, ein Minus von 24 Prozent. Der Sprung auf 48.800 Euro am Donnerstag und auf 45.500 Euro am Freitag kam obendrauf. Gegenüber dem Rekord von rund 126.000 Dollar im Oktober 2025 hat der Bitcoin damit mehr als die Hälfte verloren, der Gesamtwert aller Kryptowährungen fiel unter zwei Billionen Dollar.
+Der Bitcoin beruht auf Signaturverfahren, die beweisen, wem eine Adresse gehört. Fällt die Annahme, dass sich diese Schlüssel nicht berechnen lassen, steht der Wert der Coins infrage. Der Kurs hatte schon vor dieser Woche stark nachgegeben: Vom 4. November bis zum 2. Dezember sank er von 71.600 auf 54.300 Euro, ein Minus von 24 Prozent. Der Absturz auf 48.800 Euro am Donnerstag und auf 42.100 Euro zum Freitagsschluss kam obendrauf, am Samstagmittag lag der Kurs bei rund 40.100 Euro. Gegenüber dem Rekord von rund 126.000 Dollar im Oktober 2025 hat der Bitcoin damit mehr als die Hälfte verloren, der Gesamtwert aller Kryptowährungen fiel unter zwei Billionen Dollar.
 
 Wie viel vom Rückgang auf Zwangsverkäufe gehebelter Positionen zurückgeht, lässt sich bisher nicht belegen. Solche Liquidationen verstärken Kursbewegungen erfahrungsgemäß, sie erklären aber nicht, warum der Anlass ausgerechnet jetzt kam. Auf der anderen Seite stehen nüchterne Stimmen. James Butterfill von CoinShares sagt, der Markt behandle ein reales Langfristrisiko, als wäre es ein unmittelbares Versagen. Um Bitcoins Signaturen zu brechen, bräuchte es nach seiner Schätzung rund 1.200 fehlerkorrigierte logische Qubits, heutige Maschinen kämen auf höchstens ein paar Dutzend. Dmitri Alperovitch, Mitgründer von CrowdStrike, spricht dagegen von einem möglichen „Vorboten“ dessen, was noch kommt, und der Investor Chamath Palihapitiya warnt, der Bitcoin könne irgendwann gehackt werden und auf null fallen.
 
@@ -56,4 +51,4 @@ Das bedeutet nicht, dass der Bitcoin morgen verschwindet. Die Behörden sehen he
 - [Ariva: Bitcoin auf Zwei-Jahres-Tief, Sorge um Verschlüsselung](https://www.ariva.de/news/bitcoin-auf-zwei-jahres-tief-sorge-um-verschluesselung-12230868), 4. Dezember 2026
 - [Aktien.news: KI verdrängt Krypto, Bitcoin fällt um bis zu 15 Prozent](https://www.aktien.news/ki-verdrangt-krypto-bitcoin-fallt-um-bis-zu-15-prozent), Dezember 2026
 - Handelsblatt: Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht, 4. Dezember 2026
-- Bitcoin-Kurse: Tagesschlusskurse (UTC) und Kurs vom 4. Dezember 2026, 19:27 UTC
+- Bitcoin-Kurse: Tagesschlusskurse (UTC) und Kurs vom 5. Dezember 2026, 12:03 UTC
