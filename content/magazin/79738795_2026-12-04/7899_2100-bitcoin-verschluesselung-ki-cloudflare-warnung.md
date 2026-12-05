@@ -8,12 +8,12 @@ vorschau: ja
 freigabe: 2026-12-06 01:00
 kein_logo: ja
 quelle_name: "NSA, CISA und Office of the National Cyber Director, gemeinsame Erklärung vom 2. Dezember 2026"
-image: https://images.unsplash.com/photo-1635840418908-772c54d7931f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Yml0Y29pbiUyMHBoeXNpY2FsJTIwY29pbiUyMG1ldGFsJTIwcGFkbG9jayUyMHNlY3VyaXR5fGVufDF8MHx8fDE3OTY0MTI4NjF8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: a bit coin sitting on top of a padlock"
-image_credit: "Foto: rc.xyz NFT gallery auf Unsplash"
-image_source: https://unsplash.com/photos/a-bit-coin-sitting-on-top-of-a-padlock-N_ZRvP-0HHM?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@moneyphotos?utm_source=dividenden-rechner&utm_medium=referral
+image_lizenz: "Eigene Grafik"
+image: assets/magazin/bitcoin-freier-fall-kurs-aufmacher.jpg
+image_alt: "Bitcoin im freien Fall: Kurs von 40.094 Euro am 5. Dezember 2026, minus 26 Prozent seit dem 2. Dezember, Kurslinie seit dem 5. November"
+image_credit: "Grafik: Dividenden-Rechner.de"
 ---
+<!-- PRÜFEN: Aufmacher ist eine eigene Grafik mit dem Kurs vom 5.12.2026, 13 Uhr (40.094 €, Tagesschlusskurse in Euro, letzter Wert aktuell). Der Text nennt noch den Stand vom 4.12. (unter 46.000 €), vor der Veröffentlichung abgleichen. -->
 <!-- PRÜFEN: Prince-Zitate sind ins Deutsche übersetzt. Original laut Fortune: "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal." Der Zusatz "Und nein, wir dürfen nicht alle Details teilen" stammt aus dem Handelsblatt (4.12.), den X-Beitrag selbst konnte ich nicht abrufen. -->
 <!-- PRÜFEN: Bitcoin-Kurse: 54.294 € (Schluss 2.12.), 48.806 € (Schluss 3.12.), 45.517 € / 49.302 $ am 4.12. um 19:27 UTC, jeweils aus Tageskursen (UTC). Eigene Rechnungen: minus 16,2 % gegenüber dem 2.12., minus 24,2 % vom 4.11. (71.612 €) bis 2.12., minus 45,3 % gegenüber dem Januar-Hoch 83.266 €, minus 61 % gegenüber dem Rekord von rund 126.000 $ im Oktober 2025 (49.302 / 126.000). Beim Erscheinen am Sonntag den Kurs prüfen und im Einstieg anpassen. -->
 <!-- PRÜFEN: Die Abgrenzung "mutmaßlich KI" beim SAP-Vorfall stammt aus dem Handelsblatt (drei Personen mit Einblick); SAP selbst hat sich dazu nicht geäußert. -->
