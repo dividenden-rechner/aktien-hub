@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2346
-Zugeordnet: **604** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
+Instrumente nach Filter: 2345
+Zugeordnet: **604** von 602. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -51,7 +51,6 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - APTV (APTIV PLC): bester Kandidat AVIVA PLC          LS-,33 GB00BPQY8M80 (0.63)
 - ARTNA (ARTESIAN RESOURCES CORPORATION): bester Kandidat VULCAN ENERGY RESOURCES AU0000066086 (0.62)
 - BABA (Alibaba Group Holding Ltd): bester Kandidat CAIXABANK S.A. EO ES0140609019 (0.66)
-- BKH (Bright Horizon Energy Corp): bester Kandidat PHOTON ENERGY NV   EO-,01 NL0010391108 (0.68)
 - CCL (Carnival Corp Ltd.): bester Kandidat AVIVA PLC          LS-,33 GB00BPQY8M80 (0.65)
 - CFR (Cullen/Frost Bankers, Inc.): bester Kandidat ABN AMRO BANK EO1 NL0011540547 (0.58)
 - CRH (CRH PUBLIC LTD CO): bester Kandidat PUBLICIS GRP INH. EO 0,40 FR0000130577 (0.58)
