@@ -1,6 +1,175 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 05 Dec 2026 09:28:05 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 05 Dec 2026 10:28:17 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Der Kampf um den günstigsten Welt-ETF: iShares startet mit 8.017 Aktien für 0,07 Prozent, Vanguard verlangte für den All-World vor einem Jahr noch 0,22 Prozent</title><link>https://dividenden-rechner.github.io/aktien-hub/news/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi/</guid><pubDate>Sat, 05 Dec 2026 11:50:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Nach Vanguard bringt auch BlackRock einen Welt-ETF für fast den gesamten Aktienmarkt zu 0,07 Prozent Jahreskosten. Für Sparer zählt jetzt weniger der Preis als Index, Bauart und Erfahrung.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Der Stand:</strong> BlackRock hat am 30. November einen Welt-ETF auf den MSCI ACWI IMI aufgelegt, mit 8.017 Aktien aus 47 Ländern für 0,07 % im Jahr. Vanguard bietet seit August einen ähnlich breiten ETF zum gleichen Preis an.</p>
+<p><strong>Der Unterschied:</strong> Der iShares-Fonds bildet den Index über Tauschgeschäfte (Swaps) ab, der Vanguard-Fonds kauft die Aktien selbst. Die Indizes unterscheiden sich um gut 2.000 Titel.</p>
+<p><strong>Die Einordnung:</strong> Auf 30 Jahre gerechnet spart 0,07 % statt 0,14 % rund 1.450 € je 10.000 € Anlage. Der Preiskampf ist damit weitgehend entschieden, und die Wahl hängt von Bauart und Index ab.</p>
+</div>
+<p>Der Preis für einen breiten Welt-ETF ist binnen eines Jahres von 0,22 % auf 0,07 % gefallen. Der Vanguard FTSE All-World kostete bis Oktober 2025 noch 0,22 % im Jahr, seit Juli dieses Jahres sind es 0,14 %. Die neuesten Fonds verlangen nur noch 0,07 %. Am 30. November hat BlackRock mit dem iShares MSCI All Country World IMI Swap UCITS ETF (WKN A42MJY) nachgezogen. Er bildet den MSCI ACWI IMI ab, der Ende Oktober 8.017 Aktien aus 23 Industrie- und 24 Schwellenländern enthielt und damit rund 99 % des weltweit investierbaren Aktienmarkts abdeckt.</p>
+<p>Wer heute einen Welt-ETF für den Sparplan sucht, hat die Wahl zwischen mehreren Fonds zum selben Preis. Der Artikel zeigt, wie sie sich unterscheiden und was der Preiskampf für die Anbieter bedeutet.</p>
+<h2 id="wie-schnell-die-kosten-gefallen-sind">Wie schnell die Kosten gefallen sind</h2>
+<p>Auslöser war Vanguard. Der FTSE Global All-Cap UCITS ETF kam im August 2026 an den Markt, kostet 0,07 % und kaufte die Aktien physisch, mit einer Stichprobe des Index. Nach Anbieterangaben sammelte er nach zwei Wochen rund 1 Mrd. $ ein und nach einem Monat rund 2 Mrd. $. Die Anbieter reagierten darauf. Xtrackers hatte seinen FTSE All-World im April gestartet und im Juni auf 0,07 % gesenkt. Der Fonds ist mit rund 78 Mio. € Volumen noch klein. BlackRock bietet inzwischen drei Welt-ETFs für je 0,07 %: den iShares MSCI World IMI (nur Industrieländer, aber mit kleinen und mittleren Unternehmen, gestartet am 16. November), den iShares FTSE All-World (große und mittlere Werte aus Industrie- und Schwellenländern) und neu den ACWI IMI Swap. Nach Angaben von BlackRock vereint nur der neue Fonds Schwellenländer und Nebenwerte.</p>
+<p><img alt="Laufende Kosten von Welt-ETFs pro Jahr" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/welt-etf-kosten-grafik.png" /></p>
+<p>Für Anleger, die schon früher gekauft haben, ist das ein Anlass, die eigene Wahl zu prüfen. Der SPDR MSCI ACWI IMI, bisher der einzige ETF auf diesen Index, kostet 0,17 %. Der Abstand zu 0,07 % klingt klein und ist doch mehr als das Doppelte.</p>
+<h2 id="was-zehn-basispunkte-bringen">Was zehn Basispunkte bringen</h2>
+<p>Die folgende Rechnung zeigt, wie viel der Preisunterschied über die Jahre ausmacht. Sie unterstellt eine Einmalanlage von 10.000 € mit 7 % Bruttorendite pro Jahr und zieht die Kosten von der Rendite ab. Steuern und Handelskosten sind nicht enthalten.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Jahre</th>
+<th>0,07 %</th>
+<th>0,14 %</th>
+<th>0,17 %</th>
+<th>0,22 %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>19.543 €</td>
+<td>19.416 €</td>
+<td>19.361 €</td>
+<td>19.271 €</td>
+</tr>
+<tr>
+<td>20</td>
+<td>38.194 €</td>
+<td>37.697 €</td>
+<td>37.486 €</td>
+<td>37.136 €</td>
+</tr>
+<tr>
+<td>30</td>
+<td>74.643 €</td>
+<td>73.191 €</td>
+<td>72.577 €</td>
+<td>71.564 €</td>
+</tr>
+</tbody>
+</table></div>
+<p>Der Unterschied zwischen 0,07 % und 0,14 % beträgt nach 30 Jahren 1.452 €, also knapp 2 % des Endvermögens. Gegenüber 0,22 % sind es 3.079 €. Das lohnt den Wechsel für Anleger mit hohen Beträgen. Wer monatlich einen kleinen Betrag spart, merkt den Unterschied kaum, und ein Wechsel kann bei einem Verkauf Steuern auslösen, die den Gewinn aus den geringeren Kosten zunächst aufbrauchen.</p>
+<h2 id="msci-oder-ftse-zwei-indizes-die-sich-ahneln">MSCI oder FTSE: zwei Indizes, die sich ähneln</h2>
+<p>Die beiden günstigsten breiten Fonds bilden unterschiedliche Indizes ab. Inhaltlich liegen sie nah beieinander.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>MSCI ACWI IMI</th>
+<th>FTSE Global All Cap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Indexanbieter</td>
+<td>MSCI</td>
+<td>FTSE Russell</td>
+</tr>
+<tr>
+<td>Länder</td>
+<td>Industrie- und Schwellenländer</td>
+<td>Industrie- und Schwellenländer</td>
+</tr>
+<tr>
+<td>Unternehmensgrößen</td>
+<td>Groß, mittel und klein</td>
+<td>Groß, mittel und klein</td>
+</tr>
+<tr>
+<td>Anzahl Aktien</td>
+<td>8.017</td>
+<td>10.211</td>
+</tr>
+<tr>
+<td>Marktabdeckung</td>
+<td>rund 99 %</td>
+<td>rund 99 %</td>
+</tr>
+<tr>
+<td>Günstigster ETF</td>
+<td>iShares, 0,07 % (Swap)</td>
+<td>Vanguard, 0,07 % (physisch, Stichprobe)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Quelle: Factsheets von MSCI und FTSE Russell, Stand 30.10.2026. Marktabdeckung des FTSE-Index nach Angaben von Vanguard.</p>
+<p>Die USA machen in beiden Indizes knapp zwei Drittel aus, im MSCI-Index 63,51 %. An der Spitze stehen dieselben Konzerne: <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/apple/">Apple</a> mit 4,49 %, NVIDIA mit 4,17 % und <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a> mit 3,27 % im MSCI-Index. Der FTSE-Index hat gut 2.000 Titel mehr, darunter 2.615 Aktien aus China, die zusammen nur 2,5 % wiegen. Nebenwerte verbreitern die Streuung etwa in Industrie, Finanzen und Gesundheit, schwanken aber stärker als Großkonzerne.</p>
+<p>Der MSCI ACWI IMI erzielte nach dem Factsheet 12,50 % in einem Jahr und 9,66 % pro Jahr über fünf Jahre. Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> lag bei 1,66 %, das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> bei 21,04. Die Unterschiede zwischen beiden Indizes dürften über lange Zeiträume gering ausfallen, weil sie dieselben großen Werte enthalten. Das ist eine Vermutung, die sich erst mit den Daten der neuen Fonds belegen lässt.</p>
+<h2 id="swap-oder-aktien-der-eigentliche-unterschied">Swap oder Aktien: der eigentliche Unterschied</h2>
+<p>Anders als der Vanguard-Fonds kauft der iShares-Fonds die Indexaktien nicht selbst. Er erhält die Indexrendite über Tauschgeschäfte mit mehreren Banken. Die Banken hinterlegen dafür Sicherheiten, die BlackRock nach eigenen Angaben täglich prüft. Ein Restrisiko bleibt: Fällt eine Bank aus und reichen die Sicherheiten nicht, kann das den Fonds treffen. Die UCITS-Regeln begrenzen das Risiko je Gegenpartei auf 10 % des Fondsvermögens.</p>
+<p>Die Swap-Konstruktion hat für den Anbieter Vorteile. Er muss nicht tausende Aktien in vielen Ländern kaufen und verwahren, und genau dort entstehen bei physischen Fonds Kosten und Abweichungen vom Index. Der Preis von 0,07 % dürfte sich mit einem Swap leichter halten lassen. Ob der Fonds den Index in der Praxis ebenso eng abbildet, lässt sich noch nicht sagen. Weil er neu ist, fehlen Erfahrungswerte zur Tracking Difference, der Abweichung von der Indexrendite. Beim Vanguard-Fonds steht die Stichprobe im Vordergrund: Er kauft nur einen Teil der Titel und bildet den Rest über ähnliche Werte nach, was zu kleinen Abweichungen führen kann.</p>
+<p>Für den iShares MSCI World IMI, der schon seit dem 16. November läuft, nennt die Produktseite zum 27. November 1.564 Positionen bei einem Fondsvolumen von knapp 10 Mio. $. Neue Fonds starten klein, und das zeigt, dass der Preis allein noch kein Volumen bringt.</p>
+<h2 id="was-die-anbieter-davon-haben">Was die Anbieter davon haben</h2>
+<p>Für die Anbieter ist 0,07 % ein Geschäft über die Menge. Ein Fonds mit 2 Mrd. $ Volumen bringt bei dieser Gebühr rund 1,4 Mio. $ im Jahr ein, vor Kosten. Wer gewinnen will, muss große Beträge anziehen, und das gelingt am ehesten mit einem bekannten Namen. BlackRock hat dabei einen Vorteil: Die Zuflüsse in börsengehandelte Produkte erreichten im Oktober weltweit 393,1 Mrd. $, so viel wie nie in einem Monat, und BlackRock ist der größte Anbieter.</p>
+<p>Die Zahlen aus dem Aktien-Hub zeigen, wie die Börse die Anbieter und die Indexhäuser dahinter bewertet:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie (Aktien-Hub)</th>
+<th>Kurs 27.11.2026</th>
+<th>Dividendenrendite</th>
+<th>KGV</th>
+<th>Dividende in % des Free Cashflows</th>
+<th>Umsatz zum Vorjahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BlackRock</td>
+<td>1.076,50 €</td>
+<td>1,9 %</td>
+<td>26,9</td>
+<td>–</td>
+<td>+18,7 %</td>
+</tr>
+<tr>
+<td>State Street</td>
+<td>150,85 €</td>
+<td>2,1 %</td>
+<td>13,5</td>
+<td>–</td>
+<td>+7,3 %</td>
+</tr>
+<tr>
+<td>DWS</td>
+<td>64,35 €</td>
+<td>4,7 %</td>
+<td>13,9</td>
+<td>–</td>
+<td>+8,8 %</td>
+</tr>
+<tr>
+<td>MSCI</td>
+<td>580,80 €</td>
+<td>1,3 %</td>
+<td>33,7</td>
+<td>37 %</td>
+<td>+9,7 %</td>
+</tr>
+<tr>
+<td>London Stock Exchange Group (FTSE Russell)</td>
+<td>124,90 €</td>
+<td>1,3 %</td>
+<td>44,0</td>
+<td>21 %</td>
+<td>+5,9 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bei BlackRock, State Street und DWS liefert der Aktien-Hub keine Kennzahl zum <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflow</a>. Die Indexanbieter MSCI und LSEG verdienen an jedem Fonds mit, der ihren Index abbildet, und bekommen eine Gebühr auf das Fondsvolumen. Je mehr Geld in Welt-ETFs fließt, desto mehr Einnahmen entstehen dort, unabhängig davon, welcher Anbieter den Preiskampf gewinnt. Das ist eine eigene Überlegung, die sich aus den Geschäftsmodellen ableitet.</p>
+<h2 id="so-lasst-sich-das-einordnen">So lässt sich das einordnen</h2>
+<p>Der Preiskampf bei Welt-ETFs ist an einem Punkt angekommen, an dem sich weitere Senkungen kaum noch lohnen: Bei 0,07 % bleiben dem Anbieter nur wenige Euro pro 10.000 € Anlage. Für Sparer verschiebt sich die Frage damit. Wer heute neu einsteigt, findet gleich teure Fonds und muss sich zwischen Index, Bauart und Anbieter entscheiden. Der Swap-Fonds von iShares ist ein Angebot für alle, die auf die Erfahrung von BlackRock setzen und das Gegenparteirisiko akzeptieren. Der Vanguard-Fonds bietet mehr Titel und kauft die Aktien physisch, hat aber auch noch keine lange Geschichte.</p>
+<p>Für Anleger mit einem bestehenden Welt-ETF zu 0,14 % bis 0,22 % lohnt der Blick auf den Kostenvorteil, der jedoch erst über Jahrzehnte größer wird und durch Steuern beim Wechsel zunächst schrumpfen kann. Die nächsten Monate zeigen, wie eng die neuen Fonds ihre Indizes abbilden und welche Fonds Zuflüsse erhalten.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li><a href="https://www.ishares.com/uk/individual/en/products/354113/ishares-msci-world-imi-ucits-etf" rel="noopener">iShares, MSCI World IMI UCITS ETF (WWLD), Produktseite, Stand 27.11.2026</a></li>
+<li><a href="https://www.ishares.com/uk/professionals/en/insights/global-etp-flows-october-2026" rel="noopener">BlackRock, Global ETP Flows: October 2026</a></li>
+<li>MSCI, Factsheet MSCI ACWI IMI Index (USD), Stand 30.10.2026</li>
+<li>FTSE Russell, Factsheet FTSE Global All Cap Index, Stand 30.10.2026</li>
+<li>Vanguard, Produktinformationen zum FTSE Global All-Cap UCITS ETF und FTSE All-World UCITS ETF (Kostensenkungen Oktober 2025 und Juli 2026)</li>
+<li>Xtrackers, Produktinformationen zum FTSE All-World UCITS ETF</li>
+<li>Aktien-Hub, Kennzahlen Stand 27.11.2026: Dividendenrendite, KGV und Umsatzwachstum auf Basis des letzten Geschäftsjahres (2025). Dividende im Verhältnis zum Freien Cashflow: MSCI Summe der letzten vier Quartale, LSEG Jahreszahlen 2025.</li>
+</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>L3Harris ernennt Dave Zack zum President von Space &amp; Mission Systems</title><link>https://dividenden-rechner.github.io/aktien-hub/news/l3harris-ernennung-dave-zack-praesident-space-mission-systems-dezember/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/l3harris-ernennung-dave-zack-praesident-space-mission-systems-dezember/</guid><pubDate>Sat, 05 Dec 2026 02:25:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>L3Harris Technologies ernennt Dave Zack zum neuen President von Space &amp; Mission Systems.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/l3harris-ernennung-dave-zack-praesident-space-mission-systems-dezember.png" type="image/png" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/l3harris-technologies/">L3Harris Technologies</a> hat die Ernennung von David Dave Zack zum President von Space &amp; Mission Systems bekannt gegeben. Er tritt die Nachfolge von Lauren Barnes an, die das Unternehmen aus persönlichen Gründen verlässt. Zuletzt war Dave Zack als Vice President für Operations &amp; Program Excellence im Unternehmen tätig. Zuvor leitete er bereits die Segmente Maritime and Mission Avionics des Bereichs.</p>
 <h2 id="fuhrungswechsel-an-der-spitze-von-space-mission-systems">Führungswechsel an der Spitze von Space &amp; Mission Systems</h2>
 <p>Bei L3Harris Technologies kommt es zu einem unerwarteten personellen Wechsel in einem der wichtigsten Segmente des Rüstungskonzerns. David Dave Zack übernimmt mit sofortiger Wirkung die Leitung der Sparte Space &amp; Mission Systems und tritt damit die Nachfolge von Lauren Barnes an, die das Unternehmen aus persönlichen Gründen verlässt. Für den Konzern kommt dieser abrupte Abgang zu einer Zeit, in der die operative Stabilität in den sicherheitskritischen Bereichen von entscheidender Bedeutung ist. Zack ist ein intern rekrutierter Manager, der zuvor als Vice President für Operations &amp; Program Excellence tätig war und bereits Branchenerfahrung aus der Führung von Maritime- und Mission-Avionics-Segmenten mitbringt. Ob der interne Nachfolger den bisherigen Kurs des Segments ohne Reibungsverluste fortführen kann, wird sich an der operativen Umsetzung der laufenden Programme messen lassen müssen.</p>
@@ -472,8 +641,4 @@
 <h2 id="ki-offensive-und-aktienruckkaufe-treiben-salesforce-an">KI-Offensive und Aktienrückkäufe treiben Salesforce an</h2>
 <p>Salesforce profitiert im dritten Quartal des Geschäftsjahres 2027 spürbar von der starken Nachfrage nach seinen neuen KI-Produkten und Agentenanwendungen. Mit einem Rekordumsatz von 11,6 Milliarden US-Dollar und einer angehobenen Jahresprognose zeigt das Unternehmen, dass sich die getätigten Investitionen und strategischen Akquisitionen auszahlen. Gleichzeitig unterstreicht das Management den Fokus auf Aktionärsfreundlichkeit durch den Abschluss eines massiven <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkaufprogramms</a> über 25 Milliarden US-Dollar, das die Anzahl der ausstehenden Aktien deutlich reduziert hat. Kritisch anzumerken ist allerdings, dass der operative Cashflow im Berichtszeitraum rückläufig war.</p>
 <p>Weitere Quellen zum Hintergrund: <a href="https://techintelpro.com/news/ai/enterprise-ai/salesforce-to-announce-q3-fiscal-2027-results-on-december-2" rel="noopener">Salesforce to Announce Q3 Fiscal 2027 Results on December 2</a> · <a href="https://static.newsfilter.io/acac783820b3b83e39c99940bd406c69.html" rel="noopener">Salesforce helps organizations of any size become agentic en</a> · <a href="https://www.stocktitan.net/news/CRM/salesforce-announces-date-of-third-quarter-fiscal-2027-earnings-sesuyuv0s3or.html" rel="noopener">Salesforce sets Dec. 2 date for Q3 FY2027 earnings | CRM Sto</a> · <a href="https://sdgnewsgroup.marketminute.com/article/bizwire-2026-11-10-salesforce-announces-date-of-third-quarter-fiscal-2027-earnings-release-and-webcast" rel="noopener">Salesforce Announces Date of Third Quarter Fiscal 2027 Earni</a> · <a href="https://new.streetinsider.com/Press+Releases/Salesforce+Announces+Date+of+Third+Quarter+Fiscal+2027+Earnings+Release+and+Webcast/27324052.html" rel="noopener">Salesforce Announces Date of Third Quarter Fiscal 2027 Earni</a></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Bio-Techne: Merck KGaA vollzieht Uebernahme im Wert von 11,3 Milliarden US-Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/merck-kgaa-schliesst-bio-techne-uebernahme-ab/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/merck-kgaa-schliesst-bio-techne-uebernahme-ab/</guid><pubDate>Thu, 03 Dec 2026 09:24:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>Die Merck KGaA schliesst die Uebernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar ab.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/merck-kgaa-schliesst-bio-techne-uebernahme-ab.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Die <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/merck/">Merck KGaA</a> hat die Uebernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar oder 9,9 Milliarden Euro abgeschlossen. Durch die Transaktion wird die Aktie von Bio-Techne von der Nasdaq genommen und nicht mehr gehandelt. Der Zukauf soll sofort zum Umsatzwachstum und zur operativen Marge beitragen und im dritten Jahr nach dem Abschluss jährliche Kostensynergien von rund 140 Millionen Euro einbringen. Zudem plant das Unternehmen, die verbleibenden Anteile an Wilson Wolf nach dem Kalenderjahr 2027 zu übernehmen.</p>
-<h2 id="bio-techne-verlasst-nach-ubernahme-durch-merck-kgaa-die-borse">Bio-Techne verlässt nach Übernahme durch Merck KGaA die Börse</h2>
-<p>Mit dem Abschluss der Transaktion im Dezember 2026 im Wert von rund 11,3 Milliarden US-Dollar oder 9,9 Milliarden Euro zieht sich Bio-Techne von der Nasdaq zurück und wird als eigenständige Aktie nicht mehr gehandelt. Anteilseigner erhalten einen festen Barpreis von 73,00 US-Dollar je Aktie. Die Übernahme ist nach Angaben der Merck KGaA die zweitgrösste in deren Unternehmensgeschichte und zielt darauf ab, Bio-Technes Portfolios in Bereichen wie Raumbiologie, Proteomik sowie Zell- und Gentherapie zu integrieren. Zudem plant der neue Eigentümer, die verbleibenden Anteile an Wilson Wolf nach dem Kalenderjahr 2027 zu übernehmen, während jährliche Kostensynergien von rund 140 Millionen Euro bis zum dritten Jahr nach dem Abschluss realisiert werden sollen.</p>
-<p>Weitere Quellen zum Hintergrund: <a href="https://www.quantisnow.com/insight/bio-techne-corp-filed-sec-form-8-k-termination-of-a-material-6812865" rel="noopener">TECH: Bio-Techne Corp filed SEC Form 8-K: Termination of a M</a></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
