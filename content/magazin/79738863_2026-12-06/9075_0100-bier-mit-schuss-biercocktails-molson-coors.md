@@ -1,6 +1,6 @@
 ---
 title: "Brauereien suchen nach dem neuen Geschäft"
-description: "Erst wurde weniger geraucht, dann weniger getrunken. Die Tabakkonzerne setzen auf Erhitzer und Nikotinbeutel, die Brauer suchen noch: Biercocktails sollen neue Trinker bringen, während Molson Coors 4,9 Prozent weniger Bier absetzt und AB InBev über Preise und Premiummarken wächst."
+description: "Bier mit Wodka, Aperol oder Limonade: Bars in den USA verkaufen Biercocktails offenbar in großen Mengen. Den Brauern könnte das neue Trinker bringen, während Molson Coors 4,9 Prozent weniger Bier absetzt und AB InBev über Preise und Premiummarken wächst."
 date: 2026-12-06 01:00
 author: "Kilian Treß"
 category: Analyse
@@ -34,7 +34,7 @@ pinterest_hinweis: "Video zum Spaghett auf Pinterest"
     **Die Hoffnung:** Von der Generation Z bevorzugen 31 % Biercocktails, bei allen Biertrinkern sind es 9 %.
     **Der Haken:** Am Biercocktail verdienen Bar, Spirituosenmarke und Brauer. Vermutlich bleibt bei der Brauerei am wenigsten hängen.
 
-Tabak und Bier passten lange zusammen, in fast jeder Kneipe. Dann wurde zuerst weniger geraucht und mit etwas Abstand auch weniger getrunken. Die Tabakkonzerne haben darauf reagiert und setzen seit einigen Jahren auf neue Produkte wie Tabakerhitzer und Nikotinbeutel. Die Brauereien suchen weiter nach neuen Absatzmärkten, und eine Spur führt ins Cocktailglas: Bars und Restaurants in den USA mischen Bier mit Wodka, Whiskey, Aperol oder Limonade und verkaufen davon offenbar erstaunlich viel. Das Wall Street Journal hat den Trend am Montag beschrieben. Er trifft auf einen Markt, der seit Jahren schrumpft, und die Frage lautet, ob Mischgetränke den Brauern helfen oder nur den Bars.
+Die amerikanische Bierbranche sucht neue Käufer und findet manche dort, wo Puristen die Hände über dem Kopf zusammenschlagen: im Cocktailglas. Bars und Restaurants mischen Bier mit Wodka, Whiskey, Aperol oder Limonade und verkaufen davon offenbar erstaunlich viel. Der Trend trifft auf einen Markt, der seit Jahren schrumpft, und die Frage lautet, ob Mischgetränke den Brauern helfen oder nur den Bars.
 
 ## Ein Cocktail als Verkaufsschlager
 
