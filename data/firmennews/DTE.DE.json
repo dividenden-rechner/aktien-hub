@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -19,6 +19,13 @@
    "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Deutsche Telekom steigt mit Blendtechnik in den Drohnenschutz ein",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWx4bzV6TF9pd0M3MFJUT0RqaktnYVd5SXdLT3BDSzJ2V2Y0Ull5SHdFU0NleWlBZVN0bjhuMndxQ1MtR185TzRYcDZEWVBSczNhNTZYLVJmMkZXR0c4M0tFR19objVZRHZNSmZHOVZCaXF4WFFVT29BcHJ0OGxjcG5vQVQ5QUhxYzZSdk1KSlIzS3ducWFCZndNM0hGUjFjUGpyYWJ6SkRYYjFGNDNkNF9MRzYxelFpRUlxcGdoNV8zTWh0Rk03d3BzaEY2eWt4Tnc?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
   },
   {
    "titel": "Deutsche Telekom completes the acquisition of Fiberhost and INEA",

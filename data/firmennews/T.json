@@ -1,7 +1,7 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-03",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -25,14 +25,6 @@
    "quelle": "Unternehmen",
    "link": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
    "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AT&T to Webcast Fireside Chat with John Stankey at the UBS Global Media and Communications Conference on Dec. 8",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/story/2026/john-stankey-ubs-global-fireside-chat.html",
-   "datum": "2026-11-19",
    "sprache": "en",
    "typ": "pm"
   }

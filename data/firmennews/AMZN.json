@@ -1,37 +1,37 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "AMAZON.COM, INC. ANNOUNCES PROPOSED OFFERING",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "DailiTech Migrates LINE MAN Wongnai’s Services for 10 Million Users to the AWS Thailand Region",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "CLICX Builds Thailand's First Virtual Bank End-to-End on AWS to Extend Financial Inclusion to Gig Economy and Informal Workers through secure and accessible services",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/clicx-builds-thailands-first-virtual-bank-end-to-end-on-aws-to-extend-financial-inclusion-to-gig-economy-and-informal-workers-through-secure-and-accessible-services",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "3M expands its collaboration with AWS to scale enterprise AI",
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "PixelWerks™and AWS Collaborate to Establish the Luxury Personal Mobility Category",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Dhan launches 'TradingCharts', real-time charting platform for traders, built with Kiro and powered by AWS",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/dhan-launches-tradingcharts-real-time-charting-platform-for-traders-built-with-kiro-and-powered-by-aws",
    "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
@@ -44,13 +44,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Blue Owl Sells $400 Million CMBS on Amazon-Leased Data Center",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUZKXzBWT3FfRFhJVjlHREpQdk1ZQXZ3cTFrSDR4QUFSZmxraTJGcW1RUmhxX3JSVFIyN2QtaENOa2ljUmthT1hhcU1TazhxQVp3NXlfLUpIT2t4VU9Ub1ZJcHJxdUU4bGVqX0szS2l5SXlXajYtQ0t4ZDZXbklVNy1hVG9jZU5FSHdXZW5xWTZtOFlsak03TU5PV1F4SXVBMzJ6eDJIdkw2Smx1anRObA?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
    "titel": "Amazon Buys 120 More Rocket Launches From Bezos’ Blue Origin",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTAtcWw3anlxVk5qdlAycFBZVENiQkZqcHNmOFhyWGlKZk1PRWJsdnFua1hJalpmZnFlckdhamdWRTRhclRma0VSTFJFbUVtRmF6cFNjZnRBNmtEbHlaUmVyaXpmU1JQdnFiRTNwVHliM19pbTZ3T3dIQUFRT2NCYVZTeENHbWJTUmRLTm5WeUZzaU1qdFBjTzAtaGIxM0JxeEMyaWhlSnFPV0xfNkgw?oc=5",
@@ -58,10 +51,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
+   "titel": "Blue Owl Sells $400 Million CMBS on Amazon-Leased Data Center",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3Bhb2dwbkt4OFEtb29PcDJIcElPSmcyZVVQc2VaWmVRXzNYUDU3enM4RHZYX2VfMlprbGNnUXJYUlVVTDVsX1M0cUF4WXJESWN5V0V3NGFKZzY4LXRHejFLcE5jUDBsQ3I4VFR5aTFBck45SHMwc0Rndi10dG1UR1FnY1NxU0gyVF9kalB4TUZNc0ppVWhFdVN2aHFYZk9iUUdFSU5VbC1iZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUZKXzBWT3FfRFhJVjlHREpQdk1ZQXZ3cTFrSDR4QUFSZmxraTJGcW1RUmhxX3JSVFIyN2QtaENOa2ljUmthT1hhcU1TazhxQVp3NXlfLUpIT2t4VU9Ub1ZJcHJxdUU4bGVqX0szS2l5SXlXajYtQ0t4ZDZXbklVNy1hVG9jZU5FSHdXZW5xWTZtOFlsak03TU5PV1F4SXVBMzJ6eDJIdkw2Smx1anRObA?oc=5",
    "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Amazon Is Removing AI-Enabled Toys After Advocates’ Criticism",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR0taNmFTWGVIdlFOeUpXVTYzYTd5cUpncDkzejJ5bzQ4blA3UWdGUmZmRmxIN3hraUhKcmhKUXAzamI2QU0ya2xfVFBNalhIWW5yRVdkeUFxNVUzSWI3ZW9DVWNpRzBycjBzczNQdXJscmJnNE1kSkdKQWt5NXBZbm5TVXdSb2k4d0pjUXdhcmNEVmdJMVhBOWhpaGlaejZWWVJHQmNuTmNLNHdENDhLY1lqdDNrajZjWVBBZDJETW4?oc=5",
+   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

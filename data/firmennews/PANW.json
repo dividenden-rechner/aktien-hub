@@ -1,7 +1,15 @@
 {
  "hub": "PANW",
  "name": "PALO ALTO NETWORKS, INC",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Palo Alto Networks Accused by Ex-Manager of Accounting Fraud",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVk9rVXBkQmZFWnhlcWlpcmp3ZUtFTzQyQk44VV9NM0xIM0VGRWVseVhpemZIWGx6OEdxUlhHMzF2WnBDcjVEQjdSM00yLVFSanB2SWxWV3pDVFVMY3paOV9ieWVnUHZGY0VNb1cxV2xpclRDTml2X2dvMWh4andnNlNjNU9OUElkT3ZpOGt2VmZLN1ZKR29VZGxnVVNGcnBKX09xdkMwbjctV1pueHpKVkRQRQ?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
+  }
+ ]
 }

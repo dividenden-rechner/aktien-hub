@@ -1,7 +1,15 @@
 {
  "hub": "DELL",
  "name": "Dell Technologies Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Dell Technologies Inc. CDR Overview (DELL)",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EcEhIVXZiZDR5WVZybmxfSDdmZGdYRlRON2h2N0E2dmFXeUJDelRrbHNBcG5kMjdrN1RSN014WXRobmtJRFpWY1cyTExXMjZlOWZGbXJJaWJCZVF2WllBZUZXRVZxZXc4VHR1Rmd3?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  }
+ ]
 }

@@ -1,9 +1,16 @@
 {
  "hub": "PLTR",
  "name": "Palantir Technologies Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Ukraine’s Ex Defense Chief Plans to Raise $1 Billion for Startup",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2FYUUNleGFGdVU5a3dTd2NiQktSR1lkX0o2QlFOdVJIa3lKMzlUd2dBd0hRVEZIVFVmaTZiRXVzLURtQ0dVRkZWVHl5ck8yLXhDQjF4akEyd3Jkbmc4NFJKQ2ZQY1F5NmpQc21rOHMxWTlISC1yZWVDRTlXLVJVdnJ4bFVlOTFvbjUxNzk1cmtyd3hQTnpUU3pFWktQaE8ya3A0VEVQc2R4VmVfQkhfOW9IZkw?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
   {
    "titel": "Poland Signs $300 Million Palantir Deal to Use AI for Defense",
    "quelle": "Bloomberg.com",

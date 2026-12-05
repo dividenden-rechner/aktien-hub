@@ -1,7 +1,7 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -13,16 +13,25 @@
    "typ": "pm"
   },
   {
-   "titel": "Norway Fund Backs Microsoft Shareholder Vote on AI and Climate",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
+   "titel": "7 legal aid groups test whether AI can help them serve more people",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
    "datum": "2026-12-03",
-   "sprache": "en"
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Microsoft announces quarterly dividend",
    "quelle": "Unternehmen",
    "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+   "datum": "2026-12-02",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
    "datum": "2026-12-02",
    "sprache": "en",
    "typ": "pm"
@@ -35,27 +44,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-   "quelle": "Unternehmen",
-   "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Microsoft Exploring Mexico for Energy to Power Data Centers",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUtpUHFvaG9PbVNPbS1Wa1JwMEpVOFh6UnVVdEVBb2F5VThHaUlVZm1KS2xvRTBtcXpfaGR5RE1MZ0FYaG9CeUxKUGs3U01vbUZmRllBbTVYOW1QMnVXLVl0aGNldnhXUkt0SnNhRWFmekpBbE5COXJXZF9fdEJTSnk1a3ZmNkV3NHVVRGhScFlFOUdyeXRXRjdXS0x1dDlyM0JRMm9DQlJPZngzVlA0?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
-  },
-  {
-   "titel": "A Malaysian park is becoming an outdoor classroom as its wetlands recover",
-   "quelle": "Unternehmen",
-   "link": "https://news.microsoft.com/source/asia/features/community-stewardship-helps-restore-cyberjayas-green-lung/",
-   "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

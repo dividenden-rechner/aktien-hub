@@ -1,21 +1,21 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Walmart Heiress Poised to Win Bid for Vegas NBA Expansion Team",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak5FMmFZWXpCSmhXdlBiUU5hMHVQelJfV1FINmgyenBSNTExNm9heWVkb2tJOHdDN29YMHpwTmdjdFNCVE5BMGxLSHgxSlBHY1hwUlIxaC1OdzRDUmc3T3BiM0xDVTVOcDI2MGtxY2U5VXZscEpSR2VXc1ZaY2ZxN3dEeTF4ejl4ZnM2LVdjVzhtdXE2MzJHU1ZMNFpNZTh6ZGJCNXl4QXNDYVkxMzJ6RU5yNA?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
   {
    "titel": "Walmart Offers to Buy Flipkart Employees’ Stock as IPO Delayed",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzdtQ3lyRE1Pck5LM3NrWUV0QWJrRWRITHd0ZlpxSzJiTjJkZzZ4SjZpa1NnYTRiYkJESktWXzNNajItSEdERDgtbTJXaWlQcGFEOXc3RGdnYnl6WFBIQjJ3S3BFR3F5WjVSUVJ2bUs1bDNoZURrd1d4ZUFnYzd3N1pXOGtQcTVjS0JxWHpLcUNCclFHSFN0LXZodGl3RDdyVFowZThXbnJFR3JIMmtZRkF3?oc=5",
    "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "Walmart's Flipkart names former BlackRock exec as new CEO",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
-   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
@@ -26,10 +26,24 @@
    "sprache": "en"
   },
   {
+   "titel": "Walmart's Flipkart names former BlackRock exec as new CEO",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
    "titel": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5",
    "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Walmart-owned Flipkart CEO Kalyan Krishnamurthy to step down",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFZPMzlEc053ZFF6WnE2d3lVSTEwbHAzS0dhV0k3RlRlSjNzdmktOWF2RXVscVluRktFNUR5Y3NBNWV4d0VXUUF1b0ZvOXBEeWxNZGd4WGtqUEI5SEFsTHBBU055QjlaamIzSU8yeW9rX0FCdkx1Qng2OUV6YmVDYWFrWHpJWE5LR1VRWDluVzdrNTFVMVJuXzBlYmVjUDY3UERyUHZPSQ?oc=5",
+   "datum": "2026-11-25",
    "sprache": "en"
   }
  ]

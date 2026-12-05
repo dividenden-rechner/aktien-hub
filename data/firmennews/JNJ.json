@@ -1,7 +1,7 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -56,13 +56,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHpSbGZ0UmRNNWtOWG5IQ1FVMEpDTVlMaEYyeVIxUlhmVDY5eFExUGtiUG5QZTRvbVdxUy1MNDNLUk5ic2xxc1h3OVpzejF3MGlXMlBCMTI1SHAxVXotb3BKQ01pVUozNF8ySkxBYUcyZzlwNDZqSmw4OTFrNjNBdDZHOTlSb2xhT2I3XzVkeExuNVl0OHhxdnpGZ1Jwc0JlTC1pWC1fdGJmZVE4alZ3bQ?oc=5",
    "datum": "2026-11-28",
    "sprache": "de"
-  },
-  {
-   "titel": "Former Johnson & Johnson offices could go for homes",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfdGFTT3IzSnFqVmlzejRnNWdUanNaTnU4WGhEdnRKWlJZUjJTel9ScllNUGxVN1lnWlVlV2E0NWJCSHB2MTJreXJaMDZPT0czdEdjdkk3NUsxbjQ?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "en"
   }
  ]
 }

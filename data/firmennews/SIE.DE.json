@@ -1,9 +1,16 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Siemens Healthineers-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkhBLXhUWlhndDRlTlVLSDVibWZ6R1lXX1d6a0szSS1qT290Q0dOT3liUjVOaXRuV09vTHBFMGFDeUN1eUtZT0RnUV9ESGUyUldxcmt2cXN5aXVydlg0Ty15Q1d0Rkg2U2RiLUNLRGQ5cURhNXZZc2V2TjhfY0t6XzNTVE02M08zdXBMY2hkX09qZDEyaE5NOFN4TllMNndUNFhSUTZxSlAwcHBtblBfb0ZfOG44emp4N0xHS3Fzakg?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
   {
    "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
    "quelle": "Manager Magazin",
@@ -38,6 +45,20 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
    "datum": "2026-11-28",
    "sprache": "en"
+  },
+  {
+   "titel": "(m+) Siemens-Urururenkel mit Start-up insolvent: Insolvenzverwalter prüft Ungereimtheiten",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM0p2SjFMZmdfQmtLeXR0aVRTNjU0TDZBdVBoNGVwbUlJbldWczlaUVpJVElZR2FwdnZ1dXE2NjJoc0QtZ2ZHM1NsdWRmSzRVOU9QSGFncHdXRGdJYzJjUk96MnE4TGtiY0lqNmVmUzNNYm4ybE5MN2twQ0l4SG8tMF9sYjR1MTF6bGVzdkxCWFdqdHBWY0VoQ0hpc1dDTC1VaXAzcE1yNDgyVDNpWXEtUzY3ODdXRmtGNUN4RV9EckRxN0poR0w2V0FZVVg2RHZGN0xQczAtc0pUYzdTNkVBN09UZzNRMWlkZ3RtMzllbEZJOElVQTVkUHZVcmNUTTRk?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "de"
+  },
+  {
+   "titel": "Treffen der Siemens-Betriebsräte in Berlin „Es ist eine Mär, dass alle Unternehmen in Deutschland leiden“",
+   "quelle": "Tagesspiegel",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdnExemR1UXFmajJhakgtYlhEMkJUYUdrUWJtZDQtbTVHZjJOZm01OVYyaHRBMlVMczhIdWtweWs2a25INlJfN21FY182QVhXdGV5aWswakxHd25XQldUNWNiOTlrYTBlLTdDS2lfYkllMnk1aVlReUtsZzVNQlZUaU9PRng5YWNNNDlBYmUxN0tKalpDWWdkUmxxb01MWWxGeFQwSWxoMDBMYVhuTkVyaFpuWGw0eGVIREZOT2xlN1J6RlJJZ25LR2R4UERvVUNJNEJXVnVoU2M1M25YYWpTOUNwZUlsUHRTb1pN?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "de"
   }
  ]
 }

@@ -1,7 +1,16 @@
 {
  "hub": "MRK",
  "name": "Merck & Co., Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Führungswechsel",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  }
+ ]
 }

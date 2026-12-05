@@ -1,9 +1,24 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
+   "datum": "2026-12-04",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNei1PcjR2ZzV6VzFiSGVGMWtqdUZDWGVBcGtMVlg4UVlKN1VDQVQwUTJfRjJCTzJBbkFnajVLZUwzMXJzemtHRm0tTmpUUmtlRkdFd3I3TkpQWlBWVjhlRXRpazVNLTBqa1d1N25WWTVfTU5xWXU5UnR0eGlhbjBCZ0l4UTVDbmNqb1M0cUpBWUtuVkpsa0ZWRW9qcWhGSTBmcWtMMm1peVh1dw?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
   {
    "titel": "COP31: After Antalya, the Economy Leads",
    "quelle": "Unternehmen",
@@ -48,21 +63,6 @@
    "datum": "2026-12-02",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Beendet KI die SAP-Welt? Wie Deutschlands wertvollstes Unternehmen um die Zukunft ringt",
-   "quelle": "NZZ",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHB3d2pCXzNZSUNFSXpWNnh0bWxqWXpVM044a1RQMklJVVc2ZDBvN3cwTEU4REFBX0tPOG9DUUV1SjkyUUV2alRYaHliWnZpSGRiU3ZuMUJXS0JOdG81SXp2Mk5sbzRPM0lVZ2doZDFxaUpJcTFYMEViUmx5bVpGQXI2QUFhVUR4NGktV2NMWTdVTkstMVZjS3E4QndkZl9KSEU1MlBIMFBRWTFCRHBwdjdYMnJoYVJESm5DVWI2QkpQa2M2WGs0?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "de"
   }
  ]
 }

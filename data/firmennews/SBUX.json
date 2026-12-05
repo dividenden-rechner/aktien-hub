@@ -1,15 +1,7 @@
 {
  "hub": "SBUX",
  "name": "Starbucks Corporation",
- "stand": "2026-12-03",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Starbucks CFO sees potential in acquisitions leveraging company assets",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmR6ZkRHLTJDT0F5SFdielNvVTNvTkREa3JGMlpWN2RIVzBaM1hyUE5XRUpUM2dNUjQtWlhfQnVLRW9XM21qbkltdDNXTmhjT2w4dW9wOW83dTdxNzFBM0s2Y2plUGU2QXcwS2FiTVFNWDhUS3EtVDFUVmhNMVVCNlhzNDBBSUJyRTFQZlMzRGdzeGRuRm92X1UxTmFkYTJwZWpzdXF1N25NcmlnaWFBVE5BVDgxTVVOTWJnLWVxb0U?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

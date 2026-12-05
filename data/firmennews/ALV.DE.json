@@ -1,7 +1,7 @@
 {
  "hub": "ALV.DE",
  "name": "Allianz",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -30,6 +30,20 @@
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXJJNWlteXRJS293M1lCcWdYTm1xS3pUWlZySV93Nm5LeXN5RlBwRmd6MFlkZ2dYbXlxbnBMUWt3eng2d05tREV4QzlVbmhpanZ4V296XzBxNG5BNWd3Z2VReFVwWlZCMEE3clNlR0xmcjdYdzhURU1Ec2hZc1V2OWpNTlFOaWl5WDVyQ2ZLRWlTUTVVMkZ5M2VnQ1ZRTTBiY1ZoZ1pyaC03el9HbFQ4cDJSWHhLa0F3YmEwS0dxNDN3YzU1V1FZ?oc=5",
    "datum": "2026-12-01",
+   "sprache": "en"
+  },
+  {
+   "titel": "Allianz-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWxLcTJyZDh1VmZoWnJUdk9FYUNmZ2o2Skk4YXduVVBGdXZHd25vaTlPbGh6MDZvUW12SFNQamFSaVc2Q091UnE5NUxXVEZOUzhhQ0dNeUpmZWVpaDRibU4xcXZvLS1jSVVVd3BfblNNcUZ2VDNkbEhtQXF2ZzhiMGZ1UXlhS2Q4bHBKNjJ2TWFZcko0R2pGZFp1aE5mb1lvbi1fal9oX29QUXpDY0NN?oc=5",
+   "datum": "2026-11-26",
+   "sprache": "de"
+  },
+  {
+   "titel": "Allianz turns tactically positive on Indian rupee, sees less need for RBI rate defence",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcC1vMm9ITzBnS1kxajl3TzU4VzZhUjNyVU9kckNLeUhsaWNNaDhPMWFETFdKZnNxSmVPUXdLaEZndGFBZjBGWDFVUWV5Wk1PSnJFR1lDNm1ZV3huN25wWUxMTFFPZERiUjBZbmZVbnJNbnZFck14dmJtWUpJbS1kRmJwOGZ5Y3FvbzVlUTNiNkN3dkVnaW56azVCbEZnakN4S093c1FrZWczQnNfWnBLb2VNUEhLMTZITEFXUnQ0aG9lTGUt?oc=5",
+   "datum": "2026-11-24",
    "sprache": "en"
   }
  ]

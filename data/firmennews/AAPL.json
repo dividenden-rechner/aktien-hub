@@ -1,9 +1,16 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple Fans Wish Company Went Further With New Product(RED) Line",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkliejMxNGEtRzhmSkw4WERJYzFqTWtxejlYOVpDbDBIWld5WnFBM0JXMVpJYlR2NFA1VDl2UlZ6Q1JLbUJpbEN5VUtLd1VLdVhMUG1RbzN0N3JnWklhY2xwdTZua0JiYWt1LWZmQ1U3UV92V1J6Rm8xSzQ4REk3em9hLVNna3BqOFpnY0NBcW10cGRRN2FCNk9BMG5wQVVEYVFkd183VTFqeG93M3NsT18zcHFBYkhCeFRTRzlqb2VfNEw3?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
   {
    "titel": "Apple reveals the winners of the 2026 App Store Awards",
    "quelle": "Unternehmen",
@@ -21,7 +28,7 @@
   },
   {
    "titel": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
    "datum": "2026-12-03",
    "sprache": "en"
@@ -30,13 +37,6 @@
    "titel": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "Apple Wins UK Top Court Case Overturning $502 Million Patent Fee",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVk0VVhDYmx0NXh5RFd6dE1XdjNVbjFOci1rWFNZNGlXWGNEODZsZVdic1g3TUNZRjlhTWpDdjg5V21VOTZkUi1jclcwMk53QWMwUmlGelJFN3ZaRjJzQkpPQmdoOXBPVDlEWkpNOERwb2xndFFweFlDV25Qd1U2Y1loVmVCUU1IMXVUQ2doaVlpNnpQTzJBTzVUejVKRENHdldtb19xdDlQMHFzdDdjdFNKS3Q?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
   },

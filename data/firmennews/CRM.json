@@ -1,9 +1,16 @@
 {
  "hub": "CRM",
  "name": "Salesforce, Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Salesforce tumbles on gloomy outlook, drags down software stocks",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGtzRkljOTJ1NVpfNDZPZTJ4bzNJVDJiMlM0QUYwdUF4ekkwRjFfdkc1c2ltdW5ZR2JtQlFhRC04RDlHanBCQUJjR0lJVUo2QjBhdFpJNlNjOUJKaUV0bEZoWVlLM2NFZWpha2dEQjNFTEs1MFlrVm5kOXRwcWtOSW5NR2xSWkFRdDB6Q1J0WDRwTFYyNkh1c29jZ0s5UVU0MTJKVWtUeDJfb1U?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
   {
    "titel": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
    "quelle": "CNBC",

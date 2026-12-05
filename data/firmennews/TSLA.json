@@ -1,9 +1,23 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "California Judge Likely to Rule Against Tesla in Racism Case",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
+  {
+   "titel": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
   {
    "titel": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
    "quelle": "CNBC",
@@ -12,17 +26,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Tesla, SpaceX yet to agree on mega merger",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+   "titel": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmlYcDM3aUloeHdzTzFLS1llUXJDU0xFSm93dnpqS2tROGduVjZWYjFlY29McUx3ZHVKVlVtb2otSUh6VGMtWU5XM0ljUkI2NlB3eWRydXFZc0t4ME5sb2lDQ1hkUW93VWluVTc2U1NVX3JPLXRIQmt2dE9Ob1BEMjZwVzRKNjlleFJqV29VTThkVHhrSTlmQ1F0eUNmYVA3ek1jNjhBa2V5d2dxUUgw?oc=5",
    "datum": "2026-12-04",
    "sprache": "en"
   },
   {
-   "titel": "France to support authorisation of Tesla's assisted driving technology at EU level",
+   "titel": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
-   "datum": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
@@ -40,24 +54,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlwVTVpbmtaZ2RTZzYzamtLQmptQ0RwVmZ5YUdCRnpIeW8yRVJYRjl3UmRaS1g0TG4wX2tUVUJHZVlUYndPY1JBZV9YSGVicE1peFBsTHFiRE0wWHYxRWQ1Z0NTLThiSm0yXy1PNlZIdDJ2UWhGUndHeXpEWGFieWxTd2ROM2tGVXJob3JuYWNaYXJqb3M2N09rZGYwM0tDWWpVVHBOalFhYkxlTG50cXhDQVc?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNm1wOTlWSi1oeFk5XzBIcnRYYlhEUzZxUTNPQk5VTWJMMFJheEVnY0lNX1BwSFYwTUhRM1BnN244NTVsSEdQaFY1bmg1dTVvQzAzOXJsaGxuc1c1V2YwYWR0X1Y0UmZETUd6cWg5VkVoX3piZzgxWF9qX1A5Q0V3RTJPZTYxVmoyV2VwQkpYV0JhVEg5WkgwV2xYc0EzSndXRHZUU0Zad3FEcUkyUTY3V2tGaHlydw?oc=5",
-   "datum": "2026-12-03",
+   "titel": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
+   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

@@ -1,15 +1,7 @@
 {
  "hub": "INTC",
  "name": "Intel Corporation",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Former Intel chief legal officer April Miller Boise explains Nvidia's corporate governance concerns",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOREpyeWMyTkJQMGRRb1ZzMU1fWWVYUlNKWmEzN1VWQkkycEF4Yk1xVGFLN3liVVROUk1fdGxhTElRalI4OEdHTGNEY3llOXpITlV5Z1Vad3Z4dDR6eXNKdmtfOU1NMk5yOTJpaHF3aWIzSWQ0MFdpYk1TTEtZYTJ4SFdoWWJDUlAtOWFIN3ZJNGh0T2FGNS1JQk9uakxrbGJwdFc5QnpGZ0MzVmVSMEk2U3Y2aVdMTS05ekZocU9aWWlsSXRYSUI2M0Flc2FsRmZicExodlhEZ2g?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

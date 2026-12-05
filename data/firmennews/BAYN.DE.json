@@ -1,9 +1,37 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-03",
+ "stand": "2026-12-05",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2hoOFUtS3BXZDFjZVlRVzA3a0o0RXZjdUViQ0RHZ1pWM2Y3VHdEUnYzOGZfQl9lZ3pDYXdBRTRQcGZ1Qmc3YXlGdUtBZWRBWUtCbGFCTDdrNjdVTE5Nc0N4Q0I4WnI3alMxdENYQXVTVDVBUnhDS3pRSld6bGdqTkxzVXEtRHNWb3ZveTFSMzFpT0dTRV9jeC1JUDNIRmhMWHExblI4X2ZmWXI2LTN4WnZ3aEdURm1YTWY1V3VkNDBveHE3RHBoLUREN0tKVkh5ZFpN?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "de"
+  },
+  {
+   "titel": "How to watch Borussia Mönchengladbach vs. Bayer Leverkusen in the U.S.: TV channel and streaming options for December 5",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHpoYW1uMEFxcnFIaDF1Ul9VSEtSRC1tXzJLVEVaQkhhSVdVa2ZEMElsZDc2b0phUXhvZGxfQy1ubjU4TndEUklHaHZBc1BuSHZtdDEyRl9NTVpaZElMeHNEa01kVjdKblJWV1ZCWkstdWNGT0JtT2dpRkw4WTZ2WHU5dnlHbGU5cnFadURnekpMM25yM3ZHWWpsaGNsazZ6THMtUFNCSWd6SGUtbU5uemRCMnVUcHozc213bVJMMlpzN2h3Vmp1S1AxeGNkVVE?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaElocklsVFlITThRYnRBalM4NnM0d1E4SmRwTWczc2pRZ1MyOE1meEJtS2FYVVNqV2g4NlM5SmRLcWk4bkY0VzhzUWpEYVB3Zm9QM3NvNEt1Ml9YaTgxeWpDTm9OXzRYMVl4dENrQXY2Z0tPbUdReXhaX1hhS1RYOFVOd25GT3RkMkI4OUtmYTZGVy1RUmh3clI3akJIbUFmY3kyeFVHSjYyRGF3?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
+  {
+   "titel": "Leverkusen's Medina hit with six-match ban for 'violent conduct'-German FA",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVN6OFVxWGM2QzZVVXhmMW5qQ1N1M3RLeGY0RzdDdjlOWkVDSzRiZGQ0aS00dDJEWTdjUGdGSzZYVm40SWNLQ2VtWkswTEJfQm4yVU5JZW1OdkxSdDhZOEk3aFN0ZEZLNWdrZXltZWMyMXBOc2NTUnFPQzFaYnRPYmlQaUwxMFlzVXoxeEJxUlV1RUw2UGg0VktibC1RTVB2c3ZaSlBLU096MUdCUW5GeG5ob1Jyd21Q?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
   {
    "titel": "Bayer: PCB-Klagen könnten das nächste Millionen-Risiko werden",
    "quelle": "WirtschaftsWoche",
@@ -19,45 +47,17 @@
    "sprache": "en"
   },
   {
+   "titel": "Bayer 04 Leverkusen vs RB Leipzig: German DFB Pokal stats & head-to-head",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vWTlqdFdia1A2QlMwT0p0eHgzZkZGSVFuQkJ4RnpSeXJEaVN5UTU1OGtFRlVfMS1yQl91TlBZMGxyNE5IdC1PM1NiTFJlX0FJTUpsN0xvNFg5UWNlX1MwRTl0dw?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
    "titel": "Bayer's Monsanto to pay up to $67 million in Kansas PCB settlement",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFMwTjNtcXBZMVFjbGV6OER0RDVKbU9VSm9iYjlrSXpUWVhUOHFsU09SWVNHMDkwTEVXMDN4TmhaZFU4blhLNkJ4bXJWNkZETTNva255dEtULTNxbERhX1RuLTJyYlZtd0Rfd2paY1I5bHlkZ09seDRkMUd3eWU0NmlvVXlTX3Zta1NaME5iUDJjY1ZDVnNydk5LTFdTeUdPWXgxY0NVWHpYSk5G?oc=5",
    "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Auktionen in Köln: Warum stoßen Unternehmen wie Bayer oder Evonik ihre Kunstsammlungen ab?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTlMUzU5NkJmZm41ZDJVd01mMkl0QS1ia19UU3V2LXRVNXpDY2d4WHd1dnVfazA0eDlkblZlQ1lNcVQ3WERJek9xWUJLU0MzVGtRMTdpUlBFakVhalp6RnpzSUE1X0VmMGVmdHpXcGJlQlpJaFU1aG1YUUZLNFhTTld2bVpqVzA4VUlTUTMtVHZsSVliSU83c2hxWk9QbFBkTE9lSTRTYTJjZjcxTUJEQkJpcVp4dktZZ1NNXzg2bHZVUHRMdnQyNXJ1YkJjYktBdVNTMU00SkNGT3d2Nno5NzlCbzFXckt1WFYw?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
-  },
-  {
-   "titel": "How to watch Bayer Leverkusen vs. Borussia Dortmund in the U.S.: TV channel and streaming options for November 29",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFN0SUFUWjFqT0NZamdDbTFXZjU2RExIZUh3YmdfY0llTGlnVWljZmFlcjluLWwzMGtseGEyeXNRSGllWWVZVHpiWXUtWXlCSUx4RlZ6cFh3ekpMTUNLaEpxOThxMmtlczlsaldFY1pSNDFRY2ctS2hrYUh3N25vMjRSUlJxNU8xYk0ySUlDT3FfWUc3TGE5cEpFNkpzcU93UHNjV0ZUUDRXcGg5dklpdTFVT2duQXFKam5pRlVfcjR6Sk8tZXhn?oc=5",
-   "datum": "2026-11-29",
-   "sprache": "en"
-  },
-  {
-   "titel": "China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2lGUXJtbXVGNFdzMV85Njc3TVV4cXZBRkhEWHVJd3pRb0lBcDZpUnhTX1h6ZTE0TkNrTlJDVUVWTGxkbGkzYXVwN1c0anFNbHdkVTBhaXo4MkRJT18wemV2ckN3QXBZS1h3b1kxWm1HazRxbzk3S0JYS2dzQjNBa1NSODJxbUVuZ0k0d242eHlRR0kyWmF2ekFROFg2NDVKa2htVjgtVXNxMXM2a3llMVpqUUNDWXE2SWwwY2FIUXZBTTVnOUR2YnJhQQ?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer to withdraw kidney drug Kerendia from Germany",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWpZZDVzYWlsQ3I4RW5RRDlEM2wzWHhodjNyNmNlR3N0SEpxbVFqbmx6WUpPZXRXc0RobTdxSkd4b0tXbUVYNnBVWXlUNVNqMU5rNGpSZ0FRMHk0SmxGSXBzeTJiWm1lTzhYV2R2SzVMeG1fU2ozMDlBQ1lFOFZvZk9kQndFOU9QNU1zMWVaNlB1TVJ6Qzllcy1pN2Y?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "en"
-  },
-  {
-   "titel": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
-   "datum": "2026-11-24",
    "sprache": "en"
   }
  ]
