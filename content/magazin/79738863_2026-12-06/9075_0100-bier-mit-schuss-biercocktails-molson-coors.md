@@ -30,39 +30,33 @@ pinterest_hinweis: "Video zum Spaghett auf Pinterest"
 
 !!! kurz "Kurz gesagt"
     **Der Trend:** Bars in den USA mischen Bier mit Aperol, Wodka oder Limonade, Getränkekonzerne wie PepsiCo machen mit.
-    **Die Lage:** Nur 54 % der US-Erwachsenen trinken Alkohol, der niedrigste Wert seit Beginn der Umfrage 1939. Molson Coors verkaufte im dritten Quartal 4,9 % weniger Bier und senkte die Prognose. AB InBev hielt die Menge stabil und wuchs über Preise und Premiummarken.
-    **Die Hoffnung:** Von der Generation Z bevorzugen 31 % Biercocktails, bei allen Biertrinkern sind es 9 %.
+    **Die Lage:** Die Amerikaner trinken so wenig Alkohol wie seit Jahrzehnten nicht. Molson Coors verkauft weniger Bier und hat die Prognose gesenkt, AB InBev wächst über höhere Preise und Premiummarken.
+    **Die Hoffnung:** Junge Erwachsene greifen deutlich häufiger zum Biercocktail als ältere Biertrinker.
     **Der Haken:** Am Biercocktail verdienen Bar, Spirituosenmarke und Brauer. Vermutlich bleibt bei der Brauerei am wenigsten hängen.
 
 Die amerikanische Bierbranche sucht neue Käufer und findet manche dort, wo Puristen die Hände über dem Kopf zusammenschlagen: im Cocktailglas. Bars und Restaurants mischen Bier mit Wodka, Whiskey, Aperol oder Limonade und verkaufen davon offenbar erstaunlich viel. Der Trend trifft auf einen Markt, der seit Jahren schrumpft, und die Frage lautet, ob Mischgetränke den Brauern helfen oder nur den Bars.
 
 ## Ein Markt, der kleiner wird
 
-In der aktuellen Gallup-Umfrage trinken 54 % der US-Erwachsenen Alkohol. Das ist der niedrigste Wert seit Beginn der Erhebung 1939, er liegt aber auf dem Niveau des Vorjahres. Nach drei Jahren des Rückgangs scheint sich die Quote damit zu stabilisieren. Wer trinkt, hat in der Woche im Schnitt 3,2 Getränke, im Vorjahr waren es 2,8. Mehr als die Hälfte der Befragten hält ein bis zwei Drinks pro Tag für ungesund, 2001 waren es 27 %. 17 % haben im vergangenen Jahr alkoholfreies Bier, Wein oder Spirituosen als Ersatz getrunken.
+Die Amerikaner haben ihr Verhältnis zum Alkohol verändert. Nur noch gut die Hälfte der Erwachsenen trinkt überhaupt, so wenige wie nie, seit Gallup danach fragt. Immer mehr halten schon ein, zwei Gläser am Tag für ungesund, und alkoholfreies Bier oder alkoholfreier Wein sind für viele zur Alternative geworden. Immerhin scheint der Rückgang vorerst zum Stillstand gekommen zu sein, und wer trinkt, trinkt eher etwas mehr als zuvor.
 
-Bier ist unter den Trinkern weiterhin die Nummer eins, allerdings mit knappem Vorsprung.
+Bier ist unter den Trinkern weiterhin die Nummer eins, allerdings mit knappem Vorsprung vor Spirituosen und Wein.
 
 ![Lieblingsgetränk der US-Trinker nach der Gallup-Umfrage 2026: Bier 36 %, Spirituosen 32 %, Wein 30 %](/assets/magazin/bier-gallup-lieblingsgetraenk-grafik.png)
 
 ## Molson Coors: weniger Bier, höhere Kosten
 
-Wie sich das in den Bilanzen niederschlägt, zeigt Molson Coors, Eigentümer von Blue Moon und Miller. Der Konzern setzte im dritten Quartal 18,8 Millionen Hektoliter ab, 3,0 % weniger als ein Jahr zuvor. Die Menge, die über den Handel bei den Verbrauchern ankam, sank um 4,9 % auf 19,4 Millionen Hektoliter, in den USA um 5,6 %. Der Nettoumsatz lag bei 2,93 Milliarden Dollar und damit währungsbereinigt 1,2 % unter dem Vorjahr, weil höhere Preise einen Teil des Mengenrückgangs ausglichen. Beim Gewinn ist der Druck größer: Das bereinigte Ergebnis vor Steuern fiel um 17,4 % auf 349 Millionen Dollar, der bereinigte Gewinn je Aktie um 12,6 % auf 1,46 Dollar. Die Herstellkosten je Hektoliter stiegen um 8,1 %, in Amerika um 9,5 % durch Material und Logistik.
+Am deutlichsten spürt das Molson Coors, der Konzern hinter Blue Moon und Miller. Er verkauft weniger Bier, vor allem in den USA, und kann den Rückgang nur zum Teil über höhere Preise auffangen. Gleichzeitig sind Rohstoffe und Logistik teurer geworden, deshalb fällt der Gewinn stärker als der Umsatz. Das Management hat die Prognose für das Jahr gesenkt und will mit einem Sparprogramm gegensteuern. Die Dividende wurde trotzdem leicht erhöht, die Schulden sind im Verhältnis zum Ergebnis aber gestiegen.
 
 ![Molson Coors, drittes Quartal 2026: Menge, Umsatz und Gewinn im Überblick. Folie 4 der Quartalspräsentation](/assets/magazin/molson-coors-folie-q3-ergebnisse.png)
 
-Das Management senkte die Jahresprognose. Beim Umsatz erwartet es nun ein Minus von 1 bis 2 % statt einer Entwicklung um null, beim Vorsteuergewinn ein Minus von 21 bis 24 % statt zuvor 15 bis 18 %. Die Dividende liegt mit 0,48 Dollar je Aktie 2,1 % über dem Vorjahr, die Nettoverschuldung beträgt das 2,53-Fache des bereinigten EBITDA nach 2,28 im Vorjahr. Ein Sparprogramm über 450 Millionen Dollar bis 2028 soll die höheren Kosten abfedern.
-
-Auffällig ist die Rolle von Blue Moon. Die Marke ist in amerikanischen Bars eine beliebte Zutat für Biercocktails, im Konzernergebnis drückte sie dagegen das Segment der höherpreisigen Biere. Molson Coors will sie neu positionieren. Gewachsen ist das Geschäft jenseits des Biers: Monaco, ein Mischgetränk aus der Dose, erzielte im Quartal seinen bisher höchsten Umsatz. Die Aktie notierte nach dem Bericht bei 41,88 Dollar, vor den Zahlen waren es 43,16 Dollar.
+Auffällig ist die Rolle von Blue Moon. Die Marke ist in amerikanischen Bars eine beliebte Zutat für Biercocktails, im Konzernergebnis gehört sie dagegen zu den Sorgenkindern. Molson Coors will sie neu positionieren. Wachstum kommt eher von jenseits des Biers: Monaco, ein Mischgetränk aus der Dose, hatte zuletzt sein bestes Quartal.
 
 ## AB InBev: Wachstum über Preis und Premium
 
-Der Weltmarktführer AB InBev zeigt, wie die andere Seite des Marktes aussieht. Im dritten Quartal stieg der Umsatz organisch um 4,9 % auf 16,5 Milliarden Dollar, das normalisierte EBITDA um 3,9 % auf knapp 6 Milliarden Dollar, die Marge lag bei 36,1 %. Die Biermenge blieb mit minus 0,1 % praktisch gleich, der Umsatz je Hektoliter stieg um 4,2 %. Gewachsen ist das Geschäft also über höhere Preise und Premiummarken. Alkoholfreies Bier legte um 35 % zu, Beyond Beer, also Mischgetränke und andere Produkte jenseits des klassischen Biers, um 19 %. Corona wuchs außerhalb Mexikos um 20 %, Michelob Ultra außerhalb der USA um 50 %.
-
-Hinter dem Konzernwert stehen sehr unterschiedliche Märkte. Insgesamt setzte AB InBev 142,3 Millionen Hektoliter ab, 0,4 % mehr als im Vorjahr. In Mittelamerika mit Mexiko und Kolumbien wuchs der Umsatz um 12,1 %, in Südamerika um 9,1 % und in Europa, dem Nahen Osten und Afrika um 4,0 %. Nordamerika schrumpfte um 0,9 %, bei einer um 2,5 % niedrigeren Menge. Am schwächsten lief es in Asien-Pazifik mit minus 9,5 % beim Umsatz, in China sank die Menge um 11,0 %. Mittelamerika steuert 41 % des EBITDA der vergangenen zwölf Monate bei, Nordamerika 19 %. Den Mengenrückgang in der Heimat gleicht der Konzern damit offenbar vor allem in Lateinamerika aus. Der Umsatz je Hektoliter stieg in allen drei Quartalen des Jahres um mehr als 4 %. Der freie Cashflow der vergangenen zwölf Monate liegt bei 13,9 Milliarden Dollar, und für Vertrieb und Marketing gibt AB InBev mit 8,1 Milliarden Dollar mehr aus als die 7,4 Milliarden im Jahr 2025.
+Der Weltmarktführer AB InBev zeigt, dass es auch anders geht. Der Konzern verkauft ungefähr so viel Bier wie vor einem Jahr, verdient aber mehr daran, weil Kunden für Marken wie Corona und Michelob Ultra mehr bezahlen. Kräftig legen alkoholfreies Bier und Mischgetränke zu. Die Schwäche in Nordamerika und vor allem in China gleichen Mexiko und Lateinamerika aus, wo inzwischen der größte Teil des Gewinns entsteht. Für die Aktionäre bleibt mehr übrig: Die Zwischendividende ist deutlich gestiegen, dazu kauft AB InBev eigene Aktien zurück.
 
 ![AB InBev, drittes Quartal 2026: Menge, Umsatz, EBITDA und Gewinn je Aktie im Überblick. Folie 5 der Quartalspräsentation](/assets/magazin/abinbev-folie-operating-performance.png)
-
-Im Heimatmarkt USA ist das Bild verhaltener. Der Umsatz sank im Quartal um 1,2 %, die Verkäufe an Händler gingen um 3,1 % zurück, das EBITDA um 4,0 %. Michelob Ultra ist trotzdem seit acht Quartalen die Marke mit dem größten Mengengewinn im Markt. Die Aktionäre bekommen mehr: Die Zwischendividende liegt bei 0,40 Euro nach 0,15 Euro im Vorjahr, und vom Aktienrückkaufprogramm über 6 Milliarden Dollar sind bis Ende Oktober 2,6 Milliarden Dollar abgeschlossen.
 
 ## Bier im Cocktailglas
 
@@ -72,7 +66,7 @@ Auch Konzerne mischen mit. Die Restaurantkette Buffalo Wild Wings servierte im v
 
 ![Der Mountain Dew Radler von Buffalo Wild Wings: Mountain Dew wird zu gezapftem Bier ins Glas gegossen. Foto: Mountain Dew x Buffalo Wild Wings (Pressebild)](/assets/magazin/mountain-dew-radler-buffalo-wild-wings-foto.jpg)
 
-Für die Brauer zählt vor allem, wen sie damit erreichen. In der Generation Z bevorzugen 31 % Biercocktails, etwa die Michelada aus Bier, Tomatensaft und scharfer Soße, unter allen Biertrinkern sind es 9 %. Junge Kunden gewinnt die Branche damit offenbar eher als mit dem klassischen Glas.
+Für die Brauer zählt vor allem, wen sie damit erreichen. In der Generation Z bevorzugt fast jeder Dritte Biercocktails, etwa die Michelada aus Bier, Tomatensaft und scharfer Soße, unter allen Biertrinkern ist es nicht einmal jeder Zehnte. Junge Kunden gewinnt die Branche damit offenbar eher als mit dem klassischen Glas.
 
 ## Wer am Biercocktail verdient
 
