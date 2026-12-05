@@ -6,6 +6,9 @@ author: "Kilian Treß"
 category: Analyse
 kein_logo: ja
 quelle_name: "NSA, CISA und Office of the National Cyber Director, gemeinsame Erklärung vom 2. Dezember 2026"
+x_beitrag: https://x.com/eastdakota/status/2128329678633287903
+x_hinweis: "Der Beitrag von Cloudflare-Chef Matthew Prince auf X"
+x_vor: "Was passiert ist"
 image_lizenz: "Eigene Grafik"
 image: assets/magazin/bitcoin-freier-fall-kurs-aufmacher.jpg
 image_alt: "Bitcoin im freien Fall: Kurs von 40.094 Euro am 5. Dezember 2026, minus 26 Prozent seit dem 2. Dezember, Kurslinie seit dem 5. November"
