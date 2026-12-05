@@ -1360,6 +1360,12 @@ def write_overview(allp):
     if s != open(path, encoding="utf-8").read():
         open(path, "w", encoding="utf-8").write(s)
 
+# Alte Artikeladresse -> Adresse der behaltenen, ausfuehrlicheren Fassung
+ENTFERNTE_DUPLIKATE = {
+    "hershey-uebernahme-built-proteinriegel": "glp1-snacks-mars-weihrauch-novo-nordisk",
+    "hershey-uebernimmt-built-brands": "glp1-snacks-mars-weihrauch-novo-nordisk",
+}
+
 def write_redirects(posts):
     """Alte Adressen /magazin/... -> /news/... (GitHub Pages kennt keine 301: Meta-Refresh mit Canonical, noindex)."""
     import shutil
@@ -1376,6 +1382,9 @@ def write_redirects(posts):
     for alt in ("die-10-besten-dividendenaktien", "die-10-besten-dividendenaktien-europa", "dividendenwachstum-die-staerksten-steigerungen", "high-yield-hohe-dividendenrenditen-mit-deckung",
                 "dividende-aktien-mit-vielen-zahlmonaten", "monatszahler-dividenden-aktien-jeden-monat", "halbjaehrliche-dividende-aktien-mit-zwei-zahlungen", "top-dividendenwerte-ueber-10-prozent-rendite"):
         stub(f"news/{alt}/index.html", "ranglisten/", 2)
+    # Entfernte Doppelmeldungen: alte Adresse leitet auf die ausfuehrlichere Fassung weiter
+    for alt, ziel in ENTFERNTE_DUPLIKATE.items():
+        stub(f"news/{alt}/index.html", f"news/{ziel}/", 2)
     for x in posts:
         stub(f"magazin/{x['slug']}/index.html", f"{'ranglisten' if x.get('typ') == 'evergreen' else 'news'}/{x['slug']}/", 2)
     if os.path.exists("news/feed.xml"):
