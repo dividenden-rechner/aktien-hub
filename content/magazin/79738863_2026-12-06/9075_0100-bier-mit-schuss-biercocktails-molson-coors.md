@@ -68,6 +68,8 @@ Auch Konzerne mischen mit. Die Restaurantkette Buffalo Wild Wings servierte im v
 
 Für die Brauer zählt vor allem, wen sie damit erreichen. In der Generation Z bevorzugt fast jeder Dritte Biercocktails, etwa die Michelada aus Bier, Tomatensaft und scharfer Soße, unter allen Biertrinkern ist es nicht einmal jeder Zehnte. Junge Kunden gewinnt die Branche damit offenbar eher als mit dem klassischen Glas.
 
+In den Bilanzen kommt davon bisher wenig an. Bei AB InBev wachsen Mischgetränke und andere Produkte jenseits des klassischen Biers zwar kräftig, sie sind aber noch ein kleiner Teil des Geschäfts. Molson Coors meldete für sein Dosen-Mischgetränk Monaco das beste Quartal bisher. Ausgerechnet Blue Moon, die Marke, die in vielen Cocktailrezepten steckt, verkauft sich dagegen schlechter. Der Trend ist in den Bars angekommen, in den Absatzzahlen der Brauer zeigt er sich bisher kaum.
+
 ## Wer am Biercocktail verdient
 
 Ob der Trend den Brauern hilft, hängt davon ab, wer an einem Glas verdient. Der Spaghett zeigt das gut: Das Bier, Miller High Life, gehört zu Molson Coors, der Aperol zur italienischen Campari-Gruppe. Das Bier ist darin vermutlich die günstigste Zutat, und der Preis des Glases wird in der Bar festgelegt. Der Brauer verkauft seine Flasche oder sein Fass zum üblichen Preis, ein Teil des Aufschlags geht an die Spirituosenmarke und den größten Teil behält die Bar. Bei Mischungen mit Wodka oder Whiskey ist es ähnlich. Eine Brauerei profitiert vor allem über die Menge, und die steigt nur, wenn aus Nichtbiertrinkern regelmäßige Käufer werden.
