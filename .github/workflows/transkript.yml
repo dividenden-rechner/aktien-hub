@@ -1,0 +1,45 @@
+name: Transkript (Videoton)
+# Wandelt eine Sprachaufnahme in Text mit Wortzeitmarken um (faster-whisper, läuft nur auf Abruf).
+# Die Aufnahme liegt nur kurz auf einem eigenen Zweig und wird danach gelöscht; das Ergebnis kommt als Artefakt, nicht ins Repo.
+on:
+  workflow_dispatch:
+    inputs:
+      zweig:
+        description: "Zweig mit der Aufnahme"
+        required: true
+      datei:
+        description: "Pfad der Aufnahme im Zweig"
+        required: true
+permissions:
+  contents: write
+jobs:
+  transkript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.zweig }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q faster-whisper
+      - name: Transkribieren
+        run: |
+          python3 - <<'PY'
+          import json
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          segs, info = m.transcribe("${{ inputs.datei }}", language="de", word_timestamps=True, vad_filter=False)
+          out = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
+                  "words": [{"w": w.word.strip(), "s": round(w.start, 2), "e": round(w.end, 2)} for w in s.words]} for s in segs]
+          json.dump(out, open("transkript.json", "w"), ensure_ascii=False, indent=1)
+          print(len(out), "Abschnitte")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: transkript
+          path: transkript.json
+          retention-days: 3
+      - name: Aufnahme-Zweig löschen
+        if: always()
+        run: git push origin --delete "${{ inputs.zweig }}" || true
