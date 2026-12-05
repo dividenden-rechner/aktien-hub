@@ -141,6 +141,53 @@
    },
    "kurs_eur": 72.4,
    "stand": "2026-12-04"
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey",
+   "datum": "2026-12-05",
+   "seite": "dividende/hershey/",
+   "video": null,
+   "summe": 12,
+   "kriterien": {
+    "umsatz": {
+     "wert": 7.5,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": -7.1,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 3.24,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 11.7,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 53.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 2.04,
+     "punkte": 1,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 5.84,
+     "punkte": 2,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 166.05,
+   "stand": "2026-12-04"
   }
  ]
 }
