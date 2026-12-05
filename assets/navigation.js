@@ -51,3 +51,29 @@
     if ("serviceWorker" in navigator) navigator.serviceWorker.register(root + "sw.js", { scope: root }).catch(function () {});
   } catch (e) {}
 })();
+
+/* Unterseiten des Aktien-Hubs: Auswahlzeile oben (Märkte am Morgen, Energiemarkt, Wirtschaftsdaten, Rohstoffe, Wechselkurse, Aktien vergleichen).
+   Auf der Startseite des Hubs steht sie fest im HTML, hier wird nur der Stil ergänzt; auf den Unterseiten wird sie unter die Brotkrumen gesetzt. */
+(function () {
+  try {
+    var p = location.pathname.replace(/index\.html$/, "");
+    var k = p.indexOf("/aktien-hub/"); if (k < 0) return;
+    var rest = p.slice(k + 12).replace(/\/$/, "");
+    var seiten = [["maerkte", "Märkte am Morgen"], ["energie-markt", "Energiemarkt"], ["wirtschaftsdaten", "Wirtschaftsdaten"], ["rohstoffe", "Rohstoffe"], ["wechselkurse", "Wechselkurse"], ["vergleich", "Aktien vergleichen"]];
+    var aktiv = seiten.filter(function (s) { return s[0] === rest; })[0];
+    if (rest !== "" && !aktiv) return;
+    var st = document.createElement("style");
+    st.textContent = ".hubnav{display:flex;flex-wrap:wrap;gap:2px 18px;margin:14px 0 6px;padding:0;border-bottom:1px solid #dfe5ea;font-family:inherit}.hubnav a{padding:7px 0;font-size:13px;font-weight:400;color:#5d6b78;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}.hubnav a:hover{color:#1a7a45}.hubnav a[aria-current=page]{color:#1a7a45;font-weight:600;border-bottom-color:#2f9e5b}";
+    document.head.appendChild(st);
+    function bau() {
+      if (document.querySelector(".hubnav")) return;
+      var base = p.slice(0, k + 12), nav = document.createElement("nav");
+      nav.className = "hubnav"; nav.setAttribute("aria-label", "Bereiche des Aktien-Hubs");
+      nav.innerHTML = seiten.map(function (s) { return '<a href="' + base + s[0] + '/"' + (aktiv && aktiv[0] === s[0] ? ' aria-current="page"' : "") + ">" + s[1] + "</a>"; }).join("");
+      var kr = document.querySelector("main .crumbs");
+      if (kr) kr.parentNode.insertBefore(nav, kr.nextSibling);
+      else { var m = document.querySelector("main"); if (m) m.insertBefore(nav, m.firstChild); }
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bau); else bau();
+  } catch (e) {}
+})();
