@@ -42,6 +42,8 @@ jobs:
           json.dump(out, open("transkript.json", "w"), ensure_ascii=False, indent=1)
           print(len(out), "Abschnitte")
           PY
+      - name: Ergebnis im Protokoll ausgeben
+        run: python3 -c "import json;[print('TR|'+json.dumps(s,ensure_ascii=False)) for s in json.load(open('transkript.json'))]"
       - uses: actions/upload-artifact@v4
         with:
           name: transkript
