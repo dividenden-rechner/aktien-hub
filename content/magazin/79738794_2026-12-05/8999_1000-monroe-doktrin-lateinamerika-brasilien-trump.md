@@ -17,6 +17,7 @@ image_lizenz: Eigene Grafik
 <!-- PRÜFEN: Die Reaktion von Trump auf Lulas Wahlsieg konnte ich nicht finden, das Weiße Haus hatte das Ergebnis laut Rio Times offiziell nicht kommentiert. Der Zollstand (25 Prozent nach Section 301 seit 22. Juli, 12,5 Prozent seit 24. Juli, 3.985 Produkte, 10,8 Milliarden Dollar) stammt aus einem brasilianischen Portal (Rio Times) und sollte vor dem Erscheinen gegen eine zweite Quelle geprüft werden. -->
 <!-- PRÜFEN: Die Wahlsiege von Kast (Chile, Dezember 2025), De la Espriella (Kolumbien, Juni 2026) und Fujimori (Peru, Juni 2026) sind per Suche bestätigt, die genauen Stimmenanteile habe ich nicht aufgenommen. -->
 <!-- PRÜFEN: China in Peru und Chile: Zahlen zu Chancay (1,3 Mrd. Dollar, Cosco 60 Prozent, Containeranteil 5,6 auf 10,1 Prozent, Transportzeit 40 auf 23 Tage) stammen aus Boston Globe (7.9.) und The Star (14.11.), die Chile-Zahlen (China 53 Prozent der Kupfer- und etwa 70 Prozent der Lithiumexporte, 100 Mrd. Dollar Kupferinvestitionen, 24,2 Mrd. Dollar US-Investitionen) aus einer Analyse der Rio Times und sollten vor dem Erscheinen gegen eine zweite Quelle geprüft werden. -->
+<!-- PRÜFEN: Die Codelco-Folie 11 nennt die US-Kathodenimporte (2025: 1.655 Kilotonnen, 2026 bis Juli: 895, Schnitt 2019-24 rund 760 nach Balken) ohne Herkunftsländer; der Text behauptet deshalb nicht, dass das Kupfer aus Chile kommt. Die Zollunsicherheit als Grund steht sinngemäß in der Folienüberschrift ("uncertainty-driven distortions"). -->
 <!-- PRÜFEN: EU-Mercosur ist ein Freihandelsabkommen, keine Zollunion, deshalb schreibe ich Freihandelszone. Stand aus Euronews (1.5.2026): vorläufige Anwendung seit 1. Mai, Verfahren vor dem Europäischen Gerichtshof anhängig, Brasilien, Argentinien und Uruguay haben ratifiziert, Paraguay wird erwartet. -->
 <!-- PRÜFEN: Die Strategie nennt China als Rivalen, dessen Einfluss zurückgedrängt werden soll, und kritisiert Europa scharf (Migration, "zivilisatorische Auslöschung"), nennt Europa aber nicht Feind. Im Text steht deshalb "Rivale" und "scharfe Kritik". -->
 !!! kurz "Kurz gesagt"
@@ -47,6 +48,10 @@ Washington setzt dagegen vor allem auf Sicherheit: Peru darf bis zu 1,5 Milliard
 ## Chile: Kupfer für beide Seiten
 
 In Chile ähnelt das Muster dem in Peru, mit anderem Ergebnis. Kast, seit März im Amt, hat das Land schnell an die USA herangeführt: Am 12. März unterzeichneten beide Staaten eine Erklärung zu kritischen Mineralien und Seltenen Erden. Chilenisches Kupfer machte 2025 mehr als die Hälfte der amerikanischen Importe von Elektrolytkupfer aus, US-Konzerne wie Freeport-McMoRan, Albemarle und Newmont haben 24,2 Milliarden Dollar investiert. Gleichzeitig geht mehr als die Hälfte der chilenischen Kupferexporte und offenbar rund 70 Prozent des Lithiums nach China. Santiago will sich daraus lösen und kündigte im Juli an, rund 100 Milliarden Dollar in den Kupfersektor zu lenken. Santiago diversifiziert, und das dauert Jahre: Peking bleibt in dieser Zeit der größte Kunde.
+
+Auch auf der amerikanischen Seite zeigt sich, wie sehr Washington das Metall braucht: Die USA haben 2025 rund 1,66 Millionen Tonnen Kupferkathoden eingeführt, etwa das Doppelte des Durchschnitts der Jahre 2019 bis 2024. Bis Juli 2026 kamen weitere 895.000 Tonnen hinzu, bereits mehr als im Schnitt der Jahre 2019 bis 2024. Ein großer Teil der weltweit sichtbaren Kupfervorräte liegt inzwischen in den USA, offenbar auch wegen der Unsicherheit über Zölle.
+
+![Einfuhr von Kupferkathoden in die USA 2019 bis Juli 2026: 2025 mit 1.655 Kilotonnen Rekord, 2026 bis Juli bereits 895 Kilotonnen (Folie 11 der Codelco-Präsentation, September 2026)](/assets/magazin/monroe-codelco-folie-us-kupferimporte.jpg)
 
 ## Brasilien und das Abkommen mit Europa
 
