@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
-image: https://images.unsplash.com/photo-1507961455425-0caef37ef6fe?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OXx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
-image_credit: "Foto: Rohit Tandon auf Unsplash"
-image_source: https://unsplash.com/photos/silhouette-photography-of-high-rise-buildings-qK6898jepEU?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@sepoys?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2hpY2FnbyUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU4NjM4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Chicago, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Pedro Lastra auf Unsplash"
+image_source: https://unsplash.com/photos/white-and-brown-city-buildings-during-daytime-Nyvq2juw4_o?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@peterlaster?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

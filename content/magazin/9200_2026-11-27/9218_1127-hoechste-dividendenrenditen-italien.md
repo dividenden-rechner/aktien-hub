@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Italien"
+image: https://images.unsplash.com/photo-1789313220589-9bf94da023be?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8bWlsYW4lMjBza3lsaW5lJTIwcG9ydGElMjBudW92YXxlbnwxfDB8fHwxNzk2NTU4NjM0fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Mailand, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Tomáš Hirsch auf Unsplash"
+image_source: https://unsplash.com/photos/milan-skyline-view-from-rooftop-2dbAy4x42FE?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@tomashirsch?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

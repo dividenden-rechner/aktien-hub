@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
-image: https://images.unsplash.com/photo-1744871860418-f39bef03808f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OXx8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
-image_credit: "Foto: Jonny Pettman auf Unsplash"
-image_source: https://unsplash.com/photos/the-london-eye-against-a-clear-blue-sky-aFqgobTSOk0?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@jonny_pettman?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1617761141732-d481912af1a9?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjB0b3dlciUyMHNreXNjcmFwZXIlMjBnbGFzc3xlbnwxfDB8fHwxNzk2NTU4NjM5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Bürohochhäuser, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Parrish Freeman auf Unsplash"
+image_source: https://unsplash.com/photos/modern-glass-skyscraper-with-stepped-facade-0d-z8cJGIR4?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@parrish?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

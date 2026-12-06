@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "Europa"
-image: https://images.unsplash.com/photo-1694205852515-409c429921bc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
-image_credit: "Foto: Georg Eiermann auf Unsplash"
-image_source: https://unsplash.com/photos/a-city-street-with-a-building-and-a-lot-of-tall-buildings-So_TjRBEgvw?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@georgeiermann?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1684599863327-52bf5b6f9a08?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8bWlsYW4lMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU4NjQwfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Mailand, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Antonio Benedetti auf Unsplash"
+image_source: https://unsplash.com/photos/a-very-tall-building-seen-through-a-circular-window-xYSVX_9Gvns?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@antbene?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

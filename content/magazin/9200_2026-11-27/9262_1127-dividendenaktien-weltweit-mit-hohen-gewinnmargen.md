@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "weltweit"
-image: https://images.unsplash.com/photo-1744871270269-b6fe5b6de6a4?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
-image_credit: "Foto: Jonny Pettman auf Unsplash"
-image_source: https://unsplash.com/photos/people-walk-through-a-well-lit-tunnel-GqxEBb0ZB5s?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@jonny_pettman?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1669348141071-9eae9ac4224e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8c2luZ2Fwb3JlJTIwZmluYW5jaWFsJTIwZGlzdHJpY3QlMjBza3lsaW5lfGVufDF8MHx8fDE3OTY1NTg2MzZ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Singapur, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Andy Wang auf Unsplash"
+image_source: https://unsplash.com/photos/a-city-with-a-body-of-water-in-the-background-3tMA29-Zy1s?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@space_launch_system?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 
