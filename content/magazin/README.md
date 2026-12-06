@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (8)
+### Vorschau auf der Testseite (6)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -11,8 +11,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 |---|---|---|
 | 06.12.2026 06:30 | Wochenausblick: Die Fed erhöht die Zinsen, dazu Broadcom, Adobe und Costco | [79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md) |
 | 06.12.2026 05:00 | Dreißigmal so viel wie 2022: Warum Hershey Milliarden für Proteinriegel zahlt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
-| 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
-| 05.12.2026 10:00 | Ist Trumps Monroe-Doktrin fast am Ziel? Politisch liegen 13 Länder auf seiner Linie, wirtschaftlich zieht China mit | [79738794_2026-12-05/8999_1000-monroe-doktrin-lateinamerika-brasilien-trump.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738794_2026-12-05/8999_1000-monroe-doktrin-lateinamerika-brasilien-trump.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
@@ -36,12 +34,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (629)
+### Online (631)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
 | 05.12.2026 13:20 | Cloudflare-Chef warnt vor KI und Verschlüsselung, und Bitcoin verliert in drei Tagen 26 Prozent auf rund 40.000 Euro | [79738795_2026-12-04/7899_2100-bitcoin-verschluesselung-ki-cloudflare-warnung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/7899_2100-bitcoin-verschluesselung-ki-cloudflare-warnung.md) |
 | 05.12.2026 11:50 | BlackRock startet Welt-ETF als Konkurrenz zu Vanguard: Die Gebühr sinkt auf 0,07 Prozent, vor einem Jahr waren es bei Vanguard noch 0,22 | [79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9077_0130-welt-etf-preiskampf-ishares-vanguard-msci-acwi-imi.md) |
+| 05.12.2026 10:00 | Ist Trumps Monroe-Doktrin fast am Ziel? Politisch liegen 13 Länder auf seiner Linie, wirtschaftlich zieht China mit | [79738794_2026-12-05/8999_1000-monroe-doktrin-lateinamerika-brasilien-trump.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738794_2026-12-05/8999_1000-monroe-doktrin-lateinamerika-brasilien-trump.md) |
 | 05.12.2026 02:25 | L3Harris ernennt Dave Zack zum President von Space & Mission Systems | [79738794_2026-12-05/9774_0225-l3harris-ernennung-dave-zack-praesident-space-mission-systems-dezember.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738794_2026-12-05/9774_0225-l3harris-ernennung-dave-zack-praesident-space-mission-systems-dezember.md) |
 | 05.12.2026 02:24 | Hubbell ernennt Greg Gumbs zum neuen President und Chief Operating Officer | [79738794_2026-12-05/9775_0224-hubbell-greg-gumbs-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738794_2026-12-05/9775_0224-hubbell-greg-gumbs-coo.md) |
 | 04.12.2026 18:30 | US-Wirtschaft baut im November 6.000 Stellen ab, erwartet waren 90.000 neue, und doch sinkt die Arbeitslosenquote auf 4,0 Prozent | [79738795_2026-12-04/8169_1830-us-arbeitsmarkt-november-2026-stellenabbau.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/8169_1830-us-arbeitsmarkt-november-2026-stellenabbau.md) |
