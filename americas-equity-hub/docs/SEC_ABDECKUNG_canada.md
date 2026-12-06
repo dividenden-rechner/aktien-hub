@@ -1,6 +1,6 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-01)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-06)
 
-Firmen mit Daten: **264** von 606. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **162**.
+Firmen mit Daten: **264** von 604. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **162**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -42,7 +42,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - BCTX (BRIACELL THERAPEUTICS CORP., GJ 2026): umsatz
 - BEPC (BROOKFIELD RENEWABLE CORPORATION, GJ 2025): eps_verw, dividende_je_aktie
 - BHST (BIOHARVEST SCIENCES INC., GJ 2025): eps_verw
-- BIPC (BROOKFIELD INFRASTRUCTURE CORPORATION, GJ 2025): eps_verw, dividende_je_aktie
 - BTG (B2GOLD CORP, GJ 2025): umsatz
 - CEF (SPROTT PHYSICAL GOLD AND SILVER TRUST, GJ 2025): umsatz
 - CHAI (CORE AI HOLDINGS, INC., GJ 2025): eps_verw
@@ -66,11 +65,12 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - CIK1648636 (TRILLION ENERGY INTERNATIONAL INC., GJ 2021): eps_verw
 - CIK1699880 (American Lithium Corp., GJ 2024): umsatz
 - CIK1786318 (INTERNATIONAL BATTERY METALS LTD., GJ 2026): umsatz
+- CIK1788348 (BROOKFIELD INFRASTRUCTURE CORPORATION, GJ 2025): eps_verw, dividende_je_aktie
 - CIK1807983 (Medicenna Therapeutics Corp., GJ 2023): umsatz, operativer_cf
 - CIK1855743 (Arras Minerals Corp., GJ 2022): umsatz, eps_verw, operativer_cf
 - CIK1871130 (Brookfield Business Holdings Corporation, GJ 2025): eps_verw, dividende_je_aktie
 - CIK1888151 (FEMTO TECHNOLOGIES INC., GJ 2024): operativer_cf
-- CIK1893899 (ALASKA SILVER CORP., GJ 2025): umsatz
+- CIK1893899 (Alaska Silver Corp., GJ 2025): umsatz
 - CIK1904501 (Zentek Ltd., GJ 2025): umsatz
 - CIK811522 (QUARTZ MOUNTAIN RESOURCES LTD., GJ 2025): umsatz
 - CIK849997 (FEC RESOURCES INC., GJ 2024): umsatz
@@ -108,7 +108,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - NB (NioCorp Developments Ltd., GJ 2026): umsatz
 - NEWP (New Pacific Metals Corp., GJ 2025): umsatz
 - NEXM (NEXMETALS MINING CORP., GJ 2025): umsatz
-- NG (NOVAGOLD RESOURCES INC., GJ 2025): eps_verw
+- NG (NovaGold Corp, GJ 2025): eps_verw
 - NMG (Nouveau Monde Graphite Inc., GJ 2025): umsatz
 - NXE (NexGen Energy Ltd., GJ 2025): umsatz
 - ORIO (MOGO INC., GJ 2020): gewinn, eps_verw, operativer_cf
@@ -206,7 +206,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - BSRT: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - BTQ: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1001500: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1002366: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1019742: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1023109: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1028357: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -409,7 +408,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - CIK1939801: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1944955: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1945166: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1951593: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1958389: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1965615: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1969766: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -535,6 +533,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - SCZM: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - SGLD: keine Finanzdaten (CIK 1467093)
 - TMCR: keine Finanzdaten (CIK 2087398)
-- TXR: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- TXR: keine Finanzdaten (CIK 1561540)
 - VMET: keine Finanzdaten (CIK 2080073)
 - XNDU: keine Jahreswerte

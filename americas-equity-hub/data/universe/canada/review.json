@@ -240,12 +240,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1002366",
-  "name": "Gitennes Exploration Inc.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1002638",
   "name": "OPEN TEXT CORP",
   "grund": "ISIN offen (kein_lei)",
@@ -2128,6 +2122,11 @@
   "kandidaten": null
  },
  {
+  "issuer_id": "SEC:CIK:1788348",
+  "name": "Brookfield Infrastructure Corp",
+  "grund": "kein Börsenkürzel laut SEC (nur Formular)"
+ },
+ {
   "issuer_id": "SEC:CIK:1790538",
   "name": "Scottie Resources Corp.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -2901,12 +2900,6 @@
  {
   "issuer_id": "SEC:CIK:1945166",
   "name": "MUSTANG ENERGY CORP.",
-  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
-  "kandidaten": null
- },
- {
-  "issuer_id": "SEC:CIK:1951593",
-  "name": "Ninepoint Energy Fund",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
   "kandidaten": null
  },

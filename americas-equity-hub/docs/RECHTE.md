@@ -1,4 +1,4 @@
-# Quellen und Nutzungsrechte (Stand 2026-12-01)
+# Quellen und Nutzungsrechte (Stand 2026-12-06)
 
 Keine Rechtsberatung. `unknown` ist nicht `allowed`. Export nur bei `allowed` für Speichern, öffentliche API und kommerzielle Nutzung.
 

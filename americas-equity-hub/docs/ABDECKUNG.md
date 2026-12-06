@@ -1,4 +1,4 @@
-# Americas Aktien-Hub – tatsächliche Abdeckung (Stand 2026-12-01)
+# Americas Aktien-Hub – tatsächliche Abdeckung (Stand 2026-12-06)
 
 Nur Quellen, deren Nutzungsbedingungen Speicherung, öffentliche Ausgabe und kommerzielle Nutzung ausdrücklich erlauben (siehe RECHTE.md). Alle Datensätze `verified=false`, `human_review=pending`. Leere Felder = keine freigegebene Quelle.
 
@@ -13,8 +13,8 @@ Nur Quellen, deren Nutzungsbedingungen Speicherung, öffentliche Ausgabe und kom
 
 ## Kanada (SEC EDGAR + GLEIF)
 
-- Emittenten (Sitz CA laut SEC, mit SEC-Meldung): **606**, Wertpapiere 606, US-Notierungen 770
-- LEI (GLEIF, exakter Namensabgleich): **352**; ISIN (GLEIF, eindeutig): **0**; davon mit deutschem Börsenkurs: **0**
+- Emittenten (Sitz CA laut SEC, mit SEC-Meldung): **604**, Wertpapiere 604, US-Notierungen 764
+- LEI (GLEIF, exakter Namensabgleich): **351**; ISIN (GLEIF, eindeutig): **0**; davon mit deutschem Börsenkurs: **0**
 - Mit SEC-Jahreszahlen: **264**; Jahre 2010–2025 je Firma (Gewinn): 16 J.: 13, 15 J.: 8, 14 J.: 9, 13 J.: 4, 12 J.: 2, 11 J.: 8, 10 J.: 45, 9 J.: 11, 8 J.: 14, 7 J.: 18, 6 J.: 29, 5 J.: 24, 4 J.: 17, 3 J.: 30, 2 J.: 21, 1 J.: 10, 0 J.: 1
 - Heimatbörse (TSX/TSXV bzw. BMV/BIVA), Indexmitglieder, Kurs- und Dividendenhistorie: **nicht erfasst** (keine Quelle mit Freigabe)
 

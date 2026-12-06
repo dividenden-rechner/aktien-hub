@@ -151,17 +151,13 @@
   1000275,
   "ROYAL BANK OF CANADA"
  ],
- "BN": [
+ "BNH": [
   1001085,
   "BROOKFIELD Corp /ON/"
  ],
  "CIK1001500": [
   1001500,
   "LARAMIDE RESOURCES LTD"
- ],
- "CIK1002366": [
-  1002366,
-  "Gitennes Exploration Inc."
  ],
  "OTEX": [
   1002638,
@@ -1407,7 +1403,7 @@
   1786318,
   "INTERNATIONAL BATTERY METALS LTD."
  ],
- "BIPC": [
+ "CIK1788348": [
   1788348,
   "Brookfield Infrastructure Corp"
  ],
@@ -1918,10 +1914,6 @@
  "CIK1945166": [
   1945166,
   "MUSTANG ENERGY CORP."
- ],
- "CIK1951593": [
-  1951593,
-  "Ninepoint Energy Fund"
  ],
  "CNL": [
   1953575,

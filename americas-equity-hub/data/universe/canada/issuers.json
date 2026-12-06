@@ -651,22 +651,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1002366",
-  "cik": 1002366,
-  "name": "Gitennes Exploration Inc.",
-  "lei": null,
-  "sitz_sec_code": "A1",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": null,
-  "quellen": [
-   "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1002638",
   "cik": 1002638,
   "name": "OPEN TEXT CORP",
@@ -7955,23 +7939,6 @@
   "sitz_sec_code": "A1",
   "sitzland": "CA",
   "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": null,
-  "quellen": [
-   "sec_edgar",
-   "gleif"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "issuer_id": "SEC:CIK:1951593",
-  "cik": 1951593,
-  "name": "Ninepoint Energy Fund",
-  "lei": "549300RBPPL41PIVZH67",
-  "sitz_sec_code": "A6",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A6",
   "land": "CA",
   "sic": null,
   "quellen": [
