@@ -62,7 +62,41 @@ def kandidaten(pool):
     _cache[pool] = out
     return out
 
+def ersetze(paare):
+    """Einzelne Seiten neu bestuecken: paare = ["slug=suchbegriff", ...]; schon verwendete Fotos (log.json) bleiben ausgeschlossen."""
+    logp = VOR + "/log.json"
+    log = json.load(open(logp)) if os.path.exists(logp) else {}
+    used = {v["id"] for v in log.values()}
+    dateien = {os.path.basename(f)[:-3].split("_", 1)[1][5:]: f for f in glob.glob(DIR + "/*.md")}
+    for paar in paare:
+        slug, term, stadt = (paar.split("=", 2) + ["Wirtschaftsviertel"])[:3]
+        if slug in log:
+            used.discard(log[slug]["id"])
+        cands = [c for c in ia.unsplash_candidates([term], per=30) if c["title"] not in used]
+        if not cands:
+            print("nichts gefunden:", slug, term); continue
+        wahl = cands[0]; used.add(wahl["title"])
+        t = open(dateien[slug], encoding="utf-8").read()
+        m = re.match(r"(?s)---\n(.*?)\n---\n", t)
+        rel = ia.save_photo(wahl, "rl-" + slug)
+        q = lambda x: '"' + str(x).replace('"', "'") + '"'
+        neu = [f"image: {rel}", f"image_alt: {q('Foto: ' + stadt + ', Wirtschaftsviertel mit Hochhäusern')}", f"image_credit: {q(ia.photo_credit(wahl))}",
+               f"image_source: {wahl['page']}", f"image_artist_url: {wahl.get('artist_url') or ''}"]
+        zeilen = [z for z in m.group(1).split("\n") if not re.match(r"(image|image_alt|image_credit|image_source|image_artist_url|image_lizenz):", z)]
+        open(dateien[slug], "w", encoding="utf-8").write("---\n" + "\n".join(zeilen + neu) + "\n---\n" + t[m.end():])
+        log[slug] = {"pool": stadt, "id": wahl["title"], "page": wahl["page"], "desc": wahl.get("desc"), "bild": rel}
+        os.makedirs(VOR, exist_ok=True)
+        try:
+            u = wahl["thumb"].replace("w=1600", "w=500")
+            open(f"{VOR}/{slug}.jpg", "wb").write(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "dividenden-rechner.de"}), timeout=30).read())
+        except Exception as e:
+            print("Vorschau fehlt:", slug, e)
+        print("OK", slug, wahl["page"], flush=True)
+    json.dump(log, open(logp, "w"), ensure_ascii=False, indent=1)
+
 def main():
+    if len(sys.argv) > 2 and sys.argv[1] == "ersetze":
+        return ersetze(sys.argv[2:])
     nur = sys.argv[1].split(",") if len(sys.argv) > 1 and sys.argv[1] != "alle" else None
     dateien = {}
     for f in glob.glob(DIR + "/*.md"):
