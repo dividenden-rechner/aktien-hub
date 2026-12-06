@@ -32,10 +32,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (633)
+### Online (634)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 06.12.2026 23:39 | Wer in der Börsenwoche vom 7. Dezember bis 11. Dezember meldet | [79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md) |
 | 06.12.2026 06:30 | Wochenausblick: Die Fed erhöht die Zinsen, dazu Broadcom, Adobe und Costco | [79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md) |
 | 06.12.2026 05:00 | Dreißigmal so viel wie 2022: Warum Hershey Milliarden für Proteinriegel zahlt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
