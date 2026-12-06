@@ -58,6 +58,10 @@ def asien_werte(out, rate, tag):
             "ocf_usd": round(ocf * usd_je) if ocf and usd_je else None,
         }
         bilanz_werte = {a: v for a, v in bilanz_werte.items() if v is not None}
+        # Stopp: Stimmen USD-Kurs und Yen-Kurs aus dem Sheet nicht überein (mehr als 10 %), ist die Rendite nicht belastbar
+        usd_kurs = k.get("kurs")
+        kurs_ok = bool(usd_kurs and usd_je and usd_kurs > 0 and 0.9 <= (heimat * usd_je) / usd_kurs <= 1.1)
+        rendite_asien = r2(dps / heimat * 100) if dps and heimat and kurs_ok else None
         out[t] = {"isin": None, "name": k.get("name") or f.get("name"), "sektor": zuo.get("sektor") or "Asien",
                   "branche": zuo.get("branche"), "land": land,
                   "waehrung": w, "kurs_heimat": heimat, "kurs_eur": round(eur, 4), "kurs_usd": round(eur * usd, 2) if usd else None,
@@ -65,7 +69,8 @@ def asien_werte(out, rate, tag):
                   "datum": stand_iso, "fx": rate[w], "gj": str(f.get("stichtag_jahr") or "")[:4] or None,
                   "boersenwert_eur": round(k["marktkap_mrd"] * 1e9 / rate["USD"]) if k.get("marktkap_mrd") and "USD" in rate else None,
                   "boersenwert_usd": round(k["marktkap_mrd"] * 1e9) if k.get("marktkap_mrd") else None,
-                  "dividende": dps, "rendite": r2(dps / heimat * 100) if dps and heimat else None,
+                  "dividende": dps, "rendite": rendite_asien,
+                  "kurs_pruefung": None if kurs_ok else "Kurse in USD und Yen weichen ab, Rendite ausgesetzt",
                   "kgv": r2(heimat / eps, 1) if eps and eps > 0 else None,
                   "ausschuettung": r2(dps / eps * 100, 0) if dps and eps and eps > 0 else None,
                   "dividende_berechnet": False, "quelle": f.get("quelle"), **bilanz_werte}
