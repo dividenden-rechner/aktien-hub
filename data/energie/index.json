@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06 12:17 UTC",
+ "stand": "2026-12-06 20:44 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -119,81 +119,81 @@
    "name": "Gasspeicher EU: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 61.9,
-   "vorher": 62.5
+   "stand": "2026-12-05",
+   "letzter": 61.3,
+   "vorher": 61.9
   },
   "gasspeicher-fr": {
    "name": "Gasspeicher Frankreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 61.4,
-   "vorher": 62.4
+   "stand": "2026-12-05",
+   "letzter": 60.5,
+   "vorher": 61.4
   },
   "gasspeicher-it": {
    "name": "Gasspeicher Italien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 79.9,
-   "vorher": 80.5
+   "stand": "2026-12-05",
+   "letzter": 79.5,
+   "vorher": 79.9
   },
   "gasspeicher-es": {
    "name": "Gasspeicher Spanien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 76.0,
-   "vorher": 76.4
+   "stand": "2026-12-05",
+   "letzter": 75.5,
+   "vorher": 76.0
   },
   "gasspeicher-nl": {
    "name": "Gasspeicher Niederlande: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 52.6,
-   "vorher": 53.1
+   "stand": "2026-12-05",
+   "letzter": 52.2,
+   "vorher": 52.6
   },
   "gasspeicher-at": {
    "name": "Gasspeicher Österreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 57.3,
-   "vorher": 58.0
+   "stand": "2026-12-05",
+   "letzter": 56.7,
+   "vorher": 57.3
   },
   "gasspeicher-pl": {
    "name": "Gasspeicher Polen: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 87.0,
-   "vorher": 88.0
+   "stand": "2026-12-05",
+   "letzter": 86.3,
+   "vorher": 87.0
   },
   "gasspeicher-be": {
    "name": "Gasspeicher Belgien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 63.0,
-   "vorher": 63.6
+   "stand": "2026-12-05",
+   "letzter": 62.1,
+   "vorher": 63.0
   },
   "gasspeicher-dk": {
    "name": "Gasspeicher Dänemark: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 77.9,
-   "vorher": 78.2
+   "stand": "2026-12-05",
+   "letzter": 77.3,
+   "vorher": 77.9
   },
   "gasspeicher-de": {
    "name": "Gasspeicher Deutschland: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 48.4,
-   "vorher": 49.2
+   "stand": "2026-12-05",
+   "letzter": 48.0,
+   "vorher": 48.4
   },
   "strom-de": {
    "name": "Strompreis Großhandel Deutschland",
@@ -296,40 +296,40 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-06",
-   "letzter": 198.65,
+   "letzter": 225.48,
    "vorher": 219.34
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-05",
-   "letzter": 1.0,
-   "vorher": 1.5
+   "stand": "2026-12-06",
+   "letzter": 0.8,
+   "vorher": 1.0
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-05",
-   "letzter": 1.8,
-   "vorher": 1.2
+   "stand": "2026-12-06",
+   "letzter": 2.0,
+   "vorher": 1.8
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-05",
-   "letzter": 10.2,
-   "vorher": 11.9
+   "stand": "2026-12-06",
+   "letzter": 10.6,
+   "vorher": 10.2
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-05",
-   "letzter": 17.0,
-   "vorher": 18.8
+   "stand": "2026-12-06",
+   "letzter": 16.6,
+   "vorher": 17.0
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
