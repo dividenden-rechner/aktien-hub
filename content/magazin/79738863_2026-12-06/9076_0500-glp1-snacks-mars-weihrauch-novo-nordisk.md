@@ -20,6 +20,7 @@ image_artist_url: https://unsplash.com/@seteph?utm_source=dividenden-rechner&utm
 <!-- PRÜFEN: Mars-, Weihrauch-, Lindt- und Studien-Details (Cornell) aus dem Economist vom 27.11.2026 in eigener Gliederung und eigenen Worten. Beobachterposten: Just Food vom 30.03.2026. Mondelez-Aussage (minimaler Effekt) aus Food Dive vom 25.02.2026. -->
 <!-- PRÜFEN: Aktien-Hub-Tabelle Stand 3.12.2026, unverändert übernommen. -->
 <!-- BILD: Ernährungspyramide von Divi geschickt (realfood.gov, Werk der US-Regierung, gemeinfrei), auf 1200x675 verkleinert. -->
+<!-- PRÜFEN: Snickers-Foto von Divi geschickt (Bildnachweis war leer, vorläufig „Foto: Mars“, Produktbild als markierte Ausnahme), auf 1200 px Breite verkleinert. -->
 <!-- AUFMACHER: Foto von Divi ausgewählt (Allef Vinicius, Unsplash), am 5.12.2026 auf 1200x675 zugeschnitten. -->
 
 !!! kurz "Kurz gesagt"
@@ -80,6 +81,9 @@ Novo hat umgekehrt ein eigenes Interesse. Der Konzern will Wegovy stärker direk
 ## Snickers mit Molke: der Versuch in Großbritannien
 
 Mars probiert die Antwort zugleich im eigenen Sortiment. In Großbritannien gibt es seit 2016 einen Snickers Protein, inzwischen mit 20 Gramm Eiweiß. Die Entwicklung zeigt, warum Protein im Schokoriegel schwieriger ist, als die Werbung vermuten lässt. Sojaprotein machte den Nougat kreidig, Erbsenprotein schmeckte erdig, und im Karamell ließ sich kaum Eiweiß unterbringen, ohne dass er seine Konsistenz verlor. Erst nach rund 50 Prototypen setzte sich Molkenprotein durch. Der Riegel liegt heute in Tausenden Geschäften in Europa und gilt im Konzern als Erfolg, auch wenn ihn manche Kunden als schwer und zu süß beschreiben.
+
+![Aufgebrochener Snickers Hi Protein mit Erdnüssen und Proteinfüllung vor der Verpackung mit 20 Gramm Eiweiß](/assets/magazin/snickers-hi-protein-riegel.jpg)
+*Foto: Mars*
 
 Daneben kauft Mars Marken, die bereits laufen, etwa den Schoko-Obst-Snack Trü Frü oder den Riegelhersteller Nature's Bakery. Der Konzern verfolgt also zwei Wege parallel: bekannte Marken mit Eiweiß anreichern und junge, gesündere Marken zukaufen. Hershey geht mit BUILT jetzt konsequent den zweiten Weg.
 
