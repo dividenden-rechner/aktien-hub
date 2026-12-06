@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       laender: {description: "Laender (kommagetrennt, z.B. italien,spanien) oder alle", required: false, default: "alle"}
+      ersetze: {description: "Einzelne Seiten tauschen: slug=suche=Stadt;slug=suche=Stadt", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -17,7 +18,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
-        run: python3 tools/ranglisten_fotos.py "${{ inputs.laender }}"
+        run: |
+          if [ -n "${{ inputs.ersetze }}" ]; then IFS=';' read -ra P <<< "${{ inputs.ersetze }}"; python3 tools/ranglisten_fotos.py ersetze "${P[@]}"
+          else python3 tools/ranglisten_fotos.py "${{ inputs.laender }}"; fi
       - name: Committen
         run: |
           git config user.name "asset-bot"; git config user.email "actions@users.noreply.github.com"
