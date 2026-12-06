@@ -11,6 +11,7 @@ quelle_name: "Pressemitteilung Hershey Company (The) (SEC-Meldung)"
 logo_symbol: HSY
 logo_name: "Hershey Company (The)"
 logo_file: assets/logos/hsy.png
+youtube: zDPtMfHPWr8
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: Einordnung: 3,275. Bitte pruefen, dann 'draft: true' loeschen. -->
 
