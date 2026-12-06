@@ -67,7 +67,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 1.29,
+     "wert": 1.33,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -87,7 +87,7 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.72,
+     "wert": 3.81,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
