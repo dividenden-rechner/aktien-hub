@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "Europa"
+image: https://images.unsplash.com/photo-1592982141023-3cf494b6f80d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8dG9reW8lMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU1N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Tokio, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: note thanun auf Unsplash"
+image_source: https://unsplash.com/photos/red-and-white-tower-in-the-city-during-daytime-FPF6D2cXXDI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@notethanun?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

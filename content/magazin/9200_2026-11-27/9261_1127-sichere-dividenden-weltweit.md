@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "weltweit"
-image: assets/magazin/sichere-dividenden-weltweit-foto.jpg
-image_alt: "Foto zu Sichere: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1618861138969-0d7a9d315b1f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MTJ8fG5ldyUyMHlvcmslMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU0NXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Siegfried Poepperl auf Unsplash"
+image_source: https://unsplash.com/photos/city-skyline-across-body-of-water-during-daytime-ApKGyT9GHzI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@siegfriedpoepperl?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

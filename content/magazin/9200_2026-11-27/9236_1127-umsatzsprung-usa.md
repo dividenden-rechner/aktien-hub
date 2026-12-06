@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
-image: assets/magazin/umsatzsprung-usa-foto.jpg
-image_alt: "Foto zu Umsatzsprung: A Lacoste retail store in Delaware, United States"
-image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1518355077561-4af7abce973d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MTB8fG5ldyUyMHlvcmslMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU0NXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Dorian Mongel auf Unsplash"
+image_source: https://unsplash.com/photos/birds-eye-view-of-new-york-usa-during-daytime-9zQkRU9IsDk?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@_dorian_?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

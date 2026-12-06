@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Aristokraten und Kings"
 region: "USA"
+image: https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Michael Discenza auf Unsplash"
+image_source: https://unsplash.com/photos/landscape-photo-of-new-york-empire-state-building-5omwAMDxmkU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@mdisc?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

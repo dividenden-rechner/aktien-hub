@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
-image: assets/magazin/groesstes-umsatzwachstum-weltweit-foto.jpg
-image_alt: "Foto zu Größtes: A Lacoste retail store in Delaware, United States"
-image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1768288985546-3a4d37441ab1?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8cGFyaXMlMjBsYSUyMGRlZmVuc2UlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTYxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Paris-La Défense, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Danish Prakash auf Unsplash"
+image_source: https://unsplash.com/photos/modern-skyscrapers-rise-above-a-historic-european-city-JrO2rWczrVQ?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@danishprakash?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "USA"
-image: assets/magazin/hoechste-dividendenrenditen-usa-foto.jpg
-image_alt: "Foto zu Höchste: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
-image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1572402554573-3380b6197404?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Jermaine Ee auf Unsplash"
+image_source: https://unsplash.com/photos/brown-and-gray-high-rise-buildings-MMdf6NlivGs?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@eejermaine?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

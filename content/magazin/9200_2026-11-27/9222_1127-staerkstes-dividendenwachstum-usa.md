@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "USA"
-image: https://images.unsplash.com/photo-1745270917233-65e776a47547?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8aW52ZXN0b3IlMjBkaXZpZGVuZCUyMHN0b2Nrc3xlbnwxfDB8fHwxNzk2MjE4MTY5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Stärkstes: Stock chart indicates growth and potential profit"
-image_credit: "Foto: Arturo Añez auf Unsplash"
-image_source: https://unsplash.com/photos/stock-chart-indicates-growth-and-potential-profit-Q_vhJv5im-8?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@americanaez225?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1507961455425-0caef37ef6fe?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OXx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Rohit Tandon auf Unsplash"
+image_source: https://unsplash.com/photos/silhouette-photography-of-high-rise-buildings-qK6898jepEU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@sepoys?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

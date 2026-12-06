@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Großbritannien"
-image: assets/magazin/umsatzsprung-grossbritannien-foto.jpg
-image_alt: "Foto zu Umsatzsprung: A Lacoste retail store in Delaware, United States"
-image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1663415526393-fa4210788f1b?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Francais a Londres auf Unsplash"
+image_source: https://unsplash.com/photos/a-large-building-with-columns-and-a-statue-in-front-of-it-with-royal-exchange-london-in-the-background-ZdUeSMxgSoo?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@francaisalondres?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

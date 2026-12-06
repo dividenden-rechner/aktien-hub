@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Größten"
 region: "Europa"
-image: assets/magazin/groesste-dividendenzahler-europa-foto.jpg
-image_alt: "Foto zu Größte: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
-image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1540646794357-6cbbd6f3501e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8ZnJhbmtmdXJ0JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTQyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Frankfurt am Main, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Jan-Philipp Thiele auf Unsplash"
+image_source: https://unsplash.com/photos/aerial-view-of-city-during-daytime-GfpzJyfudE8?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jphil?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

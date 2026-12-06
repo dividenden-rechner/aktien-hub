@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Aristokraten und Kings"
 region: "weltweit"
+image: https://images.unsplash.com/photo-1633105033011-a9825441e195?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8ZnJhbmtmdXJ0JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTQyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Frankfurt am Main, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Julian auf Unsplash"
+image_source: https://unsplash.com/photos/a-river-with-a-bridge-and-a-city-in-the-background-21gb5-hbM7Q?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@photasticlab?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

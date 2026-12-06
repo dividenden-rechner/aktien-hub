@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
-image: assets/magazin/staerkstes-dividendenwachstum-weltweit-foto.jpg
-image_alt: "Foto zu Stärkstes: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1682985942242-31413035c2db?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8dG9reW8lMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU1N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Tokio, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: TOKYOLUV auf Unsplash"
+image_source: https://unsplash.com/photos/a-view-of-a-city-at-night-from-the-top-of-a-building-oDxB4vkZdqo?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@tokyoluv?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Europa"
+image: https://images.unsplash.com/photo-1577185816322-21f2a92b1342?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8ZnJhbmtmdXJ0JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTQyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Frankfurt am Main, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Igor Flek auf Unsplash"
+image_source: https://unsplash.com/photos/aerial-photography-of-city-during-daytime-q18A6PEaQ6U?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@igor_flek?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

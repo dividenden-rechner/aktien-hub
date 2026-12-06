@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Großbritannien"
-image: assets/magazin/groesstes-umsatzwachstum-grossbritannien-foto.jpg
-image_alt: "Foto zu Größtes: A Lacoste retail store in Delaware, United States"
-image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:A_Lacoste_retail_store_in_Delaware,_United_States.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1480449649358-ee14c6ee0b17?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Robert Bye auf Unsplash"
+image_source: https://unsplash.com/photos/aerial-view-of-building-LqZJf4ukqz0?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@robertbye?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

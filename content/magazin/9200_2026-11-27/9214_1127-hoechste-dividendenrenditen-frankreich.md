@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Frankreich"
-image: assets/magazin/hoechste-dividendenrenditen-frankreich-foto.jpg
-image_alt: "Foto zu Höchste: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
-image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1660335388425-80152074e3f7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8cGFyaXMlMjBsYSUyMGRlZmVuc2UlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTYxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Paris-La Défense, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Robbie Martyn auf Unsplash"
+image_source: https://unsplash.com/photos/a-low-angle-view-of-a-building-zKl-kyG2NVc?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@street_photography_art_london?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

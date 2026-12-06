@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Japan"
-image: https://images.unsplash.com/photo-1554058501-f6872d688003?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8VG9reW8lMjBjaXR5JTIwc3RyZWV0fGVufDF8MHx8fDE3OTYyMTgxNjR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Stärkstes: Oden restaurant, Setagaya, Tokyo"
-image_credit: "Foto: Guus Baggermans auf Unsplash"
-image_source: https://unsplash.com/photos/woman-standing-walking-beside-red-building-oWsy_TQAScI?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@guusbaggermans?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1681685544703-fd783db99515?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8dG9reW8lMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU1N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Tokio, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Ramses Cabello auf Unsplash"
+image_source: https://unsplash.com/photos/a-view-of-a-city-with-a-very-tall-tower-aIb4wWC03cI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@ramsescabello?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

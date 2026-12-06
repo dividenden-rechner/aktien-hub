@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Europa"
+image: https://images.unsplash.com/photo-1655962871684-edeea5193f1c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8cGFyaXMlMjBsYSUyMGRlZmVuc2UlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTYxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Paris-La Défense, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Livia Miron auf Unsplash"
+image_source: https://unsplash.com/photos/a-group-of-tall-buildings-Q5XGxZoeDZk?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@liviamiron?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

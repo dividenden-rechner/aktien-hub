@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "Japan"
-image: assets/magazin/guenstige-dividendenaktien-japan-foto.jpg
-image_alt: "Foto zu Günstige: Fruit and vegetable stand at the weekly market on the Domplatz in Münster , North Rhine-Westphalia , Germany"
-image_credit: "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Wochenmarkt_--_2017_--_2350.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1606044466411-207a9a49711f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8dG9reW8lMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU1N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Tokio, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Marek Okon auf Unsplash"
+image_source: https://unsplash.com/photos/tokyo-tower-at-night-in-tokyo-3-esk8zPwPY?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@marekokon?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

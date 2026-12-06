@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "weltweit"
-image: assets/magazin/umsatzsprung-weltweit-foto.jpg
-image_alt: "Foto zu Umsatzsprung: A Williams Sonoma retail store at The Summit shopping mall in Birmingham, Alabama"
-image_credit: "Foto: Harrison Keely / Wikimedia Commons, CC BY 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:A_Williams_Sonoma_retail_store_at_The_Summit_shopping_mall_in_Birmingham,_Alabama.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1744871860418-f39bef03808f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OXx8bG9uZG9uJTIwc3RvY2slMjBleGNoYW5nZXxlbnwxfDB8fHwxNzk2NTU2NTUyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: London, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Jonny Pettman auf Unsplash"
+image_source: https://unsplash.com/photos/the-london-eye-against-a-clear-blue-sky-aFqgobTSOk0?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jonny_pettman?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

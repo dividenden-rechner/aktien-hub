@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Zahlrhythmus"
 region: "Europa"
+image: https://images.unsplash.com/photo-1554899199-f6d99e6be6f7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8enVyaWNoJTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTY1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Zürich, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Claudio Schwarz auf Unsplash"
+image_source: https://unsplash.com/photos/buildings-in-front-of-body-of-water-under-blue-sky-3G8lNeqg2TQ?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@purzlbaum?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Die Größten"
 region: "Japan"
-image: assets/magazin/groesste-dividendenzahler-japan-foto.jpg
-image_alt: "Foto zu Größte: The Banknote Processing System BPS 200 (from Giesecke+Devrient) in the background sorts Indian rupees for authenticity and fitness level. One operator feeds the banknotes, another one (in the forgroun"
-image_credit: "Foto: SchmiAlf / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Banknote_Processing_in_India_with_BPS_200.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1513407030348-c983a97b98d8?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8dG9reW8lMjBza3lsaW5lJTIwc2t5c2NyYXBlcnN8ZW58MXwwfHx8MTc5NjU1NjU1N3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Tokio, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Louie Martinez auf Unsplash"
+image_source: https://unsplash.com/photos/tokyo-tower-illuminated-at-dusk-with-city-skyline-IocJwyqRv3M?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@thetalkinglens?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

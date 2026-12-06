@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "weltweit"
-image: assets/magazin/hohe-cashflow-rendite-weltweit-foto.jpg
-image_alt: "Foto zu Hohe: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1788999423059-cb3ef72d5f38?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OXx8cGFyaXMlMjBsYSUyMGRlZmVuc2UlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTYxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Paris-La Défense, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Ali Aziz auf Unsplash"
+image_source: https://unsplash.com/photos/crescent-moon-over-paris-skyline-hwdI4zoq8rI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@thealiaziz?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

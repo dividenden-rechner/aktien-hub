@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "USA"
-image: https://images.unsplash.com/photo-1560221328-12fe60f83ab8?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwWW9yayUyMFN0b2NrJTIwRXhjaGFuZ2V8ZW58MXwwfHx8MTc5NjIyNDg4Nnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Sichere: Stock Charts during a live trading session"
-image_credit: "Foto: Nicholas Cappello auf Unsplash"
-image_source: https://unsplash.com/photos/close-up-photo-of-monitor-displaying-graph-Wb63zqJ5gnE?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@bash__profile?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1448317846460-907988886b33?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Todd Quackenbush auf Unsplash"
+image_source: https://unsplash.com/photos/empire-state-building-in-new-york-GMTx7uC6lNc?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@toddquackenbush?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

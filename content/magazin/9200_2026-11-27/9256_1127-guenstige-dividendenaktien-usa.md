@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Günstig und profitabel"
 region: "USA"
-image: assets/magazin/guenstige-dividendenaktien-usa-foto.jpg
-image_alt: "Foto zu Günstige: Fruit and vegetable stand at the weekly market on the Domplatz in Münster , North Rhine-Westphalia , Germany"
-image_credit: "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Wochenmarkt_--_2017_--_2350.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1570304816841-906a17d7b067?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8bmV3JTIweW9yayUyMHNreWxpbmUlMjBza3lzY3JhcGVyc3xlbnwxfDB8fHwxNzk2NTU2NTQ1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: New York, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Mark Boss auf Unsplash"
+image_source: https://unsplash.com/photos/empire-state-building-in-new-york-aTWNx7yoJWo?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@vork?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

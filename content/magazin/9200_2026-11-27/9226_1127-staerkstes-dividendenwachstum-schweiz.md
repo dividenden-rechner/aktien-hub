@@ -9,6 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Wachstum"
 region: "Schweiz"
+image: https://images.unsplash.com/photo-1747081207735-35fa43fd7a1e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8enVyaWNoJTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTY1fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Zürich, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Austris Augusts auf Unsplash"
+image_source: https://unsplash.com/photos/a-panoramic-view-of-a-european-city-WP-3Qws-738?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@austris_a?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 

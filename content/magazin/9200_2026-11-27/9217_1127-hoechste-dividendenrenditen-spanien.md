@@ -9,11 +9,11 @@ typ: evergreen
 kein_logo: ja
 gruppe: "Rendite und Sicherheit"
 region: "Spanien"
-image: assets/magazin/hoechste-dividendenrenditen-spanien-foto.jpg
-image_alt: "Foto zu Höchste: Stock-exchange-trading-floor.jpg"
-image_credit: "Foto: S.aderogba / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Stock-exchange-trading-floor.jpg
-image_artist_url: 
+image: https://images.unsplash.com/photo-1539037116277-4db20889f2d4?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8bWFkcmlkJTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NTU2NTY3fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto: Madrid, Wirtschaftsviertel mit Hochhäusern"
+image_credit: "Foto: Florian Wehde auf Unsplash"
+image_source: https://unsplash.com/photos/metropolis-building-and-gran-via-madrid-WBGjg0DsO_g?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@florianwehde?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Stand: 02.12.2026.
 
