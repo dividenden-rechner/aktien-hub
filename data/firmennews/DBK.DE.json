@@ -1,7 +1,7 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -19,24 +19,17 @@
    "sprache": "de"
   },
   {
+   "titel": "Deutsche Bank’s DWS Caps Redemptions at Next Property Fund",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORE5adFhZU3VmYmVzNldtaVdfZnFJVjQ2clM4SWlNankwRHhYdC1xV25nYms0YkxqV1JBRHdMMW5wRFhRQ3hTbXJIUVFHRzNKT1NKemV2bnZKMjZHTk1GSjRxaVp6NUhULTRaSEJ2QU5POUtXaTVkMVdWWlpuQjNzUzlmR1RRWktWWWR4RW5oQno2RmltamoyMzROUHJ3RFEzV1BFOTViZ1dHcDdHbzltYm1R?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
    "titel": "Sell Moderna Stock, Says Deutsche Bank. It Hasn’t Said That Since the Pandemic.",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWxSbkRjSWhud3hhYUFZeHl5aF9Da19PSHJIVHE1NFJDNVV1cmdxUElBX2U4T2FDMlVBaFdpMm1ZRVlzOWlrWjYyOUNWdDB3MVZCU2g4VFYtSVdycVM0ZEM1UXR0aEx5blJrTGhXdjU0LVIzNG1EWHkxYXdQYVBxUE9ack5sQnpa?oc=5",
    "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank Sours on Accor as Leverage Risk Builds",
-   "quelle": "Daily Lodging Report",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jNkpqSFVHeURWOTA1TDMtU1h4N1Zyd1ktQkdfZVdNU3lsQjBoUGlZb2NsUkJlaE55ZnpSNHo0NFJoX2ZhX2NDTTRSeFpXT3BSbmhFYmVIVER5ZU1CVVQ2eTVrMlpVZUNveVZONU1qQm8?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNURoVGRmN2oxM29keG42bjRQSWp5R3J0TUZCSEZzc1hIT1FJOUdDX29aSnFQNnVvclNNQ280Q3ZpYWJtUG84dkZLdVV1MVhQZmVsR2NPNWdVVXJ6M3kwQ0NWbnlCTUpjTDladVBmV1pWYklJbUE?oc=5",
-   "datum": "2026-12-01",
    "sprache": "en"
   },
   {
@@ -59,6 +52,13 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzE4SEtJMDhrSjBlUlB3MWN1RnBRUXFHbkJlNzRRSlRKOXNjazBCTXpqYXBhcl9ZRnVqdEhVa2FKMjFoSDVKNzhNRjVtRXhmQjJrX25GNlVTMkNsQkZ0RzZ6STAtT09kZFYxTTJRbkJQelFnZUd6TkZkTmdQZ0Vxc094UEtXNnljSmpvMldRc2hyUGdXcDhYZnRHTHVqNWFyNGF5ZEdibVNwc01TcFZDUHk5MVpyZG5hYmFSMQ?oc=5",
    "datum": "2026-11-25",
    "sprache": "en"
+  },
+  {
+   "titel": "(m+) Deutsche Bank-Leak: Unglaublicher Strüngmann-Deal - Biontech-Milliardäre holten sich Millionen",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONElFbEdqZHFBU1E3eVNUWUluUU44eFZBRklxal9fOUxvRVRHM0lNS25naDJoNGVqaFFoZVRYa3JKcV9aNWhsVXdOQ2FCUF9rUUIzMkRtZW1WRGx5djMzTTVjaU5fY1RieTMyR3RSNnpyS0swaHRaUnlZbXQ5cmlKR1NfbFhNU3I0RXdfQ0VOTzh1TlFTMi04eUxlWDNrVU9WTnBmZEN1aFh4aUN2T1pDMWZMSFBaQmM1emt6eGJrQlhsNkNsVXhZc0lRTkJ2amdxZHV5WjZoWEJOMnBsblhFazFKNjFDcFFDOEN0TDRRTWg3cmxCU3BxUkFmWTlwS2o3cDhpWmdNQ0swbUtVVldF?oc=5",
+   "datum": "2026-11-24",
+   "sprache": "de"
   }
  ]
 }

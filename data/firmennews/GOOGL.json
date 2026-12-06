@@ -1,18 +1,25 @@
 {
  "hub": "GOOGL",
  "name": "Alphabet Inc.",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Why Growing AI Adoption Raises Alarms About Privacy",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzRNMlpZNmF5aEp4Qmx6bE05VjVQelU1b2NNNEVNck1feVpJc3R2ZEhreVo1YWdGTkVmajBqc3ZsTkpHdFJCMWQ1SXdmRnQzc1JnQmZrcU03cDRCUVdfaTRYY3pjaWhBUUtUOFIwLWxnT214NWhnVmo1ZmQ5NHFuNmVxR251SWh2VEtSYnp6TzczWDd1bi05S1VkUXp5eVNRZWlHbg?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
+  {
    "titel": "Waymo in Talks for About $140 Billion Value in Tender Offer",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHg2Q1NhNllTbDBBbVpuRGdBcEozSkJmSE5lVjlaNmNqclUtS2RHMzVzNEJXVE50RVpTOGN0QTZsVndYeWF1N1BkWmVtazVHbXNVcDVmcXIxcXhnLTJUYkxoTnFtVlA0aThKZ2loY1lFd2Z2TlU1ckphNWtPQlRPeVRxaEdjSTctOWc3amFnSk9uZmxfMlFhTzhOR1RxT0pzT3dnckd2MEhSRkY5eGc?oc=5",
    "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Google Invests $17 Billion in Georgia Data Center Campus",
+   "titel": "Google Investing $17 Billion in New Georgia Data Center Campus",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
    "datum": "2026-12-02",

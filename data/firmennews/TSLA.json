@@ -1,16 +1,9 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "California Judge Likely to Rule Against Tesla in Racism Case",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
-   "datum": "2026-12-05",
-   "sprache": "en"
-  },
   {
    "titel": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
    "quelle": "Reuters",
@@ -27,16 +20,9 @@
   },
   {
    "titel": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmlYcDM3aUloeHdzTzFLS1llUXJDU0xFSm93dnpqS2tROGduVjZWYjFlY29McUx3ZHVKVlVtb2otSUh6VGMtWU5XM0ljUkI2NlB3eWRydXFZc0t4ME5sb2lDQ1hkUW93VWluVTc2U1NVX3JPLXRIQmt2dE9Ob1BEMjZwVzRKNjlleFJqV29VTThkVHhrSTlmQ1F0eUNmYVA3ek1jNjhBa2V5d2dxUUgw?oc=5",
    "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-   "datum": "2026-12-03",
    "sprache": "en"
   },
   {
@@ -54,10 +40,24 @@
    "sprache": "en"
   },
   {
-   "titel": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
+   "titel": "What next for SpaceX and Tesla’s mega-merger?",
+   "quelle": "The Economist",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlhwN1ZIT0xVOW9tZDlyaHJjYzdmN2tzT29iU0k3VVBxQXpKZk1PSWc0aGJJMi1ESWhjLThOQjdmNVFTak56a0lsc0lnMlRXYXNlZFJBTVBQSkZGVktfSU5mazJTdEcyYUI1bVB4RGRXd09lbnN2VDl1UGhlQ3YzOTNBMGR1UnBpcDJnQ1Q3RlUwSUV2bHhZ?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNm1wOTlWSi1oeFk5XzBIcnRYYlhEUzZxUTNPQk5VTWJMMFJheEVnY0lNX1BwSFYwTUhRM1BnN244NTVsSEdQaFY1bmg1dTVvQzAzOXJsaGxuc1c1V2YwYWR0X1Y0UmZETUd6cWg5VkVoX3piZzgxWF9qX1A5Q0V3RTJPZTYxVmoyV2VwQkpYV0JhVEg5WkgwV2xYc0EzSndXRHZUU0Zad3FEcUkyUTY3V2tGaHlydw?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla plans to acquire German manufacturing systems group EMAG",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3Z3REp5RGw2dXhwWEtJNEw2dHh6OUNsX2thc0llSTdDR0kyWUtrVENkOHdJSVhEZThnaC1DdHNvblJXX3BjQWdRTVJfWlMtbUM2U0UwaXFqdmR0QXhwei1tX1VIX0dhZkVkLU1CaEVZQ0xJenZpLU54LTFjNEszT3pJYkREMzI3TjA4RWNPZ1oyQ0FXQXlhTE8ySFQ4bUpzS3h3?oc=5",
+   "datum": "2026-11-27",
    "sprache": "en"
   }
  ]

@@ -1,15 +1,7 @@
 {
  "hub": "IFX.DE",
  "name": "Infineon",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Infineon-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0RHUUxITkRxWmsyQkhWamEtejdKaXJqbk5rRUhhMGctQVlIWUpoRXFRcWFxVktQU0tHUEtXNWFBaURoMVhhUEgtSXVvN19XRUFhanZmVHM2eHB5T3RoUk1BZ3RxWDVlQjJObkR6U0VlNzFDczdaS0M2a2JUbUl3RXA1ZkxkVHZXa3h3ajQ0Sk9JdjFTWnZENU9FOEVSa05ZZVV1U09tbXcteWVQNmc?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

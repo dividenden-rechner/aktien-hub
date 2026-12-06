@@ -1,7 +1,7 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -16,6 +16,13 @@
    "titel": "SAP-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNei1PcjR2ZzV6VzFiSGVGMWtqdUZDWGVBcGtMVlg4UVlKN1VDQVQwUTJfRjJCTzJBbkFnajVLZUwzMXJzemtHRm0tTmpUUmtlRkdFd3I3TkpQWlBWVjhlRXRpazVNLTBqa1d1N25WWTVfTU5xWXU5UnR0eGlhbjBCZ0l4UTVDbmNqb1M0cUpBWUtuVkpsa0ZWRW9qcWhGSTBmcWtMMm1peVh1dw?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
    "datum": "2026-12-04",
    "sprache": "de"
   },
@@ -39,13 +46,6 @@
    "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
    "quelle": "Manager Magazin",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblp6dzhiX0QwZi1wcnZtbXRQMDRzbXgxbG8xYk10ckRlT0pndzhSOVB5bHhrdUY0cHkxUkRteG9zWFRPMzFZRjVzY3BEdEdmYVJibnoxOG1KaVdFMUp2N1BJRG9IOEYzWm0wSWk1a3N6bVVBbXJBZFNTNXFPdl9fYmp3VzV4NzR2akdndWRmUTF0RVEtaVlZOXA4NWtwS0dKanJldURiVmNPc3ZzRGpRcm9BLUREVDY2dzNuYUpiYUJyWVRKWmhjNEUteWotYWlKTkRkc1NGSXdmTlczdXhrTmQyaUtRNDVwUDVIb0d6cHBYWWJ4WDlnZ0ItUXgzbjA?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
    "datum": "2026-12-03",
    "sprache": "de"
   },

@@ -1,7 +1,7 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -21,6 +21,13 @@
    "typ": "pm"
   },
   {
+   "titel": "Norway Fund Backs Microsoft Shareholder Vote on AI and Climate",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
    "titel": "Microsoft announces quarterly dividend",
    "quelle": "Unternehmen",
    "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
@@ -35,13 +42,6 @@
    "datum": "2026-12-02",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Microsoft, Legal Services Corp. Start Legal Aid AI Pilot Program",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSW9qRG9FOFFTSHlMLTBuT1dReV85R1ZKcnB4X3phSVZfSWhfekFPVFRXY19qRHBBaFFRanIzXzJNaVBjNkJMSkpYRmlXZlVEWkNXaW9tTW9sV3BnckFMQVhtQ3pKb0R3dDJVYXJVVllJYmE0Vnd4dGR0Uml4WEFmSWU3dUY2MFR5SVlEamZNQ0EzOUxuSUdBM1lxYVV6eFM4cy15NGxvdFNtTWREaHc?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
   },
   {
    "titel": "Microsoft Exploring Mexico for Energy to Power Data Centers",

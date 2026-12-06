@@ -1,7 +1,7 @@
 {
  "hub": "ALV.DE",
  "name": "Allianz",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -38,6 +38,13 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWxLcTJyZDh1VmZoWnJUdk9FYUNmZ2o2Skk4YXduVVBGdXZHd25vaTlPbGh6MDZvUW12SFNQamFSaVc2Q091UnE5NUxXVEZOUzhhQ0dNeUpmZWVpaDRibU4xcXZvLS1jSVVVd3BfblNNcUZ2VDNkbEhtQXF2ZzhiMGZ1UXlhS2Q4bHBKNjJ2TWFZcko0R2pGZFp1aE5mb1lvbi1fal9oX29QUXpDY0NN?oc=5",
    "datum": "2026-11-26",
    "sprache": "de"
+  },
+  {
+   "titel": "Watch CNBC's full interview with Allianz's Mohamed El-Erian",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTM2amExMkUyQU1JcFJtU3o1cGJHUmlJZHVyMW8wRHRfWkFYZ0J4QVFYc1NpMFpyTmdOY05xbWRJVGFqNERkZkw4b2s4UHFPcmxqWDlSWEQyUkNUOVA3UDFta09ocURfTFN1Q3RnaHFDUHBTZ1ZuY3V5Z1RhVzBMSGRnMDJ5d0kwRHdQSU41WlRyQWNoaUhPSG04VWw5QzFuMGc?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
   },
   {
    "titel": "Allianz turns tactically positive on Indian rupee, sees less need for RBI rate defence",

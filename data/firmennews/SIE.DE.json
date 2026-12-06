@@ -1,7 +1,7 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -33,6 +33,20 @@
    "sprache": "de"
   },
   {
+   "titel": "CEO-Gehälter: Siemens-Chef verdient 14,7 Millionen Euro – Erhöhung für 2027",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjE5eXRHNk91ZnJvdlZsdkRjdGhlbGthTklEWjJtMEdnaVV1UlZ1MWFJeWpDcC1FZnh5dUhwa2dBUHdwb1ZsSjlvelcySGwxS1o2LUg0NzRoajAyOE9RZzUtRkVSeTFSMTdpbVFub0ROellleFBfN0YxRk8zamVTQXB0S05lLTh6eEZZekpFaWN3LTk0dUFkeElndnBGR2dpWXFJenFMUVNIcGpaNW02VF9HWVI1SXY1U2JGOTVlZFp4TGJEZnVMQm91U3pDR0lNUFhjNElYUQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "de"
+  },
+  {
+   "titel": "Ein letzter Milliarden-Auftrag für Siemens Energy vor der Umbenennung",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXhuS2dPQmhfOU1vRWRINDgwUlItNTdNak9wTUtjWEdaNEhjX2lrYnNlSmhoRFFaUzNHa3Q3QTlOa2dBSEptVERVc3hvQ0RLcG5lc0lrS0N5c0N1cC1mWEVRLXZ2UlZOM1RJOVRiamFuSjdwenFSNDczZHRxOVR0S3RUakZTdTJpYlNPWGNBODllcWEyRDdMdl9EdkxaNWtCMmZrYlh1c2NxUVo1dS11ZjZqRE1IdXZKZ3VoX2FxYw?oc=5",
+   "datum": "2026-11-30",
+   "sprache": "de"
+  },
+  {
    "titel": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
@@ -45,20 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
    "datum": "2026-11-28",
    "sprache": "en"
-  },
-  {
-   "titel": "(m+) Siemens-Urururenkel mit Start-up insolvent: Insolvenzverwalter prüft Ungereimtheiten",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM0p2SjFMZmdfQmtLeXR0aVRTNjU0TDZBdVBoNGVwbUlJbldWczlaUVpJVElZR2FwdnZ1dXE2NjJoc0QtZ2ZHM1NsdWRmSzRVOU9QSGFncHdXRGdJYzJjUk96MnE4TGtiY0lqNmVmUzNNYm4ybE5MN2twQ0l4SG8tMF9sYjR1MTF6bGVzdkxCWFdqdHBWY0VoQ0hpc1dDTC1VaXAzcE1yNDgyVDNpWXEtUzY3ODdXRmtGNUN4RV9EckRxN0poR0w2V0FZVVg2RHZGN0xQczAtc0pUYzdTNkVBN09UZzNRMWlkZ3RtMzllbEZJOElVQTVkUHZVcmNUTTRk?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  },
-  {
-   "titel": "Treffen der Siemens-Betriebsräte in Berlin „Es ist eine Mär, dass alle Unternehmen in Deutschland leiden“",
-   "quelle": "Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdnExemR1UXFmajJhakgtYlhEMkJUYUdrUWJtZDQtbTVHZjJOZm01OVYyaHRBMlVMczhIdWtweWs2a25INlJfN21FY182QVhXdGV5aWswakxHd25XQldUNWNiOTlrYTBlLTdDS2lfYkllMnk1aVlReUtsZzVNQlZUaU9PRng5YWNNNDlBYmUxN0tKalpDWWdkUmxxb01MWWxGeFQwSWxoMDBMYVhuTkVyaFpuWGw0eGVIREZOT2xlN1J6RlJJZ25LR2R4UERvVUNJNEJXVnVoU2M1M25YYWpTOUNwZUlsUHRTb1pN?oc=5",
-   "datum": "2026-11-26",
-   "sprache": "de"
   }
  ]
 }

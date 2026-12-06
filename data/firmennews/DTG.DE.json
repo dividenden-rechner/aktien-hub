@@ -1,9 +1,16 @@
 {
  "hub": "DTG.DE",
  "name": "Daimler Truck",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Daimler Truck Holding AG Advanced Charts | DTG",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmVqUTVCSUVuTTN0a3k2QURIYzI4aVFlWE93SW5kMUJnT21QX1dyZEZGVHg2eEZaZFVQR2tyQXRzc3lWZGNjVUE3RXExUVcwSU5UbmtFbVNlT01Sa3FXNi1FZTUtb001cFFkRkp4NmZUV1Y1dmxna1d6cl94QVZkSVBqcnE1UklqcVlOLU1jNDU5dzlTZzFCcDIwU0M0MTktTEtkUU5kZmRsdmpKRF9LVlpB?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
   {
    "titel": "Warum Daimler Truck Azubis aus Ghana holt",
    "quelle": "FAZ",

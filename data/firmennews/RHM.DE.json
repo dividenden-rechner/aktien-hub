@@ -1,7 +1,7 @@
 {
  "hub": "RHM.DE",
  "name": "Rheinmetall",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -12,18 +12,11 @@
    "sprache": "de"
   },
   {
-   "titel": "Rheinmetall baut das Herzstück der F-35 in Deutschland",
+   "titel": "Rheinmetall senkt Ziele: Armin Papperger will konservativer planen",
    "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2lhemJueG96cFZMcXRZTnVJUkpyNnA4Z1BBekwwcEkyamlIMUY4VzdoWkhvaHNiclFob1M3d2xpdFJKQnFIbF9uNlVxaVJUM0F3dzhVREo5RU1TRWh4eTlrdHI5OXpqblNNaHZORFRQSXBKUi03dm4zcXVETjVYalNDdGFUUUl3X2Z1TkdzbG9zMGVyTnBpbGtueVVXX3l1V3N3WTF1Qk9TZnFiWUNwbjN5OHJFMWRPUHhSc2pn?oc=5",
-   "datum": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEw4YVZrRF9teDdKaEktMXFjdk1ia1JkdVg2MGdmS25vUF9lOWdRc1ZTcnQxSmlNaDBVUXlYTkJvcWt2dm9yVndCQmFGX05BYl9ORkJTa2JmX245S0k0RHlLX3ZKZVdGQ25GdVJZN3VkalFxTVl6Nk5iZUk1ZWhfeHdVdS1IU2pyRWNJdjZJTHlrLU5obUVlZktSeExuVmNBSFBZZl9SOG5vdXpCYllEVE1QUW9sN1U5cDdtUVVtS3c0WllZRWpGZUFBSQ?oc=5",
+   "datum": "2026-11-27",
    "sprache": "de"
-  },
-  {
-   "titel": "Rheinmetall Completes First German-Made F-35 Center Fuselage",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHhaMllWc2pjN3B5TkdPYVM5TGVsV3dRNzBNT0ExSXExcVByVWRHMDZZVlg5Nk9Bempnc0N0ek4xbmtjd0MxbkRMYU84WGRoMER3aG9UMmt4cEdFYW5mMzV0SEUyb19GU1kwUTRJdWhBUUh4OGFOZ2wyT21vTFZkNEZld1dzQnZFWVFQLWNHLXNLRkNiU3d2aWoxYXY2NEoyTUt1T3Y5MkVWbUU5NTJ5ZA?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
   },
   {
    "titel": "Rheinmetall biegt mit neuer Prognose für 2030 auf „glaubwürdigeren Pfad“ ab",
@@ -33,9 +26,9 @@
    "sprache": "de"
   },
   {
-   "titel": "Rheinmetall senkt Ziele: Armin Papperger will konservativer planen",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEw4YVZrRF9teDdKaEktMXFjdk1ia1JkdVg2MGdmS25vUF9lOWdRc1ZTcnQxSmlNaDBVUXlYTkJvcWt2dm9yVndCQmFGX05BYl9ORkJTa2JmX245S0k0RHlLX3ZKZVdGQ25GdVJZN3VkalFxTVl6Nk5iZUk1ZWhfeHdVdS1IU2pyRWNJdjZJTHlrLU5obUVlZktSeExuVmNBSFBZZl9SOG5vdXpCYllEVE1QUW9sN1U5cDdtUVVtS3c0WllZRWpGZUFBSQ?oc=5",
+   "titel": "Palantir: Rheinmetall und Telekom planen deutsche Alternative",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
    "datum": "2026-11-27",
    "sprache": "de"
   },
@@ -57,6 +50,13 @@
    "titel": "Germany's Rheinmetall trims 2030 targets after project setbacks",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHc4RHhHVWNUWWRCeU1VSlVQN25XRDVIMEJxRU5TWk8zaWxmQkFHMUdJNmg1Qm45Q2gxYjFDbHlhXzA3Y1dmS1VTanhMWENaOW5fN3RpMTlLQ2NOV3VHNWVxdXc5bC1PVmNpYXNZUUpndzNXSG5ObElRZmVvZXZUV1Q3MHNLblk1WVdVdlhiSlJhUjJibENISUluTEhOUFkyT3ZwNm9Na1pqOGl6UERYb1owblMwa3RiNlBVRmlWQUx3TUdOT1E?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "en"
+  },
+  {
+   "titel": "Rheinmetall Cuts Back Mid-Term Goals in Conservative Turnabout",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2NSVU8tX0pSaU9Eb2tJWXM5V2ZzNVo1M0U1S2RrVm5Jc1M0bnVxek9sY2pvWG9ETmFMa3M5UXd2QUZ3YjVyaE1LSTFRZW1sUEJZYThneFgtSEtrTkFoaXV0TlBzS01yenRfd3ZjN3RPQVRycGtTcmN1Y2hVUGREcURYZkxBNzNNWDIzWHJSeFBWUEpoOFhYTHJERFVIckhUM1VXa1B0aWRPSkhTZGxfOXM5cw?oc=5",
    "datum": "2026-11-27",
    "sprache": "en"
   }

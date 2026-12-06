@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -21,19 +21,19 @@
    "typ": "pm"
   },
   {
-   "titel": "Deutsche Telekom steigt mit Blendtechnik in den Drohnenschutz ein",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWx4bzV6TF9pd0M3MFJUT0RqaktnYVd5SXdLT3BDSzJ2V2Y0Ull5SHdFU0NleWlBZVN0bjhuMndxQ1MtR185TzRYcDZEWVBSczNhNTZYLVJmMkZXR0c4M0tFR19objVZRHZNSmZHOVZCaXF4WFFVT29BcHJ0OGxjcG5vQVQ5QUhxYzZSdk1KSlIzS3ducWFCZndNM0hGUjFjUGpyYWJ6SkRYYjFGNDNkNF9MRzYxelFpRUlxcGdoNV8zTWh0Rk03d3BzaEY2eWt4Tnc?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "de"
-  },
-  {
    "titel": "Deutsche Telekom completes the acquisition of Fiberhost and INEA",
    "quelle": "Unternehmen",
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-completes-the-acquisition-of-fiberhost-and-inea",
    "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Palantir: Rheinmetall und Telekom planen deutsche Alternative",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
+   "datum": "2026-11-27",
+   "sprache": "de"
   }
  ]
 }

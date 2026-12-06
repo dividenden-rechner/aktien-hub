@@ -1,7 +1,29 @@
 {
  "hub": "HLE.DE",
  "name": "HELLA GmbH & Co. KGaA",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Hella GmbH & Co. KGaA Company & People | 1HLE",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaXBLQlh4OGlRdjlPcGo1ZjRWVkFUY2lEczFSMWY0QVR1Yk1KR2FYUHpYZ1FVNVZsSFJya3Z6MnVYcGNRRWNMTVJrOERlSzE2RkFCVGpFMWJhTHk0b0JZYkM0RC1ITmtiMTdlNzBHeDFmS1pZNXRIX1AxdnhqMmpsVldpaw?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
+  {
+   "titel": "Hella GmbH & Co. KGaA Research & Ratings | 1HLE",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2N1JlNDVKTUhKekVNM0tBTlNUYjlHSmhhOTZudlpsZWlQOE1zOC1ORHJrdzNQam9jdGdiNDRyREZCTWI2WkJFeldTZE5Ham5LaTNna2hoWlV4UEpNRWFkTS1BdFotX0tUZkx2cWxoWUM1dw?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  },
+  {
+   "titel": "Hella GmbH & Co. KGaA Advanced Charts | 1HLE",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHZzbmFYcTJvNDlncXVlTkdUd1lBR1hIazczbnl2blM2RmkzM2s0Sml6Vm1Rb2NESzRmZ2dqWG5oV1JNLWpJR3JZeXVCRGRkSXJWWXROam1VYlRKQnNvTEt1a2d4RnFsVmI5a05tQ04xSU5ZbWxxZGdYZm9NOS1IZ1ZpVXNFeWc?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "en"
+  }
+ ]
 }

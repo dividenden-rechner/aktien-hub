@@ -1,9 +1,16 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "JPMorgan in Talks to Sell Barclays Paris Office to the UK Bank",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnQ2MDlacEpJZTV1SXA0UHkyc3JNbnRCNkk5NnRiQ2lyaEczcG1BQnpneksxY3pBc0VNdzRZMXlmZENoSUpfdzJCdl8zMWg3bDVkR1RkOThFb0xqSVp0MjVXdGt5ZVFBUkFUcHlRQmI0MVdPMUlxc0tLRUgyZjd2VUEyMl91bEdxU3Vtd1lYSVlrTWYydmtQOGoyZnRQb1NTM1RNbmpRbWViaVJiN3BTOGJNYw?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
   {
    "titel": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf",
    "quelle": "Bloomberg.com",
@@ -26,9 +33,23 @@
    "sprache": "en"
   },
   {
+   "titel": "JPMorgan’s Hanson Joins Mizuho to Lead US Economic Research",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUVPdnRWSjRmSlVCU0tubkhDZ3ZTdVhudVRya25vVkVtV25aQ3d6TlYxNFdlOTZ5UllNVUZwZFVkOGNrTXV6aDlkTk1UNjlHbUFVempiQmhzVnJEMWJmWnVSQmwwZUxmZE5WT3oyRmYxMWRjX2pnaWl4QmlaWmdjZzZqaGY2M0U3WTJBaE1HRjVoc0FYUnVrWmo0b0ZxUGVYT3M1NFA4dGRYS0RhbFhz?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
    "titel": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0REQllYUS0yODVMNDBENHdYZnN2Y0c2RllZTFV2RnAwa05iNFFXYzhmNVozOVJidGExRjVJZXduM1hxamR1dWl1aXFQY0dySjduSU15SFFBeUVnMndad2RBZE81OVRLUnNobi1GM21JdFUwUWZ2dm9BejR6RVhFaUNkYjdFVEtMZmdscmY2MmZITFhsX0ZPWElMT1FTTTBDamVTeHln?oc=5",
+   "datum": "2026-11-25",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Sees $450 Billion AI Debt Blitz in 2027 Before Plateau",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFNmdGpuQmFlbFIxS3RqWTd1V1lNcm9wQXRiNjdqdG1VUmZma3h1RzBqY1BBNHo1LVFMbHZVQ3ZjRnNJOG9oNDlxWXFjSDBJUmNDY21WZEVIV2ZPRDlaNVZzVnQ3elNmYnczZDdzR3htdjRjMVZuLVJYNDRtemNTOWRsU3VIU2RtRE5Ldk1nMGVVblRTMWFmWE1SYjJzM3RvMkt1aTlLVjQ1WFMxZlJhWTI2UQ?oc=5",
    "datum": "2026-11-25",
    "sprache": "en"
   },
