@@ -6,7 +6,7 @@
  "gj": "2025-09-30",
  "w": "EUR",
  "std": "IFRS",
- "quelle": "Geschäftsbericht 2015/16 (2011/12), 2016/17 (2012/13 bis 2016/17), Excel-Zusammenfassungen FY 18/19 und FY 19/20 (2017/18 bis 2019/20, Vorjahreswerte nach Anpassung), Geschäftsbericht 2024/25 (2020/21 bis 2024/25, S. 329–330). Alle Werte Mio. € umgerechnet, Geschäftsjahresende 30.09. 2024/25 enthält TKMS noch (Sternchen). Dividende 2024/25 ist Vorschlag an die HV. Umsatz 2011/12 bis 2016/17 nicht mit späteren Jahren vergleichbar (Konzernumbau). Dividende 2018/19 bis 2020/21: keine Ausschüttung (Geschäftsbericht 2019/20, S. 18 und 261; Excel FY 20/21).",
+ "quelle": "Geschäftsbericht 2015/16 (2011/12), 2016/17 (2012/13 bis 2016/17), Excel-Zusammenfassungen FY 18/19 und FY 19/20 (2017/18 bis 2019/20, Vorjahreswerte nach Anpassung), Geschäftsbericht 2024/25 (2020/21 bis 2024/25, S. 329–330). Alle Werte Mio. € umgerechnet, Geschäftsjahresende 30.09. 2024/25 enthält TKMS noch (Sternchen). Dividende 2024/25 ist Vorschlag an die HV. Umsatz 2011/12 bis 2016/17 nicht mit späteren Jahren vergleichbar (Konzernumbau). Dividende 2018/19 bis 2020/21: keine Ausschüttung (Geschäftsbericht 2019/20, S. 18 und 261; Excel FY 20/21). Ergänzt: EBIT, Bruttogewinn, Zahlungsmittel, Investitionen und Aktienzahl 2015/16 bis 2019/20 aus Geschäftsbericht 2019/20 (S. 18, 260–261, Full group); 2019/20 EBIT enthält Veräußerungsgewinne (Aufzugsgeschäft).",
  "url": "",
  "k": {
   "umsatz": [
@@ -406,6 +406,196 @@
     "2025-09-30",
     0.15
    ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2016-09-30",
+    1189000000
+   ],
+   [
+    "2017-09-30",
+    687000000
+   ],
+   [
+    "2018-09-30",
+    937000000
+   ],
+   [
+    "2019-09-30",
+    272000000
+   ],
+   [
+    "2020-09-30",
+    10475000000
+   ],
+   [
+    "2021-09-30",
+    451000000
+   ],
+   [
+    "2022-09-30",
+    1827000000
+   ],
+   [
+    "2023-09-30",
+    -1431000000
+   ],
+   [
+    "2024-09-30",
+    -1041000000
+   ],
+   [
+    "2025-09-30",
+    76000000
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2016-09-30",
+    6625000000
+   ],
+   [
+    "2017-09-30",
+    6210000000
+   ],
+   [
+    "2018-09-30",
+    6590000000
+   ],
+   [
+    "2019-09-30",
+    5799000000
+   ],
+   [
+    "2020-09-30",
+    1480000000
+   ],
+   [
+    "2021-09-30",
+    4356000000
+   ],
+   [
+    "2022-09-30",
+    5660000000
+   ],
+   [
+    "2023-09-30",
+    2658000000
+   ],
+   [
+    "2024-09-30",
+    3243000000
+   ],
+   [
+    "2025-09-30",
+    3719000000
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2016-09-30",
+    4111000000
+   ],
+   [
+    "2017-09-30",
+    5298000000
+   ],
+   [
+    "2018-09-30",
+    3012000000
+   ],
+   [
+    "2019-09-30",
+    3712000000
+   ],
+   [
+    "2020-09-30",
+    11555000000
+   ],
+   [
+    "2021-09-30",
+    9026000000
+   ],
+   [
+    "2022-09-30",
+    7648000000
+   ],
+   [
+    "2023-09-30",
+    7351000000
+   ],
+   [
+    "2024-09-30",
+    5883000000
+   ],
+   [
+    "2025-09-30",
+    5738000000
+   ]
+  ],
+  "capex": [
+   [
+    "2016-09-30",
+    1387000000
+   ],
+   [
+    "2017-09-30",
+    1666000000
+   ],
+   [
+    "2018-09-30",
+    1386000000
+   ],
+   [
+    "2019-09-30",
+    1443000000
+   ],
+   [
+    "2020-09-30",
+    2352000000
+   ],
+   [
+    "2021-09-30",
+    1485000000
+   ],
+   [
+    "2022-09-30",
+    1304000000
+   ],
+   [
+    "2023-09-30",
+    1607000000
+   ],
+   [
+    "2024-09-30",
+    1196000000
+   ],
+   [
+    "2025-09-30",
+    1315000000
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2016-09-30",
+    565900000.0
+   ],
+   [
+    "2017-09-30",
+    566300000.0
+   ],
+   [
+    "2018-09-30",
+    622500000.0
+   ],
+   [
+    "2019-09-30",
+    622500000.0
+   ],
+   [
+    "2020-09-30",
+    622500000.0
+   ]
   ]
  },
  "belege": {
@@ -415,7 +605,12 @@
   "bilanzsumme": "Bilanzsumme (Mio. €)",
   "operativer_cf": "Operativer Cashflow (Mio. €)",
   "eps_verw": "Ergebnis je Aktie (EPS) €",
-  "dividende_je_aktie": "Dividende je Aktie €"
+  "dividende_je_aktie": "Dividende je Aktie €",
+  "operatives_ergebnis": "EBIT (Mio. €)",
+  "bruttogewinn": "Bruttogewinn/Bruttomarge (Mio. €)",
+  "liquide_mittel": "Zahlungsmittel (Mio. €)",
+  "capex": "Cashflow für Investitionen, Betrag (Mio. €)",
+  "aktien_verw": "Gewichtete Aktien im Umlauf (Mio. Stück)"
  },
  "abgerufen": "2026-12-07",
  "human_review": "pending"
