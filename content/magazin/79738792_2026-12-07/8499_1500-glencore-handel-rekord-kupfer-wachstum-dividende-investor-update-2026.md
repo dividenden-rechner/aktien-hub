@@ -8,12 +8,12 @@ logo_symbol: GLEN.L
 logo_name: "Glencore"
 logo_file: assets/logos/glen-l.png
 image: https://images.unsplash.com/photo-1568347877321-f8935c7dc5a3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8YnVsayUyMGNhcmdvJTIwc2hpcCUyMHNlYSUyMGFlcmlhbHxlbnwxfDB8fHwxNzk2NjUxODg5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: The bulk freighter, Federal Beaufort, leaves the St. Clair River and heads out into Lake Huron."
+image_alt: "Massengutfrachter mit roter und weißer Bordwand auf offener See (Symbolbild)"
 image_credit: "Foto: Chris Pagan auf Unsplash"
 image_source: https://unsplash.com/photos/red-and-white-cargo-ship-at-middle-of-ocean-sfjS-FglvU4?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@chris_pagan?utm_source=dividenden-rechner&utm_medium=referral
 ---
-<!-- BILD: Aufmacherfoto (Schiff, Kohle, Bergbau) noch nicht eingetragen, Unsplash-Anfrage läuft, danach draft entfernen. -->
+<!-- PRÜFEN: Aufmacherfoto von Unsplash (Chris Pagan, Massengutfrachter auf See), Symbolbild: zeigt keinen Glencore-Frachter. -->
 <!-- PRÜFEN: Alle Angaben zu Prognosen, Produktion, Kosten, Ausschüttungsrahmen und Spot-Rechnung stammen aus der Präsentation "2026 Investor Update" vom 7.12.2026 (Folien 4, 5, 8, 10, 12, 13, 15, 16, 18, 21 bis 24, 28 bis 30). Eigene Rechnungen: Kupferpreis 539,8 US-Cent je Pfund entspricht rund 11.900 $ je Tonne, 579,5 Cent rund 12.800 $; Kohle 3,9 + 2,5 = 6,4 von 18,7 Mrd. $ = 34 %; Ausschüttung 3,5 Mrd. $ gegen 7,7 Mrd. $ = 45 %, gegen 7,7 minus rund 2,0 Mrd. $ Großprojekte = 61 %; Handel 5,5 gegen 3,5 = +57 %. -->
 <!-- PRÜFEN: Kupfer-Produktionsgrafik: Mitte der Spannen für 2026 (810 bis 830) und 2027 (855 bis 905), Aufteilung nach Basisgeschäft, Projekten, Nickel/Zink-Abteilung aus der Tabelle auf Folie 10, bei Spannen jeweils Mitte. -->
 <!-- PRÜFEN: Hub-Daten (Aktien-Hub, Stand 4.12.2026, Geschäftsjahr 2025, ESEF): Dividende je Aktie 0,52 / 0,13 / 0,10 $ (2023 bis 2025), Rendite 1,6 %, operativer Cashflow 5,64 Mrd. $, Investitionen 5,93 Mrd. $, Dividenden 1,19 Mrd. $, Aktienrückkäufe 1,99 Mrd. $, langfristige Schulden 26,99 Mrd. $. Kurse: Schlusskurse Deutsche Börse 10.11. bis 3.12.2026. -->
