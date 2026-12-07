@@ -11,12 +11,10 @@ quelle_name: "Pressemitteilung Mid-America Apartment Communities (SEC-Meldung)"
 logo_symbol: MAA
 logo_name: "Mid-America Apartment Communities"
 ---
-<!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 337,86, 316,04, Einordnung: 316,04, Einordnung: 337,86. Bitte pruefen, dann 'draft: true' loeschen. -->
-
-Mid-America Apartment Communities hat den Bericht für das dritte Quartal 2026 vorgelegt und dabei einen Gewinn je Aktie von 2,10 US-Dollar auf Core-FFO-Basis gemeldet. Die Nettomieteinnahmen beliefen sich im Berichtszeitraum auf insgesamt 337,86 Millionen US-Dollar, während das Same-Store-NOI bei 316,04 Millionen US-Dollar lag. Das Unternehmen blickt auf eine lange Historie kontinuierlicher Dividendenzahlungen ohne Senkungen zurück und verweist auf eine solide Eigenkapitalbasis. Der nächste Berichtstermin wurde im Text nicht genannt.
+Mid-America Apartment Communities hat den Bericht für das dritte Quartal 2026 vorgelegt und dabei einen Gewinn je Aktie von 2,10 US-Dollar auf Core-FFO-Basis gemeldet. Das Unternehmen blickt auf eine lange Historie kontinuierlicher Dividendenzahlungen ohne Senkungen zurück und verweist auf eine solide Eigenkapitalbasis. Der nächste Berichtstermin wurde im Text nicht genannt.
 
 ## MAA bilanziert stabiles drittes Quartal 2026
 
-Mid-America Apartment Communities hat mit dem Bericht für das dritte Quartal 2026 solide Kennzahlen vorgelegt und verweist auf eine lange Historie kontinuierlicher Dividendenzahlungen. Begleitet wird diese Entwicklung von einer soliden Eigenkapitalbasis sowie einer konstanten operativen Verfassung, was sich unter anderem in einem Same-Store-NOI von 316,04 Millionen US-Dollar und Nettomieteinnahmen von 337,86 Millionen US-Dollar widerspiegelt. Gleichzeitig zeigen die Dokumente zum Jahresende 2026, dass das Unternehmen angesichts veränderter Marktbedingungen und steigender Betriebskosten stark auf ein diszipliniertes Kapitalmanagement und eine diversifizierte Portfoliostrategie in den Sunbelt-Märkten setzt.
+Mid-America Apartment Communities hat mit dem Bericht für das dritte Quartal 2026 solide Kennzahlen vorgelegt und verweist auf eine lange Historie kontinuierlicher Dividendenzahlungen. Gleichzeitig zeigen die Dokumente zum Jahresende 2026, dass das Unternehmen angesichts veränderter Marktbedingungen und steigender Betriebskosten stark auf ein diszipliniertes Kapitalmanagement und eine diversifizierte Portfoliostrategie in den Sunbelt-Märkten setzt.
 
 Weitere Quellen zum Hintergrund: [Mid-America sees $65M–$70M in added net property income | MA](https://www.stocktitan.net/sec-filings/MAA/8-k-mid-america-apartment-communities-inc-reports-material-event-c58dac3edcd0.html)
