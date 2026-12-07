@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/912595/000119312526482059/ma
 quelle_name: "Pressemitteilung Mid-America Apartment Communities (SEC-Meldung)"
 logo_symbol: MAA
 logo_name: "Mid-America Apartment Communities"
+logo_file: assets/logos/maa.png
 ---
 Mid-America Apartment Communities hat den Bericht für das dritte Quartal 2026 vorgelegt und dabei einen Gewinn je Aktie von 2,10 US-Dollar auf Core-FFO-Basis gemeldet. Das Unternehmen blickt auf eine lange Historie kontinuierlicher Dividendenzahlungen ohne Senkungen zurück und verweist auf eine solide Eigenkapitalbasis. Der nächste Berichtstermin wurde im Text nicht genannt.
 

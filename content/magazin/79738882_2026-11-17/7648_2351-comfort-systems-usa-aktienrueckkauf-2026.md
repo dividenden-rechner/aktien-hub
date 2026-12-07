@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1035983/000110465926129104/t
 quelle_name: "Pressemitteilung Comfort Systems USA (SEC-Meldung)"
 logo_symbol: FIX
 logo_name: "Comfort Systems USA"
+logo_file: assets/logos/fix.png
 ---
 Damit wird das bestehende Programm aufgestockt, welches zuvor den Rückkauf von bis zu 12.752.570 Aktien autorisiert hatte. Januar 2026 und dem 16. Die Finanzierung der Rückkäufe erfolgt aus laufenden Cashflows und vorhandenen Barmitteln.
 

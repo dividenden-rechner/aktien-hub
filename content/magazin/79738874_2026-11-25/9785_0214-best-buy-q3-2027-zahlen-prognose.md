@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bb
 quelle_name: "Pressemitteilung Best Buy (SEC-Meldung)"
 logo_symbol: BBY
 logo_name: "Best Buy"
+logo_file: assets/logos/bby.png
 ---
 Der bereinigte Gewinn je Aktie stieg auf 1,62 US-Dollar. Zudem hob das Unternehmen die Jahresprognose für das vergleichbare Umsatzwachstum auf 3,4 Prozent bis 4,0 Prozent an. Die reguläre Quartalsdividende wurde auf 0,96 US-Dollar je Aktie festgesetzt. Die Ausschüttung erfolgt am 5. Januar 2027 an Aktionäre mit Stichtag 15. Dezember 2026.
 

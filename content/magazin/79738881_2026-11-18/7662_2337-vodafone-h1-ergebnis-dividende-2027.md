@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/839923/000119312526466568/d9
 quelle_name: "Pressemitteilung Vodafone Group Public Ltd Co (SEC-Meldung)"
 logo_symbol: VOD
 logo_name: "Vodafone Group Public Ltd Co"
+logo_file: assets/logos/vod.png
 ---
 Die Vodafone Group hat im ersten Halbjahr 2027 einen Periodenverlust von 3,59 Milliarden Euro ausgewiesen, verglichen mit einem Gewinn von 1,05 Milliarden Euro im Vorjahreszeitraum. Verantwortlich dafür waren vor allem nicht zahlungswirksame Buchführungsaufwendungen wie eine Wertminderung in Deutschland in Höhe von 4,85 Milliarden Euro sowie eine Abschreibung auf latente Steuern in Großbritannien von 2,2 Milliarden Euro. Das Ergebnis je Aktie verschlechterte sich auf -20,75 Eurocent nach 3,38 Eurocent im Vorjahr. Die Zwischendividende wird um 2,5 Prozent auf 2,306 Eurocent je Aktie erhöht, wobei der Ex-Dividenden-Tag auf den 19. November 2026 fällt und die Auszahlung am 3. Februar 2027 erfolgt.
 

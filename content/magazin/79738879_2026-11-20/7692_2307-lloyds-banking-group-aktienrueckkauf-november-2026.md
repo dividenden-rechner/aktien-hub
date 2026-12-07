@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1160106/000165495426010040/a
 quelle_name: "Pressemitteilung Lloyds Banking Group plc (SEC-Meldung)"
 logo_symbol: LYG
 logo_name: "Lloyds Banking Group plc"
+logo_file: assets/logos/lyg.png
 ---
 Die Lloyds Banking Group hat im Rahmen ihres laufenden Aktienrueckkaufprogramms zwischen dem 16. November 2026 und dem 20. Die Kaeufe wurden ueber Goldman Sachs International abgewickelt und erstreckten sich auf verschiedene Handelstage mit unterschiedlichen Durchschnittspreisen in Pence je Aktie. Das Unternehmen plant, sämtliche im Zuge dieser Transaktionen erworbenen Aktien einzuziehen. Das Rueckkaufprogramm basiert auf den Anweisungen des Unternehmens vom 31. Juli 2026.
 

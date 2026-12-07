@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/842180/000110465926134744/tm
 quelle_name: "Pressemitteilung Banco Bilbao Vizcaya Argentaria, S.A. (SEC-Meldung)"
 logo_symbol: BBVA
 logo_name: "Banco Bilbao Vizcaya Argentaria, S.A."
+logo_file: assets/logos/bbva.png
 ---
 Die Banco Bilbao Vizcaya Argentaria, S.A. hat die teilweise Umsetzung eines Beschlusses zur Kapitalherabsetzung aus der Hauptversammlung vom 20. März 2026 vollzogen. Oktober 2026 abgeschlossenen ersten Teilstück eines Rückkaufprogramms. Die Maßnahme erfolgt zulasten frei verwendbarer Rücklagen und beinhaltet keine Kapitalrückzahlung an Aktionäre.
 

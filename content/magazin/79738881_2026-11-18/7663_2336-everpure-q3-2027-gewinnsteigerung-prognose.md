@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/e
 quelle_name: "Pressemitteilung Everpure (SEC-Meldung)"
 logo_symbol: P
 logo_name: "Everpure"
+logo_file: assets/logos/p.png
 ---
 Zudem gab das Unternehmen rund 67 Millionen US-Dollar durch den Rückkauf von 0,5 Millionen Aktien an seine Aktionäre zurück. Vor dem Hintergrund dieser Entwicklung hob das Management die Jahresprognose für den Umsatz auf 5,20 bis 5,21 Milliarden US-Dollar an.
 

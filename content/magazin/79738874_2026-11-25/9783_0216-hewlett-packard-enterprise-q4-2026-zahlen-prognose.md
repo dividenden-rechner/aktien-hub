@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/e
 quelle_name: "Pressemitteilung Hewlett Packard Enterprise (SEC-Meldung)"
 logo_symbol: HPE
 logo_name: "Hewlett Packard Enterprise"
+logo_file: assets/logos/hpe.png
 ---
 Hewlett Packard Enterprise hat im vierten Quartal des Geschäftsjahres 2026 einen bereinigten Gewinn je Aktie von 1,43 US-Dollar erzielt und damit die eigene Spanne von 1,20 bis 1,30 US-Dollar übertroffen. Der Nettoumsatz kletterte im Berichtszeitraum um 50 Prozent auf 14,5 Milliarden US-Dollar, gestützt von einem starken Wachstum im Bereich Cloud und KI um 68,6 Prozent auf 11,3 Milliarden US-Dollar. Für das gesamte Geschäftsjahr 2027 rechnet das Management nun mit einem bereinigten Gewinn je Aktie von 5,05 bis 5,35 US-Dollar sowie einem Free Cashflow von mindestens 5,5 Milliarden US-Dollar. Zudem beschloss der Verwaltungsrat eine Quartalsdividende von 0,17 US-Dollar je Aktie, die am oder um den 8. Januar 2027 an Aktionäre mit Stichtag 9. Dezember 2026 ausgezahlt wird.
 
