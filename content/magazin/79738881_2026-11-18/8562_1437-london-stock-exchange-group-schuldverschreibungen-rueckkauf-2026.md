@@ -11,9 +11,7 @@ quelle_name: "Pressemitteilung London Stock Exchange Group"
 logo_symbol: LSEG.L
 logo_name: "London Stock Exchange Group"
 ---
-<!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 16. Bitte pruefen, dann 'draft: true' loeschen. -->
-
-Die London Stock Exchange Group plc und LSEG Netherlands B.V. unterbreiten ein Rückkaufangebot für ausstehende Schuldverschreibungen im Gesamtwert von bis zu 150 Millionen britischen Pfund. Im Fokus stehen dabei die 1,625-prozentigen Schuldverschreibungen mit Fälligkeit im Jahr 2030 im Volumen von 500 Millionen Pfund sowie die 0,750-prozentigen Schuldverschreibungen mit Fälligkeit im Jahr 2033 im Volumen von 500 Millionen Euro. Mit diesem Schritt will das Unternehmen seine Schuldenstruktur proaktiv steuern und den Inhabern Liquidität zur Verfügung stellen. Alle im Rahmen der Angebote zurückgekauften Schuldverschreibungen sollen eingezogen werden. Die Frist für die Einreichung von Angeboten endet am 25. November 2026 um 16:00 Uhr Londoner Zeit, der Abrechnungstag ist für den 30. November 2026 vorgesehen.
+Die London Stock Exchange Group plc und LSEG Netherlands B.V. unterbreiten ein Rückkaufangebot für ausstehende Schuldverschreibungen im Gesamtwert von bis zu 150 Millionen britischen Pfund. Im Fokus stehen dabei die 1,625-prozentigen Schuldverschreibungen mit Fälligkeit im Jahr 2030 im Volumen von 500 Millionen Pfund sowie die 0,750-prozentigen Schuldverschreibungen mit Fälligkeit im Jahr 2033 im Volumen von 500 Millionen Euro. Mit diesem Schritt will das Unternehmen seine Schuldenstruktur proaktiv steuern und den Inhabern Liquidität zur Verfügung stellen. Alle im Rahmen der Angebote zurückgekauften Schuldverschreibungen sollen eingezogen werden. Die Frist für die Einreichung von Angeboten endet am 25. November 2026 vorgesehen.
 
 ## Proaktives Schuldenmanagement durch gezielte Rueckkaeufe
 
