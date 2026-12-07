@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-16",
+  "stand": "2026-12-07",
   "hinweis": "Manuell gepflegte Werte fuer REITs, bei denen die automatische Berechnung versagt. Jeder Eintrag hat eine Quelle. Werte gelten fuer das genannte Geschaeftsjahr und ueberschreiben die automatische Berechnung in tools/kennzahlen.py.",
   "firmen": {
     "ARE": {
@@ -19,6 +19,13 @@
       "geschaeftsjahr": "2025",
       "hinweis": "Drittquelle, nicht gegen den Originalbericht geprueft (PDF war nicht lesbar).",
       "quelle": "tickerleague.com, Dividends Paid fuer SPG, Geschaeftsjahr 2025"
+    },
+    "GB00BF345X11": {
+      "ffo_je_aktie": 0.057,
+      "ffo_art": "EPRA-Ergebnis je Aktie (EPRA EPS) in GBP, nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2026 (bis 30.06.2026)",
+      "hinweis": "Dividende 6,18 p, Ziel 2027: 6,3 p; EPRA NTA 87,5 p; Net LTV 43,9 %. Aus Presseberichten zur RNS vom 16.09.2026, RNS selbst nicht abrufbar.",
+      "quelle": "Hargreaves Lansdown, https://www.hl.co.uk/shares/stock-market-news/company--news/supermarket-income-reit-gives-confident-outlook-as-portfolio-tops-A2bn ; BusinessDay, https://www.businessday.co.za/companies/2026-09-17-supermarket-income-reit-rental-income-rises-as-market-grows/"
     }
   }
 }
