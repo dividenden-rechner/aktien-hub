@@ -1,10 +1,10 @@
 ---
 title: "Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das?"
-description: "Der britische REIT vermietet mehr als 130 Supermärkte an Tesco, Sainsbury's, Carrefour und Co. und zahlt rund 7,2 Prozent Dividende. Ein Vergleich mit Realty Income, Agree Realty und Deutsche Konsum zeigt, was die Zahlen taugen und wo die Risiken liegen."
+description: "Der britische REIT vermietet mehr als 130 Supermärkte an Tesco, Sainsbury's, Carrefour und Co. und zahlt rund 7,2 Prozent Dividende. Ein Vergleich mit Realty Income, Agree Realty und DEFAMA zeigt, was die Zahlen taugen und wo die Risiken liegen."
 date: 2026-12-07 12:30
 author: "Kilian Treß"
 category: Analyse
-quelle_name: "Supermarket Income REIT (Jahreszahlen zum 30.06.2026), Edison Research, Börse Stuttgart, Hub-Kennzahlen vom 4.12.2026, RetailDetail"
+quelle_name: "Supermarket Income REIT (Jahreszahlen zum 30.06.2026), Edison Research, Gettex-Kurs, Hub-Kennzahlen vom 4.12.2026, RetailDetail"
 logo_name: "Supermarket Income REIT"
 logo_symbol: GB00BF345X11
 logo_domain: supermarketincomereit.com
@@ -15,7 +15,7 @@ logo_file: assets/logos/gb00bf345x11.png
 <!-- PRÜFEN: Mieteranteile (Frankreich rund 10 % des Portfolios, Carrefour rund 6 % der Mieten, Restlaufzeit rund 12 Jahre, Nettoanfangsrendite 6,0 %) stammen aus Edison Research (Stand Juli 2026, Daten Dezember 2025/Juni 2025). Neuere Anteile nach den Zukäufen kennen wir nicht. -->
 <!-- PRÜFEN: Aldi steht auf der Mieterliste der SUPR-Webseite und im Bericht von The Grocer. Zahl der Aldi-Märkte und Mietanteil nicht belegt, deshalb nur als Mieter genannt. -->
 <!-- PRÜFEN: Cyberangriffe laut RetailDetail: 11./12. Oktober Kühlsysteme von Hunderten französischen Supermärkten, Zuschreibung an die Iran-nahe Gruppe CyberAveng3rs (Einheit Shahid Kaveh), zweite Welle Anfang November in rund zwölf Ländern, Bekennerschreiben prorussischer Gruppen angezweifelt. Ob Carrefour-Märkte in Frankreich in der zweiten Welle betroffen waren, ist nicht belegt. Eine Mitteilung von SUPR dazu haben wir nicht gefunden. -->
-<!-- PRÜFEN: Deutsche Konsum (nicht im Hub): Kurs 1,38 € (Börse Stuttgart, 4.12.2026), FFO je Aktie 0,28 € (Geschäftsjahr 2024/25), 0,18 € nach neun Monaten 2025/26, Dividende zuletzt 0,12 € für 2023, REIT-Status zum 1.10.2025 verloren, Net LTV 41,1 %. Annahme: Mit "D-Pharma" war Deutsche Konsum gemeint. -->
+<!-- PRÜFEN: DEFAMA (nicht im Hub): FFO 2025 2,25 € je Aktie (10,8 Mio. €), Dividende 0,63 € vorgeschlagen für 2025 (Vorjahr 0,60 €, elfte Erhöhung in Folge), Portfoliowert 352 Mio. €, 97 bis 99 Objekte, Vermietung rund 95 %, NAV 30,67 € je Aktie (Stand Q2 2026), Kurs 17,65 € (Gettex, 28.10.2026, Stand also veraltet, bitte aktuellen Kurs eintragen). Kurs/FFO 7,8, FFO-Ausschüttung 28 %, Rendite 3,6 % und Abschlag zum NAV rund 42 % sind selbst gerechnet. LTV nicht gefunden. Ein Mieterausfall kostet laut Quartr rund 1 Mio. € FFO. Annahme: Mit "Defama" ist die DEFAMA Deutsche Fachmarkt AG gemeint. -->
 <!-- PRÜFEN: Realty Income und Agree Realty: Hub-Werte vom 4.12.2026 (FFO nach Hub-Definition Gewinn plus Abschreibungen, nicht das unternehmenseigene AFFO). Walmart 5,6 % der Agree-Mieten aus unserem Agree-Vergleich vom 21.11.2026. -->
 <!-- PRÜFEN: Quellensteuer: Auf Ausschüttungen britischer REITs aus dem Vermietungsgeschäft (PID) werden in der Regel 20 % britische Quellensteuer einbehalten, Erstattung über das Doppelbesteuerungsabkommen möglich. Beim Kauf britischer Aktien fällt 0,5 % Stamp Duty an. Bitte aktuell gegenprüfen. -->
 <!-- BILD: Aufmacherfoto per Unsplash-Anfrage (Fokus: Supermarkt, Einkaufen, England), noch nicht eingetragen. -->
@@ -36,22 +36,22 @@ Der Wert des Portfolios wuchs um 23,7 Prozent auf 2,01 Milliarden Pfund. Dafür 
 
 Der Grund für das Wachstum: Der britische Lebensmittelhandel setzt rund 256 Milliarden Pfund im Jahr um und wächst. Tesco und Sainsbury's, die beiden größten Mieter, steigerten ihren Umsatz zuletzt um je 5,2 Prozent.
 
-## Der Vergleich: SUPR, Realty Income, Agree und Deutsche Konsum
+## Der Vergleich: SUPR, Realty Income, Agree und DEFAMA
 
-Wer bei Supermärkten und Einzelhandelsimmobilien auf Dividende setzt, landet in den USA bei Realty Income und Agree Realty. In Deutschland ist Deutsche Konsum der Vergleich, ein Eigentümer von Nahversorgern mit Supermärkten und Discountern. Die Werte stammen aus dem Aktien-Hub, bei REITs gelten FFO statt Gewinn.
+Wer bei Supermärkten und Einzelhandelsimmobilien auf Dividende setzt, landet in den USA bei Realty Income und Agree Realty. In Deutschland ist DEFAMA der Vergleich, ein kleiner Eigentümer von rund 100 Fachmärkten und Nahversorgungszentren. Die Werte stammen aus dem Aktien-Hub, bei REITs gelten FFO statt Gewinn.
 
-| | SUPR (England) | Realty Income (USA) | Agree Realty (USA) | Deutsche Konsum |
+| | SUPR (England) | Realty Income (USA) | Agree Realty (USA) | DEFAMA (Deutschland) |
 |---|---|---|---|---|
-| Dividendenrendite | 7,2 % | 5,4 % | 4,4 % | 0 % |
-| Ausschüttung in % von FFO | 108 % | 82 % | 77 % | keine Ausschüttung |
-| Kurs zu FFO | 15,0 | 15,2 | 18,2 | 4,9 |
-| Verschuldung (LTV) | 43,9 % | n. a. | n. a. | 41,1 % |
-| Vermietung | 100 % | n. a. | 99,8 % | n. a. |
-| Mieter | Tesco, Sainsbury's, Asda, Aldi, Carrefour | Einzelhandel breit | Walmart u. a. | Nahversorger, Discounter |
+| Dividendenrendite | 7,2 % | 5,4 % | 4,4 % | 3,6 % |
+| Ausschüttung in % von FFO | 108 % | 82 % | 77 % | 28 % |
+| Kurs zu FFO | 15,0 | 15,2 | 18,2 | 7,8 |
+| Verschuldung (LTV) | 43,9 % | n. a. | n. a. | n. a. |
+| Vermietung | 100 % | n. a. | 99,8 % | rund 95 % |
+| Mieter | Tesco, Sainsbury's, Asda, Aldi, Carrefour | Einzelhandel breit | Walmart u. a. | Fachmärkte, Nahversorger |
 
 Beim Lesen der Tabelle gilt: SUPR zahlt die höchste Rendite, aber als einziger der drei Dividendenzahler mehr aus, als das operative Ergebnis hergibt. Beim FFO-Wert für SUPR haben wir das EPRA-Ergebnis von 5,7 Pence genommen, die Kennzahl der europäischen REITs. Die US-Zahlen sind nach der FFO-Definition des Hubs gerechnet und nicht direkt vergleichbar mit den unternehmenseigenen AFFO-Zahlen.
 
-Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 77 Prozent bleibt ein Puffer für Wachstum und Zukäufe. Dafür zahlen Anleger bei Agree mehr, 18-mal FFO. Und Deutsche Konsum ist ein Sanierungsfall: Die Gesellschaft hat den REIT-Status zum 1. Oktober 2025 verloren, die letzte Dividende gab es für 2023 (0,12 Euro). Der niedrige Kurs von 1,38 Euro bildet das ab. Das Beispiel zeigt, wie anders Supermarktimmobilien aussehen können, wenn die Mieter schwächer und die Schulden höher sind.
+Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 77 Prozent bleibt ein Puffer für Wachstum und Zukäufe. Dafür zahlen Anleger bei Agree mehr, 18-mal FFO. DEFAMA ist das andere Ende der Skala: Das Unternehmen schüttet nur gut ein Viertel des FFO aus, hat die Dividende zuletzt zum elften Mal in Folge angehoben (auf 0,63 Euro) und wird mit dem knapp Achtfachen des FFO bewertet, deutlich unter dem Wert der Immobilien. Die Rendite fällt mit 3,6 Prozent allerdings nur halb so hoch aus wie bei SUPR. Dazu ist das Unternehmen klein, Anleger müssen mit dünnem Handel leben, und der Ausfall eines einzigen Mieters kostete zuletzt rund 1 Million Euro FFO.
 
 ## Die Zahlen von SUPR im Detail
 
@@ -90,6 +90,7 @@ Zur Diversifizierung in Europa passt SUPR, weil die Aktie kaum von Konjunktur un
 - [AJ Bell: Supermarket Income REIT expands portfolio with six new assets](https://www.ajbell.co.uk/news/articles/supermarket-income-reit-expands-portfolio-six-new-assets)
 - [RetailDetail: Cyberattack on French supermarkets was the work of Iran](https://retaildetail.eu/news/food/cyberattack-on-french-supermarkets-was-the-work-of-iran)
 - [RetailDetail: Pro-Russian hackers claim responsibility for attack on supermarket refrigeration systems](https://retaildetail.eu/news/food/pro-russian-hackers-claim-responsibility-for-attack-on-supermarket-refrigeration-systems-systemic-negligence/)
-- [Börse Stuttgart / boerse.de: Deutsche Konsum REIT, Kurs und Dividenden](https://www.boerse.de/dividenden/Deutsche-Konsum-REIT-Aktie/DE000A14KRD3)
-- [Quartr: Deutsche Konsum REIT Q3 2026](https://quartr.com/events/deutsche-konsum-reit-ag-dkg-q3-2026_FGklt3n9)
+- [DEFAMA: Geschäftsbericht 2025 (EQS-Mitteilung)](https://www.boerse-online.de/dpa-afx/eqs-news-defama-veroeffentlicht-geschaeftsbericht-2025-deutsch-525816.html)
+- [Quartr: DEFAMA Q4 2025](https://quartr.com/events/defama-deutsche-fachmarkt-ag-def-q4-2025_F9djIBn8)
+- [Ariva: DEFAMA Aktie, Kurs und Marktkapitalisierung](https://www.ariva.de/aktien/defama-ag-aktie)
 - Kennzahlen: Aktien-Hub (dividenden-rechner.de), Stand 4.12.2026
