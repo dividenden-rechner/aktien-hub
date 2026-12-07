@@ -1,0 +1,179 @@
+{
+ "stand": "07.12.2026, Intraday ca. 14:06–14:36 JST (keine Schlusskurse)",
+ "quelle": "Yahoo Finance Japan, bei 4063 und 8630 Kabutan",
+ "hinweis": "Manuell aus einer Abfrage übernommen. Vor Veröffentlichung nicht gegen Schlusskurse geprüft.",
+ "kurse": {
+  "7203.T": {
+   "kurs_jpy": 3500,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6758.T": {
+   "kurs_jpy": 4225,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8306.T": {
+   "kurs_jpy": 3240,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6861.T": {
+   "kurs_jpy": 15295,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9984.T": {
+   "kurs_jpy": 3106,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9432.T": {
+   "kurs_jpy": 173.8,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6501.T": {
+   "kurs_jpy": 5657,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8001.T": {
+   "kurs_jpy": 2336,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8058.T": {
+   "kurs_jpy": 5317,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8031.T": {
+   "kurs_jpy": 4697,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8316.T": {
+   "kurs_jpy": 3084,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8411.T": {
+   "kurs_jpy": 7770,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9983.T": {
+   "kurs_jpy": 79340,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "4063.T": {
+   "kurs_jpy": 5704,
+   "quelle": "Kabutan (15 Min. verzögert)"
+  },
+  "7974.T": {
+   "kurs_jpy": 8512,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6098.T": {
+   "kurs_jpy": 16775,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9433.T": {
+   "kurs_jpy": 2840.5,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9434.T": {
+   "kurs_jpy": 240.4,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6367.T": {
+   "kurs_jpy": 24110,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "7267.T": {
+   "kurs_jpy": 1875.5,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6902.T": {
+   "kurs_jpy": 1980,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "4502.T": {
+   "kurs_jpy": 7374,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "4519.T": {
+   "kurs_jpy": 7450,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6594.T": {
+   "kurs_jpy": 1587,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6981.T": {
+   "kurs_jpy": 5497,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "7741.T": {
+   "kurs_jpy": 25495,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "4661.T": {
+   "kurs_jpy": 3694,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8766.T": {
+   "kurs_jpy": 598.0,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8002.T": {
+   "kurs_jpy": 4734,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8053.T": {
+   "kurs_jpy": 1631.5,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "2914.T": {
+   "kurs_jpy": 6188,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "5020.T": {
+   "kurs_jpy": 1252,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8591.T": {
+   "kurs_jpy": 5434,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9101.T": {
+   "kurs_jpy": 6916,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9104.T": {
+   "kurs_jpy": 6898,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "9107.T": {
+   "kurs_jpy": 3250,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8801.T": {
+   "kurs_jpy": 1509,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "4568.T": {
+   "kurs_jpy": 3006,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "7751.T": {
+   "kurs_jpy": 5091,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "6301.T": {
+   "kurs_jpy": 6086,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8725.T": {
+   "kurs_jpy": 5385,
+   "quelle": "Yahoo Finance Japan"
+  },
+  "8630.T": {
+   "kurs_jpy": 7268,
+   "quelle": "Kabutan (15 Min. verzögert)"
+  },
+  "8035.T": {
+   "kurs_jpy": 8331,
+   "quelle": "Yahoo Finance Japan"
+  }
+ }
+}

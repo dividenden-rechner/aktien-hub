@@ -18,6 +18,10 @@ def asien_werte(out, rate, tag):
     except Exception:
         return
     try:
+        OVERRIDE = json.load(open("data/asien-kurse-heimat.json", encoding="utf-8")).get("kurse", {})
+    except Exception:
+        OVERRIDE = {}
+    try:
         BRANCHEN = json.load(open("data/asien-branchen.json", encoding="utf-8")).get("firmen", {})
     except Exception:
         BRANCHEN = {}
@@ -29,6 +33,9 @@ def asien_werte(out, rate, tag):
             continue   # Firma mit vollständigen Jahreszahlen (data/asien/firma) und Xetra-Kurs: nicht mit der Sheet-Zeile überschreiben
         f = fund.get(t)
         heimat = k.get("kurs_heimat")
+        ov = OVERRIDE.get(t)
+        if ov and ov.get("kurs_jpy"):
+            heimat = ov["kurs_jpy"]   # eigene Tokioter Kurse (data/asien-kurse-heimat.json) haben Vorrang vor der ADR-Umrechnung
         # Heimatwaehrung nach Land: Japan = JPY, Korea = KRW (die Sheet-Spalte Waehrung zeigt fuer Japan USD)
         w = {"Japan": "JPY", "Südkorea": "KRW", "Korea": "KRW"}.get(k.get("land") or (f or {}).get("land"))
         if not f or not heimat or w not in rate:
@@ -59,8 +66,11 @@ def asien_werte(out, rate, tag):
         }
         bilanz_werte = {a: v for a, v in bilanz_werte.items() if v is not None}
         # Stopp: Stimmen USD-Kurs und Yen-Kurs aus dem Sheet nicht überein (mehr als 10 %), ist die Rendite nicht belastbar
-        usd_kurs = k.get("kurs")
-        kurs_ok = bool(usd_kurs and usd_je and usd_kurs > 0 and 0.9 <= (heimat * usd_je) / usd_kurs <= 1.1)
+        if ov and ov.get("kurs_jpy"):
+            kurs_ok = True
+        else:
+            usd_kurs = k.get("kurs")
+            kurs_ok = bool(usd_kurs and usd_je and usd_kurs > 0 and 0.9 <= (heimat * usd_je) / usd_kurs <= 1.1)
         rendite_asien = r2(dps / heimat * 100) if dps and heimat and kurs_ok else None
         out[t] = {"isin": None, "name": k.get("name") or f.get("name"), "sektor": zuo.get("sektor") or "Asien",
                   "branche": zuo.get("branche"), "land": land,
