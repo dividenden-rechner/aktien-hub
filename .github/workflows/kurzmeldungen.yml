@@ -47,10 +47,6 @@ jobs:
           MAX_LONG: ${{ github.event_name == 'push' && '0' || '4' }}
         timeout-minutes: 60
         run: python3 tools/kurzmeldungen.py --max "${{ github.event.inputs.max || '30' }}"
-      - name: Entwürfe als Pull Requests zur Freigabe anlegen
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 tools/draft_prs.py
       - name: Logos holen und Seite bauen
         run: |
           python3 tools/fetch_logos.py
