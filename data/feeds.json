@@ -685,6 +685,12 @@
    "name": "GE Vernova",
    "url": "https://www.gevernova.com/news/subscribe/all/rss.xml",
    "geprueft": true
+  },
+  {
+   "sym": "TKA.DE",
+   "name": "thyssenkrupp",
+   "url": "https://www.thyssenkrupp.com/de/rss-newsfeed/presseinformationen-zu-kapitalmarktrelevanten-meldungen",
+   "region": "Welt"
   }
  ]
 }
