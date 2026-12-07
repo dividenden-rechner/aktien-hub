@@ -394,6 +394,8 @@ def md_to_html(md_text, depth):
     h = md.convert(md_text)
     h = re.sub(r'(href|src)="/(?!/)', lambda m: f'{m.group(1)}="{pre}', h)       # /pfad/ -> relativ
     h = re.sub(r"<table>", '<div class="tablewrap"><table>', h); h = h.replace("</table>", "</table></div>")
+    # In Tabellen darf "2,1 %" oder "5,80 €" nie vor dem Zeichen umbrechen (Handy)
+    h = re.sub(r"(?s)<table>.*?</table>", lambda t: re.sub(r">([^<]+)<", lambda m: ">" + re.sub(r"(\d) (%|€|\$|£|Mrd\.|Mio\.)", "\\1&nbsp;\\2", m.group(1)) + "<", t.group(0)), h)
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', h)
     h = firmen_links(h, depth)
     return h

@@ -82,7 +82,7 @@ Selbst ein Verkaufsschlager in einzelnen Bars bleibt gemessen an einem Markt mit
 
 Wer in die Branche investiert, kann das auf mehreren Wegen tun. Die Zahlen aus dem Aktien-Hub zeigen, wie unterschiedlich die großen Brauer und ihre Partner dastehen.
 
-| Aktie (Aktien-Hub) | Kurs 27.11.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
+| Aktie | Kurs 27.11. | Rendite | KGV | Ausschüttung (FCF) | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
 | Anheuser-Busch InBev | 71,96 € | 1,6 % | 23,3 | 40 % | −0,7 % |
 | Heineken | 84,98 € | 2,2 % | 25,1 | 44 % | −4,7 % |

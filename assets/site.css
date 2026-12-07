@@ -217,3 +217,24 @@ article p,article li,article td{overflow-wrap:anywhere}
 .mehr .mk{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:.82rem;font-weight:600;text-decoration:none;line-height:1}
 .mehr .mk svg{width:20px;height:20px;flex:0 0 20px;display:block}
 .mehr .mk:hover{border-color:var(--acc);background:var(--soft)}
+
+/* Tabellen im Artikel und in Ranglisten auf dem Handy: alles bleibt in der Breite lesbar, Texte springen um, nichts wird abgeschnitten */
+.post .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){
+  .post .tablewrap{margin-left:-12px;margin-right:-12px}
+  .post .tablewrap table{margin:8px 0 14px}
+  .post td:first-child{white-space:normal}
+  .post table{font-size:.75rem;table-layout:auto}
+  .post table th,.post table td{padding:7px 4px;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:10 4 4}
+  .post table th{vertical-align:bottom;line-height:1.2}
+  .post table:has(.arlogo) th,.post table:has(.arlogo) td,.post table:has(img.tlogo) th,.post table:has(img.tlogo) td{padding-left:3px;padding-right:3px;font-size:.75rem}
+  .post table:has(.arlogo) td:not(:first-child),.post table:has(.arlogo) th:not(:first-child){white-space:normal}
+  .post table:has(.arlogo) td:first-child{overflow-wrap:break-word;min-width:6.4em}
+  .post table .arlogo{width:22px;height:22px;padding:2px;margin:-2px 4px 0 2px}
+  .post table img.tlogo{width:16px;height:16px;margin:-2px 5px 0 0}
+  .post table:has(img.tlogo) th img.tlogo{display:inline-block;margin:0 4px 0 0}
+}
+@media (max-width:380px){
+  .post table,.post table:has(.arlogo) th,.post table:has(.arlogo) td,.post table:has(img.tlogo) th,.post table:has(img.tlogo) td{font-size:.69rem}
+  .post table th,.post table td{padding-left:3px;padding-right:3px}
+}

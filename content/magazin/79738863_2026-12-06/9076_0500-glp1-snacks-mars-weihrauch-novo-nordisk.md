@@ -100,7 +100,7 @@ Auch für die schwachen Süßwarenmengen gibt es mehr als einen Grund. Die hohen
 
 Mars ist nicht börsennotiert, vergleichbar sind aber die großen Konkurrenten. Der Aktien-Hub zeigt, wie unterschiedlich sie dastehen.
 
-| Aktie (Aktien-Hub) | Kurs 3.12.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
+| Aktie | Kurs 3.12. | Rendite | KGV | Ausschüttung (FCF) | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
 | <span class="arlogo"><img src="../../assets/logos/hub/HSY.png" alt="" width="30" height="30" loading="lazy" data-sym="HSY" data-ph="H"></span> [Hershey](/aktien-hub/hershey/) | 161,30 € | 3,3 % | 19,7 | 53 % | +4,4 % |
 | <span class="arlogo"><img src="../../assets/logos/hub/MDLZ.png" alt="" width="30" height="30" loading="lazy" data-sym="MDLZ" data-ph="M"></span> [Mondelez](/aktien-hub/mondelez-international/) | 61,30 € | 3,0 % | 20,9 | 70 % | +5,8 % |

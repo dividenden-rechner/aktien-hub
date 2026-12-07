@@ -77,7 +77,7 @@ Für Nvidia liegt das Risiko in den Regeln. Neue US-Vorgaben verlangen Lizenzen 
 
 Die Zahlen aus dem Aktien-Hub zeigen, wie die Börse Nvidia im Vergleich zu anderen Chipwerten bewertet:
 
-| Aktie (Aktien-Hub) | Kurs 30.11.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
+| Aktie | Kurs 30.11. | Rendite | KGV | Ausschüttung (FCF) | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
 | {{logo:nvda}}Nvidia | 140,18 € | 0,7 % | 19,3 | 5 % | +65,5 % |
 | {{logo:amd}}Advanced Micro Devices | 399,05 € | – | 94,5 | – | +34,3 % |
