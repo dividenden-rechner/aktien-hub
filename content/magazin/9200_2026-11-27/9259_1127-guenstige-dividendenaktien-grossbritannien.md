@@ -50,7 +50,7 @@ Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und 
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Ein KGV von 8,7 und 4,7 % Rendite machen NatWest zu einem der günstigeren Werte. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 38,2 % pro Jahr.
 
-Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+<div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. Inchcape
 
@@ -68,7 +68,7 @@ Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen,
 
 Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten und Investmentbanking. Ein KGV von 9,8 und 2,1 % Rendite machen Barclays zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,4 % und der Gewinn wuchs um 24,7 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,7 % und beim Gewinn ein Plus von 13,7 %.
 
-Mehr zu Barclays: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barclays/) · [Dividendenhistorie](/dividende/barclays/) · [Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein](/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/)
+<div class="mehr"><a class="mk" href="/aktien-hub/barclays/" title="Kennzahlen und Charts zu Barclays"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/barclays/" title="Dividendenhistorie von Barclays"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/" title="Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 7. Aberdeen
 
@@ -82,7 +82,7 @@ Hikma ist ein britisch-jordanischer Pharmakonzern, der Generika und Markenmedika
 
 Reckitt stellt Haushalts- und Gesundheitsprodukte her, mit Marken wie Dettol, Durex und Finish. Ein KGV von 12,3 und 3,6 % Rendite machen Reckitt zu einem der günstigeren Werte. Im Geschäftsjahr 2025 stieg der Umsatz um 0,3 %, der Gewinn stieg um 123,1 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,3 %, der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,4 % jährlich.
 
-Mehr zu Reckitt: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/reckitt/) · [Dividendenhistorie](/dividende/reckitt/)
+<div class="mehr"><a class="mk" href="/aktien-hub/reckitt/" title="Kennzahlen und Charts zu Reckitt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/reckitt/" title="Dividendenhistorie von Reckitt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Torm
 

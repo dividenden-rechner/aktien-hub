@@ -46,61 +46,61 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 Sumitomo Electric Industries ist ein börsennotierter Konzern aus Japan. Ein KGV von 3,3 und 9,8 % Rendite machen Sumitomo Electric Industries zu einem der günstigeren Werte. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,9 %, der Gewinn wuchs um 45,7 % und die Dividende wuchs um 36,9 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 9,2 % und beim Gewinn ein Plus von 90,7 %.
 
-Mehr zu Sumitomo Electric Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-electric-industries/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-electric-industries/" title="Kennzahlen und Charts zu Sumitomo Electric Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 2. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
 Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Ein KGV von 3,4 und 9,0 % Rendite machen Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) zu einem der günstigeren Werte. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 6,8 %.
 
-Mehr zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-sumitomo-shoji-kaisha/" title="Kennzahlen und Charts zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 3. Keyence
 
 Keyence (Japan) gehört zur Branche Automatisierung und Messtechnik. Mit einem KGV von 6,8 ist die Aktie niedrig bewertet, die Rendite liegt bei 3,6 %.
 
-Mehr zu Keyence: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/keyence/) · [Dividendenhistorie](/dividende/keyence/)
+<div class="mehr"><a class="mk" href="/aktien-hub/keyence/" title="Kennzahlen und Charts zu Keyence"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/keyence/" title="Dividendenhistorie von Keyence"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Tokyo Electron
 
 Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Ein KGV von 6,9 und 7,3 % Rendite machen Tokyo Electron zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,5 % und beim Gewinn ein Plus von 5,6 %.
 
-Mehr zu Tokyo Electron: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/tokyo-electron/) · [Dividendenhistorie](/dividende/tokyo-electron/)
+<div class="mehr"><a class="mk" href="/aktien-hub/tokyo-electron/" title="Kennzahlen und Charts zu Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tokyo-electron/" title="Dividendenhistorie von Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. The Kansai Electric Power
 
 Kansai Electric Power versorgt den Raum Osaka mit Strom und setzt stark auf Kernenergie. Ein KGV von 7,9 und 2,8 % Rendite machen The Kansai Electric Power zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,6 %, der Gewinn wuchs um 28,4 % und die Dividende wuchs um 8,4 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 6,5 % und beim Gewinn ein Minus von 9,6 %.
 
-Mehr zu The Kansai Electric Power: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kansai-electric-power/) · [Dividendenhistorie](/dividende/kansai-electric-power/)
+<div class="mehr"><a class="mk" href="/aktien-hub/kansai-electric-power/" title="Kennzahlen und Charts zu The Kansai Electric Power"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/kansai-electric-power/" title="Dividendenhistorie von The Kansai Electric Power"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Chubu Electric Power
 
 Chubu Electric Power versorgt den Großraum Nagoya mit Strom und Gas und betreibt Kernkraftwerke. Mit einem KGV von 8,3 ist die Aktie niedrig bewertet, die Rendite liegt bei 2,8 %. Im Geschäftsjahr 2026 lag der Umsatz 3,4 % unter und der Gewinn 12,7 % über dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,9 %, der Gewinn wuchs um 9,1 % und die Dividende wuchs um 7,0 % jährlich.
 
-Mehr zu Chubu Electric Power: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/chubu-electric-power/) · [Dividendenhistorie](/dividende/chubu-electric-power/)
+<div class="mehr"><a class="mk" href="/aktien-hub/chubu-electric-power/" title="Kennzahlen und Charts zu Chubu Electric Power"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/chubu-electric-power/" title="Dividendenhistorie von Chubu Electric Power"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Suzuki Motor
 
 Suzuki Motor (Japan) gehört zur Branche Autohersteller. Ein KGV von 9,3 und 2,2 % Rendite machen Suzuki Motor zu einem der günstigeren Werte. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,6 %, der Gewinn wuchs um 24,6 % und die Dividende schrumpfte um 12,6 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 8,0 %, der Gewinn stieg um 5,6 %.
 
-Mehr zu Suzuki Motor: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/suzuki-motor/) · [Dividendenhistorie](/dividende/suzuki-motor/)
+<div class="mehr"><a class="mk" href="/aktien-hub/suzuki-motor/" title="Kennzahlen und Charts zu Suzuki Motor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/suzuki-motor/" title="Dividendenhistorie von Suzuki Motor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Sekisui House
 
 Sekisui House baut Fertighäuser in Japan und entwickelt Wohnanlagen, mit wachsendem Geschäft in den USA, Australien und Asien. Ein KGV von 9,5 und 4,2 % Rendite machen Sekisui House zu einem der günstigeren Werte. Sekisui House steigerte im Geschäftsjahr 2026 den Umsatz um 3,4 % und den Gewinn um 6,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 %, der Gewinn wuchs um 13,4 % und die Dividende wuchs um 11,4 % pro Jahr.
 
-Mehr zu Sekisui House: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sekisui-house/) · [Dividendenhistorie](/dividende/sekisui-house/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sekisui-house/" title="Kennzahlen und Charts zu Sekisui House"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sekisui-house/" title="Dividendenhistorie von Sekisui House"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Sumitomo Metal Mining
 
 Sumitomo Metal Mining fördert und verarbeitet Kupfer, Gold und Nickel und liefert Batteriematerial für Elektroautos. Mit einem KGV von 9,8 ist die Aktie niedrig bewertet, die Rendite liegt bei 3,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,5 %, der Gewinn wuchs um 13,3 % und die Dividende wuchs um 13,5 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 9,3 %.
 
-Mehr zu Sumitomo Metal Mining: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-metal-mining/) · [Dividendenhistorie](/dividende/sumitomo-metal-mining/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-metal-mining/" title="Kennzahlen und Charts zu Sumitomo Metal Mining"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sumitomo-metal-mining/" title="Dividendenhistorie von Sumitomo Metal Mining"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Sojitz
 
 Sojitz ist ein japanisches Handelshaus, das Rohstoffe, Maschinen, Chemie und Konsumgüter weltweit vermittelt und eigene Beteiligungen hält. Ein KGV von 10,0 und 3,3 % Rendite machen Sojitz zu einem der günstigeren Werte. Im Geschäftsjahr 2026 lag der Umsatz 9,9 % über und der Gewinn 6,3 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,5 %, der Gewinn wuchs um 30,9 % und die Dividende wuchs um 75,2 % pro Jahr.
 
-Mehr zu Sojitz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sojitz/) · [Dividendenhistorie](/dividende/sojitz/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sojitz/" title="Kennzahlen und Charts zu Sojitz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sojitz/" title="Dividendenhistorie von Sojitz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

@@ -211,3 +211,9 @@ article p,article li,article td{overflow-wrap:anywhere}
 .rl-desc{font-size:.88rem;line-height:1.45;color:#5d6763}
 @media (max-width:520px){.rl-bild{flex-basis:104px;width:104px}.rl-ohne{height:58px}.rl-text strong{font-size:.95rem}.rl-desc{font-size:.82rem}}
 @media (prefers-color-scheme:dark){.rl-liste li{border-bottom-color:#2a322e}.rl-desc{color:#9aa6a0}.rl-ohne{background:#171c1a}.rl-bild img{border-color:#2a322e}}
+
+/* Knopfzeile unter Firmen in Ranglisten */
+.mehr{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 22px}
+.mehr .mk{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:.82rem;font-weight:600;text-decoration:none;line-height:1}
+.mehr .mk svg{width:20px;height:20px;flex:0 0 20px;display:block}
+.mehr .mk:hover{border-color:var(--acc);background:var(--soft)}

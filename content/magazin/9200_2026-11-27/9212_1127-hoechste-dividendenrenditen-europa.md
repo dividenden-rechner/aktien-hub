@@ -46,61 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Anleger erhalten aktuell 13,4 % Dividendenrendite; der freie Cashflow reicht für 66 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,1 % pro Jahr.
 
-Mehr zu Wallenius Wilhelmsen: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/wallenius-wilhelmsen/) · [Dividendenhistorie](/dividende/wallenius-wilhelmsen/)
+<div class="mehr"><a class="mk" href="/aktien-hub/wallenius-wilhelmsen/" title="Kennzahlen und Charts zu Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/wallenius-wilhelmsen/" title="Dividendenhistorie von Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. Telefónica
 
 Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Die Dividendenrendite beträgt 10,2 %. Der Umsatz lag im letzten Jahr (2025) 1,5 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr.
 
-Mehr zu Telefónica: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/telefnica/) · [Dividendenhistorie](/dividende/telefnica/)
+<div class="mehr"><a class="mk" href="/aktien-hub/telefnica/" title="Kennzahlen und Charts zu Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/telefnica/" title="Dividendenhistorie von Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. VÅR Energi
 
 Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Anleger erhalten aktuell 9,4 % Dividendenrendite; der freie Cashflow reicht für 54 % der Ausschüttung.
 
-Mehr zu VÅR Energi: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vr-energi/)
+<div class="mehr"><a class="mk" href="/aktien-hub/vr-energi/" title="Kennzahlen und Charts zu VÅR Energi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 4. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Anleger erhalten aktuell 9,3 % Dividendenrendite; der freie Cashflow reicht für 33 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 9,2 % und beim Gewinn ein Minus von 49,6 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % jährlich.
 
-Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
+<div class="mehr"><a class="mk" href="/aktien-hub/mercedes-benz-group/" title="Kennzahlen und Charts zu Mercedes-Benz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mercedes-benz-group/" title="Dividendenhistorie von Mercedes-Benz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mercedes-benz-investitionsstopp-deutsche-werke/" title="Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 5. Handelsbanken
 
 Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,3 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % pro Jahr.
 
-Mehr zu Handelsbanken: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/handelsbanken/) · [Dividendenhistorie](/dividende/handelsbanken/)
+<div class="mehr"><a class="mk" href="/aktien-hub/handelsbanken/" title="Kennzahlen und Charts zu Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/handelsbanken/" title="Dividendenhistorie von Handelsbanken"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Renault
 
 Renault baut Autos der Marken Renault, Dacia und Alpine und hält Anteile an Nissan. Anleger erhalten aktuell 8,2 % Dividendenrendite. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,9 % jährlich. Der Umsatz lag im letzten Jahr (2025) 3,0 % über dem Vorjahr.
 
-Mehr zu Renault: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/renault/) · [Dividendenhistorie](/dividende/renault/)
+<div class="mehr"><a class="mk" href="/aktien-hub/renault/" title="Kennzahlen und Charts zu Renault"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/renault/" title="Dividendenhistorie von Renault"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Volkswagen Vz
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Anleger erhalten aktuell 8,2 % Dividendenrendite. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 37,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % pro Jahr.
 
-Mehr zu Volkswagen Vz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/volkswagen-vz/) · [Dividendenhistorie](/dividende/volkswagen-vz/)
+<div class="mehr"><a class="mk" href="/aktien-hub/volkswagen-vz/" title="Kennzahlen und Charts zu Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/volkswagen-vz/" title="Dividendenhistorie von Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Die Dividendenrendite beträgt 7,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,3 % und beim Gewinn ein Plus von 0,1 %.
 
-Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
+<div class="mehr"><a class="mk" href="/aktien-hub/bmw/" title="Kennzahlen und Charts zu BMW"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/bmw/" title="Dividendenhistorie von BMW"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Banco BPM
 
 Banco BPM ist die drittgrößte italienische Bank mit Schwerpunkt auf Privatkunden im Norden des Landes. Die Dividendenrendite beträgt 7,4 %.
 
-Mehr zu Banco BPM: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bpm/) · [Dividendenhistorie](/dividende/banco-bpm/)
+<div class="mehr"><a class="mk" href="/aktien-hub/banco-bpm/" title="Kennzahlen und Charts zu Banco BPM"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-bpm/" title="Dividendenhistorie von Banco BPM"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Swedbank
 
 Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Die Dividendenrendite beträgt 7,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 15,5 % pro Jahr.
 
-Mehr zu Swedbank: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swedbank/) · [Dividendenhistorie](/dividende/swedbank/)
+<div class="mehr"><a class="mk" href="/aktien-hub/swedbank/" title="Kennzahlen und Charts zu Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swedbank/" title="Dividendenhistorie von Swedbank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

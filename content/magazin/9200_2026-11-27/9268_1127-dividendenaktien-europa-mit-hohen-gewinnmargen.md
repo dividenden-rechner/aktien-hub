@@ -46,19 +46,19 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 Segro besitzt und vermietet Lagerhallen und Logistikflächen in Großbritannien und Europa. Mit 75,9 % Nettomarge arbeitet Segro sehr profitabel. Im Geschäftsjahr 2025 lag der Umsatz 7,6 % über und der Gewinn 7,2 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn schrumpfte um 17,3 % und die Dividende wuchs um 7,1 % jährlich. Die Hub-Kennzahlen: KGV 22,6, Rendite 3,4 %, Börsenwert 15,0 Mrd. €.
 
-Mehr zu Segro: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/segro/) · [Dividendenhistorie](/dividende/segro/)
+<div class="mehr"><a class="mk" href="/aktien-hub/segro/" title="Kennzahlen und Charts zu Segro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/segro/" title="Dividendenhistorie von Segro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. Swiss Prime Site
 
 Swiss Prime Site besitzt Büro- und Einzelhandelsimmobilien in der Schweiz. Von jedem Euro Umsatz bleiben 68,3 Cent als Gewinn hängen. Im Geschäftsjahr 2025 sank der Umsatz um 16,6 %, der Gewinn stieg um 6,2 %.
 
-Mehr zu Swiss Prime Site: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-prime-site/) · [Dividendenhistorie](/dividende/swiss-prime-site/)
+<div class="mehr"><a class="mk" href="/aktien-hub/swiss-prime-site/" title="Kennzahlen und Charts zu Swiss Prime Site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swiss-prime-site/" title="Dividendenhistorie von Swiss Prime Site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. Barclays
 
 Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten und Investmentbanking. Die Nettomarge liegt bei 64,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,4 % und der Gewinn wuchs um 24,7 % pro Jahr. Barclays steigerte im Geschäftsjahr 2025 den Umsatz um 3,7 % und den Gewinn um 13,7 %.
 
-Mehr zu Barclays: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barclays/) · [Dividendenhistorie](/dividende/barclays/) · [Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein](/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/)
+<div class="mehr"><a class="mk" href="/aktien-hub/barclays/" title="Kennzahlen und Charts zu Barclays"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/barclays/" title="Dividendenhistorie von Barclays"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/" title="Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 4. Londonmetric Property
 
@@ -68,19 +68,19 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Von jedem Euro Umsatz bleiben 55,7 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Die Hub-Kennzahlen: KGV 4,1, Rendite 6,9 %, Börsenwert 15,3 Mrd. €.
 
-Mehr zu Vonovia: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vonovia/) · [Dividendenhistorie](/dividende/vonovia/)
+<div class="mehr"><a class="mk" href="/aktien-hub/vonovia/" title="Kennzahlen und Charts zu Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vonovia/" title="Dividendenhistorie von Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Gaztransport ET Technigaz
 
 Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Die Hub-Kennzahlen: KGV 18,3, Rendite 3,8 %, Börsenwert 7,6 Mrd. €.
 
-Mehr zu Gaztransport ET Technigaz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/gaztransport-et-technigaz/)
+<div class="mehr"><a class="mk" href="/aktien-hub/gaztransport-et-technigaz/" title="Kennzahlen und Charts zu Gaztransport ET Technigaz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 7. Partners
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Nettomarge liegt bei 49,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
 
-Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
+<div class="mehr"><a class="mk" href="/aktien-hub/partners-group/" title="Kennzahlen und Charts zu Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/partners-group/" title="Dividendenhistorie von Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Land Securities
 
@@ -90,13 +90,13 @@ Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros
 
 Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Die Nettomarge liegt bei 35,5 %. Im Geschäftsjahr 2024 lag der Umsatz 16,4 % unter und der Gewinn 10,9 % über dem Vorjahr. Im Aktien-Hub stehen KGV 16,8, Rendite 4,5 %, Börsenwert 21,1 Mrd. €.
 
-Mehr zu Snam: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/snam/) · [Dividendenhistorie](/dividende/snam/)
+<div class="mehr"><a class="mk" href="/aktien-hub/snam/" title="Kennzahlen und Charts zu Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/snam/" title="Dividendenhistorie von Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Storebrand
 
 Storebrand (Norwegen) gehört zur Branche Versicherer. Mit 34,4 % Nettomarge arbeitet Storebrand sehr profitabel. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Minus von 8,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 29,0 % und der Gewinn wuchs um 16,4 % pro Jahr. Die Hub-Kennzahlen: KGV 17,6, Rendite 2,3 %, Börsenwert 8,2 Mrd. €.
 
-Mehr zu Storebrand: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/storebrand/) · [Dividendenhistorie](/dividende/storebrand/)
+<div class="mehr"><a class="mk" href="/aktien-hub/storebrand/" title="Kennzahlen und Charts zu Storebrand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/storebrand/" title="Dividendenhistorie von Storebrand"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

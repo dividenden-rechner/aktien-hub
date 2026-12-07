@@ -46,25 +46,25 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Jahr für Jahr hob NatWest die Dividende zuletzt im Schnitt um 38,2 % an.
 
-Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+<div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. Fresnillo
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 37,8 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % jährlich.
 
-Mehr zu Fresnillo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fresnillo/) · [Dividendenhistorie](/dividende/fresnillo/)
+<div class="mehr"><a class="mk" href="/aktien-hub/fresnillo/" title="Kennzahlen und Charts zu Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fresnillo/" title="Dividendenhistorie von Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. JD Sports Fashion
 
 JD Sports Fashion verkauft Sportschuhe und Sportmode über Läden und Online-Shops in Europa und den USA. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 28,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % und der Gewinn wuchs um 3,4 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 10,5 % über und der Gewinn 11,0 % unter dem Vorjahr.
 
-Mehr zu JD Sports Fashion: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/jd-sports-fashion/) · [Dividendenhistorie](/dividende/jd-sports-fashion/)
+<div class="mehr"><a class="mk" href="/aktien-hub/jd-sports-fashion/" title="Kennzahlen und Charts zu JD Sports Fashion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/jd-sports-fashion/" title="Dividendenhistorie von JD Sports Fashion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Antofagasta
 
 Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Jahr für Jahr hob Antofagasta die Dividende zuletzt im Schnitt um 24,7 % an. Antofagasta steigerte im Geschäftsjahr 2025 den Umsatz um 30,3 % und den Gewinn um 60,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % jährlich. Im Aktien-Hub stehen KGV 28,7, Rendite 1,0 %, Börsenwert 35,3 Mrd. €.
 
-Mehr zu Antofagasta: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/antofagasta/) · [Dividendenhistorie](/dividende/antofagasta/)
+<div class="mehr"><a class="mk" href="/aktien-hub/antofagasta/" title="Kennzahlen und Charts zu Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/antofagasta/" title="Dividendenhistorie von Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. British Land Company Public Limited Company(the)
 
@@ -82,7 +82,7 @@ Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros
 
 London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Jahr für Jahr hob London Stock Exchange die Dividende zuletzt im Schnitt um 16,8 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 38,8 % und der Gewinn wuchs um 20,7 % jährlich. Die Hub-Kennzahlen: KGV 44,6, Rendite 1,3 %, Börsenwert 66,7 Mrd. €.
 
-Mehr zu London Stock Exchange: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/london-stock-exchange-group/) · [Dividendenhistorie](/dividende/london-stock-exchange-group/)
+<div class="mehr"><a class="mk" href="/aktien-hub/london-stock-exchange-group/" title="Kennzahlen und Charts zu London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/london-stock-exchange-group/" title="Dividendenhistorie von London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Hikma Pharmaceuticals Public
 
