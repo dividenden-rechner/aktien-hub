@@ -1,12 +1,16 @@
 ---
 title: "TKMS vervierfacht den Auftragsbestand seit 2020, doch der Gewinn je Aktie steht still"
 description: "Der Marinekonzern meldet Rekord bei Aufträgen und Umsatz, aber der Überschuss je Aktie liegt mit 1,67 Euro auf Vorjahresniveau. Warum das so ist, was Kanada bringen kann und was die Aktie schon einpreist."
-date: 2026-12-07 08:30
+date: 2026-12-07 08:19
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "TKMS (Investorenpräsentation Dezember 2026, Geschäftsjahr 2025/26), Xetra-Schlusskurse, Berichte zur Kanada-Entscheidung vom Juli 2026"
-kein_logo: ja
-vorschau: ja
+logo_name: "TKMS AG & Co. KGaA"
+logo_symbol: TKMS.DE
+logo_domain: tkms.com
+story_image: assets/magazin/tkms-auftragsbestand-folie.jpg
+story_kopf: "Umsatz: 2,7 Mrd. € (+24 %)\nGewinn: 106 Mio. € (+1 %)"
+story_text: "TKMS hat den Auftragsbestand seit 2020 vervierfacht, auf 24,6 Mrd. Euro. Im Rekordjahr stieg der Umsatz um 24 % auf 2,7 Mrd. Euro.\nBeim Gewinn kommt davon wenig an: 106 Mio. Euro nach 105 im Vorjahr. Weniger Zinserträge und eine höhere Steuerquote fressen den operativen Sprung von 35 % auf.\nDie Chance liegt in Kanada. Bis zu zwölf U-Boote könnten den Bestand um mehr als die Hälfte erhöhen, unterschrieben ist noch nichts."
 image: https://images.unsplash.com/photo-1775384222998-c3b458424353?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8VHlwZSUyMDIxMkElMjBzdWJtYXJpbmUlMjBjcnVpc2luZ3xlbnwxfDB8fHwxNzk2NjI3MDQzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "U-Boot fährt auf dem Wasser, Besatzungsmitglieder stehen an Deck"
 image_credit: "Foto: Katja Ano auf Unsplash"
