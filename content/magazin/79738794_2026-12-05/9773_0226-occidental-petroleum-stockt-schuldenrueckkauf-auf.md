@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/ex
 quelle_name: "Pressemitteilung Occidental Petroleum (SEC-Meldung)"
 logo_symbol: OXY
 logo_name: "Occidental Petroleum"
+logo_file: assets/logos/oxy.png
 ---
 Occidental Petroleum hat das Volumen der angekündigten Rückkaufangebote für bestimmte Schuldverschreibungen und Anleihen deutlich aufgestockt. Zum frühen Andienungszeitpunkt am 2. Dezember 2026 liefen bereits zahlreiche Andienungen ein, wobei bestimmte Papiere vollständig und andere anteilig bedient werden. Der vorzeitige Abrechnungstag für die gültig angedienten und akzeptierten Schuldverschreibungen wird voraussichtlich am oder um den 4. Dezember 2026 abgewickelt.
 
