@@ -7,6 +7,11 @@ category: Analyse
 quelle_name: "TKMS (Investorenpräsentation Dezember 2026, Geschäftsjahr 2025/26), Xetra-Schlusskurse, Berichte zur Kanada-Entscheidung vom Juli 2026"
 kein_logo: ja
 vorschau: ja
+image: https://images.unsplash.com/photo-1775384222998-c3b458424353?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8VHlwZSUyMDIxMkElMjBzdWJtYXJpbmUlMjBjcnVpc2luZ3xlbnwxfDB8fHwxNzk2NjI3MDQzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A submarine sails on the water with people on deck"
+image_credit: "Foto: Katja Ano auf Unsplash"
+image_source: https://unsplash.com/photos/a-submarine-sails-on-the-water-with-people-on-deck-1efN83nrhEo?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@katjaano?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Alle Zahlen aus der TKMS-Investorenpräsentation (Dezember 2026) und der darin abgedruckten Gewinn- und Verlustrechnung; Gewinn nach Anteilen 106 Mio. € (Vorjahr 105), Ergebnis je Aktie 1,67 € (1,65), Steuerquote 38 % (29 %) und Finanzergebnis 23 Mio. € (41) sind von uns aus der Rechnung berechnet. -->
 <!-- PRÜFEN: Kanada: Die Präsentation nennt Vertragsunterschrift "Early 2027", andere Berichte sprechen von Ende 2027. Im Text steht die Unternehmensangabe, bitte vor Freigabe gegenprüfen. Der Wert von mehr als 15 Mrd. € ist die Angabe von TKMS in der Präsentation. -->
