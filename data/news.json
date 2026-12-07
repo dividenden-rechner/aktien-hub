@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-07T02:33:32.559427+00:00",
+ "updated": "2026-12-07T13:25:02.802209+00:00",
  "items": [
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "Five Forces Business Leaders Will Navigate in 2027",
+   "link": "https://newsroom.ibm.com/blog-five-forces-business-leaders-will-navigate-in-2027",
+   "date": "2026-12-07T13:00:00+00:00",
+   "text": "The IBM Institute for Business Value’s 5 Trends for 2027 draws on global executive and employee survey findings to identify five shifts that will test how organizations make technology and investment decisions in the year ahead.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
+   "link": "https://newsroom.ibm.com/campaign?item=3085",
+   "date": "2026-12-07T12:15:00+00:00",
+   "text": "IBM (NYSE: IBM) today announced the first in a planned new series of events to help enterprises accelerate their transition to post-quantum cryptography (PQC), following directives from the National Security Agency (NSA) in the United States and National Cyber Security Centre (NCSC) in the United Kingdom to accelerate migration.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Keeping SAP’s Background Processes Running",
+   "link": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+   "date": "2026-12-07T12:15:00+00:00",
+   "text": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "GEV",
+   "name": "GE Vernova",
+   "title": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
+   "date": "2026-12-07T11:53:55+00:00",
+   "text": "ATLANTA, GA – (December 7, 2026) – GE Vernova (NYSE: GEV) today announced it has secured a contract with Newfoundland and Labrador Hydro (NLH), the electric public utility and Crown corporation of the Province of Newfoundland and Labrador, to supply three LM6000VELOX aeroderivative package",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Beyond Affinity: SPR-Guided Antibody Discovery, Engineering, and Characterization of Conjugated Therapeutics",
+   "link": "https://www.wuxibiologics.com/webinars-podcasts/cro/spr-guided-antibody-discovery-engineering/",
+   "date": "2026-12-07T10:47:11+00:00",
+   "text": "Webinar title: Beyond Affinity: SPR-Guided Antibody Discovery, Engineering, and Characterization of Conjugated Therapeutics Abstract: As biologics become increasingly complex, binding characterization beyond affinity measurement is critical for informed lead selection and optimization. In this webinar, we will demonstrate how label-free protein interaction platforms, including Biacore, Octet, and Carterra, support biologics discovery and engineering. We […]",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "CS.PA",
+   "name": "AXA",
+   "title": "\"Shareplan 2026: Sharing in AXA’s success and shaping its future\"",
+   "link": "https://www.axa.com/en/news/leaders-voice-shareplan-2026-sharing-in-axas-success-and-shaping-its-future",
+   "date": "2026-12-07T09:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Digital abuelos: How to be a tech partner for your elders this holiday season",
+   "link": "https://www.verizon.com/about/news/digital-abuelos-tech-partner-elders-holiday-season",
+   "date": "2026-12-07T08:01:25+00:00",
+   "text": "If you are your family's go-to tech helper, a few simple smartphone tweaks, translation tools, and scam filters can keep older relatives safe and connected.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+   "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+   "date": "2026-12-07T08:00:00+00:00",
+   "text": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
+   "link": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
+   "date": "2026-12-07T05:15:00+00:00",
+   "text": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills that help drive inclusive growth at scale.",
+   "quelle": "RSS"
+  },
   {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
@@ -194,15 +275,6 @@
    "link": "https://press.aboutamazon.com/aws/2026/12/dhan-launches-tradingcharts-real-time-charting-platform-for-traders-built-with-kiro-and-powered-by-aws",
    "date": "2026-12-03T18:22:42+00:00",
    "text": "Spec-driven development with Kiro helps Dhan build TradingCharts, a differentiated trading tool for Indian traders, and extend AI-assisted engineering to its team",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-   "date": "2026-12-03T18:08:41+00:00",
-   "text": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -413,15 +485,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "7 legal aid groups test whether AI can help them serve more people",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
-   "date": "2026-12-03T00:10:00+00:00",
-   "text": "The post 7 legal aid groups test whether AI can help them serve more people appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
@@ -446,24 +509,6 @@
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/staying-aligned-in-wind-and-heat-new-multiband-antenna-adjusts-automatically",
    "date": "2026-12-03T00:00:00+00:00",
    "text": "Deutsche Telekom and Nokia have successfully completed a pilot test of an auto-tracking multiband microwave antenna.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Microsoft announces quarterly dividend",
-   "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
-   "date": "2026-12-02T22:42:36+00:00",
-   "text": "The post Microsoft announces quarterly dividend appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
-   "date": "2026-12-02T22:11:08+00:00",
-   "text": "The post Who controls AI in the classroom? What families and schools can expect from Microsoft appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -658,15 +703,6 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-   "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-   "date": "2026-12-01T20:48:14+00:00",
-   "text": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -691,15 +727,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001309",
    "date": "2026-12-01T17:00:00+00:00",
    "text": "Opened in 2005 as Hyundai Motor Group’s core vehicle-development and engineering prove-out hub in North America\nApproximately 17 million square meters in California’s Mojave Desert\nMore than 5,000 Hyundai Motor, Kia and Genesis test vehicles driven over 35 million kilometers (22 million miles) in more than 20 years, equivalent to roughly 100 times the U.S. National Highway System\n14 key testing environments spanning EV and hybrid thermal management, safety and durability, ride and noise, off-road and high-performance driving, ADAS, SDV, hydrogen fuel cell vehicles and component weathering",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "AI adoption takes a culture of change, not just training",
-   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
-   "date": "2026-12-01T15:40:00+00:00",
-   "text": "The post AI adoption takes a culture of change, not just training appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -937,15 +964,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "A Malaysian park is becoming an outdoor classroom as its wetlands recover",
-   "link": "https://news.microsoft.com/source/asia/features/community-stewardship-helps-restore-cyberjayas-green-lung/",
-   "date": "2026-11-30T17:58:00+00:00",
-   "text": "The post A Malaysian park is becoming an outdoor classroom as its wetlands recover appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "AAPL",
    "name": "Apple",
    "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
@@ -1033,15 +1051,6 @@
    "link": "https://www.verizon.com/about/news/ai-professional-growth",
    "date": "2026-11-30T11:31:25+00:00",
    "text": "Learn how to use AI for professional growth, skill development and stretch assignments that help you build new skills, take on challenges and and show your impact.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "In-person digital wellness programs foster healthy tech habits for every age",
-   "link": "https://www.verizon.com/about/news/in-person-digital-wellness-programs-healthy-tech-habits",
-   "date": "2026-11-30T09:31:25+00:00",
-   "text": "Verizon hosts practical digital wellness events across the United States to help families and older adults navigate technology safely and confidently.",
    "quelle": "RSS"
   },
   {
@@ -1279,15 +1288,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "How AI could support radiologists without replacing their expertise",
-   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
-   "date": "2026-11-25T22:25:54+00:00",
-   "text": "The post How AI could support radiologists without replacing their expertise appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MDLZ",
    "name": "Mondelez",
    "title": "Führungswechsel",
@@ -1404,15 +1404,6 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more]",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7530839822152708096/",
-   "date": "2026-11-24T16:41:15+00:00",
-   "text": "The post Outcome per dollar is the frontier. We’re advancing it at every layer: FLOPs-efficient pretraining (MAI Base 2), long RL climbs (Rocket), and token-efficient models (7 new MAI models announced last week) [Read more] appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Working at Symrise. Do what inspires you. New employer brand connects personal inspiration with career opportunities",
@@ -1428,15 +1419,6 @@
    "link": "https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization/",
    "date": "2026-11-24T12:15:00+00:00",
    "text": "Becoming a skills-enabled organization starts with the way you think about talent.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Less Code, More Context: How AI Is Reshaping the Developer Role",
-   "link": "https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role/",
-   "date": "2026-11-24T11:15:00+00:00",
-   "text": "As developers delegate more work to AI, where does their expertise matter most?",
    "quelle": "RSS"
   },
   {
@@ -1545,15 +1527,6 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "3 questions that can help universities turn AI experiments into results",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-   "date": "2026-11-23T19:37:01+00:00",
-   "text": "The post 3 questions that can help universities turn AI experiments into results appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil: Announces Pricing Terms, Expiration and Results of Cash Tender Offers for Outstanding 2030 1.900% Senior Notes, 2031 2.150% Senior Notes, 2030 3.482% Notes and 2040 4.227% Notes",
@@ -1574,39 +1547,12 @@
    "form": "8-K"
   },
   {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "How SAP Store Certification Turns into Customer Trust for Vertex",
-   "link": "https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex/",
-   "date": "2026-11-23T12:15:00+00:00",
-   "text": "For partners weighing whether SAP Store certification effort is worth it, Vertex's experience makes the case.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "The Technology Behind More Precise Finding With Galaxy SmartTag3 and SmartThings",
    "link": "https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings",
    "date": "2026-11-23T08:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Interview with Sindhu Gangadharan: “I Want People to Say ‘That Idea Started in India’”",
-   "link": "https://news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india/",
-   "date": "2026-11-23T05:15:00+00:00",
-   "text": "As SAP's biggest R&D base outside Walldorf, SAP Labs India sits at the center of the company's AI ambitions. Managing Director Sindhu Gangadharan explains why the location matters.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics、米国ニュージャージー州拠点で 商用PPQキャンペーンを完了",
-   "link": "https://www.wuxibiologics.com/press-release/jp/wuxi-biologics-u-s-site-in-new-jersey-completes-commercial-ppq-campaign/",
-   "date": "2026-11-23T04:13:27+00:00",
-   "text": "米国ニュージャージー州クランベリー、2026年11月23日 — グローバルなCRDMO（研究・開発・製造受託機関）のリーディング・カンパニーであるWuXi Biologics（2269.HK、以下「当社」）は、ニュージャージー州クランベリーにある原薬（DS）製造施設MFG18において、商用プロセス性能適格性評価（PPQ：Process Performance Qualification）キャンペーンを完了したことを発表しました。今回のPPQキャンペーン完了により、同拠点は商用製造段階へと移行しました。また、米国をはじめ世界中の顧客に高品質で信頼性の高いバイオ医薬品製造サービスを提供する当社の体制が、さらに強化されました。 今回の原薬PPQキャンペーンでは、クランベリー拠点へ技術移管された二重特異性抗体プログラムを支援しました。PPQの実施に向け、プロジェクトチームは当社のグローバル・ネットワーク全体にわたる技術的専門性とリソースを結集し、プロセスの堅牢性を高めました。こうした強固な技術基盤のもと、チームはスケジュールを前倒しし、最初のPPQバッチを完了しました。 今回の成果により、クランベリー拠点は、複雑なバイオ医薬品の商用製造を支援する能力を実証しました。この能力は、当社の世界トップクラスの品質基準、オペレーショナル・エクセレンス、そして継続的なテクノロジー・イノベーションに支えられています。現在、当社のCRDMOプラットフォーム上の統合プロジェクトの半数以上を複雑なモダリティが占めています。2026年6月30日時点で、当社は二重特異性／多重特異性抗体の統合プロジェクト221件を支援しており、そのうち3件が商用製造段階にあります。 WuXi Biologics CEOのクリス・チェン博士は、次のように述べています。 「今回の成果は、当社の米国事業にとって重要なマイルストーンであり、グローバル製造ネットワークの能力をさらに強化するものです。米国拠点とグローバル・ネットワークのシームレスな連携により、当社はプロセス開発から臨床・商用製造、試験に至るまで、エンドツーエンドのサービスを提供しています。今後もグローバルな対応力と実行力を一層高め、米国をはじめ世界中の患者さんへ、命を救う高品質な治療法をより迅速に届けられるよう、顧客の皆様を支援してまいります。」 当社は、ニュージャージー州とマサチューセッツ州の施設を一体的なネットワークとして統合し、米国における事業基盤を引き続き拡充しています。MFG18は、今回の商用PPQキャンペーン完了を経て、2027年までに総生産能力13,300リットルに達する見込みです。同施設は、1バッチ当たり最大4,000リットル、年間最大95バッチの生産に対応します。また、ニュージャージー州ロビンズビルにある製剤（DP）製造施設DP12では、バイアルおよびプレフィルドシリンジの液剤充填を行っており、1バッチ当たり最大20,000ドーズ、年間最大60バッチの生産能力を有しています。 マサチューセッツ州では、ウースター拠点が当社の後期臨床および商用製造能力をさらに強化します。米国市場で急速に拡大する需要に対応するため、同拠点の計画生産能力は36,000リットルへと引き上げられました。ウースターの原薬製造施設MFG11は、デジタル・オートメーションとハイスループット処理を活用した、柔軟かつコスト効率の高いプラットフォームを採用しています。同施設は20万平方フィートを超える規模を有し、最大バッチサイズは12,000リットルとなる予定です。 当社のグローバル製造ネットワークは、米国、アイルランド、ドイツ、中国、シンガポールに広がっており、原薬製造施設26カ所、製剤製造施設19カ所で構成されています。このネットワークを通じて、臨床開発から商用規模の製造まで、原薬と製剤にわたる統合型デュアルソーシング・ソリューションを提供しています。2026年6月30日時点で、当社は世界で49件の規制当局査察を完了しており、そのうち23件は米国食品医薬品局（FDA）および欧州医薬品庁（EMA）によるものです。 会社概要 WuXi Biologics（香港証券取引所株式コード：2269.HK）は、コンセプトから商用化まで、エンドツーエンドのソリューションを提供するグローバルCRDMOのリーディング・カンパニーです。世界中の患者さんに貢献するため、パートナー企業によるバイオ医薬品の研究、開発、製造を包括的に支援しています。* 当社は、中国、米国、アイルランド、ドイツ、シンガポールに14,000名以上の従業員を擁し、バイオ医薬品の研究開発・製造、テクノロジー・イノベーション、オペレーショナル・エクセレンスにおいて高い専門性を有しています。当社の技術と専門知識を活用し、顧客ニーズに応じた効率的で費用対効果が高く、拡張性に優れたバイオ医薬品ソリューションを提供しています。 バイオ医薬品のバリューチェーン全体にデジタル基盤とインフラを組み込むことで、データ、コンピューティング、予測を、透明性の高い顧客体験、開発期間の短縮、インテリジェントなオペレーション、効率的な製造へとつなげています。 2026年6月30日時点で、当社は1,064件の統合CMCプロジェクトを支援しており、そのうち78件がフェーズIII、28件が商用製造段階にあります。また、二重特異性抗体をはじめとする複雑なモダリティが、プロジェクト全体の半数以上を占めています。 当社は、サステナビリティを長期的な事業成長の基盤と位置づけています。グローバル・パートナーに先進的なエンドツーエンドの「グリーンCRDMOソリューション」を提供するため、技術イノベーションを継続的に推進するとともに、環境・社会・ガバナンス（ESG）における先進的な取り組みを実践しています。すべてのステークホルダーと連携して共通価値を創出し、社会と環境に好影響をもたらすとともに、バリューチェーン全体における責任ある事業運営を推進しています。 詳細： www.wuxibiologics.com *「2026 Biologics CDMO of the Year」（Large CDMOs部門、Life Science Connect / Outsourced Pharma）受賞 *「2026 Best Contract […]",
    "quelle": "RSS"
   },
   {
@@ -1906,19 +1852,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
@@ -2129,24 +2075,6 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-launches-sf6-free-compact-switchgear-space-constrained-high-voltage",
    "date": "2026-11-17T08:18:34+00:00",
    "text": "Cologne, Germany (November 17, 2026) - GE Vernova Inc. (NYSE: GEV) today announced the launch of the HYpact-145g, a new 145 kV SF₆-free advanced compact switchgear for high-voltage transmission networks. It was unveiled at the Power Transmission and Distribution Technology conference in",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions",
-   "link": "https://newsroom.ibm.com/campaign?item=3072",
-   "date": "2026-11-17T05:03:00+00:00",
-   "text": "IBM (NYSE: IBM) today announced plans to collaborate with NVIDIA and Fermi National Accelerator Laboratory (Fermilab) to advance the integration of quantum and classical computing and explore how these technologies can scale together in the modular architectures that will define fault-tolerant quantum computers.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM and AMD accelerate quantum error correction decoding at scale",
-   "link": "https://newsroom.ibm.com/blog-pelagos-accelerates-quantum-error-correction-decoding-at-scale",
-   "date": "2026-11-16T16:07:00+00:00",
-   "text": "New open-source tool from IBM and AMD helps researchers evaluate quantum error-correction decoders at scale for future fault-tolerant quantum systems. Key takeaways: IBM and AMD released Pelagos,...",
    "quelle": "RSS"
   },
   {
@@ -3699,15 +3627,6 @@
    "form": "8-K"
   },
   {
-   "sym": "GEV",
-   "name": "GE Vernova",
-   "title": "GE Vernova Foundation Marks Milestone as First Staffordshire Students Begin ‘Engineers of Change’ Programme",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-foundation-marks-milestone-first-staffordshire-students-begin-engineers",
-   "date": "2026-10-22T12:45:07+00:00",
-   "text": "STAFFORDSHIRE, UK – October 22, 2026 – The GE Vernova Foundation today celebrated the official launch of Engineers of Change in Staffordshire, with the first students beginning programming this week. The launch event brought together GE Vernova leadership, local officials, and community partners to",
-   "quelle": "RSS"
-  },
-  {
    "sym": "PG",
    "name": "Procter & Gamble",
    "title": "Quartalszahlen",
@@ -4267,62 +4186,6 @@
    "link": "/newsroom/article/from-foresight-to-flavor-symrise-advances-symvision-aitm-into-an-end-to-end-innovation-platform/",
    "date": "2026-10-08T13:42:21+00:00",
    "text": "– Expands Symvision AI™ from foresight into a four-pillar end-to-end platform\n– Combines proprietary sensory and consumer intelligence with Symrise expertise and AI\n– Creates the foundation for a broader ONE Symrise cross-divisional approach over time",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "TSM",
-   "name": "Taiwan Semiconductor",
-   "title": "Meldung (6-K)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000680/tsm-revenue20261008.htm",
-   "date": "2026-10-08T10:12:39+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Meldung (6-K)",
-   "form": "6-K"
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "title": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
-   "link": "/eng/ir/news/2610081800.html",
-   "date": "2026-10-08T09:00:00+00:00",
-   "text": "FAST RETAILING CO., LTD.\n(221KB)\nto Japanese page\nto Chinese page\nFY2026 Highlights\nConsolidated Results: Achieves a record performance for the fifth consecutive year\nFY2026 revenue: 3.9633 trillion yen (+16.6% year on year), business profit: 718.4 billion yen (+30.4%),\nand profit attributable to owners of the Parent: 542.5 billion yen (+25.3%).\nUNIQLO operations in all regions reported year-on-year revenue and profit gains. The opening of high-quality stores that effectively convey the value of LifeWear, and strategically enhancing coordination of products, store displays, and customer communication helped increase support for the UNIQLO brand.\nWe plan to offer a year-end dividend of 530 yen per share. When added to the 320 yen interim dividend, that would generate a scheduled annual dividend of 850 yen for FY2026; an increase of 350 yen compared to the previous year. We will prioritize growth investments to drive business expansion, while also maintaining a high level of shareholder returns.\nUNIQLO Japan: Reports full-year revenue and profit gains, achieves a record performance\nFY2026 revenue: 1.0848 trillion yen (+5.7%), business profit: 196.0 billion yen (+8.1%).\nFY2026 same-store sales increased 5.1% on buoyant sales of products that reflected on-trend silhouettes and materials, and strong sales of functional ranges that met customer needs.\nThe full-year gross profit margin contracted by 0.1 point after a weakening in yen rates on forward exchange contracts inflated the cost of sales ratio primarily in the first half. The selling, general and administrative expense ratio improved by 0.4 points to 32.6%.\nUNIQLO International: Reports large full-year revenue and profit gains, achieves a record performance\nFY2026 revenue: 2.4111 trillion yen (+26.2%), business profit: 439.8 billion yen (+44.1%).\nUNIQLO operations continued to generate growth across all regions. In local currency terms, South Korea, Southeast Asia, India & Australia, North America, and Europe all reported double-digit revenue and profit gains, while the Greater China region reported a rise in revenue and double-digit year-on-year profit growth.\nThe business profit margin increased in all regions.\nGU: Generates a rise in full-year revenue and a significant expansion in profits\nFY2026 revenue: 336.7 billion yen (+1.8%), business profit: 31.5 billion yen (+11.0%).\nFourth-quarter sales struggled due to lingering issues with satisfying ongoing demand for Summer items and balancing product lineup, as the brand switched over to a new collection from Fall Winter 2026.\nImproved the quality of operations by tightening product numbers and focusing on strong-selling items, and enhancing sales planning precision.\nGlobal Brands: Reports a decline in revenue but an increase in profit in FY2026\nWhile Global Brands revenue decreased to 128.5 billion yen (−2.3%), business profit increased to 2.8 billion yen (+6.8%).\nThe Theory business is in a global structural reform transitional period, which resulted in a decline in full-year revenue and a largely steady level of profit in local currency terms. The PLST business reported higher revenue and profit. The Comptoir des Cotonniers/Princesse tam.tam business reported a decline in full-year revenue and a slight contraction in business losses in local currency terms. Operating losses contracted significantly compared to the previous year, in which an impairment loss was recorded.\nFY2027 consolidated estimates: Forecast another record performance on significant revenue and profit gains\nFY2027 consolidated revenue: 4.4500 trillion yen (+12.3%), consolidated business profit: 830.0 billion yen (+15.5%), and profit attributable to owners of the Parent: 560.0 billion yen (+3.2%).\nWe forecast an annual dividend in FY2027 of 900 yen per share, split equally between interim and year-end dividends of 450 yen each. That would represent an increase in the annual dividend of 50 yen compared to FY2026.\nFY2026 in Focus\nUNIQLO Japan: Reports full-year revenue and profit gains, achieves a record performance\nUNIQLO Japan achieved a record performance in fiscal 2026, after reporting year-on-year revenue and profit gains. UNIQLO Japan revenue totaled 1.0848 trillion yen (+5.7% year-on-year) and business profit expanded to 196.0 billion yen (+8.1% year-on-year). Full-year same-store sales expanded by 5.1% year-on-year, with the buoyant sales performance being driven by highly functional ranges, such as Ultra Stretch Pants and UV Protection items, and products that reflected on-trend silhouettes, such as Barrel Pants. The gross profit margin contracted by 0.1 point year-on-year. In the first half from 1 September 2025 through 28 February 2026, the gross profit margin contracted by 0.2 points after a weakening in yen rates on forward exchange contracts used for procurement purposes inflated the cost of sales ratio. However, that was followed by a 0.3 point improvement in the gross profit margin in the second half of the year, from March 1, 2026 through August 31, 2026. While yen rates on the forward exchange contracts used for procurement purposes weakened during the second half, the volume of additional production orders decreased, reducing the impact of spot exchange rates and improving the cost of sales ratio. Meanwhile, the selling, general and administrative expense ratio improved by 0.4 points to 32.6%, due to lower personnel and store rent expense ratios primarily in the first half of the year.\nUNIQLO International: Reports large full-year revenue and profit gains, achieves a record performance\nUNIQLO International reported a record high performance in fiscal 2026 on the back of significant increases in both revenue and profit, with revenue rising to 2.4111 trillion yen (+26.2% year-on-year) and business profit expanding to 439.8 billion yen (+44.1% year-on-year). The business profit margin also improved following the reporting of double-digit revenue and profit growth across all regional operations.\nBreaking",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8001.T",
-   "name": "Itochu",
-   "title": "[Update] Summary and Presentation materials of U.S. Business Tour (Power/ Construction-Materials/ Real Estate, etc.) have been posted",
-   "link": "https://www.itochu.co.jp/en/ir/doc/presentation/operating_segments/index.html#fy-2026",
-   "date": "2026-10-08T07:40:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "title": "Annual Results Announcement for the Year Ended 31 August 2026 and Resumption of Trading",
-   "link": "/eng/ir/library/tanshin.html",
-   "date": "2026-10-08T06:40:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "title": "Overseas Regulatory Announcement - [Company's Revision to its Dividend Estimate for the Year Ending August 31, 2026] [PDF: 260KB]",
-   "link": "/eng/ir/news/pdf/ir_202610081530-DividendEstimate_eng.pdf",
-   "date": "2026-10-08T06:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "title": "Fast Retailing Announcements and Notices - [Trading Halt] [PDF: 133KB]",
-   "link": "/eng/ir/news/pdf/2610081300_TradingHalt_eng.pdf",
-   "date": "2026-10-08T04:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   }
  ],
