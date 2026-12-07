@@ -42,25 +42,37 @@ Die Rangfolge richtet sich nach dem Börsenwert unter den Firmen mit zwei Zahlun
 
 AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Schwerpunkten bei Krebs, Herz-Kreislauf-Erkrankungen und seltenen Krankheiten. Astrazeneca zahlt halbjährlich, nämlich im Mär, Sep. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,6 % und beim Gewinn ein Plus von 45,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,2 %, der Gewinn wuchs um 26,2 % und die Dividende wuchs um 3,2 % pro Jahr. Im Aktien-Hub stehen KGV 28,9, Rendite 1,7 %, Börsenwert 272,9 Mrd. €.
 
+Mehr zu Astrazeneca: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/astrazeneca/) · [Dividendenhistorie](/dividende/astrazeneca/) · [AstraZeneca erhält EU-Zulassungsempfehlung für Blutdruckmittel Baxfendy](/news/astrazeneca-baxfendy-eu-zulassungsempfehlung/)
+
 ### 2. Inditex
 
 Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Inditex zahlt halbjährlich, nämlich im Mai, Nov. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Plus von 6,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,3 %, der Gewinn wuchs um 41,3 % und die Dividende wuchs um 36,9 % pro Jahr. Die Hub-Kennzahlen: KGV 30,0, Rendite 2,8 %, Börsenwert 186,4 Mrd. €.
+
+Mehr zu Inditex: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/inditex/) · [Dividendenhistorie](/dividende/inditex/)
 
 ### 3. Banco Santander
 
 Banco Santander (Spanien) gehört zur Branche Banken. Die Dividende wird zweimal im Jahr gezahlt (Mai, Nov). Im Fünfjahresschnitt gilt: die Dividende wuchs um 0,2 % jährlich. Im Aktien-Hub stehen KGV 11,8, Rendite 2,1 %, Börsenwert 159,1 Mrd. €.
 
+Mehr zu Banco Santander: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-santander-s-a/) · [Dividendenhistorie](/dividende/banco-santander-s-a/) · [Banco Santander zieht 150,6 Millionen eigene Aktien ein](/news/banco-santander-kapitalherabsetzung-november-2026/)
+
 ### 4. Anheuser-Busch InBev
 
 Anheuser-Busch InBev ist der größte Brauer der Welt mit Marken wie Budweiser, Corona und Stella Artois. Zwei Zahlungen pro Jahr (Mai, Nov). Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,8 % und der Gewinn wuchs um 37,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 0,7 % und beim Gewinn ein Plus von 16,8 %. Im Aktien-Hub stehen KGV 23,0, Rendite 1,6 %, Börsenwert 145,9 Mrd. €.
+
+Mehr zu Anheuser-Busch InBev: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/anheuser-busch-inbev/) · [Dividendenhistorie](/dividende/anheuser-busch-inbev/)
 
 ### 5. Enel
 
 Enel ist Italiens größter Stromversorger und betreibt Netze, Kraftwerke und erneuerbare Energien in Europa und Amerika. Enel zahlt halbjährlich, nämlich im Jan, Jul. Im Geschäftsjahr 2024 sank der Umsatz um 20,4 %, der Gewinn stieg um 104,1 %.
 
+Mehr zu Enel: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/enel/) · [Dividendenhistorie](/dividende/enel/)
+
 ### 6. Intesa Sanpaolo
 
 Intesa Sanpaolo ist Italiens größte Bank mit Privatkunden, Unternehmen und Vermögensverwaltung. Zwei Zahlungen pro Jahr (Mai, Nov).
+
+Mehr zu Intesa Sanpaolo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/intesa-sanpaolo/) · [Dividendenhistorie](/dividende/intesa-sanpaolo/)
 
 ## Häufige Fragen
 

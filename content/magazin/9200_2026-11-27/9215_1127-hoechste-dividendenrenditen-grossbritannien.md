@@ -54,17 +54,25 @@ Greencoat UK Wind besitzt Anteile an Offshore-Windparks in Großbritannien. Die 
 
 Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Die Dividendenrendite beträgt 7,3 %, und der freie Cashflow deckt die Ausschüttung zu 49 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,0 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 2,7 %, der Gewinn stieg um 55,3 %.
 
+Mehr zu J Sainsbury: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/j-sainsbury/) · [Dividendenhistorie](/dividende/j-sainsbury/)
+
 ### 4. Legal & General
 
 Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 7,0 % Rendite gehört Legal & General zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 28 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
+
+Mehr zu Legal & General: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/legal-und-general/) · [Dividendenhistorie](/dividende/legal-und-general/) · [Legal & General: Non-Executive Director Nilufer Kheraj verlässt das Board](/news/legal-and-general-board-wechsel-nilufer-kheraj/)
 
 ### 5. Standard Life
 
 Phoenix Group, früher Standard Life, verwaltet Rentenpolicen und Lebensversicherungen in Großbritannien. Mit 6,5 % Rendite gehört Standard Life zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 4,7 % jährlich.
 
+Mehr zu Standard Life: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/standard-life/) · [Dividendenhistorie](/dividende/standard-life/)
+
 ### 6. M&G
 
 M&G ist ein britischer Vermögensverwalter und Versicherer, der aus der Prudential abgespalten wurde. Die Dividendenrendite beträgt 6,1 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 23,3 % und die Dividende schrumpfte um 1,2 % pro Jahr.
+
+Mehr zu M&G: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/m-und-g/) · [Dividendenhistorie](/dividende/m-und-g/)
 
 ### 7. Aberdeen
 
@@ -81,6 +89,8 @@ Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen,
 ### 10. Vodafone Group Public LTD CO
 
 Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Anleger erhalten aktuell 5,4 % Dividendenrendite; der freie Cashflow reicht für 16 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,6 % und die Dividende schrumpfte um 2,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,0 %.
+
+Mehr zu Vodafone Group Public LTD CO: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vodafone-group-public/) · [Vodafone: Abschreibung auf Deutschland führt zum Milliardenverlust, das operative Ergebnis wächst um 6,4 %](/news/vodafone-h1-fy27-abschreibung-deutschland-prognose/)
 
 ## Häufige Fragen
 

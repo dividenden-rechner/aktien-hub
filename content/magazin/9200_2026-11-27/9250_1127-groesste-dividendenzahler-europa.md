@@ -46,37 +46,55 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 Hsbc (Großbritannien) gehört zur Branche Banken. Hsbc schüttete zuletzt etwa 13,5 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 34,6 % und die Dividende wuchs um 50,4 % pro Jahr.
 
+Mehr zu Hsbc: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/hsbc-holdings/) · [Dividendenhistorie](/dividende/hsbc-holdings/) · [HSBC Holdings: Aktienrückkauf schreitet mit Millionenbetrag voran](/news/hsbc-aktienrueckkauf-dezember-2026/)
+
 ### 2. Nestlé
 
 Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Nestlé schüttete zuletzt etwa 9,2 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,0 % unter und der Gewinn 17,0 % unter dem Vorjahr. Zur Bewertung: KGV 25,2, Rendite 3,5 %, Börsenwert 247,2 Mrd. €.
+
+Mehr zu Nestlé: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/nestl/) · [Dividendenhistorie](/dividende/nestl/)
 
 ### 3. Roche
 
 Roche ist ein Schweizer Pharma- und Diagnostikkonzern mit Krebsmedikamenten und Labortests. Die Ausschüttung summiert sich auf rund 9,1 Mrd. US-Dollar im Jahr. Roche steigerte im Geschäftsjahr 2025 den Umsatz um 1,5 % und den Gewinn um 55,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,7 %, der Gewinn schrumpfte um 2,1 % und die Dividende wuchs um 1,5 % pro Jahr.
 
+Mehr zu Roche: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/roche/) · [Dividendenhistorie](/dividende/roche/)
+
 ### 4. Shell
 
 Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Ausschüttung summiert sich auf rund 8,5 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und die Dividende wuchs um 8,4 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 6,1 % unter und der Gewinn 10,8 % über dem Vorjahr.
+
+Mehr zu Shell: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/shell/) · [Dividendenhistorie](/dividende/shell/) · [Shell treibt Aktienrückkaufprogramm im November 2026 voran](/news/shell-aktienrueckkauf-november-2026/)
 
 ### 5. TotalEnergies
 
 TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. TotalEnergies schüttete zuletzt etwa 8,4 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2025 lag der Umsatz 6,2 % unter und der Gewinn 16,7 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % und die Dividende wuchs um 5,2 % pro Jahr.
 
+Mehr zu TotalEnergies: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/totalenergies/) · [Dividendenhistorie](/dividende/totalenergies/)
+
 ### 6. Lvmh
 
 LVMH ist der weltgrößte Luxuskonzern mit Marken wie Louis Vuitton, Dior, Moët & Chandon und Sephora. Die Ausschüttung summiert sich auf rund 7,9 Mrd. US-Dollar im Jahr. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 1,7 % und beim Gewinn ein Minus von 17,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 10,0 % und die Dividende wuchs um 13,0 % pro Jahr. Im Aktien-Hub stehen KGV 15,7, Rendite 3,3 %, Börsenwert 197,2 Mrd. €.
+
+Mehr zu Lvmh: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/lvmh/) · [Dividendenhistorie](/dividende/lvmh/)
 
 ### 7. Novartis
 
 Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Zuletzt flossen rund 7,8 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,1 %, der Gewinn wuchs um 11,6 % und die Dividende wuchs um 4,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,6 %, der Gewinn stieg um 17,1 %.
 
+Mehr zu Novartis: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/novartis/) · [Dividendenhistorie](/dividende/novartis/) · [Novartis: EU-Ausschuss empfiehlt Cosentyx für Jugendliche mit Hidradenitis suppurativa](/news/novartis-cosentyx-hs-zulassung-empfehlung-kurz/)
+
 ### 8. Novo Nordisk
 
 Novo Nordisk ist der Hersteller von Insulin und Abnehmmitteln wie Ozempic und Wegovy. Zuletzt flossen rund 7,5 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 19,5 %, der Gewinn wuchs um 19,4 % und die Dividende wuchs um 20,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,4 % und beim Gewinn ein Plus von 1,4 %.
 
+Mehr zu Novo Nordisk: [Novo Nordisk: EU-Zulassung für Frehemgo bei Hämophilie A](/news/novo-nordisk-frehemgo-eu-zulassung-kurz/)
+
 ### 9. Deutsche Telekom
 
 Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom schüttete zuletzt etwa 7,0 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,4 %, der Gewinn wuchs um 18,2 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,9 % über und der Gewinn 14,3 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 13,9, Rendite 3,6 %, Börsenwert 134,6 Mrd. €.
+
+Mehr zu Deutsche Telekom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/deutsche-telekom/) · [Dividendenhistorie](/dividende/deutsche-telekom/) · [Deutsche Telekom: Umsatz +7,5 % auf 31,1 Mrd. Euro, Prognose leicht erhöht – 1,10 Euro Dividende vorgeschlagen](/news/deutsche-telekom-q3-2026-zahlen-prognose/)
 
 ### 10. British American Tobacco
 

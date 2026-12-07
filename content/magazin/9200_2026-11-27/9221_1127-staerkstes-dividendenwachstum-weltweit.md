@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-Becken. Jahr für Jahr hob EQT die Dividende zuletzt im Schnitt um 39,7 % an. Der Umsatz lag im letzten Jahr (2025) 63,9 % über dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 23,1 % pro Jahr.
 
+Mehr zu EQT: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/eqt/) · [Dividendenhistorie](/dividende/eqt/)
+
 ### 2. Micron Technology
 
 Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 39,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 36,9 % und der Gewinn wuchs um 70,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Im Aktien-Hub stehen KGV 9,8, Rendite 0,1 %, Börsenwert 769,9 Mrd. €.
+
+Mehr zu Micron Technology: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/micron-technology/) · [Dividendenhistorie](/dividende/micron-technology/)
 
 ### 3. NatWest
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,2 % pro Jahr gestiegen. Die Hub-Kennzahlen: KGV 8,7, Rendite 4,7 %, Börsenwert 61,0 Mrd. €.
 
+Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+
 ### 4. Ford Motor Co
 
 Ford baut Autos und Lieferwagen wie den F-150 und Elektrofahrzeuge und betreibt eine eigene Finanzierung. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,0 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Die Hub-Kennzahlen: Rendite 5,1 %, Börsenwert 43,2 Mrd. €.
+
+Mehr zu Ford Motor Co: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/ford-motor/) · [Dividendenhistorie](/dividende/ford-motor/) · [Ford Motor Company stoppt Fahrzeugproduktion in Köln-Niehl im Juni 2028](/news/ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028/)
 
 ### 5. Fresnillo
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Beim Dividendenwachstum liegt Fresnillo mit 37,8 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % pro Jahr. Die Hub-Kennzahlen: KGV 17,2, Rendite 4,0 %, Börsenwert 22,1 Mrd. €.
 
+Mehr zu Fresnillo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fresnillo/) · [Dividendenhistorie](/dividende/fresnillo/)
+
 ### 6. Chugai Pharmaceutical
 
 Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Chugai Pharmaceutical die Dividende zuletzt im Schnitt um 37,7 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 7,5 %, der Gewinn stieg um 12,1 %. Die Hub-Kennzahlen: KGV 28,2, Rendite 3,7 %, Börsenwert 70,3 Mrd. €.
+
+Mehr zu Chugai Pharmaceutical: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/chugai-pharmaceutical/)
 
 ### 7. Inditex
 
 Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % jährlich. Inditex steigerte im Geschäftsjahr 2026 den Umsatz um 3,2 % und den Gewinn um 6,0 %. Die Hub-Kennzahlen: KGV 30,0, Rendite 2,8 %, Börsenwert 186,4 Mrd. €.
 
+Mehr zu Inditex: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/inditex/) · [Dividendenhistorie](/dividende/inditex/)
+
 ### 8. Host Hotels & Resorts
 
 Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,6 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 30,4 % jährlich. Host Hotels & Resorts steigerte im Geschäftsjahr 2025 den Umsatz um 7,6 % und den Gewinn um 9,8 %.
+
+Mehr zu Host Hotels & Resorts: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/host-hotels-und-resorts/) · [Dividendenhistorie](/dividende/host-hotels-und-resorts/) · [Host Hotels & Resorts hebt nach RevPAR-Wachstum von 8,8 % Jahresprognose an](/news/host-hotels-resorts-q3-2026-zahlen-prognose/)
 
 ### 9. Engie
 
 Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Jahr für Jahr hob Engie die Dividende zuletzt im Schnitt um 36,3 % an. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % unter und der Gewinn 6,8 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 17,4, Rendite 5,1 %, Börsenwert 66,7 Mrd. €.
 
+Mehr zu Engie: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/engie/) · [Dividendenhistorie](/dividende/engie/)
+
 ### 10. Comfort Systems Usa
 
 Comfort Systems USA baut und wartet Heizung, Lüftung und Klimatechnik für Gewerbebauten und Rechenzentren. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 35,6 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 29,5 % und beim Gewinn ein Plus von 95,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,1 % und der Gewinn wuchs um 46,8 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 25,4, Rendite 0,3 %, Börsenwert 38,5 Mrd. €.
+
+Mehr zu Comfort Systems Usa: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/comfort-systems-usa/) · [Dividendenhistorie](/dividende/comfort-systems-usa/)
 
 ## Häufige Fragen
 

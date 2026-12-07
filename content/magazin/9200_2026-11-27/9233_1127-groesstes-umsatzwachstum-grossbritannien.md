@@ -46,6 +46,8 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr. Die Hub-Kennzahlen: KGV 44,6, Rendite 1,3 %, Börsenwert 66,7 Mrd. €.
 
+Mehr zu London Stock Exchange: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/london-stock-exchange-group/) · [Dividendenhistorie](/dividende/london-stock-exchange-group/)
+
 ### 2. Londonmetric Property
 
 LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 30,6 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 17,1 % über und der Gewinn 15,0 % unter dem Vorjahr. Zur Bewertung: KGV 14,4, Rendite 5,8 %, Börsenwert 5,1 Mrd. €.
@@ -66,6 +68,8 @@ Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsd
 
 Auto Trader betreibt Britanniens größten Online-Marktplatz für Gebrauchtwagen und verdient an Händlerabos. Der Umsatz wuchs über fünf Jahre im Schnitt um 18,9 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,9 %, der Gewinn stieg um 4,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,1 % pro Jahr. Im Aktien-Hub stehen KGV 16,4, Rendite 1,9 %, Börsenwert 5,8 Mrd. €.
 
+Mehr zu Autotrader: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/autotrader-group/) · [Dividendenhistorie](/dividende/autotrader-group/)
+
 ### 7. Mitie
 
 Mitie ist ein britischer Facility-Management-Dienstleister, der Gebäude reinigt, wartet und Sicherheitsdienste erbringt. Die Erlöse stammen aus langfristigen Dienstleistungsverträgen. Mit 17,6 % Umsatzwachstum pro Jahr über fünf Jahre gehört Mitie zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 10,5 %, der Gewinn sank um 18,5 %. Zur Bewertung: KGV 33,9, Rendite 2,1 %, Börsenwert 3,4 Mrd. €.
@@ -74,13 +78,19 @@ Mitie ist ein britischer Facility-Management-Dienstleister, der Gebäude reinigt
 
 AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Schwerpunkten bei Krebs, Herz-Kreislauf-Erkrankungen und seltenen Krankheiten. Der Umsatz wuchs über fünf Jahre im Schnitt um 17,2 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 26,2 % und die Dividende wuchs um 3,2 % jährlich. Astrazeneca steigerte im Geschäftsjahr 2025 den Umsatz um 8,6 % und den Gewinn um 45,3 %.
 
+Mehr zu Astrazeneca: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/astrazeneca/) · [Dividendenhistorie](/dividende/astrazeneca/) · [AstraZeneca erhält EU-Zulassungsempfehlung für Blutdruckmittel Baxfendy](/news/astrazeneca-baxfendy-eu-zulassungsempfehlung/)
+
 ### 9. Intercontinental Hotels
 
 InterContinental Hotels Group betreibt Marken wie Holiday Inn, Crowne Plaza und Intercontinental, überwiegend im Franchise. Der Umsatz wuchs über fünf Jahre im Schnitt um 16,7 % pro Jahr. Intercontinental Hotels steigerte im Geschäftsjahr 2025 den Umsatz um 5,4 % und den Gewinn um 20,7 %. Zur Bewertung: KGV 36,8, Rendite 1,0 %, Börsenwert 25,8 Mrd. €.
 
+Mehr zu Intercontinental Hotels: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/intercontinental-hotels-group/) · [Dividendenhistorie](/dividende/intercontinental-hotels-group/)
+
 ### 10. Next
 
 Next ist ein britischer Modehändler mit Läden, Online-Shop und dem Katalog Next Directory. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 16,0 % zu. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 25,4 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 12,8 %, der Gewinn stieg um 20,7 %.
+
+Mehr zu Next: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/next/) · [Dividendenhistorie](/dividende/next/)
 
 ## Häufige Fragen
 

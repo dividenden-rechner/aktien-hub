@@ -46,17 +46,25 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Jahr für Jahr hob NatWest die Dividende zuletzt im Schnitt um 38,2 % an.
 
+Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+
 ### 2. Fresnillo
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 37,8 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % jährlich.
+
+Mehr zu Fresnillo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fresnillo/) · [Dividendenhistorie](/dividende/fresnillo/)
 
 ### 3. JD Sports Fashion
 
 JD Sports Fashion verkauft Sportschuhe und Sportmode über Läden und Online-Shops in Europa und den USA. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 28,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,1 % und der Gewinn wuchs um 3,4 % pro Jahr. Im Geschäftsjahr 2026 lag der Umsatz 10,5 % über und der Gewinn 11,0 % unter dem Vorjahr.
 
+Mehr zu JD Sports Fashion: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/jd-sports-fashion/) · [Dividendenhistorie](/dividende/jd-sports-fashion/)
+
 ### 4. Antofagasta
 
 Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Jahr für Jahr hob Antofagasta die Dividende zuletzt im Schnitt um 24,7 % an. Antofagasta steigerte im Geschäftsjahr 2025 den Umsatz um 30,3 % und den Gewinn um 60,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 % und der Gewinn wuchs um 21,3 % jährlich. Im Aktien-Hub stehen KGV 28,7, Rendite 1,0 %, Börsenwert 35,3 Mrd. €.
+
+Mehr zu Antofagasta: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/antofagasta/) · [Dividendenhistorie](/dividende/antofagasta/)
 
 ### 5. British Land Company Public Limited Company(the)
 
@@ -73,6 +81,8 @@ Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros
 ### 8. London Stock Exchange
 
 London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Jahr für Jahr hob London Stock Exchange die Dividende zuletzt im Schnitt um 16,8 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 38,8 % und der Gewinn wuchs um 20,7 % jährlich. Die Hub-Kennzahlen: KGV 44,6, Rendite 1,3 %, Börsenwert 66,7 Mrd. €.
+
+Mehr zu London Stock Exchange: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/london-stock-exchange-group/) · [Dividendenhistorie](/dividende/london-stock-exchange-group/)
 
 ### 9. Hikma Pharmaceuticals Public
 

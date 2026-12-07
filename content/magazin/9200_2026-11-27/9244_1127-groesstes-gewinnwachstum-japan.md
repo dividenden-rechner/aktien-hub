@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 Mitsubishi Heavy Industries baut Kraftwerke, Schiffe, Flugzeugteile und Raketen und ist Japans größter Rüstungslieferant. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,2 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende schrumpfte um 19,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 14,1 %, der Gewinn stieg um 35,3 %. Im Aktien-Hub stehen KGV 30,9, Rendite 0,8 %, Börsenwert 59,0 Mrd. €.
 
+Mehr zu Mitsubishi Heavy Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mitsubishi-heavy-industries/) · [Dividendenhistorie](/dividende/mitsubishi-heavy-industries/) · [Mitsubishi Heavy: Gasturbinen und Kernkraft treiben den Halbjahresgewinn um 45 %, Prognose und Rückkauf folgen](/news/mitsubishi-heavy-industries-halbjahr-fy2026-gasturbinen/)
+
 ### 2. Sumitomo Electric Industries
 
 Sumitomo Electric Industries ist ein börsennotierter Konzern aus Japan. Jährlich 45,7 % mehr Gewinn über fünf Jahre bringen Sumitomo Electric Industries auf diesen Platz. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,9 % und die Dividende wuchs um 36,9 % pro Jahr. Sumitomo Electric Industries steigerte im Geschäftsjahr 2026 den Umsatz um 9,2 % und den Gewinn um 90,7 %.
+
+Mehr zu Sumitomo Electric Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-electric-industries/)
 
 ### 3. SCREEN
 
 SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung und Drucktechnik. Der Gewinn wuchs über fünf Jahre im Schnitt um 43,4 % pro Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,6 % und die Dividende wuchs um 26,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 3,1 % unter und der Gewinn 7,5 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 16,0, Rendite 3,8 %, Börsenwert 8,5 Mrd. €.
 
+Mehr zu SCREEN: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/screen-holdings/) · [Dividendenhistorie](/dividende/screen-holdings/)
+
 ### 4. Advantest
 
 Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Das Gewinnwachstum von 40,0 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 29,3 % und die Dividende schrumpfte um 6,4 % jährlich.
+
+Mehr zu Advantest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/advantest/) · [Dividendenhistorie](/dividende/advantest/)
 
 ### 5. Olympus
 
 Olympus stellt Endoskope und medizinische Geräte her und hat bei Magen- und Darmspiegelungen einen sehr hohen Marktanteil. Der Gewinn wuchs über fünf Jahre im Schnitt um 39,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Minus von 42,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 % und die Dividende wuchs um 20,1 % jährlich. Im Aktien-Hub stehen KGV 33,1, Rendite 1,5 %, Börsenwert 12,9 Mrd. €.
 
+Mehr zu Olympus: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/olympus/) · [Dividendenhistorie](/dividende/olympus/)
+
 ### 6. Tokyo GAS
 
 Tokyo Gas ist Japans größter Gasversorger und liefert Gas, Strom und Energiedienste im Großraum Tokio. Jährlich 35,6 % mehr Gewinn über fünf Jahre bringen Tokyo GAS auf diesen Platz. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,9 % und die Dividende wuchs um 12,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 7,5 % über dem Vorjahr. Zur Bewertung: KGV 10,8, Rendite 1,6 %, Börsenwert 14,1 Mrd. €.
+
+Mehr zu Tokyo GAS: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/tokyo-gas/) · [Dividendenhistorie](/dividende/tokyo-gas/)
 
 ### 7. Sompo
 
 Sompo (Japan) gehört zur Branche Versicherer. Jährlich 35,1 % mehr Gewinn über fünf Jahre bringen Sompo auf diesen Platz. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 2,5 % jährlich. Die Hub-Kennzahlen: KGV 10,3, Rendite 2,1 %, Börsenwert 38,0 Mrd. €.
 
+Mehr zu Sompo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sompo-holdings/) · [Dividendenhistorie](/dividende/sompo-holdings/)
+
 ### 8. Dai Nippon Printing
 
 Dai Nippon Printing ist Japans größter Druckkonzern und fertigt neben Verpackungen auch Bauteile für Displays und Batterien. Jährlich 32,9 % mehr Gewinn über fünf Jahre bringen Dai Nippon Printing auf diesen Platz. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,5 % und die Dividende schrumpfte um 9,0 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,8 % und beim Gewinn ein Minus von 6,1 %.
+
+Mehr zu Dai Nippon Printing: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/dai-nippon-printing/) · [Dividendenhistorie](/dividende/dai-nippon-printing/)
 
 ### 9. The Yokohama Rubber
 
 Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen für Landmaschinen und Industrie her. Jährlich 32,0 % mehr Gewinn über fünf Jahre bringen The Yokohama Rubber auf diesen Platz. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,5 % und die Dividende wuchs um 15,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 12,8 % und beim Gewinn ein Plus von 40,7 %.
 
+Mehr zu The Yokohama Rubber: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/yokohama-rubber/) · [Dividendenhistorie](/dividende/yokohama-rubber/)
+
 ### 10. Canon
 
 Canon ist ein börsennotierter Konzern aus Japan. Jährlich 31,9 % mehr Gewinn über fünf Jahre bringen Canon auf diesen Platz. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 107,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und die Dividende wuchs um 14,9 % jährlich. Die Hub-Kennzahlen: KGV 13,8, Rendite 3,2 %, Börsenwert 26,2 Mrd. €.
+
+Mehr zu Canon: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/canon/)
 
 ## Häufige Fragen
 

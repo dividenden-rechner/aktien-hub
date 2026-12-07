@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Zahl der Jahre mit Dividendenerhöhung in Fo
 
 DOVER (USA) gehört zur Branche Maschinenbau. DOVER hat die Dividende 71 Jahre in Folge erhöht. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,9 %, der Gewinn wuchs um 9,9 % und die Dividende wuchs um 1,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 4,5 %, der Gewinn sank um 59,4 %.
 
+Mehr zu DOVER: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/dover/) · [Dividendenhistorie](/dividende/dover/)
+
 ### 2. PROCTER & GAMBLE Co
 
 Procter & Gamble stellt Haushalts- und Pflegeprodukte her, mit Marken wie Ariel, Pampers und Gillette. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 2,3 % und die Dividende wuchs um 5,6 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,3 % und beim Gewinn ein Plus von 0,5 %. Die Hub-Kennzahlen: KGV 26,5, Rendite 2,5 %, Börsenwert 394,2 Mrd. €.
+
+Mehr zu PROCTER & GAMBLE Co: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/procter-gamble/) · [Dividendenhistorie](/dividende/procter-gamble/)
 
 ### 3. Parker-hannifin
 
 Parker-hannifin (USA) gehört zur Branche Maschinenbau. Parker-hannifin hat die Dividende 70 Jahre in Folge erhöht. Parker-hannifin steigerte im Geschäftsjahr 2026 den Umsatz um 8,3 % und den Gewinn um 3,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,4 %, der Gewinn wuchs um 15,9 % und die Dividende wuchs um 15,1 % pro Jahr. Im Aktien-Hub stehen KGV 32,6, Rendite 0,8 %, Börsenwert 112,4 Mrd. €.
 
+Mehr zu Parker-hannifin: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/parker-hannifin/) · [Dividendenhistorie](/dividende/parker-hannifin/) · [Parker Hannifin erzielt Rekordgewinn von 8,90 US-Dollar je Aktie im ersten Quartal](/news/parker-hannifin-rekordergebnisse-q1-2027/)
+
 ### 4. Emerson Electric Co.
 
 Emerson Electric Co. (USA) gehört zur Branche Elektro- und Energietechnik. Emerson Electric Co. hat die Dividende 70 Jahre in Folge erhöht. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 %, der Gewinn wuchs um 3,2 % und die Dividende wuchs um 1,9 % jährlich. Emerson Electric Co. steigerte im Geschäftsjahr 2026 den Umsatz um 5,4 % und den Gewinn um 18,5 %. Zur Bewertung: KGV 35,0, Rendite 1,4 %, Börsenwert 87,2 Mrd. €.
+
+Mehr zu Emerson Electric Co.: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/emerson-electric/) · [Dividendenhistorie](/dividende/emerson-electric/) · [Emerson Electric erhöht Dividende um 7 % nach Q4-Gewinn von 1,86 US-Dollar je Aktie](/news/emerson-electric-q4-dividende-2026/)
 
 ### 5. Genuine Parts CO
 
 Genuine Parts CO (USA) gehört zur Branche Technischer Großhandel. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 % und die Dividende wuchs um 5,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 3,5 %, der Gewinn sank um 92,7 %. Die Hub-Kennzahlen: Rendite 3,4 %, Börsenwert 16,1 Mrd. €.
 
+Mehr zu Genuine Parts CO: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/genuine-parts/) · [Dividendenhistorie](/dividende/genuine-parts/) · [Genuine Parts Company bestätigt Ausblick 2026 und treibt Motion-Abspaltung voran](/news/genuine-parts-bestaetigt-prognose-und-treibt-motion-abspaltung-voran/)
+
 ### 6. Cincinnati Financial
 
 Cincinnati Financial (USA) gehört zur Branche Versicherer. Seit 66 Jahren ohne Unterbrechung steigt die Dividende. Cincinnati Financial steigerte im Geschäftsjahr 2025 den Umsatz um 11,4 % und den Gewinn um 4,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 14,5 % und die Dividende wuchs um 7,7 % jährlich.
+
+Mehr zu Cincinnati Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/cincinnati-financial/) · [Dividendenhistorie](/dividende/cincinnati-financial/)
 
 ### 7. Johnson & Johnson
 
 Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Johnson & Johnson hat die Dividende 64 Jahre in Folge erhöht. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %.
 
+Mehr zu Johnson & Johnson: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/johnson-johnson/) · [Dividendenhistorie](/dividende/johnson-johnson/) · [J&J greift nach Augen-Startup Ollin: bis zu 3,4 Mrd. USD, rund ein Sechstel des freien Cashflows](/news/johnson-johnson-ollin/)
+
 ### 8. Coca Cola CO
 
 Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Die Erhöhungsserie ist mit 64 Jahren eine der längsten der Liste. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,7 %, der Gewinn wuchs um 11,1 % und die Dividende wuchs um 4,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,9 % und beim Gewinn ein Plus von 23,3 %.
+
+Mehr zu Coca Cola CO: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/coca-cola/) · [Dividendenhistorie](/dividende/coca-cola/) · [Coca-Cola holt BMS-Finanzchef David Elkins und bereitet Murphys Abschied vor](/news/coca-cola-holt-bms-finanzchef-david-elkins-nachfolger-murphy/)
 
 ### 9. Colgate-palmolive
 
 Colgate-palmolive (USA) gehört zur Branche Haushalt und Körperpflege. Die Erhöhungsserie ist mit 64 Jahren eine der längsten der Liste. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,4 %, der Gewinn schrumpfte um 4,6 % und die Dividende wuchs um 3,5 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,4 % und beim Gewinn ein Minus von 26,2 %. Zur Bewertung: KGV 38,6, Rendite 2,1 %, Börsenwert 74,1 Mrd. €.
 
+Mehr zu Colgate-palmolive: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/colgate-palmolive/) · [Dividendenhistorie](/dividende/colgate-palmolive/)
+
 ### 10. Nordson
 
 Nordson (USA) gehört zur Branche Maschinenbau. Nordson hat die Dividende 63 Jahre in Folge erhöht. Nordson steigerte im Geschäftsjahr 2025 den Umsatz um 3,8 % und den Gewinn um 3,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,6 %, der Gewinn wuchs um 14,2 % und die Dividende wuchs um 15,6 % pro Jahr. Im Aktien-Hub stehen KGV 34,3, Rendite 1,0 %, Börsenwert 17,8 Mrd. €.
+
+Mehr zu Nordson: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/nordson/) · [Dividendenhistorie](/dividende/nordson/)
 
 ## Häufige Fragen
 

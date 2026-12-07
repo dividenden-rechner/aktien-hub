@@ -46,21 +46,31 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 voestalpine stellt Spezialstahl und Weiterverarbeitung für Auto, Bahn und Luftfahrt her. Der Gewinn wuchs über fünf Jahre im Schnitt um 58,8 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 4,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,7 % und die Dividende wuchs um 8,4 % pro Jahr.
 
+Mehr zu voestalpine: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/voestalpine/) · [Dividendenhistorie](/dividende/voestalpine/)
+
 ### 2. Unicaja Banco
 
 Unicaja ist eine spanische Regionalbank mit Schwerpunkt Andalusien. Das Geschäft umfasst Privat- und Firmenkredite, Einlagen und Vermögensverwaltung. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,0 % pro Jahr. Die Hub-Kennzahlen: KGV 13,3, Rendite 2,0 %, Börsenwert 8,4 Mrd. €.
+
+Mehr zu Unicaja Banco: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/unicaja-banco/)
 
 ### 3. Banco Bilbao Vizcaya Argentaria
 
 Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Der Gewinn wuchs über fünf Jahre im Schnitt um 51,8 % pro Jahr. Im Aktien-Hub stehen KGV 11,9, Rendite 3,3 %, Börsenwert 125,5 Mrd. €.
 
+Mehr zu Banco Bilbao Vizcaya Argentaria: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) · [Dividendenhistorie](/dividende/banco-bilbao-vizcaya-argentaria-s-a/) · [BBVA setzt Aktienrückkauf fort und erreicht 47,76 Prozent des zweiten Programms](/news/bbva-aktienrueckkauf-zwischenstand-november-2026/)
+
 ### 4. Holcim
 
 Holcim stellt Zement, Beton und Baulösungen her mit Schwerpunkt auf Europa und Nordamerika. Das Gewinnwachstum von 50,7 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Der Umsatz lag im letzten Jahr (2025) 2,9 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 7,4 % und die Dividende schrumpfte um 3,2 % pro Jahr. Die Hub-Kennzahlen: KGV 3,3, Rendite 2,2 %, Börsenwert 47,5 Mrd. €.
 
+Mehr zu Holcim: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/holcim/) · [Dividendenhistorie](/dividende/holcim/)
+
 ### 5. MTU Aero Engines
 
 MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militärjets. Jährlich 48,9 % mehr Gewinn über fünf Jahre bringen MTU Aero Engines auf diesen Platz. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 17,1 % und die Dividende wuchs um 23,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 18,2 % und beim Gewinn ein Plus von 60,5 %. Die Hub-Kennzahlen: KGV 18,3, Rendite 1,0 %, Börsenwert 18,6 Mrd. €.
+
+Mehr zu MTU Aero Engines: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mtu-aero-engines/) · [Dividendenhistorie](/dividende/mtu-aero-engines/) · [MTU verdoppelt das Ausschüttungsziel auf 40 Prozent: Was der Kapitalmarkttag für die Dividende bedeutet](/news/mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent/)
 
 ### 6. Standard Chartered
 
@@ -70,17 +80,25 @@ Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und
 
 Saint-Gobain stellt Baustoffe wie Glas, Dämmung, Gips und Mörtel her und beliefert Bau und Industrie. Das Gewinnwachstum von 44,6 % pro Jahr (Fünfjahresschnitt) ist der Grund für die Platzierung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,0 % jährlich. Im Geschäftsjahr 2025 sank der Umsatz um 0,2 %, der Gewinn stieg um 1,4 %. Zur Bewertung: KGV 13,0, Rendite 3,0 %, Börsenwert 37,5 Mrd. €.
 
+Mehr zu Saint-Gobain: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/saint-gobain/) · [Dividendenhistorie](/dividende/saint-gobain/)
+
 ### 8. Mowi
 
 Mowi ist der weltgrößte Lachszüchter mit Zuchtbetrieben in Norwegen, Chile und Kanada. Jährlich 43,6 % mehr Gewinn über fünf Jahre bringen Mowi auf diesen Platz. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,8 % und die Dividende wuchs um 17,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,2 %, der Gewinn stieg um 53,2 %. Im Aktien-Hub stehen KGV 15,4, Rendite 2,7 %, Börsenwert 11,1 Mrd. €.
+
+Mehr zu Mowi: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mowi/) · [Dividendenhistorie](/dividende/mowi/)
 
 ### 9. Qiagen
 
 Qiagen stellt Testsysteme für Labore und Diagnostik her, etwa für Krebs und Infektionen. Jährlich 42,8 % mehr Gewinn über fünf Jahre bringen Qiagen auf diesen Platz. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,2 % jährlich. Der Umsatz lag im letzten Jahr (2025) 5,7 % über dem Vorjahr.
 
+Mehr zu Qiagen: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/qiagen-n-v/) · [Dividendenhistorie](/dividende/qiagen-n-v/)
+
 ### 10. SAAB
 
 Saab baut Kampfflugzeuge wie den Gripen, U-Boote und Radarsysteme. Der Gewinn wuchs über fünf Jahre im Schnitt um 42,5 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 24,1 % und beim Gewinn ein Plus von 51,4 %. Die Hub-Kennzahlen: KGV 59,0, Rendite 0,3 %, Börsenwert 33,2 Mrd. €.
+
+Mehr zu SAAB: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/saab-aktiebolag/) · [Dividendenhistorie](/dividende/saab-aktiebolag/)
 
 ## Häufige Fragen
 

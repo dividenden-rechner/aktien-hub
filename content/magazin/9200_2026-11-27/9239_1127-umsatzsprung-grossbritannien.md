@@ -62,9 +62,13 @@ RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen
 
 Barratt Redrow ist Großbritanniens größter Wohnungsbauer und entstand aus der Fusion von Barratt und Redrow. Mit 33,8 % mehr Umsatz im Jahresvergleich steht Barratt Redrow weit oben. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 33,8 % und beim Gewinn ein Plus von 63,4 %.
 
+Mehr zu Barratt Redrow: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barratt-redrow/) · [Dividendenhistorie](/dividende/barratt-redrow/)
+
 ### 6. Legal & General
 
 Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 33,2 % mehr Umsatz im Jahresvergleich steht Legal & General weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
+
+Mehr zu Legal & General: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/legal-und-general/) · [Dividendenhistorie](/dividende/legal-und-general/) · [Legal & General: Non-Executive Director Nilufer Kheraj verlässt das Board](/news/legal-and-general-board-wechsel-nilufer-kheraj/)
 
 ### 7. Computacenter
 
@@ -74,13 +78,19 @@ Computacenter ist ein britischer IT-Dienstleister, der Hardware, Software und IT
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz legte im letzten Geschäftsjahr um 30,5 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 37,8 % pro Jahr. Im Aktien-Hub stehen KGV 17,2, Rendite 4,0 %, Börsenwert 22,1 Mrd. €.
 
+Mehr zu Fresnillo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fresnillo/) · [Dividendenhistorie](/dividende/fresnillo/)
+
 ### 9. Antofagasta
 
 Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 21,3 % und die Dividende wuchs um 24,7 % pro Jahr. Im Aktien-Hub stehen KGV 28,7, Rendite 1,0 %, Börsenwert 35,3 Mrd. €.
 
+Mehr zu Antofagasta: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/antofagasta/) · [Dividendenhistorie](/dividende/antofagasta/)
+
 ### 10. Airtel Africa
 
 Airtel Africa bietet Mobilfunk und Mobile-Money-Dienste in 14 afrikanischen Ländern und ist am Standort Großbritannien notiert. Ein Umsatzplus von 29,5 % machte das Geschäftsjahr 2026 zum Sprung nach vorn. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,4 %, der Gewinn wuchs um 14,9 % und die Dividende wuchs um 8,5 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 29,5 %.
+
+Mehr zu Airtel Africa: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/airtel-africa/) · [Dividendenhistorie](/dividende/airtel-africa/)
 
 ## Häufige Fragen
 

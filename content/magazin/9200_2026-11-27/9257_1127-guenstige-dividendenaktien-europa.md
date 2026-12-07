@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 Holcim stellt Zement, Beton und Baulösungen her mit Schwerpunkt auf Europa und Nordamerika. Ein KGV von 3,3 und 2,2 % Rendite machen Holcim zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 2,9 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 7,4 %, der Gewinn wuchs um 50,7 % und die Dividende schrumpfte um 3,2 % jährlich.
 
+Mehr zu Holcim: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/holcim/) · [Dividendenhistorie](/dividende/holcim/)
+
 ### 2. Vonovia
 
 Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Mit einem KGV von 4,1 ist die Aktie niedrig bewertet, die Rendite liegt bei 6,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 4,9 % unter dem Vorjahr.
+
+Mehr zu Vonovia: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vonovia/) · [Dividendenhistorie](/dividende/vonovia/)
 
 ### 3. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Ein KGV von 4,8 und 7,7 % Rendite machen BMW zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 6,3 %, der Gewinn stieg um 0,1 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % jährlich.
 
+Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
+
 ### 4. Volkswagen Vz
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Ein KGV von 4,8 und 8,2 % Rendite machen Volkswagen Vz zu einem der günstigeren Werte. Im Geschäftsjahr 2025 lag der Umsatz 0,8 % unter und der Gewinn 37,8 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % jährlich.
+
+Mehr zu Volkswagen Vz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/volkswagen-vz/) · [Dividendenhistorie](/dividende/volkswagen-vz/)
 
 ### 5. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Mit einem KGV von 7,0 ist die Aktie niedrig bewertet, die Rendite liegt bei 9,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 9,2 % unter und der Gewinn 49,6 % unter dem Vorjahr.
 
+Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
+
 ### 6. Crédit Agricole
 
 Crédit Agricole ist die größte französische Bankengruppe mit genossenschaftlichem Retail-Geschäft, Vermögensverwaltung und Versicherung. Mit einem KGV von 7,2 ist die Aktie niedrig bewertet, die Rendite liegt bei 7,2 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 21,3 % pro Jahr.
+
+Mehr zu Crédit Agricole: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/crdit-agricole/) · [Dividendenhistorie](/dividende/crdit-agricole/)
 
 ### 7. Wallenius Wilhelmsen
 
 Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Ein KGV von 7,2 und 13,4 % Rendite machen Wallenius Wilhelmsen zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 1,3 %, der Gewinn stieg um 4,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,1 % pro Jahr.
 
+Mehr zu Wallenius Wilhelmsen: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/wallenius-wilhelmsen/) · [Dividendenhistorie](/dividende/wallenius-wilhelmsen/)
+
 ### 8. Yara
 
 Yara ist ein norwegischer Düngemittelhersteller mit Stickstoff- und Mehrnährstoffdüngern. Mit einem KGV von 7,3 ist die Aktie niedrig bewertet, die Rendite liegt bei 5,7 %. Der Umsatz lag im letzten Jahr (2025) 12,7 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und der Gewinn wuchs um 14,6 % pro Jahr.
+
+Mehr zu Yara: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/yara/) · [Dividendenhistorie](/dividende/yara/)
 
 ### 9. SBM Offshore
 
 SBM Offshore baut und betreibt schwimmende Förderschiffe für Ölfelder auf hoher See. Ein KGV von 7,5 und 3,0 % Rendite machen SBM Offshore zu einem der günstigeren Werte. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,0 %, der Gewinn wuchs um 37,0 % und die Dividende schrumpfte um 1,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 23,4 % über dem Vorjahr.
 
+Mehr zu SBM Offshore: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sbm-offshore-n-v/) · [Dividendenhistorie](/dividende/sbm-offshore-n-v/)
+
 ### 10. Deutsche Bank
 
 Die Deutsche Bank ist Deutschlands größte Bank mit Privatkunden, Unternehmensbank, Investmentbank und Vermögensverwaltung. Ein KGV von 8,3 und 3,3 % Rendite machen Deutsche Bank zu einem der günstigeren Werte. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 69,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,2 %, der Gewinn stieg um 105,9 %.
+
+Mehr zu Deutsche Bank: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/deutsche-bank/) · [Dividendenhistorie](/dividende/deutsche-bank/)
 
 ## Häufige Fragen
 

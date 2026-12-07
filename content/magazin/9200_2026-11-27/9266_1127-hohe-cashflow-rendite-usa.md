@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Cashflow-Rendite (mindestens 4 Prozent) bei 
 
 MetLife verkauft Lebensversicherungen und Betriebsrenten in den USA und weltweit. Die Cashflow-Rendite beträgt 24,5 %. Im Geschäftsjahr 2025 lag der Umsatz 8,6 % über und der Gewinn 23,7 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,6 %, der Gewinn schrumpfte um 9,0 % und die Dividende wuchs um 4,3 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
+Mehr zu MetLife: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/metlife/) · [Dividendenhistorie](/dividende/metlife/) · [MetLife erzielt im dritten Quartal 2026 Rekordgewinn je Aktie von 2,78 US-Dollar](/news/metlife-q3-2026-ergebnis/)
+
 ### 2. Comcast
 
-Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Der freie Cashflow entspricht 21,6 % des Börsenwerts. Comcast steigerte im Geschäftsjahr 2025 den Umsatz um -0,0 % und den Gewinn um 23,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,6 %, der Gewinn wuchs um 13,7 % und die Dividende wuchs um 7,5 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 7,7, Rendite 5,4 %, Börsenwert 84,3 Mrd. €.
+Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Der freie Cashflow entspricht 21,6 % des Börsenwerts. Im Geschäftsjahr 2025 blieb der Umsatz unverändert, der Gewinn stieg um 23,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,6 %, der Gewinn wuchs um 13,7 % und die Dividende wuchs um 7,5 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 7,7, Rendite 5,4 %, Börsenwert 84,3 Mrd. €.
+
+Mehr zu Comcast: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/comcast/) · [Dividendenhistorie](/dividende/comcast/)
 
 ### 3. Fidelity National Information Services
 
 Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Gemessen am Börsenwert wirft der freie Cashflow 20,0 % ab. Im Geschäftsjahr 2025 lag der Umsatz 5,4 % über und der Gewinn 73,7 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
 
+Mehr zu Fidelity National Information Services: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fidelity-national-information-services/) · [Dividendenhistorie](/dividende/fidelity-national-information-services/) · [Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie](/news/fidelity-national-information-services-q3-2026/)
+
 ### 4. Devon Energy
 
 Devon Energy fördert Öl und Erdgas in den USA, vor allem im Permian-Becken. Gemessen am Börsenwert wirft der freie Cashflow 18,9 % ab. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 28,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 8,7 %. Zur Bewertung: KGV 10,9, Rendite 2,2 %, Börsenwert 25,5 Mrd. €.
+
+Mehr zu Devon Energy: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/devon-energy/) · [Dividendenhistorie](/dividende/devon-energy/)
 
 ### 5. Principal Financial
 
 Principal Financial Group bietet Altersvorsorge, Vermögensverwaltung und Versicherungen. Die Cashflow-Rendite beträgt 17,7 %. Im Geschäftsjahr 2025 sank der Umsatz um 3,1 %, der Gewinn sank um 24,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 13,9 % pro Jahr. Zur Bewertung: KGV 12,3, Rendite 3,0 %, Börsenwert 23,0 Mrd. €.
 
+Mehr zu Principal Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/principal-financial-group/) · [Dividendenhistorie](/dividende/principal-financial-group/)
+
 ### 6. Omnicom
 
 Omnicom ist eine der größten Werbeagenturgruppen der Welt mit Marken wie BBDO und DDB. Die Cashflow-Rendite beträgt 15,0 %. Der Umsatz lag im letzten Jahr (2025) 10,1 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,6 % und die Dividende wuchs um 2,2 % pro Jahr.
+
+Mehr zu Omnicom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/omnicom-group/) · [Dividendenhistorie](/dividende/omnicom-group/)
 
 ### 7. CVS HEALTH
 
 CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Der freie Cashflow entspricht 14,3 % des Börsenwerts. Im Geschäftsjahr 2025 stieg der Umsatz um 7,8 %, der Gewinn sank um 61,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % pro Jahr. Im Aktien-Hub stehen KGV 10,0, Rendite 3,1 %, Börsenwert 101,0 Mrd. €.
 
+Mehr zu CVS HEALTH: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/cvs-health/) · [Dividendenhistorie](/dividende/cvs-health/) · [CVS Health plant Aufspaltung in zwei eigenständige Unternehmen bis 2028](/news/cvs-health-plant-aufspaltung-in-zwei-unternehmen-bis-2028/)
+
 ### 8. Huntington Bancshares
 
 Huntington Bancshares ist eine Regionalbank im Mittleren Westen der USA mit Privat- und Firmenkunden. Gemessen am Börsenwert wirft der freie Cashflow 13,6 % ab. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,4 % und beim Gewinn ein Plus von 14,0 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,1 %, der Gewinn wuchs um 22,0 % und die Dividende wuchs um 0,7 % pro Jahr. Die Hub-Kennzahlen: KGV 11,8, Rendite 4,3 %, Börsenwert 19,9 Mrd. €.
+
+Mehr zu Huntington Bancshares: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/huntington-bancshares/) · [Dividendenhistorie](/dividende/huntington-bancshares/)
 
 ### 9. Expand Energy
 
 Expand Energy ist der größte Erdgasproduzent der USA und entstand aus der Fusion von Chesapeake und Southwestern. Gemessen am Börsenwert wirft der freie Cashflow 12,7 % ab. Im Geschäftsjahr 2025 stieg der Umsatz um 186,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,3 % pro Jahr. Zur Bewertung: KGV 7,3, Rendite 3,7 %, Börsenwert 18,9 Mrd. €.
 
+Mehr zu Expand Energy: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/expand-energy/) · [Dividendenhistorie](/dividende/expand-energy/)
+
 ### 10. At&t
 
 At&t (USA) gehört zur Branche Telekommunikation. Gemessen am Börsenwert wirft der freie Cashflow 11,8 % ab. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,7 % und beim Gewinn ein Plus von 100,5 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 2,6 % und die Dividende schrumpfte um 11,8 % jährlich.
+
+Mehr zu At&t: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/at-und-t/) · [Dividendenhistorie](/dividende/at-und-t/)
 
 ## Häufige Fragen
 

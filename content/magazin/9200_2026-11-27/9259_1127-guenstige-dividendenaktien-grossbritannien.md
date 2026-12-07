@@ -50,6 +50,8 @@ Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und 
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Ein KGV von 8,7 und 4,7 % Rendite machen NatWest zu einem der günstigeren Werte. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 38,2 % pro Jahr.
 
+Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+
 ### 3. Inchcape
 
 Inchcape ist ein britischer Automobilhändler und Dienstleister, der Fahrzeugmarken in mehreren Ländern vertreibt und wartet. Ein KGV von 9,5 und 3,9 % Rendite machen Inchcape zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 1,8 %, der Gewinn sank um 35,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,9 % jährlich.
@@ -66,6 +68,8 @@ Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen,
 
 Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten und Investmentbanking. Ein KGV von 9,8 und 2,1 % Rendite machen Barclays zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,4 % und der Gewinn wuchs um 24,7 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,7 % und beim Gewinn ein Plus von 13,7 %.
 
+Mehr zu Barclays: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barclays/) · [Dividendenhistorie](/dividende/barclays/) · [Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein](/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/)
+
 ### 7. Aberdeen
 
 Aberdeen Group ist ein britischer Vermögensverwalter mit Fonds für institutionelle und private Anleger. Die Erlöse stammen aus Verwaltungsgebühren. Das KGV beträgt 11,3, dazu kommen 6,0 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 2,6 %, der Gewinn schrumpfte um 14,2 % und die Dividende schrumpfte um 7,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,1 % und beim Gewinn ein Plus von 63,7 %.
@@ -77,6 +81,8 @@ Hikma ist ein britisch-jordanischer Pharmakonzern, der Generika und Markenmedika
 ### 9. Reckitt
 
 Reckitt stellt Haushalts- und Gesundheitsprodukte her, mit Marken wie Dettol, Durex und Finish. Ein KGV von 12,3 und 3,6 % Rendite machen Reckitt zu einem der günstigeren Werte. Im Geschäftsjahr 2025 stieg der Umsatz um 0,3 %, der Gewinn stieg um 123,1 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,3 %, der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,4 % jährlich.
+
+Mehr zu Reckitt: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/reckitt/) · [Dividendenhistorie](/dividende/reckitt/)
 
 ### 10. Torm
 

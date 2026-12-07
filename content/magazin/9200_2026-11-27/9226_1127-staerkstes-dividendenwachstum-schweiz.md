@@ -46,6 +46,8 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 Richemont besitzt Luxusmarken wie Cartier, Van Cleef & Arpels, IWC und Montblanc. Jahr für Jahr hob Richemont die Dividende zuletzt im Schnitt um 24,6 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,8 % und beim Gewinn ein Plus von 16,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,5 % und der Gewinn wuchs um 24,1 % jährlich.
 
+Mehr zu Richemont: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/richemont/) · [Dividendenhistorie](/dividende/richemont/)
+
 ### 2. UBS
 
 UBS ist die größte Schweizer Bank, Vermögensverwalter der Reichen und hat die Credit Suisse übernommen. Jahr für Jahr hob UBS die Dividende zuletzt im Schnitt um 24,3 % an. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 3,4 % jährlich.
@@ -54,9 +56,13 @@ UBS ist die größte Schweizer Bank, Vermögensverwalter der Reichen und hat die
 
 Alcon stellt Augenlinsen, Kontaktlinsen und Medizinprodukte für Augenoperationen her. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 22,9 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 4,9 %, der Gewinn sank um 3,7 %. Zur Bewertung: KGV 38,9, Rendite 0,4 %, Börsenwert 35,6 Mrd. €.
 
+Mehr zu Alcon: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/alcon/) · [Dividendenhistorie](/dividende/alcon/)
+
 ### 4. Garmin
 
 Garmin baut Navigationsgeräte, Sportuhren und Avionik für Flugzeuge. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 22,8 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,6 % und der Gewinn wuchs um 10,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 15,1 % und beim Gewinn ein Plus von 17,9 %. Zur Bewertung: KGV 28,2, Rendite 1,4 %, Börsenwert 52,6 Mrd. €.
+
+Mehr zu Garmin: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/garmin/) · [Dividendenhistorie](/dividende/garmin/) · [Garmin: Rekordumsatz von 2,0 Mrd. USD im dritten Quartal 2026](/news/garmin-q3-2026-zahlen-prognose/)
 
 ### 5. Allwyn
 
@@ -66,21 +72,31 @@ Allwyn ist ein börsennotierter Konzern aus der Schweiz. Jahr für Jahr hob Allw
 
 Logitech stellt Computermäuse, Tastaturen, Headsets und Webcams her. Jahr für Jahr hob Logitech die Dividende zuletzt im Schnitt um 13,7 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,0 % und beim Gewinn ein Plus von 3,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,9 % und der Gewinn wuchs um 7,0 % jährlich. Im Aktien-Hub stehen KGV 24,0, Rendite 1,9 %, Börsenwert 15,5 Mrd. €.
 
+Mehr zu Logitech: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/logitech/) · [Dividendenhistorie](/dividende/logitech/)
+
 ### 7. Swiss Life
 
 Swiss Life ist der größte Schweizer Lebensversicherer und verwaltet Vermögen und Immobilien. Jahr für Jahr hob Swiss Life die Dividende zuletzt im Schnitt um 11,7 % an. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 3,4 % pro Jahr.
+
+Mehr zu Swiss Life: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-life/) · [Dividendenhistorie](/dividende/swiss-life/)
 
 ### 8. Lonza
 
 Lonza fertigt Medikamente und Wirkstoffe im Auftrag von Pharma- und Biotechfirmen. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 10,8 % pro Jahr gestiegen. Lonza steigerte im Geschäftsjahr 2025 den Umsatz um 19,2 % und den Gewinn um 49,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,7 % und der Gewinn wuchs um 1,8 % pro Jahr. Im Aktien-Hub stehen KGV 53,6, Rendite 0,7 %, Börsenwert 54,6 Mrd. €.
 
+Mehr zu Lonza: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/lonza/) · [Dividendenhistorie](/dividende/lonza/) · [Lonza übernimmt US-CDMO-Netzwerk von Merck KGaA für hunderte Millionen Franken](/news/lonza-uebernahme-merck-kgaa-cdmo-usa-2026/)
+
 ### 9. Partners
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Jahr für Jahr hob Partners die Dividende zuletzt im Schnitt um 10,8 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,1 % und der Gewinn wuchs um 9,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,4 % und beim Gewinn ein Plus von 11,8 %. Die Hub-Kennzahlen: KGV 13,1, Rendite 7,2 %, Börsenwert 18,4 Mrd. €.
 
+Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
+
 ### 10. Coca-Cola HBC
 
 Coca-Cola HBC füllt und vertreibt Coca-Cola-Getränke in Europa, Nigeria und Ägypten. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 10,7 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,6 % und der Gewinn wuchs um 17,8 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 7,9 %, der Gewinn stieg um 14,6 %. Zur Bewertung: KGV 20,5, Rendite 1,9 %, Börsenwert 19,2 Mrd. €.
+
+Mehr zu Coca-Cola HBC: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/coca-cola-hbc/) · [Dividendenhistorie](/dividende/coca-cola-hbc/)
 
 ## Häufige Fragen
 

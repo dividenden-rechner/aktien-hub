@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Das KGV beträgt 3,9, dazu kommen 6,5 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 5,4 % über und der Gewinn 73,7 % unter dem Vorjahr.
 
+Mehr zu Fidelity National Information Services: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fidelity-national-information-services/) · [Dividendenhistorie](/dividende/fidelity-national-information-services/) · [Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie](/news/fidelity-national-information-services-q3-2026/)
+
 ### 2. Edison International
 
 Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Ein KGV von 5,6 und 5,4 % Rendite machen Edison International zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,3 %, der Gewinn wuchs um 43,3 % und die Dividende wuchs um 5,5 % jährlich. Der Umsatz lag im letzten Jahr (2025) 9,8 % über dem Vorjahr.
+
+Mehr zu Edison International: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/edison-international/) · [Dividendenhistorie](/dividende/edison-international/) · [Edison International erzielt im Q3 2026 bereinigten Gewinn von 1,92 US-Dollar je Aktie](/news/edison-international-q3-ergebnis-2026/)
 
 ### 3. APA
 
 APA Corporation fördert Öl und Gas in den USA, Ägypten und der Nordsee. Ein KGV von 7,2 und 2,2 % Rendite machen APA zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: die Dividende wuchs um 58,5 % jährlich.
 
+Mehr zu APA: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/apa/) · [Dividendenhistorie](/dividende/apa/) · [APA Corporation erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,94 US-Dollar je Aktie](/news/apa-corporation-q3-2026-zahlen/)
+
 ### 4. Expand Energy
 
 Expand Energy ist der größte Erdgasproduzent der USA und entstand aus der Fusion von Chesapeake und Southwestern. Mit einem KGV von 7,3 ist die Aktie niedrig bewertet, die Rendite liegt bei 3,7 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,3 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 186,3 %.
 
+Mehr zu Expand Energy: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/expand-energy/) · [Dividendenhistorie](/dividende/expand-energy/)
+
 ### 5. Comcast
 
-Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Das KGV beträgt 7,7, dazu kommen 5,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,6 %, der Gewinn wuchs um 13,7 % und die Dividende wuchs um 7,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 23,5 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Das KGV beträgt 7,7, dazu kommen 5,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,6 %, der Gewinn wuchs um 13,7 % und die Dividende wuchs um 7,5 % pro Jahr. Im Geschäftsjahr 2025 blieb der Umsatz unverändert, der Gewinn stieg um 23,5 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+
+Mehr zu Comcast: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/comcast/) · [Dividendenhistorie](/dividende/comcast/)
 
 ### 6. Phillips 66
 
 Phillips 66 betreibt Raffinerien, Chemie und Tankstellen in den USA. Mit einem KGV von 7,9 ist die Aktie niedrig bewertet, die Rendite liegt bei 2,0 %. Im Geschäftsjahr 2025 sank der Umsatz um 7,5 %, der Gewinn stieg um 108,0 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,6 % und die Dividende wuchs um 5,7 % pro Jahr.
 
+Mehr zu Phillips 66: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/phillips-66/) · [Dividendenhistorie](/dividende/phillips-66/) · [Phillips 66: Gewinn von 14,08 US-Dollar je Aktie im dritten Quartal 2026](/news/phillips-66-quartalszahlen-q3-2026/)
+
 ### 7. McCORMICK &
 
 McCormick ist der weltgrößte Gewürzhersteller und verkauft Marken wie Schwartz und Frank's RedHot. Das KGV beträgt 8,9, dazu kommen 3,7 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,7 % und beim Gewinn ein Plus von 0,1 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,1 %, der Gewinn wuchs um 1,1 % und die Dividende wuchs um 7,6 % pro Jahr. Die Dividende wurde 40 Jahre in Folge erhöht.
+
+Mehr zu McCORMICK &: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mccormick/) · [Dividendenhistorie](/dividende/mccormick/)
 
 ### 8. EOG Resources
 
 EOG Resources fördert Öl und Erdgas in den USA und gilt als einer der kosteneffizientesten Förderer des Landes. Ein KGV von 9,6 und 2,7 % Rendite machen EOG Resources zu einem der günstigeren Werte. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 15,5 % und die Dividende wuchs um 21,6 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,5 %, der Gewinn sank um 22,2 %.
 
+Mehr zu EOG Resources: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/eog-resources/) · [Dividendenhistorie](/dividende/eog-resources/)
+
 ### 9. CVS HEALTH
 
 CVS Health betreibt Apotheken, die Krankenversicherung Aetna und einen Medikamenteneinkauf für Versicherer. Das KGV beträgt 10,0, dazu kommen 3,1 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,4 %, der Gewinn schrumpfte um 24,4 % und die Dividende wuchs um 5,9 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,8 % und beim Gewinn ein Minus von 61,7 %.
 
+Mehr zu CVS HEALTH: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/cvs-health/) · [Dividendenhistorie](/dividende/cvs-health/) · [CVS Health plant Aufspaltung in zwei eigenständige Unternehmen bis 2028](/news/cvs-health-plant-aufspaltung-in-zwei-unternehmen-bis-2028/)
+
 ### 10. Regions Financial
 
 Regions Financial (USA) gehört zur Branche Banken. Ein KGV von 10,5 und 4,1 % Rendite machen Regions Financial zu einem der günstigeren Werte. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 14,5 % und die Dividende wuchs um 10,7 % jährlich. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+
+Mehr zu Regions Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/regions-financial/) · [Dividendenhistorie](/dividende/regions-financial/)
 
 ## Häufige Fragen
 

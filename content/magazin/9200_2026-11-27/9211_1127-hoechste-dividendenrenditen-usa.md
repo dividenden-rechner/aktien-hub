@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Ares Capital ist die größte börsennotierte Business Development Company der USA und vergibt Kredite an mittelständische Firmen. Die Dividendenrendite beträgt 10,1 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,7 % jährlich.
 
+Mehr zu Ares Capital: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/ares-capital/) · [Dividendenhistorie](/dividende/ares-capital/)
+
 ### 2. VICI Properties
 
 VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Anleger erhalten aktuell 7,4 % Dividendenrendite; der freie Cashflow reicht für 74 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 3,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % jährlich.
+
+Mehr zu VICI Properties: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vici-properties/) · [Dividendenhistorie](/dividende/vici-properties/) · [VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht](/news/vici-properties-pro-contra-kauf/)
 
 ### 3. General Mills
 
 General Mills stellt Lebensmittel her, mit Marken wie Cheerios, Pillsbury, Häagen-Dazs und Blue Buffalo. Anleger erhalten aktuell 7,3 % Dividendenrendite; der freie Cashflow reicht für 85 % der Ausschüttung. Im Geschäftsjahr 2026 sank der Umsatz um 5,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,3 % und die Dividende wuchs um 3,9 % jährlich.
 
+Mehr zu General Mills: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/general-mills/) · [Dividendenhistorie](/dividende/general-mills/)
+
 ### 4. Host Hotels & Resorts
 
 Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 6,7 % Rendite gehört Host Hotels & Resorts zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,6 % und beim Gewinn ein Plus von 9,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 30,4 % und die Dividende wuchs um 36,6 % pro Jahr.
+
+Mehr zu Host Hotels & Resorts: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/host-hotels-und-resorts/) · [Dividendenhistorie](/dividende/host-hotels-und-resorts/) · [Host Hotels & Resorts hebt nach RevPAR-Wachstum von 8,8 % Jahresprognose an](/news/host-hotels-resorts-q3-2026-zahlen-prognose/)
 
 ### 5. Fidelity National Information Services
 
 Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Anleger erhalten aktuell 6,5 % Dividendenrendite; der freie Cashflow reicht für 32 % der Ausschüttung. Im Geschäftsjahr 2025 stieg der Umsatz um 5,4 %, der Gewinn sank um 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
 
+Mehr zu Fidelity National Information Services: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fidelity-national-information-services/) · [Dividendenhistorie](/dividende/fidelity-national-information-services/) · [Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie](/news/fidelity-national-information-services-q3-2026/)
+
 ### 6. Kraft Heinz Co
 
 Kraft Heinz stellt Lebensmittel her, mit Marken wie Heinz Ketchup, Kraft Käse und Oscar Mayer. Die Dividendenrendite beträgt 6,3 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 1,0 % und die Dividende wuchs um 0,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 3,5 % unter dem Vorjahr.
+
+Mehr zu Kraft Heinz Co: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kraft-heinz/) · [Dividendenhistorie](/dividende/kraft-heinz/) · [Kraft Heinz an der NYSE: Der Cashflow sinkt 2027 um ein Drittel, die Dividende bleibt](/news/kraft-heinz-nyse-prognose-dividende-2029/)
 
 ### 7. Progressive
 
 Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abschluss. Mit 6,1 % Rendite gehört Progressive zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 54 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,5 %, der Gewinn wuchs um 14,7 % und die Dividende wuchs um 23,2 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,3 % und beim Gewinn ein Plus von 33,3 %.
 
+Mehr zu Progressive: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/progressive/) · [Dividendenhistorie](/dividende/progressive/) · [Progressive Corporation erzielt im Oktober Nettogewinn von 828 Millionen US-Dollar](/news/progressive-oktober-ergebnisse-2026/)
+
 ### 8. Pfizer
 
 Pfizer ist ein US-Pharmakonzern mit Impfstoffen, Krebsmedikamenten und dem Corona-Impfstoff. Mit 6,0 % Rendite gehört Pfizer zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,5 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 2,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,6 % und beim Gewinn ein Minus von 3,2 %.
+
+Mehr zu Pfizer: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/pfizer/) · [Dividendenhistorie](/dividende/pfizer/) · [Pfizer sichert sich In-vivo-CAR-T-Programme von Starna: 330 Mio. $ vorab, bis zu 2,3 Mrd. $ Meilensteine](/news/pfizer-starna-car-t-lizenz/)
 
 ### 9. Hormel Foods
 
 Hormel Foods stellt Fleischprodukte und Fertiggerichte her, mit Marken wie Spam, Skippy und Planters. Anleger erhalten aktuell 5,9 % Dividendenrendite; der freie Cashflow reicht für 79 % der Ausschüttung. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 0,4 % und beim Gewinn ein Plus von 5,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 11,1 % und die Dividende wuchs um 3,6 % pro Jahr.
 
+Mehr zu Hormel Foods: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/hormel-foods/) · [Dividendenhistorie](/dividende/hormel-foods/) · [Hormel Foods: Umsatz stagniert, Cashflow steigt um 32 Prozent](/news/hormel-foods-q4-2026-geschaeftsjahr-ausblick/)
+
 ### 10. Verizon Communications
 
 Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Die Dividendenrendite beträgt 5,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,5 %, der Gewinn schrumpfte um 0,7 % und die Dividende wuchs um 1,9 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % über und der Gewinn 1,9 % unter dem Vorjahr. Die Dividende wurde 20 Jahre in Folge erhöht.
+
+Mehr zu Verizon Communications: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/verizon/) · [Dividendenhistorie](/dividende/verizon/) · [Verizon steigert bereinigtes EPS und hebt Jahresziele für 2026 an](/news/verizon-q3-2026/)
 
 ## Häufige Fragen
 

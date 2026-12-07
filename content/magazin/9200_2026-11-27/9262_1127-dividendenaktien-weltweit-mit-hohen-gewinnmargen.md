@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 Segro besitzt und vermietet Lagerhallen und Logistikflächen in Großbritannien und Europa. Von jedem Euro Umsatz bleiben 75,9 Cent als Gewinn hängen. Im Geschäftsjahr 2025 stieg der Umsatz um 7,6 %, der Gewinn sank um 7,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,9 %, der Gewinn schrumpfte um 17,3 % und die Dividende wuchs um 7,1 % pro Jahr. Im Aktien-Hub stehen KGV 22,6, Rendite 3,4 %, Börsenwert 15,0 Mrd. €.
 
+Mehr zu Segro: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/segro/) · [Dividendenhistorie](/dividende/segro/)
+
 ### 2. Simon Property
 
 Simon Property Group besitzt und betreibt die größten Einkaufszentren und Outlets der USA. Die Nettomarge liegt bei 72,7 %. Simon Property steigerte im Geschäftsjahr 2025 den Umsatz um 6,7 % und den Gewinn um 95,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 33,0 % und die Dividende wuchs um 7,3 % pro Jahr. Im Aktien-Hub stehen KGV 16,8, Rendite 4,0 %, Börsenwert 70,2 Mrd. €.
+
+Mehr zu Simon Property: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/simon-property-group/) · [Dividendenhistorie](/dividende/simon-property-group/) · [Simon Property Group steigert Real Estate FFO und erhöht Dividende auf 2,30 US-Dollar](/news/simon-property-group-q3-2026-dividende-erhoehung/)
 
 ### 3. VICI Properties
 
 VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Von jedem Euro Umsatz bleiben 69,3 Cent als Gewinn hängen. VICI Properties steigerte im Geschäftsjahr 2025 den Umsatz um 4,1 % und den Gewinn um 3,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % pro Jahr.
 
+Mehr zu VICI Properties: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vici-properties/) · [Dividendenhistorie](/dividende/vici-properties/) · [VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht](/news/vici-properties-pro-contra-kauf/)
+
 ### 4. Swiss Prime Site
 
 Swiss Prime Site besitzt Büro- und Einzelhandelsimmobilien in der Schweiz. Von jedem Euro Umsatz bleiben 68,3 Cent als Gewinn hängen. Im Geschäftsjahr 2025 lag der Umsatz 16,6 % unter und der Gewinn 6,2 % über dem Vorjahr. Die Hub-Kennzahlen: KGV 28,0, Rendite 2,6 %, Börsenwert 11,7 Mrd. €.
+
+Mehr zu Swiss Prime Site: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-prime-site/) · [Dividendenhistorie](/dividende/swiss-prime-site/)
 
 ### 5. Barclays
 
 Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten und Investmentbanking. Die Nettomarge liegt bei 64,6 %. Barclays steigerte im Geschäftsjahr 2025 den Umsatz um 3,7 % und den Gewinn um 13,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,4 % und der Gewinn wuchs um 24,7 % pro Jahr. Im Aktien-Hub stehen KGV 9,8, Rendite 2,1 %, Börsenwert 72,4 Mrd. €.
 
+Mehr zu Barclays: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barclays/) · [Dividendenhistorie](/dividende/barclays/) · [Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein](/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/)
+
 ### 6. CME
 
 CME Group betreibt Terminbörsen für Zinsen, Rohstoffe und Aktienindizes und verdient an Handelsgebühren. Mit 62,5 % Nettomarge arbeitet CME sehr profitabel. CME steigerte im Geschäftsjahr 2025 den Umsatz um 6,4 % und den Gewinn um 15,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 14,1 % und die Dividende schrumpfte um 3,3 % pro Jahr. Im Aktien-Hub stehen KGV 26,2, Rendite 3,5 %, Börsenwert 106,7 Mrd. €.
+
+Mehr zu CME: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/cme-group/) · [Dividendenhistorie](/dividende/cme-group/)
 
 ### 7. Vonovia
 
 Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Von jedem Euro Umsatz bleiben 55,7 Cent als Gewinn hängen. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Die Hub-Kennzahlen: KGV 4,1, Rendite 6,9 %, Börsenwert 15,3 Mrd. €.
 
+Mehr zu Vonovia: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vonovia/) · [Dividendenhistorie](/dividende/vonovia/)
+
 ### 8. Partners
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Nettomarge liegt bei 49,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,4 % und beim Gewinn ein Plus von 11,8 %. Zur Bewertung: KGV 13,1, Rendite 7,2 %, Börsenwert 18,4 Mrd. €.
+
+Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
 
 ### 9. Shionogi &
 
 Shionogi ist ein japanischer Pharmakonzern mit Schwerpunkt auf Infektionskrankheiten und hält eine große Beteiligung am HIV-Spezialisten ViiV. Von jedem Euro Umsatz bleiben 41,1 Cent als Gewinn hängen. Shionogi & steigerte im Geschäftsjahr 2026 den Umsatz um 14,0 % und den Gewinn um 20,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,0 %, der Gewinn wuchs um 12,9 % und die Dividende schrumpfte um 8,0 % pro Jahr. Im Aktien-Hub stehen KGV 13,7, Rendite 2,1 %, Börsenwert 16,2 Mrd. €.
 
+Mehr zu Shionogi &: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/shionogi-und/) · [Dividendenhistorie](/dividende/shionogi-und/)
+
 ### 10. Japan Exchange
 
 Japan Exchange Group betreibt die Börse Tokio und verdient an Handelsgebühren, Börsengängen und Marktdaten. Von jedem Euro Umsatz bleiben 39,8 Cent als Gewinn hängen. Japan Exchange steigerte im Geschäftsjahr 2026 den Umsatz um 22,5 % und den Gewinn um 29,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,3 %, der Gewinn wuchs um 9,0 % und die Dividende schrumpfte um 2,1 % pro Jahr. Zur Bewertung: KGV 29,2, Rendite 2,7 %, Börsenwert 13,3 Mrd. €.
+
+Mehr zu Japan Exchange: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/japan-exchange-group/) · [Dividendenhistorie](/dividende/japan-exchange-group/)
 
 ## Häufige Fragen
 

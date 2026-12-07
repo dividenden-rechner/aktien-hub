@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 9,4 % Rendite gehört LA Francaise DES Jeux zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 67 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,9 %, der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 20,0 % über und der Gewinn 55,9 % unter dem Vorjahr.
 
+Mehr zu LA Francaise DES Jeux: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/la-francaise-des-jeux/) · [Dividendenhistorie](/dividende/la-francaise-des-jeux/)
+
 ### 2. Renault
 
 Renault baut Autos der Marken Renault, Dacia und Alpine und hält Anteile an Nissan. Die Dividendenrendite beträgt 8,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 3,0 % über dem Vorjahr.
+
+Mehr zu Renault: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/renault/) · [Dividendenhistorie](/dividende/renault/)
 
 ### 3. Crédit Agricole
 
 Crédit Agricole ist die größte französische Bankengruppe mit genossenschaftlichem Retail-Geschäft, Vermögensverwaltung und Versicherung. Die Dividendenrendite beträgt 7,2 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 21,3 % pro Jahr.
 
+Mehr zu Crédit Agricole: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/crdit-agricole/) · [Dividendenhistorie](/dividende/crdit-agricole/)
+
 ### 4. Teleperformance
 
 Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Anleger erhalten aktuell 6,8 % Dividendenrendite; der freie Cashflow reicht für 18 % der Ausschüttung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,2 %, der Gewinn wuchs um 8,9 % und die Dividende wuchs um 13,7 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,7 % unter und der Gewinn 5,0 % unter dem Vorjahr.
+
+Mehr zu Teleperformance: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/teleperformance/) · [Dividendenhistorie](/dividende/teleperformance/)
 
 ### 5. Carrefour
 
 Carrefour betreibt Supermärkte und Hypermärkte in Frankreich, Spanien, Italien und Brasilien. Mit 6,7 % Rendite gehört Carrefour zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 33 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,5 % und der Gewinn schrumpfte um 13,0 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,7 % und beim Gewinn ein Minus von 55,9 %.
 
+Mehr zu Carrefour: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/carrefour/) · [Dividendenhistorie](/dividende/carrefour/)
+
 ### 6. Pernod Ricard
 
 Pernod Ricard verkauft Spirituosen und Wein, mit Marken wie Absolut, Jameson und Chivas Regal. Die Dividendenrendite beträgt 6,6 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 5,5 % und beim Gewinn ein Plus von 10,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,3 %, der Gewinn wuchs um 37,7 % und die Dividende wuchs um 11,8 % pro Jahr.
+
+Mehr zu Pernod Ricard: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/pernod-ricard/) · [Dividendenhistorie](/dividende/pernod-ricard/) · [Pernod Ricard: Free Cashflow steigt, die Dividende bleibt knapp gedeckt](/news/pernod-ricard-free-cashflow-dividende-2026/)
 
 ### 7. Arkema
 
 Arkema ist ein französischer Spezialchemiekonzern, der Materialien, Klebstoffe und Beschichtungen herstellt. Die Dividendenrendite beträgt 6,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,8 %, der Gewinn schrumpfte um 28,3 % und die Dividende wuchs um 7,7 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 5,0 % und beim Gewinn ein Minus von 82,2 %.
 
+Mehr zu Arkema: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/arkema/) · [Dividendenhistorie](/dividende/arkema/)
+
 ### 8. BNP Paribas
 
 BNP Paribas (Frankreich) gehört zur Branche Banken. Die Dividendenrendite beträgt 5,5 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 11,6 % jährlich.
+
+Mehr zu BNP Paribas: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bnp-paribas/) · [Dividendenhistorie](/dividende/bnp-paribas/)
 
 ### 9. Rubis
 
 Rubis vertreibt Flüssiggas, Heizöl und Kraftstoffe in Europa, Afrika und der Karibik. Die Dividendenrendite beträgt 5,5 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 2,0 % und die Dividende wuchs um 20,2 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 1,6 % unter und der Gewinn 9,8 % unter dem Vorjahr.
 
+Mehr zu Rubis: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/rubis/) · [Dividendenhistorie](/dividende/rubis/)
+
 ### 10. Edenred
 
 Edenred gibt Essens-, Mobilitäts- und Benefit-Karten für Beschäftigte aus und verdient an Gebühren von Arbeitgebern und Händlern. Die Dividendenrendite beträgt 5,3 %, und der freie Cashflow deckt die Ausschüttung zu 26 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,7 % und beim Gewinn ein Plus von 2,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,1 %, der Gewinn wuchs um 17,0 % und die Dividende wuchs um 13,7 % pro Jahr.
+
+Mehr zu Edenred: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/edenred/) · [Dividendenhistorie](/dividende/edenred/)
 
 ## Häufige Fragen
 

@@ -48,29 +48,43 @@ British American Tobacco verkauft Zigaretten wie Lucky Strike und Dunhill und ba
 
 BP ist ein britischer Energiekonzern mit Öl, Gas, Tankstellennetz und Investitionen in erneuerbare Energien. BP zahlt jedes Quartal und kommt auf 4,5 % Rendite. Im Geschäftsjahr 2025 lag der Umsatz 0,1 % über und der Gewinn 85,6 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,0 % und die Dividende wuchs um 0,6 % jährlich.
 
+Mehr zu BP: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bp/)
+
 ### 3. TotalEnergies
 
 TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 3,9 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,2 %, der Gewinn sank um 16,7 %.
+
+Mehr zu TotalEnergies: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/totalenergies/) · [Dividendenhistorie](/dividende/totalenergies/)
 
 ### 4. Equinor
 
 Equinor ist Norwegens staatlich kontrollierter Energiekonzern mit Öl- und Gasförderung in der Nordsee und Investitionen in Wind. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 3,8 % Rendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,6 % und beim Gewinn ein Minus von 42,7 %. Im Fünfjahresschnitt gilt: die Dividende wuchs um 15,8 % jährlich.
 
+Mehr zu Equinor: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/equinor/) · [Dividendenhistorie](/dividende/equinor/)
+
 ### 5. GSK
 
 GSK ist ein britischer Pharmakonzern mit Impfstoffen, HIV-Medikamenten und Spezialmedikamenten. Die Dividende kommt vierteljährlich (Jan, Apr, Jul, Okt), die Rendite liegt bei 3,5 %. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 121,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,9 %, der Gewinn schrumpfte um 0,1 % und die Dividende schrumpfte um 2,6 % pro Jahr.
+
+Mehr zu GSK: [GSK erhält wichtige Medikamentenzulassung in China für Hepatitis-B-Therapie](/news/gsk-zulassung-hibsago-china-hepatitis-b/)
 
 ### 6. Medtronic
 
 Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 3,0 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 5,9 % und die Dividende wuchs um 4,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 8,4 %, der Gewinn stieg um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht.
 
+Mehr zu Medtronic: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/medtronic/) · [Dividendenhistorie](/dividende/medtronic/) · [Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose](/news/medtronic-quartalszahlen-q2-2027/)
+
 ### 7. Shell
 
 Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Dividende kommt vierteljährlich (Mär, Jun, Sep, Dez), die Rendite liegt bei 2,9 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,1 % und beim Gewinn ein Plus von 10,8 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und die Dividende wuchs um 8,4 % jährlich.
 
+Mehr zu Shell: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/shell/) · [Dividendenhistorie](/dividende/shell/) · [Shell treibt Aktienrückkaufprogramm im November 2026 voran](/news/shell-aktienrueckkauf-november-2026/)
+
 ### 8. Accenture
 
 Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Accenture zahlt jedes Quartal und kommt auf 2,5 % Rendite. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 6,5 % und beim Gewinn ein Plus von 9,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 13,1 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+
+Mehr zu Accenture: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/accenture/) · [Dividendenhistorie](/dividende/accenture/)
 
 ## Häufige Fragen
 

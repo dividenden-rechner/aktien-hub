@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militärjets. Jahr für Jahr hob MTU Aero Engines die Dividende zuletzt im Schnitt um 23,6 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 17,1 % und der Gewinn wuchs um 48,9 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 18,2 %, der Gewinn stieg um 60,5 %.
 
+Mehr zu MTU Aero Engines: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mtu-aero-engines/) · [Dividendenhistorie](/dividende/mtu-aero-engines/) · [MTU verdoppelt das Ausschüttungsziel auf 40 Prozent: Was der Kapitalmarkttag für die Dividende bedeutet](/news/mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent/)
+
 ### 2. Hannover Rück
 
 Hannover Rück ist einer der größten Rückversicherer der Welt und versichert andere Versicherer gegen große Schäden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 22,7 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 24,5 % jährlich. Im Aktien-Hub stehen KGV 13,4, Rendite 4,2 %, Börsenwert 35,5 Mrd. €.
+
+Mehr zu Hannover Rück: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/hannover-rueck/) · [Dividendenhistorie](/dividende/hannover-rueck/) · [Hannover Rück peilt für 2027 mindestens 2,9 Milliarden Euro Gewinn an, rund 7 % mehr als 2026](/news/hannover-rueck-ausblick-2027-gewinn-2-9-milliarden-strategie-2029/)
 
 ### 3. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Jahr für Jahr hob Mercedes-Benz die Dividende zuletzt im Schnitt um 21,0 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 9,2 % und beim Gewinn ein Minus von 49,6 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,0 % und der Gewinn wuchs um 7,2 % jährlich. Im Aktien-Hub stehen KGV 7,0, Rendite 9,3 %, Börsenwert 36,1 Mrd. €.
 
+Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
+
 ### 4. Munich Re
 
 Munich Re ist einer der größten Rückversicherer der Welt und versichert Versicherer gegen Großschäden. Beim Dividendenwachstum liegt Munich Re mit 19,6 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2025 stieg der Umsatz um 2,3 %, der Gewinn stieg um 7,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 38,3 % jährlich.
+
+Mehr zu Munich Re: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/munich-re/) · [Dividendenhistorie](/dividende/munich-re/) · [Munich Re übertrifft die Gewinnschätzung um 18 % und hebt das Jahresziel auf 6,6 Milliarden Euro](/news/munich-re-q3-2026-konsens-uebertroffen-prognose-6-6-mrd/)
 
 ### 5. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 18,3 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und der Gewinn wuchs um 14,1 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,3 %, der Gewinn stieg um 0,1 %.
 
+Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
+
 ### 6. Scout24
 
 Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 16,5 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 % und der Gewinn schrumpfte um 36,7 % pro Jahr. Scout24 steigerte im Geschäftsjahr 2025 den Umsatz um 14,7 % und den Gewinn um 48,1 %. Im Aktien-Hub stehen KGV 27,4, Rendite 1,7 %, Börsenwert 6,6 Mrd. €.
+
+Mehr zu Scout24: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/scout24/) · [Dividendenhistorie](/dividende/scout24/)
 
 ### 7. Siemens
 
 Siemens baut Automatisierung, Gebäudetechnik, Bahntechnik und Software für die Industrie. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 12,3 % pro Jahr gestiegen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,7 % und der Gewinn wuchs um 20,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,9 % und beim Gewinn ein Plus von 15,5 %.
 
+Mehr zu Siemens: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/siemens/) · [Dividendenhistorie](/dividende/siemens/) · [Siemens schließt das Geschäftsjahr mit 108 Milliarden Euro Aufträgen ab und erhöht die Dividende auf 5,50 Euro](/news/siemens-q4-2026-auftragseingang-rekord-dividende-5-50/)
+
 ### 8. Allianz
 
 Allianz ist einer der größten Versicherer der Welt mit Schaden-, Unfall-, Lebensversicherung und der Vermögensverwaltung PIMCO. Jahr für Jahr hob Allianz die Dividende zuletzt im Schnitt um 12,2 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 8,5 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 9,6 % pro Jahr.
+
+Mehr zu Allianz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/allianz/) · [Dividendenhistorie](/dividende/allianz/) · [Allianz übertrifft die Erwartungen um 10 % und hebt das Gewinnziel für 2026 an](/news/allianz-q3-2026-operatives-ergebnis-prognose-angehoben/)
 
 ### 9. Deutsche Telekom
 
 Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 10,8 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 2,9 %, der Gewinn sank um 14,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,4 % und der Gewinn wuchs um 18,2 % pro Jahr.
 
+Mehr zu Deutsche Telekom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/deutsche-telekom/) · [Dividendenhistorie](/dividende/deutsche-telekom/) · [Deutsche Telekom: Umsatz +7,5 % auf 31,1 Mrd. Euro, Prognose leicht erhöht – 1,10 Euro Dividende vorgeschlagen](/news/deutsche-telekom-q3-2026-zahlen-prognose/)
+
 ### 10. Heidelberg Materials
 
 Heidelberg Materials produziert Zement, Beton und Zuschlagstoffe und ist einer der größten Baustoffkonzerne der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 10,4 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,4 % und beim Gewinn ein Plus von 8,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 4,0 % pro Jahr. Im Aktien-Hub stehen KGV 17,3, Rendite 1,9 %, Börsenwert 33,7 Mrd. €.
+
+Mehr zu Heidelberg Materials: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/heidelberg-materials/) · [Dividendenhistorie](/dividende/heidelberg-materials/)
 
 ## Häufige Fragen
 

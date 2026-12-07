@@ -46,13 +46,19 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. London Stock Exchange steigerte im Geschäftsjahr 2025 den Umsatz um 5,9 % und den Gewinn um 82,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr.
 
+Mehr zu London Stock Exchange: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/london-stock-exchange-group/) · [Dividendenhistorie](/dividende/london-stock-exchange-group/)
+
 ### 2. International Consolidated Airlines
 
 IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Der Umsatz wuchs über fünf Jahre im Schnitt um 33,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 3,5 % und beim Gewinn ein Plus von 22,3 %. Zur Bewertung: KGV 7,8, Rendite 1,8 %, Börsenwert 26,1 Mrd. €.
 
+Mehr zu International Consolidated Airlines: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/international-consolidated-airlines-group-s-a/) · [Dividendenhistorie](/dividende/international-consolidated-airlines-group-s-a/)
+
 ### 3. Aker
 
 Aker ASA ist eine norwegische Industrieholding mit Beteiligungen an Öl, Software und Meeresfrüchten. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,2 % zu. Im Geschäftsjahr 2025 lag der Umsatz 42,5 % über und der Gewinn 45,4 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 22,5 % und die Dividende wuchs um 30,4 % pro Jahr. Zur Bewertung: KGV 19,9, Rendite 10,1 %, Börsenwert 7,3 Mrd. €.
+
+Mehr zu Aker: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/aker/) · [Dividendenhistorie](/dividende/aker/)
 
 ### 4. Londonmetric Property
 
@@ -62,25 +68,37 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und Infrastruktur verwaltet. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 30,0 % zu. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 6,2 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 13,9 % pro Jahr. Zur Bewertung: KGV 44,6, Rendite 1,6 %, Börsenwert 32,5 Mrd. €.
 
+Mehr zu EQT: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/eqt-eqt-st/) · [Dividendenhistorie](/dividende/eqt-eqt-st/)
+
 ### 6. Københavns Lufthavne
 
 Københavns Lufthavne betreibt den Flughafen Kopenhagen. Die Erlöse stammen aus Landegebühren, Passagiergebühren, Einzelhandel und Parkplätzen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 28,5 % zu. Københavns Lufthavne steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 19,6 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,7 % jährlich.
+
+Mehr zu Københavns Lufthavne: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kbenhavns-lufthavne/)
 
 ### 7. Accor
 
 Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Mit 28,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Accor zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 stieg der Umsatz um 0,6 %, der Gewinn sank um 26,4 %. Die Hub-Kennzahlen: KGV 30,5, Rendite 2,6 %, Börsenwert 13,7 Mrd. €.
 
+Mehr zu Accor: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/accor/) · [Dividendenhistorie](/dividende/accor/)
+
 ### 8. Acciona
 
 Acciona baut Infrastruktur und betreibt erneuerbare Energien und Wasseranlagen in Spanien und weltweit. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 25,6 % zu. Acciona steigerte im Geschäftsjahr 2025 den Umsatz um 5,5 % und den Gewinn um 90,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 15,7 % und die Dividende wuchs um 18,7 % pro Jahr.
+
+Mehr zu Acciona: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/acciona/) · [Dividendenhistorie](/dividende/acciona/)
 
 ### 9. Amadeus IT Group Sociedad Anonima
 
 Amadeus entwickelt die Buchungssysteme, über die Reisebüros, Airlines und Hotels Flüge und Zimmer verkaufen. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,6 % zu. Amadeus IT Group Sociedad Anonima steigerte im Geschäftsjahr 2025 den Umsatz um 6,1 % und den Gewinn um 6,6 %. Die Hub-Kennzahlen: KGV 21,0, Rendite 2,2 %, Börsenwert 28,0 Mrd. €.
 
+Mehr zu Amadeus IT Group Sociedad Anonima: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/amadeus-it-group-sociedad-anonima/) · [Dividendenhistorie](/dividende/amadeus-it-group-sociedad-anonima/)
+
 ### 10. Aena
 
 Aena betreibt die spanischen Flughäfen, darunter Madrid-Barajas und Barcelona, und hält Anteile an Flughäfen in Großbritannien und Lateinamerika. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 23,6 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,9 % und beim Gewinn ein Plus von 10,5 %. Zur Bewertung: KGV 20,1, Rendite 3,5 %, Börsenwert 43,0 Mrd. €.
+
+Mehr zu Aena: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/aena/) · [Dividendenhistorie](/dividende/aena/)
 
 ## Häufige Fragen
 

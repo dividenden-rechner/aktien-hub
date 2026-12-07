@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 Simon Property Group besitzt und betreibt die größten Einkaufszentren und Outlets der USA. Die Nettomarge liegt bei 72,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 33,0 % und die Dividende wuchs um 7,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,7 %, der Gewinn stieg um 95,3 %. Zur Bewertung: KGV 16,8, Rendite 4,0 %, Börsenwert 70,2 Mrd. €.
 
+Mehr zu Simon Property: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/simon-property-group/) · [Dividendenhistorie](/dividende/simon-property-group/) · [Simon Property Group steigert Real Estate FFO und erhöht Dividende auf 2,30 US-Dollar](/news/simon-property-group-q3-2026-dividende-erhoehung/)
+
 ### 2. VICI Properties
 
 VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Mit 69,3 % Nettomarge arbeitet VICI Properties sehr profitabel. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 3,6 %.
+
+Mehr zu VICI Properties: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vici-properties/) · [Dividendenhistorie](/dividende/vici-properties/) · [VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht](/news/vici-properties-pro-contra-kauf/)
 
 ### 3. CME
 
 CME Group betreibt Terminbörsen für Zinsen, Rohstoffe und Aktienindizes und verdient an Handelsgebühren. Von jedem Euro Umsatz bleiben 62,5 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 14,1 % und die Dividende schrumpfte um 3,3 % pro Jahr. CME steigerte im Geschäftsjahr 2025 den Umsatz um 6,4 % und den Gewinn um 15,5 %. Im Aktien-Hub stehen KGV 26,2, Rendite 3,5 %, Börsenwert 106,7 Mrd. €.
 
+Mehr zu CME: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/cme-group/) · [Dividendenhistorie](/dividende/cme-group/)
+
 ### 4. Prologis
 
 Prologis (USA) gehört zur Branche Logistikimmobilien und Lager. Die Nettomarge liegt bei 37,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,6 % und der Gewinn wuchs um 17,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 7,2 % über und der Gewinn 10,8 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 36,1, Rendite 3,3 %, Börsenwert 113,7 Mrd. €.
+
+Mehr zu Prologis: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/prologis/) · [Dividendenhistorie](/dividende/prologis/) · [Prologis: Neue Mietverträge bringen 38 % mehr Miete, der FFO je Aktie steigt um 7 %](/news/prologis-mieten-ffo-dividende-logistik-reit/)
 
 ### 5. SBA Communications
 
 SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Von jedem Euro Umsatz bleiben 37,4 Cent als Gewinn hängen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und die Dividende wuchs um 19,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 40,6 %. Im Aktien-Hub stehen KGV 19,0, Rendite 2,5 %, Börsenwert 17,5 Mrd. €.
 
+Mehr zu SBA Communications: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sba-communications/) · [Dividendenhistorie](/dividende/sba-communications/)
+
 ### 6. Public Storage
 
 Public Storage ist der größte Betreiber von Selbstlagerflächen in den USA. Die Nettomarge liegt bei 37,0 %. Im Geschäftsjahr 2025 lag der Umsatz 2,7 % über und der Gewinn 13,9 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 5,6 % und die Dividende wuchs um 8,4 % pro Jahr. Zur Bewertung: KGV 35,4, Rendite 3,5 %, Börsenwert 55,1 Mrd. €.
+
+Mehr zu Public Storage: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/public-storage/) · [Dividendenhistorie](/dividende/public-storage/)
 
 ### 7. Essex Property Trust
 
 Essex Property Trust besitzt Mehrfamilienhäuser an der US-Westküste in Kalifornien und Seattle. Mit 35,5 % Nettomarge arbeitet Essex Property Trust sehr profitabel. Im Geschäftsjahr 2025 stieg der Umsatz um 6,4 %, der Gewinn sank um 9,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,8 %, der Gewinn wuchs um 3,3 % und die Dividende wuchs um 4,3 % pro Jahr. Die Hub-Kennzahlen: KGV 42,9, Rendite 3,7 %, Börsenwert 16,4 Mrd. €.
 
+Mehr zu Essex Property Trust: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/essex-property-trust/) · [Dividendenhistorie](/dividende/essex-property-trust/)
+
 ### 8. Qualcomm
 
 Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Von jedem Euro Umsatz bleiben 31,6 Cent als Gewinn hängen. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Plus von 145,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 8,5 % und die Dividende wuchs um 6,4 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 13,0, Rendite 2,2 %, Börsenwert 163,8 Mrd. €.
+
+Mehr zu Qualcomm: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/qualcomm/) · [Dividendenhistorie](/dividende/qualcomm/) · [Qualcomm erzielt im Q4 bereinigten Gewinn von 2,17 US-Dollar je Aktie](/news/qualcomm-q4-ergebnisse-fiskaljahr-2026/)
 
 ### 9. Altria
 
 Altria verkauft Zigaretten wie Marlboro in den USA und besitzt Anteile an Tabakerhitzern und Nikotinbeuteln. Von jedem Euro Umsatz bleiben 29,8 Cent als Gewinn hängen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 2,3 %, der Gewinn wuchs um 9,2 % und die Dividende wuchs um 4,1 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 38,3 % unter dem Vorjahr. Die Dividende wurde 57 Jahre in Folge erhöht. Im Aktien-Hub stehen KGV 16,1, Rendite 5,7 %, Börsenwert 121,8 Mrd. €.
 
+Mehr zu Altria: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/altria/) · [Dividendenhistorie](/dividende/altria/) · [Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet](/news/altria-imperial-japan-tobacco-philip-morris-bat/)
+
 ### 10. The Goldman Sachs
 
 Goldman Sachs ist eine Investmentbank mit Beratung, Handel, Vermögensverwaltung und Privatkundengeschäft. Mit 29,5 % Nettomarge arbeitet The Goldman Sachs sehr profitabel. The Goldman Sachs steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 20,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,5 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 22,9 % jährlich. Im Aktien-Hub stehen KGV 11,8, Rendite 2,2 %, Börsenwert 241,7 Mrd. €.
+
+Mehr zu The Goldman Sachs: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/goldman-sachs-group/) · [Dividendenhistorie](/dividende/goldman-sachs-group/)
 
 ## Häufige Fragen
 
