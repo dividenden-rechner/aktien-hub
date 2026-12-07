@@ -1,7 +1,8 @@
 name: Wochenvorschau
 on:
-  schedule:
-    - cron: "0 16 * * 0"     # sonntags 16:00 UTC (17 oder 18 Uhr deutsche Zeit): Vorschau auf die kommende Woche
+  # Automatischer Sonntagslauf abgeschaltet (7.12.2026): Der Wochenausblick kommt als eigener Artikel, die Bot-Vorschau doppelte ihn.
+  # schedule:
+  #   - cron: "0 16 * * 0"
   workflow_dispatch:
     inputs:
       von:
