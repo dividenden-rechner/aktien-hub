@@ -16,6 +16,7 @@ image_alt: "U-Boot fährt auf dem Wasser, Besatzungsmitglieder stehen an Deck"
 image_credit: "Foto: Katja Ano auf Unsplash"
 image_source: https://unsplash.com/photos/a-submarine-sails-on-the-water-with-people-on-deck-1efN83nrhEo?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@katjaano?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/tkms-de.png
 ---
 <!-- PRÜFEN: Alle Zahlen aus der TKMS-Investorenpräsentation (Dezember 2026) und der darin abgedruckten Gewinn- und Verlustrechnung; Gewinn nach Anteilen 106 Mio. € (Vorjahr 105), Ergebnis je Aktie 1,67 € (1,65), Steuerquote 38 % (29 %) und Finanzergebnis 23 Mio. € (41) sind von uns aus der Rechnung berechnet. -->
 <!-- PRÜFEN: Kanada: Die Präsentation nennt Vertragsunterschrift "Early 2027", andere Berichte sprechen von Ende 2027. Im Text steht die Unternehmensangabe, bitte vor Freigabe gegenprüfen. Der Wert von mehr als 15 Mrd. € ist die Angabe von TKMS in der Präsentation. -->

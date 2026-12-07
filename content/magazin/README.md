@@ -3,13 +3,12 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (5)
+### Vorschau auf der Testseite (4)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 07.12.2026 08:30 | TKMS vervierfacht den Auftragsbestand seit 2020, doch der Gewinn je Aktie steht still | [79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
@@ -33,10 +32,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (634)
+### Online (635)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 07.12.2026 08:19 | TKMS vervierfacht den Auftragsbestand seit 2020, doch der Gewinn je Aktie steht still | [79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md) |
 | 06.12.2026 23:39 | Wer in der Börsenwoche vom 7. Dezember bis 11. Dezember meldet | [79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md) |
 | 06.12.2026 06:30 | Wochenausblick: Die Fed erhöht die Zinsen, dazu Broadcom, Adobe und Costco | [79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md) |
 | 06.12.2026 05:00 | Dreißigmal so viel wie 2022: Warum Hershey Milliarden für Proteinriegel zahlt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
