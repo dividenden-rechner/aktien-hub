@@ -9,6 +9,7 @@ logo_name: "Supermarket Income REIT"
 logo_symbol: GB00BF345X11
 logo_domain: supermarketincomereit.com
 vorschau: ja
+logo_file: assets/logos/gb00bf345x11.png
 ---
 <!-- PRÜFEN: SUPR-Zahlen (EPRA-Ergebnis je Aktie 5,7 p, Dividende 6,18 p, Ziel 6,3 p für 2027, Portfoliowert 2,01 Mrd. £, EPRA NTA 87,5 p, LTV 43,9 %, Vermietung 100 %, 81 % inflationsgebundene Mieten) stammen aus Presseberichten zur Veröffentlichung vom 16.09.2026 (AJ Bell, Hargreaves Lansdown, BusinessDay). Die RNS-Meldung selbst war nicht abrufbar. Bitte gegen die Meldung prüfen. -->
 <!-- PRÜFEN: Mieteranteile (Frankreich rund 10 % des Portfolios, Carrefour rund 6 % der Mieten, Restlaufzeit rund 12 Jahre, Nettoanfangsrendite 6,0 %) stammen aus Edison Research (Stand Juli 2026, Daten Dezember 2025/Juni 2025). Neuere Anteile nach den Zukäufen kennen wir nicht. -->
