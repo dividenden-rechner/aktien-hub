@@ -11,9 +11,7 @@ quelle_name: "Pressemitteilung Banco Bilbao Vizcaya Argentaria, S.A. (SEC-Meldun
 logo_symbol: BBVA
 logo_name: "Banco Bilbao Vizcaya Argentaria, S.A."
 ---
-<!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 425,78, 425,78, 425,78. Bitte pruefen, dann 'draft: true' loeschen. -->
-
-Banco Bilbao Vizcaya Argentaria hat im Rahmen der zweiten Tranche ihres Aktienrückkaufprogramms bis zum 20. November 2026 eigene Aktien im Gesamtwert von 425,78 Millionen Euro erworben. Dies entspricht etwa 42,58 Prozent des maximalen Geldbetrags für diese zweite Tranche. Die Transaktionen wurden zwischen dem 16. November und dem 20. November 2026 von J.P.Morgan SE als Manager durchgeführt. Das entsprechende Formular 6-K wurde am 23. November 2026 bei der US-Börsenaufsicht SEC eingereicht.
+Banco Bilbao Vizcaya Argentaria hat im Rahmen der zweiten Tranche ihres Aktienrückkaufprogramms bis zum 20. Dies entspricht etwa 42,58 Prozent des maximalen Geldbetrags für diese zweite Tranche. Die Transaktionen wurden zwischen dem 16. November und dem 20. November 2026 von J.P.Morgan SE als Manager durchgeführt. Das entsprechende Formular 6-K wurde am 23. November 2026 bei der US-Börsenaufsicht SEC eingereicht.
 
 ## BBVA schreitet bei Aktienrückkauf planmäßig voran
 
