@@ -1272,10 +1272,14 @@ def patch_home(posts):
     block = ""
     if posts:
         block = ('<section class="home-mag" id="magazin"><h2>Neu in den News</h2><p class="sub">Quartalszahlen verständlich erklärt, mit Kurzfassung in drei Punkten.</p>\n<div class="cards magcards">\n')
-        for x in posts[:3]:
-            block += (f'<a class="card" href="news/{x["slug"]}/"><div class="mcwrap" style="position:relative;margin:0"><img class="mcover" src="{src("", x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="1200" height="675" loading="lazy">{card_logo(x, "")}</div>'
+        for i, x in enumerate(posts[:12]):
+            block += (f'<a class="card"{" hidden" if i >= 3 else ""} href="news/{x["slug"]}/"><div class="mcwrap" style="position:relative;margin:0"><img class="mcover" src="{src("", x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="1200" height="675" loading="lazy">{card_logo(x, "")}</div>'
                       f'<p class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}</p><h3>{esc(x["title"])}</h3></a>\n')
-        block += '</div>\n<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n'
+        if len(posts) > 3:
+            block += ('</div>\n<p class="more"><button type="button" class="mehr-btn" onclick="document.querySelectorAll(\'#magazin .magcards [hidden]\').forEach(function(e){e.hidden=false});this.parentNode.remove()">Mehr anzeigen</button></p>'
+                      '<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n')
+        else:
+            block += '</div>\n<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n'
     feed = '<link rel="alternate" type="application/rss+xml" title="Dividenden-Rechner: News" href="news/feed.xml">'
     if 'type="application/rss+xml"' not in s:
         s = s.replace('<link rel="canonical"', feed + '\n<link rel="canonical"', 1)
