@@ -46,13 +46,13 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Banco BPM ist die drittgrößte italienische Bank mit Schwerpunkt auf Privatkunden im Norden des Landes. Anleger erhalten aktuell 7,4 % Dividendenrendite.
 
-Mehr zu Banco BPM: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bpm/) · [Dividendenhistorie](/dividende/banco-bpm/)
+<div class="mehr"><a class="mk" href="/aktien-hub/banco-bpm/" title="Kennzahlen und Charts zu Banco BPM"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-bpm/" title="Dividendenhistorie von Banco BPM"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 2. Intesa Sanpaolo
 
 Intesa Sanpaolo ist Italiens größte Bank mit Privatkunden, Unternehmen und Vermögensverwaltung. Mit 6,6 % Rendite gehört Intesa Sanpaolo zu den ertragsstärksten Werten dieser Liste.
 
-Mehr zu Intesa Sanpaolo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/intesa-sanpaolo/) · [Dividendenhistorie](/dividende/intesa-sanpaolo/)
+<div class="mehr"><a class="mk" href="/aktien-hub/intesa-sanpaolo/" title="Kennzahlen und Charts zu Intesa Sanpaolo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/intesa-sanpaolo/" title="Dividendenhistorie von Intesa Sanpaolo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. Azimut
 
@@ -62,43 +62,43 @@ Azimut ist ein italienischer Vermögensverwalter, der Investmentfonds und Beratu
 
 A2A ist ein italienischer Versorger aus Mailand mit Strom, Gas, Fernwärme, Müllverbrennung und erneuerbaren Energien. Die Dividendenrendite beträgt 4,7 %, und der freie Cashflow deckt die Ausschüttung zu 87 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 9,4 % und beim Gewinn ein Minus von 13,2 %.
 
-Mehr zu A2A: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/a2a/) · [Dividendenhistorie](/dividende/a2a/)
+<div class="mehr"><a class="mk" href="/aktien-hub/a2a/" title="Kennzahlen und Charts zu A2A"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/a2a/" title="Dividendenhistorie von A2A"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Enav
 
 ENAV ist der italienische Flugsicherungsdienstleister. Das Unternehmen steuert den Luftverkehr in Italien und erhält dafür Gebühren von Fluggesellschaften. Die Dividendenrendite beträgt 4,6 %, und der freie Cashflow deckt die Ausschüttung zu 57 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 % und der Gewinn wuchs um 11,4 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,7 %, der Gewinn sank um 26,0 %.
 
-Mehr zu Enav: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/enav-s-p-a/)
+<div class="mehr"><a class="mk" href="/aktien-hub/enav-s-p-a/" title="Kennzahlen und Charts zu Enav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 6. Italgas
 
 Italgas ist der größte Gasnetzbetreiber Italiens. Die Erlöse stammen aus regulierten Netzentgelten für Gasverteilung. Anleger erhalten aktuell 4,6 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,8 % und die Dividende wuchs um 7,5 % pro Jahr.
 
-Mehr zu Italgas: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/italgas-s-p-a/)
+<div class="mehr"><a class="mk" href="/aktien-hub/italgas-s-p-a/" title="Kennzahlen und Charts zu Italgas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 7. Snam
 
 Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Anleger erhalten aktuell 4,5 % Dividendenrendite. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 16,4 % und beim Gewinn ein Plus von 10,9 %.
 
-Mehr zu Snam: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/snam/) · [Dividendenhistorie](/dividende/snam/)
+<div class="mehr"><a class="mk" href="/aktien-hub/snam/" title="Kennzahlen und Charts zu Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/snam/" title="Dividendenhistorie von Snam"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Mediobanca
 
 Mediobanca ist eine italienische Investmentbank mit Vermögensverwaltung und Beteiligungen an Versicherern. Mit 4,4 % Rendite gehört Mediobanca zu den ertragsstärksten Werten dieser Liste.
 
-Mehr zu Mediobanca: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mediobanca/) · [Dividendenhistorie](/dividende/mediobanca/)
+<div class="mehr"><a class="mk" href="/aktien-hub/mediobanca/" title="Kennzahlen und Charts zu Mediobanca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mediobanca/" title="Dividendenhistorie von Mediobanca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Eni
 
 Eni ist Italiens größter Energiekonzern mit Öl- und Gasförderung, Raffinerien, Biokraftstoffen und Stromgeschäft. Mit 4,2 % Rendite gehört Eni zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Geschäftsjahr 2025 sank der Umsatz um 8,3 %, der Gewinn sank um 0,6 %.
 
-Mehr zu Eni: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/eni/)
+<div class="mehr"><a class="mk" href="/aktien-hub/eni/" title="Kennzahlen und Charts zu Eni"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 10. Terna
 
 Terna betreibt das italienische Höchstspannungsnetz und verdient an regulierten Netzentgelten. Die Dividendenrendite beträgt 3,8 %. Im Geschäftsjahr 2024 stieg der Umsatz um 15,8 %, der Gewinn stieg um 19,9 %.
 
-Mehr zu Terna: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/terna/) · [Dividendenhistorie](/dividende/terna/)
+<div class="mehr"><a class="mk" href="/aktien-hub/terna/" title="Kennzahlen und Charts zu Terna"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/terna/" title="Dividendenhistorie von Terna"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

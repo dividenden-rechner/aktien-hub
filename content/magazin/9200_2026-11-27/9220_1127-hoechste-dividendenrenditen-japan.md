@@ -46,61 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Sumitomo Electric Industries ist ein börsennotierter Konzern aus Japan. Die Dividendenrendite beträgt 9,8 %, und der freie Cashflow deckt die Ausschüttung zu 43 %. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 9,2 % und beim Gewinn ein Plus von 90,7 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,9 %, der Gewinn wuchs um 45,7 % und die Dividende wuchs um 36,9 % jährlich.
 
-Mehr zu Sumitomo Electric Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-electric-industries/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-electric-industries/" title="Kennzahlen und Charts zu Sumitomo Electric Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 2. Kawasaki Heavy Industries
 
 Kawasaki Heavy Industries ist ein börsennotierter Konzern aus Japan. Anleger erhalten aktuell 9,5 % Dividendenrendite; der freie Cashflow reicht für 59 % der Ausschüttung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,2 % und die Dividende wuchs um 37,3 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 8,5 % und beim Gewinn ein Plus von 22,9 %.
 
-Mehr zu Kawasaki Heavy Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kawasaki-heavy-industries/)
+<div class="mehr"><a class="mk" href="/aktien-hub/kawasaki-heavy-industries/" title="Kennzahlen und Charts zu Kawasaki Heavy Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 3. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
 Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Die Dividendenrendite beträgt 9,0 %, und der freie Cashflow deckt die Ausschüttung zu 23 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 6,8 %.
 
-Mehr zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-sumitomo-shoji-kaisha/" title="Kennzahlen und Charts zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 4. Tokyo Electron
 
 Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Anleger erhalten aktuell 7,3 % Dividendenrendite; der freie Cashflow reicht für 82 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % jährlich. Tokyo Electron steigerte im Geschäftsjahr 2026 den Umsatz um 0,5 % und den Gewinn um 5,6 %.
 
-Mehr zu Tokyo Electron: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/tokyo-electron/) · [Dividendenhistorie](/dividende/tokyo-electron/)
+<div class="mehr"><a class="mk" href="/aktien-hub/tokyo-electron/" title="Kennzahlen und Charts zu Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tokyo-electron/" title="Dividendenhistorie von Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Toho
 
 Toho betreibt Kinos, produziert und vertreibt Filme wie Godzilla und Anime und vermietet Immobilien in Tokio. Mit 5,8 % Rendite gehört Toho zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 31 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 28,7 % und die Dividende wuchs um 25,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 15,2 %, der Gewinn stieg um 19,4 %.
 
-Mehr zu Toho: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/toho/) · [Dividendenhistorie](/dividende/toho/)
+<div class="mehr"><a class="mk" href="/aktien-hub/toho/" title="Kennzahlen und Charts zu Toho"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/toho/" title="Dividendenhistorie von Toho"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Bridgestone
 
 Bridgestone ist einer der weltgrößten Reifenhersteller und beliefert Autobauer und den Handel auf allen Kontinenten. Die Dividendenrendite beträgt 5,2 %, und der freie Cashflow deckt die Ausschüttung zu 36 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,4 % und die Dividende wuchs um 15,9 % pro Jahr. Im Geschäftsjahr 2025 blieb der Umsatz unverändert, der Gewinn stieg um 14,8 %.
 
-Mehr zu Bridgestone: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bridgestone/) · [Dividendenhistorie](/dividende/bridgestone/)
+<div class="mehr"><a class="mk" href="/aktien-hub/bridgestone/" title="Kennzahlen und Charts zu Bridgestone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/bridgestone/" title="Dividendenhistorie von Bridgestone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Isuzu Motors
 
 Isuzu Motors ist Spezialist für Lastwagen und Dieselmotoren und verkauft Pick-ups vor allem in Südostasien. Die Dividendenrendite beträgt 4,5 %, und der freie Cashflow deckt die Ausschüttung zu 95 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,8 %, der Gewinn wuchs um 25,9 % und die Dividende wuchs um 25,1 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,5 % und beim Gewinn ein Minus von 3,7 %.
 
-Mehr zu Isuzu Motors: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/isuzu-motors/) · [Dividendenhistorie](/dividende/isuzu-motors/)
+<div class="mehr"><a class="mk" href="/aktien-hub/isuzu-motors/" title="Kennzahlen und Charts zu Isuzu Motors"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/isuzu-motors/" title="Dividendenhistorie von Isuzu Motors"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. AGC
 
 AGC produziert Flachglas für Gebäude und Autos, dazu Chemikalien und Glas für Elektronik und Displays. Die Dividendenrendite beträgt 4,3 %, und der freie Cashflow deckt die Ausschüttung zu 69 %. Im Geschäftsjahr 2025 sank der Umsatz um 0,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,8 %, der Gewinn wuchs um 16,2 % und die Dividende wuchs um 11,8 % jährlich.
 
-Mehr zu AGC: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/agc/) · [Dividendenhistorie](/dividende/agc/)
+<div class="mehr"><a class="mk" href="/aktien-hub/agc/" title="Kennzahlen und Charts zu AGC"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/agc/" title="Dividendenhistorie von AGC"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Sekisui House
 
 Sekisui House baut Fertighäuser in Japan und entwickelt Wohnanlagen, mit wachsendem Geschäft in den USA, Australien und Asien. Die Dividendenrendite beträgt 4,2 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,4 %, der Gewinn wuchs um 13,4 % und die Dividende wuchs um 11,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,4 % und beim Gewinn ein Plus von 6,6 %.
 
-Mehr zu Sekisui House: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sekisui-house/) · [Dividendenhistorie](/dividende/sekisui-house/)
+<div class="mehr"><a class="mk" href="/aktien-hub/sekisui-house/" title="Kennzahlen und Charts zu Sekisui House"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sekisui-house/" title="Dividendenhistorie von Sekisui House"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Subaru
 
 Subaru baut Fahrzeuge mit Allradantrieb und macht den Großteil seines Geschäfts in den USA. Mit 4,2 % Rendite gehört Subaru zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 73 %. Im Geschäftsjahr 2026 lag der Umsatz 2,1 % über und der Gewinn 73,1 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,1 %, der Gewinn wuchs um 3,5 % und die Dividende wuchs um 15,6 % pro Jahr.
 
-Mehr zu Subaru: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/subaru/) · [Dividendenhistorie](/dividende/subaru/)
+<div class="mehr"><a class="mk" href="/aktien-hub/subaru/" title="Kennzahlen und Charts zu Subaru"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/subaru/" title="Dividendenhistorie von Subaru"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

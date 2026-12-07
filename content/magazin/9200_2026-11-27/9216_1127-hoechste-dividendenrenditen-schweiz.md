@@ -50,55 +50,55 @@ Allwyn ist ein börsennotierter Konzern aus der Schweiz. Mit 13,0 % Rendite geh�
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Dividendenrendite beträgt 7,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
 
-Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
+<div class="mehr"><a class="mk" href="/aktien-hub/partners-group/" title="Kennzahlen und Charts zu Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/partners-group/" title="Dividendenhistorie von Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. Swiss Re
 
 Swiss Re ist einer der größten Rückversicherer der Welt und versichert Naturkatastrophen und Lebensrisiken. Mit 5,6 % Rendite gehört Swiss Re zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 6,3 % jährlich.
 
-Mehr zu Swiss Re: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-re/) · [Dividendenhistorie](/dividende/swiss-re/)
+<div class="mehr"><a class="mk" href="/aktien-hub/swiss-re/" title="Kennzahlen und Charts zu Swiss Re"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swiss-re/" title="Dividendenhistorie von Swiss Re"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Zurich Insurance
 
 Zurich Insurance ist ein Schweizer Versicherer mit Schaden-, Lebens- und Firmenversicherung weltweit. Mit 4,5 % Rendite gehört Zurich Insurance zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 12,1 % und die Dividende wuchs um 8,4 % jährlich.
 
-Mehr zu Zurich Insurance: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/zurich-insurance/) · [Dividendenhistorie](/dividende/zurich-insurance/)
+<div class="mehr"><a class="mk" href="/aktien-hub/zurich-insurance/" title="Kennzahlen und Charts zu Zurich Insurance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/zurich-insurance/" title="Dividendenhistorie von Zurich Insurance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Julius Baer
 
 Julius Baer ist die größte reine Schweizer Privatbank und betreut vermögende Kunden weltweit. Die Dividendenrendite beträgt 4,2 %.
 
-Mehr zu Julius Baer: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/julius-baer/) · [Dividendenhistorie](/dividende/julius-baer/)
+<div class="mehr"><a class="mk" href="/aktien-hub/julius-baer/" title="Kennzahlen und Charts zu Julius Baer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/julius-baer/" title="Dividendenhistorie von Julius Baer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Clariant
 
 Clariant ist ein Schweizer Spezialchemiekonzern mit Katalysatoren, Pflegechemie und Zusatzstoffen. Mit 4,0 % Rendite gehört Clariant zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Der Umsatz lag im letzten Jahr (2025) 5,7 % unter dem Vorjahr.
 
-Mehr zu Clariant: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/clariant/) · [Dividendenhistorie](/dividende/clariant/)
+<div class="mehr"><a class="mk" href="/aktien-hub/clariant/" title="Kennzahlen und Charts zu Clariant"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/clariant/" title="Dividendenhistorie von Clariant"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Swisscom
 
 Swisscom ist der größte Schweizer Telekomkonzern mit Mobilfunk, Festnetz und der italienischen Tochter Fastweb. Anleger erhalten aktuell 3,8 % Dividendenrendite; der freie Cashflow reicht für 38 % der Ausschüttung. Im Geschäftsjahr 2025 lag der Umsatz 36,6 % über und der Gewinn 17,6 % unter dem Vorjahr.
 
-Mehr zu Swisscom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swisscom/) · [Dividendenhistorie](/dividende/swisscom/)
+<div class="mehr"><a class="mk" href="/aktien-hub/swisscom/" title="Kennzahlen und Charts zu Swisscom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swisscom/" title="Dividendenhistorie von Swisscom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Swiss Life
 
 Swiss Life ist der größte Schweizer Lebensversicherer und verwaltet Vermögen und Immobilien. Mit 3,7 % Rendite gehört Swiss Life zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 3,4 % und die Dividende wuchs um 11,7 % pro Jahr.
 
-Mehr zu Swiss Life: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-life/) · [Dividendenhistorie](/dividende/swiss-life/)
+<div class="mehr"><a class="mk" href="/aktien-hub/swiss-life/" title="Kennzahlen und Charts zu Swiss Life"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/swiss-life/" title="Dividendenhistorie von Swiss Life"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 9. Nestlé
 
 Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Die Dividendenrendite beträgt 3,5 %, und der freie Cashflow deckt die Ausschüttung zu 71 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,0 % und beim Gewinn ein Minus von 17,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % jährlich.
 
-Mehr zu Nestlé: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/nestl/) · [Dividendenhistorie](/dividende/nestl/)
+<div class="mehr"><a class="mk" href="/aktien-hub/nestl/" title="Kennzahlen und Charts zu Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/nestl/" title="Dividendenhistorie von Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Helvetia Baloise Holding (bis 2024 Baloise Holding)
 
 Helvetia Baloise ist ein Schweizer Versicherungskonzern, der durch die Fusion von Helvetia und Baloise entstand. Anleger erhalten aktuell 3,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 4,9 % und die Dividende wuchs um 3,8 % pro Jahr.
 
-Mehr zu Helvetia Baloise Holding (bis 2024 Baloise Holding): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/helvetia-baloise-holding-bis-2024-baloise-holding/) · [Dividendenhistorie](/dividende/helvetia-baloise-holding-bis-2024-baloise-holding/)
+<div class="mehr"><a class="mk" href="/aktien-hub/helvetia-baloise-holding-bis-2024-baloise-holding/" title="Kennzahlen und Charts zu Helvetia Baloise Holding (bis 2024 Baloise Holding)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5.5 16.5l4.6-4.6 3 3 5.4-5.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 9.3h4.2v4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/helvetia-baloise-holding-bis-2024-baloise-holding/" title="Dividendenhistorie von Helvetia Baloise Holding (bis 2024 Baloise Holding)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 
