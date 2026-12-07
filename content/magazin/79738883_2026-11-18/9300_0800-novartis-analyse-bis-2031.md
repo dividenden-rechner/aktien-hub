@@ -10,7 +10,6 @@ logo_name: "Novartis"
 logo_symbol: NOVN
 logo_domain: novartis.com
 logo_file: assets/logos/nvs.png
-draft: true
 ---
 !!! kurz "Kurz gesagt"
     **Lage:** 2026 verlieren Entresto, Tasigna und Promacta ihren Patentschutz. Der Umsatz wuchs im ersten Quartal um minus 5 %, im dritten um plus 4 %.
