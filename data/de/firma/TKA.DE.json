@@ -6,7 +6,7 @@
  "gj": "2025-09-30",
  "w": "EUR",
  "std": "IFRS",
- "quelle": "Geschäftsbericht 2015/16 (2011/12), 2016/17 (2012/13 bis 2016/17), Excel-Zusammenfassungen FY 18/19 und FY 19/20 (2017/18 bis 2019/20, Vorjahreswerte nach Anpassung), Geschäftsbericht 2024/25 (2020/21 bis 2024/25, S. 329–330). Alle Werte Mio. € umgerechnet, Geschäftsjahresende 30.09. 2024/25 enthält TKMS noch (Sternchen). Dividende 2024/25 ist Vorschlag an die HV. Umsatz 2011/12 bis 2016/17 nicht mit späteren Jahren vergleichbar (Konzernumbau). Dividende 2018/19 bis 2020/21: keine Ausschüttung (Geschäftsbericht 2019/20, S. 18 und 261; Excel FY 20/21). Ergänzt: EBIT, Bruttogewinn, Zahlungsmittel, Investitionen und Aktienzahl 2015/16 bis 2019/20 aus Geschäftsbericht 2019/20 (S. 18, 260–261, Full group); 2019/20 EBIT enthält Veräußerungsgewinne (Aufzugsgeschäft).",
+ "quelle": "Geschäftsbericht 2015/16 (2011/12), 2016/17 (2012/13 bis 2016/17), Excel-Zusammenfassungen FY 18/19 und FY 19/20 (2017/18 bis 2019/20, Vorjahreswerte nach Anpassung), Geschäftsbericht 2024/25 (2020/21 bis 2024/25, S. 329–330). Alle Werte Mio. € umgerechnet, Geschäftsjahresende 30.09. 2024/25 enthält TKMS noch (Sternchen). Dividende 2024/25 ist Vorschlag an die HV. Umsatz 2011/12 bis 2016/17 nicht mit späteren Jahren vergleichbar (Konzernumbau). Dividende 2018/19 bis 2020/21: keine Ausschüttung (Geschäftsbericht 2019/20, S. 18 und 261; Excel FY 20/21). Ergänzt: EBIT, Bruttogewinn, Zahlungsmittel, Investitionen und Aktienzahl 2015/16 bis 2019/20 aus Geschäftsbericht 2019/20 (S. 18, 260–261, Full group); 2019/20 EBIT enthält Veräußerungsgewinne (Aufzugsgeschäft). 2018/19 und 2019/20 ergänzt aus Geschäftsbericht 2019/20 (S. 62, 65, 70–71): Steuern, Zinsen, Abschreibungen, Finanzverbindlichkeiten, gezahlte Dividende. 2018/19 und 2019/20 sind die angepassten Vorjahres- bzw. Berichtswerte.",
  "url": "",
  "k": {
   "umsatz": [
@@ -596,6 +596,66 @@
     "2020-09-30",
     622500000.0
    ]
+  ],
+  "steuern": [
+   [
+    "2019-09-30",
+    255000000
+   ],
+   [
+    "2020-09-30",
+    -52000000
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2019-09-30",
+    208000000
+   ],
+   [
+    "2020-09-30",
+    222000000
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-09-30",
+    1163000000
+   ],
+   [
+    "2020-09-30",
+    4180000000
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2019-09-30",
+    6529000000
+   ],
+   [
+    "2020-09-30",
+    5303000000
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2019-09-30",
+    886000000
+   ],
+   [
+    "2020-09-30",
+    1199000000
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-09-30",
+    93000000
+   ],
+   [
+    "2020-09-30",
+    0
+   ]
   ]
  },
  "belege": {
@@ -610,7 +670,13 @@
   "bruttogewinn": "Bruttogewinn/Bruttomarge (Mio. €)",
   "liquide_mittel": "Zahlungsmittel (Mio. €)",
   "capex": "Cashflow für Investitionen, Betrag (Mio. €)",
-  "aktien_verw": "Gewichtete Aktien im Umlauf (Mio. Stück)"
+  "aktien_verw": "Gewichtete Aktien im Umlauf (Mio. Stück)",
+  "steuern": "Ertragsteuern, Aufwand positiv (Mio. €); 2019/20 Ertrag (−52)",
+  "zinsaufwand": "Gezahlte Zinsen laut Kapitalflussrechnung, nicht Zinsaufwand der GuV (Mio. €)",
+  "abschreibungen": "Abschreibungen inkl. Wertminderungen (Mio. €)",
+  "schulden_lang": "Langfristige Finanzverbindlichkeiten (Mio. €)",
+  "schulden_kurz": "Kurzfristige Finanzverbindlichkeiten (Mio. €)",
+  "dividenden_gezahlt": "Gezahlte thyssenkrupp-AG-Dividende (Mio. €)"
  },
  "abgerufen": "2026-12-07",
  "human_review": "pending"
