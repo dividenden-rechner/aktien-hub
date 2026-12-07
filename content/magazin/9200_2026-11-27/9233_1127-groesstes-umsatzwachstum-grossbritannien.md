@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Großbritannien: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Robert Bye auf Unsplash"
 image_source: https://unsplash.com/photos/aerial-view-of-building-LqZJf4ukqz0?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@robertbye?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Großbritannien, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -25,25 +26,25 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 | Firma | Umsatz 5 J. p. a. | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,3 % | +11,0 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 30,6 % | 5,8 % | -1,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,3 % | +12,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 30,6 % | 5,8 % | -3,4 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/GB00B62G9D36.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B62G9D36" data-ph="S"></span> Shaftesbury Capital | 26,4 % | 2,5 % | +0,0 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 22,0 % | 3,2 % | -1,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB00BMJ6DW54.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BMJ6DW54" data-ph="I"></span> Informa | 19,5 % | 2,3 % | -1,9 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/AUTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="AUTO.L" data-ph="A"></span> [Autotrader](/aktien-hub/autotrader-group/) | 18,9 % | 2,0 % | -2,2 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/GB0004657408.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0004657408" data-ph="M"></span> Mitie | 17,6 % | 2,1 % | -0,8 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/azn.png" alt="" width="30" height="30" loading="lazy" data-sym="AZN" data-ph="A"></span> [Astrazeneca](/aktien-hub/astrazeneca/) | 17,2 % | 1,7 % | +0,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/IHG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="IHG.L" data-ph="I"></span> [Intercontinental Hotels](/aktien-hub/intercontinental-hotels-group/) | 16,7 % | 1,0 % | -0,1 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/NXT.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NXT.L" data-ph="N"></span> [Next](/aktien-hub/next/) | 16,0 % | 1,0 % | +0,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 22,0 % | 3,2 % | +0,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB00BMJ6DW54.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BMJ6DW54" data-ph="I"></span> Informa | 19,5 % | 2,2 % | +1,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/AUTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="AUTO.L" data-ph="A"></span> [Autotrader](/aktien-hub/autotrader-group/) | 18,9 % | 1,9 % | -2,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/GB0004657408.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0004657408" data-ph="M"></span> Mitie | 17,6 % | 2,1 % | +0,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/azn.png" alt="" width="30" height="30" loading="lazy" data-sym="AZN" data-ph="A"></span> [Astrazeneca](/aktien-hub/astrazeneca/) | 17,2 % | 1,7 % | +3,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/IHG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="IHG.L" data-ph="I"></span> [Intercontinental Hotels](/aktien-hub/intercontinental-hotels-group/) | 16,7 % | 1,0 % | +3,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/NXT.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NXT.L" data-ph="N"></span> [Next](/aktien-hub/next/) | 16,0 % | 1,0 % | +0,3 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. London Stock Exchange
 
-London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr. Die Hub-Kennzahlen: KGV 44,0, Rendite 1,3 %, Börsenwert 65,8 Mrd. €.
+London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr. Die Hub-Kennzahlen: KGV 44,6, Rendite 1,3 %, Börsenwert 66,7 Mrd. €.
 
 ### 2. Londonmetric Property
 
@@ -51,23 +52,23 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 ### 3. Shaftesbury Capital
 
-Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 26,4 % zu. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 46,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,2 % und beim Gewinn ein Plus von 34,9 %. Zur Bewertung: KGV 7,9, Rendite 2,5 %, Börsenwert 3,2 Mrd. €.
+Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und Gastronomieflächen im Londoner West End. Die Einnahmen stammen aus Mieten. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 26,4 % zu. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 46,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,2 % und beim Gewinn ein Plus von 34,9 %. Zur Bewertung: KGV 8,0, Rendite 2,5 %, Börsenwert 3,3 Mrd. €.
 
 ### 4. Quilter
 
-Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Mit 22,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Quilter zu den dynamischsten Firmen der Liste. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 6,4 % pro Jahr. Zur Bewertung: KGV 21,6, Rendite 3,2 %, Börsenwert 3,1 Mrd. €.
+Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Mit 22,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Quilter zu den dynamischsten Firmen der Liste. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 6,4 % und die Dividende wuchs um 5,9 % pro Jahr. Zur Bewertung: KGV 21,9, Rendite 3,2 %, Börsenwert 3,2 Mrd. €.
 
 ### 5. Informa
 
-Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,3 %, Börsenwert 14,0 Mrd. €.
+Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,2 %, Börsenwert 14,6 Mrd. €.
 
 ### 6. Autotrader
 
-Auto Trader betreibt Britanniens größten Online-Marktplatz für Gebrauchtwagen und verdient an Händlerabos. Der Umsatz wuchs über fünf Jahre im Schnitt um 18,9 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,9 %, der Gewinn stieg um 4,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,1 % pro Jahr. Im Aktien-Hub stehen KGV 16,1, Rendite 2,0 %, Börsenwert 5,7 Mrd. €.
+Auto Trader betreibt Britanniens größten Online-Marktplatz für Gebrauchtwagen und verdient an Händlerabos. Der Umsatz wuchs über fünf Jahre im Schnitt um 18,9 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,9 %, der Gewinn stieg um 4,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,1 % pro Jahr. Im Aktien-Hub stehen KGV 16,4, Rendite 1,9 %, Börsenwert 5,8 Mrd. €.
 
 ### 7. Mitie
 
-Mitie ist ein britischer Facility-Management-Dienstleister, der Gebäude reinigt, wartet und Sicherheitsdienste erbringt. Die Erlöse stammen aus langfristigen Dienstleistungsverträgen. Mit 17,6 % Umsatzwachstum pro Jahr über fünf Jahre gehört Mitie zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 10,5 %, der Gewinn sank um 18,5 %. Zur Bewertung: KGV 33,7, Rendite 2,1 %, Börsenwert 3,3 Mrd. €.
+Mitie ist ein britischer Facility-Management-Dienstleister, der Gebäude reinigt, wartet und Sicherheitsdienste erbringt. Die Erlöse stammen aus langfristigen Dienstleistungsverträgen. Mit 17,6 % Umsatzwachstum pro Jahr über fünf Jahre gehört Mitie zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 10,5 %, der Gewinn sank um 18,5 %. Zur Bewertung: KGV 33,9, Rendite 2,1 %, Börsenwert 3,4 Mrd. €.
 
 ### 8. Astrazeneca
 
@@ -75,7 +76,7 @@ AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Schwerpunkten bei Kr
 
 ### 9. Intercontinental Hotels
 
-InterContinental Hotels Group betreibt Marken wie Holiday Inn, Crowne Plaza und Intercontinental, überwiegend im Franchise. Der Umsatz wuchs über fünf Jahre im Schnitt um 16,7 % pro Jahr. Intercontinental Hotels steigerte im Geschäftsjahr 2025 den Umsatz um 5,4 % und den Gewinn um 20,7 %. Zur Bewertung: KGV 36,2, Rendite 1,0 %, Börsenwert 25,0 Mrd. €.
+InterContinental Hotels Group betreibt Marken wie Holiday Inn, Crowne Plaza und Intercontinental, überwiegend im Franchise. Der Umsatz wuchs über fünf Jahre im Schnitt um 16,7 % pro Jahr. Intercontinental Hotels steigerte im Geschäftsjahr 2025 den Umsatz um 5,4 % und den Gewinn um 20,7 %. Zur Bewertung: KGV 36,8, Rendite 1,0 %, Börsenwert 25,8 Mrd. €.
 
 ### 10. Next
 

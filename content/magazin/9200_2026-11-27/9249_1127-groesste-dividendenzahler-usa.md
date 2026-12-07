@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler USA: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Patrick Tomasso auf Unsplash"
 image_source: https://unsplash.com/photos/manhattan-skyline-and-brooklyn-bridge-SVVTZtTGyaU?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@impatrickt?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus den USA, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -25,29 +26,29 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 | Firma | Ausschüttung | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/msft.png" alt="" width="30" height="30" loading="lazy" data-sym="MSFT" data-ph="M"></span> [Microsoft](/aktien-hub/microsoft/) | 27,0 Mrd. $ | 0,8 % | -5,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 1,9 % | -3,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/aapl.png" alt="" width="30" height="30" loading="lazy" data-sym="AAPL" data-ph="A"></span> [Apple](/aktien-hub/apple/) | 15,7 Mrd. $ | 0,3 % | +5,1 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 13,9 Mrd. $ | 3,3 % | +3,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 12,7 Mrd. $ | 1,9 % | +0,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/abbv.png" alt="" width="30" height="30" loading="lazy" data-sym="ABBV" data-ph="A"></span> [AbbVie](/aktien-hub/abbvie/) | 12,1 Mrd. $ | 2,4 % | +1,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 12,1 Mrd. $ | 0,8 % | -3,7 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 11,5 Mrd. $ | 5,9 % | +5,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 11,2 Mrd. $ | 2,1 % | +3,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 10,3 Mrd. $ | 2,5 % | +4,1 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/msft.png" alt="" width="30" height="30" loading="lazy" data-sym="MSFT" data-ph="M"></span> [Microsoft](/aktien-hub/microsoft/) | 27,0 Mrd. $ | 0,9 % | -9,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 1,9 % | -3,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/aapl.png" alt="" width="30" height="30" loading="lazy" data-sym="AAPL" data-ph="A"></span> [Apple](/aktien-hub/apple/) | 15,7 Mrd. $ | 0,3 % | +2,6 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 13,9 Mrd. $ | 3,4 % | +5,0 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 12,7 Mrd. $ | 2,0 % | -3,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/abbv.png" alt="" width="30" height="30" loading="lazy" data-sym="ABBV" data-ph="A"></span> [AbbVie](/aktien-hub/abbvie/) | 12,1 Mrd. $ | 2,4 % | -0,1 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 12,1 Mrd. $ | 0,7 % | +6,8 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 11,5 Mrd. $ | 5,9 % | +6,0 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 11,2 Mrd. $ | 2,1 % | +1,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 10,3 Mrd. $ | 2,5 % | +6,3 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Microsoft
 
-Microsoft verkauft Software wie Windows und Office, die Cloud Azure und betreibt LinkedIn und Xbox. Die Ausschüttung summiert sich auf rund 27,0 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,6 %, der Gewinn wuchs um 16,9 % und die Dividende wuchs um 10,2 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 17,8 % und beim Gewinn ein Plus von 31,3 %. Die Dividende wurde 24 Jahre in Folge erhöht. Zur Bewertung: KGV 25,8, Rendite 0,8 %, Börsenwert 3.366,1 Mrd. €.
+Microsoft verkauft Software wie Windows und Office, die Cloud Azure und betreibt LinkedIn und Xbox. Die Ausschüttung summiert sich auf rund 27,0 Mrd. US-Dollar im Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,6 %, der Gewinn wuchs um 16,9 % und die Dividende wuchs um 10,2 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 17,8 % und beim Gewinn ein Plus von 31,3 %. Die Dividende wurde 24 Jahre in Folge erhöht. Zur Bewertung: KGV 23,3, Rendite 0,9 %, Börsenwert 3.078,8 Mrd. €.
 
 ### 2. Jpmorgan Chase & CO
 
-JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Jpmorgan Chase & CO schüttete zuletzt etwa 16,6 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,8 %, der Gewinn sank um 2,4 %. Die Dividende wurde 99 Jahre in Folge erhöht. Zur Bewertung: KGV 13,6, Rendite 1,9 %, Börsenwert 824,9 Mrd. €.
+JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Jpmorgan Chase & CO schüttete zuletzt etwa 16,6 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 2,8 %, der Gewinn sank um 2,4 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 13,3, Rendite 1,9 %, Börsenwert 819,0 Mrd. €.
 
 ### 3. Apple
 
@@ -59,7 +60,7 @@ Chevron ist einer der größten US-Ölkonzerne mit Förderung, Raffinerien und C
 
 ### 5. Johnson & Johnson
 
-Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Zuletzt flossen rund 12,7 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %. Die Hub-Kennzahlen: KGV 42,0, Rendite 1,9 %, Börsenwert 612,8 Mrd. €.
+Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Zuletzt flossen rund 12,7 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %. Die Hub-Kennzahlen: KGV 40,6, Rendite 2,0 %, Börsenwert 600,4 Mrd. €.
 
 ### 6. AbbVie
 
@@ -67,7 +68,7 @@ AbbVie ist ein US-Pharmakonzern mit Immunologie-Medikamenten wie Skyrizi und Rin
 
 ### 7. Broadcom
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Die Ausschüttung summiert sich auf rund 12,1 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 23,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Die Ausschüttung summiert sich auf rund 12,1 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 23,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 ### 8. Verizon Communications
 
@@ -75,11 +76,11 @@ Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Die Ausschüttung summ
 
 ### 9. Coca Cola CO
 
-Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Coca Cola CO schüttete zuletzt etwa 11,2 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,7 %, der Gewinn wuchs um 11,1 % und die Dividende wuchs um 4,5 % jährlich. Coca Cola CO steigerte im Geschäftsjahr 2025 den Umsatz um 1,9 % und den Gewinn um 23,3 %. Die Dividende wurde 64 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 28,8, Rendite 2,1 %, Börsenwert 385,2 Mrd. €.
+Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Coca Cola CO schüttete zuletzt etwa 11,2 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,7 %, der Gewinn wuchs um 11,1 % und die Dividende wuchs um 4,5 % jährlich. Coca Cola CO steigerte im Geschäftsjahr 2025 den Umsatz um 1,9 % und den Gewinn um 23,3 %. Die Dividende wurde 64 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 28,0, Rendite 2,1 %, Börsenwert 379,8 Mrd. €.
 
 ### 10. PROCTER & GAMBLE Co
 
-Procter & Gamble stellt Haushalts- und Pflegeprodukte her, mit Marken wie Ariel, Pampers und Gillette. Die Ausschüttung summiert sich auf rund 10,3 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 2,3 % und die Dividende wuchs um 5,6 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,3 % und beim Gewinn ein Plus von 0,5 %. Die Dividende wurde 70 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 26,0, Rendite 2,5 %, Börsenwert 382,1 Mrd. €.
+Procter & Gamble stellt Haushalts- und Pflegeprodukte her, mit Marken wie Ariel, Pampers und Gillette. Die Ausschüttung summiert sich auf rund 10,3 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 2,3 % und die Dividende wuchs um 5,6 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,3 % und beim Gewinn ein Plus von 0,5 %. Die Dividende wurde 70 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 26,5, Rendite 2,5 %, Börsenwert 394,2 Mrd. €.
 
 ## Häufige Fragen
 

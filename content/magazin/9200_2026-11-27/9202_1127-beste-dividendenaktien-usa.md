@@ -1,8 +1,8 @@
 ---
 title: "Beste Dividendenaktien USA: Die Top 10 für 2026"
 description: "Beste Dividendenaktien USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,77 +15,78 @@ image_credit: "Foto: Tobias Deml / Wikimedia Commons, CC BY-SA 4.0"
 image_source: https://commons.wikimedia.org/wiki/File:Gaming-Wall-Street_BTS_Prodigium-266.jpg
 image_artist_url: 
 ---
-Stand: 02.12.2026.
 
-Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.
+Stand: 07.12.2026.
 
-Die Rangfolge richtet sich nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Berücksichtigt werden Aktien aus den USA mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Wer Dividendenaktien aus den USA sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur große, bekannte Firmen auf, die ihre Dividende seit mindestens zehn Jahren jedes Jahr erhöht und nie gekürzt haben. Die Ausschüttung muss zu höchstens 80 Prozent aus dem freien Cashflow kommen, und Umsatz und Gewinn müssen wachsen, damit die Dividende auch künftig steigen kann. Danach ordnet die Liste nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum.
+
+Aufnahmekriterien: keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum. Berücksichtigt werden Aktien aus den USA mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
 ## Die Top 10 im Überblick
 
-| Firma | Rendite | Deckung | Seit 10.11.* |
-|---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 2,5 % | 36 % | -10,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/zts.png" alt="" width="30" height="30" loading="lazy" data-sym="ZTS" data-ph="Z"></span> [Zoetis](/aktien-hub/zoetis/) | 2,5 % | 40 % | +0,8 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/tgt.png" alt="" width="30" height="30" loading="lazy" data-sym="TGT" data-ph="T"></span> [Target](/aktien-hub/target/) | 2,7 % | 50 % | +9,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hpq.png" alt="" width="30" height="30" loading="lazy" data-sym="HPQ" data-ph="H"></span> [HP](/aktien-hub/hp/) | 3,6 % | 28 % | +16,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/CMCSA.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 5,1 % | 24 % | +7,7 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/avy.png" alt="" width="30" height="30" loading="lazy" data-sym="AVY" data-ph="A"></span> [Avery Dennison](/aktien-hub/avery-dennison/) | 2,0 % | 29 % | +5,8 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 2,0 % | 45 % | +6,8 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/otis.png" alt="" width="30" height="30" loading="lazy" data-sym="OTIS" data-ph="O"></span> [Otis Worldwide](/aktien-hub/otis-worldwide/) | 2,2 % | 40 % | +3,1 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/LMT.png" alt="" width="30" height="30" loading="lazy" data-sym="LMT" data-ph="L"></span> [Lockheed Martin](/aktien-hub/lockheed-martin/) | 2,3 % | 38 % | +2,5 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % | +1,4 % |
+| Firma | Rendite | Ausschüttung (FCF) | Serie | Gewinn 5 J. p. a. | Seit 10.11.* |
+|---|---|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/adp.png" alt="" width="30" height="30" loading="lazy" data-sym="ADP" data-ph="A"></span> [Automatic Data Processing](/aktien-hub/automatic-data-processing/) | 2,1 % | 50 % | 51 Jahre | 11,2 % | +6,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 2,2 % | 45 % | 10+ Jahre | 8,5 % | +1,3 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/CMCSA.png" alt="" width="30" height="30" loading="lazy" data-sym="CMCSA" data-ph="C"></span> [Comcast](/aktien-hub/comcast/) | 5,4 % | 24 % | 10+ Jahre | 13,7 % | +3,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 2,0 % | 62 % | 64 Jahre | 12,7 % | -3,4 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/itw.png" alt="" width="30" height="30" loading="lazy" data-sym="ITW" data-ph="I"></span> [Illinois Tool Works](/aktien-hub/illinois-tool-works/) | 2,3 % | 65 % | 55 Jahre | 7,8 % | +1,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 2,1 % | 79 % | 64 Jahre | 11,1 % | +1,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/abt.png" alt="" width="30" height="30" loading="lazy" data-sym="ABT" data-ph="A"></span> [Abbott Laboratories](/aktien-hub/abbott/) | 2,4 % | 64 % | 54 Jahre | 7,7 % | -3,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 2,5 % | 67 % | 70 Jahre | 2,3 % | +6,3 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 2,6 % | 61 % | 10+ Jahre | 1,9 % | +4,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/bmy.png" alt="" width="30" height="30" loading="lazy" data-sym="BMY" data-ph="B"></span> [Bristol-myers Squibb](/aktien-hub/bristol-myers-squibb/) | 3,9 % | 55 % | 10+ Jahre | – | +5,7 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. UnitedHealth
+### 1. Automatic Data Processing
 
-UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. UnitedHealth punktet auf drei Feldern zugleich: 2,5 % Rendite, 12,6 % Dividendenplus im Schnitt und 36 % Cashflow-Deckung. Im Geschäftsjahr 2025 stieg der Umsatz um 11,8 %, der Gewinn sank um 16,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,7 % und der Gewinn schrumpfte um 4,8 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Automatic Data Processing (USA) gehört zur Branche Personal und Outsourcing. Automatic Data Processing punktet auf drei Feldern zugleich: 2,1 % Rendite, 12,4 % Dividendenplus im Schnitt und 50 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und der Gewinn wuchs um 11,2 % jährlich. Automatic Data Processing steigerte im Geschäftsjahr 2026 den Umsatz um 6,7 % und den Gewinn um 8,2 %. Die Dividende wurde 51 Jahre in Folge erhöht.
 
-### 2. Zoetis
+### 2. Qualcomm
 
-Zoetis (USA) gehört zur Branche Pharma. Die Rendite liegt bei 2,5 %, die Dividende wuchs über fünf Jahre jährlich um 19,0 %, und der freie Cashflow deckt sie zu 40 %. Im Geschäftsjahr 2025 stieg der Umsatz um 2,3 %, der Gewinn stieg um 7,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,2 % und der Gewinn wuchs um 10,3 % jährlich.
+Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Qualcomm punktet auf drei Feldern zugleich: 2,2 % Rendite, 6,4 % Dividendenplus im Schnitt und 45 % Cashflow-Deckung. Im Geschäftsjahr 2026 sank der Umsatz um 2,6 %, der Gewinn stieg um 145,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 % und der Gewinn wuchs um 8,5 % jährlich.
 
-### 3. Target
+### 3. Comcast
 
-Target (USA) gehört zur Branche Kaufhäuser und Discounter. Die Rendite liegt bei 2,7 %, die Dividende wuchs über fünf Jahre jährlich um 11,0 %, und der freie Cashflow deckt sie zu 50 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,3 % und der Gewinn schrumpfte um 3,2 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 1,7 % und beim Gewinn ein Minus von 9,4 %. Die Dividende wurde 56 Jahre in Folge erhöht.
+Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Mit 5,4 % Rendite, 7,5 % Dividendenwachstum pro Jahr und einer Deckung von 24 % durch den freien Cashflow ergibt Comcast eine ausgewogene Mischung. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 23,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,6 % und der Gewinn wuchs um 13,7 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
-### 4. HP
+### 4. Johnson & Johnson
 
-HP verkauft PCs, Laptops und Drucker samt Tinte und Toner. HP punktet auf drei Feldern zugleich: 3,6 % Rendite, 10,6 % Dividendenplus im Schnitt und 28 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 0,5 % und der Gewinn schrumpfte um 2,1 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 3,2 % über und der Gewinn 8,9 % unter dem Vorjahr.
+Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Mit 2,0 % Rendite, 5,2 % Dividendenwachstum pro Jahr und einer Deckung von 62 % durch den freien Cashflow ergibt Johnson & Johnson eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,7 % und der Gewinn wuchs um 12,7 % jährlich. Johnson & Johnson steigerte im Geschäftsjahr 2025 den Umsatz um 6,0 % und den Gewinn um 90,6 %. Die Dividende wurde 64 Jahre in Folge erhöht.
 
-### 5. Comcast
+### 5. Illinois Tool Works
 
-Comcast betreibt Kabelnetze und Internet in den USA, besitzt NBCUniversal und die Freizeitparks Universal. Mit 5,1 % Rendite, 7,5 % Dividendenwachstum pro Jahr und einer Deckung von 24 % durch den freien Cashflow ergibt Comcast eine ausgewogene Mischung. Im Geschäftsjahr 2025 stieg der Umsatz um 0,0 %, der Gewinn stieg um 23,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,6 % und der Gewinn wuchs um 13,7 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Illinois Tool Works (USA) gehört zur Branche Maschinenbau. Mit 2,3 % Rendite, 7,1 % Dividendenwachstum pro Jahr und einer Deckung von 65 % durch den freien Cashflow ergibt Illinois Tool Works eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,0 % und der Gewinn wuchs um 7,8 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 0,9 % über und der Gewinn 12,1 % unter dem Vorjahr. Die Dividende wurde 55 Jahre in Folge erhöht.
 
-### 6. Avery Dennison
+### 6. Coca Cola CO
 
-Avery Dennison (USA) gehört zur Branche Papier, Holz und Verpackung. Mit 2,0 % Rendite, 9,4 % Dividendenwachstum pro Jahr und einer Deckung von 29 % durch den freien Cashflow ergibt Avery Dennison eine ausgewogene Mischung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 % und der Gewinn wuchs um 4,4 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,1 % und beim Gewinn ein Minus von 2,4 %. Die Dividende wurde 99 Jahre in Folge erhöht.
+Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Mit 2,1 % Rendite, 4,5 % Dividendenwachstum pro Jahr und einer Deckung von 79 % durch den freien Cashflow ergibt Coca Cola CO eine ausgewogene Mischung. Coca Cola CO steigerte im Geschäftsjahr 2025 den Umsatz um 1,9 % und den Gewinn um 23,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,7 % und der Gewinn wuchs um 11,1 % jährlich. Die Dividende wurde 64 Jahre in Folge erhöht.
 
-### 7. Qualcomm
+### 7. Abbott Laboratories
 
-Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Qualcomm punktet auf drei Feldern zugleich: 2,0 % Rendite, 6,4 % Dividendenplus im Schnitt und 45 % Cashflow-Deckung. Im Geschäftsjahr 2026 sank der Umsatz um 2,6 %, der Gewinn stieg um 145,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 % und der Gewinn wuchs um 8,5 % jährlich.
+Abbott Laboratories (USA) gehört zur Branche Medizintechnik. Die Rendite liegt bei 2,4 %, die Dividende wuchs über fünf Jahre jährlich um 6,4 %, und der freie Cashflow deckt sie zu 64 %. Im Geschäftsjahr 2025 lag der Umsatz 5,7 % über und der Gewinn 51,3 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,1 % und der Gewinn wuchs um 7,7 % jährlich. Die Dividende wurde 54 Jahre in Folge erhöht.
 
-### 8. Otis Worldwide
+### 8. PROCTER & GAMBLE Co
 
-Otis baut, wartet und modernisiert Aufzüge und Rolltreppen weltweit. Die Rendite liegt bei 2,2 %, die Dividende wuchs über fünf Jahre jährlich um 22,4 %, und der freie Cashflow deckt sie zu 40 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,5 % und der Gewinn wuchs um 8,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %, der Gewinn sank um 15,9 %.
+Procter & Gamble stellt Haushalts- und Pflegeprodukte her, mit Marken wie Ariel, Pampers und Gillette. PROCTER & GAMBLE Co punktet auf drei Feldern zugleich: 2,5 % Rendite, 5,6 % Dividendenplus im Schnitt und 67 % Cashflow-Deckung. Im Geschäftsjahr 2026 stieg der Umsatz um 3,3 %, der Gewinn stieg um 0,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 % und der Gewinn wuchs um 2,3 % pro Jahr. Die Dividende wurde 70 Jahre in Folge erhöht.
 
-### 9. Lockheed Martin
+### 9. Home Depot
 
-Lockheed Martin (USA) gehört zur Branche Luft- und Raumfahrt, Rüstung. Die Rendite liegt bei 2,3 %, die Dividende wuchs über fünf Jahre jährlich um 6,4 %, und der freie Cashflow deckt sie zu 38 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,6 % und beim Gewinn ein Minus von 6,0 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,8 % und der Gewinn schrumpfte um 6,0 % pro Jahr.
+Home Depot ist die größte Baumarktkette der USA für Heimwerker und Profis. Home Depot punktet auf drei Feldern zugleich: 2,6 % Rendite, 8,9 % Dividendenplus im Schnitt und 61 % Cashflow-Deckung. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 4,5 % und der Gewinn wuchs um 1,9 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,2 % und beim Gewinn ein Minus von 4,4 %.
 
-### 10. Cognizant Technology Solutions
+### 10. Bristol-myers Squibb
 
-Cognizant Technology Solutions (USA) gehört zur Branche IT-Beratung und Services. Mit 2,0 % Rendite, 7,1 % Dividendenwachstum pro Jahr und einer Deckung von 26 % durch den freien Cashflow ergibt Cognizant Technology Solutions eine ausgewogene Mischung. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn sank um 0,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 % und der Gewinn wuchs um 9,9 % pro Jahr.
+Bristol-myers Squibb (USA) gehört zur Branche Pharma. Bristol-myers Squibb punktet auf drei Feldern zugleich: 3,9 % Rendite, 6,2 % Dividendenplus im Schnitt und 55 % Cashflow-Deckung. Im Geschäftsjahr 2025 sank der Umsatz um 0,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,5 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 ## Häufige Fragen
 
 ### Welche sind die besten Dividendenaktien in USA?
 
-Die Liste ordnet Dividendenaktien aus den USA nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
+Die Liste ordnet Dividendenaktien aus den USA nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
 
 ### Wie wird die Liste berechnet?
 

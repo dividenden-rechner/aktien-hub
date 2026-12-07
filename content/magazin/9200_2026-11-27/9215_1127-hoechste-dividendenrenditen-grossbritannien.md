@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Großbritannien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: David Vincent auf Unsplash"
 image_source: https://unsplash.com/photos/white-and-brown-concrete-wall-7XcGC0S_6MA?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@londonprayer?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Großbritannien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -25,37 +26,37 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> Ithaca Energy | 9,5 % | 58 % | -5,1 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B8SC6K54.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B8SC6K54" data-ph="G"></span> Greencoat UK Wind | 8,4 % | – | -5,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 7,0 % | 49 % | -3,5 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> Ithaca Energy | 9,6 % | 58 % | -2,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B8SC6K54.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B8SC6K54" data-ph="G"></span> Greencoat UK Wind | 8,7 % | – | -9,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/SBRY.L.png" alt="" width="30" height="30" loading="lazy" data-sym="SBRY.L" data-ph="J"></span> [J Sainsbury](/aktien-hub/j-sainsbury/) | 7,3 % | 49 % | -4,8 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 7,0 % | 28 % | -0,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/PHNX.L.png" alt="" width="30" height="30" loading="lazy" data-sym="PHNX.L" data-ph="S"></span> [Standard Life](/aktien-hub/standard-life/) | 6,5 % | – | -6,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/MNG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="MNG.L" data-ph="M"></span> [M&G](/aktien-hub/m-und-g/) | 6,3 % | 62 % | -3,0 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/GB00BF8Q6K64.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BF8Q6K64" data-ph="A"></span> Aberdeen | 6,3 % | 62 % | -1,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 5,8 % | 73 % | -1,4 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/vod.png" alt="" width="30" height="30" loading="lazy" data-sym="VOD" data-ph="V"></span> Vodafone Group Public LTD CO | 5,5 % | 16 % | -9,7 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/IMB.L.png" alt="" width="30" height="30" loading="lazy" data-sym="IMB.L" data-ph="I"></span> [Imperial Brands](/aktien-hub/imperial-brands/) | 5,4 % | 45 % | +19,6 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/PHNX.L.png" alt="" width="30" height="30" loading="lazy" data-sym="PHNX.L" data-ph="S"></span> [Standard Life](/aktien-hub/standard-life/) | 6,5 % | – | -7,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/MNG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="MNG.L" data-ph="M"></span> [M&G](/aktien-hub/m-und-g/) | 6,1 % | 62 % | -0,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/GB00BF8Q6K64.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BF8Q6K64" data-ph="A"></span> Aberdeen | 6,0 % | 62 % | +4,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 5,8 % | 73 % | -3,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/GB00BG49KP99.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BG49KP99" data-ph="T"></span> Tritax BIG BOX Reit | 5,7 % | – | +0,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/vod.png" alt="" width="30" height="30" loading="lazy" data-sym="VOD" data-ph="V"></span> [Vodafone Group Public LTD CO](/aktien-hub/vodafone-group-public/) | 5,4 % | 16 % | -8,3 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Ithaca Energy
 
-Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Mit 9,5 % Rendite gehört Ithaca Energy zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 58 %. Im Geschäftsjahr 2025 stieg der Umsatz um 46,3 %.
+Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Mit 9,6 % Rendite gehört Ithaca Energy zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 58 %. Im Geschäftsjahr 2025 stieg der Umsatz um 46,3 %.
 
 ### 2. Greencoat UK Wind
 
-Greencoat UK Wind besitzt Anteile an Offshore-Windparks in Großbritannien. Die Einnahmen stammen aus dem Stromverkauf und Förderzahlungen. Anleger erhalten aktuell 8,4 % Dividendenrendite.
+Greencoat UK Wind besitzt Anteile an Offshore-Windparks in Großbritannien. Die Einnahmen stammen aus dem Stromverkauf und Förderzahlungen. Anleger erhalten aktuell 8,7 % Dividendenrendite. Im Fünfjahresschnitt gilt: die Dividende wuchs um 7,8 % jährlich.
 
 ### 3. J Sainsbury
 
-Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Die Dividendenrendite beträgt 7,0 %, und der freie Cashflow deckt die Ausschüttung zu 49 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,0 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 2,7 %, der Gewinn stieg um 55,3 %.
+Sainsbury's ist die zweitgrößte Supermarktkette Großbritanniens und betreibt zudem Argos. Die Dividendenrendite beträgt 7,3 %, und der freie Cashflow deckt die Ausschüttung zu 49 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,0 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 2,7 %, der Gewinn stieg um 55,3 %.
 
 ### 4. Legal & General
 
-Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 7,0 % Rendite gehört Legal & General zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 28 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 46,7 % und der Gewinn schrumpfte um 18,1 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
+Legal & General ist ein britischer Versicherer für Rente, Lebensversicherung und Vermögensverwaltung. Mit 7,0 % Rendite gehört Legal & General zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 28 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 46,7 %, der Gewinn schrumpfte um 18,1 % und die Dividende wuchs um 4,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 33,2 % über dem Vorjahr.
 
 ### 5. Standard Life
 
@@ -63,23 +64,23 @@ Phoenix Group, früher Standard Life, verwaltet Rentenpolicen und Lebensversiche
 
 ### 6. M&G
 
-M&G ist ein britischer Vermögensverwalter und Versicherer, der aus der Prudential abgespalten wurde. Die Dividendenrendite beträgt 6,3 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 23,3 % pro Jahr.
+M&G ist ein britischer Vermögensverwalter und Versicherer, der aus der Prudential abgespalten wurde. Die Dividendenrendite beträgt 6,1 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 23,3 % und die Dividende schrumpfte um 1,2 % pro Jahr.
 
 ### 7. Aberdeen
 
-Aberdeen Group ist ein britischer Vermögensverwalter mit Fonds für institutionelle und private Anleger. Die Erlöse stammen aus Verwaltungsgebühren. Die Dividendenrendite beträgt 6,3 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,1 % und beim Gewinn ein Plus von 63,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 2,6 %, der Gewinn schrumpfte um 14,2 % und die Dividende schrumpfte um 7,8 % pro Jahr.
+Aberdeen Group ist ein britischer Vermögensverwalter mit Fonds für institutionelle und private Anleger. Die Erlöse stammen aus Verwaltungsgebühren. Die Dividendenrendite beträgt 6,0 %, und der freie Cashflow deckt die Ausschüttung zu 62 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,1 % und beim Gewinn ein Plus von 63,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 2,6 %, der Gewinn schrumpfte um 14,2 % und die Dividende schrumpfte um 7,8 % pro Jahr.
 
 ### 8. Londonmetric Property
 
 LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Anleger erhalten aktuell 5,8 % Dividendenrendite; der freie Cashflow reicht für 73 % der Ausschüttung. Im Geschäftsjahr 2026 stieg der Umsatz um 17,1 %, der Gewinn sank um 15,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 30,6 %, der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % pro Jahr.
 
-### 9. Vodafone Group Public LTD CO
+### 9. Tritax BIG BOX Reit
 
-Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Anleger erhalten aktuell 5,5 % Dividendenrendite; der freie Cashflow reicht für 16 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,6 % und die Dividende schrumpfte um 2,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,0 %.
+Tritax Big Box ist ein britischer Immobilieninvestor für große Logistikhallen, die an Handels- und Logistikunternehmen vermietet werden. Anleger erhalten aktuell 5,7 % Dividendenrendite. Im Fünfjahresschnitt gilt: der Gewinn schrumpfte um 4,2 % und die Dividende wuchs um 4,5 % jährlich.
 
-### 10. Imperial Brands
+### 10. Vodafone Group Public LTD CO
 
-Imperial Brands (Großbritannien) gehört zur Branche Tabak. Anleger erhalten aktuell 5,4 % Dividendenrendite; der freie Cashflow reicht für 45 % der Ausschüttung. Im Geschäftsjahr 2025 lag der Umsatz 0,7 % unter und der Gewinn 20,7 % unter dem Vorjahr.
+Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschäftsmodell basiert auf Abonnements für Telefonie und Datenverkehr sowie auf dem Verkauf von Netzanschlüssen an Privat- und Firmenkunden. Anleger erhalten aktuell 5,4 % Dividendenrendite; der freie Cashflow reicht für 16 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,6 % und die Dividende schrumpfte um 2,6 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 2,0 %.
 
 ## Häufige Fragen
 

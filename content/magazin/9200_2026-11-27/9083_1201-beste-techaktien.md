@@ -1,8 +1,8 @@
 ---
 title: "Beste Techaktien: Die Top 10 für 2026"
 description: "Beste Techaktien: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-computer-chip-rests-on-a-detailed-ci
 image_artist_url: https://unsplash.com/@brechtcorbeel?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 02.12.2026.
+Stand: 07.12.2026.
 
 Diese Liste zeigt die besten Dividendenaktien aus den USA, Europa und Japan dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.
 
@@ -26,61 +26,61 @@ Die Rangfolge richtet sich nach Rendite, Ausschüttung auf den freien Cashflow b
 
 | Firma | Rendite | Deckung | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/intu.png" alt="" width="30" height="30" loading="lazy" data-sym="INTU" data-ph="I"></span> [Intuit](/aktien-hub/intuit/) | 1,8 % | 15 % | -16,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 1,3 % | 22 % | -5,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/NXPI.png" alt="" width="30" height="30" loading="lazy" data-sym="NXPI" data-ph="N"></span> [NXP Semiconductors](/aktien-hub/nxp-semiconductors-n-v/) | 1,6 % | 29 % | -0,4 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 2,0 % | 26 % | +1,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/ASM.AS.png" alt="" width="30" height="30" loading="lazy" data-sym="ASM.AS" data-ph="A"></span> [ASM International](/aktien-hub/asm-international-n-v/) | 0,5 % | 17 % | -6,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/adi.png" alt="" width="30" height="30" loading="lazy" data-sym="ADI" data-ph="A"></span> [Analog Devices](/aktien-hub/analog-devices/) | 1,2 % | 38 % | -9,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/NTAP.png" alt="" width="30" height="30" loading="lazy" data-sym="NTAP" data-ph="N"></span> [NetApp](/aktien-hub/netapp/) | 1,2 % | 25 % | +0,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 0,8 % | 31 % | -3,7 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/KLAC.png" alt="" width="30" height="30" loading="lazy" data-sym="KLAC" data-ph="K"></span> [KLA](/aktien-hub/kla/) | 0,7 % | 27 % | -8,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/MSI.png" alt="" width="30" height="30" loading="lazy" data-sym="MSI" data-ph="M"></span> [Motorola Solutions](/aktien-hub/motorola-solutions/) | 0,9 % | 31 % | +6,1 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/intu.png" alt="" width="30" height="30" loading="lazy" data-sym="INTU" data-ph="I"></span> [Intuit](/aktien-hub/intuit/) | 1,7 % | 15 % | -16,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 1,2 % | 22 % | +6,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/ctsh.png" alt="" width="30" height="30" loading="lazy" data-sym="CTSH" data-ph="C"></span> [Cognizant Technology Solutions](/aktien-hub/cognizant-technology-solutions/) | 1,9 % | 26 % | +3,9 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/adi.png" alt="" width="30" height="30" loading="lazy" data-sym="ADI" data-ph="A"></span> [Analog Devices](/aktien-hub/analog-devices/) | 1,2 % | 38 % | -4,0 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 0,7 % | 31 % | +6,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/KLAC.png" alt="" width="30" height="30" loading="lazy" data-sym="KLAC" data-ph="K"></span> [KLA](/aktien-hub/kla/) | 0,6 % | 27 % | +5,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/MSI.png" alt="" width="30" height="30" loading="lazy" data-sym="MSI" data-ph="M"></span> [Motorola Solutions](/aktien-hub/motorola-solutions/) | 0,8 % | 31 % | +10,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 2,2 % | 45 % | +1,3 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/lrcx.png" alt="" width="30" height="30" loading="lazy" data-sym="LRCX" data-ph="L"></span> [LAM Research](/aktien-hub/lam-research/) | 0,6 % | 20 % | -0,6 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/amat.png" alt="" width="30" height="30" loading="lazy" data-sym="AMAT" data-ph="A"></span> [Applied Materials](/aktien-hub/applied-materials/) | 0,6 % | 27 % | -3,6 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Intuit
 
-Intuit (USA) gehört zur Branche Software. Das 17,2 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 17,4 %, der Gewinn wuchs um 17,2 % und die Dividende wuchs um 15,3 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 13,9 %, der Gewinn stieg um 18,0 %. Die Dividende wurde 99 Jahre in Folge erhöht. Zur Bewertung: KGV 15,9, Rendite 1,8 %, Börsenwert 70,0 Mrd. €.
+Intuit (USA) gehört zur Branche Software. Das 17,2 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 17,4 %, der Gewinn wuchs um 17,2 % und die Dividende wuchs um 15,3 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 13,9 %, der Gewinn stieg um 18,0 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 16,5, Rendite 1,7 %, Börsenwert 74,1 Mrd. €.
 
 ### 2. Amphenol
 
-Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Das 28,8 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Amphenol steigerte im Geschäftsjahr 2025 den Umsatz um 51,7 % und den Gewinn um 76,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 17,5, Rendite 1,3 %, Börsenwert 87,3 Mrd. €.
+Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Das 28,8 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Amphenol steigerte im Geschäftsjahr 2025 den Umsatz um 51,7 % und den Gewinn um 76,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 18,5, Rendite 1,2 %, Börsenwert 93,7 Mrd. €.
 
-### 3. NXP Semiconductors
+### 3. Cognizant Technology Solutions
 
-NXP Semiconductors (Niederlande) gehört zur Branche Halbleiter. Das 107,9 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,7 % und beim Gewinn ein Minus von 19,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,3 % und die Dividende wuchs um 22,0 % jährlich. Die Hub-Kennzahlen: KGV 19,9, Rendite 1,6 %, Börsenwert 58,8 Mrd. €.
+Cognizant Technology Solutions (USA) gehört zur Branche IT-Beratung und Services. Mit 1,9 % Rendite und einer Deckung von 26 % durch den freien Cashflow liegt Cognizant Technology Solutions in der Spitzengruppe dieser Branche. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn sank um 0,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 %, der Gewinn wuchs um 9,9 % und die Dividende wuchs um 7,1 % pro Jahr.
 
-### 4. Cognizant Technology Solutions
+### 4. Analog Devices
 
-Cognizant Technology Solutions (USA) gehört zur Branche IT-Beratung und Services. Mit 2,0 % Rendite und einer Deckung von 26 % durch den freien Cashflow liegt Cognizant Technology Solutions in der Spitzengruppe dieser Branche. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn sank um 0,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,9 %, der Gewinn wuchs um 9,9 % und die Dividende wuchs um 7,1 % pro Jahr.
+Analog Devices entwickelt Analog- und Mixed-Signal-Chips für Industrie, Auto, Kommunikation und Medizintechnik. Analog Devices wird hier nach Rendite, Cashflow und Wachstum eingeordnet. Analog Devices steigerte im Geschäftsjahr 2026 den Umsatz um 37,7 % und den Gewinn um 120,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 29,2 % und die Dividende wuchs um 9,8 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
-### 5. ASM International
+### 5. Broadcom
 
-ASM International (Niederlande) gehört zur Branche Halbleiterausrüster. Das 20,5 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. ASM International steigerte im Geschäftsjahr 2025 den Umsatz um 8,2 % und den Gewinn um 5,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 19,0 % und der Gewinn wuchs um 20,5 % pro Jahr.
+Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Mit 0,7 % Rendite und einer Deckung von 31 % durch den freien Cashflow liegt Broadcom in der Spitzengruppe dieser Branche. Im Geschäftsjahr 2025 stieg der Umsatz um 23,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 40,4, Rendite 0,7 %, Börsenwert 1.423,9 Mrd. €.
 
-### 6. Analog Devices
+### 6. KLA
 
-Analog Devices entwickelt Analog- und Mixed-Signal-Chips für Industrie, Auto, Kommunikation und Medizintechnik. Analog Devices wird hier nach Rendite, Cashflow und Wachstum eingeordnet. Analog Devices steigerte im Geschäftsjahr 2026 den Umsatz um 37,7 % und den Gewinn um 120,4 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 29,2 % und die Dividende wuchs um 9,8 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+KLA (USA) gehört zur Branche Halbleiterausrüster. Mit 0,6 % Rendite und einer Deckung von 27 % durch den freien Cashflow liegt KLA in der Spitzengruppe dieser Branche. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 11,7 % und beim Gewinn ein Plus von 18,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,4 %, der Gewinn wuchs um 18,4 % und die Dividende wuchs um 17,3 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
-### 7. NetApp
+### 7. Motorola Solutions
 
-NetApp (USA) gehört zur Branche Computer und Speicher. Mit 1,2 % Rendite und einer Deckung von 25 % durch den freien Cashflow liegt NetApp in der Spitzengruppe dieser Branche. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 11,8 % und die Dividende wuchs um 1,6 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 5,4 % und beim Gewinn ein Plus von 7,6 %.
+Motorola Solutions (USA) gehört zur Branche Netzwerkausrüster. Das 17,8 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,5 %, der Gewinn wuchs um 17,8 % und die Dividende wuchs um 11,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,0 % und beim Gewinn ein Plus von 36,6 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 45,8, Rendite 0,8 %, Börsenwert 89,0 Mrd. €.
 
-### 8. Broadcom
+### 8. Qualcomm
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Mit 0,8 % Rendite und einer Deckung von 31 % durch den freien Cashflow liegt Broadcom in der Spitzengruppe dieser Branche. Im Geschäftsjahr 2025 stieg der Umsatz um 23,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 39,8, Rendite 0,8 %, Börsenwert 1.383,1 Mrd. €.
+Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Qualcomm wird hier nach Rendite, Cashflow und Wachstum eingeordnet. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 8,5 % und die Dividende wuchs um 6,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Plus von 145,9 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 13,0, Rendite 2,2 %, Börsenwert 163,8 Mrd. €.
 
-### 9. KLA
+### 9. LAM Research
 
-KLA (USA) gehört zur Branche Halbleiterausrüster. Mit 0,7 % Rendite und einer Deckung von 27 % durch den freien Cashflow liegt KLA in der Spitzengruppe dieser Branche. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 11,7 % und beim Gewinn ein Plus von 18,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,4 %, der Gewinn wuchs um 18,4 % und die Dividende wuchs um 17,3 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+LAM Research (USA) gehört zur Branche Halbleiterausrüster. Mit 0,6 % Rendite und einer Deckung von 20 % durch den freien Cashflow liegt LAM Research in der Spitzengruppe dieser Branche. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 26,0 % und beim Gewinn ein Plus von 35,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,7 %, der Gewinn wuchs um 13,2 % und die Dividende wuchs um 14,9 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
-### 10. Motorola Solutions
+### 10. Applied Materials
 
-Motorola Solutions (USA) gehört zur Branche Netzwerkausrüster. Das 17,8 %-Gewinnwachstum pro Jahr über fünf Jahre gehört zum Profil. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,5 %, der Gewinn wuchs um 17,8 % und die Dividende wuchs um 11,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,0 % und beim Gewinn ein Plus von 36,6 %. Die Dividende wurde 99 Jahre in Folge erhöht. Im Aktien-Hub stehen KGV 44,0, Rendite 0,9 %, Börsenwert 84,4 Mrd. €.
+Applied Materials (USA) gehört zur Branche Halbleiterausrüster. Mit 0,6 % Rendite und einer Deckung von 27 % durch den freien Cashflow liegt Applied Materials in der Spitzengruppe dieser Branche. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,5 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 15,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 4,4 %, der Gewinn sank um 2,5 %.
 
 ## Häufige Fragen
 

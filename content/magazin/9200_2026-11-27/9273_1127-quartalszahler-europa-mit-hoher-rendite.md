@@ -1,8 +1,8 @@
 ---
 title: "Quartalszahler Europa mit hoher Rendite: Die Top 10"
 description: "Quartalszahler Europa mit hoher Rendite: Die Top 8 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Kiwiev / Wikimedia Commons, CC0"
 image_source: https://commons.wikimedia.org/wiki/File:10_-_hands_shaking_with_euro_bank_notes_inside_handshake_-_royalty_free,_without_copyright,_public_domain_photo_image_01.JPG
 image_artist_url: 
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler aus Europa mit der höchsten Rendite.
 
@@ -25,39 +26,39 @@ Die Rangfolge richtet sich nach der Dividendenrendite unter den Firmen mit viert
 
 | Firma | Zahlmonate | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/BATS.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BATS.L" data-ph="B"></span> British American Tobacco | Feb, Mai, Aug, Nov | 5,2 % | +1,5 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | Jan, Apr, Jul, Okt | 4,3 % | +0,4 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/BP.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BP.L" data-ph="B"></span> [BP](/aktien-hub/bp-p-l-c/) | Mär, Jun, Sep, Dez | 4,3 % | +0,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/EQNR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="EQNR.OL" data-ph="E"></span> [Equinor](/aktien-hub/equinor/) | Feb, Mai, Aug, Nov | 3,8 % | -2,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GSK.L.png" alt="" width="30" height="30" loading="lazy" data-sym="GSK.L" data-ph="G"></span> GSK | Jan, Apr, Jul, Okt | 3,2 % | +1,6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | Jan, Apr, Jul, Okt | 3,0 % | -3,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | Mär, Jun, Sep, Dez | 3,0 % | +0,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | Feb, Mai, Aug, Nov | 2,6 % | -2,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/BATS.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BATS.L" data-ph="B"></span> British American Tobacco | Feb, Mai, Aug, Nov | 5,2 % | +1,1 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/BP.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BP.L" data-ph="B"></span> [BP](/aktien-hub/bp/) | Mär, Jun, Sep, Dez | 4,5 % | +2,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | Jan, Apr, Jul, Okt | 3,9 % | +3,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/EQNR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="EQNR.OL" data-ph="E"></span> [Equinor](/aktien-hub/equinor/) | Feb, Mai, Aug, Nov | 3,8 % | +1,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GSK.L.png" alt="" width="30" height="30" loading="lazy" data-sym="GSK.L" data-ph="G"></span> GSK | Jan, Apr, Jul, Okt | 3,5 % | +3,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | Jan, Apr, Jul, Okt | 3,0 % | -5,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | Mär, Jun, Sep, Dez | 2,9 % | +4,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | Feb, Mai, Aug, Nov | 2,5 % | +0,9 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. British American Tobacco
 
-British American Tobacco verkauft Zigaretten wie Lucky Strike und Dunhill und baut das Geschäft mit E-Zigaretten und Tabakerhitzern aus. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 5,2 % Rendite. Der Umsatz lag im letzten Jahr (2025) 1,0 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 0,1 % und der Gewinn wuchs um 3,9 % pro Jahr.
+British American Tobacco verkauft Zigaretten wie Lucky Strike und Dunhill und baut das Geschäft mit E-Zigaretten und Tabakerhitzern aus. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 5,2 % Rendite. Der Umsatz lag im letzten Jahr (2025) 1,0 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 0,1 %, der Gewinn wuchs um 3,9 % und die Dividende wuchs um 2,6 % pro Jahr.
 
-### 2. TotalEnergies
+### 2. BP
 
-TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 4,3 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,2 %, der Gewinn sank um 16,7 %.
+BP ist ein britischer Energiekonzern mit Öl, Gas, Tankstellennetz und Investitionen in erneuerbare Energien. BP zahlt jedes Quartal und kommt auf 4,5 % Rendite. Im Geschäftsjahr 2025 lag der Umsatz 0,1 % über und der Gewinn 85,6 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,0 % und die Dividende wuchs um 0,6 % jährlich.
 
-### 3. BP
+### 3. TotalEnergies
 
-BP ist ein britischer Energiekonzern mit Öl, Gas, Tankstellennetz und Investitionen in erneuerbare Energien. BP zahlt jedes Quartal und kommt auf 4,3 % Rendite. Im Geschäftsjahr 2025 lag der Umsatz 1,1 % unter und der Gewinn 85,6 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 12,0 % und die Dividende schrumpfte um 0,1 % jährlich.
+TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 3,9 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,2 %, der Gewinn sank um 16,7 %.
 
 ### 4. Equinor
 
-Equinor ist Norwegens staatlich kontrollierter Energiekonzern mit Öl- und Gasförderung in der Nordsee und Investitionen in Wind. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 3,8 % Rendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,6 % und beim Gewinn ein Minus von 42,7 %.
+Equinor ist Norwegens staatlich kontrollierter Energiekonzern mit Öl- und Gasförderung in der Nordsee und Investitionen in Wind. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 3,8 % Rendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,6 % und beim Gewinn ein Minus von 42,7 %. Im Fünfjahresschnitt gilt: die Dividende wuchs um 15,8 % jährlich.
 
 ### 5. GSK
 
-GSK ist ein britischer Pharmakonzern mit Impfstoffen, HIV-Medikamenten und Spezialmedikamenten. Die Dividende kommt vierteljährlich (Jan, Apr, Jul, Okt), die Rendite liegt bei 3,2 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn schrumpfte um 0,1 % und die Dividende schrumpfte um 8,8 % pro Jahr.
+GSK ist ein britischer Pharmakonzern mit Impfstoffen, HIV-Medikamenten und Spezialmedikamenten. Die Dividende kommt vierteljährlich (Jan, Apr, Jul, Okt), die Rendite liegt bei 3,5 %. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 121,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,9 %, der Gewinn schrumpfte um 0,1 % und die Dividende schrumpfte um 2,6 % pro Jahr.
 
 ### 6. Medtronic
 
@@ -65,11 +66,11 @@ Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. 
 
 ### 7. Shell
 
-Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Dividende kommt vierteljährlich (Mär, Jun, Sep, Dez), die Rendite liegt bei 3,0 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,1 % und beim Gewinn ein Plus von 10,8 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und die Dividende wuchs um 8,4 % jährlich.
+Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raffinerien und Tankstellen. Die Dividende kommt vierteljährlich (Mär, Jun, Sep, Dez), die Rendite liegt bei 2,9 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,1 % und beim Gewinn ein Plus von 10,8 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und die Dividende wuchs um 8,4 % jährlich.
 
 ### 8. Accenture
 
-Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Accenture zahlt jedes Quartal und kommt auf 2,6 % Rendite. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 6,5 % und beim Gewinn ein Plus von 9,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 13,1 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Accenture zahlt jedes Quartal und kommt auf 2,5 % Rendite. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 6,5 % und beim Gewinn ein Plus von 9,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 13,1 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 ## Häufige Fragen
 

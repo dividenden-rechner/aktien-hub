@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Parrish Freeman auf Unsplash"
 image_source: https://unsplash.com/photos/modern-glass-skyscraper-with-stepped-facade-0d-z8cJGIR4?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@parrish?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -25,25 +26,25 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 | Firma | Umsatz | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 65,5 % | 0,7 % | -9,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 65,5 % | 0,7 % | -8,2 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 63,9 % | 1,3 % | +3,6 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,0 % | -1,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,7 % | +3,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,3 % | -5,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 5,4 % | -0,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/DSV.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DSV.CO" data-ph="D"></span> [DSV](/aktien-hub/dsv/) | 48,0 % | 0,5 % | -3,5 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/sw.png" alt="" width="30" height="30" loading="lazy" data-sym="SW" data-ph="S"></span> [Smurfit Westrock](/aktien-hub/smurfit-westrock/) | 47,7 % | 4,2 % | -3,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,5 % | -0,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 44,7 % | 0,2 % | -7,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,3 % | -5,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,5 % | +8,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,2 % | +6,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 5,7 % | -7,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/DSV.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="DSV.CO" data-ph="D"></span> [DSV](/aktien-hub/dsv/) | 48,0 % | 0,5 % | +1,8 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/sw.png" alt="" width="30" height="30" loading="lazy" data-sym="SW" data-ph="S"></span> [Smurfit Westrock](/aktien-hub/smurfit-westrock/) | 47,7 % | 4,2 % | -6,5 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,4 % | +0,3 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 44,7 % | 0,2 % | +3,4 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Nvidia
 
-Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentren antreiben. Mit 65,5 % mehr Umsatz im Jahresvergleich steht Nvidia weit oben. Im Geschäftsjahr 2026 stieg der Umsatz um 65,5 %, der Gewinn stieg um 64,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 66,9 % und die Dividende wuchs um 20,1 % pro Jahr. Zur Bewertung: KGV 19,0, Rendite 0,7 %, Börsenwert 3.363,3 Mrd. €.
+Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentren antreiben. Mit 65,5 % mehr Umsatz im Jahresvergleich steht Nvidia weit oben. Im Geschäftsjahr 2026 stieg der Umsatz um 65,5 %, der Gewinn stieg um 64,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 66,9 % und die Dividende wuchs um 20,1 % pro Jahr. Zur Bewertung: KGV 17,6, Rendite 0,7 %, Börsenwert 3.151,0 Mrd. €.
 
 ### 2. EQT
 
@@ -51,15 +52,15 @@ EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-
 
 ### 3. KeyCorp
 
-KeyCorp ist eine US-Regionalbank mit Privat- und Firmenkunden, vor allem im Nordosten und Mittleren Westen. Mit 62,7 % mehr Umsatz im Jahresvergleich steht KeyCorp weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,3 %, der Gewinn wuchs um 6,4 % und die Dividende wuchs um 2,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 62,7 %. Die Hub-Kennzahlen: KGV 11,3, Rendite 4,0 %, Börsenwert 20,8 Mrd. €.
+KeyCorp ist eine US-Regionalbank mit Privat- und Firmenkunden, vor allem im Nordosten und Mittleren Westen. Mit 62,7 % mehr Umsatz im Jahresvergleich steht KeyCorp weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,3 %, der Gewinn wuchs um 6,4 % und die Dividende wuchs um 2,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 62,7 %. Die Hub-Kennzahlen: KGV 10,6, Rendite 4,3 %, Börsenwert 19,7 Mrd. €.
 
 ### 4. ONEOK
 
-ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in den USA. Der Umsatz legte im letzten Geschäftsjahr um 55,0 % zu. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 31,5 %, der Gewinn wuchs um 40,8 % und die Dividende wuchs um 2,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 55,0 %, der Gewinn stieg um 11,8 %. Die Hub-Kennzahlen: KGV 13,7, Rendite 4,7 %, Börsenwert 50,4 Mrd. €.
+ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in den USA. Der Umsatz legte im letzten Geschäftsjahr um 55,0 % zu. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 31,5 %, der Gewinn wuchs um 40,8 % und die Dividende wuchs um 2,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 55,0 %, der Gewinn stieg um 11,8 %. Die Hub-Kennzahlen: KGV 14,1, Rendite 4,5 %, Börsenwert 52,6 Mrd. €.
 
 ### 5. Amphenol
 
-Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Der Umsatz legte im letzten Geschäftsjahr um 51,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 51,7 %, der Gewinn stieg um 76,2 %. Die Dividende wurde 99 Jahre in Folge erhöht. Zur Bewertung: KGV 17,5, Rendite 1,3 %, Börsenwert 87,3 Mrd. €.
+Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Der Umsatz legte im letzten Geschäftsjahr um 51,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 51,7 %, der Gewinn stieg um 76,2 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Zur Bewertung: KGV 18,5, Rendite 1,2 %, Börsenwert 93,7 Mrd. €.
 
 ### 6. International Paper
 
@@ -67,7 +68,7 @@ International Paper stellt Verpackungen aus Wellpappe und Papier her. Der Umsatz
 
 ### 7. DSV
 
-DSV ist ein dänischer Logistikkonzern mit Luft-, See- und Landfracht und gehört nach der Übernahme von Schenker zu den größten der Welt. Der Umsatz legte im letzten Geschäftsjahr um 48,0 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,4 % und der Gewinn wuchs um 13,8 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 48,0 % und beim Gewinn ein Minus von 19,9 %. Die Hub-Kennzahlen: KGV 40,4, Rendite 0,5 %, Börsenwert 43,8 Mrd. €.
+DSV ist ein dänischer Logistikkonzern mit Luft-, See- und Landfracht und gehört nach der Übernahme von Schenker zu den größten der Welt. Der Umsatz legte im letzten Geschäftsjahr um 48,0 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 16,4 %, der Gewinn wuchs um 13,8 % und die Dividende wuchs um 12,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 48,0 % und beim Gewinn ein Minus von 19,9 %. Die Hub-Kennzahlen: KGV 44,0, Rendite 0,5 %, Börsenwert 47,7 Mrd. €.
 
 ### 8. Smurfit Westrock
 
@@ -75,11 +76,11 @@ Smurfit Westrock ist der größte Verpackungshersteller aus Wellpappe, entstande
 
 ### 9. ELI Lilly AND
 
-Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewicht wie Mounjaro und Zepbound. Mit 44,7 % mehr Umsatz im Jahresvergleich steht ELI Lilly AND weit oben. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 94,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,6 %, der Gewinn wuchs um 27,2 % und die Dividende wuchs um 15,2 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewicht wie Mounjaro und Zepbound. Mit 44,7 % mehr Umsatz im Jahresvergleich steht ELI Lilly AND weit oben. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 94,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,6 %, der Gewinn wuchs um 27,2 % und die Dividende wuchs um 15,2 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 ### 10. Advantest
 
-Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Der Umsatz legte im letzten Geschäftsjahr um 44,7 % zu. Im Geschäftsjahr 2026 stieg der Umsatz um 44,7 %, der Gewinn stieg um 132,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende schrumpfte um 6,4 % pro Jahr. Zur Bewertung: KGV 52,4, Rendite 0,2 %, Börsenwert 112,1 Mrd. €.
+Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Der Umsatz legte im letzten Geschäftsjahr um 44,7 % zu. Im Geschäftsjahr 2026 stieg der Umsatz um 44,7 %, der Gewinn stieg um 132,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende schrumpfte um 6,4 % pro Jahr. Zur Bewertung: KGV 53,5, Rendite 0,2 %, Börsenwert 115,1 Mrd. €.
 
 ## Häufige Fragen
 
