@@ -6,7 +6,6 @@ author: "Kilian Treß"
 category: Ratgeber
 quelle_name: "Nasdaq, NYSE Arca, SEC-Auswertung zum Nachthandel, Reuters, CNBC, Guardian, Euronews, Börsen-Zeitung, Dezember 2026"
 kein_logo: ja
-vorschau: ja
 image: assets/magazin/boerse-nyse-saeulen-aditya-vyas.jpg
 image_alt: "Säulenfassade der New York Stock Exchange mit US-Flaggen"
 image_credit: "Foto: Aditya Vyas auf Unsplash"
