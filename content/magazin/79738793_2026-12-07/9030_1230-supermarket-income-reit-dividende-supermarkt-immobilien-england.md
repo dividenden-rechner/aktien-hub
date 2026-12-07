@@ -9,7 +9,11 @@ logo_name: "Supermarket Income REIT"
 logo_symbol: GB00BF345X11
 logo_domain: supermarketincomereit.com
 vorschau: ja
-logo_file: assets/logos/gb00bf345x11.png
+image: https://images.unsplash.com/photo-1670684684445-a4504dca0bbc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8cmV0YWlsJTIwc3RvcmUlMjBzaGVsZiUyMGRpc3BsYXklMjBzdG9ja3xlbnwxfDB8fHwxNzk2NjQwOTgzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Selves of snacks in a supermarket. London, UK."
+image_credit: "Foto: Jack Lee auf Unsplash"
+image_source: https://unsplash.com/photos/a-grocery-store-aisle-filled-with-lots-of-food-IH65r4HEQWQ?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jack19992011?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: SUPR-Zahlen (EPRA-Ergebnis je Aktie 5,7 p, Dividende 6,18 p, Ziel 6,3 p für 2027, Portfoliowert 2,01 Mrd. £, EPRA NTA 87,5 p, LTV 43,9 %, Vermietung 100 %, 81 % inflationsgebundene Mieten) stammen aus Presseberichten zur Veröffentlichung vom 16.09.2026 (AJ Bell, Hargreaves Lansdown, BusinessDay). Die RNS-Meldung selbst war nicht abrufbar. Bitte gegen die Meldung prüfen. -->
 <!-- PRÜFEN: Mieteranteile (Frankreich rund 10 % des Portfolios, Carrefour rund 6 % der Mieten, Restlaufzeit rund 12 Jahre, Nettoanfangsrendite 6,0 %) stammen aus Edison Research (Stand Juli 2026, Daten Dezember 2025/Juni 2025). Neuere Anteile nach den Zukäufen kennen wir nicht. -->
