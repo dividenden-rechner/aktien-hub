@@ -94,7 +94,7 @@ Doch die politische Lage hat sich verändert. Die Demokraten haben bei den Kongr
 
 ## Wer vom Kupferpreis lebt: Produzenten im Aktien-Hub
 
-| Aktie (Aktien-Hub) | Kurs 30.11.2026 | Kurs seit 10.11.\* | Dividendenrendite | KGV | Freier Cashflow 2025 (Mrd. $) | Dividende in % des Free Cashflows |
+| Aktie | Kurs 30.11. | Seit 10.11.\* | Rendite | KGV | FCF 2025 (Mrd. $) | Ausschütt. (FCF) |
 |---|---|---|---|---|---|---|
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FCX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fcx.com&size=64'">Freeport-McMoRan | 46,59 € | −13,1 % | 1,2 % | 33,2 | +1,1 | 78 % |
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bhp.com&size=64'">BHP | 33,86 € | −7,0 % | 3,4 % | 20,8 | +9,3 | 69 % |

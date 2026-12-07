@@ -73,7 +73,7 @@ Für 2027 rechnet Glencore bei aktuellen Preisen illustrativ mit einem freien Ca
 
 ## Glencore im Vergleich zu den Kupferkonzernen
 
-| Aktie (Aktien-Hub) | Kurs 3.12.2026 | Kurs seit 10.11.\* | Dividendenrendite | Dividende in % des Free Cashflows | Freier Cashflow 2025 (Mrd. $) |
+| Aktie | Kurs 3.12. | Kurs seit 10.11.\* | Rendite | Ausschüttung (FCF) | FCF 2025 (Mrd. $) |
 |---|---|---|---|---|---|
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/GLEN.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=glencore.com&size=64'">Glencore | 5,80 € | −4,3 % | 1,6 % | – | −0,3 |
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=bhp.com&size=64'">BHP | 35,15 € | −3,5 % | 3,3 % | 69 % | +9,3 |

@@ -57,7 +57,7 @@ Dass RWE auf solche Verträge dringt, ist bekannt. Der damalige Chef von RWE Off
 
 Für die laufenden Ausschüttungen hat die Meldung kurzfristig kaum Folgen, denn bis 2028 fließt für Windbostel kein Investitionsgeld, und Gewinn bringt das Cluster frühestens nach 2032. Ein Blick in den Aktien-Hub zeigt aber, wie unterschiedlich die Konzerne für den Ausbau aufgestellt sind.
 
-| Aktie (Aktien-Hub) | Kurs 30.11.2026 | Dividendenrendite | KGV | Freier Cashflow 2025 (Mrd. $) | Dividende in % des Free Cashflows |
+| Aktie | Kurs 30.11. | Rendite | KGV | FCF 2025 (Mrd. $) | Ausschüttung (FCF) |
 |---|---|---|---|---|---|
 | {{logo:rwe-de}}RWE | 58,16 € | 2,1 % | 13,5 | −6,0 | – |
 | {{logo:tte}}TotalEnergies | 79,00 € | 4,0 % | 14,5 | +11,6 | 73 % |

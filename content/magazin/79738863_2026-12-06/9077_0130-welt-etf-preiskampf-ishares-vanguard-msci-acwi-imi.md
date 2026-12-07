@@ -83,7 +83,7 @@ Für die Anbieter ist 0,07 % ein Geschäft über die Menge. Ein Fonds mit 2 Mrd.
 
 Die Zahlen aus dem Aktien-Hub zeigen, wie die Börse die Anbieter und die Indexhäuser dahinter bewertet:
 
-| Aktie (Aktien-Hub) | Kurs 27.11.2026 | Dividendenrendite | KGV | Dividende in % des Free Cashflows | Umsatz zum Vorjahr |
+| Aktie | Kurs 27.11. | Rendite | KGV | Ausschüttung (FCF) | Umsatz zum Vorjahr |
 |---|---|---|---|---|---|
 | BlackRock | 1.076,50 € | 1,9 % | 26,9 | – | +18,7 % |
 | State Street | 150,85 € | 2,1 % | 13,5 | – | +7,3 % |
