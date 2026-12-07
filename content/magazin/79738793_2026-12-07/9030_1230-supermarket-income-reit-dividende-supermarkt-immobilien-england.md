@@ -23,6 +23,7 @@ image_artist_url: https://unsplash.com/@jack19992011?utm_source=dividenden-rechn
 <!-- PRÜFEN: DEFAMA (nicht im Hub): FFO 2025 2,25 € je Aktie (10,8 Mio. €), Dividende 0,63 € vorgeschlagen für 2025 (Vorjahr 0,60 €, elfte Erhöhung in Folge), Portfoliowert 352 Mio. €, 97 bis 99 Objekte, Vermietung rund 95 %, NAV 30,67 € je Aktie (Stand Q2 2026), Kurs 17,65 € (Gettex, 28.10.2026, Stand also veraltet, bitte aktuellen Kurs eintragen). Kurs/FFO 7,8, FFO-Ausschüttung 28 %, Rendite 3,6 % und Abschlag zum NAV rund 42 % sind selbst gerechnet. LTV nicht gefunden. Ein Mieterausfall kostet laut Quartr rund 1 Mio. € FFO. Annahme: Mit "Defama" ist die DEFAMA Deutsche Fachmarkt AG gemeint. -->
 <!-- PRÜFEN: Realty Income und Agree Realty: Hub-Werte vom 4.12.2026 (FFO nach Hub-Definition Gewinn plus Abschreibungen, nicht das unternehmenseigene AFFO). Walmart 5,6 % der Agree-Mieten aus unserem Agree-Vergleich vom 21.11.2026. -->
 <!-- PRÜFEN: Quellensteuer: Auf Ausschüttungen britischer REITs aus dem Vermietungsgeschäft (PID) werden in der Regel 20 % britische Quellensteuer einbehalten, Erstattung über das Doppelbesteuerungsabkommen möglich. Beim Kauf britischer Aktien fällt 0,5 % Stamp Duty an. Bitte aktuell gegenprüfen. -->
+<!-- PRÜFEN: Grafik: operativer Cashflow und gezahlte Dividenden FY2021 bis FY2025 (30. Juni) aus den ESEF-Berichten im Aktien-Hub (data/esef/firma/GB00BF345X11.json); Zinsaufwand und Eigenkapital ebenfalls dort. FY2026 liegt dort noch nicht vor. Der Cashflow kann durch Zahlungszeitpunkte schwanken, ein Jahr beweist keinen Trend. -->
 <!-- BILD: Aufmacherfoto per Unsplash-Anfrage (Fokus: Supermarkt, Einkaufen, England), noch nicht eingetragen. -->
 
 !!! kurz "Kurz gesagt"
@@ -61,6 +62,10 @@ Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 
 ## Die Zahlen von SUPR im Detail
 
 Das EPRA-Ergebnis je Aktie fiel im Geschäftsjahr um 4,1 Prozent auf 5,7 Pence. Das Unternehmen führt das auf den Zeitpunkt der Wiederanlage von Erlösen aus dem Gemeinschaftsunternehmen mit Blue Owl und auf höhere Zinskosten nach der Refinanzierung zurück. Die Dividende stieg dagegen um rund 1 Prozent auf 6,18 Pence. Daraus ergibt sich eine Deckung von rund 0,92: Für jede Dividendenaktie hat SUPR 92 Pence verdient. Der Rest kommt aus der Substanz oder aus neuem Kapital.
+
+![Operativer Cashflow und gezahlte Dividenden von Supermarket Income REIT, Geschäftsjahre 2021 bis 2025](/assets/magazin/supr-cashflow-dividende-2021-2025.png)
+
+Die Grafik aus dem Aktien-Hub zeigt, wie sich das Bild gedreht hat. Von 2021 bis 2024 gingen rund 81 bis 82 Prozent des operativen Cashflows als Dividende an die Aktionäre, im Geschäftsjahr 2025 waren es 112 Prozent: 73,8 Millionen Pfund Dividende standen 66,1 Millionen Pfund Cashflow gegenüber. Ein Grund sind die Zinsen. Der Zinsaufwand stieg von 8,5 Millionen Pfund 2021 auf 46,7 Millionen Pfund 2025, also auf mehr als das Fünffache, während das Eigenkapital von 1,43 auf 1,10 Milliarden Pfund sank.
 
 Für 2027 peilt das Unternehmen 6,3 Pence Dividende an und will die Ausschüttung danach um mindestens 2 Prozent im Jahr steigern, voll durch das Ergebnis gedeckt. Analysten rechnen laut Edison für 2027 mit einem EPRA-Ergebnis von 6,3 Pence. Dann wäre die Dividende gedeckt, aber ohne Spielraum.
 
