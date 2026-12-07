@@ -9,7 +9,7 @@ Quellen
 
 Ablauf: Kandidaten sammeln -> Gemini entscheidet, ob die Meldung fuer Anleger relevant ist, und schreibt
 3 bis 5 Saetze -> Zahlen werden gegen den Originaltext geprueft -> Datei in content/magazin/.
-Ist eine Zahl nicht im Original zu finden, wird die Meldung als Entwurf (draft: true) abgelegt.
+Ist eine Zahl nicht im Original zu finden, wird der Satz automatisch entfernt (Meldungen gehen ohne Freigabe online).
 
 Aufruf:
   python3 tools/kurzmeldungen.py --update-universe     # S&P-500-Liste holen (einmal pro Woche reicht)
@@ -460,6 +460,46 @@ def unverified_numbers(body, source):
     return bad
 
 
+_ABK = ["Mrd.", "Mio.", "Bio.", "ca.", "rd.", "Nr.", "z. B.", "d. h.", "u. a.", "bzw.", "vs.", "Dr.", "Inc.", "Corp.", "Co.", "Ltd.", "U.S.", "St."]
+
+
+def _sentences(par):
+    """Zerlegt einen Absatz in Saetze, ohne bei Abkuerzungen wie 'Mrd.' zu trennen."""
+    t = par
+    for i, a in enumerate(_ABK):
+        t = t.replace(a, a.replace(".", "\u2024"))
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ\"„(\[*])", t)
+    return [x.replace("\u2024", ".") for x in parts if x.strip()]
+
+
+def strip_unverified(md, source):
+    """Entfernt Saetze und Listenpunkte mit Zahlen, die nicht im Original (source) stehen.
+    Liefert (bereinigter Text, entfernte Zahlen)."""
+    removed, out = [], []
+    for par in md.strip().split("\n\n"):
+        lines = par.split("\n")
+        if all(re.match(r"\s*([-*]|\d+\.)\s", l) for l in lines if l.strip()):
+            keep = []
+            for l in lines:
+                b = unverified_numbers(l, source)
+                if b: removed += b
+                else: keep.append(l)
+            if keep: out.append("\n".join(keep))
+            continue
+        if par.lstrip().startswith(("#", "|", "!", "<!--")):
+            b = unverified_numbers(par, source)
+            if b and not par.lstrip().startswith("#"):
+                removed += b; continue
+            out.append(par); continue
+        keep = []
+        for sent in _sentences(par):
+            b = unverified_numbers(sent, source)
+            if b: removed += b
+            else: keep.append(sent)
+        if keep: out.append(" ".join(keep))
+    return "\n\n".join(out).strip(), removed
+
+
 TERMINE = os.path.join(ia.ROOT, "data", "termine.json")
 
 
@@ -789,7 +829,16 @@ def main():
                 log("  Folienauswahl: Modell-Fehler")
             except Exception as e:
                 log("  Folien nicht moeglich:", str(e)[:100])
-        bad = unverified_numbers(out["body_markdown"] + " " + out["title"] + " " + out["description"], text)
+        # Automatische Pruefung: Zahlen ohne Beleg im Original werden entfernt, nie veroeffentlicht.
+        if unverified_numbers(out["title"], text):
+            log("  Zahl in der Ueberschrift nicht belegt, verworfen:", out["title"]); continue
+        body_clean, rem_body = strip_unverified(out["body_markdown"], text)
+        if len(_sentences(body_clean.replace("\n", " "))) < 2 or len(body_clean) < 200:
+            log("  nach Zahlenpruefung zu wenig Text, verworfen. Entfernt:", rem_body); continue
+        out["body_markdown"] = body_clean
+        if unverified_numbers(out["description"], text):
+            out["description"] = (_sentences(body_clean.replace("\n", " "))[0])[:240]
+        removed_log = list(rem_body)
         bg, srcs = "", []
         ctx = None
         try:
@@ -799,9 +848,17 @@ def main():
         except SystemExit:
             log("  Einordnung: Modell-Fehler")
         if ctx and ctx.get("einordnung_markdown") and ctx.get("einordnung_titel"):
-            bad += ["Einordnung: " + t for t in unverified_numbers(ctx["einordnung_markdown"], text + " " + bg)]
+            ein, rem_ein = strip_unverified(ctx["einordnung_markdown"], text + " " + bg)
+            removed_log += ["Einordnung: " + t for t in rem_ein]
+            if len(ein) >= 150:
+                ctx["einordnung_markdown"] = ein
+            else:
+                log("  Einordnung nach Zahlenpruefung zu duenn, weggelassen"); ctx = None
         else:
-            ctx = None; bad.append("Einordnung fehlt (Hintergrundrecherche nicht verfuegbar)")
+            ctx = None
+        if removed_log:
+            log("  Unbelegte Zahlen entfernt:", removed_log)
+        bad = []
         slug_guess = slugify(out.get("slug") or out["title"])
         photo = person_photo(c, out["foto_person"].strip(), slug_guess) if (out.get("foto_person") or "").strip() and not a.dry else None
         if a.dry:
