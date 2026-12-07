@@ -1187,7 +1187,7 @@ def build_index(posts):
             hero = x; break
     kurz_posts = [x for x in posts if x.get("typ") == "kurz"]
     rest = [x for x in posts if x is not hero and x.get("typ") != "kurz"]
-    side, grid, archiv = rest[:4], rest[4:12], rest[12:]
+    side, grid, archiv = rest[:4], rest[4:12], rest[12:42]
     o += rubrik_html(posts, pre) + '<div id="magmain">\n'
     o += (f'<section class="mag-top" aria-label="Thema des Tages"><a class="mag-hero" href="{hero["slug"]}/"><div class="mcwrap" style="position:relative;margin:0"><img class="mcover" src="{src(pre, hero["img"])}" alt="{esc(hero.get("image_alt") or hero["title"])}" width="1200" height="675" fetchpriority="high">{card_logo(hero, pre)}</div>'
           f'<div class="mag-hero-body"><p class="kicker"><span class="mag-badge">Thema des Tages</span> {esc(hero["category"])} · {de_dt_kurz(hero["dt"])}{rel_html(hero)}</p><h2>{esc(hero["title"])}</h2><p class="mag-lead">{esc(hero["description"])}</p><span class="mag-more">Artikel lesen →</span></div></a>\n')
@@ -1197,6 +1197,20 @@ def build_index(posts):
             o += (f'<li><a href="{x["slug"]}/"><span class="mag-thumb"><img src="{src(pre, x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="120" height="68" loading="lazy">{card_logo(x, pre)}<span class="kicker"><b>{esc(x["category"])}</b>{de_dt_kurz(x["dt"])}</span></span><strong>{esc(x["title"])}</strong></a></li>\n')
         o += '</ul></aside>\n'
     o += '</section>\n'
+    # Kurzmeldungen: heutige zuerst, mindestens 3, nach Veröffentlichung sortiert; Rest per Aufklappen
+    heute = datetime.datetime.now(ZoneInfo("Europe/Berlin")).date()
+    kurz_sorted = sorted(kurz_posts, key=lambda x: x.get("pub") or x["dt"], reverse=True)
+    n_heute = sum(1 for x in kurz_sorted if (x.get("pub") or x["dt"]).date() == heute)
+    kurz_top = kurz_sorted[:max(3, n_heute)]
+    kurz_rest = kurz_sorted[len(kurz_top):len(kurz_top) + 24]
+    if kurz_top:
+        def kurz_li(x):
+            return (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x.get("pub") or x["dt"])}{rel_html(x)}</span>'
+                    f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
+        o += '<h2 class="mag-more-h">Aktuelle Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_top) + '</ul>\n'
+        if kurz_rest:
+            o += ('<details class="mag-kurz-mehr"><summary>Weitere Kurzmeldungen</summary>\n<ul class="mag-archiv mag-kurz">\n'
+                  + "".join(kurz_li(x) for x in kurz_rest) + '</ul></details>\n')
     if grid:
         o += '<h2 class="mag-more-h">Weitere Artikel</h2>\n<div class="cards magcards">\n'
         for x in grid:
@@ -1209,16 +1223,6 @@ def build_index(posts):
             o += (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
                   f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
         o += '</ul>\n'
-    if kurz_posts:
-        # Kurzmeldungen kompakt (11.11.2026): sechs sichtbar, bis zu 18 weitere erst nach Antippen
-        def kurz_li(x):
-            return (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
-                    f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
-        o += '<h2 class="mag-more-h">Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_posts[:6]) + '</ul>\n'
-        mehr = kurz_posts[6:24]
-        if mehr:
-            o += ('<details class="mag-kurz-mehr"><summary>Weitere Kurzmeldungen</summary>\n<ul class="mag-archiv mag-kurz">\n'
-                  + "".join(kurz_li(x) for x in mehr) + '</ul></details>\n')
     o += '</div>\n'
     o += ('<section class="ek-embed" aria-label="Unternehmensmeldungen"><h2 class="mag-more-h">Unternehmensmeldungen</h2>\n'
           '<p class="meta">Aktuelle Meldungen und Investorenberichte aus den Investor-Relations-Feeds. <a href="../unternehmensmeldungen/">Seite einzeln öffnen</a></p>\n'
