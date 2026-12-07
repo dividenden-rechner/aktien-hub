@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1089113/000165495426010371/a
 quelle_name: "Pressemitteilung Hsbc Holdings Plc (SEC-Meldung)"
 logo_symbol: HSBC
 logo_name: "Hsbc Holdings Plc"
+logo_file: assets/logos/hsbc.png
 ---
 Die HSBC Holdings plc hat im Rahmen ihres am 28. Oktober 2026 angekündigten Rückkaufprogramms weitere eigene Aktien zum Zwecke der Einziehung erworben. An den britischen Handelsplätzen kaufte das Unternehmen 800.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 12,8260 britischen Pfund je Aktie an. An der Börse in Hong Kong wurden zudem 150.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 130,7995 Hongkong-Dollar erworben. Das ausgegebene Stammkapital beläuft sich nach der jüngsten Annullierung auf 17.111.025.780 Aktien.
 

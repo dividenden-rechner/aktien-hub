@@ -10,6 +10,7 @@ quelle_url: https://www.sec.gov/Archives/edgar/data/1039765/000117184326007497/e
 quelle_name: "Pressemitteilung Ing Groep Nv (SEC-Meldung)"
 logo_symbol: ING
 logo_name: "Ing Groep Nv"
+logo_file: assets/logos/ing.png
 ---
 Die ING Groep hat im Rahmen ihres am 29. Oktober 2026 angekündigten Aktienrückkaufprogramms in der Woche vom 9. bis zum 13. November 2026 insgesamt 2.648.610 Aktien zurückgekauft. Seit Beginn des Programms wurden damit insgesamt 6.453.610 Aktien zu einem Durchschnittspreis von 29,15 Euro erworben. Dies entspricht bisher etwa 11,40 Prozent des maximalen Gesamtwerts des Rückkaufprogramms, das insgesamt ein Volumen von 1,65 Milliarden Euro umfasst.
 
