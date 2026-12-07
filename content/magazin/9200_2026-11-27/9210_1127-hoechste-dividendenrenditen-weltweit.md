@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Die Dividendenrendite beträgt 10,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,5 %.
 
+Mehr zu Telefónica: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/telefnica/) · [Dividendenhistorie](/dividende/telefnica/)
+
 ### 2. Ares Capital
 
 Ares Capital ist die größte börsennotierte Business Development Company der USA und vergibt Kredite an mittelständische Firmen. Mit 10,1 % Rendite gehört Ares Capital zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,7 % jährlich.
+
+Mehr zu Ares Capital: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/ares-capital/) · [Dividendenhistorie](/dividende/ares-capital/)
 
 ### 3. VÅR Energi
 
 Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Die Dividendenrendite beträgt 9,4 %, und der freie Cashflow deckt die Ausschüttung zu 54 %.
 
+Mehr zu VÅR Energi: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vr-energi/)
+
 ### 4. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Die Dividendenrendite beträgt 9,3 %, und der freie Cashflow deckt die Ausschüttung zu 33 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 9,2 % unter und der Gewinn 49,6 % unter dem Vorjahr.
+
+Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
 
 ### 5. Handelsbanken
 
 Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,3 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % pro Jahr.
 
+Mehr zu Handelsbanken: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/handelsbanken/) · [Dividendenhistorie](/dividende/handelsbanken/)
+
 ### 6. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
 Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Anleger erhalten aktuell 9,0 % Dividendenrendite; der freie Cashflow reicht für 23 % der Ausschüttung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % jährlich. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 6,8 %.
+
+Mehr zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/)
 
 ### 7. Volkswagen Vz
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Anleger erhalten aktuell 8,2 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,8 % unter und der Gewinn 37,8 % unter dem Vorjahr.
 
+Mehr zu Volkswagen Vz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/volkswagen-vz/) · [Dividendenhistorie](/dividende/volkswagen-vz/)
+
 ### 8. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Anleger erhalten aktuell 7,7 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,3 % und beim Gewinn ein Plus von 0,1 %.
+
+Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
 
 ### 9. Banco BPM
 
 Banco BPM ist die drittgrößte italienische Bank mit Schwerpunkt auf Privatkunden im Norden des Landes. Mit 7,4 % Rendite gehört Banco BPM zu den ertragsstärksten Werten dieser Liste.
 
+Mehr zu Banco BPM: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bpm/) · [Dividendenhistorie](/dividende/banco-bpm/)
+
 ### 10. VICI Properties
 
 VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Mit 7,4 % Rendite gehört VICI Properties zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 74 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 3,6 %.
+
+Mehr zu VICI Properties: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vici-properties/) · [Dividendenhistorie](/dividende/vici-properties/) · [VICI Properties kaufen? 7,2 % Dividende, zwei Großmieter und die Frage, ob die Miete reicht](/news/vici-properties-pro-contra-kauf/)
 
 ## Häufige Fragen
 

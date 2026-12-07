@@ -562,6 +562,11 @@ def satz_jahr(r, n, rg):
     gw = gw if gw is not None and abs(gw) <= 150 else None
     if um is None:
         return None
+    if abs(um) < 0.05:
+        um = 0.0
+        if gw is not None:
+            return f"Im Geschäftsjahr {gj} blieb der Umsatz unverändert, der Gewinn {vorzeichen(gw)} um {de(abs(gw))} %."
+        return f"Der Umsatz blieb im letzten Jahr ({gj}) unverändert."
     if gw is not None:
         v = [f"Im Geschäftsjahr {gj} {vorzeichen(um)} der Umsatz um {de(abs(um))} %, der Gewinn {vorzeichen(gw)} um {de(abs(gw))} %.",
              f"Das letzte Jahr ({gj}) brachte beim Umsatz {'ein Plus' if um >= 0 else 'ein Minus'} von {de(abs(um))} % und beim Gewinn {'ein Plus' if gw >= 0 else 'ein Minus'} von {de(abs(gw))} %.",
@@ -609,6 +614,55 @@ class D(dict):
         return None
 
 
+_SP = None
+
+
+def sieben_punkte(s):
+    global _SP
+    if _SP is None:
+        try:
+            _SP = {a["ticker"]: a for a in json.load(open("data/sieben-punkte.json", encoding="utf-8"))["aktien"]}
+        except (OSError, ValueError):
+            _SP = {}
+    return _SP.get(s)
+
+
+def zusatz_saetze(s, r, n):
+    """Mehr Hub-Daten zur Firma: Bilanz, Profitabilitaet, Cashflow-Rendite, Sieben-Punkte-Check."""
+    out = []
+    teile = []
+    nd = r.get("nettoschulden_ebitda")
+    if nd is not None:
+        teile.append(f"die Nettoschulden entsprechen dem {de(nd, 1)}-Fachen des EBITDA" if nd > 0 else "die Firma hat mehr Geld als Schulden")
+    if r.get("roe") is not None:
+        teile.append(f"die Eigenkapitalrendite liegt bei {de(r['roe'], 0)} %")
+    if r.get("nettomarge") is not None:
+        teile.append(f"von jedem Euro Umsatz bleiben {de(r['nettomarge'], 0)} Cent als Gewinn")
+    if teile:
+        out.append("In der Bilanz zeigt sich: " + ", ".join(teile[:3]) + ".")
+    sp = sieben_punkte(s)
+    if sp and sp.get("summe") is not None:
+        out.append(f"Im Sieben-Punkte-Check erreicht {n} {sp['summe']} von 21 Punkten.")
+    return out
+
+
+def mehr_zeile(s, r, n):
+    """Links zur Firma: Aktien-Hub, Dividendenseite, letzter eigener Artikel, Video."""
+    teile = []
+    sl = E.sym_slug(s)
+    if sl:
+        teile.append(f"[Kennzahlen und Charts im Aktien-Hub](/aktien-hub/{sl}/)")
+        if os.path.isdir(f"dividende/{sl}"):
+            teile.append(f"[Dividendenhistorie](/dividende/{sl}/)")
+    for it in E.ARCHIV.get(s, [])[:1]:
+        if it.get("slug") and os.path.isdir(f"news/{it['slug']}"):
+            teile.append(f"[{it.get('title', 'Artikel')}](/news/{it['slug']}/)")
+    sp = sieben_punkte(s)
+    if sp and sp.get("video"):
+        teile.append(f"[Video zum Sieben-Punkte-Check auf YouTube]({sp['video']})")
+    return ("Mehr zu " + n + ": " + " · ".join(teile) + "\n\n") if teile else ""
+
+
 def firma_block(slug, metrik, i, s, r):
     r = D(r)
     rg = rnd(slug, s)
@@ -622,7 +676,9 @@ def firma_block(slug, metrik, i, s, r):
         teile.append(f"Die Dividende wurde {serie_zahl(r)} Jahre in Folge erhöht." if serie_zahl(r) else "Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.")
     if metrik not in ("rendite", "guenstig", "ueber10", "beste", "quartal") and rg.random() < 0.6:
         teile.append(satz_bewertung(r, n, rg))
-    return f"### {i}. {n}\n\n" + " ".join(teile) + "\n\n"
+    if metrik == "beste" or metrik.startswith("sek_"):
+        teile += zusatz_saetze(s, r, n)
+    return f"### {i}. {n}\n\n" + " ".join(teile) + "\n\n" + mehr_zeile(s, r, n)
 
 
 def faq(metrik, reg, ort_text, kriterium, lo):

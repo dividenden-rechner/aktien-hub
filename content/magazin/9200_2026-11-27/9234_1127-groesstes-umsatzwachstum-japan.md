@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 Japan Airlines ist die Fluggesellschaft mit Heimatflughäfen Tokio-Haneda und Narita und fliegt im Inland und nach Übersee. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,1 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 2,7 % pro Jahr. Japan Airlines steigerte im Geschäftsjahr 2026 den Umsatz um 9,1 % und den Gewinn um 28,6 %. Im Aktien-Hub stehen KGV 11,5, Rendite 2,7 %, Börsenwert 9,1 Mrd. €.
 
+Mehr zu Japan Airlines: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/japan-airlines/) · [Dividendenhistorie](/dividende/japan-airlines/)
+
 ### 2. Oriental Land
 
 Oriental Land (Japan) gehört zur Branche Hotels und Freizeit. Mit 32,8 % Umsatzwachstum pro Jahr über fünf Jahre gehört Oriental Land zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 lag der Umsatz 3,7 % über und der Gewinn 1,8 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 10,4 % jährlich.
+
+Mehr zu Oriental Land: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/oriental-land/) · [Dividendenhistorie](/dividende/oriental-land/)
 
 ### 3. Advantest
 
 Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 29,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Advantest zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2026 stieg der Umsatz um 44,7 %, der Gewinn stieg um 132,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 40,0 % und die Dividende schrumpfte um 6,4 % jährlich.
 
+Mehr zu Advantest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/advantest/) · [Dividendenhistorie](/dividende/advantest/)
+
 ### 4. Nomura
 
 Nomura ist Japans größtes Wertpapierhaus und bietet Investmentbanking, Vermögensverwaltung und Wertpapierhandel in Asien, Europa und den USA. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 24,1 % zu. Nomura steigerte im Geschäftsjahr 2026 den Umsatz um 0,5 % und den Gewinn um 6,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 18,8 % und die Dividende wuchs um 7,8 % pro Jahr.
+
+Mehr zu Nomura: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/nomura-holdings/) · [Dividendenhistorie](/dividende/nomura-holdings/)
 
 ### 5. Mizuho Financial
 
 Mizuho Financial (Japan) gehört zur Branche Banken. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 23,1 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Plus von 41,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 21,5 % und die Dividende wuchs um 28,6 % pro Jahr.
 
+Mehr zu Mizuho Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mizuho-financial-group/)
+
 ### 6. Inpex
 
 INPEX ist Japans größter Öl- und Gasförderer und betreibt unter anderem das Ichthys-Flüssiggasprojekt in Australien. Der Umsatz wuchs über fünf Jahre im Schnitt um 21,1 % pro Jahr. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 33,0 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 11,2 %, der Gewinn sank um 7,8 %.
+
+Mehr zu Inpex: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/inpex/) · [Dividendenhistorie](/dividende/inpex/)
 
 ### 7. Daiwa Securities
 
 Daiwa Securities ist eines der größten japanischen Wertpapierhäuser mit Wertpapierhandel, Vermögensverwaltung und Investmentbanking. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 20,6 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,0 % und beim Gewinn ein Plus von 13,5 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 10,1 % und die Dividende wuchs um 12,2 % jährlich. Zur Bewertung: KGV 14,0, Rendite 3,7 %, Börsenwert 13,9 Mrd. €.
 
+Mehr zu Daiwa Securities: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/daiwa-securities-group/) · [Dividendenhistorie](/dividende/daiwa-securities-group/)
+
 ### 8. Central Japan Railway
 
 Central Japan Railway betreibt den Shinkansen zwischen Tokio, Nagoya und Osaka und baut die Magnetschwebebahn Chuo Shinkansen. Mit 19,5 % Umsatzwachstum pro Jahr über fünf Jahre gehört Central Japan Railway zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 24,4 % jährlich. Central Japan Railway steigerte im Geschäftsjahr 2026 den Umsatz um 9,5 % und den Gewinn um 20,6 %.
+
+Mehr zu Central Japan Railway: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/central-japan-railway/) · [Dividendenhistorie](/dividende/central-japan-railway/)
 
 ### 9. The Yokohama Rubber
 
 Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen für Landmaschinen und Industrie her. Mit 17,5 % Umsatzwachstum pro Jahr über fünf Jahre gehört The Yokohama Rubber zu den dynamischsten Firmen der Liste. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 12,8 % und beim Gewinn ein Plus von 40,7 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 32,0 % und die Dividende wuchs um 15,9 % jährlich. Die Hub-Kennzahlen: KGV 10,3, Rendite 1,9 %, Börsenwert 6,2 Mrd. €.
 
+Mehr zu The Yokohama Rubber: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/yokohama-rubber/) · [Dividendenhistorie](/dividende/yokohama-rubber/)
+
 ### 10. Daiichi Sankyo
 
 Daiichi Sankyo (Japan) gehört zur Branche Pharma. Mit 17,1 % Umsatzwachstum pro Jahr über fünf Jahre gehört Daiichi Sankyo zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 27,9 % und die Dividende wuchs um 23,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 12,6 % über und der Gewinn 12,1 % unter dem Vorjahr. Zur Bewertung: KGV 20,9, Rendite 2,6 %, Börsenwert 31,3 Mrd. €.
+
+Mehr zu Daiichi Sankyo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/daiichi-sankyo/) · [Dividendenhistorie](/dividende/daiichi-sankyo/)
 
 ## Häufige Fragen
 

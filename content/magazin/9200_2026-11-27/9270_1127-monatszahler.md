@@ -39,13 +39,19 @@ Die Rangfolge richtet sich nach dem Börsenwert unter den Firmen mit zwölf Zahl
 
 Realty Income vermietet Einzelhandelsimmobilien an Ketten wie Walgreens und Dollar General und zahlt die Dividende monatlich. Die Dividende kommt monatlich auf das Konto. Im Geschäftsjahr 2025 stieg der Umsatz um 9,1 %, der Gewinn stieg um 23,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 28,4 %, der Gewinn wuchs um 21,8 % und die Dividende wuchs um 2,9 % pro Jahr.
 
+Mehr zu Realty Income: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/realty-income/) · [Dividendenhistorie](/dividende/realty-income/) · [Realty Income: Chief Strategy Officer Neil Abraham verlässt das Unternehmen](/news/realty-income-csi-neil-abraham-verlaesst-unternehmen/)
+
 ### 2. Agree Realty
 
 Agree Realty besitzt Einzelhandelsimmobilien, die an Händler wie Walmart, Home Depot und Tractor Supply vermietet sind, und zahlt die Dividende monatlich. Agree Realty zahlt in jedem Monat des Jahres eine Dividende. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,4 % und beim Gewinn ein Plus von 8,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 23,6 %, der Gewinn wuchs um 17,5 % und die Dividende wuchs um 13,4 % pro Jahr.
 
+Mehr zu Agree Realty: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/agree-realty/) · [Dividendenhistorie](/dividende/agree-realty/)
+
 ### 3. Main Street Capital
 
 Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kleine und mittlere Firmen vergibt und die Dividende monatlich zahlt. Main Street Capital zahlt in jedem Monat des Jahres eine Dividende. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 75,8 % jährlich. Im Aktien-Hub stehen KGV 14,7, Rendite 5,5 %, Börsenwert 4,8 Mrd. €.
+
+Mehr zu Main Street Capital: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/main-street-capital/) · [Dividendenhistorie](/dividende/main-street-capital/) · [Main Street Capital: Gewinn je Aktie sinkt um 8 %, der Substanzwert wächst zum 17. Mal in Folge](/news/main-street-capital-q3-2026-substanzwert-dividende/)
 
 ## Häufige Fragen
 

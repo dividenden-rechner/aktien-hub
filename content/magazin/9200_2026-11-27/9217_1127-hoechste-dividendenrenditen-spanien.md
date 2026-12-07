@@ -44,13 +44,19 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Anleger erhalten aktuell 10,2 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,5 %.
 
+Mehr zu Telefónica: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/telefnica/) · [Dividendenhistorie](/dividende/telefnica/)
+
 ### 2. Banco DE Sabadell
 
 Banco Sabadell ist eine spanische Bank mit Privat- und Firmenkunden und der britischen Tochter TSB. Mit 7,1 % Rendite gehört Banco DE Sabadell zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 99 %. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 23,5 % pro Jahr.
 
+Mehr zu Banco DE Sabadell: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-de-sabadell-s-a/) · [Dividendenhistorie](/dividende/banco-de-sabadell-s-a/)
+
 ### 3. Logista Integral
 
 Logista ist ein spanischer Großhändler, der Tabakwaren, Zeitschriften und Convenience-Produkte an Kioske und Tankstellen in Südeuropa liefert. Mit 5,1 % Rendite gehört Logista Integral zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 60 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,0 % und der Gewinn wuchs um 10,1 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 2,2 % und beim Gewinn ein Plus von 0,3 %.
+
+Mehr zu Logista Integral: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/logista-integral/) · [Dividendenhistorie](/dividende/logista-integral/)
 
 ### 4. Redeia
 
@@ -60,17 +66,25 @@ Redeia betreibt das spanische Stromnetz und verdient an regulierten Netzentgelte
 
 FCC ist ein spanischer Konzern für Bau, Wasser, Abfall und Stadtreinigung. Anleger erhalten aktuell 4,5 % Dividendenrendite; der freie Cashflow reicht für 27 % der Ausschüttung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,5 %, der Gewinn schrumpfte um 8,9 % und die Dividende wuchs um 22,0 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,9 %, der Gewinn sank um 62,0 %.
 
+Mehr zu Fomento DE Construcciones Y Contratas: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) · [Dividendenhistorie](/dividende/fomento-de-construcciones-y-contratas-s-a/)
+
 ### 6. Aena
 
 Aena betreibt die spanischen Flughäfen, darunter Madrid-Barajas und Barcelona, und hält Anteile an Flughäfen in Großbritannien und Lateinamerika. Anleger erhalten aktuell 3,5 % Dividendenrendite; der freie Cashflow reicht für 72 % der Ausschüttung. Aena steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 10,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 23,6 % pro Jahr.
+
+Mehr zu Aena: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/aena/) · [Dividendenhistorie](/dividende/aena/)
 
 ### 7. Fluidra
 
 Fluidra aus Spanien stellt Ausrüstung für Schwimmbäder her, von Pumpen und Filtern bis zu Reinigungsrobotern und Wasserpflege. Die Dividendenrendite beträgt 3,5 %, und der freie Cashflow deckt die Ausschüttung zu 39 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 %, der Gewinn wuchs um 12,8 % und die Dividende wuchs um 9,6 % jährlich. Fluidra steigerte im Geschäftsjahr 2025 den Umsatz um 4,1 % und den Gewinn um 27,5 %.
 
+Mehr zu Fluidra: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fluidra-s-a/) · [Dividendenhistorie](/dividende/fluidra-s-a/)
+
 ### 8. Banco Bilbao Vizcaya Argentaria
 
 Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Mit 3,3 % Rendite gehört Banco Bilbao Vizcaya Argentaria zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 30 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 51,8 % pro Jahr.
+
+Mehr zu Banco Bilbao Vizcaya Argentaria: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) · [Dividendenhistorie](/dividende/banco-bilbao-vizcaya-argentaria-s-a/) · [BBVA setzt Aktienrückkauf fort und erreicht 47,76 Prozent des zweiten Programms](/news/bbva-aktienrueckkauf-zwischenstand-november-2026/)
 
 ## Häufige Fragen
 

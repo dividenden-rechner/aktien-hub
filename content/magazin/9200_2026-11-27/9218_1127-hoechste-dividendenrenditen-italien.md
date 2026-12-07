@@ -46,9 +46,13 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Banco BPM ist die drittgrößte italienische Bank mit Schwerpunkt auf Privatkunden im Norden des Landes. Anleger erhalten aktuell 7,4 % Dividendenrendite.
 
+Mehr zu Banco BPM: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bpm/) · [Dividendenhistorie](/dividende/banco-bpm/)
+
 ### 2. Intesa Sanpaolo
 
 Intesa Sanpaolo ist Italiens größte Bank mit Privatkunden, Unternehmen und Vermögensverwaltung. Mit 6,6 % Rendite gehört Intesa Sanpaolo zu den ertragsstärksten Werten dieser Liste.
+
+Mehr zu Intesa Sanpaolo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/intesa-sanpaolo/) · [Dividendenhistorie](/dividende/intesa-sanpaolo/)
 
 ### 3. Azimut
 
@@ -58,29 +62,43 @@ Azimut ist ein italienischer Vermögensverwalter, der Investmentfonds und Beratu
 
 A2A ist ein italienischer Versorger aus Mailand mit Strom, Gas, Fernwärme, Müllverbrennung und erneuerbaren Energien. Die Dividendenrendite beträgt 4,7 %, und der freie Cashflow deckt die Ausschüttung zu 87 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 9,4 % und beim Gewinn ein Minus von 13,2 %.
 
+Mehr zu A2A: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/a2a/) · [Dividendenhistorie](/dividende/a2a/)
+
 ### 5. Enav
 
 ENAV ist der italienische Flugsicherungsdienstleister. Das Unternehmen steuert den Luftverkehr in Italien und erhält dafür Gebühren von Fluggesellschaften. Die Dividendenrendite beträgt 4,6 %, und der freie Cashflow deckt die Ausschüttung zu 57 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 % und der Gewinn wuchs um 11,4 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 1,7 %, der Gewinn sank um 26,0 %.
+
+Mehr zu Enav: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/enav-s-p-a/)
 
 ### 6. Italgas
 
 Italgas ist der größte Gasnetzbetreiber Italiens. Die Erlöse stammen aus regulierten Netzentgelten für Gasverteilung. Anleger erhalten aktuell 4,6 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 11,8 % und die Dividende wuchs um 7,5 % pro Jahr.
 
+Mehr zu Italgas: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/italgas-s-p-a/)
+
 ### 7. Snam
 
 Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Anleger erhalten aktuell 4,5 % Dividendenrendite. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 16,4 % und beim Gewinn ein Plus von 10,9 %.
+
+Mehr zu Snam: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/snam/) · [Dividendenhistorie](/dividende/snam/)
 
 ### 8. Mediobanca
 
 Mediobanca ist eine italienische Investmentbank mit Vermögensverwaltung und Beteiligungen an Versicherern. Mit 4,4 % Rendite gehört Mediobanca zu den ertragsstärksten Werten dieser Liste.
 
+Mehr zu Mediobanca: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mediobanca/) · [Dividendenhistorie](/dividende/mediobanca/)
+
 ### 9. Eni
 
 Eni ist Italiens größter Energiekonzern mit Öl- und Gasförderung, Raffinerien, Biokraftstoffen und Stromgeschäft. Mit 4,2 % Rendite gehört Eni zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Geschäftsjahr 2025 sank der Umsatz um 8,3 %, der Gewinn sank um 0,6 %.
 
+Mehr zu Eni: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/eni/)
+
 ### 10. Terna
 
 Terna betreibt das italienische Höchstspannungsnetz und verdient an regulierten Netzentgelten. Die Dividendenrendite beträgt 3,8 %. Im Geschäftsjahr 2024 stieg der Umsatz um 15,8 %, der Gewinn stieg um 19,9 %.
+
+Mehr zu Terna: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/terna/) · [Dividendenhistorie](/dividende/terna/)
 
 ## Häufige Fragen
 

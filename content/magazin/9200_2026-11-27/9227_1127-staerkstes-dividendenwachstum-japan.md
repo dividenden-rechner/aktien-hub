@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Beim Dividendenwachstum liegt Chugai Pharmaceutical mit 37,7 % pro Jahr (Fünfjahresschnitt) vorn. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,5 % und beim Gewinn ein Plus von 12,1 %. Im Aktien-Hub stehen KGV 28,2, Rendite 3,7 %, Börsenwert 70,3 Mrd. €.
 
+Mehr zu Chugai Pharmaceutical: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/chugai-pharmaceutical/)
+
 ### 2. Kawasaki Heavy Industries
 
 Kawasaki Heavy Industries ist ein börsennotierter Konzern aus Japan. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 37,3 % pro Jahr gestiegen. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 8,5 % und beim Gewinn ein Plus von 22,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,2 % pro Jahr. Im Aktien-Hub stehen KGV 13,8, Rendite 9,5 %, Börsenwert 8,6 Mrd. €.
+
+Mehr zu Kawasaki Heavy Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kawasaki-heavy-industries/)
 
 ### 3. Sumitomo Electric Industries
 
 Sumitomo Electric Industries ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Sumitomo Electric Industries die Dividende zuletzt im Schnitt um 36,9 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 11,9 % und der Gewinn wuchs um 45,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 9,2 %, der Gewinn stieg um 90,7 %. Zur Bewertung: KGV 3,3, Rendite 9,8 %, Börsenwert 7,0 Mrd. €.
 
+Mehr zu Sumitomo Electric Industries: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-electric-industries/)
+
 ### 4. Inpex
 
 INPEX ist Japans größter Öl- und Gasförderer und betreibt unter anderem das Ichthys-Flüssiggasprojekt in Australien. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 33,0 % pro Jahr gestiegen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 11,2 % und beim Gewinn ein Minus von 7,8 %.
+
+Mehr zu Inpex: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/inpex/) · [Dividendenhistorie](/dividende/inpex/)
 
 ### 5. Mizuho Financial
 
 Mizuho Financial (Japan) gehört zur Branche Banken. Beim Dividendenwachstum liegt Mizuho Financial mit 28,6 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 23,1 % und der Gewinn wuchs um 21,5 % pro Jahr. Mizuho Financial steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 41,0 %. Die Hub-Kennzahlen: KGV 16,0, Rendite 1,8 %, Börsenwert 114,7 Mrd. €.
 
+Mehr zu Mizuho Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mizuho-financial-group/)
+
 ### 6. SBI Shinsei Bank
 
 SBI Shinsei Bank ist eine japanische Bank, die zur SBI-Gruppe gehört und Privat- und Firmenkunden betreut. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 28,5 % pro Jahr gestiegen. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 26,1 % und beim Gewinn ein Plus von 34,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,6 % und der Gewinn wuchs um 20,2 % jährlich. Zur Bewertung: KGV 10,8, Rendite 2,8 %, Börsenwert 7,0 Mrd. €.
+
+Mehr zu SBI Shinsei Bank: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sbi-shinsei-bank/) · [Dividendenhistorie](/dividende/sbi-shinsei-bank/)
 
 ### 7. Komatsu
 
 Komatsu (Japan) gehört zur Branche Bau- und Landmaschinen. Beim Dividendenwachstum liegt Komatsu mit 28,1 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2026 stieg der Umsatz um 0,7 %, der Gewinn sank um 14,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,5 % und der Gewinn wuchs um 28,8 % pro Jahr.
 
+Mehr zu Komatsu: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/komatsu/) · [Dividendenhistorie](/dividende/komatsu/) · [Komatsu hebt Jahresprognose nach Umsatzplus im Halbjahr an](/news/komatsu-halbjahreszahlen-2026/)
+
 ### 8. Marubeni
 
 Marubeni (Japan) gehört zur Branche Handelshäuser. Beim Dividendenwachstum liegt Marubeni mit 26,6 % pro Jahr (Fünfjahresschnitt) vorn. Marubeni steigerte im Geschäftsjahr 2026 den Umsatz um 6,1 % und den Gewinn um 8,1 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,5 % und der Gewinn wuchs um 19,5 % jährlich. Die Hub-Kennzahlen: KGV 14,6, Rendite 2,2 %, Börsenwert 45,7 Mrd. €.
+
+Mehr zu Marubeni: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/marubeni/) · [Dividendenhistorie](/dividende/marubeni/)
 
 ### 9. SCREEN
 
 SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung und Drucktechnik. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 26,6 % pro Jahr gestiegen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,6 % und der Gewinn wuchs um 43,4 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 3,1 %, der Gewinn sank um 7,5 %.
 
+Mehr zu SCREEN: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/screen-holdings/) · [Dividendenhistorie](/dividende/screen-holdings/)
+
 ### 10. Toho
 
 Toho betreibt Kinos, produziert und vertreibt Filme wie Godzilla und Anime und vermietet Immobilien in Tokio. Jahr für Jahr hob Toho die Dividende zuletzt im Schnitt um 25,7 % an. Im Geschäftsjahr 2026 stieg der Umsatz um 15,2 %, der Gewinn stieg um 19,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 28,7 % pro Jahr. Die Hub-Kennzahlen: KGV 31,0, Rendite 5,8 %, Börsenwert 9,2 Mrd. €.
+
+Mehr zu Toho: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/toho/) · [Dividendenhistorie](/dividende/toho/)
 
 ## Häufige Fragen
 

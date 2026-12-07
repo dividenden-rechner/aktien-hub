@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 Toyota Motor (Japan) gehört zur Branche Autohersteller. Toyota Motor schüttete zuletzt etwa 7,7 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 11,5 %, der Gewinn wuchs um 11,4 % und die Dividende schrumpfte um 16,9 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 5,5 %, der Gewinn sank um 19,2 %.
 
+Mehr zu Toyota Motor: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/toyota-motor/) · [Toyota: Operativer Gewinn +34 % dank Hybriden und schwachem Yen – Jahresziel um 15 % angehoben](/news/toyota-q2-geschaeftsjahr-2027-hybride-prognose/)
+
 ### 2. Mitsubishi UFJ Financial
 
 Mitsubishi UFJ ist Japans größte Bankengruppe mit Privat- und Firmenkunden in Asien und den USA. Mitsubishi UFJ Financial schüttete zuletzt etwa 5,3 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,0 %, der Gewinn wuchs um 9,1 % und die Dividende wuchs um 24,2 % pro Jahr. Mitsubishi UFJ Financial steigerte im Geschäftsjahr 2026 den Umsatz um 9,5 % und den Gewinn um 36,5 %.
+
+Mehr zu Mitsubishi UFJ Financial: [Mitsubishi UFJ Financial Group startet Aktienrückkauf im Wert von 200 Milliarden Yen](/news/mufg-aktienrueckkauf-november-2026/)
 
 ### 3. NTT
 
 NTT (Japan) gehört zur Branche Telekommunikation. Die Ausschüttung summiert sich auf rund 2,7 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 2,5 % und die Dividende schrumpfte um 45,0 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 3,7 %.
 
+Mehr zu NTT: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/ntt/) · [Dividendenhistorie](/dividende/ntt/) · [NTT kauft im November eigene Aktien für 24,9 Milliarden Yen zurück](/news/ntt-aktienrueckkauf-november-2026/)
+
 ### 4. SoftBank
 
 SoftBank (Japan) gehört zur Branche Telekommunikation. Zuletzt flossen rund 2,6 Mrd. US-Dollar an die Aktionäre. SoftBank steigerte im Geschäftsjahr 2026 den Umsatz um 7,6 % und den Gewinn um 4,7 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 2,3 % und die Dividende schrumpfte um 36,9 % jährlich.
+
+Mehr zu SoftBank: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/softbank/) · [Dividendenhistorie](/dividende/softbank/)
 
 ### 5. Sumitomo Mitsui Financial
 
 Sumitomo Mitsui Financial Group ist eine der drei großen japanischen Bankengruppen mit Firmen- und Privatkundengeschäft. Sumitomo Mitsui Financial schüttete zuletzt etwa 2,6 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 19,0 % und die Dividende wuchs um 11,2 % pro Jahr.
 
+Mehr zu Sumitomo Mitsui Financial: [Sumitomo Mitsui Financial Group kauft im November Aktien für 59,3 Milliarden Yen zurück](/news/sumitomo-mitsui-financial-group-aktienrueckkauf-november-2026/)
+
 ### 6. Mizuho Financial
 
 Mizuho Financial (Japan) gehört zur Branche Banken. Zuletzt flossen rund 2,3 Mrd. US-Dollar an die Aktionäre. Mizuho Financial steigerte im Geschäftsjahr 2026 den Umsatz um 0,6 % und den Gewinn um 41,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 23,1 %, der Gewinn wuchs um 21,5 % und die Dividende wuchs um 28,6 % jährlich. Die Hub-Kennzahlen: KGV 16,0, Rendite 1,8 %, Börsenwert 114,7 Mrd. €.
+
+Mehr zu Mizuho Financial: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mizuho-financial-group/)
 
 ### 7. Japan Tobacco
 
 Japan Tobacco ist ein börsennotierter Konzern aus Japan. Die Ausschüttung summiert sich auf rund 2,2 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 10,5 % und die Dividende wuchs um 8,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,4 %. Im Aktien-Hub stehen KGV 21,2, Rendite 3,8 %, Börsenwert 62,1 Mrd. €.
 
+Mehr zu Japan Tobacco: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/japan-tobacco/) · [Dividendenhistorie](/dividende/japan-tobacco/)
+
 ### 8. Takeda Pharmaceutical
 
 Takeda Pharmaceutical (Japan) gehört zur Branche Pharma. Die Ausschüttung summiert sich auf rund 1,9 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 1,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,1 % und die Dividende wuchs um 2,1 % pro Jahr. Im Aktien-Hub stehen Rendite 2,7 %, Börsenwert 67,2 Mrd. €.
+
+Mehr zu Takeda Pharmaceutical: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/takeda-pharmaceutical/)
 
 ### 9. Mitsui &
 
 Mitsui & (Japan) gehört zur Branche Handelshäuser. Die Ausschüttung summiert sich auf rund 1,9 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 20,0 % und die Dividende wuchs um 6,2 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 4,6 % und beim Gewinn ein Minus von 7,4 %. Im Aktien-Hub stehen KGV 16,6, Rendite 2,4 %, Börsenwert 79,5 Mrd. €.
 
+Mehr zu Mitsui &: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mitsui-und/) · [Dividendenhistorie](/dividende/mitsui-und/)
+
 ### 10. Kddi
 
 Kddi (Japan) gehört zur Branche Telekommunikation. Kddi schüttete zuletzt etwa 1,9 Mrd. US-Dollar an Dividenden aus. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 1,7 % und die Dividende schrumpfte um 7,8 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 4,1 %, der Gewinn stieg um 7,9 %. Im Aktien-Hub stehen KGV 15,4, Rendite 2,8 %, Börsenwert 62,7 Mrd. €.
+
+Mehr zu Kddi: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/kddi/) · [Dividendenhistorie](/dividende/kddi/)
 
 ## Häufige Fragen
 

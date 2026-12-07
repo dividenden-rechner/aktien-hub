@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Anleger erhalten aktuell 13,4 % Dividendenrendite; der freie Cashflow reicht für 66 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,1 % pro Jahr.
 
+Mehr zu Wallenius Wilhelmsen: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/wallenius-wilhelmsen/) · [Dividendenhistorie](/dividende/wallenius-wilhelmsen/)
+
 ### 2. Telefónica
 
 Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Die Dividendenrendite beträgt 10,2 %. Der Umsatz lag im letzten Jahr (2025) 1,5 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr.
+
+Mehr zu Telefónica: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/telefnica/) · [Dividendenhistorie](/dividende/telefnica/)
 
 ### 3. VÅR Energi
 
 Vår Energi ist ein norwegischer Öl- und Gasproduzent mit Förderfeldern in der Nordsee und Norwegen. Anleger erhalten aktuell 9,4 % Dividendenrendite; der freie Cashflow reicht für 54 % der Ausschüttung.
 
+Mehr zu VÅR Energi: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vr-energi/)
+
 ### 4. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Anleger erhalten aktuell 9,3 % Dividendenrendite; der freie Cashflow reicht für 33 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 9,2 % und beim Gewinn ein Minus von 49,6 %. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % jährlich.
+
+Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
 
 ### 5. Handelsbanken
 
 Handelsbanken ist eine schwedische Bank mit dezentralem Filialmodell und Kunden in den nordischen Ländern und Großbritannien. Mit 9,3 % Rendite gehört Handelsbanken zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 8,8 % pro Jahr.
 
+Mehr zu Handelsbanken: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/handelsbanken/) · [Dividendenhistorie](/dividende/handelsbanken/)
+
 ### 6. Renault
 
 Renault baut Autos der Marken Renault, Dacia und Alpine und hält Anteile an Nissan. Anleger erhalten aktuell 8,2 % Dividendenrendite. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,9 % jährlich. Der Umsatz lag im letzten Jahr (2025) 3,0 % über dem Vorjahr.
+
+Mehr zu Renault: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/renault/) · [Dividendenhistorie](/dividende/renault/)
 
 ### 7. Volkswagen Vz
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Anleger erhalten aktuell 8,2 % Dividendenrendite. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 37,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % pro Jahr.
 
+Mehr zu Volkswagen Vz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/volkswagen-vz/) · [Dividendenhistorie](/dividende/volkswagen-vz/)
+
 ### 8. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Die Dividendenrendite beträgt 7,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 6,3 % und beim Gewinn ein Plus von 0,1 %.
+
+Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
 
 ### 9. Banco BPM
 
 Banco BPM ist die drittgrößte italienische Bank mit Schwerpunkt auf Privatkunden im Norden des Landes. Die Dividendenrendite beträgt 7,4 %.
 
+Mehr zu Banco BPM: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/banco-bpm/) · [Dividendenhistorie](/dividende/banco-bpm/)
+
 ### 10. Swedbank
 
 Swedbank ist eine schwedische Bank mit Privatkunden und Sparkassenwurzeln in Schweden und dem Baltikum. Die Dividendenrendite beträgt 7,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 20,4 % und die Dividende wuchs um 15,5 % pro Jahr.
+
+Mehr zu Swedbank: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swedbank/) · [Dividendenhistorie](/dividende/swedbank/)
 
 ## Häufige Fragen
 

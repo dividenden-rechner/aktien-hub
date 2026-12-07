@@ -50,37 +50,55 @@ Allwyn ist ein börsennotierter Konzern aus der Schweiz. Mit 13,0 % Rendite geh�
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Dividendenrendite beträgt 7,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
 
+Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
+
 ### 3. Swiss Re
 
 Swiss Re ist einer der größten Rückversicherer der Welt und versichert Naturkatastrophen und Lebensrisiken. Mit 5,6 % Rendite gehört Swiss Re zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 6,3 % jährlich.
+
+Mehr zu Swiss Re: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-re/) · [Dividendenhistorie](/dividende/swiss-re/)
 
 ### 4. Zurich Insurance
 
 Zurich Insurance ist ein Schweizer Versicherer mit Schaden-, Lebens- und Firmenversicherung weltweit. Mit 4,5 % Rendite gehört Zurich Insurance zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 12,1 % und die Dividende wuchs um 8,4 % jährlich.
 
+Mehr zu Zurich Insurance: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/zurich-insurance/) · [Dividendenhistorie](/dividende/zurich-insurance/)
+
 ### 5. Julius Baer
 
 Julius Baer ist die größte reine Schweizer Privatbank und betreut vermögende Kunden weltweit. Die Dividendenrendite beträgt 4,2 %.
+
+Mehr zu Julius Baer: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/julius-baer/) · [Dividendenhistorie](/dividende/julius-baer/)
 
 ### 6. Clariant
 
 Clariant ist ein Schweizer Spezialchemiekonzern mit Katalysatoren, Pflegechemie und Zusatzstoffen. Mit 4,0 % Rendite gehört Clariant zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Der Umsatz lag im letzten Jahr (2025) 5,7 % unter dem Vorjahr.
 
+Mehr zu Clariant: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/clariant/) · [Dividendenhistorie](/dividende/clariant/)
+
 ### 7. Swisscom
 
 Swisscom ist der größte Schweizer Telekomkonzern mit Mobilfunk, Festnetz und der italienischen Tochter Fastweb. Anleger erhalten aktuell 3,8 % Dividendenrendite; der freie Cashflow reicht für 38 % der Ausschüttung. Im Geschäftsjahr 2025 lag der Umsatz 36,6 % über und der Gewinn 17,6 % unter dem Vorjahr.
+
+Mehr zu Swisscom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swisscom/) · [Dividendenhistorie](/dividende/swisscom/)
 
 ### 8. Swiss Life
 
 Swiss Life ist der größte Schweizer Lebensversicherer und verwaltet Vermögen und Immobilien. Mit 3,7 % Rendite gehört Swiss Life zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 3,4 % und die Dividende wuchs um 11,7 % pro Jahr.
 
+Mehr zu Swiss Life: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-life/) · [Dividendenhistorie](/dividende/swiss-life/)
+
 ### 9. Nestlé
 
 Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Die Dividendenrendite beträgt 3,5 %, und der freie Cashflow deckt die Ausschüttung zu 71 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,0 % und beim Gewinn ein Minus von 17,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % jährlich.
 
+Mehr zu Nestlé: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/nestl/) · [Dividendenhistorie](/dividende/nestl/)
+
 ### 10. Helvetia Baloise Holding (bis 2024 Baloise Holding)
 
 Helvetia Baloise ist ein Schweizer Versicherungskonzern, der durch die Fusion von Helvetia und Baloise entstand. Anleger erhalten aktuell 3,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 4,9 % und die Dividende wuchs um 3,8 % pro Jahr.
+
+Mehr zu Helvetia Baloise Holding (bis 2024 Baloise Holding): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/helvetia-baloise-holding-bis-2024-baloise-holding/) · [Dividendenhistorie](/dividende/helvetia-baloise-holding-bis-2024-baloise-holding/)
 
 ## Häufige Fragen
 

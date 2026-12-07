@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Jahr für Jahr hob NatWest die Dividende zuletzt im Schnitt um 38,2 % an. Im Aktien-Hub stehen KGV 8,7, Rendite 4,7 %, Börsenwert 61,0 Mrd. €.
 
+Mehr zu NatWest: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/natwest/) · [Dividendenhistorie](/dividende/natwest/)
+
 ### 2. Fresnillo
 
 Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Jahr für Jahr hob Fresnillo die Dividende zuletzt im Schnitt um 37,8 % an. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % pro Jahr.
+
+Mehr zu Fresnillo: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fresnillo/) · [Dividendenhistorie](/dividende/fresnillo/)
 
 ### 3. Inditex
 
 Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Beim Dividendenwachstum liegt Inditex mit 36,9 % pro Jahr (Fünfjahresschnitt) vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,2 %, der Gewinn stieg um 6,0 %. Zur Bewertung: KGV 30,0, Rendite 2,8 %, Börsenwert 186,4 Mrd. €.
 
+Mehr zu Inditex: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/inditex/) · [Dividendenhistorie](/dividende/inditex/)
+
 ### 4. Engie
 
 Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Beim Dividendenwachstum liegt Engie mit 36,3 % pro Jahr (Fünfjahresschnitt) vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,5 % und beim Gewinn ein Minus von 6,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 10,2 % pro Jahr.
+
+Mehr zu Engie: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/engie/) · [Dividendenhistorie](/dividende/engie/)
 
 ### 5. Société Générale
 
 Société Générale (Frankreich) gehört zur Branche Banken. Beim Dividendenwachstum liegt Société Générale mit 34,9 % pro Jahr (Fünfjahresschnitt) vorn. Die Hub-Kennzahlen: KGV 10,0, Rendite 2,4 %, Börsenwert 59,9 Mrd. €.
 
+Mehr zu Société Générale: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/socit-gnrale/) · [Dividendenhistorie](/dividende/socit-gnrale/)
+
 ### 6. Bureau Veritas
 
 Bureau Veritas (Frankreich) gehört zur Branche Ingenieur- und Prüfdienste. Jahr für Jahr hob Bureau Veritas die Dividende zuletzt im Schnitt um 33,2 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,0 % und der Gewinn wuchs um 36,2 % pro Jahr. Bureau Veritas steigerte im Geschäftsjahr 2025 den Umsatz um 3,6 % und den Gewinn um 3,3 %.
+
+Mehr zu Bureau Veritas: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bureau-veritas/) · [Dividendenhistorie](/dividende/bureau-veritas/)
 
 ### 7. Aker
 
 Aker ASA ist eine norwegische Industrieholding mit Beteiligungen an Öl, Software und Meeresfrüchten. Beim Dividendenwachstum liegt Aker mit 30,4 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 33,2 % und der Gewinn wuchs um 22,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 42,5 %, der Gewinn sank um 45,4 %. Die Hub-Kennzahlen: KGV 19,9, Rendite 10,1 %, Börsenwert 7,3 Mrd. €.
 
+Mehr zu Aker: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/aker/) · [Dividendenhistorie](/dividende/aker/)
+
 ### 8. UNIQA Insurance
 
 Uniqa ist ein österreichischer Versicherungskonzern mit Kfz-, Lebens- und Sachversicherungen in Österreich und Osteuropa. Jahr für Jahr hob UNIQA Insurance die Dividende zuletzt im Schnitt um 30,4 % an. Die Hub-Kennzahlen: KGV 14,6, Rendite 3,6 %, Börsenwert 6,2 Mrd. €.
+
+Mehr zu UNIQA Insurance: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/uniqa-insurance-group/)
 
 ### 9. JD Sports Fashion
 
 JD Sports Fashion verkauft Sportschuhe und Sportmode über Läden und Online-Shops in Europa und den USA. Beim Dividendenwachstum liegt JD Sports Fashion mit 28,6 % pro Jahr (Fünfjahresschnitt) vorn. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % und der Gewinn wuchs um 3,4 % jährlich. Im Geschäftsjahr 2026 stieg der Umsatz um 10,5 %, der Gewinn sank um 11,0 %. Im Aktien-Hub stehen KGV 9,6, Rendite 1,2 %, Börsenwert 5,0 Mrd. €.
 
+Mehr zu JD Sports Fashion: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/jd-sports-fashion/) · [Dividendenhistorie](/dividende/jd-sports-fashion/)
+
 ### 10. Hermès
 
 Hermès fertigt Luxus-Lederwaren wie die Birkin Bag, Seidentücher und Mode. Beim Dividendenwachstum liegt Hermès mit 27,9 % pro Jahr (Fünfjahresschnitt) vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 20,2 % und der Gewinn wuchs um 26,7 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,5 % und beim Gewinn ein Minus von 1,7 %. Im Aktien-Hub stehen KGV 30,2, Rendite 1,2 %, Börsenwert 136,6 Mrd. €.
+
+Mehr zu Hermès: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/herms/) · [Dividendenhistorie](/dividende/herms/)
 
 ## Häufige Fragen
 

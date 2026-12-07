@@ -46,13 +46,19 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 Segro besitzt und vermietet Lagerhallen und Logistikflächen in Großbritannien und Europa. Mit 75,9 % Nettomarge arbeitet Segro sehr profitabel. Im Geschäftsjahr 2025 lag der Umsatz 7,6 % über und der Gewinn 7,2 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn schrumpfte um 17,3 % und die Dividende wuchs um 7,1 % jährlich. Die Hub-Kennzahlen: KGV 22,6, Rendite 3,4 %, Börsenwert 15,0 Mrd. €.
 
+Mehr zu Segro: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/segro/) · [Dividendenhistorie](/dividende/segro/)
+
 ### 2. Swiss Prime Site
 
 Swiss Prime Site besitzt Büro- und Einzelhandelsimmobilien in der Schweiz. Von jedem Euro Umsatz bleiben 68,3 Cent als Gewinn hängen. Im Geschäftsjahr 2025 sank der Umsatz um 16,6 %, der Gewinn stieg um 6,2 %.
 
+Mehr zu Swiss Prime Site: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/swiss-prime-site/) · [Dividendenhistorie](/dividende/swiss-prime-site/)
+
 ### 3. Barclays
 
 Barclays ist eine britische Großbank mit Privatkundengeschäft, Kreditkarten und Investmentbanking. Die Nettomarge liegt bei 64,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,4 % und der Gewinn wuchs um 24,7 % pro Jahr. Barclays steigerte im Geschäftsjahr 2025 den Umsatz um 3,7 % und den Gewinn um 13,7 %.
+
+Mehr zu Barclays: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/barclays/) · [Dividendenhistorie](/dividende/barclays/) · [Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein](/news/barclays-treibt-aktienrueckkaufprogramm-im-november-2026-voran/)
 
 ### 4. Londonmetric Property
 
@@ -62,13 +68,19 @@ LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandel
 
 Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Von jedem Euro Umsatz bleiben 55,7 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Die Hub-Kennzahlen: KGV 4,1, Rendite 6,9 %, Börsenwert 15,3 Mrd. €.
 
+Mehr zu Vonovia: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vonovia/) · [Dividendenhistorie](/dividende/vonovia/)
+
 ### 6. Gaztransport ET Technigaz
 
 Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Die Nettomarge liegt bei 51,5 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 25,2 % und beim Gewinn ein Plus von 18,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,2 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Die Hub-Kennzahlen: KGV 18,3, Rendite 3,8 %, Börsenwert 7,6 Mrd. €.
 
+Mehr zu Gaztransport ET Technigaz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/gaztransport-et-technigaz/)
+
 ### 7. Partners
 
 Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Nettomarge liegt bei 49,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
+
+Mehr zu Partners: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/partners-group/) · [Dividendenhistorie](/dividende/partners-group/)
 
 ### 8. Land Securities
 
@@ -78,9 +90,13 @@ Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros
 
 Snam betreibt das italienische Erdgasnetz mit Speichern und Flüssiggasterminals. Die Nettomarge liegt bei 35,5 %. Im Geschäftsjahr 2024 lag der Umsatz 16,4 % unter und der Gewinn 10,9 % über dem Vorjahr. Im Aktien-Hub stehen KGV 16,8, Rendite 4,5 %, Börsenwert 21,1 Mrd. €.
 
+Mehr zu Snam: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/snam/) · [Dividendenhistorie](/dividende/snam/)
+
 ### 10. Storebrand
 
 Storebrand (Norwegen) gehört zur Branche Versicherer. Mit 34,4 % Nettomarge arbeitet Storebrand sehr profitabel. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Minus von 8,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 29,0 % und der Gewinn wuchs um 16,4 % pro Jahr. Die Hub-Kennzahlen: KGV 17,6, Rendite 2,3 %, Börsenwert 8,2 Mrd. €.
+
+Mehr zu Storebrand: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/storebrand/) · [Dividendenhistorie](/dividende/storebrand/)
 
 ## Häufige Fragen
 

@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 Microsoft verkauft Software wie Windows und Office, die Cloud Azure und betreibt LinkedIn und Xbox. Zuletzt flossen rund 27,0 Mrd. US-Dollar an die Aktionäre. Im Geschäftsjahr 2026 stieg der Umsatz um 17,8 %, der Gewinn stieg um 31,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,6 %, der Gewinn wuchs um 16,9 % und die Dividende wuchs um 10,2 % jährlich.
 
+Mehr zu Microsoft: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/microsoft/) · [Dividendenhistorie](/dividende/microsoft/) · [Microsoft steigert Umsatz im ersten Quartal auf 92,3 Milliarden US-Dollar](/news/microsoft-q1-2027-zahlen/)
+
 ### 2. Jpmorgan Chase & CO
 
 JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Die Ausschüttung summiert sich auf rund 16,6 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % über und der Gewinn 2,4 % unter dem Vorjahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 13,3, Rendite 1,9 %, Börsenwert 819,0 Mrd. €.
+
+Mehr zu Jpmorgan Chase & CO: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/jpmorgan-chase-und/) · [Dividendenhistorie](/dividende/jpmorgan-chase-und/)
 
 ### 3. Apple
 
 Apple verkauft iPhone, Mac, iPad und Wearables und verdient zunehmend mit Diensten wie App Store, iCloud und Apple Music. Die Ausschüttung summiert sich auf rund 15,7 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,5 %, der Gewinn wuchs um 6,9 % und die Dividende wuchs um 4,5 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 15,1 %, der Gewinn stieg um 18,0 %. Die Dividende wurde 14 Jahre in Folge erhöht.
 
+Mehr zu Apple: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/apple/) · [Dividendenhistorie](/dividende/apple/)
+
 ### 4. Chevron
 
 Chevron ist einer der größten US-Ölkonzerne mit Förderung, Raffinerien und Chemie. Chevron schüttete zuletzt etwa 13,9 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 14,8 % und die Dividende wuchs um 5,8 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 6,8 %, der Gewinn sank um 30,4 %. Die Dividende wurde 39 Jahre in Folge erhöht.
+
+Mehr zu Chevron: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/chevron/) · [Dividendenhistorie](/dividende/chevron/) · [Chevron meldet 9,9 Milliarden Dollar Gewinn im dritten Quartal](/news/chevron-q3-2026-ergebnisse/)
 
 ### 5. Hsbc
 
 Hsbc (Großbritannien) gehört zur Branche Banken. Zuletzt flossen rund 13,5 Mrd. US-Dollar an die Aktionäre. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 34,6 % und die Dividende wuchs um 50,4 % pro Jahr.
 
+Mehr zu Hsbc: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/hsbc-holdings/) · [Dividendenhistorie](/dividende/hsbc-holdings/) · [HSBC Holdings: Aktienrückkauf schreitet mit Millionenbetrag voran](/news/hsbc-aktienrueckkauf-dezember-2026/)
+
 ### 6. Johnson & Johnson
 
 Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Die Ausschüttung summiert sich auf rund 12,7 Mrd. US-Dollar im Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,0 % und beim Gewinn ein Plus von 90,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Die Dividende wurde 64 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 40,6, Rendite 2,0 %, Börsenwert 600,4 Mrd. €.
+
+Mehr zu Johnson & Johnson: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/johnson-johnson/) · [Dividendenhistorie](/dividende/johnson-johnson/) · [J&J greift nach Augen-Startup Ollin: bis zu 3,4 Mrd. USD, rund ein Sechstel des freien Cashflows](/news/johnson-johnson-ollin/)
 
 ### 7. AbbVie
 
 AbbVie ist ein US-Pharmakonzern mit Immunologie-Medikamenten wie Skyrizi und Rinvoq und Botox in der Ästhetik. Zuletzt flossen rund 12,1 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 %, der Gewinn schrumpfte um 1,7 % und die Dividende wuchs um 6,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,6 % und beim Gewinn ein Minus von 1,2 %. Im Aktien-Hub stehen KGV 49,6, Rendite 2,4 %, Börsenwert 472,7 Mrd. €.
 
+Mehr zu AbbVie: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/abbvie/) · [Dividendenhistorie](/dividende/abbvie/) · [AbbVie wächst - Skyrizi und Rinvoq machen Humira vergessen](/news/abbvie-q3-2026-zahlen-umsatz-gewinn/)
+
 ### 8. Broadcom
 
 Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Die Ausschüttung summiert sich auf rund 12,1 Mrd. US-Dollar im Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 23,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % jährlich.
+
+Mehr zu Broadcom: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/broadcom/) · [Dividendenhistorie](/dividende/broadcom/)
 
 ### 9. Verizon Communications
 
 Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Zuletzt flossen rund 11,5 Mrd. US-Dollar an die Aktionäre. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,5 %, der Gewinn schrumpfte um 0,7 % und die Dividende wuchs um 1,9 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % über und der Gewinn 1,9 % unter dem Vorjahr. Die Dividende wurde 20 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 12,3, Rendite 5,9 %, Börsenwert 189,0 Mrd. €.
 
+Mehr zu Verizon Communications: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/verizon/) · [Dividendenhistorie](/dividende/verizon/) · [Verizon steigert bereinigtes EPS und hebt Jahresziele für 2026 an](/news/verizon-q3-2026/)
+
 ### 10. Coca Cola CO
 
 Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Coca Cola CO schüttete zuletzt etwa 11,2 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,7 %, der Gewinn wuchs um 11,1 % und die Dividende wuchs um 4,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 1,9 %, der Gewinn stieg um 23,3 %. Die Dividende wurde 64 Jahre in Folge erhöht.
+
+Mehr zu Coca Cola CO: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/coca-cola/) · [Dividendenhistorie](/dividende/coca-cola/) · [Coca-Cola holt BMS-Finanzchef David Elkins und bereitet Murphys Abschied vor](/news/coca-cola-holt-bms-finanzchef-david-elkins-nachfolger-murphy/)
 
 ## Häufige Fragen
 

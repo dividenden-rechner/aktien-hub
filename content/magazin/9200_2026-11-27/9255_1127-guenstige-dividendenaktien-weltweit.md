@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 Holcim stellt Zement, Beton und Baulösungen her mit Schwerpunkt auf Europa und Nordamerika. Ein KGV von 3,3 und 2,2 % Rendite machen Holcim zu einem der günstigeren Werte. Der Umsatz lag im letzten Jahr (2025) 2,9 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 7,4 %, der Gewinn wuchs um 50,7 % und die Dividende schrumpfte um 3,2 % jährlich.
 
+Mehr zu Holcim: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/holcim/) · [Dividendenhistorie](/dividende/holcim/)
+
 ### 2. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
 Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Das KGV beträgt 3,4, dazu kommen 9,0 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Plus von 6,8 %.
+
+Mehr zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.): [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/)
 
 ### 3. Fidelity National Information Services
 
 Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Das KGV beträgt 3,9, dazu kommen 6,5 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,4 % und beim Gewinn ein Minus von 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
 
+Mehr zu Fidelity National Information Services: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/fidelity-national-information-services/) · [Dividendenhistorie](/dividende/fidelity-national-information-services/) · [Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie](/news/fidelity-national-information-services-q3-2026/)
+
 ### 4. Vonovia
 
 Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Ein KGV von 4,1 und 6,9 % Rendite machen Vonovia zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr.
+
+Mehr zu Vonovia: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/vonovia/) · [Dividendenhistorie](/dividende/vonovia/)
 
 ### 5. BMW
 
 BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet Finanzierungen an. Mit einem KGV von 4,8 ist die Aktie niedrig bewertet, die Rendite liegt bei 7,7 %. Im Geschäftsjahr 2025 lag der Umsatz 6,3 % unter und der Gewinn 0,1 % über dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 %, der Gewinn wuchs um 14,1 % und die Dividende wuchs um 18,3 % jährlich.
 
+Mehr zu BMW: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/bmw/) · [Dividendenhistorie](/dividende/bmw/)
+
 ### 6. Volkswagen Vz
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Das KGV beträgt 4,8, dazu kommen 8,2 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 37,8 %.
+
+Mehr zu Volkswagen Vz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/volkswagen-vz/) · [Dividendenhistorie](/dividende/volkswagen-vz/)
 
 ### 7. Edison International
 
 Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Mit einem KGV von 5,6 ist die Aktie niedrig bewertet, die Rendite liegt bei 5,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,3 %, der Gewinn wuchs um 43,3 % und die Dividende wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,8 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
+Mehr zu Edison International: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/edison-international/) · [Dividendenhistorie](/dividende/edison-international/) · [Edison International erzielt im Q3 2026 bereinigten Gewinn von 1,92 US-Dollar je Aktie](/news/edison-international-q3-ergebnis-2026/)
+
 ### 8. Keyence
 
 Keyence (Japan) gehört zur Branche Automatisierung und Messtechnik. Mit einem KGV von 6,8 ist die Aktie niedrig bewertet, die Rendite liegt bei 3,6 %.
+
+Mehr zu Keyence: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/keyence/) · [Dividendenhistorie](/dividende/keyence/)
 
 ### 9. Tokyo Electron
 
 Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Das KGV beträgt 6,9, dazu kommen 7,3 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 0,5 %, der Gewinn stieg um 5,6 %.
 
+Mehr zu Tokyo Electron: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/tokyo-electron/) · [Dividendenhistorie](/dividende/tokyo-electron/)
+
 ### 10. Mercedes-Benz
 
 Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Mit einem KGV von 7,0 ist die Aktie niedrig bewertet, die Rendite liegt bei 9,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 9,2 %, der Gewinn sank um 49,6 %.
+
+Mehr zu Mercedes-Benz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/mercedes-benz-group/) · [Dividendenhistorie](/dividende/mercedes-benz-group/) · [Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen](/news/mercedes-benz-investitionsstopp-deutsche-werke/)
 
 ## Häufige Fragen
 

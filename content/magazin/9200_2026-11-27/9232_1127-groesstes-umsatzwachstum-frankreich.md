@@ -46,41 +46,61 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 28,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Minus von 26,4 %. Die Hub-Kennzahlen: KGV 30,5, Rendite 2,6 %, Börsenwert 13,7 Mrd. €.
 
+Mehr zu Accor: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/accor/) · [Dividendenhistorie](/dividende/accor/)
+
 ### 2. Hermès
 
 Hermès fertigt Luxus-Lederwaren wie die Birkin Bag, Seidentücher und Mode. Der Umsatz wuchs über fünf Jahre im Schnitt um 20,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 5,5 % über und der Gewinn 1,7 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 26,7 % und die Dividende wuchs um 27,9 % jährlich.
+
+Mehr zu Hermès: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/herms/) · [Dividendenhistorie](/dividende/herms/)
 
 ### 3. Gaztransport ET Technigaz
 
 Gaztransport & Technigaz entwickelt Membransysteme für Flüssigerdgas-Tanker und Lagertanks. Die Erlöse stammen aus Lizenzgebühren und Ingenieurdienstleistungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,2 % pro Jahr. Gaztransport ET Technigaz steigerte im Geschäftsjahr 2025 den Umsatz um 25,2 % und den Gewinn um 18,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 15,8 % und die Dividende wuchs um 13,0 % jährlich. Im Aktien-Hub stehen KGV 18,3, Rendite 3,8 %, Börsenwert 7,6 Mrd. €.
 
+Mehr zu Gaztransport ET Technigaz: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/gaztransport-et-technigaz/)
+
 ### 4. Edenred
 
 Edenred gibt Essens-, Mobilitäts- und Benefit-Karten für Beschäftigte aus und verdient an Gebühren von Arbeitgebern und Händlern. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 15,1 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 17,0 % und die Dividende wuchs um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 3,7 %, der Gewinn stieg um 2,8 %. Zur Bewertung: KGV 11,8, Rendite 5,3 %, Börsenwert 6,1 Mrd. €.
+
+Mehr zu Edenred: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/edenred/) · [Dividendenhistorie](/dividende/edenred/)
 
 ### 5. LA Francaise DES Jeux
 
 La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 13,9 % Umsatzwachstum pro Jahr über fünf Jahre gehört LA Francaise DES Jeux zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,0 % und beim Gewinn ein Minus von 55,9 %. Die Hub-Kennzahlen: KGV 23,5, Rendite 9,4 %, Börsenwert 4,1 Mrd. €.
 
+Mehr zu LA Francaise DES Jeux: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/la-francaise-des-jeux/) · [Dividendenhistorie](/dividende/la-francaise-des-jeux/)
+
 ### 6. Safran
 
 Safran baut Triebwerke, Bremsen und Ausrüstung für Flugzeuge. Der Umsatz wuchs über fünf Jahre im Schnitt um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 12,4 %. Im Aktien-Hub stehen KGV 18,1, Rendite 1,1 %, Börsenwert 130,2 Mrd. €.
+
+Mehr zu Safran: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/safran/) · [Dividendenhistorie](/dividende/safran/) · [Safran kauft den Nachtsichtspezialisten Theon mit 62 Prozent Aufschlag und zahlt das Doppelte der eigenen Umsatzbewertung](/news/safran-theon-uebernahme-mtu-rolls-royce/)
 
 ### 7. Teleperformance
 
 Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist der größte Anbieter weltweit. Mit 12,2 % Umsatzwachstum pro Jahr über fünf Jahre gehört Teleperformance zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 sank der Umsatz um 0,7 %, der Gewinn sank um 5,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 8,9 % und die Dividende wuchs um 13,7 % jährlich.
 
+Mehr zu Teleperformance: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/teleperformance/) · [Dividendenhistorie](/dividende/teleperformance/)
+
 ### 8. Alten
 
 Alten (Frankreich) gehört zur Branche IT-Beratung und Services. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 11,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 1,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 1,1 % unter und der Gewinn 42,6 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 29,7, Rendite 1,7 %, Börsenwert 3,2 Mrd. €.
+
+Mehr zu Alten: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/alten/) · [Dividendenhistorie](/dividende/alten/)
 
 ### 9. Elis
 
 Elis vermietet und wäscht Arbeitskleidung, Tischwäsche und Hygieneprodukte für Firmen in Europa und Lateinamerika. Mit 11,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Elis zu den dynamischsten Firmen der Liste. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,9 % und beim Gewinn ein Plus von 8,6 %.
 
+Mehr zu Elis: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/elis/) · [Dividendenhistorie](/dividende/elis/)
+
 ### 10. Rubis
 
 Rubis vertreibt Flüssiggas, Heizöl und Kraftstoffe in Europa, Afrika und der Karibik. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 10,9 % zu. Im Geschäftsjahr 2025 sank der Umsatz um 1,6 %, der Gewinn sank um 9,8 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 2,0 % und die Dividende wuchs um 20,2 % pro Jahr.
+
+Mehr zu Rubis: [Kennzahlen und Charts im Aktien-Hub](/aktien-hub/rubis/) · [Dividendenhistorie](/dividende/rubis/)
 
 ## Häufige Fragen
 
