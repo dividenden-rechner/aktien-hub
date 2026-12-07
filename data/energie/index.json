@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06 20:44 UTC",
+ "stand": "2026-12-07 02:42 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -199,104 +199,104 @@
    "name": "Strompreis Großhandel Deutschland",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 260.08,
-   "vorher": 272.04
+   "stand": "2026-12-07",
+   "letzter": 357.06,
+   "vorher": 259.66
   },
   "strom-fr": {
    "name": "Strompreis Großhandel Frankreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 246.7,
-   "vorher": 262.15
+   "stand": "2026-12-07",
+   "letzter": 320.4,
+   "vorher": 246.81
   },
   "strom-es": {
    "name": "Strompreis Großhandel Spanien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 209.02,
-   "vorher": 220.28
+   "stand": "2026-12-07",
+   "letzter": 225.44,
+   "vorher": 209.4
   },
   "strom-it": {
    "name": "Strompreis Großhandel Italien (Norden)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 240.11,
-   "vorher": 244.31
+   "stand": "2026-12-07",
+   "letzter": 256.09,
+   "vorher": 240.49
   },
   "strom-nl": {
    "name": "Strompreis Großhandel Niederlande",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 255.33,
-   "vorher": 266.91
+   "stand": "2026-12-07",
+   "letzter": 337.42,
+   "vorher": 255.01
   },
   "strom-be": {
    "name": "Strompreis Großhandel Belgien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 253.1,
-   "vorher": 265.11
+   "stand": "2026-12-07",
+   "letzter": 339.52,
+   "vorher": 252.9
   },
   "strom-at": {
    "name": "Strompreis Großhandel Österreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 290.0,
-   "vorher": 313.85
+   "stand": "2026-12-07",
+   "letzter": 442.87,
+   "vorher": 289.19
   },
   "strom-pl": {
    "name": "Strompreis Großhandel Polen",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 247.33,
-   "vorher": 297.78
+   "stand": "2026-12-07",
+   "letzter": 431.32,
+   "vorher": 247.76
   },
   "strom-ch": {
    "name": "Strompreis Großhandel Schweiz",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 256.37,
-   "vorher": 262.85
+   "stand": "2026-12-07",
+   "letzter": 327.07,
+   "vorher": 256.29
   },
   "strom-dk": {
    "name": "Strompreis Großhandel Dänemark (West)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 257.97,
-   "vorher": 269.84
+   "stand": "2026-12-07",
+   "letzter": 315.13,
+   "vorher": 257.66
   },
   "strom-no": {
    "name": "Strompreis Großhandel Norwegen (Süd)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 228.82,
-   "vorher": 224.17
+   "stand": "2026-12-07",
+   "letzter": 230.32,
+   "vorher": 228.23
   },
   "strom-se": {
    "name": "Strompreis Großhandel Schweden (Mitte)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 146.58,
-   "vorher": 155.84
+   "stand": "2026-12-07",
+   "letzter": 148.75,
+   "vorher": 146.58
   },
   "strom-gb": {
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-06",
-   "letzter": 225.48,
+   "letzter": 224.77,
    "vorher": 219.34
   },
   "wind-de": {
@@ -312,7 +312,7 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-06",
-   "letzter": 2.0,
+   "letzter": 1.7,
    "vorher": 1.8
   },
   "braunkohle-de": {
@@ -328,7 +328,7 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-06",
-   "letzter": 16.6,
+   "letzter": 16.7,
    "vorher": 17.0
   },
   "haushaltsstrom-de": {
