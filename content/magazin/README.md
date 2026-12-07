@@ -3,12 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 07.12.2026 09:00 | US-Börsen handeln jetzt 23 statt 16 Stunden am Tag: Was Anleger in Deutschland wissen müssen | [79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
