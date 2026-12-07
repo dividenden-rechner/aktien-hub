@@ -6,7 +6,6 @@ author: "Kilian Treß"
 category: Analyse
 quelle_name: "Wall Street Journal (30. November 2026), Quartalsberichte von Molson Coors und AB InBev, Gallup-Umfrage 2026, Quartalspräsentationen von Molson Coors und AB InBev"
 logo_name: "Molson Coors"
-vorschau: ja
 freigabe: 2026-12-06 01:00
 logo_symbol: TAP
 logo_domain: molsoncoors.com

@@ -6,7 +6,6 @@ author: "Kilian Treß"
 category: Analyse
 quelle_name: "Hershey (Pressemitteilung und Präsentation vom 3. Dezember 2026), The Economist (27. November 2026), Cornell University, American Journal of Clinical Nutrition, US-Ernährungsrichtlinien 2025–2030, Mondelez State of Snacking 2026, BCG, KFF"
 kein_logo: ja
-vorschau: ja
 freigabe: 2026-12-06 05:00
 image: assets/magazin/glp1-snacks-protein-supermarkt-foto.jpg
 image_alt: "Frau greift im Supermarkt nach Schokolade im Süßwarenregal"
