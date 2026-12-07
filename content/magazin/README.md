@@ -3,14 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (6)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 07.12.2026 12:30 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
-| 07.12.2026 09:00 | US-Börsen handeln jetzt 23 statt 16 Stunden am Tag: Was Anleger in Deutschland wissen müssen | [79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
 | 02.12.2026 07:57 | US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47 | [79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9242_0757-us-spritpreise-2026-11-30.md) |
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
@@ -39,6 +38,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | Datum | Titel | Datei |
 |---|---|---|
 | 07.12.2026 15:00 | Glencore verdient am Chaos der Märkte: Der Handel läuft mehr als 55 % über Normal, die Kupferminen hinken hinterher | [79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md) |
+| 07.12.2026 09:00 | US-Börsen handeln jetzt 23 statt 16 Stunden am Tag: Was Anleger in Deutschland wissen müssen | [79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md) |
 | 07.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 07.12.2026 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
 | 07.12.2026 09:00 | Umsatzsprung Japan: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9240_1127-umsatzsprung-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9240_1127-umsatzsprung-japan.md) |
@@ -109,7 +109,6 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 07.12.2026 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2026 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 07.12.2026 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
 | 07.12.2026 08:19 | TKMS vervierfacht den Auftragsbestand seit 2020, doch der Gewinn je Aktie steht still | [79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9040_0830-tkms-auftragsbestand-gewinn-je-aktie-kanada.md) |
-| 06.12.2026 23:39 | Wer in der Börsenwoche vom 7. Dezember bis 11. Dezember meldet | [79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-06/7660_2339-wochenvorschau-2026-12-07.md) |
 | 06.12.2026 06:30 | Wochenausblick: Die Fed erhöht die Zinsen, dazu Broadcom, Adobe und Costco | [79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9071_0630-wochenausblick-7-bis-11-dezember-2026.md) |
 | 06.12.2026 05:00 | Dreißigmal so viel wie 2022: Warum Hershey Milliarden für Proteinriegel zahlt | [79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9076_0500-glp1-snacks-mars-weihrauch-novo-nordisk.md) |
 | 06.12.2026 01:00 | Brauereien suchen nach dem neuen Geschäft | [79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738863_2026-12-06/9075_0100-bier-mit-schuss-biercocktails-molson-coors.md) |
