@@ -1,0 +1,94 @@
+---
+title: "Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das?"
+description: "Der britische REIT vermietet mehr als 130 Supermärkte an Tesco, Sainsbury's, Carrefour und Co. und zahlt rund 7,2 Prozent Dividende. Ein Vergleich mit Realty Income, Agree Realty und Deutsche Konsum zeigt, was die Zahlen taugen und wo die Risiken liegen."
+date: 2026-12-07 12:30
+author: "Kilian Treß"
+category: Analyse
+quelle_name: "Supermarket Income REIT (Jahreszahlen zum 30.06.2026), Edison Research, Börse Stuttgart, Hub-Kennzahlen vom 4.12.2026, RetailDetail"
+logo_name: "Supermarket Income REIT"
+logo_symbol: GB00BF345X11
+logo_domain: supermarketincomereit.com
+vorschau: ja
+---
+<!-- PRÜFEN: SUPR-Zahlen (EPRA-Ergebnis je Aktie 5,7 p, Dividende 6,18 p, Ziel 6,3 p für 2027, Portfoliowert 2,01 Mrd. £, EPRA NTA 87,5 p, LTV 43,9 %, Vermietung 100 %, 81 % inflationsgebundene Mieten) stammen aus Presseberichten zur Veröffentlichung vom 16.09.2026 (AJ Bell, Hargreaves Lansdown, BusinessDay). Die RNS-Meldung selbst war nicht abrufbar. Bitte gegen die Meldung prüfen. -->
+<!-- PRÜFEN: Mieteranteile (Frankreich rund 10 % des Portfolios, Carrefour rund 6 % der Mieten, Restlaufzeit rund 12 Jahre, Nettoanfangsrendite 6,0 %) stammen aus Edison Research (Stand Juli 2026, Daten Dezember 2025/Juni 2025). Neuere Anteile nach den Zukäufen kennen wir nicht. -->
+<!-- PRÜFEN: Aldi steht auf der Mieterliste der SUPR-Webseite und im Bericht von The Grocer. Zahl der Aldi-Märkte und Mietanteil nicht belegt, deshalb nur als Mieter genannt. -->
+<!-- PRÜFEN: Cyberangriffe laut RetailDetail: 11./12. Oktober Kühlsysteme von Hunderten französischen Supermärkten, Zuschreibung an die Iran-nahe Gruppe CyberAveng3rs (Einheit Shahid Kaveh), zweite Welle Anfang November in rund zwölf Ländern, Bekennerschreiben prorussischer Gruppen angezweifelt. Ob Carrefour-Märkte in Frankreich in der zweiten Welle betroffen waren, ist nicht belegt. Eine Mitteilung von SUPR dazu haben wir nicht gefunden. -->
+<!-- PRÜFEN: Deutsche Konsum (nicht im Hub): Kurs 1,38 € (Börse Stuttgart, 4.12.2026), FFO je Aktie 0,28 € (Geschäftsjahr 2024/25), 0,18 € nach neun Monaten 2025/26, Dividende zuletzt 0,12 € für 2023, REIT-Status zum 1.10.2025 verloren, Net LTV 41,1 %. Annahme: Mit "D-Pharma" war Deutsche Konsum gemeint. -->
+<!-- PRÜFEN: Realty Income und Agree Realty: Hub-Werte vom 4.12.2026 (FFO nach Hub-Definition Gewinn plus Abschreibungen, nicht das unternehmenseigene AFFO). Walmart 5,6 % der Agree-Mieten aus unserem Agree-Vergleich vom 21.11.2026. -->
+<!-- PRÜFEN: Quellensteuer: Auf Ausschüttungen britischer REITs aus dem Vermietungsgeschäft (PID) werden in der Regel 20 % britische Quellensteuer einbehalten, Erstattung über das Doppelbesteuerungsabkommen möglich. Beim Kauf britischer Aktien fällt 0,5 % Stamp Duty an. Bitte aktuell gegenprüfen. -->
+<!-- BILD: Aufmacherfoto per Unsplash-Anfrage (Fokus: Supermarkt, Einkaufen, England), noch nicht eingetragen. -->
+
+!!! kurz "Kurz gesagt"
+    **Dividende:** 6,18 Pence für das Geschäftsjahr bis Juni 2026, Ziel 6,3 Pence für 2027. Beim Kurs von 85,25 Pence (4.12.) sind das 7,2 bis 7,4 %.
+    **Haken:** Der Gewinn (EPRA-Ergebnis) lag bei 5,7 Pence je Aktie und deckt die Dividende nur zu 92 %. Die Schulden stiegen auf 43,9 % des Immobilienwerts.
+    **Stärke:** 100 % vermietet, 81 % der Mieten sind an die Inflation gekoppelt, die Restlaufzeit der Mietverträge liegt bei rund 12 Jahren.
+    **Urteil:** Ein stabiles Geschäft mit solider Rendite, aber kein sicherer Hafen. Als kleine Beimischung für Europa denkbar, nicht als Kern.
+
+In den USA heißen die Supermarktriesen Walmart und Costco, in England Tesco und Sainsbury's, in Frankreich Carrefour. Wer dort wohnt, kauft ein, ob die Wirtschaft boomt oder nicht. Genau darauf setzt ein Immobilienkonzern aus London: Supermarket Income REIT (SUPR) besitzt mehr als 130 Supermärkte und vermietet sie an die großen Ketten, zu denen neben Tesco, Sainsbury's, Asda, Morrisons, Waitrose und Marks & Spencer inzwischen auch Aldi gehört. In Frankreich kommt Carrefour dazu. Die Aktie bringt rund 7,2 Prozent Dividende. Das klingt nach einem Geschenk. Ob es eines ist, zeigen die Zahlen.
+
+## So funktioniert das Geschäft
+
+SUPR kauft Supermärkte, oft an stark besuchten Standorten, und vermietet sie auf 12 Jahre und länger an die Händler. Rund 81 Prozent der Mieteinnahmen sind an die Inflation gekoppelt, die Miete steigt also mit den Preisen. Im Geschäftsjahr bis Ende Juni 2026 stiegen die Nettomieteinnahmen um 6,3 Prozent auf 122,3 Millionen Pfund. Die Vermietungsquote lag bei 100 Prozent, ebenso die Mieteinzugsquote.
+
+Der Wert des Portfolios wuchs um 23,7 Prozent auf 2,01 Milliarden Pfund. Dafür hat SUPR im Jahr 454 Millionen Pfund in neue Märkte gesteckt. Im September kamen sechs weitere Objekte für 104 Millionen Pfund dazu, darunter Märkte von Sainsbury's, Morrisons, Marks & Spencer und Co-op. Das Ziel lautet mindestens 4 Milliarden Pfund Portfoliowert.
+
+Der Grund für das Wachstum: Der britische Lebensmittelhandel setzt rund 256 Milliarden Pfund im Jahr um und wächst. Tesco und Sainsbury's, die beiden größten Mieter, steigerten ihren Umsatz zuletzt um je 5,2 Prozent.
+
+## Der Vergleich: SUPR, Realty Income, Agree und Deutsche Konsum
+
+Wer bei Supermärkten und Einzelhandelsimmobilien auf Dividende setzt, landet in den USA bei Realty Income und Agree Realty. In Deutschland ist Deutsche Konsum der Vergleich, ein Eigentümer von Nahversorgern mit Supermärkten und Discountern. Die Werte stammen aus dem Aktien-Hub, bei REITs gelten FFO statt Gewinn.
+
+| | SUPR (England) | Realty Income (USA) | Agree Realty (USA) | Deutsche Konsum |
+|---|---|---|---|---|
+| Dividendenrendite | 7,2 % | 5,4 % | 4,4 % | 0 % |
+| Ausschüttung in % von FFO | 108 % | 82 % | 77 % | keine Ausschüttung |
+| Kurs zu FFO | 15,0 | 15,2 | 18,2 | 4,9 |
+| Verschuldung (LTV) | 43,9 % | n. a. | n. a. | 41,1 % |
+| Vermietung | 100 % | n. a. | 99,8 % | n. a. |
+| Mieter | Tesco, Sainsbury's, Asda, Aldi, Carrefour | Einzelhandel breit | Walmart u. a. | Nahversorger, Discounter |
+
+Beim Lesen der Tabelle gilt: SUPR zahlt die höchste Rendite, aber als einziger der drei Dividendenzahler mehr aus, als das operative Ergebnis hergibt. Beim FFO-Wert für SUPR haben wir das EPRA-Ergebnis von 5,7 Pence genommen, die Kennzahl der europäischen REITs. Die US-Zahlen sind nach der FFO-Definition des Hubs gerechnet und nicht direkt vergleichbar mit den unternehmenseigenen AFFO-Zahlen.
+
+Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 77 Prozent bleibt ein Puffer für Wachstum und Zukäufe. Dafür zahlen Anleger bei Agree mehr, 18-mal FFO. Und Deutsche Konsum ist ein Sanierungsfall: Die Gesellschaft hat den REIT-Status zum 1. Oktober 2025 verloren, die letzte Dividende gab es für 2023 (0,12 Euro). Der niedrige Kurs von 1,38 Euro bildet das ab. Das Beispiel zeigt, wie anders Supermarktimmobilien aussehen können, wenn die Mieter schwächer und die Schulden höher sind.
+
+## Die Zahlen von SUPR im Detail
+
+Das EPRA-Ergebnis je Aktie fiel im Geschäftsjahr um 4,1 Prozent auf 5,7 Pence. Das Unternehmen führt das auf den Zeitpunkt der Wiederanlage von Erlösen aus dem Gemeinschaftsunternehmen mit Blue Owl und auf höhere Zinskosten nach der Refinanzierung zurück. Die Dividende stieg dagegen um rund 1 Prozent auf 6,18 Pence. Daraus ergibt sich eine Deckung von rund 0,92: Für jede Dividendenaktie hat SUPR 92 Pence verdient. Der Rest kommt aus der Substanz oder aus neuem Kapital.
+
+Für 2027 peilt das Unternehmen 6,3 Pence Dividende an und will die Ausschüttung danach um mindestens 2 Prozent im Jahr steigern, voll durch das Ergebnis gedeckt. Analysten rechnen laut Edison für 2027 mit einem EPRA-Ergebnis von 6,3 Pence. Dann wäre die Dividende gedeckt, aber ohne Spielraum.
+
+Der Nettoinventarwert (EPRA NTA) liegt bei 87,5 Pence je Aktie, der Kurs bei 85,25 Pence. Anleger zahlen also rund 3 Prozent weniger als der Wert der Immobilien. Die Nettoanfangsrendite des Portfolios lag Mitte des Jahres bei 6,0 Prozent.
+
+Der wunde Punkt ist die Verschuldung. Das Verhältnis von Schulden zu Immobilienwert (Loan-to-Value) stieg von 31,1 auf 43,9 Prozent, weil die Zukäufe mit Krediten bezahlt wurden. Das Unternehmen will auf Dauer unter 40 Prozent kommen. Bis dahin hängt das Ergebnis stärker an den Zinsen als in der Vergangenheit.
+
+## Carrefour: Was der Hackerangriff für SUPR heißt
+
+Frankreich macht rund 10 Prozent des SUPR-Portfolios aus, Carrefour stand zuletzt für rund 6 Prozent der Mieten. SUPR hat 20 Carrefour-Märkte für 123 Millionen Euro gekauft, mit neuen 12-Jahres-Verträgen, Anfangsrendite 6,6 Prozent und Mietanpassungen ohne Obergrenze.
+
+In der Nacht vom 11. auf den 12. Oktober legten Hacker die Kühlsysteme von Hunderten französischen Supermärkten lahm. Die französische Regierung machte die Gruppe CyberAveng3rs verantwortlich, die zu Shahid Kaveh gehören soll, der Cyber-Einheit der iranischen Revolutionsgarden. Frankreich hat Haftbefehle gegen die Führung erlassen. Anfang November folgte eine zweite Welle, die Märkte in rund zwölf Ländern traf, darunter Delhaize, Carrefour und Intermarché in Belgien. Dabei wurden die Verdampfer auf Abtauen gestellt, die Temperaturen stiegen und Ware musste vernichtet werden. Zwei prorussische Gruppen bekannten sich, Experten zweifeln das an, belegt ist es nicht. Auch die Zuschreibung solcher Angriffe gilt als schwierig.
+
+Für einen Vermieter ist das zunächst ein Problem des Mieters. Die verdorbene Ware zahlt der Händler, die Miete bleibt vertraglich geschuldet. Wir haben keine Mitteilung von SUPR gefunden, nach der Mieten ausgefallen wären. Das Risiko liegt woanders: Ein Händler, der wiederholt Ware und Umsatz verliert, kann in Verhandlungen über Verlängerungen oder Mieten schwächer dastehen. Bei einem Anteil von rund 6 Prozent der Mieten bleibt das für SUPR überschaubar, es ist aber ein Grund, die Mieterliste im Blick zu behalten.
+
+## Sicheres Geschäft? Und passt es zur Diversifizierung?
+
+Für die Stabilität des Geschäfts sprechen die Mieter. Supermärkte sind krisenfest, die Verträge laufen lang, und die Mieten steigen mit der Inflation. Ein Mietausfall bei Tesco oder Sainsbury's ist schwer vorstellbar. Dazu kommt die Streuung: England, Frankreich und mehr als 130 Märkte.
+
+Dagegen stehen vier Punkte. Erstens deckt das Ergebnis die Dividende noch nicht. Zweitens ist der Schuldenstand hoch und noch im Aufbau. Drittens hängt der Kurs bei einem REIT an den Zinsen: Steigen sie, fällt der Wert der Gebäude. Viertens trägt ein Anleger aus dem Euroraum das Währungsrisiko des Pfunds und zahlt britische Steuern auf die Ausschüttung, in der Regel 20 Prozent Quellensteuer auf den Mietanteil. Wie viel davon sich in Deutschland anrechnen oder erstatten lässt, sollte man vor dem Kauf klären.
+
+Zur Diversifizierung in Europa passt SUPR, weil die Aktie kaum von Konjunktur und Exportgeschäft abhängt und damit anders läuft als Dax-Werte. Als Kern des Depots taugt sie wegen der Schulden und der Deckung nicht. Als Beimischung von wenigen Prozent neben breit gestreuten Werten ist sie ein plausibler Baustein. Wer die Dividende als Einkommen braucht, sollte auf die nächsten Halbjahreszahlen im März schauen: Steigt das Ergebnis Richtung 6,3 Pence und sinkt der Schuldenstand, wird die Rendite belastbarer.
+
+## Quellen
+- [Supermarket Income REIT: Jahresergebnis zum 30. Juni 2026 (RNS vom 16.09.2026)](https://www.londonstockexchange.com/news-article/SUPR/annual-results-for-the-year-ended-30-june-2026/17788734)
+- [Hargreaves Lansdown: Supermarket Income REIT gives confident outlook as portfolio tops £2bn](https://www.hl.co.uk/shares/stock-market-news/company--news/supermarket-income-reit-gives-confident-outlook-as-portfolio-tops-A2bn)
+- [AJ Bell: Supermarket Income REIT sees more deals ahead as annual profit grows](https://www.ajbell.co.uk/news/articles/supermarket-income-reit-sees-more-deals-ahead-annual-profit-grows)
+- [BusinessDay: Supermarket Income REIT rental income rises as market grows](https://www.businessday.co.za/companies/2026-09-17-supermarket-income-reit-rental-income-rises-as-market-grows/)
+- [Edison Research: Supermarket Income REIT, Dividend growth from firm foundations](https://www.edisongroup.com/research/dividend-growth-from-firm-foundations/BM-2314/)
+- [Edison Research: Supermarket Income REIT, Profitably building scale](https://www.edisongroup.com/research/profitably-building-scale/BM-3690/)
+- [The Grocer: Supermarket Income REIT's portfolio value up 24% to over £2bn](https://www.thegrocer.co.uk/news/supermarket-income-reits-portfolio-value-up-24-to-over-2bn/723746.article)
+- [AJ Bell: Supermarket Income REIT expands portfolio with six new assets](https://www.ajbell.co.uk/news/articles/supermarket-income-reit-expands-portfolio-six-new-assets)
+- [RetailDetail: Cyberattack on French supermarkets was the work of Iran](https://retaildetail.eu/news/food/cyberattack-on-french-supermarkets-was-the-work-of-iran)
+- [RetailDetail: Pro-Russian hackers claim responsibility for attack on supermarket refrigeration systems](https://retaildetail.eu/news/food/pro-russian-hackers-claim-responsibility-for-attack-on-supermarket-refrigeration-systems-systemic-negligence/)
+- [Börse Stuttgart / boerse.de: Deutsche Konsum REIT, Kurs und Dividenden](https://www.boerse.de/dividenden/Deutsche-Konsum-REIT-Aktie/DE000A14KRD3)
+- [Quartr: Deutsche Konsum REIT Q3 2026](https://quartr.com/events/deutsche-konsum-reit-ag-dkg-q3-2026_FGklt3n9)
+- Kennzahlen: Aktien-Hub (dividenden-rechner.de), Stand 4.12.2026
