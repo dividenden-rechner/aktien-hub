@@ -11,7 +11,6 @@ image_credit: "Foto: goodmood77 / Unsplash"
 image_source: "https://unsplash.com/de/@goodmood77"
 image_lizenz: Unsplash
 slug: altersvorsorgedepot-erklaert
-draft: true
 logo_file: assets/logos/altersvorsorgedepot.mono.png
 ---
 !!! kurz "Kurz gesagt"
