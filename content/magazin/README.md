@@ -16,13 +16,12 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
-### Zur Freigabe: Entwürfe (12)
+### Zur Freigabe: Entwürfe (11)
 
 Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, dann geht der Artikel online.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 07.12.2026 15:00 | Glencore verdient am Chaos der Märkte: Der Handel läuft mehr als 55 % über Normal, die Kupferminen hinken hinterher | [79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md) |
 | 03.12.2026 12:54 | Nevada hat 2024 zweitgrößesten Pro-Kopf-Dieselverbrauch in PADD 5 | [79738796_2026-12-03/8745_1254-nevada-treibstoffversorgung-2024.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738796_2026-12-03/8745_1254-nevada-treibstoffversorgung-2024.md) |
 | 19.11.2026 08:00 | Novartis vor dem größten Patentverlust: Trägt die Pipeline das Wachstum bis 2031? | [79738883_2026-11-18/9300_0800-novartis-analyse-bis-2031.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738883_2026-11-18/9300_0800-novartis-analyse-bis-2031.md) |
 | 18.11.2026 22:00 | UnitedHealth und die Peers: Warum die ganze Managed-Care-Branche gemeinsam fällt | [79738883_2026-11-18/9270_2200-unitedhealth-peers-branche.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738883_2026-11-18/9270_2200-unitedhealth-peers-branche.md) |
@@ -35,7 +34,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (648)
+### Online (649)
 
 | Datum | Titel | Datei |
 |---|---|---|
