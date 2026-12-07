@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07 02:42 UTC",
+ "stand": "2026-12-07 13:52 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -79,9 +79,9 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-04",
-   "letzter": 9.1,
-   "vorher": 8.9
+   "stand": "2026-12-07",
+   "letzter": 7.5,
+   "vorher": 8.2
   },
   "benzin": {
    "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
@@ -295,9 +295,9 @@
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 224.77,
-   "vorher": 219.34
+   "stand": "2026-12-07",
+   "letzter": 249.86,
+   "vorher": 224.77
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
