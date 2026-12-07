@@ -801,10 +801,8 @@ def modellwerte(out):
         if zahl(k.get("rendite")) and zahl(k.get("gewinn_wachstum_5j")) and not bdc and sek not in ("Real Estate", "Financial Services"):
             k["erw_rendite"] = round(k["rendite"] + k["gewinn_wachstum_5j"], 1)
         po = k.get("ffo_ausschuettung") if sek == "Real Estate" and zahl(k.get("ffo_ausschuettung")) else k.get("ausschuettung")
-        if sek == "Real Estate":   # REITs: Ausschüttung auf FFO statt auf Gewinn, KGV nicht aussagekräftig (Kurs/FFO steht auf der Seite)
-            if zahl(k.get("ffo_ausschuettung")):
-                k["ausschuettung"] = k["ffo_ausschuettung"]
-            k["kgv"] = None
+        if sek == "Real Estate" and zahl(k.get("ffo_ausschuettung")):   # REITs: Ausschüttung auf FFO statt auf Gewinn
+            k["ausschuettung"] = k["ffo_ausschuettung"]
         m = []
         eps = kurs / k["kgv"] if zahl(k.get("kgv")) and k["kgv"] > 0 else None       # Gewinn je Aktie in USD
         nav = kurs / k["kbv"] if zahl(k.get("kbv")) and k["kbv"] > 0 else None       # Buchwert je Aktie in USD
