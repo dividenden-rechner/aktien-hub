@@ -33,10 +33,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 29.10.2026 22:42 | Amazon steigert Umsatz im dritten Quartal auf 201,9 Milliarden Dollar | [79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/7757_2242-amazon-q3-2026-zahlen.md) |
 | 29.10.2026 10:12 | Shell erzielt im dritten Quartal 10,8 Milliarden Dollar Gewinn | [79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738970_2026-10-29/8987_1012-shell-q3-2026-ergebnisse.md) |
 
-### Online (649)
+### Online (650)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 07.12.2026 17:20 | Alexandria Real Estate Equities startet neues Aktienrückkaufprogramm über 500 Mio. US‑Dollar | [79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md) |
 | 07.12.2026 15:00 | Glencore verdient am Chaos der Märkte: Der Handel läuft mehr als 55 % über Normal, die Kupferminen hinken hinterher | [79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md) |
 | 07.12.2026 09:00 | US-Börsen handeln jetzt 23 statt 16 Stunden am Tag: Was Anleger in Deutschland wissen müssen | [79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md) |
 | 07.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
