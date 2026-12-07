@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Dorian Mongel auf Unsplash"
 image_source: https://unsplash.com/photos/birds-eye-view-of-new-york-usa-during-daytime-9zQkRU9IsDk?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@_dorian_?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus den USA mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -25,25 +26,25 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 | Firma | Umsatz | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 65,5 % | 0,7 % | -9,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 65,5 % | 0,7 % | -8,2 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 63,9 % | 1,3 % | +3,6 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,0 % | -1,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,7 % | +3,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,3 % | -5,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 5,4 % | -0,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,5 % | -0,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/mrvl.png" alt="" width="30" height="30" loading="lazy" data-sym="MRVL" data-ph="M"></span> [Marvell Technology](/aktien-hub/marvell-technology/) | 42,1 % | 0,2 % | -9,6 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/adi.png" alt="" width="30" height="30" loading="lazy" data-sym="ADI" data-ph="A"></span> [Analog Devices](/aktien-hub/analog-devices/) | 37,7 % | 1,2 % | -9,9 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/COF.png" alt="" width="30" height="30" loading="lazy" data-sym="COF" data-ph="C"></span> [Capital ONE Financial](/aktien-hub/capital-one-financial/) | 36,6 % | 1,5 % | -3,4 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/KEY.png" alt="" width="30" height="30" loading="lazy" data-sym="KEY" data-ph="K"></span> [KeyCorp](/aktien-hub/keycorp/) | 62,7 % | 4,3 % | -5,3 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 55,0 % | 4,5 % | +8,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/aph.png" alt="" width="30" height="30" loading="lazy" data-sym="APH" data-ph="A"></span> [Amphenol](/aktien-hub/amphenol/) | 51,7 % | 1,2 % | +6,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/ip.png" alt="" width="30" height="30" loading="lazy" data-sym="IP" data-ph="I"></span> [International Paper](/aktien-hub/international-paper/) | 49,3 % | 5,7 % | -7,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 44,7 % | 0,4 % | +0,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/mrvl.png" alt="" width="30" height="30" loading="lazy" data-sym="MRVL" data-ph="M"></span> [Marvell Technology](/aktien-hub/marvell-technology/) | 42,1 % | 0,2 % | +7,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/adi.png" alt="" width="30" height="30" loading="lazy" data-sym="ADI" data-ph="A"></span> [Analog Devices](/aktien-hub/analog-devices/) | 37,7 % | 1,2 % | -4,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/COF.png" alt="" width="30" height="30" loading="lazy" data-sym="COF" data-ph="C"></span> [Capital ONE Financial](/aktien-hub/capital-one-financial/) | 36,6 % | 1,6 % | -6,1 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Nvidia
 
-Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentren antreiben. Mit 65,5 % mehr Umsatz im Jahresvergleich steht Nvidia weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 66,9 % und die Dividende wuchs um 20,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 65,5 %, der Gewinn stieg um 64,7 %. Die Hub-Kennzahlen: KGV 19,0, Rendite 0,7 %, Börsenwert 3.363,3 Mrd. €.
+Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentren antreiben. Mit 65,5 % mehr Umsatz im Jahresvergleich steht Nvidia weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 66,9 % und die Dividende wuchs um 20,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 65,5 %, der Gewinn stieg um 64,7 %. Die Hub-Kennzahlen: KGV 17,6, Rendite 0,7 %, Börsenwert 3.151,0 Mrd. €.
 
 ### 2. EQT
 
@@ -51,23 +52,23 @@ EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-
 
 ### 3. KeyCorp
 
-KeyCorp ist eine US-Regionalbank mit Privat- und Firmenkunden, vor allem im Nordosten und Mittleren Westen. Mit 62,7 % mehr Umsatz im Jahresvergleich steht KeyCorp weit oben. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,3 %, der Gewinn wuchs um 6,4 % und die Dividende wuchs um 2,1 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 62,7 %. Im Aktien-Hub stehen KGV 11,3, Rendite 4,0 %, Börsenwert 20,8 Mrd. €.
+KeyCorp ist eine US-Regionalbank mit Privat- und Firmenkunden, vor allem im Nordosten und Mittleren Westen. Mit 62,7 % mehr Umsatz im Jahresvergleich steht KeyCorp weit oben. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 2,3 %, der Gewinn wuchs um 6,4 % und die Dividende wuchs um 2,1 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 62,7 %. Im Aktien-Hub stehen KGV 10,6, Rendite 4,3 %, Börsenwert 19,7 Mrd. €.
 
 ### 4. ONEOK
 
-ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in den USA. Der Umsatz legte im letzten Geschäftsjahr um 55,0 % zu. ONEOK steigerte im Geschäftsjahr 2025 den Umsatz um 55,0 % und den Gewinn um 11,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 31,5 %, der Gewinn wuchs um 40,8 % und die Dividende wuchs um 2,0 % pro Jahr. Im Aktien-Hub stehen KGV 13,7, Rendite 4,7 %, Börsenwert 50,4 Mrd. €.
+ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in den USA. Der Umsatz legte im letzten Geschäftsjahr um 55,0 % zu. ONEOK steigerte im Geschäftsjahr 2025 den Umsatz um 55,0 % und den Gewinn um 11,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 31,5 %, der Gewinn wuchs um 40,8 % und die Dividende wuchs um 2,0 % pro Jahr. Im Aktien-Hub stehen KGV 14,1, Rendite 4,5 %, Börsenwert 52,6 Mrd. €.
 
 ### 5. Amphenol
 
-Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Mit 51,7 % mehr Umsatz im Jahresvergleich steht Amphenol weit oben. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 51,7 % und beim Gewinn ein Plus von 76,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+Amphenol stellt Steckverbinder und Sensoren her, die in Rechenzentren, Autos, Industrie und Flugzeugen stecken. Mit 51,7 % mehr Umsatz im Jahresvergleich steht Amphenol weit oben. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 51,7 % und beim Gewinn ein Plus von 76,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,8 %, der Gewinn wuchs um 28,8 % und die Dividende wuchs um 23,4 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 ### 6. International Paper
 
-International Paper stellt Verpackungen aus Wellpappe und Papier her. Mit 49,3 % mehr Umsatz im Jahresvergleich steht International Paper weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende schrumpfte um 2,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 49,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 5,4 %, Börsenwert 15,8 Mrd. €.
+International Paper stellt Verpackungen aus Wellpappe und Papier her. Mit 49,3 % mehr Umsatz im Jahresvergleich steht International Paper weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende schrumpfte um 2,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 49,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 5,7 %, Börsenwert 15,2 Mrd. €.
 
 ### 7. ELI Lilly AND
 
-Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewicht wie Mounjaro und Zepbound. Ein Umsatzplus von 44,7 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,6 %, der Gewinn wuchs um 27,2 % und die Dividende wuchs um 15,2 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 44,7 %, der Gewinn stieg um 94,9 %. Zur Bewertung: KGV 45,2, Rendite 0,5 %, Börsenwert 1.143,9 Mrd. €.
+Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewicht wie Mounjaro und Zepbound. Ein Umsatzplus von 44,7 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,6 %, der Gewinn wuchs um 27,2 % und die Dividende wuchs um 15,2 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 44,7 %, der Gewinn stieg um 94,9 %. Zur Bewertung: KGV 46,1, Rendite 0,4 %, Börsenwert 1.181,3 Mrd. €.
 
 ### 8. Marvell Technology
 
@@ -75,11 +76,11 @@ Marvell Technology stellt Chips für Rechenzentren, Netzwerke und Datenspeicher 
 
 ### 9. Analog Devices
 
-Analog Devices entwickelt Analog- und Mixed-Signal-Chips für Industrie, Auto, Kommunikation und Medizintechnik. Der Umsatz legte im letzten Geschäftsjahr um 37,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 29,2 % und die Dividende wuchs um 9,8 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 37,7 % und beim Gewinn ein Plus von 120,4 %. Die Hub-Kennzahlen: KGV 33,7, Rendite 1,2 %, Börsenwert 153,5 Mrd. €.
+Analog Devices entwickelt Analog- und Mixed-Signal-Chips für Industrie, Auto, Kommunikation und Medizintechnik. Der Umsatz legte im letzten Geschäftsjahr um 37,7 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 29,2 % und die Dividende wuchs um 9,8 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 37,7 % und beim Gewinn ein Plus von 120,4 %. Die Hub-Kennzahlen: KGV 34,7, Rendite 1,2 %, Börsenwert 160,4 Mrd. €.
 
 ### 10. Capital ONE Financial
 
-Capital One ist ein US-Kreditkartenanbieter und Bank für Privatkunden und hat Discover übernommen. Der Umsatz legte im letzten Geschäftsjahr um 36,6 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn schrumpfte um 2,0 % und die Dividende wuchs um 51,6 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 36,6 %, der Gewinn sank um 48,4 %. Die Hub-Kennzahlen: KGV 10,3, Rendite 1,5 %, Börsenwert 92,1 Mrd. €.
+Capital One ist ein US-Kreditkartenanbieter und Bank für Privatkunden und hat Discover übernommen. Der Umsatz legte im letzten Geschäftsjahr um 36,6 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn schrumpfte um 2,0 % und die Dividende wuchs um 51,6 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 36,6 %, der Gewinn sank um 48,4 %. Die Hub-Kennzahlen: KGV 9,9, Rendite 1,6 %, Börsenwert 89,2 Mrd. €.
 
 ## Häufige Fragen
 

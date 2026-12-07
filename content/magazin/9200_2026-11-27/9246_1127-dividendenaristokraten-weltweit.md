@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaristokraten weltweit: Die längsten Erhöhungsserien"
 description: "Dividendenaristokraten weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Julian auf Unsplash"
 image_source: https://unsplash.com/photos/a-river-with-a-bridge-and-a-city-in-the-background-21gb5-hbM7Q?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@photasticlab?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Dividendenaristokraten gelten als Verlässlichkeitsbeweis. Diese Liste zeigt Aktien aus den USA, Europa und Japan mit den längsten Serien von Dividendenerhöhungen.
 
@@ -25,61 +26,61 @@ Die Rangfolge richtet sich nach der Zahl der Jahre mit Dividendenerhöhung in Fo
 
 | Firma | Erhöhungen | Rendite | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/AVGO.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 99 Jahre | 0,8 % | -3,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/LLY.png" alt="" width="30" height="30" loading="lazy" data-sym="LLY" data-ph="E"></span> [ELI Lilly AND](/aktien-hub/eli-lilly-and/) | 99 Jahre | 0,5 % | -0,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 99 Jahre | 1,9 % | -3,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/ma.png" alt="" width="30" height="30" loading="lazy" data-sym="MA" data-ph="M"></span> [Mastercard](/aktien-hub/mastercard/) | 99 Jahre | 0,5 % | +3,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/csco.png" alt="" width="30" height="30" loading="lazy" data-sym="CSCO" data-ph="C"></span> [Cisco Systems](/aktien-hub/cisco-systems/) | 99 Jahre | 1,7 % | +1,2 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/bac.png" alt="" width="30" height="30" loading="lazy" data-sym="BAC" data-ph="B"></span> [BofA Finance LLC](/aktien-hub/bofa-finance/) | 99 Jahre | 2,4 % | -1,5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hd.png" alt="" width="30" height="30" loading="lazy" data-sym="HD" data-ph="H"></span> [Home Depot](/aktien-hub/home-depot/) | 99 Jahre | 2,5 % | +5,6 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/mrk.png" alt="" width="30" height="30" loading="lazy" data-sym="MRK" data-ph="M"></span> [Merck & Co.](/aktien-hub/merck-und/) | 99 Jahre | 2,4 % | -2,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/unh.png" alt="" width="30" height="30" loading="lazy" data-sym="UNH" data-ph="U"></span> [UnitedHealth](/aktien-hub/unitedhealth-group/) | 99 Jahre | 2,5 % | -10,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/orcl.png" alt="" width="30" height="30" loading="lazy" data-sym="ORCL" data-ph="O"></span> [Oracle](/aktien-hub/oracle/) | 99 Jahre | 1,9 % | -5,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/DOV.png" alt="" width="30" height="30" loading="lazy" data-sym="DOV" data-ph="D"></span> [DOVER](/aktien-hub/dover/) | 71 Jahre | 1,0 % | +2,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 70 Jahre | 2,5 % | +6,3 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/ph.png" alt="" width="30" height="30" loading="lazy" data-sym="PH" data-ph="P"></span> [Parker-hannifin](/aktien-hub/parker-hannifin/) | 70 Jahre | 0,8 % | +4,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/emr.png" alt="" width="30" height="30" loading="lazy" data-sym="EMR" data-ph="E"></span> [Emerson Electric Co.](/aktien-hub/emerson-electric/) | 70 Jahre | 1,4 % | +4,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/gpc.png" alt="" width="30" height="30" loading="lazy" data-sym="GPC" data-ph="G"></span> [Genuine Parts CO](/aktien-hub/genuine-parts/) | 70 Jahre | 3,4 % | -2,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/cinf.png" alt="" width="30" height="30" loading="lazy" data-sym="CINF" data-ph="C"></span> [Cincinnati Financial](/aktien-hub/cincinnati-financial/) | 66 Jahre | 2,0 % | +1,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 64 Jahre | 2,0 % | -3,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 64 Jahre | 2,1 % | +1,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/cl.png" alt="" width="30" height="30" loading="lazy" data-sym="CL" data-ph="C"></span> [Colgate-palmolive](/aktien-hub/colgate-palmolive/) | 64 Jahre | 2,1 % | +3,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/ndsn.png" alt="" width="30" height="30" loading="lazy" data-sym="NDSN" data-ph="N"></span> [Nordson](/aktien-hub/nordson/) | 63 Jahre | 1,0 % | +7,5 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Broadcom
+### 1. DOVER
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Seit 99 Jahren ohne Unterbrechung steigt die Dividende. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,7 %, der Gewinn wuchs um 54,1 % und die Dividende wuchs um 12,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 23,9 % über dem Vorjahr. Die Hub-Kennzahlen: KGV 39,8, Rendite 0,8 %, Börsenwert 1.383,1 Mrd. €.
+DOVER (USA) gehört zur Branche Maschinenbau. DOVER hat die Dividende 71 Jahre in Folge erhöht. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,9 %, der Gewinn wuchs um 9,9 % und die Dividende wuchs um 1,0 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 4,5 %, der Gewinn sank um 59,4 %.
 
-### 2. ELI Lilly AND
+### 2. PROCTER & GAMBLE Co
 
-Eli Lilly entwickelt Medikamente, vor allem Mittel gegen Diabetes und Übergewicht wie Mounjaro und Zepbound. Die Erhöhungsserie ist mit 99 Jahren eine der längsten der Liste. Im Geschäftsjahr 2025 stieg der Umsatz um 44,7 %, der Gewinn stieg um 94,9 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 21,6 %, der Gewinn wuchs um 27,2 % und die Dividende wuchs um 15,2 % jährlich. Die Hub-Kennzahlen: KGV 45,2, Rendite 0,5 %, Börsenwert 1.143,9 Mrd. €.
+Procter & Gamble stellt Haushalts- und Pflegeprodukte her, mit Marken wie Ariel, Pampers und Gillette. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 2,3 % und die Dividende wuchs um 5,6 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 3,3 % und beim Gewinn ein Plus von 0,5 %. Die Hub-Kennzahlen: KGV 26,5, Rendite 2,5 %, Börsenwert 394,2 Mrd. €.
 
-### 3. Jpmorgan Chase & CO
+### 3. Parker-hannifin
 
-JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Seit 99 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,8 % und beim Gewinn ein Minus von 2,4 %. Im Aktien-Hub stehen KGV 13,6, Rendite 1,9 %, Börsenwert 824,9 Mrd. €.
+Parker-hannifin (USA) gehört zur Branche Maschinenbau. Parker-hannifin hat die Dividende 70 Jahre in Folge erhöht. Parker-hannifin steigerte im Geschäftsjahr 2026 den Umsatz um 8,3 % und den Gewinn um 3,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,4 %, der Gewinn wuchs um 15,9 % und die Dividende wuchs um 15,1 % pro Jahr. Im Aktien-Hub stehen KGV 32,6, Rendite 0,8 %, Börsenwert 112,4 Mrd. €.
 
-### 4. Mastercard
+### 4. Emerson Electric Co.
 
-Mastercard betreibt ein Zahlungsnetz und verdient an Gebühren für jede Kartenzahlung. Seit 99 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,8 %, der Gewinn wuchs um 18,5 % und die Dividende wuchs um 23,9 % pro Jahr. Mastercard steigerte im Geschäftsjahr 2025 den Umsatz um 16,4 % und den Gewinn um 16,3 %. Im Aktien-Hub stehen KGV 35,0, Rendite 0,5 %, Börsenwert 553,0 Mrd. €.
+Emerson Electric Co. (USA) gehört zur Branche Elektro- und Energietechnik. Emerson Electric Co. hat die Dividende 70 Jahre in Folge erhöht. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 %, der Gewinn wuchs um 3,2 % und die Dividende wuchs um 1,9 % jährlich. Emerson Electric Co. steigerte im Geschäftsjahr 2026 den Umsatz um 5,4 % und den Gewinn um 18,5 %. Zur Bewertung: KGV 35,0, Rendite 1,4 %, Börsenwert 87,2 Mrd. €.
 
-### 5. Cisco Systems
+### 5. Genuine Parts CO
 
-Cisco stellt Netzwerktechnik, Sicherheitslösungen und Software her. Seit 99 Jahren ohne Unterbrechung steigt die Dividende. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,9 %, der Gewinn wuchs um 4,6 % und die Dividende wuchs um 2,6 % jährlich. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 11,8 % und beim Gewinn ein Plus von 30,3 %. Zur Bewertung: KGV 26,0, Rendite 1,7 %, Börsenwert 354,8 Mrd. €.
+Genuine Parts CO (USA) gehört zur Branche Technischer Großhandel. Seit 70 Jahren ohne Unterbrechung steigt die Dividende. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,0 % und die Dividende wuchs um 5,4 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 3,5 %, der Gewinn sank um 92,7 %. Die Hub-Kennzahlen: Rendite 3,4 %, Börsenwert 16,1 Mrd. €.
 
-### 6. BofA Finance LLC
+### 6. Cincinnati Financial
 
-Bank of America ist eine der größten US-Banken mit Privatkunden, Firmenkunden, Investmentbanking und Vermögensverwaltung. BofA Finance LLC hat die Dividende 99 Jahre in Folge erhöht. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,7 %, der Gewinn wuchs um 11,3 % und die Dividende wuchs um 8,4 % jährlich. BofA Finance LLC steigerte im Geschäftsjahr 2025 den Umsatz um 6,8 % und den Gewinn um 13,1 %. Im Aktien-Hub stehen KGV 11,6, Rendite 2,4 %, Börsenwert 343,3 Mrd. €.
+Cincinnati Financial (USA) gehört zur Branche Versicherer. Seit 66 Jahren ohne Unterbrechung steigt die Dividende. Cincinnati Financial steigerte im Geschäftsjahr 2025 den Umsatz um 11,4 % und den Gewinn um 4,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 14,5 % und die Dividende wuchs um 7,7 % jährlich.
 
-### 7. Home Depot
+### 7. Johnson & Johnson
 
-Home Depot ist die größte Baumarktkette der USA für Heimwerker und Profis. Seit 99 Jahren ohne Unterbrechung steigt die Dividende. Im Geschäftsjahr 2026 stieg der Umsatz um 3,2 %, der Gewinn sank um 4,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,5 %, der Gewinn wuchs um 1,9 % und die Dividende wuchs um 8,9 % jährlich. Die Hub-Kennzahlen: KGV 25,2, Rendite 2,5 %, Börsenwert 329,9 Mrd. €.
+Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Johnson & Johnson hat die Dividende 64 Jahre in Folge erhöht. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %.
 
-### 8. Merck & Co.
+### 8. Coca Cola CO
 
-Merck & Co. ist ein US-Pharmakonzern mit dem Krebsmittel Keytruda und Impfstoffen. Merck & Co. hat die Dividende 99 Jahre in Folge erhöht. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Plus von 6,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,4 %, der Gewinn wuchs um 20,9 % und die Dividende wuchs um 5,8 % pro Jahr. Die Hub-Kennzahlen: KGV 145,9, Rendite 2,4 %, Börsenwert 323,9 Mrd. €.
+Coca-Cola verkauft Sirup und Konzentrate für Getränke wie Coca-Cola, Fanta und Sprite an Abfüller weltweit. Die Erhöhungsserie ist mit 64 Jahren eine der längsten der Liste. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,7 %, der Gewinn wuchs um 11,1 % und die Dividende wuchs um 4,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,9 % und beim Gewinn ein Plus von 23,3 %.
 
-### 9. UnitedHealth
+### 9. Colgate-palmolive
 
-UnitedHealth betreibt Krankenversicherung, Ärztenetzwerke und Medikamentenmanagement in den USA. UnitedHealth hat die Dividende 99 Jahre in Folge erhöht. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,7 %, der Gewinn schrumpfte um 4,8 % und die Dividende wuchs um 12,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 11,8 % und beim Gewinn ein Minus von 16,3 %. Die Hub-Kennzahlen: KGV 20,1, Rendite 2,5 %, Börsenwert 293,3 Mrd. €.
+Colgate-palmolive (USA) gehört zur Branche Haushalt und Körperpflege. Die Erhöhungsserie ist mit 64 Jahren eine der längsten der Liste. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 4,4 %, der Gewinn schrumpfte um 4,6 % und die Dividende wuchs um 3,5 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 1,4 % und beim Gewinn ein Minus von 26,2 %. Zur Bewertung: KGV 38,6, Rendite 2,1 %, Börsenwert 74,1 Mrd. €.
 
-### 10. Oracle
+### 10. Nordson
 
-Oracle verkauft Datenbanken, Unternehmenssoftware und Cloud-Rechenleistung. Oracle hat die Dividende 99 Jahre in Folge erhöht. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 17,3 % und beim Gewinn ein Plus von 37,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,7 %, der Gewinn wuchs um 4,4 % und die Dividende wuchs um 14,0 % pro Jahr.
+Nordson (USA) gehört zur Branche Maschinenbau. Nordson hat die Dividende 63 Jahre in Folge erhöht. Nordson steigerte im Geschäftsjahr 2025 den Umsatz um 3,8 % und den Gewinn um 3,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,6 %, der Gewinn wuchs um 14,2 % und die Dividende wuchs um 15,6 % pro Jahr. Im Aktien-Hub stehen KGV 34,3, Rendite 1,0 %, Börsenwert 17,8 Mrd. €.
 
 ## Häufige Fragen
 

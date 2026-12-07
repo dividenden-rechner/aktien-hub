@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen USA: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen USA: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Jermaine Ee auf Unsplash"
 image_source: https://unsplash.com/photos/brown-and-gray-high-rise-buildings-MMdf6NlivGs?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@eejermaine?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus den USA mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -25,61 +26,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/arcc.png" alt="" width="30" height="30" loading="lazy" data-sym="ARCC" data-ph="A"></span> [Ares Capital](/aktien-hub/ares-capital/) | 10,0 % | – | +0,5 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 7,2 % | 74 % | +2,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 6,8 % | 51 % | -1,8 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/gis.png" alt="" width="30" height="30" loading="lazy" data-sym="GIS" data-ph="G"></span> [General Mills](/aktien-hub/general-mills/) | 6,8 % | 85 % | +7,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,1 % | 54 % | +10,2 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 6,1 % | 32 % | +1,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/pfe.png" alt="" width="30" height="30" loading="lazy" data-sym="PFE" data-ph="P"></span> [Pfizer](/aktien-hub/pfizer/) | 6,0 % | 83 % | +0,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 5,9 % | – | +5,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/ups.png" alt="" width="30" height="30" loading="lazy" data-sym="UPS" data-ph="U"></span> [United Parcel Service](/aktien-hub/united-parcel-service/) | 5,8 % | 85 % | +3,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 5,8 % | 54 % | +6,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/arcc.png" alt="" width="30" height="30" loading="lazy" data-sym="ARCC" data-ph="A"></span> [Ares Capital](/aktien-hub/ares-capital/) | 10,1 % | – | +1,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 7,4 % | 74 % | +0,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/gis.png" alt="" width="30" height="30" loading="lazy" data-sym="GIS" data-ph="G"></span> [General Mills](/aktien-hub/general-mills/) | 7,3 % | 85 % | -0,6 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 6,7 % | 51 % | +3,5 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 6,5 % | 32 % | -4,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/khc.png" alt="" width="30" height="30" loading="lazy" data-sym="KHC" data-ph="K"></span> [Kraft Heinz Co](/aktien-hub/kraft-heinz/) | 6,3 % | 54 % | +6,1 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/pgr.png" alt="" width="30" height="30" loading="lazy" data-sym="PGR" data-ph="P"></span> [Progressive](/aktien-hub/progressive/) | 6,1 % | 54 % | +2,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/pfe.png" alt="" width="30" height="30" loading="lazy" data-sym="PFE" data-ph="P"></span> [Pfizer](/aktien-hub/pfizer/) | 6,0 % | 83 % | -0,3 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hrl.png" alt="" width="30" height="30" loading="lazy" data-sym="HRL" data-ph="H"></span> [Hormel Foods](/aktien-hub/hormel-foods/) | 5,9 % | 79 % | -9,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 5,9 % | – | +6,0 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Ares Capital
 
-Ares Capital ist die größte börsennotierte Business Development Company der USA und vergibt Kredite an mittelständische Firmen. Die Dividendenrendite beträgt 10,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,7 % jährlich.
+Ares Capital ist die größte börsennotierte Business Development Company der USA und vergibt Kredite an mittelständische Firmen. Die Dividendenrendite beträgt 10,1 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 21,8 % und die Dividende wuchs um 3,7 % jährlich.
 
 ### 2. VICI Properties
 
-VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Anleger erhalten aktuell 7,2 % Dividendenrendite; der freie Cashflow reicht für 74 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 3,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % jährlich.
+VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und vermietet sie langfristig an die Betreiber. Anleger erhalten aktuell 7,4 % Dividendenrendite; der freie Cashflow reicht für 74 % der Ausschüttung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,1 % und beim Gewinn ein Plus von 3,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 26,7 %, der Gewinn wuchs um 25,5 % und die Dividende wuchs um 7,1 % jährlich.
 
-### 3. Host Hotels & Resorts
+### 3. General Mills
 
-Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 6,8 % Rendite gehört Host Hotels & Resorts zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,6 % und beim Gewinn ein Plus von 9,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 30,4 % und die Dividende wuchs um 36,6 % pro Jahr.
+General Mills stellt Lebensmittel her, mit Marken wie Cheerios, Pillsbury, Häagen-Dazs und Blue Buffalo. Anleger erhalten aktuell 7,3 % Dividendenrendite; der freie Cashflow reicht für 85 % der Ausschüttung. Im Geschäftsjahr 2026 sank der Umsatz um 5,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,3 % und die Dividende wuchs um 3,9 % jährlich.
 
-### 4. General Mills
+### 4. Host Hotels & Resorts
 
-General Mills stellt Lebensmittel her, mit Marken wie Cheerios, Pillsbury, Häagen-Dazs und Blue Buffalo. Anleger erhalten aktuell 6,8 % Dividendenrendite; der freie Cashflow reicht für 85 % der Ausschüttung. Im Geschäftsjahr 2026 sank der Umsatz um 5,4 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,3 % und die Dividende wuchs um 3,9 % jährlich.
+Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 6,7 % Rendite gehört Host Hotels & Resorts zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 7,6 % und beim Gewinn ein Plus von 9,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 30,4 % und die Dividende wuchs um 36,6 % pro Jahr.
 
-### 5. Kraft Heinz Co
+### 5. Fidelity National Information Services
 
-Kraft Heinz stellt Lebensmittel her, mit Marken wie Heinz Ketchup, Kraft Käse und Oscar Mayer. Die Dividendenrendite beträgt 6,1 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 1,0 % und die Dividende wuchs um 0,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 3,5 % unter dem Vorjahr.
+Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Anleger erhalten aktuell 6,5 % Dividendenrendite; der freie Cashflow reicht für 32 % der Ausschüttung. Im Geschäftsjahr 2025 stieg der Umsatz um 5,4 %, der Gewinn sank um 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
 
-### 6. Fidelity National Information Services
+### 6. Kraft Heinz Co
 
-Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Anleger erhalten aktuell 6,1 % Dividendenrendite; der freie Cashflow reicht für 32 % der Ausschüttung. Im Geschäftsjahr 2025 stieg der Umsatz um 5,4 %, der Gewinn sank um 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
+Kraft Heinz stellt Lebensmittel her, mit Marken wie Heinz Ketchup, Kraft Käse und Oscar Mayer. Die Dividendenrendite beträgt 6,3 %, und der freie Cashflow deckt die Ausschüttung zu 54 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 1,0 % und die Dividende wuchs um 0,0 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 3,5 % unter dem Vorjahr.
 
-### 7. Pfizer
+### 7. Progressive
+
+Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abschluss. Mit 6,1 % Rendite gehört Progressive zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 54 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,5 %, der Gewinn wuchs um 14,7 % und die Dividende wuchs um 23,2 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,3 % und beim Gewinn ein Plus von 33,3 %.
+
+### 8. Pfizer
 
 Pfizer ist ein US-Pharmakonzern mit Impfstoffen, Krebsmedikamenten und dem Corona-Impfstoff. Mit 6,0 % Rendite gehört Pfizer zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 83 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,5 %, der Gewinn schrumpfte um 3,2 % und die Dividende wuchs um 2,4 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,6 % und beim Gewinn ein Minus von 3,2 %.
 
-### 8. Verizon Communications
+### 9. Hormel Foods
+
+Hormel Foods stellt Fleischprodukte und Fertiggerichte her, mit Marken wie Spam, Skippy und Planters. Anleger erhalten aktuell 5,9 % Dividendenrendite; der freie Cashflow reicht für 79 % der Ausschüttung. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 0,4 % und beim Gewinn ein Plus von 5,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 %, der Gewinn schrumpfte um 11,1 % und die Dividende wuchs um 3,6 % pro Jahr.
+
+### 10. Verizon Communications
 
 Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Die Dividendenrendite beträgt 5,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,5 %, der Gewinn schrumpfte um 0,7 % und die Dividende wuchs um 1,9 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % über und der Gewinn 1,9 % unter dem Vorjahr. Die Dividende wurde 20 Jahre in Folge erhöht.
-
-### 9. United Parcel Service
-
-UPS liefert Pakete aus und betreibt Fracht und Lieferketten-Dienste weltweit. Mit 5,8 % Rendite gehört United Parcel Service zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 85 %. Im Geschäftsjahr 2025 sank der Umsatz um 2,6 %, der Gewinn sank um 3,6 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 0,9 % und der Gewinn wuchs um 32,9 % jährlich.
-
-### 10. Progressive
-
-Progressive ist ein großer US-Autoversicherer mit Direktvertrieb und Online-Abschluss. Mit 5,8 % Rendite gehört Progressive zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 54 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,5 %, der Gewinn wuchs um 14,7 % und die Dividende wuchs um 23,2 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 16,3 % und beim Gewinn ein Plus von 33,3 %.
 
 ## Häufige Fragen
 

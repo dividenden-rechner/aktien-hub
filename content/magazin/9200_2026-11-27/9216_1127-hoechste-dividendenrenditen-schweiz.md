@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Schweiz: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Schweiz: Die Top 10 aus der Schweiz mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+date: 2026-12-07 09:00
+updated: 2026-12-07
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -15,7 +15,8 @@ image_credit: "Foto: Thimo Pedersen auf Unsplash"
 image_source: https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-vQ9kKDptlj0?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@thimo?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Stand: 02.12.2026.
+
+Stand: 07.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus der Schweiz mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -25,61 +26,61 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | Seit 10.11.* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/PGHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="PGHN.SW" data-ph="P"></span> [Partners](/aktien-hub/partners-group/) | 7,0 % | – | -3,0 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SREN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SREN.SW" data-ph="S"></span> [Swiss Re](/aktien-hub/swiss-re/) | 5,2 % | – | +3,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/ZURN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ZURN.SW" data-ph="Z"></span> [Zurich Insurance](/aktien-hub/zurich-insurance/) | 4,6 % | – | +2,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/CLN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="CLN.SW" data-ph="C"></span> [Clariant](/aktien-hub/clariant/) | 4,1 % | 51 % | -5,2 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/BAER.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="BAER.SW" data-ph="J"></span> [Julius Baer](/aktien-hub/julius-baer/) | 4,1 % | – | -10,6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/SLHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SLHN.SW" data-ph="S"></span> [Swiss Life](/aktien-hub/swiss-life/) | 3,8 % | – | -1,4 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/SCMN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SCMN.SW" data-ph="S"></span> [Swisscom](/aktien-hub/swisscom/) | 3,7 % | 38 % | +0,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 3,5 % | 71 % | +1,6 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/BALN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="BALN.SW" data-ph="H"></span> [Helvetia Baloise Holding (bis 2024 Baloise Holding)](/aktien-hub/helvetia-baloise-holding-bis-2024-baloise-holding/) | 3,5 % | – | -1,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/SGSN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SGSN.SW" data-ph="S"></span> [SGS](/aktien-hub/sgs/) | 3,1 % | 23 % | +0,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/GRS419003009.png" alt="" width="30" height="30" loading="lazy" data-sym="GRS419003009" data-ph="A"></span> Allwyn | 13,0 % | 69 % | -0,2 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/PGHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="PGHN.SW" data-ph="P"></span> [Partners](/aktien-hub/partners-group/) | 7,2 % | – | -6,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/SREN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SREN.SW" data-ph="S"></span> [Swiss Re](/aktien-hub/swiss-re/) | 5,6 % | – | +0,8 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/ZURN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ZURN.SW" data-ph="Z"></span> [Zurich Insurance](/aktien-hub/zurich-insurance/) | 4,5 % | – | +1,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/BAER.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="BAER.SW" data-ph="J"></span> [Julius Baer](/aktien-hub/julius-baer/) | 4,2 % | – | -14,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/CLN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="CLN.SW" data-ph="C"></span> [Clariant](/aktien-hub/clariant/) | 4,0 % | 51 % | +0,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/SCMN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SCMN.SW" data-ph="S"></span> [Swisscom](/aktien-hub/swisscom/) | 3,8 % | 38 % | -3,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/SLHN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="SLHN.SW" data-ph="S"></span> [Swiss Life](/aktien-hub/swiss-life/) | 3,7 % | – | -0,8 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 3,5 % | 71 % | +0,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/BALN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="BALN.SW" data-ph="H"></span> [Helvetia Baloise Holding (bis 2024 Baloise Holding)](/aktien-hub/helvetia-baloise-holding-bis-2024-baloise-holding/) | 3,4 % | – | -0,4 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Partners
+### 1. Allwyn
 
-Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Dividendenrendite beträgt 7,0 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
+Allwyn ist ein börsennotierter Konzern aus der Schweiz. Mit 13,0 % Rendite gehört Allwyn zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 69 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,7 % und die Dividende wuchs um 15,2 % pro Jahr.
 
-### 2. Swiss Re
+### 2. Partners
 
-Swiss Re ist einer der größten Rückversicherer der Welt und versichert Naturkatastrophen und Lebensrisiken. Mit 5,2 % Rendite gehört Swiss Re zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 6,3 % jährlich.
+Partners Group ist ein Schweizer Vermögensverwalter, der in Private Equity, Immobilien und Infrastruktur investiert. Die Dividendenrendite beträgt 7,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,1 %, der Gewinn wuchs um 9,4 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 20,4 %, der Gewinn stieg um 11,8 %.
 
-### 3. Zurich Insurance
+### 3. Swiss Re
 
-Zurich Insurance ist ein Schweizer Versicherer mit Schaden-, Lebens- und Firmenversicherung weltweit. Mit 4,6 % Rendite gehört Zurich Insurance zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 12,1 % und die Dividende wuchs um 8,4 % jährlich.
+Swiss Re ist einer der größten Rückversicherer der Welt und versichert Naturkatastrophen und Lebensrisiken. Mit 5,6 % Rendite gehört Swiss Re zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: die Dividende wuchs um 6,3 % jährlich.
 
-### 4. Clariant
+### 4. Zurich Insurance
 
-Clariant ist ein Schweizer Spezialchemiekonzern mit Katalysatoren, Pflegechemie und Zusatzstoffen. Mit 4,1 % Rendite gehört Clariant zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Der Umsatz lag im letzten Jahr (2025) 5,7 % unter dem Vorjahr.
+Zurich Insurance ist ein Schweizer Versicherer mit Schaden-, Lebens- und Firmenversicherung weltweit. Mit 4,5 % Rendite gehört Zurich Insurance zu den ertragsstärksten Werten dieser Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 12,1 % und die Dividende wuchs um 8,4 % jährlich.
 
 ### 5. Julius Baer
 
-Julius Baer ist die größte reine Schweizer Privatbank und betreut vermögende Kunden weltweit. Die Dividendenrendite beträgt 4,1 %.
+Julius Baer ist die größte reine Schweizer Privatbank und betreut vermögende Kunden weltweit. Die Dividendenrendite beträgt 4,2 %.
 
-### 6. Swiss Life
+### 6. Clariant
 
-Swiss Life ist der größte Schweizer Lebensversicherer und verwaltet Vermögen und Immobilien. Mit 3,8 % Rendite gehört Swiss Life zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 3,4 % und die Dividende wuchs um 11,7 % pro Jahr.
+Clariant ist ein Schweizer Spezialchemiekonzern mit Katalysatoren, Pflegechemie und Zusatzstoffen. Mit 4,0 % Rendite gehört Clariant zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 51 %. Der Umsatz lag im letzten Jahr (2025) 5,7 % unter dem Vorjahr.
 
 ### 7. Swisscom
 
-Swisscom ist der größte Schweizer Telekomkonzern mit Mobilfunk, Festnetz und der italienischen Tochter Fastweb. Anleger erhalten aktuell 3,7 % Dividendenrendite; der freie Cashflow reicht für 38 % der Ausschüttung. Im Geschäftsjahr 2025 lag der Umsatz 36,6 % über und der Gewinn 17,6 % unter dem Vorjahr.
+Swisscom ist der größte Schweizer Telekomkonzern mit Mobilfunk, Festnetz und der italienischen Tochter Fastweb. Anleger erhalten aktuell 3,8 % Dividendenrendite; der freie Cashflow reicht für 38 % der Ausschüttung. Im Geschäftsjahr 2025 lag der Umsatz 36,6 % über und der Gewinn 17,6 % unter dem Vorjahr.
 
-### 8. Nestlé
+### 8. Swiss Life
+
+Swiss Life ist der größte Schweizer Lebensversicherer und verwaltet Vermögen und Immobilien. Mit 3,7 % Rendite gehört Swiss Life zu den ertragsstärksten Werten dieser Liste. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 3,4 % und die Dividende wuchs um 11,7 % pro Jahr.
+
+### 9. Nestlé
 
 Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Die Dividendenrendite beträgt 3,5 %, und der freie Cashflow deckt die Ausschüttung zu 71 %. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,0 % und beim Gewinn ein Minus von 17,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % jährlich.
 
-### 9. Helvetia Baloise Holding (bis 2024 Baloise Holding)
+### 10. Helvetia Baloise Holding (bis 2024 Baloise Holding)
 
-Helvetia Baloise ist ein Schweizer Versicherungskonzern, der durch die Fusion von Helvetia und Baloise entstand. Anleger erhalten aktuell 3,5 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 4,9 % und die Dividende wuchs um 3,8 % pro Jahr.
-
-### 10. SGS
-
-SGS (Schweiz) gehört zur Branche Ingenieur- und Prüfdienste. Anleger erhalten aktuell 3,1 % Dividendenrendite; der freie Cashflow reicht für 23 % der Ausschüttung. Im Geschäftsjahr 2025 stieg der Umsatz um 2,2 %, der Gewinn stieg um 15,0 %.
+Helvetia Baloise ist ein Schweizer Versicherungskonzern, der durch die Fusion von Helvetia und Baloise entstand. Anleger erhalten aktuell 3,4 % Dividendenrendite. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 4,9 % und die Dividende wuchs um 3,8 % pro Jahr.
 
 ## Häufige Fragen
 

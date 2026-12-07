@@ -139,6 +139,26 @@ def kuerzungen_je_firma():
     return _KUERZ
 
 
+BESTE_SERIE_MIN = 5   # Standard fuer Branchen-/Laenderlisten; f_beste probiert zuerst 10
+
+
+def serie_ok(r, mind=10):
+    """99 steht in den Kennzahlen fuer 'steigt im ganzen Datenfenster' (mindestens 10 Jahre), keine echte Jahreszahl."""
+    v = r.get("dividendenserie") or 0
+    return v == 99 or v >= mind
+
+
+def serie_zahl(r):
+    """Echte Zahl der Erhoehungsjahre (Korrekturen aus Unternehmensmeldungen) oder None, wenn nur 'mindestens 10 Jahre' bekannt ist."""
+    v = r.get("dividendenserie")
+    return None if v in (None, 99) else v
+
+
+def serie_text(r):
+    z = serie_zahl(r)
+    return "10+ Jahre" if z is None and (r.get("dividendenserie") == 99) else (f"{z} Jahre" if z else "–")
+
+
 def beste_ausschluss(s, r):
     """Gruende, warum eine Firma nicht in die Liste 'Beste Dividendenaktien' darf (leer = zulaessig)."""
     kor = _kor()
@@ -156,9 +176,10 @@ def beste_ausschluss(s, r):
         grund.append("Rendite außerhalb 2 bis 7 %")
     if r.get("roe") is not None and r["roe"] < 8:
         grund.append("Eigenkapitalrendite unter 8 %")
-    ser = r.get("dividendenserie") or 0
-    if 0 < ser < 5:
-        grund.append("Dividendenserie unter 5 Jahre")
+    if not serie_ok(r, BESTE_SERIE_MIN):
+        grund.append(f"Dividendenserie unter {BESTE_SERIE_MIN} Jahre oder unbekannt")
+    if (r.get("umsatz_wachstum_5j") is not None and r["umsatz_wachstum_5j"] <= 0) or (r.get("gewinn_wachstum_5j") is not None and r["gewinn_wachstum_5j"] < 0):
+        grund.append("Umsatz oder Gewinn schrumpft über fünf Jahre")
     if r.get("div_wachstum_5j") is not None and r["div_wachstum_5j"] < 0:
         grund.append("kein Dividendenwachstum")
     if r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] > 80:
@@ -171,15 +192,31 @@ def beste_ausschluss(s, r):
 
 
 def f_beste(W, ks):
-    """Beste Dividendenaktien: keine Kuerzung, Serie mind. 5 Jahre, Rendite 2 bis 7 %, Wachstum ab 0 %, Ausschuettung auf FCF bis 80 %,
-    Eigenkapitalrendite mind. 8 %, FCF nicht fallend, Verschuldung bis 3x EBITDA. Rangfolge: FCF-Deckung 40 %, Dividendenwachstum 30 %, Serie 30 %. Die Rendite ist nur Auswahlkriterium (2 bis 7 %), keine Rangfolge."""
-    kand = {s: r for s, r in ks.items() if not beste_ausschluss(s, r)}
+    """Beste Dividendenaktien: bekannte, grosse Firmen mit bewiesener Dividendenserie (mind. 10 Jahre), keine Kuerzung, Rendite 2 bis 7 %,
+    Ausschuettung auf FCF bis 80 %, Eigenkapitalrendite mind. 8 %, FCF nicht fallend, Verschuldung bis 3x EBITDA, Umsatz und Gewinn wachsen.
+    Mindest-Boersenwert 50 Mrd. EUR (faellt stufenweise auf 20, 10 Mrd., wenn weniger als 10 Firmen uebrig bleiben).
+    Rangfolge: Serie 30 %, FCF-Deckung 25 %, Dividendenwachstum, Gewinnwachstum und Umsatzwachstum je 15 %."""
+    global BESTE_SERIE_MIN
+    kand = {}
+    for mind in (10, 5):
+        BESTE_SERIE_MIN = mind
+        alle = {s: r for s, r in ks.items() if not beste_ausschluss(s, r)}
+        for cap in (50e9, 20e9, 10e9, 0):
+            kand = {s: r for s, r in alle.items() if r["boersenwert_eur"] >= cap}
+            if len(kand) >= 10:
+                break
+        if len(kand) >= 10:
+            break
+    BESTE_SERIE_MIN = 5
     if len(kand) < 5:
         return {}, None
-    a = E.rang({s: r["rendite"] for s, r in kand.items()}); b = E.rang({s: (r["div_wachstum_5j"] if r.get("div_wachstum_5j") is not None else 0) for s, r in kand.items()})
-    c = E.rang({s: -r["fcf_ausschuettung"] for s, r in kand.items()})
-    d = E.rang({s: min(r["dividendenserie"] or 0, 10) for s, r in kand.items()})
-    return {s: 0.4 * c[s] + 0.3 * b[s] + 0.3 * d[s] for s in kand}, kand
+    z = lambda f: (lambda r: r.get(f) if r.get(f) is not None else 0)
+    se = E.rang({s: min(serie_zahl(r) or 10, 50) for s, r in kand.items()})
+    fc = E.rang({s: -r["fcf_ausschuettung"] for s, r in kand.items()})
+    dw = E.rang({s: z("div_wachstum_5j")(r) for s, r in kand.items()})
+    gw = E.rang({s: z("gewinn_wachstum_5j")(r) for s, r in kand.items()})
+    uw = E.rang({s: z("umsatz_wachstum_5j")(r) for s, r in kand.items()})
+    return {s: 0.30 * se[s] + 0.25 * fc[s] + 0.15 * dw[s] + 0.15 * gw[s] + 0.15 * uw[s] for s in kand}, kand
 
 
 def einfach(feld, lo=None, hi=None, extra=None, absteigend=True):
@@ -365,7 +402,7 @@ def perf_seit(r):
     v = (letzter / start - 1) * 100
     return ("+" if v >= 0 else "") + de(v) + " %"
 M = {
-    "beste": (f_beste, "Beste Dividendenaktien", ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
+    "beste": (f_beste, "Beste Dividendenaktien", ("Rendite", pct("rendite")), ("Ausschüttung (FCF)", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
     "banken": (f_banken, "Beste Banken-Aktien", ("Rendite", pct("rendite")), ("Ausschüttung auf Gewinn", lambda r: de(r["ausschuettung"], 0) + " %")),
     **{f"sek_{k}": (f_sektor(v[0]), f"Beste {v[1]}", ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")) for k, v in SEKTOR_LISTEN.items()},
     "rendite": (einfach("rendite", lo=3, hi=15, extra=lambda r: (r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] <= 100)), "Höchste Dividendenrenditen",
@@ -374,8 +411,8 @@ M = {
     "umsatz5": (einfach("umsatz_wachstum_5j", lo=3, hi=60, extra=lambda r: r["rendite"] <= 15), "Größtes Umsatzwachstum", ("Umsatz 5 J. p. a.", pct("umsatz_wachstum_5j")), ("Rendite", pct("rendite"))),
     "umsatz1": (einfach("umsatz_wachstum", lo=5, hi=80, extra=lambda r: r["rendite"] <= 15), "Umsatzsprung im letzten Jahr", ("Umsatz", pct("umsatz_wachstum")), ("Rendite", pct("rendite"))),
     "gewinn5": (einfach("gewinn_wachstum_5j", lo=5, hi=60, extra=lambda r: r["rendite"] <= 15), "Größtes Gewinnwachstum", ("Gewinn 5 J. p. a.", pct("gewinn_wachstum_5j")), ("Rendite", pct("rendite"))),
-    "serie": (einfach("dividendenserie", lo=9), "Längste Dividendenserie", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
-    "kings": (einfach("dividendenserie", lo=49), "Dividend Kings", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
+    "serie": (einfach("dividendenserie", lo=9, hi=98), "Längste Dividendenserie", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
+    "kings": (einfach("dividendenserie", lo=49, hi=98), "Dividend Kings", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
     "zahler": (f_zahler, "Größte Dividendenzahler", ("Ausschüttung", lambda r: de(r["dividenden_usd"] / 1e9, 1) + " Mrd. $"), ("Rendite", pct("rendite"))),
     "guenstig": (einfach("kgv", lo=3, hi=15, extra=lambda r: r["rendite"] >= 2 and r["rendite"] <= 15, absteigend=False), "Günstige Dividendenaktien", ("KGV", lambda r: de(r["kgv"])), ("Rendite", pct("rendite"))),
     "sicher": (einfach("fcf_ausschuettung", lo=0, hi=60, extra=lambda r: 2.5 <= r["rendite"] <= 15, absteigend=False), "Dividenden mit viel Luft", ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–"), ("Rendite", pct("rendite"))),
@@ -582,7 +619,7 @@ def firma_block(slug, metrik, i, s, r):
         zw.reverse()
     teile += zw
     if metrik not in ("serie", "kings") and r.get("dividendenserie") and r["dividendenserie"] >= 10 and rg.random() < 0.7:
-        teile.append(f"Die Dividende wurde {r['dividendenserie']} Jahre in Folge erhöht.")
+        teile.append(f"Die Dividende wurde {serie_zahl(r)} Jahre in Folge erhöht." if serie_zahl(r) else "Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.")
     if metrik not in ("rendite", "guenstig", "ueber10", "beste", "quartal") and rg.random() < 0.6:
         teile.append(satz_bewertung(r, n, rg))
     return f"### {i}. {n}\n\n" + " ".join(teile) + "\n\n"
@@ -603,7 +640,7 @@ def faq(metrik, reg, ort_text, kriterium, lo):
 
 
 def kriterium_text(metrik):
-    return {"beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
+    return {"beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
             "dwachstum": "dem jährlichen Dividendenwachstum der letzten fünf Jahre (zwischen 3 und 40 Prozent)", "umsatz5": "dem durchschnittlichen Umsatzwachstum der letzten fünf Jahre",
             "umsatz1": "dem Umsatzwachstum im letzten Geschäftsjahr", "gewinn5": "dem durchschnittlichen Gewinnwachstum der letzten fünf Jahre",
             "serie": "der Zahl der Jahre mit Dividendenerhöhung in Folge", "kings": "der Zahl der Jahre mit Dividendenerhöhung in Folge (mindestens 50)",
@@ -616,7 +653,7 @@ def kriterium_text(metrik):
 
 def intro(metrik, reg, ort_text, lo, n):
     k = kriterium_text(metrik)
-    a = {"beste": f"Wer Dividendenaktien {ort_text} sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.",
+    a = {"beste": f"Wer Dividendenaktien {ort_text} sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur große, bekannte Firmen auf, die ihre Dividende seit mindestens zehn Jahren jedes Jahr erhöht und nie gekürzt haben. Die Ausschüttung muss zu höchstens 80 Prozent aus dem freien Cashflow kommen, und Umsatz und Gewinn müssen wachsen, damit die Dividende auch künftig steigen kann. Danach ordnet die Liste nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum.",
          "rendite": f"Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien {ort_text} mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.",
          "dwachstum": f"Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien {ort_text}, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.",
          "umsatz5": f"Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien {ort_text}, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.",
@@ -634,7 +671,7 @@ def intro(metrik, reg, ort_text, lo, n):
          "quartal": f"Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler {ort_text} mit der höchsten Rendite.",
          "ueber10": f"Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien {ort_text}, die diese Marke erreichen.", "banken": f"Banken zahlen oft hohe Dividenden, aber ihr Gewinn schwankt mit Zinsen und Kreditrisiken. Diese Liste zeigt Banken {ort_text}, deren Dividende nicht gekürzt wurde und die nur einen Teil ihres Gewinns ausschütten."}.get(metrik, f"Diese Liste zeigt die besten Dividendenaktien {ort_text} dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.")
     return (f"Stand: {HEUTE.strftime('%d.%m.%Y')}.\n\n{a}\n\n"
-            f"Die Rangfolge richtet sich nach {k}. Berücksichtigt werden Aktien {ort_text} mit einem Börsenwert ab {de(lo / 1e9, 0)} Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.\n\n")
+            f"{'Aufnahmekriterien:' if metrik == 'beste' else 'Die Rangfolge richtet sich nach'} {k}. Berücksichtigt werden Aktien {ort_text} mit einem Börsenwert ab {de(lo / 1e9, 0)} Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.\n\n")
 
 
 def zahlmonate_wert(s, r):
@@ -657,10 +694,15 @@ def erzeuge(metrik, reg, W, nr):
     t, slug = titel_und_slug(metrik, reg)
     kopf_tab = ["Firma", c2[0], c3[0], "Seit 10.11.*"]
     zeilen = []
+    if metrik == "beste":
+        kopf_tab = ["Firma", "Rendite", "Ausschüttung (FCF)", "Serie", "Gewinn 5 J. p. a.", "Seit 10.11.*"]
     for i, s in enumerate(top, 1):
         r = ok[s]
         v2 = c2[1](r) if c2[1] else zahlmonate_wert(s, r)
-        zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r) or "–"])
+        if metrik == "beste":
+            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), serie_text(r), pct("gewinn_wachstum_5j")(r), perf_seit(r) or "–"])
+        else:
+            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r) or "–"])
     body = intro(metrik, reg, ort_text, lo, len(top))
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
     body += (f"\\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), "
