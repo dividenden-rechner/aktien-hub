@@ -2,6 +2,7 @@
 title: "National Grid nennt Referenzpreis von 1.235,80 Pence für Aktiendividende"
 description: "National Grid legt den Referenzpreis fuer die Aktiendividende der Zwischendividende 2026/27 fest und nennt wichtige Termine."
 date: 2026-11-26 15:32
+veroeffentlicht: 2026-11-26 15:34
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende

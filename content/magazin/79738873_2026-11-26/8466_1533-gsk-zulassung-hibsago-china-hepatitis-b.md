@@ -2,6 +2,7 @@
 title: "GSK erhält wichtige Medikamentenzulassung in China für Hepatitis-B-Therapie"
 description: "GSK erhält in China die Zulassung für das Hepatitis-B-Medikament Hibsago auf Basis von Phase-III-Studiendaten."
 date: 2026-11-26 15:33
+veroeffentlicht: 2026-11-26 15:34
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft

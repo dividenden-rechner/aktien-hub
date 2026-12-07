@@ -2,6 +2,7 @@
 title: "Glencore beruft ehemaligen Legal-&-General-Chef Sir Nigel Wilson in den Verwaltungsrat"
 description: "Glencore ernennt Sir Nigel Wilson mit Wirkung zum 1. Februar 2027 zum unabhängigen nicht geschäftsführenden Direktor."
 date: 2026-12-02 07:22
+veroeffentlicht: 2026-12-02 07:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management

@@ -2,6 +2,7 @@
 title: "NetApp steigert Gewinn je Aktie auf 2,84 US-Dollar und hebt Prognose an"
 description: "NetApp übertrifft im zweiten Quartal 2027 die Erwartungen mit einem Rekordumsatz von 2,30 Milliarden US-Dollar, hebt die Prognose an und zahlt im Januar Dividende."
 date: 2026-12-02 07:21
+veroeffentlicht: 2026-12-02 07:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

@@ -2,6 +2,7 @@
 title: "Alexandria Real Estate Equities startet neues Aktienrückkaufprogramm über 500 Mio. US‑Dollar"
 description: "Das Unternehmen hat ein neues Rückkaufprogramm von bis zu 500 Mio. US‑Dollar genehmigt, das am 1. Januar 2027 beginnt und bis zum 31. Dezember 2027 laufen kann."
 date: 2026-12-07 17:20
+veroeffentlicht: 2026-12-07 17:20
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

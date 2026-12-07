@@ -2,6 +2,7 @@
 title: "Singtel steigert bereinigten Gewinn um 10 Prozent und hebt Ausblick an"
 description: "Der Telekomkonzern Singtel wächst im ersten Halbjahr 2026/27 bei Umsatz und bereinigtem Gewinn. Auch die Zwischendividende steigt – der ausgewiesene Nettogewinn fällt wegen eines Sondereffekts jedoch deutlich."
 date: 2026-12-03 13:00
+veroeffentlicht: 2026-12-03 17:50
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse

@@ -2,6 +2,7 @@
 title: "C.H. Robinson übernimmt RXO für rund 5,6 Milliarden US-Dollar"
 description: "C.H. Robinson uebernimmt RXO fuer rund 5,6 Milliarden US-Dollar in einer Kombination aus Aktien und Bargeld. Der Vollzug wird im ersten Halbjahr 2027 erwartet."
 date: 2026-12-01 08:19
+veroeffentlicht: 2026-12-01 08:30
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme

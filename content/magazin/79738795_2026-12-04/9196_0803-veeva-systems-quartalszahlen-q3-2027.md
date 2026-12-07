@@ -2,6 +2,7 @@
 title: "Veeva Systems übertrifft im dritten Quartal mit 953,4 Millionen US-Dollar Umsatz die Erwartungen"
 description: "Veeva Systems übertrifft im dritten Quartal 2027 die Erwartungen beim Umsatz und erhöht den Ausblick für das Gesamtjahr."
 date: 2026-12-04 08:03
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

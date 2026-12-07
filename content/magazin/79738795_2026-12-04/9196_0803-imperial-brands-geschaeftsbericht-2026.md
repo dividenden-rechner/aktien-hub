@@ -2,6 +2,7 @@
 title: "Imperial Brands: Bereinigter Gewinn je Aktie steigt 2026 auf 341,0 Pence"
 description: "Imperial Brands steigert im Geschäftsjahr 2026 den bereinigten Gewinn je Aktie auf 341,0 Pence und erhöht die Dividende auf 166,72 Pence je Aktie."
 date: 2026-12-04 08:03
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

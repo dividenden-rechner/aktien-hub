@@ -2,6 +2,7 @@
 title: "GSK: FDA prüft Zulassungsantrag für Lungenkrebsmittel Jideytro"
 description: "Die FDA prüft den Antrag von GSK für den erweiterten Einsatz des Krebsmedikaments Jideytro bei Lungenkrebs."
 date: 2026-11-30 17:20
+veroeffentlicht: 2026-11-30 17:21
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft

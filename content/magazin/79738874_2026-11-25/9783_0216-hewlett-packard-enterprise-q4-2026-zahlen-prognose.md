@@ -2,6 +2,7 @@
 title: "Hewlett Packard Enterprise übertrifft Gewinnerwartung im Q4 und hebt Prognose an"
 description: "Hewlett Packard Enterprise übertrifft im vierten Quartal die Gewinnerwartungen, erhöht die Prognose für 2027 und beschließt eine Dividende von 0,17 US-Dollar je Aktie."
 date: 2026-11-25 02:16
+veroeffentlicht: 2026-12-07 14:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

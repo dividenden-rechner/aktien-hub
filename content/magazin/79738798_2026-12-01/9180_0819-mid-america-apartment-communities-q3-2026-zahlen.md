@@ -2,6 +2,7 @@
 title: "Mid-America Apartment Communities erzielt im dritten Quartal Core-FFO je Aktie von 2,10 US-Dollar"
 description: "Mid-America Apartment Communities legt Quartalszahlen vor und berichtet über den Core-FFO je Aktie sowie die Nettobetriebsergebnisse."
 date: 2026-12-01 08:19
+veroeffentlicht: 2026-12-07 14:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

@@ -2,6 +2,7 @@
 title: "Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest"
 description: "Cintas wehrt sich gegen Behoerdenmassnahmen zur Blockierung der geplannten Uebernahme von UniFirst."
 date: 2026-12-04 08:01
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme

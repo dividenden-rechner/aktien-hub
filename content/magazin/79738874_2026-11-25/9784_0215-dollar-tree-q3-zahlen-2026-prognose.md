@@ -2,6 +2,7 @@
 title: "Dollar Tree hebt Jahresprognose nach Gewinn von 1,24 US-Dollar im dritten Quartal an"
 description: "Dollar Tree legt die Zahlen für das dritte Quartal 2026 vor und hebt die Jahresprognose für den bereinigten Gewinn je Aktie an."
 date: 2026-11-25 02:15
+veroeffentlicht: 2026-11-25 02:17
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

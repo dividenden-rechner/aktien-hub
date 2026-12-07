@@ -2,6 +2,7 @@
 title: "Genuine Parts Company bestätigt Ausblick 2026 und treibt Motion-Abspaltung voran"
 description: "Genuine Parts Company treibt die Abspaltung von Motion voran, bestaetigt den Jahresausblick 2026 und kuendigt Dividendenrichtlinien an."
 date: 2026-12-04 08:04
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick

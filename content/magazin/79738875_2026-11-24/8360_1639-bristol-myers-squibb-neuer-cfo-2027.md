@@ -2,6 +2,7 @@
 title: "Bristol Myers Squibb benennt Kevin Dillon zum neuen CFO ab März 2027"
 description: "Bristol Myers Squibb gibt den geplanten Wechsel im Finanzvorstand bekannt. Kevin Dillon übernimmt die CFO-Rolle zum 1. März 2027, während David Elkins das Unternehmen verlässt."
 date: 2026-11-24 16:39
+veroeffentlicht: 2026-11-24 17:06
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management

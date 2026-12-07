@@ -2,6 +2,7 @@
 title: "Analog Devices wächst im Geschäftsjahr 2026 um 38 Prozent und peilt weiter 4,4 Milliarden Dollar Quartalsumsatz an"
 description: "Der Chiphersteller steigert den Umsatz im vierten Quartal um 42 Prozent auf 4,4 Milliarden US-Dollar. Der freie Cashflow liegt im Gesamtjahr bei 5,5 Milliarden."
 date: 2026-11-24 13:30
+veroeffentlicht: 2026-11-24 13:16
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

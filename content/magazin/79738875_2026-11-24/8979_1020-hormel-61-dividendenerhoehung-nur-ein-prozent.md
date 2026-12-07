@@ -2,6 +2,7 @@
 title: "Hormel erhöht die Dividende zum 61. Mal, aber nur noch um 1 Prozent"
 description: "Der Lebensmittelkonzern zahlt ab Februar 0,295 US-Dollar je Quartal. Der freie Cashflow deckte die Ausschüttung im letzten Geschäftsjahr nur zu 82 Prozent."
 date: 2026-11-24 10:20
+veroeffentlicht: 2026-11-24 10:46
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividenden

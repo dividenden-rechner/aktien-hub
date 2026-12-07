@@ -2,6 +2,7 @@
 title: "BP errichtet 6,1-Mrd.-US-Dollar-Trust für Deepwater-Horizon-Verpflichtungen"
 description: "BP gruendete einen Trust von 6,1 Milliarden US-Dollar zur Begleichung der Deepwater-Horizon-Verpflichtungen und reduzierte zusaetzlich Schulden."
 date: 2026-12-04 08:04
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung

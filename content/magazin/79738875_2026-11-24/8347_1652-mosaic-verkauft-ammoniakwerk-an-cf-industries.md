@@ -2,6 +2,7 @@
 title: "Mosaic verkauft Ammoniakwerk für 600 Millionen US-Dollar an CF Industries"
 description: "Mosaic verkauft sein Ammoniakwerk in Faustina für rund 600 Millionen US-Dollar an CF Industries, um Schulden abzubauen und Kapital effizienter zu allokieren."
 date: 2026-11-24 16:52
+veroeffentlicht: 2026-11-24 17:06
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme

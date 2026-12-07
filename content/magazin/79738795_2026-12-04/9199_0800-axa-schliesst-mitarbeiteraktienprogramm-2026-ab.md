@@ -2,6 +2,7 @@
 title: "AXA schließt Mitarbeiteraktienprogramm im Wert von 424 Millionen Euro ab"
 description: "AXA schließt Mitarbeiteraktienprogramm 2026 mit einem Volumen von rund 424 Millionen Euro ab und plant ausgleichende Aktienrückkäufe."
 date: 2026-12-04 08:00
+veroeffentlicht: 2026-12-04 08:07
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

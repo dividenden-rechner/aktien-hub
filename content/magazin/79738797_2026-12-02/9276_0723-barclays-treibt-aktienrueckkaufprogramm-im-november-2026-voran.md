@@ -2,6 +2,7 @@
 title: "Barclays schließt Aktienrückkauf ab und zieht neue Aktien ein"
 description: "Barclays treibt seine Aktienrueckkaufprogramme voran und meldet den Abschluss des Programms vom Juli sowie den Zwischenstand des im November gestarteten Programms."
 date: 2026-12-02 07:23
+veroeffentlicht: 2026-12-02 07:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

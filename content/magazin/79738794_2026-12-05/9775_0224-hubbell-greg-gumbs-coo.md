@@ -2,6 +2,7 @@
 title: "Hubbell ernennt Greg Gumbs zum neuen President und Chief Operating Officer"
 description: "Hubbell Incorporated besetzt Schlüsselpositionen neu: Greg Gumbs wird zum 1. Januar 2027 President und COO. Neil Vandermeulen übernimmt die Leitung des Utility-Solutions-Segments."
 date: 2026-12-05 02:24
+veroeffentlicht: 2026-12-05 02:27
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management

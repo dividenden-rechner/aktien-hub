@@ -2,6 +2,7 @@
 title: "BBVA: Aktienrückkauf erreicht 425,78 Millionen Euro in zweiter Tranche"
 description: "BBVA meldet den Zwischenstand zum Aktienrückkaufprogramm und hat Anteile im Wert von 425,78 Millionen Euro erworben."
 date: 2026-11-24 04:10
+veroeffentlicht: 2026-12-07 14:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

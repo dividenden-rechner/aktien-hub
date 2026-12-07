@@ -2,6 +2,7 @@
 title: "Bio-Techne: Merck KGaA vollzieht Uebernahme im Wert von 11,3 Milliarden US-Dollar"
 description: "Die Merck KGaA schliesst die Uebernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar ab."
 date: 2026-12-03 09:24
+veroeffentlicht: 2026-12-03 09:27
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme

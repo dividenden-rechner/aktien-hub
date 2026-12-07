@@ -2,6 +2,7 @@
 title: "US-Erdgasstrom 2026 um 4 % auf Rekordhoch"
 description: "US-Stromerzeugung aus Erdgas erreichte im Sommer 2026 ein Rekord von 722 Milliarden kWh, ein Plus von 4 % gegenüber dem Vorjahr, während erneuerbare Erzeugung um 13 % stieg."
 date: 2026-12-04 09:11
+veroeffentlicht: 2026-12-04 09:23
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Energiemarkt

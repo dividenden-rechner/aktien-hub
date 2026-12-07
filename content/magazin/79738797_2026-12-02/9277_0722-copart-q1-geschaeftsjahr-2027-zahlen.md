@@ -2,6 +2,7 @@
 title: "Copart verzeichnet im ersten Quartal 2027 Rückgang bei Gewinn und Ergebnis je Aktie"
 description: "Copart verzeichnet im ersten Quartal des Geschäftsjahres 2027 einen sinkenden Nettogewinn und einen Gewinn je Aktie von 0,35 US-Dollar."
 date: 2026-12-02 07:22
+veroeffentlicht: 2026-12-02 07:31
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

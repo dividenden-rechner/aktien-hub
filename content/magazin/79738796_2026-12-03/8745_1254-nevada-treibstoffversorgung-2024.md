@@ -2,6 +2,7 @@
 title: "Nevada hat 2024 zweitgrößesten Pro-Kopf-Dieselverbrauch in PADD 5"
 description: "Nevada ist stark von Kraftstofflieferungen aus Kalifornien abhängig; die einzige heimische Raffinerie liefert nur 2 000 Barrel pro Tag und der Pro-Kopf-Dieselverbrauch 2024 war zweitgrößter in PADD 5."
 date: 2026-12-03 12:54
+veroeffentlicht: 2026-12-03 13:04
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Energiemarkt

@@ -2,6 +2,7 @@
 title: "Comfort Systems USA stockt Aktienrückkaufprogramm um eine Million Aktien auf"
 description: "Comfort Systems USA stockt sein Aktienrückkaufprogramm um eine Million Aktien auf und zieht Bilanz über bisherige Transaktionen des Jahres 2026."
 date: 2026-11-17 23:51
+veroeffentlicht: 2026-12-07 14:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

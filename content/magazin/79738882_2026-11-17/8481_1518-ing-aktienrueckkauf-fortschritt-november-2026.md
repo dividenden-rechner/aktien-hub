@@ -2,6 +2,7 @@
 title: "ING Groep: Aktienrückkauf erreicht 11,40 Prozent des Zielvolumens"
 description: "Die ING Groep hat im Rahmen ihres laufenden Aktienrückkaufprogramms in der zweiten Novemberwoche Aktien im Wert von rund 79,21 Millionen Euro zurückgekauft."
 date: 2026-11-17 15:18
+veroeffentlicht: 2026-12-07 14:39
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

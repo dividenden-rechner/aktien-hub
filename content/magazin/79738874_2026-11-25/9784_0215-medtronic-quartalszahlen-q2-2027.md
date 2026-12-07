@@ -2,6 +2,7 @@
 title: "Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose"
 description: "Medtronic erzielt im zweiten Quartal 2027 einen Umsatz von 9,4 Milliarden US-Dollar und bestätigt die Jahresprognose nach der Diabetes-Abspaltung."
 date: 2026-11-25 02:15
+veroeffentlicht: 2026-11-25 02:17
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen

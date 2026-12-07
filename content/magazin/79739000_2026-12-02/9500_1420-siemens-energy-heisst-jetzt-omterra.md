@@ -2,6 +2,7 @@
 title: "Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet"
 description: "Der Konzern tritt ab dem 1. Dezember 2026 als Omterra auf. Die Aktie bleibt Siemens Energy im Handel, die Ziele bleiben, der Blick richtet sich auf die Kapitalmarkt-Pläne für die Sparte."
 date: 2026-12-02 14:20
+veroeffentlicht: 2026-12-02 18:56
 author: "Kilian Treß"
 category: Geschäft
 typ: kurz

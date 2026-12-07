@@ -105,6 +105,7 @@ def read_post(path):
     meta["file"] = os.path.relpath(path, "content/magazin").replace(os.sep, "/")
     meta["dt"] = parse_date(meta["date"])
     meta["upd"] = parse_date(meta["updated"]) if meta.get("updated") else meta["dt"]
+    meta["pub"] = parse_date(meta["veroeffentlicht"]) if meta.get("veroeffentlicht") else meta["dt"]
     meta["body_md"] = fix_kurz(m.group(2).strip())
     for k in ("title", "description"):
         if meta.get(k): meta[k] = nbsp_units(round_big(meta[k]))
@@ -1267,19 +1268,24 @@ def patch_llms(posts):
     s = s.replace("\n## Hinweis", "\n" + add + "\n## Hinweis", 1) if "\n## Hinweis" in s else s + "\n" + add
     open("llms.txt", "w", encoding="utf-8").write(s)
 
-def patch_home(posts):
+def patch_home(posts, kurz=None):
     p = "index.html"; s = open(p, encoding="utf-8").read()
     block = ""
     if posts:
         block = ('<section class="home-mag" id="magazin"><h2>Neu in den News</h2><p class="sub">Quartalszahlen verständlich erklärt, mit Kurzfassung in drei Punkten.</p>\n<div class="cards magcards">\n')
-        for i, x in enumerate(posts[:12]):
-            block += (f'<a class="card"{" hidden" if i >= 3 else ""} href="news/{x["slug"]}/"><div class="mcwrap" style="position:relative;margin:0"><img class="mcover" src="{src("", x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="1200" height="675" loading="lazy">{card_logo(x, "")}</div>'
+        for x in posts[:3]:
+            block += (f'<a class="card" href="news/{x["slug"]}/"><div class="mcwrap" style="position:relative;margin:0"><img class="mcover" src="{src("", x["img"])}" alt="{esc(x.get("image_alt") or x["title"])}" width="1200" height="675" loading="lazy">'
                       f'<p class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}</p><h3>{esc(x["title"])}</h3></a>\n')
-        if len(posts) > 3:
-            block += ('</div>\n<p class="more"><button type="button" class="mehr-btn" onclick="document.querySelectorAll(\'#magazin .magcards [hidden]\').forEach(function(e){e.hidden=false});this.parentNode.remove()">Mehr anzeigen</button></p>'
-                      '<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n')
-        else:
-            block += '</div>\n<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n'
+        block += '</div>\n<p class="more"><a href="news/">Alle Artikel in den News →</a></p></section>\n'
+    ks = sorted(kurz or [], key=lambda x: x.get("pub") or x["dt"], reverse=True)[:40]
+    if ks:
+        block += '<section class="home-kurz" id="kurzmeldungen"><h2>Kurzmeldungen</h2>\n<ul class="kurzlist" style="list-style:none;padding:0;margin:0">\n'
+        for i, x in enumerate(ks):
+            block += f'<li{" hidden" if i >= 8 else ""} style="padding:10px 0;border-bottom:1px solid #e3e8ee"><time style="font-size:14px;color:#5d6b78;margin-right:8px">{de_dt_kurz(x.get("pub") or x["dt"])}</time><a href="news/{x["slug"]}/">{esc(x["title"])}</a></li>\n'
+        block += '</ul>\n'
+        if len(ks) > 8:
+            block += ('<p class="more"><button type="button" class="mehr-btn" onclick="document.querySelectorAll(\'#kurzmeldungen .kurzlist [hidden]\').forEach(function(e){e.hidden=false});this.parentNode.remove()">Mehr anzeigen</button></p>')
+        block += '<p class="more"><a href="news/">Alle Meldungen →</a></p></section>\n'
     feed = '<link rel="alternate" type="application/rss+xml" title="Dividenden-Rechner: News" href="news/feed.xml">'
     if 'type="application/rss+xml"' not in s:
         s = s.replace('<link rel="canonical"', feed + '\n<link rel="canonical"', 1)
@@ -1462,7 +1468,7 @@ def main():
             if os.path.exists(f): os.remove(f)
     longp = [x for x in sicht if x.get("typ") != "kurz"]
     glossar.patch_erklaerseiten(longp)
-    patch_sitemap(posts); patch_llms(posts); patch_home(longp); patch_news(sicht); write_mag_index(sicht); patch_nav_everywhere(bool(posts))
+    patch_sitemap(posts); patch_llms(posts); patch_home(longp, [x for x in posts if x.get("typ") == "kurz"]); patch_news(sicht); write_mag_index(sicht); patch_nav_everywhere(bool(posts))
     pruefe_bildrechte(allp)
     write_overview(allp)
     write_redirects(posts)

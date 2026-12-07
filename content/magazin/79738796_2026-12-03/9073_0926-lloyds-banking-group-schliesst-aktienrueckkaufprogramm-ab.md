@@ -2,6 +2,7 @@
 title: "Lloyds Banking Group schließt Aktienrückkauf von 1 Milliarde Pfund ab"
 description: "Die Lloyds Banking Group schließt ihr Aktienrückkaufprogramm im Volumen von 1 Milliarde britischen Pfund nach dem Rückkauf von knapp einer Milliarde Aktien ab."
 date: 2026-12-03 09:26
+veroeffentlicht: 2026-12-03 09:27
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf

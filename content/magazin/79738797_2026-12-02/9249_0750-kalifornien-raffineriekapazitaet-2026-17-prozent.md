@@ -2,6 +2,7 @@
 title: "Kaliforniens Raffineriekapazität 2026 um 17 % gesunken"
 description: "Kaliforniens konventionelle Raffineriekapazität sank 2026 um rund 17 % nach Schließung zweier Anlagen; Biomasse-Diesel dominiert nun 68 % des Destillatverbrauchs."
 date: 2026-12-02 07:50
+veroeffentlicht: 2026-12-02 08:42
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Energiemarkt

@@ -2,6 +2,7 @@
 title: "Jacobs Solutions ernennt Mark Fallon zum neuen Praesidenten und Chief Operating Officer"
 description: "Jacobs Solutions ernennt Mark Fallon mit Wirkung zum 1. Dezember 2026 zum neuen Praesidenten und Chief Operating Officer."
 date: 2026-12-02 07:22
+veroeffentlicht: 2026-12-02 07:24
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management

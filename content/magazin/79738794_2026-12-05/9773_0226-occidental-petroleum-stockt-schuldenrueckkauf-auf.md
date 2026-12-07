@@ -2,6 +2,7 @@
 title: "Occidental Petroleum stockt Rückkaufangebote auf rund 2 Milliarden US-Dollar auf"
 description: "Occidental Petroleum stockt laufende Rückkaufangebote für Schuldverschreibungen und Anleihen auf rund 2 Milliarden US-Dollar auf."
 date: 2026-12-05 02:26
+veroeffentlicht: 2026-12-07 14:20
 author: "Redaktions-Team Dividenden-Rechner.de"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
