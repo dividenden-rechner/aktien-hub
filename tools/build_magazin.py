@@ -1227,7 +1227,7 @@ def build_index(posts):
     o += ('<section class="ek-embed" aria-label="Unternehmensmeldungen"><h2 class="mag-more-h">Unternehmensmeldungen</h2>\n'
           '<p class="meta">Aktuelle Meldungen und Investorenberichte aus den Investor-Relations-Feeds. <a href="../unternehmensmeldungen/">Seite einzeln öffnen</a></p>\n'
           '<iframe src="../unternehmensmeldungen/?embed=1" title="Unternehmensmeldungen" loading="lazy" style="width:100%;height:900px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe></section>\n')
-    o += '<p class="meta"><a href="feed.xml">RSS-Feed abonnieren</a></p>\n' + HINT + "\n</main>\n" + footer_html(depth) + "\n</body>\n</html>\n"
+    o += '<p class="meta"><a href="archiv/">Archiv: alle Beiträge nach Monat →</a></p>\n'+'<p class="meta"><a href="feed.xml">RSS-Feed abonnieren</a></p>\n' + HINT + "\n</main>\n" + footer_html(depth) + "\n</body>\n</html>\n"
     open("news/index.html", "w", encoding="utf-8").write(o)
 
 def build_feed(posts):
@@ -1311,6 +1311,30 @@ MAGCSS = ('<style id="mag-css">.home-mag .magcards{display:grid;grid-template-co
           '.home-mag .card h3{margin-top:4px;font-size:18px;line-height:1.3}.home-mag .card p{font-size:15px;color:#3d4955}'
           '.home-mag .kicker{margin-top:12px;margin-bottom:4px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#1a7a45}'
           '.home-mag .card p:last-child{margin-bottom:16px}</style>')
+
+def write_archiv(posts):
+    """news/archiv/: alle Beiträge nach Monat, neueste Monate zuerst. Jede Seite bleibt einzeln erreichbar."""
+    depth = 2; pre = "../../"; url = "news/archiv/"
+    title = "Archiv: alle Beiträge der News"
+    desc = "Alle Artikel und Kurzmeldungen der News, nach Monaten sortiert."
+    o = head(depth, title, desc, url, "website", BASE + "assets/logo.png") + nav_html(depth, "news") + "</nav></div></header>\n"
+    o += f'<script src="{pre}assets/navigation.js"></script>\n<main class="wrap">\n'
+    o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <a href="../">News</a> › <span aria-current="page">Archiv</span></nav>\n<h1>Archiv</h1>\n'
+    o += '<p class="meta">Alle Beiträge und Kurzmeldungen, nach Monaten sortiert. Neueste zuerst.</p>\n'
+    by = {}
+    for x in sorted(posts, key=lambda x: x.get("pub") or x["dt"], reverse=True):
+        by.setdefault((x.get("pub") or x["dt"]).strftime("%Y-%m"), []).append(x)
+    monate = ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    for i, (k, xs) in enumerate(sorted(by.items(), reverse=True)):
+        y, m = k.split("-")
+        o += f'<details class="archiv-monat"{" open" if i == 0 else ""}><summary>{monate[int(m)]} {y} ({len(xs)})</summary>\n<ul class="mag-archiv">\n'
+        for x in xs:
+            o += f'<li><a href="../{x["slug"]}/"><span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x.get("pub") or x["dt"])}</span><strong>{esc(x["title"])}</strong></span></a></li>\n'
+        o += '</ul></details>\n'
+    o += '<p class="meta"><a href="../">Zurück zu den News</a></p>\n' + HINT + "\n</main>\n" + footer_html(depth) + "\n</body>\n</html>\n"
+    os.makedirs("news/archiv", exist_ok=True)
+    open("news/archiv/index.html", "w", encoding="utf-8").write(o)
+
 
 def write_mag_index(posts):
     """data/magazin.json: damit die News-Seite zu Meldungen auf passende Artikel verlinken kann."""
@@ -1466,7 +1490,7 @@ def main():
     # stehen aber in keiner Liste (Startseite, News-Uebersicht, Feeds)
     sicht = [x for x in posts if x.get("typ") != "evergreen"]
     if posts:
-        build_index(sicht); build_feed(sicht)
+        build_index(sicht); build_feed(sicht); write_archiv(sicht)
     else:
         for f in ("news/index.html", "news/feed.xml"):
             if os.path.exists(f): os.remove(f)
