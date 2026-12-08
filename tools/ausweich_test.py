@@ -21,3 +21,6 @@ try:
     print("Groq-Modelle:", sorted((m.get("id"), m.get("context_window")) for m in d.get("data", []) if m.get("active", True)))
 except Exception as e:
     print("Modellliste-Problem ->", e)
+
+print("MISTRAL_API_KEY gesetzt:", bool(os.environ.get("MISTRAL_API_KEY", "").strip()))
+print("Mistral-Ergebnis:", ia.mistral_generate([{"text": text}], schema))
