@@ -1,6 +1,6 @@
 ---
-title: "thyssenkrupp zahlt 0,15 Euro Dividende aus der Kasse: Der freie Cashflow fällt von plus 363 auf minus 398 Millionen Euro"
-description: "thyssenkrupp steigert das bereinigte EBIT auf 804 Millionen Euro, verbrennt aber Geld und hält die Dividende bei 0,15 Euro. Was der Geschäftsbericht über Stahl, TKMS und die Abspaltungen verrät und wie die Aktie im Vergleich zu Stahlwerten dasteht."
+title: "thyssenkrupp zahlt die Dividende weiter aus der Kasse: Der freie Cashflow dreht von Plus ins Minus"
+description: "thyssenkrupp steigert das bereinigte EBIT auf 804 Millionen Euro, verbrennt aber Geld und zahlt die Dividende unverändert weiter. Was der Geschäftsbericht über Stahl, TKMS und die Abspaltungen verrät und wie die Aktie im Vergleich zu Stahlwerten dasteht."
 date: 2026-12-08 07:45
 author: "Kilian Treß"
 category: Analyse
