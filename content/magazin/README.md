@@ -23,10 +23,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (654)
+### Online (656)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 06:30 | Stanley Black & Decker schließt Verkauf von Excel Industries ab | [79738791_2026-12-08/9369_0630-stanley-black-decker-verkauf-excel-industries.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9369_0630-stanley-black-decker-verkauf-excel-industries.md) |
+| 08.12.2026 06:29 | Raymond James Financial erhöht Dividende um 11 Prozent und startet Rückkauf | [79738791_2026-12-08/9370_0629-raymond-james-financial-erhoeht-dividende-und-rueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9370_0629-raymond-james-financial-erhoeht-dividende-und-rueckkauf.md) |
 | 08.12.2026 03:35 | Befesa steigt in den MDAX auf, Suss MicroTec wechselt in den SDAX | [79738801_2026-12-08/9001_0335-befesa-mdax-aufnahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738801_2026-12-08/9001_0335-befesa-mdax-aufnahme.md) |
 | 07.12.2026 17:20 | Alexandria Real Estate Equities startet neues Aktienrückkaufprogramm über 500 Mio. US‑Dollar | [79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md) |
 | 07.12.2026 15:00 | Glencore verdient am Chaos der Märkte: Der Handel läuft mehr als 55 % über Normal, die Kupferminen hinken hinterher | [79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md) |

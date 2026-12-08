@@ -1,42 +1,6 @@
 {
  "termine": [
   {
-   "sym": "BP",
-   "name": "Bp Plc",
-   "art": "ergebnis",
-   "datum": "2026-11-23",
-   "betrag": "6000000000",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/313807/000119312526464801/d188579dex991.htm"
-  },
-  {
-   "sym": "CRWD",
-   "name": "CrowdStrike",
-   "art": "ergebnis",
-   "datum": "2026-11-23",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm"
-  },
-  {
-   "sym": "MCHP",
-   "name": "Microchip Technology",
-   "art": "dividende_exdatum",
-   "datum": "2026-11-23",
-   "betrag": "",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000061/exhibit991q2fy27.htm"
-  },
-  {
-   "sym": "TECH",
-   "name": "Bio-Techne",
-   "art": "dividende_zahltag",
-   "datum": "2026-11-23",
-   "betrag": "0.08",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/842023/000110465926122283/tech-ex99d1.htm"
-  },
-  {
    "sym": "BBY",
    "name": "Best Buy",
    "art": "ergebnis",
@@ -899,6 +863,15 @@
    "betrag": "1.16",
    "waehrung": "USD",
    "quelle": "https://www.sec.gov/Archives/edgar/data/34903/000003490326000054/frt-9302026xex991.htm"
+  },
+  {
+   "sym": "RJF",
+   "name": "Raymond James Financial",
+   "art": "dividende_zahltag",
+   "datum": "2027-01-15",
+   "betrag": "0.60",
+   "waehrung": "USD",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/ex991_rjf20261202prdivandr.htm"
   },
   {
    "sym": "RSG",
