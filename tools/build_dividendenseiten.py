@@ -300,7 +300,7 @@ def peer_block(sym, recs, gruppen):
                 f'<p><a href="/dividende/aristokraten/">Alle Dividendenaristokraten und Dividend Kings im Vergleich</a></p>')
     kopf = ('<div class="tablewrap"><table><thead><tr><th>Firma</th><th class="n">Rendite</th><th class="n">KGV</th>'
             '<th class="n">Ausschüttung am Gewinn</th><th class="n">Dividende je Aktie</th></tr></thead><tbody>')
-    tabelle = kopf + zeile(sym, fett=True) + "".join(zeile(m) for m in peers) + "</tbody></table></div>"
+    tabelle = kopf + (zeile(sym, fett=True) if sym in recs else "") + "".join(zeile(m) for m in peers) + "</tbody></table></div>"
     return (f'<h2>Vergleich und Einordnung</h2>'
             f'<p>Vergleich in der Gruppe „{esc(gr["name"])}“: Rendite, Bewertung und Ausschüttung im Verhältnis zum Gewinn.</p>'
             f'{tabelle}'

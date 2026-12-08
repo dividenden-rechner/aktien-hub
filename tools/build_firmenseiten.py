@@ -168,6 +168,17 @@ def datenquellen():
             except Exception:
                 pass
         _QUELLEN.append(jp)
+        # Deutsche Firmen mit Jahreszahlen aus Geschaeftsberichten (data/de/firma/<TICKER>.json), zuletzt geprueft
+        de = {}
+        for f in glob.glob(os.path.join(B.ROOT, "data", "de", "firma", "*.json")):
+            tk = os.path.basename(f)[:-5]
+            if tk.startswith("_"):
+                continue
+            try:
+                de[tk] = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                pass
+        _QUELLEN.append(de)
     return _QUELLEN
 
 
