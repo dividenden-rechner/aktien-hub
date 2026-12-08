@@ -179,6 +179,13 @@ def verarbeiten(cands, state, test=False):
         if not test: done[c["key"]] = now_iso()
         if K.cat_group(out.get("category", "")) == "zahlen" and K.duplicate_of(c["sym"], out.get("category", "")):
             log("  Zahlen schon behandelt"); continue
+        dup = gleiche_meldung(c["sym"], out)
+        if dup:
+            pf = os.path.join(K.OUT_DIR, dup)
+            if len(out["body_markdown"]) > 1.2 * len(open(pf, encoding="utf-8").read()) and not test:
+                os.remove(pf); log("  ausfuehrlichere Fassung ersetzt:", dup)
+            else:
+                log("  gleiches Ereignis schon online:", dup); continue
         p = K.write_post(c, out, url, [], None, None, None, None)
         if p:
             log("  geschrieben:", os.path.basename(p))
@@ -216,6 +223,33 @@ def veroeffentlichen(n):
         if r.returncode:
             log(f"  {wf} nicht gestartet: {r.stderr[-120:]}")
     log(f"  {n} Meldung(en) veroeffentlicht, Auslieferung gestartet")
+
+
+def gleiche_meldung(sym, out):
+    """Datei einer heutigen Meldung zur selben Firma und zum selben Ereignis (gleiche Themengruppe oder sehr aehnliche Ueberschrift), sonst ''.
+    Ein Ereignis kommt oft als 8-K, Pressemitteilung und Nachtrag: es bleibt die ausfuehrlichere Fassung."""
+    heute = datetime.now().strftime("%Y-%m-%d")
+    wort = lambda t: {w for w in re.findall(r"[a-zäöüß0-9]{4,}", t.lower())}
+    neu = wort(out.get("title", ""))
+    for f in K.A.rel_all():
+        if not f.endswith(".md") or f.startswith(("_", "README")):
+            continue
+        try:
+            t = open(os.path.join(K.OUT_DIR, f), encoding="utf-8").read(4000)
+        except Exception:
+            continue
+        if not re.search(rf"^logo_symbol:\s*\"?{re.escape(sym)}\"?\s*$", t, re.M):
+            continue
+        md = re.search(r"^date:\s*(\d{4}-\d{2}-\d{2})", t, re.M)
+        if not md or md.group(1) != heute:
+            continue
+        mc = re.search(r"^category:\s*\"?([^\"\n]+?)\"?\s*$", t, re.M)
+        mt = re.search(r"^title:\s*\"?(.+?)\"?\s*$", t, re.M)
+        alt = wort(mt.group(1)) if mt else set()
+        jac = len(neu & alt) / max(1, len(neu | alt))
+        if jac >= 0.5 or (mc and K.cat_group(mc.group(1).strip()) == K.cat_group(out.get("category", "")) and jac >= 0.25):
+            return f
+    return ""
 
 
 def durchgang(by_cik, state):
