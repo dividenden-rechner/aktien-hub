@@ -22,9 +22,9 @@ def pruefen(r):
     if au is not None and ak and (dv is not None or sd is not None):
         calc = ((dv or 0) + (sd or 0)) * ak
         if abs(calc - au) > 0.08 * max(calc, au) + 1: f.append(f"Dividende x Aktien = {calc:.1f} vs. Ausschuettung {au:.1f}")
-    ocf, cx, fcf = g("Operativer_Cashflow"), g("Capex"), g("Freier_Cashflow")
-    if None not in (ocf, cx, fcf) and abs((ocf - cx) - fcf) > 1.5 and "ausgewiesen" not in (r.get("Hinweis","").lower()):
-        f.append(f"Hinweis: OCF-Capex = {ocf-cx:.1f}, FCF {fcf:.1f} (Unternehmensdefinition)")
+    ocf, cx = g("Operativer_Cashflow"), g("Capex"); fcf = g("Freier_Cashflow_berechnet") if "Freier_Cashflow_berechnet" in r else g("Freier_Cashflow")
+    if None not in (ocf, cx, fcf) and abs((ocf - cx) - fcf) > (0.15 if "Freier_Cashflow_berechnet" in r else 1.5) and "ausgewiesen" not in (r.get("Hinweis","").lower()):
+        f.append(f"{'' if 'Freier_Cashflow_berechnet' in r else 'Hinweis: '} OCF-Capex = {ocf-cx:.1f}, FCF {fcf:.1f} (Unternehmensdefinition)")
     fs, lm, nv = g("Finanzschulden"), g("Liquide_Mittel"), g("Nettoverschuldung")
     if None not in (fs, lm, nv) and abs((fs - lm) - nv) > 1.5 and "leasing" not in r.get("Hinweis","").lower():
         f.append(f"Finanzschulden-Liquide = {fs-lm:.1f} vs. Netto {nv:.1f}")
