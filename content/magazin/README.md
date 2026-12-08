@@ -24,10 +24,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (666)
+### Online (667)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 18:56 | Eli Lilly erhöht Dividende um 15 Prozent und beschließt 30-Milliarden-Rückkauf | [79738791_2026-12-08/8143_1856-eli-lilly-dividende-rueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8143_1856-eli-lilly-dividende-rueckkauf.md) |
 | 08.12.2026 18:25 | Volkswagen senkt die Prognose: Der Umbau kostet mehr, der Verkauf von Everllence bringt Milliarden | [79738791_2026-12-08/8174_1825-volkswagen-prognose-senkung-umbau-everllence-verkauf-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8174_1825-volkswagen-prognose-senkung-umbau-everllence-verkauf-cashflow.md) |
 | 08.12.2026 14:45 | Cloudflare und Nebius koppeln ihre Dienste: Schutz und Lastverteilung für KI-Anwendungen kommen direkt aus der Nebius-Cloud | [79738791_2026-12-08/8554_1445-cloudflare-nebius-partnerschaft-ki-cloud-sicherheit-lastverteilung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8554_1445-cloudflare-nebius-partnerschaft-ki-cloud-sicherheit-lastverteilung.md) |
 | 08.12.2026 14:40 | Novo Nordisk: Wegovy senkt das Gewicht von Frauen vor, in und nach den Wechseljahren deutlich | [79738791_2026-12-08/8559_1440-novo-nordisk-wegovy-wechseljahre-lancet-studienauswertung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8559_1440-novo-nordisk-wegovy-wechseljahre-lancet-studienauswertung.md) |
