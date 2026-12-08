@@ -2,7 +2,7 @@
 title: "MP Materials: Umsatz fast verdreifacht, Verlust halbiert – Neodym-Förderer wird im dritten Quartal bereinigt profitabel"
 description: "MP Materials steigert den Umsatz im dritten Quartal um 176 % auf 147,7 Mio. US-Dollar, verdient bereinigt 4 Cent je Aktie nach einem Verlust im Vorjahr und startet die Auslieferung von Magneten an GM. Unter dem Strich bleibt ein Verlust von 20,7 Mio. US-Dollar."
 date: 2026-11-06 11:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/mp-materials-q3-2026-kennzahlen.png

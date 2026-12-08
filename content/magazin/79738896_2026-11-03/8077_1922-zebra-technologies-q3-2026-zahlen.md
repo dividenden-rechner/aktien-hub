@@ -2,7 +2,7 @@
 title: "Zebra Technologies steigert bereinigten Q3-Gewinn auf 4,95 US-Dollar je Aktie"
 description: "Zebra Technologies steigert im dritten Quartal 2026 den Umsatz auf 1,61 Mrd. US-Dollar und erhöht den bereinigten Gewinn je Aktie auf 4,95 US-Dollar."
 date: 2026-11-03 19:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

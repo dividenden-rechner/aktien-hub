@@ -2,7 +2,7 @@
 title: "Automatic Data Processing: Umsätze im ersten Quartal 2027 bei 5,5 Milliarden US-Dollar"
 description: "Automatic Data Processing veröffentlicht die Ergebnisse für das erste Quartal des Fiskaljahres 2027 und hebt die Jahresprognose an."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

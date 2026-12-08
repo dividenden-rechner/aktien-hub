@@ -2,7 +2,7 @@
 title: "AMD: Umsatz +45 %, Rechenzentrum fast verdoppelt, Aktie nachbörslich +7 %"
 description: "AMD steigert den Umsatz im dritten Quartal 2026 auf 13,4 Mrd. USD (+45 %). Das Rechenzentrumsgeschäft wächst um 97 %, der bereinigte Gewinn je Aktie steigt auf 2,09 USD. Für das vierte Quartal peilt AMD rund 17 Mrd. USD Umsatz an."
 date: 2026-11-03 22:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://ir.amd.com/

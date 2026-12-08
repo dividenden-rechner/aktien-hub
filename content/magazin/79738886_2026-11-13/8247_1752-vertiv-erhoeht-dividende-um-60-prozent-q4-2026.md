@@ -2,7 +2,7 @@
 title: "Vertiv erhöht die jährliche Dividende um 60 Prozent auf 0,40 US-Dollar"
 description: "Vertiv erhöht die jährliche Bardividende um 60 Prozent auf 0,40 US-Dollar je Aktie und zahlt im vierten Quartal 0,10 US-Dollar aus."
 date: 2026-11-13 17:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

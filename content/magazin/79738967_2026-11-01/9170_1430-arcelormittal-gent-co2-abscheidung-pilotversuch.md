@@ -2,7 +2,7 @@
 title: "ArcelorMittal: CO2-Abscheidung im Stahlwerk Gent erreicht über 90 Prozent"
 description: "Ein Pilotversuch von ArcelorMittal, Mitsubishi Heavy Industries, BHP und Mitsubishi Development fängt im belgischen Gent über 90 % des CO2 aus Hochofengas ab. Die zweite Phase beginnt."
 date: 2026-11-01 14:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmensmeldung
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Diageo: Organischer Umsatz +1,4 % im ersten Quartal – Nordamerika schrumpft nur noch um 3,6 %, Prognose bestätigt"
 description: "Diageo wächst im ersten Quartal des Geschäftsjahres 2027 organisch um 1,4 %, die Spirituosen-Sparte Nordamerika sinkt weniger stark als erwartet. Die Jahresprognose bleibt unverändert."
 date: 2026-11-05 08:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/diageo-q1-geschaeftsjahr-2027-nordamerika-umsatz-foto.jpg

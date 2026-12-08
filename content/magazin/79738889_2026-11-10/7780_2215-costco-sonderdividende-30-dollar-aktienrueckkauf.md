@@ -2,7 +2,7 @@
 title: "Costco zahlt 30 US-Dollar Sonderdividende je Aktie und stockt Rückkauf auf 4 Milliarden auf"
 description: "Costco schüttet eine Sonderdividende von 30 US-Dollar je Aktie aus, zusammen etwa 13,3 Milliarden US-Dollar. Das Rückkaufprogramm über 4 Milliarden US-Dollar läuft bis November 2030."
 date: 2026-11-10 22:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

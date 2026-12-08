@@ -2,7 +2,7 @@
 title: "Wochenbilanz: Schwächste Börsenwoche seit Juni, warum der KI-Trade wackelt und was dagegen spricht"
 description: "Der Ölpreis fällt, die Demokraten gewinnen die Wahl, der Nasdaq bricht ein: Warum die Börsen in dieser Woche durchgeschüttelt wurden und was für und gegen eine Wende im KI-Boom spricht."
 date: 2026-11-07 09:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

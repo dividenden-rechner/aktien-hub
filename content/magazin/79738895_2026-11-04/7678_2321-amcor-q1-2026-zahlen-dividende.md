@@ -2,7 +2,7 @@
 title: "Amcor erzielt im Q1 bereinigten Gewinn von 0,95 US-Dollar je Aktie und erhöht Dividende"
 description: "Amcor verzeichnet im Q1 einen Nettoumsatz von 6,13 Mrd. US-Dollar und erhöht die Quartalsdividende auf 0,66 US-Dollar je Aktie."
 date: 2026-11-04 23:21
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

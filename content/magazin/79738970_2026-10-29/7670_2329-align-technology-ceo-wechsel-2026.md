@@ -2,7 +2,7 @@
 title: "Align Technology: Jennifer L. Davis wird neue CEO ab 31. Dezember 2026"
 description: "Align Technology ernennt Jennifer L. Davis zur neuen CEO mit Wirkung zum 31. Dezember 2026 als Nachfolgerin von Joseph M. Hogan."
 date: 2026-10-29 23:29
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

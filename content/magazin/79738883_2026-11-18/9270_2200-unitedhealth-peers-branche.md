@@ -2,7 +2,7 @@
 title: "UnitedHealth und die Peers: Warum die ganze Managed-Care-Branche gemeinsam fällt"
 description: "UnitedHealth verliert nach dem Medicare-Vorschlag der CMS deutlich, doch Humana, Centene und CVS Health geraten im selben Zug unter Druck. Ein Vergleich der Bewertungen zeigt, wo der Markt Unterschiede einpreist und wo nicht."
 date: 2026-11-18 22:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 slug: unitedhealth-peers-branche

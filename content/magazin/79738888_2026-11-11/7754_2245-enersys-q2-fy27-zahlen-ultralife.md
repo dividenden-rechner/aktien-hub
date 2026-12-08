@@ -2,7 +2,7 @@
 title: "EnerSys: Gewinn je Aktie steigt um ein Drittel, der Umsatz tritt auf der Stelle"
 description: "Der Batteriespezialist verdient im zweiten Geschäftsquartal deutlich mehr, verfehlt beim Umsatz aber die eigene Spanne. Rüstung und Rechenzentren tragen, Gabelstapler-Batterien bremsen. Ein Teil des Gewinns kommt aus einer US-Steuergutschrift."
 date: 2026-11-11 22:45
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://investor.enersys.com

@@ -2,7 +2,7 @@
 title: "Solventum hebt Jahresprognose nach Quartalsergebnis an"
 description: "Solventum meldet für das dritte Quartal 2026 einen Umsatz von 1,9 Mrd. US-Dollar und hebt die Jahresprognose für den bereinigten Gewinn je Aktie auf 7,20 bis 7,30 US-Dollar an."
 date: 2026-11-05 22:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

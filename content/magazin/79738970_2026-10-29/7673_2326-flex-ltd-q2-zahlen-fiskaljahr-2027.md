@@ -2,7 +2,7 @@
 title: "Flex Ltd.: 8,5 Milliarden US-Dollar Nettoumsatz im zweiten Quartal 2027"
 description: "Flex Ltd. meldet für das zweite Quartal des Fiskaljahres 2027 einen Nettoumsatz von 8,5 Milliarden US-Dollar und erhöht die Jahresprognose."
 date: 2026-10-29 23:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

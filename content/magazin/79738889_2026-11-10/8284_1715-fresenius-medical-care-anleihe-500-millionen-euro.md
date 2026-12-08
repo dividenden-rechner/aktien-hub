@@ -2,7 +2,7 @@
 title: "Fresenius Medical Care platziert 500 Millionen Euro schwere Anleihe"
 description: "Fresenius Medical Care begibt eine neue Anleihe über 500 Millionen Euro mit einer Laufzeit bis 2032 und einem Kupon von 4,250 Prozent."
 date: 2026-11-10 17:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

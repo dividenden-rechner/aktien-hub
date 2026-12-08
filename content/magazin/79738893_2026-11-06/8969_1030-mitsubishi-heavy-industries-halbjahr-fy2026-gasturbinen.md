@@ -2,7 +2,7 @@
 title: "Mitsubishi Heavy: Gasturbinen und Kernkraft treiben den Halbjahresgewinn um 45 %, Prognose und Rückkauf folgen"
 description: "Mitsubishi Heavy Industries steigert im ersten Halbjahr 2026/27 den Geschäftsgewinn um 45 % auf 249 Mrd. Yen, hebt die Jahresprognose an und kündigt einen Aktienrückkauf über bis zu 300 Mrd. Yen an. Die Aktie fällt am Freitag trotzdem."
 date: 2026-11-06 10:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/mitsubishi-heavy-halbjahr-fy2026-kennzahlen.png

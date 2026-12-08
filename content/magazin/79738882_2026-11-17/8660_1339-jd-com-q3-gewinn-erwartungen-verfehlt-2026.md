@@ -2,7 +2,7 @@
 title: "JD.com: Nettogewinn steigt um 22,6 % auf 6,5 Mrd. RMB, verfehlt aber Analysten-Erwartungen"
 description: "Trotz eines Gewinnsprungs um 22,6 % im dritten Quartal verfehlt JD.com die Analystenprognosen. Grund dafür sind ein verhaltener Konsum und hoher Wettbewerbsdruck."
 date: 2026-11-17 13:39
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

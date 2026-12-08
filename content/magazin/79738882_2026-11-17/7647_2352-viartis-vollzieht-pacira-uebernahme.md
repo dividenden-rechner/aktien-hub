@@ -2,7 +2,7 @@
 title: "Viatris schließt Pacira-Übernahme ab und erwartet Umsatzbeitrag bis 100 Mio. USD"
 description: "Viatris hat die Übernahme von Pacira BioSciences für 36,50 US-Dollar je Aktie vollzogen und erwartet einen Umsatzbeitrag von bis zu 100 Millionen US-Dollar für 2026."
 date: 2026-11-17 23:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

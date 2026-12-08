@@ -2,7 +2,7 @@
 title: "Unilever steigert Umsatz auf 13,3 Milliarden Euro und hebt Ausblick an"
 description: "Unilever legt Zahlen für das dritte Quartal 2026 vor. Der Umsatz wächst um 6,7 Prozent, getragen von Preisen und Volumen."
 date: 2026-10-28 15:47
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/unilever-q3-2026-trading-statement-foto.jpg

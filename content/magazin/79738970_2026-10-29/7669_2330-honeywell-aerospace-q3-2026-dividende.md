@@ -2,7 +2,7 @@
 title: "Honeywell Aerospace: Quartalszahlen und erste Dividende von 0,40 US-Dollar"
 description: "Honeywell Aerospace meldet Quartalszahlen und kündigt eine erste vierteljährliche Dividende von 0,40 US-Dollar je Aktie an."
 date: 2026-10-29 23:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

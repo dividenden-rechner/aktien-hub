@@ -2,7 +2,7 @@
 title: "Applied Materials: Bereinigter Gewinn verdoppelt sich fast im vierten Quartal"
 description: "Applied Materials übertrifft im vierten Quartal 2026 die Erwartungen mit einem Umsatzsprung auf 10,41 Milliarden US-Dollar und einem Gewinnplus von 92 Prozent."
 date: 2026-11-13 01:03
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

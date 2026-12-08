@@ -2,7 +2,7 @@
 title: "Arista Networks steigert Q3-Gewinn auf 1,22 US-Dollar je Aktie und hebt Ausblick an"
 description: "Arista Networks übertrifft im dritten Quartal 2026 die Erwartungen mit einem Umsatz von 3,66 Milliarden US-Dollar und hebt den Ausblick an."
 date: 2026-11-04 00:44
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

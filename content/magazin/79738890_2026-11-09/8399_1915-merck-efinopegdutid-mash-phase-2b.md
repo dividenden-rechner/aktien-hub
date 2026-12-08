@@ -2,7 +2,7 @@
 title: "Merck-Wirkstoff Efinopegdutid bringt bei bis zu 63 % der Leberpatienten die MASH-Entzündung zum Abklingen, Placebo 13 %"
 description: "Merck meldet positive Ergebnisse der Phase-2b-Studie zu Efinopegdutid bei MASH mit Leberfibrose. Die Daten wurden auf dem Liver Meeting vorgestellt und in The Lancet veröffentlicht."
 date: 2026-11-09 19:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 typ: kurz

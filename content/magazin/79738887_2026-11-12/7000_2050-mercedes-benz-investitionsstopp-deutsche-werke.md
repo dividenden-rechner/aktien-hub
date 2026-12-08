@@ -2,7 +2,7 @@
 title: "Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen"
 description: "Produktionsvorstand Schiebe stoppt im Intranet alle weiteren Investitionen in deutsche Standorte. Der Streit mit dem Betriebsrat um Arbeitszeit und Kosten eskaliert, die Aktie gibt nach."
 date: 2026-11-12 20:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 draft: false

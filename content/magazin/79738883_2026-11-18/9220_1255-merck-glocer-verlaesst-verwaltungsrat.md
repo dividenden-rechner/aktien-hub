@@ -2,7 +2,7 @@
 title: "Merck: Thomas Glocer verlässt den Verwaltungsrat, Douglas Baker wird Lead Director"
 description: "Thomas H. Glocer scheidet im Mai 2027 aus dem Verwaltungsrat von Merck aus. Douglas M. Baker jr. übernimmt ab 1. Januar 2027 die Rolle des unabhängigen Lead Directors."
 date: 2026-11-18 12:55
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

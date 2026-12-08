@@ -2,7 +2,7 @@
 title: "Charter Communications erzielt im dritten Quartal 14,92 Mrd. US-Dollar Umsatz bei Nettoverlust"
 description: "Charter Communications meldet Quartalszahlen mit einem Umsatz von 14,92 Milliarden US-Dollar und einem Nettoverlust von 2,40 Milliarden US-Dollar im dritten Quartal 2026."
 date: 2026-11-06 13:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

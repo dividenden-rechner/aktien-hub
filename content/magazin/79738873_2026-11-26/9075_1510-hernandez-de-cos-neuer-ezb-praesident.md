@@ -2,7 +2,7 @@
 title: "Hernández de Cos wird neuer EZB-Chef, Deutschland stellt den Chefvolkswirt"
 description: "Die Staats- und Regierungschefs haben sich auf den Spanier als Nachfolger von Christine Lagarde geeinigt. Mit ihm ziehen Markus Brunnermeier und Laurence Boone ins Direktorium. Was das für die Zinsen bedeutet."
 date: 2026-11-26 15:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_name: "Handelsblatt, 26. November 2026"

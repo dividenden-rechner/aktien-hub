@@ -2,7 +2,7 @@
 title: "MetLife erzielt im dritten Quartal 2026 Rekordgewinn je Aktie von 2,78 US-Dollar"
 description: "MetLife verzeichnet im dritten Quartal 2026 einen Rekordgewinn je Aktie von 2,78 US-Dollar und steigert den Nettogewinn auf 2,4 Milliarden US-Dollar."
 date: 2026-11-04 23:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "LyondellBasell verdient im Quartal 758 Millionen US-Dollar"
 description: "LyondellBasell legt die Zahlen für das dritte Quartal 2026 vor. Der Umsatz beläuft sich auf 8,5 Mrd. USD, der Nettogewinn liegt bei 758 Mio. USD."
 date: 2026-10-30 11:43
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 logo_name: "LyondellBasell Industries N.V."

@@ -2,7 +2,7 @@
 title: "Sumitomo Mitsui Financial Group steigert Halbjahresgewinn auf 1.003.155 Millionen Yen"
 description: "Sumitomo Mitsui Financial Group legt die Ergebnisse für das erste Halbjahr bis zum 30. September 2026 vor."
 date: 2026-11-13 17:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

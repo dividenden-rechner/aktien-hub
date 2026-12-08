@@ -2,7 +2,7 @@
 title: "U.S. Bancorp steigert Nettogewinn im dritten Quartal auf 2,09 Milliarden US-Dollar"
 description: "U.S. Bancorp veröffentlicht Finanzkennzahlen für das dritte Quartal 2026 mit einem Nettogewinn von 2,09 Milliarden US-Dollar."
 date: 2026-11-06 20:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

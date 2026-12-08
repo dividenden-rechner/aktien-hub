@@ -2,7 +2,7 @@
 title: "Ingersoll Rand ernennt neue Führungskräfte und verlängert Vertrag von CEO Vicente Reynal"
 description: "Ingersoll Rand meldet Fuehrungswechsel im Management und die Verlaenderung des CEO-Vertrags im Oktober 2026."
 date: 2026-10-30 23:48
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

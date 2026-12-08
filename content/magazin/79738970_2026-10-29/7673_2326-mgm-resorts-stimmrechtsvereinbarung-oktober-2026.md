@@ -2,7 +2,7 @@
 title: "MGM Resorts: Geänderte Stimmrechtsvereinbarung nach Rücknahme der Übernahme"
 description: "MGM Resorts ändert Stimmrechtsvereinbarung nach Rücknahme eines Übernahmeangebots."
 date: 2026-10-29 23:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

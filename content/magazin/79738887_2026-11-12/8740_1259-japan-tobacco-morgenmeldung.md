@@ -2,7 +2,7 @@
 title: "Kurssprung und Dividendenfokus bei Japan Tobacco"
 description: "Eine Analyse zur aktuellen Entwicklung bei Japan Tobacco mit Blick auf Kennzahlen, Risiken und Einordnung."
 date: 2026-11-12 12:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

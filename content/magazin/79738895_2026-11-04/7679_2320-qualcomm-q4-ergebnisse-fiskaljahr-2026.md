@@ -2,7 +2,7 @@
 title: "Qualcomm erzielt im Q4 bereinigten Gewinn von 2,17 US-Dollar je Aktie"
 description: "Qualcomm erzielt im vierten Quartal 2026 einen bereinigten Gewinn von 2,17 US-Dollar je Aktie und gibt Ausblick auf das neue Fiskaljahr."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

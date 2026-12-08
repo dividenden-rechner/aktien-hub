@@ -2,7 +2,7 @@
 title: "Kohl's kehrt zum Wachstum zurück, die Aktie springt um knapp 20 Prozent"
 description: "Der Kaufhauskonzern wächst im dritten Quartal um 1,3 Prozent und hebt die Prognose an. Vom Gewinn je Aktie stammen allerdings 1,83 US-Dollar aus Einmaleffekten."
 date: 2026-11-24 13:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Nike peilt bis 2031 bereinigten Gewinn je Aktie von 3,00 bis 3,50 US-Dollar an"
 description: "Nike stellt auf dem Investor Day den Finanzrahmen bis 2031 vor und plant Dividendenausschüttungen in Höhe von rund 12 Milliarden US-Dollar."
 date: 2026-11-17 23:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

@@ -2,7 +2,7 @@
 title: "NTT wird ab 2027 offizieller Partner des McLaren Formel-1-Teams"
 description: "NTT wird ab der Saison 2027 offizieller Partner des McLaren Mastercard Formula 1 Teams."
 date: 2026-11-04 08:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

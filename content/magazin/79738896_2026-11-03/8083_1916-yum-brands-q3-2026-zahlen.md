@@ -2,7 +2,7 @@
 title: "Yum! Brands erzielt im dritten Quartal GAAP-Gewinn je Aktie von 5,92 US-Dollar"
 description: "Yum! Brands veröffentlicht die Ergebnisse für das dritte Quartal 2026 mit einem GAAP-Gewinn je Aktie von 5,92 US-Dollar."
 date: 2026-11-03 19:16
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

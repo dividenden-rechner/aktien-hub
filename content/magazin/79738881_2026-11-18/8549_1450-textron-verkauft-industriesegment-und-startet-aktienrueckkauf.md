@@ -2,7 +2,7 @@
 title: "Textron verkauft Industriesegment für 1,2 Mrd. US-Dollar und plant Aktienrückkäufe"
 description: "Textron veräußert sein Industriesegment für 1,2 Mrd. US-Dollar und startet ein neues Aktienrückkaufprogramm für bis zu 35 Millionen Anteile."
 date: 2026-11-18 14:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Siemens Healthineers gliedert Diagnostik als „Olyrian Diagnostics“ aus und benennt sich in „Healthineers“ um"
 description: "Siemens Healthineers startet die Ausgliederung des Labordiagnostik-Geschäfts, das bis Mitte 2028 als eigenständiges Unternehmen unter dem Namen Olyrian Diagnostics arbeiten soll. Der Konzern selbst heißt künftig nur noch Healthineers."
 date: 2026-11-05 07:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmensmeldungen
 logo_name: "Siemens Healthineers"

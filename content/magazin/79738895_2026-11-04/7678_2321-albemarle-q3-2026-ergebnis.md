@@ -2,7 +2,7 @@
 title: "Albemarle erzielt im Q3 bereinigten Gewinn von 2,58 US-Dollar je Aktie und hebt Segment-Ausblick an"
 description: "Albemarle Corporation erzielt im dritten Quartal 2026 einen Nettogewinn von 297 Millionen US-Dollar und steigert den Umsatz auf 1,6 Milliarden US-Dollar."
 date: 2026-11-04 23:21
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

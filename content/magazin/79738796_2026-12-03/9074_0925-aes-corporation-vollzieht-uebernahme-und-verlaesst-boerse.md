@@ -2,7 +2,7 @@
 title: "AES Corporation vollzieht Übernahme für 10,7 Milliarden US-Dollar"
 description: "AES Corporation vollzieht milliardenschwere Übernahme durch ein Konsortium und verlässt die Börse."
 date: 2026-12-03 09:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

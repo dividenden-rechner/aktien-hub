@@ -2,7 +2,7 @@
 title: "CrowdStrike übernimmt Zscaler in einem 43,9-Milliarden-US-Dollar-Aktientausch"
 description: "CrowdStrike übernimmt Zscaler in einer Transaktion im Wert von rund 43,9 Milliarden US-Dollar durch einen Aktientausch."
 date: 2026-11-24 04:11
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

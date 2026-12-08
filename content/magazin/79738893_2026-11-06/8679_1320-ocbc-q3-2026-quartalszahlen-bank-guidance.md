@@ -2,7 +2,7 @@
 title: "OCBC: Gewinn steigt im dritten Quartal um 3 % auf 2,04 Mrd. S$, Bankgeschäft auf Rekord, Prognose angehoben"
 description: "Die Singapurer Großbank OCBC steigert den Quartalsgewinn um 3 % auf 2,04 Milliarden Singapur-Dollar und hebt die Prognose für 2026 an. Gegenüber dem Vorquartal fällt der Gewinn um 8 %, weil die Versicherungstochter Great Eastern Wertverluste auf Anleihen verbucht."
 date: 2026-11-06 13:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/ocbc-q3-2026-highlights.png

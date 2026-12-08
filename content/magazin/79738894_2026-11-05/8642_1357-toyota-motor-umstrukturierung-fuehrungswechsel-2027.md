@@ -2,7 +2,7 @@
 title: "Toyota Motor ordnet Konzernstruktur neu und besetzt Führungspositionen um"
 description: "Toyota Motor Corporation kündigt zum 1. Januar 2027 eine umfassende organisatorische Umstrukturierung und zahlreiche Neubesetzungen in der Führungsebene an."
 date: 2026-11-05 13:57
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

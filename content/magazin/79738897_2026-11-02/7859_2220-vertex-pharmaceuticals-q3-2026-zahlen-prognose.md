@@ -2,7 +2,7 @@
 title: "Vertex hebt die Jahresprognose an: Casgevy und Journavx legen zu, die Übernahme drückt den Gewinn"
 description: "Vertex steigert den Umsatz im dritten Quartal 2026 auf 3,44 Milliarden US-Dollar und hebt die Prognose an. Der Gewinn nach US-GAAP sinkt wegen Kosten der Crinetics-Übernahme."
 date: 2026-11-02 22:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results

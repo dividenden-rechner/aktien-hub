@@ -2,7 +2,7 @@
 title: "Marvell schluckt Lumentum für 115 Mrd. USD: All-Stock-Deal bringt 23,9 % Aufschlag"
 description: "Marvell übernimmt Lumentum in einem reinen Aktientausch über 115,0 Mrd. USD. Lumentum-Aktionäre erhalten 4,500 Marvell-Aktien je Anteilschein."
 date: 2026-11-02 17:17
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Fusion & Übernahme
 image: assets/magazin/marvell-uebernahme-lumentum-2026-foto.jpg

@@ -2,7 +2,7 @@
 title: "UDR steigert Q3-Nettogewinn auf 0,67 US-Dollar je Aktie und hebt Prognose an"
 description: "UDR veröffentlicht die Ergebnisse für das dritte Quartal 2026 und erhöht die Prognose für das Gesamtjahr."
 date: 2026-11-03 03:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Mitsubishi UFJ Financial Group hebt Gewinnziel an und erhöht Jahresdividende auf 100 Yen"
 description: "Mitsubishi UFJ Financial Group hebt das Gewinnziel und die Jahresdividende je Aktie für das Geschäftsjahr 2027 an."
 date: 2026-11-13 17:54
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

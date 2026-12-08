@@ -2,7 +2,7 @@
 title: "Global Payments steigert bereinigten Gewinn auf 3,58 US-Dollar je Aktie"
 description: "Global Payments erzielt bereinigten Gewinn von 3,58 US-Dollar je Aktie und bestätigt Jahresprognose. Dividende von 0,25 US-Dollar je Aktie für Dezember angekündigt."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

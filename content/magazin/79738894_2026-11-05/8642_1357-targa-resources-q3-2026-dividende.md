@@ -2,7 +2,7 @@
 title: "Targa Resources steigert EBITDA auf 1,50 Mrd. US-Dollar und plant Dividendenerhöhung"
 description: "Targa Resources steigert das bereinigte EBITDA auf 1,50 Mrd. US-Dollar und stellt eine Dividendenerhöhung um 20 Prozent für 2027 in Aussicht."
 date: 2026-11-05 13:57
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

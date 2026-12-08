@@ -2,7 +2,7 @@
 title: "T-Mobile US steigert Gewinn je Aktie im dritten Quartal 2026 auf 3,22 US-Dollar"
 description: "T-Mobile US steigert im dritten Quartal 2026 den Gewinn je Aktie auf 3,22 US-Dollar und hebt die Prognose für das Gesamtjahr an."
 date: 2026-10-29 23:29
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

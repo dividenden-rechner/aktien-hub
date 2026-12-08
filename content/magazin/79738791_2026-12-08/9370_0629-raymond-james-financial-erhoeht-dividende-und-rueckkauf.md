@@ -2,7 +2,7 @@
 title: "Raymond James Financial erhöht Dividende um 11 Prozent und startet Rückkauf"
 description: "Raymond James Financial erhoeht die Quartalsdividende um 11 Prozent und startet ein Aktienrueckkaufprogramm ueber 2 Milliarden US-Dollar."
 date: 2026-12-08 06:29
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

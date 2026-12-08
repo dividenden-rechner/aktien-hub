@@ -2,7 +2,7 @@
 title: "Microsoft steigert Umsatz im ersten Quartal auf 92,3 Milliarden US-Dollar"
 description: "Microsoft wächst im Auftaktquartal 2027 deutlich beim Umsatz und Gewinn, angetrieben von starken Cloud-Erlösen und Azure."
 date: 2026-10-29 09:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/microsoft-q1-2027-zahlen-foto.jpg

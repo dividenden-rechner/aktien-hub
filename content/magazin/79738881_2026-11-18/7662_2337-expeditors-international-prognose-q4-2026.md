@@ -2,7 +2,7 @@
 title: "Expeditors International stellt Gewinnausblick für Q4 und das Jahr 2026 vor"
 description: "Expeditors International prognostiziert für das vierte Quartal 2026 einen Gewinn je Aktie von 2,70 bis 3,00 US-Dollar."
 date: 2026-11-18 23:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

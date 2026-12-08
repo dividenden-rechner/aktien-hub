@@ -2,7 +2,7 @@
 title: "Parker Hannifin erzielt Rekordgewinn von 8,90 US-Dollar je Aktie im ersten Quartal"
 description: "Parker Hannifin steigert den bereinigten Gewinn je Aktie auf 8,90 US-Dollar und hebt die Jahresprognose nach einem Rekordquartal an."
 date: 2026-11-05 22:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

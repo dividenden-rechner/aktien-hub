@@ -2,7 +2,7 @@
 title: "Novartis erhöht die Gewinnprognose, neue Medikamente laufen gut"
 description: "Novartis hebt die Gewinnprognose für das Gesamtjahr 2026 an. Grund sind ein höheres operatives Kernergebnis und stark nachgefragte Wachstums-Medikamente."
 date: 2026-10-27 09:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/novartis-q3-2026-ergebnisse-foto.jpg

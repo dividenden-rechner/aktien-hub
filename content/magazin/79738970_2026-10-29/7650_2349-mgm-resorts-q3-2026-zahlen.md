@@ -2,7 +2,7 @@
 title: "MGM Resorts: Nettoverlust von 17 Millionen US-Dollar im Q3 2026"
 description: "MGM Resorts International meldet die Geschaeftsergebnisse fuer das dritte Quartal 2026 mit einem Umsatz von 4,2 Milliarden US-Dollar."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

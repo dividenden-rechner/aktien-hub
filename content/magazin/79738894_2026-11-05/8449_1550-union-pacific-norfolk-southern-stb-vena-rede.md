@@ -2,7 +2,7 @@
 title: "Union Pacific −1,5 %, Norfolk Southern −1 %: Bahnaufsicht gibt Rede von Konzernchef Vena frei"
 description: "Die US-Bahnaufsicht STB lehnt es ab, eine Rede von Union-Pacific-Chef Jim Vena geheim zu halten. Darin soll er Kunden, die die Übernahme von Norfolk Southern ablehnen, mit höheren Gebühren gedroht haben. Beide Aktien geben nach."
 date: 2026-11-05 15:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 story_text: "Die US-Bahnaufsicht STB lässt eine Rede von Union-Pacific-Chef Jim Vena nicht geheim halten. Darin soll er Kunden, die gegen die Übernahme von Norfolk Southern sind, mit höheren Gebühren gedroht haben. Beide Aktien geben nach.\nDas ist kein Urteil über den Deal. Die Behörde sagt nur, dass Belege für angedrohte Vergeltung für die Prüfung von Marktmacht wichtig sein können. Union Pacific hat sich bislang nicht öffentlich dazu geäußert, es sind bisher nur Vorwürfe.\nDas Vorhaben hat 85 Mrd. Dollar Volumen, 320 Dollar je Norfolk-Aktie. Fällt es durch, zahlt Union Pacific 2,5 Mrd. Dollar Gebühr. Der Abschluss ist für Anfang 2027 geplant, die Prüfung zieht sich aber schon seit Januar."

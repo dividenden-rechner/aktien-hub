@@ -2,7 +2,7 @@
 title: "Alibaba Group Holding Ltd gibt Termin für Quartalszahlen bekannt"
 description: "Alibaba Group Holding Ltd kündigt die Veröffentlichung ihrer Quartalszahlen für den 19. November 2026 an."
 date: 2026-11-06 13:34
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

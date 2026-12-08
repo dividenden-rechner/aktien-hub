@@ -2,7 +2,7 @@
 title: "Quanta Services verzeichnet 694,9 Millionen US-Dollar Q3-Nettogewinn"
 description: "Quanta Services legt Ergebnisse für das dritte Quartal 2026 vor und erhöht die Gesamtjahresprognose."
 date: 2026-10-29 23:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

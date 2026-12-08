@@ -2,7 +2,7 @@
 title: "American Tower erstritten 525 Millionen US-Dollar in DISH-Vergleich"
 description: "American Tower erzielt einen vorgeschlagenen Vergleich ueber 525 Millionen US-Dollar im Rechtsstreit mit DISH und EchoStar."
 date: 2026-11-24 04:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz

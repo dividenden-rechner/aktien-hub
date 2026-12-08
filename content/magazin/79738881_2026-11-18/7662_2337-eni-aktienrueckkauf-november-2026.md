@@ -2,7 +2,7 @@
 title: "Eni investiert 115,00 Millionen Euro in den Rückkauf eigener Aktien"
 description: "Eni hat zwischen dem 9. und 13. November 2026 eigene Aktien im Wert von 115,00 Millionen Euro erworben."
 date: 2026-11-18 23:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

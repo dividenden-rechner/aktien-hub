@@ -2,7 +2,7 @@
 title: "BP startet Rückkaufangebot für US-Dollar-Anleihen im Volumen von bis zu 6 Mrd. US-Dollar"
 description: "BP startet ein Rückkaufprogramm für ausstehende US-Dollar-Anleihen mit einem Gesamtvolumen von bis zu 6 Milliarden US-Dollar."
 date: 2026-11-17 15:11
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

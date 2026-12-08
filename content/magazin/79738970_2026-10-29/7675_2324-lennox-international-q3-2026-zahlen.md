@@ -2,7 +2,7 @@
 title: "Lennox International: 1,6 Milliarden US-Dollar Umsatz im Q3 2026"
 description: "Lennox International meldet im dritten Quartal 2026 einen Umsatz von 1,6 Milliarden US-Dollar und aktualisiert die Jahresprognose."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

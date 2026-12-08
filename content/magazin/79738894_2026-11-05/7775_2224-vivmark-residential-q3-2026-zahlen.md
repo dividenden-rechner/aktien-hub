@@ -2,7 +2,7 @@
 title: "Vivmark Residential steigert bereinigten Gewinn auf 1,03 US-Dollar je Aktie"
 description: "Vivmark Residential steigert den bereinigten Gewinn (Core FFO) im dritten Quartal 2026 auf 1,03 US-Dollar je Aktie und erhöht die Synergieerwartungen."
 date: 2026-11-05 22:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Emcor Group steigert Q3-Umsatz 2026 auf 5,54 Milliarden US-Dollar"
 description: "Emcor Group meldet Rekordergebnisse für das dritte Quartal 2026, erhöht die Jahresprognose und weitet das Aktienrückkaufprogramm aus."
 date: 2026-10-30 00:28
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

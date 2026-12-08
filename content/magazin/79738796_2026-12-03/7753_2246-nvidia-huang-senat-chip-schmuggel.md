@@ -2,7 +2,7 @@
 title: "So war die Nvidia-Grillparty: Senatoren nehmen Jensen Huang ins Kreuzverhör"
 description: "Mehr als drei Stunden musste sich Nvidia-Chef Jensen Huang vor dem US-Senat erklären. Im Mittelpunkt standen Chip-Schmuggel nach China, seine Kontakte zu Donald Trump und Fragen zu seiner Glaubwürdigkeit."
 date: 2026-12-03 22:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmen
 kein_logo: ja

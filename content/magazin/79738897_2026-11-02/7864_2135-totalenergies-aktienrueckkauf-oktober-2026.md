@@ -2,7 +2,7 @@
 title: "TotalEnergies kauft eigene Aktien für 117,57 Millionen Euro zurück"
 description: "TotalEnergies hat vom 28. September bis zum 2. Oktober 2026 eigene Aktien im Wert von rund 117,57 Millionen Euro zurückgekauft."
 date: 2026-11-02 21:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

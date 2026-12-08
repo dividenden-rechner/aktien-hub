@@ -2,7 +2,7 @@
 title: "Williams-Sonoma: Bereinigter Gewinn je Aktie klettert im Q3 auf 2,19 US-Dollar"
 description: "Williams-Sonoma steigert im dritten Quartal 2026 den Nettoumsatz auf 1,99 Mrd. US-Dollar und erhöht den bereinigten Gewinn je Aktie auf 2,19 US-Dollar."
 date: 2026-11-19 15:06
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

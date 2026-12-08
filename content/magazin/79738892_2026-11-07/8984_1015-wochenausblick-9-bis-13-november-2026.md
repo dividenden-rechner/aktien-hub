@@ -2,7 +2,7 @@
 title: "Wochenausblick: Die Zinserhöhung rückt näher, dazu Inflationszahlen und Zahlen von Siemens, Allianz und Cisco"
 description: "Was in der Woche vom 9. bis 13. November zählt: die US-Inflation am Dienstag, viele Notenbanker, Anleiheauktionen und Quartalszahlen von Siemens, Allianz, Munich Re, RWE, Cisco und Applied Materials."
 date: 2026-11-07 10:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

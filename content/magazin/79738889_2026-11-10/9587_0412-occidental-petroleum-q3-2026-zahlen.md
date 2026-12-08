@@ -2,7 +2,7 @@
 title: "Occidental Petroleum meldet im dritten Quartal bereinigten Gewinn von 1,91 US-Dollar je Aktie"
 description: "Occidental Petroleum legt die Ergebnisse für das dritte Quartal 2026 vor und senkt die Hauptverschuldung weiter."
 date: 2026-11-10 04:12
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

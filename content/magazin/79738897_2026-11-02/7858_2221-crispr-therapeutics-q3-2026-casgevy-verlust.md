@@ -2,7 +2,7 @@
 title: "CRISPR Therapeutics: Casgevy-Umsatz steigt auf 99 Millionen US-Dollar, der Verlust bleibt"
 description: "CRISPR Therapeutics meldet für das dritte Quartal 2026 einen Verlust von 111,4 Millionen US-Dollar. Der Umsatz mit Casgevy wächst, die Kasse liegt bei 2,28 Milliarden US-Dollar."
 date: 2026-11-02 22:21
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.sec.gov/Archives/edgar/data/0001674416/000119312526443644/crsp-ex99_1.htm

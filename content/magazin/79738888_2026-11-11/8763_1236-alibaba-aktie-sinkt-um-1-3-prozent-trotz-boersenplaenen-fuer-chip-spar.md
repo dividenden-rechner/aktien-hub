@@ -2,7 +2,7 @@
 title: "Alibaba-Aktie sinkt um 1,3 % trotz Börsenplänen für Chip-Sparte T-Head"
 description: "Alibaba hat den vertraulichen Antrag für den Börsengang seiner Chip-Tochter T-Head in Hongkong eingereicht. Die Aktie gab dennoch um 1,3 % nach."
 date: 2026-11-11 12:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

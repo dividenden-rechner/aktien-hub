@@ -2,7 +2,7 @@
 title: "Pernod Ricard: Free Cashflow steigt, die Dividende bleibt knapp gedeckt"
 description: "Pernod Ricard spart bei Investitionen und steigert so den Free Cashflow um 6 Prozent. Er deckt die Dividende von 4,70 Euro gerade so, Schulden sinken nur durch Verkäufe."
 date: 2026-11-02 20:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Pernod Ricard"

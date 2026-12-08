@@ -2,7 +2,7 @@
 title: "+2,5 % nach Pentagon-Entscheidung: WuXi AppTec erholt sich von US-Schwarzer Liste"
 description: "Die Aktie von WuXi AppTec legt nach der Streichung von der US-Militärliste zu. Ein juristischer Erfolg sorgt für Erleichterung an der Börse."
 date: 2026-11-10 10:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

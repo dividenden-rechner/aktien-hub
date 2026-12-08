@@ -2,7 +2,7 @@
 title: "Xcel Energy begibt aufgestockte Wandelanleihe im Volumen von 2,2 Mrd. US-Dollar"
 description: "Xcel Energy begibt eine aufgestockte Wandelanleihe über 2,2 Milliarden US-Dollar mit Fälligkeit im Jahr 2027."
 date: 2026-11-03 19:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz

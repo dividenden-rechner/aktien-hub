@@ -2,7 +2,7 @@
 title: "Monster Beverage steigert Gewinn je Aktie im dritten Quartal auf 0,29 US-Dollar"
 description: "Monster Beverage steigert im dritten Quartal 2026 Nettoumsatz auf 2,56 Milliarden US-Dollar und erhöht den Gewinn je Aktie auf 0,29 US-Dollar."
 date: 2026-11-06 04:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

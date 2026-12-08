@@ -2,7 +2,7 @@
 title: "Abbott: 97 % Verfahrenserfolg in Zulassungsstudie für SonicForce-System"
 description: "Abbott erreicht in der TECTONIC-Studie für das SonicForce-IVL-System 97 Prozent Verfahrenserfolg und eine niedrige Komplikationsrate von 0,3 Prozent."
 date: 2026-11-01 22:03
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 image: assets/magazin/abbott-sonicforce-tectonic-studie-2026-foto.jpg

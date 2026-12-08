@@ -2,7 +2,7 @@
 title: "DTE Energy verkauft Vantage-Sparte für 3 Mrd. US-Dollar und steigert operativen Gewinn"
 description: "DTE Energy verkauft DTE Vantage für rund 3 Mrd. US-Dollar und steigert den operativen Gewinn im dritten Quartal 2026 auf 2,30 US-Dollar je Aktie."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

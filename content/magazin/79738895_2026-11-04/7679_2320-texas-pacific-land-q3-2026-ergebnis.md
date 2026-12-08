@@ -2,7 +2,7 @@
 title: "Texas Pacific Land Corporation erzielt im dritten Quartal Nettogewinn von 167,37 Millionen US-Dollar"
 description: "Texas Pacific Land Corporation erzielt im dritten Quartal 2026 einen Nettogewinn von 167,37 Millionen US-Dollar beziehungsweise 2,42 US-Dollar je Aktie."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

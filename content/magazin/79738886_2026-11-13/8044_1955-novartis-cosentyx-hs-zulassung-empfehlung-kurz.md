@@ -2,7 +2,7 @@
 title: "Novartis: EU-Ausschuss empfiehlt Cosentyx für Jugendliche mit Hidradenitis suppurativa"
 description: "Der EMA-Ausschuss CHMP empfiehlt Cosentyx für Jugendliche ab 12 Jahren mit Hidradenitis suppurativa. Die endgültige EU-Entscheidung soll in etwa zwei Monaten fallen."
 date: 2026-11-13 19:55
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

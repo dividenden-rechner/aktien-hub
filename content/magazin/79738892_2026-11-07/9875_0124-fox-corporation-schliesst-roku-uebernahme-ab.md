@@ -2,7 +2,7 @@
 title: "Fox Corporation schließt Roku-Übernahme ab und plant Synergien von 400 Mio. US-Dollar"
 description: "Fox Corporation schließt die Übernahme von Roku ab. Aktionäre erhalten je Aktie 95,30 US-Dollar und 0,9799 Aktien von Fox."
 date: 2026-11-07 01:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Komatsu hebt Jahresprognose nach Umsatzplus im Halbjahr an"
 description: "Komatsu steigert im ersten Halbjahr 2026 den Umsatz um 14,1 Prozent auf 2.158,6 Milliarden Yen und hebt die Gesamtjahresprognose an."
 date: 2026-10-29 08:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Halbjahreszahlen
 image: assets/magazin/komatsu-halbjahreszahlen-2026-foto.jpg

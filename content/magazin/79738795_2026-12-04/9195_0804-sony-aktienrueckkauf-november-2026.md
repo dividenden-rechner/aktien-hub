@@ -2,7 +2,7 @@
 title: "Sony Group kauft im November Aktien für 58,2 Milliarden Yen zurück"
 description: "Sony hat im November 2026 eigene Aktien im Wert von rund 58,2 Milliarden Yen zurückgekauft und nähert sich dem Ziel des Gesamtprogramms."
 date: 2026-12-04 08:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

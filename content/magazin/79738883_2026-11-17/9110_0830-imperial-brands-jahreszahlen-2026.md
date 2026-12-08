@@ -2,7 +2,7 @@
 title: "Imperial Brands 2026: Gewinn je Aktie plus 8,8 %, aber der Berichtsgewinn fällt"
 description: "Imperial Brands hat die Zahlen für das Geschäftsjahr bis 30. September 2026 vorgelegt. Das bereinigte Betriebsergebnis wächst um 3,7 %, die Dividende um 4 %, der Rückkauf für FY27 steigt auf 1,5 Mrd. £. Was die Zahlen zeigen und wo die Fragezeichen liegen."
 date: 2026-11-18 08:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Imperial Brands"

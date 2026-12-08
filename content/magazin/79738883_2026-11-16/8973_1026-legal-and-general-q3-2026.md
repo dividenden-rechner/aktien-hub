@@ -2,7 +2,7 @@
 title: "Legal & General: Positives Q3-Momentum hält Konzern auf Kurs für Strategieziele"
 description: "Legal & General verzeichnet im dritten Quartal 2026 ein positives Momentum und bestätigt die Erreichung seiner strategischen Zielsetzungen."
 date: 2026-11-16 10:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1771749372003-193cddcc3c6b?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8b2Zmc2hvcmUlMjB3aW5kJTIwdHVyYmluZSUyMGZhcm18ZW58MXwwfHx8MTc5NDgyMTIyNnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

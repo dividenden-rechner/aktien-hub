@@ -2,7 +2,7 @@
 title: "ING Groep N.V.: Nettoergebnis im 3Q 2026 bei 1.850 Millionen Euro"
 description: "ING Groep N.V. verzeichnet im dritten Quartal 2026 ein Nettoergebnis von 1.850 Millionen Euro und kündigt eine Kapitaldistribution an."
 date: 2026-10-30 00:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

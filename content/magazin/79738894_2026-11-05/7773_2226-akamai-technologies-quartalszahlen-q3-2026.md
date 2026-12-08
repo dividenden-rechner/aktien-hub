@@ -2,7 +2,7 @@
 title: "Akamai Technologies wächst im dritten Quartal auf 1,12 Mrd. US-Dollar Umsatz"
 description: "Akamai Technologies erzielt im dritten Quartal 2026 einen Umsatz von 1,12 Mrd. US-Dollar und gibt einen optimistischen Ausblick auf die Jahre 2027 und 2028."
 date: 2026-11-05 22:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

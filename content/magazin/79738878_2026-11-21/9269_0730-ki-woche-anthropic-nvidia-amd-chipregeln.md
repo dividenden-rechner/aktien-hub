@@ -2,7 +2,7 @@
 title: "Rekord-Börsengang, Chef weg, neue Chipregeln: Die KI-Woche drückt Nvidia um 10 %"
 description: "Anthropic sammelt so viel Geld ein wie kein Börsenneuling zuvor, Nvidia schließt die Rückkehr von Jensen Huang aus, AMD gerät unter Beschuss, und Washington zieht die Exportregeln für Chips deutlich an. Was die Woche für Anleger bedeutet."
 date: 2026-11-21 07:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

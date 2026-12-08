@@ -2,7 +2,7 @@
 title: "Zealand Pharma: EU-Zulassung für Zeydovio bei Kurzdarmsyndrom"
 description: "Die EU-Kommission hat Zeydovio (Glepaglutid) für erwachsene Patienten mit Kurzdarmsyndrom zugelassen. Zealand sucht nun einen Partner für die weltweite Vermarktung."
 date: 2026-11-13 19:56
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

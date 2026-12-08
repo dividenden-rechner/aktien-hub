@@ -2,7 +2,7 @@
 title: "Garmin: Rekordumsatz von 1,99 Mrd. USD im dritten Quartal 2026"
 description: "Garmin veröffentlicht Rekordergebnisse für das dritte Quartal 2026, hebt die Jahresprognose an und bestätigt den nächsten Dividendentermin."
 date: 2026-10-29 23:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

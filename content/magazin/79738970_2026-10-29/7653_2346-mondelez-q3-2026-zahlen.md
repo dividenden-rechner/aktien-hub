@@ -2,7 +2,7 @@
 title: "Mondelēz steigert Umsatz und Nettogewinn im dritten Quartal"
 description: "Mondelēz International legt Zahlen für das dritte Quartal 2026 vor und verzeichnet Zuwächse bei Umsatz und Gewinn."
 date: 2026-10-29 23:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/mondelez-q3-2026-zahlen-foto.jpg

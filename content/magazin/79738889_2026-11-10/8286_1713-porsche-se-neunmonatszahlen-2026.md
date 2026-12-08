@@ -2,7 +2,7 @@
 title: "Porsche SE rutscht nach Millionen-Wertminderung tief in die roten Zahlen"
 description: "Die Porsche SE verzeichnet in den ersten neun Monaten 2026 ein Konzernergebnis nach Steuern von minus 2,8 Milliarden Euro und passt die Prognose an."
 date: 2026-11-10 17:13
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Intuit: Gewinn plus 56 %, doch der Ausblick drückt die Aktie um 10 %"
 description: "Intuit übertrifft im ersten Geschäftsquartal die Erwartungen deutlich. Der schwache Ausblick auf die Steuersaison, ein langsameres Credit Karma und der Verkauf von Mailchimp schicken die Aktie trotzdem auf Talfahrt."
 date: 2026-11-20 10:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 aufmacher: ja

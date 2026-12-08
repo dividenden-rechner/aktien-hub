@@ -2,7 +2,7 @@
 title: "Kraft Heinz: Umsatz −2 % auf 6,1 Mrd. USD, Gewinn −13 % – Prognose leicht angehoben"
 description: "Kraft Heinz verzeichnet im dritten Quartal 2026 einen Umsatz- und Gewinnrückgang. Zugleich verkauft der Konzern sein nordamerikanisches Kaffeegeschäft für 650 Mio. USD an One Rock Capital Partners und hebt den Ausblick leicht an."
 date: 2026-11-04 13:42
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1569790554690-1c0877b2fc6c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8SGVpbnolMjBrZXRjaHVwJTIwYm90dGxlJTIwb24lMjB0YWJsZXxlbnwxfDB8fHwxNzkzNzk2MTU4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

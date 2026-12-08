@@ -2,7 +2,7 @@
 title: "BBVA meldet Zwischenstand von 239,69 Millionen Euro beim Aktienrückkauf"
 description: "BBVA teilt den Zwischenstand des aktuellen Aktienrückkaufprogramms mit und meldet ein Volumen von rund 239,69 Millionen Euro."
 date: 2026-11-03 19:18
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

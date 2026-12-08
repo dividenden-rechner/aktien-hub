@@ -2,7 +2,7 @@
 title: "GSK: Q3-Umsatz von 8,887 Mrd. Pfund und Dividende von 17p"
 description: "GSK legt die Ergebnisse für das dritte Quartal 2026 vor und deklariert eine Dividende von 17p je Aktie."
 date: 2026-10-30 00:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

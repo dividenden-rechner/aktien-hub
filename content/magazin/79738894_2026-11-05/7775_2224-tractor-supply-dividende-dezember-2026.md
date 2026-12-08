@@ -2,7 +2,7 @@
 title: "Tractor Supply Company schüttet Quartalsdividende von 0,24 US-Dollar aus"
 description: "Tractor Supply Company schüttet eine vierteljährliche Dividende von 0,24 US-Dollar je Aktie an seine Aktionäre aus."
 date: 2026-11-05 22:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

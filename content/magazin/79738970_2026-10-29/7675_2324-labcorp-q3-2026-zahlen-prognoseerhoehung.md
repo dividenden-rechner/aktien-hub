@@ -2,7 +2,7 @@
 title: "Labcorp nennt neues Ziel für bereinigten Gewinn von 18,30 bis 18,70 US-Dollar je Aktie"
 description: "Labcorp legt Zahlen für das dritte Quartal 2026 vor, hebt die Jahresprognose an und bestätigt die Quartalsdividende von 0,72 US-Dollar je Aktie."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

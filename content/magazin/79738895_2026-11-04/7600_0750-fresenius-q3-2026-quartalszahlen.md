@@ -2,7 +2,7 @@
 title: "Fresenius hebt Gewinnziel an: Kern-Ergebnis je Aktie +14 %, Helios-EBIT +21 %"
 description: "Fresenius steigert den Umsatz im dritten Quartal 2026 auf 5,8 Mrd. Euro (+6 %) und das Kern-Ergebnis um 15 % auf 403 Mio. Euro. Der Konzern erwartet jetzt ein Wachstum des Kern-Ergebnisses je Aktie in der oberen Hälfte seiner Spanne. Schwach bleibt das Pharmageschäft von Kabi."
 date: 2026-11-04 07:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.fresenius.com/financial-results

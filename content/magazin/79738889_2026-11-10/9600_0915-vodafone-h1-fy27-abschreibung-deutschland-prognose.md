@@ -2,7 +2,7 @@
 title: "Vodafone: Abschreibung auf Deutschland führt zum Milliardenverlust, das operative Ergebnis wächst um 6,4 %"
 description: "Vodafone verbucht im Halbjahr 4,85 Mrd. Euro Abschreibung auf das Deutschlandgeschäft und 2,2 Mrd. Euro Steuereffekt in Großbritannien und rutscht in die Verlustzone. Das operative Geschäft läuft besser: Afrika wächst zweistellig, die Prognose steigt, die Zwischendividende um 2,5 %."
 date: 2026-11-10 09:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.vodafone.com/investors/results-and-presentations

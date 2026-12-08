@@ -2,7 +2,7 @@
 title: "Simon Property Group steigert Real Estate FFO und erhöht Dividende auf 2,30 US-Dollar"
 description: "Simon Property Group steigert Real Estate FFO auf 1,277 Mrd. US-Dollar, hebt Jahresprognose an und erhöht die Quartalsdividende auf 2,30 US-Dollar."
 date: 2026-11-05 22:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

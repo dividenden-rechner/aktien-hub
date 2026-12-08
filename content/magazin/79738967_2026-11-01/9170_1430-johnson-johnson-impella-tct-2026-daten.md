@@ -2,7 +2,7 @@
 title: "Johnson & Johnson: Impella-Daten beim TCT 2026 zeigen niedrigere Sterblichkeit als CHIP-BCIS3"
 description: "Johnson & Johnson MedTech stellt beim Kongress TCT drei Auswertungen zu Impella-Herzpumpen vor: Bei Risikoeingriffen am Herzen liegt die Sterblichkeit in Registern unter den Werten der Studie CHIP-BCIS3."
 date: 2026-11-01 14:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmensmeldung
 typ: kurz

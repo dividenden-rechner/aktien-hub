@@ -2,7 +2,7 @@
 title: "Nebius: Umsatz plus 571 %, doch Verzögerungen drücken die Prognose"
 description: "Nebius übertrifft im dritten Quartal die Umsatzschätzung, ein Drittel davon ist aber eine Einmalzahlung. Verspätete Rechenzentren drücken das Jahresziel ans untere Ende, für 2027 verspricht der Konzern 12 bis 13 Milliarden Dollar Umsatz und die Gewinnschwelle."
 date: 2026-11-12 13:45
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 aufmacher: ja

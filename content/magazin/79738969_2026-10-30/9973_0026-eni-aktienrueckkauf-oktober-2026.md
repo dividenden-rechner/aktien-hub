@@ -2,7 +2,7 @@
 title: "Eni: Aktienrückkauf im Wert von 99.999.920,28 Euro im Oktober 2026"
 description: "Eni kaufte vom 19. bis 23. Oktober 2026 eigene Aktien im Gesamtwert von 99.999.920,28 Euro zurück."
 date: 2026-10-30 00:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

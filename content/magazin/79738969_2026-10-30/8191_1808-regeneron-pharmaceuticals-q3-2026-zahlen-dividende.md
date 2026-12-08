@@ -2,7 +2,7 @@
 title: "Regeneron Pharmaceuticals steigert bereinigten Q3-Gewinn auf 20,07 US-Dollar je Aktie"
 description: "Regeneron Pharmaceuticals steigert im dritten Quartal 2026 den Umsatz auf 5,12 Milliarden US-Dollar und den bereinigten Gewinn je Aktie auf 20,07 US-Dollar."
 date: 2026-10-30 18:08
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

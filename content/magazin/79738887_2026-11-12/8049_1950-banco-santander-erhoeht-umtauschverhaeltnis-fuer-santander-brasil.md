@@ -2,7 +2,7 @@
 title: "Banco Santander erhöht Umtauschverhältnis für Santander Brasil um 5 %"
 description: "Banco Santander erhöht das Umtauschverhältnis für das Übernahmeangebot für Santander Brasil um fünf Prozent."
 date: 2026-11-12 19:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

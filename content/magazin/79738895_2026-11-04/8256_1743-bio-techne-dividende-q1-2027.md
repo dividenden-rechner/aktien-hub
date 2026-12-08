@@ -2,7 +2,7 @@
 title: "Bio-Techne beschließt Quartalsdividende von 0,08 US-Dollar je Aktie"
 description: "Bio-Techne schüttet für das erste Quartal des Geschäftsjahres eine Dividende von 0,08 US-Dollar je Aktie aus."
 date: 2026-11-04 17:43
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

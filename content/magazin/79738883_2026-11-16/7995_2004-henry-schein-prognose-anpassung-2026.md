@@ -2,7 +2,7 @@
 title: "Henry Schein senkt bereinigte Gewinnprognose für 2026 auf 5,42 bis 5,48 US-Dollar"
 description: "Henry Schein passt die Darstellung der Non-GAAP-Zahlen an und senkt die Prognose für den bereinigten Gewinn je Aktie im Jahr 2026."
 date: 2026-11-16 20:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

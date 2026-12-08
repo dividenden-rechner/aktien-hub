@@ -2,7 +2,7 @@
 title: "Realty Income wächst weiter: Mieteinnahmen steigen im dritten Quartal kräftig an"
 description: "Realty Income legt die Zahlen für das dritte Quartal 2026 vor und hebt die Prognose für den AFFO je Aktie leicht an."
 date: 2026-11-03 00:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/realty-income-q3-2026-quartalszahlen-foto.jpg

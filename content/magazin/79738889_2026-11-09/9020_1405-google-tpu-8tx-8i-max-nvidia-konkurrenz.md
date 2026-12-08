@@ -2,7 +2,7 @@
 title: "Nvidia fällt um 7 %, während Google und AMD mit neuen KI-Chips angreifen"
 description: "Alphabet bringt die TPU-Varianten 8tx und 8i Max, AMD liefert die Prozessoren für das vertrauliche System. Nvidia verliert im deutschen Handel 6,9 %, Alphabet und AMD legen zu."
 date: 2026-11-09 14:05
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: "https://www.bloomberg.com/news/articles/2026-11-09/google-escalates-nvidia-rivalry-with-new-versions-of-its-tpu-systems"

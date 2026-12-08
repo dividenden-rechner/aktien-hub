@@ -2,7 +2,7 @@
 title: "Kraft Heinz beruft Kelly Dilts und J. Michael Schlotman in das Board of Directors"
 description: "Kraft Heinz beruft Kelly Dilts und J. Michael Schlotman neu in das Board of Directors."
 date: 2026-11-04 17:41
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

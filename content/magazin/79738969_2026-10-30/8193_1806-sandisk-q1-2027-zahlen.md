@@ -2,7 +2,7 @@
 title: "Sandisk erzielt im Q1 2027 Nettogewinn von 8,101 Milliarden US-Dollar"
 description: "Sandisk uebertrifft im ersten Quartal 2027 die Erwartungen mit einem Umsatz von 11,0 Milliarden US-Dollar und einem Nettogewinn von 8,101 Milliarden US-Dollar."
 date: 2026-10-30 18:06
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

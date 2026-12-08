@@ -2,7 +2,7 @@
 title: "Franklin Resources: Nettogewinn steigt im vierten Quartal auf 380,1 Millionen US-Dollar"
 description: "Franklin Resources veröffentlicht die Ergebnisse für das vierte Quartal und das Geschäftsjahr 2026 mit steigendem Gewinn und Umsatz."
 date: 2026-11-06 20:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

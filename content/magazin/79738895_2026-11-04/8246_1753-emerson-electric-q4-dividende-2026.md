@@ -2,7 +2,7 @@
 title: "Emerson Electric erhöht Dividende um 7 % nach Q4-Gewinn von 1,86 US-Dollar je Aktie"
 description: "Emerson Electric steigert im vierten Quartal 2026 den Umsatz und Gewinn, erhöht die Dividende um 7 % und gibt den Ausblick für 2027 bekannt."
 date: 2026-11-04 17:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

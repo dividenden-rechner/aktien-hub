@@ -2,7 +2,7 @@
 title: "Intercontinental Exchange meldet 2,8 Mrd. USD Umsatz für das Q3 2026"
 description: "Intercontinental Exchange legt die Geschäftszahlen für das dritte Quartal 2026 vor."
 date: 2026-10-30 00:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

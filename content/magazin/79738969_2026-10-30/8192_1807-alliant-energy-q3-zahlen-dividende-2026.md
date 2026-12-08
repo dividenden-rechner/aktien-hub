@@ -2,7 +2,7 @@
 title: "Alliant Energy steigert Q3-Gewinn auf 1,52 US-Dollar je Aktie und erhoeht Dividendenziel"
 description: "Alliant Energy steigert den Q3-Gewinn je Aktie auf 1,52 US-Dollar, hebt das Dividendenziel fuer 2027 an und engt die Jahresprognose ein."
 date: 2026-10-30 18:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "ConocoPhillips erhöht Dividende um 11 % nach Gewinnanstieg im dritten Quartal"
 description: "ConocoPhillips steigert den bereinigten Gewinn auf 3,27 US-Dollar je Aktie und erhöht die Quartalsdividende um 11 % auf 0,93 US-Dollar."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

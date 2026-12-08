@@ -2,7 +2,7 @@
 title: "GSK erhält FDA-Zulassung für Lungenkrebs-Medikament Nelkarmi"
 description: "Die US-Arzneimittelbehörde FDA hat Nelkarmi von GSK für eine spezifische Form von Lungenkrebs zugelassen. Das Medikament soll Patienten mit Resistenzen gegen bisherige Therapien helfen."
 date: 2026-11-18 14:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Kimberly-Clark: Bereinigtes EPS +17 %, aber organischer Umsatz −1,3 % – China-Schwäche belastet, Kenvue-Übernahme abgeschlossen"
 description: "Kimberly-Clark steigert im dritten Quartal 2026 das bereinigte Ergebnis je Aktie um 17,2 %, doch der organische Umsatz sinkt um 1,3 %. Die Kenvue-Übernahme ist seit dem 2. November vollzogen, die Prognose bleibt."
 date: 2026-11-05 12:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_chart: assets/magazin/kimberly-clark-q3-2026-zahlen-kenvue-story.png

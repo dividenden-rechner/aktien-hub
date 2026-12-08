@@ -2,7 +2,7 @@
 title: "A. O. Smith: $941 million Umsatz im dritten Quartal 2026"
 description: "A. O. Smith verzeichnet im dritten Quartal 2026 einen Umsatz von $941 million, meldet den Verkauf des China-Geschäfts und hebt die Dividende an."
 date: 2026-10-29 23:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

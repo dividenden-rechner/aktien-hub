@@ -2,7 +2,7 @@
 title: "Diageo: Melissa Bethell übernimmt Vorsitz des Vergütungsausschusses"
 description: "Diageo ernennt Melissa Bethell zur neuen Vorsitzenden des Vergütungsausschusses. Die bisherige Amtsinhaberin Susan Kilsby bleibt dem Board in anderen Funktionen erhalten."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

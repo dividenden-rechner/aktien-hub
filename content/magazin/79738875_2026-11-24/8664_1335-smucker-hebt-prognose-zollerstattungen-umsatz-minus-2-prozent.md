@@ -2,7 +2,7 @@
 title: "Smucker hebt Gewinnprognose an, der Umsatz sinkt im zweiten Quartal um 2 Prozent"
 description: "Der Lebensmittelkonzern hebt die Gewinnprognose auf 10,80 bis 11,20 US-Dollar je Aktie an. Rund 0,75 US-Dollar davon sind Zollerstattungen, der Umsatz sinkt weiter."
 date: 2026-11-24 13:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

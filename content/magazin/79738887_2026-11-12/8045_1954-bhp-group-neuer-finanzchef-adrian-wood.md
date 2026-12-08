@@ -2,7 +2,7 @@
 title: "BHP Group beruft Adrian Wood zum neuen Finanzchef"
 description: "Die BHP Group ernennt Adrian Wood zum neuen Finanzchef. Er tritt im Februar 2027 die Nachfolge von Vandita Pant an."
 date: 2026-11-12 19:54
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

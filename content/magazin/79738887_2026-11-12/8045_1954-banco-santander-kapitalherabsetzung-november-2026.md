@@ -2,7 +2,7 @@
 title: "Banco Santander zieht 150,6 Millionen eigene Aktien ein"
 description: "Banco Santander zieht 150,6 Millionen eigene Aktien ein und reduziert das Aktienkapital um rund 75,3 Millionen Euro."
 date: 2026-11-12 19:54
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

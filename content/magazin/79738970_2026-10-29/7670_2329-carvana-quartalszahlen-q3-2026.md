@@ -2,7 +2,7 @@
 title: "Carvana erzielt im dritten Quartal 2026 einen Nettogewinn von 483 Mio. USD"
 description: "Carvana meldet fuer das dritte Quartal 2026 einen Umsatz von 8,040 Milliarden US-Dollar und einen Nettogewinn von 483 Millionen US-Dollar."
 date: 2026-10-29 23:29
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

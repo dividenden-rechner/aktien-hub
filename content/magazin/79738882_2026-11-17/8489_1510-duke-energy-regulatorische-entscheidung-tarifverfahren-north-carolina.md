@@ -2,7 +2,7 @@
 title: "Duke Energy: North Carolina genehmigt Erlösbedarf von 496 Mio. US-Dollar"
 description: "Duke Energy erzielt Einigung im Tarifverfahren in North Carolina mit einem bewilligten Erlösbedarf von 496 Millionen US-Dollar und einer Eigenkapitalrendite von 9,8 Prozent."
 date: 2026-11-17 15:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz

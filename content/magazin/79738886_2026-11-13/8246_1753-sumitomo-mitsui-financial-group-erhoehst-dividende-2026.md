@@ -2,7 +2,7 @@
 title: "Sumitomo Mitsui Financial Group erhöht Zwischendividende auf 100 Yen"
 description: "Sumitomo Mitsui Financial Group erhöht die Zwischendividende auf 100 Yen je Aktie und hebt die Jahresprognose an."
 date: 2026-11-13 17:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

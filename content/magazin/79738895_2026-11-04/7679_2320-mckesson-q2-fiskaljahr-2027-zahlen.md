@@ -2,7 +2,7 @@
 title: "McKesson erzielt im Q2 bereinigten Gewinn von 11,68 US-Dollar je Aktie und hebt Ausblick an"
 description: "McKesson steigert im zweiten Quartal 2027 den Umsatz auf 111,0 Mrd. US-Dollar und erhöht die Jahresprognose."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

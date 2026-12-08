@@ -2,7 +2,7 @@
 title: "Imperial Brands legt Geschäftsbericht 2026 vor: 2.100 Stellen bereits abgebaut"
 description: "Der am 3. Dezember veröffentlichte Geschäftsbericht von Imperial Brands zeigt die Details zum Umbau: 2.100 Stellen sind bereits weggefallen, weitere 2.100 bis 2.500 sollen folgen. Der freie Cashflow lag bei 2,64 Milliarden Pfund."
 date: 2026-12-03 16:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Imperial Brands"

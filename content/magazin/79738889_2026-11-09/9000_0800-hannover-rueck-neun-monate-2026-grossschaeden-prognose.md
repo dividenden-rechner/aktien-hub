@@ -2,7 +2,7 @@
 title: "Hannover Rück steigert den Gewinn um 7 %, Großschäden bleiben deutlich unter Plan"
 description: "Der Rückversicherer verdient in den ersten neun Monaten 2,1 Mrd. Euro, bei leicht sinkendem Umsatz und gestiegener Eigenkapitalrendite von 21 %. Was die Bilanzreserven, der weiche Markt und die Prognose von mindestens 2,7 Mrd. Euro bedeuten."
 date: 2026-11-09 08:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.hannover-rueck.de/

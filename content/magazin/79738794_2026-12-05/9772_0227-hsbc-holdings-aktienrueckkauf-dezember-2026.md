@@ -2,7 +2,7 @@
 title: "HSBC Holdings kauft weitere eigene Aktien für das Rückkaufprogramm zurück"
 description: "Die HSBC Holdings plc treibt ihren am 28. Oktober 2026 angekündigten Aktienrückkauf voran und zieht weitere Stammaktien ein."
 date: 2026-12-05 02:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

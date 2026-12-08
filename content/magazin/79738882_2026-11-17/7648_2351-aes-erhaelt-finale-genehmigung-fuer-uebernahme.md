@@ -2,7 +2,7 @@
 title: "AES: Letzte regulatorische Genehmigung für Übernahme liegt vor"
 description: "Die AES Corporation erhaelt die finale Genehmigung für die Uebernahme durch ein Konsortium um Global Infrastructure Partners und EQT."
 date: 2026-11-17 23:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

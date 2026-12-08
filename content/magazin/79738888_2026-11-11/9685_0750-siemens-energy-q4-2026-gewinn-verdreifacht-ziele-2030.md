@@ -2,7 +2,7 @@
 title: "Siemens Energy verdreifacht den Quartalsgewinn und peilt für 2030 eine Marge von 20 bis 22 % an"
 description: "Siemens Energy schließt das Geschäftsjahr 2025/26 mit Rekordumsatz im vierten Quartal ab: Der Gewinn vor Sondereffekten steigt auf 1,54 Milliarden Euro, die Dividende von 0,70 auf 2,30 Euro. Jede der vier Sparten hat einen eigenen Weg zu höheren Margen, die Windkraft schreibt erstmals schwarze Zahlen."
 date: 2026-11-11 07:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/siemens-energy-q4-2026-konzern.jpg

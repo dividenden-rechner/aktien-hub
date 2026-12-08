@@ -2,7 +2,7 @@
 title: "Clorox ernennt Fabian Garcia zum neuen CEO ab Januar 2027"
 description: "The Clorox Company ernennt Fabian Garcia mit Wirkung zum 5. Januar 2027 zum neuen Chief Executive Officer."
 date: 2026-10-29 23:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

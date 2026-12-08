@@ -2,7 +2,7 @@
 title: "CVS Health: Starke Zahlen, höhere Prognose, und plötzlich soll der Konzern geteilt werden"
 description: "CVS verdient im dritten Quartal mehr als erwartet und kündigt zugleich die Aufspaltung in zwei Börsenunternehmen bis 2028 an. Die Analyse zu Zahlen, Dividende, Bewertung und den Gegenargumenten."
 date: 2026-11-04 14:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: https://investors.cvshealth.com/news/news-details/2026/CVS-HEALTH-CORPORATION-REPORTS-THIRD-QUARTER-2026-RESULTS-AND-RAISES-FULL-YEAR-2026-GUIDANCE/default.aspx

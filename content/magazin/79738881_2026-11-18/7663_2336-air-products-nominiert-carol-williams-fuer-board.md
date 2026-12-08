@@ -2,7 +2,7 @@
 title: "Air Products: Carol Williams als neues Mitglied für das Board nominiert"
 description: "Air Products nominiert Carol Williams für das Board of Directors. Zwei bisherige Mitglieder treten nicht zur Wiederwahl an."
 date: 2026-11-18 23:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

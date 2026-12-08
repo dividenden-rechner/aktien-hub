@@ -2,7 +2,7 @@
 title: "Ares Management: Q3-Zahlen 2026 und Quartalsdividende von 1,35 US-Dollar"
 description: "Ares Management Corporation meldet Ergebnisse für das dritte Quartal 2026 und gibt Quartalsdividenden für Stamm- und Vorzugsaktien bekannt."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

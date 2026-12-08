@@ -2,7 +2,7 @@
 title: "Brent verliert binnen zehn Tagen mehr als ein Fünftel: Was das für Exxon, Shell und BP heißt"
 description: "Der Ölpreis fällt auf den tiefsten Stand seit Ende August, weil Trump neue Angriffe auf den Iran für unwahrscheinlich hält. Der Markt ist besser versorgt, doch die Lage am Golf bleibt unsicher. Für die Dividenden der Ölkonzerne zählt jetzt der Puffer aus dem dritten Quartal."
 date: 2026-11-09 22:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

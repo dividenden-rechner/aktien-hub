@@ -2,7 +2,7 @@
 title: "Die Chiphersteller finanzieren ihre Kunden: Stärke und Risiko des KI-Netzes"
 description: "Nvidia, AMD und Broadcom steigen bei Meta ein, Nvidia haftet für Rechenzentren und hält 11,5 % an CoreWeave. Was das Netz aus Beteiligungen und Garantien bedeutet, was dafür spricht und wo die Risiken liegen."
 date: 2026-11-01 13:09
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

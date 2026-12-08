@@ -2,7 +2,7 @@
 title: "Altersvorsorgedepot: Was sich ab 2027 ändert und was mit dem Riester-Vertrag passiert"
 description: "Ab 1. Januar 2027 löst das Altersvorsorgedepot die Riester-Rente für neue Verträge ab. Wie die Förderung funktioniert, was ein Riester-Vertrag jetzt bedeutet und warum eine vorschnelle Kündigung teuer werden kann."
 date: 2026-11-18 10:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Grundlagen
 image: assets/magazin/altersvorsorgedepot-erklaert-aufmacher.jpg

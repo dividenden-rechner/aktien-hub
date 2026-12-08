@@ -2,7 +2,7 @@
 title: "Ingersoll Rand steigert bereinigten Q3-Gewinn auf 1,07 US-Dollar je Aktie und hebt Prognose an"
 description: "Ingersoll Rand meldet Q3-Zahlen 2026, hebt die Jahresprognose an und stockt das Aktienrückkaufprogramm um 2 Milliarden US-Dollar auf."
 date: 2026-10-30 18:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

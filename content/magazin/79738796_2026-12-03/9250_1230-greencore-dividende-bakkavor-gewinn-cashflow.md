@@ -2,7 +2,7 @@
 title: "Greencore erhöht Dividende um 92 Prozent – Bakkavor-Übernahme treibt Wachstum"
 description: "Greencore steigert den bereinigten operativen Gewinn deutlich und schlägt eine Dividende von 5,0 Pence vor. Doch mit der Bakkavor-Übernahme ist auch die Verschuldung gestiegen."
 date: 2026-12-03 12:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Gewinneinbruch um 42,2 Prozent im dritten Quartal: Schwaches Premium-Gaming drückt Genting Singapore auf Einjahrestief"
 description: "Genting Singapore kämpft mit sinkenden Quartalsgewinnen und einem Aktienkurs auf dem Tiefstand des letzten Jahres, angetrieben durch ein schwächeres Geschäft im Bereich der High-Roller."
 date: 2026-11-13 12:43
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

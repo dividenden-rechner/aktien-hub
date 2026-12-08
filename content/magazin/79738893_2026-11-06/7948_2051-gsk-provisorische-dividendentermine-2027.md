@@ -2,7 +2,7 @@
 title: "GSK gibt provisorische Dividendentermine für das Jahr 2027 bekannt"
 description: "GSK veroeffentlicht die vorlaeufigen Dividendentermine fuer die vier Quartale des Geschaeftsjahres 2027."
 date: 2026-11-06 20:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

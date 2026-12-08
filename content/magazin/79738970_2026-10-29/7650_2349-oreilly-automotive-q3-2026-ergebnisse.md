@@ -2,7 +2,7 @@
 title: "O'Reilly Automotive: 786 Mio. USD Nettogewinn im dritten Quartal 2026"
 description: "O'Reilly Automotive meldet Rekordergebnisse für das dritte Quartal 2026 und hebt die Gesamtjahresprognose an."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

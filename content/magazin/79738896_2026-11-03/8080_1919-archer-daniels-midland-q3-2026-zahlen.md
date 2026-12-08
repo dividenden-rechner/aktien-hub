@@ -2,7 +2,7 @@
 title: "Archer Daniels Midland steigert bereinigten Q3-Gewinn auf 1,77 US-Dollar je Aktie"
 description: "Archer Daniels Midland steigert den bereinigten Gewinn je Aktie im dritten Quartal 2026 auf 1,77 US-Dollar und erhöht die Jahresprognose."
 date: 2026-11-03 19:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

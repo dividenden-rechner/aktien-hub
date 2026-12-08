@@ -2,7 +2,7 @@
 title: "Vodafone Group: Wechsel im Executive Committee zum 31. Dezember 2026"
 description: "Vodafone meldet eine Aenderung im Executive Committee zum Jahresende 2026."
 date: 2026-10-30 00:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

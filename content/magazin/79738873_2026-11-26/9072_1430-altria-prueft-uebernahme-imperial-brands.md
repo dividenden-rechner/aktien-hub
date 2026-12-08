@@ -3,7 +3,7 @@ title: "Altria prüft Barangebot für Imperial Brands, die Aktie springt in Lond
 description: "Altria bestätigt, dass der Konzern ein Barangebot für den britischen Zigarettenhersteller Imperial Brands erwägt. Auch Japan Tobacco soll ein Gebot prüfen, die Imperial-Aktie legt in London um 15 % zu. Frist für die Entscheidung ist der 24. Dezember."
 aufmacher: ja
 date: 2026-11-26 14:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 quelle_name: "Altria, Mitteilung vom 26. November 2026"

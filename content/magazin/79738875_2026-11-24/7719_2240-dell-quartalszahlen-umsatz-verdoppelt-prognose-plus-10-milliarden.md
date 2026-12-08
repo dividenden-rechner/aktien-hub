@@ -2,7 +2,7 @@
 title: "Dell verdoppelt den Umsatz auf 54,9 Milliarden Dollar und hebt die Prognose um 10 Milliarden an"
 description: "Nach dem Kursrutsch der vergangenen Tage liefert der Server-Hersteller Rekordzahlen. Der Auftragsbestand für KI-Server steigt auf 132,3 Milliarden US-Dollar, die Dividende wächst um 20 Prozent."
 date: 2026-11-24 22:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

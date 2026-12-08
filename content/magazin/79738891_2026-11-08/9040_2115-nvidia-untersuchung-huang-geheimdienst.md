@@ -2,7 +2,7 @@
 title: "Nvidia fällt um 6 %, nachdem Chef Huang eine Affäre einräumt und der Verwaltungsrat ermittelt"
 description: "Jensen Huang räumt eine Affäre mit einer mutmaßlichen chinesischen Agentin ein, der Verwaltungsrat leitet eine unabhängige Untersuchung ein. Die Nvidia-Aktie verliert vorbörslich 6 %, die gesamte Lieferkette für KI-Chips gibt nach."
 date: 2026-11-09 13:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 quelle_name: "Mitteilung des Nvidia-Verwaltungsrats vom 8. November 2026"

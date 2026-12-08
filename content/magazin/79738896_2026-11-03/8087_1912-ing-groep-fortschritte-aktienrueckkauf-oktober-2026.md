@@ -2,7 +2,7 @@
 title: "ING Groep kauft 1,05 Millionen Aktien für 30 Millionen Euro zurück"
 description: "ING Groep N.V. hat im Rahmen des laufenden Aktienrückkaufprogramms 1.050.000 eigene Aktien für rund 30 Millionen Euro erworben."
 date: 2026-11-03 19:12
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Gilead Sciences steigert bereinigten Gewinn im Q3 2026 auf 2,55 US-Dollar je Aktie"
 description: "Gilead Sciences steigert im dritten Quartal 2026 den Umsatz auf 8,30 Milliarden US-Dollar und erhöht die Quartalsdividende."
 date: 2026-10-30 18:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

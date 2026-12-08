@@ -2,7 +2,7 @@
 title: "AMD: Leerverkäufer-Bericht zu China drückt die Aktie um fast 9 %"
 description: "Hunterbrook wettet gegen AMD. Der Vorwurf: AMD-Software steckt in Servern eines Herstellers, den die USA auf die schwarze Liste gesetzt haben. Einen Verstoß belegt der Bericht nicht, die Aktie fällt trotzdem kräftig."
 date: 2026-11-19 18:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht
 slug: amd-hunterbrook-shortseller-china

@@ -2,7 +2,7 @@
 title: "Biogen: 2,8 Mrd. USD Umsatz im Q3 2026 und angehobene Jahresprognose"
 description: "Biogen meldet Gesamtumsatz von 2,8 Milliarden US-Dollar im dritten Quartal 2026 und hebt die Gewinnprognose an."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

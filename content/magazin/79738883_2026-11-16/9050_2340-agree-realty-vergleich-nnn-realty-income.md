@@ -2,7 +2,7 @@
 title: "Agree Realty im Vergleich: Dividende rund 4,7 %, AFFO-Prognose angehoben, Verschuldung niedriger als bei NNN und Realty Income"
 description: "Agree Realty erhöht die AFFO-Prognose für 2026 auf 4,58 bis 4,59 Dollar. Ein Vergleich mit NNN REIT und Realty Income zu Dividende, Ausschüttungsquote, Vermietung, Verschuldung und Wachstum."
 date: 2026-11-21 11:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

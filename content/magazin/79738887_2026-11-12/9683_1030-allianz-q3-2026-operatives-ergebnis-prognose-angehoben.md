@@ -2,7 +2,7 @@
 title: "Allianz übertrifft die Erwartungen um 10 % und hebt das Gewinnziel für 2026 an"
 description: "Das operative Ergebnis der Allianz liegt im dritten Quartal klar über dem Konsens, getragen vom Asset Management mit PIMCO. Naturkatastrophen drücken die Schaden- und Unfallversicherung, die Obergrenze der Jahresprognose steigt auf rund 18,6 Milliarden Euro."
 date: 2026-11-12 10:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 story_image: assets/magazin/allianz-q3-2026-konsens.jpg

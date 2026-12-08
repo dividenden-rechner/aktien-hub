@@ -2,7 +2,7 @@
 title: "Old Dominion Freight Line steigert November-Umsatz pro Tag um 20,6 Prozent"
 description: "Old Dominion Freight Line meldet für November 2026 ein Umsatzplus von 20,6 Prozent pro Tag gegenüber dem Vorjahresmonat."
 date: 2026-12-04 08:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

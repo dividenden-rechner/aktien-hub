@@ -2,7 +2,7 @@
 title: "Otis Worldwide: 800 Millionen US-Dollar fuer Aktienrueckkaeufe im bisherigen Jahr"
 description: "Otis Worldwide meldet im dritten Quartal 2026 einen Nettoumsatz von 3,9 Milliarden US-Dollar und bestaetigt den Gesamtjahresausblick."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

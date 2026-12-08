@@ -2,7 +2,7 @@
 title: "Lloyds Banking Group tilgt Anleihen im Volumen von 1,8 Mrd. US-Dollar vorzeitig"
 description: "Die Lloyds Banking Group tilgt vorzeitig Anleihen im Volumen von 1,8 Mrd. US-Dollar. Die Rückzahlung der Papiere erfolgt zum 5. Januar 2027."
 date: 2026-11-18 14:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

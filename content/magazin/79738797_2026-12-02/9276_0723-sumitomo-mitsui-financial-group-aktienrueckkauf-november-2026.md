@@ -2,7 +2,7 @@
 title: "Sumitomo Mitsui Financial Group kauft im November Aktien für 59,25 Milliarden Yen zurück"
 description: "Sumitomo Mitsui Financial Group hat im November 2026 eigene Aktien für rund 59,25 Milliarden Yen zurückgekauft."
 date: 2026-12-02 07:23
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

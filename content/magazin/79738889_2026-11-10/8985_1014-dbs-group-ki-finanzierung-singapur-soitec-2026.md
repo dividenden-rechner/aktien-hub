@@ -2,7 +2,7 @@
 title: "DBS blickt auf KI-Finanzierungsboom: Soitec-Aktie steigt im Jahr 2026 um 570 %"
 description: "Singapurer Banken wie DBS sehen eine hohe Nachfrage nach KI-Finanzierungen, achten aber strikt auf Schuldenrisiken. Während KI-Aktien wie Soitec um 570 % zulegen, priorisieren Geldgeber verlässliche Cashflows."
 date: 2026-11-10 10:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

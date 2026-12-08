@@ -2,7 +2,7 @@
 title: "Hormel Foods: Umsatz stagniert, Cashflow steigt um 32 Prozent"
 description: "Hormel Foods erzielt 2026 rund 12,1 Milliarden US-Dollar Umsatz. Foodservice wächst, Retail schwächelt. Für 2027 stellt der Konzern weiteres Wachstum in Aussicht."
 date: 2026-12-03 12:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 logo_name: "Hormel Foods"

@@ -2,7 +2,7 @@
 title: "Occidental Petroleum startet Rückkaufprogramm für Anleihen im Volumen von 1 Mrd. US-Dollar"
 description: "Occidental Petroleum startet Rückkaufangebote für diverse Anleihen und Schuldverschreibungen mit einem Volumen von jeweils bis zu 500 Millionen US-Dollar."
 date: 2026-11-18 14:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz
