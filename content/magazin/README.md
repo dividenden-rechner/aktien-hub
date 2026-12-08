@@ -25,10 +25,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (685)
+### Online (686)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 22:10 | Lululemon Athletica meldet Quartalszahlen und plant Ausstieg aus dem Schuhgeschäft | [79738791_2026-12-08/7789_2210-lululemon-athletica-quartalszahlen-schuhgeschaeft-ausstieg.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7789_2210-lululemon-athletica-quartalszahlen-schuhgeschaeft-ausstieg.md) |
 | 08.12.2026 22:06 | T-Mobile US ernennt Jan Hofmeyr in den Verwaltungsrat | [79738791_2026-12-08/7793_2206-t-mobile-us-jan-hofmeyr-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7793_2206-t-mobile-us-jan-hofmeyr-verwaltungsrat.md) |
 | 08.12.2026 22:04 | American Electric Power meldet Führungswechsel in der Finanzorganisation | [79738791_2026-12-08/7795_2204-american-electric-power-fuehrungswechsel-finanzen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7795_2204-american-electric-power-fuehrungswechsel-finanzen.md) |
 | 08.12.2026 20:22 | British American Tobacco auf Kurs für 2026 und kündigt Aktienrückkauf an | [79738791_2026-12-08/7977_2022-british-american-tobacco-geschaeftsverlauf-2026-aktienrueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7977_2022-british-american-tobacco-geschaeftsverlauf-2026-aktienrueckkauf.md) |
