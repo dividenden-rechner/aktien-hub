@@ -170,10 +170,25 @@ Modell-Problem -> gemini-3.7-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.7-flash: The read operation timed out
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 Modell: gemini-3.6-flash
 Auswahl durch das Modell: 23
-Neues Foto: Unsplash YUu-E4KeDHg -> https://images.unsplash.com/photo-1730059173052-f8a7bcd094e3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Vm9sa3N3YWdlbiUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5NjczMjI2OHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+Neues Foto: Unsplash YUu-E4KeDHg -> https://images.unsplash.com/photo-1730059173052-f8a7bcd094e3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Vm9sa3N3YWdlbiUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5Njc0MTY0M3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 Logo-Angaben gesetzt, fetch_logos holt das Logo neu.
 Foto-Kandidaten: 55 (Commons 30, Unsplash 25)
   0: File:Clinical Pathology Blood Testing Laboratory in Navi Mumbai, India.jpg | A documentative record of a clinical pathology and medical laboratory environmen
@@ -223,8 +238,119 @@ Modell-Problem -> gemini-3.8-flash: Fehler 503: {
   }
 }
 
-Modell-Problem -> gemini-3.8-flash: The read operation timed out
-Modell-Problem -> gemini-3.7-flash: The read operation timed out
+Modell-Problem -> gemini-3.8-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.7-flash: Fehler 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
 Modell: gemini-3.6-flash
-Auswahl durch das Modell: 2
-Neues Foto: File:Hospital hematology laboratory.jpg -> assets/magazin/astrazeneca-ash-2026-calquence-surovatamig-zelltherapie-blutkrebs-foto.jpg
+Auswahl durch das Modell: 40
+Neues Foto: Unsplash JxoWb7wHqnA -> https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDE4MjF8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+Logo-Angaben gesetzt, fetch_logos holt das Logo neu.
+Foto-Kandidaten: 50 (Commons 30, Unsplash 20)
+  0: File:BalticServers data center.jpg | Server room of BalticServers
+  1: File:CERN data centre.jpg | CERN data centre from the outside
+  2: File:Data Center (UNC).jpg | Fotografías tomadas un día domingo en la ciudad universitaria de la Universidad 
+  3: File:Data Center của CMC Telecom (2).jpg | Data Center của CMC Telecom
+  4: File:Data Center of CNPC.jpg | The data center of CNPC in Changping district.
+  5: File:Data center infrastructure in the United States.jpg | Data center infrastructure in the United States
+  6: File:Data center roof.jpg | Roof of a data center featuring cooling towers and backup generators
+  7: File:Duga-1 radar data center interior server room 2018.jpg | Disclaimer of best intentions Traveling to the Chernobyl exclusion zone 'as a to
+  8: File:Le emissioni luminose notturne di un Data Center visto da lontano (800 metri).jpg | The night-time light emissions of a data center viewed from 800 meters away
+  9: File:Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg | The turrets with the vents for air cooling the servers in a data center active s
+  10: File:Microsoft Data Center Middenmeer, the Netherlands - 1.jpg | Microsoft Data Center in Middenmeer, the Netherlands in 2023
+  11: File:Microsoft Data Center Middenmeer, the Netherlands - 2.jpg | Microsoft Data Center in Middenmeer, the Netherlands in 2023
+  12: File:Una batteria di grossi generatori alimentati a gasolio in un Data Center in via di ultimazione.jpg | A bank of large diesel-powered generators at a nearly completed data center
+  13: File:Utah Data Center Panorama (cropped).jpg | The Utah Data Center located in Bluffdale, Utah.
+  14: File:Virginia Tech - data center.jpg | Virginia Tech - data center
+  15: File:CAT8 Ethernet Cable-0323.jpg | Unknown manufacturer fake Cat.8 cable (not possible using U/FTP)
+  16: File:CAT8 Ethernet Cable-5835.jpg | Unknown manufacturer fake Cat.8 cable (not possible using U/FTP)
+  17: File:CAT8 Ethernet Cable-5837.jpg | Unknown manufacturer fake Cat.8 cable (not possible using U/FTP)
+  18: File:CAT8 Ethernet Cable-5839.jpg | Unknown manufacturer fake Cat.8 cable (not possible using U/FTP)
+  19: File:EAD cable.jpg | EAD-Kabel für eine flexible Ethernet-Verkabelung (10base2)
+  20: File:ISS064E048595 - Shannon Walker installing Ethernet cables aboard the ISS.jpg | iss064e048595 (March 30, 2021) --- Astronaut and Expedition 64 Flight Engineer S
+  21: File:Network cables and switch.jpg | network cables and switch
+  22: File:Network cables in France.jpg | Network cables in France
+  23: File:Network cables plugged to router 20170903.jpg | Network cables plugged to router.
+  24: File:Onion network cable 1.jpg | Zwiebeln im Netz mit Netzwerkkabel.
+  25: File:Onion network cable 2.jpg | Zwiebeln im Netz mit Netzwerkkabel.
+  26: File:Quanta Computer cloud computing servers at COSCUP 20120819.jpg | ​COSCUP 2012的廣達電腦雲端伺服器。
+  27: File:Center for Community Change.jpg | nonprofit organization
+  28: File:Center for Community Change front.jpg | nonprofit organization
+  29: File:Corridor, Eden Center.jpg | Eden Center (shopping mall in Virginia, United States)
+Verfuegbare Flash-Modelle: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3-flash-preview, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-flash-lite-latest, gemini-omni-flash-preview
+Modell-Problem -> gemini-3.8-flash: Fehler 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
+Modell-Problem -> gemini-3.7-flash: Fehler 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
+Modell: gemini-3.6-flash
+Auswahl durch das Modell: 45
+Neues Foto: Unsplash klWUhr-wPJ8 -> https://images.unsplash.com/photo-1506399558188-acca6f8cbf41?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y2xvdWQlMjBzZXJ2ZXJzfGVufDF8MHx8fDE3OTY3NDE5MjJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+Logo-Angaben gesetzt, fetch_logos holt das Logo neu.
+Foto-Kandidaten: 31 (Commons 7, Unsplash 24)
+  0: File:Lady and Child asleep in a punter under the willows (1887) - John Singer Sargent (1886 - 1925) (30462902862).jpg | Calouste Gulbenkian Museum, Lisbon, Portugal Material :Oil on canvas Collection:
+  1: File:DFC 1548 A group of women in matching red shirts and athletic shoes exercising together outdoors in a parking area lined with palm trees and string lights.jpg | This photo shows a group of people gathered outdoors in what appears to be a par
+  2: File:Girl exercising side plank.jpg | Must attribute with link to: www.ptpioneer.com Picture of a girl exercising outd
+  3: File:Gril doing dumbbell curls outdoors.jpg | Must attribute with link to: www.ptpioneer.com Gril doing dumbbell curls outdoor
+  4: File:One form of exercise social distancing Tottenham style Covid-19 pandemic 7.jpg | A group of people's idea of one form of exercise a day and social distancing at 
+  5: File:Stability ball squats outdoors 2.jpg | Must attribute with link to: www.ptpioneer.com Stability ball squats outdoors 2
+  6: File:Stability ball squats outdoors 3.jpg | Must attribute with link to: www.ptpioneer.com Stability ball squats outdoors
+  7: Unsplash S2R_k4yEmhw | woman in blue jacket smiling
+  8: Unsplash 9-fZvw4iRvk | Middle aged woman carrying rucksack, hiking, from behind
+  9: Unsplash HZqYcg5xen8 | a person walking a dog on a leash
+  10: Unsplash Rau5V9rthDQ | a man with a dog in the woods
+  11: Unsplash ltu8a5p7KKc | Sidewalk prayer outside the largest Planned Parenthood in the Western Hemisphere
+  12: Unsplash hL3XaYr-0uQ | Woman with hat walking on paved path
+  13: Unsplash xfEJRyvQPKA | Katun river. Altay. Siberia. Russia
+  14: Unsplash Bdo2kOiQNFU | Woman walking with modern buildings in the background
+  15: Unsplash VMGAbeeJTKo | No woman ever ages beyond eighteen in her heart.
+  16: Unsplash jeEedhJXoR0 | woman sitting on seashore
+  17: Unsplash lMe7nijsXtI | Happy woman smiles at the beach with an ocean background
+  18: Unsplash Q0YJdRnaxOY | senior woman smiling looking at camera standing with arms crossed at home. Happy
+  19: Unsplash TtmCQskf6xs | woman wearing black blouse
+  20: Unsplash vwQoURJLMp8 | Portrait of pretty senior lady in casual clothing sitting on couch at home smili
+  21: Unsplash uqdynKhLIOg | Older woman running
+  22: Unsplash bKsd1kuS8xg | Woman exercises at the beach with outstretched arms
+  23: Unsplash LyORqx-3O-c | women running in the distance on a trail
+  24: Unsplash YxCrQm9XNgg | woman in green tank top and black leggings doing yoga on blue round trampoline
+  25: Unsplash uttmX1JMdKU | Flexible young ladies are doing yoga exercises then relaxing and breathing stand
+  26: Unsplash OqP4uMDQ1e0 | group of athletic women in running shoes climbing a trail in the forest
+  27: Unsplash ch9BaZXRqkY | Pretty yogini women are doing exercises in park stretching back and legs standin
+  28: Unsplash _20ikbhxmXw | Group of people exercising outdoors in a park
+  29: Unsplash q5Ngc7auKJI | Pretty women is trendy sports clothing are training outdoors doing yoga enjoying
+Verfuegbare Flash-Modelle: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3-flash-preview, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-flash-latest, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-flash-lite-latest, gemini-omni-flash-preview
+Modell-Problem -> gemini-3.8-flash: Fehler 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
+Modell-Problem -> gemini-3.7-flash: Fehler 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Modell-Problem -> gemini-3.7-flash: Fehler 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+Tageskontingent dieses Modells aufgebraucht, naechstes Modell.
+Modell: gemini-3.6-flash
+Auswahl durch das Modell: 21
+Neues Foto: Unsplash uqdynKhLIOg -> https://images.unsplash.com/photo-1702648159730-00699257be79?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bWF0dXJlJTIwd29tZW4lMjBoZWFsdGh5JTIwbGlmZXN0eWxlfGVufDF8MHx8fDE3OTY3NDE5NTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

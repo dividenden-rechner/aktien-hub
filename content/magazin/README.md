@@ -23,10 +23,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (663)
+### Online (665)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 14:45 | Cloudflare und Nebius koppeln ihre Dienste: Schutz und Lastverteilung für KI-Anwendungen kommen direkt aus der Nebius-Cloud | [79738791_2026-12-08/8554_1445-cloudflare-nebius-partnerschaft-ki-cloud-sicherheit-lastverteilung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8554_1445-cloudflare-nebius-partnerschaft-ki-cloud-sicherheit-lastverteilung.md) |
+| 08.12.2026 14:40 | Novo Nordisk: Wegovy senkt das Gewicht von Frauen vor, in und nach den Wechseljahren deutlich | [79738791_2026-12-08/8559_1440-novo-nordisk-wegovy-wechseljahre-lancet-studienauswertung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8559_1440-novo-nordisk-wegovy-wechseljahre-lancet-studienauswertung.md) |
 | 08.12.2026 13:10 | AstraZeneca zeigt auf dem Blutkrebs-Kongress ASH Langzeitdaten zu Calquence und erste Ergebnisse seiner Zelltherapie | [79738791_2026-12-08/8689_1310-astrazeneca-ash-2026-calquence-surovatamig-zelltherapie-blutkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8689_1310-astrazeneca-ash-2026-calquence-surovatamig-zelltherapie-blutkrebs.md) |
 | 08.12.2026 13:01 | AbbVie: Rinvoq wirkt bei Psoriasis-Arthritis auch nach fünf Jahren | [79738791_2026-12-08/8698_1301-abbvie-rinvoq-fuenf-jahre-select-psa-1-psoriasis-arthritis.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8698_1301-abbvie-rinvoq-fuenf-jahre-select-psa-1-psoriasis-arthritis.md) |
 | 08.12.2026 13:00 | Johnson & Johnson stellt für 2029 zweistelliges Wachstum in Aussicht und peilt deutlich mehr freien Cashflow an | [79738791_2026-12-08/8699_1300-johnson-johnson-wachstumsstrategie-2029-zweistellig-cashflow-2027-prognose.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8699_1300-johnson-johnson-wachstumsstrategie-2029-zweistellig-cashflow-2027-prognose.md) |
