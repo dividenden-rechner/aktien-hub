@@ -222,16 +222,48 @@ def edgar_press_release(c):
     return txt, base + ex[0]
 
 
+MARKT_FEED_SYM = "BFSE"  # Börse Frankfurt: Marktnews, nur mit Firmenbezug
+
+
+def company_names():
+    """Firmennamen aus Kennzahlen und Indexlisten, klein geschrieben."""
+    names = set()
+    kz = load_json(os.path.join(ROOT, "data", "kennzahlen.json"), {"werte": {}})
+    for v in (kz.get("werte") or {}).values():
+        if isinstance(v, dict) and v.get("name"):
+            names.add(v["name"].lower())
+    for fn in ("mdax.csv", "sdax.csv", "dax.csv"):
+        p = os.path.join(ROOT, "data", "indizes", fn)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                for line in f.read().splitlines()[1:]:
+                    first = line.split(";", 1)[0].strip()
+                    if first:
+                        names.add(first.lower())
+    return {n for n in names if len(n) >= 4}
+
+
+def mentions_company(it, names):
+    text = (it.get("title", "") + " " + it.get("text", "")).lower()
+    return any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in names)
+
+
 def feed_candidates(sp_syms, done):
     sp_syms = set(sp_syms) | set(ADR.values())
     """Eintraege aus data/news.json fuer Titel, die nicht ueber die SEC laufen (Europa, Asien, ...)."""
     d = load_json(NEWS, {"items": []})
     cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_H)
     out = []
+    names = None
     for it in d.get("items", []):
         sym = it.get("sym", "")
         if not sym or sym in sp_syms:
             continue
+        if sym == MARKT_FEED_SYM:
+            if names is None:
+                names = company_names()
+            if not mentions_company(it, names):
+                continue
         dt = _parse_dt(it.get("date", ""))
         if dt and dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
