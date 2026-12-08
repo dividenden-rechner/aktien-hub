@@ -685,6 +685,13 @@
    "name": "GE Vernova",
    "url": "https://www.gevernova.com/news/subscribe/all/rss.xml",
    "geprueft": true
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "url": "https://api.boerse-frankfurt.de/v1/feeds/news.rss",
+   "region": "Welt",
+   "geprueft": true
   }
  ]
 }
