@@ -24,10 +24,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (673)
+### Online (676)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 19:08 | Genuine Parts Company präsentiert Wachstumsstrategie im 260‑Mrd‑US‑Dollar‑Markt | [79738791_2026-12-08/8091_1908-genuine-parts-company-wachstumsstrategie.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8091_1908-genuine-parts-company-wachstumsstrategie.md) |
+| 08.12.2026 19:05 | Insulet ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8094_1905-insulet-ernennt-bunch-und-spence-in-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8094_1905-insulet-ernennt-bunch-und-spence-in-verwaltungsrat.md) |
+| 08.12.2026 19:04 | Toyota Motor schließt öffentliches Aktienrückkaufangebot erfolgreich ab | [79738791_2026-12-08/8095_1904-toyota-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8095_1904-toyota-aktienrueckkauf-dezember-2026.md) |
 | 08.12.2026 19:03 | Insulet ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8096_1903-insulet-management-verwaltungsrat-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8096_1903-insulet-management-verwaltungsrat-2026.md) |
 | 08.12.2026 19:03 | Genuine Parts Company stellt Wachstumsstrategie und Finanzziele vor | [79738791_2026-12-08/8096_1903-genuine-parts-investorentag-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8096_1903-genuine-parts-investorentag-2026.md) |
 | 08.12.2026 19:02 | Toyota schließt Übernahmeangebot für eigene Aktien erfolgreich ab | [79738791_2026-12-08/8097_1902-toyota-aktienrueckkauf-uebernahmeangebot-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8097_1902-toyota-aktienrueckkauf-uebernahmeangebot-ergebnisse.md) |
