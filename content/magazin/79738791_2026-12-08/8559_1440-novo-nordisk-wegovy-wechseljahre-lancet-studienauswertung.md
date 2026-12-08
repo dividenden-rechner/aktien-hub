@@ -10,7 +10,7 @@ quelle_name: "Pressemitteilung Novo Nordisk, 8. Dezember 2026"
 logo_name: "Novo Nordisk"
 logo_symbol: NVO
 logo_domain: novonordisk.com
-image: https://images.unsplash.com/photo-1702648159730-00699257be79?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bWF0dXJlJTIwd29tZW4lMjBoZWFsdGh5JTIwbGlmZXN0eWxlfGVufDF8MHx8fDE3OTY3NDE5NTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image: https://images.unsplash.com/photo-1702648159730-00699257be79?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bWF0dXJlJTIwd29tZW4lMjBoZWFsdGh5JTIwbGlmZXN0eWxlfGVufDF8MHx8fDE3OTY3NDI1NDR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zu Novo Nordisk: Older woman running"
 image_credit: "Foto: Centre for Ageing Better auf Unsplash"
 image_source: https://unsplash.com/photos/a-woman-running-in-a-park-with-trees-in-the-background-uqdynKhLIOg?utm_source=dividenden-rechner&utm_medium=referral

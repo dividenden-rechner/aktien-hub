@@ -11,11 +11,11 @@ quelle_name: "Pressemitteilung Cloudflare und Nebius (Business Wire), 8. Dezembe
 logo_name: "Cloudflare"
 logo_symbol: NET
 logo_domain: cloudflare.com
-image: https://images.unsplash.com/photo-1506399558188-acca6f8cbf41?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Y2xvdWQlMjBzZXJ2ZXJzfGVufDF8MHx8fDE3OTY3NDE5MjJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Cloudflare: Data Servers"
-image_credit: "Foto: imgix auf Unsplash"
-image_source: https://unsplash.com/photos/server-racks-in-data-center-klWUhr-wPJ8?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@imgix?utm_source=dividenden-rechner&utm_medium=referral
+image: https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y2xvdWQlMjBzZXJ2ZXJzfGVufDF8MHx8fDE3OTY3NDI0ODh8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Cloudflare: a rack of servers in a server room"
+image_credit: "Foto: Kevin Ache auf Unsplash"
+image_source: https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@kevinache?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/net.png
 ---
 <!-- PRÜFEN: Grundlage sind Screenshots der Pressemitteilung (Business Wire, 8.12.2026) und die Berichterstattung von SiliconANGLE vom selben Tag. Überschrift und Uhrzeit der Originalmeldung nicht gesehen, 14:45 ist geschätzt. -->

@@ -11,7 +11,7 @@ quelle_name: "Pressemitteilung AstraZeneca (Business Wire), 8. Dezember 2026"
 logo_name: "AstraZeneca"
 logo_symbol: AZN
 logo_domain: astrazeneca.com
-image: https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDE4MjF8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image: https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDIyNzR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zu AstraZeneca: Profile shot of a Caucasian female scientist looking through an inverted microscope at cells that have been grown in culture media."
 image_credit: "Foto: National Cancer Institute auf Unsplash"
 image_source: https://unsplash.com/photos/scientist-using-microscope-in-laboratory-JxoWb7wHqnA?utm_source=dividenden-rechner&utm_medium=referral
