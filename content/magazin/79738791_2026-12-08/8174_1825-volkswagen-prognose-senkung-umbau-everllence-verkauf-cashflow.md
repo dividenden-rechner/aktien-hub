@@ -15,6 +15,7 @@ image_alt: "Das VW-Emblem auf einer Motorhaube, bedeckt mit Regentropfen"
 image_credit: "Foto: Cesar Salazar auf Unsplash"
 image_source: https://unsplash.com/photos/z_hrdevcNIg?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/photos/z_hrdevcNIg?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/vow3.png
 ---
 <!-- PRÜFEN: Alle Zahlen aus der Ad-hoc-Mitteilung (PTA, 8.12.2026, 18:05 Uhr), gelesen von Quartr-Screenshots. Kursreaktion (Lang & Schwarz 62,325 €, -2,35 % um 18:11 Uhr) aus TraderFox-Screenshot, Stand nachbörslich. -->
 <!-- PRÜFEN: Logo-Kürzel VOW3 und Domain für die Logo-Zuordnung bitte im Aktien-Hub gegenprüfen. -->
