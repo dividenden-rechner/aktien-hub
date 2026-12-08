@@ -11,11 +11,6 @@ quelle_name: "Pressemitteilung AstraZeneca (Business Wire), 8. Dezember 2026"
 logo_name: "AstraZeneca"
 logo_symbol: AZN
 logo_domain: astrazeneca.com
-image: assets/magazin/astrazeneca-ash-2026-calquence-surovatamig-zelltherapie-blutkrebs-foto.jpg
-image_alt: "Foto zu AstraZeneca: Modern hospital hematology laboratory"
-image_credit: "Foto: Ptrump16 / Wikimedia Commons, CC BY-SA 4.0"
-image_source: https://commons.wikimedia.org/wiki/File:Hospital_hematology_laboratory.jpg
-image_artist_url: 
 logo_file: assets/logos/azn.png
 ---
 <!-- PRÜFEN: Grundlage ist die Pressemitteilung bei Business Wire (Seite abgerufen, 8.12.2026). Uhrzeit der Veröffentlichung stand nicht im Text, 13:10 ist geschätzt. -->
