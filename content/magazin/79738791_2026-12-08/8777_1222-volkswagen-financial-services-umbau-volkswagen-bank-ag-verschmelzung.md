@@ -11,6 +11,12 @@ quelle_name: "PTA-Adhoc Volkswagen Financial Services AG, 8. Dezember 2026"
 logo_name: "Volkswagen"
 logo_symbol: VOW3.DE
 logo_domain: volkswagen.com
+image: https://images.unsplash.com/photo-1730059173052-f8a7bcd094e3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8Vm9sa3N3YWdlbiUyMGZhY3Rvcnl8ZW58MXwwfHx8MTc5NjczMjI2OHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Volkswagen: Volkswagen car store"
+image_credit: "Foto: Haberdoedas auf Unsplash"
+image_source: https://unsplash.com/photos/a-volkswagen-plant-is-shown-in-front-of-a-building-YUu-E4KeDHg?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@haberdoedas?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/vow3-de.png
 ---
 <!-- PRÜFEN: Grundlage sind Screenshots der PTA-Adhoc-Meldung (Braunschweig, 8.12.2026, 12:22). Zahlen und Daten bitte gegen den Originaltext prüfen. -->
 <!-- PRÜFEN: Logo und Foto kommen über die Foto-Anfrage (tools/asset.request). Als Logo ist Volkswagen gesetzt, weil Volkswagen Financial Services nicht börsennotiert ist. -->
