@@ -17,9 +17,12 @@ image_source: https://unsplash.com/photos/z_hrdevcNIg?utm_source=dividenden-rech
 image_artist_url: https://unsplash.com/photos/z_hrdevcNIg?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Alle Zahlen aus der Ad-hoc-Mitteilung (PTA, 8.12.2026, 18:05 Uhr), gelesen von Quartr-Screenshots. Kursreaktion (Lang & Schwarz 62,325 €, -2,35 % um 18:11 Uhr) aus TraderFox-Screenshot, Stand nachbörslich. -->
+<!-- PRÜFEN: Intraday-Chart aus dem TraderFox-Screenshot nachgezeichnet (Werte abgelesen, Vortagesschluss 63,82 € aus -2,35 % und 62,325 € rückgerechnet). Verlauf ungefähr, Tief um 18:06 bei rund 61,75 €. Morgen mit Schlusskurs aus dem Aktien-Hub abgleichen. -->
 <!-- PRÜFEN: Logo-Kürzel VOW3 und Domain für die Logo-Zuordnung bitte im Aktien-Hub gegenprüfen. -->
 
 Volkswagen räumt für 2026 weiter auf und senkt dafür die Prognose. Der Konzern erwartet jetzt einen Umsatz von rund 310 Milliarden Euro, zuvor waren es 315 Milliarden, im Vorjahr 321,9 Milliarden. Die operative Umsatzrendite soll bei etwa einem Prozent liegen, nach 2,8 Prozent im Jahr 2025. Die Aktie gab nach der Mitteilung am Abend um gut zwei Prozent nach und stand bei 62,3 Euro.
+
+![Intraday-Kursverlauf der Volkswagen-Aktie am 8. Dezember 2026 mit Einbruch nach der Prognose-Senkung um 18:05 Uhr](/assets/magazin/volkswagen-prognose-kurs-intraday.png)
 
 !!! kurz "Kurz gesagt"
     **Ergebnis:** Der Umsatz fällt auf rund 310 Milliarden Euro, die operative Rendite auf etwa 1 Prozent. Ohne Sondereffekte wären es rund 3,5 Prozent, zuvor hatte der Konzern 4 Prozent erwartet.
