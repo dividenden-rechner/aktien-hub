@@ -1,16 +1,15 @@
 {
  "hub": "SY1.DE",
  "name": "Symrise",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Working at Symrise. Do what inspires you. New employer brand connects personal inspiration with career opportunities",
-   "quelle": "Unternehmen",
-   "link": "/newsroom/article/working-at-symrise-do-what-inspires-you-new-employer-brand-connects-personal-inspiration-with-career-opportunities/",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "Symrise-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajZZbDgxVEUxWUNHMUh1TEg4ZkVIQ3dlYWlJSEh5SDJicGxteVdpaEpmc1kzb1RfSF9IcEhPSTRrNE1ndEdBWTltWFJ2Tndtb25ZeHVEaHZDTEM3N0c5RE1PUXI2TTZLX19aR19fdGxONU9Xc1oyR3NVSnFHbl9UZnQ5NDJmNms4MzBMaUxVRWQ0X0pPOC1BdWtYXzUwQnd5blFLd1FjOXQyQmM5NzRv?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
   }
  ]
 }

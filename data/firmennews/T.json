@@ -1,15 +1,23 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "The CFO Who Restored AT&T’s Credibility on Wall Street",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmdkUm1rRkkzT2NSU2V2VGJBdTJwcDVkd3ZjSFZxclY1dzlmWFFkbncxV2VuOVVXV0VSVmxMcURrTEFzUkRIaS1Pci01NVZLa21FdEZzUzZza05jSGtDWnVBc1lwM2UyeUZoejV1bkFtcDJRM2F1ajBveElyclZxbGdvdXBFNktuV0MtN0tKc0d1Sm9YVjhYMHNR?oc=5",
-   "datum": "2026-12-03",
+   "titel": "AT&T Shares Slip on Tepid Subscriber-Growth Forecasts",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjR0X3FmRzh1TjhDdTVkS2kwOG5CWVg0ME1WaUFzd1VOU3cyVWRVVlE2SXJDYXRFclVidWFEczJPRDUyRDFsaUw4RWprSWtaVmJMN2w0eXktZUR4dmVfQTAyZkJtdk9ZZ1FiVDZ1S015alkwejI2T2xnY0kyc0g5dDJGazloRmtValN2R2JlSlF6SVhieU1hSXZfUWZVdEk2TldYeEpjVQ?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
+  },
+  {
+   "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/story/2026/stankey-ubs-conference-summary.html",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "AT&T Celebrates its Customers With 12 Days of Surprises and Up to 10,000 Chances to Win",

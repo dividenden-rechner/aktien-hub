@@ -1,21 +1,35 @@
 {
  "hub": "CRM",
  "name": "Salesforce, Inc.",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Salesforce tumbles on gloomy outlook, drags down software stocks",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGtzRkljOTJ1NVpfNDZPZTJ4bzNJVDJiMlM0QUYwdUF4ekkwRjFfdkc1c2ltdW5ZR2JtQlFhRC04RDlHanBCQUJjR0lJVUo2QjBhdFpJNlNjOUJKaUV0bEZoWVlLM2NFZWpha2dEQjNFTEs1MFlrVm5kOXRwcWtOSW5NR2xSWkFRdDB6Q1J0WDRwTFYyNkh1c29jZ0s5UVU0MTJKVWtUeDJfb1U?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
   {
    "titel": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
    "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUphSVF0anUyRExOVWRnSnk5Nko1R3hUQk9QSWRoUnBTTkUtdGtYeVN1WFg0R19yVmRNQXltdkNEM0wxX3l1X0VsVGc0cmc4T1duX3RLVVhQc2xOZkROdVh5NDVVdjZSYnozemF3OFFyeG1ETXRsUHZNRmRfNmNEaEVfQ2N4cE5mZFJJQzdhem52dW1oeU9oVUhsUmpkMW44LVp4YkJxVmdVcHE5enB5MFlhQkVuQm1HdW50YnA1NDVvVGpIdnc?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Salesforce shares slide on weaker-than-expected revenue forecast",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Salesforce options are doing something unusual ahead of earnings",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSENreXZKTHVGUGIzT1hmaHZrQ0pQdzBnVmxhT3g5ZlJLR0xkMWtZZnM0ZkdQS05ERTVzaDVveTJ6QUF6QUdZZVAxQjEzOURNWl9FZ1FwNHg4MjNvMVZWNTVPcmEzSGNVcnptZTJOaFpDQm42bUtKbzI0YU1naEFIdTNYMVpXdXppc1V5TW5OZFBsZUR3Y2w4bnpwQ2RiWjRRV2JB0gGoAUFVX3lxTE5HaDBMTDNveW5YblNZamxFdDVfRXc0VWRRTlY3LTVfVmxXSGZlR2N2WjZuWmswNnlHRldYbWtNVXUxdS00d2pCbWNxRHNvWlFJWTF5bWFLTzNpcWV6Rm1HM0V5OHFvWEV2T3dyVGxyV2FtMHNqMHZKMEJkX3d4OFJRcnJBNnpzcW5KYmtucDFFM1pMWHpKSWoyUWlpcnU2T0Rsczdrdi1Obg?oc=5",
+   "datum": "2026-12-01",
    "sprache": "en"
   }
  ]

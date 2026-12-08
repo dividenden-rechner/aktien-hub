@@ -1,9 +1,16 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Big Pharma warns of impact from proposed US curbs on China biotech deals",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW9LNnlKNTVRcVVaYWN4UUh6Q3VKOVV1dXpKWmlnZHdlVFlJeDBleEhNSXBkeWZxMzlHNFViYzl2ZG5MSjF4bWFCUlE4T01kOVRyM1FrU05YdHlxcWc4a3NYb2NXeFlUd1JEaUJpcnFKZ04wNkN5aFZrZnBmbnNPMTJ6a29mdTZteFZmdEZlZS1vTDAwRGJnU21fcVNyMlRTcVNqZjIzNmFsbW5YS1Bja0lCOFpuMmlt?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
   {
    "titel": "Führungswechsel",
    "quelle": "SEC-Meldung",
@@ -40,21 +47,6 @@
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFGbmtHVDFkdl93QVB2QUpKcmRfcnRPTXlqMDRFUl9hYjhBYTl4dVp3M0dSZVB2OHd4VWNCdzlQN3hWX0pRd3dTTHZvYlhsMjIzbEhjSU1tWWk5dXdDR0Y2dE0zVTMtN2dmWHl1WlN5ZnZCVkZaUXlEaVdKM0tyLXRDeTMyMnR0eUsyVzU1cF9xTV9VdzA2RkNfNEhzQjE1aXdWTElEQjJGaWZkYjVISkZDUlpwYUViQmFFVDQ5MFNzV1BZZGRF?oc=5",
    "datum": "2026-11-25",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bristol Myers Squibb Announces Planned Chief Financial Officer Transition",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Planned-Chief-Financial-Officer-Transition/default.aspx",
-   "datum": "2026-11-23",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Coca-Cola appoints Bristol Myers executive as finance chief",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1VhWUc2T1hiQVdVb29mLXF6dEpMYV9RbThPRkUzM1VfN18tdmVfMlRGQVB4aERmX0Y3OXYyc1NmNmZhQUJTTkJLMW13NUcwaVJHV2l6RTlweV9xNVA5aHNOaFZ3dTJtT29QeDQzMlYyM1FuLTQ4MHRVTmFYOHVpWGZiNUVaNjFlV0E?oc=5",
-   "datum": "2026-11-23",
    "sprache": "en"
   }
  ]

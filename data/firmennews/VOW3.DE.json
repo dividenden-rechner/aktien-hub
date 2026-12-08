@@ -1,9 +1,17 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Volkswagen Group accelerates implementation of Future Plan and raises forecast for 2026",
+   "quelle": "Unternehmen",
+   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
    "quelle": "Unternehmen",
@@ -17,22 +25,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/elli-strengthens-public-charging-network-with-new-tariff-enbw-boost-for-all-electric-vehicles-20904",
    "datum": "2026-11-27",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Start of negotiations in Emden: Volkswagen AG reaffirms its demands and the need for action",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/start-of-negotiations-in-emden-volkswagen-ag-reaffirms-its-demands-and-the-need-for-action-20888",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Launch of the first Vehicle-to-Grid charging solution for the mass market",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/launch-of-the-first-vehicle-to-grid-charging-solution-for-the-mass-market-20883",
-   "datum": "2026-11-24",
    "sprache": "en",
    "typ": "pm"
   }

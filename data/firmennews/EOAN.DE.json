@@ -1,9 +1,16 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "E.ON-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3plUVhKYmRkV2h6d2tld015RzJ4MHBnQXcwRVp6SjkzeHV1WlcwakszMF9KeXFJRktaWkVYMDBEMWJPdnlHakY1SEZOek42NzVpb3NXY2RpWVBSMWJLRno3LTRGOHFWbTdEeFA0VVdyWnU3N01IQmcyeFB5SmdoQXlkZGFfOEhZNGxna2RhZDN4MFI5Y0REMUd3WDVqWWgyUmRWYmh3dzdXeFk?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  },
   {
    "titel": "Drones scan homes to help cut energy bills",
    "quelle": "BBC",

@@ -1,9 +1,24 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fresenius Medical Care-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUpYUHdCMWljVUFpeUlLQ0lPU2xyZlVnTVpXVUlSMEJJQzV1bHlDdlB5N0JEeHV0QWtiWXU1WUMwY0l3Qk1FVHdNWVBSM1dWUDZ4WlFMRV9xQzAtVWp1VmdJZklYeFEtZE5ySjJtMlk5Ti1mcmpBdUtVSVNWc1Q0STFDOFRnZnl3REhzTVVmYXRNVWpTS0ZuNUxBXzR4eDNiaGxjZjRhaHhMczN6OEFKUmZyRS11U0p3d0kyMU42azI?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Fresenius Medical Care exceeds € 1 billion in share buybacks in 2026",
+   "quelle": "Unternehmen",
+   "link": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-exceeds-eur-1-billion-in-share-buybacks-in-2026/",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Fresenius Medical Care-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",

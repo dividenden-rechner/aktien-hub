@@ -1,22 +1,38 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Five Forces Business Leaders Will Navigate in 2027",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/blog-five-forces-business-leaders-will-navigate-in-2027",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3085",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3080",
    "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM Advances Post-Quantum Protections for Clients",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients",
-   "datum": "2026-12-01",
    "sprache": "en",
    "typ": "pm"
   },

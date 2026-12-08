@@ -1,9 +1,16 @@
 {
  "hub": "BEI.DE",
  "name": "Beiersdorf",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Beiersdorf-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGZtWE5oNmhNeHVWWUtIb2lRc3hKcWxTYklua2liYldfYWVQVTZtM19QazFlNE1ESTlhQ2hacDRlaUozeU9HSnF1UDVrRzVzUXF2T1N4MjdYNERqak9mbnEySkl2QlJEYzVuSUNHTWR1aGYtU1FqeUw3RFBsT3FfTjJiQTE2aGotZUduNzNyRGZscTc3Wjh2Z2tLTTRWT2xmUnEtazl5ZGExdFF1eUlyaDZ3dw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
   {
    "titel": "(m+) Nivea in der Krise: Wie der Beiersdorf-Chef jetzt umsteuert",
    "quelle": "Manager Magazin",

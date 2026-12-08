@@ -1,9 +1,25 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "GE Vernova sets GUINNESS WORLD RECORDS™ title for “Longest Toy Circuit” to Inspire the Next Generation of Innovators",
+   "quelle": "Unternehmen",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-sets-guinness-world-recordstm-title-longest-toy-circuit-inspire-next",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
+   "quelle": "Unternehmen",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "GE Vernova sees backlog topping $250 billion in 2027, CEO says",
    "quelle": "Reuters",

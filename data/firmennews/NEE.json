@@ -1,7 +1,15 @@
 {
  "hub": "NEE",
  "name": "NEXTERA ENERGY INC",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "NextEra, Dominion to end South Carolina nuclear surcharge early under merger deal",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3pFa1hlRTRoTHZzWUp5TnR3eWpnSnRfeG5jNUpaVHFSTHlSQ2ZKYXlYOFNTMWZUWXB6TTlwZE1XbWc3eEJsY05QdHlSdEN0amtMS3RveHhLS2FyWFlfUlNRSUJyMTVnc29NMC1SVGI0T1JWODNUbHZTSkp6MzE1U0w0VGhvVm1pel9hV09NZmFXSVhRTDZUamZnYk14WldNaThSLUVhamNGOFB6aTQ3bXJFRVB3Yi1YdkpQZVQtTDczeTYxVmktd19R?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  }
+ ]
 }

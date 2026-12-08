@@ -1,9 +1,16 @@
 {
  "hub": "LHA.DE",
  "name": "Deutsche Lufthansa AG",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Lufthansa says no binding bid yet for complete TAP takeover",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3AtZzM0NDRfYTVJb2tDTXZqMHFZVVhTX3FlMUEwNmdEOEc2bVhiQU10LWNiSmVRbzc1X1BVUmVRRUFEd2xCTHRPZ3VDWWZ3cGo5Vk5UOXE1NG02ajZCU0VwQkR0VExtbk55bVYzMjIxc2ZoeE4ycmJJUllVR3IxZWNycHN4WURfN0hqM0hENkp0TklIdWswbHI0QThFMkZJUUI4TUZqOTY5anJMUVpKNm9RZ1BPNzUzS0hYMA?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
   {
    "titel": "Lufthansa, union reach wage deal for cabin crew",
    "quelle": "Reuters",

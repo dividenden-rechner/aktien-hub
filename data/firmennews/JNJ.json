@@ -1,9 +1,53 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Mitteilung (Reg FD)",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-outlines-strategy-for-accelerating-growth-and-innovation/default.aspx",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "J&J sees faster sales growth in 2029, near-term profit outlook falls short",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjdQMU5WMEJMRVV3ZVMtcDlmRmtmd3MybUU0ak1MQjNxVmRWN1dfTENmUXc3NTFGVlN3SFJWZVN0Z08xUEpocUktZFpnZjFRSnJJT3piNHFrMjdCLUxyeG1WMEZNLVlmeWJSanp5cnQxQXhoQXFQcHhQdmttQ05DcVdPdUNFalNZTHZkMFpHdjFkTkxPMkNwazBOOXAxLVBpb3RCczJ0RGZGdHMxWDMweElYb2JzanBzQk1hbWs1amxLbUtLcVJUQnd0ZFhCY29tcTVJ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Johnson & Johnson Targets 7% to 9% Annual Growth Through 2032 at Investor Day",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Y2pMYXJRaFdEQ2ZCR3VKSXk4MkNYc0hPV21iZ0JvMG1RR05QV0RyeW82OEZ6QjNqTWROU29xX2dkY0RJaFZnanA5TGxJcmlDTVBnN2VvcC1xVmFfeGtqLTNQWU0wbHc0a2tvSkNqWEEwWC1fV18yV0dwUy0tdw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
   {
    "titel": "Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer",
    "quelle": "Unternehmen",
@@ -19,50 +63,6 @@
    "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-24-month-data-for-INLEXZO-gemcitabine-intravesical-system-in-BCG-unresponsive-papillary-only-high-risk-NMIBC/default.aspx",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "J&J's treatment delays bladder cancer return in late-stage trial",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFhjNFJjdjFhcnppSFZwVmh1NlEtM216RWVILVRZN3NVSGRfeGl5b0I1bDJ0Uy0yU0gyRG1FYjNYaEZhNU1tS2JIM013ZElQV0hqZHdlYk1QQk8xMUNOLVI1M0tjYUNvYnh3UlBTUWdjcDZybTVhYkp2ZlFWM0xBR3Q5a04taF85MTR0a0hWd1puRlFzazA1eHd3TUQ3d3VQTkc3dUZ2LTNjX2ptUnhjbXktZWpNZW84dzN0SWdOc0hUZWpNZ0lfYlFLS0kycEdyN3ZNbWZxTm1adkF5?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Inaugural TIME + Johnson & Johnson Healthcare Champion of the Year Announced",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Inaugural-TIME--Johnson--Johnson-Healthcare-Champion-of-the-Year-Announced/default.aspx",
-   "datum": "2026-12-02",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG9nWS1kRVB5ZWdRblNrdGxjTlJUa0hqaUVFdnNRUXpqZUM1bjJISHVIMjJrNEhfWEJXQ3JGeEFKQnkxRTFtcUFjbmlmTjJ3cF9odFZ2N29NaHY0ZnYySFlPbG9RdFNpb3c4VFl0dTU0UVEtVVRWbUlJOVl6Q1pTZkNPTENyVzVsWlN3SG4xeVRUM0pEQTZYZE1Uejc0RHlIYXIxNVZENGdRZFF6elB6elJqS3VuN3FfdXJQczliQWNKbmlHZXR0UA?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Johnson-&-Johnson-Aktie: Lohnt sich der Einstieg nach der Rally?",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHpSbGZ0UmRNNWtOWG5IQ1FVMEpDTVlMaEYyeVIxUlhmVDY5eFExUGtiUG5QZTRvbVdxUy1MNDNLUk5ic2xxc1h3OVpzejF3MGlXMlBCMTI1SHAxVXotb3BKQ01pVUozNF8ySkxBYUcyZzlwNDZqSmw4OTFrNjNBdDZHOTlSb2xhT2I3XzVkeExuNVl0OHhxdnpGZ1Jwc0JlTC1pWC1fdGJmZVE4alZ3bQ?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "de"
-  },
-  {
-   "titel": "Former Johnson & Johnson offices could go for homes",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfdGFTT3IzSnFqVmlzejRnNWdUanNaTnU4WGhEdnRKWlJZUjJTel9ScllNUGxVN1lnWlVlV2E0NWJCSHB2MTJreXJaMDZPT0czdEdjdkk3NUsxbjQ?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "en"
   }
  ]
 }

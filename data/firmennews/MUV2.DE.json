@@ -1,7 +1,29 @@
 {
  "hub": "MUV2.DE",
  "name": "Munich Re",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Munich Re: Hackerangriff zwingt Rückversicherer zur Abschaltung von Online-Diensten",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZlR4UF8xZ3BidFljcEx6S1dPeTBPR0xMZzR2dEF5VEpzalVkam92bDFFa2o5b2EwWkZhQmItWjR6OGhqRENlUnV6cUtVelJXVUdUT09aZThydFU4bDlhbFRyR05pYXBPWjhRa0d5dU5ldEJ2NFNKZjlKU1pScHVGeHIxUVluVEFrb2dJV1hFNEE0ajlPZDNoQ0ZxX2xURl9zU2tBMzhEc28wLTFiUHl3NDBnZHRiRHZ2SmZTMmxzbmNIQThUa0JwTzAyRFE0amcydTdLYWN4Q0E1Njk4TDBYRmlrbTFqci1GOWMydC1zSzVkZi1aOHNyQ1FOQXVIZFpNUDhvbVJ0dW40dzA?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Munich Re erleidet Cyber-Angriffe, nimmt Systeme vom Netz",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTZJSk1meHowSEIzSDB3YUZ2Ry1sV1JiUldSMm9HSDd3dW9GRWd4VmtKa1pDb05ZdzZ3RHRIOEFNNjNWUGNsYVZTckRQTXdfRmZPUDQxOVZmaGFpQXRXczJnbWZkR1dLNW45c2xTTGFkaHN5aXA2TkNjd2VhTng0eEVyNjlfc3RpLWp0TWpadkNNdG55VGg3NEc4NEwxcUlyaU9LbzRMdG9CWTg?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVdSLTBOS1QwTHdhSnp2TTNzSW9YXzdfUmRUV0tGME5DeF80SVZrZEUxUTROaDF1NUNIaVhxUzJCYno1U3ZRRnVvZkFqek9LWlBfckZYUGhlRHB2REx4eGhTMDdBdWg3OGhOektCRlVJeHpOX0YzdnI2VXVKYUFJQ1RyQTFLcWJtQ1VJX0k1WGpBWkhvU1R6UWhxamRIWnY5RlExM1JoY3JnbzZuamc?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "titel": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
@@ -23,22 +23,6 @@
    "quelle": "Unternehmen",
    "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
    "datum": "2026-11-27",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Führungswechsel",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm",
-   "datum": "2026-11-23",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
-   "quelle": "Unternehmen",
-   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
-   "datum": "2026-11-23",
    "sprache": "en",
    "typ": "pm"
   }

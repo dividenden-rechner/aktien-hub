@@ -1,9 +1,16 @@
 {
  "hub": "MRK.DE",
  "name": "Merck KGaA",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Merck-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2JIMlRPSmk0SGNjdmIxS0tCTk1aSDFvakdPdlMtY1JpWm1kWXVVRDkxRU95aW5EMVUyT0UzV081NE9reXN0UGZTenMzSGdrb01KcnVrTU5iQkVKYjlFUjRYQnZWUl9EN0wyTjlnM29SWmhpZHNYZU1pbzIzUEVaTFNEZ3NjQnc2cE5MczhURmRScEY2RzBzR3VGdm1VY214SXNabUZqRUVKZw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
   {
    "titel": "(m+) Merck: Kai Beckmann startet mit Milliardenübernahme als Angreifer ins Amt",
    "quelle": "Manager Magazin",

@@ -1,14 +1,21 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Big pharma’s consumer health exits a “strategic mistake”, says Bayer’s Triana",
-   "quelle": "Fortune India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXR2Q0NVM0pfOUt1b2FpNlhwVkgtRW1UX0E4Y2VXa2I1R21nVFppSTdBbTF0QWd5STY4WEtSelpJLVJsT2pGZF9wSnJ5X2EzVHNldjZHWTlyVmRUTHlKRGZkLS1HNW1YbllkdjBXYVo5X3Q5d2VUTWZ2b2pBbElUbXV3eVFlOGk4VFFZejVyWkM5X2Y2bXJrV1Z4eTVSTVlkS1hDUkdKQjQ5VEdqaTUyZ1dHTkxwVXBrRXQzeHRoMNIBzAFBVV95cUxQaHVTeXVrTDhGbVFibWkwb0tFY1FPQ09lUDJ2b0RGVWl3YWJiYTdLNmZmd19IRkZFaVZ0ZVVIZ19sRXd2SGo3S2J3N0V1MDdHRnlKOW42R2FUTHZsUE1XTXpQeDZnSjhUTnFzc1JKMWQydEE3c0t6d1otalpMYkdRVWVqdllGMDZ5QzZEOE56ZFBBQk5GY2VTMHV1ck55cTloTVJDd0tMd1lfMXNrSmpUdnBWblpxYTBNMlllc2xZekYzLW9QV1VrQjBKVnA?oc=5",
-   "datum": "2026-12-06",
+   "titel": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmU1QUxUYnVrSUsyUkJGYnNkcjBRWWljaUxFeDRSRkZfaGRreEItVmFpVUlMNkdJaFJkN01VbjdRRDlvdDlnVUw2Z3YzQUsyX01Lb3lUazVjcXZBTGZRekJ2blE0Z1NoNlBUTTg3ZE1XLUxzNEhfazJiWE5YcEZRSGs5SmZtLVV0eXFJOVJIU0MwLTFHRVpucC1GOA?oc=5",
+   "datum": "2026-12-07",
    "sprache": "en"
   },
   {
@@ -20,8 +27,8 @@
   },
   {
    "titel": "Dax-Konzern: Bayer rechnet mit Befreiung von US-Zöllen",
-   "quelle": "Tagesspiegel",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmpNNktOTHByeGRsR254SzViSWRYNXZvc2JxRF9hMnFJTlMxZzhnZ0xEM3Q1THlPVlByMmVRWGtDbjEwZUw2Y2FpZjE4VFQ0SlQ1RjdwTUw0SC0wOGVicEN2WTRmeUxiY2VCa2NMZjJzSDFDNkdzSGczTHBZbWdrdUdpSTU1dUZjYWtTaDd2R2x2LUY1Tl9HZUwxSWg5MEFkRlpRcjNhMkVGV1IzMW9j?oc=5",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNi0za19IUFVjakpDejlxRkZFSzhIQ3MtUFZpc3NvT1hsQThaSm10WmJ4NWVnbmRqNWFjSzZxS0k4SURYTHk2X2owMTVWbVNkS0RRRGNqQ1ZheVpCTk16S0lhanRMZXo0OGc5NXVaeU5rY2RwS1JBcU9HWmZ1WnQ5THhKUXg?oc=5",
    "datum": "2026-12-05",
    "sprache": "de"
   },
@@ -50,13 +57,6 @@
    "titel": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer 04 Leverkusen vs RB Leipzig: German DFB Pokal stats & head-to-head",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vWTlqdFdia1A2QlMwT0p0eHgzZkZGSVFuQkJ4RnpSeXJEaVN5UTU1OGtFRlVfMS1yQl91TlBZMGxyNE5IdC1PM1NiTFJlX0FJTUpsN0xvNFg5UWNlX1MwRTl0dw?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
   }

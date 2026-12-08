@@ -1,7 +1,64 @@
 {
  "hub": "TKA.DE",
- "name": "thyssenkrupp AG",
- "stand": "2026-12-06",
+ "name": "thyssenkrupp",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Thyssenkrupp plant Spin-off der Stahlsparte, Aktie bricht ein",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0hBeVFSd0tscjUyNjlLRFhoWmZjbUMxTVRNYUszMVFxRVRya0p1dXpXUnlpQ1cwUHd3MjRTLUhaN25UdlRfSkxLdTJGYTJvOTFVU1pZQmx6SEhzejhIRVl4VDR5SllwakVXZ21jN1lxeWxxckE2TlpVUl9LdjVlZnBiVkFpTXlnUEkwMEJNM18wNVVERTdLOHgycXJGekNNTExfYnZGa0s4MU4tcGluWDl5YTFidUFGVGh2NjNkWEwtZ0Vl?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp: Umstrukturierung und Sparkurs sollen wieder Wachstum bringen",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ18zQkhXX1M0Vk84Q3dUUDIwa1VxMFpveEhjaGRJT3pOZ0FoUHpOVDAyWVhDaVd1X29UeHB0SXk1UVI2NkhKaUN1b050YzJza2QxczF1TFdmTEZnQjJvenpwNmpGQVRZczNpczBCSkU5UnJUU2tlTVVvSHBmRDlaaUJwc25XUERxWF9sM3JGU2o3NUhhaDc0eFJlVEg2RVF3cUJzaVE3M2pLbGtaMHBVeXJMWFhGTmdqN21EZE1EcS10eFZadUY5b0NB?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Quartalszahlen: Thyssenkrupp legt operativ zu – Dividende soll gleich bleiben",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmxITmo1cDB3V2ZGWUdMX3A1Mk1uUDRpTXBxb1RKMF9WTldpdHZkVHJvcXlhT1hUZUt4NTF0WTVwcXJ6V1RfNGsyZEJFQ2wwdFhNYVZjdFZjV0VyeS1QQmZ1QUM4d3ZKRnk4Q0xMdG15ZEp5LXpMZGdOWGlpRW9sZXBkS01sX2ZQczhoOFUxd3oxMTRyMFBfaG1DaEFac3V4a0k1eVRQcVpvSUg0N1pNTzRmOG9nMEl0bkkzQm5ucFYxdVlGVWFpdEtZSVQwNUgySHBMN1UwblNMQQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp: Aktie fällt, vorsichtiger Ausblick verunsichert Anleger",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdXd6ZnlyeF94dXpRUXZEQTB2MmpzV00wdzdHOUFFYXJNRGxHbHJfQ2FzTTFVVFA3M2xjVFFMc3JEQXAwc1A1Q1ZRTlNPWG1Lczd1Rmc0cnJOb3BTa21KeG9GVkh0SzhzN1lhVXllNjhTU3NXdVRJekxOSHp3U1NIM0FkQkdJaXJPZnMyQV9TU01pVy1aRGlPNXVhMy1MSjVINnVJRndCZzlrbVlGYlZfU0dOQW9TNWExcEVXZTBJMDhTMFBFRGhLZ2dSNHA1YnQ2VUpSb1k0c1U3WlRqV0pTRG5samJKUFE1aWxKM0Q0SGtSdw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp: Der Chef kritisiert die AfD und enttäuscht die Aktionäre - Wirtschaft - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXNUbW5ETE1qZnMxQ0hjSEVrU05HY0ZVWXh5WmluZGFVdElEblphZmw5VTdXek9iTlZIZVkzWWh4V2F0WTFiYlpFT2RYSDhVR0Exem5ZdlJCajE0ek1KWDRnRWpNWTB3Sjh2VkZMV1N4WnFMSFh5ZHg4VUlWNmJFaFZVZ2VBRHMtRjdFVlN1S3k?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFhwWVMyWFN3MlIxQy0ydWJRa2k0VE5TZGROZGJFSG1YbXlKcjhJdVR2aXJzdGJzWE92c2ZvUm1WTlJ5a2FyZWhDTWk4TE9DV0hHMGhmQlQwZWZkR1hrYThCa1gxZWIzdFpfX0YzMzAyZlQ2UnIybHMzckpERTZ4WkgyMnhLcVNudUFBMUZoVm96UGpmSWFpVzhOT0luRlI5d1lidkpoSzgtZlg5bjZEQ1UzNnIxZw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "German Steel Giant Thyssenkrupp Shares Plunge On Overhaul Costs",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMElQT0pjU1dOSWJLN1JFdXlmTk16b2p5ZXVfUG5FSDNER0Q4aGpNWjBJVUxmdWRsWEZhSC1wMmZ4ZVpRUVMwRTI1N0k5OUY5dW5Pd18ycVJkaUlJR09DNUtmRnNVMHNuSlg0ZFJKLUhpcFkwbG5acUFCN3Z5MGlTRXdNc2xUekttd3BTUHhlWTY1VUdZcnV5OHRfQzRoU0RwQWVn?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  }
+ ]
 }

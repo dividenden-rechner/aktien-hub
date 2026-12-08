@@ -1,9 +1,16 @@
 {
  "hub": "HNR1.DE",
  "name": "Hannover Rück",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hannover Rück-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkFSTGg0S2xVVlhpdERzX3UwRzhIVnp0ci16YVVhV0xfeXpDUm1RVUNGOGR5UFNNSjRuc3dtNWhJYmVUYlZuYV9OOEdDbURQOWpJcW1Iam1oWGMycXdIbXFPVFZUVHItVW1RZjJ5SmZUZmZ1czdqaWJPQmVMV09wSUR0el9rM2I2WWh1SldzU3MzZ2lvbVdLWEtRVVl1ZTlUWHhqQURBYzlwMzBHZFJZN1d4VFVJNE5k?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  },
   {
    "titel": "Hannover Rück-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",

@@ -1,9 +1,16 @@
 {
  "hub": "KBX.DE",
  "name": "Knorr-Bremse AG",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Knorr-Bremse AG Company & People | KBX",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDNUOHdnSXRuTjBPNWk0UG4wZUU4NUdOMkU2M0szUXFCVnhRc2dvRzBoMV80WDdXRHRDeF9JdFlheDI4WDZYTmxCZUtVQlF2TE5VRTlRZEZybzVIM0NkRTJRX3JteEJkVmxOUk56cHluaHhUa0w3NzhPUGJaWXBEcUM0aWxFRUJLWFdxOS13?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
   {
    "titel": "Knorr-Bremse AG Research & Ratings | KBX",
    "quelle": "Barron's",

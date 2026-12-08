@@ -1,14 +1,38 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+   "titel": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
    "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
-   "datum": "2026-12-04",
+   "link": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Keeping SAP’s Background Processes Running",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+   "datum": "2026-12-07",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+   "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
   },
@@ -18,29 +42,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNei1PcjR2ZzV6VzFiSGVGMWtqdUZDWGVBcGtMVlg4UVlKN1VDQVQwUTJfRjJCTzJBbkFnajVLZUwzMXJzemtHRm0tTmpUUmtlRkdFd3I3TkpQWlBWVjhlRXRpazVNLTBqa1d1N25WWTVfTU5xWXU5UnR0eGlhbjBCZ0l4UTVDbmNqb1M0cUpBWUtuVkpsa0ZWRW9qcWhGSTBmcWtMMm1peVh1dw?oc=5",
    "datum": "2026-12-04",
    "sprache": "de"
-  },
-  {
-   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "de"
-  },
-  {
-   "titel": "COP31: After Antalya, the Economy Leads",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
   },
   {
    "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
@@ -57,12 +58,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Colleagues on Four Paws: Assistance Dogs at SAP",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
-   "datum": "2026-12-02",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "SAP-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWxsR2toUGFISU1hVjJ4SVNOdjlQRDM1aVcxT1ZOZGZ3WkFsSGVZR3cwa01hSV9CbEpkZHhmOE9TaG1HOEU0b0dfTGlrcU1KaEdRdFpPUHNsY0VDMnpiUVpHOHFVb0Q4dEkzOC1OcjBvRzV4UVJfWVY5TlV4SS1sTU9haTBNUVY0ZzRxck1TcFA5MGZFWml0bEVLZklOSmRtQWJLdkI5QXEtUQ?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "de"
   }
  ]
 }

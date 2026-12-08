@@ -1,9 +1,23 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Berlin's offshore wind return window: why offer one?",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUdRbmF4cEtzWW5YUmRsY3l5cG9rd0gxcE9qbFh1VjZaWUl5WUZvRy1WaERtV01IMXhEM2FpaWdTc1J0VE1fZVpleUotSVFjYUF2dFBXZEpSNlBQSFotdDJYaWFqNUY0LTd0MFVEd2JtZThHUE1CT1NESWdpUGlfYURUakV6NFdGQ1BTWE1OU0hoM2NkLXRXaE0wbTFGZVdpZmh3?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "RWE-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0VmMVNCQWRvUzlPTE1xcWlWRVJFN1pMamtJLUFHR3JqUGlKWWR0cUg5aGMyRzhyREptUnd1eU1WOV8xdkRaa2ptU2FZd0YzMjloLUFaRTBRNXdoQi10RlJZZFRqZ2dhZE1nZ0JlWnJCem5ZcUNZMUk5b1ZCeUFWZTltQ2RqM1JnVDR2OGxQNmRWSEhQWDk2TjVDbUNUYmxSLVFPRnVmbw?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  },
   {
    "titel": "Germany's RWE says Weisweiler gas plant to start generating power around 2030",
    "quelle": "Reuters",
@@ -41,17 +55,10 @@
   },
   {
    "titel": "TotalEnergies, RWE Team Up to Cut German Offshore Wind Hub Costs",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRV9jLUlEaEVnTi1XN2U0ODA2UGxwbU5OeFhIenJjV1BUVHg1YW5EeG9HTlNWUGtNVENYUWtRVGNJQmEzMHE4WFI2dTJLRlFaNl96NTdlNUhQUGU2ckVrYjhBakx4VUd4OVhwVE4zM2VDd3NyQ2ZRTXY3Z01tQkN6S2xCME1VV3FPZXRlVkx6ZTJxZDNKak5rNEFnYVUtYy1OTU0tMWdjZE9IZTNad2NtaUwtdHg?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
-  },
-  {
-   "titel": "Uniper-Verkauf: Darum hat die Bundesregierung RWE und EP Group aussortiert",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRkFoZzJYYzUyR29hNkZ5VTFOaHJvUnV0bEF5R3ZTcFVmTHlqbEptQkpEZDBxako5WHRNNTRDLUpTNi1aYV90QzNxRzFkRFFNYUZXVi0wTWs3b3JwZ1R0QUc3NU5EdE9aOGtiVmw0LXM4SW9xVW5uWXE5Vnp4V0RneVluZG9WRWVBNnA4M2hVaC1mY1oxbFgwZHZrRDJfd3F3SE5YcFZIcTQ3LVNMbDV0YV9LRzhVS2d4N1NqdnRzV1RCNUNlVlFv?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
   }
  ]
 }

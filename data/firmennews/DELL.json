@@ -1,7 +1,7 @@
 {
  "hub": "DELL",
  "name": "Dell Technologies Inc.",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -12,9 +12,23 @@
    "sprache": "en"
   },
   {
+   "titel": "Dell Technologies Inc. Cl C Company & People | DELL.USD",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjNOYm1TTUQzaW1iOHE4TnY4RkpuZncyY3JwMTQwTjlyQWFWRUE4SWNMSEV0TV9yN0xKbzU4RV9DdHczdWNzTktXLWRxYkVpMXVxTkc0blRpeDRlV21aYTljTVZISnZqYmlRLUEwREFReWI3bzVfQVA3cV9udzVLNEZsS0FrLW5F?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
    "titel": "Dell Technologies Inc. Cl C Research & Ratings | DELL.USD",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcklDVFE2TmttQjREbndVemdrYzY3X0U4bTJhS0l6eE81eW1QTk9sbUZ5RXpNbnJ5SHJlQmkybl9MTG15UVVuV2E0N2p5cWN3M1ZISDVaMnotNmw4elU1anNMV0NRXzZaaUZKUGUyYXhfdlM0MnYyOUgzb3R1bUpVQVNtVzVyamZ1S1Bn?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  },
+  {
+   "titel": "Dell Technologies Inc. Cl C Financials | DELL.USD",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaDM1Mk5PWUJ1OTRVMFY3N0VHSmU3V2FrbGVya1dWSGt2NzVGUVJ6VmpWbHdRUDNMRW5SdkZ5djJaVTJncXJwUFFBNWNxMnZoc2M1TUxXYjdZRDBRX2tITl9keTJTcVJkVGUyQVlJM3VzcThKS2dRbDZOazNlRVdLd3ZNbw?oc=5",
    "datum": "2026-12-04",
    "sprache": "en"
   }

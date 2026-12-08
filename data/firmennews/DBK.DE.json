@@ -1,28 +1,28 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Deutsche Bank-Aktie: Unternehmen gibt nach",
+   "titel": "Deutsche Bank-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFvS05tZ1I3cGJ3YWJkT0VFSm5PU0ZyaHctZE93ZUJMQmg4UkRpRnYwWmJRMHItVDJJVHRMMG02YjBNX2NXbmJpT2tVclE3akpjWWJ5aERWc21LNXJETkZQcTgyQXF2azVWZ2Y3UENjSXVQWkVMaUJuejNwdTNlclpoRVpDbkZ1elJRenNkTUI5NG83d0hkRUdTRHU3UE5hVzFEdnkxZzFUbWJTWHZldjloel8?oc=5",
-   "datum": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGVYMmZ1d1NmdklwdTM0UFlZSWx1SlJCa0J4cFRzWjd4UmJaWUo2M01oVm9fbExjY0RuQlExZEthMjd6bldJVmdvWjVsM2pIWk1SLUVwSlhXMlE3ZWdZbWhnRkNOU2JDMHhFZkFBS25Sa2RLZkcxbUpQaFRTdVFiRlhnRzRFWG1iTGdobTFEMXcwVEo2YVF3dngtMHAyR0JmTVpqUkI5b3k2eDN0NGhTTTBFeWs5b1k?oc=5",
+   "datum": "2026-12-08",
    "sprache": "de"
   },
   {
-   "titel": "Deutsche Bank-Aktie: Unternehmen schwächelt",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekp2RXV3aWdYa0ppT3VaZHhGYmJqQVBZMXp3TW1TQWlQMnk2YTlxQUViS00waEhpTG80Q0tfcGxMUFQtTkZsdFZlM1Z2cndQVDFJbU51YjVlRkdPeVVKcUNHVzMwNjRmcExsUXV5ay1tLW91cEhtdi1OZTFXU3FPX0ZwbzlKS3lfVEhrdmRuQXZuajNSZjMzT2ZycEJrREZ0VHVtLVN6NDBFbjBkTGRGUDJIcnprZms?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "de"
+   "titel": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFJ5djhtM25WOWR6bThpMzA0aUhINl9OYllGSDJOSWdFdFU0akdPaGduQlBYbFFlTmZZTmppY1RIVXh3Q2hON0duV1hpbGxsM0pKWU1JTnd1YUtLSElJc0pDa1pNNDI2SWRKazVPRGdPT194RHhhOUJ6UmFGTVk?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
   },
   {
-   "titel": "Deutsche Bank’s DWS Caps Redemptions at Next Property Fund",
+   "titel": "Deutsche Bank Cements Return to M&A’s Top 10 in Europe",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORE5adFhZU3VmYmVzNldtaVdfZnFJVjQ2clM4SWlNankwRHhYdC1xV25nYms0YkxqV1JBRHdMMW5wRFhRQ3hTbXJIUVFHRzNKT1NKemV2bnZKMjZHTk1GSjRxaVp6NUhULTRaSEJ2QU5POUtXaTVkMVdWWlpuQjNzUzlmR1RRWktWWWR4RW5oQno2RmltamoyMzROUHJ3RFEzV1BFOTViZ1dHcDdHbzltYm1R?oc=5",
-   "datum": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd09wNVpwbUZYVU5xWnpSOUdCenBkU0t1RTczZklSeno4WmpCUm1majUxUFBWMVVHa0FROC1NbUxHVHAweG9YMWRVZWdaYUthamJRYjMxbkpMSUcyYUJDaHNYWmV2Rm5rNlFjYm5ieXlxbjctVDJ3NThOdDFSZjgzY19PMzFLZjVhMlcxT2RYRF9sLTdKNnI1UFpua2h6OW9DVk1Zc2d1ekcxRjUz?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
@@ -33,17 +33,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-   "quelle": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
-   "datum": "2026-11-29",
-   "sprache": "en"
-  },
-  {
    "titel": "„Strom ist das neue Gold“: Ulrich Stephan von Deutscher Bank rät Anlegern",
    "quelle": "FAZ",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbFY4VVNzb25ad1Y1Y0h2RFpfcl9Qd1A4RGJOTXFoNTJUNDBGbWpaRFBLOHZhcDVWM3ExZlRZVllfNE15MmRtUmg4NWR3cEFuT2p1cGtzWXF3UFp0UWxzMjlmM2xGa1Z4WHpGMG5QVEZSRlVRRmpKZFh3bi1RMDhIT2QxNU9fbjIxUm1heEJtT1RSMmFNb2hmUXBXNThRYkFXQXRBREdKS2twRm14cGFxanc2Ym5WblU0SzZzWVpsN2dnNXp0QTJYNFF4czZ6cWtWeUxra1l2VQ?oc=5",
    "datum": "2026-11-27",
+   "sprache": "de"
+  },
+  {
+   "titel": "Warum die Deutsche Bank den S&P 500 Ende 2027 bei 9.000 Punkten sieht",
+   "quelle": "finanzmarktwelt.de",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFlXTmpQcHQxdDNGT0NmaFRSbzNkWFlMUWxUTUQydXZ1enFzYnplRkhjLV9SanRJbGV2ZXNLNXZpa3djU0lNblY5OTdMeUZaY1pkYzFMT3h4Y1psLTNYTURSZkQ5VHVGUGxjWF9yd3hfN015MXVRbkE5ellIbnIwWVUtVzhGdGxLd21RNXhmMWpZQ1V2V2l4TFZKWjNZM0p6M1BRMVJn0gGrAUFVX3lxTE5BUHBzOHFHMFZPb2h4VzJNX3JRMlBPLWN2a3czenpyZk1CY2s2d0hpMllGazRqS3hjYUc2c1NHYWhtNFNNVVlfeUJiaUthbHJKVHNjX2gxVlZwUDNCci01aGdYYWxZSnVvM1VIVXN6SGhsZlVzMFdyZ3lHaENMaUd3dy1zanA2SmRuODItM3NHcDRweVV3YlpnSG5fRXBOUUx4NjBxYXBzQ25hbw?oc=5",
+   "datum": "2026-11-25",
    "sprache": "de"
   },
   {
@@ -52,13 +52,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzE4SEtJMDhrSjBlUlB3MWN1RnBRUXFHbkJlNzRRSlRKOXNjazBCTXpqYXBhcl9ZRnVqdEhVa2FKMjFoSDVKNzhNRjVtRXhmQjJrX25GNlVTMkNsQkZ0RzZ6STAtT09kZFYxTTJRbkJQelFnZUd6TkZkTmdQZ0Vxc094UEtXNnljSmpvMldRc2hyUGdXcDhYZnRHTHVqNWFyNGF5ZEdibVNwc01TcFZDUHk5MVpyZG5hYmFSMQ?oc=5",
    "datum": "2026-11-25",
    "sprache": "en"
-  },
-  {
-   "titel": "(m+) Deutsche Bank-Leak: Unglaublicher Strüngmann-Deal - Biontech-Milliardäre holten sich Millionen",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONElFbEdqZHFBU1E3eVNUWUluUU44eFZBRklxal9fOUxvRVRHM0lNS25naDJoNGVqaFFoZVRYa3JKcV9aNWhsVXdOQ2FCUF9rUUIzMkRtZW1WRGx5djMzTTVjaU5fY1RieTMyR3RSNnpyS0swaHRaUnlZbXQ5cmlKR1NfbFhNU3I0RXdfQ0VOTzh1TlFTMi04eUxlWDNrVU9WTnBmZEN1aFh4aUN2T1pDMWZMSFBaQmM1emt6eGJrQlhsNkNsVXhZc0lRTkJ2amdxZHV5WjZoWEJOMnBsblhFazFKNjFDcFFDOEN0TDRRTWg3cmxCU3BxUkFmWTlwS2o3cDhpWmdNQ0swbUtVVldF?oc=5",
-   "datum": "2026-11-24",
-   "sprache": "de"
   }
  ]
 }

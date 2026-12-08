@@ -1,28 +1,49 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Siemens-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTdpLThBaEhmQTM4TmcydzNraWhOTUw3MFlnQWlYM3JTNjU1M2I0bmltNHlYdEl1NTFpbjBfZ1BvdUI0SUlHRm53X0tHLU5oOHJCckRsbm9HR2c0SzQwbzEzTmhnb3ZCTnI4WHVHSFVpdEowMzg5Z0xVX011UDhRUkhCZGlIY1ZUNzBMR1lWM2huWDNDcmxLWU10LU12Q01OM0VuUUhIanFsMDJhSkpj?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Siemens Sees India Entering a ‘Very Strong’ Investment Cycle",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjlpWmRzZHpIdlp6UzIzRTdOa1lKWEd0V0R4bkEzS0pNMTJLYnNNMGQ3V0hiSWpCR3NwQ0x6anBISmxRT2FVR290UVFKX2gzcmJ3aElPaGRxSUlRVHVoTFRJN3JEdGtMa0dzZTgxT0NCUVZLdDNsSnV4eXZ5cGJ6THg5TTBTU2JoTFpXWVlESTU1c0J4dHdtd3dkQ0g?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Roland Busch und der schwierige Aufbruch von Siemens",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeS1XUTJhYVU5czhONE01ZUhLeGFXZ0FhdmtMSHR1SFFKYXpTWk9EY1BTYzNxUy15dzJOVU5BTWZnQnlyaFM1cXBlQ3EwakpETDVIQ3pncGRzcGtBcmpOMHFoM1pJSHlhdGc2VkxTNFZpT2pscGpkV2lLY2NGaFIwZDJmajlMZEtxcjFsOHh2dGZDLUU5LTh1bE5uTThZLTZjdlVaY1RMSDcyY3ZXcjBaRGtlUjR6SVM0b1E?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  },
+  {
+   "titel": "Siemens Energy-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3FOSjNXOUpTT2habTVlQUJzRm5MTUhaenVWUnI2Y2dvN2NYWmg2ZDFvNDd2SkMzalZuUld1Ukp3T3M1S0xaMzR0R01xOGxOTHNrUkhRYmpaWGtWNFlvZHdpa3ZuRmpGQWxfU29NazcxdjE2UzRTUXNZQm9PR0lUVHBGajZjcWRrRXZCLXBvNlI3X3I2RmpBcHh2dGMwM19uTEVmeVBrM0c4eXI2N1B3V1ZWUFhaQQ?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
+  },
+  {
+   "titel": "German machinery makers shift investment abroad as reforms lag, says VDMA",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc0xIZmFjNkJSRF9uRloxY0I5WHFRVUZHZ1dZejNrelVvN0ZjeXU3VmtEMEFWdHJ2UGI0RENIT1QtdlRQQXd1NldnQ2VEOHFqTFp3eV9YUHFVdGtkaE1hTnRuanRFZmZTRGdDTGRkaFB1SHBBVnhtV0RLUjBsMFpidlk5dkkwZnJQNy0wYjBVUzlMbDM3RFhzZlJ0Uk9hNUgxR2xrUXVjSy1YMWxKX1lXekxfd0hHTDZnSjJTUTNZYS1OYkd5Qzd2c3pR?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
   {
    "titel": "Siemens Healthineers-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkhBLXhUWlhndDRlTlVLSDVibWZ6R1lXX1d6a0szSS1qT290Q0dOT3liUjVOaXRuV09vTHBFMGFDeUN1eUtZT0RnUV9ESGUyUldxcmt2cXN5aXVydlg0Ty15Q1d0Rkg2U2RiLUNLRGQ5cURhNXZZc2V2TjhfY0t6XzNTVE02M08zdXBMY2hkX09qZDEyaE5NOFN4TllMNndUNFhSUTZxSlAwcHBtblBfb0ZfOG44emp4N0xHS3Fzakg?oc=5",
    "datum": "2026-12-04",
-   "sprache": "de"
-  },
-  {
-   "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblp6dzhiX0QwZi1wcnZtbXRQMDRzbXgxbG8xYk10ckRlT0pndzhSOVB5bHhrdUY0cHkxUkRteG9zWFRPMzFZRjVzY3BEdEdmYVJibnoxOG1KaVdFMUp2N1BJRG9IOEYzWm0wSWk1a3N6bVVBbXJBZFNTNXFPdl9fYmp3VzV4NzR2akdndWRmUTF0RVEtaVlZOXA4NWtwS0dKanJldURiVmNPc3ZzRGpRcm9BLUREVDY2dzNuYUpiYUJyWVRKWmhjNEUteWotYWlKTkRkc1NGSXdmTlczdXhrTmQyaUtRNDVwUDVIb0d6cHBYWWJ4WDlnZ0ItUXgzbjA?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "de"
-  },
-  {
-   "titel": "Siemens: Healthineers-Abspaltung bringt Sondergewinn in Milliardenhöhe",
-   "quelle": "Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXpXTUdBT2pMeVVZNGdBUjN3YWZwbFZabWV6bW1hemo1SUdQa3J3WHNxSmZKeHlEYVFNeDNlMnAtOFp4ZE13NnBxYlZMTVZaLTc5LXpMX18wQTU0eFRwaHB0QXlZUnVQa00tRHJ1ZjRuMzd1VmZKeGYtNEhManZ3YXhKcHFOeTVadkhRSnlXYWhxMEE5WGw1eWpRUHZDTnd2bk5MeENtaw?oc=5",
-   "datum": "2026-12-03",
    "sprache": "de"
   },
   {
@@ -33,31 +54,10 @@
    "sprache": "de"
   },
   {
-   "titel": "CEO-Gehälter: Siemens-Chef verdient 14,7 Millionen Euro – Erhöhung für 2027",
-   "quelle": "Handelsblatt",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTjE5eXRHNk91ZnJvdlZsdkRjdGhlbGthTklEWjJtMEdnaVV1UlZ1MWFJeWpDcC1FZnh5dUhwa2dBUHdwb1ZsSjlvelcySGwxS1o2LUg0NzRoajAyOE9RZzUtRkVSeTFSMTdpbVFub0ROellleFBfN0YxRk8zamVTQXB0S05lLTh6eEZZekpFaWN3LTk0dUFkeElndnBGR2dpWXFJenFMUVNIcGpaNW02VF9HWVI1SXY1U2JGOTVlZFp4TGJEZnVMQm91U3pDR0lNUFhjNElYUQ?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "de"
-  },
-  {
-   "titel": "Ein letzter Milliarden-Auftrag für Siemens Energy vor der Umbenennung",
-   "quelle": "Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXhuS2dPQmhfOU1vRWRINDgwUlItNTdNak9wTUtjWEdaNEhjX2lrYnNlSmhoRFFaUzNHa3Q3QTlOa2dBSEptVERVc3hvQ0RLcG5lc0lrS0N5c0N1cC1mWEVRLXZ2UlZOM1RJOVRiamFuSjdwenFSNDczZHRxOVR0S3RUakZTdTJpYlNPWGNBODllcWEyRDdMdl9EdkxaNWtCMmZrYlh1c2NxUVo1dS11ZjZqRE1IdXZKZ3VoX2FxYw?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
-  },
-  {
    "titel": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
    "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Siemens’ U.S. automation chief on the exciting 'greenfield' era of data centers and factories — and how Silicon Valley has confused the country",
-   "quelle": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
-   "datum": "2026-11-28",
    "sprache": "en"
   }
  ]

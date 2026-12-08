@@ -1,7 +1,15 @@
 {
  "hub": "SHA0.DE",
  "name": "Schaeffler AG",
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Auto-Zulieferer Schaeffler will Arbeitszeit bei weniger Gehalt reduzieren",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVG84STZlRWdlZUVKNTlkRmpFemVHdi1UMVowNE1mbnd4T3BoS2RSSmFXeFBXNUhCR2tPRkI1RTgzbnBKSzhfd1IwUlZSWm5KMk1xWnRxNm5PaWNWajdPd1V2VVVkM1o4M2Ria0F0Wks3dUwwbG96ZXpqLXZMQlhveVdoWmNNZGxES3BDcXlOTVJhMl82dlVPdGxJcTEya2FDcTdlZ1I5d2ExaXhLdjBSTThtU0xnZF9TSUxBQXlTam5JVHE2ajBlY3h4amNGd3BnR01PVzczVUlWdGJqWE5Ib3lHeTV2RU9VZFhpQ0xJQQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  }
+ ]
 }
