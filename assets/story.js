@@ -227,18 +227,19 @@
     }
     /* Rechts daneben: Gewinn, darunter Umsatz, eng untereinander und in einer gemeinsamen Schriftgroesse;
        Veraenderung in Klammern, gruen bei Plus, rot bei Minus. Schrift wie in Instagram-Stories: schlichte Grotesk, Wert fett */
-    var tx = 300, rows = [["Gewinn", q.gewinn], ["Umsatz", q.umsatz]].filter(function (r) { return r[1]; });
+    var tx = 300, rows = [["Gewinn", q.gewinn], ["Umsatz", q.umsatz], ["Kurs", q.kurs]].filter(function (r) { return r[1]; });
     var fs = 52;
     rows.forEach(function (r) {
-      var t = (r[1].label || r[0]) + ": " + String(r[1].wert || "") + " (" + String(r[1].pct || "") + ")";
+      var t = (r[1].label || r[0]) + ": " + String(r[1].wert || "") + (r[1].pct ? " (" + String(r[1].pct) + ")" : "");
       c.font = "700 52px " + F; var w = c.measureText(t).width; if (w > 740) fs = Math.min(fs, Math.max(30, Math.floor(52 * 740 / w)));
     });
     var gap = Math.round(fs * 1.3), y0 = ly + (sz - (fs + gap * (rows.length - 1))) / 2;
     rows.forEach(function (r, i) {
       var y = y0 + i * gap, lab = (r[1].label || r[0]) + ": ", wert = String(r[1].wert || ""), pct = String(r[1].pct || "");
       c.font = "400 " + fs + "px " + F; c.fillStyle = D; c.fillText(lab, tx, y); var w1 = c.measureText(lab).width;
-      c.font = "700 " + fs + "px " + F; c.fillText(wert, tx + w1, y); var w2 = c.measureText(wert + " ").width;
-      c.fillStyle = /^\s*[-−–]/.test(pct) ? ROT : GRUEN; c.fillText("(" + pct + ")", tx + w1 + w2, y);
+      var farbe = /^\s*[-−–]/.test(pct || wert) ? ROT : GRUEN;
+      c.font = "700 " + fs + "px " + F; c.fillStyle = pct ? D : farbe; c.fillText(wert, tx + w1, y); var w2 = c.measureText(wert + " ").width;
+      if (pct) { c.fillStyle = farbe; c.fillText("(" + pct + ")", tx + w1 + w2, y); }
     });
     /* Die Mitte bleibt frei: dort setzt Divi den Text in Instagram selbst ein.
        Unten: Kursbild (oder, wenn keins da ist, die Folie) auf dem gruenen Balken, auf der einen Seite;
