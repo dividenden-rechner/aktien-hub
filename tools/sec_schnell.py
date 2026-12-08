@@ -44,6 +44,7 @@ PROMPT = """Du uebertraegst eine Pressemitteilung fuer ein deutsches Finanzporta
 Die Mitteilung kommt vom Unternehmen selbst und wird so uebernommen, wie sie ist.
 
 - Uebertrage die Aussagen und Zahlen des Textes treu und in der Reihenfolge des Originals. Nichts hinzufuegen, nichts weglassen, was eine Nachricht ist, nichts umrechnen, nichts bewerten.
+- Bei einer Einreichung (Formular 8-K) nur den Inhalt unter 'Item' uebertragen, ohne Deckblatt, Unterschrift und Formalien ('Item 8.01 Other Events' o. ae. nicht als Ueberschrift uebernehmen).
 - Weglassen: Hinweise zu zukunftsgerichteten Aussagen und Risiken, 'Ueber das Unternehmen', Kontaktdaten, Anlegerhinweise, Tabellen, Bildunterschriften, Zitate von Kontaktpersonen ohne Aussage.
 - Zitate des Managements duerfen als sinngemaesse Aussage ('X sagt, ...') uebernommen werden, ohne Anfuehrungszeichen.
 - Ausschliesslich deutsche Sprache und deutsche Schreibweise (Dezimalkomma, Punkt als Tausendertrenner, 'US-Dollar' statt '$', 'Millionen' statt 'million'). Betraege ab 1.000 Millionen in Milliarden (Mrd.) mit hoechstens zwei Nachkommastellen.
@@ -127,9 +128,20 @@ def dateiliste(c):
 def press_release(c):
     try:
         r = K.edgar_press_release(c)
-        if not r:
-            log("  Dateien der Einreichung:", dateiliste(c), "Items:", c.get("items"))
-        return r
+        if r:
+            return r
+        # Keine Anlage EX-99: Der Inhalt steht in der Einreichung selbst (zum Beispiel Item 8.01 oder 7.01)
+        files = dateiliste(c)
+        main = [f for f in files if re.search(r"\.htm$", f, re.I) and not re.search(r"(^R\d+\.|index|xbrl|MetaLinks|FilingSummary)", f, re.I)]
+        if main:
+            base = f"https://www.sec.gov/Archives/edgar/data/{c['cik']}/{c['acc'].replace('-', '')}/"
+            txt = ia.html_to_text(ia.http(base + main[0], ua=K.UA_HDR))
+            m = re.search(r"Item\s+\d\.\d\d\.?\s+[A-Z]", txt)
+            if m and len(txt) - m.start() > 600:
+                time.sleep(0.12)
+                return txt[m.start():], base + main[0]
+        log("  Dateien der Einreichung:", files, "Items:", c.get("items"))
+        return None
     except Exception as e:
         log(f"  Einreichung nicht lesbar: {str(e)[:100]}")
         return None
