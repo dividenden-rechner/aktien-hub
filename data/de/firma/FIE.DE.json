@@ -442,9 +442,28 @@
         "2025-12-31",
         580600000
       ]
+    ],
+    "umsatz": [
+      [
+        "2024-12-31",
+        2267000000
+      ],
+      [
+        "2025-12-31",
+        2435000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2025-12-31",
+        205000000
+      ]
     ]
   },
-  "belege": {},
+  "belege": {
+    "umsatz": "Konzernumsatz (Pressemitteilung FY2025)",
+    "gewinn": "Net income laut Pressemitteilung FY2025 (Vorjahr nicht ausgewiesen, Basis nicht bestätigt)"
+  },
   "abgerufen": "2026-12-08",
   "human_review": "pending"
 }
