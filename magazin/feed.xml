@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 08 Dec 2026 06:45:20 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 08 Dec 2026 08:20:35 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>thyssenkrupp zahlt die Dividende weiter aus der Kasse: Der freie Cashflow dreht von Plus ins Minus</title><link>https://dividenden-rechner.github.io/aktien-hub/news/thyssenkrupp-dividende-kasse-cashflow-minus-geschaeftsbericht-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/thyssenkrupp-dividende-kasse-cashflow-minus-geschaeftsbericht-2026/</guid><pubDate>Tue, 08 Dec 2026 07:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>thyssenkrupp steigert das bereinigte EBIT auf 804 Millionen Euro, verbrennt aber Geld und zahlt die Dividende unverändert weiter. Was der Geschäftsbericht über Stahl, TKMS und die Abspaltungen verrät und wie die Aktie im Vergleich zu Stahlwerten dasteht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/thyssenkrupp-geschaeftsbericht-2026-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <p><strong>Das Ergebnis:</strong> Das bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ebitda-ebit/" title="EBIT und EBITDA einfach erklärt">EBIT</a> steigt auf 804 Millionen Euro (Vorjahr 640), der Jahresüberschuss schrumpft auf 28 Millionen (Vorjahr 532). Ohne die Wertaufholung von 1,3 Milliarden Euro im Stahl stünde ein Verlust.</p>
@@ -43,8 +43,8 @@
 <td>11,18&nbsp;€</td>
 <td>−11,8 %</td>
 <td>1,3 %</td>
-<td>–</td>
-<td>negativ</td>
+<td>neg.</td>
+<td>FCF −398 Mio. €</td>
 </tr>
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/VOE.VI.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=voestalpine.com&size=64'">voestalpine</td>
@@ -68,7 +68,7 @@
 <td>−1,0 %</td>
 <td>2,1 %</td>
 <td>19,6</td>
-<td>negativ</td>
+<td>FCF −335 Mio. $</td>
 </tr>
 <tr>
 <td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NUE.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=nucor.com&size=64'">Nucor</td>
@@ -80,7 +80,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>* Der Aktien-Hub speichert eigene Kurse erst seit dem 10.11.2026, dem Beginn des Kursarchivs. Deshalb beginnt der Vergleich an diesem Tag. Ausschüttung (<a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">FCF</a>): Dividenden geteilt durch freien Cashflow, Geschäftsjahr 2025 (ArcelorMittal: 2024), Nucor auf Basis der letzten vier Quartale, Beträge in US-Dollar. Bei negativem freiem Cashflow ist keine Quote berechenbar, bei voestalpine liegt im Aktien-Hub kein freier Cashflow vor. Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von thyssenkrupp ist wegen des Verlusts je Aktie nicht aussagekräftig.</p>
+<p>* Der Aktien-Hub speichert eigene Kurse erst seit dem 10.11.2026, dem Beginn des Kursarchivs. Deshalb beginnt der Vergleich an diesem Tag. Ausschüttung (<a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">FCF</a>): Dividenden geteilt durch freien Cashflow, Geschäftsjahr 2025 (ArcelorMittal: 2024), Nucor auf Basis der letzten vier Quartale, Beträge in US-Dollar. Bei negativem freiem Cashflow steht statt der Quote der Cashflow selbst (thyssenkrupp in Euro, SSAB in US-Dollar), bei voestalpine liegt im Aktien-Hub kein freier Cashflow vor. Beim <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von thyssenkrupp steht „neg.“, weil je Aktie ein Verlust bleibt.</p>
 <p>Bei den Stahlwerten deckt nur Nucor die Dividende reichlich aus dem Cashflow. Bei ArcelorMittal übersteigt sie den freien Cashflow, bei SSAB und thyssenkrupp ist er negativ.</p>
 <h2 id="ausblick-und-einordnung">Ausblick und Einordnung</h2>
 <p>Für 2026/27 rechnet der Konzern mit 1 bis 4 Prozent mehr Umsatz, einem bereinigten EBIT zwischen 600 und 1.000 Millionen Euro (Mitte 800, praktisch das Vorjahr) und einem Jahresüberschuss zwischen 0 und 400 Millionen Euro. Der Cashflow bleibt negativ.</p>
