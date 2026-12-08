@@ -23,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (657)
+### Online (658)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 09:50 | BAT trifft die Ziele nur am unteren Rand und erhöht den Aktienrückkauf: Aktie gibt drei Prozent ab | [79738791_2026-12-08/9049_0950-bat-trading-update-2026-untere-ziele-aktienrueckkauf-velo-vuse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9049_0950-bat-trading-update-2026-untere-ziele-aktienrueckkauf-velo-vuse.md) |
 | 08.12.2026 07:45 | thyssenkrupp zahlt die Dividende weiter aus der Kasse: Der freie Cashflow dreht von Plus ins Minus | [79738791_2026-12-08/9254_0745-thyssenkrupp-dividende-kasse-cashflow-minus-geschaeftsbericht-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9254_0745-thyssenkrupp-dividende-kasse-cashflow-minus-geschaeftsbericht-2026.md) |
 | 08.12.2026 06:30 | Stanley Black & Decker schließt Verkauf von Excel Industries ab | [79738791_2026-12-08/9369_0630-stanley-black-decker-verkauf-excel-industries.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9369_0630-stanley-black-decker-verkauf-excel-industries.md) |
 | 08.12.2026 06:29 | Raymond James Financial erhöht Dividende um 11 Prozent und startet Rückkauf | [79738791_2026-12-08/9370_0629-raymond-james-financial-erhoeht-dividende-und-rueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9370_0629-raymond-james-financial-erhoeht-dividende-und-rueckkauf.md) |
