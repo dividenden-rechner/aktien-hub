@@ -774,6 +774,7 @@ def main():
         return update_universe()
     state = load_json(STATE, {"done": {}})
     done = state["done"]
+    done.update(load_json(os.path.join(ROOT, "data", "kurz-schnell-state.json"), {}).get("done", {}))   # vom Schnell-Workflow schon behandelt
     if a.offline:
         cands = json.load(open(a.offline, encoding="utf-8"))
     else:

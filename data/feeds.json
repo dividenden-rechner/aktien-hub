@@ -302,7 +302,13 @@
   {
    "sym": "ROG.SW",
    "name": "Roche",
-   "url": "",
+   "url": "https://www.roche.com/inv_upd_xml.xml",
+   "region": "Welt"
+  },
+  {
+   "sym": "ROG.SW",
+   "name": "Roche",
+   "url": "https://www.roche.com/med_news_xml.xml",
    "region": "Welt"
   },
   {
