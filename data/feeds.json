@@ -1,690 +1,697 @@
 {
- "hinweis": "Pro Unternehmen eine IR-/Newsroom-RSS-URL. Eintraege ohne url werden - wenn das Secret FMP_API_KEY gesetzt ist - ueber FMP (Pressemitteilungen) geholt. Neue Firma = neue Zeile. 'geprueft' = Feed wurde bei der Recherche tatsaechlich abgerufen.",
- "feeds": [
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "url": "https://www.apple.com/newsroom/rss-feed.rss"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "url": "https://news.microsoft.com/source/feed/",
-   "geprueft": true
-  },
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "url": "https://investor.jnj.com/rss/pressrelease.aspx",
-   "geprueft": true
-  },
-  {
-   "sym": "KO",
-   "name": "Coca-Cola",
-   "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
-   "geprueft": true
-  },
-  {
-   "sym": "PEP",
-   "name": "PepsiCo",
-   "url": ""
-  },
-  {
-   "sym": "PG",
-   "name": "Procter & Gamble",
-   "url": ""
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "url": "https://investor.lilly.com/rss/news-releases.xml"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "url": "https://news.bms.com/rss/pressrelease.aspx"
-  },
-  {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "url": "https://investors.abbvie.com/rss/news-releases.xml"
-  },
-  {
-   "sym": "PFE",
-   "name": "Pfizer",
-   "url": ""
-  },
-  {
-   "sym": "MRK",
-   "name": "Merck & Co.",
-   "url": ""
-  },
-  {
-   "sym": "O",
-   "name": "Realty Income",
-   "url": ""
-  },
-  {
-   "sym": "V",
-   "name": "Visa",
-   "url": "https://investor.visa.com/rss/PressRelease.aspx?LanguageId=1&CategoryWorkflowId=00000000-0000-0000-0000-000000000000&tags=",
-   "geprueft": true
-  },
-  {
-   "sym": "JPM",
-   "name": "JPMorgan Chase",
-   "url": ""
-  },
-  {
-   "sym": "XOM",
-   "name": "Exxon Mobil",
-   "url": "https://investor.exxonmobil.com/company-information/press-releases/rss",
-   "geprueft": true
-  },
-  {
-   "sym": "CVX",
-   "name": "Chevron",
-   "url": ""
-  },
-  {
-   "sym": "MCD",
-   "name": "McDonald's",
-   "url": ""
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "url": "https://www.verizon.com/about/news/verizon-news.xml"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "url": "https://feeds.feedburner.com/AttAllCategoriesRssFeeds"
-  },
-  {
-   "sym": "HD",
-   "name": "Home Depot",
-   "url": ""
-  },
-  {
-   "sym": "TXN",
-   "name": "Texas Instruments",
-   "url": ""
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "url": "https://investors.broadcom.com/rss/news-releases.xml"
-  },
-  {
-   "sym": "CSCO",
-   "name": "Cisco",
-   "url": ""
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "url": "https://newsroom.ibm.com/campaign?pagetemplate=rss",
-   "geprueft": true
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "url": "https://ir.mondelezinternational.com/rss/news-releases.xml"
-  },
-  {
-   "sym": "MMM",
-   "name": "3M",
-   "url": "https://news.3m.com/press-releases?pagetemplate=rss"
-  },
-  {
-   "sym": "WMT",
-   "name": "Walmart",
-   "url": "https://news.walmart.com/rss/?feedName=allnews"
-  },
-  {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "url": "https://nvidianews.nvidia.com/releases.xml"
-  },
-  {
-   "sym": "GOOGL",
-   "name": "Alphabet",
-   "url": ""
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "url": "https://press.aboutamazon.com/.rss",
-   "geprueft": true
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "url": "https://news.sap.com/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "SIE.DE",
-   "name": "Siemens",
-   "region": "Welt"
-  },
-  {
-   "sym": "ALV.DE",
-   "name": "Allianz",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "MBG.DE",
-   "name": "Mercedes-Benz",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "BMW.DE",
-   "name": "BMW",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "url": "https://www.volkswagen-group.com/en/feeds/press-releases",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information.rss.feed.418728.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "BAS.DE",
-   "name": "BASF",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "MUV2.DE",
-   "name": "Munich Re",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "DHL.DE",
-   "name": "DHL Group",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ADS.DE",
-   "name": "Adidas",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "RWE.DE",
-   "name": "RWE",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "EOAN.DE",
-   "name": "E.ON",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "DBK.DE",
-   "name": "Deutsche Bank",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ASML.AS",
-   "name": "ASML",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "MC.PA",
-   "name": "LVMH",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "OR.PA",
-   "name": "L'Oréal",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "TTE.PA",
-   "name": "TotalEnergies",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "SAN.PA",
-   "name": "Sanofi",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "AIR.PA",
-   "name": "Airbus",
-   "url": "https://www.airbus.com/en/rss.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "SU.PA",
-   "name": "Schneider Electric",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "NESN.SW",
-   "name": "Nestlé",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "NOVN.SW",
-   "name": "Novartis",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ROG.SW",
-   "name": "Roche",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "UBSG.SW",
-   "name": "UBS",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "NOVO-B.CO",
-   "name": "Novo Nordisk",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ULVR.L",
-   "name": "Unilever",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "SHEL.L",
-   "name": "Shell",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "AZN.L",
-   "name": "AstraZeneca",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "HSBA.L",
-   "name": "HSBC",
-   "url": "https://www.hsbc.com/rss-feed",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "BP.L",
-   "name": "BP",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ENEL.MI",
-   "name": "Enel",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "ISP.MI",
-   "name": "Intesa Sanpaolo",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "IBE.MC",
-   "name": "Iberdrola",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "SAN.MC",
-   "name": "Santander",
-   "region": "Welt",
-   "url": "https://www.santander.com/content/santander-corporate/san-global/en/sala-de-comunicacion/notas-de-prensa.sitefeed.rss.xml",
-   "geprueft": true
-  },
-  {
-   "sym": "TSM",
-   "name": "Taiwan Semiconductor",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "9988.HK",
-   "name": "Alibaba",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "0700.HK",
-   "name": "Tencent",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "7203.T",
-   "name": "Toyota",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "6758.T",
-   "name": "Sony",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "url": "https://news.samsung.com/global/feed",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "BHP.AX",
-   "name": "BHP",
-   "url": "",
-   "region": "Welt"
-  },
-  {
-   "sym": "2454.TW",
-   "name": "MediaTek",
-   "url": "https://www.mediatek.com/press-room/rss.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "url": "https://news.skhynix.com/en/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "url": "https://www.hyundai.com/wsvc/ww/rss/newsroom.newsroom.do",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "url": "https://group.ntt/en/newsrelease/rss/release.rdf",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "8001.T",
-   "name": "Itochu",
-   "url": "https://www.itochu.co.jp:443/en/ir/news/index.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "url": "https://www.fastretailing.com/eng/ir/news/index.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "6098.T",
-   "name": "Recruit Holdings",
-   "url": "https://recruit-holdings.com/en/newsroom/rss.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "9433.T",
-   "name": "KDDI",
-   "url": "https://newsroom.kddi.com/english/news/newsrelease.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "url": "https://www.chugai-pharm.co.jp/rss/news_releases_en.php",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "6981.T",
-   "name": "Murata",
-   "url": "https://www.murata.com/en-global/news/rssfeed",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "7741.T",
-   "name": "HOYA",
-   "url": "https://www.hoya.com/en/news/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "8766.T",
-   "name": "Tokio Marine",
-   "url": "https://www.tokiomarinehd.com/en/feed/news.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "0005.HK",
-   "name": "HSBC Holdings Asia",
-   "url": "https://www.hsbc.com/rss-feed",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "0027.HK",
-   "name": "Galaxy Entertainment",
-   "region": "Welt"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "url": "https://www.wuxibiologics.com/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "RELIANCE.NS",
-   "name": "Reliance Industries",
-   "region": "Welt"
-  },
-  {
-   "sym": "SUNPHARMA.NS",
-   "name": "Sun Pharma",
-   "url": "https://sunpharma.com/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "TATAMOTORS.NS",
-   "name": "Tata Motors",
-   "region": "Welt"
-  },
-  {
-   "sym": "HEI.DE",
-   "name": "Heidelberg Materials",
-   "region": "Welt"
-  },
-  {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "url": "https://www.henkel.com/service/en/39580/asFeed/index.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "FRE.DE",
-   "name": "Fresenius",
-   "url": "https://www.fresenius.com/news/rss?type=investor",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "SY1.DE",
-   "name": "Symrise",
-   "url": "https://www.symrise.com/newsroom/press-releases/rss.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "CS.PA",
-   "name": "AXA",
-   "url": "https://www.axa.com/rss",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "CAP.PA",
-   "name": "Capgemini",
-   "url": "https://www.capgemini.com/feed/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "PRX.AS",
-   "name": "Prosus",
-   "url": "https://www.prosus.com/rss/group-updates",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "GIVN.SW",
-   "name": "Givaudan",
-   "url": "https://www.givaudan.com/rss",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "HOLN.SW",
-   "name": "Holcim",
-   "region": "Welt"
-  },
-  {
-   "sym": "VOLV-B.ST",
-   "name": "Volvo",
-   "url": "https://www.volvogroup.com/en/news-and-media/press-releases/_jcr_content/root/responsivegrid/articlelist.feed.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "SAND.ST",
-   "name": "Sandvik",
-   "url": "https://www.home.sandvik/en/news.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "BBVA.MC",
-   "name": "BBVA",
-   "url": "https://www.bbva.com/en/rss/press-releases/",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "DGE.L",
-   "name": "Diageo",
-   "region": "Welt"
-  },
-  {
-   "sym": "REL.L",
-   "name": "RELX",
-   "region": "Welt"
-  },
-  {
-   "sym": "AAL.L",
-   "name": "Anglo American",
-   "region": "Welt",
-   "url": "https://www.angloamerican.com/rss/investor-calendar",
-   "geprueft": true
-  },
-  {
-   "sym": "BT-A.L",
-   "name": "BT Group",
-   "url": "https://newsroom.bt.com/feed/en",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "NOKIA.HE",
-   "name": "Nokia",
-   "region": "Welt"
-  },
-  {
-   "sym": "FRE.DE",
-   "name": "Fresenius",
-   "url": "https://www.fresenius.com/news/rss?type=media",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "url": "https://www.telekom.com/en/investor-relations.rss.feed.427676.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "FME.DE",
-   "name": "Fresenius Medical Care",
-   "url": "https://freseniusmedicalcare.com/en/home/press.xml",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "PAH3.DE",
-   "name": "Porsche SE",
-   "url": "https://www.porsche-se.com/en/media?type=9818",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "url": "https://www.sumitomocorp.com/en/jp/news/release/rss",
-   "region": "Welt",
-   "geprueft": true
-  },
-  {
-   "sym": "GEV",
-   "name": "GE Vernova",
-   "url": "https://www.gevernova.com/news/subscribe/all/rss.xml",
-   "geprueft": true
-  }
- ]
+  "hinweis": "Pro Unternehmen eine IR-/Newsroom-RSS-URL. Eintraege ohne url werden - wenn das Secret FMP_API_KEY gesetzt ist - ueber FMP (Pressemitteilungen) geholt. Neue Firma = neue Zeile. 'geprueft' = Feed wurde bei der Recherche tatsaechlich abgerufen.",
+  "feeds": [
+    {
+      "sym": "AAPL",
+      "name": "Apple",
+      "url": "https://www.apple.com/newsroom/rss-feed.rss"
+    },
+    {
+      "sym": "MSFT",
+      "name": "Microsoft",
+      "url": "https://news.microsoft.com/source/feed/",
+      "geprueft": true
+    },
+    {
+      "sym": "JNJ",
+      "name": "Johnson & Johnson",
+      "url": "https://investor.jnj.com/rss/pressrelease.aspx",
+      "geprueft": true
+    },
+    {
+      "sym": "KO",
+      "name": "Coca-Cola",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
+      "geprueft": true
+    },
+    {
+      "sym": "PEP",
+      "name": "PepsiCo",
+      "url": ""
+    },
+    {
+      "sym": "PG",
+      "name": "Procter & Gamble",
+      "url": ""
+    },
+    {
+      "sym": "LLY",
+      "name": "Eli Lilly",
+      "url": "https://investor.lilly.com/rss/news-releases.xml"
+    },
+    {
+      "sym": "BMY",
+      "name": "Bristol-Myers Squibb",
+      "url": "https://news.bms.com/rss/pressrelease.aspx"
+    },
+    {
+      "sym": "ABBV",
+      "name": "AbbVie",
+      "url": "https://investors.abbvie.com/rss/news-releases.xml"
+    },
+    {
+      "sym": "PFE",
+      "name": "Pfizer",
+      "url": ""
+    },
+    {
+      "sym": "MRK",
+      "name": "Merck & Co.",
+      "url": ""
+    },
+    {
+      "sym": "O",
+      "name": "Realty Income",
+      "url": ""
+    },
+    {
+      "sym": "V",
+      "name": "Visa",
+      "url": "https://investor.visa.com/rss/PressRelease.aspx?LanguageId=1&CategoryWorkflowId=00000000-0000-0000-0000-000000000000&tags=",
+      "geprueft": true
+    },
+    {
+      "sym": "JPM",
+      "name": "JPMorgan Chase",
+      "url": ""
+    },
+    {
+      "sym": "XOM",
+      "name": "Exxon Mobil",
+      "url": "https://investor.exxonmobil.com/company-information/press-releases/rss",
+      "geprueft": true
+    },
+    {
+      "sym": "CVX",
+      "name": "Chevron",
+      "url": ""
+    },
+    {
+      "sym": "MCD",
+      "name": "McDonald's",
+      "url": ""
+    },
+    {
+      "sym": "VZ",
+      "name": "Verizon",
+      "url": "https://www.verizon.com/about/news/verizon-news.xml"
+    },
+    {
+      "sym": "T",
+      "name": "AT&T",
+      "url": "https://feeds.feedburner.com/AttAllCategoriesRssFeeds"
+    },
+    {
+      "sym": "HD",
+      "name": "Home Depot",
+      "url": ""
+    },
+    {
+      "sym": "TXN",
+      "name": "Texas Instruments",
+      "url": ""
+    },
+    {
+      "sym": "AVGO",
+      "name": "Broadcom",
+      "url": "https://investors.broadcom.com/rss/news-releases.xml"
+    },
+    {
+      "sym": "CSCO",
+      "name": "Cisco",
+      "url": ""
+    },
+    {
+      "sym": "IBM",
+      "name": "IBM",
+      "url": "https://newsroom.ibm.com/campaign?pagetemplate=rss",
+      "geprueft": true
+    },
+    {
+      "sym": "MDLZ",
+      "name": "Mondelez",
+      "url": "https://ir.mondelezinternational.com/rss/news-releases.xml"
+    },
+    {
+      "sym": "MMM",
+      "name": "3M",
+      "url": "https://news.3m.com/press-releases?pagetemplate=rss"
+    },
+    {
+      "sym": "WMT",
+      "name": "Walmart",
+      "url": "https://news.walmart.com/rss/?feedName=allnews"
+    },
+    {
+      "sym": "NVDA",
+      "name": "Nvidia",
+      "url": "https://nvidianews.nvidia.com/releases.xml"
+    },
+    {
+      "sym": "GOOGL",
+      "name": "Alphabet",
+      "url": ""
+    },
+    {
+      "sym": "AMZN",
+      "name": "Amazon",
+      "url": "https://press.aboutamazon.com/.rss",
+      "geprueft": true
+    },
+    {
+      "sym": "SAP.DE",
+      "name": "SAP",
+      "url": "https://news.sap.com/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "SIE.DE",
+      "name": "Siemens",
+      "region": "Welt"
+    },
+    {
+      "sym": "ALV.DE",
+      "name": "Allianz",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "MBG.DE",
+      "name": "Mercedes-Benz",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "BMW.DE",
+      "name": "BMW",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "VOW3.DE",
+      "name": "Volkswagen",
+      "url": "https://www.volkswagen-group.com/en/feeds/press-releases",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "DTE.DE",
+      "name": "Deutsche Telekom",
+      "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information.rss.feed.418728.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "BAS.DE",
+      "name": "BASF",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "MUV2.DE",
+      "name": "Munich Re",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "DHL.DE",
+      "name": "DHL Group",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ADS.DE",
+      "name": "Adidas",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "RWE.DE",
+      "name": "RWE",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "EOAN.DE",
+      "name": "E.ON",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "DBK.DE",
+      "name": "Deutsche Bank",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ASML.AS",
+      "name": "ASML",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "MC.PA",
+      "name": "LVMH",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "OR.PA",
+      "name": "L'Oréal",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "TTE.PA",
+      "name": "TotalEnergies",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "SAN.PA",
+      "name": "Sanofi",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "AIR.PA",
+      "name": "Airbus",
+      "url": "https://www.airbus.com/en/rss.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "SU.PA",
+      "name": "Schneider Electric",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "NESN.SW",
+      "name": "Nestlé",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "NOVN.SW",
+      "name": "Novartis",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ROG.SW",
+      "name": "Roche",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "UBSG.SW",
+      "name": "UBS",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "NOVO-B.CO",
+      "name": "Novo Nordisk",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ULVR.L",
+      "name": "Unilever",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "SHEL.L",
+      "name": "Shell",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "AZN.L",
+      "name": "AstraZeneca",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "HSBA.L",
+      "name": "HSBC",
+      "url": "https://www.hsbc.com/rss-feed",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "BP.L",
+      "name": "BP",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ENEL.MI",
+      "name": "Enel",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "ISP.MI",
+      "name": "Intesa Sanpaolo",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "IBE.MC",
+      "name": "Iberdrola",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "SAN.MC",
+      "name": "Santander",
+      "region": "Welt",
+      "url": "https://www.santander.com/content/santander-corporate/san-global/en/sala-de-comunicacion/notas-de-prensa.sitefeed.rss.xml",
+      "geprueft": true
+    },
+    {
+      "sym": "TSM",
+      "name": "Taiwan Semiconductor",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "9988.HK",
+      "name": "Alibaba",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "0700.HK",
+      "name": "Tencent",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "7203.T",
+      "name": "Toyota",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "6758.T",
+      "name": "Sony",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "005930.KS",
+      "name": "Samsung Electronics",
+      "url": "https://news.samsung.com/global/feed",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "BHP.AX",
+      "name": "BHP",
+      "url": "",
+      "region": "Welt"
+    },
+    {
+      "sym": "2454.TW",
+      "name": "MediaTek",
+      "url": "https://www.mediatek.com/press-room/rss.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "000660.KS",
+      "name": "SK Hynix",
+      "url": "https://news.skhynix.com/en/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "005380.KS",
+      "name": "Hyundai Motor",
+      "url": "https://www.hyundai.com/wsvc/ww/rss/newsroom.newsroom.do",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "9432.T",
+      "name": "NTT",
+      "url": "https://group.ntt/en/newsrelease/rss/release.rdf",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "8001.T",
+      "name": "Itochu",
+      "url": "https://www.itochu.co.jp:443/en/ir/news/index.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "9983.T",
+      "name": "Fast Retailing",
+      "url": "https://www.fastretailing.com/eng/ir/news/index.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "6098.T",
+      "name": "Recruit Holdings",
+      "url": "https://recruit-holdings.com/en/newsroom/rss.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "9433.T",
+      "name": "KDDI",
+      "url": "https://newsroom.kddi.com/english/news/newsrelease.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "4519.T",
+      "name": "Chugai Pharma",
+      "url": "https://www.chugai-pharm.co.jp/rss/news_releases_en.php",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "6981.T",
+      "name": "Murata",
+      "url": "https://www.murata.com/en-global/news/rssfeed",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "7741.T",
+      "name": "HOYA",
+      "url": "https://www.hoya.com/en/news/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "8766.T",
+      "name": "Tokio Marine",
+      "url": "https://www.tokiomarinehd.com/en/feed/news.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "0005.HK",
+      "name": "HSBC Holdings Asia",
+      "url": "https://www.hsbc.com/rss-feed",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "0027.HK",
+      "name": "Galaxy Entertainment",
+      "region": "Welt"
+    },
+    {
+      "sym": "2269.HK",
+      "name": "WuXi Biologics",
+      "url": "https://www.wuxibiologics.com/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "RELIANCE.NS",
+      "name": "Reliance Industries",
+      "region": "Welt"
+    },
+    {
+      "sym": "SUNPHARMA.NS",
+      "name": "Sun Pharma",
+      "url": "https://sunpharma.com/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "TATAMOTORS.NS",
+      "name": "Tata Motors",
+      "region": "Welt"
+    },
+    {
+      "sym": "HEI.DE",
+      "name": "Heidelberg Materials",
+      "region": "Welt"
+    },
+    {
+      "sym": "HEN3.DE",
+      "name": "Henkel",
+      "url": "https://www.henkel.com/service/en/39580/asFeed/index.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "FRE.DE",
+      "name": "Fresenius",
+      "url": "https://www.fresenius.com/news/rss?type=investor",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "SY1.DE",
+      "name": "Symrise",
+      "url": "https://www.symrise.com/newsroom/press-releases/rss.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "CS.PA",
+      "name": "AXA",
+      "url": "https://www.axa.com/rss",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "CAP.PA",
+      "name": "Capgemini",
+      "url": "https://www.capgemini.com/feed/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "PRX.AS",
+      "name": "Prosus",
+      "url": "https://www.prosus.com/rss/group-updates",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "GIVN.SW",
+      "name": "Givaudan",
+      "url": "https://www.givaudan.com/rss",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "HOLN.SW",
+      "name": "Holcim",
+      "region": "Welt"
+    },
+    {
+      "sym": "VOLV-B.ST",
+      "name": "Volvo",
+      "url": "https://www.volvogroup.com/en/news-and-media/press-releases/_jcr_content/root/responsivegrid/articlelist.feed.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "SAND.ST",
+      "name": "Sandvik",
+      "url": "https://www.home.sandvik/en/news.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "BBVA.MC",
+      "name": "BBVA",
+      "url": "https://www.bbva.com/en/rss/press-releases/",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "DGE.L",
+      "name": "Diageo",
+      "region": "Welt"
+    },
+    {
+      "sym": "REL.L",
+      "name": "RELX",
+      "region": "Welt"
+    },
+    {
+      "sym": "AAL.L",
+      "name": "Anglo American",
+      "region": "Welt",
+      "url": "https://www.angloamerican.com/rss/investor-calendar",
+      "geprueft": true
+    },
+    {
+      "sym": "BT-A.L",
+      "name": "BT Group",
+      "url": "https://newsroom.bt.com/feed/en",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "NOKIA.HE",
+      "name": "Nokia",
+      "region": "Welt"
+    },
+    {
+      "sym": "FRE.DE",
+      "name": "Fresenius",
+      "url": "https://www.fresenius.com/news/rss?type=media",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "DTE.DE",
+      "name": "Deutsche Telekom",
+      "url": "https://www.telekom.com/en/investor-relations.rss.feed.427676.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "FME.DE",
+      "name": "Fresenius Medical Care",
+      "url": "https://freseniusmedicalcare.com/en/home/press.xml",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "PAH3.DE",
+      "name": "Porsche SE",
+      "url": "https://www.porsche-se.com/en/media?type=9818",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "8053.T",
+      "name": "Sumitomo Corp",
+      "url": "https://www.sumitomocorp.com/en/jp/news/release/rss",
+      "region": "Welt",
+      "geprueft": true
+    },
+    {
+      "sym": "GEV",
+      "name": "GE Vernova",
+      "url": "https://www.gevernova.com/news/subscribe/all/rss.xml",
+      "geprueft": true
+    },
+    {
+      "sym": "BFSE",
+      "name": "Börse Frankfurt",
+      "url": "https://api.boerse-frankfurt.de/v1/feeds/news.rss",
+      "region": "Welt",
+      "geprueft": true
+    }
+  ]
 }
