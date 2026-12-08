@@ -116,9 +116,20 @@ def test_candidates(sym, stunden):
     return K.edgar_candidates(firmen, {})
 
 
+def dateiliste(c):
+    base = f"https://www.sec.gov/Archives/edgar/data/{c['cik']}/{c['acc'].replace('-', '')}/"
+    try:
+        return [x["name"] for x in json.loads(ia.http(base + "index.json", ua=K.UA_HDR))["directory"]["item"]]
+    except Exception as e:
+        return [f"Dateiliste nicht lesbar: {str(e)[:80]}"]
+
+
 def press_release(c):
     try:
-        return K.edgar_press_release(c)
+        r = K.edgar_press_release(c)
+        if not r:
+            log("  Dateien der Einreichung:", dateiliste(c), "Items:", c.get("items"))
+        return r
     except Exception as e:
         log(f"  Einreichung nicht lesbar: {str(e)[:100]}")
         return None
@@ -188,7 +199,8 @@ def veroeffentlichen(n):
     else:
         log("  Push fehlgeschlagen"); return
     for wf in ("deploy-strato.yml", "live.yml"):
-        r = sh("gh", "workflow", "run", wf, check=False)
+        repo = os.environ.get("GITHUB_REPOSITORY", "dividenden-rechner/aktien-hub")
+        r = sh("gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/{wf}/dispatches", "-f", "ref=main", check=False)
         if r.returncode:
             log(f"  {wf} nicht gestartet: {r.stderr[-120:]}")
     log(f"  {n} Meldung(en) veroeffentlicht, Auslieferung gestartet")
