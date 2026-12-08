@@ -243,9 +243,18 @@ def company_names():
     return {n for n in names if len(n) >= 4}
 
 
+MARKT_THEMEN = ["anleihe", "anleihen", "bundesanleihe", "rohstoff", "rohstoffe", "gold", "silber", "kupfer",
+                "öl", "rohöl", "brent", "erdgas", "weizen", "mais", "platin"]
+
+
 def mentions_company(it, names):
     text = (it.get("title", "") + " " + it.get("text", "")).lower()
     return any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in names)
+
+
+def mentions_theme(it):
+    text = (it.get("title", "") + " " + it.get("text", "")).lower()
+    return any(re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", text) for t in MARKT_THEMEN)
 
 
 def feed_candidates(sp_syms, done):
@@ -262,7 +271,7 @@ def feed_candidates(sp_syms, done):
         if sym == MARKT_FEED_SYM:
             if names is None:
                 names = company_names()
-            if not mentions_company(it, names):
+            if not (mentions_company(it, names) or mentions_theme(it)):
                 continue
         dt = _parse_dt(it.get("date", ""))
         if dt and dt.tzinfo is None:
