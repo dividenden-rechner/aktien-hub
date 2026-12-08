@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 
 _Keine Entwürfe._
 
-### Online (653)
+### Online (654)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 03:35 | Befesa steigt in den MDAX auf, Suss MicroTec wechselt in den SDAX | [79738801_2026-12-08/9001_0335-befesa-mdax-aufnahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738801_2026-12-08/9001_0335-befesa-mdax-aufnahme.md) |
 | 07.12.2026 17:20 | Alexandria Real Estate Equities startet neues Aktienrückkaufprogramm über 500 Mio. US‑Dollar | [79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8279_1720-alexandria-aktienrueckkauf-500mio-2027.md) |
 | 07.12.2026 15:00 | Glencore verdient am Chaos der Märkte: Der Handel läuft mehr als 55 % über Normal, die Kupferminen hinken hinterher | [79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738792_2026-12-07/8499_1500-glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026.md) |
 | 07.12.2026 09:00 | US-Börsen handeln jetzt 23 statt 16 Stunden am Tag: Was Anleger in Deutschland wissen müssen | [79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9035_0900-us-boersen-23-stunden-handel-was-anleger-wissen-muessen.md) |

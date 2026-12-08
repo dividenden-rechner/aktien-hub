@@ -8,6 +8,7 @@ category: Indizes
 typ: kurz
 quelle_url: https://live.deutsche-boerse.com/nachrichten/auswahlindizes-befesa-steigt-in-den-mdax-auf
 quelle_name: "Deutsche Börse: Auswahlindizes, Neuzusammensetzung (4. Dezember 2026)"
+logo_file: assets/logos/befesa.mono.png
 ---
 Zum 21. Dezember 2026 steigt Befesa in den MDAX auf. Dafür verlässt Suss MicroTec den MDAX und wechselt in den SDAX. Die Änderungen hat die Indextochter STOXX am 4. Dezember 2026 veröffentlicht.
 
