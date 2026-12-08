@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08 04:30 UTC",
+ "stand": "2026-12-08 18:49 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -79,25 +79,25 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-07",
-   "letzter": 7.5,
-   "vorher": 8.2
+   "stand": "2026-12-08",
+   "letzter": 7.3,
+   "vorher": 7.5
   },
   "benzin": {
    "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-11-30",
-   "letzter": 3.505,
-   "vorher": 3.642
+   "stand": "2026-12-07",
+   "letzter": 3.464,
+   "vorher": 3.505
   },
   "diesel": {
    "name": "Dieselpreis USA (Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-11-30",
-   "letzter": 5.474,
-   "vorher": 5.695
+   "stand": "2026-12-07",
+   "letzter": 5.286,
+   "vorher": 5.474
   },
   "prognose-brent": {
    "name": "Prognose Ölpreis Brent (EIA-Monatsprognose STEO)",
@@ -112,38 +112,38 @@
    "einheit": "US-Dollar je Mio. BTU",
    "frequenz": "monthly",
    "stand": "2027-12",
-   "letzter": 3.68,
-   "vorher": 3.4
+   "letzter": 3.73,
+   "vorher": 3.43
   },
   "gasspeicher-eu": {
    "name": "Gasspeicher EU: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 60.8,
-   "vorher": 61.3
+   "stand": "2026-12-07",
+   "letzter": 60.1,
+   "vorher": 60.8
   },
   "gasspeicher-fr": {
    "name": "Gasspeicher Frankreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 59.6,
-   "vorher": 60.5
+   "stand": "2026-12-07",
+   "letzter": 58.3,
+   "vorher": 59.6
   },
   "gasspeicher-it": {
    "name": "Gasspeicher Italien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 79.0,
-   "vorher": 79.5
+   "stand": "2026-12-07",
+   "letzter": 78.5,
+   "vorher": 79.0
   },
   "gasspeicher-es": {
    "name": "Gasspeicher Spanien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
+   "stand": "2026-12-07",
    "letzter": 75.5,
    "vorher": 75.5
   },
@@ -151,49 +151,49 @@
    "name": "Gasspeicher Niederlande: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 51.8,
-   "vorher": 52.2
+   "stand": "2026-12-07",
+   "letzter": 51.3,
+   "vorher": 51.8
   },
   "gasspeicher-at": {
    "name": "Gasspeicher Österreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 56.2,
-   "vorher": 56.7
+   "stand": "2026-12-07",
+   "letzter": 55.6,
+   "vorher": 56.2
   },
   "gasspeicher-pl": {
    "name": "Gasspeicher Polen: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 86.0,
-   "vorher": 86.3
+   "stand": "2026-12-07",
+   "letzter": 85.5,
+   "vorher": 86.0
   },
   "gasspeicher-be": {
    "name": "Gasspeicher Belgien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 61.1,
-   "vorher": 62.1
+   "stand": "2026-12-07",
+   "letzter": 60.3,
+   "vorher": 61.1
   },
   "gasspeicher-dk": {
    "name": "Gasspeicher Dänemark: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 76.9,
-   "vorher": 77.3
+   "stand": "2026-12-07",
+   "letzter": 76.2,
+   "vorher": 76.9
   },
   "gasspeicher-de": {
    "name": "Gasspeicher Deutschland: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-06",
-   "letzter": 47.4,
-   "vorher": 48.0
+   "stand": "2026-12-07",
+   "letzter": 46.6,
+   "vorher": 47.4
   },
   "strom-de": {
    "name": "Strompreis Großhandel Deutschland",
@@ -295,9 +295,9 @@
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-07",
-   "letzter": 257.2,
-   "vorher": 224.77
+   "stand": "2026-12-08",
+   "letzter": 270.33,
+   "vorher": 257.2
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",

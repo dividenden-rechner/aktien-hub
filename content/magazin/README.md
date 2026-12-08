@@ -3,12 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (6)
+### Vorschau auf der Testseite (7)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 19:56 | US-Gasolinepreise 2027 bei 3,52 $ pro Gallone, 3,84 $ 2026 | [79738791_2026-12-08/8043_1956-us-gasolinepreise-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8043_1956-us-gasolinepreise-2027.md) |
 | 08.12.2026 16:10 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
 | 07.12.2026 12:30 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
 | 04.12.2026 09:11 | US-Erdgasstrom 2026 um 4 % auf Rekordhoch | [79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738795_2026-12-04/9088_0911-us-erdgasstrom-rekord-2026.md) |
