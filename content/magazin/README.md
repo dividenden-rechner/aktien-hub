@@ -25,11 +25,15 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (680)
+### Online (684)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 22:04 | American Electric Power meldet Führungswechsel in der Finanzorganisation | [79738791_2026-12-08/7795_2204-american-electric-power-fuehrungswechsel-finanzen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7795_2204-american-electric-power-fuehrungswechsel-finanzen.md) |
 | 08.12.2026 20:22 | British American Tobacco auf Kurs für 2026 und kündigt Aktienrückkauf an | [79738791_2026-12-08/7977_2022-british-american-tobacco-geschaeftsverlauf-2026-aktienrueckkauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7977_2022-british-american-tobacco-geschaeftsverlauf-2026-aktienrueckkauf.md) |
+| 08.12.2026 20:12 | Legal and General schließt Rückkaufangebot über 264,8 Millionen GBP ab | [79738791_2026-12-08/7987_2012-legal-and-general-schliesst-rueckkaufangebot-fuer-anleihen-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7987_2012-legal-and-general-schliesst-rueckkaufangebot-fuer-anleihen-ab.md) |
+| 08.12.2026 20:11 | Fresenius Medical Care übertrifft Milliardengrenze bei Aktienrückkäufen | [79738791_2026-12-08/7988_2011-fresenius-medical-care-aktienrueckkauf-1-milliarde-euro-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7988_2011-fresenius-medical-care-aktienrueckkauf-1-milliarde-euro-2026.md) |
+| 08.12.2026 20:10 | Volkswagen aktualisiert Prognose 2026 und plant Abbau von 15.000 Stellen | [79738791_2026-12-08/7989_2010-volkswagen-aktualisiert-prognose-2026-und-kuendigt-personalabbau-an.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7989_2010-volkswagen-aktualisiert-prognose-2026-und-kuendigt-personalabbau-an.md) |
 | 08.12.2026 19:12 | Genuine Parts Company stellt Wachstumsstrategie und Finanzziele vor | [79738791_2026-12-08/8087_1912-genuine-parts-company-investorentag-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8087_1912-genuine-parts-company-investorentag-2026.md) |
 | 08.12.2026 19:11 | Insulet ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8088_1911-insulet-ernennt-verwaltungsrat-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8088_1911-insulet-ernennt-verwaltungsrat-2026.md) |
 | 08.12.2026 19:10 | Insulet Corporation ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8089_1910-insulet-ernennt-bunch-spence-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8089_1910-insulet-ernennt-bunch-spence-verwaltungsrat.md) |
