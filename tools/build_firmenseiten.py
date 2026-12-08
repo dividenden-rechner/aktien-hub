@@ -69,7 +69,13 @@ def mrd(usd_eur):
     return B.de(usd_eur / 1e6, 0) + " Mio."
 
 
+DE_FIRMA = set()
+
+
 def lade_firmen(vorhanden_sym):
+    global DE_FIRMA
+    import glob as _g
+    DE_FIRMA = {os.path.basename(f)[:-5] for f in _g.glob(os.path.join(B.ROOT, 'data', 'de', 'firma', '*.json')) if not os.path.basename(f).startswith('_')}
     w = B.lade("data/kennzahlen.json")["werte"]
     try:
         bran = B.lade("data/branchen.json").get("branchen", {})
@@ -77,10 +83,14 @@ def lade_firmen(vorhanden_sym):
         bran = {}
     kand = {}
     for t, v in w.items():
-        if t in vorhanden_sym or not v.get("name") or not (v.get("dividende") or 0) > 0 or not v.get("kurs_eur"):
+        if t in vorhanden_sym or not v.get("name") or not v.get("kurs_eur"):
             continue
-        if (v.get("rendite") or 0) <= 0 or v["rendite"] > 30:
-            continue
+        # Firmen aus data/de/firma bekommen immer eine Seite, auch ohne Dividende (Dividendenteil entfaellt dann)
+        if t not in DE_FIRMA:
+            if not (v.get("dividende") or 0) > 0:
+                continue
+            if (v.get("rendite") or 0) <= 0 or v["rendite"] > 30:
+                continue
         key = v.get("isin") or t
         if key in kand and (kand[key][1].get("umsatz_usd") or 0) >= (v.get("umsatz_usd") or 0):
             continue
@@ -404,7 +414,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     wae = v.get("waehrung") or ""
     rend = v.get("rendite")
     title = f"{name} Aktie: Dividende, Kennzahlen, KGV | Aktien-Hub"
-    teile = [f"{name} Aktie: {B.de(rend, 2)} % Dividendenrendite"]
+    teile = [f"{name} Aktie: {B.de(rend, 2)} % Dividendenrendite" if rend is not None else f"{name} Aktie: keine Dividende"]
     if v.get("kgv"): teile.append(f"KGV {B.de(v['kgv'], 1)}")
     if v.get("ausschuettung"): teile.append(f"Ausschüttungsquote {B.de(v['ausschuettung'], 0)} %")
     desc = ", ".join(teile) + ". Kennzahlen, Vergleich mit ähnlichen Aktien und News."
@@ -412,8 +422,8 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     heim = f"aus {land}" if land else ""
     lead = (f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". "
             f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} € ({esc(v.get('boerse') or 'Börse')}). "
-            f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %")
-    if v.get("dividende"): lead += f", die Dividende je Aktie bei {B.betrag(v['dividende'])} {esc(WAEHR.get(wae, wae))}"
+            + (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %" if rend is not None else "Das Unternehmen zahlt keine Dividende"))
+    if rend is not None and v.get("dividende"): lead += f", die Dividende je Aktie bei {B.betrag(v['dividende'])} {esc(WAEHR.get(wae, wae))}"
     lead += "."
     zl = []
     def z(label, wert, hinweis=""):
@@ -471,7 +481,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     news_html = ""
     if news:
         news_html = "<h2>Aktuelle Artikel</h2><ul>" + "".join(f'<li><a href="../../news/{esc(m["slug"])}/">{esc(m["title"])}</a> <span class="meta">({B.datum(m["date"])})</span></li>' for m in news[:6]) + "</ul>"
-    faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", f"Die Dividendenrendite liegt bei {B.de(rend, 2)} % (Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])}).")]
+    faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} % (Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])})." if rend is not None else f"{name} zahlt derzeit keine Dividende. Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])}."))]
     if v.get("dividende"):
         faq.append((f"Wie hoch ist die Dividende je Aktie bei {name}?", f"Zuletzt {B.betrag(v['dividende'])} {WAEHR.get(wae, wae)} je Aktie {('(Geschäftsjahr ' + v['gj'] + ')') if v.get('gj') else ''}."))
     if kennung:
