@@ -469,6 +469,15 @@
    "quelle": "https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/d185668dex991.htm"
   },
   {
+   "sym": "LGEN.L",
+   "name": "Legal and General",
+   "art": "dividende_zahltag",
+   "datum": "2026-12-11",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/af1a4fe1-df5d-4e89-8053-f2b78f75cc05.html"
+  },
+  {
    "sym": "REG",
    "name": "Regency Centers",
    "art": "dividende_exdatum",
