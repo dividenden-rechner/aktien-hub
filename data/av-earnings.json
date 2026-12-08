@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:52 UTC",
+ "updated": "2026-12-08 17:08 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -658,10 +658,11 @@
    "rev_est": 1188881000.0,
    "rev_n": 7,
    "est_stand": "2026-11-19",
-   "act_try": "2026-12-02",
+   "act_try": "2026-12-08",
    "eps_act": 0.37,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-12-01"
+   "rep_date": "2026-12-01",
+   "rev_act": 1210944000.0
   },
   {
    "sym": "ESTC",
@@ -813,7 +814,11 @@
    "zeit": "",
    "eps_est": 1.68,
    "eps_src": "kalender",
-   "act_try": "2026-11-30"
+   "act_try": "2026-12-08",
+   "eps_act": 1.79,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-03",
+   "rev_act": 953436000.0
   },
   {
    "sym": "VIPS",
@@ -977,7 +982,11 @@
    "rev_est": 18927296580.0,
    "rev_n": 16,
    "est_stand": "2026-11-21",
-   "act_try": "2026-12-02"
+   "act_try": "2026-12-08",
+   "eps_act": 1.17,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-01",
+   "rev_act": 19251942962.0
   },
   {
    "sym": "ADI",
@@ -1045,7 +1054,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-12-07"
+   "act_try": "2026-12-08"
   },
   {
    "sym": "DELL",
@@ -1200,7 +1209,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-07"
+   "act_try": "2026-12-08"
   },
   {
    "sym": "CPRT",
@@ -1429,7 +1438,8 @@
    "eps_n": 23,
    "rev_est": 4945726830.0,
    "rev_n": 21,
-   "est_stand": "2026-12-08"
+   "est_stand": "2026-12-08",
+   "act_try": "2026-12-08"
   },
   {
    "sym": "BHP",
@@ -1442,7 +1452,8 @@
    "eps_n": 0,
    "rev_est": 0.0,
    "rev_n": 0,
-   "est_stand": "2026-12-08"
+   "est_stand": "2026-12-08",
+   "act_try": "2026-12-08"
   },
   {
    "sym": "CASY",
@@ -1455,7 +1466,8 @@
    "eps_n": 18,
    "rev_est": 5550812120.0,
    "rev_n": 18,
-   "est_stand": "2026-12-08"
+   "est_stand": "2026-12-08",
+   "act_try": "2026-12-08"
   },
   {
    "sym": "LULU",
@@ -1468,7 +1480,8 @@
    "eps_n": 20,
    "rev_est": 2313316660.0,
    "rev_n": 26,
-   "est_stand": "2026-12-08"
+   "est_stand": "2026-12-08",
+   "act_try": "2026-12-08"
   },
   {
    "sym": "SNPS",
@@ -1481,7 +1494,8 @@
    "eps_n": 17,
    "rev_est": 2561772130.0,
    "rev_n": 16,
-   "est_stand": "2026-12-08"
+   "est_stand": "2026-12-08",
+   "act_try": "2026-12-08"
   },
   {
    "sym": "ADBE",
