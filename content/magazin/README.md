@@ -24,10 +24,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (678)
+### Online (679)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 19:12 | Genuine Parts Company stellt Wachstumsstrategie und Finanzziele vor | [79738791_2026-12-08/8087_1912-genuine-parts-company-investorentag-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8087_1912-genuine-parts-company-investorentag-2026.md) |
 | 08.12.2026 19:11 | Insulet ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8088_1911-insulet-ernennt-verwaltungsrat-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8088_1911-insulet-ernennt-verwaltungsrat-2026.md) |
 | 08.12.2026 19:10 | Insulet Corporation ernennt Tara Bunch und Patrick Spence in den Verwaltungsrat | [79738791_2026-12-08/8089_1910-insulet-ernennt-bunch-spence-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8089_1910-insulet-ernennt-bunch-spence-verwaltungsrat.md) |
 | 08.12.2026 19:08 | Genuine Parts Company präsentiert Wachstumsstrategie im 260‑Mrd‑US‑Dollar‑Markt | [79738791_2026-12-08/8091_1908-genuine-parts-company-wachstumsstrategie.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8091_1908-genuine-parts-company-wachstumsstrategie.md) |
