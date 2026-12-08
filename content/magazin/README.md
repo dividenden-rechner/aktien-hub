@@ -15,11 +15,13 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 02.12.2026 07:50 | Kaliforniens Raffineriekapazität 2026 um 17 % gesunken | [79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738797_2026-12-02/9249_0750-kalifornien-raffineriekapazitaet-2026-17-prozent.md) |
 | 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
-### Zur Freigabe: Entwürfe (0)
+### Zur Freigabe: Entwürfe (1)
 
 Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, dann geht der Artikel online.
 
-_Keine Entwürfe._
+| Datum | Titel | Datei |
+|---|---|---|
+| 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
 ### Online (654)
 
