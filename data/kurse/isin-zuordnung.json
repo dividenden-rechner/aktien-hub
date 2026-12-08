@@ -2681,6 +2681,12 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
+"SBUX": {
+"isin": "US8552441094",
+"xetra": "STARBUCKS CORP.",
+"kuerzel": "SRB",
+"quelle": "openfigi"
+},
 "SCHW": {
 "isin": "US8085131055",
 "xetra": "CHARLES SCHWAB CORP.DL-01",
@@ -2808,6 +2814,18 @@
 "kuerzel": "8TI",
 "quelle": "name",
 "treffer": 1.03
+},
+"STLD": {
+"isin": "US8581191009",
+"xetra": "STEEL DYNAMIC    DL-,0025",
+"kuerzel": "SD5",
+"quelle": "openfigi"
+},
+"STT": {
+"isin": "US8574771031",
+"xetra": "STATE STREET CORP.   DL 1",
+"kuerzel": "ZYA",
+"quelle": "openfigi"
 },
 "STZ": {
 "isin": "US21036P1084",
@@ -3345,6 +3363,12 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
+"XYZ": {
+"isin": "US8522341036",
+"xetra": "BLOCK INC. A",
+"kuerzel": "SQ3",
+"quelle": "openfigi"
+},
 "YORW": {
 "isin": "US9871841089",
 "xetra": "",
@@ -3641,5 +3665,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-07"
+"_stand": "2026-12-08"
 }

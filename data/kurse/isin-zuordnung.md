@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2345
-Zugeordnet: **600** von 602. Unsicher (zum Prüfen): 34. Ohne Treffer: 40.
+Instrumente nach Filter: 2349
+Zugeordnet: **604** von 602. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -73,15 +73,11 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - RBCAA (REPUBLIC BANCORP, INC.): bester Kandidat REDEIA CORPO       EO-,50 ES0173093024 (0.60)
 - RCL (ROYAL CARIBBEAN CRUISES LTD): bester Kandidat ROYAL UNIBREW NAM.   DK 2 DK0060634707 (0.53)
 - RGCO (RGC Resources, Inc.): bester Kandidat VULCAN ENERGY RESOURCES AU0000066086 (0.70)
-- SBUX (Starbucks Corporation): bester Kandidat AIRBUS SE NL0000235190 (0.70)
 - SLB (SLB LIMITED/NV): bester Kandidat SBO AG AT0000946652 (0.70)
 - SRCE (1st Source Corp): bester Kandidat FIRST SENSOR AG O.N. DE0007201907 (0.58)
 - STE (STERIS plc): bester Kandidat TENARIS S.A. DL 1 LU2598331598 (0.80)
-- STLD (Steel Dynamics, Inc.): bester Kandidat STELLANTIS NV     EO -,01 NL00150001Q9 (0.61)
-- STT (STATE STREET CORPORATION): bester Kandidat SQD.AI STRATEGIES AG O.N. DE000A254294 (0.58)
 - STX (Seagate Technology Holdings plc): bester Kandidat SEAGATE TEC.HLD.DL-,00001 IE00BKVD2N49 (0.67)
 - TECH (BIO-TECHNE Corp): bester Kandidat BB BIOTECH NAM.   SF 0,20 CH0038389992 (0.73)
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)
 - TT (TRANE TECHNOLOGIES PLC): bester Kandidat BERTRANDT AG O.N. DE0005232805 (0.60)
-- XYZ (Block, Inc.): bester Kandidat BABCOCK INTL GRP   LS-,60 GB0009697037 (0.70)
