@@ -25,10 +25,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (686)
+### Online (687)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 08.12.2026 22:31 | Caseys General Stores veröffentlicht Finanzergebnisse für das zweite Quartal | [79738791_2026-12-08/7768_2231-caseys-general-stores-q2-2026-ergebnisse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7768_2231-caseys-general-stores-q2-2026-ergebnisse.md) |
 | 08.12.2026 22:22 | M&T Bank veroeffentlicht Investor-Präsentation | [79738791_2026-12-08/7777_2222-mt-bank-investor-praesentation-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7777_2222-mt-bank-investor-praesentation-dezember-2026.md) |
 | 08.12.2026 22:22 | Huntington Ingalls Industries ernennt Nicolas Schuck zum Finanzchef | [79738791_2026-12-08/7777_2222-huntington-ingalls-industries-ernennung-cfo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7777_2222-huntington-ingalls-industries-ernennung-cfo.md) |
 | 08.12.2026 22:20 | Synopsys übertrifft im vierten Quartal und Gesamtjahr 2026 die Erwartungen | [79738791_2026-12-08/7779_2220-synopsys-q4-geschaeftsjahr-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/7779_2220-synopsys-q4-geschaeftsjahr-2026-zahlen.md) |
