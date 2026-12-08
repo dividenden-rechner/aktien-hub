@@ -512,9 +512,21 @@
         "2025-12-31",
         510000000
       ]
+    ],
+    "umsatz": [
+      [
+        "2024-12-31",
+        6366000000
+      ],
+      [
+        "2025-12-31",
+        5673000000
+      ]
     ]
   },
-  "belege": {},
+  "belege": {
+    "umsatz": "Umsatz (Pressemitteilung FY2025)"
+  },
   "abgerufen": "2026-12-08",
   "human_review": "pending"
 }

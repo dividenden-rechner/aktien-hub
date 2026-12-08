@@ -484,9 +484,43 @@
         "2021-12-31",
         125200000
       ]
+    ],
+    "umsatz": [
+      [
+        "2024-12-31",
+        1116000000
+      ],
+      [
+        "2025-12-31",
+        1046000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2024-12-31",
+        94200000
+      ],
+      [
+        "2025-12-31",
+        74200000
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2024-12-31",
+        0.38
+      ],
+      [
+        "2025-12-31",
+        0.4
+      ]
     ]
   },
-  "belege": {},
+  "belege": {
+    "umsatz": "Konzernumsatz (Pressemitteilung FY2025)",
+    "gewinn": "Konzernergebnis nach Steuern (Zuordnung zu Aktionären nicht bestätigt)",
+    "dividende_je_aktie": "Dividende je Aktie (Vorschlag FY2025)"
+  },
   "abgerufen": "2026-12-08",
   "human_review": "pending"
 }
