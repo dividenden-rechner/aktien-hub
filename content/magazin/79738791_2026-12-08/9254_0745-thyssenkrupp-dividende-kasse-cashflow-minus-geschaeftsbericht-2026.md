@@ -11,6 +11,14 @@ image: assets/magazin/thyssenkrupp-geschaeftsbericht-2026-foto.jpg
 image_alt: "Das thyssenkrupp Quartier in Essen mit Glasfassade, davor das blaue thyssenkrupp-Schild an einem Wasserbecken"
 image_credit: "Foto: thyssenkrupp"
 image_lizenz: Pressefoto thyssenkrupp
+logo_domain: thyssenkrupp.com
+story_quartal: {"chart": false, "gewinn": {"wert": "28 Mio. €", "pct": "−95 %"}, "umsatz": {"wert": "32,8 Mrd. €", "pct": "−0,2 %"}}
+story_image: assets/magazin/thyssenkrupp-segmente-ebit-2025-2026.png
+story_portrait: assets/magazin/thyssenkrupp-lopez-borrego-ceo-freisteller.png
+story_portrait_seite: rechts
+story_portrait_schnitt: unten
+story_quote_by: "Miguel Ángel López Borrego | CEO thyssenkrupp"
+story_text: "thyssenkrupp verdient operativ mehr, hat aber weniger Geld in der Kasse. Das bereinigte EBIT stieg um 164 auf 804 Mio. €, der Jahresüberschuss von 28 Mio. € stützt sich auf eine Wertaufholung von 1,3 Mrd. € im Stahl.\n\nDer freie Cashflow dreht von plus 363 auf minus 398 Mio. €. Die Dividende von 0,15 € zahlt die Kasse, in der noch 4,2 Mrd. € Nettofinanzmittel liegen. Im Schlussquartal fiel das bereinigte EBIT von 274 auf 212 Mio. €.\n\nDer Konzern teilt sich auf: TKMS und tk accelis sind an der Börse, der Stahl soll folgen. Für 2026/27 rechnet thyssenkrupp mit 600 bis 1.000 Mio. € bereinigtem EBIT und weiter negativem Cashflow."
 logo_file: assets/logos/tka-de.png
 ---
 <!-- PRÜFEN: Alle Konzernzahlen aus dem Geschäftsbericht 2025/26 (Geschäftsjahr 1.10.2025 bis 30.9.2026): Auftragseingang 38.901, Umsatz 32.781, bereinigtes EBIT 640 auf 804 (Quartal 4: 274 auf 212), Jahresüberschuss 532 auf 28, Ergebnis je Aktie −0,04, operativer Cashflow 1.684 auf 889, freier Cashflow vor M&A 363 auf −398, Nettofinanzmittel 4,2 Mrd. (Vorjahr 4,9), Dividende 0,15 (Summe 93 Mio.), Kurs Ende September 14,64, Hoch 15,65 (7.9.), Tief 7,19 (30.3.), Ausblick 2026/27. Sondereffekte: Wertaufholung 1.307 im Stahl, Restrukturierung 659, Wertminderung HKM 276, Verlust aus HKM-Verkauf 153, Vorjahr: 902 aus Elevator-Bewertung und 328 aus Verkauf Electrical Steel India. Segmente bereinigtes EBIT: Automotive 187/265, Decarbon 71/−28, Materials Services 132/230, Steel Europe 337/363 (Quartal 4: 160/−10), Marine 127/176, Zentrale −196/−183. -->
