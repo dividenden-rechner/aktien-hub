@@ -2,7 +2,7 @@
 title: "Main Street Capital: Gewinn je Aktie sinkt um 8 %, der Substanzwert wächst zum 17. Mal in Folge"
 description: "Der Finanzierer des US-Mittelstands erwirtschaftet im dritten Quartal 0,89 US-Dollar je Aktie, 8 % weniger als vor einem Jahr. Substanzwert und Dividende steigen weiter. Warum die Aktie trotzdem mit einem Aufschlag von rund 65 % gehandelt wird."
 date: 2026-11-09 00:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.sec.gov/Archives/edgar/data/0001396440/000139644026000156/main-q32026xearningsreleas.htm

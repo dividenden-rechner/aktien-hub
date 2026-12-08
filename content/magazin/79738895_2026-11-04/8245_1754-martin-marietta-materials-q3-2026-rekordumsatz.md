@@ -2,7 +2,7 @@
 title: "Martin Marietta Materials steigert Q3-Umsatz auf 2,37 Mrd. US-Dollar und aktualisiert Ausblick"
 description: "Martin Marietta Materials legt Rekordumsatz von 2,37 Mrd. US-Dollar für das dritte Quartal 2026 vor und aktualisiert die Jahresprognose."
 date: 2026-11-04 17:54
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

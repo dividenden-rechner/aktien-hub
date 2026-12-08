@@ -2,7 +2,7 @@
 title: "Apollo Global Management schüttet Quartalsdividende von 0,5625 US-Dollar je Aktie aus"
 description: "Apollo Global Management schüttet eine Quartalsdividende von 0,5625 US-Dollar je Aktie aus und meldet ein Vermögen von 1,07 Billionen US-Dollar."
 date: 2026-11-03 19:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

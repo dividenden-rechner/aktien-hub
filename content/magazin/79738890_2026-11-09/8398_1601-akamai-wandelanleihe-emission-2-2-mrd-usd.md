@@ -2,7 +2,7 @@
 title: "Akamai Technologies plant Wandelanleihen-Emission über 2,2 Milliarden US-Dollar"
 description: "Akamai plant die Emission von Wandelanleihen im Volumen von 2,2 Milliarden US-Dollar zur Refinanzierung und für Cloud-Investitionen."
 date: 2026-11-09 16:01
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 typ: kurz

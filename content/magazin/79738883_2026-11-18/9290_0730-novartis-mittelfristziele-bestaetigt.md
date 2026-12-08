@@ -2,7 +2,7 @@
 title: "Novartis bekräftigt Ziele: fünf Prozent Umsatzwachstum bis 2031, Kernmarge über 40 Prozent"
 description: "Novartis hat auf dem Management-Treffen „Meet Novartis Management 2026“ seine mittelfristigen Ziele bestätigt. Der Umsatz soll bis 2031 jährlich um rund fünf Prozent wachsen, die Kernmarge bis 2029 wieder über 40 Prozent liegen."
 date: 2026-11-19 07:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

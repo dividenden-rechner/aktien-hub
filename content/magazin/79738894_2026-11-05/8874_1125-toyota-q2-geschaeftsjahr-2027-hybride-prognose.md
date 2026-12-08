@@ -2,7 +2,7 @@
 title: "Toyota: Operativer Gewinn +34 % dank Hybriden und schwachem Yen – Jahresziel um 15 % angehoben"
 description: "Toyota beendet sechs Quartale mit sinkendem Betriebsgewinn, hebt die Jahresprognose auf 3,9 Bio. Yen an und kauft mehr Aktien zurück. China und der Nahe Osten bleiben die Schwachstellen."
 date: 2026-11-05 11:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_text: "Toyota beendet eine Durststrecke: Nach sechs Quartalen mit sinkendem Betriebsgewinn steigt er um 34 % auf 1,13 Bio. Yen, erwartet waren nur 992 Mrd. Den Ausschlag geben Hybride, vor allem in Nordamerika, dazu der schwache Yen und der Wegfall der Zollkosten aus dem Vorjahr.\nDie Kehrseite: Weltweit verkauft Toyota 4 % weniger Autos, in China 22 % weniger, im Nahen Osten ein Drittel weniger. Unterm Strich bleibt wegen teurer Rohstoffe 18,5 % weniger Gewinn übrig.\nDas Jahresziel steigt trotzdem auf 3,9 Bio. Yen operativen Gewinn und liegt damit wieder über dem Vorjahr. Aktionäre bekommen 100 Yen Dividende (+5 %) und mehr Rückkäufe. Risiko bleibt ein stärkerer Yen."

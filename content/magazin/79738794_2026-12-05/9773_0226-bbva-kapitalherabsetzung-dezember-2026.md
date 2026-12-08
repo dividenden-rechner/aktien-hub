@@ -2,7 +2,7 @@
 title: "Banco Bilbao Vizcaya Argentaria, S.A. zieht 40,2 Millionen eigene Aktien ein"
 description: "Banco Bilbao Vizcaya Argentaria, S.A. zieht 40,2 Millionen eigene Aktien ein und setzt Kapitalherabsetzung um."
 date: 2026-12-05 02:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

@@ -2,7 +2,7 @@
 title: "BT Group senkt Pensionsdefizit auf 2,7 Mrd. GBP und regelt Dividendenausschüttungen"
 description: "BT Group senkt Pensionsdefizit auf 2,7 Milliarden britische Pfund und legt Obergrenzen für Dividendenausschüttungen von bis zu 2,0 Milliarden britische Pfund fest."
 date: 2026-11-05 22:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 typ: kurz

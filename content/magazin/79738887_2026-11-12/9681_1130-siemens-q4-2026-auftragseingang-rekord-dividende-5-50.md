@@ -2,7 +2,7 @@
 title: "Siemens schließt das Geschäftsjahr mit 108 Milliarden Euro Aufträgen ab und erhöht die Dividende auf 5,50 Euro"
 description: "Siemens meldet für das vierte Quartal einen Rekordauftragseingang von 34,8 Milliarden Euro und 32 % mehr Gewinn. Zusätzlich stehen eine höhere Dividende, die Abspaltung von Healthineers und ein Ausblick für 2027 an."
 date: 2026-11-12 11:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 story_image: assets/magazin/siemens-q4-2026-kennzahlen.jpg

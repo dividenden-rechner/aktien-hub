@@ -2,7 +2,7 @@
 title: "Waters Corporation steigert bereinigten Q3-Gewinn je Aktie auf 4,10 US-Dollar"
 description: "Waters Corporation übertrifft im dritten Quartal 2026 die Umsatzerwartungen, steigert den bereinigten Gewinn je Aktie auf 4,10 US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-03 19:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

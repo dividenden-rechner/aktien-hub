@@ -2,7 +2,7 @@
 title: "onsemi steigert bereinigten Q3-Gewinn auf 0,90 US-Dollar je Aktie"
 description: "onsemi steigert im dritten Quartal 2026 den Umsatz auf 1,72 Milliarden US-Dollar und erhöht den bereinigten Gewinn je Aktie auf 0,90 US-Dollar."
 date: 2026-11-03 03:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Jardine Matheson: Dividende steigt auf mindestens 2,50 $, Finanzchef Baker geht"
 description: "Jardine Matheson hat die Zwischenmitteilung zum dritten Quartal 2026 veröffentlicht. Die Gewinnprognose liegt bei 5,50 bis 5,65 $ je Aktie, die Mindestdividende steigt um 6 %, und der Finanzchef tritt 2027 ab. Was dahintersteckt."
 date: 2026-11-17 16:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Jardine Matheson"

@@ -2,7 +2,7 @@
 title: "GE Vernova steigert Quartalsumsatz auf 12,6 Milliarden US-Dollar"
 description: "GE Vernova legt die Zahlen für das dritte Quartal 2026 vor: Umsatz und Nettogewinn steigen deutlich, während der Free Cashflow stark zulegt."
 date: 2026-10-28 15:33
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/ge-vernova-q3-2026-ergebnisse-foto.jpg

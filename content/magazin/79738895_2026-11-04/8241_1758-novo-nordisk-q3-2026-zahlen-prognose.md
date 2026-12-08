@@ -2,7 +2,7 @@
 title: "Novo Nordisk hebt nach Q3-Gewinn von 31,72 Mrd. DKK Jahresprognose an"
 description: "Novo Nordisk steigert im dritten Quartal 2026 den bereinigten operativen Gewinn um 27 Prozent und hebt die Jahresprognose an."
 date: 2026-11-04 17:58
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

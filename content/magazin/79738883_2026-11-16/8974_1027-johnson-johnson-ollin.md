@@ -2,7 +2,7 @@
 title: "J&J greift nach Augen-Startup Ollin: bis zu 3,4 Mrd. USD, rund ein Sechstel des freien Cashflows"
 description: "Johnson & Johnson soll den privaten Augenmedizin-Entwickler Ollin Biosciences für bis zu 3,4 Mrd. USD übernehmen. Was der Deal kostet und wie der Konzern ihn bezahlen könnte."
 date: 2026-11-16 11:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahmen
 image: /assets/magazin/johnson-johnson-ollin-aufmacher.jpg

@@ -2,7 +2,7 @@
 title: "Richemont verdient ein Drittel mehr, doch die Aktie fällt: Dem Markt fehlt ein Ausblick"
 description: "Cartier und Van Cleef & Arpels treiben den Umsatz von Richemont im ersten Halbjahr um 16 % auf 12,3 Mrd. Euro. Der Betriebsgewinn steigt um 33 %. Ein Teil davon ist ein Einmaleffekt, das Wachstum hat sich im zweiten Quartal verlangsamt."
 date: 2026-11-13 12:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.richemont.com/en/home/investors/results-reports-presentations/

@@ -2,7 +2,7 @@
 title: "Trane Technologies steigert Q3-Umsatz auf 6,76 Mrd. US-Dollar und erhöht Prognose"
 description: "Trane Technologies meldet starke Ergebnisse für das dritte Quartal 2026, erhöht die Umsatzprognose und bestätigt den Ausblick für den Gewinn je Aktie."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

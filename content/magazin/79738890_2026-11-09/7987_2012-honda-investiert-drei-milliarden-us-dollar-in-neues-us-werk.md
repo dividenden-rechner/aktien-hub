@@ -2,7 +2,7 @@
 title: "Honda Motor investiert drei Milliarden US-Dollar in neues US-Werk"
 description: "Honda Motor Co Ltd investiert drei Milliarden US-Dollar in ein neues Werk in Ohio und weitet die nordamerikanische Hybrid-Produktion aus."
 date: 2026-11-09 20:12
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

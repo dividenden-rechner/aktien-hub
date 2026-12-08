@@ -2,7 +2,7 @@
 title: "Insulet erzielt im dritten Quartal 2026 Gewinn von 2,03 US-Dollar je Aktie und plant Aktienrückkauf"
 description: "Insulet steigert den Umsatz im dritten Quartal 2026 um 19,2 Prozent auf 842,0 Millionen US-Dollar und kündigt ein Aktienrückkaufprogramm an."
 date: 2026-11-04 17:55
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

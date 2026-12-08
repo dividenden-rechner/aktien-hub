@@ -2,7 +2,7 @@
 title: "Mid-America Apartment Communities: 0,72 US-Dollar Gewinn je Aktie im Q3 2026"
 description: "Mid-America Apartment Communities veroeffentlicht die Ergebnisse fuer das dritte Quartal 2026, aktualisiert die Jahresprognose und deklariert die Dividende."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

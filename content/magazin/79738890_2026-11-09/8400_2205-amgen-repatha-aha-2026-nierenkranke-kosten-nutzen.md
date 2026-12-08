@@ -2,7 +2,7 @@
 title: "Amgens Repatha senkt bei Nierenkranken das Risiko für Herzinfarkt und Schlaganfall um 39 %"
 description: "Amgen legt auf dem Kongress der American Heart Association neue Auswertungen zu Repatha vor: Wirkung bei Patienten mit chronischer Nierenkrankheit, Langzeitdaten über acht Jahre und eine Kosten-Nutzen-Analyse."
 date: 2026-11-09 22:05
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 typ: kurz

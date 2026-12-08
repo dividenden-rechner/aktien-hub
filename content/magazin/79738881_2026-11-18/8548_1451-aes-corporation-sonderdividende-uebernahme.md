@@ -2,7 +2,7 @@
 title: "AES Corporation kündigt Sonderdividende von 0,06369 US-Dollar an"
 description: "Die AES Corporation kündigt eine Sonderdividende von 0,06369 US-Dollar je Aktie im Zuge der geplanten Übernahme an."
 date: 2026-11-18 14:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

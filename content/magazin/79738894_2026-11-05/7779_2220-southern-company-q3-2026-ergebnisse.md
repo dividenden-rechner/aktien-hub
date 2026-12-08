@@ -2,7 +2,7 @@
 title: "Southern Company: Starkes Stromgeschäft und Wärme treiben Gewinn im dritten Quartal"
 description: "Southern Company legt die Zahlen für Q3 2026 vor: Umsatz und Gewinn steigen deutlich, angetrieben von starkem Stromgeschäft und wärmerem Wetter."
 date: 2026-11-05 22:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/southern-company-q3-2026-ergebnisse-foto.jpg

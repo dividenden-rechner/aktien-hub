@@ -2,7 +2,7 @@
 title: "Home Depot: Richard McPhail übernimmt den CEO-Posten vom Finanzchef"
 description: "Ab dem 23. November führt Richard McPhail den Baumarkt-Konzern. Ted Decker bleibt Verwaltungsratschef. Was der Wechsel für Strategie, Pro-Geschäft und Zukäufe bedeutet."
 date: 2026-11-17 11:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 logo_name: "Home Depot"

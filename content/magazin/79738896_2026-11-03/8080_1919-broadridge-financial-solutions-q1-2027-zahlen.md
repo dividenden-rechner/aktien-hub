@@ -2,7 +2,7 @@
 title: "Broadridge Financial Solutions steigert bereinigten Gewinn je Aktie auf 1,56 US-Dollar"
 description: "Broadridge Financial Solutions steigert den bereinigten Q3-Gewinn je Aktie auf 1,56 US-Dollar und bestätigt die Jahresprognose."
 date: 2026-11-03 19:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Palantir: Umsatz steigt im dritten Quartal um 96 Prozent, Unternehmenskunden überholen in den USA erstmals den Staat"
 description: "Palantir meldet für das dritte Quartal 2026 einen Umsatz von 2,31 Milliarden US-Dollar und 62 Prozent bereinigte Marge. Die Aktienvergütung wächst fast ebenso schnell."
 date: 2026-11-02 22:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://investors.palantir.com/

@@ -2,7 +2,7 @@
 title: "Trimble erzielt im dritten Quartal 2026 bereinigten Gewinn von 0,86 US-Dollar je Aktie"
 description: "Trimble hat im dritten Quartal 2026 einen Umsatz von 966,8 Millionen US-Dollar und einen bereinigten Gewinn von 0,86 US-Dollar je Aktie erzielt."
 date: 2026-11-04 17:55
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

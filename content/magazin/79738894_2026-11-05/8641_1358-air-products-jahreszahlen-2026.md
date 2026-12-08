@@ -2,7 +2,7 @@
 title: "Air Products steigert bereinigten Gewinn auf 13,45 US-Dollar je Aktie"
 description: "Air Products steigert den bereinigten Gewinn je Aktie im Geschäftsjahr 2026 um 12 Prozent auf 13,45 US-Dollar und gibt einen positiven Ausblick für 2027."
 date: 2026-11-05 13:58
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

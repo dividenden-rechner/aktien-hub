@@ -2,7 +2,7 @@
 title: "Kraft Heinz an der NYSE: Der Cashflow sinkt 2027 um ein Drittel, die Dividende bleibt"
 description: "Kraft Heinz läutet an der New Yorker Börse die Glocke und verspricht Wachstum bis 2029. Wir haben die Zahlen aus dem Investor Day durchgerechnet: Wie sicher sind die 1,60 Dollar Dividende, und wann könnte es wieder eine Erhöhung geben?"
 date: 2026-11-21 09:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "The Kraft Heinz Company"

@@ -2,7 +2,7 @@
 title: "Entergy steigert Q3-Gewinn je Aktie auf 1,98 US-Dollar und erhöht Dividende"
 description: "Entergy steigert im dritten Quartal 2026 den Gewinn je Aktie auf 1,98 US-Dollar, erhoehrt die Dividende um sechs Prozent und engt die Prognose ein."
 date: 2026-11-02 21:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

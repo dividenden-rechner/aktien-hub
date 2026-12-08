@@ -2,7 +2,7 @@
 title: "Berenberg-Marktmonitor: Tech-Skepsis, US-Wahlen und Zinswende belasten die Märkte"
 description: "Der Berenberg-Marktmonitor vom 2. November 2026 beleuchtet die aktuellen Entwicklungen an den Kapitalmärkten, darunter KI-Skepsis und US-Zwischenwahlen."
 date: 2026-11-02 15:34
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 image: https://images.unsplash.com/photo-1689732888407-310424e3a372?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8c3RvY2slMjB0cmFkaW5nJTIwZmxvb3IlMjBtb25pdG9yc3xlbnwxfDB8fHwxNzkzNjMwMDkyfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

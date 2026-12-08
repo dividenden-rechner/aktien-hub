@@ -2,7 +2,7 @@
 title: "Honda Motor: Operativer Gewinn springt im ersten Halbjahr um 48,1 Prozent nach oben"
 description: "Honda Motor steigert im ersten Halbjahr den operativen Gewinn um 48,1 Prozent auf 648,74 Milliarden Yen und bestätigt die Zwischendividende."
 date: 2026-11-10 14:09
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

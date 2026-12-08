@@ -2,7 +2,7 @@
 title: "PTC verzeichnet im vierten Quartal 2026 Gewinn je Aktie von 1,44 US-Dollar"
 description: "PTC legt Zahlen für das vierte Quartal und das Geschäftsjahr 2026 vor und verweist auf die geplante Übernahme."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

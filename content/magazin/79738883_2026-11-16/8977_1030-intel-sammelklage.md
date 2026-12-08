@@ -2,7 +2,7 @@
 title: "Intel: Sammelklage nach Kurssturz von 29 %, Vorwurf: PC-Schwäche verschwiegen"
 description: "Aktionäre werfen Intel vor, das Ausmaß der PC-Flaute und den Lagerüberhang vor dem Kurssturz im Oktober verschwiegen zu haben. Was die Klage bedeutet und welche Zahlen der Hub zeigt."
 date: 2026-11-16 15:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Rechtsstreit
 logo_name: "Intel"

@@ -2,7 +2,7 @@
 title: "HSBC schliesst Rueckkaufangebot ueber 1,5 Mrd. US-Dollar ab"
 description: "HSBC schliesst ein Rueckkaufangebot fuer nachrangige Wertpapiere im Volumen von 1,5 Mrd. US-Dollar ab und nennt Details zur Zuteilung."
 date: 2026-11-20 14:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

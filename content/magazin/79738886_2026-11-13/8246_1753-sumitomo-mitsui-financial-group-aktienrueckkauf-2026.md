@@ -2,7 +2,7 @@
 title: "Sumitomo Mitsui Financial Group plant Aktienrückkauf im Wert von 220 Milliarden Yen"
 description: "Sumitomo Mitsui Financial Group kündigt Aktienrückkauf im Wert von bis zu 220 Milliarden Yen und die Einzugung der Titel an."
 date: 2026-11-13 17:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

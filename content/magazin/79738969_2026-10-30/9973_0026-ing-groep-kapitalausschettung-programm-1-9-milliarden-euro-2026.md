@@ -2,7 +2,7 @@
 title: "ING Groep N.V. kündigt Kapitalausschüttung von bis zu 1,9 Milliarden Euro an"
 description: "Die ING Groep N.V. kündigt ein Kapitalausschüttungsprogramm von bis zu 1,9 Milliarden Euro an, bestehend aus Aktienrückkäufen und einer Barauszahlung."
 date: 2026-10-30 00:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

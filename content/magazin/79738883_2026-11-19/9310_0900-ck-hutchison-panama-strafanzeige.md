@@ -2,7 +2,7 @@
 title: "CK Hutchison: Strafanzeige in Panama drückt die Aktie um 2,7 %"
 description: "Der Rechnungshof in Panama prüft mögliche Straftaten bei einem Hafenvertrag mit einer Tochter von CK Hutchison. Die Aktie verlor am Donnerstag in Hongkong 2,7 %."
 date: 2026-11-19 09:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht
 typ: kurz

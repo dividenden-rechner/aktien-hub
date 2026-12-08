@@ -2,7 +2,7 @@
 title: "ExxonMobil erzielt im dritten Quartal 15,4 Milliarden US-Dollar Nettogewinn"
 description: "ExxonMobil meldet starke Quartalszahlen für Q3 2026. Der Nettogewinn nach GAAP liegt bei 15,4 Milliarden USD, der Free Cashflow erreicht 19,1 Milliarden USD."
 date: 2026-10-30 12:23
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1786532852011-443cba5dc9fe?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8b2lsJTIwcmVmaW5lcnklMjBwbGFudCUyMGF0JTIwbmlnaHR8ZW58MXwwfHx8MTc5MzM1NjU3Nnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

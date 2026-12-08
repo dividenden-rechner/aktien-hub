@@ -2,7 +2,7 @@
 title: "Marathon Petroleum: Ergebnis mehr als verdreifacht, Raffineriemargen treiben das Quartal"
 description: "Marathon Petroleum verdient im dritten Quartal 2026 mit einem bereinigten EBITDA von 11,7 Mrd. USD mehr als dreimal so viel wie vor einem Jahr. Treiber sind die stark gestiegenen Margen für Diesel und andere Kraftstoffe, nicht mehr Absatz."
 date: 2026-11-03 18:05
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.marathonpetroleum.com/Investors/

@@ -2,7 +2,7 @@
 title: "Valero Energy übernimmt LyondellBasell-Raffinerie für 320,5 Millionen US-Dollar"
 description: "Valero Energy übernimmt eine frühere Raffinerie von LyondellBasell in Houston für 320,5 Millionen US-Dollar."
 date: 2026-10-30 18:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

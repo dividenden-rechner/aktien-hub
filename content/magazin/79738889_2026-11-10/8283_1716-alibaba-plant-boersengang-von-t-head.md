@@ -2,7 +2,7 @@
 title: "Alibaba strebt Börsengang der Tochtergesellschaft T-Head in Hongkong an"
 description: "Alibaba plant den Börsengang seiner Tochtergesellschaft T-Head in Hongkong, um das Geschäft mit Rechenzentrumschips eigenständig zu positionieren."
 date: 2026-11-10 17:16
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

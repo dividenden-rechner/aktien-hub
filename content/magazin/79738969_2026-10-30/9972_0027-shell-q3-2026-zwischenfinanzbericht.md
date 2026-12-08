@@ -2,7 +2,7 @@
 title: "Shell plc: Zwischenfinanzbericht zum 30. September 2026"
 description: "Shell plc hat den ungeprueften Zwischenfinanzbericht fuer die Periode bis zum 30. September 2026 vorgelegt."
 date: 2026-10-30 00:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

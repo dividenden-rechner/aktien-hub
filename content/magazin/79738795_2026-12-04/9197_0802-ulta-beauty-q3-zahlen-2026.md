@@ -2,7 +2,7 @@
 title: "Ulta Beauty erhöht Gewinn je Aktie im dritten Quartal auf 5,90 US-Dollar"
 description: "Ulta Beauty steigert im dritten Quartal 2026 den Gewinn je Aktie auf 5,90 US-Dollar und hebt die Jahresprognose an."
 date: 2026-12-04 08:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

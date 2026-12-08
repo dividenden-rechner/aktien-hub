@@ -2,7 +2,7 @@
 title: "Alphabets Rekordumsatz trifft auf Milliardeninvestitionen in KI"
 description: "Alphabet legt die Zahlen für Q3 2026 vor: Der Umsatz steigt kräftig um 25 %, während massiver Ausbau und hohe Kosten den Free Cashflow belasten."
 date: 2026-10-29 09:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/alphabet-q3-2026-quartalszahlen-foto.jpg

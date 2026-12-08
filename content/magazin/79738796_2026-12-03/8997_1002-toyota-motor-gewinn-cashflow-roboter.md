@@ -2,7 +2,7 @@
 title: "Gewinnplus von 9 % bei sinkendem operativen Cashflow: Toyota plant massive Roboterinvestitionen"
 description: "Toyota Motor verzeichnete ein operatives Gewinnplus von 9 %, während der Cashflow sank. Gleichzeitig plant der Autobauer Investitionen in Roboter."
 date: 2026-12-03 10:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

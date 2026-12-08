@@ -3,7 +3,7 @@ title: "Orcel will Aufsichtsratschef der Commerzbank werden: UniCredit hat alle 
 description: "Nach der Zustimmung der polnischen Aufsicht beantragt UniCredit eine außerordentliche Hauptversammlung bei der Commerzbank. Neun von zehn Kapitalvertretern sollen gehen, Andrea Orcel soll den Vorsitz übernehmen. Der Stand und die nächsten Termine."
 date: 2026-11-26 09:30
 aufmacher: ja
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_name: "Commerzbank, Ad-hoc-Mitteilung vom 26. November 2026"

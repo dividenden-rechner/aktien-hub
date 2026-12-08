@@ -2,7 +2,7 @@
 title: "Apple wächst zweistellig: iPhone und Services treiben Rekordgewinn"
 description: "Apple legt die Bilanz für das Geschäftsjahr 2026 vor: Der Nettoumsatz steigt auf 478,8 Mrd. USD, der Nettogewinn klettert um 18 % auf 132,2 Mrd. USD."
 date: 2026-11-02 22:33
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Jahresbericht
 image: assets/magazin/apple-geschaeftsbericht-2026-foto.jpg

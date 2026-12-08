@@ -2,7 +2,7 @@
 title: "Blackstone finanziert Pfizers Abnehmprogramm mit bis zu 1,5 Milliarden Dollar"
 description: "Fonds von Blackstone übernehmen bis 2028 Entwicklungskosten von bis zu 1,5 Mrd. Dollar für Pfizers Abnehmspritze Berobenatide. Pfizer behält alle Rechte."
 date: 2026-11-11 22:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

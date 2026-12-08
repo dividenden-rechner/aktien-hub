@@ -2,7 +2,7 @@
 title: "Marathon Petroleum beruft David E. Constable in den Verwaltungsrat"
 description: "Marathon Petroleum waehlt David E. Constable mit Wirkung zum 1. Maerz 2027 in den Verwaltungsrat."
 date: 2026-10-30 18:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

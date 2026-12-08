@@ -2,7 +2,7 @@
 title: "TKO Group Holdings hebt nach Q3-Umsatz von 1,36 Mrd. US-Dollar Jahresprognose an"
 description: "TKO Group Holdings erzielt im dritten Quartal 2026 einen Umsatz von 1,36 Mrd. US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

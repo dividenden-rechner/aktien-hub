@@ -2,7 +2,7 @@
 title: "BBVA meldet Zwischenstand zum Aktienrückkauf in Höhe von über 336 Millionen Euro"
 description: "Die Banco Bilbao Vizcaya Argentaria meldet den aktuellen Zwischenstand zum laufenden Aktienrueckkaufprogramm."
 date: 2026-11-16 20:03
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Chevron meldet 9,9 Milliarden Dollar Gewinn im dritten Quartal"
 description: "Chevron verzeichnet im dritten Quartal 2026 einen Nettogewinn von 9,92 Mrd. USD. Umsatz und Cashflow steigen gegenüber dem Vorjahr deutlich an."
 date: 2026-10-30 12:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/chevron-q3-2026-ergebnisse-foto.jpg

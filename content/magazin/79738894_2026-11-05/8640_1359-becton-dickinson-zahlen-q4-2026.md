@@ -2,7 +2,7 @@
 title: "Becton Dickinson steigert bereinigten Gewinn auf 4,15 US-Dollar je Aktie"
 description: "Becton Dickinson steigert bereinigten Gewinn je Aktie im vierten Quartal auf 4,15 US-Dollar und gibt Ausblick für 2027."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

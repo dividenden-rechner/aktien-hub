@@ -2,7 +2,7 @@
 title: "Henkel erhöht Jahresprognose nach starkem organischem Q3-Wachstum"
 description: "Henkel steigert den Quartalsumsatz auf 5,71 Milliarden Euro, erzielt 6,5 Prozent organisches Wachstum und hebt die Jahresprognose an."
 date: 2026-10-30 18:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

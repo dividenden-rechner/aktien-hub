@@ -2,7 +2,7 @@
 title: "Unilever wird reiner Pflegekonzern: 1 Mrd. Euro Einsparungen bis 2029, 4 bis 6 % Umsatzwachstum als Ziel"
 description: "Vor dem Investor Event am 4. November stellt Unilever sein neues Modell vor: ein reines Geschäft für Körper- und Haushaltspflege, 1 Mrd. Euro Einsparungen bis Ende 2029, ein neues Führungsteam und ein Umsatzwachstum von 4 bis 6 % pro Jahr. Der Abschluss der Lebensmittelsparte steht noch aus."
 date: 2026-11-04 10:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 quelle_url: https://www.unilever.com/investors/

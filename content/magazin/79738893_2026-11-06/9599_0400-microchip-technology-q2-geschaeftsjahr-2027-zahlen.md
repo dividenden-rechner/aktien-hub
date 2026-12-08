@@ -2,7 +2,7 @@
 title: "Microchip Technology steigert bereinigten Gewinn je Aktie auf 0,97 US-Dollar im zweiten Quartal"
 description: "Microchip Technology steigert den Nettoumsatz im zweiten Quartal des Geschäftsjahres 2027 auf 1,62 Mrd. US-Dollar und erhöht den bereinigten Gewinn je Aktie auf 0,97 US-Dollar."
 date: 2026-11-06 04:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Deutsche Telekom: Umsatz +7,5 % auf 31,1 Mrd. Euro, Prognose leicht erhöht – 1,10 Euro Dividende vorgeschlagen"
 description: "Die Deutsche Telekom wächst im dritten Quartal 2026 bei Umsatz und bereinigtem EBITDA, hebt Ergebnis- und Cashflow-Prognose leicht an und schlägt für 2026 eine Dividende von 1,10 Euro je Aktie vor."
 date: 2026-11-05 07:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/deutsche-telekom-q3-2026-zahlen-prognose-zentrale.jpg

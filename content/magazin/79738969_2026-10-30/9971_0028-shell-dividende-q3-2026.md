@@ -2,7 +2,7 @@
 title: "Shell plc: Interimsdividende von 0,3906 US-Dollar für Q3 2026"
 description: "Shell plc hat die Interimsdividende fuer das dritte Quartal 2026 in Hoehe von 0,3906 US-Dollar je Stammaktie bekannt gegeben."
 date: 2026-10-30 00:28
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

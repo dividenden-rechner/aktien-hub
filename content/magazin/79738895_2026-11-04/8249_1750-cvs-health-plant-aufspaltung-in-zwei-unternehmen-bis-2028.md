@@ -2,7 +2,7 @@
 title: "CVS Health plant Aufspaltung in zwei eigenständige Unternehmen bis 2028"
 description: "CVS Health plant die Aufspaltung in zwei unabhängige, börsennotierte Unternehmen bis zum ersten Halbjahr 2028."
 date: 2026-11-04 17:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

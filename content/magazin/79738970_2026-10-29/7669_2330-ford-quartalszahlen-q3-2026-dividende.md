@@ -2,7 +2,7 @@
 title: "Ford Motor Company: 49,5 Mrd. US-Dollar Umsatz im dritten Quartal 2026"
 description: "Ford meldet fuer das dritte Quartal 2026 einen Umsatz von 49,5 Milliarden US-Dollar und erhoeht die Prognose fuer das bereinigte EBIT."
 date: 2026-10-29 23:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Stanley Black & Decker erhöht nach Q3-Gewinn von 2,31 US-Dollar je Aktie Jahresprognose"
 description: "Stanley Black & Decker steigert im dritten Quartal 2026 den bereinigten Gewinn je Aktie auf 2,31 US-Dollar, hebt die Jahresprognose an und kündigt ein neues Aktienrückkaufprogramm an."
 date: 2026-11-04 17:47
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

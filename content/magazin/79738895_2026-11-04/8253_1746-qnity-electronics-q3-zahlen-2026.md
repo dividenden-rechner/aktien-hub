@@ -2,7 +2,7 @@
 title: "Qnity Electronics steigert bereinigten Q3-Gewinn auf 1,46 US-Dollar je Aktie und hebt Jahresprognose an"
 description: "Qnity Electronics steigert den Q3-Umsatz um 22 % auf 1,56 Mrd. US-Dollar und erhöht die Jahresprognose."
 date: 2026-11-04 17:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

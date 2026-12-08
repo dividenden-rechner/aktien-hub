@@ -2,7 +2,7 @@
 title: "McDonald's: Gewinn +9 %, aber US-Vergleichsumsatz −0,2 % – Dividende um 4 % erhöht"
 description: "McDonald's steigert im dritten Quartal 2026 den Umsatz um 1 % auf 7,2 Mrd. USD und den Nettogewinn um 9 % auf 2,5 Mrd. USD. In den USA sinken die vergleichbaren Umsätze leicht, die Quartalsdividende steigt um 4 % auf 1,93 USD."
 date: 2026-11-04 15:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/MCD%20Q326%20-%20Exhibit%2099.1.pdf

@@ -2,7 +2,7 @@
 title: "Deutsche Bank: Finanzbericht zum 30. September 2026 vorgelegt"
 description: "Die Deutsche Bank hat ihren Finanzbericht für das dritte Quartal 2026 bei der US-Börsenaufsicht SEC eingereicht."
 date: 2026-10-30 00:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

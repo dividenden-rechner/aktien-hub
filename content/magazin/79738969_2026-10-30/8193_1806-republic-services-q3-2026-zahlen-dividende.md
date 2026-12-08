@@ -2,7 +2,7 @@
 title: "Republic Services erhöht Q3-Gewinn je Aktie auf 1,93 US-Dollar"
 description: "Republic Services steigert im dritten Quartal 2026 den Gewinn je Aktie auf 1,93 US-Dollar, erhöht die Prognose und hebt die Quartalsdividende an."
 date: 2026-10-30 18:06
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

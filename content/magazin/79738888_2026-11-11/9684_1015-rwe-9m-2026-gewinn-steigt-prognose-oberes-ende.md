@@ -2,7 +2,7 @@
 title: "RWE verdient nach neun Monaten 43 % mehr und peilt für 2026 das obere Ende der Prognose an"
 description: "RWE steigert das bereinigte Ergebnis nach neun Monaten kräftig, getragen von einem starken Energiehandel, mehr Wind und Sonne sowie besseren Windverhältnissen. Der Konzern hebt die Erwartung an und setzt auf Gaskraftwerke und Batterien."
 date: 2026-11-11 10:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 story_image: assets/magazin/rwe-9m-2026-ebitda.jpg

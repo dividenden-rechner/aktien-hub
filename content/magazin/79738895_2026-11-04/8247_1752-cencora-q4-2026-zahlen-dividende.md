@@ -2,7 +2,7 @@
 title: "Cencora erhöht Dividende um 10 % nach Q4-Gewinn von 4,66 US-Dollar je Aktie"
 description: "Cencora steigert im vierten Quartal den Umsatz auf 88,4 Mrd. US-Dollar und den bereinigten Gewinn je Aktie auf 4,66 US-Dollar. Das Unternehmen erhöht zudem die Dividende um 10 Prozent."
 date: 2026-11-04 17:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

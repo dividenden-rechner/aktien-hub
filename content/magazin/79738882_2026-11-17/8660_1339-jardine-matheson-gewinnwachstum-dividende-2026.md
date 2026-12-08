@@ -2,7 +2,7 @@
 title: "Gewinn soll um 3 bis 6 % steigen: Jardine Matheson kündigt mindestens 2,50 USD Dividende an"
 description: "Jardine Matheson verzeichnet ein solides drittes Quartal 2026, rechnet mit einem Gewinnplus von 3 bis 6 % und stellt eine Dividende von mindestens 2,50 USD in Aussicht."
 date: 2026-11-17 13:39
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

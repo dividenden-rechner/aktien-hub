@@ -2,7 +2,7 @@
 title: "Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie"
 description: "Fidelity National Information Services steigert im dritten Quartal 2026 den bereinigten Gewinn je Aktie auf 1,61 US-Dollar und aktualisiert die Jahresprognose."
 date: 2026-11-04 17:57
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

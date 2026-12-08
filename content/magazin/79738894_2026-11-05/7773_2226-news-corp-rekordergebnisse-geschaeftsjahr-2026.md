@@ -2,7 +2,7 @@
 title: "News Corp erzielt Rekordgewinn von 743 Mio. US-Dollar im Geschäftsjahr 2026"
 description: "News Corp erzielt im Geschäftsjahr 2026 Rekordergebnisse mit einem Umsatz von 9 Mrd. US-Dollar und einem Nettogewinn von 743 Mio. US-Dollar."
 date: 2026-11-05 22:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

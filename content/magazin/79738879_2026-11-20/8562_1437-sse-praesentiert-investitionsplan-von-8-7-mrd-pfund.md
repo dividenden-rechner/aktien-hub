@@ -2,7 +2,7 @@
 title: "SSE plant 8,7 Mrd. Pfund Investitionen für Stromnetze bis 2033"
 description: "SSE plant im Rahmen des ED3-Geschäftsplans zwischen 2028 und 2033 Netzinvestitionen von rund 8,7 Milliarden Pfund."
 date: 2026-11-20 14:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

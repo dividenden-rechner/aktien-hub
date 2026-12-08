@@ -2,7 +2,7 @@
 title: "Deere: Ausschüttung gedeckt, Wachstum 2027 vor allem in den USA"
 description: "Deere verdient im Schlussquartal 1 Prozent weniger. Für 2027 erwartet der Konzern einen Nettogewinn von 4,5 bis 5,25 Milliarden Dollar, die Dividende bleibt gedeckt."
 date: 2026-11-25 13:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 image: assets/magazin/deere-q4-2026-aufmacher.jpg

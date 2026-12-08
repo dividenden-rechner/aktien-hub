@@ -2,7 +2,7 @@
 title: "BP verkauft Aker-BP-Anteil für 1,06 Mrd. US-Dollar und hebt Prognose an"
 description: "BP verkauft 5 % seiner Anteile an Aker BP für rund 1,06 Milliarden US-Dollar und hebt die Prognose für Veräußerungserlöse auf 9 Milliarden US-Dollar an."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

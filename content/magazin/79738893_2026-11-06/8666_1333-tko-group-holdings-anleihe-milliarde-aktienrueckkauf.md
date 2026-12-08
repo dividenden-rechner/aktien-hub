@@ -2,7 +2,7 @@
 title: "TKO Group Holdings plant Anleiheemission über 1,0 Milliarden US-Dollar für Aktienrückkäufe"
 description: "TKO Group Holdings plant die Emission von Schuldverschreibungen im Volumen von 1,0 Milliarden US-Dollar zur Finanzierung von Aktienrückkäufen."
 date: 2026-11-06 13:33
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Realty Income: Chief Strategy Officer Neil Abraham verlässt das Unternehmen"
 description: "Realty Income verliert seinen Chief Strategy Officer Neil Abraham zum Jahresende 2026. Ein Beratervertrag läuft bis zum März 2027."
 date: 2026-11-17 23:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

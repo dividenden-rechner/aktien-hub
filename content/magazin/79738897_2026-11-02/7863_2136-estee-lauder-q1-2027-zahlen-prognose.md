@@ -2,7 +2,7 @@
 title: "Estée Lauder steigert bereinigten Q1-Gewinn auf 0,72 US-Dollar je Aktie"
 description: "Estée Lauder steigert im ersten Quartal 2027 den Gewinn je Aktie auf 0,72 US-Dollar, hebt die Jahresprognose an und zahlt eine Dividende."
 date: 2026-11-02 21:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

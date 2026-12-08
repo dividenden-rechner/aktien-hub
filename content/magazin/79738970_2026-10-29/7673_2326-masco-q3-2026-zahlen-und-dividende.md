@@ -2,7 +2,7 @@
 title: "Masco Corporation: Q3-Zahlen 2026 und Quartalsdividende von 0,32 US-Dollar"
 description: "Masco Corporation berichtet über die Ergebnisse des dritten Quartals 2026, hebt die Jahresprognose an und beschließt eine Quartalsdividende von 0,32 US-Dollar je Aktie."
 date: 2026-10-29 23:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

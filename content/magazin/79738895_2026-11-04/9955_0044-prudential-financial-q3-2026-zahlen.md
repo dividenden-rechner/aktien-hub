@@ -2,7 +2,7 @@
 title: "Prudential Financial erzielt im dritten Quartal Nettogewinn von 1,388 Mrd. US-Dollar"
 description: "Prudential Financial verzeichnet im dritten Quartal 2026 einen Nettogewinn von 1,388 Milliarden US-Dollar und schüttet Dividenden von 1,40 US-Dollar je Aktie aus."
 date: 2026-11-04 00:44
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

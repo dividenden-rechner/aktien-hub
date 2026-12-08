@@ -2,7 +2,7 @@
 title: "Lonza übernimmt US-CDMO-Netzwerk von Merck KGaA für hunderte Millionen Franken"
 description: "Lonza kauft fünf CDMO-Standorte von Merck KGaA in den USA, verdoppelt den US-Fußabdruck auf neun Standorte und baut das Geschäft aus."
 date: 2026-11-03 10:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Fusion & Übernahme
 image: https://images.unsplash.com/photo-1748002897584-af9200c9b181?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8YmlvcmVhY3RvciUyMGxhYm9yYXRvcnklMjBlcXVpcG1lbnR8ZW58MXwwfHx8MTc5MzY5NzA0Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

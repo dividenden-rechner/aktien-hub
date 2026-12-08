@@ -2,7 +2,7 @@
 title: "Live Nation Entertainment steigert Gewinn je Aktie auf 1,69 US-Dollar im dritten Quartal"
 description: "Live Nation Entertainment steigert im dritten Quartal 2026 den Umsatz auf 10,11 Mrd. US-Dollar und verzeichnet einen Gewinneranstieg je Aktie auf 1,69 US-Dollar."
 date: 2026-11-06 03:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

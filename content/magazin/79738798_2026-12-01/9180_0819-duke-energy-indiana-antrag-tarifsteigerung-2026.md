@@ -2,7 +2,7 @@
 title: "Duke Energy beantragt Tariferhöhung um 431 Millionen US-Dollar in Indiana"
 description: "Duke Energy beantragt in Indiana ein mehrjaehriges Tarifsteigerungsprogramm in Hoehe von rund 431 Millionen US-Dollar."
 date: 2026-12-01 08:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz

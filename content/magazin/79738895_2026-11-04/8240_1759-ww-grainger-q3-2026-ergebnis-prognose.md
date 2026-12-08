@@ -2,7 +2,7 @@
 title: "W.W. Grainger übertrifft im Q3 Erwartungen mit bereinigtem Gewinn von 12,54 US-Dollar je Aktie und hebt Ausblick an"
 description: "W.W. Grainger erzielt im dritten Quartal 2026 einen bereinigten Gewinn von 12,54 US-Dollar je Aktie und hebt die Jahresprognose an."
 date: 2026-11-04 17:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

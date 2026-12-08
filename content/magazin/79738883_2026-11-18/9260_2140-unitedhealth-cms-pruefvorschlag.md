@@ -2,7 +2,7 @@
 title: "UnitedHealth: Prüfvorschlag der US-Behörde CMS lässt die Aktie um 8 % fallen"
 description: "Die Aktie von UnitedHealth verliert nach zwei schwachen Handelstagen deutlich. Auslöser ist ein Vorschlag der US-Gesundheitsbehörde CMS zu strengeren Prüfungen in Medicare Advantage. Der Vorschlag ist nicht final, doch die Branche steht insgesamt unter Druck."
 date: 2026-11-18 21:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht
 slug: unitedhealth-cms-pruefvorschlag

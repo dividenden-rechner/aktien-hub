@@ -2,7 +2,7 @@
 title: "Kimberly-Clark schließt Kenvue-Übernahme für 3,50 US-Dollar je Aktie ab"
 description: "Kimberly-Clark schließt die Übernahme von Kenvue ab und bildet einen neuen globalen Marktführer für Verbrauchergesundheit."
 date: 2026-11-02 21:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

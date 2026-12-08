@@ -3,7 +3,7 @@ title: "Neue US-Zölle: Für Europa gilt die 15-Prozent-Grenze, China zahlt 20 P
 description: "Washington schlägt Zölle auf 14 Handelspartner vor. Für die EU soll die Obergrenze aus dem Abkommen bleiben, Maschinenbau und Chemie stehen auf der Liste, Autos nicht. Wen es trifft und was bis Januar passiert."
 date: 2026-11-25 15:15
 aufmacher: ja
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

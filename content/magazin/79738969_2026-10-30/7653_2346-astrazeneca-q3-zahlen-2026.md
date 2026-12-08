@@ -2,7 +2,7 @@
 title: "AstraZeneca steigert bereinigten Q3-Gewinn auf 2,79 US-Dollar je Aktie"
 description: "AstraZeneca steigert im dritten Quartal 2026 den Gesamtumsatz auf 16,21 Milliarden US-Dollar und den bereinigten Gewinn je Aktie auf 2,79 US-Dollar."
 date: 2026-10-30 23:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

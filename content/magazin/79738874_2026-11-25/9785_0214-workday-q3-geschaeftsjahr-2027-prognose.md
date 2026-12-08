@@ -2,7 +2,7 @@
 title: "Workday erhöht Jahresprognose nach Gewinnplus im dritten Quartal"
 description: "Workday steigert im dritten Quartal 2027 den bereinigten Gewinn je Aktie auf 2,82 US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-25 02:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

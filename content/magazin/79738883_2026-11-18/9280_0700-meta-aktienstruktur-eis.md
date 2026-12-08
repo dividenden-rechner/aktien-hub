@@ -2,7 +2,7 @@
 title: "Meta legt neue Aktienstruktur auf Eis: Zuckerbergs Stimmrechte bleiben vorerst gesichert"
 description: "Meta stoppt die geplante Ausgabe von Aktien ohne Stimmrechte, bis der Streit mit Aktionären in Delaware entschieden ist. Auslöser des Plans war eine Milliardärssteuer in Kalifornien, die die Wähler im November abgelehnt haben."
 date: 2026-11-19 07:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 slug: meta-aktienstruktur-eis

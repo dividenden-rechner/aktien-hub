@@ -2,7 +2,7 @@
 title: "Cummins erzielt Rekord-EBITDA von 1,8 Mrd. US-Dollar im dritten Quartal"
 description: "Cummins erzielt im dritten Quartal 2026 einen Rekord-EBITDA von 1,8 Mrd. US-Dollar und steigert den Umsatz auf 9,4 Mrd. US-Dollar."
 date: 2026-11-05 22:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

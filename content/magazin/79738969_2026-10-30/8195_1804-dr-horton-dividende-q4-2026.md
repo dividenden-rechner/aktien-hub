@@ -2,7 +2,7 @@
 title: "D. R. Horton erhöht Quartalsdividende auf 0,50 US-Dollar und meldet Q4-Gewinn"
 description: "D. R. Horton steigert die Quartalsdividende im vierten Quartal 2026 auf 0,50 US-Dollar je Aktie und legt Jahreszahlen vor."
 date: 2026-10-30 18:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Insulet ernennt Todd Trapp zum neuen Finanzchef und bestätigt Prognose"
 description: "Insulet ernennt Todd Trapp zum neuen Finanzchef und bestätigt die Finanzprognose für das Gesamtjahr 2026."
 date: 2026-11-25 02:13
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

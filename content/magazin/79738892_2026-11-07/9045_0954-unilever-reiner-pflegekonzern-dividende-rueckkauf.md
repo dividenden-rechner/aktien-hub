@@ -2,7 +2,7 @@
 title: "Unilever wird reiner Pflegekonzern: Dividende, Rückkauf und ein Umbau mit offenen Fragen"
 description: "Unilever trennt sich von Eis und Lebensmitteln und konzentriert sich auf Pflege. Was der Umbau für Dividende und Aktienrückkäufe bedeutet, wie das dritte Quartal lief und welche Risiken bleiben."
 date: 2026-11-07 09:54
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: https://www.unilever.com/news/press-and-media/press-releases/2026/continued-strong-performance-in-the-third-quarter/

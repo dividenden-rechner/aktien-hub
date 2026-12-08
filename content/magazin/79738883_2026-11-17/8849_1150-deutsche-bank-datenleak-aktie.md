@@ -2,7 +2,7 @@
 title: "Datenleak kostet die Deutsche Bank knapp 6 Prozent an der Börse"
 description: "15 Millionen interne Dokumente zeigen, wie die Deutsche Bank jahrelang mit heiklen Kunden umging. Die Bank erwartet keine nennenswerten finanziellen Folgen, die Aktie verliert trotzdem rund 3,8 Milliarden Euro an Börsenwert."
 date: 2026-11-17 11:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Deutsche Bank"

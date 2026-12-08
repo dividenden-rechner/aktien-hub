@@ -2,7 +2,7 @@
 title: "Keurig Dr Pepper steigert bereinigten Q3-Gewinn je Aktie auf 0,66 US-Dollar"
 description: "Keurig Dr Pepper steigert im dritten Quartal 2026 den Umsatz auf 7,34 Milliarden US-Dollar und den bereinigten Gewinn je Aktie auf 0,66 US-Dollar."
 date: 2026-11-03 19:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

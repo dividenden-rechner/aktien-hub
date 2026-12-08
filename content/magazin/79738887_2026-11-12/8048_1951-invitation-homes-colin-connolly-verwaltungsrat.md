@@ -2,7 +2,7 @@
 title: "Invitation Homes beruft M. Colin Connolly in den Verwaltungsrat"
 description: "Invitation Homes ernennt M. Colin Connolly mit Wirkung zum 13. November 2026 zum neuen Mitglied des Board of Directors."
 date: 2026-11-12 19:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

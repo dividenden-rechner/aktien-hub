@@ -2,7 +2,7 @@
 title: "NTT kauft im Oktober eigene Aktien im Wert von 27,29 Milliarden Yen zurück"
 description: "NTT hat im Oktober 2026 eigene Aktien im Wert von rund 27,29 Milliarden Yen zurückgekauft und damit das laufende Rückkaufprogramm fortgesetzt."
 date: 2026-11-02 21:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

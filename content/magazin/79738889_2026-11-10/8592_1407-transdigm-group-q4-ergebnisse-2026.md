@@ -2,7 +2,7 @@
 title: "TransDigm Group: Gewinn je Aktie klettert im vierten Quartal um 33 Prozent"
 description: "TransDigm Group steigert den Gewinn je Aktie im vierten Quartal auf 10,33 US-Dollar und stellt für 2027 einen Umsatzzuwachs in Aussicht."
 date: 2026-11-10 14:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

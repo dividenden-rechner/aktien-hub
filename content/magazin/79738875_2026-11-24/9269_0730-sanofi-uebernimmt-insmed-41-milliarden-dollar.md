@@ -2,7 +2,7 @@
 title: "Sanofi kauft Insmed für 41 Milliarden Dollar: rund ein Drittel des eigenen Börsenwerts"
 description: "Sanofi übernimmt den US-Lungenspezialisten Insmed für 175 US-Dollar je Aktie in bar. Die Dividendenpolitik bleibt, die Finanzierung läuft über Schulden und vorhandene Mittel."
 date: 2026-11-24 07:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

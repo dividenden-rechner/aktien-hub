@@ -2,7 +2,7 @@
 title: "Gartner steigert Q3-Gewinn je Aktie auf 3,35 US-Dollar und hebt Prognose an"
 description: "Gartner steigert den Quartalsgewinn je Aktie im dritten Quartal 2026 kräftig auf 3,35 US-Dollar und erhöht die Jahresprognose."
 date: 2026-11-03 19:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

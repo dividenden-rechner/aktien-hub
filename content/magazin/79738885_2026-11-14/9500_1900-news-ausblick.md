@@ -2,7 +2,7 @@
 title: "News Ausblick: Die Woche der Wahrheit für Nvidia, Anthropic und die Inflation"
 description: "Was in der Woche vom 16. bis 20. November wichtig ist: Nvidia-Zahlen am Dienstagabend, Inflation in der Eurozone am Mittwoch und der Start der Anthropic-Aktie am Donnerstag."
 date: 2026-11-14 19:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

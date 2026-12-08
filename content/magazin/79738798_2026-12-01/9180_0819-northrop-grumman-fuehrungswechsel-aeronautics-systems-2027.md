@@ -2,7 +2,7 @@
 title: "Northrop Grumman: Ben Davies übernimmt Führung des Bereichs Aeronautics Systems"
 description: "Ben Davies übernimmt zum Jahreswechsel die Leitung des Bereichs Aeronautics Systems bei Northrop Grumman und folgt auf den in den Ruhestand gehenden Tom Jones."
 date: 2026-12-01 08:19
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

@@ -2,7 +2,7 @@
 title: "AbbVie wächst - Skyrizi und Rinvoq machen Humira vergessen"
 description: "AbbVie wächst im dritten Quartal 2026 um 10,3 Prozent. Die Immunologie mit Skyrizi und Rinvoq legt um 16,3 Prozent zu und trägt das Wachstum, die Dividende steigt um 5,2 Prozent."
 date: 2026-10-30 18:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1748000970909-845f4aa144d2?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8c3RlcmlsZSUyMGNsZWFucm9vbSUyMGZhY2lsaXR5fGVufDF8MHx8fDE3OTMzNzk3MjZ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

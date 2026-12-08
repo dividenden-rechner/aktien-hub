@@ -2,7 +2,7 @@
 title: "BT Group steigert Gewinn, bestätigt Prognose und erhöht Zwischendividende"
 description: "Die BT Group steigert ihren bereinigten Gewinn im ersten Halbjahr, bestätigt den Jahresausblick und erhöht die Zwischendividende auf 2,5 Pence je Aktie."
 date: 2026-11-05 22:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "ING Group: EZB legt Kapitalanforderungen fuer 2027 fest"
 description: "Die ING Group hat die Ergebnisse des SREP-Prozesses der EZB mit den Kapitalanforderungen fuer 2027 bekannt gegeben."
 date: 2026-10-30 00:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz

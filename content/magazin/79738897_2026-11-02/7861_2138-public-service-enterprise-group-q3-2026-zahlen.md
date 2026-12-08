@@ -2,7 +2,7 @@
 title: "Public Service Enterprise Group: Bereinigter Q3-Gewinn bei 1,15 US-Dollar je Aktie"
 description: "Public Service Enterprise Group legt die Zahlen fuer das dritte Quartal 2026 vor und bestaetigt die Jahresprognose."
 date: 2026-11-02 21:38
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

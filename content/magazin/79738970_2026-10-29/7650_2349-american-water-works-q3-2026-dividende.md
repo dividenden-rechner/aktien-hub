@@ -2,7 +2,7 @@
 title: "American Water Works: Q3-Ergebnis 2026 und Dividende von 0,8950 US-Dollar"
 description: "American Water Works meldet Quartalszahlen für das dritte Quartal 2026 und eine neue Quartalsdividende."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Intuitive beruft Aaron Martin in das Board of Directors"
 description: "Intuitive beruft Aaron Martin, President of Insurance bei Humana, mit Wirkung zum 1. Januar 2027 in das Board of Directors."
 date: 2026-11-03 03:52
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

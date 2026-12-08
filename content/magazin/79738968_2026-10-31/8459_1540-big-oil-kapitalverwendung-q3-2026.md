@@ -2,7 +2,7 @@
 title: "Big Oil verdient am Krieg, tilgt aber zuerst Schulden"
 description: "Exxon, Chevron, Shell, BP, TotalEnergies und Equinor verdienen am hohen Öl- und Dieselpreis. Ihre Q3-Berichte zeigen: Das Geld fließt zuerst in den Schuldenabbau, Rückkäufe und Dividenden steigen kaum."
 date: 2026-10-31 15:40
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

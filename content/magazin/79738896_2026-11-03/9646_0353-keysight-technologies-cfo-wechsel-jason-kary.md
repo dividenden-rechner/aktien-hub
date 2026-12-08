@@ -2,7 +2,7 @@
 title: "Keysight Technologies ernennt Jason Kary zum neuen Finanzchef"
 description: "Keysight Technologies ernennt Jason Kary zum neuen Finanzchef als Nachfolger von Neil Dougherty und kündigt die Quartalszahlen an."
 date: 2026-11-03 03:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

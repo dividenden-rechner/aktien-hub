@@ -2,7 +2,7 @@
 title: "CoreWeave: Umsatz +168 % auf 3,7 Mrd. US-Dollar, doch die Zinsen übersteigen das Betriebsergebnis um mehr als das Vierfache"
 description: "CoreWeave wächst im dritten Quartal um 168 % auf 3,7 Milliarden US-Dollar, hebt die Jahresprognose an und füllt den Auftragsbestand auf 132,5 Milliarden. Der Nettoverlust steigt auf 709 Millionen, weil Zinsen und Investitionen mitwachsen."
 date: 2026-11-10 22:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/coreweave-q3-2026-ergebnis.png

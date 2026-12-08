@@ -2,7 +2,7 @@
 title: "General Dynamics steigert Q3-Gewinn je Aktie auf 4,49 US-Dollar"
 description: "General Dynamics steigerte im dritten Quartal 2026 Umsatz und Gewinn deutlich und verzeichnete einen Rekordauftragsbestand."
 date: 2026-10-30 23:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

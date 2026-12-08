@@ -2,7 +2,7 @@
 title: "Linde plc peilt 2026 bereinigten Gewinn von bis zu 17,92 Dollar je Aktie an"
 description: "Linde plc legt die Ergebnisse für das dritte Quartal 2026 vor und präzisiert die Jahresprognose."
 date: 2026-10-29 23:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

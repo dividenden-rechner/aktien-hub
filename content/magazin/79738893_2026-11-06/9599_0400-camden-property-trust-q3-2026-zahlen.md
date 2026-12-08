@@ -2,7 +2,7 @@
 title: "Camden Property Trust erzielt im dritten Quartal Nettogewinn von 8,71 US-Dollar je Aktie"
 description: "Camden Property Trust legt die Ergebnisse für das dritte Quartal 2026 vor und aktualisiert die Jahresprognose für den Gewinn je Aktie."
 date: 2026-11-06 04:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Chinas KI-Firmen lernen von US-Modellen: Wie Destillation die Chip-Sperren unterläuft"
 description: "Chinesische Entwickler nutzen Antworten amerikanischer KI-Modelle, um eigene, günstigere Systeme zu trainieren. Washington sieht darin Diebstahl geistigen Eigentums, Peking verteidigt die Methode als Standardtechnik. Was dahintersteckt und was es für Anleger heißt."
 date: 2026-11-20 13:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

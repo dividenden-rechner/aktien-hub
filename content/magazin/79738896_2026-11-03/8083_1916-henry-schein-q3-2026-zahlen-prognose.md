@@ -2,7 +2,7 @@
 title: "Henry Schein steigert Q3-Gewinn je Aktie auf 1,06 US-Dollar und hebt Jahresprognose an"
 description: "Henry Schein veröffentlicht Zahlen zum dritten Quartal 2026, steigert den Gewinn und hebt die Jahresprognose an."
 date: 2026-11-03 19:16
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

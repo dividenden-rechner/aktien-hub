@@ -2,7 +2,7 @@
 title: "FirstEnergy hebt Gewinnprognose an und erhöht Investitionsplan auf 38 Mrd. USD"
 description: "FirstEnergy erhöht das Investitionsvolumen bis 2030 auf 38 Milliarden US-Dollar und hebt die Prognose für das Gewinnwachstum je Aktie an."
 date: 2026-11-20 14:37
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

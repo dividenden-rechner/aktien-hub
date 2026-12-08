@@ -2,7 +2,7 @@
 title: "DuPont steigert Q3-Gewinn je Aktie auf 1,24 US-Dollar und hebt Prognose an"
 description: "DuPont steigert im dritten Quartal 2026 den Gewinn je Aktie auf 1,24 US-Dollar, erhöht den Umsatz auf 1,89 Milliarden US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-03 19:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

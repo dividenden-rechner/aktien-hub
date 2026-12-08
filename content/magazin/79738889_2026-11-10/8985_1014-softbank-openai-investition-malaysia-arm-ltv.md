@@ -2,7 +2,7 @@
 title: "SoftBank sagt 64,6 Mrd. USD für OpenAI zu: Beleihungsquote hält sich bei stabilen 20,6 %"
 description: "SoftBank baut seine KI-Offensive mit Milliarden-Zusagen an OpenAI und Expansionsplänen in Malaysia weiter aus, während der Markt Risiken abwägt."
 date: 2026-11-10 10:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

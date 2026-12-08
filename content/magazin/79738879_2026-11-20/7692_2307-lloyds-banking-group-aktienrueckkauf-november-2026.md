@@ -2,7 +2,7 @@
 title: "Lloyds Banking Group kauft 88 Millionen eigene Aktien zurück"
 description: "Die Lloyds Banking Group hat im Rahmen ihres Rueckkaufprogramms zwischen dem 16. und 20. November 2026 insgesamt 88 Millionen Aktien erworben."
 date: 2026-11-20 23:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Pfizer sichert sich In-vivo-CAR-T-Programme von Starna: 330 Mio. $ vorab, bis zu 2,3 Mrd. $ Meilensteine"
 description: "Pfizer erhält außerhalb Greater Chinas die Rechte an drei frühen In-vivo-CAR-T-Programmen von Starna Therapeutics gegen Autoimmunerkrankungen. Vorab zahlt Pfizer 330 Mio. $, dazu sind Meilensteine von bis zu 2,3 Mrd. $ und Lizenzgebühren vereinbart."
 date: 2026-11-18 12:58
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

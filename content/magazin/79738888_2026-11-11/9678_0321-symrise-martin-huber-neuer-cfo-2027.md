@@ -2,7 +2,7 @@
 title: "Symrise: Martin Huber folgt im April 2027 auf Finanzchef Olaf Klinger"
 description: "Symrise ernennt Martin Huber zum 1. April 2027 als Nachfolger von Finanzchef Olaf Klinger und verlängert das Mandat von Walter Ribeiro."
 date: 2026-11-11 03:21
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

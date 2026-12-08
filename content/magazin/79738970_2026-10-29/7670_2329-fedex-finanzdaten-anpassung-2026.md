@@ -2,7 +2,7 @@
 title: "FedEx veröffentlicht angepasste Finanzzahlen für 2026"
 description: "FedEx veröffentlicht angepasste Finanzdaten für 2026 nach Geschäftsjahresumstellung und Abspaltung des Frachtgeschäfts."
 date: 2026-10-29 23:29
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

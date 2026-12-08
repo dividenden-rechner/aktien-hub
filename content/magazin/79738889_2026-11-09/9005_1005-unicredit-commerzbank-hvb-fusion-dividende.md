@@ -2,7 +2,7 @@
 title: "UniCredit will die Commerzbank früher mit der HVB zusammenlegen, Aktionäre müssen mit weniger Dividende rechnen"
 description: "Die italienische Großbank legt Rekordzahlen vor und will schon im ersten Quartal 2027 in Frankfurt die Kontrolle übernehmen. Was das für die Dividende der Commerzbank, den Bund als Aktionär und deutsche Firmenkunden bedeutet."
 date: 2026-11-09 10:05
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_name: "UniCredit, Ergebnis des dritten Quartals 2026 und Mitteilung zur Commerzbank vom 9. November 2026"

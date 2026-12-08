@@ -2,7 +2,7 @@
 title: "Hapag-Lloyd verdient im dritten Quartal fast sechsmal so viel wie vor einem Jahr und hebt die Prognose erneut an"
 description: "Höhere Frachtraten treiben den Konzerngewinn auf eine Milliarde US-Dollar, bei stabiler Menge und steigenden Stückkosten. Für das Gesamtjahr erwartet Hapag-Lloyd nun ein EBIT von 2,0 bis 2,4 Milliarden Dollar. Offen bleiben Rotes Meer, Schiffsflut und die Zim-Übernahme."
 date: 2026-11-12 11:45
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 story_image: assets/magazin/hapag-lloyd-9m-2026-ergebnis.jpg

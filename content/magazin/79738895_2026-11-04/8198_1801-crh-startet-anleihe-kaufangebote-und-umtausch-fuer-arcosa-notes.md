@@ -2,7 +2,7 @@
 title: "CRH startet Anleihe-Kauf- und Umtauschangebote im Volumen von 1 Mrd. US-Dollar"
 description: "CRH startet Bar-Kaufangebote und Umtauschangebote im Volumen von 1 Milliarde US-Dollar fuer ausstehende Arcosa-Anleihen."
 date: 2026-11-04 18:01
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

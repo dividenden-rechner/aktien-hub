@@ -2,7 +2,7 @@
 title: "Flex Ltd. peilt für 2029 operative Marge von über 7 Prozent an"
 description: "Flex Ltd. präsentiert Wachstumsziele für 2027 und 2029 sowie Details zur geplanten Abspaltung der Sparte Axiom im ersten Quartal 2027."
 date: 2026-11-10 17:16
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Ausblick
 typ: kurz

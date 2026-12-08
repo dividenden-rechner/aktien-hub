@@ -2,7 +2,7 @@
 title: "Tyler Technologies erzielt 95,1 Millionen US-Dollar Nettogewinn in Q3 2026"
 description: "Tyler Technologies legt die Geschäftsergebnisse für das dritte Quartal 2026 vor und nennt Details zur Umsatzentwicklung und zum Gewinn."
 date: 2026-10-29 23:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

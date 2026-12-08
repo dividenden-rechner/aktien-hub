@@ -2,7 +2,7 @@
 title: "Wynn Resorts: Gewinn sinkt im dritten Quartal auf 0,17 US-Dollar je Aktie"
 description: "Wynn Resorts meldet für das dritte Quartal 2026 einen Gewinn von 0,17 US-Dollar je Aktie und kündigt eine Dividende von 0,25 US-Dollar an."
 date: 2026-11-05 22:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "AXA steigert Bruttoprämien in den ersten neun Monaten auf 93,0 Milliarden Euro"
 description: "AXA steigert Prämienvolumen in den ersten neun Monaten 2026 auf 93,0 Milliarden Euro und bestätigt Jahresprognose."
 date: 2026-10-30 18:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Fed-Zinsen: Chance auf einen halben Prozentpunkt mehr zur Juli-Sitzung 2027 steigt auf 97 %"
 description: "Die Terminmärkte preisen weitere Zinserhöhungen ein. Die Cleveland-Fed-Präsidentin will kleine Schritte, Unternehmen erwarten mehr Inflation. Was die Zahlen bedeuten."
 date: 2026-11-16 21:10
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

@@ -2,7 +2,7 @@
 title: "PayPal ernennt Claire Bramley zur neuen Finanzchefin und ordnet Führungsteam neu"
 description: "PayPal ordnet sein Führungsteam neu und beruft Claire Bramley als neue Finanzchefin sowie weitere Manager auf neue Positionen."
 date: 2026-11-20 14:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

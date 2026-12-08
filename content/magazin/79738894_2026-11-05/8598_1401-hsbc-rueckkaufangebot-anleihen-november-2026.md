@@ -2,7 +2,7 @@
 title: "HSBC kündigt Rückkauf von nachrangigen Wertpapieren im Volumen von 1 Mrd. US-Dollar an"
 description: "HSBC startet ein Rückkaufangebot für nachrangige Wertpapiere im Volumen von bis zu 1 Mrd. US-Dollar zur Optimierung der Kapitalbasis."
 date: 2026-11-05 14:01
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

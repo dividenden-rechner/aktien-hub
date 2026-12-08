@@ -2,7 +2,7 @@
 title: "Singapore Airlines vervierfacht Nettogewinn auf 209,7 Mio. SGD dank besserer Erlöse"
 description: "Singapore Airlines steigert den Quartalsgewinn auf 209,7 Mio. SGD und kündigt eine Gesamtzwischendividende von 0,07 SGD je Aktie an."
 date: 2026-11-11 12:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

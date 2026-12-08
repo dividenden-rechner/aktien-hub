@@ -2,7 +2,7 @@
 title: "Viatris hebt Jahresprognose nach Gewinnanstieg im dritten Quartal an"
 description: "Viatris steigert bereinigten Gewinn je Aktie auf 0,71 US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-05 22:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

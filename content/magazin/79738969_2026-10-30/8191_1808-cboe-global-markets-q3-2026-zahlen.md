@@ -2,7 +2,7 @@
 title: "Cboe Global Markets erzielt im Q3 2026 Rekordgewinn je Aktie von 4,08 US-Dollar"
 description: "Cboe Global Markets meldet im dritten Quartal 2026 einen Rekordgewinn je Aktie von 4,08 US-Dollar, steigert den Umsatz um 18 Prozent und hebt die Jahresprognose an."
 date: 2026-10-30 18:08
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

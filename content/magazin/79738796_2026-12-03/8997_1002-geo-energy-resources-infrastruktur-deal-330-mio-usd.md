@@ -2,7 +2,7 @@
 title: "Geo Energy Resources: Infrastruktur-Deal im Wert von 330 Mio. USD gesichert"
 description: "Geo Energy Resources meldet einen neuen Vertrag zur Infrastrukturnutzung, der über einen Zeitraum von sieben Jahren geschätzt 330 Mio. USD einbringen soll."
 date: 2026-12-03 10:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

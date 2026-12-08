@@ -2,7 +2,7 @@
 title: "Diamondback Energy steigert Q3-Gewinn auf 5,69 US-Dollar je Aktie und erhöht Dividende"
 description: "Diamondback Energy steigert im dritten Quartal 2026 den Gewinn je Aktie auf 5,69 US-Dollar, erhöht die Basisdividende um 7,3 Prozent und hebt die Jahresprognose an."
 date: 2026-11-03 03:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

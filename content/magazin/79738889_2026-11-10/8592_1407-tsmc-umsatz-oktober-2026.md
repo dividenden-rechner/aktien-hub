@@ -2,7 +2,7 @@
 title: "Taiwan Semiconductor Manufacturing Company: Oktober-Umsatz springt um 59,7 Prozent nach oben"
 description: "TSMC steigert den Umsatz im Oktober 2026 um 59,7 Prozent im Jahresvergleich auf 586,89 Milliarden Taiwan-Dollar."
 date: 2026-11-10 14:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

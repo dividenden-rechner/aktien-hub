@@ -2,7 +2,7 @@
 title: "Barrick: Bereinigter Gewinn je Aktie steigt um 41 %, die Kosten je Unze um ein Viertel"
 description: "Der Goldkonzern verdient im dritten Quartal dank hoher Metallpreise deutlich mehr, kämpft aber mit Diesel, Abgaben und Währungen. Dazu Rückkäufe von 761 Mio. Dollar, Dividende von 17,5 Cent und ein Produktionsziel, das in Reichweite bleibt."
 date: 2026-11-09 12:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.barrick.com/English/news/

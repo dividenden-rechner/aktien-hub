@@ -2,7 +2,7 @@
 title: "PPL Corporation steigert bereinigten Gewinn im dritten Quartal auf 0,54 US-Dollar je Aktie"
 description: "PPL Corporation steigert den bereinigten Gewinn im dritten Quartal 2026 auf 0,54 US-Dollar je Aktie, engt die Jahresprognose ein und hebt den langfristigen Ausblick an."
 date: 2026-11-06 20:50
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

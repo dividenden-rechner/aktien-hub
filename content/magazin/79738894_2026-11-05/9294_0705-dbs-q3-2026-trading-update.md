@@ -2,7 +2,7 @@
 title: "DBS: Nettogewinn sinkt im dritten Quartal um 5 % auf 2,81 Mrd. SGD – Dividende von 81 Cent je Aktie"
 description: "Die größte Bank Südostasiens meldet für das dritte Quartal 2026 weniger Gewinn, aber wachsendes Kredit- und Einlagengeschäft. Nach neun Monaten steht ein Rekordgewinn von 8,82 Mrd. SGD. Die Dividende liegt bei 81 Cent je Aktie."
 date: 2026-11-05 07:05
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1682944525608-1570d36f3f7b?w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

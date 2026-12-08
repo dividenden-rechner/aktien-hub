@@ -2,7 +2,7 @@
 title: "Regency Centers erhöht Dividende um 6 Prozent und hebt Prognose an"
 description: "Regency Centers steigert im dritten Quartal 2026 die FFO, hebt die Jahresprognose an und erhöht die Quartalsdividende um sechs Prozent auf 0,800 US-Dollar je Aktie."
 date: 2026-11-06 04:01
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

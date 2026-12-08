@@ -2,7 +2,7 @@
 title: "Samsung Electronics erzielt im dritten Quartal 107,4 Billionen KRW operativen Gewinn"
 description: "Samsung Electronics meldet für das dritte Quartal 2026 einen Rekordumsatz von 195,3 Billionen KRW und eine Quartalsdividende von 4.601 KRW je Aktie."
 date: 2026-10-30 18:02
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

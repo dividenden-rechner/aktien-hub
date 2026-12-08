@@ -2,7 +2,7 @@
 title: "Novo Nordisk: EU-Zulassung für Frehemgo bei Hämophilie A"
 description: "Die EU-Kommission hat Frehemgo (Denecimig) für Hämophilie A zugelassen, mit monatlicher, zweiwöchentlicher oder wöchentlicher Gabe. Der Marktstart ist für die ersten europäischen Länder im kommenden Jahr geplant."
 date: 2026-11-13 19:57
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Japan Tobacco verliert sein Russland-Geschäft: Die Aktie fällt in zwei Tagen um ein Drittel"
 description: "Tabakaktien waren zuletzt gefragt, Japan Tobacco stand seit Jahresbeginn weit im Plus. Jetzt greift der russische Staat auf alle Gesellschaften des Konzerns zu. Philip Morris und andere sind noch im Land und müssen mit dem Gleichen rechnen."
 date: 2026-11-09 22:45
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 logo_name: "Japan Tobacco"

@@ -2,7 +2,7 @@
 title: "Anleihen 2026: Warum die UBS Qualitätsanleihen trotz Zinsschwankungen für attraktiv hält"
 description: "Wie Anleihen funktionieren, was Kurse und Renditen bewegt und wo die UBS derzeit Chancen sieht. Mit einer Modellrechnung zur Laufzeit und einer Einordnung für Dividendenanleger."
 date: 2026-11-07 10:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

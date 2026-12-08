@@ -2,7 +2,7 @@
 title: "Übernahme von 100 % der Anteile: Pigeon expandiert mit 381,3 Mio. USD teurem Zukauf in den USA"
 description: "Der japanische Babyartikelhersteller Pigeon übernimmt den US-Konzern Eleeo Brands zu 100 % für rund 381,3 Mio. USD und stärkt damit das Geschäft außerhalb Asiens."
 date: 2026-11-17 13:39
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

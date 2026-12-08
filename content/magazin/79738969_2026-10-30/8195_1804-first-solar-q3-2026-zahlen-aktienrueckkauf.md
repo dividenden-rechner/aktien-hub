@@ -2,7 +2,7 @@
 title: "First Solar steigert Q3-Gewinn auf 571 Millionen US-Dollar"
 description: "First Solar steigert im dritten Quartal 2026 den Nettogewinn auf 571 Millionen US-Dollar und kündigt ein Aktienrückkaufprogramm über 500 Millionen US-Dollar an."
 date: 2026-10-30 18:04
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

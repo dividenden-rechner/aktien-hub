@@ -2,7 +2,7 @@
 title: "West Pharmaceutical Services steigert Quartalsdividende auf 0,26 US-Dollar je Aktie"
 description: "West Pharmaceutical Services legt die Ergebnisse für das dritte Quartal 2026 vor, erhöht die Jahresprognose und steigert die Quartalsdividende."
 date: 2026-10-29 23:51
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Coca-Cola verdient mehr: Umsatz und Konzernergebnis steigen"
 description: "The Coca-Cola Company legt die Zahlen für das dritte Quartal 2026 vor. Der Nettoumsatz und das Konzernergebnis steigen im Vergleich zum Vorjahr."
 date: 2026-10-27 12:58
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: assets/magazin/coca-cola-q3-2026-ergebnisse-foto.jpg

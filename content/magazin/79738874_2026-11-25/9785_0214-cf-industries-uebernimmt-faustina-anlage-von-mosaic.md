@@ -2,7 +2,7 @@
 title: "CF Industries übernimmt Faustina-Ammoniakanlage für 600 Millionen US-Dollar"
 description: "CF Industries uebernimmt die Faustina-Ammoniakproduktionsanlage von The Mosaic Company fuer 600 Millionen US-Dollar."
 date: 2026-11-25 02:14
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

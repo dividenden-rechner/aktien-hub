@@ -2,7 +2,7 @@
 title: "Evergy hebt Jahresprognose an und erhöht Dividende nach starkem Quartal"
 description: "Evergy steigert den bereinigten Quartalsgewinn auf 2,58 US-Dollar je Aktie und hebt die Jahresprognose an. Zudem erhöht der Versorger die Dividende um 4 %."
 date: 2026-11-05 13:59
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

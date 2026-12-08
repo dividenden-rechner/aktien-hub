@@ -2,7 +2,7 @@
 title: "Humana hebt Jahresprognose für bereinigten Gewinn je Aktie an"
 description: "Humana legt Zahlen für das dritte Quartal 2026 vor und hebt die Jahresprognose für den bereinigten Gewinn je Aktie an."
 date: 2026-11-06 13:34
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

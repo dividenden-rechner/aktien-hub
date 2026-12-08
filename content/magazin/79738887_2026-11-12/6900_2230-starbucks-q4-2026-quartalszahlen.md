@@ -2,7 +2,7 @@
 title: "Starbucks: Gewinn je Aktie +54 % im Schlussquartal, Umsatz –4 %, Dividende 0,63 USD"
 description: "Starbucks steigert das bereinigte Ergebnis je Aktie im vierten Quartal 2026 auf 0,80 USD (+54 %). Der Umsatz sinkt wegen des China-Joint-Ventures um 4 % auf 9,1 Mrd. USD. Für 2027 peilt der Konzern 3,15 bis 3,25 USD je Aktie an."
 date: 2026-11-12 22:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://about.starbucks.com/press/

@@ -2,7 +2,7 @@
 title: "Lennox International: Geoff Dethlefsen übernimmt Führung des Segments Building Climate Solutions"
 description: "Lennox International ernennt Geoff Dethlefsen zum neuen Leiter des Segments Building Climate Solutions."
 date: 2026-11-03 03:53
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Everpure verdoppelt Nettogewinn im Q3 auf 100,39 Millionen US-Dollar"
 description: "Everpure verdoppelt im dritten Quartal 2027 fast den Nettogewinn auf 100,39 Millionen US-Dollar, kauft Aktien im Wert von rund 67 Millionen US-Dollar zurück und hebt die Jahresprognose an."
 date: 2026-11-18 23:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

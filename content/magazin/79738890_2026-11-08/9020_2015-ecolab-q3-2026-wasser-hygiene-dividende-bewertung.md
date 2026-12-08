@@ -2,7 +2,7 @@
 title: "Ecolab wächst zweistellig, doch der Gewinn je Aktie sinkt: Warum das gute Geschäft für Dividendenjäger schwierig ist"
 description: "Ecolab reinigt Wasser, sichert Hygiene in Hotels und Krankenhäusern und bekämpft Schädlinge. Im dritten Quartal 2026 stieg der Umsatz um 13 %, der berichtete Gewinn je Aktie fiel um 5 %. Was das Unternehmen besonders macht und warum die Aktie für Dividendenanleger teuer ist."
 date: 2026-11-08 20:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: https://www.sec.gov/Archives/edgar/data/0000031462/000162828026067418/ecl_ex99x1.htm

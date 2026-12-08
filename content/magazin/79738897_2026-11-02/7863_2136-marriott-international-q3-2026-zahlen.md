@@ -2,7 +2,7 @@
 title: "Marriott International steigert Q3-Gewinn je Aktie auf 3,04 US-Dollar"
 description: "Marriott International steigerte den Gewinn je Aktie im dritten Quartal 2026 auf 3,04 US-Dollar und hob die Jahresprognose an."
 date: 2026-11-02 21:36
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

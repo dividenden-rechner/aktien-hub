@@ -2,7 +2,7 @@
 title: "Smurfit Westrock: Q3-Umsatz von 8.161 Mio. USD und Dividende"
 description: "Smurfit Westrock meldet die Ergebnisse fuer das dritte Quartal 2026 und gibt eine Quartalsdividende von 0,4523 US-Dollar je Aktie bekannt."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

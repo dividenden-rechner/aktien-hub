@@ -2,7 +2,7 @@
 title: "Novo Nordisk meldet Zwischenstand beim Aktienrückkauf in Höhe von 11,56 Milliarden DKK"
 description: "Novo Nordisk meldet den aktuellen Zwischenstand zum Aktienrückkaufprogramm mit einem Transaktionswert von 11,56 Milliarden DKK seit Februar."
 date: 2026-11-03 19:23
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

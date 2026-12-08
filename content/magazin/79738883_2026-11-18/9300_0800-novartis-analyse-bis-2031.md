@@ -2,7 +2,7 @@
 title: "Novartis vor dem größten Patentverlust: Trägt die Pipeline das Wachstum bis 2031?"
 description: "Novartis steht 2026 vor dem größten Patentverlust seiner Geschichte und verspricht trotzdem fünf Prozent Umsatzwachstum pro Jahr bis 2031. Eine Analyse der Zahlen, der Medikamente nach dem Patentablauf und der Pipeline, mit Gegenargumenten."
 date: 2026-11-19 08:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 slug: novartis-analyse-bis-2031

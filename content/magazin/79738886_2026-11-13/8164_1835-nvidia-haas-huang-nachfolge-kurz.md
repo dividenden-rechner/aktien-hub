@@ -2,7 +2,7 @@
 title: "Nvidia: Verwaltungsrat hat Arm-Chef René Haas als Huang-Nachfolger angesprochen"
 description: "Laut Financial Times hat sich der Nvidia-Verwaltungsrat im Rahmen der Nachfolgesuche an Arm-Chef René Haas gewandt. Nvidia hat dazu noch nichts gesagt."
 date: 2026-11-13 18:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

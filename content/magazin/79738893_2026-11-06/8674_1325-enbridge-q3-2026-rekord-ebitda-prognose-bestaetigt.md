@@ -2,7 +2,7 @@
 title: "Enbridge: Bereinigtes EBITDA steigt im dritten Quartal um 4 % auf Rekord von 4,4 Mrd. C$, Prognose bestätigt, Konzernchef Ebel geht Ende 2026"
 description: "Der kanadische Pipelinekonzern Enbridge steigert im dritten Quartal das bereinigte EBITDA um 4 % auf 4,4 Milliarden kanadische Dollar und bestätigt die Jahresprognose. Konzernchef Greg Ebel hört Ende 2026 auf, Michelle Harradence übernimmt am 1. Januar 2027."
 date: 2026-11-06 13:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 story_image: assets/magazin/enbridge-q3-2026-ergebnis.png

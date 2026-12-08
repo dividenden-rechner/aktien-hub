@@ -2,7 +2,7 @@
 title: "Pfizer: Umsatz stagniert bei 16,6 Mrd. USD, während angepasste R&D-Ausgaben das Ergebnis belasten"
 description: "Pfizer legt die Zahlen für das dritte Quartal 2026 vor. Der Umsatz bleibt stabil, während steigende Forschungs- und Entwicklungskosten auf den Gewinn drücken."
 date: 2026-11-03 13:23
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 image: https://images.unsplash.com/photo-1745420052527-a75fcc6aba58?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c3RlcmlsZSUyMHZpYWwlMjBmaWxsaW5nfGVufDF8MHx8fDE3OTM3MDg2MDN8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

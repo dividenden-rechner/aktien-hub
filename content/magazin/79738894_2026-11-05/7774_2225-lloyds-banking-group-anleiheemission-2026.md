@@ -2,7 +2,7 @@
 title: "Lloyds Banking Group begibt Anleihen im Volumen von 2,75 Mrd. US-Dollar"
 description: "Die Lloyds Banking Group begibt neue vorrangige Anleihen mit einem Gesamtvolumen von 2,75 Milliarden US-Dollar."
 date: 2026-11-05 22:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz

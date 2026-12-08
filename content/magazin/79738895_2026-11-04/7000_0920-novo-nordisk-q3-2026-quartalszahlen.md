@@ -2,7 +2,7 @@
 title: "Novo Nordisk hebt Prognose an: bereinigter Betriebsgewinn im Quartal +27 %, Wegovy-Pille bringt 5,4 Mrd. DKK"
 description: "Novo Nordisk steigert im dritten Quartal 2026 den Umsatz auf 79,2 Mrd. DKK (+6 %) und den bereinigten Betriebsgewinn auf 31,7 Mrd. DKK (+34 %, währungsbereinigt +27 %). Der berichtete Betriebsgewinn sinkt wegen Abschreibungen von 8,7 Mrd. DKK. Der Konzern hebt seine Jahresprognose an."
 date: 2026-11-04 09:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 quelle_url: https://www.novonordisk.com/investors.html

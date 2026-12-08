@@ -2,7 +2,7 @@
 title: "Banco Bilbao Vizcaya Argentaria, S.A.: Ergebnisse für das Q3 2026"
 description: "Banco Bilbao Vizcaya Argentaria, S.A. hat die Geschaeftsergebnisse fuer das dritte Quartal 2026 veroeffentlicht und Details zur Dividende genannt."
 date: 2026-10-30 00:28
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

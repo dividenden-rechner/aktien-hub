@@ -2,7 +2,7 @@
 title: "Nvidia ohne Huang: Ein Gründer geht, und der Markt prüft, was von der Firma bleibt"
 description: "Jensen Huang tritt nach zwei Affären als Nvidia-Chef zurück, Finanzchefin Colette Kress übernimmt. Was belegt ist, was nur behauptet wird, wie der Markt reagiert und was die Zahlen am 17. November klären müssen."
 date: 2026-11-14 06:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_name: "Nvidia-Mitteilung vom 12. November 2026, Reuters, Handelsblatt, Wall Street Journal, New York Times, SPIEGEL"

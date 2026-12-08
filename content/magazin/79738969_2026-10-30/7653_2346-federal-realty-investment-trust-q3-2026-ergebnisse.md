@@ -2,7 +2,7 @@
 title: "Federal Realty Investment Trust steigert Q3-Core-FFO auf 1,87 US-Dollar"
 description: "Federal Realty Investment Trust steigert im dritten Quartal 2026 den Core FFO je Aktie auf 1,87 US-Dollar und hebt die Jahresprognose an."
 date: 2026-10-30 23:46
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

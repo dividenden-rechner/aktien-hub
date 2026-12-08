@@ -2,7 +2,7 @@
 title: "Berkshire Hathaway: Der Gewinn bricht ein, doch die Betriebe verdienen mehr"
 description: "Berkshire verdient im dritten Quartal weniger, weil Anlagegewinne und Versicherung nachgeben. Bahn, Energie und Industrie legen zu. Was die Zahlen unter Greg Abel bedeuten, wohin das Geld fließt und warum es keine Dividende gibt."
 date: 2026-11-08 09:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=10-Q

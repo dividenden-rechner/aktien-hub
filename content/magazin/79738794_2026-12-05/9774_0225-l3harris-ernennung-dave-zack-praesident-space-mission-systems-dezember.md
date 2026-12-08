@@ -2,7 +2,7 @@
 title: "L3Harris ernennt Dave Zack zum President von Space & Mission Systems"
 description: "L3Harris Technologies ernennt Dave Zack zum neuen President von Space & Mission Systems."
 date: 2026-12-05 02:25
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

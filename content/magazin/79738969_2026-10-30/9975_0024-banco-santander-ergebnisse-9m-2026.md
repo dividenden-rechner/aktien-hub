@@ -2,7 +2,7 @@
 title: "Banco Santander erzielt 11,176 Mrd. Euro zugrundeliegenden Gewinn in 9M"
 description: "Banco Santander meldet für die ersten neun Monate 2026 einen zugrundeliegenden Gewinn von 11,176 Milliarden Euro und steigert die Einnahmen auf 46,807 Milliarden Euro."
 date: 2026-10-30 00:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

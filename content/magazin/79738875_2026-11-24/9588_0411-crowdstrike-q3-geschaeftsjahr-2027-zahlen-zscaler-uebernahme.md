@@ -2,7 +2,7 @@
 title: "CrowdStrike: Bereinigter Gewinn je Aktie steigt im Q3 auf 0,34 US-Dollar"
 description: "CrowdStrike steigert im dritten Quartal 2027 den bereinigten Gewinn je Aktie auf 0,34 US-Dollar, hebt die Jahresprognose an und plant die Übernahme von Zscaler."
 date: 2026-11-24 04:11
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

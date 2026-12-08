@@ -2,7 +2,7 @@
 title: "ING Groep: Aktienrückkauf im Volumen von rund 108,91 Millionen Euro fortgeschritten"
 description: "ING Groep N.V. meldet den Stand ihres laufenden Aktienrückkaufprogramms im Volumen von 1,65 Milliarden Euro mit frischen Transaktionszahlen."
 date: 2026-11-10 14:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

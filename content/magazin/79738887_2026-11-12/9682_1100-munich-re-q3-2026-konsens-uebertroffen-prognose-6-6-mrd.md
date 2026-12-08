@@ -2,7 +2,7 @@
 title: "Munich Re übertrifft die Gewinnschätzung um 18 % und hebt das Jahresziel auf 6,6 Milliarden Euro"
 description: "Munich Re verdient im dritten Quartal 1,74 Milliarden Euro und liegt klar über dem Konsens. Den Überschuss liefert die Rückversicherung im Finanzergebnis, nicht im Versicherungsgeschäft. Die Preise sinken, die Zeichnung bleibt selektiv."
 date: 2026-11-12 11:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite stehen jedem frei zur Verfügung."
 category: Quartalszahlen
 story_image: assets/magazin/munich-re-q3-2026-konsens.jpg

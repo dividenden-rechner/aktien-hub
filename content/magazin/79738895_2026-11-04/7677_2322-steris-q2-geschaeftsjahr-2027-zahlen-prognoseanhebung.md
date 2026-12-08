@@ -2,7 +2,7 @@
 title: "Steris erzielt im Q2 bereinigten Gewinn von 2,94 US-Dollar je Aktie und hebt Ausblick an"
 description: "Steris steigert im zweiten Quartal 2027 den bereinigten Gewinn je Aktie auf 2,94 US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-04 23:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

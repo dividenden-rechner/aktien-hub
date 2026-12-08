@@ -2,7 +2,7 @@
 title: "Kraft Heinz verspricht Wachstum ab 2027 und zahlt dafür mit sinkenden Gewinnen"
 description: "Auf dem Investor Day nennt Konzernchef Cahillane Etappenziele bis 2029. Für 2027 erwartet er bereinigt weniger Betriebsgewinn. Was das für Dividende, Schulden und die Aktie bedeutet."
 date: 2026-11-12 13:45
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_url: https://news.kraftheinzcompany.com/press-releases-details/2026/Kraft-Heinz-Outlines-Path-to-Sustainable-Profitable-Growth-at-2026-Investor-Day/default.aspx

@@ -2,7 +2,7 @@
 title: "Edwards Lifesciences erzielt im Q3 bereinigten Gewinn von 0,80 US-Dollar je Aktie und hebt Jahresprognose an"
 description: "Edwards Lifesciences erzielt im Q3 2026 einen bereinigten Gewinn von 0,80 US-Dollar je Aktie und hebt die Jahresprognose an."
 date: 2026-11-04 23:21
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

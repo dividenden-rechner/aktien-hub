@@ -2,7 +2,7 @@
 title: "Salesforce steigert bereinigten Gewinn je Aktie im dritten Quartal auf 4,14 US-Dollar"
 description: "Salesforce steigert den Umsatz im dritten Quartal 2027 auf 11,63 Milliarden US-Dollar und erhöht die Jahresprognose."
 date: 2026-12-03 09:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

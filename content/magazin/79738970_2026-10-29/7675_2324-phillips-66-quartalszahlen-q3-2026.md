@@ -2,7 +2,7 @@
 title: "Phillips 66: Gewinn von 14,08 US-Dollar je Aktie im dritten Quartal 2026"
 description: "Phillips 66 veröffentlicht die Geschäftszahlen für das dritte Quartal 2026 mit einem Gewinn von 14,08 US-Dollar je Aktie."
 date: 2026-10-29 23:24
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

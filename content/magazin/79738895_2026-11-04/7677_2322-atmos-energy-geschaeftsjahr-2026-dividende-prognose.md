@@ -2,7 +2,7 @@
 title: "Atmos Energy erzielt im Geschäftsjahr 2026 Gewinn je Aktie von 8,49 US-Dollar und erhöht Dividende"
 description: "Atmos Energy erzielt im Geschäftsjahr 2026 einen Gewinn je Aktie von 8,49 US-Dollar, hebt die Dividende an und gibt Ausblick."
 date: 2026-11-04 23:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividende
 typ: kurz

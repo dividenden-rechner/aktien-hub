@@ -2,7 +2,7 @@
 title: "Digital Realty steigert Q3-Gewinn je Aktie auf 0,48 US-Dollar und hebt Prognose an"
 description: "Digital Realty legt die Zahlen für das dritte Quartal 2026 vor, steigert den Gewinn je Aktie und hebt die Jahresprognose an."
 date: 2026-10-30 18:07
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

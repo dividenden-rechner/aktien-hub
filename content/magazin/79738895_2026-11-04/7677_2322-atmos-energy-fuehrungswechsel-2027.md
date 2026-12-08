@@ -2,7 +2,7 @@
 title: "Atmos Energy ernennt J. Kevin Akers nach Cocklin-Rücktritt zum Chairman"
 description: "Atmos Energy kündigt den Rücktritt von Chairman Kim R. Cocklin und die Ernennung von J. Kevin Akers zum neuen Verwaltungsratsvorsitzenden nach der Hauptversammlung 2027 an."
 date: 2026-11-04 23:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Brüssel gibt die Commerzbank frei: UniCredit will die Kontrolle im ersten Quartal 2027 übernehmen"
 description: "Die EU-Kommission sieht keine wettbewerbsrechtlichen Bedenken. Offen ist noch Polen. Was die Freigabe für die Commerzbank-Aktionäre, den Bund und die Dividende bedeutet."
 date: 2026-11-16 12:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahmen
 logo_name: "UniCredit"

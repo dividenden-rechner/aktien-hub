@@ -2,7 +2,7 @@
 title: "Alphabet Inc.: Nettogewinn von 26,2 Milliarden US-Dollar im dritten Quartal 2026"
 description: "Alphabet legt die Geschäftszahlen für das dritte Quartal 2026 vor und kündigt eine Quartalsdividende an."
 date: 2026-10-29 23:27
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

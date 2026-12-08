@@ -2,7 +2,7 @@
 title: "Shell treibt Aktienrückkaufprogramm im November 2026 voran"
 description: "Shell führt sein am 29. Oktober 2026 angekündigtes Aktienrückkaufprogramm im November fort."
 date: 2026-12-02 07:22
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

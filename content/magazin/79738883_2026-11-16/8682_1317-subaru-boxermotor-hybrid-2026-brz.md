@@ -2,7 +2,7 @@
 title: "Subaru zielt auf höhere Sparsamkeit im Vergleich zu bisherigen Antrieben: 228-PS-Boxermotor für 2026 überarbeitet"
 description: "Subaru optimiert den traditionellen Boxermotor für bessere Verbrauchswerte und künftige Hybridtechnik. Im Modelljahr 2026 leistet das Aggregat im BRZ 228 PS bei 2,4 Litern Hubraum."
 date: 2026-11-16 13:17
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

@@ -2,7 +2,7 @@
 title: "Fed belässt Leitzins im Oktober 2026 bei 3,75 bis 4 Prozent"
 description: "Die Federal Reserve hält den Leitzins unverändert in der Spanne von 3,75 bis 4 Prozent. Zwei Notenbanker stimmten gegen die Entscheidung."
 date: 2026-10-28 19:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 image: assets/magazin/fed-zinsentscheid-oktober-2026-foto.jpg

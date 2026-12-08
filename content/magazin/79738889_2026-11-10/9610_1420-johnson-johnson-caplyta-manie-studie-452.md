@@ -2,7 +2,7 @@
 title: "Johnson & Johnson: Zweite Phase-3-Studie zu Caplyta bei bipolarer Manie erreicht ihr Ziel, 43,9 % der Patienten sprechen an, unter Placebo 23,7 %"
 description: "Johnson & Johnson meldet, dass Caplyta in der zweiten Zulassungsstudie bei akuter Manie die Symptome schneller und stärker senkt als Placebo. Gemeinsam mit der ersten Studie soll das die geplante Zulassung in den USA stützen."
 date: 2026-11-10 14:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Sonstige Meldung
 typ: kurz

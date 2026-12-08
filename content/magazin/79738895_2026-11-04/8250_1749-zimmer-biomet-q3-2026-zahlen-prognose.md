@@ -2,7 +2,7 @@
 title: "Zimmer Biomet steigert Q3-Umsatz auf 2,063 Mrd. US-Dollar und hebt Prognose an"
 description: "Zimmer Biomet steigert im dritten Quartal 2026 den Umsatz auf 2,063 Mrd. US-Dollar und hebt die Jahresprognose an."
 date: 2026-11-04 17:49
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

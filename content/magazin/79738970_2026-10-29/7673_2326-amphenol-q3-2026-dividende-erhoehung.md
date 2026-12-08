@@ -2,7 +2,7 @@
 title: "Amphenol steigert Q3-Umsatz 2026 auf 10,2 Mrd. USD und erhöht Dividende um 20 %"
 description: "Amphenol steigert im dritten Quartal 2026 den Umsatz auf 10,2 Milliarden US-Dollar und erhöht die Quartalsdividende um 20 Prozent auf 0,15 US-Dollar je Aktie."
 date: 2026-10-29 23:26
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

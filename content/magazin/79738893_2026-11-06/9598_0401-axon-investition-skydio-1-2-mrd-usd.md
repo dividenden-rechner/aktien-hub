@@ -2,7 +2,7 @@
 title: "Axon investiert 1,2 Milliarden US-Dollar in Drohnenhersteller Skydio"
 description: "Axon investiert 1,2 Milliarden US-Dollar in Skydio und baut seine Partnerschaft im Bereich der Drohnentechnologie massiv aus."
 date: 2026-11-06 04:01
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

@@ -2,7 +2,7 @@
 title: "Coherent Corp. erzielt im ersten Quartal 2027 bereinigten Gewinn von 2,09 US-Dollar je Aktie"
 description: "Coherent Corp. steigert im ersten Quartal 2027 den Umsatz auf 2,37 Mrd. US-Dollar und erhöht den bereinigten Gewinn je Aktie auf 2,09 US-Dollar."
 date: 2026-11-04 23:20
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

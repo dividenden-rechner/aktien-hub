@@ -2,7 +2,7 @@
 title: "Sony Group: Operatives Ergebnis klettert im Halbjahr auf 1,09 Mrd. Yen"
 description: "Sony Group steigert das operative Ergebnis im ersten Halbjahr auf 1,09 Mrd. Yen und den Gewinn je Aktie auf 134,89 Yen."
 date: 2026-11-10 14:15
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

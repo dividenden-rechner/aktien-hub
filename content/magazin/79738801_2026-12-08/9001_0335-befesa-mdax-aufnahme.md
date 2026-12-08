@@ -2,7 +2,7 @@
 title: "Befesa steigt in den MDAX auf, Suss MicroTec wechselt in den SDAX"
 description: "Zum 21. Dezember 2026 rückt Befesa in den MDAX auf. Suss MicroTec verlässt den MDAX und kommt in den SDAX. Im SDAX kommen außerdem Gerresheimer und adesso hinzu, Energiekontor und Medios fallen heraus. Der DAX bleibt unverändert."
 date: 2026-12-08 03:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Indizes
 typ: kurz

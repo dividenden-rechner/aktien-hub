@@ -2,7 +2,7 @@
 title: "Stanley Black & Decker schließt Verkauf von Excel Industries ab"
 description: "Stanley Black & Decker schliesst den Verkauf von Excel Industries an Bad Boy Mowers ab und optimiert sein Markenportfolio."
 date: 2026-12-08 06:30
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: kurz

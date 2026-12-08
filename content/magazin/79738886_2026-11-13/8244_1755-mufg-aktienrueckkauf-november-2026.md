@@ -2,7 +2,7 @@
 title: "Mitsubishi UFJ Financial Group startet Aktienrückkauf im Wert von 200 Milliarden Yen"
 description: "Mitsubishi UFJ Financial Group kündigt Aktienrückkauf im Wert von bis zu 200 Milliarden Yen an."
 date: 2026-11-13 17:55
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Aktienrückkauf
 typ: kurz

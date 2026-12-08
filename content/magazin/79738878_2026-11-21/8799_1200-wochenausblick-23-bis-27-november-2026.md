@@ -2,7 +2,7 @@
 title: "Wochenausblick: Thanksgiving-Woche mit Deere, Dell und dem Ringen um die EZB-Spitze"
 description: "Was in der Woche vom 23. bis 27. November wichtig ist: Medtronic und Dell am Dienstag, Deere und die US-Inflation am Mittwoch, ein EU-Gipfel zur EZB-Nachfolge und eine verkürzte Wall Street nach Thanksgiving."
 date: 2026-11-21 12:00
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

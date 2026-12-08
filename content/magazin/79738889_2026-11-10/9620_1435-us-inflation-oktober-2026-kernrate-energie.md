@@ -2,7 +2,7 @@
 title: "US-Inflation: Jahresrate zuletzt 3,7 % nach 3,4 % im August, für den Oktober fehlt die Zahl, im Monat steigen die Preise um 0,4 %"
 description: "Die Jahresinflation in den USA liegt im September bei 3,7 %, dem höchsten Wert seit Mai. Für den Oktober kann die Statistikbehörde wegen einer Datenlücke aus dem Jahr 2025 keine Jahresrate ausweisen, der Monatswert zeigt aber einen weiter hohen Preisdruck."
 date: 2026-11-10 14:35
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja

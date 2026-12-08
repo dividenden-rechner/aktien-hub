@@ -2,7 +2,7 @@
 title: "Progressive Corporation erzielt im Oktober Nettogewinn von 828 Millionen US-Dollar"
 description: "Progressive Corporation verzeichnet im Oktober 2026 einen Nettogewinn von 828 Millionen US-Dollar und verdiente Nettoprämien von 7,17 Milliarden US-Dollar."
 date: 2026-11-18 23:38
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz

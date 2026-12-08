@@ -2,7 +2,7 @@
 title: "Moderna kehrt im dritten Quartal in die Gewinnzone zurück und hebt Jahresprognose an"
 description: "Moderna steigert den Umsatz im dritten Quartal 2026 um 29 Prozent auf 1,3 Milliarden US-Dollar und kehrt in die Gewinnzone zurück."
 date: 2026-11-06 13:34
-author: "Redaktions-Team Dividenden-Rechner.de"
+author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Quartalszahlen
 typ: kurz
