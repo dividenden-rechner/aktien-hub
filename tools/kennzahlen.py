@@ -298,6 +298,8 @@ def main():
                         da = {e[:4] for e, _ in k[kz]}
                         k[kz] = sorted(k[kz] + [x for x in r if x[0][:4] not in da])
                 gj = max(str(f.get("gj") or ""), str(BD[t].get("gj") or ""))   # neueres Geschäftsjahr aus boerse.de, wenn der Bericht älter ist
+                if gj != str(f.get("gj") or "") and gj not in {e for e, _ in k.get("umsatz", [])}:
+                    gj = str(f.get("gj") or "")   # boerse.de setzt bei abweichendem Geschäftsjahr (z. B. September) den 31.12.: kein Umsatz zu diesem Datum, dann bliebe alles leer (thyssenkrupp)
                 f = dict(f, k=k, gj=gj, quelle=f.get("quelle", "") + "; ergänzt: boerse.de")
             if f.get("isin"):
                 alle[t] = f
