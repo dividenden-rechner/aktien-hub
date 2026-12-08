@@ -1,1 +1,154 @@
-{"n": "Aumovio SE", "isin": "DE000AUM0V10", "land": "DE", "sektor": "", "gj": "2025-12-31", "w": "EUR", "std": "IFRS", "quelle": "Geschäftsberichte der Firma (Mehrjahresreihe, gegen spätere Berichte geprüft)", "url": "", "k": {"umsatz": [["2025-12-31", 18550000000]], "operatives_ergebnis": [["2025-12-31", -70000000]], "gewinn": [["2025-12-31", -655000000]], "operativer_cf": [["2025-12-31", 786000000]], "capex": [["2025-12-31", 674000000]], "eigenkapital": [["2025-12-31", 9079000000]], "liquide_mittel": [["2025-12-31", 1719000000]], "schulden_lang": [["2025-12-31", 341000000]], "dividenden_gezahlt": [["2025-12-31", 0]], "aktien_verw": [["2025-12-31", 100051000]], "eps_verw": [["2025-12-31", -6.54]], "dividende_je_aktie": [["2025-12-31", 0]]}, "belege": {}, "abgerufen": "2026-12-08", "human_review": "pending"}
+{
+  "n": "Aumovio SE",
+  "isin": "DE000AUM0V10",
+  "land": "DE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Geschäftsberichte der Firma (Mehrjahresreihe, gegen spätere Berichte geprüft)",
+  "url": "",
+  "k": {
+    "umsatz": [
+      [
+        "2025-12-31",
+        18550000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2025-12-31",
+        -70000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2025-12-31",
+        -655000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2025-12-31",
+        786000000
+      ]
+    ],
+    "capex": [
+      [
+        "2025-12-31",
+        674000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2025-12-31",
+        9079000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2025-12-31",
+        1719000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2025-12-31",
+        341000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2025-12-31",
+        100051000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2025-12-31",
+        -6.54
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2025-12-31",
+        17155000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2025-12-31",
+        8065000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2025-12-31",
+        2309000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2025-12-31",
+        5952000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2025-12-31",
+        7911000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2025-12-31",
+        1141000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2025-12-31",
+        224000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2025-12-31",
+        52000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2025-12-31",
+        463000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2025-12-31",
+        3429000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2025-12-31",
+        1071000000
+      ]
+    ]
+  },
+  "belege": {},
+  "abgerufen": "2026-12-08",
+  "human_review": "pending"
+}
