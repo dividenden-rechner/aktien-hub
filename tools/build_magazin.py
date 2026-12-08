@@ -1085,7 +1085,7 @@ def rubrik_html(posts, pre):
     h += '<button type="button" class="rb" id="rmore" aria-expanded="false">Sonstige ▾</button>' if sub else ""
     h += ('<span class="rsw"><button type="button" class="rb rlupe" id="rlupe" aria-label="Nach Firma oder Branche suchen" title="Suchen">'
           '<svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>'
-          '<input type="search" id="rsin" class="rsin" placeholder="Firma oder Branche" autocomplete="off" aria-label="Firma oder Branche"></span></nav>\n')
+          '<input type="search" id="rsin" class="rsin" placeholder="Artikel suchen: Firma, Branche, Stichwort" autocomplete="off" aria-label="Artikel suchen"></span></nav>\n')
     h += ('<nav class="rubriken rsub" id="rsub" aria-label="Weitere Rubriken" hidden>' + "".join('<button type="button" class="rb" data-r="%s">%s</button>' % (esc(n), esc(n)) for n in sub) + '</nav>\n') if sub else ""
     h += '<ul id="rsug" class="rsug" hidden></ul>\n<div id="catres" hidden></div>\n<script type="application/json" id="magdata">%s</script>\n' % json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     h += """<script>(function(){var d=JSON.parse(document.getElementById("magdata").textContent),bs=document.querySelectorAll(".rb[data-r]"),res=document.getElementById("catres"),inp=document.getElementById("rsin"),lupe=document.getElementById("rlupe"),sug=document.getElementById("rsug"),mn;
@@ -1112,9 +1112,9 @@ function suggest(){var k=norm(inp.value);if(!k){sug.hidden=true;items=[];return}
 var F={},B={};d.forEach(function(x){if(x.f)F[x.f]=(F[x.f]||0)+1;if(x.b)B[x.b]=(B[x.b]||0)+1});
 var fs=Object.keys(F).filter(function(n){return norm(n).indexOf(k)>=0}).sort(function(a,b){var pa=norm(a).indexOf(k)===0?0:1,pb=norm(b).indexOf(k)===0?0:1;return pa-pb||a.localeCompare(b)}).slice(0,6).map(function(n){return{t:"f",n:n,c:F[n]}});
 var bsx=Object.keys(B).filter(function(n){return norm(n).indexOf(k)>=0}).slice(0,3).map(function(n){return{t:"b",n:n,c:B[n]}});
-items=fs.concat(bsx);sel=-1;
-sug.innerHTML=items.map(function(x,i){return '<li data-i="'+i+'"><span class="rst">'+(x.t==="f"?"Firma":"Branche")+'</span> '+e(x.n)+' <span class="rsc">'+x.c+'</span></li>'}).join("");sug.hidden=!items.length}
-function pick(i){var x=items[i];if(!x)return;inp.value=x.n;sug.hidden=true;x.t==="f"?byFirma(x.n):byBranche(x.n)}
+items=fs.concat(bsx);var qn=d.filter(function(x){return norm(x.f+" "+x.t+" "+x.b+" "+x.y).indexOf(k)>=0}).length;if(qn)items.push({t:"q",n:inp.value.trim(),c:qn});sel=-1;
+sug.innerHTML=items.map(function(x,i){return '<li data-i="'+i+'"><span class="rst">'+(x.t==="f"?"Firma":x.t==="q"?"Artikel":"Branche")+'</span> '+e(x.n)+' <span class="rsc">'+x.c+'</span></li>'}).join("");sug.hidden=!items.length}
+function pick(i){var x=items[i];if(!x)return;inp.value=x.n;sug.hidden=true;x.t==="f"?byFirma(x.n):x.t==="q"?frei(x.n):byBranche(x.n)}
 lupe.onclick=function(){var open=document.querySelector(".rsw").classList.toggle("open");if(open){inp.focus()}else{inp.value="";sug.hidden=true}};
 inp.oninput=suggest;
 inp.onkeydown=function(ev){if(ev.key==="ArrowDown"){sel=Math.min(items.length-1,sel+1)}else if(ev.key==="ArrowUp"){sel=Math.max(0,sel-1)}else if(ev.key==="Enter"){ev.preventDefault();if(sel>=0)pick(sel);else if(items.length===1)pick(0);else{sug.hidden=true;frei(inp.value)}return}else if(ev.key==="Escape"){sug.hidden=true;return}else return;
@@ -1203,11 +1203,11 @@ def build_index(posts):
                   f'<p class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}</p><h3>{esc(x["title"])}</h3><p>{esc(x["description"])}</p></a>\n')
     if grid: o += '</div>\n'
     if archiv:
-        o += '<h2 class="mag-more-h">Älter</h2>\n<ul class="mag-archiv">\n'
+        o += f'<details class="mag-aelter"><summary><span class="mag-more-h">Ältere Meldungen</span> <span class="mag-aelter-n">{len(archiv)}</span></summary>\n<ul class="mag-archiv">\n'
         for x in archiv:
             o += (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
                   f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
-        o += '</ul>\n'
+        o += '</ul></details>\n'
     if kurz_posts:
         # Kurzmeldungen kompakt (11.11.2026): sechs sichtbar, bis zu 18 weitere erst nach Antippen
         def kurz_li(x):
