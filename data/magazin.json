@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "slug": "textron-vorstandswechsel-atherton",
+   "title": "Textron ernennt CEO Lisa Atherton zur Vorstandsvorsitzenden",
+   "sym": "TXT",
+   "date": "2026-12-08T22:11:00+01:00"
+  },
+  {
+   "slug": "amd-fuehrungswechsel-papermaster-norrod",
+   "title": "Advanced Micro Devices ernennt Mark Papermaster zum President und meldet Führungswechsel",
+   "sym": "AMD",
+   "date": "2026-12-08T22:11:00+01:00"
+  },
+  {
    "slug": "lululemon-athletica-quartalszahlen-schuhgeschaeft-ausstieg",
    "title": "Lululemon Athletica meldet Quartalszahlen und plant Ausstieg aus dem Schuhgeschäft",
    "sym": "LULU",
