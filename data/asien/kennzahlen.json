@@ -1,7 +1,7 @@
 {
  "stand": "2026-12-08",
  "kurstag": "2026-12-07",
- "ezb_kurs_vom": "2026-12-07",
+ "ezb_kurs_vom": "2026-12-08",
  "hinweis": "Kurs: Deutsche Börse (verzögert, EUR). Dividende und Gewinn je Aktie aus dem Geschäftsbericht, mit EZB-Referenzkurs umgerechnet. Maschinell, ungeprüft, keine Anlageberatung.",
  "werte": {
   "0001.HK": {
@@ -10,14 +10,14 @@
    "boerse": "Tradegate",
    "datum": "2026-12-07",
    "waehrung": "HKD",
-   "fx": 8.5116,
+   "fx": 8.4939,
    "gj": "2025",
    "bericht": "Geschäftsbericht",
    "abschluesse": 9,
    "eps": 3.09,
-   "kgv": 21.5,
+   "kgv": 21.4,
    "dividende": 2.312,
-   "rendite": 3.48,
+   "rendite": 3.49,
    "ausschuettung": 75.0
   },
   "0019.HK": {
@@ -26,14 +26,14 @@
    "boerse": "Tradegate",
    "datum": "2026-12-07",
    "waehrung": "HKD",
-   "fx": 8.5116,
+   "fx": 8.4939,
    "gj": "2025",
    "bericht": "Geschäftsbericht",
    "abschluesse": 2,
    "eps": 2.17,
-   "kgv": 49.3,
+   "kgv": 49.2,
    "dividende": 3.8,
-   "rendite": 3.55,
+   "rendite": 3.56,
    "ausschuettung": 175.0
   },
   "0142.HK": {
@@ -42,14 +42,14 @@
    "boerse": "Tradegate",
    "datum": "2026-12-07",
    "waehrung": "USD",
-   "fx": 1.0865,
+   "fx": 1.0846,
    "gj": "2025",
    "bericht": "Geschäftsbericht",
    "abschluesse": 4,
    "eps": 0.1553,
    "kgv": 4.0,
    "dividende": 0.0346,
-   "rendite": 5.6,
+   "rendite": 5.61,
    "ausschuettung": 22.0
   },
   "D05.SI": {
@@ -58,14 +58,14 @@
    "boerse": "Tradegate",
    "datum": "2026-12-07",
    "waehrung": "SGD",
-   "fx": 1.4051,
+   "fx": 1.4028,
    "gj": "2025",
    "bericht": "Geschäftsbericht",
    "abschluesse": 45,
    "eps": 3.84,
-   "kgv": 17.2,
+   "kgv": 17.1,
    "dividende": 3.06,
-   "rendite": 4.64,
+   "rendite": 4.65,
    "ausschuettung": 80.0
   },
   "002594.SZ": {
@@ -74,7 +74,7 @@
    "boerse": "Tradegate",
    "datum": "2026-12-07",
    "waehrung": "CNY",
-   "fx": 7.2423,
+   "fx": 7.2381,
    "gj": "2025",
    "bericht": "Geschäftsbericht",
    "abschluesse": 865,
