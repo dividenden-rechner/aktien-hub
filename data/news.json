@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-07T13:25:02.802209+00:00",
+ "updated": "2026-12-08T04:23:58.360777+00:00",
  "items": [
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "Investment in Emerald AI, Inc., a Provider of Software That Flexibly Adjusts AI Data Center Power Consumption in Response to Electricity Supply and Demand",
+   "link": "https://www.nttdocomo-v.com/en/news/7eowp1jtih/",
+   "date": "2026-12-08T01:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "Emerald AI and NTT DOCOMO BUSINESS Sign MOU to Explore the Optimization of Power Use in Data Centers for the AI Era",
+   "link": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1208.html",
+   "date": "2026-12-08T01:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "date": "2026-12-07T23:05:46+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Amazon Australia announces 3,000 seasonal workers across the country ahead of the holiday season",
+   "link": "https://press.aboutamazon.com/workplace/2026/12/amazon-australia-announces-3-000-seasonal-workers-across-the-country-ahead-of-the-holiday-season",
+   "date": "2026-12-07T22:34:13+00:00",
+   "text": "31 August 2026 – Amazon Australia is set to onboard 3,000 seasonal workers across its Australian fulfilment centres and delivery stations to help manage increasing demand ahead of the festive season, which includes major shopping events, Prime Big Deal Days and Black Friday. Additionally, there will be thousands of Amazon Flex partner opportunities around Australia for people looking to earn extra money in their spare time by delivering packages to Amazon customers.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "date": "2026-12-07T22:09:17+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JPM",
+   "name": "JPMorgan Chase",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
+   "date": "2026-12-07T21:16:23+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8",
+   "link": "https://about.att.com/story/2026/stankey-ubs-conference-summary.html",
+   "date": "2026-12-07T19:32:00+00:00",
+   "text": "Tomorrow, AT&T’s Chairman and Chief Executive Officer will participate in a fireside chat at 8:15 a.m. ET to discuss the Company’s progress on its multi-year growth strategy",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Sonstige Ereignisse",
+   "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+   "date": "2026-12-07T17:38:49+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Sonstige Ereignisse",
+   "form": "8-K"
+  },
   {
    "sym": "IBM",
    "name": "IBM",
@@ -47,6 +123,42 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "How Huntsville City Schools and Verizon are rewriting the playbook on educational technology",
+   "link": "https://www.verizon.com/about/news/huntsville-city-schools-verizon-educational-technology",
+   "date": "2026-12-07T10:01:25+00:00",
+   "text": "Huntsville City Schools partnered with Verizon to enhance student connectivity and campus safety across 43 campuses, serving as a model for ed-tech collaboration.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "The empty chair at the Christmas table",
+   "link": "https://www.verizon.com/about/news/empty-chair-christmas-table-verizon-connection",
+   "date": "2026-12-07T10:01:25+00:00",
+   "text": "An empty chair at the Christmas table reminds us that love knows no borders. Discover how Verizon helps families stay connected across distances this holiday season.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "In Altadena, a family rebuilds the house the Eaton Fire took, frame by frame",
+   "link": "https://www.verizon.com/about/news/altadena-family-rebuilds-house-eaton-fire",
+   "date": "2026-12-07T09:31:25+00:00",
+   "text": "Nearly two years after the Eaton Fire, the Soltero family is close to moving back into their Los Angeles area home, rebuilt with help from Verizon’s Community Disaster Resilience initiative.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "WuXi Biologics Ireland Site Receives Another EMA Approval, Further Expanding Its Commercial Project Portfolio",
+   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-ireland-site-receives-another-ema-approval-further-expanding-its-commercial-project-portfolio/",
+   "date": "2026-12-07T09:00:48+00:00",
+   "text": "DUNDALK, Ireland, Dec 7, 2026 – WuXi Biologics (2269.HK), a leading global Contract Research, Development, and Manufacturing Organization (CRDMO), today announced that its Ireland facility has received another approval from the European Medicines Agency (EMA) for the commercial manufacturing of an innovative biologic for a global pharmaceutical client. The approval adds another commercial product […]",
+   "quelle": "RSS"
+  },
+  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "\"Shareplan 2026: Sharing in AXA’s success and shaping its future\"",
@@ -58,10 +170,28 @@
   {
    "sym": "VZ",
    "name": "Verizon",
+   "title": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum",
+   "link": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+   "date": "2026-12-07T08:56:26+00:00",
+   "text": "Verizon (NYSE, Nasdaq: VZ) today announced two strategic acquisitions to accelerate its fiber and wireless convergence strategy, entering into definitive agreements to acquire Fidium and to acquire mid-band wireless spectrum licenses across 98 markets from Array Digital Infrastructure.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
    "title": "Digital abuelos: How to be a tech partner for your elders this holiday season",
    "link": "https://www.verizon.com/about/news/digital-abuelos-tech-partner-elders-holiday-season",
    "date": "2026-12-07T08:01:25+00:00",
    "text": "If you are your family's go-to tech helper, a few simple smartphone tweaks, translation tools, and scam filters can keep older relatives safe and connected.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Wochenausblick: KI-Sorgen und die nächste Zinserhöhung",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/wochenausblick-ki-sorgen-und-die-naechste-zinserhoehung",
+   "date": "2026-12-07T08:00:35+00:00",
+   "text": "Während der DAX seine Erholung fortgesetzt hat, gerieten US-Technologieaktien vergangene Woche zum Schluss erneut unter Druck. In der laufenden Börsenwoche steht unter anderem der Zinsentscheid der US-amerikanischen Notenbank an.",
    "quelle": "RSS"
   },
   {
@@ -161,6 +291,24 @@
    "quelle": "RSS"
   },
   {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Anleihen: Risikoaversion wegen Krypto-Krise",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/anleihen-risikoaversion-wegen-krypto-krise",
+   "date": "2026-12-04T12:00:33+00:00",
+   "text": "„Sichere Häfen“ sind gefragt. Die Renditen fallen. Dabei werden weitere Leitzinserhöhungen erwartet. Im Handel mit Unternehmensanleihen sind bekannte Namen gesucht.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Auswahlindizes: Befesa steigt in den MDAX auf",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/auswahlindizes-befesa-steigt-in-den-mdax-auf",
+   "date": "2026-12-04T07:10:22+00:00",
+   "text": "Zum 21. Dezember kommt Befesa in den MDAX, Suss MicroTec wechselt in den SDAX, Gerresheimer und Adesso steigen in den SDAX auf.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "4519.T",
    "name": "Chugai Pharma",
    "title": "24-Week Data from Japanese Phase I/II Study of ranibizumab (Port Delivery Platform with ranibizumab) Presented at the JRVS Annual Meeting",
@@ -251,6 +399,24 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Making it easier to build and ship games on XBOX",
+   "link": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+   "date": "2026-12-03T19:14:29+00:00",
+   "text": "The post Making it easier to build and ship games on XBOX appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "How rainwater is helping Malaysian schools prepare for water disruptions",
+   "link": "https://news.microsoft.com/source/asia/features/making-every-drop-count-how-johor-schools-are-turning-rainwater-into-a-resource/",
+   "date": "2026-12-03T19:07:53+00:00",
+   "text": "The post How rainwater is helping Malaysian schools prepare for water disruptions appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
@@ -278,6 +444,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "date": "2026-12-03T18:08:41+00:00",
+   "text": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
@@ -287,21 +462,21 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Insta360 Users Turn Hours of Footage into Finished Videos in Under a Minute with AWS Agentic AI Technology",
-   "link": "https://press.aboutamazon.com/aws/2026/12/insta360-users-turn-hours-of-footage-into-finished-videos-in-under-a-minute-with-aws-agentic-ai-technology",
-   "date": "2026-12-03T17:15:30+00:00",
-   "text": "[MEDIA ALERT]",
-   "quelle": "RSS"
-  },
-  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "Success of the 2026 employee share offering",
    "link": "https://www.axa.com/en/press/press-releases/success-of-the-2026-employee-share-offering",
    "date": "2026-12-03T17:12:00+00:00",
    "text": "AXA announced today the successful completion of its 2026 employee share offering (“Shareplan 2026”), which was launched in September 2026.\nMore than 33,000 employees in 40 countries, representing approximately 28% of eligible employees, subscribed to Shareplan 2026 and invested in AXA shares on preferred terms.\nThe aggregate proceeds of the Shareplan 2026 offering, in France and abroad, amount to approximately Euro 424 million, corresponding to more than 11 million newly issued shares[1] (i.e., 0.55 % of outstanding AXA shares), and increasing the total number of outstanding AXA shares to 2,102,327,822. To eliminate the dilutive effect of the Shareplan 2026 offering, AXA will, subject to regulatory approval, cancel the same number of shares as were newly issued in connection with Shareplan 2026, in accordance with its share repurchase program authorized by the Shareholders’ Meeting of April 30, 2026.\nFollowing Shareplan 2026, AXA’s employees hold 4.92% of AXA’s share capital and 7.01% of its voting rights.\n[1] The new shares were subscribed at a price of Euro 33.86 for the Classic offer and Euro 39.75 for the Guarantee Plus offer.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Near a Microsoft datacenter, rural entrepreneurs are building new livelihoods",
+   "link": "https://news.microsoft.com/source/asia/features/small-shops-big-shifts-the-entrepreneurs-reshaping-a-rural-economy/",
+   "date": "2026-12-03T16:46:30+00:00",
+   "text": "The post Near a Microsoft datacenter, rural entrepreneurs are building new livelihoods appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -320,6 +495,15 @@
    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "date": "2026-12-03T16:00:33+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+   "link": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+   "date": "2026-12-03T16:00:00+00:00",
+   "text": "The post Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -359,12 +543,30 @@
    "quelle": "RSS"
   },
   {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Auslandsaktien: Die Gewinner abseits der Wall Street",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/auslandsaktien-die-gewinner-abseits-der-wall-street",
+   "date": "2026-12-03T11:41:50+00:00",
+   "text": "Die Turbulenzen im Technologiesektor haben im November weltweit Spuren hinterlassen. Dennoch zählen Taiwan und Südkorea zu den großen Gewinnern des bisherigen Börsenjahres. Noch höhere Kurszuwächse verzeichnen einige Aktienmärkte in Osteuropa.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
    "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
    "date": "2026-12-03T11:15:00+00:00",
    "text": "One in three consumers delegate purchase decisions to AI, but 51% of shoppers continue to buy from the same brands year after year.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Trading Charity an der Deutschen Börse Frankfurt",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/trading-charity-an-der-deutschen-boerse-frankfurt",
+   "date": "2026-12-03T10:53:25+00:00",
+   "text": "Am 4. Dezember gilt Handeln und Helfen: die Entgelte für alle Orders, die über die Börse Frankfurt laufen, werden gespendet.",
    "quelle": "RSS"
   },
   {
@@ -401,6 +603,15 @@
    "link": "https://newsroom.bt.com/a-new-era-for-international-connectivity-as-100-multinationals-join-bt-internationals-global-fabric/",
    "date": "2026-12-03T09:00:00+00:00",
    "text": "Over 100 customers onboarded onto the brand new connectivity platform designed to deliver outcomes of performance, cost efficiency and sovereignty.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Gold: \"Bodenbildung?\"",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/gold-bodenbildung",
+   "date": "2026-12-03T08:57:00+00:00",
+   "text": "Nach dem Novemberblues zeigt Gold erste Anzeichen einer Erholung. Welche Rolle starke US-Konjunkturdaten, der Arbeitsmarkt und die kommende Fed-Sitzung für die weitere Preisentwicklung spielen, erläutert Michael Blumenroth.",
    "quelle": "RSS"
   },
   {
@@ -485,6 +696,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "7 legal aid groups test whether AI can help them serve more people",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "date": "2026-12-03T00:10:00+00:00",
+   "text": "The post 7 legal aid groups test whether AI can help them serve more people appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
@@ -509,6 +729,24 @@
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/staying-aligned-in-wind-and-heat-new-multiband-antenna-adjusts-automatically",
    "date": "2026-12-03T00:00:00+00:00",
    "text": "Deutsche Telekom and Nokia have successfully completed a pilot test of an auto-tracking multiband microwave antenna.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Microsoft announces quarterly dividend",
+   "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
+   "date": "2026-12-02T22:42:36+00:00",
+   "text": "The post Microsoft announces quarterly dividend appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+   "date": "2026-12-02T22:11:08+00:00",
+   "text": "The post Who controls AI in the classroom? What families and schools can expect from Microsoft appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -599,6 +837,15 @@
    "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
    "date": "2026-12-02T11:15:00+00:00",
    "text": "Freya as an important part of how he manages everyday life, both at home and at work",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Eurohold Bulgaria neu im Prime Standard der Frankfurter Wertpapierbörse",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/eurohold-bulgaria-neu-im-prime-standard-der-frankfurter-wertpapierboerse",
+   "date": "2026-12-02T10:10:56+00:00",
+   "text": "Die bulgarische Energie-Holding Eurohold Bulgaria AD hat heute ein duales Listing in Frankfurt aufgenommen.",
    "quelle": "RSS"
   },
   {
@@ -703,6 +950,15 @@
    "form": "8-K"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+   "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+   "date": "2026-12-01T20:48:14+00:00",
+   "text": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -721,12 +977,30 @@
    "quelle": "RSS"
   },
   {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "ETFs: Zweifel an Aktien abgehakt",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-zweifel-an-aktien-abgehakt",
+   "date": "2026-12-01T17:09:00+00:00",
+   "text": "Die niedrigeren Kurse am Aktienmarkt werden für Käufe genutzt. Zwar landen auch Tech-Aktien wieder in den Portfolios, Favoriten sind aber breite Indizes. Auch Gold- und Silberpreis-Tracker sind gefragt.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Founded in the Desert, Tested for Tarmac and Offroad Terrain: Inside Hyundai Motor Group’s California Proving Ground",
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001309",
    "date": "2026-12-01T17:00:00+00:00",
    "text": "Opened in 2005 as Hyundai Motor Group’s core vehicle-development and engineering prove-out hub in North America\nApproximately 17 million square meters in California’s Mojave Desert\nMore than 5,000 Hyundai Motor, Kia and Genesis test vehicles driven over 35 million kilometers (22 million miles) in more than 20 years, equivalent to roughly 100 times the U.S. National Highway System\n14 key testing environments spanning EV and hybrid thermal management, safety and durability, ride and noise, off-road and high-performance driving, ADAS, SDV, hydrogen fuel cell vehicles and component weathering",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "AI adoption takes a culture of change, not just training",
+   "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+   "date": "2026-12-01T15:40:00+00:00",
+   "text": "The post AI adoption takes a culture of change, not just training appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -745,6 +1019,15 @@
    "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
    "date": "2026-12-01T13:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Elf neue ETFs und ETNs auf Deutsche Börse Xetra",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/elf-neue-etfs-und-etns-auf-deutsche-boerse-xetra",
+   "date": "2026-12-01T13:25:11+00:00",
+   "text": "Diese Anlageschwerpunkte sind neu im Handel: Euro-Geldmarktanlagen, globale Managed-Futures-Strategien, Euro-Staats- und Unternehmensanleihen, Schwellenländer-Staatsanleihen in Lokalwährung sowie weltweit diversifizierte Aktienstrategien. Zudem ergänzen faktorbasierte, nachhaltige und strukturierte Aktienkonzepte das Angebot.",
    "quelle": "RSS"
   },
   {
@@ -811,24 +1094,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-   "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-   "date": "2026-12-01T10:00:31+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "NVDA",
-   "name": "Nvidia",
-   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-   "date": "2026-12-01T10:00:26+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM Advances Post-Quantum Protections for Clients",
@@ -853,24 +1118,6 @@
    "link": "https://newsroom.bt.com/bt-launches-airbornerf-accelerating-the-path-to-safe-routine-drone-operations/",
    "date": "2026-12-01T09:22:22+00:00",
    "text": "AirborneRF combines BT’s mobile network data and population intelligence insights to enable flight planning and support safety and regulatory approval processes for UK commercial drone operations.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon to speak at upcoming UBS investor conference",
-   "link": "https://www.verizon.com/about/news/verizon-speak-upcoming-ubs-investor-conference",
-   "date": "2026-12-01T08:26:24+00:00",
-   "text": "Verizon CEO Dan Schulman will speak at the UBS Telecom and Media Conference on December 7 at 9:00 a.m. ET via live webcast.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon makes the holidays simple with our best deals and rewards just for being a customer",
-   "link": "https://www.verizon.com/about/news/verizon-holiday-deals-and-rewards",
-   "date": "2026-12-01T08:00:00+00:00",
-   "text": "Verizon makes holiday shopping simple with Simplicity device bundles, Home Internet perks, Value brand discounts and Verizon Shine rewards.",
    "quelle": "RSS"
   },
   {
@@ -916,15 +1163,6 @@
    "link": "https://www.ntt-precisionmedicine.co.jp/news/single/?id=20261201en",
    "date": "2026-12-01T06:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "2026 holiday iPhone 18 Pro deals: Simplicity Plan & loyalty perks",
-   "link": "https://www.verizon.com/about/news/best-iphone-deals-trade-in-simplicity-loyalty",
-   "date": "2026-12-01T04:05:00+00:00",
-   "text": "iPhone 18 Pro holiday deals at Verizon: Apple Watch Series 12 and iPad (A16) on us with new lines on connected device plans this holiday season, the $30 Simplicity Plan, no activation or upgrade fees with Loyalty.",
    "quelle": "RSS"
   },
   {
@@ -1045,12 +1283,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Can AI prepare you for professional growth?",
-   "link": "https://www.verizon.com/about/news/ai-professional-growth",
-   "date": "2026-11-30T11:31:25+00:00",
-   "text": "Learn how to use AI for professional growth, skill development and stretch assignments that help you build new skills, take on challenges and and show your impact.",
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Wochenausblick: „Volatile Stabilisierung“",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/wochenausblick-volatile-stabilisierung",
+   "date": "2026-11-30T08:20:18+00:00",
+   "text": "Nur eine Verschnaufpause im KI-Ausverkauf oder der Beginn der Jahresendrally? Ganz klar ist das noch nicht, Analysten verweisen auf die anhaltend hohe Nervosität an den Märkten.",
    "quelle": "RSS"
   },
   {
@@ -1428,15 +1666,6 @@
    "link": "https://www.home.sandvik/en/news-and-media/news/2026/11/sandvik-capital-markets-day-2026/",
    "date": "2026-11-24T10:15:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics Again Honored with Frost & Sullivan’s Global Customer Value Leadership Recognition",
-   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-again-honored-with-frost-sullivans-global-customer-value-leadership-recognition/",
-   "date": "2026-11-24T00:30:22+00:00",
-   "text": "Shanghai, Nov 24, 2026 – WuXi Biologics (2269.HK), a leading global Contract Research, Development, and Manufacturing Organization (CRDMO), today announced that it has received Frost & Sullivan’s 2026 Global Customer Value Leadership Recognition for the second consecutive year. Frost & Sullivan’s recognition highlights WuXi Biologics’ comprehensive capabilities in helping biopharmaceutical companies navigate critical challenges […]",
    "quelle": "RSS"
   },
   {
@@ -1852,19 +2081,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
@@ -2609,15 +2838,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "NTT DOCOMO BUSINESS Signs MOU with Four Companies for Collaboration toward Realization of Mega-Constellation Initiative",
-   "link": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1109.html",
-   "date": "2026-11-09T02:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "DTE.DE",
    "name": "Deutsche Telekom",
    "title": "Telekom expands AI factory in Munich",
@@ -2653,15 +2873,6 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-56-Week-Phase-3-Data-in-Pediatric-Patients-with-Symptomatic-Obstructive-Hypertrophic-Cardiomyopathy-oHCM-for-Camzyos-mavacamten-at-the-Hypertrophic-Cardiomyopathy-Medical-Society-HCMS-Scientific-Sessions/default.aspx",
    "date": "2026-11-06T21:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T Makes Holiday Shopping Easy with Gifts for Everyone and Every Budget",
-   "link": "https://about.att.com/story/2026/samsung-holiday.html",
-   "date": "2026-11-06T16:50:00+00:00",
-   "text": "AT&T is unwrapping the best deals on Samsung gifts this holiday season.",
    "quelle": "RSS"
   },
   {
@@ -2707,15 +2918,6 @@
    "link": "https://newsroom.kddi.com/english/ir-news/detail/kddi_ir-1250_4777.html",
    "date": "2026-11-06T06:45:00+00:00",
    "text": "Notice regarding the status of Share Repurchases",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "Toward the Realization of an Optical Communication Infrastructure That Seamlessly Connects Space and Earth NTT and Safran DS Collaborate on Next-Generation Multi-Orbit Optical Ground Communications",
-   "link": "https://group.ntt/en/newsrelease/2026/11/06/261106a.html",
-   "date": "2026-11-06T04:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -4177,15 +4379,6 @@
    "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/invitation-to-press-and-analyst-conference-in-stockholm.html",
    "date": "2026-10-09T09:25:56+00:00",
    "text": "The Volvo Group report for the third quarter 2026 will be published on October 23, 2026 at 7:20 a.m. CEST.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SY1.DE",
-   "name": "Symrise",
-   "title": "From foresight to flavor: Symrise advances Symvision AI™ into an end-to-end innovation platform",
-   "link": "/newsroom/article/from-foresight-to-flavor-symrise-advances-symvision-aitm-into-an-end-to-end-innovation-platform/",
-   "date": "2026-10-08T13:42:21+00:00",
-   "text": "– Expands Symvision AI™ from foresight into a four-pillar end-to-end platform\n– Combines proprietary sensory and consumer intelligence with Symrise expertise and AI\n– Creates the foundation for a broader ONE Symrise cross-divisional approach over time",
    "quelle": "RSS"
   }
  ],
