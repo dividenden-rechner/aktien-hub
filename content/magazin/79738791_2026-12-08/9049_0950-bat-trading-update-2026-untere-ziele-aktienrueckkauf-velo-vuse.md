@@ -10,12 +10,16 @@ logo_name: "British American Tobacco"
 logo_symbol: BATS.L
 logo_domain: bat.com
 logo_file: assets/logos/bti.png
+image: assets/magazin/bat-trading-update-2026-aufmacher.jpg
+image_alt: "Vuse-Pro-Verpackungen und Dampfgeräte in fünf Farben auf einer blau spiegelnden Fläche"
+image_credit: "Foto: BAT"
+image_lizenz: Pressefoto BAT
 story_quartal: {"umsatz":{"label":"Umsatz","wert":"+3 %","pct":"unteres Ende"},"gewinn":{"label":"Betriebsgewinn","wert":"+4 %","pct":"unteres Ende"},"kurs":{"label":"Kurs heute","wert":"−3 %"}}
 story_image: assets/magazin/bat-trading-update-marktanteile-2026.png
 story_text: "BAT erreicht die eigenen Ziele für 2026 nur am unteren Rand: Der Umsatz wächst um rund 3 %, der bereinigte Betriebsgewinn um rund 4 %. Der Gewinn je Aktie landet mit 6,5 % in der Mitte der Spanne, die Währung kostet dabei noch einmal rund 2 Punkte.\n\nVelo und Vuse tragen das Geschäft. Bei den Nikotinbeuteln gewinnt BAT in den USA 13,1 Punkte Marktanteil, beim Dampfen 4,4 Punkte. Der Erhitzer glo dagegen verliert, der Umsatz soll um etwa 15 % sinken. Die Zigaretten verlieren leicht Anteil, haben sich in den USA seit Januar aber um 0,6 Punkte erholt.\n\nFür 2027 plant BAT ähnliches Wachstum und einen Aktienrückkauf über 1,5 Mrd. Pfund. Die Schulden liegen dabei am oberen Rand des Zielkorridors. Die Anleger hatten offenbar mehr erwartet."
 ---
 <!-- PRÜFEN: Alle Angaben zu Umsatz, Betriebsgewinn, Gewinn je Aktie, Rückkauf, Schulden, Marktanteilen und Ausblick stammen aus dem Trading Update vom 8.12.2026 (Zusammenfassung der Mitteilung). Nicht in der Mitteilung: Höhe der Dividende (nur "progressiv"), absolute Umsatz- und Gewinnzahlen, Analystenschätzungen, der Kurs nach der Mitteilung. Der Kursrückgang von rund drei Prozent stammt aus Divis Beobachtung am Vormittag des 8.12.; im Aktien-Hub steht der Kurs vom 7.12. (55,76 €). Rückkauf 2026: 1,3 Mrd. Pfund laut Berichterstattung vom 9.12.2025 (Sharecast). Eigene Rechnungen: Kursveränderung seit 10.11. und Ausschüttung (FCF) = gezahlte Dividenden geteilt durch freien Cashflow aus dem Aktien-Hub (BAT 6,87/7,52 Mrd. US-Dollar = 91 %; Imperial 45 %; Altria 78 % (letzte vier Quartale); Philip Morris 68 % (letzte vier Quartale); Japan Tobacco 96 %); Zigaretten-Marktanteile von Basispunkten in Prozentpunkte umgerechnet. -->
-<!-- PRÜFEN: Aufmacherfoto über Foto-Anfrage (Unsplash), Divi hat kein Foto geschickt. -->
+<!-- PRÜFEN: Aufmacherfoto von Divi geliefert (Pressefoto BAT, Vuse Pro), Ausnahme von der Lizenzregel, aus Hochformat auf 1200 x 675 zugeschnitten. -->
 
 !!! kurz "Kurz gesagt"
     **Das Ergebnis:** Umsatz und Betriebsgewinn wachsen 2026 um rund 3 und rund 4 Prozent, beide am unteren Ende der Ziele. Der Gewinn je Aktie wächst um rund 6,5 Prozent und liegt in der Mitte.
