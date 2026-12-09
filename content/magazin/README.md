@@ -27,10 +27,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (707)
+### Online (708)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 22:43 | Nvidia ändert Vorstandsvergütung und gewährt Halteprämien | [79738790_2026-12-09/7756_2243-nvidia-vorstandsverguetung-haltepraemien-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7756_2243-nvidia-vorstandsverguetung-haltepraemien-2026.md) |
 | 09.12.2026 22:26 | Keurig Dr Pepper zahlt weiter Dividende | [79738790_2026-12-09/7773_2226-keurig-dr-pepper-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7773_2226-keurig-dr-pepper-dividende.md) |
 | 09.12.2026 22:25 | Broadcom verdoppelt fast den Umsatz und erhöht die Dividende | [manuell_2026-12-09/0005_2225-broadcom-q4-2026-ki-umsatz-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0005_2225-broadcom-q4-2026-ki-umsatz-dividende.md) |
 | 09.12.2026 22:17 | KKR führt automatische Aufstockung für Aktienrückkaufprogramm ein | [79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md) |
