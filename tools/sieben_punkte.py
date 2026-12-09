@@ -6,7 +6,7 @@ sowie die Werte nach data/sieben-punkte.json.
 
 Neue Aktie: Eintrag in data/sieben-punkte-liste.json ergänzen (ticker, datum, seite, optional video).
 """
-import json, html, datetime, os
+import json, os, html, datetime, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -105,7 +105,8 @@ def schreibe_seite(zeilen, stand):
         t = z["ticker"]
         name = E(z["name"])
         link = f'<a href="../../{E(z["seite"])}">{name}</a>' if z.get("seite") else name
-        logo = f'<img src="../../assets/logos/hub/{E(t)}.png" alt="" width="26" height="26" loading="lazy" data-sym="{E(t)}" data-ph="{E(name[:1])}">'
+        lp = f"assets/logos/hub/{t}.png" if os.path.exists(f"assets/logos/hub/{t}.png") or not os.path.exists(f"assets/logos/{t.lower()}.png") else f"assets/logos/{t.lower()}.png"
+        logo = f'<img src="../../{E(lp)}" alt="" width="26" height="26" loading="lazy" data-sym="{E(t)}" data-ph="{E(name[:1])}">'
         tds = []
         for key, titel, feld, einheit, schw, hoch in KRIT:
             c = z["kriterien"][key]
