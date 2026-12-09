@@ -3245,5 +3245,18 @@
  "ZTS": {
   "logo": "medien/logo/zts.png",
   "name": "Zoetis"
+ },
+ "ADBE": {
+  "name": "Adobe",
+  "logo": "medien/logo/adbe.png",
+  "ceo": {
+   "name": "Anil Chakravarthy",
+   "datei": "medien/ceo/adbe.png",
+   "rolle": "President und CEO",
+   "ab": "2026-12-01"
+  },
+  "aufmacher": [
+   "medien/aufmacher/adbe/adobe-summit-aufmacher.jpg"
+  ]
  }
 }
