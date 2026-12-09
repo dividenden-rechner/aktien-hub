@@ -55,6 +55,7 @@ jobs:
           STRATO_SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
           STRATO_SFTP_PASS: ${{ secrets.STRATO_SFTP_PASS }}
           STRATO_SFTP_DIR: seite
+        timeout-minutes: 20
         run: python3 tools/deploy_strato.py _site
       - if: steps.cfg.outputs.an == 'true'
         continue-on-error: true
