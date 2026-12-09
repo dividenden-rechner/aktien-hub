@@ -14,7 +14,7 @@ image: assets/magazin/fed-warsh-pressekonferenz.jpg
 image_alt: "Fed-Chef Kevin Warsh am Rednerpult der Federal Reserve vor US-Flagge und Fahne des Board of Governors"
 image_credit: "Foto: Federal Reserve"
 ---
-Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Der Schritt selbst war am Terminmarkt zu rund 95 Prozent eingepreist und fiel einstimmig mit 12 zu 0 Stimmen. Die eigentliche Nachricht steckt im Ausblick: Die Notenbanker rechnen für das kommende Jahr mit **zwei weiteren Zinserhöhungen**, mehr als die meisten Analysten erwartet hatten. Die Wall Street reagierte zunächst verhalten, nach der Pressekonferenz von Fed-Chef Kevin Warsh gaben die Kurse dann deutlich nach: In der letzten Handelsstunde fiel der Dow Jones um rund 1 Prozent auf etwa 50.230 Punkte, S&P 500 und Nasdaq verloren jeweils rund 1,2 Prozent.
+Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Der Schritt selbst war am Terminmarkt zu rund 95 Prozent eingepreist und fiel einstimmig mit 12 zu 0 Stimmen. Die eigentliche Nachricht steckt im Ausblick: Die Notenbanker rechnen für das kommende Jahr mit **zwei weiteren Zinserhöhungen**, mehr als die meisten Analysten erwartet hatten. An der Wall Street sorgte der straffere Ausblick zunächst für Verkäufe, während der Pressekonferenz von Fed-Chef Kevin Warsh lagen die großen Indizes zeitweise rund 1 Prozent im Minus. Bis zum Handelsschluss holten sie die Verluste aber weitgehend auf: Der Dow Jones schloss knapp im Minus, S&P 500 und Nasdaq sogar leicht im Plus.
 
 ## Der Dot Plot zeigt einen strafferen Kurs
 
@@ -62,7 +62,7 @@ Hinzu kommt der politische Druck. Präsident Donald Trump fordert seit Wochen de
 
 ## Was der Zinsschritt für Dividendenanleger bedeutet
 
-Für Anleger zählt vor allem der Pfad danach, und der zeigt nach oben: Mit zwei weiteren Schritten läge der Leitzins Ende 2027 bei 4,50 bis 4,75 Prozent. Zehnjährige US-Staatsanleihen rentieren mit rund 4,9 Prozent nur knapp unter der Marke von 5 Prozent. Das setzt vor allem zinssensible Dividendenwerte unter Druck: Versorger, Immobilienwerte wie REITs und Konsumgüterhersteller mit hoher Ausschüttung konkurrieren mit sicheren Anleihezinsen, und höhere Finanzierungskosten belasten Firmen mit viel Schulden. Wer auf Dividenden setzt, sollte deshalb stärker als sonst darauf achten, ob die Ausschüttung aus dem freien Cashflow gedeckt ist.
+Für Anleger zählt vor allem der Pfad danach, und der zeigt nach oben: Mit zwei weiteren Schritten läge der Leitzins Ende 2027 bei 4,50 bis 4,75 Prozent. Die Rendite zehnjähriger US-Staatsanleihen sprang nach der Entscheidung kurz auf 5 Prozent und schloss bei rund 4,96 Prozent. Das setzt vor allem zinssensible Dividendenwerte unter Druck: Versorger, Immobilienwerte wie REITs und Konsumgüterhersteller mit hoher Ausschüttung konkurrieren mit sicheren Anleihezinsen, und höhere Finanzierungskosten belasten Firmen mit viel Schulden. Wer auf Dividenden setzt, sollte deshalb stärker als sonst darauf achten, ob die Ausschüttung aus dem freien Cashflow gedeckt ist.
 
 Am Donnerstag folgen die US-Verbraucherpreise für November. Sie zeigen, ob die Fed mit ihrem Kurs Recht behält oder ob der Druck für weitere Schritte noch wächst.
 
