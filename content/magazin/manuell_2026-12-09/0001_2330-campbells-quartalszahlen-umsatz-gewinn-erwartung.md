@@ -27,10 +27,10 @@ Die Sparten zeigen ein gemischtes Bild:
 
 | Sparte | Umsatz | Operatives Ergebnis |
 |---|---|---|
-| Meals & Beverages (Suppen, Saucen, Getränke) | +2,8 % | −9,2 % auf 276 Mio. USD |
-| Snacks (Kekse, Chips, Salzgebäck) | −8,3 % | −59,5 % auf 47 Mio. USD |
+| Meals & Beverages | +2,8 % | −9,2 % auf 276 Mio. USD |
+| Snacks | −8,3 % | −59,5 % auf 47 Mio. USD |
 
-Im Geschäft mit Suppen, Saucen und Getränken wuchs das Volumen um 3,3 Prozent, vor allem durch das U.S.-Suppengeschäft. Bei Snacks dagegen gingen die Mengen um 8,4 Prozent zurück. Die Schwäche liegt laut Unternehmen vor allem im US-Einzelhandel und bei Auftragsproduktion für Fremdmarken.
+Im Segment Meals & Beverages wuchs das Volumen um 3,3 Prozent, vor allem durch das U.S.-Suppengeschäft. Bei Snacks dagegen gingen die Mengen um 8,4 Prozent zurück. Die Schwäche kommt vor allem aus dem US-Einzelhandel und bei Auftragsproduktion für Fremdmarken.
 
 Positiv ist, dass Campbell's die Jahresprognose bestätigt hat. Konzernchef Mick Beekhuizen sagte dazu:
 
@@ -40,10 +40,10 @@ Positiv ist, dass Campbell's die Jahresprognose bestätigt hat. Konzernchef Mick
 
 *Foto: Campbell's Company (vom Unternehmen bereitgestellt)*
 
-Die Aktie reagierte vor dem Zahlenbericht verhalten. Sie schloss am 8. Dezember an der Wall Street bei 22,81 US-Dollar und verlor damit 4,04 Prozent. Vorbörslich am 9. Dezember lag sie bei 22,97 US-Dollar, ein Plus von 0,70 Prozent. Der Kurs in Euro an der Börse Frankfurt zeigt die letzten Wochen grob:
+Die Aktie hatte vor den Zahlen an Wert verloren. Sie schloss am 8. Dezember an der Wall Street bei 22,81 US-Dollar und verlor damit 4,04 Prozent. Vorbörslich am 9. Dezember, als die Zahlen erschienen, lag sie bei 22,97 US-Dollar, ein Plus von 0,70 Prozent. Der Kurs in Euro an der Börse Frankfurt zeigt die letzten Wochen grob:
 
 ![Kursverlauf der Campbell's-Aktie in Euro an der Börse Frankfurt, November bis Dezember 2026](assets/magazin/campbell-kurs-frankfurt-eur-1-monat.svg)
 
 *Der Verlauf ist aus einem Kurschart grob abgelesen und dient der Orientierung, er ersetzt keine Schlusskurse.*
 
-Für Anleger ist die Frage, ob der Gewinn sich wieder erholt. Das Management setzt auf Preisdisziplin, Kostensenkungen und den Ausbau der Kernmarken. Bis dahin bleibt der Gewinn unter Druck, während das Unternehmen weiterhin Dividenden zahlt.
+Offen ist, ob die Margen im weiteren Verlauf des Geschäftsjahres wieder steigen. Die Prognose für das Gesamtjahr hat Campbell's bestätigt, die Zahlen für das zweite Quartal sind der nächste Prüfstein.
