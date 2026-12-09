@@ -14,6 +14,7 @@ image: assets/magazin/rio-tinto-kennecott-apex-investition-foto.jpg
 image_alt: "Kupfertagebau Bingham Canyon bei Salt Lake City, Utah, Betriebsstandort der Mine Kennecott"
 image_credit: "Foto: Spencer Musick / Wikimedia Commons, Public Domain"
 image_source: "https://commons.wikimedia.org/wiki/File:Bingham_mine_5-10-03.jpg"
+logo_file: assets/logos/rio.png
 ---
 Rio Tinto investiert 2,9 Milliarden US-Dollar über neun Jahre in die Kupfermine Kennecott in den USA. Das Geld fließt in das Projekt Apex mit einer neuen Tagebau-Erweiterung, zusätzlichem Abraum, schwerem Gerät, mehr Kapazität für Absetzanlagen, Wassermanagement und Infrastruktur. Damit soll die Lebensdauer der Mine auf mindestens 2041 steigen.
 
