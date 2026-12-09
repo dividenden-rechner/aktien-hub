@@ -112,6 +112,8 @@ def schreiben(firmen, zielordner):
         sym = f["sym"]
         t = sym.upper()
         kz = ka.get(t) or ka.get(t.replace(".", "-")) or kb.get(t) or kb.get(t.replace(".", "-"))
+        if not kz and f.get("v", {}).get("kurs_eur"):      # Firma ohne Kennzahlen-Eintrag: Kurs aus der Xetra-Datei
+            kz = dict(f["v"])
         ceo = ceos.get(f.get("slug", ""))
         hist = os.path.exists(os.path.join(ROOT, "data", "kurse", "historie", t + ".json"))
         import umbenennung as _umb
