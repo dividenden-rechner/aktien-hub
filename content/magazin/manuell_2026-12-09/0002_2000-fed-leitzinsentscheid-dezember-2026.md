@@ -9,7 +9,7 @@ category: Märkte
 typ: artikel
 quelle_name: "Federal Reserve, FOMC-Erklärung vom 9. Dezember 2026; US-Handelsministerium (BEA, PCE-Preisindex); US-Arbeitsministerium (Arbeitsmarktbericht November)"
 logo_name: "Federal Reserve"
-logo_file: assets/logos/federal-reserve.mono.png
+logo_file: assets/logos/federal-reserve.png
 image: assets/magazin/fed-warsh-pressekonferenz.jpg
 image_alt: "Fed-Chef Kevin Warsh am Rednerpult der Federal Reserve vor US-Flagge und Fahne des Board of Governors"
 image_credit: "Foto: Federal Reserve"
