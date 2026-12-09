@@ -14,6 +14,7 @@ image: assets/magazin/campbell-aufmacher-kelly-common.jpg
 image_alt: "Dosen und Lebensmittel im Supermarktregal, Symbolbild für Lebensmittelhersteller"
 image_credit: "Foto: Kelly Common auf Unsplash"
 image_source: "https://unsplash.com/de/@kellycommon"
+logo_file: assets/logos/cpb.png
 ---
 Campbell's hat die Zahlen für das erste Quartal des Geschäftsjahres 2027 vorgelegt, das am 1. November endete. Umsatz und bereinigter Gewinn je Aktie lagen leicht über den Erwartungen. Beim Gewinn zeigt sich aber, wie stark der Konzern unter Kostendruck steht: Das bereinigte Ergebnis vor Zinsen und Steuern fiel um 27,2 Prozent.
 
