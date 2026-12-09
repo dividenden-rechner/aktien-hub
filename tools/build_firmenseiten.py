@@ -95,6 +95,22 @@ def lade_firmen(vorhanden_sym):
         if key in kand and (kand[key][1].get("umsatz_usd") or 0) >= (v.get("umsatz_usd") or 0):
             continue
         kand[key] = (t, v)
+    # Firmen aus data/de/firma ohne Kurs bekommen trotzdem eine Seite (Kursteile entfallen)
+    mit_kurs = {t for t, _ in kand.values()} | set(vorhanden_sym)
+    for t in sorted(DE_FIRMA):
+        if t in mit_kurs or t.startswith("_"):
+            continue
+        pfad = os.path.join(B.ROOT, "data", "de", "firma", t + ".json")
+        try:
+            ff = json.load(open(pfad, encoding="utf-8"))
+        except Exception:
+            continue
+        if not ff.get("n"):
+            continue
+        v0 = {"name": ff["n"], "isin": ff.get("isin") or "", "land": ff.get("land") or "", "sektor": ff.get("sektor") or "",
+              "kurs_eur": None, "datum": None, "boerse": "", "waehrung": "EUR", "gj": ff.get("gj") or "", "rendite": None}
+        key = ff.get("isin") or t
+        kand[key] = (t, v0)
     firmen, namen = [], {}
     for t, v in sorted((x for x in kand.values()), key=lambda x: -(x[1].get("umsatz_usd") or 0)):
         nm = sauber(v["name"])
@@ -420,9 +436,11 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     desc = ", ".join(teile) + ". Kennzahlen, Vergleich mit ähnlichen Aktien und News."
     kennung = ", ".join(x for x in (f"ISIN {v['isin']}" if v.get("isin") else "", f"WKN {wkn}" if wkn else "") if x)
     heim = f"aus {land}" if land else ""
+    hat_kurs = v.get("kurs_eur") is not None
     lead = (f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". "
-            f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} € ({esc(v.get('boerse') or 'Börse')}). "
-            + (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %" if rend is not None else "Das Unternehmen zahlt keine Dividende"))
+            + (f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} € ({esc(v.get('boerse') or 'Börse')}). "
+               + (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %" if rend is not None else "Das Unternehmen zahlt keine Dividende")
+               if hat_kurs else "Für die Aktie liegt derzeit kein Börsenkurs vor, deshalb fehlen Kurs und Dividendenrendite."))
     if rend is not None and v.get("dividende"): lead += f", die Dividende je Aktie bei {B.betrag(v['dividende'])} {esc(WAEHR.get(wae, wae))}"
     lead += "."
     zl = []
@@ -430,7 +448,8 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
         if wert: zl.append(f'<tr><th scope="row">{label}</th><td class="n" style="white-space:nowrap">{wert}' + (f'<br><small style="color:#5d6b78;white-space:normal">{hinweis}</small>' if hinweis else "") + '</td></tr>')
     p = lambda x, n=1: (B.de(x, n) + " %") if x is not None else None
     n_ = lambda x, n=1: B.de(x, n) if x is not None else None
-    z("Kurs", f"{B.de(v['kurs_eur'])} €", f"{esc(v.get('boerse') or '')}, {B.datum(v['datum'])}")
+    if hat_kurs:
+        z("Kurs", f"{B.de(v['kurs_eur'])} €", f"{esc(v.get('boerse') or '')}, {B.datum(v['datum'])}")
     z("Börsenwert", (mrd(bw(v)) + " €") if bw(v) else None)
     z("Dividendenrendite", p(rend, 2))
     z("Dividende je Aktie", (B.betrag(v["dividende"]) + " " + wae) if v.get("dividende") else None,
@@ -481,7 +500,10 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     news_html = ""
     if news:
         news_html = "<h2>Aktuelle Artikel</h2><ul>" + "".join(f'<li><a href="../../news/{esc(m["slug"])}/">{esc(m["title"])}</a> <span class="meta">({B.datum(m["date"])})</span></li>' for m in news[:6]) + "</ul>"
-    faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} % (Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])})." if rend is not None else f"{name} zahlt derzeit keine Dividende. Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])}."))]
+    if hat_kurs:
+        faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} % (Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])})." if rend is not None else f"{name} zahlt derzeit keine Dividende. Kurs {B.de(v['kurs_eur'])} € am {B.datum(v['datum'])}."))]
+    else:
+        faq = [(f"Wie hoch ist die Dividendenrendite der {name}-Aktie?", f"Derzeit liegt kein Börsenkurs vor, daher lässt sich keine Dividendenrendite berechnen.")]
     if v.get("dividende"):
         faq.append((f"Wie hoch ist die Dividende je Aktie bei {name}?", f"Zuletzt {B.betrag(v['dividende'])} {WAEHR.get(wae, wae)} je Aktie {('(Geschäftsjahr ' + v['gj'] + ')') if v.get('gj') else ''}."))
     if kennung:
