@@ -97,6 +97,7 @@ def lade_firmen(vorhanden_sym):
         kand[key] = (t, v)
     # Firmen aus data/de/firma ohne Kurs bekommen trotzdem eine Seite (Kursteile entfallen)
     mit_kurs = {t for t, _ in kand.values()} | set(vorhanden_sym)
+    xetra = B.lade("data/kurse/xetra-letzter.json") or {}
     for t in sorted(DE_FIRMA):
         if t in mit_kurs or t.startswith("_"):
             continue
@@ -109,6 +110,13 @@ def lade_firmen(vorhanden_sym):
             continue
         v0 = {"name": ff["n"], "isin": ff.get("isin") or "", "land": ff.get("land") or "", "sektor": ff.get("sektor") or "",
               "kurs_eur": None, "datum": None, "boerse": "", "waehrung": "EUR", "gj": ff.get("gj") or "", "rendite": None}
+        # Kurs: Xetra-/Freiverkehrskurs über die ISIN (data/kurse/xetra-letzter.json), wie bei den Kennzahlen-Firmen
+        xk = (xetra.get("k") or {}).get(v0["isin"]) if v0["isin"] else None
+        if xk and xk[0] and xk[2] == "EUR":
+            v0.update(kurs_eur=float(xk[0]), datum=xetra.get("datum"), boerse=xk[3] or "Xetra", waehrung="EUR")
+            dps = [float(x[1]) for x in (ff.get("k", {}).get("dividende_je_aktie") or []) if x[1] and float(x[1]) > 0]
+            if dps:       # letzte Dividende je Aktie, Rendite auf den aktuellen Kurs
+                v0["dividende"] = dps[-1]; v0["rendite"] = round(dps[-1] / float(xk[0]) * 100, 2)
         key = ff.get("isin") or t
         kand[key] = (t, v0)
     firmen, namen = [], {}
