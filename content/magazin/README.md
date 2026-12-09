@@ -25,10 +25,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (692)
+### Online (693)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 12:11 | Lowe's will Marktanteile im 1-Billion-Dollar-Heimwerkermarkt steigern | [79738790_2026-12-09/8788_1211-lowes-investorentag-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8788_1211-lowes-investorentag-2026.md) |
 | 09.12.2026 12:09 | Lowe's stellt Wachstumsstrategie für US-Heimwerkermarkt vor und bestätigt Prognose | [79738790_2026-12-09/8790_1209-lowes-wachstumsstrategie-investorenkonferenz-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8790_1209-lowes-wachstumsstrategie-investorenkonferenz-2026.md) |
 | 09.12.2026 12:06 | Dominion Energy und NextEra Energy erzielen Einigung zu Fusion in South Carolina | [79738790_2026-12-09/8793_1206-dominion-energy-nextera-einigung-south-carolina.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8793_1206-dominion-energy-nextera-einigung-south-carolina.md) |
 | 08.12.2026 23:26 | Rio Tinto investiert 2,9 Milliarden US-Dollar und verlängert Kennecott bis mindestens 2041 | [manuell_2026-12-08/0002_2326-rio-tinto-kennecott-apex-investition.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-08/0002_2326-rio-tinto-kennecott-apex-investition.md) |
