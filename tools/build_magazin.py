@@ -1370,6 +1370,7 @@ ENTFERNTE_DUPLIKATE = {
     "campbells-angepasste-segmentdaten": "campbells-quartalszahlen-umsatz-gewinn-erwartung",
     "campbells-anpassung-segmentberichterstattung": "campbells-quartalszahlen-umsatz-gewinn-erwartung",
     "adobe-rekordumsatz-geschaeftsjahr-2026": "adobe-q4-2026-ausblick-abo-wachstum",
+    "broadcom-quartalszahlen-q4-2026": "broadcom-q4-2026-ki-umsatz-dividende",
 }
 
 def write_redirects(posts):
