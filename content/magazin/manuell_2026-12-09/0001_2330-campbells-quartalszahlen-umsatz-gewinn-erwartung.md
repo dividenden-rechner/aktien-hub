@@ -11,10 +11,10 @@ quelle_name: "Quartalsmitteilung Campbell's Company (8-K, Exhibit 99.1)"
 logo_symbol: CPB
 logo_domain: thecampbellscompany.com
 logo_name: "Campbell's"
-image: assets/magazin/campbell-folie-q1-27-kennzahlen.jpg
-image_alt: "Kennzahlen des ersten Quartals 2027 von Campbell's, Umsatz 2.643 Mio. USD, bereinigtes EBIT 279 Mio. USD, bereinigter Gewinn je Aktie 0,45 USD"
-image_credit: "Folie 5, Campbell's Company, Q1 FY2027 Earnings Presentation"
-image_source: "https://investor.thecampbellscompany.com"
+image: assets/magazin/campbell-aufmacher-kelly-common.jpg
+image_alt: "Dosen und Lebensmittel im Supermarktregal, Symbolbild für Lebensmittelhersteller"
+image_credit: "Foto: Kelly Common auf Unsplash"
+image_source: "https://unsplash.com/de/@kellycommon"
 logo_file: assets/logos/cpb.png
 ---
 Campbell's hat die Zahlen für das erste Quartal des Geschäftsjahres 2027 vorgelegt, das am 1. November endete. Umsatz und bereinigter Gewinn je Aktie lagen leicht über den Erwartungen. Beim Gewinn zeigt sich aber, wie stark der Konzern unter Kostendruck steht: Das bereinigte Ergebnis vor Zinsen und Steuern fiel um 27,2 Prozent.
