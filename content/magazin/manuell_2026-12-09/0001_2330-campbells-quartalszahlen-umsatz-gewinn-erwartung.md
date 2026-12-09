@@ -38,17 +38,17 @@ Positiv ist, dass Campbell's die Jahresprognose bestätigt hat. Konzernchef Mick
 
 „Unsere Ergebnisse im ersten Quartal haben unsere Erwartungen leicht übertroffen, und wir bestätigen unsere Prognose für das Gesamtjahr. Angesichts einer dynamischen Verbrauchernachfrage und eines inflationären Umfelds machen unsere Teams Fortschritte.“
 
-![Mick Beekhuizen, President und CEO von Campbell's](assets/magazin/cpb-ceo-mick-beekhuizen.png)
+![Mick Beekhuizen, President und CEO von Campbell's](/assets/magazin/cpb-ceo-mick-beekhuizen.png)
 
 *Foto: Campbell's Company (vom Unternehmen bereitgestellt)*
 
-![Segmentergebnisse Meals & Beverages und Snacks im ersten Quartal 2027](assets/magazin/campbell-folie-q1-27-segmente.jpg)
+![Segmentergebnisse Meals & Beverages und Snacks im ersten Quartal 2027](/assets/magazin/campbell-folie-q1-27-segmente.jpg)
 
 *Folie 21, Campbell's Company, Q1 FY2027 Earnings Presentation. Meals & Beverages wächst organisch um 2,4 Prozent, Snacks schrumpft um 8,3 Prozent.*
 
 Die Aktie hatte vor den Zahlen an Wert verloren. Sie schloss am 8. Dezember an der Wall Street bei 22,81 US-Dollar und verlor damit 4,04 Prozent. Vorbörslich am 9. Dezember, als die Zahlen erschienen, lag sie bei 22,97 US-Dollar, ein Plus von 0,70 Prozent. Der Kurs in Euro an der Börse Frankfurt zeigt die letzten Wochen grob:
 
-![Kursverlauf der Campbell's-Aktie in Euro an der Börse Frankfurt, November bis Dezember 2026](assets/magazin/campbell-kurs-frankfurt-eur-1-monat.svg)
+![Kursverlauf der Campbell's-Aktie in Euro an der Börse Frankfurt, November bis Dezember 2026](/assets/magazin/campbell-kurs-frankfurt-eur-1-monat.svg)
 
 *Der Verlauf ist aus einem Kurschart grob abgelesen und dient der Orientierung, er ersetzt keine Schlusskurse.*
 
