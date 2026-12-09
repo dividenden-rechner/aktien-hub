@@ -11,6 +11,7 @@ quelle_name: "Adobe Inc.: Ergebnismitteilung Q4 und Geschäftsjahr 2026, Investo
 logo_symbol: ADBE
 logo_name: "Adobe Inc."
 logo_file: assets/logos/adbe.png
+story_chart: assets/magazin/adobe-q4-2026-monat.png
 image: assets/magazin/adobe-summit-aufmacher.jpg
 image_alt: "Bühne der Adobe-Summit-Konferenz mit großem Adobe-Summit-Schriftzug, ein Redner geht über die Bühne, Publikum im Vordergrund"
 image_credit: "Foto: Adobe"
