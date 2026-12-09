@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "aktien": [
   {
    "ticker": "ADP",
@@ -45,8 +45,8 @@
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 295.5,
-   "stand": "2026-12-07"
+   "kurs_eur": 296.2,
+   "stand": "2026-12-08"
   },
   {
    "ticker": "TJX",
@@ -87,13 +87,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.85,
+     "wert": 3.87,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 127.5,
-   "stand": "2026-12-07"
+   "kurs_eur": 127,
+   "stand": "2026-12-08"
   },
   {
    "ticker": "MO",
@@ -114,7 +114,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 5.6,
+     "wert": 5.64,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -134,13 +134,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 6.8,
+     "wert": 6.84,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 72.92,
-   "stand": "2026-12-07"
+   "kurs_eur": 72.6,
+   "stand": "2026-12-08"
   },
   {
    "ticker": "HSY",
@@ -161,7 +161,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 3.21,
+     "wert": 3.22,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -181,13 +181,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 5.79,
+     "wert": 5.8,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 166.3,
-   "stand": "2026-12-07"
+   "kurs_eur": 166.45,
+   "stand": "2026-12-08"
   }
  ]
 }
