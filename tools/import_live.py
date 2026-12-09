@@ -8,7 +8,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "de", "firma")
 KUERZEL = {"Fuchs SE": "FPE3"}          # Vorzugsaktie ist die gelistete Hauptgattung
-STICHTAG = {"TKMS": "09-30"}            # abweichendes Geschaeftsjahr (Ende September)
+STICHTAG = {"TKMS": "09-30", "STM": "09-30"}            # abweichendes Geschaeftsjahr (Ende September)
 # (Spalte, Schluessel, Faktor) Geldbetraege in Mio. -> absolut
 MAP = [("Umsatz", "umsatz", 1e6), ("EBIT", "operatives_ergebnis", 1e6), ("Konzernergebnis", "gewinn", 1e6),
        ("Operativer_Cashflow", "operativer_cf", 1e6), ("Capex", "capex", 1e6), ("Eigenkapital", "eigenkapital", 1e6),
