@@ -11,6 +11,7 @@ quelle_name: "Broadcom Inc.: Ergebnismitteilung Q4 und Geschäftsjahr 2026 (SEC 
 logo_symbol: AVGO
 logo_name: "Broadcom"
 logo_file: assets/logos/avgo.png
+story_chart: assets/magazin/broadcom-q4-2026-monat.png
 image: assets/magazin/broadcom-zentrale-schild-aufmacher.jpg
 image_alt: "Firmenschild von Broadcom aus Cortenstahl vor der Zentrale an der Hillview Avenue, umgeben von Hecken und Bäumen"
 image_credit: "Foto: Broadcom"
