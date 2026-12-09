@@ -1,9 +1,37 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Files Latest Quarterly Report Before Final SEC Deadline",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Daily Nvidia Revelations Expose Huang’s Deep Failure",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHhhdzh1ck9ZWTZhdTlKenkxZWZ5WnVJcjhuekZTeU5jcTdEN2o2TVNBYUduVHdHNjhaRU9GVlJUTGx0eEM2N1I3aFBVcU9Sbk4tZ05sVTVhZU42cmdwc21nd3I3RW4xYi1nSHFNYkllYWZ4YW9FcThlcWZFcUdXSF9LUjNVRUxLMExSQTVEYjVWeGZ3MmVPSTRkalNtNGptNnV0V2wtQm5Hdw?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
    "quelle": "Unternehmen",
@@ -11,34 +39,6 @@
    "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia Lawyer Contradicts Huang by Praising His ‘Amazing’ Memory",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXp1NUl3ZlpkREdTMkZuMGJRa3EtYWVqb3E4QTZGRmlIQk9XYTBHaWtoZUZXUWwyRHNfYV8xUUdiblY0YUFVVkY3UFJZNk5saXpUUV9VVVFNTVFpYnBrak5BWWstSW9Rc21PODUzemlWZ2lZSHJYcG40V09FakNGOEVIQV96M3MtZkVZMW43cFM5OG1QQWJQU0p6MDFwczdnY2dlY3BUbWFoWF90MW5GdQ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls.",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
   },
   {
    "titel": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",

@@ -1,35 +1,56 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5",
-   "datum": "2026-12-08",
+   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
+   "datum": "2026-12-09",
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan’s Reddit-Savvy Credit-Card Boss Heads to Wells Fargo",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXMzNndMOG9HNUdFQWFVTVdIZ2dtQjJsWE8wcVg4RVFSTUNxWlZjZUp5YTBXb1B3U2xORGlycDI1eXNpQUp5NEplaEtLSm5KRFRjSGxEU1o4aXlaTXFjSzdSX3hDUF9rSnIxcW4xU0NTVVNQcFl4RHNWYzNMY2d1THoybVBJcVhfMDZjREFlMzN6dmhoYzRzMGlCLUVCazNhU2lKMWtYTGgxS1BPU3NXa193?oc=5",
-   "datum": "2026-12-08",
+   "titel": "JPMorgan sees growing sense of urgency in M&A activity, CFO says",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2Q5ZkREOWN2YXM0dG1RUUkxNmswYjhtU1RUSEdSQ1J0VjZtdEJWV3lkQ0Y4R21la1o0dkhWUmFic05ZRVJkeUxVSWhoempGMVlzVHJvWG1oZU9nRlo4R29zWTRLWnpSeFN2NjdBLWY3TUNBZTlNVmpmM3pCOHk2UEJSdzA1MnNfUmxmV1dB?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Sees 2027 Expenses as High as $117 Billion, CFO Says",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmZxMTJUOTdhaTJsLWViNG0tYUpYeUZQRHFPYUotVFF4SHlPR192dDdhYzFZM0g0MTl0YklOSlgwMjc5N0NfVzZXcGIzeVVla05Zc0hsQ1B4M0JtY2thOElkb0RNUnIwVVFycU5IYlFlUXpNWDFLNm1wbmd5OG9mTUVUdzV2amEzeldrY2ROMG9VcmotS3BfRVJ5cmNsMnVuSDRVWmctR18tLWpOSGFN?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55X2s3bHZRQ0MyS2JHa2d2Rno1M3lSN01rbmNuUjd6UzZCMXZTbWs2aEVORmJ6UkR3c2JwMXNYS25qSTJEUkpLQTdKUEw4TWZ3a2tPb0V4eTMzTUhSRGZTbGlUeEYzcmF6U2VuVDJRVzBZb0ljNXMw0gF8QVVfeXFMTjZJeXNycHRvSnRHV1lkSXN1NVZpUFpUa1VNUl9ORHFmWHhNUjEydUlNa0hpYTVHajFKYUI5TDM0OGxKMFgxSDRkRkxsZ0V6VVNZTnptVUdlc0Jrdmp5LWdhTWZSRUgyaTE5S2QyRU1lZlpvS0JodG4tRDIzcQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Apollo Founders Tap Billions as Rich Find Margin Loan Workaround",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGJnbDFLSjF4OFBoZmdQdmhBV3N6Y3Fod1JsckMyR0pscU5YVXA4SU1IQWpLek1ES3JwOGdNY2xvNUFKYUY4WkoxanJzX09ZNm1QRXdGbXRsaHo5bl9qLTVLVm9NdU82UFozb3N2dTdvTXAzNF95aE0zSmh6MjJZMWs1WDUyS1cyWUJaRmpROEJGRHhUX181VlpnVDY3NEV2cFRnc3NKdlVIQ01IUDUzRXB6TGZ2UQ?oc=5",
+   "datum": "2026-12-09",
    "sprache": "en"
   },
   {
    "titel": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0ZvSDNlcjJjbHVjLTI2ajdoY2NxTU1GRnVxd3Z1WjQxMTh5X1ZvYlJSLU9IYzd4SnhhSVhpd1l0RE5NdHBvRFFaY1VHRzFVQk40QnJrUUZmbGFleVl2X2Jxd0FoNmVwUTNfZzNJd20xOUYxQVM1NlpyT1RPQWU4OTg2QWxfTXppWTJRaUhUMGdWamtkbEFtU1h0LXgxREIzTmpsVDNrSUZadkZJZnlYNQ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
-   "datum": "2026-12-08",
+   "datum": "2026-12-09",
    "sprache": "en"
   },
   {
@@ -39,27 +60,6 @@
    "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "JPMorgan Names Former House Speaker Ryan to Bank’s Board (1)",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEM5S01FZjZwaEpQbjNFU0tmV05qZ1hJanRaeVpETW1Oa0VGS2FnNDM5OHVGdjBOSExkaVFBcUluSHJydEg0dEtsZE5DbzFndHhhRTJvTTZLbWo3dThnN3V6X2dYZmhtZ1N0NVJuZ1VNZFVYSXMxemo1TlcyWEVyRXBTamJncU52WHowNnROYy1oM3RCbWFucjI1OTdzaFdo?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
-  },
-  {
-   "titel": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0REQllYUS0yODVMNDBENHdYZnN2Y0c2RllZTFV2RnAwa05iNFFXYzhmNVozOVJidGExRjVJZXduM1hxamR1dWl1aXFQY0dySjduSU15SFFBeUVnMndad2RBZE81OVRLUnNobi1GM21JdFUwUWZ2dm9BejR6RVhFaUNkYjdFVEtMZmdscmY2MmZITFhsX0ZPWElMT1FTTTBDamVTeHln?oc=5",
-   "datum": "2026-11-25",
-   "sprache": "en"
   }
  ]
 }

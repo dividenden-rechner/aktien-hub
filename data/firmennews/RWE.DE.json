@@ -1,9 +1,16 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "COMMENTARY: Germany's surging gas burn reverses Europe's power emissions cuts",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2pXdXVXcHdPeUlTOUJsVGRQSjIxV0w4V3hEU21wV1BBOEd4U0h1VzZfRTZ1RTdoOUk5RENwU2tzOUdESi0wS2lCaU9weDRSMXlSS0luUmRCaUpRWE53Ukw0TnlMRG45VlZpNjhrSW5FU2lNU3FLdGtqbm92SDFtU2dYa0pLekp3TlZOMGZQdFhmSFJHV254bW1aTDl1MXBfamRNQWJITV96UWV0T05udnhOYTdBR0p4eGJOQ3pINU9DaUE4eXBGYXdqbTI?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Berlin's offshore wind return window: why offer one?",
    "quelle": "Reuters",
@@ -50,13 +57,6 @@
    "titel": "TotalEnergies and RWE to merge three German offshore wind sites",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEI1TzB5OWtUS0VaR21qOVA3YW9wSWZkVXBrUVo4Y0xkR0lZV0dCRzg0emRxeVVUSHd3YXoxR1NoT1lkV19VVVJDNm9hZHJlTURNWVZEMTI3TDZVUGRjMlhkNHN0ektCdlYtTkpmZDBzWWVva3hyT2I5Zm41UmJpQW1aLXVKUl95b1JzaTM5M3F3UnVoR0RWWm5nSjVTVU42UG94cXFnT1BfUzc1?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "TotalEnergies, RWE Team Up to Cut German Offshore Wind Hub Costs",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRV9jLUlEaEVnTi1XN2U0ODA2UGxwbU5OeFhIenJjV1BUVHg1YW5EeG9HTlNWUGtNVENYUWtRVGNJQmEzMHE4WFI2dTJLRlFaNl96NTdlNUhQUGU2ckVrYjhBakx4VUd4OVhwVE4zM2VDd3NyQ2ZRTXY3Z01tQkN6S2xCME1VV3FPZXRlVkx6ZTJxZDNKak5rNEFnYVUtYy1OTU0tMWdjZE9IZTNad2NtaUwtdHg?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
   }

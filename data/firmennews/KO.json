@@ -1,9 +1,25 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Board of Directors of The Coca-Cola Company Elects New Officer",
+   "quelle": "Unternehmen",
+   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1181/board-of-directors-of-the-coca-cola-company-elects-new-officer",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+   "quelle": "Unternehmen",
+   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1180/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad",
    "quelle": "Reuters",

@@ -1,7 +1,15 @@
 {
  "hub": "CSCO",
  "name": "CISCO SYSTEMS, INC.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVVSakFGdHc5S2tFZEhnY3NyTXhGTi1nbExRSzcwZ2VDSXE4R3lJeUo4ZnVtWFpfblhZT2tkOGg3OVp6Y1NTcGVWcnoxSTVLRmRvbWE2WGF4UFVJdTQtMmpxc042VEZjWHJBRVR4cGtacC1fNVBLWU9yTTVLaXNHcWVJN3VCMDVwUHI5Z2I4QmRPWl9VRjdWRy1BUVpNTl96ZEtsM25icWlEeWFPaUNZdkpjV1JPUjdYRmJnX21RWDBUSDhLMzV2bQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  }
+ ]
 }

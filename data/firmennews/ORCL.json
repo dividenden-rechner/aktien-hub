@@ -1,9 +1,16 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Oracle Sentiment Is Near ‘Max Negative.’ Wall Street May Be Too Positive.",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xajM3dWlEZE80UUxsSEdoNFZFVXZfRXpWMl8xZ0FkMDJCTmhKYlFQb01aUE5adlpWRGszTG1SbUpNaXZmaXJIakdCOGJNdVZqUmNFU3FSZzNvaWozTDhYT3NOYkM1aUdpTXNVYnVMdXEwejFtS1E?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Ellison, Oracle Leaders Hit With $2 Billion Data Center Lawsuit",
    "quelle": "Bloomberg Law News",

@@ -1,27 +1,48 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Morgan Stanley’s Caron Boosts US Rates Risk After Three-Year Gap",
+   "titel": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ZhU3BnakJ1YmdNcDFJRnc4c0p6RGN5X2FCRFllMGRUQ0NFTmFmSkRKRkcxVTFSek9IcFJyWEhNa0gzb0VpN1lROVBOc2Q3Qkwxd0NtS0REWjM2a3hyWWVoYUduSG1STmtZbUg4N3Utc2R5UHhYcktqdnF2ck95T3ZuOWZ0V1RYMThiSk90NFBfZlBhbUp6NmJfS0JPTVVmdzlNMzEyRHlGc3JLMjdUeVpaamVodw?oc=5",
-   "datum": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkJhWUQyU3hCcWRGRmZpNURjQnVXbEdISjc5Rm94RU16am16ZU5LYlU3ZXFhMXJvb2UzNTRUODRCbmduMXJSSE9FS0tfMngyMzNRbXhONDV3NlQxYTk0VkQyQWF2QXlMeW1COEJ1V3Y3RlhFZWJkRzdyamdNTnJrYnRTQ2xnY2UyMkEyYm9xcTFnUGJrNEJTR0pwTEhhTF9CRGZCTkNmeXlBcUY3QXRCT2JrSWs?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "These Vertical Software Stocks Could Be AI’s Next Winners, Morgan Stanley Says",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGtManhfdklqY0dNcnlUUWM1TWt3MUhGSDZydEZ1Ull0Sl9KWDk5bHNlN3VaaXhLOFROUElaVFNidzY5TE56T2U5UVl0T2pZSF9KNG9IdEFOekRkWTJnbzRXUHo0T1BKOWVlS0dYYndQb2JxNTlMVHBWSC0wVUJhbEVidU12UV9rSEFkeENMdFQ4ejhiRzVDZHYwa0M?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch Morgan Stanley Sees Many Ways to Play AI Through Real Assets: Women, Money & Power",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUNJclVsUW5COFYxRTU0Z1A3WE43SEhkRzEwb2dEb2x4c2pCQlFKRldFdlVEd3MzNzc0NkFuQ3FjZ081bFNiUWtBMTUxWkgwVVo2akx6bjhsaDlGWEFCNk9DOUF2YWhQUEdjMGI3VDRqY2prUm81YjJoTHR0Mld4NGFQODhhQVBwTXBRd0ZCY2ItMDBtbnYzRFJZYlNycWd1bVI4bTZlWElBX1F1MXc?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "A new cyclical bull market just started in November, says Morgan Stanley's Mike Wilson",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGFvY1ppSUx3TjFTS1VCWWJKT1c4N1V5SUM0ZkZWdk0tTFZWSk94S2laVV8zd2xTTVlmcE5WOFk3UUxTM2xvV0xPejhaLTNnQ3Jxa0xnRkFFY1d3ckR1X19tOFdOaXBDQXB3MmNlMEVvMG1jSW1lUDZvcTd5dzM1a3pETFpDdnhBMGUwaFRtLUFTcTFhTkRIQm80eGpNdWtmZFh2c1pWdGhwb1FNSTF4MnhjZ3dpUE9mWTYyWjFYQkY2dXdoTEE?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
    "titel": "Morgan Stanley's Sherry Paul on why she expects a market reset in 2027",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQko0MXhaN3Q5YVRSVFZydE04bFk5OEQwZFF3VnNDSmt2WXZWUUM2SXlqUWdzWHJHVnotYnF5eUZ2NmN2Qk9pV21veTRTMTV0OVc5RkszRTlINkYzQnJfN0NQb2tiTEZ0UVJvbTdweXUtbDNNX3FraV9aTjRQd3RVUFVuOTl1MS1Fb1hOUlRUeTNnZlJ2OU56X0FOZm9iMk00RkhqVXhRb3lyeTdrNXNYbmlR?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUy1LMEZsWUlYUGJGWGt5amhTZDB4Y3E2NXo2NEVyOWxLYVBLbXE3SXlOWnd0NHRxV0ZhREFQZko1VkRBLUNodlM3d2taY1Y4N256cjZJel9NN2tsaWg5b3dQODBnaDk0aFNuajVsSnVnZFhyU09RVkdsY1Z3cTl1MjFpbS1HYjNMYktUbDVXaTF0SGZTSmY0TGlwRmxIazlJTmtFZUM4XzIxQjJ4S0dv?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
@@ -34,30 +55,9 @@
   },
   {
    "titel": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5",
    "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Start thinking about investing in companies again, not just stocks, says Morgan Stanley's Mauboussin",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSWlzNlJONGZIVG1yUDk2cEV1bUt2eUJ6NlczMnNNdmpaQnBrTy1wUWxxd2tPaFhPUkdOU1kwYy1JSGpQc25Ub1duMldnVHFsY2ZVdXRpZy1zSEJLZVM0LVgxQ0YzMHBQV1JiZHlYUG9YRG9rSGVyTGpkRDQyQlVTU3dXNXFsZ0ZNNU1ZV0QxQ2xuUDhEZWR3YXpXVklnMDNoaFM5VTlDZ1lHZTBpM3lYSUtWWklJd3k0QjVtTm5NS3UwamVLYWZLZUJHeTNzbnhVaW1ic05VTQ?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Opportunities have grown for long-term investors, says Morgan Stanley's Dan Skelly",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGxhaUduZW4tTDFKekVJVjFuWHJPcHhUemdnMWphOXdlTHpmUzYyMEFPM2E2RmtxSHk2SG0xaTZPaUdVVmJHLVdPUkdDNndJcFpmY3k5MU1WUlVlQ0VRYXhfdWVKOGpCLU5QNEw2TE9SNXpzSjJGeVVEcmtoWXVmdmtQZXRNbXJlM3pRc0xpdGxjZk1yaWdGOEg5eU1hQmR2QVdNN0EwVUNBUy1aQVFqQ0g1dHpxZ3pveFN3ZjlWeG0?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "You can be aggressive again with stocks, says Morgan Stanley's Mike Wilson",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjFXQ21PYjgyN3hDM0dtU3BQaGNlMzJyYmVtUjZmUDFfSWNfNWV2M1k2M0V6T3ZKanRzUFlmU3pxTlB4X043Qi1HSlJiV1lSYjJCWjJyd2hFcTZVSWpYNUNyVDNSdHhIM2JvZ3NUanpvOTQxMlhBQVF5Q2QwUlJ1NUxOZ3JUTVh0c1NrY05ocXlJYmhnNXI0Ti1hNlZ1QjZOa1VObjQzQ0Z3d3lDOHhSWW4wTEJCQQ?oc=5",
-   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

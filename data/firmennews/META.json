@@ -1,9 +1,37 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meta loses court fight against EU ban on targeted advertising",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSktqdHF2QUxPc0dTalMxY2JOYmJDejZLaTkzSEU5VXFaWTdBU0Q3VEJKLWFMY0tzSWdBaE5kVnBERi1VVEVYMnpVSGVlYkJiZmh3SUJUaFlQelNNV0dOQWhadkZIazR1YlYwbS1pbDJvVlEtZFRDMUlkLUlXUnZVM1h6TlJCcDlUak1CejJsbVpRTEtPZWRWa19WZVpBQ3JXWnhrQ3Fmc04yaEI3?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta Loses EU Court Fight Over Facebook, Instagram Ad Data",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzN1WjNGOUh3Rko0M1VLVG52R3ZCWExYNjNnTEJMeHFYYmh2R21ZeFB3NmFGSkFFSXdqRXNQZkx2TU5qRmE5WWJ4NlhaWlBjV3NQQlEzaGZOd0lvazNPTnFYZVNDVUl5RVhCRHN2UmlxWlJabGlZRVdFMWN6Qm9BSEJ4dlpIZ0pXYTJLcnVOXzNyNlJ1YTMwYk5hTHFyZl9HR2pMcmlUVzc3TDM0?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta board ends Bosworth's officer status, CTO role unchanged",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTNHeGY5dW92ZWg0NWo2N2ZjeVpJa1JrbC1idV82emw0dXZqdnRpUjBfWG14dWFleXRRbGdxUXhfSXBqZWtUcFdpelFYaU9paWJWR19KenpvUXJCeFBvY21TYmwwMzlhSWw4LUZoaXl2Um5GenZpTWZHZkRrX2ZBd2ItQWZFUndjVDludTNLbkthVjJrZzZwZ3JvdjhDaC14?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
   {
    "titel": "Meta Says Model Muse Ember Is Now Better at Business Tasks",
    "quelle": "Bloomberg.com",
@@ -12,16 +40,16 @@
    "sprache": "en"
   },
   {
-   "titel": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR?oc=5",
+   "titel": "Meta launches Muse AI agent in EU",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
   {
-   "titel": "Meta launches Muse AI agent in EU",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+   "titel": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   }

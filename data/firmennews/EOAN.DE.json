@@ -1,7 +1,7 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,13 +10,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3plUVhKYmRkV2h6d2tld015RzJ4MHBnQXcwRVp6SjkzeHV1WlcwakszMF9KeXFJRktaWkVYMDBEMWJPdnlHakY1SEZOek42NzVpb3NXY2RpWVBSMWJLRno3LTRGOHFWbTdEeFA0VVdyWnU3N01IQmcyeFB5SmdoQXlkZGFfOEhZNGxna2RhZDN4MFI5Y0REMUd3WDVqWWgyUmRWYmh3dzdXeFk?oc=5",
    "datum": "2026-12-07",
    "sprache": "de"
-  },
-  {
-   "titel": "Drones scan homes to help cut energy bills",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCdnNOdmdjcnpmVDEzV2htbVBFMHVYa2ZMM2FEcjJXcXFqT1NleENhZlc1OWx0VnB0Rk82ZWJ0eEtSckdBeVdhSHV0YnN5RHRHLUtoTjRycG1NVVk?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
   }
  ]
 }

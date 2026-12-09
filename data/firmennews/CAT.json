@@ -1,7 +1,15 @@
 {
  "hub": "CAT",
  "name": "CATERPILLAR INC",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Caterpillar Invests in Georgia's Manufacturing Workforce – Company Announcement",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWdPalpwTk11VWtmMEJYcHRVYUZPaUc4amFCUWxVRVZja3NZQU0wd0dsem41cjJ3ZDg4QUozRElZbTVqbjh2TzB5UGFjVzJDbjd4c09mY3IwMGlUc2l2cjRGZFBTMHAzRHdNQnpsT2p3bWxJTWhVU3RkTnhrYlo2aDhDTDlzal9rSjg0cjk3MU1TZWJlX1ViMA?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  }
+ ]
 }

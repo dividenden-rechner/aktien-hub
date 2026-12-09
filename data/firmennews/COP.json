@@ -1,15 +1,7 @@
 {
  "hub": "COP",
  "name": "ConocoPhillips",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Oil firms warned they could be liable for damages Syria owes Marie Colvin family",
-   "quelle": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZllrRlZIamhUS2VmcGhlRzBDMlBEMGNsUWs2aE1aUjdfYkNvOXV5QTl4dGlTclBRQ0RxN1I5eTZjd05DS2liTV94NG5TMHJkaHVpYU1ENFlWeVhtNjQxYXNOSXpQdi1tc09oNlQ0RnpvMXJMdTljTlROYWRtMUZfVVMxYXNjNmRwYTFwVExqM3A3RUd2eS04NTJnaw?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

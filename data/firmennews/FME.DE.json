@@ -1,9 +1,16 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fresenius Medical Care: Leerverkäufer Viceroy nimmt Dialysekonzern FMC ins Visier",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcW1sSXYzQVZwanYxY3lEUm9MYm5ScEZrMTh0MGlQR3A4SndoT2d3YjFxbEZTcHNGRHFTNDFTTjY4OWotamw0SHB5WTR0RXRDSWNhZ0hkanU5Z1pmQm9zdTVwbzM0SnN2ekhpdE9WTXNCSC1DY3pXcjhMOWZLX2VIU0wyUEVfYVNMSWdnSVVmaGY3MGVLU0pGODNPbDI1WHA1RGpFVy04UEY2a3JLUWwzQnJEaE5VczRSNUtSRlc2aFBsODZJMjFFbUtxMzZFaFBaSUE3WGdvU3lEQQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "de"
+  },
   {
    "titel": "Fresenius Medical Care-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",

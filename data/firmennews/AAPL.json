@@ -1,9 +1,23 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc28yZ2dyeDRVTjZvTGFPTzVhUVR2RWtkb0duaEFScUwtbWJ3R0loMUEwN2Q0MDlkVzM1M0JTcmFlNnpCLUtOci1JQUM4anFJSktQOUU2aXlQdDFNTWFLVF9xSF8xdVdTX0N5MXlBMUVKMHo1Qm5jUnBiN2NPUGNpcEtHSUwtS1EtYS1HdG4tSmlNNW9hYnhPT3RVaGEySjFhbUlWZXRHemc5RGtUQV9vVERRQ0sxeWhyZ2prXzNveUNjRENL?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Apple, Texas Reach Deal to End iCloud, iTunes Sales Tax Case",
+   "quelle": "Bloomberg Tax",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1RMV1NFYWlRRmtFNnZuQlNkV1BPNDNuVzA5d2p0blpjbFlkWE1acDFkbHQ4ak9DNkZYV20wVG53LS0taldEZ2xReVZXYjNFNHdzUTNoaV9XaUFqNTdoaDY1T0VxOEFGbFRVUGFzS1JxaHRseWhPSUVuM3FYVUxjTkxod0JrZ2h3c3NPaUgyTTBybHhsZVQxOXd4TVRoWGc0UkxlempkcEU3cXhhOGc?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
    "quelle": "Unternehmen",
@@ -13,10 +27,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Apple Fans Wish Company Went Further With New Product(RED) Line",
+   "titel": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkliejMxNGEtRzhmSkw4WERJYzFqTWtxejlYOVpDbDBIWld5WnFBM0JXMVpJYlR2NFA1VDl2UlZ6Q1JLbUJpbEN5VUtLd1VLdVhMUG1RbzN0N3JnWklhY2xwdTZua0JiYWt1LWZmQ1U3UV92V1J6Rm8xSzQ4REk3em9hLVNna3BqOFpnY0NBcW10cGRRN2FCNk9BMG5wQVVEYVFkd183VTFqeG93M3NsT18zcHFBYkhCeFRTRzlqb2VfNEw3?oc=5",
-   "datum": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
@@ -42,13 +56,6 @@
    "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
   },
   {
    "titel": "Apple taps news publishers to power responses from Siri AI",

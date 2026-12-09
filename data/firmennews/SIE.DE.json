@@ -1,14 +1,14 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Siemens-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTdpLThBaEhmQTM4TmcydzNraWhOTUw3MFlnQWlYM3JTNjU1M2I0bmltNHlYdEl1NTFpbjBfZ1BvdUI0SUlHRm53X0tHLU5oOHJCckRsbm9HR2c0SzQwbzEzTmhnb3ZCTnI4WHVHSFVpdEowMzg5Z0xVX011UDhRUkhCZGlIY1ZUNzBMR1lWM2huWDNDcmxLWU10LU12Q01OM0VuUUhIanFsMDJhSkpj?oc=5",
-   "datum": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjV4NVZMenJZSHUzMHk5NEMya0J1cGZXdmQ2SHBjN2ZabEVVemRjNjRxZFJQME16Q284R0NtYjdab1dTSVc4U2wwMlVvcjdsMTFzT1RlcFBWRnF0OHdaN0stV3duT19Rc1RlYVlvSXdtemlGN3hmMG1NT0VpOFowOFV0RGt1WDB1bERwdjg0SVNrQUU1T0xabnkzT2ZHWEUyaTd3M09mdThveEN3dUJr?oc=5",
+   "datum": "2026-12-09",
    "sprache": "de"
   },
   {
@@ -33,13 +33,6 @@
    "sprache": "de"
   },
   {
-   "titel": "German machinery makers shift investment abroad as reforms lag, says VDMA",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc0xIZmFjNkJSRF9uRloxY0I5WHFRVUZHZ1dZejNrelVvN0ZjeXU3VmtEMEFWdHJ2UGI0RENIT1QtdlRQQXd1NldnQ2VEOHFqTFp3eV9YUHFVdGtkaE1hTnRuanRFZmZTRGdDTGRkaFB1SHBBVnhtV0RLUjBsMFpidlk5dkkwZnJQNy0wYjBVUzlMbDM3RFhzZlJ0Uk9hNUgxR2xrUXVjSy1YMWxKX1lXekxfd0hHTDZnSjJTUTNZYS1OYkd5Qzd2c3pR?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
    "titel": "Siemens Healthineers-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkhBLXhUWlhndDRlTlVLSDVibWZ6R1lXX1d6a0szSS1qT290Q0dOT3liUjVOaXRuV09vTHBFMGFDeUN1eUtZT0RnUV9ESGUyUldxcmt2cXN5aXVydlg0Ty15Q1d0Rkg2U2RiLUNLRGQ5cURhNXZZc2V2TjhfY0t6XzNTVE02M08zdXBMY2hkX09qZDEyaE5NOFN4TllMNndUNFhSUTZxSlAwcHBtblBfb0ZfOG44emp4N0xHS3Fzakg?oc=5",
@@ -58,6 +51,13 @@
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnUtdUdMc2plTnpZanV3bWFRaVVRc2hNZ1liS1duZXQwZmFUWWVtMlZ4d1loNXo1eEtMaFBibnpMZlNhTm9vcnFzWldwVEkxVnlpMW4xakhwbW5fd09XNXdkRUR6STFwdms4M21yb3hZVHJzWkFRTkcxSHVWZ2NGUTFHRlZ0OXBCb2NGUTEtYlR0aFlhSmF2M3piU1pvVENoZ1R0eTZwMFBfUHhRZl9YeE1tS0xyLWFUMndhVXpxbkdHd0Nj?oc=5",
    "datum": "2026-11-30",
+   "sprache": "en"
+  },
+  {
+   "titel": "Siemens’ U.S. automation chief on the exciting 'greenfield' era of data centers and factories — and how Silicon Valley has confused the country",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWngydlR3Zm81SHRIQ2NpT3NVRUZ5TjlJNnpsdmM1U3dtQ3BKRmhvdWNGNWVQcWs4Yi1TYkpfR1hyanBZaTk2dlBIT1RXUFZKNVN6N1BsWUxCT19PU1paQnpOV1VGLW45UUotaklJdmpZUmtYX0NHR1NPTHBDM3ZZSmtFazdRUmhEWS1JUkJveU9sR1ZKWFlOcnhBcndzVUF3OWM3NGZVUWRmb1hlTmxBRGNfR2Z0Zw?oc=5",
+   "datum": "2026-11-28",
    "sprache": "en"
   }
  ]
