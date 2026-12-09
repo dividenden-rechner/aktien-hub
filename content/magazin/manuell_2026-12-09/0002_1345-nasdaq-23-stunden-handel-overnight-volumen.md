@@ -7,6 +7,7 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Märkte
 typ: artikel
 quelle_name: "Berichterstattung zum Handelsstart der Nasdaq und Ankündigungen der Broker (Dezember 2026)"
+logo_file: assets/logos/nasdaq.mono.png
 ---
 Am Sonntag, dem 6. Dezember 2026, hat der Handel an den regulierten US-Börsen in den 23-Stunden-Betrieb gewechselt. Um 21 Uhr Ostküstenzeit öffneten die Märkte, fünf Tage pro Woche, mit einer einstündigen Wartungspause jeden Abend um 20 Uhr. Bisher lief der nächtliche Handel fast ausschließlich über private Handelssysteme, sogenannte ATS, die Käufer und Verkäufer direkt zusammenbrachten. Jetzt kommt er zurück an die Börsen.
 
