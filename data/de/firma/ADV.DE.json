@@ -1,0 +1,332 @@
+{
+ "n": "Adtran Networks SE",
+ "isin": "DE0005103006",
+ "land": "DE",
+ "sektor": "",
+ "gj": "2025-12-31",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+ "url": "https://www.adtran-networks.com",
+ "k": {
+  "abschreibungen": [
+   [
+    "2016-12-31",
+    39575000.0
+   ],
+   [
+    "2017-12-31",
+    46864000.0
+   ],
+   [
+    "2024-12-31",
+    83698000.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    49499000.0
+   ],
+   [
+    "2017-12-31",
+    49736000.0
+   ],
+   [
+    "2024-12-31",
+    52055000.0
+   ]
+  ],
+  "aktienrueckkauf": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2016-12-31",
+    444552000.0
+   ],
+   [
+    "2017-12-31",
+    464019000.0
+   ],
+   [
+    "2024-12-31",
+    670003000.0
+   ]
+  ],
+  "capex": [
+   [
+    "2016-12-31",
+    54214000.0
+   ],
+   [
+    "2017-12-31",
+    54573000.0
+   ],
+   [
+    "2024-12-31",
+    62495000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2016-12-31",
+    238947000.0
+   ],
+   [
+    "2017-12-31",
+    227021000.0
+   ],
+   [
+    "2024-12-31",
+    388166000.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2016-12-31",
+    0.44
+   ],
+   [
+    "2017-12-31",
+    -0.09
+   ],
+   [
+    "2024-12-31",
+    -1.2
+   ]
+  ],
+  "gewinn": [
+   [
+    "2016-12-31",
+    21532000.0
+   ],
+   [
+    "2017-12-31",
+    -4228000.0
+   ],
+   [
+    "2024-12-31",
+    -62701000.0
+   ]
+  ],
+  "kurzfr_verbindl": [
+   [
+    "2016-12-31",
+    141526000.0
+   ],
+   [
+    "2017-12-31",
+    184751000.0
+   ],
+   [
+    "2024-12-31",
+    164146000.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2016-12-31",
+    84871000.0
+   ],
+   [
+    "2017-12-31",
+    58376000.0
+   ],
+   [
+    "2024-12-31",
+    27040000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2016-12-31",
+    61350000.0
+   ],
+   [
+    "2017-12-31",
+    27134000.0
+   ],
+   [
+    "2024-12-31",
+    63045000.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2016-12-31",
+    23415000.0
+   ],
+   [
+    "2017-12-31",
+    19522000.0
+   ],
+   [
+    "2024-12-31",
+    -10200000.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2016-12-31",
+    -2517000.0
+   ],
+   [
+    "2017-12-31",
+    4037000.0
+   ],
+   [
+    "2024-12-31",
+    15824000.0
+   ]
+  ],
+  "umlaufvermoegen": [
+   [
+    "2016-12-31",
+    268361000.0
+   ],
+   [
+    "2017-12-31",
+    232639000.0
+   ],
+   [
+    "2024-12-31",
+    362861000.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2016-12-31",
+    566686000.0
+   ],
+   [
+    "2017-12-31",
+    514471000.0
+   ],
+   [
+    "2024-12-31",
+    438085000.0
+   ]
+  ],
+  "verbindlichkeiten": [
+   [
+    "2016-12-31",
+    205605000.0
+   ],
+   [
+    "2017-12-31",
+    236998000.0
+   ],
+   [
+    "2024-12-31",
+    281837000.0
+   ]
+  ],
+  "vorraete": [
+   [
+    "2016-12-31",
+    92800000.0
+   ],
+   [
+    "2017-12-31",
+    81694000.0
+   ],
+   [
+    "2024-12-31",
+    91142000.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2016-12-31",
+    442000.0
+   ],
+   [
+    "2017-12-31",
+    971000.0
+   ],
+   [
+    "2024-12-31",
+    5106000.0
+   ]
+  ],
+  "zinsertrag": [
+   [
+    "2016-12-31",
+    382000.0
+   ],
+   [
+    "2017-12-31",
+    186000.0
+   ],
+   [
+    "2024-12-31",
+    2118000.0
+   ]
+  ]
+ },
+ "belege": {
+  "abschreibungen": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "aktien_verw": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "aktienrueckkauf": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "bilanzsumme": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "capex": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "dividende_je_aktie": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "dividenden_gezahlt": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "eigenkapital": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "eps_verw": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "gewinn": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "kurzfr_verbindl": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "liquide_mittel": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "operativer_cf": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "operatives_ergebnis": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "steuern": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "umlaufvermoegen": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "umsatz": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "verbindlichkeiten": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "vorraete": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "zinsaufwand": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)",
+  "zinsertrag": "Muse Paket 6 (Finanzdaten, Bilanz/GuV)"
+ },
+ "abgerufen": "2026-12-09",
+ "human_review": "pending"
+}
