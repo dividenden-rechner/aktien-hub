@@ -25,13 +25,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (697)
+### Online (698)
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 09.12.2026 13:50 | Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent | [manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md) |
+| 09.12.2026 14:13 | Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung | [79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md) |
 | 09.12.2026 13:37 | Clorox kündigt Rückzug von Verwaltungschefin Kirsten Marriner an | [79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md) |
 | 09.12.2026 13:37 | Apollo Global Management kündigt wichtige Führungswechsel an | [79738790_2026-12-09/8662_1337-apollo-global-management-fuehrungswechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8662_1337-apollo-global-management-fuehrungswechsel.md) |
+| 09.12.2026 13:30 | Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent | [manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md) |
 | 09.12.2026 13:05 | Constellation Energy ernennt Daniel L. Eggers zum Präsidenten und COO | [79738790_2026-12-09/8694_1305-constellation-energy-praesident-coo-eggers.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8694_1305-constellation-energy-praesident-coo-eggers.md) |
 | 09.12.2026 12:11 | Lowe's will Marktanteile im 1-Billion-Dollar-Heimwerkermarkt steigern | [79738790_2026-12-09/8788_1211-lowes-investorentag-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8788_1211-lowes-investorentag-2026.md) |
 | 09.12.2026 12:09 | Lowe's stellt Wachstumsstrategie für US-Heimwerkermarkt vor und bestätigt Prognose | [79738790_2026-12-09/8790_1209-lowes-wachstumsstrategie-investorenkonferenz-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8790_1209-lowes-wachstumsstrategie-investorenkonferenz-2026.md) |
