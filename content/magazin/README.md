@@ -25,10 +25,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (701)
+### Online (702)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 20:15 | Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück | [manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md) |
 | 09.12.2026 20:00 | Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht | [manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md) |
 | 09.12.2026 18:16 | British American Tobacco weitet Aktienrückkaufprogramm um bis zu 1,5 Milliarden GBP aus | [79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md) |
 | 09.12.2026 17:25 | Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus | [79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md) |
