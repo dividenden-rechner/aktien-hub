@@ -29,7 +29,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 09.12.2026 20:00 | Fed erhöht den Leitzins zum zweiten Mal binnen drei Monaten | [manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md) |
+| 09.12.2026 20:00 | Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht | [manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md) |
 | 09.12.2026 18:16 | British American Tobacco weitet Aktienrückkaufprogramm um bis zu 1,5 Milliarden GBP aus | [79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md) |
 | 09.12.2026 17:25 | Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus | [79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md) |
 | 09.12.2026 14:13 | Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung | [79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md) |
