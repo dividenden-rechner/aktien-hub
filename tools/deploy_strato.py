@@ -3,7 +3,7 @@
 entfernte Dateien werden geloescht, aber nur solche, die dieses Skript selbst hochgeladen hat.
 Aufruf:  python3 tools/deploy_strato.py _site [--trocken]
 Noetig: STRATO_SFTP_HOST, STRATO_SFTP_USER, STRATO_SFTP_PASS (GitHub-Secrets), optional STRATO_SFTP_PORT (22) und STRATO_SFTP_DIR (Standard: Hauptverzeichnis)."""
-import argparse, hashlib, io, json, os, posixpath, sys, threading, time
+import argparse, hashlib, io, json, os, posixpath, socket, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import paramiko
 
@@ -25,7 +25,9 @@ def connect():
     port = int(os.environ.get("STRATO_SFTP_PORT", "22") or 22)
     for attempt in range(4):
         try:
-            t = paramiko.Transport((host, port)); t.banner_timeout = 30; t.connect(username=user, password=pw)
+            sock = socket.create_connection((host, port), timeout=30)   # ohne Timeout blieb ein Lauf am 09.12. ueber 30 Min. haengen
+            t = paramiko.Transport(sock); t.banner_timeout = 30; t.auth_timeout = 30; t.set_keepalive(15)
+            t.connect(username=user, password=pw)
             c = paramiko.SFTPClient.from_transport(t); c.get_channel().settimeout(120)
             return c
         except Exception as e:
