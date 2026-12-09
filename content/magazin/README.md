@@ -26,10 +26,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (703)
+### Online (704)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 22:09 | Adobe erzielt Rekordumsatz im Geschäftsjahr 2026 und gibt Ausblick auf 2027 | [79738790_2026-12-09/7790_2209-adobe-rekordumsatz-geschaeftsjahr-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7790_2209-adobe-rekordumsatz-geschaeftsjahr-2026.md) |
 | 09.12.2026 22:03 | Digital Realty garantiert Teraco-Kreditfazilitäten über 19,5 Milliarden Rand | [79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md) |
 | 09.12.2026 20:15 | Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück | [manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md) |
 | 09.12.2026 20:00 | Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht | [manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md) |
