@@ -42,6 +42,12 @@ Der Nachthandel ist dünn. Die SEC hat im August erst rund 0,9 Prozent des US-Ak
 
 Für Anleger gelten deshalb Regeln. An Nasdaq und NYSE Arca nehmen die Börsen nachts keine Market-Orders an, wer kaufen oder verkaufen will, muss ein Limit setzen. Kurse dürfen dem Vernehmen nach nur innerhalb eines Bandes von rund 20 Prozent um einen Referenzkurs gehandelt werden. Außerdem funktioniert der Nachthandel nur, wenn der eigene Broker ihn anbietet. Wer ihn nutzen will, muss das also dort prüfen. Welche deutschen Broker und Handelsplätze schon mitmachen, ist noch nicht überall klar.
 
+## Wie die Broker reagieren
+
+Die Broker gehen unterschiedlich vor, und genau daran zeigt sich, wie zersplittert der Nachthandel bleibt. Interactive Brokers hat am 6. Dezember sein eigenes Nachtziel „OVERNIGHT“ abgeschaltet und leitet Orders über sein Routing-System SMART jetzt auch an die neuen Börsensitzungen weiter, zusätzlich zu den außerbörslichen Handelsplätzen. Charles Schwab bietet über thinkorswim schon 24/5-Handel an, allerdings nur für rund 1.300 ausgewählte Aktien und ETFs. Der Konzernchef hat im Oktober gesagt, dass der Handel außerhalb der regulären Zeiten nur 1 bis 2 Prozent der Aktivität des Hauses ausmacht. Robinhood routet Nachtorders weiterhin an private Handelsplätze und plant einen 24/7-Handel über das eigene System Bruce ATS. Als Zeitraum nennt das Unternehmen Anfang 2027, vorbehaltlich der Regulierung.
+
+Für die Börsen geht es dabei auch um Marktdaten. Die Nasdaq hat Produkte wie Nasdaq Basic Plus und TotalView Plus aufgelegt, die die Handelsdaten der US-Börsen im erweiterten Handelstag bündeln. Die Solutions-Erlöse des Konzerns lagen im dritten Quartal 2026 bei 1,17 Milliarden US-Dollar. Wie viel davon der Nachthandel bringt, hängt davon ab, wie viele Anleger ihn tatsächlich nutzen.
+
 ## Der erste Handelstag
 
 Am Montag gaben die Futures auf den S&P 500 in der Nacht um rund 0,3 Prozent nach, Nvidia verlor etwa 1 Prozent, nachdem der Konzern am Freitag eine verspätete Einreichung seines Quartalsberichts angekündigt hatte. Das zeigt, wie der Nachthandel genutzt wird: Er reagiert auf Meldungen, die vorher bis zur nächsten Eröffnung warten mussten, bei geringem Umsatz.
@@ -64,3 +70,4 @@ Die Entwicklung geht über die jetzigen 23 Stunden hinaus. Fidelity will im komm
 - The Guardian, 6. Dezember 2026: Wall Street's opening bell sounds a different tune
 - Euronews, 1. Dezember 2026: US-Aktien fast rund um die Uhr, was 23 Stunden Handel Europäern bringt
 - Börsen-Zeitung, 27. Oktober 2026: Deutsche Börse bietet 24/7-Handel der Dax-40-Aktien an
+- Ankündigungen von Interactive Brokers, Charles Schwab und Robinhood zum Nachthandel sowie Nasdaq-Datenprodukte, Dezember 2026
