@@ -208,18 +208,18 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 6.59,
+     "wert": 4.22,
      "punkte": 3,
      "feld": "rendite"
     },
     "divwachstum": {
-     "wert": 1.3,
-     "punkte": 1,
+     "wert": -7.3,
+     "punkte": 0,
      "feld": "div_wachstum_5j"
     },
     "deckung": {
-     "wert": 69.0,
-     "punkte": 2,
+     "wert": 44.0,
+     "punkte": 3,
      "feld": "fcf_ausschuettung"
     },
     "schulden": {
