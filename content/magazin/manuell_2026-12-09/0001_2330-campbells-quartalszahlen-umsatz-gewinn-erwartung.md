@@ -1,19 +1,20 @@
 ---
 title: "Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent"
 description: "Campbell's hat das erste Quartal des Geschäftsjahres 2027 vorgelegt. Umsatz und bereinigter Gewinn je Aktie liegen leicht über den Erwartungen, der Gewinn ist gegenüber dem Vorjahr deutlich gesunken."
-date: 2026-12-09 13:30
+date: 2026-12-09 13:50
+aufmacher: ja
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Unternehmen
-typ: kurz
+typ: artikel
 quelle_name: "Quartalsmitteilung Campbell's Company (8-K, Exhibit 99.1)"
 logo_symbol: CPB
 logo_domain: thecampbellscompany.com
 logo_name: "Campbell's"
-image: assets/magazin/campbell-aufmacher-kelly-common.jpg
-image_alt: "Dosen und Lebensmittel im Supermarktregal, Symbolbild für Lebensmittelhersteller"
-image_credit: "Foto: Kelly Common auf Unsplash"
-image_source: "https://unsplash.com/de/@kellycommon"
+image: assets/magazin/campbell-folie-q1-27-kennzahlen.jpg
+image_alt: "Kennzahlen des ersten Quartals 2027 von Campbell's, Umsatz 2.643 Mio. USD, bereinigtes EBIT 279 Mio. USD, bereinigter Gewinn je Aktie 0,45 USD"
+image_credit: "Folie 5, Campbell's Company, Q1 FY2027 Earnings Presentation"
+image_source: "https://investor.thecampbellscompany.com"
 logo_file: assets/logos/cpb.png
 ---
 Campbell's hat die Zahlen für das erste Quartal des Geschäftsjahres 2027 vorgelegt, das am 1. November endete. Umsatz und bereinigter Gewinn je Aktie lagen leicht über den Erwartungen. Beim Gewinn zeigt sich aber, wie stark der Konzern unter Kostendruck steht: Das bereinigte Ergebnis vor Zinsen und Steuern fiel um 27,2 Prozent.
@@ -40,6 +41,10 @@ Positiv ist, dass Campbell's die Jahresprognose bestätigt hat. Konzernchef Mick
 ![Mick Beekhuizen, President und CEO von Campbell's](assets/magazin/cpb-ceo-mick-beekhuizen.png)
 
 *Foto: Campbell's Company (vom Unternehmen bereitgestellt)*
+
+![Segmentergebnisse Meals & Beverages und Snacks im ersten Quartal 2027](assets/magazin/campbell-folie-q1-27-segmente.jpg)
+
+*Folie 21, Campbell's Company, Q1 FY2027 Earnings Presentation. Meals & Beverages wächst organisch um 2,4 Prozent, Snacks schrumpft um 8,3 Prozent.*
 
 Die Aktie hatte vor den Zahlen an Wert verloren. Sie schloss am 8. Dezember an der Wall Street bei 22,81 US-Dollar und verlor damit 4,04 Prozent. Vorbörslich am 9. Dezember, als die Zahlen erschienen, lag sie bei 22,97 US-Dollar, ein Plus von 0,70 Prozent. Der Kurs in Euro an der Börse Frankfurt zeigt die letzten Wochen grob:
 
