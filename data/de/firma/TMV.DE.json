@@ -1,0 +1,237 @@
+{
+ "n": "TeamViewer SE",
+ "isin": "DE000A2YN900",
+ "land": "DE",
+ "sektor": "",
+ "gj": "2025-12-31",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+ "url": "https://www.teamviewer.com",
+ "k": {
+  "abschreibungen": [
+   [
+    "2024-12-31",
+    46169000.0
+   ],
+   [
+    "2025-12-31",
+    53837000.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2024-12-31",
+    156098000.0
+   ],
+   [
+    "2025-12-31",
+    156966000.0
+   ]
+  ],
+  "aktienrueckkauf": [
+   [
+    "2024-12-31",
+    137732000.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2024-12-31",
+    1070341000.0
+   ],
+   [
+    "2025-12-31",
+    1675784000.0
+   ]
+  ],
+  "capex": [
+   [
+    "2024-12-31",
+    5373000.0
+   ],
+   [
+    "2025-12-31",
+    5765000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "ebitda_ber": [
+   [
+    "2024-12-31",
+    296700000.0
+   ],
+   [
+    "2025-12-31",
+    325600000.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2024-12-31",
+    100485000.0
+   ],
+   [
+    "2025-12-31",
+    164879000.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2024-12-31",
+    0.77
+   ],
+   [
+    "2025-12-31",
+    0.75
+   ]
+  ],
+  "gewinn": [
+   [
+    "2024-12-31",
+    123081000.0
+   ],
+   [
+    "2025-12-31",
+    118248000.0
+   ]
+  ],
+  "kurzfr_verbindl": [
+   [
+    "2024-12-31",
+    547954000.0
+   ],
+   [
+    "2025-12-31",
+    842462000.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2024-12-31",
+    55265000.0
+   ],
+   [
+    "2025-12-31",
+    41569000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2024-12-31",
+    249178000.0
+   ],
+   [
+    "2025-12-31",
+    232986000.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2024-12-31",
+    61369000.0
+   ],
+   [
+    "2025-12-31",
+    62697000.0
+   ]
+  ],
+  "umlaufvermoegen": [
+   [
+    "2024-12-31",
+    134323000.0
+   ],
+   [
+    "2025-12-31",
+    123724000.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2024-12-31",
+    671422000.0
+   ],
+   [
+    "2025-12-31",
+    746774000.0
+   ]
+  ],
+  "verbindlichkeiten": [
+   [
+    "2024-12-31",
+    969856000.0
+   ],
+   [
+    "2025-12-31",
+    1510905000.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2024-12-31",
+    14724000.0
+   ],
+   [
+    "2025-12-31",
+    36165000.0
+   ]
+  ],
+  "zinsertrag": [
+   [
+    "2024-12-31",
+    853000.0
+   ],
+   [
+    "2025-12-31",
+    467000.0
+   ]
+  ]
+ },
+ "belege": {
+  "abschreibungen": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "aktien_verw": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "aktienrueckkauf": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "bilanzsumme": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "capex": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "dividende_je_aktie": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "dividenden_gezahlt": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "ebitda_ber": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "eigenkapital": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "eps_verw": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "gewinn": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "kurzfr_verbindl": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "liquide_mittel": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "operativer_cf": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "steuern": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "umlaufvermoegen": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "umsatz": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "verbindlichkeiten": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "zinsaufwand": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)",
+  "zinsertrag": "Muse Paket 7 (Finanzdaten, Bilanz/GuV)"
+ },
+ "abgerufen": "2026-12-09",
+ "human_review": "pending"
+}
