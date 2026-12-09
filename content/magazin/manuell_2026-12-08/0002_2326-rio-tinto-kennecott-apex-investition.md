@@ -7,7 +7,9 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Investitionen
 typ: kurz
 quelle_name: "Pressemitteilung Rio Tinto (Business Wire)"
-logo_file: assets/logos/rio.mono.png
+logo_symbol: RIO
+logo_domain: riotinto.com
+logo_name: "Rio Tinto"
 ---
 Rio Tinto investiert 2,9 Milliarden US-Dollar über neun Jahre in die Kupfermine Kennecott in den USA. Das Geld fließt in das Projekt Apex mit einer neuen Tagebau-Erweiterung, zusätzlichem Abraum, schwerem Gerät, mehr Kapazität für Absetzanlagen, Wassermanagement und Infrastruktur. Damit soll die Lebensdauer der Mine auf mindestens 2041 steigen.
 
