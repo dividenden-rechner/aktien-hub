@@ -19,6 +19,8 @@ logo_file: assets/logos/cpb.png
 ---
 Campbell's hat die Zahlen für das erste Quartal des Geschäftsjahres 2027 vorgelegt, das am 1. November endete. Umsatz und bereinigter Gewinn je Aktie lagen leicht über den Erwartungen. Beim Gewinn zeigt sich aber, wie stark der Konzern unter Kostendruck steht: Das bereinigte Ergebnis vor Zinsen und Steuern fiel um 27,2 Prozent.
 
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1.2em 0"><iframe src="https://www.youtube-nocookie.com/embed/bwApbltVu0k" title="Campbell's: Video zum ersten Quartal 2027" loading="lazy" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+
 Der Umsatz sank um 1,3 Prozent auf 2,64 Milliarden US-Dollar. Die Markterwartung lag bei 2,56 Milliarden US-Dollar, der Umsatz war also deutlich höher als erwartet, im Vergleich zum Vorjahr aber rückläufig. Organisch, also ohne Zukäufe und Währungseffekte, ging er um 1,5 Prozent zurück. Der Zukauf der Marke La Regina, abgeschlossen am 4. Mai 2026, steuerte 0,3 Prozentpunkte bei.
 
 Beim Gewinn ist die Lage enger. Der bereinigte Gewinn je Aktie lag bei 0,45 US-Dollar, nach 0,77 US-Dollar ein Jahr zuvor. Die Markterwartung hatte 0,42 US-Dollar vorgesehen. Der ausgewiesene Gewinn je Aktie nach den Bilanzregeln fiel auf 0,30 US-Dollar, nach 0,65 US-Dollar. Die Differenz kommt vor allem aus Kosten für Sparprogramme, Rohstoffbewertungen und Zinsaufwand im Zusammenhang mit dem Zukauf.
