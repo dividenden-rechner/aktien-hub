@@ -24,7 +24,19 @@ In ihren neuen Projektionen sehen die Notenbanker den Leitzins Ende 2027 im Mitt
 
 *Median des Dot Plots: Für Ende 2027 sehen die Notenbanker den Leitzins jetzt einen halben Prozentpunkt höher als im September, das entspricht zwei Schritten um je 0,25 Prozentpunkte.*
 
-Danach soll es wieder abwärts gehen: Für Ende 2028 erwarten die Notenbanker im Mittel 4,1 Prozent, für Ende 2029 dann 3,6 Prozent. Die Kerninflation sehen sie allerdings erst 2029 wieder beim Ziel von 2 Prozent. Warsh selbst gibt keine eigene Prognose ab, er berichte nur pflichtgemäß über die Projektionen seiner Kollegen. Im neuen Jahr will er die Kommunikation der Fed umbauen, der Dot Plot in seiner heutigen Form dürfte dann offenbar verschwinden.
+## So liest man den Dot Plot
+
+Im Dot Plot setzt jeder der 18 Teilnehmer der Fed-Sitzung anonym einen Punkt dafür, wo der Leitzins am Jahresende stehen sollte, gemessen an der Mitte der Zielspanne. Die heutige Spanne von 4,00 bis 4,25 Prozent entspricht 4,125 Prozent. Für 2026 liegen deshalb alle 18 Punkte auf dieser Linie, das Jahr ist mit der heutigen Sitzung abgeschlossen.
+
+![Original-Dot-Plot der Federal Reserve vom 9. Dezember 2026 mit den Zinsprognosen der 18 Sitzungsteilnehmer für 2026 bis 2029 und langfristig](/assets/magazin/fed-dotplot-original-dez-2026.png)
+
+*Dot Plot der Fed vom 9. Dezember 2026: Jeder Punkt steht für die Zinsprognose eines Teilnehmers zum Jahresende. Quelle: Federal Reserve, Summary of Economic Projections, Figure 2*
+
+Spannend ist die Spalte 2027. Acht Teilnehmer sehen den Leitzins Ende 2027 bei 4,875 Prozent, also drei weitere Erhöhungen. Neun setzen ihren Punkt bei 4,625 Prozent und damit zwei Schritte höher. Nur ein einziger Notenbanker rechnet mit sinkenden Zinsen. Das Lager der Falken ist also breit: Fast die Hälfte will sogar mehr als die zwei Schritte, die der Median zeigt. Im September hatte die Mitte der Prognosen für 2027 noch bei 4,125 Prozent gelegen, ganz ohne weitere Erhöhung.
+
+Ab 2028 gehen die Meinungen deutlich auseinander. Die Punkte streuen dann von 3,625 bis 4,875 Prozent, der Median liegt bei 4,1 Prozent. Für Ende 2029 sehen die Notenbanker im Mittel 3,6 Prozent. Langfristig halten sie einen Leitzins von 3,4 Prozent für neutral, im September waren es noch 3,2 Prozent. Auch das ist ein Signal: Die Zeit der sehr niedrigen Zinsen kommt nach Einschätzung der Fed so schnell nicht zurück.
+
+Hinter dem strafferen Kurs stehen die neuen Konjunkturprognosen. Das Wachstum für 2026 hob die Fed von 2,3 auf 2,9 Prozent an, für 2027 erwartet sie 2,5 Prozent. Die Kerninflation sehen die Notenbanker Ende 2027 bei 2,7 Prozent, im September waren es 2,5 Prozent. Das Ziel von 2 Prozent erreicht sie nach diesen Prognosen erst 2029. Die Arbeitslosenquote soll dabei nur leicht auf 4,2 Prozent steigen. Warsh selbst gibt keine eigene Prognose ab, er berichte nur pflichtgemäß über die Projektionen seiner Kollegen. Im neuen Jahr will er die Kommunikation der Fed umbauen, der Dot Plot in seiner heutigen Form dürfte dann offenbar verschwinden.
 
 ## Warsh: Die Finanzierungsbedingungen sind nicht straff
 
