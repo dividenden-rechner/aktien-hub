@@ -14,7 +14,7 @@ image: assets/magazin/fed-warsh-pressekonferenz.jpg
 image_alt: "Fed-Chef Kevin Warsh am Rednerpult der Federal Reserve vor US-Flagge und Fahne des Board of Governors"
 image_credit: "Foto: Federal Reserve"
 ---
-Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Überrascht hat das niemanden: Am Terminmarkt war der Schritt zuletzt zu rund 95 Prozent eingepreist. Spannend ist an diesem Abend vor allem, wie weit die Fed im kommenden Jahr noch gehen will.
+Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Überrascht hat das niemanden: Am Terminmarkt war der Schritt zuletzt zu rund 95 Prozent eingepreist. Entsprechend gelassen reagierte die Wall Street: Die Technologiebörse Nasdaq rutschte direkt nach der Entscheidung kurz unter 24.000 Punkte und lag wenige Minuten später rund 0,3 Prozent im Minus. Spannend ist an diesem Abend vor allem, wie weit die Fed im kommenden Jahr noch gehen will.
 
 ## Die Inflation lässt der Fed wenig Spielraum
 
