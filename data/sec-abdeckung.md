@@ -1,6 +1,6 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-06)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-09)
 
-Firmen mit Daten: **602** von 606. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **554**.
+Firmen mit Daten: **603** von 607. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **555**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -8,30 +8,30 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 
 | Kennzahl | mit Daten | davon aktuell |
 |---|---:|---:|
-| umsatz | 583 (97%) | 572 (95%) |
-| gewinn | 602 (100%) | 601 (100%) |
-| eps_verw | 584 (97%) | 573 (95%) |
-| dividende_je_aktie | 455 (76%) | 412 (68%) |
-| dividenden_gezahlt | 519 (86%) | 501 (83%) |
-| operativer_cf | 600 (100%) | 599 (100%) |
-| capex | 574 (95%) | 542 (90%) |
-| aktienrueckkauf | 560 (93%) | 477 (79%) |
-| aktien_verw | 587 (98%) | 578 (96%) |
-| schulden_lang | 546 (91%) | 517 (86%) |
-| liquide_mittel | 601 (100%) | 600 (100%) |
-| eigenkapital | 601 (100%) | 601 (100%) |
+| umsatz | 584 (97%) | 573 (95%) |
+| gewinn | 603 (100%) | 602 (100%) |
+| eps_verw | 585 (97%) | 574 (95%) |
+| dividende_je_aktie | 456 (76%) | 413 (68%) |
+| dividenden_gezahlt | 520 (86%) | 502 (83%) |
+| operativer_cf | 601 (100%) | 600 (100%) |
+| capex | 575 (95%) | 543 (90%) |
+| aktienrueckkauf | 561 (93%) | 478 (79%) |
+| aktien_verw | 588 (98%) | 579 (96%) |
+| schulden_lang | 547 (91%) | 518 (86%) |
+| liquide_mittel | 602 (100%) | 601 (100%) |
+| eigenkapital | 602 (100%) | 602 (100%) |
 | bruttogewinn | 267 (44%) | 223 (37%) |
-| operatives_ergebnis | 487 (81%) | 451 (75%) |
-| abschreibungen | 579 (96%) | 572 (95%) |
-| zinsaufwand | 552 (92%) | 441 (73%) |
-| steuern | 595 (99%) | 589 (98%) |
-| bilanzsumme | 601 (100%) | 600 (100%) |
-| umlaufvermoegen | 486 (81%) | 483 (80%) |
-| kurzfr_verbindl | 486 (81%) | 483 (80%) |
-| verbindlichkeiten | 443 (74%) | 431 (72%) |
-| vorraete | 365 (61%) | 340 (56%) |
-| gewinnruecklagen | 580 (96%) | 574 (95%) |
-| schulden_kurz | 480 (80%) | 393 (65%) |
+| operatives_ergebnis | 488 (81%) | 452 (75%) |
+| abschreibungen | 580 (96%) | 573 (95%) |
+| zinsaufwand | 553 (92%) | 442 (73%) |
+| steuern | 596 (99%) | 590 (98%) |
+| bilanzsumme | 602 (100%) | 601 (100%) |
+| umlaufvermoegen | 487 (81%) | 484 (80%) |
+| kurzfr_verbindl | 487 (81%) | 484 (80%) |
+| verbindlichkeiten | 444 (74%) | 432 (72%) |
+| vorraete | 366 (61%) | 341 (57%) |
+| gewinnruecklagen | 581 (96%) | 575 (95%) |
+| schulden_kurz | 481 (80%) | 394 (65%) |
 
 ## Lücken bei Kernkennzahlen (48)
 
