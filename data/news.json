@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-08T18:25:30.261124+00:00",
+ "updated": "2026-12-09T05:45:04.728406+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
+   "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
+   "date": "2026-12-09T10:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+   "link": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+   "date": "2026-12-09T08:10:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "Space Compass and ANT61 Sign Letter of Intent to Advance Rapid Satellite Tasking and Low-Latency Delivery of Observation Data",
+   "link": "https://space-compass.com/en/news/000092.html",
+   "date": "2026-12-09T02:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Monthly Biologics News & Articles | WuXi Biologics | December 2026",
+   "link": "https://www.wuxibiologics.com/cro-services/monthly-newsletter-biologics-december-2026/",
+   "date": "2026-12-08T21:51:26+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Bristol Myers Squibb Announces Dividend Increase",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
+   "date": "2026-12-08T21:16:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "ROG.SW",
    "name": "Roche",
@@ -1582,15 +1627,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics Germany site profile video",
-   "link": "https://www.wuxibiologics.com/wuxi-biologics-germany-site-profile-video/",
-   "date": "2026-11-27T07:13:52+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "Year-end Report 2025/26 (2025.9.1-2026.8.31)",
@@ -2245,19 +2281,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
@@ -2590,15 +2626,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung’s Latest Products Recognized by Consumer Technology Association Ahead of CES 2027",
-   "link": "https://news.samsung.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027",
-   "date": "2026-11-15T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "T",
    "name": "AT&T",
    "title": "AT&T Makes Holiday Shopping Easy with Gifts for Everyone and Every Budget",
@@ -2661,15 +2688,6 @@
    "link": "https://newsroom.kddi.com/english/ir-news/detail/kddi_ir-1263_4828.html",
    "date": "2026-11-13T06:30:00+00:00",
    "text": "Notice Regarding Results and Completion of Repurchase of Own Shares",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
-   "link": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
-   "date": "2026-11-12T23:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -3052,15 +3070,6 @@
    "title": "Notice Regarding Sale of Investment Securities",
    "link": "https://group.ntt/en/newsrelease/2026/11/09/261109b.html",
    "date": "2026-11-09T09:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "Five Companies Sign MOU for Collaboration Toward Realization of Mega-constellation Initiative ～Accelerating efforts to realize a range of satellite-based services and contribute to strengthening space infrastructure～",
-   "link": "https://group.ntt/en/newsrelease/2026/11/09/261109a.html",
-   "date": "2026-11-09T02:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -4544,15 +4553,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Announces Phase 3 ALOFT-IPF Trial Evaluating Admilparant in Adults with Idiopathic Pulmonary Fibrosis Met Primary Endpoint",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
-   "date": "2026-10-12T10:50:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "AXA, supported by the AXA Foundation for Human Progress, announces the creation of the Claude Bébéar Grand Prize, which will support two associations working in France to promote youth, equal opportunities, and civic engagement.",
@@ -4587,27 +4587,16 @@
    "date": "2026-10-11T00:00:00+00:00",
    "text": "With the Electric Urban Car Family, Volkswagen Group Design demonstrates how the strength of a multi-brand group can be combined with clearly differentiated brand identities. Built on a common technology platform, the Volkswagen ID. Polo and ID. Cross, the CUPRA Raval and the Škoda Epiq share more than 80% of their components while embodying the individual character and distinctive design language of their brands. Paris also marks Andreas Mindt’s first appearance in his role as Head of Volkswagen Group Design. Together with his team, he sets the strategic framework for the Group brands, ensuring that each brand retains a distinctive identity in terms of design, character and customer experience: “Our task at Volkswagen Group Design is to create the conditions for strong and distinctive brands. We leverage the Group’s scale, expertise and synergies wherever it makes sense, while strengthening what makes each brand unique. The Electric Urban Car Family brings this approach to life.”\nRead on\nConsumption data:\nID. Cross: combined electricity consumption 16.9-14.3 kWh/100 km; combined CO₂ emissions 0 g/km; CO₂ class: A\nŠkoda Epiq Sportline: Near-production concept vehicle. The model is not yet available for sale. /// Volkswagen ID. Cross: combined energy consumption 16.9–14.3 kWh/100 km, combined CO2 emissions 0 g/km, CO2 class A",
    "quelle": "RSS"
-  },
-  {
-   "sym": "CSCO",
-   "name": "Cisco",
-   "title": "Führungswechsel",
-   "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000156/csco-20261007.htm",
-   "date": "2026-10-09T20:08:49+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Führungswechsel",
-   "form": "8-K"
   }
  ],
  "errors": [
   {
    "sym": "PEP",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "PG",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "LLY",
@@ -4619,15 +4608,15 @@
   },
   {
    "sym": "PFE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MRK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "O",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "V",
@@ -4635,23 +4624,23 @@
   },
   {
    "sym": "JPM",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "CVX",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MCD",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "HD",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TXN",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AVGO",
@@ -4659,7 +4648,7 @@
   },
   {
    "sym": "CSCO",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MDLZ",
@@ -4671,159 +4660,159 @@
   },
   {
    "sym": "GOOGL",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SIE.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ALV.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MBG.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BMW.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BAS.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MUV2.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DHL.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ADS.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "RWE.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "EOAN.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DBK.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ASML.AS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MC.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "OR.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TTE.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SAN.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
@@ -4839,15 +4828,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AAL.L",
@@ -4855,7 +4844,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
