@@ -25,10 +25,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (698)
+### Online (702)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 17:25 | Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus | [79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md) |
+| 09.12.2026 15:27 | The Campbell's Company veröffentlicht angepasste Segmentdaten für Vorjahre | [79738790_2026-12-09/8472_1527-campbells-angepasste-segmentdaten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8472_1527-campbells-angepasste-segmentdaten.md) |
+| 09.12.2026 15:25 | The Campbell's Company passt Segmentberichterstattung rückwirkend an | [79738790_2026-12-09/8474_1525-campbells-anpassung-segmentberichterstattung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8474_1525-campbells-anpassung-segmentberichterstattung.md) |
+| 09.12.2026 15:23 | Campbell's meldet Umsatz- und Gewinnrückgang im ersten Quartal 2027 | [79738790_2026-12-09/8476_1523-campbells-quartalsergebnis-q1-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8476_1523-campbells-quartalsergebnis-q1-2027.md) |
 | 09.12.2026 14:13 | Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung | [79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md) |
 | 09.12.2026 13:50 | Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent | [manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md) |
 | 09.12.2026 13:37 | Clorox kündigt Rückzug von Verwaltungschefin Kirsten Marriner an | [79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md) |
