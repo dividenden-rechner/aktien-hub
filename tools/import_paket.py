@@ -37,7 +37,10 @@ def pruefen(r):
 def main():
     fin, unt, nn = sys.argv[1:4]
     raw = list(csv.reader(open(fin, encoding="utf-8-sig"), delimiter=";"))
-    H = raw[0]; rows = []; repariert = []
+    ALIAS = {"Aktien_Umlauf_Mio": "Aktien_Mio", "Eigenkapital_Aktionäre": "Eigenkapital", "Nettoverschuldung_ohne_Leasing": "Nettoverschuldung",
+             "Konzernergebnis_Aktionäre": "Konzernergebnis", "EPS_unverwässert": "EPS", "Finanzschulden_ohne_Leasing": "Finanzschulden",
+             "Freier_Cashflow_ausgewiesen": "Freier_Cashflow", "Sonderdividende_je_Aktie": "Sonderdividende"}   # Paket 4 Spaltennamen
+    H = [ALIAS.get(h, h) for h in raw[0]]; rows = []; repariert = []
     for v in raw[1:]:
         if not v: continue
         iN, iE, iA = H.index("Nettoverschuldung"), H.index("Eigenkapital"), H.index("Aktien_Mio")
