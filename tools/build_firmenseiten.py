@@ -504,7 +504,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
             f'{view}{div_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
             f'<p class="meta">Quellen: ' + ("Tagesübersicht der Börse Indonesien (IDX), Prüfberichte der Unternehmen (IDX-XBRL), Wechselkurse der EZB. Die Dividende je Aktie ist aus den gezahlten Dividenden und der Aktienzahl geschätzt." if f["sym"].endswith(".JK") else "Börsenkurse deutscher Handelsplätze, Geschäftsberichte der Unternehmen und Behörden (SEC, ESEF, Börsenaufsichten), Wechselkurse der EZB.") + " Alle Werte stehen so in den Daten; fehlende Werte sind weggelassen.</p>")
     h1 = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym, name, "../../")}<h1>{esc(name)} Aktie</h1></div>'
-    crumbs = f'<a href="../../">Start</a> › <a href="/dividende/">Dividenden</a> › <span aria-current="page">{esc(name)}</span>'
+    crumbs = f'<a href="../../">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <span aria-current="page">{esc(name)}</span>'
     return seitenrahmen(title, desc, url, h1, crumbs, body, kl, k, fu, 2, ld_html), title, desc, url
 
 
@@ -543,7 +543,8 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
         eintraege.append((u, t, d))
     for url_d, t_d, d_d, nm_d, html_d, sym_d in DIVSEITEN:
         h1_d = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym_d, nm_d, "../../../")}<h1>{esc(nm_d)}: Dividenden-Profil</h1></div>'
-        crumbs_d = f'<a href="../../../">Start</a> › <a href="../">{esc(nm_d)} Aktie</a> › <span aria-current="page">Dividende</span>'
+        firma_url = "/" + url_d.rsplit("dividende/", 1)[0]
+        crumbs_d = f'<a href="/">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <a href="{firma_url}">{esc(nm_d)}</a> › <span aria-current="page">Dividende</span>'
         body_d = f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym_d)}</p>{html_d}'
         ld_d = ""
         kl_d, k_d, f_d = B.rahmen(3)   # Kopf, Navigation und Fuß für die Tiefe drei
