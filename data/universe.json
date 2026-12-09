@@ -3290,6 +3290,12 @@
       "name": "Agree Realty",
       "cik": 917251,
       "sektor": "Real Estate"
+    },
+    {
+      "sym": "CPB",
+      "name": "The Campbell's Company",
+      "cik": 16732,
+      "sektor": "Consumer Staples"
     }
   ]
 }
