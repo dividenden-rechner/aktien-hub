@@ -188,6 +188,53 @@
    },
    "kurs_eur": 166.45,
    "stand": "2026-12-08"
+  },
+  {
+   "ticker": "CPB",
+   "name": "Campbell's",
+   "datum": "2026-12-09",
+   "seite": "aktien-hub/campbell-soup/",
+   "video": null,
+   "summe": 10,
+   "kriterien": {
+    "umsatz": {
+     "wert": 2.8,
+     "punkte": 1,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": -16.7,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 6.59,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 1.3,
+     "punkte": 1,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 69.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 5.33,
+     "punkte": 0,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 9.54,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 21.835,
+   "stand": "2026-12-08"
   }
  ]
 }
