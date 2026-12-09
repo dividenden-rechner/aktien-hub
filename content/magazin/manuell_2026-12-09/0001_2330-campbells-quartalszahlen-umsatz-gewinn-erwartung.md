@@ -36,7 +36,7 @@ Im Segment Meals & Beverages wuchs das Volumen um 3,3 Prozent, vor allem durch d
 
 Positiv ist, dass Campbell's die Jahresprognose bestätigt hat. Konzernchef Mick Beekhuizen sagte dazu:
 
-„Unsere Ergebnisse im ersten Quartal haben unsere Erwartungen leicht übertroffen, und wir bestätigen unsere Prognose für das Gesamtjahr. Angesichts einer dynamischen Verbrauchernachfrage und eines inflationären Umfelds machen unsere Teams Fortschritte.“
+<img src="/assets/magazin/cpb-ceo-mick-beekhuizen.png" alt="Mick Beekhuizen, CEO von Campbell's" width="72" height="72" loading="lazy" style="float:left;margin:2px 14px 4px 0;border-radius:50%"> „Unsere Ergebnisse im ersten Quartal haben unsere Erwartungen leicht übertroffen, und wir bestätigen unsere Prognose für das Gesamtjahr. Angesichts einer dynamischen Verbrauchernachfrage und eines inflationären Umfelds machen unsere Teams Fortschritte.“
 
 ![Segmentergebnisse Meals & Beverages und Snacks im ersten Quartal 2027](/assets/magazin/campbell-folie-q1-27-segmente.jpg)
 
