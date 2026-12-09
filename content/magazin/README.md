@@ -30,7 +30,6 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 09.12.2026 22:17 | KKR führt automatische Aufstockung für Aktienrückkaufprogramm ein | [79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md) |
 | 09.12.2026 22:10 | Adobe-Aktie bricht nachbörslich ein: Das Abo-Wachstum schrumpft auf ein Drittel | [manuell_2026-12-09/0004_2210-adobe-q4-2026-ausblick-abo-wachstum.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0004_2210-adobe-q4-2026-ausblick-abo-wachstum.md) |
 | 09.12.2026 22:03 | Digital Realty garantiert Teraco-Kreditfazilitäten über 19,5 Milliarden Rand | [79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md) |
 | 09.12.2026 20:15 | Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück | [manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md) |

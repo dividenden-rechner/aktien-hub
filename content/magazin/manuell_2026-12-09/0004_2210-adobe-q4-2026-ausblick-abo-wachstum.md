@@ -11,6 +11,11 @@ quelle_name: "Adobe Inc.: Ergebnismitteilung Q4 und Geschäftsjahr 2026, Investo
 logo_symbol: ADBE
 logo_name: "Adobe Inc."
 logo_file: assets/logos/adbe.png
+image: https://images.unsplash.com/photo-1759647323656-8b6de2c839fa?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y29sb3IlMjBncmFkaW5nJTIwd29ya3NwYWNlJTIwZHVhbCUyMG1vbml0b3JzfGVufDF8MHx8fDE3OTY4NTA5OTR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Photo editing color grading monitor workspace studio. Photographer adjusting image tones using professional software"
+image_credit: "Foto: Jakub Żerdzicki auf Unsplash"
+image_source: https://unsplash.com/photos/hands-typing-on-keyboard-near-computer-monitor-SMmh5eu8OlI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jakubzerdzicki?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Wer Photoshop oder Acrobat nutzt, zahlt dafür seit Jahren brav ein Abo. Genau dieses Geschäftsmodell gerät bei Adobe jetzt ins Stocken. Die Zahlen für das vierte Quartal fielen solide aus, der Ausblick des neuen Konzernchefs Anil Chakravarthy dagegen ernüchternd: Die jährlich wiederkehrenden Abo-Erlöse (ARR) sollen im Geschäftsjahr 2027 nur noch um rund 3 Prozent wachsen. Im abgelaufenen Jahr waren es noch 9,5 Prozent. Die Aktie, die schon im regulären Handel 5,7 Prozent auf 208,10 Dollar verloren hatte, fiel nachbörslich um weitere 8 Prozent auf gut 191 Dollar.
 
