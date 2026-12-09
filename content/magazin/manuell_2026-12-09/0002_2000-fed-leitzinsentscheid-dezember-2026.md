@@ -1,6 +1,6 @@
 ---
-title: "Fed erhöht den Leitzins zum zweiten Mal binnen drei Monaten"
-description: "Die US-Notenbank strafft weiter: Der Leitzins steigt um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent. Fed-Chef Kevin Warsh hält trotz schwächerem Arbeitsmarkt und Druck aus dem Weißen Haus am Kampf gegen die Inflation fest."
+title: "Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht"
+description: "Die US-Notenbank hebt den Leitzins einstimmig auf 4,00 bis 4,25 Prozent an. Überraschend straff fällt der Ausblick aus: Die Notenbanker rechnen für 2027 mit zwei weiteren Erhöhungen."
 date: 2026-12-09 20:00
 aufmacher: ja
 author: "Kilian Treß"
@@ -14,11 +14,19 @@ image: assets/magazin/fed-warsh-pressekonferenz.jpg
 image_alt: "Fed-Chef Kevin Warsh am Rednerpult der Federal Reserve vor US-Flagge und Fahne des Board of Governors"
 image_credit: "Foto: Federal Reserve"
 ---
-Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Überrascht hat das niemanden: Am Terminmarkt war der Schritt zuletzt zu rund 95 Prozent eingepreist. Entsprechend gelassen reagierte die Wall Street: Die Technologiebörse Nasdaq rutschte direkt nach der Entscheidung kurz unter 24.000 Punkte und lag wenige Minuten später rund 0,3 Prozent im Minus. Spannend ist an diesem Abend vor allem, wie weit die Fed im kommenden Jahr noch gehen will.
+Kevin Warsh macht ernst. Die US-Notenbank hebt den Leitzins zum zweiten Mal in diesem Jahr an, um 0,25 Prozentpunkte auf eine Spanne von **4,00 bis 4,25 Prozent**. Der Schritt selbst war am Terminmarkt zu rund 95 Prozent eingepreist und fiel einstimmig mit 12 zu 0 Stimmen. Die eigentliche Nachricht steckt im Ausblick: Die Notenbanker rechnen für das kommende Jahr mit **zwei weiteren Zinserhöhungen**, mehr als die meisten Analysten erwartet hatten. Die Wall Street reagierte zunächst verhalten, die Technologiebörse Nasdaq rutschte direkt nach der Entscheidung kurz unter 24.000 Punkte und lag wenige Minuten später rund 0,3 Prozent im Minus.
+
+## Der Dot Plot zeigt einen strafferen Kurs
+
+In ihren neuen Projektionen sehen die Notenbanker den Leitzins Ende 2027 im Mittel bei 4,625 Prozent, gemessen an der Mitte der Zielspanne. Im September lag dieser Wert noch bei 4,125 Prozent, damals war für 2027 kein weiterer Schritt vorgesehen. Am Terminmarkt waren zwei Schritte für 2027 schon vorher weitgehend eingepreist, die Fed zieht damit mit den Erwartungen der Anleger gleich und widerspricht der Hoffnung auf ein baldiges Ende der Straffung.
+
+![Median der Zinsprognosen der Fed für Ende 2026 und Ende 2027, Projektionen aus September und Dezember 2026](/assets/magazin/fed-dotplot-dez-2026.png)
+
+*Median des Dot Plots: Für Ende 2027 sehen die Notenbanker den Leitzins jetzt einen halben Prozentpunkt höher als im September, das entspricht zwei Schritten um je 0,25 Prozentpunkte.*
 
 ## Die Inflation lässt der Fed wenig Spielraum
 
-Der Grund für die zweite Erhöhung binnen drei Monaten ist die Teuerung. Der PCE-Preisindex, das bevorzugte Inflationsmaß der Notenbank, lag im Oktober bei 3,8 Prozent, die Kernrate ohne Energie und Lebensmittel bei 3,3 Prozent und damit so hoch wie seit drei Jahren nicht. Vom Zwei-Prozent-Ziel ist die Fed weit entfernt. Hohe Ölpreise im Zuge des Iran-Konflikts, neue Zölle und die gewaltigen Investitionen in Künstliche Intelligenz halten den Preisdruck hoch.
+Der Grund für die zweite Erhöhung binnen drei Monaten ist die Teuerung. Die Fed will mit dem Schritt eine zeitnahe Rückkehr der Inflation zu ihrem Ziel von 2 Prozent unterstützen. Der PCE-Preisindex, das bevorzugte Inflationsmaß der Notenbank, lag im Oktober bei 3,8 Prozent, die Kernrate ohne Energie und Lebensmittel bei 3,3 Prozent und damit so hoch wie seit drei Jahren nicht. Über 2 Prozent liegt der Index schon seit Februar 2021. Hohe Ölpreise im Zuge des Iran-Konflikts, neue Zölle und die gewaltigen Investitionen in Künstliche Intelligenz halten den Preisdruck hoch.
 
 Erst im September hatte die Fed den Leitzins erstmals seit Juli 2023 wieder angehoben, damals einstimmig von 3,50 bis 3,75 auf 3,75 bis 4,00 Prozent. Im Oktober legte sie eine Pause ein, zwei Mitglieder stimmten schon damals für einen weiteren Schritt. Damit holt die Notenbank einen Teil der Zinssenkungen aus dem Herbst 2025 zurück.
 
@@ -34,7 +42,7 @@ Hinzu kommt der politische Druck. Präsident Donald Trump fordert seit Wochen de
 
 ## Was der Zinsschritt für Dividendenanleger bedeutet
 
-Für Anleger ist der Schritt selbst eingepreist, entscheidend ist der Pfad danach. Viele Volkswirte rechnen mit mindestens einer weiteren Erhöhung im ersten Quartal 2027. Zehnjährige US-Staatsanleihen rentierten schon vor der Entscheidung knapp unter 5 Prozent. Das setzt vor allem zinssensible Dividendenwerte unter Druck: Versorger, Immobilienwerte wie REITs und Konsumgüterhersteller mit hoher Ausschüttung konkurrieren mit sicheren Anleihezinsen, und höhere Finanzierungskosten belasten Firmen mit viel Schulden. Wer auf Dividenden setzt, sollte deshalb stärker als sonst darauf achten, ob die Ausschüttung aus dem freien Cashflow gedeckt ist.
+Für Anleger zählt vor allem der Pfad danach, und der zeigt nach oben: Mit zwei weiteren Schritten läge der Leitzins Ende 2027 bei 4,50 bis 4,75 Prozent. Zehnjährige US-Staatsanleihen rentierten schon vor der Entscheidung knapp unter 5 Prozent. Das setzt vor allem zinssensible Dividendenwerte unter Druck: Versorger, Immobilienwerte wie REITs und Konsumgüterhersteller mit hoher Ausschüttung konkurrieren mit sicheren Anleihezinsen, und höhere Finanzierungskosten belasten Firmen mit viel Schulden. Wer auf Dividenden setzt, sollte deshalb stärker als sonst darauf achten, ob die Ausschüttung aus dem freien Cashflow gedeckt ist.
 
 Am Donnerstag folgen die US-Verbraucherpreise für November. Sie zeigen, ob die Fed mit ihrem Kurs Recht behält oder ob der Druck für weitere Schritte noch wächst.
 
