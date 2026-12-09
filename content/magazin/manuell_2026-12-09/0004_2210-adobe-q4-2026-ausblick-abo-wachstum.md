@@ -11,12 +11,12 @@ quelle_name: "Adobe Inc.: Ergebnismitteilung Q4 und Geschäftsjahr 2026, Investo
 logo_symbol: ADBE
 logo_name: "Adobe Inc."
 logo_file: assets/logos/adbe.png
-image: https://images.unsplash.com/photo-1759647323656-8b6de2c839fa?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y29sb3IlMjBncmFkaW5nJTIwd29ya3NwYWNlJTIwZHVhbCUyMG1vbml0b3JzfGVufDF8MHx8fDE3OTY4NTA5OTR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Photo editing color grading monitor workspace studio. Photographer adjusting image tones using professional software"
-image_credit: "Foto: Jakub Żerdzicki auf Unsplash"
-image_source: https://unsplash.com/photos/hands-typing-on-keyboard-near-computer-monitor-SMmh5eu8OlI?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@jakubzerdzicki?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/adobe-summit-aufmacher.jpg
+image_alt: "Bühne der Adobe-Summit-Konferenz mit großem Adobe-Summit-Schriftzug, ein Redner geht über die Bühne, Publikum im Vordergrund"
+image_credit: "Foto: Adobe"
 ---
+<!-- PRÜFEN: Aufmacher (Adobe-Summit-Bühne) und Porträt Anil Chakravarthy von Divi geliefert, Herkunft Adobe, Pressebilder, markierte Ausnahme, Rechte bestätigen. Aufmacher aus 576x324 px hochskaliert. -->
+
 Wer Photoshop oder Acrobat nutzt, zahlt dafür seit Jahren brav ein Abo. Genau dieses Geschäftsmodell gerät bei Adobe jetzt ins Stocken. Die Zahlen für das vierte Quartal fielen solide aus, der Ausblick des neuen Konzernchefs Anil Chakravarthy dagegen ernüchternd: Die jährlich wiederkehrenden Abo-Erlöse (ARR) sollen im Geschäftsjahr 2027 nur noch um rund 3 Prozent wachsen. Im abgelaufenen Jahr waren es noch 9,5 Prozent. Die Aktie, die schon im regulären Handel 5,7 Prozent auf 208,10 Dollar verloren hatte, fiel nachbörslich um weitere 8 Prozent auf gut 191 Dollar.
 
 ## Rekordumsatz, aber kaum mehr Gewinn
@@ -36,6 +36,11 @@ Am deutlichsten zeigt sich das im Kerngeschäft. Die Abo-Erlöse mit Kreativsoft
 Beim Umsatz peilt Adobe für 2027 27,9 bis 28,1 Mrd. Dollar an, rund 5 Prozent mehr. Allerdings hat das Geschäftsjahr eine zusätzliche Woche, die nach Firmenangaben rund 0,5 Mrd. Dollar Umsatz beisteuert. Ohne diesen Effekt bliebe ein Plus von etwa 3 Prozent. Die neu gestarteten KI-Angebote sollen ihre Erlöse von zuletzt mehr als 450 Mio. Dollar auf über 850 Mio. Dollar fast verdoppeln, gemessen am Gesamtgeschäft bleibt das aber ein kleiner Posten.
 
 ## Der neue Chef setzt auf Effizienz und Rückkäufe
+
+![Anil Chakravarthy, President und CEO von Adobe](/assets/magazin/adobe-anil-chakravarthy-portrait.png)
+*Anil Chakravarthy führt Adobe seit dem 1. Dezember 2026. Foto: Adobe*
+
+„Wir treten in das nächste Kapitel ein, mit der klaren Chance, bei Kreativität, Produktivität und der Orchestrierung von Kundenerlebnissen führend zu sein“, sagte Chakravarthy bei der Vorlage der Zahlen. Dafür will er Produkte, Vertrieb und Geschäftsmodell von Adobe auf das Zeitalter der KI-Agenten umbauen.
 
 Chakravarthy führt Adobe erst seit dem 1. Dezember, sein Vorgänger Shantanu Narayen ist in den Verwaltungsrat gewechselt, und auch der Finanzchefposten ist nur kommissarisch besetzt. Der neue Chef verspricht, die Profitabilität zu halten: Die bereinigte operative Marge soll bei rund 45 Prozent bleiben, der bereinigte Gewinn je Aktie auf 28,00 bis 28,20 Dollar steigen, ein Plus im mittleren Zehnerprozentbereich. Getragen wird das auch von Aktienrückkäufen. Allein 2026 kaufte Adobe für 8,8 Mrd. Dollar eigene Aktien zurück, die Zahl der ausstehenden Aktien sank um 7 Prozent. Eine Dividende zahlt Adobe nicht.
 
