@@ -7,7 +7,9 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Übernahmen
 typ: kurz
 quelle_name: "Pressemitteilung Franco-Nevada (PR Newswire)"
-logo_file: assets/logos/franco-nevada.mono.png
+logo_symbol: FNV
+logo_domain: franco-nevada.com
+logo_name: "Franco-Nevada"
 ---
 Franco-Nevada hat einen Silberstrom-Vertrag mit Rio Tinto abgeschlossen. Der Vertrag bezieht sich auf Silber aus der Kupfermine Kennecott bei Salt Lake City in Utah, einschließlich der Mine Bingham Canyon. Die Tochtergesellschaft Franco-Nevada International zahlt eine Vorauszahlung von 2,75 Milliarden US-Dollar bei Abschluss. Der Abschluss ist für Dezember 2026 vorgesehen.
 
