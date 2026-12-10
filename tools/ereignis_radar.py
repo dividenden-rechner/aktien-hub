@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Ereignis-Radar (TEST): sucht bei Google News nach Ereignissen statt nach Firmennamen.
+"""Ereignis-Radar: sucht bei Google News nach Ereignissen statt nach Firmennamen.
 
 Rund 30 Suchanfragen (deutsch und englisch, letzte 48 Stunden) wie "raises quarterly dividend", "Aktienrueckkauf",
 "names new CEO". In den Treffern wird nach allen Firmen aus dem Aktien-Hub (data/kennzahlen.json) gesucht.
 Treffer von Pressediensten (Business Wire, PR Newswire, GlobeNewswire, EQS ...) sind die Pressemitteilung selbst.
 
-Schreibt NUR zwei Dateien, veroeffentlicht nichts und aendert keine Artikel:
+Schreibt zwei Dateien (veroeffentlicht selbst nichts; daraus entstehen Kurzmeldungen und die Seite /dividenden-news/):
   data/ereignis-radar.json   alle erkannten Ereignisse (je Firma und Thema eins, Berichte zusammengefasst)
   data/dividenden-news.json  nur Dividenden-Meldungen, mit Art (Erhoehung, Kuerzung, Aussetzung ...)
 Aeltere Eintraege (14 Tage) bleiben erhalten, neue werden dazugemischt.
@@ -63,7 +63,8 @@ AUSSCHLUSS = re.compile(r"\bhopes?\b|rumou?r|gerücht|reportedly|\bcould\b|\bmay
                         r"ahead of|vorschau|ex-dividend date|ex-dividende|im überblick|wochenausblick|"
                         r"\?\s*$|\bfund\b|\bfd\b|\betf\b|closed-end|municipal|income trust|preferred shares|portfolio in|"
                         r"winners (&|and) losers|börse heute|heute:|dividendenbekanntmachungen|update:|roundup|reminds .{0,40}investors|"
-                        r"investor alert|class action notice|deadline", re.I)
+                        r"investor alert|class action notice|deadline|vor (den )?quartalszahlen|vor (den )?zahlen|setzt auf|stuft|coverage|nennt .{0,20}hürde|"
+                        r"dow jones|s&p 500|nasdaq 100|dax:|börse:|marktbericht", re.I)
 
 # Art der Dividenden-Meldung
 DIV_ART = [
@@ -117,8 +118,9 @@ def universum():
         n = sauber(_norm(v.get("name") or ""))
         if not n:
             continue
-        if n.isupper() and len(n) > 4:      # AGILENT TECHNOLOGIES -> Agilent Technologies
-            n = " ".join(w.capitalize() if len(w) > 3 else w for w in n.split())
+        if n.isupper() and len(n) > 4:      # AGILENT TECHNOLOGIES -> Agilent Technologies, Kuerzel wie BMW, IBM bleiben
+            n = " ".join(w if (len(w) <= 3 and w not in ("OLD", "NEW", "THE", "AND", "FOR", "ONE", "TWO", "SUN", "AIR", "OIL", "GAS", "BIG", "TOP", "WEST", "EAST"))
+                         or re.search(r"[\d&]", w) else w.capitalize() for w in n.split())
         worte = n.split()
         regs = []                            # (Regex, voller Name?)
         ende = r"(?![\w]|-(?!aktie|Aktie|AKTIE))"
@@ -309,7 +311,7 @@ def main():
         x["slug"] = slugs.get(x["sym"], "")
 
     stand = jetzt.isoformat(timespec="minutes")
-    json.dump({"stand": stand, "hinweis": "TEST: Ereignis-Radar aus Google News, veroeffentlicht nichts.", "abfragen": stat,
+    json.dump({"stand": stand, "hinweis": "Ereignis-Radar aus Google News; Grundlage fuer Kurzmeldungen (tools/gnews_kurz.py) und /dividenden-news/.", "abfragen": stat,
                "anzahl": len(liste), "ereignisse": liste}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     div = [{k: x.get(k) for k in ("id", "sym", "name", "land", "slug", "art", "titel", "quelle", "link", "zuerst", "anzahl_berichte", "original")}
            for x in liste if x["kategorie"] == "Dividende" and x.get("art") not in (None, "Meldung")]

@@ -35,6 +35,11 @@ jobs:
           if [ ! -f data/universe.json ] || ! grep -q '"fpi"' data/universe.json || [ -n "$(find data/universe.json -mtime +7)" ]; then
             python3 tools/kurzmeldungen.py --update-universe || echo "::warning::Liste nicht erneuert"
           fi
+      - name: Ereignis-Radar (Google News nach Dividende, Zahlen, Rueckkauf ... fuer alle Firmen im Aktien-Hub)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python3 tools/ereignis_radar.py
       - name: Kurzmeldungen erzeugen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -52,6 +57,7 @@ jobs:
         run: |
           python3 tools/fetch_logos.py
           python3 tools/build_magazin.py
+          python3 tools/build_dividenden_news.py || echo "::warning::Dividenden-News-Seite nicht gebaut"
       - name: Änderungen committen
         run: |
           git config user.name "kurz-bot"

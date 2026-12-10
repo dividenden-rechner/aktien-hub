@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Firmen-Nachrichten (Google News, tools/firmennews.py) als Ausloeser fuer Kurzmeldungen.
+"""Ereignis-Radar (Google News, tools/ereignis_radar.py) als Ausloeser fuer Kurzmeldungen.
 
 Die Medienberichte selbst werden nie abgeschrieben. Sie zeigen nur, DASS bei einer Firma etwas passiert ist.
 Ablauf je Ereignis:
-  1. Ereignis aus dem Titel erkennen (Dividende, Zahlen, Ausblick, Rueckkauf, Uebernahme, Management, Recht).
-     Titel ohne erkennbares Ereignis werden ignoriert.
-  2. Doppelte Berichte zusammenfassen: dieselbe Firma + dieselbe Themengruppe = ein Ereignis, egal wie viele
-     Portale es bringen (viele uebernehmen dieselbe IR-Meldung).
+  1./2. Der Radar hat Ereignisse schon erkannt und Berichte zusammengefasst (data/ereignis-radar.json):
+     dieselbe Firma + dasselbe Thema = ein Ereignis, egal wie viele Portale es bringen.
   3. Ueberspringen, wenn die Pressemitteilung schon ueber SEC/IR-Feed (data/news.json) hereingekommen ist
      oder es schon eine Meldung zur Firma und Themengruppe gibt.
   4. Original-Pressemitteilung per Websuche suchen, Seite holen und pruefen. Nur daraus wird geschrieben.
@@ -16,11 +14,13 @@ import glob, json, os, re
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FN_DIR = os.path.join(ROOT, "data", "firmennews")
+RADAR_IN = os.path.join(ROOT, "data", "ereignis-radar.json")
 NEWS = os.path.join(ROOT, "data", "news.json")
 RADAR = os.path.join(ROOT, "data", "themen-radar.json")
 MAX_TAGE = 2          # nur Berichte von heute und gestern
 SPERRE_TAGE = 3       # dieselbe Firma + Themengruppe: so lange nur ein Ereignis
+MIN_WERT_EUR = 5e9    # kleinere Firmen nur, wenn sie auf Watchlist oder Prioritaetenliste stehen
+MAX_PRO_LAUF = 12     # hoechstens so viele Radar-Ereignisse pro Lauf (jede Suche kostet Kontingent)
 
 # Ereignis -> Kategorie des Kurzmeldungs-Agenten (CATEGORIES in kurzmeldungen.py)
 EREIGNISSE = [
@@ -102,54 +102,48 @@ def _pm_vorhanden(sym, grp, news_items, cut):
 
 
 def candidates(done, log):
-    """Ein Kandidat je Firma und Themengruppe. Schluessel: gnews:<SYM>:<gruppe>:<datum>."""
-    heute = datetime.now(timezone.utc).date()
-    grenze = heute - timedelta(days=MAX_TAGE - 1)
-    sperre = (heute - timedelta(days=SPERRE_TAGE)).isoformat()
+    """Ein Kandidat je Radar-Ereignis der letzten MAX_TAGE Tage. Schluessel: gnews:<SYM>:<gruppe>:<datum>."""
+    jetzt = datetime.now(timezone.utc)
+    grenze = (jetzt - timedelta(days=MAX_TAGE)).isoformat()
+    sperre = (jetzt.date() - timedelta(days=SPERRE_TAGE)).isoformat()
     news_items = _load(NEWS, {"items": []}).get("items", [])
-    cut_pm = datetime.now(timezone.utc) - timedelta(days=SPERRE_TAGE)
+    cut_pm = jetzt - timedelta(days=SPERRE_TAGE)
     gesperrt = set()
     for k, v in done.items():
         if k.startswith("gnews:") and v >= sperre:
             p = k.split(":")
             if len(p) >= 3:
                 gesperrt.add((p[1], p[2]))
-    ereignisse = {}
-    for f in sorted(glob.glob(os.path.join(FN_DIR, "*.json"))):
-        d = _load(f, {})
-        sym, name = d.get("hub") or "", d.get("name") or ""
-        for m in d.get("meldungen", []):
-            if m.get("typ") == "pm":          # Pressemitteilungen laufen schon ueber data/news.json
-                continue
-            try:
-                tag = datetime.strptime(m.get("datum", ""), "%Y-%m-%d").date()
-            except ValueError:
-                continue
-            if tag < grenze:
-                continue
-            if not nennt_firma(m.get("titel", ""), name, sym):
-                continue
-            cat = ereignis(m.get("titel", ""))
-            if not cat:
-                continue
-            key = (sym, gruppe(cat))
-            e = ereignisse.setdefault(key, {"sym": sym, "name": name, "cat": cat, "tag": tag, "berichte": []})
-            e["berichte"].append({"titel": m.get("titel", ""), "quelle": m.get("quelle", ""), "link": m.get("link", ""), "datum": m.get("datum", "")})
-            if tag > e["tag"]:
-                e["tag"] = tag
-    out, uebersprungen = [], 0
-    for (sym, grp), e in ereignisse.items():
+    kenn = _load(os.path.join(ROOT, "data", "kennzahlen.json"), {}).get("werte", {})
+    prio = _load(os.path.join(ROOT, "data", "kurz-prioritaet.json"), {})
+    wichtig = set(prio.get("ki", [])) | set(prio.get("asien_behalten", [])) | set(_load(os.path.join(ROOT, "data", "ir-watchlist.json"), {}).get("tickers", []))
+    wichtig |= {f.get("sym") for f in _load(os.path.join(ROOT, "data", "feeds.json"), {"feeds": []}).get("feeds", [])}
+    out, uebersprungen, klein = [], 0, 0
+    for e in _load(RADAR_IN, {}).get("ereignisse", []):
+        if e.get("zuerst", "") < grenze:
+            continue
+        if e.get("kategorie") == "Dividende" and e.get("art") in (None, "Meldung"):
+            continue                       # Kommentare zur Dividende, keine Nachricht
+        sym, grp = e["sym"], gruppe(e["kategorie"])
+        if sym not in wichtig and ((kenn.get(sym) or {}).get("boersenwert_eur") or 0) < MIN_WERT_EUR:
+            klein += 1
+            continue
         if (sym, grp) in gesperrt or _pm_vorhanden(sym, grp, news_items, cut_pm):
             uebersprungen += 1
             continue
-        key = f"gnews:{sym}:{grp}:{e['tag'].isoformat()}"
+        key = f"gnews:{sym}:{grp}:{e['zuerst'][:10]}"
         if key in done:
             continue
-        e["berichte"].sort(key=lambda b: b["datum"], reverse=True)
-        out.append({"key": key, "sym": sym, "name": e["name"], "title": e["berichte"][0]["titel"], "link": "", "text": "",
-                    "when": e["tag"].isoformat(), "src": "gnews", "kat": e["cat"], "berichte": e["berichte"][:6]})
-    log(f"Firmen-Nachrichten: {len(out)} Ereignisse neu, {uebersprungen} schon ueber Pressemitteilung/Meldung abgedeckt")
-    return out
+        berichte = [{"titel": b["titel"], "quelle": b["quelle"], "link": b["link"], "datum": (b.get("zeit") or "")[:10]}
+                    for b in sorted(e.get("berichte", []), key=lambda b: (not b.get("original"), b.get("zeit", "")))]
+        out.append({"key": key, "sym": sym, "name": e["name"], "title": e["titel"], "link": "", "text": "",
+                    "when": e["zuerst"], "src": "gnews", "kat": e["kategorie"], "berichte": berichte[:6],
+                    "_rang": (0 if e.get("original") else 1, -(e.get("anzahl_berichte") or 1), 0 if sym in wichtig else 1)})
+    # Pressemitteilung vorhanden, viele Berichte, wichtige Firma zuerst
+    out.sort(key=lambda c: c["_rang"])
+    log(f"Ereignis-Radar: {len(out)} Ereignisse neu ({min(len(out), MAX_PRO_LAUF)} in diesem Lauf), "
+        f"{uebersprungen} schon ueber Pressemitteilung/Meldung abgedeckt, {klein} kleine Firmen uebersprungen")
+    return out[:MAX_PRO_LAUF]
 
 
 def originalquelle(c, ia, log):

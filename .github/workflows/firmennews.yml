@@ -2,7 +2,6 @@ name: Firmen-Nachrichten
 on:
   schedule:
     - cron: "40 6 * * *"
-    - cron: "40 14 * * *"   # zweiter Lauf am Nachmittag: US-Meldungen fuer die Kurzmeldungen
   workflow_dispatch:
     inputs:
       nur:
