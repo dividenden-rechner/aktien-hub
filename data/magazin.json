@@ -19,6 +19,12 @@
    "date": "2026-12-09T22:47:00+01:00"
   },
   {
+   "slug": "arizona-tankstellen-versorgung-2024",
+   "title": "Arizona: Zweitniedrigste Großhandelspreise und Steuern in PADD 5 (2024)",
+   "sym": "",
+   "date": "2026-12-09T22:32:00+01:00"
+  },
+  {
    "slug": "keurig-dr-pepper-dividende",
    "title": "Keurig Dr Pepper zahlt weiter Dividende",
    "sym": "KDP",
@@ -53,6 +59,12 @@
    "title": "Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück",
    "sym": "KO",
    "date": "2026-12-09T20:15:00+01:00"
+  },
+  {
+   "slug": "fed-zinsentscheid-2026-12-09",
+   "title": "Fed-Zinsentscheid: Zielspanne bleibt bei 3,75 bis 4,00 Prozent",
+   "sym": "",
+   "date": "2026-12-09T20:00:00+01:00"
   },
   {
    "slug": "fed-leitzinsentscheid-dezember-2026",
@@ -221,6 +233,12 @@
    "title": "Volkswagen aktualisiert Prognose 2026 und plant Abbau von 15.000 Stellen",
    "sym": "VOW3.DE",
    "date": "2026-12-08T20:10:00+01:00"
+  },
+  {
+   "slug": "us-gasolinepreise-2027",
+   "title": "US-Gasolinepreise 2027 bei 3,52 $ pro Gallone, 3,84 $ 2026",
+   "sym": "",
+   "date": "2026-12-08T19:56:00+01:00"
   },
   {
    "slug": "genuine-parts-company-wachstumsstrategie",
@@ -439,6 +457,12 @@
    "date": "2026-12-04T18:30:00+01:00"
   },
   {
+   "slug": "us-erdgasstrom-rekord-2026",
+   "title": "US-Erdgasstrom 2026 um 4 % auf Rekordhoch",
+   "sym": "",
+   "date": "2026-12-04T09:11:00+01:00"
+  },
+  {
    "slug": "sony-aktienrueckkauf-november-2026",
    "title": "Sony Group kauft im November Aktien für 58,2 Milliarden Yen zurück",
    "sym": "SONY",
@@ -629,6 +653,18 @@
    "title": "Siemens Energy heißt jetzt Omterra: Was der Namenswechsel für Aktionäre bedeutet",
    "sym": "ENR.DE",
    "date": "2026-12-02T14:20:00+01:00"
+  },
+  {
+   "slug": "us-spritpreise-2026-11-30",
+   "title": "US-Spritpreise: Benzin fällt auf 3,50 US-Dollar je Gallone, Diesel fällt auf 5,47",
+   "sym": "",
+   "date": "2026-12-02T07:57:00+01:00"
+  },
+  {
+   "slug": "kalifornien-raffineriekapazitaet-2026-17-prozent",
+   "title": "Kaliforniens Raffineriekapazität 2026 um 17 % gesunken",
+   "sym": "",
+   "date": "2026-12-02T07:50:00+01:00"
   },
   {
    "slug": "ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028",
