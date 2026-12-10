@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2349
-Zugeordnet: **604** von 602. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
+Instrumente nach Filter: 2347
+Zugeordnet: **605** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -72,7 +72,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - PNR (Pentair plc): bester Kandidat PNE AG  NA O.N. DE000A0JBPG2 (0.65)
 - RBCAA (REPUBLIC BANCORP, INC.): bester Kandidat REDEIA CORPO       EO-,50 ES0173093024 (0.60)
 - RCL (ROYAL CARIBBEAN CRUISES LTD): bester Kandidat ROYAL UNIBREW NAM.   DK 2 DK0060634707 (0.53)
-- RGCO (RGC Resources, Inc.): bester Kandidat VULCAN ENERGY RESOURCES AU0000066086 (0.70)
+- RGCO (RGC RESOURCES, INC.): bester Kandidat VULCAN ENERGY RESOURCES AU0000066086 (0.70)
 - SLB (SLB LIMITED/NV): bester Kandidat SBO AG AT0000946652 (0.70)
 - SRCE (1st Source Corp): bester Kandidat FIRST SENSOR AG O.N. DE0007201907 (0.58)
 - STE (STERIS plc): bester Kandidat TENARIS S.A. DL 1 LU2598331598 (0.80)
