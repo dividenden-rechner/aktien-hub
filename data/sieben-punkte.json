@@ -96,6 +96,53 @@
    "stand": "2026-12-08"
   },
   {
+   "ticker": "HD",
+   "name": "Home Depot",
+   "datum": "2026-12-10",
+   "seite": "aktien-hub/home-depot/",
+   "video": null,
+   "summe": 14,
+   "kriterien": {
+    "umsatz": {
+     "wert": 4.5,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 1.9,
+     "punkte": 1,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 2.67,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 8.9,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 61.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 1.97,
+     "punkte": 2,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 4.34,
+     "punkte": 2,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 322.2,
+   "stand": "2026-12-08"
+  },
+  {
    "ticker": "MO",
    "name": "Altria",
    "datum": "2026-11-26",

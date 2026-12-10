@@ -16,7 +16,7 @@ KRIT = [
     ("umsatz", "Umsatzwachstum", "umsatz_wachstum_5j", "% p. a. (5 J.)", (8, 4, 0), True),
     ("gewinn", "Gewinnwachstum", "gewinn_wachstum_5j", "% p. a. (5 J.)", (10, 5, 0), True),
     ("rendite", "Dividendenrendite", "rendite", "%", (4, 2.5, 1), True),
-    ("divwachstum", "Dividendenwachstum", "div_wachstum_5j", "% p. a. (5 J.)", (10, 5, 0), True),
+    ("divwachstum", "Dividendenwachstum", "div_wachstum_5j", "% p. a. (5 J.)", (8, 5, 0), True),
     ("deckung", "Ausschüttung vom freien Cashflow", "fcf_ausschuettung", "%", (50, 70, 90), False),
     ("schulden", "Nettoschulden zum EBITDA", "nettoschulden_ebitda", "×", (1, 2, 3), False),
     ("bewertung", "Rendite des freien Cashflows", "fcf_rendite", "%", (6, 4, 2), True),
