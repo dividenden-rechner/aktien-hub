@@ -14,7 +14,7 @@ logo_domain: vikingtherapeutics.com
 foto_fokus: "private business jet airport runway"
 foto_branche: "Pharma"
 image: https://images.unsplash.com/photo-1770334655849-2c074d03d9c7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8cHJpdmF0ZSUyMGpldCUyMHRheGlpbmclMjBhaXJwb3J0JTIwcnVud2F5fGVufDF8MHx8fDE3OTY5Mjk1NDR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: A Dassault Falcon 2000EX on the runway at Engadin/St. Moritz Airport"
+image_alt: "Ein Geschäftsreisejet auf einer Landebahn vor verschneiten Bergen"
 image_credit: "Foto: David Syphers auf Unsplash"
 image_source: https://unsplash.com/photos/a-private-jet-on-a-snowy-runway-with-mountains-behind-nM0W2NP47BA?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@dsyphers?utm_source=dividenden-rechner&utm_medium=referral
