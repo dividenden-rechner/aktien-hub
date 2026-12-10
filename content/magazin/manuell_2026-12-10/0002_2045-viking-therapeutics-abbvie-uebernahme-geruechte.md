@@ -13,6 +13,11 @@ logo_name: "Viking Therapeutics"
 logo_domain: vikingtherapeutics.com
 foto_fokus: "private business jet airport runway"
 foto_branche: "Pharma"
+image: https://images.unsplash.com/photo-1770334655849-2c074d03d9c7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8cHJpdmF0ZSUyMGpldCUyMHRheGlpbmclMjBhaXJwb3J0JTIwcnVud2F5fGVufDF8MHx8fDE3OTY5Mjk1NDR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A Dassault Falcon 2000EX on the runway at Engadin/St. Moritz Airport"
+image_credit: "Foto: David Syphers auf Unsplash"
+image_source: https://unsplash.com/photos/a-private-jet-on-a-snowy-runway-with-mountains-behind-nM0W2NP47BA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@dsyphers?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Kurs 36,50 Euro (+14,2 % zum Vortag 31,95 Euro) aus deinem Börse-Express-Text, Stand 10.12.2026 19:52 Uhr. Börsenwert gerechnet mit 127,5 Mio. Aktien (SEC, Stand 15.10.2026) und EUR/USD 1,08. Viking ist noch nicht im Aktien-Hub, daher kein Monatschart. -->
 
