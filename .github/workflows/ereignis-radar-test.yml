@@ -1,0 +1,34 @@
+name: Ereignis-Radar (Test)
+# TEST: sucht bei Google News nach Ereignissen (Dividende, Zahlen, Rueckkauf ...) und gleicht sie mit allen Firmen im Aktien-Hub ab.
+# Schreibt nur data/ereignis-radar.json und data/dividenden-news.json. Veroeffentlicht nichts, aendert keine Artikel.
+on:
+  push:
+    branches: [ereignis-radar-test]
+    paths:
+      - "tools/ereignis_radar.py"
+      - "tools/radar.trigger"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ereignis-radar-test
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ereignisse suchen
+        run: python3 tools/ereignis_radar.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "radar-test"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ereignis-radar.json data/dividenden-news.json
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git commit -qm "Ereignis-Radar (Test) aktualisiert"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep $((i * 5)); done
+          exit 1

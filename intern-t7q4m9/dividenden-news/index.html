@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dividenden-News (Test)</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+  .dn-note{color:#5d6b78;font-size:14px;margin:0 0 14px}
+  .dn-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;font-size:14px}
+  .dn-bar select,.dn-bar input{font:inherit;font-size:14px;padding:6px 8px;border:1px solid #dfe5ea;border-radius:4px;background:#fff}
+  .dn-bar input{flex:1;min-width:160px}
+  .dn-bar .dn-n{color:#5d6b78;margin-left:auto}
+  table.dn{width:100%;border-collapse:collapse;font-size:14.5px;table-layout:fixed}
+  table.dn th,table.dn td{padding:9px 8px;border-bottom:1px solid #dfe5ea;text-align:left;vertical-align:top}
+  table.dn th{font-size:12px;font-weight:600;color:#5d6b78;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;user-select:none;white-space:nowrap}
+  table.dn th[aria-sort=ascending]::after{content:" ▲"}table.dn th[aria-sort=descending]::after{content:" ▼"}
+  table.dn col.c-dat{width:92px}table.dn col.c-firma{width:28%}table.dn col.c-art{width:120px}
+  .dn-firma{display:flex;gap:8px;align-items:center;min-width:0}
+  .dn-firma img{width:26px;height:26px;border-radius:5px;flex:none;object-fit:contain;background:#fff}
+  .dn-firma a,.dn-firma span{color:#14202b;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+  .dn-firma a:hover{color:#1a7a45;text-decoration:underline}
+  .dn-art{font-weight:600;font-size:13px}
+  .dn-art.Erhöhung,.dn-art.Erstmals,.dn-art.Sonderdividende{color:#1a7a45}
+  .dn-art.Kürzung,.dn-art.Aussetzung{color:#b3261e}
+  .dn-art.Beschluss,.dn-art.Meldung{color:#5d6b78}
+  .dn-titel a{color:#14202b;text-decoration:none}
+  .dn-titel a:hover{color:#1a7a45;text-decoration:underline}
+  .dn-meta{display:block;color:#5d6b78;font-size:12.5px;margin-top:2px}
+  .dn-pm{color:#1a7a45;font-weight:600}
+  .dn-leer{color:#5d6b78;padding:24px 0}
+  @media (max-width:700px){
+    table.dn thead{display:none}
+    table.dn,table.dn tbody,table.dn tr,table.dn td{display:block;width:100%}
+    table.dn tr{border-bottom:1px solid #dfe5ea;padding:8px 0}
+    table.dn td{border:0;padding:2px 0}
+    table.dn td.dn-d{color:#5d6b78;font-size:12.5px}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Dividenden-News</h1>
+  <p class="dn-note">Testseite: Dividenden-Meldungen zu den Firmen im Aktien-Hub, automatisch gesammelt. Mehrere Berichte zum selben Ereignis sind zusammengefasst, die Pressemitteilung der Firma steht vorn, wenn es eine gibt.</p>
+  <div class="dn-bar">
+    <select id="art" aria-label="Art der Meldung">
+      <option value="">Alle Arten</option>
+      <option>Erhöhung</option><option>Kürzung</option><option>Aussetzung</option>
+      <option>Sonderdividende</option><option>Erstmals</option><option>Beschluss</option><option>Meldung</option>
+    </select>
+    <select id="region" aria-label="Region">
+      <option value="">Alle Regionen</option>
+      <option value="US">USA</option><option value="DE">Deutschland</option><option value="EU">Europa ohne DE</option><option value="AS">Asien/Pazifik</option><option value="X">Sonstige</option>
+    </select>
+    <input type="search" id="q" placeholder="Firma suchen …">
+    <span class="dn-n" id="n"></span>
+  </div>
+  <table class="dn">
+    <colgroup><col class="c-dat"><col class="c-firma"><col class="c-art"><col></colgroup>
+    <thead><tr><th data-k="zuerst" aria-sort="descending">Datum</th><th data-k="name">Firma</th><th data-k="art">Art</th><th data-k="titel">Meldung</th></tr></thead>
+    <tbody id="liste"></tbody>
+  </table>
+  <p class="dn-leer" id="leer" hidden>Keine Meldungen für diese Auswahl.</p>
+  <p class="dn-note" id="stand"></p>
+</main>
+<script src="../../assets/logos.js"></script>
+<script>
+(function(){
+  var EU=["GB","FR","NL","CH","SE","DK","NO","FI","ES","IT","BE","AT","IE","PT","PL","LU"],AS=["JP","HK","CN","KR","TW","SG","AU","IN","ID","MY","TH","NZ"];
+  function region(l){return l==="US"?"US":l==="DE"?"DE":EU.indexOf(l)>=0?"EU":AS.indexOf(l)>=0?"AS":"X"}
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function dat(s){var d=new Date(s);return d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})+" "+d.toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})}
+  var ALLE=[],key="zuerst",dir=-1;
+  function render(){
+    var a=document.getElementById("art").value,r=document.getElementById("region").value,q=document.getElementById("q").value.toLowerCase().trim();
+    var L=ALLE.filter(function(x){return(!a||x.art===a)&&(!r||region(x.land)===r)&&(!q||(x.name+" "+x.sym).toLowerCase().indexOf(q)>=0)});
+    L.sort(function(x,y){var u=x[key]||"",v=y[key]||"";return(u<v?-1:u>v?1:0)*dir});
+    document.getElementById("liste").innerHTML=L.map(function(x){
+      var firma=x.slug?'<a href="../../aktien-hub/'+esc(x.slug)+'/">'+esc(x.name)+'</a>':'<span>'+esc(x.name)+'</span>';
+      var weitere=x.anzahl_berichte>1?" · "+(x.anzahl_berichte-1)+" weitere Bericht"+(x.anzahl_berichte>2?"e":""):"";
+      return '<tr><td class="dn-d">'+dat(x.zuerst)+'</td>'+
+        '<td><div class="dn-firma"><img src="../../assets/logos/hub/'+esc(x.sym)+'.png" alt="" loading="lazy" data-sym="'+esc(x.sym)+'" data-ph="'+esc((x.name||"?").charAt(0))+'">'+firma+'</div></td>'+
+        '<td><span class="dn-art '+esc(x.art)+'">'+esc(x.art)+'</span></td>'+
+        '<td class="dn-titel"><a href="'+esc(x.link)+'" target="_blank" rel="noopener nofollow">'+esc(x.titel)+'</a>'+
+        '<span class="dn-meta">'+(x.original?'<span class="dn-pm">Pressemitteilung</span> · ':'')+esc(x.quelle)+weitere+'</span></td></tr>';
+    }).join("");
+    document.getElementById("leer").hidden=L.length>0;
+    document.getElementById("n").textContent=L.length+" Meldungen";
+  }
+  document.querySelectorAll("table.dn th").forEach(function(th){th.onclick=function(){
+    var k=th.dataset.k;if(k===key)dir=-dir;else{key=k;dir=k==="zuerst"?-1:1}
+    document.querySelectorAll("table.dn th").forEach(function(t){t.removeAttribute("aria-sort")});
+    th.setAttribute("aria-sort",dir<0?"descending":"ascending");render()}});
+  ["art","region"].forEach(function(id){document.getElementById(id).onchange=render});
+  document.getElementById("q").oninput=render;
+  fetch("../../data/dividenden-news.json?v="+Math.floor(Date.now()/6e5)).then(function(r){return r.json()}).then(function(j){
+    ALLE=j.meldungen||[];
+    document.getElementById("stand").textContent="Stand: "+new Date(j.stand).toLocaleString("de-DE",{dateStyle:"medium",timeStyle:"short"})+" · letzte 14 Tage";
+    render();
+  }).catch(function(){document.getElementById("leer").hidden=false;document.getElementById("leer").textContent="Noch keine Daten. Der Testlauf hat die Datei noch nicht geschrieben."});
+})();
+</script>
+</body>
+</html>
