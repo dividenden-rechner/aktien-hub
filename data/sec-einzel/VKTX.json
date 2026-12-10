@@ -1,0 +1,3488 @@
+{
+ "ticker": "VKTX",
+ "cik": 1607678,
+ "name": "Viking Therapeutics, Inc.",
+ "branche": "Pharmaceutical Preparations",
+ "geschaeftsjahr_ende": "1231",
+ "aktien_ausstehend": [
+  {
+   "end": "2026-04-15",
+   "val": 116105643,
+   "accn": "0001193125-26-193315",
+   "fy": 2026,
+   "fp": "Q1",
+   "form": "10-Q",
+   "filed": "2026-04-30",
+   "frame": "CY2026Q1I"
+  },
+  {
+   "end": "2026-07-15",
+   "val": 116652937,
+   "accn": "0001193125-26-324219",
+   "fy": 2026,
+   "fp": "Q2",
+   "form": "10-Q",
+   "filed": "2026-07-29",
+   "frame": "CY2026Q2I"
+  },
+  {
+   "end": "2026-10-15",
+   "val": 127522189,
+   "accn": "0001193125-26-436432",
+   "fy": 2026,
+   "fp": "Q3",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "frame": "CY2026Q3I"
+  }
+ ],
+ "kennzahlen": {
+  "umsatz": {
+   "jahre": [
+    {
+     "wert": 0,
+     "ende": "2014-12-31",
+     "start": "2014-01-01",
+     "form": "10-K",
+     "eingereicht": "2016-03-08",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2015-12-31",
+     "start": "2015-01-01",
+     "form": "10-K",
+     "eingereicht": "2017-03-21",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2016-12-31",
+     "start": "2016-01-01",
+     "form": "10-K",
+     "eingereicht": "2018-03-07",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2017-12-31",
+     "start": "2017-01-01",
+     "form": "10-K",
+     "eingereicht": "2018-03-07",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 0,
+     "ende": "2015-03-31",
+     "start": "2015-01-01",
+     "form": "10-Q",
+     "eingereicht": "2016-05-10",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2015-06-30",
+     "start": "2015-04-01",
+     "form": "10-Q",
+     "eingereicht": "2016-08-11",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2015-09-30",
+     "start": "2015-07-01",
+     "form": "10-Q",
+     "eingereicht": "2016-11-10",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2016-03-31",
+     "start": "2016-01-01",
+     "form": "10-Q",
+     "eingereicht": "2017-05-10",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2016-06-30",
+     "start": "2016-04-01",
+     "form": "10-Q",
+     "eingereicht": "2017-08-09",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2016-09-30",
+     "start": "2016-07-01",
+     "form": "10-Q",
+     "eingereicht": "2017-11-08",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2017-03-31",
+     "start": "2017-01-01",
+     "form": "10-Q",
+     "eingereicht": "2018-05-09",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2017-06-30",
+     "start": "2017-04-01",
+     "form": "10-Q",
+     "eingereicht": "2017-08-09",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2017-09-30",
+     "start": "2017-07-01",
+     "form": "10-Q",
+     "eingereicht": "2017-11-08",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    },
+    {
+     "wert": 0,
+     "ende": "2018-03-31",
+     "start": "2018-01-01",
+     "form": "10-Q",
+     "eingereicht": "2018-05-09",
+     "konzept": "Revenues",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "forschung": {
+   "jahre": [
+    {
+     "wert": 19040000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 23559000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 31931000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 44981000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 54234000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 63806000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 101644000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 344955000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 18379000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 24103000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 23769000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 22785000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 41391000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 60153000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 89953000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 150150000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 115754000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 166804000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "ResearchAndDevelopmentExpense",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "verwaltung": {
+   "jahre": [
+    {
+     "wert": 7121000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 9128000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 10731000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 10701000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 16121000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 37021000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 49277000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 48387000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 8886000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 9970000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 10285000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 13771000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 14078000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 14421000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 8608000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 13975000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 16843000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    },
+    {
+     "wert": 20308000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "GeneralAndAdministrativeExpense",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "betriebskosten": {
+   "jahre": [
+    {
+     "wert": 26161000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 32687000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 42662000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 55682000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 70355000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 100827000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 150921000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 393342000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 27265000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 34073000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 34054000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 36556000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 55469000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 74574000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 98561000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 164125000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 132597000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    },
+    {
+     "wert": 187112000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "OperatingExpenses",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "operatives_ergebnis": {
+   "jahre": [
+    {
+     "wert": -26161000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -32687000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -42662000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -55682000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -70355000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -100827000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -150921000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -393342000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": -27265000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -34073000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -34054000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -36556000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -55469000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -74574000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -98561000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -164125000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -132597000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -187112000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "OperatingIncomeLoss",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "zinsertrag": {
+   "jahre": [],
+   "quartale": [
+    {
+     "wert": 7772000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "InvestmentIncomeInterest",
+     "einheit": "USD"
+    },
+    {
+     "wert": 4014000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "InvestmentIncomeInterest",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "nettoergebnis": {
+   "jahre": [
+    {
+     "wert": -22063000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -25779000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -39495000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -54990000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -68867000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -85895000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -109963000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -359639000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": -22534000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -27356000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -22250000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -24940000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -45629000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -65561000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -90787000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -158325000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -128022000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    },
+    {
+     "wert": -183186000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "NetIncomeLoss",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "eps": {
+   "jahre": [
+    {
+     "wert": -5.23,
+     "ende": "2014-12-31",
+     "start": "2014-01-01",
+     "form": "10-K",
+     "eingereicht": "2016-03-08",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -3.68,
+     "ende": "2015-12-31",
+     "start": "2015-01-01",
+     "form": "10-K",
+     "eingereicht": "2017-03-21",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.9,
+     "ende": "2016-12-31",
+     "start": "2016-01-01",
+     "form": "10-K",
+     "eingereicht": "2018-03-07",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.79,
+     "ende": "2017-12-31",
+     "start": "2017-01-01",
+     "form": "10-K",
+     "eingereicht": "2019-03-13",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.38,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.36,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.54,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.71,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": -0.07,
+     "ende": "2019-03-31",
+     "start": "2019-01-01",
+     "form": "10-Q",
+     "eingereicht": "2020-04-30",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.11,
+     "ende": "2019-06-30",
+     "start": "2019-04-01",
+     "form": "10-Q",
+     "eingereicht": "2020-07-29",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.08,
+     "ende": "2019-09-30",
+     "start": "2019-07-01",
+     "form": "10-Q",
+     "eingereicht": "2020-10-28",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.13,
+     "ende": "2020-03-31",
+     "start": "2020-01-01",
+     "form": "10-Q",
+     "eingereicht": "2021-04-28",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.13,
+     "ende": "2020-06-30",
+     "start": "2020-04-01",
+     "form": "10-Q",
+     "eingereicht": "2021-07-28",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.13,
+     "ende": "2020-09-30",
+     "start": "2020-07-01",
+     "form": "10-Q",
+     "eingereicht": "2021-11-03",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.19,
+     "ende": "2021-03-31",
+     "start": "2021-01-01",
+     "form": "10-Q",
+     "eingereicht": "2022-04-27",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.2,
+     "ende": "2021-06-30",
+     "start": "2021-04-01",
+     "form": "10-Q",
+     "eingereicht": "2021-07-28",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.17,
+     "ende": "2021-09-30",
+     "start": "2021-07-01",
+     "form": "10-Q",
+     "eingereicht": "2021-11-03",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    },
+    {
+     "wert": -0.21,
+     "ende": "2022-03-31",
+     "start": "2022-01-01",
+     "form": "10-Q",
+     "eingereicht": "2022-04-27",
+     "konzept": "EarningsPerShareBasicAndDiluted",
+     "einheit": "USD/shares"
+    }
+   ]
+  },
+  "kasse": {
+   "jahre": [
+    {
+     "wert": 24779000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 8377000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 29117000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 26371000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 36632000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 55516000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 26676000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 165810000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 43915000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 50347000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 26676000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 37940000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 33880000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 100376000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 165810000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 118116000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 125750000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    },
+    {
+     "wert": 677609000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "CashAndCashEquivalentsAtCarryingValue",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "kurzfr_anlagen": {
+   "jahre": [
+    {
+     "wert": 276741000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 267261000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 219269000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 175732000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 118853000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 306563000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 875936000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 539929000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 898348000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 880093000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 875936000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 813918000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 773844000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 614194000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 539929000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 484848000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 375913000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 282204000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "langfr_anlagen": {
+   "jahre": [],
+   "quartale": []
+  },
+  "umlaufvermoegen": {
+   "jahre": [
+    {
+     "wert": 302133000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 283501000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 256104000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 210528000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 167040000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 367225000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 907216000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 715598000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 945724000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 936649000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 907216000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 866023000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 827017000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 738703000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 715598000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 608209000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 517564000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    },
+    {
+     "wert": 972999000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "AssetsCurrent",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "bilanzsumme": {
+   "jahre": [
+    {
+     "wert": 302312000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 284256000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 256502000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 210662000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 168529000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 368490000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 908321000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 715729000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Assets",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 946839000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 937888000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 908321000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 866993000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 827851000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 739415000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 715729000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 608242000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 521898000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "Assets",
+     "einheit": "USD"
+    },
+    {
+     "wert": 977167000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "Assets",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "verbindlichkeiten": {
+   "jahre": [
+    {
+     "wert": 4562000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 7137000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 12158000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 8778000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 23207000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 20071000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 28043000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 76667000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 25859000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 26440000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 28043000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 20075000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 32390000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 26385000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 76667000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 106325000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 113581000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    },
+    {
+     "wert": 388567000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "Liabilities",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "eigenkapital": {
+   "jahre": [
+    {
+     "wert": 297750000,
+     "ende": "2018-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 277119000,
+     "ende": "2019-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 244344000,
+     "ende": "2020-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 201884000,
+     "ende": "2021-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2023-02-10",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 145322000,
+     "ende": "2022-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 348419000,
+     "ende": "2023-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 880278000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 639062000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 920980000,
+     "ende": "2024-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-07-24",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 911448000,
+     "ende": "2024-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 880278000,
+     "ende": "2024-12-31",
+     "start": null,
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 846918000,
+     "ende": "2025-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 795461000,
+     "ende": "2025-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 713030000,
+     "ende": "2025-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 639062000,
+     "ende": "2025-12-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 501917000,
+     "ende": "2026-03-31",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 408317000,
+     "ende": "2026-06-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    },
+    {
+     "wert": 588600000,
+     "ende": "2026-09-30",
+     "start": null,
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "StockholdersEquity",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "operativer_cashflow": {
+   "jahre": [
+    {
+     "wert": -18755000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -24752000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -21777000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -47586000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -48397000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -73376000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -87790000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -278685000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": -5303000,
+     "ende": "2018-03-31",
+     "start": "2018-01-01",
+     "form": "10-Q",
+     "eingereicht": "2019-05-02",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -3152000,
+     "ende": "2019-03-31",
+     "start": "2019-01-01",
+     "form": "10-Q",
+     "eingereicht": "2020-04-30",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -4302000,
+     "ende": "2020-03-31",
+     "start": "2020-01-01",
+     "form": "10-Q",
+     "eingereicht": "2021-04-28",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -10876000,
+     "ende": "2021-03-31",
+     "start": "2021-01-01",
+     "form": "10-Q",
+     "eingereicht": "2022-04-27",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -10530000,
+     "ende": "2022-03-31",
+     "start": "2022-01-01",
+     "form": "10-Q",
+     "eingereicht": "2023-04-26",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -24643000,
+     "ende": "2023-03-31",
+     "start": "2023-01-01",
+     "form": "10-Q",
+     "eingereicht": "2024-04-25",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -6134000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -52331000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    },
+    {
+     "wert": -113976000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "NetCashProvidedByUsedInOperatingActivities",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "aktienverguetung": {
+   "jahre": [
+    {
+     "wert": 2608000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 3743000,
+     "ende": "2019-12-31",
+     "start": "2019-01-01",
+     "form": "10-K",
+     "eingereicht": "2021-02-17",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 5818000,
+     "ende": "2020-12-31",
+     "start": "2020-01-01",
+     "form": "10-K",
+     "eingereicht": "2022-02-09",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 6100000,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 8673000,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 16750000,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 29712000,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 40818000,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 4481000,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 7981000,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 7082000,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 8982000,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 11348000,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 13547000,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 7336000,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 10337000,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 11133000,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    },
+    {
+     "wert": 17892000,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "ShareBasedCompensation",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "kapitalerhoehung": {
+   "jahre": [
+    {
+     "wert": 25392500,
+     "ende": "2015-12-31",
+     "start": "2015-01-01",
+     "form": "10-K",
+     "eingereicht": "2017-03-21",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    },
+    {
+     "wert": 11548518,
+     "ende": "2016-12-31",
+     "start": "2016-01-01",
+     "form": "10-K",
+     "eingereicht": "2018-03-07",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    },
+    {
+     "wert": 22352000,
+     "ende": "2017-12-31",
+     "start": "2017-01-01",
+     "form": "10-K",
+     "eingereicht": "2019-03-13",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    },
+    {
+     "wert": 296607000,
+     "ende": "2018-12-31",
+     "start": "2018-01-01",
+     "form": "10-K",
+     "eingereicht": "2020-02-26",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 2540000,
+     "ende": "2017-03-31",
+     "start": "2017-01-01",
+     "form": "10-Q",
+     "eingereicht": "2018-05-09",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    },
+    {
+     "wert": 58822000,
+     "ende": "2018-03-31",
+     "start": "2018-01-01",
+     "form": "10-Q",
+     "eingereicht": "2019-05-02",
+     "konzept": "ProceedsFromIssuanceOfCommonStock",
+     "einheit": "USD"
+    }
+   ]
+  },
+  "aktien_gewichtet": {
+   "jahre": [
+    {
+     "wert": 77197680,
+     "ende": "2021-12-31",
+     "start": "2021-01-01",
+     "form": "10-K",
+     "eingereicht": "2024-02-07",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 76833630,
+     "ende": "2022-12-31",
+     "start": "2022-01-01",
+     "form": "10-K",
+     "eingereicht": "2025-02-26",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 94346991,
+     "ende": "2023-12-31",
+     "start": "2023-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 109037122,
+     "ende": "2024-12-31",
+     "start": "2024-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 112667303,
+     "ende": "2025-12-31",
+     "start": "2025-01-01",
+     "form": "10-K",
+     "eingereicht": "2026-02-11",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    }
+   ],
+   "quartale": [
+    {
+     "wert": 99845733,
+     "ende": "2023-09-30",
+     "start": "2023-07-01",
+     "form": "10-Q",
+     "eingereicht": "2024-10-23",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 103457305,
+     "ende": "2024-03-31",
+     "start": "2024-01-01",
+     "form": "10-Q",
+     "eingereicht": "2025-04-24",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 110390171,
+     "ende": "2024-06-30",
+     "start": "2024-04-01",
+     "form": "10-Q",
+     "eingereicht": "2025-07-23",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 110910704,
+     "ende": "2024-09-30",
+     "start": "2024-07-01",
+     "form": "10-Q",
+     "eingereicht": "2025-10-23",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 112069078,
+     "ende": "2025-03-31",
+     "start": "2025-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 112134425,
+     "ende": "2025-06-30",
+     "start": "2025-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 112319770,
+     "ende": "2025-09-30",
+     "start": "2025-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 115568078,
+     "ende": "2026-03-31",
+     "start": "2026-01-01",
+     "form": "10-Q",
+     "eingereicht": "2026-04-30",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 116262723,
+     "ende": "2026-06-30",
+     "start": "2026-04-01",
+     "form": "10-Q",
+     "eingereicht": "2026-07-29",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    },
+    {
+     "wert": 118049957,
+     "ende": "2026-09-30",
+     "start": "2026-07-01",
+     "form": "10-Q",
+     "eingereicht": "2026-10-29",
+     "konzept": "WeightedAverageNumberOfSharesOutstandingBasic",
+     "einheit": "shares"
+    }
+   ]
+  }
+ },
+ "meldungen": [
+  {
+   "form": "SCHEDULE 13G/A",
+   "datum": "2026-11-05",
+   "nummer": "0000315066-26-002856",
+   "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "10-Q",
+   "datum": "2026-10-29",
+   "nummer": "0001193125-26-436432",
+   "dokument": "vktx-20260930.htm",
+   "beschreibung": "10-Q",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-10-28",
+   "nummer": "0001193125-26-436145",
+   "dokument": "vktx-20261028.htm",
+   "beschreibung": "8-K",
+   "items": "2.02,9.01"
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-09-28",
+   "nummer": "0001193125-26-405580",
+   "dokument": "vktx-20260923.htm",
+   "beschreibung": "8-K",
+   "items": "1.01,2.03,9.01"
+  },
+  {
+   "form": "424B5",
+   "datum": "2026-09-25",
+   "nummer": "0001193125-26-401385",
+   "dokument": "vktx-20260925.htm",
+   "beschreibung": "424B5",
+   "items": ""
+  },
+  {
+   "form": "424B5",
+   "datum": "2026-09-25",
+   "nummer": "0001193125-26-401384",
+   "dokument": "vktx-20260925.htm",
+   "beschreibung": "424B5",
+   "items": ""
+  },
+  {
+   "form": "FWP",
+   "datum": "2026-09-24",
+   "nummer": "0001213900-26-102798",
+   "dokument": "ea0306515-fwp_viking.htm",
+   "beschreibung": "FREE WRITING PROSPECTUS",
+   "items": ""
+  },
+  {
+   "form": "305B2",
+   "datum": "2026-09-24",
+   "nummer": "0001213900-26-102782",
+   "dokument": "ea0306175-305b2_viking.htm",
+   "beschreibung": "APPLICATION FOR DESIGNATION OF A NEW TRUSTEE",
+   "items": ""
+  },
+  {
+   "form": "424B5",
+   "datum": "2026-09-23",
+   "nummer": "0001193125-26-399628",
+   "dokument": "vktx-2026-09-23-424b5_co.htm",
+   "beschreibung": "424B5",
+   "items": ""
+  },
+  {
+   "form": "424B5",
+   "datum": "2026-09-23",
+   "nummer": "0001193125-26-399627",
+   "dokument": "vktx-2026-09-23-424b5_cm.htm",
+   "beschreibung": "424B5",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-09-22",
+   "nummer": "0001193125-26-397219",
+   "dokument": "vktx-20260922.htm",
+   "beschreibung": "8-K",
+   "items": "8.01,9.01"
+  },
+  {
+   "form": "4",
+   "datum": "2026-08-07",
+   "nummer": "0002144542-26-000004",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "3",
+   "datum": "2026-08-07",
+   "nummer": "0002144542-26-000003",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "3",
+   "items": ""
+  },
+  {
+   "form": "S-3ASR",
+   "datum": "2026-07-30",
+   "nummer": "0001193125-26-324455",
+   "dokument": "vktx-20260730.htm",
+   "beschreibung": "S-3ASR",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-07-29",
+   "nummer": "0001193125-26-324448",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-07-29",
+   "nummer": "0001193125-26-324447",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-07-29",
+   "nummer": "0001193125-26-324446",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "10-Q",
+   "datum": "2026-07-29",
+   "nummer": "0001193125-26-324219",
+   "dokument": "vktx-20260630.htm",
+   "beschreibung": "10-Q",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-07-29",
+   "nummer": "0001950047-26-007394",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-07-29",
+   "nummer": "0001193125-26-323652",
+   "dokument": "vktx-20260729.htm",
+   "beschreibung": "8-K",
+   "items": "2.02,9.01"
+  },
+  {
+   "form": "144",
+   "datum": "2026-07-29",
+   "nummer": "0001950047-26-007380",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-07-29",
+   "nummer": "0001950047-26-007376",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-06-03",
+   "nummer": "0001193125-26-256039",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "3",
+   "datum": "2026-06-03",
+   "nummer": "0001193125-26-256038",
+   "dokument": "xslF345X06/ownership.xml",
+   "beschreibung": "3",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-05-26",
+   "nummer": "0001193125-26-239535",
+   "dokument": "vktx-20260519.htm",
+   "beschreibung": "8-K",
+   "items": "5.07,9.01"
+  },
+  {
+   "form": "SCHEDULE 13G",
+   "datum": "2026-04-30",
+   "nummer": "0002100119-26-001179",
+   "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "10-Q",
+   "datum": "2026-04-30",
+   "nummer": "0001193125-26-193315",
+   "dokument": "vktx-20260331.htm",
+   "beschreibung": "10-Q",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-04-29",
+   "nummer": "0001193125-26-191487",
+   "dokument": "vktx-20260429.htm",
+   "beschreibung": "8-K",
+   "items": "2.02,9.01"
+  },
+  {
+   "form": "ARS",
+   "datum": "2026-04-01",
+   "nummer": "0001193125-26-137931",
+   "dokument": "vktx-2026-04-01-ars.pdf",
+   "beschreibung": "ARS",
+   "items": ""
+  },
+  {
+   "form": "DEFA14A",
+   "datum": "2026-04-01",
+   "nummer": "0001193125-26-137924",
+   "dokument": "vktx-2026-04-01-defa14a_.htm",
+   "beschreibung": "DEFA14A",
+   "items": ""
+  },
+  {
+   "form": "DEF 14A",
+   "datum": "2026-04-01",
+   "nummer": "0001193125-26-137915",
+   "dokument": "vktx-20260401.htm",
+   "beschreibung": "DEF 14A",
+   "items": ""
+  },
+  {
+   "form": "SCHEDULE 13G/A",
+   "datum": "2026-03-27",
+   "nummer": "0000102909-26-002541",
+   "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-03-10",
+   "nummer": "0001193125-26-100581",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "10-K",
+   "datum": "2026-02-11",
+   "nummer": "0001193125-26-046876",
+   "dokument": "vktx-20251231.htm",
+   "beschreibung": "10-K",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2026-02-11",
+   "nummer": "0001193125-26-046536",
+   "dokument": "vktx-20260211.htm",
+   "beschreibung": "8-K",
+   "items": "2.02,9.01"
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-26",
+   "nummer": "0001193125-26-023030",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "3",
+   "datum": "2026-01-26",
+   "nummer": "0001193125-26-023025",
+   "dokument": "xslF345X02/ownership.xml",
+   "beschreibung": "3",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003116",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003115",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003113",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003112",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003111",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003110",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003109",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2026-01-05",
+   "nummer": "0001193125-26-003108",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-01-05",
+   "nummer": "0001950047-26-000106",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-01-05",
+   "nummer": "0001950047-26-000105",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-01-05",
+   "nummer": "0001950047-26-000104",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2026-01-02",
+   "nummer": "0001950047-26-000086",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "SCHEDULE 13G/A",
+   "datum": "2025-11-05",
+   "nummer": "0000315066-25-002861",
+   "dokument": "xslSCHEDULE_13G_X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2025-10-28",
+   "nummer": "0001193125-25-254304",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2025-10-28",
+   "nummer": "0001193125-25-254300",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2025-10-28",
+   "nummer": "0001193125-25-254299",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "4",
+   "datum": "2025-10-28",
+   "nummer": "0001193125-25-254298",
+   "dokument": "xslF345X05/ownership.xml",
+   "beschreibung": "4",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2025-10-28",
+   "nummer": "0001950047-25-008235",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2025-10-28",
+   "nummer": "0001950047-25-008234",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2025-10-28",
+   "nummer": "0001950047-25-008233",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "144",
+   "datum": "2025-10-27",
+   "nummer": "0001950047-25-008201",
+   "dokument": "xsl144X01/primary_doc.xml",
+   "beschreibung": "",
+   "items": ""
+  },
+  {
+   "form": "10-Q",
+   "datum": "2025-10-23",
+   "nummer": "0001193125-25-247059",
+   "dokument": "vktx-20250930.htm",
+   "beschreibung": "10-Q",
+   "items": ""
+  },
+  {
+   "form": "8-K",
+   "datum": "2025-10-22",
+   "nummer": "0001193125-25-246775",
+   "dokument": "vktx-20251022.htm",
+   "beschreibung": "8-K",
+   "items": "2.02,9.01"
+  }
+ ],
+ "alle_konzepte": [
+  "AccountsPayableCurrent",
+  "AccretionAmortizationOfDiscountsAndPremiumsInvestments",
+  "AccumulatedOtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
+  "AdditionalPaidInCapitalCommonStock",
+  "AdjustmentsToAdditionalPaidInCapitalEquityComponentOfConvertibleDebt",
+  "AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationEmployeeStockPurchaseProgramRequisiteServicePeriodRecognition",
+  "AllocatedShareBasedCompensationExpense",
+  "AmortizationOfDebtDiscountPremium",
+  "AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+  "Assets",
+  "AssetsCurrent",
+  "AssetsFairValueDisclosure",
+  "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+  "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax",
+  "AvailableForSaleDebtSecuritiesAmortizedCostBasis",
+  "AvailableForSaleSecurities",
+  "AvailableForSaleSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+  "AvailableForSaleSecuritiesAccumulatedGrossUnrealizedLossBeforeTax",
+  "AvailableForSaleSecuritiesAmortizedCost",
+  "AvailableForSaleSecuritiesContinuousUnrealizedLossPositionAccumulatedLoss",
+  "AvailableForSaleSecuritiesCurrent",
+  "AvailableForSaleSecuritiesDebtSecurities",
+  "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+  "AvailableforsaleSecuritiesInUnrealizedLossPositionsQualitativeDisclosureNumberOfPositionsGreaterThanOrEqualToOneYear",
+  "CashAndCashEquivalentsAtCarryingValue",
+  "CashAndCashEquivalentsFairValueDisclosure",
+  "CashAndCashEquivalentsPeriodIncreaseDecrease",
+  "CashAndCashEquivalentsPeriodIncreaseDecreaseExcludingExchangeRateEffect",
+  "CashCashEquivalentsAndShortTermInvestments",
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations",
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseExcludingExchangeRateEffect",
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+  "CashFDICInsuredAmount",
+  "ClassOfWarrantOrRightExercisePriceOfWarrantsOrRights1",
+  "ClassOfWarrantOrRightNumberOfSecuritiesCalledByWarrantsOrRights",
+  "ClassOfWarrantOrRightOutstanding",
+  "CommonStockCapitalSharesReservedForFutureIssuance",
+  "CommonStockParOrStatedValuePerShare",
+  "CommonStockSharesAuthorized",
+  "CommonStockSharesIssued",
+  "CommonStockSharesOutstanding",
+  "CommonStockValue",
+  "ComprehensiveIncomeNetOfTax",
+  "ConvertibleLongTermNotesPayable",
+  "ConvertibleNotesPayableCurrent",
+  "CurrentFederalStateAndLocalTaxExpenseBenefit",
+  "CurrentFederalTaxExpenseBenefit",
+  "CurrentStateAndLocalTaxExpenseBenefit",
+  "DebtConversionConvertedInstrumentAmount1",
+  "DebtConversionConvertedInstrumentSharesIssued1",
+  "DebtInstrumentInterestRateDuringPeriod",
+  "DebtInstrumentInterestRateStatedPercentage",
+  "DebtSecuritiesAvailableForSaleGainLoss",
+  "DebtSecuritiesAvailableForSaleRealizedGainLoss",
+  "DebtSecuritiesAvailableForSaleUnrealizedLossPositionNumberOfPositions",
+  "DeferredCompensationArrangementWithIndividualCommonStockReservedForFutureIssuance",
+  "DeferredCompensationArrangementWithIndividualExercisePrice",
+  "DeferredFederalIncomeTaxExpenseBenefit",
+  "DeferredFederalStateAndLocalTaxExpenseBenefit",
+  "DeferredFinanceCostsNoncurrentNet",
+  "DeferredForeignIncomeTaxExpenseBenefit",
+  "DeferredRentCreditNoncurrent",
+  "DeferredStateAndLocalIncomeTaxExpenseBenefit",
+  "DeferredTaxAssetsGoodwillAndIntangibleAssets",
+  "DeferredTaxAssetsGross",
+  "DeferredTaxAssetsLiabilitiesNet",
+  "DeferredTaxAssetsNet",
+  "DeferredTaxAssetsOperatingLossCarryforwards",
+  "DeferredTaxAssetsOperatingLossCarryforwardsDomestic",
+  "DeferredTaxAssetsOperatingLossCarryforwardsForeign",
+  "DeferredTaxAssetsOperatingLossCarryforwardsStateAndLocal",
+  "DeferredTaxAssetsOperatingLossCarryforwardsSubjectToExpiration",
+  "DeferredTaxAssetsOther",
+  "DeferredTaxAssetsTaxCreditCarryforwardsResearch",
+  "DeferredTaxAssetsTaxDeferredExpenseCompensationAndBenefitsShareBasedCompensationCost",
+  "DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsAccruedLiabilities",
+  "DeferredTaxAssetsValuationAllowance",
+  "DeferredTaxLiabilities",
+  "DeferredTaxLiabilitiesOther",
+  "DepositsAssetsNoncurrent",
+  "EarningsPerShareBasic",
+  "EarningsPerShareBasicAndDiluted",
+  "EarningsPerShareDiluted",
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations",
+  "EffectiveIncomeTaxRateContinuingOperations",
+  "EffectiveIncomeTaxRateReconciliationAtFederalStatutoryIncomeTaxRate",
+  "EffectiveIncomeTaxRateReconciliationChangeInDeferredTaxAssetsValuationAllowance",
+  "EffectiveIncomeTaxRateReconciliationChangeInEnactedTaxRate",
+  "EffectiveIncomeTaxRateReconciliationNondeductibleExpense",
+  "EffectiveIncomeTaxRateReconciliationNondeductibleExpenseOther",
+  "EffectiveIncomeTaxRateReconciliationNondeductibleExpenseShareBasedCompensationCost",
+  "EffectiveIncomeTaxRateReconciliationOtherAdjustments",
+  "EffectiveIncomeTaxRateReconciliationStateAndLocalIncomeTaxes",
+  "EffectiveIncomeTaxRateReconciliationTaxCreditsResearch",
+  "EffectiveIncomeTaxRateReconciliationTaxExemptIncome",
+  "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognized",
+  "EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense",
+  "FinanceLeaseLiability",
+  "FinancialLiabilitiesFairValueDisclosure",
+  "ForeignCurrencyTransactionGainBeforeTax",
+  "ForeignCurrencyTransactionGainLossBeforeTax",
+  "ForeignCurrencyTransactionLossBeforeTax",
+  "GeneralAndAdministrativeExpense",
+  "IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic",
+  "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+  "IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign",
+  "IncomeTaxExpenseBenefit",
+  "IncomeTaxReconciliationChangeInDeferredTaxAssetsValuationAllowance",
+  "IncomeTaxReconciliationChangeInEnactedTaxRate",
+  "IncomeTaxReconciliationIncomeTaxExpenseBenefitAtFederalStatutoryIncomeTaxRate",
+  "IncomeTaxReconciliationNondeductibleExpenseShareBasedCompensationCost",
+  "IncomeTaxReconciliationOtherAdjustments",
+  "IncomeTaxReconciliationStateAndLocalIncomeTaxes",
+  "IncomeTaxReconciliationTaxCreditsResearch",
+  "IncomeTaxReconciliationTaxExemptIncome",
+  "IncreaseDecreaseInAccountsPayable",
+  "IncreaseDecreaseInAccountsPayableRelatedParties",
+  "IncreaseDecreaseInAccruedLiabilities",
+  "IncreaseDecreaseInDepositOtherAssets",
+  "IncreaseDecreaseInDeposits",
+  "IncreaseDecreaseInOperatingLeaseLiability",
+  "IncreaseDecreaseInOtherAccruedLiabilities",
+  "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+  "IncrementalCommonSharesAttributableToConversionOfDebtSecurities",
+  "InterestExpense",
+  "InterestExpenseNonoperating",
+  "InterestIncomeExpenseNonoperatingNet",
+  "InterestPaid",
+  "InterestPaidNet",
+  "InterestPayableCurrent",
+  "InvestmentIncomeAmortizationOfPremium",
+  "InvestmentIncomeInterest",
+  "InvestmentIncomeNetAmortizationOfDiscountAndPremium",
+  "LesseeOperatingLeaseLiabilityPaymentsDue",
+  "LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths",
+  "LesseeOperatingLeaseLiabilityPaymentsDueYearFour",
+  "LesseeOperatingLeaseLiabilityPaymentsDueYearThree",
+  "LesseeOperatingLeaseLiabilityPaymentsDueYearTwo",
+  "LesseeOperatingLeaseLiabilityPaymentsRemainderOfFiscalYear",
+  "LesseeOperatingLeaseLiabilityUndiscountedExcessAmount",
+  "Liabilities",
+  "LiabilitiesAndStockholdersEquity",
+  "LiabilitiesCurrent",
+  "LiabilitiesNoncurrent",
+  "LiabilityForUncertainTaxPositionsNoncurrent",
+  "NetCashProvidedByUsedInFinancingActivities",
+  "NetCashProvidedByUsedInFinancingActivitiesContinuingOperations",
+  "NetCashProvidedByUsedInInvestingActivities",
+  "NetCashProvidedByUsedInInvestingActivitiesContinuingOperations",
+  "NetCashProvidedByUsedInOperatingActivities",
+  "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+  "NetIncomeLoss",
+  "NetIncomeLossAvailableToCommonStockholdersBasic",
+  "NetIncomeLossAvailableToCommonStockholdersDiluted",
+  "NumberOfOperatingSegments",
+  "NumberOfReportableSegments",
+  "OperatingExpenses",
+  "OperatingIncomeLoss",
+  "OperatingLeaseCost",
+  "OperatingLeaseExpense",
+  "OperatingLeaseLiability",
+  "OperatingLeaseLiabilityCurrent",
+  "OperatingLeaseLiabilityNoncurrent",
+  "OperatingLeaseRightOfUseAsset",
+  "OperatingLeaseRightOfUseAssetAmortizationExpense",
+  "OperatingLeaseWeightedAverageDiscountRatePercent",
+  "OperatingLeasesFutureMinimumPaymentsDue",
+  "OperatingLeasesFutureMinimumPaymentsDueCurrent",
+  "OperatingLeasesFutureMinimumPaymentsDueInFiveYears",
+  "OperatingLeasesFutureMinimumPaymentsDueInFourYears",
+  "OperatingLeasesFutureMinimumPaymentsDueInThreeYears",
+  "OperatingLeasesFutureMinimumPaymentsDueInTwoYears",
+  "OperatingLeasesFutureMinimumPaymentsRemainderOfFiscalYear",
+  "OperatingLeasesRentExpenseNet",
+  "OperatingLeasesRentExpenseSubleaseRentals1",
+  "OtherAccruedLiabilitiesCurrent",
+  "OtherAssetsNoncurrent",
+  "OtherComprehensiveIncomeForeignCurrencyTransactionAndTranslationGainLossArisingDuringPeriodNetOfTax",
+  "OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodNetOfTax",
+  "OtherNonoperatingIncomeExpense",
+  "PaymentsForRepurchaseOfCommonStock",
+  "PaymentsOfStockIssuanceCosts",
+  "PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+  "PaymentsToAcquireInvestments",
+  "PreferredStockParOrStatedValuePerShare",
+  "PreferredStockSharesAuthorized",
+  "PreferredStockSharesIssued",
+  "PreferredStockSharesOutstanding",
+  "PrepaidExpenseAndOtherAssetsCurrent",
+  "ProceedsFromConvertibleDebt",
+  "ProceedsFromIssuanceOfCommonStock",
+  "ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions",
+  "ProceedsFromNotesPayable",
+  "ProceedsFromRepurchaseOfEquity",
+  "ProceedsFromSaleMaturityAndCollectionsOfInvestments",
+  "ProceedsFromSaleOfAvailableForSaleSecurities",
+  "ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+  "ProceedsFromSaleOfShortTermInvestments",
+  "ProceedsFromStockOptionsExercised",
+  "ProceedsFromStockPlans",
+  "ProfitLoss",
+  "RealizedInvestmentGainsLosses",
+  "RepaymentsOfConvertibleDebt",
+  "ResearchAndDevelopmentExpense",
+  "RestrictedCashNoncurrent",
+  "RetainedEarningsAccumulatedDeficit",
+  "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "Revenues",
+  "RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability",
+  "ShareBasedCompensation",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedDividendRate",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedVolatilityRate",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsRiskFreeInterestRate",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardNonOptionEquityInstrumentsExercised",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardNonOptionEquityInstrumentsOutstandingNumber",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableNumber",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableWeightedAverageExercisePrice",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisesInPeriodTotalIntrinsicValue",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsForfeituresInPeriod",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodGross",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodWeightedAverageGrantDateFairValue",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingIntrinsicValue",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestOutstandingNumber",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestOutstandingWeightedAverageExercisePrice",
+  "ShareBasedCompensationArrangementByShareBasedPaymentAwardSharesIssuedInPeriod",
+  "ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsExercisesInPeriodWeightedAverageExercisePrice",
+  "ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsForfeituresInPeriodWeightedAverageExercisePrice",
+  "ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsGrantsInPeriodWeightedAverageExercisePrice",
+  "SharePrice",
+  "SharebasedCompensationArrangementBySharebasedPaymentAwardOptionsExercisableIntrinsicValue1",
+  "SharebasedCompensationArrangementBySharebasedPaymentAwardOptionsVestedInPeriodFairValue1",
+  "SharesIssuedPricePerShare",
+  "StockIssued1",
+  "StockIssuedDuringPeriodSharesEmployeeStockPurchasePlans",
+  "StockIssuedDuringPeriodSharesNewIssues",
+  "StockIssuedDuringPeriodSharesRestrictedStockAwardGross",
+  "StockIssuedDuringPeriodSharesStockOptionsExercised",
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities",
+  "StockIssuedDuringPeriodValueEmployeeStockPurchasePlan",
+  "StockIssuedDuringPeriodValueIssuedForServices",
+  "StockIssuedDuringPeriodValueNewIssues",
+  "StockIssuedDuringPeriodValueShareBasedCompensationGross",
+  "StockRepurchaseProgramNumberOfSharesAuthorizedToBeRepurchased",
+  "StockRepurchaseProgramRemainingNumberOfSharesAuthorizedToBeRepurchased",
+  "StockRepurchasedDuringPeriodValue",
+  "StockholdersEquity",
+  "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+  "TreasuryStockCommonShares",
+  "TreasuryStockShares",
+  "TreasuryStockValue",
+  "TreasuryStockValueAcquiredCostMethod",
+  "UnrecognizedTaxBenefits",
+  "WeightedAverageNumberOfDilutedSharesOutstanding",
+  "WeightedAverageNumberOfShareOutstandingBasicAndDiluted",
+  "WeightedAverageNumberOfSharesCommonStockSubjectToRepurchaseOrCancellation",
+  "WeightedAverageNumberOfSharesIssuedBasic",
+  "WeightedAverageNumberOfSharesOutstandingBasic"
+ ]
+}
