@@ -598,37 +598,22 @@ function initReports(sym,p){
     box.querySelectorAll(".nrb").forEach(b=>b.onclick=()=>{const t=b.nextElementSibling,o=t.hidden;t.hidden=!o;b.setAttribute("aria-expanded",o)});
   }).catch(()=>{});
 }
-/* ===== Unternehmens-News (Google News ueber eigenen Cloudflare-Worker) ===== */
-const NEWS_API="https://news-proxy.dividenden-rechner.workers.dev/";
+/* ===== News zur Firma: eigene Artikel und Kurzmeldungen von dividenden-rechner.de (data/magazin.json) =====
+   Frueher Google-News-Links; jetzt nur noch eigene Meldungen, die aus Pressemitteilungen entstehen. */
 function initNews(sym,p){
   const box=$("nw");if(!box)return;
-  const nm=String(p.companyName||sym).replace(/,?\s+(Inc\.?|Corp\.?|Corporation|Company|Co\.|Ltd\.?|plc|PLC|N\.V\.|S\.A\.|SE|AG|Holdings?)\b\.?/g,"").replace(/^The\s+/i,"").trim()||sym;
-  box.innerHTML=`<div class="xhead"><h3>Unternehmens-News</h3><small id="nwsub"></small><span class="sp"><button type="button" data-l="de" aria-pressed="true">Deutsch</button><button type="button" data-l="en" aria-pressed="false">Englisch</button></span></div><div id="nwl" class="nwl" role="status">Lade News …</div>`;
-  const ago=d=>{if(!d)return"";const m=Math.round((Date.now()-new Date(d))/6e4);if(m<60)return`vor ${Math.max(m,1)} Min.`;const h=Math.round(m/60);if(h<24)return`vor ${h} Std.`;const t=Math.round(h/24);return t===1?"gestern":`vor ${t} Tagen`};
-  async function load(l){
-    const q=l==="de"?`"${nm}" Aktie`:`"${nm}" stock`,ck="news:"+l+":"+q,out=$("nwl");
-    out.textContent="Lade News …";
-    // Kuratierte Firmen-News (tools/firmennews.py): Wirtschaftsmedien, deutsch und englisch, mit Link zur Nachrichtenseite
-    try{
-      const f=await fetch(FA_ROOT+"data/firmennews/"+encodeURIComponent(String(sym).toUpperCase())+".json?v="+Math.floor(Date.now()/36e5)).then(r=>r.ok?r.json():null);
-      if(f&&f.meldungen&&f.meldungen.length){
-        const hub=`<a class="nwm" href=FA_ROOT+"firmen-news/?s=${encodeURIComponent(String(sym).toUpperCase())}">Alle News zu ${esc(f.name||sym)} auf der Nachrichtenseite</a>`;
-        out.innerHTML=f.meldungen.map(x=>`<a class="nwi" href="${esc(x.link)}" target="_blank" rel="noopener nofollow"><b>${x.typ==="pm"?'<small class="pmtag">Pressemitteilung</small> ':""}${esc(x.titel)}${x.sprache==="en"?' <small>(EN)</small>':""}</b><span>${esc(x.quelle||"")}${x.quelle&&x.datum?" · ":""}${esc(x.datum||"")}</span></a>`).join("")+hub;
-        $("nwsub").textContent="Quelle: Google News, Wirtschaftsmedien · Stand "+(f.stand||"");
-        return;
-      }
-    }catch(e){}
-    const gl="https://news.google.com/search?q="+encodeURIComponent(q);
-    let j=null;
-    try{const c=JSON.parse(localStorage.getItem(ck)||"null");if(c&&Date.now()-c.t<36e5)j=c.j}catch(e){}
-    if(!j){try{const r=await fetch(NEWS_API+"?lang="+l+"&q="+encodeURIComponent(q));j=await r.json().catch(()=>null);if(!r.ok)throw new Error("HTTP "+r.status+(j&&j.error?": "+j.error:""));try{localStorage.setItem(ck,JSON.stringify({t:Date.now(),j}))}catch(e){}}
-      catch(e){out.innerHTML=`Die Nachrichten sind gerade nicht abrufbar. <a href="${gl}" target="_blank" rel="noopener nofollow">Suche bei Google News öffnen</a>`;return}}
-    const it=j.items||[];
-    out.innerHTML=it.length?it.map(x=>`<a class="nwi" href="${esc(x.link)}" target="_blank" rel="noopener nofollow"><b>${esc(x.title)}</b><span>${esc(x.source||"")}${x.source&&x.date?" · ":""}${esc(ago(x.date))}</span></a>`).join("")+`<a class="nwm" href="${gl}" target="_blank" rel="noopener nofollow">Mehr bei Google News</a>`:`Keine Treffer. <a href="${gl}" target="_blank" rel="noopener nofollow">Bei Google News suchen</a>`;
-    $("nwsub").textContent="Suche: "+q;
-  }
-  box.querySelectorAll("button[data-l]").forEach(b=>b.onclick=()=>{box.querySelectorAll("button[data-l]").forEach(x=>x.setAttribute("aria-pressed",x===b));load(b.dataset.l)});
-  load("de");
+  const S=String(sym).toUpperCase(),base=s=>String(s||"").toUpperCase().split(".")[0];
+  // Gleiche Firma: exakt dasselbe Kuerzel oder Heimat- und US-Kuerzel (SAP.DE und SAP)
+  const same=s=>{s=String(s||"").toUpperCase();return s===S||(base(s)===base(S)&&(s.indexOf(".")<0||S.indexOf(".")<0))};
+  fetch(FA_ROOT+"data/magazin.json?v="+Math.floor(Date.now()/6e5)).then(r=>r.json()).then(j=>{
+    const it=(j.items||[]).filter(x=>x.sym&&same(x.sym)).sort((a,b)=>new Date(b.date)-new Date(a.date));
+    if(!it.length)return;
+    const nm=esc(String(p.companyName||sym));
+    const zeile=x=>`<a class="nwi" href="${FA_ROOT}news/${encodeURIComponent(x.slug)}/"><b>${esc(x.title)}</b><span>${esc(new Date(x.date).toLocaleDateString("de-DE",{day:"numeric",month:"short",year:"numeric"}))}</span></a>`;
+    box.innerHTML=`<div class="xhead"><h3>News zu ${nm}</h3><small>aus der Redaktion von dividenden-rechner.de</small></div><div class="nwl">`+it.slice(0,8).map(zeile).join("")+
+      (it.length>8?`<div id="nwmore" hidden>${it.slice(8,30).map(zeile).join("")}</div><button type="button" class="nwm" id="nwbtn">Weitere ${Math.min(it.length,30)-8} Meldungen</button>`:"")+"</div>";
+    const bt=$("nwbtn");if(bt)bt.onclick=()=>{$("nwmore").hidden=false;bt.remove()};
+  }).catch(()=>{});
 }
 
 

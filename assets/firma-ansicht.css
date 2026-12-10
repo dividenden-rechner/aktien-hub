@@ -246,3 +246,4 @@ article:has(.fa-view){max-width:none}
 .kurszeile{margin:6px 0 4px}
 .kurszeile .price{display:inline-flex;align-items:baseline;gap:10px;font-size:26px;font-weight:700}
 .kurszeile .price small{font-size:14px;font-weight:600}
+button.nwm{width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);font:inherit;cursor:pointer}

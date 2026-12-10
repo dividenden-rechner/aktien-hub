@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ir_agent as ia
 import nsm
+import gnews_kurz as gk
 
 ROOT = ia.ROOT
 UNIVERSE = os.path.join(ROOT, "data", "universe.json")
@@ -806,6 +807,14 @@ def main():
     cands = [c for c in cands if not asien_unbekannt(c)]
     if vorher != len(cands): log(f"{vorher - len(cands)} Meldungen unbekannter asiatischer Firmen uebersprungen")
     cands.sort(key=tier)   # Wichtige Firmen zuerst (stabil: neueste vorn)
+    # Firmen-Nachrichten (Google News) zuletzt: Pressemitteilungen aus SEC/IR-Feed haben Vorrang, sonst gaebe es Dubletten
+    if not a.offline:
+        try:
+            gn = gk.candidates(done, log)
+            gn.sort(key=tier)
+            cands += gn
+        except Exception as e:
+            log(f"Firmen-Nachrichten nicht auswertbar: {str(e)[:120]}")
     bud = state.setdefault("budget", {"day": "", "n": 0})
     if bud["day"] != budget_day():
         bud.update(day=budget_day(), n=0)
@@ -832,6 +841,18 @@ def main():
                 text, url = r
             elif c["src"] == "nsm":
                 text, url = nsm.fetch_text(c["link"], ia.html_to_text, ia.http), c["link"]
+            elif c["src"] == "gnews":
+                dup = duplicate_of(c["sym"], c["kat"])
+                if dup:
+                    log("  schon behandelt in:", dup); done[c["key"]] = now_iso; continue
+                if a.dry or os.environ.get("KURZ_MOCK"):
+                    log("  [dry] Firmen-Nachricht:", c["title"][:90]); continue
+                bud["n"] += 1
+                text, url = gk.originalquelle(c, ia, log)
+                if not text:
+                    log("  keine Original-Pressemitteilung gefunden, in den Themen-Radar")
+                    gk.radar_eintrag(c, "keine Original-Pressemitteilung gefunden"); done[c["key"]] = now_iso; continue
+                log("  Originalquelle:", url[:100])
             else:
                 text, url = feed_text(c)
             if len(text) < 300:
