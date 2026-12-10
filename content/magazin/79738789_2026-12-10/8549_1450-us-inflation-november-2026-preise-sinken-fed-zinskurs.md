@@ -8,6 +8,11 @@ category: Analyse
 kein_logo: ja
 vorschau: ja
 quelle_name: "US Bureau of Labor Statistics, Verbraucherpreisindex November 2026"
+image: assets/magazin/us-inflation-november-2026-preise-sinken-fed-zinskurs-foto.jpg
+image_alt: "Foto zu US-Preise: $4.06 Gas Prices, Lewiston, Maine, Cumberland Farms."
+image_credit: "Foto: Micov / Wikimedia Commons, CC BY 3.0"
+image_source: https://commons.wikimedia.org/wiki/File:$4.06_Gas_Prices,_Lewiston,_Maine,_Cumberland_Farms.JPG
+image_artist_url: 
 ---
 <!-- PRÜFEN: VOR FREIGABE gegen die BLS-Tabelle prüfen. Gesamtrate -0,1 % zum Vormonat und 3,7 % zum Vorjahr (Fox Business, Krypto-Portal; beide wie erwartet), Kernrate +0,2 % zum Vormonat nach 0,3 % (nur eine Meldung). Nicht gefunden: Kernrate zum Vorjahr, Energie, Benzin, Wohnen, Lebensmittel, Börsenreaktion. Die BLS-Pressemitteilung und der RSS-Feed waren zum Zeitpunkt des Schreibens nur als Kopie von gestern abrufbar (enthält Oktober). -->
 <!-- PRÜFEN: Erwartungen vorab (Dow Jones, RBC): -0,1 % zum Vormonat, 3,7 % zum Vorjahr, Kern +0,3 % (teils +0,2 %) und rund 2,9 % zum Vorjahr; Benzin im November laut Schätzungen 7 bis 12 % billiger. September: 0,6 % im Monat, 3,7 % und Kern 2,6 % im Jahr; Oktober: 0,4 % und Kern 0,3 %, keine Jahresrate wegen des Shutdowns 2025 (BLS). Fed: 4,00 bis 4,25 %, einstimmig, 17 von 18 Mitgliedern rechnen mit weiteren Erhöhungen 2027, nächste Sitzung 27.1.2027 (Berichte vom 10.12.). -->
