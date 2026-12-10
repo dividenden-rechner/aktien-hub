@@ -409,7 +409,7 @@ def nav_html(depth, cur, with_mag=True):
 def footer_html(depth):
     p = "../" * depth
     l = "".join(f'<a href="{p}{u}">{n}</a>' for k, u, n in NAV)
-    return (f'<footer class="site-footer"><div class="wrap">\n<div class="cols">\n{l}\n<a href="{p}ranglisten/">Ranglisten</a><a href="{p}aktien-hub/energie-markt/">Energiemarkt</a><a href="{p}ueber-uns/">Über uns</a><a href="{p}impressum/">Impressum</a><a href="{p}datenschutz/">Datenschutz</a><a href="https://www.instagram.com/dividenden.rechner" rel="noopener nofollow me" target="_blank">Instagram</a>\n</div>\n'
+    return (f'<footer class="site-footer"><div class="wrap">\n<div class="cols">\n{l}\n<a href="{p}ranglisten/">Ranglisten</a><a href="{p}dividenden-news/">Dividenden-News</a><a href="{p}aktien-hub/energie-markt/">Energiemarkt</a><a href="{p}ueber-uns/">Über uns</a><a href="{p}impressum/">Impressum</a><a href="{p}datenschutz/">Datenschutz</a><a href="https://www.instagram.com/dividenden.rechner" rel="noopener nofollow me" target="_blank">Instagram</a>\n</div>\n'
             '<p>Alle Inhalte dienen der allgemeinen Information und sind keine Anlage-, Steuer- oder Rechtsberatung. Kapitalanlagen sind mit Risiken verbunden.</p>\n</div></footer>')
 
 def _cssv():
@@ -1177,6 +1177,7 @@ def build_index(posts):
     o = head(depth, title, desc, url, "website", default_img, extra) + nav_html(depth, "news") + "</nav></div></header>\n"
     o += f'<script src="{pre}assets/navigation.js"></script>\n<script src="{pre}assets/logos.js"></script>\n<main class="wrap">\n'
     o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <span aria-current="page">News</span></nav>\n<h1>News</h1>\n'
+    o += f'<p style="margin:-4px 0 14px;font-size:15px"><a href="{pre}dividenden-news/">Dividenden-News: Wer erhöht, wer kürzt, wer zahlt eine Sonderdividende →</a></p>\n'
     # Aufmacher: Standard ist der neueste Artikel; mit "aufmacher: ja" im Kopfbereich wird ein Artikel vom selben Tag wie der neueste zum Hauptthema (aeltere Artikel nie)
     # Evergreen-Ratgeber (typ: evergreen) sind nie Thema des Tages, sonst stehen sie als Aufmacher oben
     longp = [x for x in posts if x.get("typ") not in ("kurz", "evergreen")] or posts
