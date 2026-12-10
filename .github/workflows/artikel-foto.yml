@@ -1,0 +1,44 @@
+name: Aufmacherfoto fuer Artikel-Branch
+# Push auf einen Branch "artikel-*": Fuer jeden neuen Artikel mit "foto_fokus:" im Kopf und ohne "image:" wird ein
+# Unsplash-Foto gesucht und eingetragen (tools/unsplash_foto.py). Ergebnis wird auf denselben Branch committet.
+on:
+  push:
+    branches: ["artikel-*"]
+    paths: ["content/magazin/**.md"]
+permissions:
+  contents: write
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install markdown pillow numpy scipy matplotlib openpyxl
+      - name: Fotos suchen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: |
+          for f in $(git diff --name-only origin/main...HEAD -- 'content/magazin/*.md' 'content/magazin/**/*.md'); do
+            [ -f "$f" ] || continue
+            kopf=$(awk 'NR==1&&/^---/{k=1;next} k&&/^---/{exit} k' "$f")
+            echo "$kopf" | grep -q '^image:' && continue
+            fokus=$(echo "$kopf" | sed -n 's/^foto_fokus: *"\?\([^"]*\)"\?$/\1/p')
+            [ -n "$fokus" ] || continue
+            branche=$(echo "$kopf" | sed -n 's/^foto_branche: *"\?\([^"]*\)"\?$/\1/p')
+            echo "Foto fuer $f: $fokus"
+            python3 tools/unsplash_foto.py "$f" "$fokus" "$branche" || echo "::warning::Kein Foto fuer $f"
+          done
+      - name: Speichern
+        run: |
+          git config user.name "asset-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A content assets
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -qm "Aufmacherfoto von Unsplash"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
