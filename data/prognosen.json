@@ -8299,14 +8299,16 @@
 ]
 }
 },
-"stand": "2026-12-09",
+"stand": "2026-12-10",
 "hinweis": "Eigene Prognosen der Unternehmen aus ihren Ergebnis-Pressemitteilungen (SEC 8-K, Anlage EX-99), automatisch ausgelesen. Keine Analystenschaetzungen.",
 "letzter_lauf": {
-"zeit": "2026-12-09 21:20",
-"kandidaten": 100,
+"zeit": "2026-12-10 10:05",
+"kandidaten": 102,
 "ki_aufrufe": 0,
 "abbruch": "",
 "fehler": [
+"AVGO Meldung: HTTP Error 403: Forbidden",
+"ADBE Meldung: HTTP Error 403: Forbidden",
 "CPB Meldung: HTTP Error 403: Forbidden",
 "CASY Meldung: HTTP Error 403: Forbidden",
 "SNPS Meldung: HTTP Error 403: Forbidden",
@@ -8314,9 +8316,7 @@
 "LULU Meldung: HTTP Error 403: Forbidden",
 "WLY Meldung: HTTP Error 403: Forbidden",
 "BRC Meldung: HTTP Error 403: Forbidden",
-"AZO Meldung: HTTP Error 403: Forbidden",
-"COO Meldung: HTTP Error 403: Forbidden",
-"ULTA Meldung: HTTP Error 403: Forbidden"
+"AZO Meldung: HTTP Error 403: Forbidden"
 ]
 }
 }
