@@ -4,7 +4,6 @@ description: "Wahlen haben von Chile bis Kolumbien Regierungen an die Macht gebr
 date: 2026-12-05 10:00
 author: "Kilian Treß"
 category: Analyse
-vorschau: ja
 freigabe: 2026-12-06 01:00
 kein_logo: ja
 quelle_name: "The Economist, Einstufung der Regierungen Lateinamerikas, November 2026"

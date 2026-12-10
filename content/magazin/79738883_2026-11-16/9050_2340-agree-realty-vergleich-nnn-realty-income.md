@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja
-vorschau: ja
 freigabe: 2026-11-22 00:00
 image: assets/magazin/agree-realty-vergleich-nnn-realty-income-foto.jpg
 image_alt: "Symbolbild: Einkaufszentrum mit Supermarkt und Café"

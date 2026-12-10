@@ -2,7 +2,6 @@
 title: "Infineon: Warum die Aktie im November fast ein Fünftel verloren hat"
 description: "Seit dem 11. November ist der Kurs im Aktien-Hub um 18,5 % gefallen, obwohl die Zahlen gut waren. Was hinter dem Rückgang steckt, was Analysten sagen und was für und gegen den Wert spricht."
 date: 2026-11-29 12:00
-vorschau: ja
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "Infineon Technologies AG, Ergebnisse zum vierten Quartal und Geschäftsjahr 2026; Analystenkommentare und Marktberichte vom 11. bis 27. November 2026"
