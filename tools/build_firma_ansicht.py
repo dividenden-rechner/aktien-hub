@@ -4,6 +4,8 @@ Die Firmenseite lädt nur diese eine Datei statt der großen Sammeldateien. Die 
 folgt genau der Logik von assets/firma-ansicht.js (secLoad, kzLoad, firmaNachladen):
   SEC -> ESEF -> Asien (nur fehlende Firmen) -> Deutsche Börse (fehlende Reihen/Jahre) -> Vorab-Zahlen
   danach je Firma die Einzeldateien (esef/asien/americas), wenn der Eintrag von Deutsche Börse stammt.
+  Ausnahme (CAC 40, 2026-12-10): Ticker in data/de/firma/_vorrang.json bekommen ihre eigene
+  Datei unter data/de/firma/ vor SEC/ESEF/Asien/boerse.de (gleiche Logik wie assets/firma-ansicht.js).
 Kennzahlen: data/kennzahlen.json, sonst data/asien/kennzahlen.json.
 """
 import json, os, re
@@ -84,9 +86,42 @@ def einzeldatei(sym):
     return None
 
 
+_VORRANG = None
+
+
+def vorrang_liste():
+    """Ticker, deren eigene Firmendatei (data/de/firma) Vorrang vor SEC/ESEF/Asien/boerse.de hat.
+
+    Einzige Quelle: data/de/firma/_vorrang.json. Nur diese Ticker ändern sich;
+    alle anderen Firmen laufen durch das bisherige Verhalten. Fehlt die Datei,
+    bleibt der Eintrag leer und firmen_daten() fällt unten auf das alte Verhalten zurück.
+    """
+    global _VORRANG
+    if _VORRANG is None:
+        try:
+            with open(os.path.join(ROOT, "data/de/firma/_vorrang.json"), encoding="utf-8") as f:
+                v = json.load(f)
+            _VORRANG = {str(s).upper() for s in v} if isinstance(v, list) else set()
+        except (OSError, ValueError):
+            _VORRANG = set()
+    return _VORRANG
+
+
 def firmen_daten(s, sym):
     t = sym.upper()
     o = sec_fuer(s, sym)
+    if t in vorrang_liste():
+        # Gezielter Vorrang (CAC 40, 2026-12-10): eigene Firmendatei gewinnt je
+        # Geschäftsjahr, die Sammeldatei füllt nur fehlende Jahre/Reihen (zusammen()).
+        f = lade(f"data/de/firma/{t}.json")
+        if f:
+            if o is None:
+                return f
+            n = {**f, "k": {**(f.get("k") or {})}}
+            for k, reihe in (o.get("k") or {}).items():
+                n["k"][k] = zusammen(n["k"].get(k, []), reihe)
+            return n
+        # Datei fehlt: unten weiter wie bisher (bisherige Anzeige bleibt).
     if o is not None and not str(o.get("quelle") or "").startswith("boerse.de"):
         return o
     f = einzeldatei(sym)
