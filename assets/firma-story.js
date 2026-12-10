@@ -1,4 +1,4 @@
-/* Instagram-Story aus den Fakten einer Firma (Aktien-Hub): Logo oben links, Kurs der letzten 5 Handelstage,
+/* Instagram-Story aus den Fakten einer Firma (Aktien-Hub): Logo oben links, Kurs der letzten 30 Tage,
    KGV, Dividende je Aktie, Ausschüttung auf den Cashflow, dazu vier Diagramme (Umsatz, Marge, Dividende, Free Cashflow).
    Gezeichnet auf einem Canvas mit 1080 x 1920 Pixeln. Daten kommen aus den Firmendaten der Firmenseite. */
 (function () {
@@ -16,15 +16,16 @@
   }
   function fetchJson(u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
 
-  /* Schlusskurse der letzten 5 Handelstage aus den eigenen Tageskursen (Monatsdateien) */
-  function kurse5(isin) {
+  /* Schlusskurse der letzten 30 Tage aus den eigenen Tageskursen (Monatsdateien) */
+  function kurse30(isin) {
     if (!isin) return Promise.resolve([]);
     var d = new Date(), monate = [];
     for (var k = 0; k < 2; k++) { var m = new Date(d.getFullYear(), d.getMonth() - k, 1); monate.push(m.getFullYear() + "-" + String(m.getMonth() + 1).padStart(2, "0")); }
     return Promise.all(monate.map(function (mo) { return fetchJson(ROOT + "data/kurse/tagesschluss/" + mo + ".json"); })).then(function (akte) {
       var tage = {};
       akte.forEach(function (a) { Object.keys((a && a.tage) || {}).forEach(function (t) { var v = a.tage[t][isin]; if (v && v[0]) tage[t] = v[0]; }); });
-      return Object.keys(tage).sort().slice(-5).map(function (t) { return [t, tage[t]]; });
+      var ab = new Date(d.getTime() - 30 * 864e5).toISOString().slice(0, 10);
+      return Object.keys(tage).sort().filter(function (t) { return t >= ab; }).map(function (t) { return [t, tage[t]]; });
     });
   }
 
@@ -46,6 +47,34 @@
     pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.fillText(fmt(v), X(i), Y(v) - 36); });
     c.fillStyle = GRAU; c.font = "400 20px " + F;
     labels.forEach(function (l, i) { c.fillText(l, X(i), bot + 12); });
+    c.textAlign = "left";
+  }
+
+  /* Kurslinie ueber viele Tage: nur Start, Ende, Hoch und Tief mit Wert, Datum etwa jede Woche */
+  function kurslinie(c, x, y, w, h, kurs) {
+    var werte = kurs.map(function (k) { return k[1]; }), n = werte.length;
+    var lo = Math.min.apply(null, werte), hi = Math.max.apply(null, werte), span = (hi - lo) || hi * 0.01 || 1;
+    var top = y + 40, bot = y + h - 80;
+    function X(i) { return x + 50 + i * (w - 100) / (n - 1); }
+    function Y(v) { return bot - (v - lo) / span * (bot - top); }
+    c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot + 52); c.lineTo(x + w - 10, bot + 52); c.stroke();
+    var pfad = ""; werte.forEach(function (v, i) { pfad += (i ? "L" : "M") + X(i) + "," + Y(v); });
+    c.strokeStyle = VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(new Path2D(pfad));
+    var iHi = werte.indexOf(hi), iLo = werte.indexOf(lo), mark = {};
+    [0, n - 1, iHi, iLo].forEach(function (i) { mark[i] = 1; });
+    c.fillStyle = VERDE;
+    Object.keys(mark).forEach(function (k) { var i = +k; c.beginPath(); c.arc(X(i), Y(werte[i]), 8, 0, Math.PI * 2); c.fill(); });
+    c.fillStyle = INK; c.font = "600 22px " + F; c.textBaseline = "top";
+    Object.keys(mark).forEach(function (k) {
+      var i = +k, v = werte[i], oben = (i === iHi) || (i !== iLo && Y(v) > (top + bot) / 2);
+      c.textAlign = i === 0 ? "left" : i === n - 1 ? "right" : "center";
+      var tx = i === 0 ? X(i) - 20 : i === n - 1 ? X(i) + 20 : X(i);
+      c.fillText(de(v, 2) + " €", tx, oben ? Y(v) - 38 : Y(v) + 14);
+    });
+    c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center";
+    var schritt = Math.max(1, Math.round((n - 1) / 4));
+    for (var i = 0; i < n; i += schritt) { if (n - 1 - i < schritt / 2 && i !== n - 1) continue; c.fillText(kurs[i][0].slice(8, 10) + "." + kurs[i][0].slice(5, 7) + ".", X(i), bot + 62); }
+    c.fillText(kurs[n - 1][0].slice(8, 10) + "." + kurs[n - 1][0].slice(5, 7) + ".", X(n - 1), bot + 62);
     c.textAlign = "left";
   }
 
@@ -97,13 +126,15 @@
     c.textAlign = "left"; c.textBaseline = "top";
     c.fillStyle = INK; c.font = "700 46px " + F; c.fillText(D.name || D.sym, lx + ls + 26, ly + 10);
     c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym + " · Xetra", lx + ls + 26, ly + 66);
-    /* Kurs der letzten 5 Handelstage */
+    /* Kurs der letzten 30 Tage: Linie mit Start, Ende, Hoch und Tief beschriftet, Veraenderung in Prozent */
     var y = 370;
-    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kurs der letzten 5 Handelstage", 60, y);
-    var labels = kurs.map(function (k) { return k[0].slice(8, 10) + "." + k[0].slice(5, 7) + "."; });
+    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kurs der letzten 30 Tage", 60, y);
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
-      linie(c, 60, y + 44, 960, 300, "", labels, werte, function (v) { return de(v, 2) + " €"; }, VERDE, true);
+      var ch = (werte[werte.length - 1] / werte[0] - 1) * 100;
+      c.font = "700 32px " + F; c.textAlign = "right"; c.fillStyle = ch >= 0 ? VERDE : "#b91c1c";
+      c.fillText((ch >= 0 ? "+" : "−") + de(Math.abs(ch), 1) + " %", 1020, y); c.textAlign = "left";
+      kurslinie(c, 60, y + 60, 960, 270, kurs);
     } else {
       c.fillStyle = GRAU; c.font = "400 26px " + F; c.fillText("Noch zu wenig eigene Kurse für ein Diagramm.", 60, y + 70);
     }
@@ -152,7 +183,7 @@
     }
     var img = document.getElementById("fa-story-bild"); img.removeAttribute("src");
     var dateiname = "story-" + (D.sym || "firma").replace(/[^A-Za-z0-9.-]/g, "_") + ".png";
-    Promise.all([kurse5(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png"), loadImg(ROOT + "assets/story-vorlagen/daten-fakten.png")]).then(function (v) {
+    Promise.all([kurse30(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png"), loadImg(ROOT + "assets/story-vorlagen/daten-fakten.png")]).then(function (v) {
       return zeichnen(D, v[0], v[1], v[2]);
     }).then(function (blob) {
       if (!blob) return;
