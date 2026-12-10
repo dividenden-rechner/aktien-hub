@@ -5,7 +5,7 @@ neuen Eintrag eine deutsche Kurzmeldung (Markdown, typ: kurz) samt eigener Grafi
 Ablauf: Feeds lesen -> neue Eintraege (noch nicht in data/energie/rss-gesehen.json) -> Artikelseite holen ->
 Gemini schreibt Titel und Text -> Zahlen gegen den Originaltext pruefen -> Grafik aus eigener Reihe -> Datei in content/magazin/.
 Beim ersten Lauf werden nur Eintraege der letzten MAX_TAGE Tage verarbeitet, aeltere gelten als gesehen.
-VORSCHAU=ja (Standard): Meldungen erscheinen nur auf der Testseite (vorschau: ja).
+VORSCHAU=nein (Standard): Kurzmeldungen gehen direkt online. Mit VORSCHAU=ja erscheinen sie nur auf der Testseite.
 Aufruf: python3 tools/eia_news.py [--max 6] [--dry]"""
 import argparse, html, json, os, re, sys, urllib.request
 from datetime import datetime, timedelta
@@ -21,7 +21,7 @@ ROOT = ia.ROOT
 ENERGIE = os.path.join(ROOT, "data", "energie")
 SEEN = os.path.join(ENERGIE, "rss-gesehen.json")
 MAX_TAGE = int(os.environ.get("MAX_TAGE", "4"))
-VORSCHAU = os.environ.get("VORSCHAU", "ja").lower() in ("ja", "true", "1", "yes")
+VORSCHAU = os.environ.get("VORSCHAU", "nein").lower() in ("ja", "true", "1", "yes")
 UA = "Mozilla/5.0 (aktien-hub-bot)"
 FEEDS = [
     ("todayinenergy", "Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),

@@ -14,7 +14,6 @@ image_alt: "Foto zum Thema: Oil refinery industrial facility in Canada on a sunn
 image_credit: "Foto: Anthony Maw auf Unsplash"
 image_source: https://unsplash.com/photos/a-large-industrial-area-with-a-lot-of-tall-buildings-1f3kODRtpxQ?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@anthonymaw?utm_source=dividenden-rechner&utm_medium=referral
-vorschau: ja
 draft: true
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 000. -->

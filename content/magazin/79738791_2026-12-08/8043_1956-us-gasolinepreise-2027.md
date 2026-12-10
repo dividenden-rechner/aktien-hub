@@ -14,7 +14,6 @@ image_alt: "Foto zum Thema: Woman pumps gas while an oil truck brings gas to ref
 image_credit: "Foto: Gene Gallin auf Unsplash"
 image_source: https://unsplash.com/photos/man-in-white-t-shirt-standing-beside-red-suv-during-daytime-9RBbXL32Haw?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@genefoto?utm_source=dividenden-rechner&utm_medium=referral
-vorschau: ja
 ---
 Die US-Energiebehörde EIA erwartet, dass der durchschnittliche Preis für reguläres US-Benzin 2027 bei 3,52 $ je Gallone liegt, gegenüber 3,84 $ im Vorjahr. Der Brent-Rohölspotpreis wird für 2027 im Schnitt bei 85 $ je Barrel prognostiziert.
 

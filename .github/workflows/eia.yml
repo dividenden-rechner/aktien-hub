@@ -7,7 +7,7 @@ on:
       vorschau:
         description: "Meldungen nur auf der Testseite (ja) oder live (nein)"
         required: false
-        default: "ja"
+        default: "nein"
       max:
         description: "Höchstzahl neuer Meldungen in diesem Lauf"
         required: false
@@ -50,7 +50,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
-          VORSCHAU: ${{ github.event.inputs.vorschau || 'ja' }}
+          VORSCHAU: ${{ github.event.inputs.vorschau || 'nein' }}
           MAX_TAGE: ${{ github.event.inputs.max_tage || '4' }}
           EIA_FEED_HEIZOEL: ${{ vars.EIA_FEED_HEIZOEL }}
         timeout-minutes: 30

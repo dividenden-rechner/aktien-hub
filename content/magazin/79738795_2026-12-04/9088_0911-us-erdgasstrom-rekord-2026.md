@@ -14,7 +14,6 @@ image_alt: "Foto zum Thema: Generating power, the old and the new way"
 image_credit: "Foto: Untitled Photo auf Unsplash"
 image_source: https://unsplash.com/photos/white-and-blue-factory-under-white-clouds-during-daytime-g8FpKb4J38E?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@untitledphoto?utm_source=dividenden-rechner&utm_medium=referral
-vorschau: ja
 ---
 US-Stromerzeugung aus Erdgas erreichte im Sommer 2026 ein Rekord von 722 Milliarden Kilowattstunden, ein Plus von 4 % (30,2 Milliarden kWh) gegenüber dem Vorjahr. Die warmste Juni-August-Periode seit 132 Jahren und ein Rekord-September mit durchschnittlich 69 °F trieben die Nachfrage nach Kühlung an.
 
