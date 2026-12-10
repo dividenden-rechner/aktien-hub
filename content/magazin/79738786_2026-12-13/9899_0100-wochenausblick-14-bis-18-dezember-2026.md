@@ -13,7 +13,7 @@ image_credit: "Foto: Joseph Bobadilla auf Unsplash"
 image_source: https://unsplash.com/photos/an-american-flag-flying-in-front-of-a-building-9cMzaGwTpho?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@josephbobadilla?utm_source=dividenden-rechner&utm_medium=referral
 ---
-<!-- PRÜFEN: RÜCKBLICK NOCH ERGÄNZEN: Die US-Verbraucherpreise (Donnerstag 10.12.), die Broadcom-Zahlen (9.12. nach Börsenschluss) und die Wochenschlusskurse vom 11.12. lagen beim Schreiben noch nicht vor. Absatz im Rückblick vor der Freigabe ergänzen. -->
+<!-- PRÜFEN: Rückblick noch ergänzen: Broadcom-Zahlen (9.12. nach Börsenschluss) und Wochenschlusskurse vom 11.12. lagen beim Schreiben nicht vor. US-Inflation ist eingearbeitet (BLS-Tabelle). -->
 <!-- PRÜFEN: Fed-Beschluss (Zielspanne 4,00 bis 4,25 %, einstimmig 12:0, Median 2027 bei 4,625 %, Warsh: finanzielle Bedingungen nicht restriktiv) aus einem Bericht vom Abend des 9.12.; die Börsenreaktion in diesem Bericht (Dow, S&P 500, Nasdaq rund -0,9 %, Adobe -4,9 %, Micron +8 %) waren Zwischenstände, keine Schlusskurse. -->
 <!-- PRÜFEN: EZB: Entscheidung Donnerstag 17.12. um 14:15 Uhr, Pressekonferenz 14:45 Uhr, Einlagensatz derzeit 2,50 %, erwartet 2,75 % (Wahrscheinlichkeit am Markt 91 bis 96 %), neue Projektionen bis 2028, Lagarde scheidet am 7.2.2027 aus: Bericht vom 7.12.2026. Euroraum-Inflation Oktober 4,0 % (andere Meldung 3,8 %), November Schnellschätzung 3,7 %, Kernrate 2,4 %. -->
 <!-- PRÜFEN: Termine: Oracle am 14.12. nach Börsenschluss (Unternehmensmitteilung). Micron 17.12. (Bericht über das erste Geschäftsquartal 2027, Aktienrückkaufprogramm von bis zu 35,16 Mrd. $ ab 9.12.), Nike 17.12. nach Börsenschluss, General Mills 17.12. (Webcast 8:00 Uhr Central Time), Darden 18.12. vor Börsenbeginn: aus einem Termin-Beitrag. Lennar, Nordson, Accenture, Cintas, Paychex, FactSet und Carnival nur laut Börsenkalender, Termine unbestätigt. Bank of England Donnerstag 13 Uhr MEZ, Bank of Japan Freitag (Uhrzeit offen), G20 in Florida 14./15.12., EU-Gipfel 17./18.12., ifo-Geschäftsklima 17.12. -->
@@ -33,6 +33,8 @@ Die Notenbanken geben diese Woche den Takt vor. Die Bank of England und die EZB 
 ## Die Woche im Rückblick
 
 Im Mittelpunkt stand die Fed. Sie hat den Leitzins am Mittwochabend um 0,25 Prozentpunkte auf 4,00 bis 4,25 % angehoben, einstimmig. Das ist die zweite Erhöhung binnen drei Monaten. Die neuen Projektionen der Notenbanker sehen für Ende 2027 einen Leitzins von 4,625 %, also zwei weitere Schritte, und liegen damit über dem, was am Markt erwartet worden war. Fed-Chef Kevin Warsh sagte, die finanziellen Bedingungen seien nicht restriktiv, und rechnet offenbar auch bei anderen Notenbanken mit strafferen Zügeln. Die Börsen gaben am Abend nach, die Rendite zehnjähriger US-Staatsanleihen lag knapp unter 5 %.
+
+Am Donnerstag folgten die US-Verbraucherpreise: Im November sanken sie um 0,1 %, weil Benzin 8,6 % billiger wurde, die Jahresrate liegt bei 3,7 %. Die Kernrate stieg um 0,2 % im Monat und liegt bei 2,9 % im Jahr.
 
 ## Wo der Markt steht
 
