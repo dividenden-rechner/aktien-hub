@@ -1,0 +1,326 @@
+{
+  "n": "Ottobock SE & Co. KGaA",
+  "isin": "DE000BCK2223",
+  "land": "DE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://investors.ottobock.com",
+  "k": {
+    "umsatz": [
+      [
+        "2023-12-31",
+        1495000000
+      ],
+      [
+        "2024-12-31",
+        1604600000
+      ],
+      [
+        "2025-12-31",
+        1679800000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2023-12-31",
+        124700000
+      ],
+      [
+        "2024-12-31",
+        143300000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2023-12-31",
+        49000000
+      ],
+      [
+        "2024-12-31",
+        30200000
+      ],
+      [
+        "2025-12-31",
+        88300000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2023-12-31",
+        197800000
+      ],
+      [
+        "2024-12-31",
+        275100000
+      ]
+    ],
+    "capex": [
+      [
+        "2023-12-31",
+        89400000
+      ],
+      [
+        "2024-12-31",
+        102000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2023-12-31",
+        219300000
+      ],
+      [
+        "2024-12-31",
+        239900000
+      ],
+      [
+        "2025-12-31",
+        390100000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2023-12-31",
+        65300000
+      ],
+      [
+        "2024-12-31",
+        76700000
+      ],
+      [
+        "2025-12-31",
+        90400000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2023-12-31",
+        968200000
+      ],
+      [
+        "2024-12-31",
+        991800000
+      ],
+      [
+        "2025-12-31",
+        849600000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2023-12-31",
+        15000000
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        62070000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2023-12-31",
+        5475000
+      ],
+      [
+        "2024-12-31",
+        5475000
+      ],
+      [
+        "2025-12-31",
+        63990000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2023-12-31",
+        0.78
+      ],
+      [
+        "2024-12-31",
+        0.48
+      ],
+      [
+        "2025-12-31",
+        1.44
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2023-12-31",
+        0.24
+      ],
+      [
+        "2024-12-31",
+        0.0
+      ],
+      [
+        "2025-12-31",
+        0.97
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2023-12-31",
+        1986500000
+      ],
+      [
+        "2024-12-31",
+        2020500000
+      ],
+      [
+        "2025-12-31",
+        2049600000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2023-12-31",
+        576400000
+      ],
+      [
+        "2024-12-31",
+        596500000
+      ],
+      [
+        "2025-12-31",
+        632300000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2023-12-31",
+        209000000
+      ],
+      [
+        "2024-12-31",
+        221000000
+      ],
+      [
+        "2025-12-31",
+        215600000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2023-12-31",
+        615400000
+      ],
+      [
+        "2024-12-31",
+        486900000
+      ],
+      [
+        "2025-12-31",
+        667500000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2023-12-31",
+        1757100000
+      ],
+      [
+        "2024-12-31",
+        1771000000
+      ],
+      [
+        "2025-12-31",
+        1652100000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2023-12-31",
+        124000000
+      ],
+      [
+        "2024-12-31",
+        155800000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2023-12-31",
+        54800000
+      ],
+      [
+        "2024-12-31",
+        61500000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2023-12-31",
+        1700000
+      ],
+      [
+        "2024-12-31",
+        2900000
+      ]
+    ],
+    "steuern": [
+      [
+        "2023-12-31",
+        29300000
+      ],
+      [
+        "2024-12-31",
+        50800000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2023-12-31",
+        702400000
+      ],
+      [
+        "2024-12-31",
+        811700000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2024-12-31",
+        326200000
+      ],
+      [
+        "2025-12-31",
+        420700000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)",
+    "ebitda_ber": "Muse Paket 5 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-10",
+  "human_review": "pending"
+}
