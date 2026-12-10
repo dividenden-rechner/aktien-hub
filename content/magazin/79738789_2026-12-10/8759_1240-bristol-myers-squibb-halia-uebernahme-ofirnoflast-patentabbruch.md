@@ -9,6 +9,11 @@ quelle_name: "Bristol Myers Squibb und Halia Therapeutics, Pressemitteilung vom 
 logo_name: "Bristol Myers Squibb"
 logo_symbol: BMY
 logo_domain: bms.com
+image: https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Ymxvb2QlMjBzYW1wbGUlMjB0ZXN0JTIwdHViZXN8ZW58MXwwfHx8MTc5NjkwMTYzN3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zu Bristol Myers Squibb: Six blood samples in test tubes. Blood test."
+image_credit: "Foto: National Cancer Institute auf Unsplash"
+image_source: https://unsplash.com/photos/white-and-red-plastic-tools-9k4Fglw6eFQ?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/bmy.png
 ---
 <!-- PRÜFEN: Eigene Rechnungen aus dem Aktien-Hub (Stand 9.12.2026, Zahlen der letzten vier Quartale bis Q3 2026): Kaufpreis 1,8 Mrd. $ / Börsenwert 127,9 Mrd. $ = 1,4 %; / freier Cashflow 9,3 Mrd. $ = 19 %; / gezahlte Dividenden 5,1 Mrd. $ = 35 %. Euro-Kurs seit 10.11.2026 bis 8.12.2026: 55,16 € auf 59,34 € = +7,6 %. -->
