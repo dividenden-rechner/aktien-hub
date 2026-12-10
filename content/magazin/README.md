@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (725)
+### Online (726)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 22:03 | Monolithic Power Systems zahlt Dividende für das vierte Quartal 2026 | [79738789_2026-12-10/7796_2203-monolithic-power-systems-dividende-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7796_2203-monolithic-power-systems-dividende-q4-2026.md) |
 | 10.12.2026 20:48 | Stellantis: Maserati stellt neuen Strategieplan und Partnerschaften vor | [79738789_2026-12-10/7951_2048-stellantis-maserati-strategieplan-modelloffensive.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7951_2048-stellantis-maserati-strategieplan-modelloffensive.md) |
 | 10.12.2026 20:45 | AbbVie-Privatjet in San Diego: Indiz für eine Viking-Übernahme? | [manuell_2026-12-10/0002_2045-viking-therapeutics-abbvie-uebernahme-geruechte.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-10/0002_2045-viking-therapeutics-abbvie-uebernahme-geruechte.md) |
 | 10.12.2026 17:22 | Sanofi beruft Khadija Ben Hammada zum Chief People Officer | [79738789_2026-12-10/8277_1722-sanofi-beruft-khadija-ben-hammada-zum-chief-people-officer.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8277_1722-sanofi-beruft-khadija-ben-hammada-zum-chief-people-officer.md) |
