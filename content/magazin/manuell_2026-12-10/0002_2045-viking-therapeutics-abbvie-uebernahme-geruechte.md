@@ -1,28 +1,29 @@
 ---
-title: "Viking Therapeutics springt um 14 Prozent: Was hinter den AbbVie-Gerüchten steckt"
-description: "Ein Firmenjet von AbbVie soll dreimal in San Diego gelandet sein, die Viking-Aktie legt kräftig zu. Die Spur ist dünn. Das Motiv für einen Kauf ist dagegen gut belegt, und Viking selbst steht finanziell so gut da wie nie."
+title: "AbbVie-Privatjet in San Diego: Indiz für eine Viking-Übernahme?"
+description: "Der Firmenjet von AbbVie ist offenbar dreimal binnen 30 Tagen in San Diego gelandet, dem Sitz von Viking Therapeutics. Die Aktie springt um 14 Prozent. Die Spur ist dünn, das Motiv für einen Kauf gut belegt."
 date: 2026-12-10 20:45
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
 typ: artikel
 quelle_url: https://www.sec.gov/Archives/edgar/data/1607678/000119312526436145/vktx-ex99_1.htm
-quelle_name: "Viking Therapeutics: Pressemitteilung zum dritten Quartal 2026 vom 28. Oktober 2026, Quartalsbericht (10-Q) vom 29. Oktober 2026 und SEC-Meldung (8-K) zur Kapitalerhöhung vom 28. September 2026; AbbVie: Aussagen auf der J.P. Morgan Healthcare Conference im Januar 2026; Flugverfolgungsdaten, über X verbreitet"
+quelle_name: "Viking Therapeutics: Pressemitteilung zum dritten Quartal 2026 vom 28. Oktober 2026, Quartalsbericht (10-Q) vom 29. Oktober 2026 und SEC-Meldung (8-K) zur Kapitalerhöhung vom 28. September 2026; AbbVie: Aussagen auf der J.P. Morgan Healthcare Conference im Januar 2026; Flugverfolgungsdaten von FlightTraceData auf X vom 10. Dezember 2026"
 logo_symbol: VKTX
 logo_name: "Viking Therapeutics"
 logo_domain: vikingtherapeutics.com
-foto_fokus: "private business jet airport runway"
-foto_branche: "Pharma"
-image: https://images.unsplash.com/photo-1770334655849-2c074d03d9c7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8cHJpdmF0ZSUyMGpldCUyMHRheGlpbmclMjBhaXJwb3J0JTIwcnVud2F5fGVufDF8MHx8fDE3OTY5Mjk1NDR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Ein Geschäftsreisejet auf einer Landebahn vor verschneiten Bergen"
-image_credit: "Foto: David Syphers auf Unsplash"
-image_source: https://unsplash.com/photos/a-private-jet-on-a-snowy-runway-with-mountains-behind-nM0W2NP47BA?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@dsyphers?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/vktx.png
+image: assets/magazin/viking-abbvie-privatjet.jpg
+image_alt: "Ein weißer Geschäftsreisejet steht im Abendlicht auf dem Vorfeld eines Flughafens"
+image_credit: "Foto: Niklas Jonasson auf Unsplash"
+image_source: https://unsplash.com/de/fotos/vr7QkWk6bzM
+image_artist_url: https://unsplash.com/de/@niklasjonasson
+x_beitrag: https://x.com/FlightTraceData/status/2130720160919257564
+x_hinweis: "Flugdaten zu AbbVies Firmenjet, verbreitet von FlightTraceData"
+x_vor: "Drei Landungen und viele mögliche Erklärungen"
 ---
 <!-- PRÜFEN: Kurs 36,50 Euro (+14,2 % zum Vortag 31,95 Euro) aus deinem Börse-Express-Text, Stand 10.12.2026 19:52 Uhr. Börsenwert gerechnet mit 127,5 Mio. Aktien (SEC, Stand 15.10.2026) und EUR/USD 1,08. Viking ist noch nicht im Aktien-Hub, daher kein Monatschart. -->
 
-Manchmal reicht ein Flugzeug, um eine Aktie in Bewegung zu bringen. Bei Viking Therapeutics war es der Firmenjet von AbbVie. Flugverfolgungsdaten, die auf X die Runde machten, zeigen die Maschine in den vergangenen 30 Tagen dreimal in San Diego, dem Sitz des Biotech-Unternehmens. Am Donnerstag kostete die Viking-Aktie in Deutschland zeitweise 36,50 Euro, gut 14 Prozent mehr als am Vortag. Die Spur ist dünn. Das Motiv, das AbbVie für einen Kauf hätte, ist dagegen gut belegt.
+Manchmal reicht ein Flugzeug, um eine Aktie in Bewegung zu bringen. Bei Viking Therapeutics war es der Firmenjet von AbbVie. Flugverfolgungsdaten, die das Konto FlightTraceData auf X verbreitet hat, zeigen die Maschine in den vergangenen 30 Tagen dreimal in San Diego, dem Sitz des Biotech-Unternehmens. Am Donnerstag kostete die Viking-Aktie in Deutschland zeitweise 36,50 Euro, gut 14 Prozent mehr als am Vortag. Die Spur ist dünn. Das Motiv, das AbbVie für einen Kauf hätte, ist dagegen gut belegt.
 
 !!! kurz "Kurz gesagt"
     **Gerücht:** AbbVies Firmenjet landete offenbar dreimal binnen 30 Tagen in San Diego. Bestätigt ist nichts, Viking hat keinen Verkaufsprozess gemeldet.
