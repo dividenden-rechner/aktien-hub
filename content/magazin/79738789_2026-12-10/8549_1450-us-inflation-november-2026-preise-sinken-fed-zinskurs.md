@@ -6,6 +6,10 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja
+image: assets/magazin/us-inflation-november-2026-preise-sinken-fed-zinskurs-foto.jpg
+image_alt: "Beleuchtete Exxon-Tafel an einer US-Tankstelle bei Nacht mit den Spritpreisen"
+image_credit: "Foto: Unsplash"
+image_source: https://unsplash.com/?utm_source=dividenden-rechner&utm_medium=referral
 quelle_name: "US Bureau of Labor Statistics, Verbraucherpreisindex November 2026"
 image: assets/magazin/us-inflation-november-2026-preise-sinken-fed-zinskurs-foto.jpg
 image_alt: "Foto zu US-Preise: $4.06 Gas Prices, Lewiston, Maine, Cumberland Farms."
