@@ -1,0 +1,38 @@
+name: SEC-Einzelabruf (fuer Artikel)
+# Holt SEC-Zahlen und Pressemitteilungen einer einzelnen US-Firma nach data/sec-einzel/.
+# Start: Push auf einen Branch "sec-firma-<KUERZEL>" (z. B. sec-firma-VKTX) oder von Hand mit Kuerzel.
+on:
+  push:
+    branches: ["sec-firma-*"]
+    paths: ["tools/sec_firma.py", ".github/workflows/sec-firma.yml"]
+  workflow_dispatch:
+    inputs:
+      kuerzel:
+        description: "US-Boersenkuerzel, z. B. VKTX"
+        required: true
+permissions:
+  contents: write
+jobs:
+  abruf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: SEC abrufen
+        env:
+          SEC_UA: ${{ secrets.SEC_UA }}
+          KUERZEL: ${{ github.event.inputs.kuerzel }}
+        run: |
+          T="${KUERZEL:-${GITHUB_REF_NAME#sec-firma-}}"
+          python3 tools/sec_firma.py "$T"
+      - name: Speichern
+        run: |
+          git config user.name "sec-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/sec-einzel
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "SEC-Einzelabruf"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep $((i * 5)); done
+          exit 1
