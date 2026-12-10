@@ -60,16 +60,19 @@ PRESSEDIENSTE = re.compile(r"business ?wire|pr ?newswire|globe ?newswire|accessw
 AUSSCHLUSS = re.compile(r"\bhopes?\b|rumou?r|gerücht|reportedly|\bcould\b|\bmay\b|\bmight\b|considering|erwägt|"
                         r"price target|kursziel|analyst|upgrade|downgrade|stocks making|biggest moves|top \d+|\d+ (stocks|aktien)|"
                         r"best dividend|dividend stocks to|aktien mit|should you|buy now|kaufen\?|motley|zacks rank|preview|what to expect|"
-                        r"ahead of|vorschau|ex-dividend date|ex-dividende|im überblick|wochenausblick", re.I)
+                        r"ahead of|vorschau|ex-dividend date|ex-dividende|im überblick|wochenausblick|"
+                        r"\?\s*$|\bfund\b|\bfd\b|\betf\b|closed-end|municipal|income trust|preferred shares|portfolio in|"
+                        r"winners (&|and) losers|börse heute|heute:|dividendenbekanntmachungen|update:|roundup|reminds .{0,40}investors|"
+                        r"investor alert|class action notice|deadline", re.I)
 
 # Art der Dividenden-Meldung
 DIV_ART = [
     ("Sonderdividende", r"special dividend|sonderdividende|extra dividend|supplemental dividend"),
-    ("Kürzung", r"\bcuts?\b|reduc|lowers|slash|kürz|gekürzt|senkt|gesenkt|niedriger"),
+    ("Kürzung", r"\bcuts?\b|reduc|lowers|slash|kürz|gekürzt|senkt|gesenkt|niedriger|reduziert"),
     ("Aussetzung", r"suspend|eliminat|\bhalts?\b|omit|streicht|setzt .{0,30}aus|ausgesetzt|keine dividende"),
     ("Erstmals", r"initiat|first[- ]ever|inaugural|reinstat|erstmals|erste dividende|wieder aufgenommen|nimmt .{0,30}wieder auf"),
-    ("Erhöhung", r"rais|increas|hike|boost|\blifts?\b|grow|erhöh|hebt|höhere|anheb|angehoben"),
-    ("Beschluss", r"declar|maintain|affirm|regular|beschließt|bestätigt|unverändert|zahlt|schlägt .{0,40}vor|vorschlag|dividende von"),
+    ("Erhöhung", r"rais|increas|hike|boost|\blifts?\b|grow|erhöh|hebt|höhere|anheb|angehoben|steigt|legt .{0,10}drauf"),
+    ("Beschluss", r"declar|maintain|affirm|regular|beschließt|bestätigt|unverändert|zahlt|schlägt .{0,40}vor|vorschlag|dividende von|to receive|beschlossen"),
 ]
 _DIV_RE = [(k, re.compile(p, re.I)) for k, p in DIV_ART]
 
@@ -80,14 +83,27 @@ STOPP = {"target", "visa", "apple", "gap", "ball", "general", "national", "ameri
          "energy", "capital", "power", "financial", "health", "equity", "realty", "royal", "standard", "progressive", "public",
          "southern", "eastern", "western", "northern", "central", "china", "japan", "india", "korea", "bank", "insurance",
          "intel", "oracle", "amazon", "shell", "total", "orange", "next", "sky", "meta", "block", "match", "fox", "news", "best",
-         "dollar", "ross", "kellogg", "mosaic", "baker", "carrier", "ventas", "welltower"}
+         "dollar", "ross", "kellogg", "mosaic", "baker", "carrier", "ventas", "welltower", "america", "americas", "europe", "european",
+         "asia", "pacific", "atlantic", "texas", "california", "florida", "canada", "canadian", "british", "deutsche", "waste",
+         "oxford", "south", "north", "east", "west", "union", "federal", "home", "simon", "constellation", "universal", "super",
+         "imperial", "regency", "pinnacle", "vista", "alpha", "evolution", "sumitomo", "mitsubishi", "mitsui", "hitachi", "china",
+         "hong", "japan", "new", "old", "golden", "silver", "summit", "premier", "prime", "pioneer", "sun", "star", "eagle"}
 ALIAS = {"apple": "Apple", "visa": "Visa", "target": "Target Corp", "intel": "Intel", "oracle": "Oracle", "amazon": "Amazon",
          "shell": "Shell", "meta": "Meta Platforms", "carrier": "Carrier Global", "welltower": "Welltower", "ventas": "Ventas"}
 
 
+# Gebraeuchliche Namen, die in den Stammdaten anders stehen (Name -> Kuerzel)
+EXTRA_NAMEN = {"BAC": ["Bank of America", "BofA"], "GOOGL": ["Google", "Alphabet"], "BRK-B": ["Berkshire Hathaway", "Berkshire"],
+               "PG": ["Procter & Gamble", "P&G"], "JNJ": ["J&J"], "MBG.DE": ["Mercedes-Benz", "Mercedes"], "VOW3.DE": ["Volkswagen", "VW"],
+               "DTE.DE": ["Telekom"], "MUV2.DE": ["Munich Re", "Münchener Rück"], "ENR.DE": ["Siemens Energy"], "MCD": ["McDonald's", "McDonalds"],
+               "HD": ["Home Depot"], "T": ["AT&T"], "MMM": ["3M"], "KO": ["Coca-Cola"], "PEP": ["PepsiCo"], "LLY": ["Eli Lilly", "Lilly"],
+               "NOVO-B.CO": ["Novo Nordisk"], "ULVR.L": ["Unilever"], "NESN.SW": ["Nestlé", "Nestle"], "OR.PA": ["L'Oréal", "LOreal"], "MC.PA": ["LVMH"]}
+
+
 def sauber(name):
-    n = re.sub(r"\s+", " ", _RECHTSFORM.sub(" ", (name or "").replace(",", " ").replace(".", " "))).strip()
-    return n
+    n = (name or "").replace(",", " ").replace(".", " ").replace("-", " ")
+    n = re.sub(r"\s+", " ", _RECHTSFORM.sub(" ", n)).strip()
+    return re.sub(r"(\s*&)+$", "", n).strip()
 
 
 def _norm(t):
@@ -105,8 +121,9 @@ def universum():
             n = " ".join(w.capitalize() if len(w) > 3 else w for w in n.split())
         worte = n.split()
         regs = []                            # (Regex, voller Name?)
-        def ci(m): return re.compile(r"(?<![\w-])" + re.escape(m).replace(r"\ ", r"[\s-]+") + r"(?![\w-])", re.I)
-        def cs(m): return re.compile(r"(?<![\w-])" + re.escape(m) + r"(?![\w-])")
+        ende = r"(?![\w]|-(?!aktie|Aktie|AKTIE))"
+        def ci(m): return re.compile(r"(?<![\w-])" + re.escape(m).replace(r"\ ", r"[\s-]+") + ende, re.I)
+        def cs(m): return re.compile(r"(?<![\w-])" + re.escape(m) + ende)
         if len(worte) == 1 and worte[0].lower() in STOPP:
             if worte[0].lower() in ALIAS:
                 regs.append((cs(worte[0]), True))            # Apple, Visa: nur gross geschrieben
@@ -114,33 +131,69 @@ def universum():
             regs.append((cs(n), True))                       # BMW, SAP, 3M, AT&T: Gross-/Kleinschreibung beachten
         elif len(n) >= 4:
             regs.append((ci(n), True))
+            if len(worte) >= 3 and len(" ".join(worte[:2])) >= 8:
+                regs.append((ci(" ".join(worte[:2])), False))   # "Pinnacle West" fuer Pinnacle West Capital
             if len(worte) >= 2 and len(worte[0]) >= 5 and worte[0].lower() not in STOPP:
                 regs.append((ci(worte[0]), False))           # "Agilent" reicht, zaehlt aber schwaecher
+        for x in EXTRA_NAMEN.get(sym, []):
+            x = _norm(x)
+            regs.insert(0, (cs(x) if re.fullmatch(r"[A-Z0-9&]{2,4}", x) else ci(x), True))
+            if len(x) > len(n): n = x
         if regs:
             firmen.append({"sym": sym, "name": n, "regs": regs, "land": v.get("land", ""), "wert": v.get("boersenwert_eur") or 0})
     return firmen
 
 
-TICKER = re.compile(r"\((?:NYSE|NASDAQ|Nasdaq|NYSE American|TSX|LSE|XETRA|Xetra|ASX)\s*:\s*([A-Z][A-Z.\-]{0,6})\)")
+TICKER = re.compile(r"\((?:(NYSE American|NYSE|NASDAQ|Nasdaq|TSX|TSXV|LSE|ASX|XETRA|Xetra|ETR|OTC\w*|CSE)\s*:\s*)?([A-Z][A-Z0-9]{0,5}(?:[.\-][A-Z])?)\.?\)")
+BOERSE = {None: "", "NYSE": "", "NYSE American": "", "NASDAQ": "", "Nasdaq": "", "TSX": ".TO", "LSE": ".L", "ASX": ".AX", "XETRA": ".DE", "Xetra": ".DE", "ETR": ".DE"}
+# Nach einem Teilnamen (z. B. "Marriott") muss ein Verb oder Zusatz folgen, kein weiterer Namensteil ("Marriott Vacations")
+OK_DANACH = {"raises", "increases", "declares", "announces", "reports", "hikes", "boosts", "cuts", "suspends", "names", "appoints", "to", "agrees",
+             "completes", "sets", "pays", "posts", "launches", "lifts", "lowers", "reaffirms", "says", "shares", "stock", "aktie", "aktien", "inc",
+             "corp", "ag", "se", "plc", "ceo", "cfo", "board", "beats", "misses", "tops", "sells", "buys", "acquires", "unveils", "expects",
+             "will", "has", "is", "in", "on", "after", "and", "&", "settles", "faces", "wins", "loses", "confirms", "approves", "plans", "q1", "q2",
+             "q3", "q4", "fy", "results", "earnings", "dividend", "dividende", "news"}
+FONDSWORT = re.compile(r"^(fund|fd|trust|income|opportunities|emerging|municipal|etf|closed|premier|credit|debt|vacations?|health)\b", re.I)
 
 
-def finde_firma(titel, firmen):
+def _kontext_ok(t, m, voll):
+    rest = t[m.end():]
+    if re.match(r"\s*[,:;|–—(]", rest) or re.match(r"-[Aa]ktie", rest):
+        return True
+    nach = re.sub(r"^(['’]s)?\s*", "", rest)
+    nxt = (re.match(r"[\w&]+", nach) or [""])[0]
+    if FONDSWORT.match(nxt):
+        return False
+    if voll:
+        return True
+    if nxt and nxt[0].isupper() and nxt.lower() not in OK_DANACH:
+        return False
+    vor = t[:m.start()].rstrip()
+    if vor and not re.search(r"[:\-–—|„\"(,]$", vor):
+        prev = re.findall(r"[\w&]+", vor)[-1:] or [""]
+        if prev[0][:1].isupper():          # "Old Republic": davor steht ein weiterer Namensteil
+            return False
+    return True
+
+
+def finde_firma(titel, firmen, nach_sym=None):
     t = _norm(titel)
     m = TICKER.search(t)
-    if m:
-        for f in firmen:
-            if f["sym"] == m.group(1).replace(".", "-") or f["sym"] == m.group(1):
-                return f
-    voll, teil = [], []
+    if m and (m.group(1) in BOERSE):
+        sym = m.group(2).replace(".", "-") if not BOERSE[m.group(1)] else m.group(2).split(".")[0] + BOERSE[m.group(1)]
+        f = (nach_sym or {}).get(sym) or (nach_sym or {}).get(m.group(2))
+        return f                            # Kuerzel im Titel: entweder genau diese Firma oder keine aus dem Aktien-Hub
+    if m and m.group(1):                    # TSXV, OTC usw.: Kleinwerte ausserhalb des Aktien-Hubs
+        return None
+    best = None
     for f in firmen:
         for r, ist_voll in f["regs"]:
-            if r.search(t):
-                (voll if ist_voll else teil).append(f); break
-    if voll:
-        return sorted(voll, key=lambda f: (-len(f["name"]), -f["wert"]))[0]
-    if teil:
-        return sorted(teil, key=lambda f: -f["wert"])[0]
-    return None
+            mm = r.search(t)
+            if mm and _kontext_ok(t, mm, ist_voll):
+                k = (0 if ist_voll else 1, mm.start(), -len(f["name"]), -f["wert"])
+                if best is None or k < best[0]:
+                    best = (k, f)
+                break
+    return best[1] if best else None
 
 
 def dividenden_art(titel):
@@ -176,6 +229,7 @@ def main():
     ap.add_argument("--offline", nargs="*", help="gespeicherte RSS-Antworten (Format: KATEGORIE=datei.xml)")
     a = ap.parse_args()
     firmen = universum()
+    nach_sym = {f["sym"]: f for f in firmen}
     print(f"{len(firmen)} Firmen im Abgleich")
     jetzt = datetime.now(timezone.utc)
     stat, roh = [], []
@@ -197,7 +251,9 @@ def main():
             n += 1
             if AUSSCHLUSS.search(e["titel"]):
                 continue
-            f = finde_firma(e["titel"], firmen)
+            if kat == "Dividende" and not re.search(r"dividend|dividende|ausschüttung", e["titel"], re.I):
+                continue
+            f = finde_firma(e["titel"], firmen, nach_sym)
             if not f:
                 continue
             treffer += 1
@@ -256,7 +312,7 @@ def main():
     json.dump({"stand": stand, "hinweis": "TEST: Ereignis-Radar aus Google News, veroeffentlicht nichts.", "abfragen": stat,
                "anzahl": len(liste), "ereignisse": liste}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     div = [{k: x.get(k) for k in ("id", "sym", "name", "land", "slug", "art", "titel", "quelle", "link", "zuerst", "anzahl_berichte", "original")}
-           for x in liste if x["kategorie"] == "Dividende"]
+           for x in liste if x["kategorie"] == "Dividende" and x.get("art") not in (None, "Meldung")]
     json.dump({"stand": stand, "anzahl": len(div), "meldungen": div}, open(OUT_DIV, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     from collections import Counter
