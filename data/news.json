@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-09T20:58:18.124575+00:00",
+ "updated": "2026-12-10T09:36:58.712457+00:00",
  "items": [
+  {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
+   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21890",
+   "date": "2026-12-10T11:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Beyond High Concentration White Paper",
+   "link": "https://www.wuxibiologics.com/service-overview/dpd/beyond-high-concentration-white-paper/",
+   "date": "2026-12-10T07:20:17+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
+   "date": "2026-12-10T01:11:54+00:00",
+   "text": "▲ 321-layer QLC NAND, used to store model files, training data, and operational records",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-7/",
+   "date": "2026-12-10T01:10:05+00:00",
+   "text": "▲ LPDDR5X, used as working memory in on-site devices with limited power and space",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-6/",
+   "date": "2026-12-10T01:07:01+00:00",
+   "text": "▲ DDR5 RDIMM, used as working memory in central data centers and regional servers",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-5/",
+   "date": "2026-12-10T01:04:07+00:00",
+   "text": "▲ HBM4, used to supply data to accelerators in AI servers",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-4/",
+   "date": "2026-12-10T01:02:14+00:00",
+   "text": "▲ As power and space constraints become more stringent closer to on-site devices, each location requires an appropriate combination of memory technologies.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-3/",
+   "date": "2026-12-10T01:00:11+00:00",
+   "text": "▲ On-device inference requires memory to meet task-specific response deadlines, while model training demands high throughput. The two processes are connected through selected records from real-world operation and updated model weights.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-2/",
+   "date": "2026-12-10T00:57:16+00:00",
+   "text": "▲ Physical AI relies on different types of sensor data and operates within different response-time constraints at each stage of decision-making.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4-1/",
+   "date": "2026-12-10T00:50:18+00:00",
+   "text": "▲ Physical AI overlaps conceptually with embodied AI and cyber-physical systems, while edge AI intersects with these concepts depending on where computation takes place.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+   "link": "https://news.skhynix.com/en/tech-note-series-ep4/",
+   "date": "2026-12-10T00:00:57+00:00",
+   "text": "AI doesn’t wait. The foundations of every industry are already cracking. This isn’t a story about one sector. Manufacturing. Finance. Healthcare. Data centers. The entire industrial order is being rebuilt around AI — and it’s happening now. Knowing about AI",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "NVDA",
+   "name": "Nvidia",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "date": "2026-12-09T21:39:34+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm",
+   "date": "2026-12-09T21:32:37+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "avgo-11012026x8kxex99.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "date": "2026-12-09T21:17:56+00:00",
+   "text": "EX-99.1\n2\navgo-11012026x8kxex99.htm\nEX-99.1\nDocument\nExhibit 99.1\nBroadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend\n•Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period\n•GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter\n•GAAP diluted EPS of $3.22 for the fourth quarter; Non-GAAP diluted EPS of $3.91 for the fourth quarter\n•Cash from operations of $14.3 billion for the fourth quarter, less capital expenditures of $0.9 billion, resulted in $13.3 billion of free cash flow, or 38 percent of revenue\n•Quarterly common stock dividend increased by 11 percent from the prior quarter to $0.72 per share\n•First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period\n•First quarter fiscal year 2027 Non-GAAP operating income guidance of approximately 66 percent of projected revenue (1)\nPALO ALTO, Calif. – December 9, 2026 – Broadcom Inc. (Nasdaq: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today reported financial results for its fourth quarter and fiscal year ended November 1, 2026, provided guidance for its first quarter of fiscal year 2027 and announced its quarterly dividend.\n“The fundamentals of our AI business continue to be strong. In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,” said Hock Tan, President and CEO of Broadcom Inc. “The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion.”\n“Broadcom achieved record revenue and operating profit in Q4. Consolidated revenue grew 97% year-over-year to $35.4 billion, and non-GAAP EPS grew 100% year-over-year to $3.91,” said Amie Thuener, CFO of Broadcom Inc. “We expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at 66%.”\n________________________________\n(1) The Company is not readily able to provide a reconciliation of projected non-GAAP financial measures presented to the relevant projected GAAP measures without unreasonable effort.\n1\nFourth Quarter Fiscal Year 2026 Financial Highlights\nGAAPNon-GAAP\n(Dollars in millions, except per share data)Q4 26Q4 25ChangeQ4 26Q4 25Change\nRevenue$35,442 $18,015 +97%$35,442 $18,015 +97%\nOperating income$19,436 $7,508 +159%$23,551 $11,921 +98%\nNet income$15,719 $8,518 +85%$19,272 $9,714 +98%\nEarnings per common share - diluted$3.22 $1.74 +85%$3.91 $1.95 +101%\n(Dollars in millions)Q4 26Q4 25Change\nCash flow from operations$14,289 $7,703 +85%\nFree cash flow$13,344 $7,466 +79%\nRevenue by segment\n(Dollars in millions)Q4 26Q4 25Change\nSemiconductor solutions$26,534 75%$11,072 61%+140%\nInfrastructure software8,908 256,943 39+28%\nTotal revenue$35,442 100%$18,015 100%\nThe Company’s cash and cash equivalents at the end of the fiscal quarter were $28.6 billion, compared to $24.0 billion at the end of the prior fiscal quarter.\nDuring the fourth fiscal quarter, the Company generated $14.3 billion in cash from operations and spent $0.9 billion on capital expenditures, resulting in $13.3 billion of free cash flow.\nOn September 30, 2026, the Company paid a cash dividend of $0.65 per share, totaling $3.1 billion.\nThe differences between the Company’s GAAP and non-GAAP results are described generally under “Non-GAAP Financial Measures” below and presented in detail in the financial reconciliation tables attached to this release.\nFiscal Year 2026 Financial Highlights\nGAAPNon-GAAP\n(Dollars in millions, except per share data)FY 26FY 25ChangeFY 26FY 25Change\nRevenue$106,531 $63,887 +67%$106,531 $63,887 +67%\nOperating income$54,742 $25,484 +115%$71,400 $41,997 +70%\nNet income$45,466 $23,126 +97%$57,903 $33,728 +72%\nEarnings per common share - diluted$9.31 $4.77 +95%$11.72 $6.82 +72%\n(Dollars in millions)FY 26FY 25Change\nCash flow from operations$47,239 $27,537 +72%\nFree cash flow$45,281 $26,914 +68%\nRevenue by segment\n(Dollars in millions)FY 26FY 25Change\nSemiconductor solutions$74,897 70%$36,858 58%+103%\nInfrastructure software31,634 3027,029 42+17%\nTotal revenue$106,531 100%$63,887 100%\n2\nFirst Quarter Fiscal Year 2027 Business Outlook\nBased on current business trends and conditions, the outlook for the first quarter of fiscal year 2027, ending January 31, 2027, is expected to be as follows:\n•First quarter revenue guidance of approximately $38.7 billion;\n•First quarter non-GAAP operating income guidance of approximately 66 percent of projected revenue.\nThe guidance provided above is only an estimate of what the Company believes is realizable as of the date of this release. The Company is not readily able to provide a reconciliation of projected non-GAAP financial measures to the relevant projected GAAP measures without unreasonable effort. Actual results will vary from the guidance and the variations may be material. The Company undertakes no intent or obligation to publicly update or revise any of these projections, whether as a result of new information, future events or otherwise, except as required by law.\nQuarterly Dividends\nThe Board of Directors of Broadcom Inc. has approved a quarterly cash dividend of $0.72 per share. The dividend is payable on December 31, 2026 to stockholders of record at the close of business (5:00 p.m. Eastern Time) on December 21, 2026.\nShare Repurchases\nThe Board of Directors of Broadcom has authorized aggregate share repurchases of up to $20 billion of its common stock through December 31, 2027. Repurchases under the share repurchase authorization may be made through various methods, including open market transactions, privately negotiated purchases or share repurchases associated with stock-based compensation vesting. The timing and amount of shares repurchased will depend on the stock price, business and market conditions, cor",
+   "quelle": "SEC",
+   "kat": "Quartalszahlen, Sonstige Ereignisse",
+   "form": "8-K"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Hauptversammlung",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "date": "2026-12-09T21:11:18+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Hauptversammlung",
+   "form": "8-K"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Participate-in-the-45th-Annual-J-P--Morgan-Healthcare-Conference/default.aspx",
+   "date": "2026-12-09T21:05:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
+   "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+   "date": "2026-12-09T21:05:00+00:00",
+   "text": "WALLDORF — The company now has a scalable, data-driven system.",
+   "quelle": "RSS"
+  },
   {
    "sym": "KO",
    "name": "Coca-Cola",
@@ -89,6 +250,15 @@
    "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
    "date": "2026-12-09T12:15:00+00:00",
    "text": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001317",
+   "date": "2026-12-09T10:30:00+00:00",
+   "text": "Hyundai Motor Group will enable vehicle development for global markets through a new R&D center in Zaheerabad, Telangana\nThe center will include the 678-acre India Proving Ground (IPG), with 14 test tracks and a pilot center\nThe IPG will be equipped with AI-based test-data analysis, positioning it as a data-driven proving ground\nThe center is targeted to begin operations by the end of 2028",
    "quelle": "RSS"
   },
   {
@@ -215,15 +385,6 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
    "date": "2026-12-08T21:16:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International Deepens Partnership with Circulate Capital Through Third Sustainable Futures Investment, Advancing Circular Packaging Ambitions",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-deepens-partnership-circulate-capital",
-   "date": "2026-12-08T21:05:29+00:00",
-   "text": "Aims to scale local circular economy and strengthen plastic waste collection and recycling infrastructure across Asia.Reinforces the company's continued ambition to advance more circularity for plastic packaging.Reflects the role that Sustainable Futures, the company’s impact investing platform, has in catalyzing scalable, high-impact solutions.",
    "quelle": "RSS"
   },
   {
@@ -530,30 +691,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline",
-   "date": "2026-12-07T12:00:00+00:00",
-   "text": "Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with large unmet",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
    "date": "2026-12-07T11:53:55+00:00",
    "text": "ATLANTA, GA – (December 7, 2026) – GE Vernova (NYSE: GEV) today announced it has secured a contract with Newfoundland and Labrador Hydro (NLH), the electric public utility and Crown corporation of the Province of Newfoundland and Labrador, to supply three LM6000VELOX aeroderivative package",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
-   "date": "2026-12-07T11:30:00+00:00",
-   "text": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks Participants with obesity and type 2 diabetes lost an average of 59.1 lbs (22.8%) with retatrutide vs.",
    "quelle": "RSS"
   },
   {
@@ -1247,15 +1390,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results",
-   "date": "2026-12-02T11:45:00+00:00",
-   "text": "Results from Phase 3 BRUIN CLL-322 study of pirtobrutinib as part of a venetoclax time-limited regimen in relapsed or refractory CLL/SLL, to be shared in two presentations Additional pirtobrutinib data in CLL, spanning earlier lines of therapy and time-limited treatment strategies, to be featured",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
@@ -1289,15 +1423,6 @@
    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
    "date": "2026-12-02T01:19:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21/",
-   "date": "2026-12-02T00:30:47+00:00",
-   "text": "WuXi Biologics’ planned global drug substance manufacturing capacity to exceed 600,000 liters, with drug product manufacturing capabilities spanning all presentation formats Clinical drug substance manufacturing capacity to double, adding 300 batches of annual capacity and bringing the Company’s capacity to 400 new projects annually Expansion to include WuXi Biologics’ first commercial manufacturing facility dedicated to […]",
    "quelle": "RSS"
   },
   {
@@ -1405,7 +1530,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Change",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
+   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
    "date": "2026-12-01T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1615,15 +1740,6 @@
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-JNJ-7528-in-atopic-dermatitis/default.aspx",
    "date": "2026-11-30T12:30:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "How SAP Store Private Offers Changed the Way SCT Software Goes to Market",
-   "link": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software/",
-   "date": "2026-11-30T12:15:00+00:00",
-   "text": "When procurement moves at the speed of the solution, the whole sales motion changes.",
    "quelle": "RSS"
   },
   {
@@ -2015,15 +2131,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-highlights-strength-breast-cancer-portfolio-new-data",
-   "date": "2026-11-23T21:30:00+00:00",
-   "text": "Phase 3 EMBER-3 data with longer follow-up, including final overall survival for Inluriyo versus standard endocrine therapy, to be featured in a late-breaking oral presentation New biomarker analysis from Phase 3 monarchE trial exploring the role of tumor subtypes in HR+, HER2 – high-risk early",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Führungswechsel",
@@ -2070,15 +2177,6 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-11-23",
    "date": "2026-11-23T17:00:00+00:00",
    "text": "Approval is based on the landmark phase III lidERA study, where Wilserdly reduced the risk of invasive disease recurrence or death by 30% versus standard endocrine therapy, including tamoxifen and aromatase inhibitors, with a favourable safety profile1\nWilserdly, a next-generation oral SERD, is now the first and only SERD FDA-approved in both early-stage and advanced ER-positive breast cancer, with the potential to become a standard of care across settings\nApproximately 225,000 women in the US are diagnosed annually with HR-positive, HER2-negative breast cancer and 90% will be diagnosed in the early-stage, where the opportunity for cure is highest2-7\nRoche continues to invest in the broad development of Wilserdly, exploring its potential as a backbone across different stages of breast cancer and in novel treatment combinations, with the ambition to improve outcomes for more people affected by the disease\nBasel, 23 November 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the United States (U.S.) Food and Drug Administration (FDA) has approved Wilserdly™ (giredestrant) as a single agent for the adjuvant treatment of adults with oestrogen receptor (ER)-positive, human epidermal growth factor receptor 2 (HER2)-negative, stage I, II, and III breast cancer at intermediate to high risk of recurrence.\n“This FDA approval marks Wilserdly as the first SERD approved for ER-positive early-stage breast cancer, having demonstrated superior efficacy against tamoxifen and aromatase inhibitors, which defined the standard of care for decades,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “By addressing a critical need in early-stage disease, where the chance for cure is greatest, Wilserdly has the potential to establish an important new standard of care for patients and physicians.”\nThis approval is supported by the landmark phase III lidERA study, where adjuvant Wilserdly reduced the risk of invasive disease recurrence or death by 30% compared with standard endocrine therapy, including tamoxifen and aromatase inhibitors (stratified hazard ratio [HR]=0.70; 95% confidence interval [CI]: 0.57–0.87; p=0.0014).1 Overall survival data were immature at the time of this analysis, but a clear positive trend was observed.1 Patients treated with Wilserdly demonstrated lower overall treatment discontinuation rates due to adverse events compared to standard endocrine options (5.3% vs. 8.2%).1\n“For clinicians treating ER-positive early-stage breast cancer, the goal is not only to treat the disease we see today, but to reduce the risk of it returning in the years ahead,” said Aditya Bardia, MD, MPH, Global Principal Investigator of the lidERA Breast Cancer trial, and Professor of Medicine at the David Geffen School of Medicine at University of California, Los Angeles (UCLA), Director of Translational Research Integration at the UCLA Health Jonsson Comprehensive Cancer Center. “In lidERA, patients treated with giredestrant had a reduced risk of invasive disease recurrence, as well as fewer treatment discontinuations due to adverse events compared to standard endocrine therapy, thus representing a major clinical advance for patients with breast cancer.”\nThis follows the recent FDA approval of Wilserdly in combination with everolimus for the treatment of adults with ER-positive, HER2-negative, ESR1-mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorised test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. Wilserdly now stands as the first and only selective oestrogen receptor degrader (SERD) approved in both early-stage and advanced breast cancer.\n“Our ambition is for Wilserdly to become a backbone endocrine therapy across both early-stage and advanced ER-positive breast cancer, and these two approvals represent an important step towards achieving this,” said Teresa Graham, Chief Executive Officer, Roche Pharmaceuticals. “We will continue to invest in the broad development of Wilserdly, exploring its potential across different stages of the disease and in new treatment combinations, with the ultimate goal of improving outcomes for more people affected by breast cancer.”\n\"Progress in breast cancer treatment is measured in breakthroughs that give patients and their families more precious time. Even with all the progress we've achieved, the need for new treatment options remains critical,” said Amber Guild, President and CEO of Susan G. Komen, a US-based breast cancer foundation. “We are energised by what this new treatment option can offer patients, which underscores why we must keep pushing the boundaries of science until no one has to fear a breast cancer diagnosis.\"\nRoche’s broad and robust Wilserdly clinical development programme spans distinct treatment settings and lines of therapy, reflecting our commitment to deliver innovative medicines to as many people with HR-positive breast cancer as possible. Additional regulatory filings and development activities are underway in markets outside the US.\nAbout the lidERA Breast Cancer study\nlidERA Breast Cancer [NCT04961996] is a phase III, randomised, open-label, multicentre study evaluating the efficacy and safety of adjuvant Wilserdly™ (giredestrant) monotherapy versus standard endocrine therapy in people with medium- or high-risk stage I-III oestrogen receptor-positive, human epidermal growth factor receptor 2-negative breast cancer.8 Over 4,100 patients were enrolled in the study.8\nThe primary endpoint is invasive disease-free survival (iDFS) excluding unrelated cancers in other organs (second primary non-breast cancers).8 Key secondary endpoints include overall survival, iDFS including second primary non-breast cancers, disease-free survival and safety.8\nAbout Wilserdly™ (giredestrant)\nWilserdly is a next-generation, potent, oral selective oestrog",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to host Innovation Day 2026",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026",
-   "date": "2026-11-23T15:00:00+00:00",
-   "text": "INDIANAPOLIS, Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time. At the event, executive and scientific leaders will share",
    "quelle": "RSS"
   },
   {
@@ -2129,24 +2227,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson data in psoriatic arthritis (PsA) shows TREMFYA (guselkumab) is the only advanced therapy to demonstrate MRI-confirmed improvements in spinal pain and stiffness",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-data-in-psoriatic-arthritis-PsA-shows-TREMFYA-guselkumab-is-the-only-advanced-therapy-to-demonstrate-MRI-confirmed-improvements-in-spinal-pain-and-stiffness/default.aspx",
-   "date": "2026-11-20T13:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "title": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
-   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-38th-annual-healthcare-conference",
-   "date": "2026-11-20T13:00:00+00:00",
-   "text": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time. A live audio webcast of the presentation will be",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Electronics Announces New Leadership",
@@ -2162,87 +2242,6 @@
    "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-12/",
    "date": "2026-11-20T07:38:41+00:00",
    "text": "▲ The company introduction section, presenting SK hynix’s history and vision along with its HBM development journey and latest product status",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-11/",
-   "date": "2026-11-20T07:37:19+00:00",
-   "text": "▲ SK hynix’s main server DRAM products",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-10/",
-   "date": "2026-11-20T07:36:09+00:00",
-   "text": "▲ SK hynix’s main eSSD products",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-9/",
-   "date": "2026-11-20T07:35:01+00:00",
-   "text": "▲ SK hynix’s main HBM products",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-8/",
-   "date": "2026-11-20T07:04:31+00:00",
-   "text": "▲ Visitors examining a structural model of Custom HBM Array",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-7/",
-   "date": "2026-11-20T07:03:03+00:00",
-   "text": "▲ Visitors examining a brochure introducing the Compute-using-DRAM solution",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-6/",
-   "date": "2026-11-20T07:01:36+00:00",
-   "text": "▲ Visitors watching a demo video in the KV Cache Offloading over CXL zone",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-5/",
-   "date": "2026-11-20T06:59:38+00:00",
-   "text": "▲ A demonstration of token-sharing technology based on CXL pooled memory",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-4/",
-   "date": "2026-11-20T06:58:03+00:00",
-   "text": "▲ A demonstration of AI agent serving technology using computational pooled memory",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-3/",
-   "date": "2026-11-20T06:56:09+00:00",
-   "text": "▲ Visitors touring the MARS section",
    "quelle": "RSS"
   },
   {
@@ -2618,7 +2617,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://localhost/en/jp/news/release/2026/group/21810",
+   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21810",
    "date": "2026-11-17T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -2690,7 +2689,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
+   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
    "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -2758,15 +2757,6 @@
    "link": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
    "date": "2026-11-16T01:18:33.934000+00:00",
    "text": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to present new data across Zepbound, Foundayo, EloraTZP and retatrutide at ObesityWeek 2026, moving obesity care beyond the scale",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-new-data-across-zepbound-foundayo-eloratzp-and",
-   "date": "2026-11-14T17:01:00+00:00",
-   "text": "Phase 2 results showed EloraTZP, an investigational combination of eloralintide and tirzepatide, delivered substantial weight loss and A1C improvements in participants with obesity and type 2 diabetes Results from TRIUMPH-1, TRIUMPH-2 and TRIUMPH-4 demonstrated retatrutide, an investigational",
    "quelle": "RSS"
   },
   {
@@ -2853,15 +2843,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines, the latest of 10 new U.S. sites since 2020",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site",
-   "date": "2026-11-12T20:30:00+00:00",
-   "text": "Facility will manufacture injectable medicines, including retatrutide Site will create 850 high-wage jobs and 2,000 construction jobs INDIANAPOLIS, Nov. 12, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today broke ground on a $3.5 billion manufacturing facility in Pennsylvania's Lehigh",
-   "quelle": "RSS"
   },
   {
    "sym": "T",
@@ -2958,15 +2939,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "New Phase 3b data on Lilly's Taltz (ixekizumab) and Zepbound (tirzepatide) used together showed improved and durable efficacy, patient-reported and metabolic outcomes at one year in adults with psoriatic arthritis and obesity",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/new-phase-3b-data-lillys-taltz-ixekizumab-and-zepbound-1",
-   "date": "2026-11-11T14:45:00+00:00",
-   "text": "Nearly three times as many patients taking Taltz and Zepbound achieved ≥ 50% reduction in psoriatic arthritis disease activity (ACR50) at one year compared to Taltz alone in first-of-its-kind TOGETHER-PsA study Improvements in disease activity at one year follow statistically superior outcomes",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "NTT Develops Physical AI Technology That Predicts the Future Before Robots Move to Prevent Failures Physics-based world model predicts load collapse and object drops, advancing automated loading and unloading of diverse items such as airport baggage",
@@ -3048,15 +3020,6 @@
    "quelle": "SEC",
    "kat": "Meldung (6-K)",
    "form": "6-K"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Life doesn't slow down, and Foundayo™ (orforglipron) patient Leanne Morgan is done waiting",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/life-doesnt-slow-down-and-foundayotm-orforglipron-patient-leanne",
-   "date": "2026-11-10T13:00:00+00:00",
-   "text": "After years of thinking she should be able to manage her weight on her own, Leanne shares how a conversation with her doctor led her to Foundayo, and why she encourages others to talk with their healthcare providers INDIANAPOLIS, Nov. 10, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) and",
-   "quelle": "RSS"
   },
   {
    "sym": "SAND.ST",
@@ -3197,33 +3160,6 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-spotlight-electrification-energy-security-local-collaboration-climate",
    "date": "2026-11-09T14:54:01+00:00",
    "text": "Antalya, Türkiye (November 9, 2026) – GE Vernova will participate in the 31st United Nations Climate Change Conference (COP31), taking place in Antalya, Türkiye, from 9–20 November 2026, as an official Climate Supporter. At COP31, the company will highlight the role of electrification,",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive",
-   "date": "2026-11-09T14:30:00+00:00",
-   "text": "In adults with moderate-to-severe OSA and obesity or overweight, Foundayo reduced breathing interruptions during sleep by up to an average of 44%, with up to 32% of participants achieving remission or mild disease Foundayo also reduced sleep apnea-specific hypoxic burden by up to an average of",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
-   "date": "2026-11-09T14:00:08+00:00",
-   "text": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-   "date": "2026-11-09T13:00:00+00:00",
-   "text": "PALO ALTO, Calif., Nov. 9, 2026 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today announced it will report its fourth quarter and fiscal year 2026 financial results and business",
    "quelle": "RSS"
   },
   {
@@ -3480,15 +3416,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Announces Opening of Hyundai Translocal Series: Via Satellite in Yongin and São Paulo",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001302",
-   "date": "2026-11-04T04:00:00+00:00",
-   "text": "Hyundai Translocal Series: Via Satellite opens at the Nam June Paik Art Center in Yongin on November 5, followed by a presentation at the Pinacoteca de São Paulo opening on November 28\nThe exhibition presents newly commissioned works by Christine Sun Kim, biarritzzz, Jane Jin Kaisen, and Vivian Caccuri\nDrawing on Nam June Paik’s pioneering exploration of art and technology, the exhibition examines the potential for translocal connections and relationships in the contemporary landscape",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8001.T",
    "name": "Itochu",
    "title": "[TSE] Announcement of Consolidated Financial Results for the 1st Half of Fiscal Year Ending 2027",
@@ -3652,7 +3579,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://localhost/en/jp/ir/report",
+   "link": "http://scgs.prod.frontend/en/jp/ir/report",
    "date": "2026-11-02T13:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3661,7 +3588,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
+   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
    "date": "2026-11-02T12:59:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3732,15 +3659,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
-   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
-   "date": "2026-10-30T11:46:00+00:00",
-   "text": "Reports Third-Quarter Diluted EPS of $2.37 on a GAAP Basis, an Increase of Over 100.0 Percent; Adjusted Diluted EPS of $3.82, an Increase of Over 100.0 Percent; These Results Include an Unfavorable Impact of $0.11 Per Share Related to Acquired IPR&D and Milestones Expense Delivers Third-Quarter",
-   "quelle": "RSS"
   },
   {
    "sym": "XOM",
@@ -3819,15 +3737,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International Reports Q3 2026 Results",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q3-2026-results",
-   "date": "2026-10-29T20:05:44+00:00",
-   "text": "Third Quarter Highlights1Net Revenues +2.3%, Organic Net Revenues +2.1%, Volume/Mix +1.8%Diluted EPS increased +78.9% to $1.02\nAdjusted EPS was $0.78 which increased +5.5% on a constant currency basisYear-to-date cash provided by operating activities was $2.6 billion\nand Free Cash Flow was $1.7 billionReturn of capital to shareholders was $2.8 billion through the third quarter of the year",
-   "quelle": "RSS"
   },
   {
    "sym": "AMZN",
@@ -3993,7 +3902,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Construction of “Battery Station Isahaya,” the Third Project of the Joint Venture between JR Kyushu and the Sumitomo Corporation Group, to commence in Isahaya City, Nagasaki Prefecture",
-   "link": "http://localhost/en/jp/news/release/2026/group/21760",
+   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21760",
    "date": "2026-10-28T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4066,15 +3975,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
-   "date": "2026-10-27T13:00:57+00:00",
-   "text": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
-   "quelle": "RSS"
-  },
-  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Quartalszahlen",
@@ -4101,15 +4001,6 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-10-27",
    "date": "2026-10-27T06:00:00+00:00",
    "text": "The cobas smart e immunoanalyser – the newest addition to Roche’s industry-leading cobas immunoassay systems portfolio – is engineered to deliver central-lab performance in a footprint under one square metre.\nWith a planned menu of over 100 high-medical-value assays, and reaction times of 18 minutes or less for more than 90% of tests, the platform allows smaller laboratories to bring testing in-house, reducing turnaround times for patients.1,2,3\nThe cobas smart e uses the same reagents and Elecsys® technology as Roche's high-throughput platforms, optimising patient management with consistent test results over time and across different locations.\nBasel, 27 October 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that it has received the CE Mark for its cobas smart e immunoanalyser, a compact, standalone platform engineered to deliver reliable testing with a planned menu of over 100 high-medical-value assays.1,2 As the latest offering in Roche’s industry-leading cobas immunoassay systems portfolio, the platform bridges critical operational gaps across health systems by fitting central-laboratory precision into a footprint under one square meter. This enables decentralised sites to manage diverse testing demands directly in-house. With reaction times of 18 minutes or less across more than 90% of Roche immunoassays, local facilities can help reduce diagnostic turnaround times.1,2\n“For smaller hospitals and laboratories, maintaining central-lab quality has traditionally meant outsourcing tests,” said Matt Sause, CEO of Roche Diagnostics. “The cobas smart e immunoanalyser fits on a benchtop, bringing Roche's immunoassay standards directly into these care settings. This means our cobas® immunoassay solutions now span the full range of healthcare settings while delivering consistent high-quality results, ensuring patients get timely, accurate answers, no matter where they live.\"\nThe cobas smart e immunoanalyser joins the cobas® e 402 and cobas® e 801 analytical units, which run up to 60, 120 and 300 tests an hour respectively. Together, they scale from small local clinics to the highest-volume hospital laboratories, using the same universal reagents and Elecsys® technology, which helps ensure comparability of clinical results.\nAcross global healthcare systems, acute workforce shortages continue to strain diagnostic delivery, as health systems confront a projected global shortfall of 11 million health workers by 2030.4 The cobas smart e immunoanalyser combines minimal maintenance with guided, step-by-step tasks to simplify workflows and improve the productivity of lab personnel while also supporting the delivery of better patient care. Requiring just one single minute of daily operator intervention, the system reduces hands-on maintenance efforts by up to two-thirds compared to previous-generation platforms.1,2\nIn addition to easing staffing pressures, the platform is engineered to withstand challenging physical and environmental conditions that often limit testing in decentralised settings. Equipped with an integrated water tank, standard power compatibility and a dust-protection design, the utility-independent engineering of the cobas smart e immunoanalyser bypasses traditional infrastructural barriers, enabling uninterrupted service across rural and resource-constrained clinics.1,2\nFeaturing an expansive planned menu of over 100 high-medical-value assays across critical disease areas — including cardiometabolic, oncology and infectious diseases — the cobas smart e immunoanalyser enables low-volume labs to bring essential testing in-house, reducing the delay and cost of sending samples out.1,2,3 Furthermore, because it utilises the same universal reagent carriers and Elecsys® technology as Roche's high-throughput central laboratory platforms, it ensures comparability of clinical results across an entire hub-and-spoke network.1,2\nFor more information, visit the Roche booth at the International Federation of Clinical Chemistry and Laboratory Medicine (IFCC) Conference in New Delhi, India from 25 - 29 October 2026.\nAbout the cobas smart e immunoanalyser\nThe cobas smart e immunoanalyser is the newest member of the cobas immunoassay testing family. It holds 36 reagent positions on a compact benchtop footprint of ~0.9 m² with a planned menu of over 100 assays, across a wide range of disease areas which will be launched in sequential waves.1,2,3 Designed to support customers focused on maximising efficiency for their time, space and their teams, the cobas smart e immunoanalyser has a high uptime while requiring less hands-on time, with up to 2 hours of walk-away time on a load of 36 samples.1,2 The possible immunoassay reaction time for routine and emergency samples are the lowest available on the central laboratory market, with a reaction time of 18 minutes or less for routine testing.1,2 This new immunoanalyser complements cobas e 801 and cobas e 402 analytical units for immunoassay testing as it uses the same reagent packs, system reagents and well-established Elecsys technology. For more information, visit cobas.com.\nTo find out more about Roche’s cobas® smart e immunoanalyser, click here\nAbout Roche\nRoche (SIX: RO, ROP; OTCQX: RHHBY) is a healthcare company uniquely placed to prevent, stop and cure diseases by uniting leading science and technology across diagnostics, medicines and digital solutions.\nRoche was founded in Basel, Switzerland in 1896 and today is a leading provider of transformative medicines and diagnostics for millions of people in over 150 countries around the world. It is dedicated to tackling healthcare challenges that place the greatest strain on patients, families, communities and healthcare systems. Across its Diagnostics and Pharmaceutical divisions, Roche focuses on areas including oncology, neurology, cardiovascular and metabolic diseases, ophthalmology, infectious diseases and immunology with the aim of providing real and positive change for patients, the people",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
-   "date": "2026-10-26T20:15:00+00:00",
-   "text": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
    "quelle": "RSS"
   },
   {
@@ -4352,15 +4243,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Launches Arcot Scam Defense to Block Social Engineering Fraud",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-launches-arcot-scam-defense-block-social-engineering",
-   "date": "2026-10-21T13:00:23+00:00",
-   "text": "PALO ALTO, Calif., Oct. 21, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductors and infrastructure software, today announced the launch of Arcot Scam Defense, a groundbreaking new feature of Arcot by Broadcom,",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise presents new clinical evidence for skin and digestive health at SupplySide Global 2026",
@@ -4410,15 +4292,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Announces Continued Infrastructure Agreement with FedEx to Support Global Operations",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-continued-infrastructure-agreement-fedex",
-   "date": "2026-10-20T13:00:58+00:00",
-   "text": "Agreement Supports FedEx in Optimizing Infrastructure PALO ALTO, Calif., Oct. 20, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced the continuation of its",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SUNPHARMA.NS",
    "name": "Sun Pharma",
    "title": "Sun Pharma Announces UNLOXCYT® (cosibelimab-ipdl) Has Received a Category 2A Preferred Designation in the Updated NCCN Guidelines for Locally Advanced Cutaneous Squamous Cell Carcinoma",
@@ -4445,15 +4318,6 @@
    "link": "/newsroom/article/symrise-accelerates-taste-advantage-at-gulfood-manufacturing-2026/",
    "date": "2026-10-20T09:18:15+00:00",
    "text": "– Trade show booth combines regional consumer insights with global innovation power\n– Insights into how Symvision AI™ turns foresight into faster, tailored food and beverage concepts\n– Fourteen food and beverage creations bring local preferences to life",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom to Advance NTT DOCOMO’s Private Cloud with VMware Cloud Foundation",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-advance-ntt-docomos-private-cloud-vmware-cloud",
-   "date": "2026-10-20T01:00:27+00:00",
-   "text": "Company’s First 10-year VMware Software Agreement in Japan Strengthens Infrastructure Resilience and Lays the Foundation for Next-generation Services TOKYO, Oct. 19, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor",
    "quelle": "RSS"
   },
   {
@@ -4567,7 +4431,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21770/21770_en.pdf",
+   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21770/21770_en.pdf",
    "date": "2026-10-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4619,15 +4483,6 @@
    "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1174/coca-cola-board-of-directors-declares-regular-quarterly-dividend",
    "date": "2026-10-15T18:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International to Report Q3 2026 Financial Results on October 29, 2026",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-report-q3-2026-financial-results-october",
-   "date": "2026-10-15T13:05:29+00:00",
-   "text": "CHICAGO, Oct. 15, 2026 (GLOBE NEWSWIRE) -- Mondelēz International, Inc. (Nasdaq: MDLZ) will release its third quarter 2026 financial results on Thursday, October 29, 2026, at 4:05 p.m. ET and will host a conference call at 5:00 p.m. ET that day.",
    "quelle": "RSS"
   },
   {
@@ -4760,15 +4615,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Introduces VMware HyperArmor, Expanding Hypervisor Security and Protections for VMware Cloud Foundation",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-vmware-hyperarmor-expanding-hypervisor",
-   "date": "2026-10-13T07:00:29+00:00",
-   "text": "VMware HyperArmor offers unique, proactive zero day protection to VMware Cloud Foundation environments with no downtime, software upgrades, or in-guest agents PALO ALTO, Calif., Oct. 13, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and",
-   "quelle": "RSS"
-  },
-  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "AXA Future Risks Report 2026: Artificial Intelligence Becomes Experts’ Top Concern, Ahead of Climate Change",
@@ -4812,15 +4658,6 @@
    "date": "2026-10-12T00:00:00+00:00",
    "text": "On October 12, 2026, the Volkswagen Group published the deliveries for Q3 2026.\nRead on",
    "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "For Europe: Volkswagen Group shows how Europe’s strengths can be turned into an agenda for the future",
-   "link": "https://www.volkswagen-group.com/en/press-releases/for-europe-volkswagen-group-shows-how-europes-strengths-can-be-turned-into-an-agenda-for-the-future-20734",
-   "date": "2026-10-11T00:00:00+00:00",
-   "text": "Under the theme “For Europe”, the Volkswagen Group demonstrated on the day before the opening of the Paris Motor Show how Europe’s industrial strength can be translated into competitive products, technologies and value creation. At the Palais de Tokyo, the focus was on the Electric Urban Car Family, the consistent use of Group synergies and close cooperation between business and policymakers. The shared message: Europe has industrial substance, technical expertise and innovative strength. The key is to combine and scale these strengths more quickly and industrialize them in Europe.\nRead on",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4831,6 +4668,14 @@
   {
    "sym": "PG",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "LLY",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
+   "sym": "ABBV",
+   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "PFE",
@@ -4869,8 +4714,16 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "AVGO",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
    "sym": "CSCO",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "MDLZ",
+   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "WMT",
@@ -5038,7 +4891,7 @@
   },
   {
    "sym": "CAP.PA",
-   "fehler": "not well-formed (invalid token): line 6080, column 128"
+   "fehler": "not well-formed (invalid token): line 6249, column 128"
   },
   {
    "sym": "PRX.AS",
