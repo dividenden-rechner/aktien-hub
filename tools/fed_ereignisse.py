@@ -1,4 +1,4 @@
-"""Erkennt neue Fed-Ereignisse aus den RSS-Feeds und legt Entwürfe in der Vorschau an.
+"""Erkennt neue Fed-Ereignisse aus den RSS-Feeds und legt Kurzmeldungen an, die direkt online gehen.
 
 Ereignisse:
   zinsentscheid  "Fed issues FOMC statement" (Pressemitteilungen Geldpolitik)
@@ -6,8 +6,7 @@ Ereignisse:
   rede           Reden der sieben Mitglieder (Feeds "Rede: ...")
   anhoerung      Anhörungen (Testimony)
 
-Es entstehen nur Entwürfe mit vorschau: ja. Veröffentlicht wird erst, wenn die Vorschau-Zeile
-gelöscht wird. Der erste Lauf merkt sich alle vorhandenen Meldungen, ohne Entwürfe zu erzeugen.
+Die Meldungen gehen ohne Freigabe online (typ: kurz, nicht im Newsletter). Der erste Lauf merkt sich alle vorhandenen Meldungen, ohne Entwürfe zu erzeugen.
 Zahlen zur Zielspanne kommen aus data/wirtschaftsdaten/fred.json.
 """
 import json, os, re, sys
@@ -156,7 +155,6 @@ def schreibe_entwurf(m, typ, fred, jetzt):
         "typ: kurz\n"
         f"quelle_url: {m['link']}\n"
         "quelle_name: \"Federal Reserve\"\n"
-        "vorschau: ja\n"
         "---\n"
     )
     with open(pfad, "w", encoding="utf-8") as f:

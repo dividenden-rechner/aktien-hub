@@ -9,7 +9,6 @@ typ: kurz
 quelle_url: https://www.eia.gov/todayinenergy/detail.php?id=68544
 quelle_name: "U.S. Energy Information Administration (EIA): Today in Energy"
 kein_logo: ja
-vorschau: ja
 image: https://images.unsplash.com/photo-1786532852011-443cba5dc9fe?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8cGV0cm9sZXVtJTIwcmVmaW5lcnklMjBuaWdodCUyMGxpZ2h0c3xlbnwxfDB8fHwxNzk2MTk3MjIxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema: Industrial refinery with storage tanks and metal pipes under a warm golden sky"
 image_credit: "Foto: Red Shuheart auf Unsplash"

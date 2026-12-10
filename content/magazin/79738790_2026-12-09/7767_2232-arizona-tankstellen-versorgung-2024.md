@@ -14,7 +14,6 @@ image_alt: "Foto zum Thema: Fuel pump at a desert gas station"
 image_credit: "Foto: ayumi kubo auf Unsplash"
 image_source: https://unsplash.com/photos/fuel-pump-at-a-desert-gas-station-Pg7U_SRSUF8?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@ayumikubo?utm_source=dividenden-rechner&utm_medium=referral
-vorschau: ja
 ---
 Arizona ist der einzige US-Bundesstaat in PADD 5 ohne funktionierende Raffinerien und erhält Benzin, Diesel und Jet-Fuel über Pipelines aus Südkalifornien, Texas und New Mexico. Mehr als die Hälfte des Benzins stammt aus PADD 3, der Rest überwiegend aus Südkalifornien.
 
