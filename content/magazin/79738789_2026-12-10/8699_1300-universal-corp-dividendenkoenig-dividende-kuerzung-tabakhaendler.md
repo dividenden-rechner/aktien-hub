@@ -10,6 +10,11 @@ quelle_name: "Universal Corporation, Berichte zum ersten und zweiten Quartal 202
 logo_name: "Universal Corp."
 logo_symbol: UVV
 logo_domain: universalcorp.com
+image: assets/magazin/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler-foto.jpg
+image_alt: "Tabakpflanzen auf einem Feld, große gelbgrüne Blätter in Nahaufnahme"
+image_credit: "Foto: Trent Haddock auf Unsplash"
+image_source: https://unsplash.com/photos/RtCbbkbhOWU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@dillumination?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/uvv.png
 ---
 <!-- PRÜFEN: Newsletter-Vorschau (vorschau: ja). Aufmacherfoto kommt über die Foto-Anfrage in tools/asset.request (Unsplash). Erst nach Sichtung durch Divi freischalten. -->
