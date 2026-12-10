@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09 21:26 UTC",
+ "stand": "2026-12-10 14:38 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -79,8 +79,8 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 7.3,
+   "stand": "2026-12-10",
+   "letzter": 8.2,
    "vorher": 7.3
   },
   "benzin": {
@@ -199,112 +199,112 @@
    "name": "Strompreis Großhandel Deutschland",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 195.35,
-   "vorher": 263.35
+   "stand": "2026-12-10",
+   "letzter": 181.16,
+   "vorher": 194.72
   },
   "strom-fr": {
    "name": "Strompreis Großhandel Frankreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 214.08,
-   "vorher": 279.44
+   "stand": "2026-12-10",
+   "letzter": 184.32,
+   "vorher": 212.89
   },
   "strom-es": {
    "name": "Strompreis Großhandel Spanien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 209.79,
-   "vorher": 216.13
+   "stand": "2026-12-10",
+   "letzter": 207.94,
+   "vorher": 209.47
   },
   "strom-it": {
    "name": "Strompreis Großhandel Italien (Norden)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 245.46,
-   "vorher": 254.62
+   "stand": "2026-12-10",
+   "letzter": 243.88,
+   "vorher": 244.8
   },
   "strom-nl": {
    "name": "Strompreis Großhandel Niederlande",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 186.9,
-   "vorher": 254.53
+   "stand": "2026-12-10",
+   "letzter": 178.17,
+   "vorher": 186.61
   },
   "strom-be": {
    "name": "Strompreis Großhandel Belgien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 206.73,
-   "vorher": 276.73
+   "stand": "2026-12-10",
+   "letzter": 179.48,
+   "vorher": 205.68
   },
   "strom-at": {
    "name": "Strompreis Großhandel Österreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 350.07,
-   "vorher": 297.7
+   "stand": "2026-12-10",
+   "letzter": 345.42,
+   "vorher": 345.05
   },
   "strom-pl": {
    "name": "Strompreis Großhandel Polen",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 326.39,
-   "vorher": 131.97
+   "stand": "2026-12-10",
+   "letzter": 239.51,
+   "vorher": 321.52
   },
   "strom-ch": {
    "name": "Strompreis Großhandel Schweiz",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 244.17,
-   "vorher": 274.64
+   "stand": "2026-12-10",
+   "letzter": 246.01,
+   "vorher": 243.42
   },
   "strom-dk": {
    "name": "Strompreis Großhandel Dänemark (West)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 193.02,
-   "vorher": 255.28
+   "stand": "2026-12-10",
+   "letzter": 183.8,
+   "vorher": 192.43
   },
   "strom-no": {
    "name": "Strompreis Großhandel Norwegen (Süd)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 196.09,
-   "vorher": 230.02
+   "stand": "2026-12-10",
+   "letzter": 186.15,
+   "vorher": 195.5
   },
   "strom-se": {
    "name": "Strompreis Großhandel Schweden (Mitte)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 190.2,
-   "vorher": 135.64
+   "stand": "2026-12-10",
+   "letzter": 132.88,
+   "vorher": 187.42
   },
   "strom-gb": {
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-09",
-   "letzter": 186.7,
-   "vorher": 256.14
+   "stand": "2026-12-10",
+   "letzter": 161.9,
+   "vorher": 186.69
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-09",
-   "letzter": 24.5,
+   "letzter": 25.0,
    "vorher": 15.1
   },
   "solar-de": {
@@ -320,7 +320,7 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-09",
-   "letzter": 9.3,
+   "letzter": 9.1,
    "vorher": 10.5
   },
   "erdgas-strom-de": {
@@ -328,7 +328,7 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-09",
-   "letzter": 15.3,
+   "letzter": 14.6,
    "vorher": 16.9
   },
   "haushaltsstrom-de": {
