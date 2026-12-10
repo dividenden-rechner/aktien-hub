@@ -1366,6 +1366,12 @@ def write_overview(allp):
 ENTFERNTE_DUPLIKATE = {
     "hershey-uebernahme-built-proteinriegel": "glp1-snacks-mars-weihrauch-novo-nordisk",
     "hershey-uebernimmt-built-brands": "glp1-snacks-mars-weihrauch-novo-nordisk",
+    "campbells-quartalsergebnis-q1-2027": "campbells-quartalszahlen-umsatz-gewinn-erwartung",
+    "campbells-angepasste-segmentdaten": "campbells-quartalszahlen-umsatz-gewinn-erwartung",
+    "campbells-anpassung-segmentberichterstattung": "campbells-quartalszahlen-umsatz-gewinn-erwartung",
+    "adobe-rekordumsatz-geschaeftsjahr-2026": "adobe-q4-2026-ausblick-abo-wachstum",
+    "broadcom-quartalszahlen-q4-2026": "broadcom-q4-2026-ki-umsatz-dividende",
+    "nvidia-vorstandsverguetung-haltepraemien-2026": "nvidia-10q-huang-gehalt-ermittlungen",
 }
 
 def write_redirects(posts):

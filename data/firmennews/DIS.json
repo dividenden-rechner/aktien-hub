@@ -1,9 +1,16 @@
 {
  "hub": "DIS",
  "name": "WALT DISNEY CO/",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Warren Buffett bought 5% of Disney in 1966 and sold too soon. Decades later, he helped it buy ABC and ESPN",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS1cwb0k4VURYcnVqY1RrTU5VNEYxRDFZRHhZblJZVEpnczBDWXd0cU1Na0JFcnhSZUZtLTBEQTlpRlIyb213ZWVUM3FCdHVUY2pNVDA2YUpkMllnaGswbjNObUZuOG4ySVJWcFdWWVFPeFI5QnQ3SEF0ckdFRUs0ZkE5c3M?oc=5",
+   "datum": "2026-12-06",
+   "sprache": "en"
+  },
   {
    "titel": "Disney shares are nearing a once-improbable milestone",
    "quelle": "CNBC",
@@ -20,7 +27,7 @@
   },
   {
    "titel": "Disney to Offer More Subscriptions to Rival Streamers",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEFSQVJUbkpxd0RTZEZtZTc3QVkyVHltUHdDV1VLMkxQSVlDdFpzeGhBa1JnU2JxT1pHWW1hYm1GNTZ6ZW11TnZjMzVVRF9iZHJqUXI5T0lQeDZvRG5LSUotb2hGaTkxMF9NQ1lkTFlRZTRaeG0ySDZJOEtJMmQ5OGNwOTBscUpnTFpueTQzTF9PbGtxeXR6dTRPdm96a29lNFp6dl9HemkxYzh5VjJqTGFR?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"
@@ -30,13 +37,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1p5SmpUUzNwc1JCcm9sbFNTc2k0NV8xWXBiaFYwbnd1QTB1cm1kYWUtQjA3VUR0RC12bHNCVXFwcl9ia2dXLVhiSVFlQWVYbTZtTXFDSk4wLUFvVTNwaWhQY081azE2aUkzS3g0eHp2enVzc01vbWhWQVFtZHhCUzZhVDVpb2VrM2Q3VlpjMlJYR25raG00NHdHYXQxX05SSGgwVEg3dEVWZzVBdzIw?oc=5",
    "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "As Bob Iger Exits Disney for Good, an Unwelcome Biography Arrives",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb09NaDF4eUpfcW9wOEFDTnVwblRKSmFOYWItZXJZY3d3SEgxa2VxX0wzWm9BTFpodndFbFJWRzhXc0lNckQtOWQ4OVJJcEJlWjF3OXBubTVSckpSRl85SzdzcEIwNUxkaGtQUU1fZ2dfaXRDSkRnMjN4Ylp6dUV5YUZyMmFGUFhmekx5WQ?oc=5",
-   "datum": "2026-11-25",
    "sprache": "en"
   }
  ]

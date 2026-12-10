@@ -1,9 +1,17 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "GE Vernova to modernize Shin Oita power station with advanced gas turbine technology in Japan",
+   "quelle": "Unternehmen",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "GE Vernova sets GUINNESS WORLD RECORDS™ title for “Longest Toy Circuit” to Inspire the Next Generation of Innovators",
    "quelle": "Unternehmen",

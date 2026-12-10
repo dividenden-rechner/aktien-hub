@@ -1,7 +1,15 @@
 {
  "hub": "PFE",
  "name": "PFIZER INC",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Moderna asks US appeals court to revive COVID-19 shot patents in Pfizer dispute",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenV1Q1pDWFdNQzIyQktMR1cwLTJDc1pQbmh6YjhqT0kxQnFYM1l1UDF6RmFTRGN2bVA0LVVLTmJLcVd0XzNCeUc1WnpKeGlOd3A2aEIyWFRhdU9iV2VhemVRclNIYW1ZVnVlTlFOWWxHUkhFNmhKU21nQlQ0cVdfYzZGVGR2ZGhzaG1STXh0UURhRktZTkpfVVVKWWlqUzY2N1ZnWUxkamx6eGp2WU1nb3c3VzJiemlSS2tLN1pHY01OcTB1TkdRdg?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  }
+ ]
 }

@@ -3,12 +3,14 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (7)
+### Vorschau auf der Testseite (9)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 09.12.2026 22:32 | Arizona: Zweitniedrigste Großhandelspreise und Steuern in PADD 5 (2024) | [79738790_2026-12-09/7767_2232-arizona-tankstellen-versorgung-2024.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7767_2232-arizona-tankstellen-versorgung-2024.md) |
+| 09.12.2026 20:00 | Fed-Zinsentscheid: Zielspanne bleibt bei 3,75 bis 4,00 Prozent | [79741209_2026-12-09/9600_2000-fed-zinsentscheid-2026-12-09.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741209_2026-12-09/9600_2000-fed-zinsentscheid-2026-12-09.md) |
 | 08.12.2026 19:56 | US-Gasolinepreise 2027 bei 3,52 $ pro Gallone, 3,84 $ 2026 | [79738791_2026-12-08/8043_1956-us-gasolinepreise-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8043_1956-us-gasolinepreise-2027.md) |
 | 08.12.2026 16:10 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
 | 07.12.2026 12:30 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
@@ -25,10 +27,21 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (698)
+### Online (709)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 07:00 | Nvidia senkt Huangs Gehalt von 36 Millionen auf einen Dollar | [manuell_2026-12-10/0001_0700-nvidia-10q-huang-gehalt-ermittlungen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-10/0001_0700-nvidia-10q-huang-gehalt-ermittlungen.md) |
+| 09.12.2026 22:47 | Samsung Electronics übernimmt Modexus Solutions für 14,5 Milliarden US-Dollar | [79738790_2026-12-09/7752_2247-samsung-electronics-uebernahme-modexus-solutions-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7752_2247-samsung-electronics-uebernahme-modexus-solutions-2026.md) |
+| 09.12.2026 22:26 | Keurig Dr Pepper zahlt weiter Dividende | [79738790_2026-12-09/7773_2226-keurig-dr-pepper-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7773_2226-keurig-dr-pepper-dividende.md) |
+| 09.12.2026 22:25 | Broadcom verdoppelt fast den Umsatz und erhöht die Dividende | [manuell_2026-12-09/0005_2225-broadcom-q4-2026-ki-umsatz-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0005_2225-broadcom-q4-2026-ki-umsatz-dividende.md) |
+| 09.12.2026 22:17 | KKR führt automatische Aufstockung für Aktienrückkaufprogramm ein | [79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7782_2217-kkr-aktienrueckkaufprogramm-anpassung.md) |
+| 09.12.2026 22:10 | Adobe-Aktie bricht nachbörslich ein: Das Abo-Wachstum schrumpft auf ein Drittel | [manuell_2026-12-09/0004_2210-adobe-q4-2026-ausblick-abo-wachstum.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0004_2210-adobe-q4-2026-ausblick-abo-wachstum.md) |
+| 09.12.2026 22:03 | Digital Realty garantiert Teraco-Kreditfazilitäten über 19,5 Milliarden Rand | [79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/7796_2203-digital-realty-garantie-teraco-kreditfazilitaeten.md) |
+| 09.12.2026 20:15 | Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück | [manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0003_2015-coca-cola-howard-buffett-verwaltungsrat.md) |
+| 09.12.2026 20:00 | Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht | [manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0002_2000-fed-leitzinsentscheid-dezember-2026.md) |
+| 09.12.2026 18:16 | British American Tobacco weitet Aktienrückkaufprogramm um bis zu 1,5 Milliarden GBP aus | [79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8183_1816-british-american-tobacco-aktienrueckkauf-2027.md) |
+| 09.12.2026 17:25 | Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus | [79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8274_1725-sanofi-wachstumsstrategie-forschung.md) |
 | 09.12.2026 14:13 | Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung | [79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8586_1413-genuine-parts-motion-investorentag-abspaltung.md) |
 | 09.12.2026 13:50 | Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent | [manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-09/0001_2330-campbells-quartalszahlen-umsatz-gewinn-erwartung.md) |
 | 09.12.2026 13:37 | Clorox kündigt Rückzug von Verwaltungschefin Kirsten Marriner an | [79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738790_2026-12-09/8662_1337-clorox-marriner-rueckzug.md) |

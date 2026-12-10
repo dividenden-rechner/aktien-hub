@@ -443,13 +443,17 @@
  },
  "AVGO": {
   "ceo": {
-   "datei": "medien/ceo/avgo.png",
    "name": "Hock Tan",
-   "rolle": "CEO Broadcom",
-   "stand": "Story Juni 2026",
+   "datei": "medien/ceo/avgo.png",
+   "rolle": "President und CEO",
+   "stand": "Foto von Divi, 09.12.2026",
    "zeile": "Hock Tan | CEO Broadcom"
   },
-  "name": "Broadcom"
+  "name": "Broadcom",
+  "aufmacher": [
+   "medien/aufmacher/avgo/broadcom-zentrale-schild-aufmacher.jpg"
+  ],
+  "logo": "medien/logo/avgo.png"
  },
  "AVY": {
   "logo": "medien/logo/avy.png",
@@ -3245,5 +3249,18 @@
  "ZTS": {
   "logo": "medien/logo/zts.png",
   "name": "Zoetis"
+ },
+ "ADBE": {
+  "name": "Adobe",
+  "logo": "medien/logo/adbe.png",
+  "ceo": {
+   "name": "Anil Chakravarthy",
+   "datei": "medien/ceo/adbe.png",
+   "rolle": "President und CEO",
+   "ab": "2026-12-01"
+  },
+  "aufmacher": [
+   "medien/aufmacher/adbe/adobe-summit-aufmacher.jpg"
+  ]
  }
 }

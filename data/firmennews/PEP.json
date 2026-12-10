@@ -1,7 +1,22 @@
 {
  "hub": "PEP",
  "name": "PEPSICO INC",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "PepsiCo to End Pilot Combining Food and Beverage Delivery",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWFFdEljRFh6NUNhUk5OMk5hNm1BaVdCZHBwTjdRSEtGNWxpcFo0dFIxdGVKQThycmFja0t3eUVSUHdrQnlfRkdaOWZDRF9CRk03SkQyeTAtbno3V1lXNjl6TzFqYWQ1MlZETHIzUVU5VEhRX3dXdWtmdW1neDhTNzJHaGRPM0NmeVZ3Mjh0R0lMdXV4TVpaN1dqZjNza2R1eVB6Rm9pWFhVTDBN?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0VPYkVBQnNReV9DbFFuVjJQQ01keldVcHlTUk1LXzhnMXp2YWUxZjVEdFNPV0xuakkyS1ZRdi1CRDVBa3pNYVZPZFBhdm5XWGlHRVlRbkRBVTNsWWpwMGJWMEZDdWg2Rm8wbndIR1VENHlNcm40NE8ydFhUZzhlUWgyQ0lMODBYWHZ4bEpLT0tPRUxOd19MU19QZ3EzYm8wUEdGWDNTd1VnZTJlXzBBSWJB?oc=5",
+   "datum": "2026-12-02",
+   "sprache": "en"
+  }
+ ]
 }

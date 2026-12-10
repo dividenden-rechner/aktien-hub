@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "slug": "nvidia-10q-huang-gehalt-ermittlungen",
+   "title": "Nvidia senkt Huangs Gehalt von 36 Millionen auf einen Dollar",
+   "sym": "NVDA",
+   "date": "2026-12-10T07:00:00+01:00"
+  },
+  {
+   "slug": "samsung-electronics-uebernahme-modexus-solutions-2026",
+   "title": "Samsung Electronics übernimmt Modexus Solutions für 14,5 Milliarden US-Dollar",
+   "sym": "005930.KS",
+   "date": "2026-12-09T22:47:00+01:00"
+  },
+  {
+   "slug": "keurig-dr-pepper-dividende",
+   "title": "Keurig Dr Pepper zahlt weiter Dividende",
+   "sym": "KDP",
+   "date": "2026-12-09T22:26:00+01:00"
+  },
+  {
+   "slug": "broadcom-q4-2026-ki-umsatz-dividende",
+   "title": "Broadcom verdoppelt fast den Umsatz und erhöht die Dividende",
+   "sym": "AVGO",
+   "date": "2026-12-09T22:25:00+01:00"
+  },
+  {
+   "slug": "kkr-aktienrueckkaufprogramm-anpassung",
+   "title": "KKR führt automatische Aufstockung für Aktienrückkaufprogramm ein",
+   "sym": "KKR",
+   "date": "2026-12-09T22:17:00+01:00"
+  },
+  {
+   "slug": "adobe-q4-2026-ausblick-abo-wachstum",
+   "title": "Adobe-Aktie bricht nachbörslich ein: Das Abo-Wachstum schrumpft auf ein Drittel",
+   "sym": "ADBE",
+   "date": "2026-12-09T22:10:00+01:00"
+  },
+  {
+   "slug": "digital-realty-garantie-teraco-kreditfazilitaeten",
+   "title": "Digital Realty garantiert Teraco-Kreditfazilitäten über 19,5 Milliarden Rand",
+   "sym": "DLR",
+   "date": "2026-12-09T22:03:00+01:00"
+  },
+  {
+   "slug": "coca-cola-howard-buffett-verwaltungsrat",
+   "title": "Howard Buffett kehrt in den Verwaltungsrat von Coca-Cola zurück",
+   "sym": "KO",
+   "date": "2026-12-09T20:15:00+01:00"
+  },
+  {
+   "slug": "fed-leitzinsentscheid-dezember-2026",
+   "title": "Fed erhöht den Leitzins und stellt zwei weitere Schritte für 2027 in Aussicht",
+   "sym": "",
+   "date": "2026-12-09T20:00:00+01:00"
+  },
+  {
+   "slug": "british-american-tobacco-aktienrueckkauf-2027",
+   "title": "British American Tobacco weitet Aktienrückkaufprogramm um bis zu 1,5 Milliarden GBP aus",
+   "sym": "BTI",
+   "date": "2026-12-09T18:16:00+01:00"
+  },
+  {
+   "slug": "sanofi-wachstumsstrategie-forschung",
+   "title": "Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus",
+   "sym": "SNY",
+   "date": "2026-12-09T17:25:00+01:00"
+  },
+  {
    "slug": "genuine-parts-motion-investorentag-abspaltung",
    "title": "Genuine Parts Company: Motion veranstaltet ersten Investorentag vor Abspaltung",
    "sym": "GPC",

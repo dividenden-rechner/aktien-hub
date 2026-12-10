@@ -27,8 +27,8 @@
   "name_kurz": "BRB",
   "sitzland": "Brasil",
   "sektor": "Bancos",
-  "cvm_status": "ATIVO",
-  "cvm_status_seit": "1993-09-24",
+  "cvm_status": "SUSPENSO(A) - DECISÃO ADM",
+  "cvm_status_seit": "2026-11-23",
   "registrierung_beendet": null,
   "lei": null,
   "quellen": [
@@ -3233,8 +3233,8 @@
   "name_kurz": "AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A.",
   "sitzland": "Brasil",
   "sektor": "Saneamento, Serv. Água e Gás",
-  "cvm_status": "ATIVO",
-  "cvm_status_seit": "2020-05-15",
+  "cvm_status": "SUSPENSO(A) - DECISÃO ADM",
+  "cvm_status_seit": "2026-11-23",
   "registrierung_beendet": null,
   "lei": null,
   "quellen": [
@@ -3383,9 +3383,9 @@
   "name_kurz": "GETNINJAS S.A.",
   "sitzland": "Brasil",
   "sektor": "Emp. Adm. Part. - Intermediação Financeira",
-  "cvm_status": "ATIVO",
-  "cvm_status_seit": "2021-05-13",
-  "registrierung_beendet": null,
+  "cvm_status": "CANCELADA",
+  "cvm_status_seit": "2026-12-03",
+  "registrierung_beendet": "2026-12-03",
   "lei": null,
   "quellen": [
    "cvm_dados_abertos"
@@ -4917,8 +4917,8 @@
   "name_kurz": "REFINARIA DE PETRÓLEOS DE MANGUINHOS S.A",
   "sitzland": "Brasil",
   "sektor": "Petróleo e Gás",
-  "cvm_status": "ATIVO",
-  "cvm_status_seit": "1970-05-14",
+  "cvm_status": "SUSPENSO(A) - DECISÃO ADM",
+  "cvm_status_seit": "2026-11-23",
   "registrierung_beendet": null,
   "lei": null,
   "quellen": [

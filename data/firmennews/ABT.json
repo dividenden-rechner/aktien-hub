@@ -1,9 +1,16 @@
 {
  "hub": "ABT",
  "name": "ABBOTT LABORATORIES",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "US companies face rise in cyber attacks",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNby11dll1bWRkQ3hneVVZbHVPRzBfRjNBRTA0THpwU0htX1dBLTgzdVRtdUY0QjJoRkdKVU9RVzBIcmcxMi1JOXpSMVR0SVRscE04aXBnWHBmNlJyQVdSMXJjSlhESVF3VUlrNjJvRGhtY0JBV3laY3JFRk9uTngtbDdvUzZ1bTZVbWVGSldHdVo3dVE?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
   {
    "titel": "Narrow Medicare Glucose Monitor Proposal Hits Dexcom, Abbott",
    "quelle": "Bloomberg.com",

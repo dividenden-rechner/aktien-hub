@@ -1,9 +1,30 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj0gFwQVVfeXFMUHNIRUNmZkM4U1FrZFM0Tzd1QWJGT0pHTEwxblRaenpQMlhkSkh3bGY3OG0zWFBlNlhpYWh6TmhVM1pCcGkzTkN1RThsX3NSaXFRcUJfYzZ3cWoyaEt5YlpNTGVDaVVuclZBWldfall1WQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Germany expects EU agreement on Tesla assisted driving tech in coming days",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMklRR21BMlFmMDJ6bzh4eGNvNzhKczNIRWlxcl9HeERaTHFGUTFhWlpQM2NlcGF2VE1PMklnazNPVHg4SkZSNUhoeFRWZ3h1OFJTamJ1WkZBUDQ4eFhMQzVlNDI5eWcxc1dJRjRYTW9vSVMyVFF2WFJKaXhOc3VDWkZMU3RaNjRsS0prOFN4OXBEWmxfc2Z5d1Y2ZWFSYWZnNzNnNzFsWFJJNlBNR3A4cjBOaEx4cWloTXZnbmdMZ2dldw?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Sequoia’s Maguire Says Stock Math Helped Sour Tesla-SpaceX Deal",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU0FCcnlsQUxpcTVBX0VQNldhS2RVSW1OY0NhOUlpVWVIZlFQeEZHdGdqbGswZ2NZUW4ybzRwRXhldWQtV0JCRHdZLS1uRGdaQ2FiUV93WUhuQ3ZUZUVjaHluNHY1amFWVzVhNmcxTGYzVnN3Y3JveEw0Z1lHXzZLM2hfNFV3UXhNOE5USDctd2NEZDdtSjBNMmlnaEU0WWZETjN0Q0lzUEJTcjJabVVZN3VFWjA?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
   {
    "titel": "Tesla-Aktie verliert zehn Prozent nach gescheiterter Fusion mit SpaceX",
    "quelle": "FAZ",
@@ -12,52 +33,31 @@
    "sprache": "de"
   },
   {
-   "titel": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla battery chief leaves EV maker, Bloomberg News reports",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUw4bEt5MGt0ZmVtQkQtdWhDOExiUDNiUXhPR2VhRnpQTnBNRlEwbDQzVnIyOWM4dk1jeUhJSEYzN2loQmt6LVR3WG8wQjk2UGxad1dMVmMxWG9aOEtDbmFXNi0xaHdOLXExd2l5SkFMQm5lUWRlMmhtdUwyZUYxVVp4N19mTGNZai1tR3NEX2h5azdxcGZxVDBfQnE4Mlp4YllSeGJR?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla’s Battery Production Chief Exits Amid Push to Boost Output",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV284dWZUNlo1dW1tNWhfcTBxRDc4czFyVzVHdnRFa19uMXRDa1ptWkFOOVl3dFhsQm5yZ092TkI1YXZRbnNfWjJLbWNVR3ZkZmtxS2JkVWxxalViTURfRnhFbTF6UXAyN19aSGNJX2dRTGZDWVJLeGZEM2tVUUU5S2FGa2EwV0NvUkxFR2x2a3JPd3M2NGdHd3pqMHB3RDQ2cmE5djFHM29JLUJtTUZZYXlkZUptQQ?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
    "titel": "Tesla-SpaceX Deal Unravels in Matter of Days Over Price Disputes",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWM5RjhfYUhUZG9lWUJhLURuNS1vVENGU0Rnbmp2aU82cEMyUlpRdUlBTW1mbm5uME95U3o3Rm5oTWxXOE9mVGRiVnlDRTdGMW1pZl9zMU5fZHlsakpma19TZkhWUHR0MHlwckVxVDRiR0l6VmUwSkRSM213c1FBY0N2b0ZRTGxCTTBBSUtmMTI1SDBqU2RRdEYteGxxU2tnYXJsWE5OOFFYRDR5X1FldUtLZkZSZw?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
   {
-   "titel": "Tesla’s SpaceX Escape Pod Fails to Launch Despite Musk Support",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZ2NVZRb3VfR3VEQTFmMkpmY1ZJRV85R3piTVl6aURmRmpLWjExR0NOQWRQYm5KUHhvcmJtT204dWR6S2F1czVhZWVXWDV4UWo5cmJfVEs1UndCeTg1T2Q0blo4NmhhclFtRHNGX29RZWd2aXFJWTRzbXBZVjlwc2szUzVrb2szR1BXd3h6MGdjWnNTdzUzUW1DclNkOFQ4WHlQbktkTFJEMEl5cEhRdG9CcnZRV1U?oc=5",
+   "titel": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
   {
    "titel": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
   },
   {
-   "titel": "Tesla's November China-made EV sales fall 1.1% year on year",
+   "titel": "Tesla registrations rise across Europe in November, Norway bucks trend",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv?oc=5",
-   "datum": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
+   "datum": "2026-12-01",
    "sprache": "en"
   }
  ]

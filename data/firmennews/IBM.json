@@ -1,9 +1,17 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3092",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI",
    "quelle": "Unternehmen",
@@ -25,14 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3085",
    "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3080",
-   "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
   },

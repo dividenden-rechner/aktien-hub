@@ -1,9 +1,17 @@
 {
  "hub": "VZ",
  "name": "Verizon Communications Inc.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "The group chat keeps going. These texting rules for tweens can help.",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/parenting/texting-rules-for-tweens-group-chats",
+   "datum": "2026-12-08",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "How Huntsville City Schools and Verizon are rewriting the playbook on educational technology",
    "quelle": "Unternehmen",
@@ -29,16 +37,8 @@
    "typ": "pm"
   },
   {
-   "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Verizon Agrees to Buy Fidium For About $6.5 Billion",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVlyS1JnMkx6ODhUXzh2T3VONnVySjNmaXRCUWlvRXZJaC1TdUVZR2wwX1JLczRnYlBqZ3ZLZlJuaS13cm5jbjFldTdid1NlRTY1T2ZVUXk2dkJhSjVRamNKcnlTS1pfaHNtNnI4SlJaOWxHYzdUYncxS0ZFa1RRYk1yUWpZWDYyN2FyUGo2c3NkcHVidkozWjFKbi02ZmxDeWhv?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
@@ -52,7 +52,7 @@
   },
   {
    "titel": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDlMYVRaRWRJSWFBRHlXRlVWWWZvTVlXZjRrWkgzdGc5UjJlX2JqQ1hkYzg3ck5TVzE4UE9ybVBEWEYtaExwdElaNTI1dWtHNVhmQVFnWHRjV3B1amwzNWNTU19BNXpfbVRaZ0dUbU1EX285bmFQaEhycm1Xc2pEQ1l2Ym5kMk5EdkhLVW1XS3JaOWlaYzFGTjhXU1loYjk2NXhSendJOVlpVkk?oc=5",
    "datum": "2026-11-27",
    "sprache": "en"

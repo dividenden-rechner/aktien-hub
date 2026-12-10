@@ -1,7 +1,21 @@
 {
  "quelle": "Board of Governors of the Federal Reserve System (RSS)",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "meldungen": [
+  {
+   "quelle": "Pressemitteilungen Geldpolitik",
+   "titel": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "datum": "2026-12-09",
+   "datum_zeit_berlin": "2026-12-09 20:00"
+  },
+  {
+   "quelle": "Pressemitteilungen Geldpolitik",
+   "titel": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "datum": "2026-12-09",
+   "datum_zeit_berlin": "2026-12-09 20:00"
+  },
   {
    "quelle": "Anhörungen",
    "titel": "Bowman, Supervision and Regulation",
@@ -367,13 +381,6 @@
    "datum_zeit_berlin": "2026-07-09 21:00"
   },
   {
-   "quelle": "Pressemitteilungen Geldpolitik",
-   "titel": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-   "datum": "2026-07-08",
-   "datum_zeit_berlin": "2026-07-08 20:00"
-  },
-  {
    "quelle": "Rede: Michelle W. Bowman",
    "titel": "Bowman, Opening Remarks on Sound Practices for Artificial Intelligence",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260707a.htm",
@@ -400,13 +407,6 @@
    "link": "https://www.federalreserve.gov/newsevents/speech/waller20260622a.htm",
    "datum": "2026-06-22",
    "datum_zeit_berlin": "2026-06-22 15:00"
-  },
-  {
-   "quelle": "Pressemitteilungen Geldpolitik",
-   "titel": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-   "datum": "2026-06-17",
-   "datum_zeit_berlin": "2026-06-17 20:00"
   },
   {
    "quelle": "Rede: Michael S. Barr",

@@ -201,11 +201,16 @@ def sh(*cmd, check=True):
 
 def veroeffentlichen(n):
     """Logos holen, Seite bauen, committen, pushen, Veroeffentlichung anstossen."""
+    # Erst auf den neuesten Stand ziehen: Der Dauerlauf haelt Stunden, sonst baut er die Seite aus einem alten Stand
+    # und holt z. B. inzwischen geloeschte Doppelmeldungen in News-Liste, Feed und Sitemap zurueck.
+    sh("git", "config", "user.name", "kurz-bot"); sh("git", "config", "user.email", "actions@users.noreply.github.com")
+    r = sh("git", "pull", "--rebase", "--autostash", "-q", check=False)
+    if r.returncode:
+        log(f"  Vorab-Pull fehlgeschlagen: {r.stderr[-200:]}")
     for step in (["python3", "tools/fetch_logos.py"], ["python3", "tools/build_magazin.py"]):
         r = sh(*step, check=False)
         if r.returncode:
             log(f"  Schritt {step[1]} fehlgeschlagen: {r.stderr[-200:]}")
-    sh("git", "config", "user.name", "kurz-bot"); sh("git", "config", "user.email", "actions@users.noreply.github.com")
     sh("git", "add", "-A")
     if sh("git", "diff", "--cached", "--quiet", check=False).returncode == 0:
         return

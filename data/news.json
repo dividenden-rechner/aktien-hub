@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-09T05:45:04.728406+00:00",
+ "updated": "2026-12-09T20:58:18.124575+00:00",
  "items": [
+  {
+   "sym": "KO",
+   "name": "Coca-Cola",
+   "title": "Board of Directors of The Coca-Cola Company Elects New Officer",
+   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1181/board-of-directors-of-the-coca-cola-company-elects-new-officer",
+   "date": "2026-12-09T20:15:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "CIMB Niaga Migrates Its OCTO App to AWS with Kiro, Bringing Faster Services to Its Customers",
+   "link": "https://press.aboutamazon.com/aws/2026/12/cimb-niaga-migrates-its-octo-app-to-aws-with-kiro-bringing-faster-services-to-its-customers",
+   "date": "2026-12-09T19:53:05+00:00",
+   "text": "MEDIA ALERTOCTO Pay handled nearly 49 million requests, responding 84% faster with zero errors in its first week on AWS",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "KO",
+   "name": "Coca-Cola",
+   "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1180/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+   "date": "2026-12-09T19:15:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Why Physical AI Will Be Defined by Operational Readiness",
+   "link": "https://about.att.com/blogs/2026/physical-ai.html",
+   "date": "2026-12-09T15:00:00+00:00",
+   "text": "A new chapter is beginning to emerge as AI moves beyond screens and applications into the physical world through autonomous systems that can perceive, reason, and take action.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "12 Days of Cheese Returns to Whole Foods Market with a New Way to Build the Perfect Holiday Board",
+   "link": "https://press.aboutamazon.com/whole-foods-market/2026/12/12-days-of-cheese-returns-to-whole-foods-market-with-a-new-way-to-build-the-perfect-holiday-board",
+   "date": "2026-12-09T14:41:18+00:00",
+   "text": "Celebrate with 14 holiday cheeses at 30% off with Prime, plus pairings at 20% off with Prime from Dec. 13 through Dec. 24",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "12 Days of Cheese Returns to Whole Foods Market with a New Way to Build the Perfect Holiday Board",
+   "link": "https://press.aboutamazon.com/2026/12/12-days-of-cheese-returns-to-whole-foods-market-with-a-new-way-to-build-the-perfect-holiday-board",
+   "date": "2026-12-09T14:15:00+00:00",
+   "text": "Celebrate with 14 holiday cheeses at 30% off with Prime, plus pairings at 20% off with Prime from Dec. 13 through Dec. 24",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "link": "https://newsroom.ibm.com/campaign?item=3092",
+   "date": "2026-12-09T13:00:00+00:00",
+   "text": "IBM (NYSE: IBM) and Amazon Web Services (AWS) today announced the IBM AWS Transformation Group (IATG), a collaboration that brings together IBM Consulting’s industry expertise with AWS to help enterprises redesign core business processes with agentic AI while building a secured foundation for the post-quantum era.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+   "date": "2026-12-09T13:00:00+00:00",
+   "text": "MEDIA ALERTDedicated forward-deployed engineers from IBM Consulting and AWS to help enterprises put AI to work on the core systems, data and processes that run their businessIBM-certified AI agents, built with AWS and IBM technologies, will be available in AWS Marketplace, and are designed so agent actions can be governed and auditedIBM Quantum Safe Transformation Services on AWS helps organizations protect sensitive data today against future quantum and AI risks",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+   "link": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+   "date": "2026-12-09T13:00:00+00:00",
+   "text": "Joint customers have a production-ready path to accelerate their migration programs.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+   "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
+   "date": "2026-12-09T12:15:00+00:00",
+   "text": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -8,6 +98,51 @@
    "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
    "date": "2026-12-09T10:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Turbon AG neu im Börsensegment Scale der Frankfurter Wertpapierbörse",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/turbon-ag-neu-im-boersensegment-scale-der-frankfurter-wertpapierboerse",
+   "date": "2026-12-09T09:59:15+00:00",
+   "text": "Turbon, ein Spezialist aus der Druckbranche, ist jetzt Teil des Wachstumssegments Scale.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "GEV",
+   "name": "GE Vernova",
+   "title": "GE Vernova to modernize Shin Oita power station with advanced gas turbine technology in Japan",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
+   "date": "2026-12-09T09:52:19+00:00",
+   "text": "TOKYO, Japan — (December 9, 2026) — GE Vernova Inc. (NYSE: GEV) today announced an order for three GE Vernova 7F.04 gas turbines from its longstanding EPC collaborator, Toshiba Corporation to be installed at Kyushu Electric Power Co., Inc.’s Shin Oita thermal power station in Oita City,",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+   "link": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
+   "date": "2026-12-09T09:00:00+00:00",
+   "text": "WALLDORF — The European leader in building energy services will scale AI-driven innovation.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "ROG.SW",
+   "name": "Roche",
+   "title": "Reminder: Invitation to Roche's Virtual Oncology Investor Event",
+   "link": "https://www.roche.com/investors/updates/inv-update-2026-12-09",
+   "date": "2026-12-09T09:00:00+00:00",
+   "text": "We are pleased to invite investors and analysts to participate in our virtual event on Monday, 14 December 2026, highlighting Roche breast cancer strategy and pipeline with a special focus on Wilserdly (giredestrant) and the data presented at the San Antonio Breast Cancer Symposium 2026, from 8th to 11th December.\n17:00 - 18:15 CET / 16:00 - 17:15 GMT\n11:00 am - 12:15 pm EST / 8:00 - 9:15 am PST\nThe webinar will start with a presentation, followed by a Q&A session (live access to the speakers). The slides will be available for download at 16:00 CET on the day of the event. > click here\nAccess to virtual event (pre-registration required)\nPlease pre-register for our webinar here*.\nShould you be unable to register for the webinar due to your company IT policy, please send an e-mail to investor.relations@roche.com.\nA replay of the webcast will be available via > ir.roche.com\n*privacy notice\nBest regards,\nBruno Eschli\nHead of Investor Relations\nLoren Kalm\nHead of Investor Relations North America\nRoche Investor Relations\nDr. Bruno Eschli\nPhone: +41 61 68-75284\ne-mail: bruno.eschli@roche.com\nDr. Sabine Borngräber\nPhone: +41 61 68-88027\ne-mail: sabine.borngraeber@roche.com\nDr. Birgit Masjost\nPhone: +41 61 68-84814\ne-mail: birgit.masjost@roche.com\nInvestor Relations North America\nLoren Kalm\nPhone: +1 650 225 3217\ne-mail: kalm.loren@gene.com",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Why Frost & Sullivan Named WuXi Biologics a Global Customer Value Leader Again",
+   "link": "https://www.wuxibiologics.com/why-frost-sullivan-named-wuxi-biologics-a-global-customer-value-leader-again/",
+   "date": "2026-12-09T08:36:48+00:00",
+   "text": "Introduction: Frost & Sullivan recently announced that WuXi Biologics has once again received its Global Customer Value Leadership Recognition. The recognition affirms that WuXi Biologics has set an industry benchmark in customer value creation, technological innovation, and strategic execution. The company’s integrated service model, sustained investment in technology innovation, and relentless pursuit of operational excellence […]",
    "quelle": "RSS"
   },
   {
@@ -20,12 +155,48 @@
    "quelle": "RSS"
   },
   {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support",
+   "link": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
+   "date": "2026-12-09T07:00:00+00:00",
+   "text": "The Autonomous Enterprise creates new opportunities across SAP solutions. SAP Services and Support helps customers turn them into business outcomes.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Personnel Changes",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261209160000_1309.html",
+   "date": "2026-12-09T07:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "Space Compass and ANT61 Sign Letter of Intent to Advance Rapid Satellite Tasking and Low-Latency Delivery of Observation Data",
    "link": "https://space-compass.com/en/news/000092.html",
    "date": "2026-12-09T02:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Hyundai Motor’s NEXO Sets Guinness World Record for Longest Distance by Hydrogen Fuel Cell Electric Vehicle",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001318",
+   "date": "2026-12-09T00:30:00+00:00",
+   "text": "NEXO breaks Guinness World Record for longest distance by a hydrogen fuel cell electric vehicle without refueling, driving 1,468.95 kilometers on public roads in Japan\nSurpasses previous record by more than 100 kilometers, more than twice the NEXO’s certified driving range in Korea of 720 kilometers\nRecord set by Hyundai Motor employees in a production-spec NEXO under everyday driving conditions, including heavy rain, steep climbs and traffic congestion\nGlobal campaign film follows the record-setting challenge, featuring interviews with the drivers and NEXO owners",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VOW3.DE",
+   "name": "Volkswagen",
+   "title": "Volkswagen AG continues its workforce restructuring: voluntary termination agreements with an additional “sprint” bonus",
+   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908",
+   "date": "2026-12-09T00:00:00+00:00",
+   "text": "As part of its restructuring, Volkswagen AG is already offering voluntary termination agreements for employees outside of production. The goal is to reduce personnel costs in a sustainable manner and to swiftly implement the job cuts agreed upon in the Future of Volkswagen agreement. To that end, the company is adding a sprint bonus to its offer for a limited time.\nRead on",
    "quelle": "RSS"
   },
   {
@@ -44,6 +215,24 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
    "date": "2026-12-08T21:16:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Deepens Partnership with Circulate Capital Through Third Sustainable Futures Investment, Advancing Circular Packaging Ambitions",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-deepens-partnership-circulate-capital",
+   "date": "2026-12-08T21:05:29+00:00",
+   "text": "Aims to scale local circular economy and strengthen plastic waste collection and recycling infrastructure across Asia.Reinforces the company's continued ambition to advance more circularity for plastic packaging.Reflects the role that Sustainable Futures, the company’s impact investing platform, has in catalyzing scalable, high-impact solutions.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "What a Minecraft farm can teach kids about AI",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+   "date": "2026-12-08T19:51:38+00:00",
+   "text": "The post What a Minecraft farm can teach kids about AI appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -139,6 +328,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "The group chat keeps going. These texting rules for tweens can help.",
+   "link": "https://www.verizon.com/about/parenting/texting-rules-for-tweens-group-chats",
+   "date": "2026-12-08T11:41:01+00:00",
+   "text": "Discover practical texting rules for tweens, including how to handle overwhelming group chats, set boundaries, mute notifications and respond to hurtful messages.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
@@ -163,6 +361,15 @@
    "link": "https://press.aboutamazon.com/2026/12/amazon-same-day-fresh-grocery-delivery-now-reaches-3-000-cities-and-towns-adds-new-shopping-and-delivery-features",
    "date": "2026-12-08T11:00:00+00:00",
    "text": "Prime members can shop a wide selection of fresh groceries and household essentials at everyday low prices alongside everything else on Amazon and check out from a single cart, with fast, free Same-Day Delivery on orders over $25",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Gold etabliert sich als Baustein der Altersvorsorge",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/gold-etabliert-sich-als-baustein-der-altersvorsorge",
+   "date": "2026-12-08T10:20:20+00:00",
+   "text": "Die jährliche Erhebung der Deutsche Börse Commodities zeigt, dass Anlegerinnen und Anleger eine unsichere Entwicklung der Aktienmärkte erwarten und Gold als Ergänzung zu ihren Aktieninvestment sehen.",
    "quelle": "RSS"
   },
   {
@@ -323,12 +530,30 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline",
+   "date": "2026-12-07T12:00:00+00:00",
+   "text": "Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with large unmet",
+   "quelle": "RSS"
+  },
+  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
    "date": "2026-12-07T11:53:55+00:00",
    "text": "ATLANTA, GA – (December 7, 2026) – GE Vernova (NYSE: GEV) today announced it has secured a contract with Newfoundland and Labrador Hydro (NLH), the electric public utility and Crown corporation of the Province of Newfoundland and Labrador, to supply three LM6000VELOX aeroderivative package",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+   "date": "2026-12-07T11:30:00+00:00",
+   "text": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks Participants with obesity and type 2 diabetes lost an average of 59.1 lbs (22.8%) with retatrutide vs.",
    "quelle": "RSS"
   },
   {
@@ -464,6 +689,15 @@
    "form": "8-K"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "date": "2026-12-04T18:31:00+00:00",
+   "text": "The post MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
    "title": "Antibody-Drug Conjugate Services | CRO Services | WuXi Biologics",
@@ -482,12 +716,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "CLICX Builds Thailand's First Virtual Bank End-to-End on AWS to Extend Financial Inclusion to Gig Economy and Informal Workers through secure and accessible services",
-   "link": "https://press.aboutamazon.com/aws/2026/12/clicx-builds-thailands-first-virtual-bank-end-to-end-on-aws-to-extend-financial-inclusion-to-gig-economy-and-informal-workers-through-secure-and-accessible-services",
-   "date": "2026-12-04T17:00:00+00:00",
-   "text": "Backed by KTB, AIS and OR, CLICX serves underserved groups, allowing customers to access convenient financial services",
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "4 ways schools can put AI to work while protecting student data",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
+   "date": "2026-12-04T17:06:49+00:00",
+   "text": "The post 4 ways schools can put AI to work while protecting student data appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -617,39 +851,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "3M expands its collaboration with AWS to scale enterprise AI",
-   "link": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
-   "date": "2026-12-03T23:41:47+00:00",
-   "text": "AWS Quick, an AI solution designed for the workplace, to reach 30,000 3M employees",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
-   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
-   "date": "2026-12-03T22:32:16+00:00",
-   "text": "New Center combines IBM Consulting industry expertise backed by more than 24,000 AWS certifications, with AWS AI services to help organizations move AI from pilots into production",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MMM",
    "name": "3M",
    "title": "3M expands its collaboration with AWS to scale enterprise AI",
    "link": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
    "date": "2026-12-03T21:15:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "PixelWerks™and AWS Collaborate to Establish the Luxury Personal Mobility Category",
-   "link": "https://press.aboutamazon.com/aws/2026/12/pixelwerks-and-aws-collaborate-to-establish-the-luxury-personal-mobility-category",
-   "date": "2026-12-03T19:36:31+00:00",
-   "text": "Debuting during AWS re:Invent, the PixelWerks One™ (PW1) platform unites automotive design from Designworks, a BMW Group Company, race-proven vehicle dynamics, and AWS cloud intelligence to expand human independence, without compromise.",
    "quelle": "RSS"
   },
   {
@@ -740,15 +947,6 @@
    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "date": "2026-12-03T16:00:33+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
-   "link": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
-   "date": "2026-12-03T16:00:00+00:00",
-   "text": "The post Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -941,15 +1139,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "7 legal aid groups test whether AI can help them serve more people",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
-   "date": "2026-12-03T00:10:00+00:00",
-   "text": "The post 7 legal aid groups test whether AI can help them serve more people appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
@@ -974,15 +1163,6 @@
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/staying-aligned-in-wind-and-heat-new-multiband-antenna-adjusts-automatically",
    "date": "2026-12-03T00:00:00+00:00",
    "text": "Deutsche Telekom and Nokia have successfully completed a pilot test of an auto-tracking multiband microwave antenna.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Microsoft announces quarterly dividend",
-   "link": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/",
-   "date": "2026-12-02T22:42:36+00:00",
-   "text": "The post Microsoft announces quarterly dividend appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1067,21 +1247,21 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results",
+   "date": "2026-12-02T11:45:00+00:00",
+   "text": "Results from Phase 3 BRUIN CLL-322 study of pirtobrutinib as part of a venetoclax time-limited regimen in relapsed or refractory CLL/SLL, to be shared in two presentations Additional pirtobrutinib data in CLL, spanning earlier lines of therapy and time-limited treatment strategies, to be featured",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Colleagues on Four Paws: Assistance Dogs at SAP",
    "link": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
    "date": "2026-12-02T11:15:00+00:00",
    "text": "Freya as an important part of how he manages everyday life, both at home and at work",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Eurohold Bulgaria neu im Prime Standard der Frankfurter Wertpapierbörse",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/eurohold-bulgaria-neu-im-prime-standard-der-frankfurter-wertpapierboerse",
-   "date": "2026-12-02T10:10:56+00:00",
-   "text": "Die bulgarische Energie-Holding Eurohold Bulgaria AD hat heute ein duales Listing in Frankfurt aufgenommen.",
    "quelle": "RSS"
   },
   {
@@ -1204,15 +1384,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "ETFs: Zweifel an Aktien abgehakt",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-zweifel-an-aktien-abgehakt",
-   "date": "2026-12-01T17:09:00+00:00",
-   "text": "Die niedrigeren Kurse am Aktienmarkt werden für Käufe genutzt. Zwar landen auch Tech-Aktien wieder in den Portfolios, Favoriten sind aber breite Indizes. Auch Gold- und Silberpreis-Tracker sind gefragt.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Founded in the Desert, Tested for Tarmac and Offroad Terrain: Inside Hyundai Motor Group’s California Proving Ground",
@@ -1258,15 +1429,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon offers two months of free home internet plus holiday deals",
-   "link": "https://www.verizon.com/about/news/home-internet-two-months-free-holidays",
-   "date": "2026-12-01T12:27:30+00:00",
-   "text": "New Verizon Fios, Frontier Fiber and 5G Home internet customers get two months of home internet on us.Through Nov. 30, add additional offers including a Samsung TV bundle or a Meta Glasses credit.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
@@ -1291,15 +1453,6 @@
    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
    "date": "2026-12-01T10:00:52+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM Advances Post-Quantum Protections for Clients",
-   "link": "https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients",
-   "date": "2026-12-01T10:00:00+00:00",
-   "text": "Cryptographic dependencies are still being discovered, standards continue to mature, and supplier roadmaps largely determine implementation timing. As a result, IBM has adopted an adaptive approach. Our roadmap accounts for evolving standards, ecosystem readiness, technology dependencies, and business priorities. It prioritizes high-value assets and reachability and ensures clients’ data remains at the highest levels of protection before it’s needed.",
    "quelle": "RSS"
   },
   {
@@ -1528,15 +1681,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "How SAP Is Helping Accelerate India’s Growth",
-   "link": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
-   "date": "2026-11-30T05:15:00+00:00",
-   "text": "SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor and Kia’s Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application",
@@ -1591,38 +1735,11 @@
    "quelle": "RSS"
   },
   {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
-   "link": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
-   "date": "2026-11-27T11:15:00+00:00",
-   "text": "Businesses have less than a year to ensure their often manual and fragmented compliance processes are ready.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
-   "link": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
-   "date": "2026-11-27T10:15:00+00:00",
-   "text": "Enterprise AI success depends on trusted data, business context, human accountability, and a disciplined approach to autonomy.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
    "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
    "date": "2026-11-27T07:51:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "WuXi Biologics Ireland site profile video",
-   "link": "https://www.wuxibiologics.com/wuxi-biologics-ireland-site-profile-video/",
-   "date": "2026-11-27T07:22:30+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -1660,15 +1777,6 @@
    "link": "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app",
    "date": "2026-11-26T21:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "SAP and planqc Bring Quantum Computing into Business Processes",
-   "link": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
-   "date": "2026-11-26T12:30:00+00:00",
-   "text": "MUNICH — With planqc, SAP can develop directly on real quantum hardware and shorten the path to real-world business applications.",
    "quelle": "RSS"
   },
   {
@@ -1907,6 +2015,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-highlights-strength-breast-cancer-portfolio-new-data",
+   "date": "2026-11-23T21:30:00+00:00",
+   "text": "Phase 3 EMBER-3 data with longer follow-up, including final overall survival for Inluriyo versus standard endocrine therapy, to be featured in a late-breaking oral presentation New biomarker analysis from Phase 3 monarchE trial exploring the role of tumor subtypes in HR+, HER2 – high-risk early",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Führungswechsel",
@@ -1956,6 +2073,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to host Innovation Day 2026",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026",
+   "date": "2026-11-23T15:00:00+00:00",
+   "text": "INDIANAPOLIS, Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time. At the event, executive and scientific leaders will share",
+   "quelle": "RSS"
+  },
+  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil: Announces Pricing Terms, Expiration and Results of Cash Tender Offers for Outstanding 2030 1.900% Senior Notes, 2031 2.150% Senior Notes, 2030 3.482% Notes and 2040 4.227% Notes",
@@ -1990,7 +2116,7 @@
    "title": "Hyundai Motor Group Shares Inside Look at Luc Donckerwolke’s Design Archive Exhibition in Seoul",
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001307",
    "date": "2026-11-22T23:30:00+00:00",
-   "text": "Held in Seoul from Nov. 24 to Dec. 11, Dreams that Resonate exhibition presents the creative journey of the Group’s Chief Design Officer and Chief Creative Officer Luc Donckerwolke\nFeatures rare archive material, including sketches, scale models, personal collections, photographs and original comics\nSpread across four floors at Sinsa House in Gangnam, the exhibition will be open to the public with free admission",
+   "text": "Held in Seoul from Nov. 24, 2026, to Jan. 29, 2027, Dreams that Resonate exhibition presents the creative journey of the Group’s Chief Design Officer and Chief Creative Officer Luc Donckerwolke\nFeatures rare archive material, including sketches, scale models, personal collections, photographs and original comics\nSpread across four floors at Sinsa House in Gangnam, the exhibition will be open to the public with free admission",
    "quelle": "RSS"
   },
   {
@@ -2009,6 +2135,15 @@
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-data-in-psoriatic-arthritis-PsA-shows-TREMFYA-guselkumab-is-the-only-advanced-therapy-to-demonstrate-MRI-confirmed-improvements-in-spinal-pain-and-stiffness/default.aspx",
    "date": "2026-11-20T13:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-38th-annual-healthcare-conference",
+   "date": "2026-11-20T13:00:00+00:00",
+   "text": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time. A live audio webcast of the presentation will be",
    "quelle": "RSS"
   },
   {
@@ -2626,6 +2761,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to present new data across Zepbound, Foundayo, EloraTZP and retatrutide at ObesityWeek 2026, moving obesity care beyond the scale",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-new-data-across-zepbound-foundayo-eloratzp-and",
+   "date": "2026-11-14T17:01:00+00:00",
+   "text": "Phase 2 results showed EloraTZP, an investigational combination of eloralintide and tirzepatide, delivered substantial weight loss and A1C improvements in participants with obesity and type 2 diabetes Results from TRIUMPH-1, TRIUMPH-2 and TRIUMPH-4 demonstrated retatrutide, an investigational",
+   "quelle": "RSS"
+  },
+  {
    "sym": "T",
    "name": "AT&T",
    "title": "AT&T Makes Holiday Shopping Easy with Gifts for Everyone and Every Budget",
@@ -2641,15 +2785,6 @@
    "link": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
    "date": "2026-11-13T13:59:07.218000+00:00",
    "text": "Customers can now purchase Apple HomeView and experience a new way to enjoy entertainment, stay connected, and manage their home.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "ROG.SW",
-   "name": "Roche",
-   "title": "CHMP recommends EU approval of Roche’s Gazyva/Gazyvaro for systemic lupus erythematosus (SLE)",
-   "link": "https://www.roche.com/investors/updates/inv-update-2026-11-13",
-   "date": "2026-11-13T11:30:00+00:00",
-   "text": "Positive recommendation is based on phase III ALLEGORY study data showing Gazyva/Gazyvaro significantly reduced disease activity in patients with SLE compared with placebo1\nIf approved, Gazyva/Gazyvaro would be the first glycoengineered, Type II anti-CD20 therapy for SLE, potentially becoming the new standard of care\nSLE, commonly known as lupus, is a potentially life-threatening autoimmune disease that frequently leads to recurrent flares, progressive organ damage and requires long-term steroid use2,3\nEMA approval would further strengthen Gazyva/Gazyvaro’s role across immune-mediated diseases and reinforce the potential of B cell-driven innovation across nephrology and rheumatology\nBasel, 13 November 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the European Medicines Agency’s Committee for Medicinal Products for Human Use (CHMP) has recommended the approval of Gazyva®/Gazyvaro® (obinutuzumab) as an add-on therapy for the treatment of adult patients with moderate-to-severe, active, autoantibody-positive systemic lupus erythematosus (SLE) despite standard therapy. A final decision from the European Commission is expected in the near future. In addition, the US Food and Drug Administration (FDA) accepted Roche’s supplemental Biologics License Application (sBLA) for Gazyva/Gazyvaro in SLE earlier this year. This recommendation builds on a growing list of approvals across immune-mediated diseases for Gazyva/Gazyvaro, including active lupus nephritis (LN) in more than 65 countries and idiopathic nephrotic syndrome (INS) in the US.4\n“Many people with systemic lupus erythematosus experience recurring flares, progressive organ damage, and chronic steroid dependence,” said Levi Garraway, MD, PhD, Roche's Chief Medical Officer and Head of Global Product Development. “This positive CHMP recommendation brings Gazyva/Gazyvaro a step closer to offering people with SLE a new option that may achieve meaningful and sustained disease control.”\nThe positive recommendation is based on results from the phase III ALLEGORY study, which demonstrated a statistically significant and clinically meaningful improvement in the primary endpoint.1 At 52 weeks, 76.7% of people treated with Gazyva/Gazyvaro plus standard therapy achieved at least a four-point improvement in the SLE Responder Index (SRI-4), compared with 53.5% of people receiving placebo plus standard therapy (adjusted difference 23.1%, 95% confidence interval [CI]: 12.5-33.6, p<0.001).1\nGazyva/Gazyvaro also demonstrated superiority across all key secondary endpoints, including British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) response, sustained glucocorticoid reduction, sustained SRI-4 response, SRI-6 response and time to first disease flare.1 Notably, based on the Definition of Remission in SLE (DORIS) standard, treatment more than doubled remission rates compared with placebo (33.8% versus 13.8%, adjusted difference 19.9%, 95% CI: 10.6-29.2) and significantly increased the proportion of patients achieving Lupus Low Disease Activity State (57.6% versus 25.0%, adjusted difference 32.6%, 95% CI: 22.3-43.0).1 Gazyva/Gazyvaro demonstrated a well-tolerated safety profile in ALLEGORY, consistent with its established profile, with no new safety signals identified.1\nSLE, commonly known as lupus, is a potentially life-threatening autoimmune disease affecting three million people worldwide and up to 270,000 people in Europe.2,5 The disease can affect multiple organ systems and may lead to recurrent disease flares, progressive organ damage and a substantial impact on quality of life.3\nALLEGORY is one of four positive phase III studies for Gazyva/Gazyvaro in immune-mediated diseases, alongside REGENCY in LN, INShore in INS and MAJESTY in primary membranous nephropathy (pMN).6-8 The recent regulatory approvals in LN and INS, as well as the FDA filing acceptance in pMN, support the potential of Gazyva/Gazyvaro to address disease activity across a spectrum of immune-mediated diseases.\nBeyond Gazyva/Gazyvaro, Roche has a broad pipeline to bring breakthrough innovation across immunology, including immune-mediated kidney diseases and lupus. Lunsumio® (mosunetuzumab), a first-in-class CD20xCD3 T-cell-engaging bispecific antibody, is being investigated in patients with SLE with or without active lupus nephritis.9\nAbout Gazyva/Gazyvaro\nGazyva®/Gazyvaro® (obinutuzumab) is a humanised monoclonal antibody designed with a Type II anti-CD20 region for direct B cell death, and a glycoengineered Fc region for higher binding affinity and increased antibody-dependent cellular cytotoxicity (ADCC).10 CD20 is a protein found on certain types of B cells. Gazyva/Gazyvaro is approved for adults with lupus nephritis in more than 65 countries and for idiopathic nephrotic syndrome in children and young adults in the US.4 Gazyva/Gazyvaro is also approved in 100 countries for various types of haematological cancers.4\nAbout the ALLEGORY study\nALLEGORY [NCT04963296] is a phase III, randomised, double-blind, placebo-controlled, multicentre study, investigating the efficacy and safety of Gazyva®/Gazyvaro® (obinutuzumab) compared with placebo in adults with systemic lupus erythematosus (SLE) on standard therapy.1 The study enrolled approximately 300 people, who were randomised 1:1 to receive Gazyva/Gazyvaro or placebo for up to one year (52 weeks), followed by an open-label period with Gazyva/Gazyvaro for up to 104 weeks.1 The primary endpoint is the percentage of people who achieve SLE Responder Index four at week 52.1\nAbout systemic lupus erythematosus\nSystemic lupus erythematosus (SLE) is a potentially life-threatening autoimmune disease that affects more than three million people worldwide, and is rising.2,11 It is a chronic disease that causes inflammation in various parts of the body; for this reason, it can affect multiple organ systems, especially the skin, joints and kidneys.3 As multiple organ systems are affected, it can cause varying symptom",
    "quelle": "RSS"
   },
   {
@@ -2718,6 +2853,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines, the latest of 10 new U.S. sites since 2020",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site",
+   "date": "2026-11-12T20:30:00+00:00",
+   "text": "Facility will manufacture injectable medicines, including retatrutide Site will create 850 high-wage jobs and 2,000 construction jobs INDIANAPOLIS, Nov. 12, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today broke ground on a $3.5 billion manufacturing facility in Pennsylvania's Lehigh",
+   "quelle": "RSS"
   },
   {
    "sym": "T",
@@ -2814,6 +2958,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "New Phase 3b data on Lilly's Taltz (ixekizumab) and Zepbound (tirzepatide) used together showed improved and durable efficacy, patient-reported and metabolic outcomes at one year in adults with psoriatic arthritis and obesity",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/new-phase-3b-data-lillys-taltz-ixekizumab-and-zepbound-1",
+   "date": "2026-11-11T14:45:00+00:00",
+   "text": "Nearly three times as many patients taking Taltz and Zepbound achieved ≥ 50% reduction in psoriatic arthritis disease activity (ACR50) at one year compared to Taltz alone in first-of-its-kind TOGETHER-PsA study Improvements in disease activity at one year follow statistically superior outcomes",
+   "quelle": "RSS"
+  },
+  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "NTT Develops Physical AI Technology That Predicts the Future Before Robots Move to Prevent Failures Physics-based world model predicts load collapse and object drops, advancing automated loading and unloading of diverse items such as airport baggage",
@@ -2859,15 +3012,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "Building the Future of Connected Vehicles with Rivian",
-   "link": "https://about.att.com/blogs/2026/att-rivian-customer-testimonial.html",
-   "date": "2026-11-10T15:00:00+00:00",
-   "text": "As Rivian pushes connected transportation forward, AT&T provides the network foundation supporting those capabilities.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAND.ST",
    "name": "Sandvik",
    "title": "Sandvik appoints new President of business area Machining",
@@ -2904,6 +3048,15 @@
    "quelle": "SEC",
    "kat": "Meldung (6-K)",
    "form": "6-K"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Life doesn't slow down, and Foundayo™ (orforglipron) patient Leanne Morgan is done waiting",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/life-doesnt-slow-down-and-foundayotm-orforglipron-patient-leanne",
+   "date": "2026-11-10T13:00:00+00:00",
+   "text": "After years of thinking she should be able to manage her weight on her own, Leanne shares how a conversation with her doctor led her to Foundayo, and why she encourages others to talk with their healthcare providers INDIANAPOLIS, Nov. 10, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) and",
+   "quelle": "RSS"
   },
   {
    "sym": "SAND.ST",
@@ -3047,6 +3200,33 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive",
+   "date": "2026-11-09T14:30:00+00:00",
+   "text": "In adults with moderate-to-severe OSA and obesity or overweight, Foundayo reduced breathing interruptions during sleep by up to an average of 44%, with up to 32% of participants achieving remission or mild disease Foundayo also reduced sleep apnea-specific hypoxic burden by up to an average of",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
+   "date": "2026-11-09T14:00:08+00:00",
+   "text": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+   "date": "2026-11-09T13:00:00+00:00",
+   "text": "PALO ALTO, Calif., Nov. 9, 2026 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today announced it will report its fourth quarter and fiscal year 2026 financial results and business",
+   "quelle": "RSS"
+  },
+  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "Announcements and Notices -[Announcement of Payment of Final Dividend for Year Ended 31 August 2026]",
@@ -3088,7 +3268,7 @@
    "title": "Hyundai Motor Group Invites Visitors to Chief Creative Officer Luc Donckerwolke’s Design Archive Exhibition",
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001305",
    "date": "2026-11-08T00:00:00+00:00",
-   "text": "Design archive exhibition explores the creative journey of Luc Donckerwolke, HMG’s Chief Design Officer and Chief Creative Officer, from childhood dreams to the present\nFeatures records and design works from the creative process, going beyond abstract concepts to show how ideas take shape\nOffers visitors a chance to explore a fresh perspective on automotive design through creative work shaped by experience and imagination\nOpen to the public at Sinsa House in Gangnam, Seoul from Nov. 24 to Dec. 11",
+   "text": "Design archive exhibition explores the creative journey of Luc Donckerwolke, HMG’s Chief Design Officer and Chief Creative Officer, from childhood dreams to the present\nFeatures records and design works from the creative process, going beyond abstract concepts to show how ideas take shape\nOffers visitors a chance to explore a fresh perspective on automotive design through creative work shaped by experience and imagination\nOpen to the public at Sinsa House in Gangnam, Seoul from Nov. 24, 2026, to Jan. 29, 2027",
    "quelle": "RSS"
   },
   {
@@ -3315,15 +3495,6 @@
    "link": "https://www.itochu.co.jp/en/ir/financial_statements/2027/index.html",
    "date": "2026-11-04T04:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Showcases Integrated Hydrogen Solutions at World Hydrogen Expo 2026",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001303",
-   "date": "2026-11-04T01:00:00+00:00",
-   "text": "Hyundai Motor Group presents hydrogen technologies spanning production, mobility, and urban and industrial applications at World Hydrogen Expo 2026\nShowcases modular PEM electrolysis systems scalable to the megawatt level and W2H technologies, highlighting capabilities for large-scale hydrogen production\nDisplays passenger, commercial and rail mobility solutions, alongside advanced fuel cell systems, fleet management and automated refueling\nPresents hydrogen ecosystem scenarios for Saemangeum AI Valley and key industrial hubs, while advancing investment and global collaboration",
    "quelle": "RSS"
   },
   {
@@ -3563,6 +3734,15 @@
    "form": "8-K"
   },
   {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+   "date": "2026-10-30T11:46:00+00:00",
+   "text": "Reports Third-Quarter Diluted EPS of $2.37 on a GAAP Basis, an Increase of Over 100.0 Percent; Adjusted Diluted EPS of $3.82, an Increase of Over 100.0 Percent; These Results Include an Unfavorable Impact of $0.11 Per Share Related to Acquired IPR&D and Milestones Expense Delivers Third-Quarter",
+   "quelle": "RSS"
+  },
+  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "Quartalszahlen, Mitteilung (Reg FD)",
@@ -3639,6 +3819,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Reports Q3 2026 Results",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q3-2026-results",
+   "date": "2026-10-29T20:05:44+00:00",
+   "text": "Third Quarter Highlights1Net Revenues +2.3%, Organic Net Revenues +2.1%, Volume/Mix +1.8%Diluted EPS increased +78.9% to $1.02\nAdjusted EPS was $0.78 which increased +5.5% on a constant currency basisYear-to-date cash provided by operating activities was $2.6 billion\nand Free Cash Flow was $1.7 billionReturn of capital to shareholders was $2.8 billion through the third quarter of the year",
+   "quelle": "RSS"
   },
   {
    "sym": "AMZN",
@@ -3819,15 +4008,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "GEV",
-   "name": "GE Vernova",
-   "title": "GE Vernova to acquire Trench Group",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-acquire-trench-group",
-   "date": "2026-10-28T09:00:00+00:00",
-   "text": "CAMBRIDGE, Mass., (October 28, 2026) – GE Vernova Inc. (NYSE: GEV) today announced that it has signed an agreement to acquire Trench Group (“Trench”), a global leader in high-voltage grid equipment, from investment firm Triton Partners. The deal will create scale across GE Vernova’s Electrification",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise delivered strong volume-driven organic sales growth in Q3 2026 and reaffirms full-year outlook",
@@ -3886,6 +4066,15 @@
    "form": "8-K"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
+   "date": "2026-10-27T13:00:57+00:00",
+   "text": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
+   "quelle": "RSS"
+  },
+  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Quartalszahlen",
@@ -3912,6 +4101,15 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-10-27",
    "date": "2026-10-27T06:00:00+00:00",
    "text": "The cobas smart e immunoanalyser – the newest addition to Roche’s industry-leading cobas immunoassay systems portfolio – is engineered to deliver central-lab performance in a footprint under one square metre.\nWith a planned menu of over 100 high-medical-value assays, and reaction times of 18 minutes or less for more than 90% of tests, the platform allows smaller laboratories to bring testing in-house, reducing turnaround times for patients.1,2,3\nThe cobas smart e uses the same reagents and Elecsys® technology as Roche's high-throughput platforms, optimising patient management with consistent test results over time and across different locations.\nBasel, 27 October 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that it has received the CE Mark for its cobas smart e immunoanalyser, a compact, standalone platform engineered to deliver reliable testing with a planned menu of over 100 high-medical-value assays.1,2 As the latest offering in Roche’s industry-leading cobas immunoassay systems portfolio, the platform bridges critical operational gaps across health systems by fitting central-laboratory precision into a footprint under one square meter. This enables decentralised sites to manage diverse testing demands directly in-house. With reaction times of 18 minutes or less across more than 90% of Roche immunoassays, local facilities can help reduce diagnostic turnaround times.1,2\n“For smaller hospitals and laboratories, maintaining central-lab quality has traditionally meant outsourcing tests,” said Matt Sause, CEO of Roche Diagnostics. “The cobas smart e immunoanalyser fits on a benchtop, bringing Roche's immunoassay standards directly into these care settings. This means our cobas® immunoassay solutions now span the full range of healthcare settings while delivering consistent high-quality results, ensuring patients get timely, accurate answers, no matter where they live.\"\nThe cobas smart e immunoanalyser joins the cobas® e 402 and cobas® e 801 analytical units, which run up to 60, 120 and 300 tests an hour respectively. Together, they scale from small local clinics to the highest-volume hospital laboratories, using the same universal reagents and Elecsys® technology, which helps ensure comparability of clinical results.\nAcross global healthcare systems, acute workforce shortages continue to strain diagnostic delivery, as health systems confront a projected global shortfall of 11 million health workers by 2030.4 The cobas smart e immunoanalyser combines minimal maintenance with guided, step-by-step tasks to simplify workflows and improve the productivity of lab personnel while also supporting the delivery of better patient care. Requiring just one single minute of daily operator intervention, the system reduces hands-on maintenance efforts by up to two-thirds compared to previous-generation platforms.1,2\nIn addition to easing staffing pressures, the platform is engineered to withstand challenging physical and environmental conditions that often limit testing in decentralised settings. Equipped with an integrated water tank, standard power compatibility and a dust-protection design, the utility-independent engineering of the cobas smart e immunoanalyser bypasses traditional infrastructural barriers, enabling uninterrupted service across rural and resource-constrained clinics.1,2\nFeaturing an expansive planned menu of over 100 high-medical-value assays across critical disease areas — including cardiometabolic, oncology and infectious diseases — the cobas smart e immunoanalyser enables low-volume labs to bring essential testing in-house, reducing the delay and cost of sending samples out.1,2,3 Furthermore, because it utilises the same universal reagent carriers and Elecsys® technology as Roche's high-throughput central laboratory platforms, it ensures comparability of clinical results across an entire hub-and-spoke network.1,2\nFor more information, visit the Roche booth at the International Federation of Clinical Chemistry and Laboratory Medicine (IFCC) Conference in New Delhi, India from 25 - 29 October 2026.\nAbout the cobas smart e immunoanalyser\nThe cobas smart e immunoanalyser is the newest member of the cobas immunoassay testing family. It holds 36 reagent positions on a compact benchtop footprint of ~0.9 m² with a planned menu of over 100 assays, across a wide range of disease areas which will be launched in sequential waves.1,2,3 Designed to support customers focused on maximising efficiency for their time, space and their teams, the cobas smart e immunoanalyser has a high uptime while requiring less hands-on time, with up to 2 hours of walk-away time on a load of 36 samples.1,2 The possible immunoassay reaction time for routine and emergency samples are the lowest available on the central laboratory market, with a reaction time of 18 minutes or less for routine testing.1,2 This new immunoanalyser complements cobas e 801 and cobas e 402 analytical units for immunoassay testing as it uses the same reagent packs, system reagents and well-established Elecsys technology. For more information, visit cobas.com.\nTo find out more about Roche’s cobas® smart e immunoanalyser, click here\nAbout Roche\nRoche (SIX: RO, ROP; OTCQX: RHHBY) is a healthcare company uniquely placed to prevent, stop and cure diseases by uniting leading science and technology across diagnostics, medicines and digital solutions.\nRoche was founded in Basel, Switzerland in 1896 and today is a leading provider of transformative medicines and diagnostics for millions of people in over 150 countries around the world. It is dedicated to tackling healthcare challenges that place the greatest strain on patients, families, communities and healthcare systems. Across its Diagnostics and Pharmaceutical divisions, Roche focuses on areas including oncology, neurology, cardiovascular and metabolic diseases, ophthalmology, infectious diseases and immunology with the aim of providing real and positive change for patients, the people",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
+   "date": "2026-10-26T20:15:00+00:00",
+   "text": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
    "quelle": "RSS"
   },
   {
@@ -4154,6 +4352,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Launches Arcot Scam Defense to Block Social Engineering Fraud",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-launches-arcot-scam-defense-block-social-engineering",
+   "date": "2026-10-21T13:00:23+00:00",
+   "text": "PALO ALTO, Calif., Oct. 21, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductors and infrastructure software, today announced the launch of Arcot Scam Defense, a groundbreaking new feature of Arcot by Broadcom,",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise presents new clinical evidence for skin and digestive health at SupplySide Global 2026",
@@ -4203,6 +4410,15 @@
    "form": "8-K"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Announces Continued Infrastructure Agreement with FedEx to Support Global Operations",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-continued-infrastructure-agreement-fedex",
+   "date": "2026-10-20T13:00:58+00:00",
+   "text": "Agreement Supports FedEx in Optimizing Infrastructure PALO ALTO, Calif., Oct. 20, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced the continuation of its",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SUNPHARMA.NS",
    "name": "Sun Pharma",
    "title": "Sun Pharma Announces UNLOXCYT® (cosibelimab-ipdl) Has Received a Category 2A Preferred Designation in the Updated NCCN Guidelines for Locally Advanced Cutaneous Squamous Cell Carcinoma",
@@ -4229,6 +4445,15 @@
    "link": "/newsroom/article/symrise-accelerates-taste-advantage-at-gulfood-manufacturing-2026/",
    "date": "2026-10-20T09:18:15+00:00",
    "text": "– Trade show booth combines regional consumer insights with global innovation power\n– Insights into how Symvision AI™ turns foresight into faster, tailored food and beverage concepts\n– Fourteen food and beverage creations bring local preferences to life",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom to Advance NTT DOCOMO’s Private Cloud with VMware Cloud Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-advance-ntt-docomos-private-cloud-vmware-cloud",
+   "date": "2026-10-20T01:00:27+00:00",
+   "text": "Company’s First 10-year VMware Software Agreement in Japan Strengthens Infrastructure Resilience and Lays the Foundation for Next-generation Services TOKYO, Oct. 19, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor",
    "quelle": "RSS"
   },
   {
@@ -4397,6 +4622,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International to Report Q3 2026 Financial Results on October 29, 2026",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-report-q3-2026-financial-results-october",
+   "date": "2026-10-15T13:05:29+00:00",
+   "text": "CHICAGO, Oct. 15, 2026 (GLOBE NEWSWIRE) -- Mondelēz International, Inc. (Nasdaq: MDLZ) will release its third quarter 2026 financial results on Thursday, October 29, 2026, at 4:05 p.m. ET and will host a conference call at 5:00 p.m. ET that day.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "TSM",
    "name": "Taiwan Semiconductor",
    "title": "Meldung (6-K)",
@@ -4526,6 +4760,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Introduces VMware HyperArmor, Expanding Hypervisor Security and Protections for VMware Cloud Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-vmware-hyperarmor-expanding-hypervisor",
+   "date": "2026-10-13T07:00:29+00:00",
+   "text": "VMware HyperArmor offers unique, proactive zero day protection to VMware Cloud Foundation environments with no downtime, software upgrades, or in-guest agents PALO ALTO, Calif., Oct. 13, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and",
+   "quelle": "RSS"
+  },
+  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "AXA Future Risks Report 2026: Artificial Intelligence Becomes Experts’ Top Concern, Ahead of Climate Change",
@@ -4578,45 +4821,28 @@
    "date": "2026-10-11T00:00:00+00:00",
    "text": "Under the theme “For Europe”, the Volkswagen Group demonstrated on the day before the opening of the Paris Motor Show how Europe’s industrial strength can be translated into competitive products, technologies and value creation. At the Palais de Tokyo, the focus was on the Electric Urban Car Family, the consistent use of Group synergies and close cooperation between business and policymakers. The shared message: Europe has industrial substance, technical expertise and innovative strength. The key is to combine and scale these strengths more quickly and industrialize them in Europe.\nRead on",
    "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Volkswagen Group Design: Group-wide synergies with distinctive brands",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-design-group-wide-synergies-with-distinctive-brands-20732",
-   "date": "2026-10-11T00:00:00+00:00",
-   "text": "With the Electric Urban Car Family, Volkswagen Group Design demonstrates how the strength of a multi-brand group can be combined with clearly differentiated brand identities. Built on a common technology platform, the Volkswagen ID. Polo and ID. Cross, the CUPRA Raval and the Škoda Epiq share more than 80% of their components while embodying the individual character and distinctive design language of their brands. Paris also marks Andreas Mindt’s first appearance in his role as Head of Volkswagen Group Design. Together with his team, he sets the strategic framework for the Group brands, ensuring that each brand retains a distinctive identity in terms of design, character and customer experience: “Our task at Volkswagen Group Design is to create the conditions for strong and distinctive brands. We leverage the Group’s scale, expertise and synergies wherever it makes sense, while strengthening what makes each brand unique. The Electric Urban Car Family brings this approach to life.”\nRead on\nConsumption data:\nID. Cross: combined electricity consumption 16.9-14.3 kWh/100 km; combined CO₂ emissions 0 g/km; CO₂ class: A\nŠkoda Epiq Sportline: Near-production concept vehicle. The model is not yet available for sale. /// Volkswagen ID. Cross: combined energy consumption 16.9–14.3 kWh/100 km, combined CO2 emissions 0 g/km, CO2 class A",
-   "quelle": "RSS"
   }
  ],
  "errors": [
   {
    "sym": "PEP",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "PG",
-   "fehler": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "sym": "LLY",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
-   "sym": "ABBV",
-   "fehler": "HTTP Error 403: Forbidden"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "PFE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MRK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "O",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "V",
@@ -4624,35 +4850,27 @@
   },
   {
    "sym": "JPM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "CVX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MCD",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HD",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TXN",
-   "fehler": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "sym": "AVGO",
-   "fehler": "HTTP Error 403: Forbidden"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "CSCO",
-   "fehler": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "sym": "MDLZ",
-   "fehler": "HTTP Error 403: Forbidden"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "WMT",
@@ -4660,159 +4878,159 @@
   },
   {
    "sym": "GOOGL",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SIE.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ALV.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MBG.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BMW.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BAS.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MUV2.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DHL.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ADS.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RWE.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "EOAN.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DBK.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ASML.AS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MC.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "OR.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TTE.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SAN.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
@@ -4820,7 +5038,7 @@
   },
   {
    "sym": "CAP.PA",
-   "fehler": "not well-formed (invalid token): line 6300, column 128"
+   "fehler": "not well-formed (invalid token): line 6080, column 128"
   },
   {
    "sym": "PRX.AS",
@@ -4828,15 +5046,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AAL.L",
@@ -4844,7 +5062,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",

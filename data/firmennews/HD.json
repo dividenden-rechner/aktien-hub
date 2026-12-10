@@ -1,7 +1,15 @@
 {
  "hub": "HD",
  "name": "HOME DEPOT, INC.",
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Home Depot Supplier Techtronic Wins Trial Against Short-Seller",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQXlqY1BFdTUtVkNTcGpJcWVRNndSUEQxeDdObklpNDcwSE5Bejh4ZzFIVDBsLW1CQ1BSblpnRndoQTZtLTlYMFkzX2p3MXJnUzRURkZrS215dWVIa1VSa0ZRWmhoVUdGcldlWE81Q2VEdlJOYW1Oc3AwYnF5ejktU2hVcUw4ZURlNXlFMDVlTWZYTjMxSXhyb3FFWms5T3lRb3R6SjRfUmxTbzQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  }
+ ]
 }

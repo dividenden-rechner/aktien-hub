@@ -1,37 +1,15 @@
 {
  "hub": "GOOGL",
  "name": "Alphabet Inc.",
- "stand": "2026-12-06",
+ "stand": "2026-12-09",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Why Growing AI Adoption Raises Alarms About Privacy",
+   "titel": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzRNMlpZNmF5aEp4Qmx6bE05VjVQelU1b2NNNEVNck1feVpJc3R2ZEhreVo1YWdGTkVmajBqc3ZsTkpHdFJCMWQ1SXdmRnQzc1JnQmZrcU03cDRCUVdfaTRYY3pjaWhBUUtUOFIwLWxnT214NWhnVmo1ZmQ5NHFuNmVxR251SWh2VEtSYnp6TzczWDd1bi05S1VkUXp5eVNRZWlHbg?oc=5",
-   "datum": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR?oc=5",
+   "datum": "2026-12-07",
    "sprache": "en"
-  },
-  {
-   "titel": "Waymo in Talks for About $140 Billion Value in Tender Offer",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHg2Q1NhNllTbDBBbVpuRGdBcEozSkJmSE5lVjlaNmNqclUtS2RHMzVzNEJXVE50RVpTOGN0QTZsVndYeWF1N1BkWmVtazVHbXNVcDVmcXIxcXhnLTJUYkxoTnFtVlA0aThKZ2loY1lFd2Z2TlU1ckphNWtPQlRPeVRxaEdjSTctOWc3amFnSk9uZmxfMlFhTzhOR1RxT0pzT3dnckd2MEhSRkY5eGc?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Google Investing $17 Billion in New Georgia Data Center Campus",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
-  },
-  {
-   "titel": "Sonstige Ereignisse",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
-   "datum": "2026-11-24",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }
