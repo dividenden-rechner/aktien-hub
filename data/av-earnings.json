@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 19:24 UTC",
+ "updated": "2026-12-10 10:47 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1548,7 +1548,7 @@
    "eps_n": 5,
    "rev_est": 1760253580.0,
    "rev_n": 14,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "COST",
@@ -1561,7 +1561,7 @@
    "eps_n": 26,
    "rev_est": 74846942970.0,
    "rev_n": 28,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "LULU",
@@ -1574,7 +1574,7 @@
    "eps_n": 20,
    "rev_est": 2313316660.0,
    "rev_n": 26,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "ORCL",
@@ -1587,7 +1587,20 @@
    "eps_n": 33,
    "rev_est": 21325430780.0,
    "rev_n": 29,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
+  },
+  {
+   "sym": "BHP",
+   "datum": "2026-12-15",
+   "name": "BHP GROUP LIMITED",
+   "fiscal": "2025-03-31",
+   "cur": "USD",
+   "zeit": "",
+   "eps_est": 0.0,
+   "eps_n": 0,
+   "rev_est": 0.0,
+   "rev_n": 0,
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "LEN",
@@ -1600,7 +1613,7 @@
    "eps_n": 11,
    "rev_est": 8807713350.0,
    "rev_n": 7,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "NDSN",
@@ -1613,7 +1626,7 @@
    "eps_n": 6,
    "rev_est": 828750000.0,
    "rev_n": 6,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "JBL",
@@ -1626,7 +1639,7 @@
    "eps_n": 8,
    "rev_est": 11013646260.0,
    "rev_n": 7,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "LEN",
@@ -1639,20 +1652,20 @@
    "eps_n": 11,
    "rev_est": 8807713350.0,
    "rev_n": 7,
-   "est_stand": "2026-12-09"
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "ACN",
    "datum": "2026-12-17",
-   "eps_est": 3.9502,
+   "eps_est": 3.9462,
    "name": "ACCENTURE PUBLIC LIMITED COMPANY",
    "fiscal": "2026-11-30",
    "cur": "USD",
    "zeit": "vor",
-   "eps_n": 22,
-   "rev_est": 19402137910.0,
-   "rev_n": 21,
-   "est_stand": "2026-12-04"
+   "eps_n": 23,
+   "rev_est": 19379452910.0,
+   "rev_n": 22,
+   "est_stand": "2026-12-10"
   },
   {
    "sym": "CTAS",
@@ -1748,6 +1761,16 @@
    "fiscal": "2026-11-30",
    "cur": "USD",
    "zeit": ""
+  },
+  {
+   "sym": "PAYX",
+   "datum": "2026-12-22",
+   "eps_est": 1.29,
+   "eps_src": "kalender",
+   "name": "PAYCHEX INCORPORATED",
+   "fiscal": "2026-11-30",
+   "cur": "USD",
+   "zeit": "vor"
   }
  ]
 }
