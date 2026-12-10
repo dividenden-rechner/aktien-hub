@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (720)
+### Online (721)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 15:06 | SBA Communications beruft Nicki Palmer in den Verwaltungsrat | [79738789_2026-12-10/8493_1506-sba-communications-palmer-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8493_1506-sba-communications-palmer-verwaltungsrat.md) |
 | 10.12.2026 14:50 | US-Preise sinken im November leicht, die Fed bleibt auf Zinskurs | [79738789_2026-12-10/8549_1450-us-inflation-november-2026-preise-sinken-fed-zinskurs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8549_1450-us-inflation-november-2026-preise-sinken-fed-zinskurs.md) |
 | 10.12.2026 14:39 | CRH beruft Antonio Carrillo Rule in den Verwaltungsrat | [79738789_2026-12-10/8560_1439-crh-beruft-antonio-carrillo-rule-in-den-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8560_1439-crh-beruft-antonio-carrillo-rule-in-den-verwaltungsrat.md) |
 | 10.12.2026 13:17 | Ciena steigert Umsatz um 36 Prozent und kündigt Milliarden-Aktienrückkauf an | [79738789_2026-12-10/8682_1317-ciena-quartalszahlen-aktienrueckkauf-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8682_1317-ciena-quartalszahlen-aktienrueckkauf-2026.md) |
