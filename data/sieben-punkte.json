@@ -237,6 +237,53 @@
    "stand": "2026-12-09"
   },
   {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "datum": "2026-12-10",
+   "seite": "aktien-hub/procter-gamble/",
+   "video": null,
+   "summe": 11,
+   "kriterien": {
+    "umsatz": {
+     "wert": 2.7,
+     "punkte": 1,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 2.3,
+     "punkte": 1,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 2.47,
+     "punkte": 1,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 5.6,
+     "punkte": 2,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 67.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 0.84,
+     "punkte": 3,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 3.59,
+     "punkte": 1,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 162.08,
+   "stand": "2026-12-09"
+  },
+  {
    "ticker": "CPB",
    "name": "Campbell's",
    "datum": "2026-12-09",
