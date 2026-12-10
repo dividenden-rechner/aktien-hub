@@ -47,6 +47,21 @@
    "text": "Quartalsdividende 1,07 USD je Stammaktie (zuletzt beschlossen am 02.12.2026, Zahltag 31.12.2026; ebenso am 02.09.2026 und 28.04.2026)",
    "quelle": "https://www.morningstar.com/news/pr-newswire/20261202sf10943/prologis-declares-quarterly-dividend",
    "stand": "2026-12-07"
+  },
+  "CPB": {
+   "regulaer": 0.25,
+   "rhythmus": 4,
+   "div_wachstum_5j": -7.3,
+   "text": "im September 2026 von 0,39 auf 0,25 USD je Quartal gekürzt (−36 %), erstmals gezahlt am 2. November 2026",
+   "quelle": "https://www.rttnews.com/3688320/campbell-s-posts-q4-loss-cuts-dividend-36-to-reduce-debt.aspx",
+   "stand": "2026-12-09"
+  },
+  "HD": {
+   "regulaer": 2.33,
+   "rhythmus": 4,
+   "text": "im Februar 2026 um 1,3 % auf 2,33 USD je Quartal erhöht",
+   "quelle": "https://ir.homedepot.com/news-releases/2026/02-24-2026-110040985",
+   "stand": "2026-12-10"
   }
  }
 }

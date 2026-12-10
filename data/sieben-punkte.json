@@ -96,6 +96,53 @@
    "stand": "2026-12-08"
   },
   {
+   "ticker": "HD",
+   "name": "Home Depot",
+   "datum": "2026-12-10",
+   "seite": "aktien-hub/home-depot/",
+   "video": "https://www.youtube.com/watch?v=nOKbj6gm6h0",
+   "summe": 14,
+   "kriterien": {
+    "umsatz": {
+     "wert": 4.5,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 1.9,
+     "punkte": 1,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 2.67,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 8.9,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 61.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 1.97,
+     "punkte": 2,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 4.34,
+     "punkte": 2,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 322.2,
+   "stand": "2026-12-08"
+  },
+  {
    "ticker": "MO",
    "name": "Altria",
    "datum": "2026-11-26",
@@ -187,6 +234,53 @@
     }
    },
    "kurs_eur": 166.45,
+   "stand": "2026-12-08"
+  },
+  {
+   "ticker": "CPB",
+   "name": "Campbell's",
+   "datum": "2026-12-09",
+   "seite": "aktien-hub/campbell-soup/",
+   "video": null,
+   "summe": 10,
+   "kriterien": {
+    "umsatz": {
+     "wert": 2.8,
+     "punkte": 1,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": -16.7,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 4.22,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": -7.3,
+     "punkte": 0,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 44.0,
+     "punkte": 3,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 5.33,
+     "punkte": 0,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 9.54,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 21.835,
    "stand": "2026-12-08"
   }
  ]

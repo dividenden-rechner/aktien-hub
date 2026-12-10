@@ -756,6 +756,12 @@ def dividenden_korrektur(out):
                 o["ausschuettung"] = r2(dps / eps * 100, 0)
             if ko and ko.get("text"):
                 o["dividende_hinweis"] = ko["text"]
+            if ko:   # Kürzung/Erhöhung: FCF-Ausschüttung auf die aktuelle Dividende, Wachstum aus der Recherche
+                st = o.get("boersenwert_usd") / kurs if zahl(o.get("boersenwert_usd")) else None
+                if st and zahl(o.get("fcf_usd")) and o["fcf_usd"] > 0:
+                    o["fcf_ausschuettung"] = r2(dps * st / o["fcf_usd"] * 100, 0)
+                if zahl(ko.get("div_wachstum_5j")):
+                    o["div_wachstum_5j"] = ko["div_wachstum_5j"]
             b = o.get("bdc")
             if b and not b.get("dividende_regulaer"):   # BDC-Auslesung ohne regulaere Dividende (z. B. Monatszahler): ergaenzen
                 q = reg * rh / 4
