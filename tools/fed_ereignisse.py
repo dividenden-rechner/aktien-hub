@@ -185,6 +185,12 @@ def main():
     for typ, m in neue:
         if m["link"] in bekannt:
             continue
+        if typ == "zinsentscheid":
+            # FRED führt die neue Zielspanne erst ab dem Tag nach der Sitzung: bis dahin nichts schreiben, später erneut prüfen
+            z = zielspanne(fred)
+            if not z or z[2] <= m["datum"]:
+                print("Zinsentscheid", m["datum"], ": FRED noch nicht aktuell, später erneut.")
+                continue
         bekannt.add(m["link"])
         try:
             alter = (jetzt.date() - datetime.strptime(m["datum"], "%Y-%m-%d").date()).days
