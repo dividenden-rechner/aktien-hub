@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (733)
+### Online (734)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 23:04 | American Express kündigt Handelsbeschränkungen für Führungskräfte an | [79738789_2026-12-10/7695_2304-american-express-handelsbeschraenkung-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7695_2304-american-express-handelsbeschraenkung-dezember-2026.md) |
 | 10.12.2026 22:46 | HP Inc. ernennt George Davis in den Verwaltungsrat | [79738789_2026-12-10/7753_2246-hp-inc-george-davis-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7753_2246-hp-inc-george-davis-verwaltungsrat.md) |
 | 10.12.2026 22:41 | Elevance Health kündigt Wechsel im Amt des Chef-Rechnungsforschers an | [79738789_2026-12-10/7758_2241-elevance-health-wechsel-chef-rechnungsforschers.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7758_2241-elevance-health-wechsel-chef-rechnungsforschers.md) |
 | 10.12.2026 22:36 | Charles River Laboratories kündigt Wandelanleihe über 1,0 Milliarden US-Dollar an | [79738789_2026-12-10/7763_2236-charles-river-wandelanleihe-1mrd-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7763_2236-charles-river-wandelanleihe-1mrd-2026.md) |
