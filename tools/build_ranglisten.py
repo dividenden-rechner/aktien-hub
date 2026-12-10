@@ -389,16 +389,38 @@ def perf_stand():
     return f"{t}.{m}.{j}"
 
 
+PERF_TAGE = 30   # rollierend: Kursveraenderung der letzten 30 Tage
+
+
+def perf_start():
+    """Stichtag vor 30 Tagen (bezogen auf den letzten Archivtag)."""
+    import datetime as _dt
+    letzter = max(max(d) for d in _perf_tabelle().values() if d)
+    return (_dt.date.fromisoformat(letzter) - _dt.timedelta(days=PERF_TAGE)).isoformat()
+
+
+def perf_start_text():
+    j, m, t = perf_start().split("-")
+    return f"{t}.{m}.{j}"
+
+
 def perf_seit(r):
-    """Kursveraenderung in Prozent seit PERF_START, aus eigenen Daten; None wenn nicht vorhanden."""
+    """Kursveraenderung in Prozent der letzten 30 Tage, aus eigenen Daten; None wenn nicht vorhanden."""
     isin = r.get("isin")
     d = _perf_tabelle().get(isin) if isin else None
-    if not d or PERF_START not in d:
+    if not d:
         return None
+    st = perf_start()
+    vor = [t for t in d if t <= st and d[t]]
+    if vor:
+        start = d[max(vor)]
+    else:   # Archiv beginnt erst am 10.11.2026: bis zu 3 Tage Spielraum
+        import datetime as _dt
+        erst = min(t for t in d if d[t]) if any(d.values()) else None
+        if not erst or _dt.date.fromisoformat(erst) > _dt.date.fromisoformat(st) + _dt.timedelta(days=3):
+            return None
+        start = d[erst]
     letzter = d[max(d)]
-    start = d[PERF_START]
-    if not start:
-        return None
     v = (letzter / start - 1) * 100
     return ("+" if v >= 0 else "") + de(v) + " %"
 M = {
@@ -760,10 +782,10 @@ def erzeuge(metrik, reg, W, nr):
     if len(top) < (3 if metrik == "monat" else 5 if metrik == "ueber10" else 6):
         return None
     t, slug = titel_und_slug(metrik, reg)
-    kopf_tab = ["Firma", c2[0], c3[0], "Seit 10.11.*"]
+    kopf_tab = ["Firma", c2[0], c3[0], "30 Tage*"]
     zeilen = []
     if metrik == "beste":
-        kopf_tab = ["Firma", "Rendite", "Ausschüttung (FCF)", "Serie", "Gewinn 5 J. p. a.", "Seit 10.11.*"]
+        kopf_tab = ["Firma", "Rendite", "Ausschüttung (FCF)", "Serie", "Gewinn 5 J. p. a.", "30 Tage*"]
     for i, s in enumerate(top, 1):
         r = ok[s]
         v2 = c2[1](r) if c2[1] else zahlmonate_wert(s, r)
@@ -773,8 +795,8 @@ def erzeuge(metrik, reg, W, nr):
             zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r) or "–"])
     body = intro(metrik, reg, ort_text, lo, len(top))
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
-    body += (f"\\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), "
-             f"Stand {perf_stand()}.\n\n")
+    body += (f"\\* Kursveränderung der letzten 30 Tage bis {perf_stand()} aus den eigenen Schlusskursen "
+             f"(Deutsche Börse, in Euro, ohne Dividenden).\n\n")
     body += "## Die Firmen im Einzelnen\n\n"
     for i, s in enumerate(top, 1):
         body += firma_block(slug, metrik, i, s, ok[s])

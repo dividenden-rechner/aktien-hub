@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Frankreich: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Frankreich: Die Top 10 aus Frankreich mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-group-of-tall-buildings-in-a-city-oW
 image_artist_url: https://unsplash.com/@florian_delee?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Frankreich, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -24,27 +24,27 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz 5 J. p. a. | Rendite | Seit 10.11.* |
+| Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,6 % | -5,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/RMS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RMS.PA" data-ph="H"></span> [Hermès](/aktien-hub/herms/) | 20,2 % | 1,2 % | -3,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 15,2 % | 3,8 % | +11,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/EDEN.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="EDEN.PA" data-ph="E"></span> [Edenred](/aktien-hub/edenred/) | 15,1 % | 5,3 % | -2,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/FDJU.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FDJU.PA" data-ph="L"></span> [LA Francaise DES Jeux](/aktien-hub/la-francaise-des-jeux/) | 13,9 % | 9,4 % | -1,1 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/SAF.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SAF.PA" data-ph="S"></span> [Safran](/aktien-hub/safran/) | 13,7 % | 1,1 % | +0,3 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEP.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TEP.PA" data-ph="T"></span> [Teleperformance](/aktien-hub/teleperformance/) | 12,2 % | 6,8 % | -7,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ATE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ATE.PA" data-ph="A"></span> [Alten](/aktien-hub/alten/) | 11,9 % | 1,7 % | +0,6 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ELIS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ELIS.PA" data-ph="E"></span> [Elis](/aktien-hub/elis/) | 11,3 % | 1,9 % | +0,1 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/RUI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RUI.PA" data-ph="R"></span> [Rubis](/aktien-hub/rubis/) | 10,9 % | 5,5 % | +5,6 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/AC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="AC.PA" data-ph="A"></span> [Accor](/aktien-hub/accor/) | 28,3 % | 2,5 % | -5,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/RMS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RMS.PA" data-ph="H"></span> [Hermès](/aktien-hub/herms/) | 20,2 % | 1,3 % | -6,5 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/GTT.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="GTT.PA" data-ph="G"></span> [Gaztransport ET Technigaz](/aktien-hub/gaztransport-et-technigaz/) | 15,2 % | 3,8 % | +8,0 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/EDEN.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="EDEN.PA" data-ph="E"></span> [Edenred](/aktien-hub/edenred/) | 15,1 % | 5,3 % | +0,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/FDJU.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FDJU.PA" data-ph="L"></span> [LA Francaise DES Jeux](/aktien-hub/la-francaise-des-jeux/) | 13,9 % | 9,2 % | +4,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/SAF.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="SAF.PA" data-ph="S"></span> [Safran](/aktien-hub/safran/) | 13,7 % | 1,1 % | -2,1 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEP.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TEP.PA" data-ph="T"></span> [Teleperformance](/aktien-hub/teleperformance/) | 12,2 % | 6,7 % | -0,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ATE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ATE.PA" data-ph="A"></span> [Alten](/aktien-hub/alten/) | 11,9 % | 1,7 % | +3,2 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ELIS.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ELIS.PA" data-ph="E"></span> [Elis](/aktien-hub/elis/) | 11,3 % | 1,9 % | +1,2 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/RUI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="RUI.PA" data-ph="R"></span> [Rubis](/aktien-hub/rubis/) | 10,9 % | 5,6 % | +3,6 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
 ### 1. Accor
 
-Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 28,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Minus von 26,4 %. Die Hub-Kennzahlen: KGV 30,5, Rendite 2,6 %, Börsenwert 13,7 Mrd. €.
+Accor betreibt Hotelketten wie Ibis, Novotel, Sofitel und Raffles und verdient überwiegend an Franchise- und Managementverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 28,3 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Minus von 26,4 %. Die Hub-Kennzahlen: KGV 31,5, Rendite 2,5 %, Börsenwert 14,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/accor/" title="Kennzahlen und Charts zu Accor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/accor/" title="Dividendenhistorie von Accor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,13 +68,13 @@ Edenred gibt Essens-, Mobilitäts- und Benefit-Karten für Beschäftigte aus und
 
 ### 5. LA Francaise DES Jeux
 
-La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 13,9 % Umsatzwachstum pro Jahr über fünf Jahre gehört LA Francaise DES Jeux zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,0 % und beim Gewinn ein Minus von 55,9 %. Die Hub-Kennzahlen: KGV 23,5, Rendite 9,4 %, Börsenwert 4,1 Mrd. €.
+La Française des Jeux betreibt Lotterien und Sportwetten in Frankreich und besitzt den Wettanbieter Kindred. Mit 13,9 % Umsatzwachstum pro Jahr über fünf Jahre gehört LA Francaise DES Jeux zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: der Gewinn schrumpfte um 3,8 % und die Dividende wuchs um 19,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 20,0 % und beim Gewinn ein Minus von 55,9 %. Die Hub-Kennzahlen: KGV 24,1, Rendite 9,2 %, Börsenwert 4,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/la-francaise-des-jeux/" title="Kennzahlen und Charts zu LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/la-francaise-des-jeux/" title="Dividendenhistorie von LA Francaise DES Jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Safran
 
-Safran baut Triebwerke, Bremsen und Ausrüstung für Flugzeuge. Der Umsatz wuchs über fünf Jahre im Schnitt um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 12,4 %. Im Aktien-Hub stehen KGV 18,1, Rendite 1,1 %, Börsenwert 130,2 Mrd. €.
+Safran baut Triebwerke, Bremsen und Ausrüstung für Flugzeuge. Der Umsatz wuchs über fünf Jahre im Schnitt um 13,7 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 12,4 %. Im Aktien-Hub stehen KGV 18,4, Rendite 1,1 %, Börsenwert 132,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/safran/" title="Kennzahlen und Charts zu Safran"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/safran/" title="Dividendenhistorie von Safran"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/safran-theon-uebernahme-mtu-rolls-royce/" title="Safran kauft den Nachtsichtspezialisten Theon mit 62 Prozent Aufschlag und zahlt das Doppelte der eigenen Umsatzbewertung"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -86,7 +86,7 @@ Teleperformance betreibt Callcenter und Kundendienst für Unternehmen und ist de
 
 ### 8. Alten
 
-Alten (Frankreich) gehört zur Branche IT-Beratung und Services. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 11,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 1,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 1,1 % unter und der Gewinn 42,6 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 29,7, Rendite 1,7 %, Börsenwert 3,2 Mrd. €.
+Alten (Frankreich) gehört zur Branche IT-Beratung und Services. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 11,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 1,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 1,1 % unter und der Gewinn 42,6 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 29,8, Rendite 1,7 %, Börsenwert 3,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/alten/" title="Kennzahlen und Charts zu Alten"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/alten/" title="Dividendenhistorie von Alten"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

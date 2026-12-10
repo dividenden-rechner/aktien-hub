@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum weltweit: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/modern-skyscrapers-rise-above-a-histor
 image_artist_url: https://unsplash.com/@danishprakash?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus den USA, Europa und Japan, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -24,21 +24,21 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz 5 J. p. a. | Rendite | Seit 10.11.* |
+| Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/FANG.png" alt="" width="30" height="30" loading="lazy" data-sym="FANG" data-ph="D"></span> [Diamondback Energy](/aktien-hub/diamondback-energy/) | 39,8 % | 2,2 % | +6,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,3 % | +12,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/MU.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 36,9 % | 0,1 % | +11,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 34,7 % | 3,2 % | -10,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/IAG.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="IAG.MC" data-ph="I"></span> [International Consolidated Airlines](/aktien-hub/international-consolidated-airlines-group-s-a/) | 33,6 % | 1,8 % | +0,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/4661.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4661.T" data-ph="O"></span> [Oriental Land](/aktien-hub/oriental-land/) | 32,8 % | 0,4 % | +3,8 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 31,5 % | 4,5 % | +8,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 30,4 % | 6,7 % | +3,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/DAL.png" alt="" width="30" height="30" loading="lazy" data-sym="DAL" data-ph="D"></span> [Delta AIR Lines](/aktien-hub/delta-air-lines/) | 30,0 % | 0,8 % | -5,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/EQT.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT.ST" data-ph="E"></span> [EQT](/aktien-hub/eqt-eqt-st/) | 30,0 % | 1,6 % | -3,3 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/FANG.png" alt="" width="30" height="30" loading="lazy" data-sym="FANG" data-ph="D"></span> [Diamondback Energy](/aktien-hub/diamondback-energy/) | 39,8 % | 2,2 % | +3,2 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,3 % | +13,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/MU.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 36,9 % | 0,1 % | -2,9 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/LVS.png" alt="" width="30" height="30" loading="lazy" data-sym="LVS" data-ph="L"></span> [LAS Vegas Sands](/aktien-hub/las-vegas-sands/) | 34,7 % | 3,1 % | -6,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/IAG.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="IAG.MC" data-ph="I"></span> [International Consolidated Airlines](/aktien-hub/international-consolidated-airlines-group-s-a/) | 33,6 % | 1,8 % | -0,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/4661.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4661.T" data-ph="O"></span> [Oriental Land](/aktien-hub/oriental-land/) | 32,8 % | 0,4 % | -2,9 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/OKE.png" alt="" width="30" height="30" loading="lazy" data-sym="OKE" data-ph="O"></span> [ONEOK](/aktien-hub/oneok/) | 31,5 % | 4,4 % | +8,7 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 30,4 % | 6,6 % | +2,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/DAL.png" alt="" width="30" height="30" loading="lazy" data-sym="DAL" data-ph="D"></span> [Delta AIR Lines](/aktien-hub/delta-air-lines/) | 30,0 % | 0,8 % | -10,8 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/EQT.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT.ST" data-ph="E"></span> [EQT](/aktien-hub/eqt-eqt-st/) | 30,0 % | 1,7 % | -3,3 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
@@ -52,29 +52,29 @@ Diamondback Energy fördert Öl im Permian-Becken in Texas und New Mexico. Mit 3
 
 London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % jährlich.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/london-stock-exchange-group/" title="Kennzahlen und Charts zu London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/london-stock-exchange-group/" title="Dividendenhistorie von London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/london-stock-exchange-group/" title="Kennzahlen und Charts zu London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/london-stock-exchange-group/" title="Dividendenhistorie von London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/london-stock-exchange-group-schuldverschreibungen-rueckkauf-2026/" title="London Stock Exchange Group startet Rückkaufangebot für Anleihen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 3. Micron Technology
 
-Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 36,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 70,7 % und die Dividende wuchs um 39,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Die Hub-Kennzahlen: KGV 9,8, Rendite 0,1 %, Börsenwert 769,9 Mrd. €.
+Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 36,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 70,7 % und die Dividende wuchs um 39,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Die Hub-Kennzahlen: KGV 9,7, Rendite 0,1 %, Börsenwert 753,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/micron-technology/" title="Kennzahlen und Charts zu Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/micron-technology/" title="Dividendenhistorie von Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. LAS Vegas Sands
 
-Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 34,7 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 19,7 % pro Jahr. Im Aktien-Hub stehen KGV 14,8, Rendite 3,2 %, Börsenwert 23,2 Mrd. €.
+Las Vegas Sands betreibt Casino-Resorts in Macau und Singapur, nach dem Verkauf der Häuser in Las Vegas. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 34,7 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 15,2 %, der Gewinn stieg um 12,5 %. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 19,7 % pro Jahr. Im Aktien-Hub stehen KGV 15,2, Rendite 3,1 %, Börsenwert 23,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/las-vegas-sands/" title="Kennzahlen und Charts zu LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/las-vegas-sands/" title="Dividendenhistorie von LAS Vegas Sands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. International Consolidated Airlines
 
-IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,6 % zu. International Consolidated Airlines steigerte im Geschäftsjahr 2025 den Umsatz um 3,5 % und den Gewinn um 22,3 %. Zur Bewertung: KGV 7,8, Rendite 1,8 %, Börsenwert 26,1 Mrd. €.
+IAG ist die Holding von British Airways, Iberia, Aer Lingus und Vueling. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,6 % zu. International Consolidated Airlines steigerte im Geschäftsjahr 2025 den Umsatz um 3,5 % und den Gewinn um 22,3 %. Zur Bewertung: KGV 7,9, Rendite 1,8 %, Börsenwert 26,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/international-consolidated-airlines-group-s-a/" title="Kennzahlen und Charts zu International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/international-consolidated-airlines-group-s-a/" title="Dividendenhistorie von International Consolidated Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Oriental Land
 
-Oriental Land (Japan) gehört zur Branche Hotels und Freizeit. Der Umsatz wuchs über fünf Jahre im Schnitt um 32,8 % pro Jahr. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 10,4 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,7 %, der Gewinn sank um 1,8 %. Im Aktien-Hub stehen KGV 51,0, Rendite 0,4 %, Börsenwert 35,7 Mrd. €.
+Oriental Land (Japan) gehört zur Branche Hotels und Freizeit. Der Umsatz wuchs über fünf Jahre im Schnitt um 32,8 % pro Jahr. Auf fünf Jahre betrachtet gilt: die Dividende schrumpfte um 10,4 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,7 %, der Gewinn sank um 1,8 %. Im Aktien-Hub stehen KGV 48,6, Rendite 0,4 %, Börsenwert 33,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/oriental-land/" title="Kennzahlen und Charts zu Oriental Land"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/oriental-land/" title="Dividendenhistorie von Oriental Land"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ ONEOK betreibt Pipelines und Aufbereitungsanlagen für Erdgas und Flüssiggas in
 
 ### 8. Host Hotels & Resorts
 
-Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 30,4 % Umsatzwachstum pro Jahr über fünf Jahre gehört Host Hotels & Resorts zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 36,6 % pro Jahr. Host Hotels & Resorts steigerte im Geschäftsjahr 2025 den Umsatz um 7,6 % und den Gewinn um 9,8 %. Die Hub-Kennzahlen: KGV 18,2, Rendite 6,7 %, Börsenwert 16,0 Mrd. €.
+Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhotels besitzt. Mit 30,4 % Umsatzwachstum pro Jahr über fünf Jahre gehört Host Hotels & Resorts zu den dynamischsten Firmen der Liste. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 36,6 % pro Jahr. Host Hotels & Resorts steigerte im Geschäftsjahr 2025 den Umsatz um 7,6 % und den Gewinn um 9,8 %. Die Hub-Kennzahlen: KGV 18,6, Rendite 6,6 %, Börsenwert 16,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/host-hotels-und-resorts/" title="Kennzahlen und Charts zu Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/host-hotels-und-resorts/" title="Dividendenhistorie von Host Hotels & Resorts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/host-hotels-resorts-q3-2026-zahlen-prognose/" title="Host Hotels & Resorts hebt nach RevPAR-Wachstum von 8,8 % Jahresprognose an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Delta Air Lines ist eine der größten US-Fluggesellschaften mit Drehkreuzen in 
 
 ### 10. EQT
 
-EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und Infrastruktur verwaltet. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 30,0 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 13,9 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,8 % unter und der Gewinn 6,2 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 44,6, Rendite 1,6 %, Börsenwert 32,5 Mrd. €.
+EQT AB ist ein schwedischer Finanzinvestor, der Beteiligungen an Unternehmen und Infrastruktur verwaltet. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 30,0 % zu. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 13,9 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 0,8 % unter und der Gewinn 6,2 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 43,3, Rendite 1,7 %, Börsenwert 31,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/eqt-eqt-st/" title="Kennzahlen und Charts zu EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eqt-eqt-st/" title="Dividendenhistorie von EQT"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

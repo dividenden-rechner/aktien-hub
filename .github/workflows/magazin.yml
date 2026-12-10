@@ -39,6 +39,10 @@ jobs:
         env:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: python3 tools/firmenkarten.py
+      - name: Ranglisten auf den Tagesstand (Kennzahlen, 30-Tage-Kurs, Video-Knoepfe)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: python3 tools/ranglisten_aktualisieren.py
       - run: python3 tools/build_magazin.py
       - name: Schnellspur auf Strato (nur geänderte Dateien)
         continue-on-error: true

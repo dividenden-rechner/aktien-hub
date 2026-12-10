@@ -1,8 +1,8 @@
 ---
 title: "Quartalszahler Europa mit hoher Rendite: Die Top 10"
 description: "Quartalszahler Europa mit hoher Rendite: Die Top 8 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:10_-_hands_shaking_with_eu
 image_artist_url: 
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler aus Europa mit der höchsten Rendite.
 
@@ -24,31 +24,31 @@ Die Rangfolge richtet sich nach der Dividendenrendite unter den Firmen mit viert
 
 ## Die Top 8 im Überblick
 
-| Firma | Zahlmonate | Rendite | Seit 10.11.* |
+| Firma | Zahlmonate | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/BATS.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BATS.L" data-ph="B"></span> [British American Tobacco](/aktien-hub/british-american-tobacco-p-l-c/) | Feb, Mai, Aug, Nov | 5,2 % | +1,1 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/BP.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BP.L" data-ph="B"></span> [BP](/aktien-hub/bp/) | Mär, Jun, Sep, Dez | 4,5 % | +2,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | Jan, Apr, Jul, Okt | 3,9 % | +3,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/EQNR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="EQNR.OL" data-ph="E"></span> [Equinor](/aktien-hub/equinor/) | Feb, Mai, Aug, Nov | 3,8 % | +1,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GSK.L.png" alt="" width="30" height="30" loading="lazy" data-sym="GSK.L" data-ph="G"></span> [GSK](/aktien-hub/gsk/) | Jan, Apr, Jul, Okt | 3,5 % | +3,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | Jan, Apr, Jul, Okt | 3,0 % | -5,5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | Mär, Jun, Sep, Dez | 2,9 % | +4,1 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | Feb, Mai, Aug, Nov | 2,5 % | +0,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/BATS.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BATS.L" data-ph="B"></span> British American Tobacco | Feb, Mai, Aug, Nov | 5,4 % | +1,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/BP.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BP.L" data-ph="B"></span> [BP](/aktien-hub/bp/) | Mär, Jun, Sep, Dez | 4,4 % | +3,1 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | Jan, Apr, Jul, Okt | 3,9 % | +3,0 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/EQNR.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="EQNR.OL" data-ph="E"></span> [Equinor](/aktien-hub/equinor/) | Feb, Mai, Aug, Nov | 3,8 % | +0,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GSK.L.png" alt="" width="30" height="30" loading="lazy" data-sym="GSK.L" data-ph="G"></span> GSK | Jan, Apr, Jul, Okt | 3,5 % | +5,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | Jan, Apr, Jul, Okt | 3,1 % | -3,9 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | Mär, Jun, Sep, Dez | 2,9 % | +5,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | Feb, Mai, Aug, Nov | 2,5 % | +2,3 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
 ### 1. British American Tobacco
 
-British American Tobacco verkauft Zigaretten wie Lucky Strike und Dunhill und baut das Geschäft mit E-Zigaretten und Tabakerhitzern aus. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 5,2 % Rendite. Der Umsatz lag im letzten Jahr (2025) 1,0 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 0,1 %, der Gewinn wuchs um 3,9 % und die Dividende wuchs um 2,6 % pro Jahr.
+British American Tobacco verkauft Zigaretten wie Lucky Strike und Dunhill und baut das Geschäft mit E-Zigaretten und Tabakerhitzern aus. Vier Zahlungen im Jahr (Feb, Mai, Aug, Nov) bei 5,4 % Rendite. Der Umsatz lag im letzten Jahr (2025) 1,0 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 0,1 %, der Gewinn wuchs um 3,9 % und die Dividende wuchs um 2,6 % pro Jahr.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/british-american-tobacco-p-l-c/" title="Kennzahlen und Charts zu British American Tobacco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/british-american-tobacco-p-l-c/" title="Dividendenhistorie von British American Tobacco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/news/bat-trading-update-2026-untere-ziele-aktienrueckkauf-velo-vuse/" title="BAT trifft die Ziele nur am unteren Rand und erhöht den Aktienrückkauf: Aktie gibt drei Prozent ab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 2. BP
 
-BP ist ein britischer Energiekonzern mit Öl, Gas, Tankstellennetz und Investitionen in erneuerbare Energien. BP zahlt jedes Quartal und kommt auf 4,5 % Rendite. Im Geschäftsjahr 2025 lag der Umsatz 0,1 % über und der Gewinn 85,6 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,0 % und die Dividende wuchs um 0,6 % jährlich.
+BP ist ein britischer Energiekonzern mit Öl, Gas, Tankstellennetz und Investitionen in erneuerbare Energien. BP zahlt jedes Quartal und kommt auf 4,4 % Rendite. Im Geschäftsjahr 2025 lag der Umsatz 0,1 % über und der Gewinn 85,6 % unter dem Vorjahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,0 % und die Dividende wuchs um 0,6 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/bp/" title="Kennzahlen und Charts zu BP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
@@ -68,11 +68,11 @@ Equinor ist Norwegens staatlich kontrollierter Energiekonzern mit Öl- und Gasf�
 
 GSK ist ein britischer Pharmakonzern mit Impfstoffen, HIV-Medikamenten und Spezialmedikamenten. Die Dividende kommt vierteljährlich (Jan, Apr, Jul, Okt), die Rendite liegt bei 3,5 %. Im Geschäftsjahr 2025 stieg der Umsatz um 4,1 %, der Gewinn stieg um 121,9 %. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 0,9 %, der Gewinn schrumpfte um 0,1 % und die Dividende schrumpfte um 2,6 % pro Jahr.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/gsk/" title="Kennzahlen und Charts zu GSK"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/gsk/" title="Dividendenhistorie von GSK"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/gsk-zulassung-hibsago-china-hepatitis-b/" title="GSK erhält wichtige Medikamentenzulassung in China für Hepatitis-B-Therapie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
+<div class="mehr"><a class="mk" href="/news/gsk-zulassung-hibsago-china-hepatitis-b/" title="GSK erhält wichtige Medikamentenzulassung in China für Hepatitis-B-Therapie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 6. Medtronic
 
-Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 3,0 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 5,9 % und die Dividende wuchs um 4,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 8,4 %, der Gewinn stieg um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht.
+Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Vier Zahlungen im Jahr (Jan, Apr, Jul, Okt) bei 3,1 % Rendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,8 %, der Gewinn wuchs um 5,9 % und die Dividende wuchs um 4,1 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 8,4 %, der Gewinn stieg um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/medtronic/" title="Kennzahlen und Charts zu Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/medtronic/" title="Dividendenhistorie von Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/medtronic-quartalszahlen-q2-2027/" title="Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

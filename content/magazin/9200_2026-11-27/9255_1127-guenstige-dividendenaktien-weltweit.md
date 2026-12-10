@@ -1,8 +1,8 @@
 ---
 title: "Günstige Dividendenaktien weltweit: Niedriges KGV und solide Rendite"
 description: "Günstige Dividendenaktien weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/three-assorted-color-tags-_XlhZVsKykw?
 image_artist_url: https://unsplash.com/@angelekamp?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Niedrig bewertet und trotzdem eine Dividende: Diese Liste zeigt die Aktien aus den USA, Europa und Japan mit dem niedrigsten KGV bei solider Rendite.
 
@@ -24,21 +24,21 @@ Die Rangfolge richtet sich nach dem Kurs-Gewinn-Verhältnis (3 bis 15) bei minde
 
 ## Die Top 10 im Überblick
 
-| Firma | KGV | Rendite | Seit 10.11.* |
+| Firma | KGV | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/HOLN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="HOLN.SW" data-ph="H"></span> [Holcim](/aktien-hub/holcim/) | 3,3 | 2,2 % | +1,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/8053.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8053.T" data-ph="S"></span> [Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/) | 3,4 | 9,0 % | +1,0 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 3,9 | 6,5 % | -4,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 4,1 | 6,9 % | +5,3 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 4,8 | 7,7 % | -3,3 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/VOW3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VOW3.DE" data-ph="V"></span> [Volkswagen Vz](/aktien-hub/volkswagen-vz/) | 4,8 | 8,2 % | -5,7 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 5,6 | 5,4 % | +10,7 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/6861.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6861.T" data-ph="K"></span> [Keyence](/aktien-hub/keyence/) | 6,8 | 3,6 % | – |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/8035.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8035.T" data-ph="T"></span> [Tokyo Electron](/aktien-hub/tokyo-electron/) | 6,9 | 7,3 % | +7,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 7,0 | 9,3 % | -10,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/HOLN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="HOLN.SW" data-ph="H"></span> [Holcim](/aktien-hub/holcim/) | 3,3 | 2,2 % | +0,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/8053.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8053.T" data-ph="S"></span> [Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)](/aktien-hub/sumitomo-sumitomo-shoji-kaisha/) | 3,3 | 9,2 % | -6,0 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/fis.png" alt="" width="30" height="30" loading="lazy" data-sym="FIS" data-ph="F"></span> [Fidelity National Information Services](/aktien-hub/fidelity-national-information-services/) | 3,7 | 6,9 % | -10,7 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 4,2 | 6,8 % | +5,7 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/BMW.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="BMW.DE" data-ph="B"></span> [BMW](/aktien-hub/bmw/) | 4,8 | 7,7 % | -2,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/VOW3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VOW3.DE" data-ph="V"></span> [Volkswagen Vz](/aktien-hub/volkswagen-vz/) | 4,8 | 8,2 % | -8,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/eix.png" alt="" width="30" height="30" loading="lazy" data-sym="EIX" data-ph="E"></span> [Edison International](/aktien-hub/edison-international/) | 5,5 | 5,5 % | +9,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/8035.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8035.T" data-ph="T"></span> [Tokyo Electron](/aktien-hub/tokyo-electron/) | 6,5 | 7,7 % | -2,4 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/6861.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6861.T" data-ph="K"></span> [Keyence](/aktien-hub/keyence/) | 6,8 | 3,6 % | – |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/MBG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MBG.DE" data-ph="M"></span> [Mercedes-Benz](/aktien-hub/mercedes-benz-group/) | 6,9 | 9,5 % | -11,1 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
@@ -50,19 +50,19 @@ Holcim stellt Zement, Beton und Baulösungen her mit Schwerpunkt auf Europa und 
 
 ### 2. Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)
 
-Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Das KGV beträgt 3,4, dazu kommen 9,0 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Plus von 6,8 %.
+Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.) (Japan) gehört zur Branche Handelshäuser. Das KGV beträgt 3,3, dazu kommen 9,2 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 9,6 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 0,6 % und beim Gewinn ein Plus von 6,8 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sumitomo-sumitomo-shoji-kaisha/" title="Kennzahlen und Charts zu Sumitomo Corporation (sumitomo Shoji Kaisha,ltd.)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 3. Fidelity National Information Services
 
-Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Das KGV beträgt 3,9, dazu kommen 6,5 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,4 % und beim Gewinn ein Minus von 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
+Fidelity National Information Services liefert Software und Zahlungsabwicklung für Banken und Händler. Das KGV beträgt 3,7, dazu kommen 6,9 % Dividendenrendite. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,4 % und beim Gewinn ein Minus von 73,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,2 %, der Gewinn wuchs um 19,3 % und die Dividende wuchs um 2,7 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fidelity-national-information-services/" title="Kennzahlen und Charts zu Fidelity National Information Services"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fidelity-national-information-services/" title="Dividendenhistorie von Fidelity National Information Services"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/fidelity-national-information-services-q3-2026/" title="Fidelity National Information Services erzielt im dritten Quartal 2026 bereinigten Gewinn von 1,61 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 4. Vonovia
 
-Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Ein KGV von 4,1 und 6,9 % Rendite machen Vonovia zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr.
+Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Ein KGV von 4,2 und 6,8 % Rendite machen Vonovia zu einem der günstigeren Werte. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,5 %, der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/vonovia/" title="Kennzahlen und Charts zu Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vonovia/" title="Dividendenhistorie von Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -76,29 +76,29 @@ BMW baut Autos der Marken BMW, Mini und Rolls-Royce und Motorräder und bietet F
 
 Volkswagen ist Europas größter Autohersteller mit Marken wie VW, Audi, Skoda und Seat. Das KGV beträgt 4,8, dazu kommen 8,2 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,6 %, der Gewinn schrumpfte um 4,3 % und die Dividende wuchs um 1,6 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 0,8 %, der Gewinn sank um 37,8 %.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/volkswagen-vz/" title="Kennzahlen und Charts zu Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/volkswagen-vz/" title="Dividendenhistorie von Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/volkswagen-vz/" title="Kennzahlen und Charts zu Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/volkswagen-vz/" title="Dividendenhistorie von Volkswagen Vz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/volkswagen-aktualisiert-prognose-2026-und-kuendigt-personalabbau-an/" title="Volkswagen aktualisiert Prognose 2026 und plant Abbau von 15.000 Stellen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 7. Edison International
 
-Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Mit einem KGV von 5,6 ist die Aktie niedrig bewertet, die Rendite liegt bei 5,4 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,3 %, der Gewinn wuchs um 43,3 % und die Dividende wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,8 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
+Edison International ist der Mutterkonzern des kalifornischen Stromversorgers Southern California Edison. Mit einem KGV von 5,5 ist die Aktie niedrig bewertet, die Rendite liegt bei 5,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,3 %, der Gewinn wuchs um 43,3 % und die Dividende wuchs um 5,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 9,8 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/edison-international/" title="Kennzahlen und Charts zu Edison International"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/edison-international/" title="Dividendenhistorie von Edison International"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/edison-international-q3-ergebnis-2026/" title="Edison International erzielt im Q3 2026 bereinigten Gewinn von 1,92 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 8. Keyence
+### 8. Tokyo Electron
+
+Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Das KGV beträgt 6,5, dazu kommen 7,7 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 0,5 %, der Gewinn stieg um 5,6 %.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/tokyo-electron/" title="Kennzahlen und Charts zu Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tokyo-electron/" title="Dividendenhistorie von Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 9. Keyence
 
 Keyence (Japan) gehört zur Branche Automatisierung und Messtechnik. Mit einem KGV von 6,8 ist die Aktie niedrig bewertet, die Rendite liegt bei 3,6 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/keyence/" title="Kennzahlen und Charts zu Keyence"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/keyence/" title="Dividendenhistorie von Keyence"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 9. Tokyo Electron
-
-Tokyo Electron baut Maschinen für die Chipfertigung und gehört weltweit zu den größten Ausrüstern der Branche. Das KGV beträgt 6,9, dazu kommen 7,3 % Dividendenrendite. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 11,8 %, der Gewinn wuchs um 18,8 % und die Dividende schrumpfte um 4,3 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 0,5 %, der Gewinn stieg um 5,6 %.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/tokyo-electron/" title="Kennzahlen und Charts zu Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tokyo-electron/" title="Dividendenhistorie von Tokyo Electron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
 ### 10. Mercedes-Benz
 
-Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Mit einem KGV von 7,0 ist die Aktie niedrig bewertet, die Rendite liegt bei 9,3 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 9,2 %, der Gewinn sank um 49,6 %.
+Mercedes-Benz baut Pkw, Geländewagen und Vans der Luxusklasse und bietet Finanzierungen an. Mit einem KGV von 6,9 ist die Aktie niedrig bewertet, die Rendite liegt bei 9,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 3,0 %, der Gewinn wuchs um 7,2 % und die Dividende wuchs um 21,0 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 9,2 %, der Gewinn sank um 49,6 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mercedes-benz-group/" title="Kennzahlen und Charts zu Mercedes-Benz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mercedes-benz-group/" title="Dividendenhistorie von Mercedes-Benz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mercedes-benz-investitionsstopp-deutsche-werke/" title="Mercedes friert Investitionen in Deutschland ein und prüft Werksschließungen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

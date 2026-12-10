@@ -1,8 +1,8 @@
 ---
 title: "Dividendenaktien USA mit hohen Gewinnmargen: Die Top 10"
 description: "Dividendenaktien USA mit hohen Gewinnmargen: Die Top 10 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-city-skyline-at-night-EZ_SHxykcgw?ut
 image_artist_url: https://unsplash.com/@diane_soko?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Hohe Gewinnmargen schaffen Spielraum für Dividenden. Diese Liste zeigt die profitabelsten Dividendenaktien aus den USA.
 
@@ -24,27 +24,27 @@ Die Rangfolge richtet sich nach der Nettomarge (mindestens 10 Prozent) bei minde
 
 ## Die Top 10 im Überblick
 
-| Firma | Nettomarge | Rendite | Seit 10.11.* |
+| Firma | Nettomarge | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/spg.png" alt="" width="30" height="30" loading="lazy" data-sym="SPG" data-ph="S"></span> [Simon Property](/aktien-hub/simon-property-group/) | 72,7 % | 4,0 % | +0,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,4 % | +0,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/CME.png" alt="" width="30" height="30" loading="lazy" data-sym="CME" data-ph="C"></span> [CME](/aktien-hub/cme-group/) | 62,5 % | 3,5 % | +7,1 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/pld.png" alt="" width="30" height="30" loading="lazy" data-sym="PLD" data-ph="P"></span> [Prologis](/aktien-hub/prologis/) | 37,9 % | 3,3 % | +1,7 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/SBAC.png" alt="" width="30" height="30" loading="lazy" data-sym="SBAC" data-ph="S"></span> [SBA Communications](/aktien-hub/sba-communications/) | 37,4 % | 2,5 % | -3,6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/PSA.png" alt="" width="30" height="30" loading="lazy" data-sym="PSA" data-ph="P"></span> [Public Storage](/aktien-hub/public-storage/) | 37,0 % | 3,5 % | +2,4 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/ess.png" alt="" width="30" height="30" loading="lazy" data-sym="ESS" data-ph="E"></span> [Essex Property Trust](/aktien-hub/essex-property-trust/) | 35,5 % | 3,7 % | +1,5 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 31,6 % | 2,2 % | +1,3 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/mo.png" alt="" width="30" height="30" loading="lazy" data-sym="MO" data-ph="A"></span> [Altria](/aktien-hub/altria/) | 29,8 % | 5,7 % | +4,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/GS.png" alt="" width="30" height="30" loading="lazy" data-sym="GS" data-ph="T"></span> [The Goldman Sachs](/aktien-hub/goldman-sachs-group/) | 29,5 % | 2,2 % | -3,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/spg.png" alt="" width="30" height="30" loading="lazy" data-sym="SPG" data-ph="S"></span> [Simon Property](/aktien-hub/simon-property-group/) | 72,7 % | 4,0 % | +0,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/VICI.png" alt="" width="30" height="30" loading="lazy" data-sym="VICI" data-ph="V"></span> [VICI Properties](/aktien-hub/vici-properties/) | 69,3 % | 7,5 % | -0,7 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/CME.png" alt="" width="30" height="30" loading="lazy" data-sym="CME" data-ph="C"></span> [CME](/aktien-hub/cme-group/) | 62,5 % | 3,5 % | +7,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/pld.png" alt="" width="30" height="30" loading="lazy" data-sym="PLD" data-ph="P"></span> [Prologis](/aktien-hub/prologis/) | 37,9 % | 3,4 % | +1,0 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/SBAC.png" alt="" width="30" height="30" loading="lazy" data-sym="SBAC" data-ph="S"></span> [SBA Communications](/aktien-hub/sba-communications/) | 37,4 % | 2,5 % | +0,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/PSA.png" alt="" width="30" height="30" loading="lazy" data-sym="PSA" data-ph="P"></span> [Public Storage](/aktien-hub/public-storage/) | 37,0 % | 3,6 % | +3,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/ess.png" alt="" width="30" height="30" loading="lazy" data-sym="ESS" data-ph="E"></span> [Essex Property Trust](/aktien-hub/essex-property-trust/) | 35,5 % | 3,8 % | +1,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/qcom.png" alt="" width="30" height="30" loading="lazy" data-sym="QCOM" data-ph="Q"></span> [Qualcomm](/aktien-hub/qualcomm/) | 31,6 % | 2,3 % | -6,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/mo.png" alt="" width="30" height="30" loading="lazy" data-sym="MO" data-ph="A"></span> [Altria](/aktien-hub/altria/) | 29,8 % | 5,7 % | +6,5 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/GS.png" alt="" width="30" height="30" loading="lazy" data-sym="GS" data-ph="T"></span> [The Goldman Sachs](/aktien-hub/goldman-sachs-group/) | 29,5 % | 2,2 % | -9,9 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
 ### 1. Simon Property
 
-Simon Property Group besitzt und betreibt die größten Einkaufszentren und Outlets der USA. Die Nettomarge liegt bei 72,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 33,0 % und die Dividende wuchs um 7,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,7 %, der Gewinn stieg um 95,3 %. Zur Bewertung: KGV 16,8, Rendite 4,0 %, Börsenwert 70,2 Mrd. €.
+Simon Property Group besitzt und betreibt die größten Einkaufszentren und Outlets der USA. Die Nettomarge liegt bei 72,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,7 %, der Gewinn wuchs um 33,0 % und die Dividende wuchs um 7,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,7 %, der Gewinn stieg um 95,3 %. Zur Bewertung: KGV 16,7, Rendite 4,0 %, Börsenwert 69,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/simon-property-group/" title="Kennzahlen und Charts zu Simon Property"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/simon-property-group/" title="Dividendenhistorie von Simon Property"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/simon-property-group-q3-2026-dividende-erhoehung/" title="Simon Property Group steigert Real Estate FFO und erhöht Dividende auf 2,30 US-Dollar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -56,49 +56,49 @@ VICI Properties besitzt Casino- und Freizeitimmobilien wie Caesars Palace und ve
 
 ### 3. CME
 
-CME Group betreibt Terminbörsen für Zinsen, Rohstoffe und Aktienindizes und verdient an Handelsgebühren. Von jedem Euro Umsatz bleiben 62,5 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 14,1 % und die Dividende schrumpfte um 3,3 % pro Jahr. CME steigerte im Geschäftsjahr 2025 den Umsatz um 6,4 % und den Gewinn um 15,5 %. Im Aktien-Hub stehen KGV 26,2, Rendite 3,5 %, Börsenwert 106,7 Mrd. €.
+CME Group betreibt Terminbörsen für Zinsen, Rohstoffe und Aktienindizes und verdient an Handelsgebühren. Von jedem Euro Umsatz bleiben 62,5 Cent als Gewinn hängen. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,0 %, der Gewinn wuchs um 14,1 % und die Dividende schrumpfte um 3,3 % pro Jahr. CME steigerte im Geschäftsjahr 2025 den Umsatz um 6,4 % und den Gewinn um 15,5 %. Im Aktien-Hub stehen KGV 26,6, Rendite 3,5 %, Börsenwert 107,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/cme-group/" title="Kennzahlen und Charts zu CME"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/cme-group/" title="Dividendenhistorie von CME"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Prologis
 
-Prologis (USA) gehört zur Branche Logistikimmobilien und Lager. Die Nettomarge liegt bei 37,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,6 % und der Gewinn wuchs um 17,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 7,2 % über und der Gewinn 10,8 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 36,1, Rendite 3,3 %, Börsenwert 113,7 Mrd. €.
+Prologis (USA) gehört zur Branche Logistikimmobilien und Lager. Die Nettomarge liegt bei 37,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 14,6 % und der Gewinn wuchs um 17,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 7,2 % über und der Gewinn 10,8 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 35,7, Rendite 3,4 %, Börsenwert 111,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/prologis/" title="Kennzahlen und Charts zu Prologis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/prologis/" title="Dividendenhistorie von Prologis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/prologis-mieten-ffo-dividende-logistik-reit/" title="Prologis: Neue Mietverträge bringen 38 % mehr Miete, der FFO je Aktie steigt um 7 %"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 5. SBA Communications
 
-SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Von jedem Euro Umsatz bleiben 37,4 Cent als Gewinn hängen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und die Dividende wuchs um 19,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 40,6 %. Im Aktien-Hub stehen KGV 19,0, Rendite 2,5 %, Börsenwert 17,5 Mrd. €.
+SBA Communications besitzt und vermietet Funkmasten an Mobilfunkfirmen in den USA und Lateinamerika. Von jedem Euro Umsatz bleiben 37,4 Cent als Gewinn hängen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,2 % und die Dividende wuchs um 19,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,1 % und beim Gewinn ein Plus von 40,6 %. Im Aktien-Hub stehen KGV 19,1, Rendite 2,5 %, Börsenwert 17,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sba-communications/" title="Kennzahlen und Charts zu SBA Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sba-communications/" title="Dividendenhistorie von SBA Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Public Storage
 
-Public Storage ist der größte Betreiber von Selbstlagerflächen in den USA. Die Nettomarge liegt bei 37,0 %. Im Geschäftsjahr 2025 lag der Umsatz 2,7 % über und der Gewinn 13,9 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 5,6 % und die Dividende wuchs um 8,4 % pro Jahr. Zur Bewertung: KGV 35,4, Rendite 3,5 %, Börsenwert 55,1 Mrd. €.
+Public Storage ist der größte Betreiber von Selbstlagerflächen in den USA. Die Nettomarge liegt bei 37,0 %. Im Geschäftsjahr 2025 lag der Umsatz 2,7 % über und der Gewinn 13,9 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,6 %, der Gewinn wuchs um 5,6 % und die Dividende wuchs um 8,4 % pro Jahr. Zur Bewertung: KGV 34,8, Rendite 3,6 %, Börsenwert 53,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/public-storage/" title="Kennzahlen und Charts zu Public Storage"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/public-storage/" title="Dividendenhistorie von Public Storage"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Essex Property Trust
 
-Essex Property Trust besitzt Mehrfamilienhäuser an der US-Westküste in Kalifornien und Seattle. Mit 35,5 % Nettomarge arbeitet Essex Property Trust sehr profitabel. Im Geschäftsjahr 2025 stieg der Umsatz um 6,4 %, der Gewinn sank um 9,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,8 %, der Gewinn wuchs um 3,3 % und die Dividende wuchs um 4,3 % pro Jahr. Die Hub-Kennzahlen: KGV 42,9, Rendite 3,7 %, Börsenwert 16,4 Mrd. €.
+Essex Property Trust besitzt Mehrfamilienhäuser an der US-Westküste in Kalifornien und Seattle. Mit 35,5 % Nettomarge arbeitet Essex Property Trust sehr profitabel. Im Geschäftsjahr 2025 stieg der Umsatz um 6,4 %, der Gewinn sank um 9,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 4,8 %, der Gewinn wuchs um 3,3 % und die Dividende wuchs um 4,3 % pro Jahr. Die Hub-Kennzahlen: KGV 41,9, Rendite 3,8 %, Börsenwert 15,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/essex-property-trust/" title="Kennzahlen und Charts zu Essex Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/essex-property-trust/" title="Dividendenhistorie von Essex Property Trust"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Qualcomm
 
-Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Von jedem Euro Umsatz bleiben 31,6 Cent als Gewinn hängen. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Plus von 145,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 8,5 % und die Dividende wuchs um 6,4 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 13,0, Rendite 2,2 %, Börsenwert 163,8 Mrd. €.
+Qualcomm entwickelt Chips und Lizenzen für Smartphones, Autos und mobile Geräte. Von jedem Euro Umsatz bleiben 31,6 Cent als Gewinn hängen. Das letzte Jahr (2026) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Plus von 145,9 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 5,1 %, der Gewinn wuchs um 8,5 % und die Dividende wuchs um 6,4 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 12,5, Rendite 2,3 %, Börsenwert 156,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/qualcomm/" title="Kennzahlen und Charts zu Qualcomm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/qualcomm/" title="Dividendenhistorie von Qualcomm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/qualcomm-q4-ergebnisse-fiskaljahr-2026/" title="Qualcomm erzielt im Q4 bereinigten Gewinn von 2,17 US-Dollar je Aktie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 9. Altria
 
-Altria verkauft Zigaretten wie Marlboro in den USA und besitzt Anteile an Tabakerhitzern und Nikotinbeuteln. Von jedem Euro Umsatz bleiben 29,8 Cent als Gewinn hängen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 2,3 %, der Gewinn wuchs um 9,2 % und die Dividende wuchs um 4,1 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 38,3 % unter dem Vorjahr. Die Dividende wurde 57 Jahre in Folge erhöht. Im Aktien-Hub stehen KGV 16,1, Rendite 5,7 %, Börsenwert 121,8 Mrd. €.
+Altria verkauft Zigaretten wie Marlboro in den USA und besitzt Anteile an Tabakerhitzern und Nikotinbeuteln. Von jedem Euro Umsatz bleiben 29,8 Cent als Gewinn hängen. Im Fünfjahresschnitt gilt: der Umsatz schrumpfte um 2,3 %, der Gewinn wuchs um 9,2 % und die Dividende wuchs um 4,1 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 3,1 % unter und der Gewinn 38,3 % unter dem Vorjahr. Die Dividende wurde 57 Jahre in Folge erhöht. Im Aktien-Hub stehen KGV 16,1, Rendite 5,7 %, Börsenwert 120,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/altria/" title="Kennzahlen und Charts zu Altria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/altria/" title="Dividendenhistorie von Altria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/altria-imperial-japan-tobacco-philip-morris-bat/" title="Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 10. The Goldman Sachs
 
-Goldman Sachs ist eine Investmentbank mit Beratung, Handel, Vermögensverwaltung und Privatkundengeschäft. Mit 29,5 % Nettomarge arbeitet The Goldman Sachs sehr profitabel. The Goldman Sachs steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 20,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,5 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 22,9 % jährlich. Im Aktien-Hub stehen KGV 11,8, Rendite 2,2 %, Börsenwert 241,7 Mrd. €.
+Goldman Sachs ist eine Investmentbank mit Beratung, Handel, Vermögensverwaltung und Privatkundengeschäft. Mit 29,5 % Nettomarge arbeitet The Goldman Sachs sehr profitabel. The Goldman Sachs steigerte im Geschäftsjahr 2025 den Umsatz um 8,9 % und den Gewinn um 20,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 5,5 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 22,9 % jährlich. Im Aktien-Hub stehen KGV 11,8, Rendite 2,2 %, Börsenwert 238,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/goldman-sachs-group/" title="Kennzahlen und Charts zu The Goldman Sachs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/goldman-sachs-group/" title="Dividendenhistorie von The Goldman Sachs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

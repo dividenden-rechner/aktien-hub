@@ -1,8 +1,8 @@
 ---
 title: "Größtes Umsatzwachstum Japan: Top 10 Dividendenaktien"
 description: "Größtes Umsatzwachstum Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/three-women-walk-with-shopping-bags-in
 image_artist_url: https://unsplash.com/@silverkblack?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Dividenden brauchen Wachstum. Diese Liste zeigt die zehn Dividendenaktien aus Japan, deren Umsatz in den letzten fünf Jahren am stärksten gewachsen ist.
 
@@ -24,27 +24,27 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz 5 J. p. a. | Rendite | Seit 10.11.* |
+| Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/9201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9201.T" data-ph="J"></span> [Japan Airlines](/aktien-hub/japan-airlines/) | 33,1 % | 2,7 % | +4,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/4661.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4661.T" data-ph="O"></span> [Oriental Land](/aktien-hub/oriental-land/) | 32,8 % | 0,4 % | +3,8 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 29,3 % | 0,2 % | +3,4 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/8604.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8604.T" data-ph="N"></span> [Nomura](/aktien-hub/nomura-holdings/) | 24,1 % | 3,5 % | +1,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/8411.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8411.T" data-ph="M"></span> [Mizuho Financial](/aktien-hub/mizuho-financial-group/) | 23,1 % | 1,8 % | +5,4 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/1605.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1605.T" data-ph="I"></span> [Inpex](/aktien-hub/inpex/) | 21,1 % | 2,9 % | +5,1 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/8601.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8601.T" data-ph="D"></span> [Daiwa Securities](/aktien-hub/daiwa-securities-group/) | 20,6 % | 3,7 % | +1,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/9022.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9022.T" data-ph="C"></span> [Central Japan Railway](/aktien-hub/central-japan-railway/) | 19,5 % | 0,7 % | +6,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/5101.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5101.T" data-ph="T"></span> [The Yokohama Rubber](/aktien-hub/yokohama-rubber/) | 17,5 % | 1,9 % | +1,0 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/4568.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4568.T" data-ph="D"></span> [Daiichi Sankyo](/aktien-hub/daiichi-sankyo/) | 17,1 % | 2,6 % | +5,7 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/9201.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9201.T" data-ph="J"></span> [Japan Airlines](/aktien-hub/japan-airlines/) | 33,1 % | 2,8 % | +5,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/4661.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4661.T" data-ph="O"></span> [Oriental Land](/aktien-hub/oriental-land/) | 32,8 % | 0,4 % | -2,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 29,3 % | 0,2 % | -7,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/8604.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8604.T" data-ph="N"></span> [Nomura](/aktien-hub/nomura-holdings/) | 24,1 % | 3,6 % | -6,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/8411.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8411.T" data-ph="M"></span> [Mizuho Financial](/aktien-hub/mizuho-financial-group/) | 23,1 % | 1,9 % | +1,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/1605.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1605.T" data-ph="I"></span> [Inpex](/aktien-hub/inpex/) | 21,1 % | 3,0 % | -0,5 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/8601.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8601.T" data-ph="D"></span> [Daiwa Securities](/aktien-hub/daiwa-securities-group/) | 20,6 % | 3,9 % | -2,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/9022.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9022.T" data-ph="C"></span> [Central Japan Railway](/aktien-hub/central-japan-railway/) | 19,5 % | 0,8 % | +1,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/5101.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5101.T" data-ph="T"></span> [The Yokohama Rubber](/aktien-hub/yokohama-rubber/) | 17,5 % | 1,8 % | +6,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/4568.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4568.T" data-ph="D"></span> [Daiichi Sankyo](/aktien-hub/daiichi-sankyo/) | 17,1 % | 2,6 % | +9,6 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
 ### 1. Japan Airlines
 
-Japan Airlines ist die Fluggesellschaft mit Heimatflughäfen Tokio-Haneda und Narita und fliegt im Inland und nach Übersee. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,1 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 2,7 % pro Jahr. Japan Airlines steigerte im Geschäftsjahr 2026 den Umsatz um 9,1 % und den Gewinn um 28,6 %. Im Aktien-Hub stehen KGV 11,5, Rendite 2,7 %, Börsenwert 9,1 Mrd. €.
+Japan Airlines ist die Fluggesellschaft mit Heimatflughäfen Tokio-Haneda und Narita und fliegt im Inland und nach Übersee. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 33,1 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 2,7 % pro Jahr. Japan Airlines steigerte im Geschäftsjahr 2026 den Umsatz um 9,1 % und den Gewinn um 28,6 %. Im Aktien-Hub stehen KGV 11,4, Rendite 2,8 %, Börsenwert 8,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/japan-airlines/" title="Kennzahlen und Charts zu Japan Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/japan-airlines/" title="Dividendenhistorie von Japan Airlines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -80,7 +80,7 @@ INPEX ist Japans größter Öl- und Gasförderer und betreibt unter anderem das 
 
 ### 7. Daiwa Securities
 
-Daiwa Securities ist eines der größten japanischen Wertpapierhäuser mit Wertpapierhandel, Vermögensverwaltung und Investmentbanking. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 20,6 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,0 % und beim Gewinn ein Plus von 13,5 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 10,1 % und die Dividende wuchs um 12,2 % jährlich. Zur Bewertung: KGV 14,0, Rendite 3,7 %, Börsenwert 13,9 Mrd. €.
+Daiwa Securities ist eines der größten japanischen Wertpapierhäuser mit Wertpapierhandel, Vermögensverwaltung und Investmentbanking. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 20,6 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 7,0 % und beim Gewinn ein Plus von 13,5 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 10,1 % und die Dividende wuchs um 12,2 % jährlich. Zur Bewertung: KGV 13,3, Rendite 3,9 %, Börsenwert 13,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/daiwa-securities-group/" title="Kennzahlen und Charts zu Daiwa Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/daiwa-securities-group/" title="Dividendenhistorie von Daiwa Securities"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,13 +92,13 @@ Central Japan Railway betreibt den Shinkansen zwischen Tokio, Nagoya und Osaka u
 
 ### 9. The Yokohama Rubber
 
-Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen für Landmaschinen und Industrie her. Mit 17,5 % Umsatzwachstum pro Jahr über fünf Jahre gehört The Yokohama Rubber zu den dynamischsten Firmen der Liste. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 12,8 % und beim Gewinn ein Plus von 40,7 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 32,0 % und die Dividende wuchs um 15,9 % jährlich. Die Hub-Kennzahlen: KGV 10,3, Rendite 1,9 %, Börsenwert 6,2 Mrd. €.
+Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen für Landmaschinen und Industrie her. Mit 17,5 % Umsatzwachstum pro Jahr über fünf Jahre gehört The Yokohama Rubber zu den dynamischsten Firmen der Liste. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 12,8 % und beim Gewinn ein Plus von 40,7 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 32,0 % und die Dividende wuchs um 15,9 % jährlich. Die Hub-Kennzahlen: KGV 11,1, Rendite 1,8 %, Börsenwert 6,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/yokohama-rubber/" title="Kennzahlen und Charts zu The Yokohama Rubber"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/yokohama-rubber/" title="Dividendenhistorie von The Yokohama Rubber"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Daiichi Sankyo
 
-Daiichi Sankyo (Japan) gehört zur Branche Pharma. Mit 17,1 % Umsatzwachstum pro Jahr über fünf Jahre gehört Daiichi Sankyo zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 27,9 % und die Dividende wuchs um 23,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 12,6 % über und der Gewinn 12,1 % unter dem Vorjahr. Zur Bewertung: KGV 20,9, Rendite 2,6 %, Börsenwert 31,3 Mrd. €.
+Daiichi Sankyo (Japan) gehört zur Branche Pharma. Mit 17,1 % Umsatzwachstum pro Jahr über fünf Jahre gehört Daiichi Sankyo zu den dynamischsten Firmen der Liste. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 27,9 % und die Dividende wuchs um 23,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 12,6 % über und der Gewinn 12,1 % unter dem Vorjahr. Zur Bewertung: KGV 21,2, Rendite 2,6 %, Börsenwert 31,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/daiichi-sankyo/" title="Kennzahlen und Charts zu Daiichi Sankyo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/daiichi-sankyo/" title="Dividendenhistorie von Daiichi Sankyo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

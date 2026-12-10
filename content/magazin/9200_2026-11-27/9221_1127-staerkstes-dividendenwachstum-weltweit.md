@@ -1,8 +1,8 @@
 ---
 title: "Stärkstes Dividendenwachstum weltweit: Die Top 10 der letzten fünf Jahre"
 description: "Stärkstes Dividendenwachstum weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-10 09:00
+updated: 2026-12-10
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-view-of-a-city-at-night-from-the-top
 image_artist_url: https://unsplash.com/@tokyoluv?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 10.12.2026.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.
 
@@ -24,21 +24,21 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 ## Die Top 10 im Überblick
 
-| Firma | Wachstum 5 J. | Rendite | Seit 10.11.* |
+| Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 39,7 % | 1,3 % | +3,6 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/MU.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 39,6 % | 0,1 % | +11,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,7 % | +0,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/f.png" alt="" width="30" height="30" loading="lazy" data-sym="F" data-ph="F"></span> [Ford Motor Co](/aktien-hub/ford-motor/) | 38,0 % | 5,1 % | -5,7 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,0 % | -3,3 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/4519.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4519.T" data-ph="C"></span> [Chugai Pharmaceutical](/aktien-hub/chugai-pharmaceutical/) | 37,7 % | 3,7 % | +4,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/ITX.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="ITX.MC" data-ph="I"></span> [Inditex](/aktien-hub/inditex/) | 36,9 % | 2,8 % | -0,8 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 36,6 % | 6,7 % | +3,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/ENGI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ENGI.PA" data-ph="E"></span> [Engie](/aktien-hub/engie/) | 36,3 % | 5,1 % | +6,5 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 35,6 % | 0,3 % | +17,5 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 39,7 % | 1,3 % | +0,7 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/MU.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 39,6 % | 0,1 % | -2,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,6 % | -0,4 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/f.png" alt="" width="30" height="30" loading="lazy" data-sym="F" data-ph="F"></span> [Ford Motor Co](/aktien-hub/ford-motor/) | 38,0 % | 5,2 % | -1,6 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,0 % | -3,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/4519.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4519.T" data-ph="C"></span> [Chugai Pharmaceutical](/aktien-hub/chugai-pharmaceutical/) | 37,7 % | 3,7 % | +3,0 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/ITX.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="ITX.MC" data-ph="I"></span> [Inditex](/aktien-hub/inditex/) | 36,9 % | 2,8 % | -0,9 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 36,6 % | 6,6 % | +2,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/ENGI.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="ENGI.PA" data-ph="E"></span> [Engie](/aktien-hub/engie/) | 36,3 % | 5,2 % | +6,3 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/fix.png" alt="" width="30" height="30" loading="lazy" data-sym="FIX" data-ph="C"></span> [Comfort Systems Usa](/aktien-hub/comfort-systems-usa/) | 35,6 % | 0,3 % | +4,1 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage bis 08.12.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden).
 
 ## Die Firmen im Einzelnen
 
@@ -50,37 +50,37 @@ EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-
 
 ### 2. Micron Technology
 
-Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 39,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 36,9 % und der Gewinn wuchs um 70,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Im Aktien-Hub stehen KGV 9,8, Rendite 0,1 %, Börsenwert 769,9 Mrd. €.
+Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 39,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 36,9 % und der Gewinn wuchs um 70,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Im Aktien-Hub stehen KGV 9,7, Rendite 0,1 %, Börsenwert 753,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/micron-technology/" title="Kennzahlen und Charts zu Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/micron-technology/" title="Dividendenhistorie von Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 3. NatWest
 
-NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,2 % pro Jahr gestiegen. Die Hub-Kennzahlen: KGV 8,7, Rendite 4,7 %, Börsenwert 61,0 Mrd. €.
+NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,2 % pro Jahr gestiegen. Die Hub-Kennzahlen: KGV 8,8, Rendite 4,6 %, Börsenwert 61,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 4. Ford Motor Co
 
-Ford baut Autos und Lieferwagen wie den F-150 und Elektrofahrzeuge und betreibt eine eigene Finanzierung. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,0 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Die Hub-Kennzahlen: Rendite 5,1 %, Börsenwert 43,2 Mrd. €.
+Ford baut Autos und Lieferwagen wie den F-150 und Elektrofahrzeuge und betreibt eine eigene Finanzierung. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,0 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Die Hub-Kennzahlen: Rendite 5,2 %, Börsenwert 42,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/ford-motor/" title="Kennzahlen und Charts zu Ford Motor Co"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/ford-motor/" title="Dividendenhistorie von Ford Motor Co"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028/" title="Ford Motor Company stoppt Fahrzeugproduktion in Köln-Niehl im Juni 2028"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 5. Fresnillo
 
-Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Beim Dividendenwachstum liegt Fresnillo mit 37,8 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % pro Jahr. Die Hub-Kennzahlen: KGV 17,2, Rendite 4,0 %, Börsenwert 22,1 Mrd. €.
+Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Beim Dividendenwachstum liegt Fresnillo mit 37,8 % pro Jahr (Fünfjahresschnitt) vorn. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 13,4 % und der Gewinn wuchs um 29,9 % pro Jahr. Die Hub-Kennzahlen: KGV 17,0, Rendite 4,0 %, Börsenwert 21,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fresnillo/" title="Kennzahlen und Charts zu Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fresnillo/" title="Dividendenhistorie von Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Chugai Pharmaceutical
 
-Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Chugai Pharmaceutical die Dividende zuletzt im Schnitt um 37,7 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 7,5 %, der Gewinn stieg um 12,1 %. Die Hub-Kennzahlen: KGV 28,2, Rendite 3,7 %, Börsenwert 70,3 Mrd. €.
+Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Chugai Pharmaceutical die Dividende zuletzt im Schnitt um 37,7 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 7,5 %, der Gewinn stieg um 12,1 %. Die Hub-Kennzahlen: KGV 27,8, Rendite 3,7 %, Börsenwert 68,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/chugai-pharmaceutical/" title="Kennzahlen und Charts zu Chugai Pharmaceutical"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 7. Inditex
 
-Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % jährlich. Inditex steigerte im Geschäftsjahr 2026 den Umsatz um 3,2 % und den Gewinn um 6,0 %. Die Hub-Kennzahlen: KGV 30,0, Rendite 2,8 %, Börsenwert 186,4 Mrd. €.
+Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % jährlich. Inditex steigerte im Geschäftsjahr 2026 den Umsatz um 3,2 % und den Gewinn um 6,0 %. Die Hub-Kennzahlen: KGV 30,1, Rendite 2,8 %, Börsenwert 187,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/inditex/" title="Kennzahlen und Charts zu Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inditex/" title="Dividendenhistorie von Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,15 +92,15 @@ Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhote
 
 ### 9. Engie
 
-Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Jahr für Jahr hob Engie die Dividende zuletzt im Schnitt um 36,3 % an. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % unter und der Gewinn 6,8 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 17,4, Rendite 5,1 %, Börsenwert 66,7 Mrd. €.
+Engie ist ein französischer Energieversorger mit Gas, Strom, erneuerbaren Energien und Energiedienstleistungen. Jahr für Jahr hob Engie die Dividende zuletzt im Schnitt um 36,3 % an. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,2 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % unter und der Gewinn 6,8 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 17,3, Rendite 5,2 %, Börsenwert 66,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/engie/" title="Kennzahlen und Charts zu Engie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/engie/" title="Dividendenhistorie von Engie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 10. Comfort Systems Usa
 
-Comfort Systems USA baut und wartet Heizung, Lüftung und Klimatechnik für Gewerbebauten und Rechenzentren. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 35,6 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 29,5 % und beim Gewinn ein Plus von 95,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,1 % und der Gewinn wuchs um 46,8 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 25,4, Rendite 0,3 %, Börsenwert 38,5 Mrd. €.
+Comfort Systems USA baut und wartet Heizung, Lüftung und Klimatechnik für Gewerbebauten und Rechenzentren. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 35,6 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 29,5 % und beim Gewinn ein Plus von 95,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 26,1 % und der Gewinn wuchs um 46,8 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 24,9, Rendite 0,3 %, Börsenwert 37,6 Mrd. €.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/comfort-systems-usa/" title="Kennzahlen und Charts zu Comfort Systems Usa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/comfort-systems-usa/" title="Dividendenhistorie von Comfort Systems Usa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/comfort-systems-usa/" title="Kennzahlen und Charts zu Comfort Systems Usa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/comfort-systems-usa/" title="Dividendenhistorie von Comfort Systems Usa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/comfort-systems-usa-aktienrueckkauf-2026/" title="Comfort Systems USA stockt Aktienrückkaufprogramm um eine Million Aktien auf"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ## Häufige Fragen
 
