@@ -5,7 +5,6 @@ date: 2026-11-21 06:30
 author: "Kilian Treß"
 category: Analyse
 kein_logo: ja
-vorschau: ja
 freigabe: 2026-11-22 00:00
 image: assets/magazin/nvidia-sec-buchhaltung-tech-ausverkauf-foto.jpg
 image_alt: "Symbolbild: Nvidia-Zentrale unter dunklen Gewitterwolken"
