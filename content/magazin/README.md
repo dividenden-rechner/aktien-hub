@@ -3,13 +3,14 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 13.12.2026 01:00 | Wochenausblick: EZB und Bank of England entscheiden, Oracle, Micron und Nike melden | [79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md) |
+| 10.12.2026 14:50 | US-Preise sinken im November leicht, die Fed bleibt auf Zinskurs | [79738789_2026-12-10/8549_1450-us-inflation-november-2026-preise-sinken-fed-zinskurs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8549_1450-us-inflation-november-2026-preise-sinken-fed-zinskurs.md) |
 | 10.12.2026 13:00 | Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen? | [79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md) |
 | 08.12.2026 16:10 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
 | 07.12.2026 12:30 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
@@ -22,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (718)
+### Online (719)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 14:39 | CRH beruft Antonio Carrillo Rule in den Verwaltungsrat | [79738789_2026-12-10/8560_1439-crh-beruft-antonio-carrillo-rule-in-den-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8560_1439-crh-beruft-antonio-carrillo-rule-in-den-verwaltungsrat.md) |
 | 10.12.2026 13:17 | Ciena steigert Umsatz um 36 Prozent und kündigt Milliarden-Aktienrückkauf an | [79738789_2026-12-10/8682_1317-ciena-quartalszahlen-aktienrueckkauf-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8682_1317-ciena-quartalszahlen-aktienrueckkauf-2026.md) |
 | 10.12.2026 12:40 | Bristol Myers kauft Halia: Ein kleiner Zukauf gegen den großen Patentabbruch | [79738789_2026-12-10/8759_1240-bristol-myers-squibb-halia-uebernahme-ofirnoflast-patentabbruch.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8759_1240-bristol-myers-squibb-halia-uebernahme-ofirnoflast-patentabbruch.md) |
 | 10.12.2026 07:00 | Nvidia senkt Huangs Gehalt von 36 Millionen auf einen Dollar | [manuell_2026-12-10/0001_0700-nvidia-10q-huang-gehalt-ermittlungen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-10/0001_0700-nvidia-10q-huang-gehalt-ermittlungen.md) |
