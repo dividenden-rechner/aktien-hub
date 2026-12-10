@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (3)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -12,7 +12,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 10.12.2026 13:00 | Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen? | [79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md) |
 | 08.12.2026 16:10 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
 | 07.12.2026 12:30 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
-| 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 
 ### Zur Freigabe: Entwürfe (1)
 
@@ -22,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (716)
+### Online (717)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -236,6 +235,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 30.11.2026 17:20 | GSK: FDA prüft Zulassungsantrag für Lungenkrebsmittel Jideytro | [79738869_2026-11-30/8279_1720-gsk-fda-zulassungsantrag-jideytro-lungenkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-gsk-fda-zulassungsantrag-jideytro-lungenkrebs.md) |
 | 30.11.2026 17:20 | BBVA setzt Aktienrückkauf fort und erreicht 47,76 Prozent des zweiten Programms | [79738869_2026-11-30/8279_1720-bbva-aktienrueckkauf-zwischenstand-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/8279_1720-bbva-aktienrueckkauf-zwischenstand-november-2026.md) |
 | 30.11.2026 11:30 | MTU verdoppelt das Ausschüttungsziel auf 40 Prozent: Was der Kapitalmarkttag für die Dividende bedeutet | [79738869_2026-11-30/9072_1130-mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738869_2026-11-30/9072_1130-mtu-aero-engines-kapitalmarkttag-ausschuettung-40-prozent.md) |
+| 29.11.2026 12:00 | Infineon: Warum die Aktie im November fast ein Fünftel verloren hat | [79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9066_1200-infineon-aktie-kursrutsch-november-2026.md) |
 | 29.11.2026 06:30 | Wochenausblick: Hormel, Salesforce und der Arbeitsmarktbericht vor der Fed-Sitzung | [79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0630-wochenausblick-30-november-bis-4-dezember-2026.md) |
 | 29.11.2026 06:00 | Hormel Foods erhöht die Dividende zum 61. Mal in Folge, aber nur um 1 % | [79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9068_0600-hormel-foods-dividende-61-jahre-erhoehung-1-prozent.md) |
 | 29.11.2026 05:30 | Das Imperium des Andrea Orcel: Die UniCredit-Aktie ist seit 2021 fast auf das Neunfache gestiegen | [79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738870_2026-11-29/9070_0530-orcel-unicredit-imperium-bank-of-europe.md) |
