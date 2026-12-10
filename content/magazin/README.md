@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (723)
+### Online (724)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 10.12.2026 20:45 | Viking Therapeutics springt um 14 Prozent: Was hinter den AbbVie-Gerüchten steckt | [manuell_2026-12-10/0002_2045-viking-therapeutics-abbvie-uebernahme-geruechte.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-10/0002_2045-viking-therapeutics-abbvie-uebernahme-geruechte.md) |
 | 10.12.2026 17:22 | Sanofi beruft Khadija Ben Hammada zum Chief People Officer | [79738789_2026-12-10/8277_1722-sanofi-beruft-khadija-ben-hammada-zum-chief-people-officer.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8277_1722-sanofi-beruft-khadija-ben-hammada-zum-chief-people-officer.md) |
 | 10.12.2026 17:02 | PACCAR ernennt Kevin D. Baney zum neuen Chief Executive Officer | [79738789_2026-12-10/8297_1702-paccar-kevin-baney-ceo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8297_1702-paccar-kevin-baney-ceo.md) |
 | 10.12.2026 15:06 | SBA Communications beruft Nicki Palmer in den Verwaltungsrat | [79738789_2026-12-10/8493_1506-sba-communications-palmer-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8493_1506-sba-communications-palmer-verwaltungsrat.md) |

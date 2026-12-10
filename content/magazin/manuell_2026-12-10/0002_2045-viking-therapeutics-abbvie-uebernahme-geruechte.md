@@ -18,6 +18,7 @@ image_alt: "Ein Geschäftsreisejet auf einer Landebahn vor verschneiten Bergen"
 image_credit: "Foto: David Syphers auf Unsplash"
 image_source: https://unsplash.com/photos/a-private-jet-on-a-snowy-runway-with-mountains-behind-nM0W2NP47BA?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@dsyphers?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/vktx.png
 ---
 <!-- PRÜFEN: Kurs 36,50 Euro (+14,2 % zum Vortag 31,95 Euro) aus deinem Börse-Express-Text, Stand 10.12.2026 19:52 Uhr. Börsenwert gerechnet mit 127,5 Mio. Aktien (SEC, Stand 15.10.2026) und EUR/USD 1,08. Viking ist noch nicht im Aktien-Hub, daher kein Monatschart. -->
 
