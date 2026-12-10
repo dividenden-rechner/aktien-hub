@@ -1,14 +1,28 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Meta loses court fight against EU ban on targeted advertising",
+   "titel": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5",
-   "datum": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "More Australian Kids on Instagram, Tiktok After Social Media Ban",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVZvUHFQSDJSX2hqNEZ5NkpDNWU5OF80Yzd4TzR6R0daOHBnc194d1RRMnUzUGFQYmo5QUFYRG5JZlp0N2FpbEFUa1p5V3BacE8yUG8yUzBuRGtYVWxjcG5DY3V6MzhxczNDQlNnbjhVdXI5LXJQbWkxMjlLd0x6SzlVWWpuUHh6MHdkSFIxUjdLU2xjdHhRaU1ZUE9femcxYWlIN251dmJYYU1WOXdRWk0xLWU?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUNGc0tBR1NZaFR4XzF0RHEycWJGU2psR2R6YmxVRXVtbV9Xc1laSHNTNFBRSWRzcjNrNW11VDhuMjdEcFBNdk9jbW51R1hIUENRVHNXNlQzN1hrMTlETlUxTVB3NTBGUUgwLWxrN0RyMks5OXRFNjZqYjFmWVFDZUlldEF3MDNkRXA3WWY5TVhBVjVKV0hiMTJpaVR2S2daWWhBV1BaNE1VZGpGRTVaY0tzZw?oc=5",
+   "datum": "2026-12-10",
    "sprache": "en"
   },
   {
@@ -26,6 +40,13 @@
    "sprache": "en"
   },
   {
+   "titel": "Meta loses court fight against EU ban on targeted advertising",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
    "titel": "Meta board ends Bosworth's officer status, CTO role unchanged",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTNHeGY5dW92ZWg0NWo2N2ZjeVpJa1JrbC1idV82emw0dXZqdnRpUjBfWG14dWFleXRRbGdxUXhfSXBqZWtUcFdpelFYaU9paWJWR19KenpvUXJCeFBvY21TYmwwMzlhSWw4LUZoaXl2Um5GenZpTWZHZkRrX2ZBd2ItQWZFUndjVDludTNLbkthVjJrZzZwZ3JvdjhDaC14?oc=5",
@@ -33,22 +54,8 @@
    "sprache": "en"
   },
   {
-   "titel": "Meta Says Model Muse Ember Is Now Better at Business Tasks",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSExtUkxjSGh0aGJFMDNxd1hYNUlsNGwxVVVZT0JINVN1WW0xdDg2R2NnVkdDNHo3T1hzT0VDYzBFX0lHa29YTEhPZ3J6TVZFTWdCMWdMWlZLd1NPU0hfR3k4dmRwUnlrLXh5d3h0ZmtTYXZpTXpYR3NLdUhReWUyLXVLZkRfeHd6bUtaYTFpY284aXRtRkFjZWdRNGZiLTEwV1Nic085d0pXeE5aVHc?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Meta launches Muse AI agent in EU",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
    "titel": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"

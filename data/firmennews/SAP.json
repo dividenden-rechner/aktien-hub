@@ -1,9 +1,16 @@
 {
  "hub": "SAP",
  "name": "SAP SE",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "SAP-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlRuSTg2ME9ucWl3RnJMSjZZYVJseTBFV2J1TWtRcldhRVpoZ3JvYmpUczM5cnpHREE3S3JEZ2trQU9vU2VBOWxBUjAzWU9zam15ZzdnQ3lfVXYzYVNNS3JjSzVyRXZreWN3bjVQb0JkWTFSYzJmWXhXY1pwWVQtckNVdlZ1UXNaaUFTQlUzcnhvU3d6ZDMyVUlzY05jZkJhSHE5YmltZw?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
   {
    "titel": "SAP-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -13,7 +20,7 @@
   },
   {
    "titel": "SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdEkwcUVNZU5SbHN4QWpxRU81d3p0eWFzcDY5VVd2dnBCeU8wMDlxVTM1NzhEM0NZMnNTNGZRVnA1WU1OUWM1N21tV29IZlJ6WUZLQ0xuWmd5cS1wU2dtaHpuRGRjZFA4V2I0VXRPYjhlN1ZQamVzMFBKQk1yRExURUFCX3B0MVdDRFd4djY2cEpmaERpbENDalRtcjFwd0trT3JHU3haMWRQdlBsRFNYNFhSTUt1QQ?oc=5",
    "datum": "2026-11-27",
    "sprache": "en"

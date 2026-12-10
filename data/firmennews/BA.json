@@ -1,13 +1,27 @@
 {
  "hub": "BA",
  "name": "THE BOEING COMPANY",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Boeing says layoffs will not affect 737 MAX production",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXFXaERNbVFEdlE1MzBqM0hJS0paVWxXTU1uOWVyQVhVU0N4NlU3d3hjaWNFMlBxbVRjZWl6SDI0eEF6QW82clUxRnFTOTZSaWdaVUluRGJNcEIwUmRlbU8zYmRTd2duWVdRbUplc2ExaWFZSkxmZVhPMEY5blVUQ2MzQ2RQejlFUXlZb2dUenlkVDlFbkc3aGc5MEpEQVAzbWY5WmkwLXBZSnFHVWY5cDN5Y3VKdTg?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Boeing Layoffs Are Symptomatic of Its Issues. What the Stock Needs.",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UVlYanJhZmxyaUNRRnY3Y0draktFUVQzc185MjY1SVVYUkxXbnNqX2ZzWURCeTBOTWFoNkdKUU5LeXVwWmk2ck1iQkZ2cHRUUFUwMlFXRTFlb3VTb1E5eWdQczJvc3dfdHl5MzZ3SlBJZ0doWUM5ZTBYb3g?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"
   }

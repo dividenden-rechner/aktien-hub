@@ -1,9 +1,16 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fresenius Medical Care: Leerverkäufer Fraser Perring attackiert FMC, Aktie knickt ein",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQa1pId0ZjU2VfZWlNTVdjYm5JY0o2SmtTU2V3cWN1SFNGNHQ5UmJ0cGRTY0dlcktDaVlaZjlQS1JOYWJLNXEwMjBBaTU3Vlp3Tmp0cS1xR040RFJzd2dQQi1YajJvdVNzNlVVRFJ5c3g0UXVhY1dBR0ZESE8tSXdaek9JaEdEamo1Yl9nMUZLV24xZlYxTHhJVkZvamZJbm54MDQ5eUZwVkRrcmhOSmF6ejBHY05JLV8zZC1hMUQ0SU4tY0MwS3ByeEtsSXN5TV96ZTRDemhLSDBwN3hHNTJ5SFVLejh6NFpNMWpwSWJSUy1VbzhMdmRjZjh3eVM1R3YwcjNr?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
   {
    "titel": "Fresenius Medical Care: Leerverkäufer Viceroy nimmt Dialysekonzern FMC ins Visier",
    "quelle": "WirtschaftsWoche",

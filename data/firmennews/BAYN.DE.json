@@ -1,20 +1,34 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Bayer 04 Leverkusen vs Beşiktaş: UEFA Europa League stats & head-to-head",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwZWxIMDlZTU9NTy1aM3hJWnZlMzk0bnZIUHEtTWhwQmtqb1d0RGRNY2JPaWZ3OC1VTTZVWTdsOUJYc0FtbTd0NnFGOUVpSUp4cGRQa0V1TVYyV3VzTDVnUHBvWQ?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer Advances Patent Suit Against J&J Unit Over Covid Vaccine",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkUzV2cydHFBSzR3Q0tmSHFmajVtMmxGaTdoVG1QQmJwa1hfOGR0ejlaY0N5NERQZ2FoUXEySWRTR1BpWEZsVjFKcVpDY0MxbnJmeGx0dGliM0MxS1VXRFVvNVpCVVA4R2t1emw4M2lnWkxjX2cxYmllOWFsbHQwSS12SDFWYzZWVGdkMWFQb2dUSUhKbGI1X1lpM1hGU09l?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
    "titel": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
   {
-   "titel": "Bayer 04 Leverkusen vs Beşiktaş: UEFA Europa League stats & head-to-head",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwZWxIMDlZTU9NTy1aM3hJWnZlMzk0bnZIUHEtTWhwQmtqb1d0RGRNY2JPaWZ3OC1VTTZVWTdsOUJYc0FtbTd0NnFGOUVpSUp4cGRQa0V1TVYyV3VzTDVnUHBvWQ?oc=5",
+   "titel": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmU1QUxUYnVrSUsyUkJGYnNkcjBRWWljaUxFeDRSRkZfaGRreEItVmFpVUlMNkdJaFJkN01VbjdRRDlvdDlnVUw2Z3YzQUsyX01Lb3lUazVjcXZBTGZRekJ2blE0Z1NoNlBUTTg3ZE1XLUxzNEhfazJiWE5YcEZRSGs5SmZtLVV0eXFJOVJIU0MwLTFHRVpucC1GOA?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
@@ -33,9 +47,9 @@
    "sprache": "en"
   },
   {
-   "titel": "Leverkusen go second with win over Moenchengladbach, Freiburg held by Hoffenheim",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObjJlRFZRd0MzVE5IQVNQdTJRTllNQmhHY18zZmVHRVJGLUQxNjJpUlQtTDhhR0hTYW14empVXzdib2tUeXF2a2FXQjJDUVd4dlB0X1Rkc2lxSnp2TWhYaFpERE9ramVtdXJYODlyX0szNkVXcGRVbzBTb042ZkhUQzhxR2RwdGoxREVXZDBSNXZMcC1MRlpTbkxYWHI5blhTYS1BaXRRQkcyT2Q3am5QZlBtR0xWRVFlNVN0eVV2alpSc0RfeDZHWg?oc=5",
+   "titel": "Bayer 04 Leverkusen vs Borussia M'gladbach: German Bundesliga stats & head-to-head",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OYTdGdUlHMWtHQWhTdFJJMDFZT0RyVFJ5b0o3aTl6TFdyRDVuREZneXJFWG9fTXBGNzlmRjZKSHUwOXdRVUJZVUwyTzNTNTVGSnNjckJULVhIVThEY2NsazlhRQ?oc=5",
    "datum": "2026-12-05",
    "sprache": "en"
   },
@@ -45,20 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
-  },
-  {
-   "titel": "Bayer's Monsanto to pay up to $67 million in Kansas PCB settlement",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFMwTjNtcXBZMVFjbGV6OER0RDVKbU9VSm9iYjlrSXpUWVhUOHFsU09SWVNHMDkwTEVXMDN4TmhaZFU4blhLNkJ4bXJWNkZETTNva255dEtULTNxbERhX1RuLTJyYlZtd0Rfd2paY1I5bHlkZ09seDRkMUd3eWU0NmlvVXlTX3Zta1NaME5iUDJjY1ZDVnNydk5LTFdTeUdPWXgxY0NVWHpYSk5G?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
-  },
-  {
-   "titel": "Auktionen in Köln: Warum stoßen Unternehmen wie Bayer oder Evonik ihre Kunstsammlungen ab?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTlMUzU5NkJmZm41ZDJVd01mMkl0QS1ia19UU3V2LXRVNXpDY2d4WHd1dnVfazA0eDlkblZlQ1lNcVQ3WERJek9xWUJLU0MzVGtRMTdpUlBFakVhalp6RnpzSUE1X0VmMGVmdHpXcGJlQlpJaFU1aG1YUUZLNFhTTld2bVpqVzA4VUlTUTMtVHZsSVliSU83c2hxWk9QbFBkTE9lSTRTYTJjZjcxTUJEQkJpcVp4dktZZ1NNXzg2bHZVUHRMdnQyNXJ1YkJjYktBdVNTMU00SkNGT3d2Nno5NzlCbzFXckt1WFYw?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "de"
   }
  ]
 }

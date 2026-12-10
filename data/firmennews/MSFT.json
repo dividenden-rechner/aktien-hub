@@ -1,9 +1,17 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hauptversammlung",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "What a Minecraft farm can teach kids about AI",
    "quelle": "Unternehmen",
@@ -29,7 +37,7 @@
   },
   {
    "titel": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJsQXZKR3hQWHBIOXByRTgzMUpTbDA2Z2pTU3l3clVNaDBxX01ySmsyekMwUWVpcF9aN1gwSUsxTVF5c1lyUlByRDNSa0IwandIN0hqb3h3QTRkNDg4ejFUY0RxRmh3VjN4UHE4eEZuWDdqcU1vTkdOTnlyVXNGRUJpSVE1QXR1bE5uQ0lxSzVXNGVXTGxhOWhSdGNKcEZQRDM2b3RMRDRuQQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
@@ -45,14 +53,6 @@
    "titel": "MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds",
    "quelle": "Unternehmen",
    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "datum": "2026-12-04",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "4 ways schools can put AI to work while protecting student data",
-   "quelle": "Unternehmen",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
    "datum": "2026-12-04",
    "sprache": "en",
    "typ": "pm"

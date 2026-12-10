@@ -1,9 +1,16 @@
 {
  "hub": "VNA.DE",
  "name": "Vonovia",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Vonovia findet neuen Finanzvorstand",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTFNZjFYRVE4RklJTVBaQUlhMGhuWTczZGZrRWVaN2tScEFrNmwya3dzTERuR1lPYWswblZ2QTMzR2JPV3VUZk1DUHkwOWdYVzJmYTIydjlPRTN2b0RObWJmcmhOY0RRbWRoX3l1ZExhckxjMVF5VEFBbEdfRndCYlA3eHV1dFJuTGJ2bTVoRVE?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
   {
    "titel": "Vonovia-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

@@ -1,12 +1,19 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnBQLTZVaW5oa0lUQWUzbTFIaGFBTVk2dDYyVVJ6Y29acENJbVAxRVBzZDNSUzJKblNNOGV0dnNJaEdIZVVaZzRVOE9FQi1zb1BUeUxUTjRsUVNUX2RIY2hhWGRuckpXZWpDTy1tN0NmLWpRblZjckNKQ2hSRlM5czQ1TFBYMEZKMVhYcGdJUjRFWFZGeGlEYVlQdEhReE5OazNwS0ROaFoyajF6OHkxZ1BR?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
    "titel": "Commerzbank Managers Brace for Cuts After UniCredit’s Victory",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObW5GczNFY3pEdWRSSWg1R0QydGNPVzhlYXVzTVI0bVFrc2hKc1Q1VTZEMFA5Ql9PUnczd1YwODVWTTVtVmplRUt1VnpVcjhjNDJBM3dCaXJBMlRnX2gyM0dGLUJNcWQyTUp4cENaaGlQSUFyOXBRcE9jQWFqa1hLMFNsUE5BQlJJSURlYk5GVlhPY0RSS1hyX25LakQxTWFLT3dyZ2pLSE1BakZiVVNQeUJR?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
@@ -26,16 +33,16 @@
    "sprache": "en"
   },
   {
-   "titel": "UniCredit Pushes for No-Confidence Votes on Commerzbank Executives",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVlwUHRKTG5yYUZYRXBwTm9VRHN0d2FacHJyVUVFcV9ycjhSNHFjUVlUeWloT1FnYTNYOFNkZlpxWTZLVnRBUDYzVEJWMTJlejdxNlI2V3VtbG1ZWW04ME5Tb0JsU2JkRFc3UTVhMF9FVEFib0xEajZwdERvS2QxTTVZYTZoWllTclhlOW1pd1p2YWN1Z0drX1dXNTNaOEJYVDFMMVRTSkJ5dTRXNGRqVUtuVGs?oc=5",
+   "titel": "Commerzbank calls February 4 vote on new board as UniCredit seeks overhaul",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0VZMGh2ZjZnSlBvV3F0X1gtSTkyYVVmR0p0TGJPRFZlbXMzYXdUMUM0YU1sTkVvbEY0NTNKdExIRzgyQXZiS0xVVzIzSHZrbDFsZ1hMaTNLWktjZzhyWDQ1Z083R1p3ckxyMG16UUtCeFp0dDdvOTFjZ1JfSjRPZkRvVUd3TVUzRGlPTC1NSUFCUzdTdDJmbTVGMVdNYWhTTnVWQ29HZHRaZER0bVp3MHFicjFRTWlEMWZRQ0dxYlVwdFU?oc=5",
    "datum": "2026-12-03",
    "sprache": "en"
   },
   {
-   "titel": "Commerzbank calls February 4 vote on new board as UniCredit seeks overhaul",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT0VZMGh2ZjZnSlBvV3F0X1gtSTkyYVVmR0p0TGJPRFZlbXMzYXdUMUM0YU1sTkVvbEY0NTNKdExIRzgyQXZiS0xVVzIzSHZrbDFsZ1hMaTNLWktjZzhyWDQ1Z083R1p3ckxyMG16UUtCeFp0dDdvOTFjZ1JfSjRPZkRvVUd3TVUzRGlPTC1NSUFCUzdTdDJmbTVGMVdNYWhTTnVWQ29HZHRaZER0bVp3MHFicjFRTWlEMWZRQ0dxYlVwdFU?oc=5",
+   "titel": "UniCredit Pushes for No-Confidence Votes on Commerzbank Executives",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVlwUHRKTG5yYUZYRXBwTm9VRHN0d2FacHJyVUVFcV9ycjhSNHFjUVlUeWloT1FnYTNYOFNkZlpxWTZLVnRBUDYzVEJWMTJlejdxNlI2V3VtbG1ZWW04ME5Tb0JsU2JkRFc3UTVhMF9FVEFib0xEajZwdERvS2QxTTVZYTZoWllTclhlOW1pd1p2YWN1Z0drX1dXNTNaOEJYVDFMMVRTSkJ5dTRXNGRqVUtuVGs?oc=5",
    "datum": "2026-12-03",
    "sprache": "en"
   },
@@ -47,15 +54,8 @@
    "sprache": "en"
   },
   {
-   "titel": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhLQXl6czBRZVFKUlRsdjU1VlFPYW9yTkZDQzRlSFFaSGpCeFZoMU93cHdfczlKemFWaHFiS3A2aVpJcVVTS01CSUk5TXZHMWFVbi1JcWVwSzRrRFRWeksybWVRZnhRM1h1VElnLWx6Y094U253THFBZlU1bHV3WU5zOUVEbVNLT3pIdmlDalFpTWlYUWc?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "en"
-  },
-  {
    "titel": "Italy’s Star Banker Scores a Big Away Win After Home Loss",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUJNTmxQSlRlb25BbXpNU1V0R1RiYUktS0FVWTcyMVVod1RDZHdhYXl4MFBTUXVDN2toSzZkLTBXVVlINlIxOGtsNWhUY3dJYzM4Yk0wUHZmLVJTOVVsQ3JRLVNEZVlIODlrQ0huZldEMmpRSC1NZENvY2xDbHFjSFpUOWxLLWN3bmR0SU41TWwza0E0c2lsT18wVk1LTUJNaFF5aHJWSlVJemFsX0tlcGx5elZ4V0RaczB6cVdzZ1lzOW5L?oc=5",
    "datum": "2026-11-27",
    "sprache": "en"

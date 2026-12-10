@@ -1,9 +1,16 @@
 {
  "hub": "SAX.DE",
  "name": "Ströer SE & Co. KGaA",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2V2b3lIOGtELTRMSG5jVm1BVXM1aUFjRW1WNjV1S2xHUnlwRk8teXdSNXA2ZzdIUnpxMXZEWGh1LTgzejJzRmdZOVRxXzZ0aWF2RUpaWjJ1ckxFQ2JIYzQzZ2tHVWdWYllyOU1hSjB0OEEwNVpwQTlNUWRoNjVMNUlhcTZsVW9TTVo3MHp2Y2ZQNXVicWc?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
   {
    "titel": "Finanzinvestor I Squared greift nach Ströer",
    "quelle": "Börsen-Zeitung",

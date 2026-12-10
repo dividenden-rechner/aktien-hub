@@ -1,9 +1,16 @@
 {
  "hub": "C",
  "name": "Citigroup Inc",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Citigroup adds Warburg Pincus chairman Charles Kaye to board",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkF1YkYzVGc1RFo5ekRWSHQ0RVpnWXN2TkYtS0tVV2ctUGtSeUFnSHYyYzQzV25JX3dDLU13dlRLOHpnd2N4WWNLNTdCaDEwYVVic3VhdWVaZzVzalNaWDk3ME5BZ2x6eFJiUGhiQTNSTkNteU5WUHhzV00zRjBZdFVRYUJ1YVFEcWJlWHliLWVTNld2a3dSSUJyMDhaV3JsZjVNMVhYWjVybmQ1WHFDdFcxSQ?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
   {
    "titel": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
    "quelle": "Bloomberg",
@@ -13,7 +20,7 @@
   },
   {
    "titel": "Citi Shares Fall on Report Bank Will Face Continued Scrutiny",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU3FQVVhKbVBPallFOFE3dXVRS2hHYkZ0OUc0ZkJxMndtSDNtMThTc0RKb3UxZ21Ub2U3TEc4a1k0Xy01alI4T0RHTGQ1OHJjQ2NNVEhwVnZkZ2h4TFNrMlMtd1M3LV9QWVVhN0ZaMl85NGhSM1h6UndnSnZnc19EWE13NUhhc3FvZ1F1aEFTelVHSDdodEhLTzVoWlhmMU1QNFZXT1VVOHZDQkFlMWdfbg?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
@@ -26,10 +33,17 @@
    "sprache": "en"
   },
   {
+   "titel": "Wealthy Borrow Against Gold Bars for Cash as Cyber Concerns Grow",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDZDRkJwOE02cHgyOGMxOXpSNEg0Y2xTMkVUbVhUTkxGZUVsUURIV0VrSHdSNWJob2RqX2c5MXdWZXF5ZUxWTHpUWURTT1BHNzBEOHdnWnJZLVFaM25nTmdRRThZVVFBaXl3TVdtR0d5ZEJtNVRORmJTcnI0NUVGS2FZZXlOZm54d2RTTEV5LUl6RDZHSnZ1NVh4NVhoakZIY1hmbkhKSmUtMWZZQ20xQmlZeUZOQQ?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
+  {
    "titel": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZaX3JNRE82eDF2Nk92Y3F2TmlrNzF0WmZhYk14bzJkMXU2R0Y1SDhCZEtwREdzbk13Vzk3VlNEbVprMjFLdHdheTBiWVVpdndlelAwbTdCcHR4Ujk3WTBjM3VJMllzN0tEQXJBZXZRM1AyZ0szNzNpcjNaRGgzN01kZTNpWHNUUlVobnVIb3VJdmdvemR5MUFBNHlVZmVhZXdiSlNDQmpFaWV2MXB3UzhXZEU?oc=5",
-   "datum": "2026-12-03",
+   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

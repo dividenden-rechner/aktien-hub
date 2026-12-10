@@ -1,7 +1,15 @@
 {
  "hub": "AXP",
  "name": "AMERICAN EXPRESS CO",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "American Express Agrees to $180 Million Merchant Antitrust Deal",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMUNmVzBpa1JGbEhrbnVhVjF4MFNfNUtMTXZIcnE3WkRyN3JJMlZDNG04M3ljODlYYzJGTW1SUldjOTFqbDIxUGhJZG5rUlBTbHdlaEY4SzJxaGVRY1MxT1NIcGNsaDc5UFp5ZWR6amxlZ3premtnN2pyLTllbUdvVWxIOU9wMmlDa1Y2NnphVkJ6cy1SUm5qM0JmTGVyTXhYbFpKVTAyRQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  }
+ ]
 }

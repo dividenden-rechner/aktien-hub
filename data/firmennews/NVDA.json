@@ -1,36 +1,44 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5",
-   "datum": "2026-12-09",
+   "titel": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
+   "datum": "2026-12-10",
    "sprache": "en"
   },
   {
-   "titel": "Nvidia Files Latest Quarterly Report Before Final SEC Deadline",
+   "titel": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-   "datum": "2026-12-09",
+   "datum": "2026-12-10",
    "sprache": "en"
   },
   {
-   "titel": "Daily Nvidia Revelations Expose Huang’s Deep Failure",
+   "titel": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHhhdzh1ck9ZWTZhdTlKenkxZWZ5WnVJcjhuekZTeU5jcTdEN2o2TVNBYUduVHdHNjhaRU9GVlJUTGx0eEM2N1I3aFBVcU9Sbk4tZ05sVTVhZU42cmdwc21nd3I3RW4xYi1nSHFNYkllYWZ4YW9FcThlcWZFcUdXSF9LUjNVRUxLMExSQTVEYjVWeGZ3MmVPSTRkalNtNGptNnV0V2wtQm5Hdw?oc=5",
-   "datum": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
+   "datum": "2026-12-10",
    "sprache": "en"
   },
   {
-   "titel": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5",
+   "titel": "Führungswechsel",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
    "datum": "2026-12-09",
-   "sprache": "en"
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -53,14 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
    "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
   }

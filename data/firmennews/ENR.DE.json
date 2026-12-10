@@ -1,9 +1,16 @@
 {
  "hub": "ENR.DE",
  "name": "Omterra",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Vorstandsgehälter: Omterra-Chef Christian Bruch steigt zu Dax-Topverdienern auf",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOGpUTnZoZVYxaE96Ym5Zb0daM0w5cm1TTG8xeWxzYWZ5Y3R3aGEwSEJDSFpWdS04TzVoZ1psc2lqTUlNRlV6czY0QUxSQ3lqNklJQ2ZQYVNNNGVTUkNyRWxfazVPRy1FeFJrZWxRbjg3S1ZCbGdVWDJMYXVTME8zWXA5dFNvdkxMRHIwYlVlN0NjNEg5QzZBeUpMQXBhSXVFZkR0Ul9Wdm1RdWxwakdJVHRHUzQxMTJzWndjNlVIcHE1cXQ5WlNjSnJGS2IzRmJ1Tm1SeU1nUFg2Yi1OWHBOS1FiQTdnYlh3ZkZWUXVCNkVNalp0WG5vUEhabW9UUQ?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
   {
    "titel": "Siemens Energy lands $1.5 billion Saudi power grid deal, to expand local factory",
    "quelle": "Reuters",

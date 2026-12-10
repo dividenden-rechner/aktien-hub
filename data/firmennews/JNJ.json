@@ -1,9 +1,17 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Participate-in-the-45th-Annual-J-P--Morgan-Healthcare-Conference/default.aspx",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Mitteilung (Reg FD)",
    "quelle": "SEC-Meldung",
@@ -21,23 +29,9 @@
    "typ": "pm"
   },
   {
-   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0lENTZwQ0EtSjVoTG1UTklrWmxEX2JKMW5XTVFGa1F3QVNLLXFYV3dYTExzemN0UUxVLTkxOTljMXBEa2tEUE1BYnFqakpaRDlqbUljVGc1SG1uSWVFaGV4Uk9zYnRQRGgyeXROV2lhWVhZNVNFYnIwV0pzdTRIZThpT09BNG9BR0h0MlJfVjFfb1RXeHJ1SmNWYlg1azZ6LW52VnVzd2FXdw?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
@@ -49,17 +43,23 @@
    "sprache": "en"
   },
   {
+   "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
    "titel": "Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer",
    "quelle": "Unternehmen",
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-iDRS-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer/default.aspx",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Launches-MONARCH-Platform-for-Urology-in-the-U-S--First-Commercial-Cases-Completed/default.aspx",
    "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"

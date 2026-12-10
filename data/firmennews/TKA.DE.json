@@ -1,13 +1,20 @@
 {
  "hub": "TKA.DE",
  "name": "thyssenkrupp",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Konzernumbau: Thyssenkrupp-Stahlsparte soll selbstständig werden",
+   "titel": "Thyssenkrupp plant Spin-off der Stahlsparte, Aktie bricht ein",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0hBeVFSd0tscjUyNjlLRFhoWmZjbUMxTVRNYUszMVFxRVRya0p1dXpXUnlpQ1cwUHd3MjRTLUhaN25UdlRfSkxLdTJGYTJvOTFVU1pZQmx6SEhzejhIRVl4VDR5SllwakVXZ21jN1lxeWxxckE2TlpVUl9LdjVlZnBiVkFpTXlnUEkwMEJNM18wNVVERTdLOHgycXJGekNNTExfYnZGa0s4MU4tcGluWDl5YTFidUFGVGh2NjNkWEwtZ0Vl?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp: Umstrukturierung und Sparkurs sollen wieder Wachstum bringen",
    "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnM3NVdQTjBuMlB5NkNiQjRZQnF3VVlkY3hzVDJmbGJVQ2NDZVlCbERYcjRudFhVOFFkRnNRMEJ0VEt5U3o3TDA4eG04dXgtRlBnTkN3aHJJY3ZzWl9jLVA0T2NVV3dfNjc5bXVwdm42QWM3SVI1Nnd4TWRNNmU1MXNqLV81VTg1SGdablF5cTRFNjdlZzMwMTBOb0NGMXlST1pwbExEd19BTEFCTWJNTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ18zQkhXX1M0Vk84Q3dUUDIwa1VxMFpveEhjaGRJT3pOZ0FoUHpOVDAyWVhDaVd1X29UeHB0SXk1UVI2NkhKaUN1b050YzJza2QxczF1TFdmTEZnQjJvenpwNmpGQVRZczNpczBCSkU5UnJUU2tlTVVvSHBmRDlaaUJwc25XUERxWF9sM3JGU2o3NUhhaDc0eFJlVEg2RVF3cUJzaVE3M2pLbGtaMHBVeXJMWFhGTmdqN21EZE1EcS10eFZadUY5b0NB?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
   },
@@ -15,13 +22,6 @@
    "titel": "Thyssenkrupp: Aktie fällt, vorsichtiger Ausblick verunsichert Anleger",
    "quelle": "Manager Magazin",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdXd6ZnlyeF94dXpRUXZEQTB2MmpzV00wdzdHOUFFYXJNRGxHbHJfQ2FzTTFVVFA3M2xjVFFMc3JEQXAwc1A1Q1ZRTlNPWG1Lczd1Rmc0cnJOb3BTa21KeG9GVkh0SzhzN1lhVXllNjhTU3NXdVRJekxOSHp3U1NIM0FkQkdJaXJPZnMyQV9TU01pVy1aRGlPNXVhMy1MSjVINnVJRndCZzlrbVlGYlZfU0dOQW9TNWExcEVXZTBJMDhTMFBFRGhLZ2dSNHA1YnQ2VUpSb1k0c1U3WlRqV0pTRG5samJKUFE1aWxKM0Q0SGtSdw?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "de"
-  },
-  {
-   "titel": "Thyssenkrupp plant Spin-off der Stahlsparte, Aktie bricht ein",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0hBeVFSd0tscjUyNjlLRFhoWmZjbUMxTVRNYUszMVFxRVRya0p1dXpXUnlpQ1cwUHd3MjRTLUhaN25UdlRfSkxLdTJGYTJvOTFVU1pZQmx6SEhzejhIRVl4VDR5SllwakVXZ21jN1lxeWxxckE2TlpVUl9LdjVlZnBiVkFpTXlnUEkwMEJNM18wNVVERTdLOHgycXJGekNNTExfYnZGa0s4MU4tcGluWDl5YTFidUFGVGh2NjNkWEwtZ0Vl?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
   },
@@ -48,7 +48,7 @@
   },
   {
    "titel": "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFhwWVMyWFN3MlIxQy0ydWJRa2k0VE5TZGROZGJFSG1YbXlKcjhJdVR2aXJzdGJzWE92c2ZvUm1WTlJ5a2FyZWhDTWk4TE9DV0hHMGhmQlQwZWZkR1hrYThCa1gxZWIzdFpfX0YzMzAyZlQ2UnIybHMzckpERTZ4WkgyMnhLcVNudUFBMUZoVm96UGpmSWFpVzhOT0luRlI5d1lidkpoSzgtZlg5bjZEQ1UzNnIxZw?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"

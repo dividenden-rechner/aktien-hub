@@ -1,9 +1,37 @@
 {
  "hub": "MUV2.DE",
  "name": "Munich Re",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Munich Re: Rückversicherer erwartet stabilen Gewinn für 2027",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZE5BcFd0SmpYRXBRUExoWGlkUVlmV0U1bmJPT0l0cERwSF9aSEdsZ3lsUjlDNUFNNk1abXNRanNpOVN3eXJYVEFINnNTbnEyUHVNSFlLN0tpS0V3VlVDWGJnejVsV2NQNXFEakxPVmhIZmRqS0RYM0dFYzAtRFVOX3k2UHN4cVlWQThNZlVwQS1EX2ZxWjNDcy1uSk9oV1ZKVE1remhZcnJUVVltUmgtRjFmcTRhLThVdkMzVDR4NlplSUJhVUFfYk9HbmJLQ0NhQ0FHUVN4NGZmSFRsckxVZUln?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
+  {
+   "titel": "Munich Re Expects Net Profit to Fall Next Year",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHYtU3RGSnJKb3IxODB4UDZjYkdlZWRmdk1nXzh4RURURXhCZkh3QUpxVG0xMVVHeUl3TXlkNGxSQmhFQzNHUy1FZmtLVVBqbW9xbDg5VXgzVHY5eGx4aGdzNjluUUN6RG95N0pBTVNSX1JyOENiVy1sTGJnOHVXVEVpSW5qdEdrazMwRDU4MmVVUnBZM1NKbA?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Munich Re expects net profit of €6.4 billion in 2027",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR182SmpCeUNoX0RZcEhPRmU5NFFuSGx3Qk4ycE04WmIyZUFwVVFrNldKVXZBQ1ZJQVd2MTNkUE40OHc0QXR3blBaVmdKS3lfdm9lTlgzWEE5ejNPVnhJWGdpY1ppeU5JTzhkRkZ3akFDOXI5dGZtd3V2NFlXS2l4LXZsc1JYQUdEbDNub0NlOA?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Munich Re Targets €6.4 Billion Profit in Jurecka’s Second Year",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY05Ra0ZfWnMwdHJGRHM2OENzMjY2R1c5dzhGWDYxa2UwZEk3bWo1dDBKN19yRUtxSHU2dGNDWDVrbVlRb2lSSXJ4b2dsZHdUQ3NsVTgyYVZ6dmhDMW1lNlQ2cXVSdjJXVUh5RXdQR1BkSGNnbU1JQThwdjI2bjFOMXpybFhIdldFdnpMb1ptdnlBR0FabE1BT2pKdkZod3ByZUlwM215cVhyUTdhLXN3REhR?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
   {
    "titel": "Munich Re: Hackerangriff zwingt Rückversicherer zur Abschaltung von Online-Diensten",
    "quelle": "Manager Magazin",
@@ -30,13 +58,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEFCNTBhZDIxSHJUTG4wUF9rbXVDd2xTZnNjc1BBTy1QS2tJZUpFVlJFZU55TVRfMnNzRDhDUHNTaDJGOUJEel9aXzhWazhTVHFlRHAxdjlTM3dTb2ZJYkw5SnRIOTBzYzdRM0R4dlhhOG9nclk0dzFKaDhDUGdqc3JQbVBZeDNlenRyeUh3cTFMRXJEMjVWalpUdG5YbjYtTENPcmJwU2JtNzBTN2hR?oc=5",
    "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Munich Re bringing services online after cyberattack",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2Z6OGUxUEl0M2E5Yzd1aF9xM2dMc3FiaEM0bGZMYXlCRkpPNUg2eEdiTExoaUp6elBYV0pjcjVfYTVtLXByOW1FbEcwMXBuV0lyaHdhYnpyWGFEbm16cEJWcUZOVUFveGdtQmlRbGdwYkNjR2JpZURuWGdaQUdPUHFjVklBYjJWcHZkNFF6ZFVkV3VnUzlYMlRWcUwtWEhW?oc=5",
-   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]
