@@ -1,13 +1,96 @@
 {
- "updated": "2026-12-10T09:36:58.712457+00:00",
+ "updated": "2026-12-11T05:52:23.508095+00:00",
  "items": [
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
-   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21890",
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory multiple myeloma",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-receives-FDA-approval-for-TALVEY-talquetamab-tgvs-plus-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-the-first-and-only-GPRC5D-targeted-regimen-as-early-as-second-line-relapsed-or-refractory-multiple-myeloma/default.aspx",
+   "date": "2026-12-10T21:55:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Four Small Business Technology Trends Shaping 2027",
+   "link": "https://about.att.com/blogs/2026/small-business-tech-trends.html",
+   "date": "2026-12-10T16:00:00+00:00",
+   "text": "From the first sale of the day to the last customer message at night, technology touches nearly everything a small business does. Today’s owners need to be technology strategists, whether they planned to be or not.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
+   "link": "https://newsroom.ibm.com/campaign?item=3099",
+   "date": "2026-12-10T15:34:00+00:00",
+   "text": "Today, IBM (NYSE: IBM) announced that it projects that it will deliver nearly a $5 billion annual book of business by 2030 and $30 billion in annual quantum revenue potential within a decade[1]. During its investor event at IBM Research headquarters in New York, investors and analysts received updates on the company's progress toward fault-tolerant quantum computing and continued investments across hardware, software, ecosystem development, and manufacturing.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+   "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+   "date": "2026-12-10T14:29:42+00:00",
+   "text": "The post AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "IBM",
+   "name": "IBM",
+   "title": "IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software",
+   "link": "https://newsroom.ibm.com/campaign?item=3095",
+   "date": "2026-12-10T14:15:00+00:00",
+   "text": "Today, Lightwell crossed a larger milestone, with more than 1,000 novel vulnerabilities identified, remediated, and packaged for active production Java environments. This builds on Lightwell’s continued velocity, with more than 100,000 validated packages for Java and Python now delivered through the program.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Coverage Designed to Follow You: AT&T and AST SpaceMobile Complete Industry First",
+   "link": "https://about.att.com/blogs/2026/ast-volte-call.html",
+   "date": "2026-12-10T13:00:00+00:00",
+   "text": "This Tuesday, starting around 10:00 a.m. CT, multiple calls were placed from AST SpaceMobile outside of Midland, Texas, to an everyday AT&T smartphone in downtown Dallas, achieving something no call has done before: the first-ever native VoLTE call to hand off seamlessly between satellite and terrestrial networks.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "TSM",
+   "name": "Taiwan Semiconductor",
+   "title": "Meldung (6-K)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+   "date": "2026-12-10T11:25:40+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Meldung (6-K)",
+   "form": "6-K"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+   "link": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+   "date": "2026-12-10T11:15:00+00:00",
+   "text": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Rohstoffe: Ölpreis viel tiefer, Gold erholt",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/rohstoffe-oelpreis-viel-tiefer-gold-erholt",
+   "date": "2026-12-10T08:30:41+00:00",
+   "text": "Nach dem Ölpreisrückgang um rund 20 Prozent setzen viele auf steigende oder weiter fallende Notierungen. Gold-ETCs stehen auf den Verkaufslisten.",
    "quelle": "RSS"
   },
   {
@@ -190,6 +273,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Faster launches, smoother play: How Windows improved PC gaming in 2026",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+   "date": "2026-12-09T16:16:13+00:00",
+   "text": "The post Faster launches, smoother play: How Windows improved PC gaming in 2026 appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "T",
    "name": "AT&T",
    "title": "Why Physical AI Will Be Defined by Operational Readiness",
@@ -262,15 +354,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-   "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-   "date": "2026-12-09T10:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BFSE",
    "name": "Börse Frankfurt",
    "title": "Turbon AG neu im Börsensegment Scale der Frankfurter Wertpapierbörse",
@@ -313,15 +396,6 @@
    "link": "https://www.wuxibiologics.com/why-frost-sullivan-named-wuxi-biologics-a-global-customer-value-leader-again/",
    "date": "2026-12-09T08:36:48+00:00",
    "text": "Introduction: Frost & Sullivan recently announced that WuXi Biologics has once again received its Global Customer Value Leadership Recognition. The recognition affirms that WuXi Biologics has set an industry benchmark in customer value creation, technological innovation, and strategic execution. The company’s integrated service model, sustained investment in technology innovation, and relentless pursuit of operational excellence […]",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
-   "link": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-   "date": "2026-12-09T08:10:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -673,15 +747,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
-   "link": "https://newsroom.ibm.com/campaign?item=3085",
-   "date": "2026-12-07T12:15:00+00:00",
-   "text": "IBM (NYSE: IBM) today announced the first in a planned new series of events to help enterprises accelerate their transition to post-quantum cryptography (PQC), following directives from the National Security Agency (NSA) in the United States and National Cyber Security Centre (NCSC) in the United Kingdom to accelerate migration.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Keeping SAP’s Background Processes Running",
@@ -1021,30 +1086,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "IBM",
-   "name": "IBM",
-   "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
-   "link": "https://newsroom.ibm.com/campaign?item=3080",
-   "date": "2026-12-03T18:47:00+00:00",
-   "text": "IBM (NYSE: IBM) strongly supports the NSA’s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
    "title": "SPR-Guided Antibody Discovery | Webinars | WuXi Biologics",
    "link": "https://www.wuxibiologics.com/cro-services/webinars/spr-guided-antibody-discovery-recording/",
    "date": "2026-12-03T18:25:21+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-   "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-   "date": "2026-12-03T18:08:41+00:00",
-   "text": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1063,15 +1110,6 @@
    "link": "https://www.axa.com/en/press/press-releases/success-of-the-2026-employee-share-offering",
    "date": "2026-12-03T17:12:00+00:00",
    "text": "AXA announced today the successful completion of its 2026 employee share offering (“Shareplan 2026”), which was launched in September 2026.\nMore than 33,000 employees in 40 countries, representing approximately 28% of eligible employees, subscribed to Shareplan 2026 and invested in AXA shares on preferred terms.\nThe aggregate proceeds of the Shareplan 2026 offering, in France and abroad, amount to approximately Euro 424 million, corresponding to more than 11 million newly issued shares[1] (i.e., 0.55 % of outstanding AXA shares), and increasing the total number of outstanding AXA shares to 2,102,327,822. To eliminate the dilutive effect of the Shareplan 2026 offering, AXA will, subject to regulatory approval, cancel the same number of shares as were newly issued in connection with Shareplan 2026, in accordance with its share repurchase program authorized by the Shareholders’ Meeting of April 30, 2026.\nFollowing Shareplan 2026, AXA’s employees hold 4.92% of AXA’s share capital and 7.01% of its voting rights.\n[1] The new shares were subscribed at a price of Euro 33.86 for the Classic offer and Euro 39.75 for the Guarantee Plus offer.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Near a Microsoft datacenter, rural entrepreneurs are building new livelihoods",
-   "link": "https://news.microsoft.com/source/asia/features/small-shops-big-shifts-the-entrepreneurs-reshaping-a-rural-economy/",
-   "date": "2026-12-03T16:46:30+00:00",
-   "text": "The post Near a Microsoft datacenter, rural entrepreneurs are building new livelihoods appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1192,33 +1230,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Gold: \"Bodenbildung?\"",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/gold-bodenbildung",
-   "date": "2026-12-03T08:57:00+00:00",
-   "text": "Nach dem Novemberblues zeigt Gold erste Anzeichen einer Erholung. Welche Rolle starke US-Konjunkturdaten, der Arbeitsmarkt und die kommende Fed-Sitzung für die weitere Preisentwicklung spielen, erläutert Michael Blumenroth.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
-   "link": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
-   "date": "2026-12-03T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs",
-   "link": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs",
-   "date": "2026-12-03T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8001.T",
    "name": "Itochu",
    "title": "[TSE] Notice Regarding the Result of the Tender Offer for Shares in DENTSU SOKEN INC. (Code No. 4812) (PDF 211KB)[PDF]",
@@ -1332,15 +1343,6 @@
    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
    "link": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
    "date": "2026-12-02T19:50:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
-   "link": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
-   "date": "2026-12-02T17:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -1527,24 +1529,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Change",
-   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
-   "date": "2026-12-01T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "The Systems Behind the Mission: USDA Takes on a Generational Challenge",
-   "link": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
-   "date": "2026-12-01T13:15:00+00:00",
-   "text": "The USDA has launched one of the most consequential federal payroll modernization efforts in recent history.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12",
@@ -1596,15 +1580,6 @@
    "link": "https://newsroom.bt.com/bt-launches-airbornerf-accelerating-the-path-to-safe-routine-drone-operations/",
    "date": "2026-12-01T09:22:22+00:00",
    "text": "AirborneRF combines BT’s mobile network data and population intelligence insights to enable flight planning and support safety and regulatory approval processes for UK commercial drone operations.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
-   "link": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
-   "date": "2026-12-01T08:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1731,15 +1706,6 @@
    "link": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
    "date": "2026-11-30T12:59:11.580000+00:00",
    "text": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-JNJ-7528-in-atopic-dermatitis/default.aspx",
-   "date": "2026-11-30T12:30:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1887,15 +1853,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App",
-   "link": "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app",
-   "date": "2026-11-26T21:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BT-A.L",
    "name": "BT Group",
    "title": "BT launches nationwide cyber resilience drive as AI helps fuel 500% surge in malicious activity",
@@ -1961,15 +1918,6 @@
    "form": "8-K"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself",
-   "link": "https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself",
-   "date": "2026-11-25T19:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAND.ST",
    "name": "Sandvik",
    "title": "Sandvik to acquire Brazilian mining wear and spare parts manufacturer Del Rey Minerals",
@@ -2024,15 +1972,6 @@
    "title": "AXA creates a free, expert-led training program that helps organizations and employees build safer and more supportive workplaces for people affected by domestic and sexual violence.",
    "link": "https://www.axa.com/en/news/safe-spaces-supporting-victims-of-domestic-and-sexual-violence",
    "date": "2026-11-25T09:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "A Day in the Life of a Dog With Galaxy SmartTag3 and SmartThings",
-   "link": "https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings",
-   "date": "2026-11-25T08:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -2099,15 +2038,6 @@
    "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-24-henkel-adhesive-technologies-recognizes-outstanding-supplier-partnerships-2279288",
    "date": "2026-11-23T23:00:00+00:00",
    "text": "Henkel Adhesive Technologies has recognized Sasol, Kolon Industries and Dow with its 2026 Supplier Relationship Management (SRM) Awards, honoring outstanding collaboration and contributions in three strategic areas: sustainability, supply resilience and innovation.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor",
-   "link": "https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor",
-   "date": "2026-11-23T22:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2200,15 +2130,6 @@
    "form": "8-K"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "The Technology Behind More Precise Finding With Galaxy SmartTag3 and SmartThings",
-   "link": "https://news.samsung.com/global/the-technology-behind-more-precise-finding-with-galaxy-smarttag3-and-smartthings",
-   "date": "2026-11-23T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor Group Shares Inside Look at Luc Donckerwolke’s Design Archive Exhibition in Seoul",
@@ -2223,15 +2144,6 @@
    "title": "3M Announces Upcoming Investor Event",
    "link": "https://news.3m.com/2026-11-20-3M-Announces-Upcoming-Investor-Event",
    "date": "2026-11-20T15:15:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Electronics Announces New Leadership",
-   "link": "https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5",
-   "date": "2026-11-20T09:01:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -2348,15 +2260,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World",
-   "link": "https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world",
-   "date": "2026-11-19T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "VOW3.DE",
    "name": "Volkswagen",
    "title": "2026 collective bargaining negotiations: Volkswagen AG calls for significant relief in labor costs",
@@ -2393,15 +2296,6 @@
    "quelle": "SEC",
    "kat": "Führungswechsel",
    "form": "8-K"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Begins One UI 9.5 Beta Program",
-   "link": "https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program",
-   "date": "2026-11-18T18:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   },
   {
    "sym": "T",
@@ -2614,15 +2508,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21810",
-   "date": "2026-11-17T10:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova launches SF₆-free compact switchgear for space-constrained high-voltage substations",
@@ -2686,15 +2571,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes",
-   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
-   "date": "2026-11-16T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "WMT",
    "name": "Walmart",
    "title": "Führungswechsel",
@@ -2712,15 +2588,6 @@
    "link": "https://www.murata.com/en-global/news/power/isolated-gate-drive-power/2026/1116",
    "date": "2026-11-16T09:00:00+00:00",
    "text": "Murata Manufacturing Co., Ltd. introduces the MGJ2T2 series of 2W SIP isolated gate-drive DC-DC converters for high-voltage silicon carbide (SiC) power applications.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Inside Dakar 2026: How Galaxy Innovation Shaped the Athlete Experience",
-   "link": "https://news.samsung.com/global/inside-dakar-2026-how-galaxy-innovation-shaped-the-athlete-experience",
-   "date": "2026-11-16T08:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2843,24 +2710,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T Breaks Ground on New Global Headquarters",
-   "link": "https://about.att.com/story/2026/americas-most-connected-corporate-campus.html",
-   "date": "2026-11-12T17:50:00+00:00",
-   "text": "AT&T lays the first fiber at its 54-acre plano campus, reinforcing its long-term investment in North Texas.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T Makes Kids’ First Tech More Affordable for Families This Holiday Season",
-   "link": "https://about.att.com/story/2026/kids-holiday.html",
-   "date": "2026-11-12T15:00:00+00:00",
-   "text": "AT&T has offers across its amiGO™ lineup, plus a free first AT&T Unlimited Day Pass for eligible iPad users, regardless of carrier.",
-   "quelle": "RSS"
   },
   {
    "sym": "NVDA",
@@ -3576,24 +3425,6 @@
    "form": "8-K"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://scgs.prod.frontend/en/jp/ir/report",
-   "date": "2026-11-02T13:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
-   "date": "2026-11-02T12:59:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BT-A.L",
    "name": "BT Group",
    "title": "BT transforms Scotland’s public sector connectivity – upgrading the nation’s digital infrastructure",
@@ -3897,15 +3728,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Construction of “Battery Station Isahaya,” the Third Project of the Joint Venture between JR Kyushu and the Sumitomo Corporation Group, to commence in Isahaya City, Nagasaki Prefecture",
-   "link": "http://scgs.prod.frontend/en/jp/news/release/2026/group/21760",
-   "date": "2026-10-28T10:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   },
   {
    "sym": "GEV",
@@ -4428,15 +4250,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes",
-   "link": "http://scgs.prod.frontend/-/media/Files/hq/news/release/2026/21770/21770_en.pdf",
-   "date": "2026-10-16T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "Mitteilung (Reg FD)",
@@ -4633,30 +4446,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Announces Positive Topline Results from the Interim Analysis of Phase 3 ACTION-1 for RYZ101, RayzeBio’s Radiopharmaceutical Therapy, in Patients with GEP-NETs",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Positive-Topline-Results-from-the-Interim-Analysis-of-Phase-3-ACTION-1-for-RYZ101-RayzeBios-Radiopharmaceutical-Therapy-in-Patients-with-GEP-NETs/default.aspx",
-   "date": "2026-10-12T10:55:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "AXA, supported by the AXA Foundation for Human Progress, announces the creation of the Claude Bébéar Grand Prize, which will support two associations working in France to promote youth, equal opportunities, and civic engagement.",
    "link": "https://www.axa.com/en/news/axa-launches-the-claude-bebear-grand-prize",
    "date": "2026-10-12T08:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Volkswagen Group delivers 6 million vehicles through September - Around 40 percent of the order book in Europe are all-electric models",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-6-million-vehicles-through-september-around-40-percent-of-the-order-book-in-europe-are-all-electric-models-20737",
-   "date": "2026-10-12T00:00:00+00:00",
-   "text": "On October 12, 2026, the Volkswagen Group published the deliveries for Q3 2026.\nRead on",
    "quelle": "RSS"
   }
  ],
@@ -4866,6 +4661,10 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "005930.KS",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
    "sym": "BHP.AX",
    "fehler": "HTTP Error 402: Payment Required"
   },
@@ -4920,6 +4719,10 @@
   {
    "sym": "FRE.DE",
    "fehler": "XML or text declaration not at start of entity: line 2, column 4"
+  },
+  {
+   "sym": "8053.T",
+   "fehler": "HTTP Error 403: Forbidden"
   }
  ]
 }
