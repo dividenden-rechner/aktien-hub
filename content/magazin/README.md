@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (753)
+### Online (754)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 11.12.2026 23:22 | Principal Financial Group ändert Kreditfazilität und richtet Geldmarktprogramm ein | [79738788_2026-12-11/7677_2322-principal-financial-kreditfazilitaet-geldmarktprogramm.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7677_2322-principal-financial-kreditfazilitaet-geldmarktprogramm.md) |
 | 11.12.2026 22:41 | Johnson Controls: Jean Blackwell geht 2027 in den Ruhestand | [79738788_2026-12-11/7758_2241-johnson-controls-jean-blackwell-ruhestand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7758_2241-johnson-controls-jean-blackwell-ruhestand.md) |
 | 11.12.2026 22:34 | Pinnacle West beruft Mark F. Mulhern in den Verwaltungsrat | [79738788_2026-12-11/7765_2234-pinnacle-west-mark-mulhern-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7765_2234-pinnacle-west-mark-mulhern-verwaltungsrat.md) |
 | 11.12.2026 22:34 | International Paper schließt Abspaltung von DS Smith ab | [79738788_2026-12-11/7765_2234-international-paper-abspaltung-ds-smith.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7765_2234-international-paper-abspaltung-ds-smith.md) |
