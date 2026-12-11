@@ -15,14 +15,14 @@ SEC_LISTE = os.environ.get("SEC_LISTE")
 SEC_AUSGABE = os.environ.get("SEC_AUSGABE") or "data/sec/fundamentals.json"
 SEC_ABDECKUNG = os.environ.get("SEC_ABDECKUNG") or "data/sec-abdeckung.md"
 # Zusaetzliche US-Werte ausserhalb des S&P 500 (Ticker -> CIK leer = aus SEC-Tickerliste)
-ZUSATZ = {"VICI": None, "MAIN": None, "ARCC": None, "ADC": None, "STAG": None, "EPD": None, "ET": None, "KSPI": None, "HIMS": None, "CPB": None}
+ZUSATZ = {"WPC": None, "VICI": None, "MAIN": None, "ARCC": None, "ADC": None, "STAG": None, "EPD": None, "ET": None, "KSPI": None, "HIMS": None, "CPB": None}
 # Dividenden-Aristokraten ausserhalb des S&P 500 (ab 17.11.2026, fuer die Dividendenseiten /dividende/)
 ZUSATZ.update({t: None for t in (
     "AWR NWN MZTI CWT HTO CBSH SCL FUL BKH NFG MSA UVV TNC MSEX RPM RLI UBSI MGEE CSL CTBI ORI DCI BRC UHT SRCE NC "
     "WABC GGG SON TMP MGRC CBU SEIC WTRG ABM ATR BMI FELE UMBF CFR AROW WLY BANF NJR ARTNA LECO RGCO PII OZK YORW "
     "MATW PB RBCAA NWFL LARK CASS DGICA").split()})
 # Feste Zuordnung, wo die SEC-Tickerliste auf eine falsche Gesellschaft zeigt
-CIK_FEST = {"XOM": 34088}
+CIK_FEST = {"XOM": 34088, "WPC": 1025378}
 
 K = {
     "umsatz": ("f", "USD", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
