@@ -1,0 +1,367 @@
+{
+ "sym": "PKO.WA",
+ "isin": "PLPKO0000016",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "abschreibungen": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 13 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 13 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "aktien_verw": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Vergleich 2021)",
+   "2022": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 76 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "bilanzsumme": {
+   "2021": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "capex": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "dividende_je_aktie": {
+   "2021": "https://www.pkobp.pl/en/investor-relations/investor HTML: Dividend policy and previous dividend payments (Gewinnjahr, nicht Zahlungsjahr; Offizielle IR-Historie.)",
+   "2022": "https://www.pkobp.pl/en/investor-relations/investor HTML: Dividend policy and previous dividend payments (Gewinnjahr, nicht Zahlungsjahr; Offizielle IR-Historie.)",
+   "2023": "https://www.pkobp.pl/media_files/4a7b176a-19cd-4c42-a097-16f93838a2f4.pdf 27 (Gewinnjahr, nicht Zahlungsjahr; Aufsichtsratsbericht 2024; explizite Summe 3.87, davon 1.28 Abschlag aus Ruecklage und 2)",
+   "2024": "https://www.pkobp.pl/en/investor-relations/investor HTML: Dividend policy and previous dividend payments (Gewinnjahr, nicht Zahlungsjahr; Offizielle IR-Historie.)",
+   "2025": "https://www.pkobp.pl/en/investor-relations/investor HTML: Dividend policy and previous dividend payments (Gewinnjahr, nicht Zahlungsjahr; Offizielle IR-Historie; HV-Beschluss; Vollzug 2026 nicht separat geprueft.)"
+  },
+  "dividenden_gezahlt": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "eigenkapital": {
+   "2021": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 10 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "eps_verw": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Vergleich 2021)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "gewinn": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Vergleich 2021)",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "liquide_mittel": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 14 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 12 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "operativer_cf": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 13 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 13 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 11 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "steuern": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Vergleich 2021)",
+   "2022": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2023": "https://www.pkobp.pl/api/default/0aa05fb8-c298-4fde-b995-08e3f97a0577.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2023.pdf 8 (Consolidated financial statements PKO Bank Polski Group 2023; offizielle englische Uebersetzung; Konzern; Originaltext; )",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  },
+  "zinsaufwand": {
+   "2021": "https://www.pkobp.pl/media_files/54dad1d0-c78f-45fc-9517-8f43006fb1fd.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2022; offizielle englische Uebersetzung; Konzern; Vergleich 2021)",
+   "2024": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)",
+   "2025": "https://www.pkobp.pl/api/public/2d7d8dd1-34b1-4872-b8b8-c19c68ab17f0.pdf?content-disposition=filename%3DConsolidated_financial_statements_of_the_PKO_Bank_Polski_S.A._Group_for_2025_%5B.pdf%5D.pdf 6 (Consolidated financial statements PKO Bank Polski Group 2025; offizielle englische Uebersetzung; Konzern; PDF visuell ge)"
+  }
+ },
+ "k": {
+  "abschreibungen": [
+   [
+    "2021-12-31",
+    265268916.0
+   ],
+   [
+    "2022-12-31",
+    270373703.0
+   ],
+   [
+    "2023-12-31",
+    301851673.0
+   ],
+   [
+    "2024-12-31",
+    355799510.0
+   ],
+   [
+    "2025-12-31",
+    387059554.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2021-12-31",
+    1250000000.0
+   ],
+   [
+    "2022-12-31",
+    1250000000.0
+   ],
+   [
+    "2024-12-31",
+    1250000000.0
+   ],
+   [
+    "2025-12-31",
+    1250000000.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2021-12-31",
+    91076160021.0
+   ],
+   [
+    "2022-12-31",
+    92173773714.0
+   ],
+   [
+    "2023-12-31",
+    115569996543.0
+   ],
+   [
+    "2024-12-31",
+    122859649123.0
+   ],
+   [
+    "2025-12-31",
+    138137645108.0
+   ]
+  ],
+  "capex": [
+   [
+    "2021-12-31",
+    225620961.0
+   ],
+   [
+    "2022-12-31",
+    221505844.0
+   ],
+   [
+    "2023-12-31",
+    389258758.0
+   ],
+   [
+    "2024-12-31",
+    290770879.0
+   ],
+   [
+    "2025-12-31",
+    319365409.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.4009
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.8521
+   ],
+   [
+    "2024-12-31",
+    1.2727
+   ],
+   [
+    "2025-12-31",
+    1.4482
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    488251802.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    1123369601.0
+   ],
+   [
+    "2025-12-31",
+    1615696495.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2021-12-31",
+    8261872131.0
+   ],
+   [
+    "2022-12-31",
+    7628396855.0
+   ],
+   [
+    "2023-12-31",
+    10422168453.0
+   ],
+   [
+    "2024-12-31",
+    12250292398.0
+   ],
+   [
+    "2025-12-31",
+    13859985785.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2021-12-31",
+    0.8543
+   ],
+   [
+    "2024-12-31",
+    1.7279
+   ],
+   [
+    "2025-12-31",
+    2.0167
+   ]
+  ],
+  "gewinn": [
+   [
+    "2021-12-31",
+    1067647148.0
+   ],
+   [
+    "2022-12-31",
+    706770091.0
+   ],
+   [
+    "2023-12-31",
+    1211369733.0
+   ],
+   [
+    "2024-12-31",
+    2160808511.0
+   ],
+   [
+    "2025-12-31",
+    2519543060.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2021-12-31",
+    4519349997.0
+   ],
+   [
+    "2022-12-31",
+    6835370022.0
+   ],
+   [
+    "2023-12-31",
+    7219264892.0
+   ],
+   [
+    "2024-12-31",
+    6384561404.0
+   ],
+   [
+    "2025-12-31",
+    5678986022.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2021-12-31",
+    7183727579.0
+   ],
+   [
+    "2022-12-31",
+    3957016245.0
+   ],
+   [
+    "2023-12-31",
+    10320861322.0
+   ],
+   [
+    "2024-12-31",
+    -1369781663.0
+   ],
+   [
+    "2025-12-31",
+    2795508738.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2021-12-31",
+    359241141.0
+   ],
+   [
+    "2022-12-31",
+    310492296.0
+   ],
+   [
+    "2023-12-31",
+    673056575.0
+   ],
+   [
+    "2024-12-31",
+    795207259.0
+   ],
+   [
+    "2025-12-31",
+    746758409.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2021-12-31",
+    150267941.0
+   ],
+   [
+    "2024-12-31",
+    2319199676.0
+   ],
+   [
+    "2025-12-31",
+    2135078054.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

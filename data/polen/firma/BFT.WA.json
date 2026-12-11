@@ -1,0 +1,695 @@
+{
+ "sym": "BFT.WA",
+ "isin": "PLBNFTS00018",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "dividende_je_aktie": {
+   "2019": "https://benefitsystems.pl/en/for-investor/shares/dividend HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2020": "https://benefitsystems.pl/en/for-investor/shares/dividend HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2021": "https://typo3.ml-prod.cloud.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2022/12M/Jednostkowy/JEDNOSTKOWE_ZARZADU_BSSA_za_rok_2022.pdf#page=20 S. 20 (HV 29.06.2022: Verlustdeckung aus kuenftigen Gewinnen; PDF-Text geoeffnet, Screenshot fehlgeschlagen.)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=82 S. 82, Note 27.2 (HV 29.06.2023, gezahlt 29.09.2023; Text geoeffnet.)",
+   "2023": "https://benefitsystems.pl/en/for-investor/shares/dividend HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. 2 Raten je 67.50 am 27.09. und 25.11.2024.)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Directors_Report_on_the_Operations_of_Benefit_Systems_Group_for_2025.pdf#page=20 S. 20 (HV 17.06.2025: gesamter Gewinn in Ruecklagen; PDF-Text geoeffnet, Screenshot fehlgeschlagen.)",
+   "2025": "https://benefitsystems.pl/dla-inwestora/artykul/rb-32-2026-podjecie-przez-zwyczajne-walne-zgromadzenie-w-dniu-10-czerwca-2026-r-uchwaly-w-sprawie-podzialu-zysku-za-2025-oraz-wyplaty-dywidendy HTML: RB 32/2026 (HV 10.06.2026; 100 PLN/Aktie.)"
+  },
+  "abschreibungen": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Depreciation and amortisation;)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Depreciation and amortisation; CF-Ueberleitung)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Depreciation and amortisation; CF-Ueberleitung)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; PDF-Tabelle geprueft. Depreciation and amortisation; CF-Ueberleitung)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Depreciation and amortisation; CF-Ueberleitung)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; PDF-Tabelle geprueft. Depreciation and amortisation; CF-Ueberleitung)"
+  },
+  "aktien_verw": {
+   "2020": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. Negatives verwaessertes EPS wie gemeldet, IAS 33)",
+   "2021": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-1 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. Negatives verwaessertes EPS wie gemeldet, IAS 33)",
+   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-1 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2023": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-3 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2024": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2025": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )"
+  },
+  "bilanzsumme": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=5 S. 5 (Konzernabschluss 2023; PDF-Tabelle geprueft. )",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=5 S. 5 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=5 S. 5 (Konzernabschluss 2025; PDF-Tabelle geprueft. )"
+  },
+  "bruttogewinn": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; PDF-Tabelle geprueft. )",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; PDF-Tabelle geprueft. )"
+  },
+  "capex_immateriell": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Auszahlung Erwerb immaterielle)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Auszahlung Erwerb immaterieller Anlagen; nur Tei)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Auszahlung Erwerb immaterieller Anlagen; nur Teilbetrag)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; PDF-Tabelle geprueft. Auszahlung Erwerb immaterieller Anlagen; nur Teilbetrag)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Auszahlung Erwerb immaterieller Anlagen; nur Teilbetrag)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; PDF-Tabelle geprueft. Auszahlung Erwerb immaterieller Anlagen; nur Teilbetrag)"
+  },
+  "capex_sachanlagen": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Auszahlung Erwerb Sachanlagen;)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Auszahlung Erwerb Sachanlagen; nur Teilbetrag)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Auszahlung Erwerb Sachanlagen; nur Teilbetrag)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; PDF-Tabelle geprueft. Auszahlung Erwerb Sachanlagen; nur Teilbetrag)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Auszahlung Erwerb Sachanlagen; nur Teilbetrag)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; PDF-Tabelle geprueft. Auszahlung Erwerb Sachanlagen; nur Teilbetrag)"
+  },
+  "dividenden_gezahlt": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=56 S. 56 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Note 16.4: gesamte CF-Dividend)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=56 S. 56 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Note 16.4: gesamte CF-Dividende auf Minderheiten)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=10 S. 10 (Konzernabschluss 2023; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Mutteranteil laut EK-Tabelle n)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=82 S. 82, Note 27.2 (HV-Betrag laut Note explizit am 29.09.2023 gezahlt; EK-Tabelle nennt 120.770 Mio Mutter, Konzern-CF 121.275 Mio; Ursache)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=10 S. 10 (Konzernabschluss 2025; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Mutteranteil laut EK-Tabelle; )",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=9 S. 9 (Konzernabschluss 2025; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Mutteranteil laut EK-Tabelle null; Konzern-CF au)"
+  },
+  "ebitda": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=77 S. 77 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. IFRS 16 nicht herausgerechnet;)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=93 S. 93 (Konzernabschluss 2023; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. IFRS 16 nicht herausgerechnet;)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=93 S. 93 (Konzernabschluss 2023; PDF-Text geoeffnet; Screenshot nicht verfuegbar. IFRS 16 nicht herausgerechnet; Expliziter Berich)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=117 S. 117 (Konzernabschluss 2025; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. IFRS 16 nicht herausgerechnet;)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=117 S. 117 (Konzernabschluss 2025; PDF-Text geoeffnet; Screenshot nicht verfuegbar. IFRS 16 nicht herausgerechnet; Expliziter Berich)"
+  },
+  "eigenkapital": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Gesamt inkl Minderheiten)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Gesamt inkl Minderheiten)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Gesamt inkl Minderheiten)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; PDF-Tabelle geprueft. Gesamt inkl Minderheiten)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Gesamt inkl Minderheiten)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; PDF-Tabelle geprueft. Gesamt inkl Minderheiten)"
+  },
+  "eps_verw": {
+   "2020": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. Negatives verwaessertes EPS wie gemeldet, IAS 33)",
+   "2021": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-1 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. Negatives verwaessertes EPS wie gemeldet, IAS 33)",
+   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-1 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2023": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-3 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2024": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )",
+   "2025": "https://pap-mediaroom.pl/biznes-i-finanse/benefit-systems-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung SRR; explizit verwaesserter gewichteter Durchschnitt. )"
+  },
+  "gewinn": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Anteil der Eigentuemer der Mut)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Anteil der Eigentuemer der Mutter)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Anteil der Eigentuemer der Mutter)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; PDF-Tabelle geprueft. Anteil der Eigentuemer der Mutter)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Anteil der Eigentuemer der Mutter)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; PDF-Tabelle geprueft. Anteil der Eigentuemer der Mutter)"
+  },
+  "liquide_mittel": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Cash and cash equivalents; Bil)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Cash and cash equivalents; Bilanz)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Cash and cash equivalents; Bilanz)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=5 S. 5 (Konzernabschluss 2023; PDF-Tabelle geprueft. Cash and cash equivalents; Bilanz)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=5 S. 5 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Cash and cash equivalents; Bilanz)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=5 S. 5 (Konzernabschluss 2025; PDF-Tabelle geprueft. Cash and cash equivalents; Bilanz)"
+  },
+  "operativer_cf": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Net cash from operating activi)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Net cash from operating activities nach Steuern)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Net cash from operating activities nach Steuern)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; PDF-Tabelle geprueft. Net cash from operating activities nach Steuern)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Net cash from operating activities nach Steuern)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; PDF-Tabelle geprueft. Net cash from operating activities nach Steuern)"
+  },
+  "operatives_ergebnis": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; PDF-Tabelle geprueft. )",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; PDF-Tabelle geprueft. )"
+  },
+  "schulden_kurz": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Borrowings and other debt inst)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Borrowings and other debt instruments; ohne sepa)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausge)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausgewiesenes Leasing u)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausge)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausgewiesenes Leasing u)"
+  },
+  "schulden_lang": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Borrowings and other debt inst)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=6 S. 6 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Borrowings and other debt instruments; ohne sepa)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausge)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=6 S. 6 (Konzernabschluss 2023; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausgewiesenes Leasing u)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausge)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=6 S. 6 (Konzernabschluss 2025; PDF-Tabelle geprueft. Borrowings and other debt instruments; ohne separat ausgewiesenes Leasing u)"
+  },
+  "steuern": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Ertragsteueraufwand)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Ertragsteueraufwand)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Ertragsteueraufwand)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; PDF-Tabelle geprueft. Ertragsteueraufwand)",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Ertragsteueraufwand)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; PDF-Tabelle geprueft. Ertragsteueraufwand)"
+  },
+  "umsatz": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. )",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=7 S. 7 (Konzernabschluss 2023; PDF-Tabelle geprueft. )",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. )",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=7 S. 7 (Konzernabschluss 2025; PDF-Tabelle geprueft. )"
+  },
+  "zinsaufwand": {
+   "2020": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; Vergleichsspalte; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Interest expense; CF-Ueberleit)",
+   "2021": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2021/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP_FOR_2021.pdf#page=11 S. 11 (Konzernabschluss 2021; PDF-Text geoeffnet; Screenshot nicht verfuegbar. Interest expense; CF-Ueberleitung, nicht Zinszah)",
+   "2022": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; Vergleichsspalte; PDF-Tabelle geprueft. Interest expense; CF-Ueberleitung, nicht Zinszahlung; 202)",
+   "2023": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2023/12M/Skonsolidowany/ENG/CONSOLIDATED_FINANCIAL_STATEMENTS_OF_THE_BENEFIT_SYSTEMS_GROUP.pdf#page=11 S. 11 (Konzernabschluss 2023; PDF-Tabelle geprueft. Interest expense; CF-Ueberleitung, nicht Zinszahlung; 2025 borrowing costs )",
+   "2024": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; Vergleichsspalte; PDF-Tabelle geprueft. Interest expense; CF-Ueberleitung, nicht Zinszahlung; 202)",
+   "2025": "https://corp.benefitsystems.pl/fileadmin/benefitsystems/relacje_inwestorskie/Raporty_okresowe/2025/12M/ENG/Consolidated_Financial_Statements_of_the_Benefit_Systems_Group_for_2025.pdf#page=11 S. 11 (Konzernabschluss 2025; PDF-Tabelle geprueft. Interest expense; CF-Ueberleitung, nicht Zinszahlung; 2025 borrowing costs )"
+  }
+ },
+ "k": {
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    8.7493
+   ],
+   [
+    "2023-12-31",
+    29.7228
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    23.5868
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2020-12-31",
+    47540130.0
+   ],
+   [
+    "2021-12-31",
+    45802807.0
+   ],
+   [
+    "2022-12-31",
+    49524268.0
+   ],
+   [
+    "2023-12-31",
+    63292858.0
+   ],
+   [
+    "2024-12-31",
+    81982756.0
+   ],
+   [
+    "2025-12-31",
+    127379625.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2020-12-31",
+    2773118.0
+   ],
+   [
+    "2021-12-31",
+    2850531.0
+   ],
+   [
+    "2022-12-31",
+    2933542.0
+   ],
+   [
+    "2023-12-31",
+    2943957.0
+   ],
+   [
+    "2024-12-31",
+    2979432.0
+   ],
+   [
+    "2025-12-31",
+    3195467.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2020-12-31",
+    448341558.0
+   ],
+   [
+    "2021-12-31",
+    474406230.0
+   ],
+   [
+    "2022-12-31",
+    477273329.0
+   ],
+   [
+    "2023-12-31",
+    645333103.0
+   ],
+   [
+    "2024-12-31",
+    799985965.0
+   ],
+   [
+    "2025-12-31",
+    1670689410.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2020-12-31",
+    49182697.0
+   ],
+   [
+    "2021-12-31",
+    39626050.0
+   ],
+   [
+    "2022-12-31",
+    110344267.0
+   ],
+   [
+    "2023-12-31",
+    204928664.0
+   ],
+   [
+    "2024-12-31",
+    280751128.0
+   ],
+   [
+    "2025-12-31",
+    371225493.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2020-12-31",
+    4778703.0
+   ],
+   [
+    "2021-12-31",
+    8184346.0
+   ],
+   [
+    "2022-12-31",
+    10029221.0
+   ],
+   [
+    "2023-12-31",
+    9492586.0
+   ],
+   [
+    "2024-12-31",
+    14391068.0
+   ],
+   [
+    "2025-12-31",
+    24863328.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2020-12-31",
+    7329431.0
+   ],
+   [
+    "2021-12-31",
+    8057735.0
+   ],
+   [
+    "2022-12-31",
+    16159470.0
+   ],
+   [
+    "2023-12-31",
+    25387245.0
+   ],
+   [
+    "2024-12-31",
+    59528835.0
+   ],
+   [
+    "2025-12-31",
+    131480899.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    26480873.0
+   ],
+   [
+    "2024-12-31",
+    92751498.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2020-12-31",
+    46777815.0
+   ],
+   [
+    "2022-12-31",
+    94924644.0
+   ],
+   [
+    "2023-12-31",
+    182205904.0
+   ],
+   [
+    "2024-12-31",
+    227895160.0
+   ],
+   [
+    "2025-12-31",
+    294801398.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2020-12-31",
+    114700529.0
+   ],
+   [
+    "2021-12-31",
+    130887555.0
+   ],
+   [
+    "2022-12-31",
+    154976927.0
+   ],
+   [
+    "2023-12-31",
+    230056458.0
+   ],
+   [
+    "2024-12-31",
+    271335906.0
+   ],
+   [
+    "2025-12-31",
+    559895522.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    -8.1183
+   ],
+   [
+    "2021-12-31",
+    -1.932
+   ],
+   [
+    "2022-12-31",
+    10.0467
+   ],
+   [
+    "2023-12-31",
+    32.88
+   ],
+   [
+    "2024-12-31",
+    35.0481
+   ],
+   [
+    "2025-12-31",
+    42.1355
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    -22514733.0
+   ],
+   [
+    "2021-12-31",
+    -5506904.0
+   ],
+   [
+    "2022-12-31",
+    29475215.0
+   ],
+   [
+    "2023-12-31",
+    96796192.0
+   ],
+   [
+    "2024-12-31",
+    104424369.0
+   ],
+   [
+    "2025-12-31",
+    134645306.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    49077790.0
+   ],
+   [
+    "2021-12-31",
+    55040353.0
+   ],
+   [
+    "2022-12-31",
+    46643095.0
+   ],
+   [
+    "2023-12-31",
+    100012444.0
+   ],
+   [
+    "2024-12-31",
+    72397193.0
+   ],
+   [
+    "2025-12-31",
+    141659796.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    49992502.0
+   ],
+   [
+    "2021-12-31",
+    52696952.0
+   ],
+   [
+    "2022-12-31",
+    93823943.0
+   ],
+   [
+    "2023-12-31",
+    182840871.0
+   ],
+   [
+    "2024-12-31",
+    223498295.0
+   ],
+   [
+    "2025-12-31",
+    269553604.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2020-12-31",
+    -762315.0
+   ],
+   [
+    "2021-12-31",
+    -878388.0
+   ],
+   [
+    "2022-12-31",
+    45400376.0
+   ],
+   [
+    "2023-12-31",
+    118913046.0
+   ],
+   [
+    "2024-12-31",
+    145912403.0
+   ],
+   [
+    "2025-12-31",
+    167421773.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2020-12-31",
+    16101279.0
+   ],
+   [
+    "2021-12-31",
+    28386956.0
+   ],
+   [
+    "2022-12-31",
+    5157238.0
+   ],
+   [
+    "2023-12-31",
+    4300726.0
+   ],
+   [
+    "2024-12-31",
+    9120234.0
+   ],
+   [
+    "2025-12-31",
+    22506041.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2020-12-31",
+    41249205.0
+   ],
+   [
+    "2021-12-31",
+    19892319.0
+   ],
+   [
+    "2022-12-31",
+    12939241.0
+   ],
+   [
+    "2023-12-31",
+    9647655.0
+   ],
+   [
+    "2024-12-31",
+    27550175.0
+   ],
+   [
+    "2025-12-31",
+    307491116.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    1814071.0
+   ],
+   [
+    "2021-12-31",
+    1470917.0
+   ],
+   [
+    "2022-12-31",
+    8001312.0
+   ],
+   [
+    "2023-12-31",
+    23896261.0
+   ],
+   [
+    "2024-12-31",
+    33829520.0
+   ],
+   [
+    "2025-12-31",
+    36197498.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2020-12-31",
+    232663792.0
+   ],
+   [
+    "2021-12-31",
+    209178669.0
+   ],
+   [
+    "2022-12-31",
+    407400035.0
+   ],
+   [
+    "2023-12-31",
+    610780678.0
+   ],
+   [
+    "2024-12-31",
+    788999347.0
+   ],
+   [
+    "2025-12-31",
+    1066756653.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    4391131.0
+   ],
+   [
+    "2021-12-31",
+    4165883.0
+   ],
+   [
+    "2022-12-31",
+    5690011.0
+   ],
+   [
+    "2023-12-31",
+    7919919.0
+   ],
+   [
+    "2024-12-31",
+    11926948.0
+   ],
+   [
+    "2025-12-31",
+    42593533.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

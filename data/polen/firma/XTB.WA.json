@@ -1,0 +1,603 @@
+{
+ "sym": "XTB.WA",
+ "isin": "PLXTRDM00011",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2020": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2021": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2022": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2023": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2024": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/05/RB-12-2026-Informacja-o-wyplacie-dywidendy-za-rok-2025-PL.pdf S. 1 (HV-Beschluss 08.05.2026; Zahltag 24.06.2026 beschlossen; keine unabhaengige Bestaetigung des Vollzugs.)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Tatsaechlicher Zahlungsbetrag aus IR-Historie; Zahlungsjahr, nicht Gewinnjahr.)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)"
+  },
+  "ebitda": {
+   "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 93 (Vergleich; explizit berichtet, nicht berechnet.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 93 (Berichtet; explizit berichtet, nicht berechnet.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 102 (Vergleich; explizit berichtet, nicht berechnet.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/ConsolidatedAnnualReport2024.pdf Lagebericht S. 89 (Restated; zuvor 911.272 Mio, Zinsumgliederung; explizit berichtet, nicht berechnet.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Lagebericht S. 104 (Vergleich; PDF-Text; explizit berichtet, nicht berechnet.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Lagebericht S. 104 (PDF-Text; explizit berichtet, nicht berechnet.)"
+  },
+  "eigenkapital": {
+   "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )"
+  },
+  "umsatz": {
+   "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Broker: Total operating income, kein Industrieumsatz.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Broker: Total operating income, kein Industrieumsatz.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. Broker: Total operating income, kein Industrieumsatz.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/ConsolidatedAnnualReport2024.pdf S. 15 (Restated 2023: Nettozins auf Kundengelder aus Finanzergebnis ins operative Ergebnis umgegliedert. Urspruenglich Umsatz 1)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Broker: Total operating income, kein Industr)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Broker: Total operating income, kein Industr)"
+  },
+  "abschreibungen": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. )",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )"
+  },
+  "aktien_verw": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 49 (Explizit gewichtete verwaesserte Aktienzahl.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 49 (Explizit gewichtete verwaesserte Aktienzahl.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 45 (Explizit gewichtete verwaesserte Aktienzahl.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 45 (Explizit gewichtete verwaesserte Aktienzahl.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 40 (interne Paginierung) (Explizit gewichtete verwaesserte Aktienzahl.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 40 (interne Paginierung) (Explizit gewichtete verwaesserte Aktienzahl.)"
+  },
+  "capex_immateriell": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cash-Abfluss immaterielle Vermoegenswerte; kein Gesamt-Capex.)"
+  },
+  "capex_sachanlagen": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cash-Abfluss Sachanlagen, kein Gesamt-Capex.)"
+  },
+  "eps_verw": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. )",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )"
+  },
+  "gewinn": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Eigentuemer der Muttergesellschaft.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Eigentuemer der Muttergesellschaft.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. Eigentuemer der Muttergesellschaft.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. Eigentuemer der Muttergesellschaft.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Eigentuemer der Muttergesellschaft.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Eigentuemer der Muttergesellschaft.)"
+  },
+  "liquide_mittel": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Cash.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Cash.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Cash.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 11 (Konzernabschluss 2023; 2022 Vergleich. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Cash.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Ca)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Bilanz-Cash inklusive Kundengeldern; nicht frei verfuegbares eigenes Ca)"
+  },
+  "operativer_cf": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. )",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )"
+  },
+  "operatives_ergebnis": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. )",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/ConsolidatedAnnualReport2024.pdf S. 15 (Restated 2023: Nettozins auf Kundengelder aus Finanzergebnis ins operative Ergebnis umgegliedert. Urspruenglich Umsatz 1)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. )"
+  },
+  "steuern": {
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Income tax expense, positiver Aufwand.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Income tax expense, positiver Aufwand.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. Income tax expense, positiver Aufwand.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 10 (Konzernabschluss 2023; 2022 Vergleichsspalte. Income tax expense, positiver Aufwand.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Income tax expense, positiver Aufwand.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Income tax expense, positiver Aufwand.)"
+  },
+  "aktienrueckkaeufe": {
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Cashflow: Erwerb eigener Aktien fuer Incentive-Programm, keine regulaere Kapitalrueckgabe; PDF-Text.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Cashflow: Erwerb eigener Aktien fuer Incentive-Programm, keine regulaere Kapitalrueckgabe; PDF-Text.)"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    267548393.0
+   ],
+   [
+    "2020-12-31",
+    500806193.0
+   ],
+   [
+    "2021-12-31",
+    684753421.0
+   ],
+   [
+    "2022-12-31",
+    878978593.0
+   ],
+   [
+    "2023-12-31",
+    1080460422.0
+   ],
+   [
+    "2024-12-31",
+    1554533801.0
+   ],
+   [
+    "2025-12-31",
+    2152728500.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0558
+   ],
+   [
+    "2020-12-31",
+    0.4029
+   ],
+   [
+    "2021-12-31",
+    0.3286
+   ],
+   [
+    "2022-12-31",
+    1.0371
+   ],
+   [
+    "2023-12-31",
+    1.1052
+   ],
+   [
+    "2024-12-31",
+    1.2657
+   ],
+   [
+    "2025-12-31",
+    0.96
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    4643320.0
+   ],
+   [
+    "2020-12-31",
+    6340695.0
+   ],
+   [
+    "2021-12-31",
+    46026019.0
+   ],
+   [
+    "2022-12-31",
+    37573836.0
+   ],
+   [
+    "2023-12-31",
+    125602881.0
+   ],
+   [
+    "2024-12-31",
+    137070600.0
+   ],
+   [
+    "2025-12-31",
+    151133194.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2019-12-31",
+    16800001.0
+   ],
+   [
+    "2020-12-31",
+    117824340.0
+   ],
+   [
+    "2021-12-31",
+    62592074.0
+   ],
+   [
+    "2022-12-31",
+    191561796.0
+   ],
+   [
+    "2023-12-31",
+    207256290.0
+   ],
+   [
+    "2024-12-31",
+    233787218.0
+   ],
+   [
+    "2025-12-31",
+    202323884.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    115274385.0
+   ],
+   [
+    "2020-12-31",
+    194816545.0
+   ],
+   [
+    "2021-12-31",
+    199169005.0
+   ],
+   [
+    "2022-12-31",
+    321754615.0
+   ],
+   [
+    "2023-12-31",
+    399737988.0
+   ],
+   [
+    "2024-12-31",
+    468687953.0
+   ],
+   [
+    "2025-12-31",
+    473939114.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    55681997.0
+   ],
+   [
+    "2020-12-31",
+    179550233.0
+   ],
+   [
+    "2021-12-31",
+    137036257.0
+   ],
+   [
+    "2022-12-31",
+    308198067.0
+   ],
+   [
+    "2023-12-31",
+    356318176.0
+   ],
+   [
+    "2024-12-31",
+    435096351.0
+   ],
+   [
+    "2025-12-31",
+    506186154.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2020-12-31",
+    1744974.0
+   ],
+   [
+    "2021-12-31",
+    1954140.0
+   ],
+   [
+    "2022-12-31",
+    2560121.0
+   ],
+   [
+    "2023-12-31",
+    3786246.0
+   ],
+   [
+    "2024-12-31",
+    4622839.0
+   ],
+   [
+    "2025-12-31",
+    5992229.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2020-12-31",
+    117383635.0
+   ],
+   [
+    "2021-12-31",
+    117383635.0
+   ],
+   [
+    "2022-12-31",
+    117383635.0
+   ],
+   [
+    "2023-12-31",
+    117569251.0
+   ],
+   [
+    "2024-12-31",
+    117569251.0
+   ],
+   [
+    "2025-12-31",
+    117569251.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2020-12-31",
+    72923.0
+   ],
+   [
+    "2021-12-31",
+    46000.0
+   ],
+   [
+    "2022-12-31",
+    238364.0
+   ],
+   [
+    "2023-12-31",
+    23338.0
+   ],
+   [
+    "2024-12-31",
+    320730.0
+   ],
+   [
+    "2025-12-31",
+    3538.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2020-12-31",
+    979733.0
+   ],
+   [
+    "2021-12-31",
+    1709900.0
+   ],
+   [
+    "2022-12-31",
+    2694134.0
+   ],
+   [
+    "2023-12-31",
+    3184084.0
+   ],
+   [
+    "2024-12-31",
+    4477453.0
+   ],
+   [
+    "2025-12-31",
+    5159851.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    0.772
+   ],
+   [
+    "2021-12-31",
+    0.4447
+   ],
+   [
+    "2022-12-31",
+    1.3935
+   ],
+   [
+    "2023-12-31",
+    1.4817
+   ],
+   [
+    "2024-12-31",
+    1.6931
+   ],
+   [
+    "2025-12-31",
+    1.2926
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    90498044.0
+   ],
+   [
+    "2021-12-31",
+    52096537.0
+   ],
+   [
+    "2022-12-31",
+    163482409.0
+   ],
+   [
+    "2023-12-31",
+    174191753.0
+   ],
+   [
+    "2024-12-31",
+    199039866.0
+   ],
+   [
+    "2025-12-31",
+    151944816.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    345594447.0
+   ],
+   [
+    "2021-12-31",
+    516926842.0
+   ],
+   [
+    "2022-12-31",
+    675312340.0
+   ],
+   [
+    "2023-12-31",
+    847276414.0
+   ],
+   [
+    "2024-12-31",
+    1256330994.0
+   ],
+   [
+    "2025-12-31",
+    1861743663.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    105588591.0
+   ],
+   [
+    "2021-12-31",
+    43593036.0
+   ],
+   [
+    "2022-12-31",
+    245215292.0
+   ],
+   [
+    "2023-12-31",
+    105516645.0
+   ],
+   [
+    "2024-12-31",
+    192360032.0
+   ],
+   [
+    "2025-12-31",
+    144904153.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2020-12-31",
+    116079366.0
+   ],
+   [
+    "2021-12-31",
+    60637933.0
+   ],
+   [
+    "2022-12-31",
+    189001675.0
+   ],
+   [
+    "2023-12-31",
+    203470044.0
+   ],
+   [
+    "2024-12-31",
+    229164379.0
+   ],
+   [
+    "2025-12-31",
+    196331654.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    21744090.0
+   ],
+   [
+    "2021-12-31",
+    11527698.0
+   ],
+   [
+    "2022-12-31",
+    36098624.0
+   ],
+   [
+    "2023-12-31",
+    37224190.0
+   ],
+   [
+    "2024-12-31",
+    44497002.0
+   ],
+   [
+    "2025-12-31",
+    31415037.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2024-12-31",
+    1799900.0
+   ],
+   [
+    "2025-12-31",
+    1740471.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

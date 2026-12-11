@@ -1,0 +1,643 @@
+{
+ "sym": "KRK.WA",
+ "isin": "PLKRK0000010",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://en.kruk.eu/media/article/file/grupakruk_sf_31122017_final_mgw_2_final_ang.pdf#page=91 S. 91 (KRUK Konzernabschluss 2017; Vergleichswert; In Tsd. berichtet; in Stk umgerechnet, Praezision 1000 Stk.)",
+   "2018": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=91 S. 91 (KRUK Konzernabschluss 2019; Vergleichswert; In Tsd. berichtet; in Stk umgerechnet, Praezision 1000 Stk.)",
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=91 S. 91 (KRUK Konzernabschluss 2019; In Tsd. berichtet; in Stk umgerechnet, Praezision 1000 Stk.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=102 S. 102 (KRUK Konzernabschluss 2020; In Tsd. berichtet; in Stk umgerechnet, Praezision 1000 Stk.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=97 S. 97 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Gewichtete verwaesserte Aktien; Quelle in Tsd. Stk, auf 100)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=86 S. 86 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Gewichtete verwaesserte Aktien; Quelle in Tsd. Stk, auf 100)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=86 S. 86 (KRUK Consolidated financial statements 2023; Gewichtete verwaesserte Aktien; Quelle in Tsd. Stk, auf 1000 Stk gerundet b)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=85 S. 85 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Gewichtete verwaesserte Aktien; Quelle in Tsd. Stk, auf 100)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=85 S. 85 (KRUK Consolidated financial statements 2025; Gewichtete verwaesserte Aktien; Quelle in Tsd. Stk, auf 1000 Stk gerundet b)"
+  },
+  "abschreibungen": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2019; )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Depreciation and amortisation)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Depreciation and amortisation)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Depreciation and amortisation)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Depreciation and amortisation)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Depreciation and amortisation)"
+  },
+  "aktienrueckkaeufe": {
+   "2019": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=10 S. 10 (KRUK Konzernabschluss 2020; Vergleichswert; Expliziter Strich in CF-Zeile Share buyback.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=7 S. 7 (KRUK Konzernabschluss 2021; Vergleichswert; CF exakter Betrag in Tsd.; ersetzt gerundeten IR-Wert 95 Mio.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=7 S. 7 (KRUK Konzernabschluss 2021; Expliziter Strich in CF-Zeile Share buyback; Einziehung eigener Aktien ist kein erneuter Kau)"
+  },
+  "bilanzsumme": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=5 S. 5 (KRUK Konzernabschluss 2019; 2019 Vergleich 2020 restated, Betrag unveraendert.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=6 S. 6 (KRUK Konzernabschluss 2020; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2022; Vergleichsjahr; )",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; Vergleichsjahr; )",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; )",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Restated; )",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; )"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Keine Bardividende; stattdessen Rueckkauf am 2020-11-18 laut IR (DPS N/A))",
+   "2020": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2021-07-02)",
+   "2021": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2022-04-28)",
+   "2022": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2023-09-28)",
+   "2023": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2024-05-20)",
+   "2024": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2025-09-25)",
+   "2025": "https://en.kruk.eu/investor-relations/dividend-policy HTML, Dividendenhistorie (KRUK IR Dividend policy; Gewinnjahr; Zahltag 2026-06-03)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=90 S. 90 (KRUK Konzernabschluss 2019; Mutteraktionaere laut EPS-Note; Konzern-CF inkl Minderheiten weicht ab.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=102 S. 102 (KRUK Konzernabschluss 2020; Mutteraktionaere explizit null; 667 Tsd. an Minderheiten laut S.9-10.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=97 S. 97 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Muttergesellschaft; Zahlungsjahr; Note EPS, nicht Konzern-C)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=86 S. 86 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Muttergesellschaft; Zahlungsjahr; Note EPS, nicht Konzern-C)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=86 S. 86 (KRUK Consolidated financial statements 2023; Muttergesellschaft; Zahlungsjahr; Note EPS, nicht Konzern-CF inkl. weiterer)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=85 S. 85 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Muttergesellschaft; Zahlungsjahr; Note EPS, nicht Konzern-C)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=85 S. 85 (KRUK Consolidated financial statements 2025; Muttergesellschaft; Zahlungsjahr; Note EPS, nicht Konzern-CF inkl. weiterer)"
+  },
+  "eigenkapital": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=5 S. 5 (KRUK Konzernabschluss 2019; 2019 Vergleich 2020 restated, Betrag unveraendert.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=6 S. 6 (KRUK Konzernabschluss 2020; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Gesamt inkl. Minderheiten)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Gesamt inkl. Minderheiten)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; Gesamt inkl. Minderheiten)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Restated; Gesamt inkl. Minderheiten)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; Gesamt inkl. Minderheiten)"
+  },
+  "eps_verw": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2019; )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; )",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; )",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; )",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; )",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; )"
+  },
+  "gewinn": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2019; )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Eigentuemern der Mutter zurechenbar)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Eigentuemern der Mutter zurechenbar)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Eigentuemern der Mutter zurechenbar)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Eigentuemern der Mutter zurechenbar)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Eigentuemern der Mutter zurechenbar)"
+  },
+  "liquide_mittel": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=5 S. 5 (KRUK Konzernabschluss 2019; 2019 Vergleich 2020 restated, Betrag unveraendert.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=6 S. 6 (KRUK Konzernabschluss 2020; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2022; Vergleichsjahr; )",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; Vergleichsjahr; )",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2023; )",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Restated; )",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=5 S. 5 (KRUK Consolidated financial statements 2025; )"
+  },
+  "operativer_cf": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=8 S. 8 (KRUK Konzernabschluss 2019; Forderungsportfolios Teil CFO.)",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=7 S. 7 (KRUK Konzernabschluss 2021; Vergleichswert; Forderungsportfolios Teil CFO.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2022; Vergleichsjahr; )",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2023; Vergleichsjahr; )",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2023; )",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Restated; )",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2025; )"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2019; )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; )",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; )",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; )",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; )",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; )"
+  },
+  "steuern": {
+   "2019": "https://en.kruk.eu/media/article/file/ssfraportrocznygkkruk2019eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2019; )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; )",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Steueraufwand)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Steueraufwand)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Steueraufwand)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Steuerertrag als negativer Steueraufwand)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Steueraufwand)"
+  },
+  "umsatz": {
+   "2019": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2020_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2020; Vergleichswert; Restated operating income inkl anderer Ertraege, Fair Value und ECL, analog )",
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=3 S. 3 (KRUK Konzernabschluss 2021; Vergleichswert; Operating income inkl ECL und Fair Value.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Total revenue inkl. Bewertung der Forderungsportfolios)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Total revenue inkl. Bewertung der Forderungsportfolios)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2023; Total revenue inkl. Bewertung der Forderungsportfolios)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Total revenue inkl. Bewertung der Forderungsportfolios)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=3 S. 3 (KRUK Consolidated financial statements 2025; Total revenue inkl. Bewertung der Forderungsportfolios)"
+  },
+  "capex": {
+   "2020": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2021_raportroczny_eng.pdf#page=7 S. 7 (KRUK Konzernabschluss 2021; Vergleichswert; Cash-Kauf Sachanlagen und immaterielle Anlagen.)",
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Kauf Sachanlagen und immaterielle Anlagen; Forderungsportfo)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Kauf Sachanlagen und immaterielle Anlagen; Forderungsportfo)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2023; Kauf Sachanlagen und immaterielle Anlagen; Forderungsportfolios im CFO)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Restated; Kauf Sachanlagen und immaterielle Anlagen; Forder)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=7 S. 7 (KRUK Consolidated financial statements 2025; Kauf Sachanlagen und immaterielle Anlagen; Forderungsportfolios im CFO)"
+  },
+  "ebitda": {
+   "2021": "https://en.kruk.eu/media/article/file/krukdirectorsreportonoperations_2022_.pdf#page=38 S. 37 (PDF 38) (KRUK Directors report 22; Standard-EBITDA laut Lagebericht, nicht Cash EBITDA)",
+   "2022": "https://en.kruk.eu/media/article/file/cgkrukdro2023p3.pdf#page=31 S. 23 (PDF 31) (KRUK Directors report 23; Standard-EBITDA laut Lagebericht, nicht Cash EBITDA)",
+   "2023": "https://en.kruk.eu/media/article/file/cgkrukdro2023p3.pdf#page=31 S. 23 (PDF 31) (KRUK Directors report 23; Standard-EBITDA laut Lagebericht, nicht Cash EBITDA)",
+   "2024": "https://en.kruk.eu/media/article/file/cgkruk2025dro.pdf#page=35 S. 28 (PDF 35) (KRUK Directors report 25; Standard-EBITDA laut Lagebericht, nicht Cash EBITDA)",
+   "2025": "https://en.kruk.eu/media/article/file/cgkruk2025dro.pdf#page=35 S. 28 (PDF 35) (KRUK Directors report 25; Standard-EBITDA laut Lagebericht, nicht Cash EBITDA)"
+  },
+  "zinsaufwand": {
+   "2021": "https://en.kruk.eu/media/article/file/grupakruk_ssf_2022_raportroczny_eng.pdf#page=60 S. 60 (KRUK Consolidated financial statements 2022; Vergleichsjahr; Zinsaufwand Finanzverbindlichkeiten zu fortgefuehrten Ansch)",
+   "2022": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=53 S. 53 (KRUK Consolidated financial statements 2023; Vergleichsjahr; Zinsaufwand Finanzverbindlichkeiten zu fortgefuehrten Ansch)",
+   "2023": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2023.pdf#page=53 S. 53 (KRUK Consolidated financial statements 2023; Zinsaufwand Finanzverbindlichkeiten zu fortgefuehrten Anschaffungskosten, o)",
+   "2024": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=40 S. 40 (KRUK Consolidated financial statements 2025; Vergleichsjahr; Zinsaufwand Finanzverbindlichkeiten zu fortgefuehrten Ansch)",
+   "2025": "https://en.kruk.eu/media/article/file/consolidatedfinancialstatementskrukgroupye2025.pdf#page=40 S. 40 (KRUK Consolidated financial statements 2025; Zinsaufwand Finanzverbindlichkeiten zu fortgefuehrten Anschaffungskosten, o)"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    18355000.0
+   ],
+   [
+    "2018-12-31",
+    19308000.0
+   ],
+   [
+    "2019-12-31",
+    19326000.0
+   ],
+   [
+    "2020-12-31",
+    19259000.0
+   ],
+   [
+    "2021-12-31",
+    19407000.0
+   ],
+   [
+    "2022-12-31",
+    19772000.0
+   ],
+   [
+    "2023-12-31",
+    20343000.0
+   ],
+   [
+    "2024-12-31",
+    20484000.0
+   ],
+   [
+    "2025-12-31",
+    20475000.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    10248233.0
+   ],
+   [
+    "2020-12-31",
+    10475470.0
+   ],
+   [
+    "2021-12-31",
+    10592137.0
+   ],
+   [
+    "2022-12-31",
+    10923354.0
+   ],
+   [
+    "2023-12-31",
+    12835191.0
+   ],
+   [
+    "2024-12-31",
+    14510442.0
+   ],
+   [
+    "2025-12-31",
+    15421292.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    21347966.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    1136984120.0
+   ],
+   [
+    "2020-12-31",
+    1018275544.0
+   ],
+   [
+    "2021-12-31",
+    1285518502.0
+   ],
+   [
+    "2022-12-31",
+    1640976329.0
+   ],
+   [
+    "2023-12-31",
+    2287937550.0
+   ],
+   [
+    "2024-12-31",
+    2724883977.0
+   ],
+   [
+    "2025-12-31",
+    3087461028.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    2.4758
+   ],
+   [
+    "2021-12-31",
+    2.8476
+   ],
+   [
+    "2022-12-31",
+    3.201
+   ],
+   [
+    "2023-12-31",
+    3.963
+   ],
+   [
+    "2024-12-31",
+    4.1804
+   ],
+   [
+    "2025-12-31",
+    4.7174
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    22024522.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    45154859.0
+   ],
+   [
+    "2022-12-31",
+    53063453.0
+   ],
+   [
+    "2023-12-31",
+    63801008.0
+   ],
+   [
+    "2024-12-31",
+    80760450.0
+   ],
+   [
+    "2025-12-31",
+    82377406.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    460226696.0
+   ],
+   [
+    "2020-12-31",
+    448156677.0
+   ],
+   [
+    "2021-12-31",
+    565647937.0
+   ],
+   [
+    "2022-12-31",
+    695030123.0
+   ],
+   [
+    "2023-12-31",
+    873559166.0
+   ],
+   [
+    "2024-12-31",
+    1059334971.0
+   ],
+   [
+    "2025-12-31",
+    1261896233.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    3.3274
+   ],
+   [
+    "2020-12-31",
+    0.9498
+   ],
+   [
+    "2021-12-31",
+    7.842
+   ],
+   [
+    "2022-12-31",
+    8.6874
+   ],
+   [
+    "2023-12-31",
+    10.6496
+   ],
+   [
+    "2024-12-31",
+    12.1766
+   ],
+   [
+    "2025-12-31",
+    12.4987
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    64312358.0
+   ],
+   [
+    "2020-12-31",
+    18310860.0
+   ],
+   [
+    "2021-12-31",
+    152186376.0
+   ],
+   [
+    "2022-12-31",
+    171780556.0
+   ],
+   [
+    "2023-12-31",
+    216631746.0
+   ],
+   [
+    "2024-12-31",
+    249420566.0
+   ],
+   [
+    "2025-12-31",
+    255918777.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    35302105.0
+   ],
+   [
+    "2020-12-31",
+    31921398.0
+   ],
+   [
+    "2021-12-31",
+    43325720.0
+   ],
+   [
+    "2022-12-31",
+    43189198.0
+   ],
+   [
+    "2023-12-31",
+    89517456.0
+   ],
+   [
+    "2024-12-31",
+    50243275.0
+   ],
+   [
+    "2025-12-31",
+    50374082.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    48548280.0
+   ],
+   [
+    "2020-12-31",
+    167343743.0
+   ],
+   [
+    "2021-12-31",
+    -63260832.0
+   ],
+   [
+    "2022-12-31",
+    -121160709.0
+   ],
+   [
+    "2023-12-31",
+    -172887912.0
+   ],
+   [
+    "2024-12-31",
+    -115921663.0
+   ],
+   [
+    "2025-12-31",
+    69186011.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    102461158.0
+   ],
+   [
+    "2020-12-31",
+    74783150.0
+   ],
+   [
+    "2021-12-31",
+    188298435.0
+   ],
+   [
+    "2022-12-31",
+    222538898.0
+   ],
+   [
+    "2023-12-31",
+    292199024.0
+   ],
+   [
+    "2024-12-31",
+    328030891.0
+   ],
+   [
+    "2025-12-31",
+    372149388.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    8645020.0
+   ],
+   [
+    "2020-12-31",
+    27783415.0
+   ],
+   [
+    "2021-12-31",
+    17316518.0
+   ],
+   [
+    "2022-12-31",
+    12524683.0
+   ],
+   [
+    "2023-12-31",
+    11729062.0
+   ],
+   [
+    "2024-12-31",
+    -14834192.0
+   ],
+   [
+    "2025-12-31",
+    11895536.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    296177268.0
+   ],
+   [
+    "2020-12-31",
+    260589677.0
+   ],
+   [
+    "2021-12-31",
+    381733799.0
+   ],
+   [
+    "2022-12-31",
+    457904648.0
+   ],
+   [
+    "2023-12-31",
+    570805697.0
+   ],
+   [
+    "2024-12-31",
+    675264969.0
+   ],
+   [
+    "2025-12-31",
+    752572794.0
+   ]
+  ],
+  "capex": [
+   [
+    "2020-12-31",
+    3820352.0
+   ],
+   [
+    "2021-12-31",
+    3519687.0
+   ],
+   [
+    "2022-12-31",
+    7310120.0
+   ],
+   [
+    "2023-12-31",
+    9384262.0
+   ],
+   [
+    "2024-12-31",
+    10028344.0
+   ],
+   [
+    "2025-12-31",
+    22019467.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2021-12-31",
+    198890572.0
+   ],
+   [
+    "2022-12-31",
+    233462251.0
+   ],
+   [
+    "2023-12-31",
+    305034216.0
+   ],
+   [
+    "2024-12-31",
+    342541333.0
+   ],
+   [
+    "2025-12-31",
+    387570681.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2021-12-31",
+    17034602.0
+   ],
+   [
+    "2022-12-31",
+    42840255.0
+   ],
+   [
+    "2023-12-31",
+    78529872.0
+   ],
+   [
+    "2024-12-31",
+    109415549.0
+   ],
+   [
+    "2025-12-31",
+    112539276.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

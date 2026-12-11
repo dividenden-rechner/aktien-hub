@@ -1,0 +1,680 @@
+{
+ "sym": "SNK.WA",
+ "isin": "PLSTLSK00016",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://www.sanokrubber.com/storage/file/core_files/2018/3/20/2ca495c861787a7ed9d63b80e2eac716/RS2017.pdf#page=6 S. 4 (Konzernabschluss 2017; Vergleich 2016 restated wegen finaler Kaufpreisallokation QMRP (Note 9); Originaltext, Screenshot)",
+   "2017": "https://www.sanokrubber.com/wp-content/uploads/RS2018.pdf S. 4 (PDF 6) (Konzernbericht 2018; Vergleichsspalte; Explizit gewichtete verwaesserte Aktienanzahl.)",
+   "2018": "https://www.sanokrubber.com/wp-content/uploads/RS2018.pdf S. 4 (PDF 6) (Konzernbericht 2018; Explizit gewichtete verwaesserte Aktienanzahl.)",
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verw)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verw)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verwaesserte Aktienanz)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verw)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verwaesserte Aktienanz)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verw)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit gewichtete verwaesserte Aktienanz)"
+  },
+  "abschreibungen": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Abschreibungen laut CF-U)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Abschreibungen laut CF-U)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Abschreibungen laut CF-Ueberleitung.)"
+  },
+  "bilanzsumme": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung;  Vergleich 2022 nach Aus)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )"
+  },
+  "bruttogewinn": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )"
+  },
+  "capex": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachan)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachan)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachanlagen und immateri)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachan)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachanlagen und immateri)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachan)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Auszahlungen fuer Sachanlagen und immateri)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 21 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gewinnverwendung: gesamt)",
+   "2020": "https://www.sanokrubber.com/en/sanok-rc-sa-on-the-wse-shares-and-liabilities/ HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; IR-HV-Beschluss, Zahltag 2021-07-20.)",
+   "2021": "https://sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2022-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 20 (Konzernbericht 2022; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gewinnverwendung GJ 2021)",
+   "2022": "https://www.sanokrubber.com/en/sanok-rc-sa-on-the-wse-shares-and-liabilities/ HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; IR-HV-Beschluss, Zahltag 2023-07-20.)",
+   "2023": "https://www.sanokrubber.com/en/sanok-rc-sa-on-the-wse-shares-and-liabilities/ HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; IR-HV-Beschluss, Zahltag 2024-10-08.)",
+   "2024": "https://www.sanokrubber.com/en/sanok-rc-sa-on-the-wse-shares-and-liabilities/ HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; IR-HV-Beschluss, Zahltag 2025-09-24.)",
+   "2025": "https://www.sanokrubber.com/en/sanok-rc-sa-on-the-wse-shares-and-liabilities/ HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; IR-HV-Beschluss, Zahltag 2026-09-24. Zahlungsvollzug nicht unabhaengig bestaetigt.)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlung)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlung)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlungen an Eigentuemer )",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlung)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlungen an Eigentuemer )",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlung)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zahlungsjahr, Auszahlungen an Eigentuemer )"
+  },
+  "ebitda": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf Lagebericht S. 5 (PDF 56) (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizite EBITDA-Angabe )",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf Lagebericht S. 5 (PDF 56) (Konzernbericht 2020; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizite EBITDA-Angabe des Unternehmens, )",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Sprawozdanie-o-wynagrodzeniach-1.pdf#page=8 S. 7 (Verguetungsbericht 2025, explizites EBITDA der Gruppe in historischer Tabelle.)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf Lagebericht S. 5 (PDF 53) (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizite EBITDA-Angabe )",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf Lagebericht S. 5 (PDF 53) (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizite EBITDA-Angabe des Unternehmens, )",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2024-plik-pdf-niestanowiacy-wersji-nieoficjalnej.pdf#page=56 S. 5 (Konzernlagebericht 2024, explizites EBITDA; Unternehmens-PDF-Lesefassung, nicht rechtsverbindliche ESEF-Fassung; aufgege)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/Sprawozdanie-o-wynagrodzeniach-1.pdf#page=8 S. 7 (Verguetungsbericht 2025, explizites EBITDA der Gruppe; aufgegebene Bereiche getrennt dargestellt; historische Vergleichb)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital in)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital in)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital inkl. Minderheiten.)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital in)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital inkl. Minderheiten.)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital in)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Gesamtes Eigenkapital inkl. Minderheiten.)"
+  },
+  "eps_verw": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichte)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichte)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichtet, nicht aus Gewin)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichte)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichtet, nicht aus Gewin)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichte)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Verwaessert wie berichtet, nicht aus Gewin)"
+  },
+  "gewinn": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentue)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentue)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentuemer der Muttergese)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentue)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentuemer der Muttergese)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentue)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zurechenbar den Eigentuemer der Muttergese)"
+  },
+  "liquide_mittel": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmit)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmit)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmittel.)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmit)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmittel.)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmit)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Bilanzposten Zahlungsmittel.)"
+  },
+  "operativer_cf": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiese)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiese)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiesen.)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiese)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiesen.)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiese)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Netto-CFO wie ausgewiesen.)"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )"
+  },
+  "schulden_kurz": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene ku)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene ku)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene kurzfristige Kredite)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene ku)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene kurzfristige Kredite)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene ku)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene kurzfristige Kredite)"
+  },
+  "schulden_lang": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene la)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene la)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 5 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene langfristige Kredite)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene la)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene langfristige Kredite)",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene la)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 6 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Explizit ausgewiesene langfristige Kredite)"
+  },
+  "steuern": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Steueraufwand positiv; n)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Steueraufwand positiv; n)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Steueraufwand positiv; negativer Wert = St)"
+  },
+  "umsatz": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 4 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; )"
+  },
+  "zinsaufwand": {
+   "2019": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 23 (Konzernbericht 2020; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zinsaufwand laut Finanzk)",
+   "2020": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 23 (Konzernbericht 2021; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zinsaufwand laut Finanzk)",
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2021-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf S. 23 (Konzernbericht 2021; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Zinsaufwand laut Finanzkosten-Note, nicht )"
+  },
+  "aktienrueckkaeufe": {
+   "2021": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany-2022-plik-pdf-nie-stanowiacy-wersji-oficjalnej.pdf#page=6 S. 6 (Konzernabschluss 2022; vom Emittenten veroeffentlichte PDF-Lesefassung, nicht rechtsverbindliche ESEF-Fassung. Vergleich)",
+   "2022": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Erwerb eigener Aktien la)",
+   "2023": "https://www.sanokrubber.com/wp-content/uploads/Raport-skonsolidowany_2023-plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2023; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Erwerb eigener Aktien laut CF, expliziter )",
+   "2024": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Vergleichsspalte; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Erwerb eigener Aktien la)",
+   "2025": "https://www.sanokrubber.com/wp-content/uploads/25-Sanok-RC-skonsolidowane_plik-nie-stanowiacy-wersji-oficjalnej.pdf S. 7 (Konzernbericht 2025; Unternehmens-PDF, nicht rechtsverbindliche ESEF-Fassung; Erwerb eigener Aktien laut CF, expliziter )"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    27957194.0
+   ],
+   [
+    "2017-12-31",
+    27957194.0
+   ],
+   [
+    "2018-12-31",
+    27509164.0
+   ],
+   [
+    "2019-12-31",
+    27509164.0
+   ],
+   [
+    "2020-12-31",
+    27509164.0
+   ],
+   [
+    "2021-12-31",
+    27509164.0
+   ],
+   [
+    "2022-12-31",
+    27239609.0
+   ],
+   [
+    "2023-12-31",
+    26881922.0
+   ],
+   [
+    "2024-12-31",
+    25570499.0
+   ],
+   [
+    "2025-12-31",
+    26881922.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    12964621.0
+   ],
+   [
+    "2020-12-31",
+    14043518.0
+   ],
+   [
+    "2021-12-31",
+    13872403.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    224267995.0
+   ],
+   [
+    "2020-12-31",
+    220229620.0
+   ],
+   [
+    "2021-12-31",
+    204413844.0
+   ],
+   [
+    "2022-12-31",
+    217173774.0
+   ],
+   [
+    "2023-12-31",
+    237307063.0
+   ],
+   [
+    "2024-12-31",
+    281813333.0
+   ],
+   [
+    "2025-12-31",
+    289037432.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2019-12-31",
+    39830894.0
+   ],
+   [
+    "2020-12-31",
+    38238629.0
+   ],
+   [
+    "2021-12-31",
+    45709711.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    27525708.0
+   ],
+   [
+    "2020-12-31",
+    10664080.0
+   ],
+   [
+    "2021-12-31",
+    8570749.0
+   ],
+   [
+    "2022-12-31",
+    16472096.0
+   ],
+   [
+    "2023-12-31",
+    14498127.0
+   ],
+   [
+    "2024-12-31",
+    24979820.0
+   ],
+   [
+    "2025-12-31",
+    15516819.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.2251
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.2561
+   ],
+   [
+    "2023-12-31",
+    0.2642
+   ],
+   [
+    "2024-12-31",
+    0.3484
+   ],
+   [
+    "2025-12-31",
+    0.283
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    6255092.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    5888488.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    6889308.0
+   ],
+   [
+    "2024-12-31",
+    6960154.0
+   ],
+   [
+    "2025-12-31",
+    8905200.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2019-12-31",
+    20454583.0
+   ],
+   [
+    "2020-12-31",
+    23964414.0
+   ],
+   [
+    "2021-12-31",
+    22601525.0
+   ],
+   [
+    "2022-12-31",
+    25545087.0
+   ],
+   [
+    "2023-12-31",
+    33292192.0
+   ],
+   [
+    "2024-12-31",
+    32630438.0
+   ],
+   [
+    "2025-12-31",
+    34974758.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    110648374.0
+   ],
+   [
+    "2020-12-31",
+    109229116.0
+   ],
+   [
+    "2021-12-31",
+    109209902.0
+   ],
+   [
+    "2022-12-31",
+    116946889.0
+   ],
+   [
+    "2023-12-31",
+    136682337.0
+   ],
+   [
+    "2024-12-31",
+    137203977.0
+   ],
+   [
+    "2025-12-31",
+    142072968.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    0.4351
+   ],
+   [
+    "2020-12-31",
+    0.2971
+   ],
+   [
+    "2021-12-31",
+    0.2431
+   ],
+   [
+    "2022-12-31",
+    0.4439
+   ],
+   [
+    "2023-12-31",
+    0.6055
+   ],
+   [
+    "2024-12-31",
+    0.4831
+   ],
+   [
+    "2025-12-31",
+    0.3609
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    11974771.0
+   ],
+   [
+    "2020-12-31",
+    8151389.0
+   ],
+   [
+    "2021-12-31",
+    6670276.0
+   ],
+   [
+    "2022-12-31",
+    12076123.0
+   ],
+   [
+    "2023-12-31",
+    16301972.0
+   ],
+   [
+    "2024-12-31",
+    12349402.0
+   ],
+   [
+    "2025-12-31",
+    9763524.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    18729327.0
+   ],
+   [
+    "2020-12-31",
+    24125929.0
+   ],
+   [
+    "2021-12-31",
+    17737388.0
+   ],
+   [
+    "2022-12-31",
+    19565459.0
+   ],
+   [
+    "2023-12-31",
+    28340823.0
+   ],
+   [
+    "2024-12-31",
+    10663626.0
+   ],
+   [
+    "2025-12-31",
+    28654110.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    19662516.0
+   ],
+   [
+    "2020-12-31",
+    34488725.0
+   ],
+   [
+    "2021-12-31",
+    16428273.0
+   ],
+   [
+    "2022-12-31",
+    19692467.0
+   ],
+   [
+    "2023-12-31",
+    41362046.0
+   ],
+   [
+    "2024-12-31",
+    29005789.0
+   ],
+   [
+    "2025-12-31",
+    36704379.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    7489962.0
+   ],
+   [
+    "2020-12-31",
+    9920896.0
+   ],
+   [
+    "2021-12-31",
+    8729122.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2019-12-31",
+    21127843.0
+   ],
+   [
+    "2020-12-31",
+    41774240.0
+   ],
+   [
+    "2021-12-31",
+    31711806.0
+   ],
+   [
+    "2022-12-31",
+    4095026.0
+   ],
+   [
+    "2023-12-31",
+    10462035.0
+   ],
+   [
+    "2024-12-31",
+    10131696.0
+   ],
+   [
+    "2025-12-31",
+    8501303.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2019-12-31",
+    41905187.0
+   ],
+   [
+    "2020-12-31",
+    19701515.0
+   ],
+   [
+    "2021-12-31",
+    10335443.0
+   ],
+   [
+    "2022-12-31",
+    38438942.0
+   ],
+   [
+    "2023-12-31",
+    25552944.0
+   ],
+   [
+    "2024-12-31",
+    64064561.0
+   ],
+   [
+    "2025-12-31",
+    62903814.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    -4639779.0
+   ],
+   [
+    "2020-12-31",
+    9903.0
+   ],
+   [
+    "2021-12-31",
+    1511879.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    244840002.0
+   ],
+   [
+    "2020-12-31",
+    219684859.0
+   ],
+   [
+    "2021-12-31",
+    256655891.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2019-12-31",
+    861873.0
+   ],
+   [
+    "2020-12-31",
+    780095.0
+   ],
+   [
+    "2021-12-31",
+    727901.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    2396446.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    7503375.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}
