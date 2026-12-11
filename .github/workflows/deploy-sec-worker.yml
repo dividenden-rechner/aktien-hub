@@ -1,0 +1,39 @@
+name: SEC-Trigger (Cloudflare Worker) veröffentlichen
+# Veröffentlicht den Worker, der jede Minute die SEC prüft. Nur bei Änderungen am Worker oder an der Firmenliste.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/sec-worker/**"
+      - "data/sec/fundamentals.json"
+      - ".github/workflows/deploy-sec-worker.yml"
+  workflow_dispatch:
+concurrency:
+  group: deploy-sec-worker
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Firmenliste (CIKs) erzeugen
+        run: |
+          python3 -c "
+          import json
+          d = json.load(open('data/sec/fundamentals.json'))['firmen']
+          ciks = sorted({int(v['cik']) for v in d.values() if v.get('cik')})
+          json.dump(ciks, open('tools/sec-worker/ciks.json', 'w'))
+          print(len(ciks), 'CIKs')"
+      - name: Worker veröffentlichen
+        working-directory: tools/sec-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN2 }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH_TOKEN_SECRET: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          echo "$GH_TOKEN_SECRET" | npx --yes wrangler@3 secret put GH_TOKEN
+          npx --yes wrangler@3 deploy --var SEC_USER_AGENT:"${{ secrets.SEC_UA }}"
