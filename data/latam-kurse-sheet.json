@@ -1,0 +1,1001 @@
+{
+ "stand": "11.12.2026 13:26 (Berlin)",
+ "quelle": "Eigene Brasilien-Liste (Google Sheets)",
+ "waehrung": "BRL",
+ "anzahl": 331,
+ "kurse": {
+  "AALR3.SA": {
+   "kurs": 0.45
+  },
+  "ABCB4.SA": {
+   "kurs": 23.15
+  },
+  "ABEV3.SA": {
+   "kurs": 15.59
+  },
+  "AERI3.SA": {
+   "kurs": 1.62
+  },
+  "AFLT3.SA": {
+   "kurs": 6.7
+  },
+  "AGRO3.SA": {
+   "kurs": 15.19
+  },
+  "AGXY3.SA": {
+   "kurs": 0.19
+  },
+  "AHEB3.SA": {
+   "kurs": 23.0
+  },
+  "ALLD3.SA": {
+   "kurs": 7.4
+  },
+  "ALOS3.SA": {
+   "kurs": 26.86
+  },
+  "ALPA3.SA": {
+   "kurs": 8.8
+  },
+  "ALPK3.SA": {
+   "kurs": 3.7
+  },
+  "ALUP11.SA": {
+   "kurs": 32.46
+  },
+  "AMBP3.SA": {
+   "kurs": 0.11
+  },
+  "AMER3.SA": {
+   "kurs": 3.7
+  },
+  "AMOB3.SA": {
+   "kurs": 9.85
+  },
+  "ANIM3.SA": {
+   "kurs": 2.69
+  },
+  "ARML3.SA": {
+   "kurs": 4.47
+  },
+  "ARND3.SA": {
+   "kurs": 0.73
+  },
+  "ASAI3.SA": {
+   "kurs": 9.87
+  },
+  "ATED3.SA": {
+   "kurs": 0.69
+  },
+  "AUAU3.SA": {
+   "kurs": 4.5
+  },
+  "AURE3.SA": {
+   "kurs": 11.57
+  },
+  "AVLL3.SA": {
+   "kurs": 4.59
+  },
+  "AXIA3.SA": {
+   "kurs": 46.47
+  },
+  "AZEV3.SA": {
+   "kurs": 10.25
+  },
+  "AZTE3.SA": {
+   "kurs": 0.62
+  },
+  "AZUL3.SA": {
+   "kurs": 11.37
+  },
+  "AZZA3.SA": {
+   "kurs": 13.63
+  },
+  "B1003.SA": {
+   "kurs": 37.0
+  },
+  "B3SA3.SA": {
+   "kurs": 14.95
+  },
+  "BALM3.SA": {
+   "kurs": 22.0
+  },
+  "BAZA3.SA": {
+   "kurs": 59.95
+  },
+  "BBAS3.SA": {
+   "kurs": 15.62
+  },
+  "BBDC3.SA": {
+   "kurs": 12.6
+  },
+  "BBSE3.SA": {
+   "kurs": 35.16
+  },
+  "BDLL3.SA": {
+   "kurs": 4.4
+  },
+  "BEEF3.SA": {
+   "kurs": 3.73
+  },
+  "BEES3.SA": {
+   "kurs": 9.01
+  },
+  "BGIP3.SA": {
+   "kurs": 48.3
+  },
+  "BHIA3.SA": {
+   "kurs": 0.6
+  },
+  "BIED3.SA": {
+   "kurs": 2.64
+  },
+  "BIOM3.SA": {
+   "kurs": 5.25
+  },
+  "BLAU3.SA": {
+   "kurs": 9.9
+  },
+  "BMEB3.SA": {
+   "kurs": 42.01
+  },
+  "BMGB4.SA": {
+   "kurs": 4.58
+  },
+  "BMIN3.SA": {
+   "kurs": 19.5
+  },
+  "BMKS3.SA": {
+   "kurs": 331.51
+  },
+  "BMOB3.SA": {
+   "kurs": 25.86
+  },
+  "BNBR3.SA": {
+   "kurs": 103.78
+  },
+  "BPAR3.SA": {
+   "kurs": 180.0
+  },
+  "BRAP3.SA": {
+   "kurs": 14.8
+  },
+  "BRAV3.SA": {
+   "kurs": 11.18
+  },
+  "BRBI11.SA": {
+   "kurs": 9.37
+  },
+  "BRKM3.SA": {
+   "kurs": 3.22
+  },
+  "BRSR3.SA": {
+   "kurs": 16.8
+  },
+  "BSLI3.SA": {
+   "kurs": 1.89
+  },
+  "CALI3.SA": {
+   "kurs": 28.12
+  },
+  "CAMB3.SA": {
+   "kurs": 6.47
+  },
+  "CAML3.SA": {
+   "kurs": 5.18
+  },
+  "CASH3.SA": {
+   "kurs": 3.69
+  },
+  "CASN3.SA": {
+   "kurs": 4.64
+  },
+  "CBAV3.SA": {
+   "kurs": 11.41
+  },
+  "CBEE3.SA": {
+   "kurs": 7.57
+  },
+  "CCTY3.SA": {
+   "kurs": 4.15
+  },
+  "CEBR3.SA": {
+   "kurs": 23.11
+  },
+  "CEDO3.SA": {
+   "kurs": 7.0
+  },
+  "CEEB3.SA": {
+   "kurs": 45.0
+  },
+  "CEED3.SA": {
+   "kurs": 9.0
+  },
+  "CEGR3.SA": {
+   "kurs": 94.9
+  },
+  "CGAS3.SA": {
+   "kurs": 114.0
+  },
+  "CGRA3.SA": {
+   "kurs": 21.68
+  },
+  "CLSC3.SA": {
+   "kurs": 156.11
+  },
+  "CMIG3.SA": {
+   "kurs": 17.0
+  },
+  "COCE3.SA": {
+   "kurs": 30.5
+  },
+  "COGN3.SA": {
+   "kurs": 1.71
+  },
+  "CPFE3.SA": {
+   "kurs": 41.31
+  },
+  "CPLE3.SA": {
+   "kurs": 14.83
+  },
+  "CRPG3.SA": {
+   "kurs": 17.0
+  },
+  "CSAN3.SA": {
+   "kurs": 3.15
+  },
+  "CSED3.SA": {
+   "kurs": 3.29
+  },
+  "CSMG3.SA": {
+   "kurs": 60.8
+  },
+  "CSUD3.SA": {
+   "kurs": 13.67
+  },
+  "CTAX3.SA": {
+   "kurs": 1.02
+  },
+  "CTKA3.SA": {
+   "kurs": 34.16
+  },
+  "CURY3.SA": {
+   "kurs": 24.28
+  },
+  "CVCB3.SA": {
+   "kurs": 0.73
+  },
+  "CXSE3.SA": {
+   "kurs": 18.6
+  },
+  "CYRE3.SA": {
+   "kurs": 19.8
+  },
+  "DASA3.SA": {
+   "kurs": 3.0
+  },
+  "DESK3.SA": {
+   "kurs": 20.08
+  },
+  "DEXP3.SA": {
+   "kurs": 6.65
+  },
+  "DIRR3.SA": {
+   "kurs": 8.69
+  },
+  "DMVF3.SA": {
+   "kurs": 4.32
+  },
+  "DOHL3.SA": {
+   "kurs": 6.17
+  },
+  "DOTZ3.SA": {
+   "kurs": 4.6
+  },
+  "DTCY3.SA": {
+   "kurs": 1.75
+  },
+  "DXCO3.SA": {
+   "kurs": 4.58
+  },
+  "EALT3.SA": {
+   "kurs": 10.36
+  },
+  "ECOM3.SA": {
+   "kurs": 0.8
+  },
+  "ECOR3.SA": {
+   "kurs": 6.43
+  },
+  "EGIE3.SA": {
+   "kurs": 25.15
+  },
+  "EKTR3.SA": {
+   "kurs": 51.52
+  },
+  "EMBJ3.SA": {
+   "kurs": 111.2
+  },
+  "ENEV3.SA": {
+   "kurs": 27.4
+  },
+  "ENGI3.SA": {
+   "kurs": 12.17
+  },
+  "ENJU3.SA": {
+   "kurs": 6.26
+  },
+  "ENMT3.SA": {
+   "kurs": 29.39
+  },
+  "EQTL3.SA": {
+   "kurs": 34.59
+  },
+  "ESPA3.SA": {
+   "kurs": 5.38
+  },
+  "ESTR4.SA": {
+   "kurs": 1.5
+  },
+  "ETER3.SA": {
+   "kurs": 3.53
+  },
+  "EUCA3.SA": {
+   "kurs": 18.15
+  },
+  "EVEN3.SA": {
+   "kurs": 2.81
+  },
+  "EZTC3.SA": {
+   "kurs": 9.72
+  },
+  "FASA3.SA": {
+   "kurs": 3.01
+  },
+  "FESA3.SA": {
+   "kurs": 7.86
+  },
+  "FHER3.SA": {
+   "kurs": 2.51
+  },
+  "FIGE3.SA": {
+   "kurs": 32.94
+  },
+  "FIQE3.SA": {
+   "kurs": 7.0
+  },
+  "FLRY3.SA": {
+   "kurs": 21.23
+  },
+  "FRAS3.SA": {
+   "kurs": 19.71
+  },
+  "FRIO3.SA": {
+   "kurs": 205.0
+  },
+  "GEPA3.SA": {
+   "kurs": 34.0
+  },
+  "GFSA3.SA": {
+   "kurs": 0.2
+  },
+  "GGBR3.SA": {
+   "kurs": 20.91
+  },
+  "GGPS3.SA": {
+   "kurs": 10.2
+  },
+  "GMAT3.SA": {
+   "kurs": 4.03
+  },
+  "GOAU3.SA": {
+   "kurs": 9.74
+  },
+  "GPAR3.SA": {
+   "kurs": 19.96
+  },
+  "GRND3.SA": {
+   "kurs": 3.6
+  },
+  "HAPV3.SA": {
+   "kurs": 6.64
+  },
+  "HBOR3.SA": {
+   "kurs": 1.17
+  },
+  "HBRE3.SA": {
+   "kurs": 1.43
+  },
+  "HBSA3.SA": {
+   "kurs": 3.45
+  },
+  "HBTS5.SA": {
+   "kurs": 32.52
+  },
+  "HETA3.SA": {
+   "kurs": 96.0
+  },
+  "HOOT4.SA": {
+   "kurs": 7.28
+  },
+  "HYPE3.SA": {
+   "kurs": 22.47
+  },
+  "IFCM3.SA": {
+   "kurs": 0.68
+  },
+  "IGTI3.SA": {
+   "kurs": 2.81
+  },
+  "INEP3.SA": {
+   "kurs": 0.93
+  },
+  "INTB3.SA": {
+   "kurs": 16.8
+  },
+  "IRBR3.SA": {
+   "kurs": 60.41
+  },
+  "ISAE3.SA": {
+   "kurs": 34.2
+  },
+  "ITSA3.SA": {
+   "kurs": 13.06
+  },
+  "ITUB3.SA": {
+   "kurs": 42.7
+  },
+  "JALL3.SA": {
+   "kurs": 2.12
+  },
+  "JFEN3.SA": {
+   "kurs": 2.41
+  },
+  "JHSF3.SA": {
+   "kurs": 9.58
+  },
+  "JOPA3.SA": {
+   "kurs": 19.94
+  },
+  "JSLG3.SA": {
+   "kurs": 5.94
+  },
+  "KEPL3.SA": {
+   "kurs": 8.16
+  },
+  "KLBN11.SA": {
+   "kurs": 14.16
+  },
+  "LAND3.SA": {
+   "kurs": 8.25
+  },
+  "LAVV3.SA": {
+   "kurs": 8.56
+  },
+  "LEVE3.SA": {
+   "kurs": 31.34
+  },
+  "LIGT3.SA": {
+   "kurs": 2.37
+  },
+  "LJQQ3.SA": {
+   "kurs": 1.03
+  },
+  "LOGG3.SA": {
+   "kurs": 18.79
+  },
+  "LOGN3.SA": {
+   "kurs": 26.7
+  },
+  "LPSB3.SA": {
+   "kurs": 0.97
+  },
+  "LREN3.SA": {
+   "kurs": 8.67
+  },
+  "LUPA3.SA": {
+   "kurs": 3.85
+  },
+  "LWSA3.SA": {
+   "kurs": 3.16
+  },
+  "MATD3.SA": {
+   "kurs": 4.79
+  },
+  "MDIA3.SA": {
+   "kurs": 14.89
+  },
+  "MDNE3.SA": {
+   "kurs": 17.14
+  },
+  "MEAL3.SA": {
+   "kurs": 0.74
+  },
+  "MELK3.SA": {
+   "kurs": 2.11
+  },
+  "MGLU3.SA": {
+   "kurs": 8.5
+  },
+  "MILS3.SA": {
+   "kurs": 16.57
+  },
+  "MMAQ3.SA": {
+   "kurs": 2550.01
+  },
+  "MNDL3.SA": {
+   "kurs": 18.5
+  },
+  "MNPR3.SA": {
+   "kurs": 3.64
+  },
+  "MOTV3.SA": {
+   "kurs": 15.91
+  },
+  "MOVI3.SA": {
+   "kurs": 5.42
+  },
+  "MRVE3.SA": {
+   "kurs": 5.16
+  },
+  "MSPA3.SA": {
+   "kurs": 37.4
+  },
+  "MTRE3.SA": {
+   "kurs": 3.22
+  },
+  "MTSA3.SA": {
+   "kurs": 76.0
+  },
+  "MULT3.SA": {
+   "kurs": 27.68
+  },
+  "MWET3.SA": {
+   "kurs": 24.5
+  },
+  "MYPK3.SA": {
+   "kurs": 9.86
+  },
+  "NATU3.SA": {
+   "kurs": 4.27
+  },
+  "NUTR3.SA": {
+   "kurs": 2.79
+  },
+  "OFSA3.SA": {
+   "kurs": 25.8
+  },
+  "ONCO3.SA": {
+   "kurs": 0.44
+  },
+  "OPCT3.SA": {
+   "kurs": 8.33
+  },
+  "ORVR3.SA": {
+   "kurs": 18.03
+  },
+  "OSXB3.SA": {
+   "kurs": 1.6
+  },
+  "PASS3.SA": {
+   "kurs": 21.81
+  },
+  "PATI3.SA": {
+   "kurs": 29.01
+  },
+  "PCAR3.SA": {
+   "kurs": 3.95
+  },
+  "PDGR3.SA": {
+   "kurs": 0.14
+  },
+  "PEAB3.SA": {
+   "kurs": 33.25
+  },
+  "PETR3.SA": {
+   "kurs": 46.92
+  },
+  "PFRM3.SA": {
+   "kurs": 7.99
+  },
+  "PGMN3.SA": {
+   "kurs": 2.62
+  },
+  "PINE3.SA": {
+   "kurs": 9.73
+  },
+  "PLPL3.SA": {
+   "kurs": 4.09
+  },
+  "PMAM3.SA": {
+   "kurs": 0.13
+  },
+  "PNVL3.SA": {
+   "kurs": 11.61
+  },
+  "POMO3.SA": {
+   "kurs": 2.92
+  },
+  "POSI3.SA": {
+   "kurs": 3.38
+  },
+  "PRIO3.SA": {
+   "kurs": 58.9
+  },
+  "PSSA3.SA": {
+   "kurs": 41.21
+  },
+  "PTBL3.SA": {
+   "kurs": 1.28
+  },
+  "QUAL3.SA": {
+   "kurs": 1.68
+  },
+  "RADL3.SA": {
+   "kurs": 15.81
+  },
+  "RAIL3.SA": {
+   "kurs": 15.33
+  },
+  "RANI3.SA": {
+   "kurs": 7.37
+  },
+  "RAPT3.SA": {
+   "kurs": 6.18
+  },
+  "RCSL3.SA": {
+   "kurs": 1.3
+  },
+  "RDOR3.SA": {
+   "kurs": 36.0
+  },
+  "RECV3.SA": {
+   "kurs": 9.52
+  },
+  "REDE3.SA": {
+   "kurs": 5.05
+  },
+  "RENT3.SA": {
+   "kurs": 27.16
+  },
+  "RIAA3.SA": {
+   "kurs": 5.04
+  },
+  "RNEW3.SA": {
+   "kurs": 0.63
+  },
+  "ROMI3.SA": {
+   "kurs": 5.48
+  },
+  "RPAD3.SA": {
+   "kurs": 7.5
+  },
+  "RSID3.SA": {
+   "kurs": 1.84
+  },
+  "RVEE3.SA": {
+   "kurs": 0.56
+  },
+  "SANB3.SA": {
+   "kurs": 13.32
+  },
+  "SAPR3.SA": {
+   "kurs": 7.27
+  },
+  "SAUD3.SA": {
+   "kurs": 15.23
+  },
+  "SBFG3.SA": {
+   "kurs": 3.62
+  },
+  "SBSP3.SA": {
+   "kurs": 27.56
+  },
+  "SCAR3.SA": {
+   "kurs": 10.63
+  },
+  "SEER3.SA": {
+   "kurs": 11.04
+  },
+  "SEQL3.SA": {
+   "kurs": 5.02
+  },
+  "SHUL3.SA": {
+   "kurs": 30.0
+  },
+  "SIMH3.SA": {
+   "kurs": 5.71
+  },
+  "SLCE3.SA": {
+   "kurs": 17.11
+  },
+  "SMFT3.SA": {
+   "kurs": 19.22
+  },
+  "SMTO3.SA": {
+   "kurs": 15.45
+  },
+  "SNSY3.SA": {
+   "kurs": 9.89
+  },
+  "SOJA3.SA": {
+   "kurs": 4.15
+  },
+  "SOND3.SA": {
+   "kurs": 38.66
+  },
+  "SUZB3.SA": {
+   "kurs": 50.34
+  },
+  "SYNE3.SA": {
+   "kurs": 2.81
+  },
+  "TAEE3.SA": {
+   "kurs": 12.8
+  },
+  "TASA3.SA": {
+   "kurs": 4.91
+  },
+  "TCSA3.SA": {
+   "kurs": 6.35
+  },
+  "TECN3.SA": {
+   "kurs": 8.97
+  },
+  "TELB3.SA": {
+   "kurs": 10.21
+  },
+  "TEND3.SA": {
+   "kurs": 14.55
+  },
+  "TFCO4.SA": {
+   "kurs": 9.04
+  },
+  "TGMA3.SA": {
+   "kurs": 31.2
+  },
+  "TIMS3.SA": {
+   "kurs": 21.63
+  },
+  "TOKY3.SA": {
+   "kurs": 4.8
+  },
+  "TOTS3.SA": {
+   "kurs": 31.02
+  },
+  "TPIS3.SA": {
+   "kurs": 14.0
+  },
+  "TRIS3.SA": {
+   "kurs": 4.72
+  },
+  "TTEN3.SA": {
+   "kurs": 10.71
+  },
+  "TUPY3.SA": {
+   "kurs": 20.81
+  },
+  "UCAS3.SA": {
+   "kurs": 0.89
+  },
+  "UGPA3.SA": {
+   "kurs": 31.01
+  },
+  "UNIP3.SA": {
+   "kurs": 43.2
+  },
+  "USIM3.SA": {
+   "kurs": 4.41
+  },
+  "VALE3.SA": {
+   "kurs": 57.33
+  },
+  "VAMO3.SA": {
+   "kurs": 2.73
+  },
+  "VBBR3.SA": {
+   "kurs": 32.59
+  },
+  "VITT3.SA": {
+   "kurs": 2.64
+  },
+  "VIVA3.SA": {
+   "kurs": 14.23
+  },
+  "VIVR3.SA": {
+   "kurs": 2.57
+  },
+  "VIVT3.SA": {
+   "kurs": 34.7
+  },
+  "VLID3.SA": {
+   "kurs": 15.13
+  },
+  "VSTE3.SA": {
+   "kurs": 2.42
+  },
+  "VTRU3.SA": {
+   "kurs": 13.25
+  },
+  "VULC3.SA": {
+   "kurs": 9.22
+  },
+  "VVEO3.SA": {
+   "kurs": 0.5
+  },
+  "WEGE3.SA": {
+   "kurs": 47.53
+  },
+  "WEST3.SA": {
+   "kurs": 3.65
+  },
+  "WHRL3.SA": {
+   "kurs": 2.27
+  },
+  "WIZC3.SA": {
+   "kurs": 6.43
+  },
+  "WLMM3.SA": {
+   "kurs": 16.26
+  },
+  "YDUQ3.SA": {
+   "kurs": 9.9
+  },
+  "AAUC": {
+   "kurs": 21.71
+  },
+  "AG": {
+   "kurs": 12.07
+  },
+  "AGI": {
+   "kurs": 28.17
+  },
+  "AQN": {
+   "kurs": 5.71
+  },
+  "ASTL": {
+   "kurs": 4.62
+  },
+  "BAM": {
+   "kurs": 50.98
+  },
+  "BEPC": {
+   "kurs": 33.5
+  },
+  "BGSI": {
+   "kurs": 73.38
+  },
+  "BMO": {
+   "kurs": 153.01
+  },
+  "BNH": {
+   "kurs": 13.28
+  },
+  "BNS": {
+   "kurs": 80.3
+  },
+  "BTG": {
+   "kurs": 4.86
+  },
+  "CIGI": {
+   "kurs": 90.09
+  },
+  "CNI": {
+   "kurs": 121.66
+  },
+  "CNQ": {
+   "kurs": 46.64
+  },
+  "CP": {
+   "kurs": 89.6
+  },
+  "CRON": {
+   "kurs": 3.05
+  },
+  "CVEO": {
+   "kurs": 33.14
+  },
+  "DOO": {
+   "kurs": 56.64
+  },
+  "ENB": {
+   "kurs": 47.81
+  },
+  "EPSN": {
+   "kurs": 5.39
+  },
+  "FNV": {
+   "kurs": 257.22
+  },
+  "FSV": {
+   "kurs": 157.22
+  },
+  "FTS": {
+   "kurs": 59.13
+  },
+  "GFL": {
+   "kurs": 41.31
+  },
+  "GIL": {
+   "kurs": 32.82
+  },
+  "HITI": {
+   "kurs": 2.15
+  },
+  "IAG": {
+   "kurs": 17.6
+  },
+  "MEOH": {
+   "kurs": 60.48
+  },
+  "NOA": {
+   "kurs": 9.0
+  },
+  "NTR": {
+   "kurs": 66.19
+  },
+  "OTEX": {
+   "kurs": 21.04
+  },
+  "QSR": {
+   "kurs": 78.67
+  },
+  "RBA": {
+   "kurs": 92.12
+  },
+  "RY": {
+   "kurs": 181.17
+  },
+  "SII": {
+   "kurs": 99.64
+  },
+  "SLF": {
+   "kurs": 67.92
+  },
+  "SOBO": {
+   "kurs": 35.34
+  },
+  "SU": {
+   "kurs": 67.66
+  },
+  "TD": {
+   "kurs": 110.69
+  },
+  "TECK": {
+   "kurs": 53.51
+  },
+  "TFII": {
+   "kurs": 91.12
+  },
+  "TFPM": {
+   "kurs": 31.23
+  },
+  "TRI": {
+   "kurs": 106.39
+  },
+  "TRP": {
+   "kurs": 66.16
+  },
+  "TU": {
+   "kurs": 9.94
+  },
+  "VET": {
+   "kurs": 10.69
+  },
+  "VOXR": {
+   "kurs": 4.24
+  },
+  "VZLA": {
+   "kurs": 3.03
+  },
+  "WCN": {
+   "kurs": 177.02
+  },
+  "WFG": {
+   "kurs": 64.11
+  },
+  "WPM": {
+   "kurs": 132.85
+  }
+ }
+}
