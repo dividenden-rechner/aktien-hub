@@ -105,6 +105,7 @@ def read_post(path):
     meta["file"] = os.path.relpath(path, "content/magazin").replace(os.sep, "/")
     meta["dt"] = parse_date(meta["date"])
     meta["upd"] = parse_date(meta["updated"]) if meta.get("updated") else meta["dt"]
+    meta["pub"] = parse_date(meta["veroeffentlicht"]) if meta.get("veroeffentlicht") else meta["dt"]   # Ursprungsdatum; "date" ist dann das Aktualisierungsdatum
     meta["body_md"] = fix_kurz(m.group(2).strip())
     for k in ("title", "description"):
         if meta.get(k): meta[k] = nbsp_units(round_big(meta[k]))
@@ -887,21 +888,21 @@ def build_post(p, posts, ordner="news"):
             {"@type": "ListItem", "position": 2, "name": "Ranglisten" if p.get("typ") == "evergreen" else "News", "item": BASE + ("ranglisten/" if p.get("typ") == "evergreen" else "news/")},
             {"@type": "ListItem", "position": 3, "name": p["title"], "item": BASE + url}]},
         {"@context": "https://schema.org", "@type": "NewsArticle", "headline": p["title"][:110], "description": p["description"],
-         "inLanguage": "de", "datePublished": iso(p["dt"]), "dateModified": iso(p["upd"]), "mainEntityOfPage": BASE + url,
+         "inLanguage": "de", "datePublished": iso(p["pub"]), "dateModified": iso(p["upd"]), "mainEntityOfPage": BASE + url,
          "image": [img_url], "articleSection": p["category"], "wordCount": n_words,
          "author": {"@type": "Organization" if "redaktion" in author.lower() else "Person", "name": SITE if "redaktion" in author.lower() else author, **({"url": BASE + "ueber-uns/"} if "redaktion" in author.lower() else {}), **({"url": p["author_url"]} if p.get("author_url") else {})},
          "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": BASE + CFG["publisher_logo"]}}}]
     if faq:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
-    extra = '<meta property="article:published_time" content="%s">\n<meta property="article:modified_time" content="%s">\n<meta property="article:section" content="%s">\n' % (iso(p["dt"]), iso(p["upd"]), esc(p["category"]))
+    extra = '<meta property="article:published_time" content="%s">\n<meta property="article:modified_time" content="%s">\n<meta property="article:section" content="%s">\n' % (iso(p["pub"]), iso(p["upd"]), esc(p["category"]))
     extra += "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False) for x in ld)
     o = head(depth, p["title"], p["description"], url, "article", absu(make_share_card(p, slug, (p.get("share_image") or "").lstrip("/") or img)).replace("&", "&amp;"), extra) + nav_html(depth, "news") + "</nav></div></header>\n"
     o += f'<script src="{pre}assets/navigation.js"></script>\n<script src="{pre}assets/logos.js"></script>\n<script src="{pre}assets/fkearn.js"></script>\n<main class="wrap"><article class="post">\n'
     o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <a href="{pre}{'ranglisten' if p.get('typ') == 'evergreen' else 'news'}/">{'Ranglisten' if p.get('typ') == 'evergreen' else 'News'}</a> › <span aria-current="page">{esc(p["title"])}</span></nav>\n'
     o += f'<p class="kicker">{esc(p["category"])}</p>\n{logo_html(p)}{kurs_chip(p)}<p class="lead">{esc(p["description"])}</p>\n'
-    upd = f' · Aktualisiert: <time datetime="{iso(p["upd"])}">{de_date(p["upd"])}</time>' if p["upd"].date() > p["dt"].date() else ""
-    o += f'<p class="byline">{('<strong><a href="' + pre + 'ueber-uns/">Aus der Redaktion</a></strong>') if 'redaktion' in author.lower() else 'Von <strong>' + esc(author) + '</strong>'} · <time datetime="{iso(p["dt"])}">{de_dt(p["dt"])}</time>{upd} · {mins} Min. Lesezeit</p>\n'
+    upd = f' · Aktualisiert: <time datetime="{iso(p["upd"])}">{de_date(p["upd"])}</time>' if (p["upd"].date() > p["dt"].date() and not p.get("veroeffentlicht")) else ""
+    o += f'<p class="byline">{('<strong><a href="' + pre + 'ueber-uns/">Aus der Redaktion</a></strong>') if 'redaktion' in author.lower() else 'Von <strong>' + esc(author) + '</strong>'} · {('Aktualisiert: ' if p.get("veroeffentlicht") else '')}<time datetime="{iso(p["dt"])}">{de_dt(p["dt"])}</time>{upd} · {mins} Min. Lesezeit</p>\n'
     o += share_html(p, url, img if ext(img) else pre + img)
     alt = p.get("image_alt") or p["title"]
     cred = credit_html(p)
