@@ -2,13 +2,13 @@
  "sym": "EBP.WA",
  "isin": "PLBZ00000044",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
   "bilanzsumme": {
+   "2018": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; 2018 Vergleich restated; Kundeneinlagen separat)",
    "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
    "2020": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Eroeffnungsbilanz 01.01.2021. Kundeneinlagen separat. )",
    "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Kundeneinlagen separat. Keine Fristigkeit abgel)",
@@ -18,6 +18,7 @@
    "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Bilanz; Kundeneinlagen separat. Keine Fristigkeit abgeleitet.)"
   },
   "eigenkapital": {
+   "2018": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; 2018 Vergleich restated; Kundeneinlagen separat)",
    "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
    "2020": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Eroeffnungsbilanz 01.01.2021. Kundeneinlagen separat. )",
    "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Kundeneinlagen separat. Keine Fristigkeit abgel)",
@@ -27,6 +28,7 @@
    "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Bilanz; Kundeneinlagen separat. Keine Fristigkeit abgeleitet.)"
   },
   "gewinn": {
+   "2018": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; 2018 Vergleich restated; Kundeneinlagen separat)",
    "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
    "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020.)",
    "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Vergleich 2021.)",
@@ -109,284 +111,296 @@
  "k": {
   "bilanzsumme": [
    [
+    "2018-12-31",
+    206656303000.0
+   ],
+   [
     "2019-12-31",
-    49209774009.0
+    209476166000.0
    ],
    [
     "2020-12-31",
-    50167523083.0
+    228748855000.0
    ],
    [
     "2021-12-31",
-    52865466728.0
+    243017264000.0
    ],
    [
     "2022-12-31",
-    55015643693.0
+    257517225000.0
    ],
    [
     "2023-12-31",
-    63752018666.0
+    276651885000.0
    ],
    [
     "2024-12-31",
-    71198577778.0
+    304373920000.0
    ],
    [
     "2025-12-31",
-    73004045724.0
+    308150077000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2018-12-31",
+    26594701000.0
+   ],
+   [
     "2019-12-31",
-    6337979233.0
+    26979510000.0
    ],
    [
     "2020-12-31",
-    6285060421.0
+    28657990000.0
    ],
    [
     "2021-12-31",
-    5919984337.0
+    27213576000.0
    ],
    [
     "2022-12-31",
-    6081299778.0
+    28465348000.0
    ],
    [
     "2023-12-31",
-    7763801820.0
+    33691018000.0
    ],
    [
     "2024-12-31",
-    8056417778.0
+    34441186000.0
    ],
    [
     "2025-12-31",
-    8411567401.0
+    35505226000.0
    ]
   ],
   "gewinn": [
    [
+    "2018-12-31",
+    2363354000.0
+   ],
+   [
     "2019-12-31",
-    497565533.0
+    2138347000.0
    ],
    [
     "2020-12-31",
-    233436010.0
+    1037167000.0
    ],
    [
     "2021-12-31",
-    243513798.0
+    1111684000.0
    ],
    [
     "2022-12-31",
-    597318463.0
+    2799098000.0
    ],
    [
     "2023-12-31",
-    1063659905.0
+    4831107000.0
    ],
    [
     "2024-12-31",
-    1210631288.0
+    5212731000.0
    ],
    [
     "2025-12-31",
-    1528145558.0
+    6478814000.0
    ]
   ],
   "abschreibungen": [
    [
     "2020-12-31",
-    133600903.0
+    593595000.0
    ],
    [
     "2021-12-31",
-    126823075.0
+    578970000.0
    ],
    [
     "2022-12-31",
-    111731346.0
+    523585000.0
    ],
    [
     "2023-12-31",
-    125381611.0
+    569479000.0
    ],
    [
     "2024-12-31",
-    142645876.0
+    614204000.0
    ],
    [
     "2025-12-31",
-    141220601.0
+    598727000.0
    ]
   ],
   "capex": [
    [
     "2020-12-31",
-    87550292.0
+    388990000.0
    ],
    [
     "2021-12-31",
-    92955179.0
+    424357000.0
    ],
    [
     "2022-12-31",
-    95823898.0
+    449041000.0
    ],
    [
     "2023-12-31",
-    139784405.0
+    634896000.0
    ],
    [
     "2024-12-31",
-    146939856.0
+    632693000.0
    ],
    [
     "2025-12-31",
-    151069273.0
+    640482000.0
    ]
   ],
   "eps_verw": [
    [
     "2020-12-31",
-    2.2845
+    10.15
    ],
    [
     "2021-12-31",
-    2.3833
+    10.88
    ],
    [
     "2022-12-31",
-    5.8449
+    27.39
    ],
    [
     "2023-12-31",
-    10.4096
+    47.28
    ],
    [
     "2024-12-31",
-    11.8468
+    51.01
    ],
    [
     "2025-12-31",
-    14.954
+    63.4
    ]
   ],
   "liquide_mittel": [
    [
     "2020-12-31",
-    2989724105.0
+    13632245000.0
    ],
    [
     "2021-12-31",
-    3991030477.0
+    18346368000.0
    ],
    [
     "2022-12-31",
-    7369047812.0
+    34493039000.0
    ],
    [
     "2023-12-31",
-    7967552253.0
+    34575193000.0
    ],
    [
     "2024-12-31",
-    6784445848.0
+    29003506000.0
    ],
    [
     "2025-12-31",
-    7226898602.0
+    30504739000.0
    ]
   ],
   "operativer_cf": [
    [
     "2020-12-31",
-    4697827926.0
+    20872667000.0
    ],
    [
     "2021-12-31",
-    2188066820.0
+    9988916000.0
    ],
    [
     "2022-12-31",
-    1862078633.0
+    8725899000.0
    ],
    [
     "2023-12-31",
-    2036668315.0
+    9250478000.0
    ],
    [
     "2024-12-31",
-    744196943.0
+    3204360000.0
    ],
    [
     "2025-12-31",
-    2512952433.0
+    10654058000.0
    ]
   ],
   "steuern": [
    [
     "2020-12-31",
-    144883253.0
+    643723000.0
    ],
    [
     "2021-12-31",
-    176427267.0
+    805422000.0
    ],
    [
     "2022-12-31",
-    286841959.0
+    1344172000.0
    ],
    [
     "2023-12-31",
-    418803674.0
+    1902192000.0
    ],
    [
     "2024-12-31",
-    469335784.0
+    2020864000.0
    ]
   ],
   "zinsaufwand": [
    [
     "2020-12-31",
-    218096084.0
+    969011000.0
    ],
    [
     "2021-12-31",
-    87650238.0
+    400139000.0
    ],
    [
     "2022-12-31",
-    615922180.0
+    2886277000.0
    ],
    [
     "2023-12-31",
-    1165543542.0
+    5293859000.0
    ],
    [
     "2024-12-31",
-    1220255526.0
+    5254171000.0
    ]
   ],
   "dividende_je_aktie": [
    [
     "2021-12-31",
-    0.5871
+    2.68
    ],
    [
     "2023-12-31",
-    14.9451
+    67.88
    ],
    [
     "2024-12-31",
-    10.7692
+    46.37
    ],
    [
     "2025-12-31",
-    11.7887
+    49.98
    ]
   ],
   "aktien_verw": [
@@ -406,17 +420,17 @@
   "aktienrueckkaeufe": [
    [
     "2023-12-31",
-    10762740.0
+    48884000.0
    ],
    [
     "2024-12-31",
-    16799218.0
+    72334000.0
    ],
    [
     "2025-12-31",
-    19427748.0
+    82367000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

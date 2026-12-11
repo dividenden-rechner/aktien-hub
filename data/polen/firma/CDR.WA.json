@@ -2,9 +2,8 @@
  "sym": "CDR.WA",
  "isin": "PLOPTTC00011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
@@ -21,6 +20,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 37 (Konzernabschluss 2025, englische Fassung; visuell geprueft. gewichteter verwaesserter Durchschnitt)"
   },
   "bilanzsumme": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=8 S. 8 (Vergleich 2016, restated; Cash and cash equivalents.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=8 S. 8 (Vergleich 2017; EK Schlussbestand, IFRS-Eroeffnungsanpassung 2018 separat; Cash and cash equivalents.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=8 S. 8 (Angepasster Vergleich 2018; Cash urspruenglich 103878 Tsd. PLN laut Bericht 2018; Cash and cash equivalents.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=8 S. 8 (GJ2019; Cash and cash equivalents.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 8 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. ; aktuelle IR-Uebersicht t)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 8 (Konzernabschluss 2021, englische Fassung; visuell geprueft. )",
@@ -30,6 +32,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 8 (Konzernabschluss 2025, englische Fassung; visuell geprueft. )"
   },
   "bruttogewinn": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Konzernabschluss 2017, Vergleich 2016, restated. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Konzernabschluss 2018, Vergleich 2017. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019, angepasster Vergleich 2018. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. )",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. )",
@@ -39,6 +44,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 6 (Konzernabschluss 2025, englische Fassung; visuell geprueft. ; nur fortgefuehrte Aktivitaeten nach GOG-Verkauf; nicht dir)"
   },
   "dividende_je_aktie": {
+   "2016": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Gewinnjahr; 2017-06-13)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/05/resolutions-adopted-by-the-ordinary-general-meeting-of-cd-projekt-s-a.pdf#page=4 S. 4 (HV 08.05.2018, Beschluss 6: gesamter Gewinn 2017 in Ruecklage.)",
+   "2018": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Gewinnjahr; 2019-06-13)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/07/cr-10-2020-appendix.pdf#page=5 S. 5 (HV 28.07.2020, Beschluss 6: gesamter Gewinn 2019 in Ruecklage.)",
    "2020": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Gewinnjahr; 2021-06-08)",
    "2021": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Gewinnjahr; 2022-07-12)",
@@ -48,6 +56,9 @@
    "2025": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Gewinnjahr; kein Zahltag; HV 23.06.2026)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=11 S. 11 (Cashflow Zahlungsjahr; expliziter Strich in Dividendenposition.)",
+   "2017": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Zahlungsjahr laut IR-HV-Beschluss; CF-Abgleich offen.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=13 S. 13 (Cashflow Zahlungsjahr; keine Dividenden.)",
    "2019": "https://www.cdprojekt.com/en/investors/dividend/ HTML (Offizielle IR-HV-Beschlusszusammenfassung; Zahlungsjahr laut IR-HV-Beschluss; CF-Abgleich offen.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 13 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Cashflow; Zahlungsjahr)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 13 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Cashflow; Zahlungsjahr)",
@@ -57,6 +68,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 12 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Cashflow; Zahlungsjahr)"
   },
   "eigenkapital": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=9 S. 9 (Vergleich 2016, restated; Eigenkapital gesamt.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=9 S. 9 (Vergleich 2017; EK Schlussbestand, IFRS-Eroeffnungsanpassung 2018 separat; Eigenkapital gesamt.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=9 S. 9 (Angepasster Vergleich 2018; Cash urspruenglich 103878 Tsd. PLN laut Bericht 2018; Eigenkapital gesamt.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=9 S. 9 (GJ2019; Eigenkapital gesamt.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 9 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. gesamt; aktuelle IR-Uebers)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 9 (Konzernabschluss 2021, englische Fassung; visuell geprueft. gesamt)",
@@ -66,6 +80,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 9 (Konzernabschluss 2025, englische Fassung; visuell geprueft. gesamt)"
   },
   "eps_verw": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Vergleich 2016, restated; verwaessert.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Vergleich 2017; verwaessert.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Angepasster Vergleich 2018; verwaessert.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (GJ2019; verwaessert.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 44 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. verwaessert)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 44 (Konzernabschluss 2021, englische Fassung; visuell geprueft. verwaessert)",
@@ -75,6 +92,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 37 (Konzernabschluss 2025, englische Fassung; visuell geprueft. verwaessert; inkl. aufgegebener Aktivitaeten.)"
   },
   "gewinn": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Konzernabschluss 2017, Vergleich 2016, restated. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Konzernabschluss 2018, Vergleich 2017. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019, angepasster Vergleich 2018. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. ; aktuelle IR-Uebersicht t)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. )",
@@ -84,6 +104,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 6 (Konzernabschluss 2025, englische Fassung; visuell geprueft. ; inkl. aufgegebener Aktivitaeten.)"
   },
   "liquide_mittel": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=8 S. 8 (Vergleich 2016, restated; Cash and cash equivalents.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=8 S. 8 (Vergleich 2017; EK Schlussbestand, IFRS-Eroeffnungsanpassung 2018 separat; Cash and cash equivalents.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=8 S. 8 (Angepasster Vergleich 2018; Cash urspruenglich 103878 Tsd. PLN laut Bericht 2018; Cash and cash equivalents.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=8 S. 8 (GJ2019; Cash and cash equivalents.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 8 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Cash and cash equivalents;)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 8 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Cash and cash equivalents; ohne Einlagen >3 Monate/Anleihen)",
@@ -93,6 +116,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 8 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Cash and cash equivalents; ohne Einlagen >3 Monate/Anleihen)"
   },
   "operativer_cf": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=11 S. 11 (Vergleich 2016; Netto-CFO bzw. explizite Investitionsausgaben-Komponenten, kein Gesamt-Capex.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=12 S. 12 (Vergleich 2017, angepasster Cashflow; Netto-CFO bzw. explizite Investitionsausgaben-Komponenten, kein Gesamt-Capex.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=12 S. 12 (Vergleich 2018, angepasst; Netto-CFO bzw. explizite Investitionsausgaben-Komponenten, kein Gesamt-Capex.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=12 S. 12 (GJ2019; Netto-CFO bzw. explizite Investitionsausgaben-Komponenten, kein Gesamt-Capex.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 12 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Netto-CFO)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 12 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Netto-CFO)",
@@ -102,6 +128,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 11 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Netto-CFO; inkl. aufgegebener Aktivitaeten.)"
   },
   "operatives_ergebnis": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Konzernabschluss 2017, Vergleich 2016, restated. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Konzernabschluss 2018, Vergleich 2017. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019, angepasster Vergleich 2018. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. ; aktuelle IR-Uebersicht t)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. )",
@@ -111,6 +140,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 6 (Konzernabschluss 2025, englische Fassung; visuell geprueft. ; nur fortgefuehrte Aktivitaeten nach GOG-Verkauf; nicht dir)"
   },
   "schulden_kurz": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=60 S. 60 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=60 S. 60 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=62 S. 62 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=62 S. 62 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 63 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Note: keine Kredite/Darleh)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 63 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Note: keine Kredite/Darlehen; keine Leasing- oder sonstigen )",
@@ -120,6 +152,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 68 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Note 28 vollstaendige Aufschluesselung ohne Kredite/Anleihen)"
   },
   "schulden_lang": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=60 S. 60 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=60 S. 60 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=62 S. 62 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=62 S. 62 (Note: keine Kredite/Darlehen; Leasing separat, keine Einbeziehung in gewoehnliche Kreditschulden. Fristigkeit laut Note.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 63 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Note: keine Kredite/Darleh)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 63 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Note: keine Kredite/Darlehen; keine Leasing- oder sonstigen )",
@@ -129,6 +164,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 68 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Note 28 vollstaendige Aufschluesselung ohne Kredite/Anleihen)"
   },
   "steuern": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Konzernabschluss 2017, Vergleich 2016, restated. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Konzernabschluss 2018, Vergleich 2017. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019, angepasster Vergleich 2018. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Ertragsteuern; negativer W)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Ertragsteuern; negativer Wert = Steuerertrag)",
@@ -138,6 +176,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 6 (Konzernabschluss 2025, englische Fassung; visuell geprueft. Ertragsteuern; negativer Wert = Steuerertrag; nur fortgefueh)"
   },
   "umsatz": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=7 S. 7 (Konzernabschluss 2017, Vergleich 2016, restated. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2019/03/consolidated-financial-statement-of-cd-projekt-capital-group-in-2018-1.pdf#page=7 S. 7 (Konzernabschluss 2018, Vergleich 2017. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019, angepasster Vergleich 2018. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=7 S. 7 (Konzernabschluss 2019. Gewinn den Eigentuemern zurechenbar; Ertragsteuern als Aufwand.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. )",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 7 (Konzernabschluss 2021, englische Fassung; visuell geprueft. )",
@@ -147,6 +188,9 @@
    "2025": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/03/consolidated-financial-statements-of-the-cd-projekt-group-for-2025.pdf 6 (Konzernabschluss 2025, englische Fassung; visuell geprueft. ; nur fortgefuehrte Aktivitaeten nach GOG-Verkauf; nicht dir)"
   },
   "zinsaufwand": {
+   "2016": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=40 S. 40 (Expliziter Zinsaufwand laut Finanzierungskosten-Note; einschliesslich budget commitments, soweit ausgewiesen.)",
+   "2017": "https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/consolidated-financial-statement-of-cd-projekt-capital-group_2017.pdf#page=40 S. 40 (Expliziter Zinsaufwand laut Finanzierungskosten-Note; einschliesslich budget commitments, soweit ausgewiesen.)",
+   "2018": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=41 S. 41 (Expliziter Zinsaufwand laut Finanzierungskosten-Note; einschliesslich budget commitments, soweit ausgewiesen.)",
    "2019": "https://www.cdprojekt.com/en/wp-content/uploads-en/2020/04/consolidated-financial-statement-of-the-cd-projekt-group-for-2019.pdf#page=41 S. 41 (Expliziter Zinsaufwand laut Finanzierungskosten-Note; einschliesslich budget commitments, soweit ausgewiesen.)",
    "2020": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 40 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Restated/adjusted Vergleichswert. Zinsaufwand inkl. Leasing)",
    "2021": "https://www.cdprojekt.com/en/wp-content/uploads-en/2022/04/consolidated-fs-fy2021.pdf 40 (Konzernabschluss 2021, englische Fassung; visuell geprueft. Zinsaufwand inkl. Leasing)",
@@ -209,88 +253,124 @@
   ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    874960000.0
+   ],
+   [
+    "2017-12-31",
+    981513000.0
+   ],
+   [
+    "2018-12-31",
+    1126838000.0
+   ],
+   [
     "2019-12-31",
-    329850592.0
+    1404108000.0
    ],
    [
     "2020-12-31",
-    633879203.0
+    2890299000.0
    ],
    [
     "2021-12-31",
-    469606691.0
+    2158735000.0
    ],
    [
     "2022-12-31",
-    486312382.0
+    2276331000.0
    ],
    [
     "2023-12-31",
-    602244037.0
+    2613438000.0
    ],
    [
     "2024-12-31",
-    707938713.0
+    3026438000.0
    ],
    [
     "2025-12-31",
-    829973940.0
+    3503320000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2016-12-31",
+    470665000.0
+   ],
+   [
+    "2017-12-31",
+    381010000.0
+   ],
+   [
+    "2018-12-31",
+    256647000.0
+   ],
+   [
     "2019-12-31",
-    83758941.0
+    359964000.0
    ],
    [
     "2020-12-31",
-    370806624.0
+    1647511000.0
    ],
    [
     "2021-12-31",
-    139739985.0
+    637938000.0
    ],
    [
     "2022-12-31",
-    151213376.0
+    708602000.0
    ],
    [
     "2023-12-31",
-    187062612.0
+    849632000.0
    ],
    [
     "2024-12-31",
-    158056733.0
+    680560000.0
    ],
    [
     "2025-12-31",
-    185867838.0
+    788016000.0
    ]
   ],
   "dividende_je_aktie": [
+   [
+    "2016-12-31",
+    1.05
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    1.05
+   ],
    [
     "2019-12-31",
     0.0
    ],
    [
     "2020-12-31",
-    1.1254
+    5.0
    ],
    [
     "2021-12-31",
-    0.219
+    1.0
    ],
    [
     "2022-12-31",
-    0.2134
+    1.0
    ],
    [
     "2023-12-31",
-    0.2202
+    1.0
    ],
    [
     "2024-12-31",
-    0.2322
+    1.0
    ],
    [
     "2025-12-31",
@@ -299,8 +379,20 @@
   ],
   "dividenden_gezahlt": [
    [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    100926000.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
+   [
     "2019-12-31",
-    23484167.0
+    100926000.0
    ],
    [
     "2020-12-31",
@@ -308,206 +400,290 @@
    ],
    [
     "2021-12-31",
-    110333907.0
+    503694000.0
    ],
    [
     "2022-12-31",
-    21497377.0
+    100739000.0
    ],
    [
     "2023-12-31",
-    21997303.0
+    99911000.0
    ],
    [
     "2024-12-31",
-    23203841.0
+    99911000.0
    ],
    [
     "2025-12-31",
-    23565818.0
+    99911000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    776938000.0
+   ],
+   [
+    "2017-12-31",
+    882899000.0
+   ],
+   [
+    "2018-12-31",
+    1002864000.0
+   ],
+   [
     "2019-12-31",
-    259737596.0
+    1105651000.0
    ],
    [
     "2020-12-31",
-    478798386.0
+    2183177000.0
    ],
    [
     "2021-12-31",
-    412094237.0
+    1894356000.0
    ],
    [
     "2022-12-31",
-    433999744.0
+    2031466000.0
    ],
    [
     "2023-12-31",
-    553863348.0
+    2403490000.0
    ],
    [
     "2024-12-31",
-    648902690.0
+    2774059000.0
    ],
    [
     "2025-12-31",
-    779402748.0
+    3289859000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    2.59
+   ],
+   [
+    "2017-12-31",
+    2.01
+   ],
+   [
+    "2018-12-31",
+    1.09
+   ],
+   [
     "2019-12-31",
-    0.4049
+    1.74
    ],
    [
     "2020-12-31",
-    2.5771
+    11.45
    ],
    [
     "2021-12-31",
-    0.4534
+    2.07
    ],
    [
     "2022-12-31",
-    0.7341
+    3.44
    ],
    [
     "2023-12-31",
-    1.0568
+    4.8
    ],
    [
     "2024-12-31",
-    1.0265
+    4.42
    ],
    [
     "2025-12-31",
-    1.3916
+    5.9
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    250514000.0
+   ],
+   [
+    "2017-12-31",
+    200270000.0
+   ],
+   [
+    "2018-12-31",
+    109334000.0
+   ],
+   [
     "2019-12-31",
-    40793520.0
+    175315000.0
    ],
    [
     "2020-12-31",
-    258864734.0
+    1150148000.0
    ],
    [
     "2021-12-31",
-    45761188.0
+    208908000.0
    ],
    [
     "2022-12-31",
-    73940059.0
+    346491000.0
    ],
    [
     "2023-12-31",
-    105924398.0
+    481105000.0
    ],
    [
     "2024-12-31",
-    103175587.0
+    444253000.0
    ],
    [
     "2025-12-31",
-    140272647.0
+    594708000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2016-12-31",
+    217369000.0
+   ],
+   [
+    "2017-12-31",
+    66987000.0
+   ],
+   [
+    "2018-12-31",
+    104378000.0
+   ],
+   [
     "2019-12-31",
-    11606371.0
+    49406000.0
    ],
    [
     "2020-12-31",
-    123546505.0
+    563335000.0
    ],
    [
     "2021-12-31",
-    89535557.0
+    411586000.0
    ],
    [
     "2022-12-31",
-    59354598.0
+    277827000.0
    ],
    [
     "2023-12-31",
-    41030994.0
+    178054000.0
    ],
    [
     "2024-12-31",
-    29213099.0
+    124886000.0
    ],
    [
     "2025-12-31",
-    27035063.0
+    114115000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2016-12-31",
+    259456000.0
+   ],
+   [
+    "2017-12-31",
+    233085000.0
+   ],
+   [
+    "2018-12-31",
+    132591000.0
+   ],
+   [
     "2019-12-31",
-    50424667.0
+    216706000.0
    ],
    [
     "2020-12-31",
-    160184691.0
+    711708000.0
    ],
    [
     "2021-12-31",
-    212001559.0
+    967825000.0
    ],
    [
     "2022-12-31",
-    86645703.0
+    406031000.0
    ],
    [
     "2023-12-31",
-    134497047.0
+    610881000.0
    ],
    [
     "2024-12-31",
-    121068680.0
+    521297000.0
    ],
    [
     "2025-12-31",
-    139369744.0
+    590880000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2016-12-31",
+    303627000.0
+   ],
+   [
+    "2017-12-31",
+    240940000.0
+   ],
+   [
+    "2018-12-31",
+    112392000.0
+   ],
+   [
     "2019-12-31",
-    41950207.0
+    180286000.0
    ],
    [
     "2020-12-31",
-    260424250.0
+    1157077000.0
    ],
    [
     "2021-12-31",
-    51017280.0
+    232903000.0
    ],
    [
     "2022-12-31",
-    80383788.0
+    376687000.0
    ],
    [
     "2023-12-31",
-    103268059.0
+    469040000.0
    ],
    [
     "2024-12-31",
-    85128981.0
+    366548000.0
    ],
    [
     "2025-12-31",
-    111010850.0
+    470648000.0
    ]
   ],
   "schulden_kurz": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
    [
     "2019-12-31",
     0.0
@@ -539,6 +715,18 @@
   ],
   "schulden_lang": [
    [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
+   [
     "2019-12-31",
     0.0
    ],
@@ -569,98 +757,134 @@
   ],
   "steuern": [
    [
+    "2016-12-31",
+    61424000.0
+   ],
+   [
+    "2017-12-31",
+    47135000.0
+   ],
+   [
+    "2018-12-31",
+    13699000.0
+   ],
+   [
     "2019-12-31",
-    3222017.0
+    13847000.0
    ],
    [
     "2020-12-31",
-    3331273.0
+    14801000.0
    ],
    [
     "2021-12-31",
-    2234305.0
+    10200000.0
    ],
    [
     "2022-12-31",
-    9823507.0
+    46034000.0
    ],
    [
     "2023-12-31",
-    12634837.0
+    57387000.0
    ],
    [
     "2024-12-31",
-    -3380328.0
+    -14555000.0
    ],
    [
     "2025-12-31",
-    4115898.0
+    17450000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    583903000.0
+   ],
+   [
+    "2017-12-31",
+    463184000.0
+   ],
+   [
+    "2018-12-31",
+    362901000.0
+   ],
+   [
     "2019-12-31",
-    121293214.0
+    521272000.0
    ],
    [
     "2020-12-31",
-    481398314.0
+    2138875000.0
    ],
    [
     "2021-12-31",
-    194553612.0
+    888172000.0
    ],
    [
     "2022-12-31",
-    203276638.0
+    952576000.0
    ],
    [
     "2023-12-31",
-    270851660.0
+    1230199000.0
    ],
    [
     "2024-12-31",
-    185417994.0
+    798372000.0
    ],
    [
     "2025-12-31",
-    204495049.0
+    866989000.0
    ]
   ],
   "zinsaufwand": [
    [
+    "2016-12-31",
+    174000.0
+   ],
+   [
+    "2017-12-31",
+    88000.0
+   ],
+   [
+    "2018-12-31",
+    130000.0
+   ],
+   [
     "2019-12-31",
-    136587.0
+    587000.0
    ],
    [
     "2020-12-31",
-    148322.0
+    659000.0
    ],
    [
     "2021-12-31",
-    612681.0
+    2797000.0
    ],
    [
     "2022-12-31",
-    287445.0
+    1347000.0
    ],
    [
     "2023-12-31",
-    190006.0
+    863000.0
    ],
    [
     "2024-12-31",
-    203214.0
+    875000.0
    ],
    [
     "2025-12-31",
-    160154.0
+    679000.0
    ]
   ],
   "aktienrueckkaeufe": [
    [
     "2020-12-31",
-    48223445.0
+    214259000.0
    ],
    [
     "2021-12-31",
@@ -668,7 +892,7 @@
    ],
    [
     "2022-12-31",
-    21338183.0
+    99993000.0
    ],
    [
     "2023-12-31",
@@ -680,9 +904,9 @@
    ],
    [
     "2025-12-31",
-    5289106.0
+    22424000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

@@ -2,12 +2,29 @@
  "sym": "LPP.WA",
  "isin": "PLLPP0000011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
+  "dividende_je_aktie": {
+   "2017": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2017 (01.01.2017-31.12.2017); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
+   "2020": "https://www.lpp.com/wp-content/uploads/2021/04/LPP-SA-GROUP-2020-21-1.pdf#page=125 S. 125 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
+   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-202022-informacja-na-temat-dywidendy HTML: RB 20/2022 (GJ 2021 (01.02.2021-31.01.2022); Original-ESPI-Emittentenmeldung via PAP. HV-Beschluss 20.05.2022; 175 + 175, keine Sond)",
+   "2023": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 97 (GJ 2022 (01.02.2022-31.01.2023); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. N)",
+   "2024": "https://www.lpp.com/wp-content/uploads/2025/04/Consolidated-annual-report-of-LPP-SA-Group-for-2024.pdf 162 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. A)",
+   "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 180 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. A)",
+   "2026": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-162026 ; https://www.lpp.com/wp-content/uploads/2026/12/Consolidated-Interim-Report-for-3Q-2026.pdf#page=32 HTML: RB 16/2026; S. 32 (GJ 2025 (01.02.2025-31.01.2026); Original-ESPI-Emittentenmeldung via PAP. HV 10.07.2026; 400 Abschlag bereits gezahlt, 5)"
+  },
+  "abschreibungen": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2018/02/LPP-Integrated-Report-2019-Online-EN.pdf#page=74 PDF S. 74 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
+   "2020": "https://www.lpp.com/wp-content/uploads/2018/02/LPP-Integrated-Report-2019-Online-EN.pdf#page=74 PDF S. 74 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
+   "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
+   "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 73 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. )",
+   "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)",
+   "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)"
+  },
   "aktien_verw": {
    "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
@@ -18,14 +35,8 @@
    "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)",
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
-  "abschreibungen": {
-   "2020": "https://www.lpp.com/wp-content/uploads/2018/02/LPP-Integrated-Report-2019-Online-EN.pdf#page=74 PDF S. 74 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
-   "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
-   "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 73 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. )",
-   "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)",
-   "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)"
-  },
   "bilanzsumme": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=92 S. 92 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 71-72 (GJ 2021 (01.02.2021-31.01.2022); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. R)",
@@ -35,6 +46,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 182 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. B)"
   },
   "bruttogewinn": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=35 S. 35 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=35 S. 35 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 69 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. K)",
@@ -42,6 +54,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
   "capex": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2018/02/LPP-Integrated-Report-2019-Online-EN.pdf#page=74 PDF S. 74 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2018/02/LPP-Integrated-Report-2019-Online-EN.pdf#page=74 PDF S. 74 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2021 (01.02.2021-31.01.2022); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
@@ -49,15 +62,8 @@
    "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)",
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)"
   },
-  "dividende_je_aktie": {
-   "2020": "https://www.lpp.com/wp-content/uploads/2021/04/LPP-SA-GROUP-2020-21-1.pdf#page=125 S. 125 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
-   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-202022-informacja-na-temat-dywidendy HTML: RB 20/2022 (GJ 2021 (01.02.2021-31.01.2022); Original-ESPI-Emittentenmeldung via PAP. HV-Beschluss 20.05.2022; 175 + 175, keine Sond)",
-   "2023": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 97 (GJ 2022 (01.02.2022-31.01.2023); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. N)",
-   "2024": "https://www.lpp.com/wp-content/uploads/2025/04/Consolidated-annual-report-of-LPP-SA-Group-for-2024.pdf 162 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. A)",
-   "2025": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 180 (GJ 2024 (01.02.2024-31.01.2025); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. A)",
-   "2026": "https://pap-mediaroom.pl/biznes-i-finanse/lpp-sa-162026 ; https://www.lpp.com/wp-content/uploads/2026/12/Consolidated-Interim-Report-for-3Q-2026.pdf#page=32 HTML: RB 16/2026; S. 32 (GJ 2025 (01.02.2025-31.01.2026); Original-ESPI-Emittentenmeldung via PAP. HV 10.07.2026; 400 Abschlag bereits gezahlt, 5)"
-  },
   "dividenden_gezahlt": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2021 (01.02.2021-31.01.2022); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
@@ -67,6 +73,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 184 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. D)"
   },
   "ebitda": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=35 S. 35 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=35 S. 35 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=34 S. 34 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 26 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. E)",
@@ -74,6 +81,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 19 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. E)"
   },
   "eigenkapital": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=92 S. 92 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 71-72 (GJ 2021 (01.02.2021-31.01.2022); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. R)",
@@ -83,6 +91,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 182 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. B)"
   },
   "eps_verw": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2023": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 70 (GJ 2022 (01.02.2022-31.01.2023); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. R)",
@@ -91,6 +100,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
   "gewinn": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=119 S. 119 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2023": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 69 (GJ 2022 (01.02.2022-31.01.2023); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. R)",
@@ -99,6 +109,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
   "liquide_mittel": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=90 S. 90 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=92 S. 92 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 71-72 (GJ 2021 (01.02.2021-31.01.2022); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. R)",
@@ -108,6 +119,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 182 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. B)"
   },
   "operativer_cf": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2022": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=94 S. 94 (GJ 2021 (01.02.2021-31.01.2022); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
@@ -116,6 +128,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 183 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. C)"
   },
   "operatives_ergebnis": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 69 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. K)",
@@ -123,6 +136,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
   "steuern": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=116 S. 116 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=116 S. 116 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 69 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. K)",
@@ -130,6 +144,7 @@
    "2026": "https://www.lpp.com/wp-content/uploads/2026/03/Consolidated-annual-report-of-LPP-SA-Group-for-2025-1.pdf 181 (GJ 2025 (01.02.2025-31.01.2026); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. G)"
   },
   "umsatz": {
+   "2018": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2018 (01.01.2018-31.12.2018, 12 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2020": "https://www.lpp.com/wp-content/uploads/2020/05/LPP-SA-GROUP-1.pdf#page=87 S. 87 (GJ 2019 (01.01.2019-31.01.2020, 13 Monate); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screen)",
    "2021": "https://www.lpp.com/wp-content/uploads/2022/04/Consolidated-annual-report-of-LPP-SA-Group-for-2021-22-1.pdf#page=91 S. 91 (GJ 2020 (01.02.2020-31.01.2021); offizielles Emittenten-PDF, englische Fassung; Originaltext geprueft, Screenshot nicht )",
    "2024": "https://wwwlpp62711ea95a.blob.core.windows.net/blobwwwlpp62711ea95a/wp-content/uploads/2024/03/Consolidated-annual-report-of-LPP-SA-Group-for-2023-2.pdf 69 (GJ 2023 (01.02.2023-31.01.2024); Konzernabschluss/Lagebericht, Emittenten-PDF Originaltext; Screenshot nicht abrufbar. K)",
@@ -148,6 +163,66 @@
   }
  },
  "k": {
+  "dividende_je_aktie": [
+   [
+    "2017-12-31",
+    40.0
+   ],
+   [
+    "2018-12-31",
+    60.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    350.0
+   ],
+   [
+    "2023-12-31",
+    430.0
+   ],
+   [
+    "2024-12-31",
+    610.0
+   ],
+   [
+    "2025-12-31",
+    660.0
+   ],
+   [
+    "2026-12-31",
+    900.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2018-12-31",
+    349163000.0
+   ],
+   [
+    "2020-12-31",
+    1093784000.0
+   ],
+   [
+    "2021-12-31",
+    1073045000.0
+   ],
+   [
+    "2024-12-31",
+    1382500000.0
+   ],
+   [
+    "2025-12-31",
+    1689000000.0
+   ],
+   [
+    "2026-12-31",
+    2075000000.0
+   ]
+  ],
   "aktien_verw": [
    [
     "2018-12-31",
@@ -182,136 +257,104 @@
     1858708.0
    ]
   ],
-  "abschreibungen": [
-   [
-    "2020-12-31",
-    246178843.0
-   ],
-   [
-    "2021-12-31",
-    235049945.0
-   ],
-   [
-    "2024-12-31",
-    321078866.0
-   ],
-   [
-    "2025-12-31",
-    398381223.0
-   ],
-   [
-    "2026-12-31",
-    482665916.0
-   ]
-  ],
   "bilanzsumme": [
    [
+    "2018-12-31",
+    5380808000.0
+   ],
+   [
     "2020-12-31",
-    2106687282.0
+    9605862000.0
    ],
    [
     "2021-12-31",
-    2252337010.0
+    10353768000.0
    ],
    [
     "2022-12-31",
-    3149803452.0
+    14743600000.0
    ],
    [
     "2023-12-31",
-    2977531974.0
+    12921000000.0
    ],
    [
     "2024-12-31",
-    3228561404.0
+    13802100000.0
    ],
    [
     "2025-12-31",
-    4146173892.0
+    17501000000.0
    ],
    [
     "2026-12-31",
-    4310980269.0
+    19183000000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2018-12-31",
+    4401259000.0
+   ],
+   [
     "2020-12-31",
-    1158150208.0
+    5145715000.0
    ],
    [
     "2021-12-31",
-    894584700.0
+    4083939000.0
    ],
    [
     "2024-12-31",
-    2082425786.0
+    8966500000.0
    ],
    [
     "2025-12-31",
-    2528270179.0
+    10719000000.0
    ],
    [
     "2026-12-31",
-    2987178648.0
+    12842000000.0
    ]
   ],
   "capex": [
    [
+    "2018-12-31",
+    798851000.0
+   ],
+   [
     "2020-12-31",
-    225924722.0
+    1003794000.0
    ],
    [
     "2021-12-31",
-    180666970.0
+    824777000.0
    ],
    [
     "2022-12-31",
-    282679868.0
+    1324668000.0
    ],
    [
     "2024-12-31",
-    253100722.0
+    1089800000.0
    ],
    [
     "2025-12-31",
-    428808208.0
+    1818000000.0
    ],
    [
     "2026-12-31",
-    737606564.0
-   ]
-  ],
-  "dividende_je_aktie": [
-   [
-    "2020-12-31",
-    0.0
-   ],
-   [
-    "2022-12-31",
-    74.6889
-   ],
-   [
-    "2023-12-31",
-    94.6727
-   ],
-   [
-    "2024-12-31",
-    141.6695
-   ],
-   [
-    "2025-12-31",
-    155.6729
-   ],
-   [
-    "2026-12-31",
-    209.3491
+    3171000000.0
    ]
   ],
   "dividenden_gezahlt": [
    [
+    "2018-12-31",
+    73342000.0
+   ],
+   [
     "2020-12-31",
-    24772418.0
+    110065000.0
    ],
    [
     "2021-12-31",
@@ -319,279 +362,315 @@
    ],
    [
     "2022-12-31",
-    177885411.0
+    833590000.0
    ],
    [
     "2023-12-31",
-    142735550.0
+    648300000.0
    ],
    [
     "2024-12-31",
-    185261925.0
+    797700000.0
    ],
    [
     "2025-12-31",
-    267002691.0
+    1132000000.0
    ],
    [
     "2026-12-31",
-    284947348.0
+    1225000000.0
    ]
   ],
   "ebitda": [
    [
+    "2018-12-31",
+    1105723000.0
+   ],
+   [
     "2020-12-31",
-    427512087.0
+    1899456000.0
    ],
    [
     "2021-12-31",
-    268569772.0
+    1226069000.0
    ],
    [
     "2024-12-31",
-    851410576.0
+    3666000000.0
    ],
    [
     "2025-12-31",
-    968002688.0
+    4104000000.0
    ],
    [
     "2026-12-31",
-    1062562846.0
+    4568000000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2018-12-31",
+    2860553000.0
+   ],
+   [
     "2020-12-31",
-    712215935.0
+    3247491000.0
    ],
    [
     "2021-12-31",
-    667488090.0
+    3068376000.0
    ],
    [
     "2022-12-31",
-    829024953.0
+    3880500000.0
    ],
    [
     "2023-12-31",
-    918170296.0
+    3984400000.0
    ],
    [
     "2024-12-31",
-    1103391813.0
+    4717000000.0
    ],
    [
     "2025-12-31",
-    1256100450.0
+    5302000000.0
    ],
    [
     "2026-12-31",
-    1260506090.0
+    5609000000.0
    ]
   ],
   "eps_verw": [
    [
+    "2018-12-31",
+    275.4
+   ],
+   [
     "2020-12-31",
-    51.6402
+    229.44
    ],
    [
     "2021-12-31",
-    -22.6585
+    -103.44
    ],
    [
     "2023-12-31",
-    57.7635
+    262.36
    ],
    [
     "2024-12-31",
-    201.0383
+    865.63
    ],
    [
     "2025-12-31",
-    222.0604
+    941.46
    ],
    [
     "2026-12-31",
-    187.7187
+    807.01
    ]
   ],
   "gewinn": [
    [
+    "2018-12-31",
+    505176000.0
+   ],
+   [
     "2020-12-31",
-    94763586.0
+    421039000.0
    ],
    [
     "2021-12-31",
-    -41647877.0
+    -190130000.0
    ],
    [
     "2023-12-31",
-    107156243.0
+    486700000.0
    ],
    [
     "2024-12-31",
-    373241118.0
+    1607100000.0
    ],
    [
     "2025-12-31",
-    412061573.0
+    1747000000.0
    ],
    [
     "2026-12-31",
-    348915120.0
+    1500000000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2018-12-31",
+    1044969000.0
+   ],
+   [
     "2020-12-31",
-    298588504.0
+    1361474000.0
    ],
    [
     "2021-12-31",
-    277981683.0
+    1277854000.0
    ],
    [
     "2022-12-31",
-    289459067.0
+    1354900000.0
    ],
    [
     "2023-12-31",
-    107155202.0
+    465000000.0
    ],
    [
     "2024-12-31",
-    251812865.0
+    1076500000.0
    ],
    [
     "2025-12-31",
-    200426439.0
+    846000000.0
    ],
    [
     "2026-12-31",
-    101128141.0
+    450000000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2018-12-31",
+    1212010000.0
+   ],
+   [
     "2020-12-31",
-    415998591.0
+    1848301000.0
    ],
    [
     "2021-12-31",
-    235375891.0
+    1074533000.0
    ],
    [
     "2022-12-31",
-    640990111.0
+    3003748000.0
    ],
    [
     "2024-12-31",
-    1008710190.0
+    4343300000.0
    ],
    [
     "2025-12-31",
-    948425636.0
+    4021000000.0
    ],
    [
     "2026-12-31",
-    1087452124.0
+    4675000000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2018-12-31",
+    756560000.0
+   ],
+   [
     "2020-12-31",
-    181333244.0
+    805672000.0
    ],
    [
     "2021-12-31",
-    33519827.0
+    153024000.0
    ],
    [
     "2024-12-31",
-    530331710.0
+    2283500000.0
    ],
    [
     "2025-12-31",
-    569621465.0
+    2415000000.0
    ],
    [
     "2026-12-31",
-    579896930.0
+    2493000000.0
    ]
   ],
   "steuern": [
    [
+    "2018-12-31",
+    218504000.0
+   ],
+   [
     "2020-12-31",
-    54951262.0
+    244151000.0
    ],
    [
     "2021-12-31",
-    16125546.0
+    73616000.0
    ],
    [
     "2024-12-31",
-    101073072.0
+    435200000.0
    ],
    [
     "2025-12-31",
-    118877523.0
+    504000000.0
    ],
    [
     "2026-12-31",
-    132820356.0
+    571000000.0
    ]
   ],
   "umsatz": [
    [
+    "2018-12-31",
+    8046756000.0
+   ],
+   [
     "2020-12-31",
-    2228030573.0
+    9899243000.0
    ],
    [
     "2021-12-31",
-    1719117596.0
+    7848079000.0
    ],
    [
     "2024-12-31",
-    4042504847.0
+    17406200000.0
    ],
    [
     "2025-12-31",
-    4763120441.0
+    20194000000.0
    ],
    [
     "2026-12-31",
-    5375386340.0
+    23109000000.0
    ]
   ],
   "schulden_kurz": [
    [
     "2024-12-31",
-    11461988.0
+    49000000.0
    ],
    [
     "2025-12-31",
-    193556029.0
+    817000000.0
    ],
    [
     "2026-12-31",
-    105397995.0
+    469000000.0
    ]
   ],
   "schulden_lang": [
    [
     "2024-12-31",
-    114549708.0
+    489700000.0
    ],
    [
     "2025-12-31",
-    43117745.0
+    182000000.0
    ],
    [
     "2026-12-31",
-    310800485.0
+    1383000000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

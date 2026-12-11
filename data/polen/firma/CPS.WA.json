@@ -2,9 +2,8 @@
  "sym": "CPS.WA",
  "isin": "PLCFRPT00013",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
@@ -21,6 +20,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss Note 15 S. 50 (Gewichteter Durchschnitt; keine verwaessernden Instrumente; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text )"
   },
   "bilanzsumme": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=201 PDF S. 201 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=201 PDF S. 201 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=230 PDF S. 230 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=254 PDF S. 254 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=254 PDF S. 254 (Konzernbericht; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 7 (Konzernabschluss)",
@@ -30,6 +32,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 7 (Konzernabschluss; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine visuelle PDF-Pruefung)"
   },
   "capex": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=17 PDF S. 17 (Konzernbericht; Berichteter Cash-Capex, ohne Konzessionen und Empfangsgeraete im CFO)",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=17 PDF S. 17 (Konzernbericht; Berichteter Cash-Capex, ohne Konzessionen und Empfangsgeraete im CFO)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=17 PDF S. 17 (Konzernbericht; Berichteter Cash-Capex, ohne Konzessionen und Empfangsgeraete im CFO)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=130 PDF S. 130 (Konzernbericht; Berichteter Cash-Capex, ohne Konzessionen und Empfangsgeraete im CFO)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=130 PDF S. 130 (Konzernbericht; Berichteter Cash-Capex, ohne Konzessionen und Empfangsgeraete im CFO)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Lagebericht S. 9 (Cash-Capex; ohne Konzessionen und Empfangsgeraete im CFO)",
@@ -39,14 +44,23 @@
    "2025": "https://pap-mediaroom.pl/biznes-i-finanse/cyfrowy-polsat-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML, ausgew. Finanzdaten (Berichteter Cash-Capex; Abgrenzung mit Vorjahresdefinition noch pruefen; ESPI-Jahresmeldung des Emittenten via PAP, HTML)"
   },
   "capex_immateriell": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=232 PDF S. 232 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; 2020er Abschluss; IFRS 16)"
   },
   "capex_sachanlagen": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=232 PDF S. 232 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; 2020er Abschluss; IFRS 16)"
   },
   "dividende_je_aktie": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=251 PDF S. 251 (Konzernbericht; Gewinnjahr, HV-Beschluss; HV 27.06.2017)",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=179 PDF S. 179 (Konzernbericht; Gewinnjahr, HV-Beschluss; HV 28.06.2018 Nr.33: gesamter Gewinn Ruecklage)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/cps_annual_report_2019.pdf#page=50 PDF S. 50 (Konzernbericht; Gewinnjahr, HV-Beschluss; HV 25.06.2019; 0.45+0.48, auch aus Vorjahresgewinnen; beide Raten ausgezahlt)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=192 PDF S. 192 (Konzernbericht; Gewinnjahr, HV-Beschluss; HV 23.07.2020 Nr.27, auch aus Vorjahresgewinnen; Raten 2020/2021)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/cr_14_2021_information_on_the_payout_of_dividends_for_2020.pdf#page=1 PDF S. 1 (Konzernbericht; Gewinnjahr, HV-Beschluss; HV 24.06.2021, Meldung 14/2021; auch aus Vorjahresgewinnen; 0.40+0.80)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_plus_group_ir_newsletter_19_2022.pdf#page=7 PDF S. 7 (Gewinnjahr; HV 23.06.2022, Zahltag 15.12.2022)",
@@ -56,12 +70,18 @@
    "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202606/DOC.20260622.54498998.zal02_Resolutions_adopted_by_AGM_on_22.06.2026.pdf#page=30 PDF S. 30 (Gewinnjahr; Gewinnverwendung ohne Dividende bzw. Verlustdeckung)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=204 PDF S. 204 (Konzernbericht; Zahlungsjahr; Mutteraktionaere; Expliziter Strich in Dividendenzeile)",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=204 PDF S. 204 (Konzernbericht; Zahlungsjahr; Mutteraktionaere; HV GJ 2016 auch S.251)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=233 PDF S. 233 (Konzernbericht; Zahlungsjahr; Mutteraktionaere; Expliziter Strich in Dividendenzeile; HV GJ 2017 vollstaendig Ruecklage)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=257 PDF S. 257 (Konzernbericht; Zahlungsjahr; Mutteraktionaere; Zahlung fuer GJ 2018; 2019 Einzelbericht S.50 bestaetigt beide Raten)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=307 PDF S. 307 (Konzernbericht; Zahlungsjahr; Mutteraktionaere; Erste Rate GJ 2019 am 22.10.2020; zweite Rate Januar 2021)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 10 (Zahlungsjahr; Mutteraktionaere)",
    "2022": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 10 (Zahlungsjahr; Mutteraktionaere)"
   },
   "ebitda": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=17 PDF S. 17 (Konzernbericht; Berichtetes nicht bereinigtes EBITDA (ungeprueft); firmenspezifisch inkl. Wertminderung/Abgaengen, ohne )",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=17 PDF S. 17 (Konzernbericht; Berichtetes nicht bereinigtes EBITDA (ungeprueft); firmenspezifisch inkl. Wertminderung/Abgaengen, ohne )",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=17 PDF S. 17 (Konzernbericht; Berichtetes nicht bereinigtes EBITDA (ungeprueft); firmenspezifisch inkl. Wertminderung/Abgaengen, ohne )",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=291 PDF S. 291 (Konzernbericht; Berichtetes nicht bereinigtes EBITDA (ungeprueft); firmenspezifisch inkl. Wertminderung/Abgaengen, ohne )",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=291 PDF S. 291 (Konzernbericht; Berichtetes nicht bereinigtes EBITDA (ungeprueft); firmenspezifisch inkl. Wertminderung/Abgaengen, ohne )",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Lagebericht S. 8 (Berichtetes nicht bereinigtes EBITDA; firmenspezifisch inkl Wertminderung/Abgaengen, ohne Abschreibung von Programmrecht)",
@@ -71,6 +91,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss Note 14 S. 50 (Berichtetes nicht bereinigtes EBITDA; firmenspezifisch inkl Wertminderung/Abgaengen, ohne Abschreibung von Programmrecht)"
   },
   "eigenkapital": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=202 PDF S. 202 (Konzernbericht; Gesamt inkl. Minderheiten; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=202 PDF S. 202 (Konzernbericht; Gesamt inkl. Minderheiten; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=231 PDF S. 231 (Konzernbericht; Gesamt inkl. Minderheiten; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=255 PDF S. 255 (Konzernbericht; Gesamt inkl. Minderheiten; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=255 PDF S. 255 (Konzernbericht; Gesamt inkl. Minderheiten; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 8 (Konzernabschluss; gesamt inkl Minderheiten)",
@@ -80,6 +103,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 8 (Konzernabschluss; gesamt inkl Minderheiten; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine)"
   },
   "eps_verw": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Berichtetes verwaessertes EPS; laut EPS-Note auf Konzerngesamtergebnis statt zurechenbarem Gewinn; Vergl)",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Berichtetes verwaessertes EPS; laut EPS-Note auf Konzerngesamtergebnis statt zurechenbarem Gewinn; IAS 1)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=229 PDF S. 229 (Konzernbericht; Berichtetes verwaessertes EPS; laut EPS-Note auf Konzerngesamtergebnis statt zurechenbarem Gewinn; IFRS )",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Berichtetes verwaessertes EPS; laut EPS-Note auf Konzerngesamtergebnis statt zurechenbarem Gewinn; Vergl)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Berichtetes verwaessertes EPS; laut EPS-Note auf Konzerngesamtergebnis statt zurechenbarem Gewinn; 2020e)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 5 (Konzernabschluss; berichtetes basic/diluted EPS auf Konzerngesamtergebnis statt zurechenbarem Gewinn)",
@@ -89,6 +115,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 5 (Konzernabschluss; berichtetes basic/diluted EPS auf Konzerngesamtergebnis statt zurechenbarem Gewinn; offizielles ESEF-U)"
   },
   "gewinn": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Zurechenbar den Aktionaeren der Muttergesellschaft; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Zurechenbar den Aktionaeren der Muttergesellschaft; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=229 PDF S. 229 (Konzernbericht; Zurechenbar den Aktionaeren der Muttergesellschaft; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich ni)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Zurechenbar den Aktionaeren der Muttergesellschaft; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Zurechenbar den Aktionaeren der Muttergesellschaft; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 5 (Konzernabschluss)",
@@ -98,6 +127,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 5 (Konzernabschluss; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine visuelle PDF-Pruefung)"
   },
   "liquide_mittel": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=201 PDF S. 201 (Konzernbericht; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; Vergleichswert 2017er Abschluss (I)",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=201 PDF S. 201 (Konzernbericht; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; IAS 18; 2018 IFRS 15/9 nicht rueck)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=230 PDF S. 230 (Konzernbericht; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; IFRS 15/9 Erstanwendung; IAS18-Vor)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=254 PDF S. 254 (Konzernbericht; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; Vergleichswert 2020er Abschluss; I)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=254 PDF S. 254 (Konzernbericht; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 7 (Konzernabschluss; Cash and cash equivalents ohne separat ausgewiesenes restricted cash)",
@@ -107,6 +139,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 7 (Konzernabschluss; Cash and cash equivalents ohne separat ausgewiesenes restricted cash; offizielles ESEF-Unternehmensdok)"
   },
   "operativer_cf": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=232 PDF S. 232 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 9 (Konzernabschluss)",
@@ -116,6 +151,9 @@
    "2025": "https://pap-mediaroom.pl/biznes-i-finanse/cyfrowy-polsat-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML, ausgew. Finanzdaten (Konzernabschluss; ESPI-Jahresmeldung des Emittenten via PAP, HTML)"
   },
   "operatives_ergebnis": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=229 PDF S. 229 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 5 (Konzernabschluss)",
@@ -125,6 +163,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 5 (Konzernabschluss; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine visuelle PDF-Pruefung)"
   },
   "steuern": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=229 PDF S. 229 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 5 (Konzernabschluss)",
@@ -134,6 +175,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 5 (Konzernabschluss; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine visuelle PDF-Pruefung)"
   },
   "umsatz": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=200 PDF S. 200 (Konzernbericht; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend angepasst)",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=229 PDF S. 229 (Konzernbericht; IFRS 15/9 Erstanwendung; IAS18-Vorjahresvergleich nicht angepasst)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; Vergleichswert 2020er Abschluss; IFRS 16 ab 2019)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=253 PDF S. 253 (Konzernbericht; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 5 (Konzernabschluss)",
@@ -143,6 +187,9 @@
    "2025": "https://financialfilings.com/filings/cyfrowy-polsat-sa/annual-report-esef/2026/38257843/ Konzernabschluss S. 5 (Konzernabschluss; offizielles ESEF-Unternehmensdokument gespiegelt, HTML-Text geoeffnet, keine visuelle PDF-Pruefung)"
   },
   "zinsaufwand": {
+   "2016": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen; Vergleichswert 2017er Abschluss (IAS 18))",
+   "2017": "https://grupapolsatplus.pl/sites/default/files/documents/annual_report_of_cyfrowy_polsat_capital_group_for_2017.pdf#page=203 PDF S. 203 (Konzernbericht; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen; IAS 18; 2018 IFRS 15/9 nicht rueckwirkend )",
+   "2018": "https://grupapolsatplus.pl/sites/default/files/documents/report_of_cyfrowy_polsat_capital_group_for_2018_l.pdf#page=232 PDF S. 232 (Konzernbericht; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen; IFRS 15/9 Erstanwendung; IAS18-Vorjahresve)",
    "2019": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen; Vergleichswert 2020er Abschluss; IFRS 16 a)",
    "2020": "https://grupapolsatplus.pl/sites/default/files/documents/2021/polsat_group_report_2020.pdf#page=256 PDF S. 256 (Konzernbericht; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen; 2020er Abschluss; IFRS 16)",
    "2021": "https://grupapolsatplus.pl/sites/default/files/documents/2021/gpp_fy2022_eng_0.pdf Konzernabschluss S. 9 (Konzernabschluss; Interest expense laut CF-Ueberleitung, nicht gezahlte Zinsen)",
@@ -201,96 +248,156 @@
   ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    27729300000.0
+   ],
+   [
+    "2017-12-31",
+    27756000000.0
+   ],
+   [
+    "2018-12-31",
+    30696800000.0
+   ],
+   [
     "2019-12-31",
-    7655891750.0
+    32589600000.0
    ],
    [
     "2020-12-31",
-    7262539202.0
+    33115000000.0
    ],
    [
     "2021-12-31",
-    7012769475.0
+    32237000000.0
    ],
    [
     "2022-12-31",
-    6901939839.0
+    32306600000.0
    ],
    [
     "2023-12-31",
-    8567046895.0
+    37176700000.0
    ],
    [
     "2024-12-31",
-    8764444444.0
+    37468000000.0
    ],
    [
     "2025-12-31",
-    8355626629.0
+    35269100000.0
    ]
   ],
   "capex": [
    [
+    "2016-12-31",
+    590400000.0
+   ],
+   [
+    "2017-12-31",
+    739100000.0
+   ],
+   [
+    "2018-12-31",
+    928400000.0
+   ],
+   [
     "2019-12-31",
-    286577300.0
+    1231600000.0
    ],
    [
     "2020-12-31",
-    274113731.0
+    1217900000.0
    ],
    [
     "2021-12-31",
-    253834533.0
+    1158800000.0
    ],
    [
     "2022-12-31",
-    237809357.0
+    1114400000.0
    ],
    [
     "2023-12-31",
-    352688691.0
+    1601900000.0
    ],
    [
     "2024-12-31",
-    414371727.0
+    1784200000.0
    ],
    [
     "2025-12-31",
-    380478834.0
+    1613100000.0
    ]
   ],
   "capex_immateriell": [
    [
+    "2016-12-31",
+    154200000.0
+   ],
+   [
+    "2017-12-31",
+    214300000.0
+   ],
+   [
+    "2018-12-31",
+    304100000.0
+   ],
+   [
     "2019-12-31",
-    88188370.0
+    379000000.0
    ],
    [
     "2020-12-31",
-    47602475.0
+    211500000.0
    ]
   ],
   "capex_sachanlagen": [
    [
+    "2016-12-31",
+    436200000.0
+   ],
+   [
+    "2017-12-31",
+    524800000.0
+   ],
+   [
+    "2018-12-31",
+    624300000.0
+   ],
+   [
     "2019-12-31",
-    198388930.0
+    852600000.0
    ],
    [
     "2020-12-31",
-    226511256.0
+    1006400000.0
    ]
   ],
   "dividende_je_aktie": [
    [
+    "2016-12-31",
+    0.32
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.93
+   ],
+   [
     "2019-12-31",
-    0.2327
+    1.0
    ],
    [
     "2020-12-31",
-    0.2701
+    1.2
    ],
    [
     "2021-12-31",
-    0.2629
+    1.2
    ],
    [
     "2022-12-31",
@@ -311,332 +418,464 @@
   ],
   "dividenden_gezahlt": [
    [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    204700000.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
+   [
     "2019-12-31",
-    138402223.0
+    594800000.0
    ],
    [
     "2020-12-31",
-    50370846.0
+    223800000.0
    ],
    [
     "2021-12-31",
-    259836489.0
+    1186200000.0
    ],
    [
     "2022-12-31",
-    141012583.0
+    660800000.0
    ]
   ],
   "ebitda": [
    [
+    "2016-12-31",
+    3640800000.0
+   ],
+   [
+    "2017-12-31",
+    3617000000.0
+   ],
+   [
+    "2018-12-31",
+    3697700000.0
+   ],
+   [
     "2019-12-31",
-    976517502.0
+    4196700000.0
    ],
    [
     "2020-12-31",
-    943474300.0
+    4191900000.0
    ],
    [
     "2021-12-31",
-    1686593348.0
+    7699600000.0
    ],
    [
     "2022-12-31",
-    740742857.0
+    3471200000.0
    ],
    [
     "2023-12-31",
-    711410011.0
+    3231200000.0
    ],
    [
     "2024-12-31",
-    798365793.0
+    3437600000.0
    ],
    [
     "2025-12-31",
-    711496128.0
+    3016500000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    11377600000.0
+   ],
+   [
+    "2017-12-31",
+    12116800000.0
+   ],
+   [
+    "2018-12-31",
+    13875200000.0
+   ],
+   [
     "2019-12-31",
-    3397975005.0
+    14464500000.0
    ],
    [
     "2020-12-31",
-    3163848499.0
+    14426200000.0
    ],
    [
     "2021-12-31",
-    3346733668.0
+    15384600000.0
    ],
    [
     "2022-12-31",
-    3377798667.0
+    15810800000.0
    ],
    [
     "2023-12-31",
-    3757391405.0
+    16305200000.0
    ],
    [
     "2024-12-31",
-    3992818713.0
+    17069300000.0
    ],
    [
     "2025-12-31",
-    3413077470.0
+    14406600000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    1.6
+   ],
+   [
+    "2017-12-31",
+    1.48
+   ],
+   [
+    "2018-12-31",
+    1.28
+   ],
+   [
     "2019-12-31",
-    0.4049
+    1.74
    ],
    [
     "2020-12-31",
-    0.4029
+    1.79
    ],
    [
     "2021-12-31",
-    1.5224
+    6.95
    ],
    [
     "2022-12-31",
-    0.3457
+    1.62
    ],
    [
     "2023-12-31",
-    0.1255
+    0.57
    ],
    [
     "2024-12-31",
-    0.3275
+    1.41
    ],
    [
     "2025-12-31",
-    -1.1157
+    -4.73
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    1041300000.0
+   ],
+   [
+    "2017-12-31",
+    980600000.0
+   ],
+   [
+    "2018-12-31",
+    833600000.0
+   ],
+   [
     "2019-12-31",
-    256095304.0
+    1100600000.0
    ],
    [
     "2020-12-31",
-    256940829.0
+    1141600000.0
    ],
    [
     "2021-12-31",
-    965745332.0
+    4408800000.0
    ],
    [
     "2022-12-31",
-    192057090.0
+    900000000.0
    ],
    [
     "2023-12-31",
-    61317061.0
+    278500000.0
    ],
    [
     "2024-12-31",
-    165010151.0
+    710500000.0
    ],
    [
     "2025-12-31",
-    -601793874.0
+    -2551400000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2016-12-31",
+    1326000000.0
+   ],
+   [
+    "2017-12-31",
+    1161500000.0
+   ],
+   [
+    "2018-12-31",
+    1167000000.0
+   ],
+   [
     "2019-12-31",
-    174661718.0
+    743500000.0
    ],
    [
     "2020-12-31",
-    297256398.0
+    1355400000.0
    ],
    [
     "2021-12-31",
-    790184690.0
+    3632400000.0
    ],
    [
     "2022-12-31",
-    172726884.0
+    808500000.0
    ],
    [
     "2023-12-31",
-    761838922.0
+    3306000000.0
    ],
    [
     "2024-12-31",
-    620584795.0
+    2653000000.0
    ],
    [
     "2025-12-31",
-    754134091.0
+    3183200000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2016-12-31",
+    2884700000.0
+   ],
+   [
+    "2017-12-31",
+    2941400000.0
+   ],
+   [
+    "2018-12-31",
+    2915100000.0
+   ],
+   [
     "2019-12-31",
-    808215001.0
+    3473400000.0
    ],
    [
     "2020-12-31",
-    731862731.0
+    3251700000.0
    ],
    [
     "2021-12-31",
-    708471722.0
+    3234300000.0
    ],
    [
     "2022-12-31",
-    375941084.0
+    1761700000.0
    ],
    [
     "2023-12-31",
-    526732270.0
+    2392400000.0
    ],
    [
     "2024-12-31",
-    795950444.0
+    3427200000.0
    ],
    [
     "2025-12-31",
-    740578665.0
+    3139800000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2016-12-31",
+    1669300000.0
+   ],
+   [
+    "2017-12-31",
+    1834000000.0
+   ],
+   [
+    "2018-12-31",
+    1727000000.0
+   ],
+   [
     "2019-12-31",
-    457695315.0
+    1967000000.0
    ],
    [
     "2020-12-31",
-    424528549.0
+    1886200000.0
    ],
    [
     "2021-12-31",
-    1269698385.0
+    5796400000.0
    ],
    [
     "2022-12-31",
-    350440170.0
+    1642200000.0
    ],
    [
     "2023-12-31",
-    288773635.0
+    1311600000.0
    ],
    [
     "2024-12-31",
-    410191315.0
+    1766200000.0
    ],
    [
     "2025-12-31",
-    -334130753.0
+    -1416600000.0
    ]
   ],
   "steuern": [
    [
+    "2016-12-31",
+    12400000.0
+   ],
+   [
+    "2017-12-31",
+    389800000.0
+   ],
+   [
+    "2018-12-31",
+    490000000.0
+   ],
+   [
     "2019-12-31",
-    82138508.0
+    353000000.0
    ],
    [
     "2020-12-31",
-    66598451.0
+    295900000.0
    ],
    [
     "2021-12-31",
-    274162325.0
+    1251600000.0
    ],
    [
     "2022-12-31",
-    44642604.0
+    209200000.0
    ],
    [
     "2023-12-31",
-    24262622.0
+    110200000.0
    ],
    [
     "2024-12-31",
-    70184472.0
+    302200000.0
    ],
    [
     "2025-12-31",
-    38800303.0
+    164500000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    9729800000.0
+   ],
+   [
+    "2017-12-31",
+    9828600000.0
+   ],
+   [
+    "2018-12-31",
+    10686100000.0
+   ],
+   [
     "2019-12-31",
-    2716876596.0
+    11676100000.0
    ],
    [
     "2020-12-31",
-    2692499511.0
+    11962900000.0
    ],
    [
     "2021-12-31",
-    2725851684.0
+    12444000000.0
    ],
    [
     "2022-12-31",
-    2756083261.0
+    12915300000.0
    ],
    [
     "2023-12-31",
-    3000088586.0
+    13626300000.0
    ],
    [
     "2024-12-31",
-    3313185526.0
+    14265900000.0
    ],
    [
     "2025-12-31",
-    3378480338.0
+    14323600000.0
    ]
   ],
   "zinsaufwand": [
    [
+    "2016-12-31",
+    541900000.0
+   ],
+   [
+    "2017-12-31",
+    432300000.0
+   ],
+   [
+    "2018-12-31",
+    401600000.0
+   ],
+   [
     "2019-12-31",
-    101870365.0
+    437800000.0
    ],
    [
     "2020-12-31",
-    82105829.0
+    364800000.0
    ],
    [
     "2021-12-31",
-    65583413.0
+    299400000.0
    ],
    [
     "2022-12-31",
-    140969904.0
+    660600000.0
    ],
    [
     "2023-12-31",
-    237386195.0
+    1078200000.0
    ],
    [
     "2024-12-31",
-    239467934.0
+    1031100000.0
    ],
    [
     "2025-12-31",
-    232377254.0
+    985200000.0
    ]
   ],
   "aktienrueckkaeufe": [
    [
     "2021-12-31",
-    539737910.0
+    2464000000.0
    ],
    [
     "2022-12-31",
-    84056986.0
+    393900000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

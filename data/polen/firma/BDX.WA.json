@@ -2,12 +2,19 @@
  "sym": "BDX.WA",
  "isin": "PLBUDMX00013",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
+  "abschreibungen": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=10 S. 10 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
+   "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=10 S. 10 (IFRS16 ab 2019.)",
+   "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)",
+   "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)"
+  },
   "aktien_verw": {
    "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=67 S. 67 (Gewichteter Durchschnitt; keine verwaessernden Instrumente laut Note 36.)",
    "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=67 S. 67 (Gewichteter Durchschnitt; keine verwaessernden Instrumente laut Note 36.)",
@@ -16,12 +23,10 @@
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=76 S. 76 (Gewichteter Durchschnitt; keine verw. Instrumente laut Note 35)",
    "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=76 S. 76 (Gewichteter Durchschnitt; keine verw. Instrumente laut Note 35)"
   },
-  "abschreibungen": {
-   "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=10 S. 10 (IFRS16 ab 2019.)",
-   "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)",
-   "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)"
-  },
   "bilanzsumme": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=4 S. 4 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=4 S. 4 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=4 S. 4 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=4 S. 4 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=4 S. 4 ()",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=15 S. 15 ()",
@@ -31,6 +36,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=21 S. 21 ()"
   },
   "bruttogewinn": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=6 S. 6 (Restated; fortgefuehrte Bereiche)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=17 S. 17 (Fortgefuehrte Geschaeftsbereiche; aufgegebener Bereich separat im Bericht)",
@@ -39,7 +47,17 @@
    "2024": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()",
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()"
   },
+  "capex": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 (Cashflow: Erwerb von Sachanlagen und immateriellen Vermoegenswerten.)",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 (Cashflow: Erwerb von Sachanlagen und immateriellen Vermoegenswerten.)",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=11 S. 11 (Cashflow: Erwerb Sachanlagen und immaterielle Vermoegenswerte; Investment Properties keine Zahlung ausgewiesen.)",
+   "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche)",
+   "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche)"
+  },
   "dividende_je_aktie": {
+   "2016": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2017-06-05)",
+   "2017": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2018-06-07)",
+   "2018": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2019-06-19)",
    "2019": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2020-07-14)",
    "2020": "https://budimex.pl/en/current-report/current-report-no-46-2021/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2021-06-18; inkl. Ruecklage 2019; IR 31.60 enthaelt 2021er Abschlag)",
    "2021": "https://budimex.pl/en/current-report/current-report-no-29-2022/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2021-10-18; 2022-06-14; Abschlag 14.90 plus Rest 23.47; korrigiert V10)",
@@ -49,6 +67,9 @@
    "2025": "https://budimex.pl/en/current-report/current-report-no-29-2026/ HTML (Gewinnjahr laut Beschluss bzw. IR; Zahltag(e) 2026-06-10)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (IR als ausgezahlt ausgewiesen; Muttergesellschaft, Zahlungsjahr; nicht Konzern-Minderheiten)",
+   "2017": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (IR als ausgezahlt ausgewiesen; Muttergesellschaft, Zahlungsjahr; nicht Konzern-Minderheiten)",
+   "2018": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (IR als ausgezahlt ausgewiesen; Muttergesellschaft, Zahlungsjahr; nicht Konzern-Minderheiten)",
    "2019": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (IR als ausgezahlt ausgewiesen; Muttergesellschaft, Zahlungsjahr; nicht Konzern-Minderheiten)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche; Dividenden nur Mutteraktionaere)",
    "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche; Dividenden nur Mutteraktionaere)",
@@ -58,6 +79,9 @@
    "2025": "https://budimex.pl/relacje-inwestorskie/informacje-dla-inwestorow/dywidendy/ HTML (IR als ausgezahlt ausgewiesen; Muttergesellschaft, Zahlungsjahr; nicht Konzern-Minderheiten)"
   },
   "eigenkapital": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=5 S. 5 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=5 S. 5 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=5 S. 5 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=5 S. 5 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=5 S. 5 (Restated; inkl. Minderheiten)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=16 S. 16 (Gesamt inkl. Minderheiten)",
@@ -67,11 +91,17 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=22 S. 22 (Gesamt inkl. Minderheiten)"
   },
   "eps_verw": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=76 S. 76 (Grund-EPS entspricht verw. EPS laut Note 35; inkl. aufgegebener Bereiche)",
    "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=76 S. 76 (Grund-EPS entspricht verw. EPS laut Note 35; inkl. aufgegebener Bereiche)"
   },
   "gewinn": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=6 S. 6 (Restated; zurechenbar Mutteraktionaeren inkl. aufgegebener Bereiche)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=17 S. 17 (Inkl. aufgegebener Geschaeftsbereiche; zurechenbar Mutteraktionaeren)",
@@ -81,6 +111,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()"
   },
   "liquide_mittel": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=4 S. 4 (Bilanzwert inkl. verfuegungsbeschraenkter Mittel; CF-Endbestand kann abweichen.)",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=4 S. 4 (Bilanzwert inkl. verfuegungsbeschraenkter Mittel; CF-Endbestand kann abweichen.)",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=4 S. 4 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=4 S. 4 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=4 S. 4 (Bilanzwert inkl. verfuegungsbeschraenkter Mittel)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=15 S. 15 (Bilanzwert; ggf. inkl. verfuegungsbeschraenkter Mittel)",
@@ -90,6 +123,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=21 S. 21 (Bilanzwert; ggf. inkl. verfuegungsbeschraenkter Mittel)"
   },
   "operativer_cf": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=10 S. 10 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=10 S. 10 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=10 S. 10 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)",
    "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=10 S. 10 (Konzernabschluss; inkl. aufgegebener Bereiche)",
@@ -99,6 +135,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=27 S. 27 ()"
   },
   "operatives_ergebnis": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=6 S. 6 (Restated; fortgefuehrte Bereiche)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=17 S. 17 (Fortgefuehrte Geschaeftsbereiche; aufgegebener Bereich separat im Bericht)",
@@ -108,6 +147,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()"
   },
   "schulden_kurz": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=53 S. 53 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing.)",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=53 S. 53 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing.)",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=62 S. 62 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing. | IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht )",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=62 S. 62 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing. | IFRS16 ab 2019.)",
    "2020": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=22 S. 22 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=22 S. 22 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)",
@@ -117,6 +159,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=28 S. 28 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)"
   },
   "schulden_lang": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=53 S. 53 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing.)",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=53 S. 53 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing.)",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=62 S. 62 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing. | IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht )",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=62 S. 62 (Ausstehende Darlehen inkl. aufgelaufener Zinsen, ohne Leasing. | IFRS16 ab 2019.)",
    "2020": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=22 S. 22 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=22 S. 22 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)",
@@ -126,6 +171,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=28 S. 28 (Bankdarlehen/sonstige externe Finanzierung ohne separat ausgewiesenes IFRS-16-Leasing)"
   },
   "steuern": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=6 S. 6 (Restated; fortgefuehrte Bereiche)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=17 S. 17 (Fortgefuehrte Geschaeftsbereiche; aufgegebener Bereich separat im Bericht)",
@@ -135,6 +183,9 @@
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()"
   },
   "umsatz": {
+   "2016": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2017": "https://raportroczny.budimex.pl/2017/content/uploads/2018/05/Sprawozdanie_finansowe_Grupa_Budimex_2017_EN.pdf#page=6 S. 6 ()",
+   "2018": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 Erstanwendung 2019; 2018 Vergleich IAS17, nicht als restated ausgewiesen.)",
    "2019": "https://raportroczny.budimex.pl/2019/content/uploads/2020/04/2019_Budimex-Group_Consolidated-financial-statements.pdf#page=6 S. 6 (IFRS16 ab 2019.)",
    "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=6 S. 6 (Restated; fortgefuehrte Bereiche)",
    "2021": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=17 S. 17 (Fortgefuehrte Geschaeftsbereiche; aufgegebener Bereich separat im Bericht)",
@@ -142,10 +193,6 @@
    "2023": "https://budimex.pl/app/uploads/2026/04/REPORT-OF-ACTIVITIES-OF-THE-BUDIMEX-FOR-2024_10.04.2025.pdf#page=25 S. 25 ()",
    "2024": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 ()",
    "2025": "https://budimex.pl/app/uploads/2026/04/Budimex-report-for-2025.pdf#page=23 S. 23 (Tabellenwert; Fliesstext abweichend 9438515 Tsd. PLN, vorlaeufige Meldung 12/2026 bestaetigt Tabellenwert)"
-  },
-  "capex": {
-   "2020": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche)",
-   "2021": "https://raportroczny.budimex.pl/2021/download/2021_Budimex_Group_Consolidated_financial_statements.pdf#page=11 S. 11 (Konzernabschluss; inkl. aufgegebener Bereiche)"
   },
   "aktienrueckkaeufe": {
    "2022": "https://budimex.pl/repository/relation/Lad_Korporacyjny_2023/ENG/2022_Budimex_Group_Budimex_SA_Directors_report.pdf#page=28 S. 28 (Explizit keine eigenen Aktien im Berichtsjahr erworben; Aussage zur Muttergesellschaft im Konzernlagebericht.)",
@@ -160,6 +207,32 @@
   }
  },
  "k": {
+  "abschreibungen": [
+   [
+    "2016-12-31",
+    25923000.0
+   ],
+   [
+    "2017-12-31",
+    37478000.0
+   ],
+   [
+    "2018-12-31",
+    52111000.0
+   ],
+   [
+    "2019-12-31",
+    105679000.0
+   ],
+   [
+    "2020-12-31",
+    137524000.0
+   ],
+   [
+    "2021-12-31",
+    146607000.0
+   ]
+  ],
   "aktien_verw": [
    [
     "2016-12-31",
@@ -186,432 +259,598 @@
     25530098.0
    ]
   ],
-  "abschreibungen": [
-   [
-    "2019-12-31",
-    24590129.0
-   ],
-   [
-    "2020-12-31",
-    30952637.0
-   ],
-   [
-    "2021-12-31",
-    32114187.0
-   ]
-  ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    5593665000.0
+   ],
+   [
+    "2017-12-31",
+    5997356000.0
+   ],
+   [
+    "2018-12-31",
+    5456351000.0
+   ],
+   [
     "2019-12-31",
-    1567834759.0
+    6673959000.0
    ],
    [
     "2020-12-31",
-    1636563809.0
+    7462240000.0
    ],
    [
     "2021-12-31",
-    1493031826.0
+    6863318000.0
    ],
    [
     "2022-12-31",
-    1578193471.0
+    7387208000.0
    ],
    [
     "2023-12-31",
-    1939910358.0
+    8418241000.0
    ],
    [
     "2024-12-31",
-    1791314854.0
+    7657871000.0
    ],
    [
     "2025-12-31",
-    1932084577.0
+    8155329000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2016-12-31",
+    751265000.0
+   ],
+   [
+    "2017-12-31",
+    809824000.0
+   ],
+   [
+    "2018-12-31",
+    629089000.0
+   ],
+   [
     "2019-12-31",
-    128338976.0
+    551552000.0
    ],
    [
     "2020-12-31",
-    157985524.0
+    701937000.0
    ],
    [
     "2021-12-31",
-    182642796.0
+    833797000.0
    ],
    [
     "2022-12-31",
-    186176515.0
+    872443000.0
    ],
    [
     "2023-12-31",
-    247597853.0
+    1124581000.0
    ],
    [
     "2024-12-31",
-    269942208.0
+    1162316000.0
    ],
    [
     "2025-12-31",
-    305399895.0
-   ]
-  ],
-  "dividende_je_aktie": [
-   [
-    "2019-12-31",
-    1.0611
-   ],
-   [
-    "2020-12-31",
-    3.7587
-   ],
-   [
-    "2021-12-31",
-    8.4049
-   ],
-   [
-    "2022-12-31",
-    3.839
-   ],
-   [
-    "2023-12-31",
-    7.8578
-   ],
-   [
-    "2024-12-31",
-    5.906
-   ],
-   [
-    "2025-12-31",
-    7.6468
-   ]
-  ],
-  "dividenden_gezahlt": [
-   [
-    "2019-12-31",
-    37425287.0
-   ],
-   [
-    "2020-12-31",
-    26202068.0
-   ],
-   [
-    "2021-12-31",
-    176718165.0
-   ],
-   [
-    "2022-12-31",
-    127865507.0
-   ],
-   [
-    "2023-12-31",
-    101120531.0
-   ],
-   [
-    "2024-12-31",
-    211614591.0
-   ],
-   [
-    "2025-12-31",
-    153132740.0
-   ]
-  ],
-  "eigenkapital": [
-   [
-    "2019-12-31",
-    196542003.0
-   ],
-   [
-    "2020-12-31",
-    260383578.0
-   ],
-   [
-    "2021-12-31",
-    296070613.0
-   ],
-   [
-    "2022-12-31",
-    277613869.0
-   ],
-   [
-    "2023-12-31",
-    361861505.0
-   ],
-   [
-    "2024-12-31",
-    300191111.0
-   ],
-   [
-    "2025-12-31",
-    329055437.0
-   ]
-  ],
-  "eps_verw": [
-   [
-    "2019-12-31",
-    2.0593
-   ],
-   [
-    "2020-12-31",
-    4.0513
-   ],
-   [
-    "2021-12-31",
-    8.337
-   ]
-  ],
-  "gewinn": [
-   [
-    "2019-12-31",
-    52590518.0
-   ],
-   [
-    "2020-12-31",
-    103412157.0
-   ],
-   [
-    "2021-12-31",
-    212829128.0
-   ],
-   [
-    "2022-12-31",
-    114048408.0
-   ],
-   [
-    "2023-12-31",
-    162527861.0
-   ],
-   [
-    "2024-12-31",
-    143044873.0
-   ],
-   [
-    "2025-12-31",
-    176432642.0
-   ]
-  ],
-  "liquide_mittel": [
-   [
-    "2019-12-31",
-    356130662.0
-   ],
-   [
-    "2020-12-31",
-    522928701.0
-   ],
-   [
-    "2021-12-31",
-    590788357.0
-   ],
-   [
-    "2022-12-31",
-    694190950.0
-   ],
-   [
-    "2023-12-31",
-    898787879.0
-   ],
-   [
-    "2024-12-31",
-    749795088.0
-   ],
-   [
-    "2025-12-31",
-    686952381.0
-   ]
-  ],
-  "operativer_cf": [
-   [
-    "2019-12-31",
-    133643309.0
-   ],
-   [
-    "2020-12-31",
-    199753039.0
-   ],
-   [
-    "2021-12-31",
-    167670326.0
-   ],
-   [
-    "2022-12-31",
-    304680648.0
-   ],
-   [
-    "2023-12-31",
-    288869409.0
-   ],
-   [
-    "2024-12-31",
-    127130509.0
-   ],
-   [
-    "2025-12-31",
-    169562276.0
-   ]
-  ],
-  "operatives_ergebnis": [
-   [
-    "2019-12-31",
-    74086142.0
-   ],
-   [
-    "2020-12-31",
-    100704105.0
-   ],
-   [
-    "2021-12-31",
-    128600662.0
-   ],
-   [
-    "2022-12-31",
-    120020103.0
-   ],
-   [
-    "2023-12-31",
-    171979936.0
-   ],
-   [
-    "2024-12-31",
-    172750881.0
-   ],
-   [
-    "2025-12-31",
-    210471475.0
-   ]
-  ],
-  "schulden_kurz": [
-   [
-    "2019-12-31",
-    2834524.0
-   ],
-   [
-    "2020-12-31",
-    15261969.0
-   ],
-   [
-    "2021-12-31",
-    8865105.0
-   ],
-   [
-    "2022-12-31",
-    6818493.0
-   ],
-   [
-    "2023-12-31",
-    5326881.0
-   ],
-   [
-    "2024-12-31",
-    4048655.0
-   ],
-   [
-    "2025-12-31",
-    9313670.0
-   ]
-  ],
-  "schulden_lang": [
-   [
-    "2019-12-31",
-    16318831.0
-   ],
-   [
-    "2020-12-31",
-    40551352.0
-   ],
-   [
-    "2021-12-31",
-    19534251.0
-   ],
-   [
-    "2022-12-31",
-    13190694.0
-   ],
-   [
-    "2023-12-31",
-    19200830.0
-   ],
-   [
-    "2024-12-31",
-    20547135.0
-   ],
-   [
-    "2025-12-31",
-    55452262.0
-   ]
-  ],
-  "steuern": [
-   [
-    "2019-12-31",
-    24084500.0
-   ],
-   [
-    "2020-12-31",
-    25514701.0
-   ],
-   [
-    "2021-12-31",
-    19396831.0
-   ],
-   [
-    "2022-12-31",
-    21511461.0
-   ],
-   [
-    "2023-12-31",
-    40411356.0
-   ],
-   [
-    "2024-12-31",
-    50196762.0
-   ],
-   [
-    "2025-12-31",
-    45364040.0
-   ]
-  ],
-  "umsatz": [
-   [
-    "2019-12-31",
-    1761362120.0
-   ],
-   [
-    "2020-12-31",
-    1735094679.0
-   ],
-   [
-    "2021-12-31",
-    1732942465.0
-   ],
-   [
-    "2022-12-31",
-    1839278256.0
-   ],
-   [
-    "2023-12-31",
-    2157989570.0
-   ],
-   [
-    "2024-12-31",
-    2117574457.0
-   ],
-   [
-    "2025-12-31",
-    2226254756.0
+    1294791000.0
    ]
   ],
   "capex": [
    [
+    "2016-12-31",
+    42664000.0
+   ],
+   [
+    "2017-12-31",
+    32263000.0
+   ],
+   [
+    "2018-12-31",
+    21522000.0
+   ],
+   [
     "2020-12-31",
-    13785587.0
+    61250000.0
    ],
    [
     "2021-12-31",
-    22891766.0
+    104505000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2016-12-31",
+    14.99
+   ],
+   [
+    "2017-12-31",
+    17.61
+   ],
+   [
+    "2018-12-31",
+    6.3
+   ],
+   [
+    "2019-12-31",
+    4.56
+   ],
+   [
+    "2020-12-31",
+    16.7
+   ],
+   [
+    "2021-12-31",
+    38.37
+   ],
+   [
+    "2022-12-31",
+    17.99
+   ],
+   [
+    "2023-12-31",
+    35.69
+   ],
+   [
+    "2024-12-31",
+    25.43
+   ],
+   [
+    "2025-12-31",
+    32.42
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2016-12-31",
+    207814998.0
+   ],
+   [
+    "2017-12-31",
+    382696169.0
+   ],
+   [
+    "2018-12-31",
+    449585026.0
+   ],
+   [
+    "2019-12-31",
+    160839617.0
+   ],
+   [
+    "2020-12-31",
+    116417000.0
+   ],
+   [
+    "2021-12-31",
+    806750000.0
+   ],
+   [
+    "2022-12-31",
+    599191400.0
+   ],
+   [
+    "2023-12-31",
+    459286000.0
+   ],
+   [
+    "2024-12-31",
+    911169198.0
+   ],
+   [
+    "2025-12-31",
+    649230392.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2016-12-31",
+    805820000.0
+   ],
+   [
+    "2017-12-31",
+    882128000.0
+   ],
+   [
+    "2018-12-31",
+    750477000.0
+   ],
+   [
+    "2019-12-31",
+    836640000.0
+   ],
+   [
+    "2020-12-31",
+    1187271000.0
+   ],
+   [
+    "2021-12-31",
+    1361007000.0
+   ],
+   [
+    "2022-12-31",
+    1299455000.0
+   ],
+   [
+    "2023-12-31",
+    1570298000.0
+   ],
+   [
+    "2024-12-31",
+    1283317000.0
+   ],
+   [
+    "2025-12-31",
+    1388943000.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2016-12-31",
+    16.05
+   ],
+   [
+    "2017-12-31",
+    18.19
+   ],
+   [
+    "2018-12-31",
+    11.96
+   ],
+   [
+    "2019-12-31",
+    8.85
+   ],
+   [
+    "2020-12-31",
+    18.0
+   ],
+   [
+    "2021-12-31",
+    38.06
+   ]
+  ],
+  "gewinn": [
+   [
+    "2016-12-31",
+    409851000.0
+   ],
+   [
+    "2017-12-31",
+    464408000.0
+   ],
+   [
+    "2018-12-31",
+    305424000.0
+   ],
+   [
+    "2019-12-31",
+    226014000.0
+   ],
+   [
+    "2020-12-31",
+    459465000.0
+   ],
+   [
+    "2021-12-31",
+    971603000.0
+   ],
+   [
+    "2022-12-31",
+    534443000.0
+   ],
+   [
+    "2023-12-31",
+    738196000.0
+   ],
+   [
+    "2024-12-31",
+    615922000.0
+   ],
+   [
+    "2025-12-31",
+    748014000.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2016-12-31",
+    2715134000.0
+   ],
+   [
+    "2017-12-31",
+    2126839000.0
+   ],
+   [
+    "2018-12-31",
+    1409152000.0
+   ],
+   [
+    "2019-12-31",
+    1515977000.0
+   ],
+   [
+    "2020-12-31",
+    2384398000.0
+   ],
+   [
+    "2021-12-31",
+    2715795000.0
+   ],
+   [
+    "2022-12-31",
+    3249369000.0
+   ],
+   [
+    "2023-12-31",
+    3900290000.0
+   ],
+   [
+    "2024-12-31",
+    3205374000.0
+   ],
+   [
+    "2025-12-31",
+    2899626000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2016-12-31",
+    611502000.0
+   ],
+   [
+    "2017-12-31",
+    195796000.0
+   ],
+   [
+    "2018-12-31",
+    -523375000.0
+   ],
+   [
+    "2019-12-31",
+    574348000.0
+   ],
+   [
+    "2020-12-31",
+    887512000.0
+   ],
+   [
+    "2021-12-31",
+    765445000.0
+   ],
+   [
+    "2022-12-31",
+    1427766000.0
+   ],
+   [
+    "2023-12-31",
+    1312035000.0
+   ],
+   [
+    "2024-12-31",
+    547398000.0
+   ],
+   [
+    "2025-12-31",
+    718886000.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2016-12-31",
+    505107000.0
+   ],
+   [
+    "2017-12-31",
+    588318000.0
+   ],
+   [
+    "2018-12-31",
+    417010000.0
+   ],
+   [
+    "2019-12-31",
+    318394000.0
+   ],
+   [
+    "2020-12-31",
+    447433000.0
+   ],
+   [
+    "2021-12-31",
+    587085000.0
+   ],
+   [
+    "2022-12-31",
+    562427000.0
+   ],
+   [
+    "2023-12-31",
+    781127000.0
+   ],
+   [
+    "2024-12-31",
+    743830000.0
+   ],
+   [
+    "2025-12-31",
+    892327000.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2016-12-31",
+    10190000.0
+   ],
+   [
+    "2017-12-31",
+    9667000.0
+   ],
+   [
+    "2018-12-31",
+    10109000.0
+   ],
+   [
+    "2019-12-31",
+    12066000.0
+   ],
+   [
+    "2020-12-31",
+    69590000.0
+   ],
+   [
+    "2021-12-31",
+    40752000.0
+   ],
+   [
+    "2022-12-31",
+    31916000.0
+   ],
+   [
+    "2023-12-31",
+    23116000.0
+   ],
+   [
+    "2024-12-31",
+    17308000.0
+   ],
+   [
+    "2025-12-31",
+    39313000.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2016-12-31",
+    30858000.0
+   ],
+   [
+    "2017-12-31",
+    29888000.0
+   ],
+   [
+    "2018-12-31",
+    30413000.0
+   ],
+   [
+    "2019-12-31",
+    69466000.0
+   ],
+   [
+    "2020-12-31",
+    184902000.0
+   ],
+   [
+    "2021-12-31",
+    89797000.0
+   ],
+   [
+    "2022-12-31",
+    61743000.0
+   ],
+   [
+    "2023-12-31",
+    83322000.0
+   ],
+   [
+    "2024-12-31",
+    87839000.0
+   ],
+   [
+    "2025-12-31",
+    234064000.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2016-12-31",
+    100929000.0
+   ],
+   [
+    "2017-12-31",
+    115838000.0
+   ],
+   [
+    "2018-12-31",
+    97904000.0
+   ],
+   [
+    "2019-12-31",
+    103506000.0
+   ],
+   [
+    "2020-12-31",
+    113363000.0
+   ],
+   [
+    "2021-12-31",
+    88550000.0
+   ],
+   [
+    "2022-12-31",
+    100805000.0
+   ],
+   [
+    "2023-12-31",
+    183547000.0
+   ],
+   [
+    "2024-12-31",
+    216137000.0
+   ],
+   [
+    "2025-12-31",
+    192328000.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2016-12-31",
+    5572290000.0
+   ],
+   [
+    "2017-12-31",
+    6369309000.0
+   ],
+   [
+    "2018-12-31",
+    7387137000.0
+   ],
+   [
+    "2019-12-31",
+    7569663000.0
+   ],
+   [
+    "2020-12-31",
+    7709106000.0
+   ],
+   [
+    "2021-12-31",
+    7911192000.0
+   ],
+   [
+    "2022-12-31",
+    8619054000.0
+   ],
+   [
+    "2023-12-31",
+    9801515000.0
+   ],
+   [
+    "2024-12-31",
+    9117843000.0
+   ],
+   [
+    "2025-12-31",
+    9438558000.0
    ]
   ],
   "aktienrueckkaeufe": [
@@ -635,17 +874,17 @@
   "capex_sachanlagen": [
    [
     "2023-12-31",
-    31263995.0
+    142000000.0
    ],
    [
     "2024-12-31",
-    58990258.0
+    254000000.0
    ],
    [
     "2025-12-31",
-    85855989.0
+    364000000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

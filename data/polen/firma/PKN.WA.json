@@ -2,18 +2,23 @@
  "sym": "PKN.WA",
  "isin": "PLPKN0000018",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
   "abschreibungen": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2024": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 8 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Cash-Capex fuer Sachanlagen)",
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 8 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Cash-Capex fuer Sachanlagen)"
   },
   "bilanzsumme": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -23,6 +28,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 6 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Kredite und Anleihen ohne L)"
   },
   "bruttogewinn": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 56 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen, nicht Pro-forma; PDF-Text.; Restated)",
    "2021": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 56 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen, nicht Pro-forma; PDF-Text.)",
@@ -30,11 +38,17 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 5 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.)"
   },
   "capex": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2024": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 8 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Cash-Capex fuer Sachanlagen)",
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 8 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Cash-Capex fuer Sachanlagen)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/en/investor-relations/investors/dividend HTML: Dividend history (IR-Ausschuettungsbetrag Muttergesellschaft, Zahlungsjahr; CF-Abgleich noch offen.)",
    "2021": "https://www.orlen.pl/en/investor-relations/investors/dividend HTML: Dividend history (IR-Ausschuettungsbetrag Muttergesellschaft, Zahlungsjahr; CF-Abgleich noch offen.)",
@@ -44,6 +58,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 100 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Note 13.7 an Eigentuemer de)"
   },
   "ebitda": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=2 S. 2 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=2 S. 2 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=2 S. 2 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=2 S. 2 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -53,6 +70,9 @@
    "2025": "https://raportroczny.orlen.pl/en/management-report/our-performance-in-2025/financial-performance/ HTML: Selected items of the ORLEN Group consolidated financial statements (Lagebericht 2025; EBITDA unadjusted, nicht LIFO.)"
   },
   "eigenkapital": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -62,6 +82,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 6 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Kredite und Anleihen ohne L)"
   },
   "eps_verw": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -71,6 +94,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 5 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.)"
   },
   "gewinn": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -80,6 +106,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 5 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.)"
   },
   "liquide_mittel": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 57 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text.; Restated)",
    "2021": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 57 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text.)",
@@ -88,6 +117,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 6 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Kredite und Anleihen ohne L)"
   },
   "operativer_cf": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=8 S. 8 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -97,6 +129,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 8 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Cash-Capex fuer Sachanlagen)"
   },
   "operatives_ergebnis": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -106,6 +141,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 5 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.)"
   },
   "schulden_kurz": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 58 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text; Kredite und Anleihen ohne Leasing.)",
    "2021": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 58 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text; Kredite und Anleihen ohne Leasing.)",
@@ -114,6 +152,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 6 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Kredite und Anleihen ohne L)"
   },
   "schulden_lang": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=6 S. 6 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 58 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text; Kredite und Anleihen ohne Leasing.)",
    "2021": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 58 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen; PDF-Text; Kredite und Anleihen ohne Leasing.)",
@@ -122,6 +163,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 6 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.; Kredite und Anleihen ohne L)"
   },
   "steuern": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 56 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen, nicht Pro-forma; PDF-Text.; Restated)",
    "2021": "https://www.orlen.pl/content/dam/internet/orlen/pl/pl/relacje-inwestorskie/raporty-i-publikacje/archiwum-lotos/po%C5%82%C4%85czenielotos/Dokument_Wylaczeniowy.pdf.coredownload.pdf 56 (Unternehmensdokument zur LOTOS-Fusion, historische gepruefte Konzernzahlen, nicht Pro-forma; PDF-Text.)",
@@ -129,6 +173,9 @@
    "2025": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/investors/debt/gmtn-programme-2025/dokumenty/4_CONSOLIDATED_FINANCIAL%20STATEMENTS%20OF%20ORLEN%20GROUP.pdf.coredownload.pdf 5 (Konzernabschluss 2025, englische Originaluebersetzung; PDF-Text, Screenshot fehlgeschlagen.)"
   },
   "umsatz": {
+   "2016": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2017/documents/4q/pkn_orlen_180125_2017q4%20-%20raport%20ivq2017_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2017, Vergleichsspalte volles GJ 2016 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2017": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2018/documents/4q/pkn_orlen_190124_2018q4%20-%20raport%20ivq2018_eng.bes.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2018, Vergleichsspalte volles GJ 2017 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
+   "2018": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2019/documents/4q/pkn_orlen_200130_2019q4%20-%20raport%20ivq2019_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2019, Vergleichsspalte volles GJ 2018 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2019": "https://www.orlen.pl/content/dam/internet/orlen/pl/en/investor-relations/reports-and-publications/financial-results/2020/documents/4q/pkn_orlen_210204_2020q4%20-%20raport%20ivq2020_eng.pdf.coredownload.pdf#page=5 S. 5 (ORLEN Konzern-Q4-Bericht 2020, Vergleichsspalte volles GJ 2019 (nicht als ungeprueft gekennzeichnet). Historische spaete)",
    "2020": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.; Restated 2020 laut Unternehmensdokumen)",
    "2021": "https://pap-mediaroom.pl/biznes-i-finanse/pkn-orlen-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Originale Emittentenmeldung SRR 31.03.2022 (ESPI-Spiegel); nicht Q4-Vorabzahlen.)",
@@ -153,448 +200,640 @@
  "k": {
   "abschreibungen": [
    [
+    "2016-12-31",
+    2110000000.0
+   ],
+   [
+    "2017-12-31",
+    2421000000.0
+   ],
+   [
+    "2018-12-31",
+    2673000000.0
+   ],
+   [
     "2019-12-31",
-    813706414.0
+    3497000000.0
    ],
    [
     "2024-12-31",
-    3254682982.0
+    14014000000.0
    ],
    [
     "2025-12-31",
-    3359469369.0
+    14243000000.0
    ]
   ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    55559000000.0
+   ],
+   [
+    "2017-12-31",
+    60664000000.0
+   ],
+   [
+    "2018-12-31",
+    64141000000.0
+   ],
+   [
     "2019-12-31",
-    16726649126.0
+    71202000000.0
    ],
    [
     "2020-12-31",
-    18432791631.0
+    84048000000.0
    ],
    [
     "2021-12-31",
-    23223041615.0
+    106754000000.0
    ],
    [
     "2022-12-31",
-    66906725346.0
+    313177000000.0
    ],
    [
     "2023-12-31",
-    60855398087.0
+    264082000000.0
    ],
    [
     "2024-12-31",
-    59741520468.0
+    255395000000.0
    ],
    [
     "2025-12-31",
-    62792703151.0
+    265048000000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2016-12-31",
+    11330000000.0
+   ],
+   [
+    "2017-12-31",
+    13598000000.0
+   ],
+   [
+    "2018-12-31",
+    12441000000.0
+   ],
+   [
     "2019-12-31",
-    3234814573.0
+    13902000000.0
    ],
    [
     "2020-12-31",
-    2141098550.0
+    9513000000.0
    ],
    [
     "2021-12-31",
-    4501904839.0
+    20552000000.0
    ],
    [
     "2024-12-31",
-    9867630266.0
+    42488000000.0
    ],
    [
     "2025-12-31",
-    11232510727.0
+    47622000000.0
    ]
   ],
   "capex": [
    [
+    "2016-12-31",
+    5033000000.0
+   ],
+   [
+    "2017-12-31",
+    4039000000.0
+   ],
+   [
+    "2018-12-31",
+    4454000000.0
+   ],
+   [
     "2019-12-31",
-    1035457118.0
+    4450000000.0
    ],
    [
     "2024-12-31",
-    6639887717.0
+    28590000000.0
    ],
    [
     "2025-12-31",
-    6293904419.0
+    26684000000.0
    ]
   ],
   "dividenden_gezahlt": [
    [
+    "2016-12-31",
+    855000000.0
+   ],
+   [
+    "2017-12-31",
+    1283000000.0
+   ],
+   [
+    "2018-12-31",
+    1283000000.0
+   ],
+   [
     "2019-12-31",
-    348332428.0
+    1497000000.0
    ],
    [
     "2020-12-31",
-    96264822.0
+    427709061.0
    ],
    [
     "2021-12-31",
-    327913061.0
+    1496981714.0
    ],
    [
     "2022-12-31",
-    319451057.0
+    1496981714.0
    ],
    [
     "2023-12-31",
-    1405818854.0
+    6385181270.0
    ],
    [
     "2024-12-31",
-    1118956944.0
+    4818000000.0
    ],
    [
     "2025-12-31",
-    1643057195.0
+    6966000000.0
    ]
   ],
   "ebitda": [
    [
+    "2016-12-31",
+    9642000000.0
+   ],
+   [
+    "2017-12-31",
+    11078000000.0
+   ],
+   [
+    "2018-12-31",
+    9888000000.0
+   ],
+   [
     "2019-12-31",
-    2062072130.0
+    8862000000.0
    ],
    [
     "2020-12-31",
-    1905224349.0
+    8465000000.0
    ],
    [
     "2021-12-31",
-    4208159491.0
+    19211000000.0
    ],
    [
     "2022-12-31",
-    11966010296.0
+    56074000000.0
    ],
    [
     "2023-12-31",
-    10020771001.0
+    45514000000.0
    ],
    [
     "2024-12-31",
-    5509086272.0
+    23721000000.0
    ],
    [
     "2025-12-31",
-    5708008055.0
+    24200000000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    29285000000.0
+   ],
+   [
+    "2017-12-31",
+    35211000000.0
+   ],
+   [
+    "2018-12-31",
+    35739000000.0
+   ],
+   [
     "2019-12-31",
-    9069488818.0
+    38607000000.0
    ],
    [
     "2020-12-31",
-    9296444942.0
+    42389000000.0
    ],
    [
     "2021-12-31",
-    11437708021.0
+    52578000000.0
    ],
    [
     "2022-12-31",
-    30573833533.0
+    143110000000.0
    ],
    [
     "2023-12-31",
-    35054038484.0
+    152117000000.0
    ],
    [
     "2024-12-31",
-    34327485380.0
+    146750000000.0
    ],
    [
     "2025-12-31",
-    34243781095.0
+    144543000000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    12.3
+   ],
+   [
+    "2017-12-31",
+    15.56
+   ],
+   [
+    "2018-12-31",
+    12.99
+   ],
+   [
     "2019-12-31",
-    2.3385
+    10.05
    ],
    [
     "2020-12-31",
-    1.4495
+    6.44
    ],
    [
     "2021-12-31",
-    5.6953
+    26.0
    ],
    [
     "2022-12-31",
-    7.2939
+    34.18
    ],
    [
     "2023-12-31",
-    3.9212
+    17.81
    ],
    [
     "2024-12-31",
-    0.5644
+    2.43
    ],
    [
     "2025-12-31",
-    0.5142
+    2.18
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    5261000000.0
+   ],
+   [
+    "2017-12-31",
+    6655000000.0
+   ],
+   [
+    "2018-12-31",
+    5556000000.0
+   ],
+   [
     "2019-12-31",
-    1000554069.0
+    4300000000.0
    ],
    [
     "2020-12-31",
-    620070063.0
+    2755000000.0
    ],
    [
     "2021-12-31",
-    2436268277.0
+    11122000000.0
    ],
    [
     "2022-12-31",
-    8466943512.0
+    39677000000.0
    ],
    [
     "2023-12-31",
-    4553094527.0
+    20680000000.0
    ],
    [
     "2024-12-31",
-    656324683.0
+    2826000000.0
    ],
    [
     "2025-12-31",
-    596982165.0
+    2531000000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2016-12-31",
+    5072000000.0
+   ],
+   [
+    "2017-12-31",
+    6244000000.0
+   ],
+   [
+    "2018-12-31",
+    4192000000.0
+   ],
+   [
     "2019-12-31",
-    1446861492.0
+    6159000000.0
    ],
    [
     "2020-12-31",
-    271947716.0
+    1240000000.0
    ],
    [
     "2021-12-31",
-    629989776.0
+    2896000000.0
    ],
    [
     "2023-12-31",
-    3060721281.0
+    13282000000.0
    ],
    [
     "2024-12-31",
-    2582923977.0
+    11042000000.0
    ],
    [
     "2025-12-31",
-    6265103056.0
+    26445000000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2016-12-31",
+    9331000000.0
+   ],
+   [
+    "2017-12-31",
+    8050000000.0
+   ],
+   [
+    "2018-12-31",
+    4980000000.0
+   ],
+   [
     "2019-12-31",
-    2168410085.0
+    9319000000.0
    ],
    [
     "2020-12-31",
-    1631088110.0
+    7247000000.0
    ],
    [
     "2021-12-31",
-    2912262789.0
+    13295000000.0
    ],
    [
     "2022-12-31",
-    6964843672.0
+    32638000000.0
    ],
    [
     "2023-12-31",
-    9228162669.0
+    41914000000.0
    ],
    [
     "2024-12-31",
-    8508067388.0
+    36634000000.0
    ],
    [
     "2025-12-31",
-    11137691750.0
+    47220000000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2016-12-31",
+    7532000000.0
+   ],
+   [
+    "2017-12-31",
+    8657000000.0
+   ],
+   [
+    "2018-12-31",
+    7215000000.0
+   ],
+   [
     "2019-12-31",
-    1248365716.0
+    5365000000.0
    ],
    [
     "2020-12-31",
-    879576699.0
+    3908000000.0
    ],
    [
     "2021-12-31",
-    3038216238.0
+    13870000000.0
    ],
    [
     "2022-12-31",
-    10317733670.0
+    48350000000.0
    ],
    [
     "2023-12-31",
-    6895912654.0
+    31321000000.0
    ],
    [
     "2024-12-31",
-    2254403290.0
+    9707000000.0
    ],
    [
     "2025-12-31",
-    2348538686.0
+    9957000000.0
    ]
   ],
   "schulden_kurz": [
    [
+    "2016-12-31",
+    989000000.0
+   ],
+   [
+    "2017-12-31",
+    317000000.0
+   ],
+   [
+    "2018-12-31",
+    1193000000.0
+   ],
+   [
     "2019-12-31",
-    99135501.0
+    422000000.0
    ],
    [
     "2020-12-31",
-    1081211483.0
+    4930000000.0
    ],
    [
     "2021-12-31",
-    310861668.0
+    1429000000.0
    ],
    [
     "2023-12-31",
-    1036064063.0
+    4496000000.0
    ],
    [
     "2024-12-31",
-    740818713.0
+    3167000000.0
    ],
    [
     "2025-12-31",
-    357024402.0
+    1507000000.0
    ]
   ],
   "schulden_lang": [
    [
+    "2016-12-31",
+    7446000000.0
+   ],
+   [
+    "2017-12-31",
+    6688000000.0
+   ],
+   [
+    "2018-12-31",
+    8598000000.0
+   ],
+   [
     "2019-12-31",
-    1922805864.0
+    8185000000.0
    ],
    [
     "2020-12-31",
-    2068118517.0
+    9430000000.0
    ],
    [
     "2021-12-31",
-    2989405904.0
+    13742000000.0
    ],
    [
     "2023-12-31",
-    2459039060.0
+    10671000000.0
    ],
    [
     "2024-12-31",
-    3503859649.0
+    14979000000.0
    ],
    [
     "2025-12-31",
-    5604596067.0
+    23657000000.0
    ]
   ],
   "steuern": [
    [
+    "2016-12-31",
+    1147000000.0
+   ],
+   [
+    "2017-12-31",
+    1544000000.0
+   ],
+   [
+    "2018-12-31",
+    1506000000.0
+   ],
+   [
     "2019-12-31",
-    245252090.0
+    1054000000.0
    ],
    [
     "2020-12-31",
-    6977195.0
+    31000000.0
    ],
    [
     "2021-12-31",
-    546528444.0
+    2495000000.0
    ],
    [
     "2024-12-31",
-    1522598946.0
+    6556000000.0
    ],
    [
     "2025-12-31",
-    1501300466.0
+    6365000000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    79553000000.0
+   ],
+   [
+    "2017-12-31",
+    95364000000.0
+   ],
+   [
+    "2018-12-31",
+    109706000000.0
+   ],
+   [
     "2019-12-31",
-    25875491654.0
+    111203000000.0
    ],
    [
     "2020-12-31",
-    19396601816.0
+    86180000000.0
    ],
    [
     "2021-12-31",
-    28770177280.0
+    131341000000.0
    ],
    [
     "2022-12-31",
-    60266447867.0
+    282415000000.0
    ],
    [
     "2023-12-31",
-    81884366733.0
+    371916000000.0
    ],
    [
     "2024-12-31",
-    68485831733.0
+    294886000000.0
    ],
    [
     "2025-12-31",
-    63171846006.0
+    267827000000.0
    ]
   ],
   "dividende_je_aktie": [
    [
     "2020-12-31",
-    0.7877
+    3.5
    ],
    [
     "2021-12-31",
-    0.7667
+    3.5
    ],
    [
     "2022-12-31",
-    1.1737
+    5.5
    ],
    [
     "2023-12-31",
-    0.9137
+    4.15
    ],
    [
     "2024-12-31",
-    1.3935
+    6.0
    ],
    [
     "2025-12-31",
-    1.8869
+    8.0
    ]
   ],
   "aktien_verw": [
@@ -608,5 +847,5 @@
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

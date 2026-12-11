@@ -2,9 +2,8 @@
  "sym": "MBK.WA",
  "isin": "PLBRE0000012",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
@@ -18,6 +17,9 @@
    "2022": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2022/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Verwaesserter gewi)"
   },
   "bilanzsumme": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 4 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2019": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 7 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet; Restated Eroeffnungsbilanz 01.01.202)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 7 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet; Restated Vergleichsspalte; spaetere )",
    "2021": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2023/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
@@ -27,6 +29,9 @@
    "2025": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2025/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4-2025.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)"
   },
   "dividende_je_aktie": {
+   "2016": "https://www.mbank.pl/en/investor-relations/shares/ HTML: dividend (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; Strich in IR-Historie bedeutet keine Ausschüttung)",
+   "2017": "https://www.mbank.pl/en/investor-relations/shares/ HTML: dividend (Offizielle Unternehmensveroeffentlichung; Gewinnjahr)",
+   "2018": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2025/management-board-report.pdf 130 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; letzte Dividende fuer 2017, laut IR auch 2025 keine Zahlung)",
    "2019": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2025/management-board-report.pdf 130 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; letzte Dividende fuer 2017, laut IR auch 2025 keine Zahlung)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2025/management-board-report.pdf 130 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; letzte Dividende fuer 2017, laut IR auch 2025 keine Zahlung)",
    "2021": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2025/management-board-report.pdf 130 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; letzte Dividende fuer 2017, laut IR auch 2025 keine Zahlung)",
@@ -36,6 +41,9 @@
    "2025": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2025/management-board-report.pdf 130 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; letzte Dividende fuer 2017, laut IR auch 2025 keine Zahlung)"
   },
   "eigenkapital": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2019": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 7 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet; Restated Eroeffnungsbilanz 01.01.202)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 7 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet; Restated Vergleichsspalte; spaetere )",
    "2021": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2023/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
@@ -45,6 +53,9 @@
    "2025": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2025/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4-2025.pdf 5 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)"
   },
   "eps_verw": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen)",
    "2019": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2020/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Restated Vergleich)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie)",
    "2021": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; ; negatives diluted EPS wie berichtet, IAS 33 Anti-Dilution separ)",
@@ -54,6 +65,9 @@
    "2025": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2025/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4-2025.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen)"
   },
   "gewinn": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2019": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2020/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
    "2021": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
@@ -63,6 +77,9 @@
    "2025": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2025/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4-2025.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)"
   },
   "steuern": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2019": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2020/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
    "2021": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
@@ -72,6 +89,9 @@
    "2025": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2025/selected-non-audited-consolidated-financial-information-of-mbank-group-for-q4-2025.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)"
   },
   "zinsaufwand": {
+   "2016": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2017/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4-2017.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2017": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
+   "2018": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2018/selected-non-audited_consolidated-financial-data-of-mbank-group-for-q4_-2018-.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2019": "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2020/selected-non-audited-consolidated-financial-data-of-mbank-group-for-q4.pdf 3 (Offizielle Emittentenmeldung Q4, vollstaendiges GJ, ungeprueft; Abgleich mit endgueltigem ESEF offen; Tsd. PLN in Mio um)",
    "2020": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
    "2021": "https://www.mbank.pl/pdf/relacje-inwestorskie/raport-roczny/2021/mbank-group-consolidated-ifrs-financial-statements-2021.pdf 5 (Konzernabschluss 2021, englische Emittenten-PDF-Kopie; Tsd. PLN in Mio umgerechnet)",
@@ -142,35 +162,59 @@
   ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    133743502000.0
+   ],
+   [
+    "2017-12-31",
+    131424019000.0
+   ],
+   [
+    "2018-12-31",
+    145750119000.0
+   ],
+   [
     "2019-12-31",
-    37200015974.0
+    158353028000.0
    ],
    [
     "2020-12-31",
-    39228812641.0
+    178871617000.0
    ],
    [
     "2021-12-31",
-    43153728382.0
+    198373374000.0
    ],
    [
     "2022-12-31",
-    44841076953.0
+    209892113000.0
    ],
    [
     "2023-12-31",
-    52305684065.0
+    226980516000.0
    ],
    [
     "2024-12-31",
-    57533886082.0
+    245957363000.0
    ],
    [
     "2025-12-31",
-    66394983890.0
+    280253227000.0
    ]
   ],
   "dividende_je_aktie": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    5.15
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
    [
     "2019-12-31",
     0.0
@@ -202,172 +246,232 @@
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    13051161000.0
+   ],
+   [
+    "2017-12-31",
+    14291556000.0
+   ],
+   [
+    "2018-12-31",
+    15216080000.0
+   ],
+   [
     "2019-12-31",
-    3794706117.0
+    16153305000.0
    ],
    [
     "2020-12-31",
-    3657053534.0
+    16675067000.0
    ],
    [
     "2021-12-31",
-    2984166721.0
+    13717916000.0
    ],
    [
     "2022-12-31",
-    2716422620.0
+    12715031000.0
    ],
    [
     "2023-12-31",
-    3165624150.0
+    13737226000.0
    ],
    [
     "2024-12-31",
-    4156021988.0
+    17766994000.0
    ],
    [
     "2025-12-31",
-    5072050462.0
+    21409125000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    28.84
+   ],
+   [
+    "2017-12-31",
+    25.8
+   ],
+   [
+    "2018-12-31",
+    31.09
+   ],
+   [
     "2019-12-31",
-    5.5496
+    23.85
    ],
    [
     "2020-12-31",
-    0.5514
+    2.45
    ],
    [
     "2021-12-31",
-    -6.083
+    -27.77
    ],
    [
     "2022-12-31",
-    -3.5317
+    -16.55
    ],
    [
     "2023-12-31",
-    0.1255
+    0.57
    ],
    [
     "2024-12-31",
-    12.2463
+    52.73
    ],
    [
     "2025-12-31",
-    19.6384
+    83.26
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    1219282000.0
+   ],
+   [
+    "2017-12-31",
+    1091530000.0
+   ],
+   [
+    "2018-12-31",
+    1316451000.0
+   ],
+   [
     "2019-12-31",
-    235095303.0
+    1010350000.0
    ],
    [
     "2020-12-31",
-    23369327.0
+    103831000.0
    ],
    [
     "2021-12-31",
-    -258205227.0
+    -1178753000.0
    ],
    [
     "2022-12-31",
-    -149951987.0
+    -702691000.0
    ],
    [
     "2023-12-31",
-    5295945.0
+    24054000.0
    ],
    [
     "2024-12-31",
-    520982683.0
+    2243245000.0
    ],
    [
     "2025-12-31",
-    835808052.0
+    3543540000.0
    ]
   ],
   "steuern": [
    [
+    "2016-12-31",
+    415513000.0
+   ],
+   [
+    "2017-12-31",
+    432832000.0
+   ],
+   [
+    "2018-12-31",
+    483945000.0
+   ],
+   [
     "2019-12-31",
-    126766245.0
+    544793000.0
    ],
    [
     "2020-12-31",
-    113879975.0
+    505974000.0
    ],
    [
     "2021-12-31",
-    128753339.0
+    587782000.0
    ],
    [
     "2022-12-31",
-    126866085.0
+    594508000.0
    ],
    [
     "2023-12-31",
-    208396546.0
+    946530000.0
    ],
    [
     "2024-12-31",
-    169621842.0
+    730357000.0
    ],
    [
     "2025-12-31",
-    348446531.0
+    1477294000.0
    ]
   ],
   "zinsaufwand": [
    [
+    "2016-12-31",
+    1040012000.0
+   ],
+   [
+    "2017-12-31",
+    916414000.0
+   ],
+   [
+    "2018-12-31",
+    1021716000.0
+   ],
+   [
     "2019-12-31",
-    248717265.0
+    1068892000.0
    ],
    [
     "2020-12-31",
-    152835004.0
+    679053000.0
    ],
    [
     "2021-12-31",
-    71781199.0
+    327694000.0
    ],
    [
     "2022-12-31",
-    713131876.0
+    3341812000.0
    ],
    [
     "2023-12-31",
-    1310730674.0
+    5953294000.0
    ],
    [
     "2024-12-31",
-    1145953812.0
+    4934243000.0
    ],
    [
     "2025-12-31",
-    1078256638.0
+    4571439000.0
    ]
   ],
   "abschreibungen": [
    [
     "2020-12-31",
-    105045946.0
+    466724000.0
    ],
    [
     "2021-12-31",
-    102643080.0
+    468584000.0
    ]
   ],
   "capex": [
    [
     "2020-12-31",
-    124348693.0
+    552487000.0
    ],
    [
     "2021-12-31",
-    129108638.0
+    589404000.0
    ]
   ],
   "dividenden_gezahlt": [
@@ -399,39 +503,39 @@
   "liquide_mittel": [
    [
     "2020-12-31",
-    931869641.0
+    4249046000.0
    ],
    [
     "2021-12-31",
-    2728055646.0
+    12540599000.0
    ],
    [
     "2022-12-31",
-    3471831952.0
+    16250951000.0
    ],
    [
     "2023-12-31",
-    8457754810.0
+    36702427000.0
    ],
    [
     "2024-12-31",
-    8580333567.0
+    36680926000.0
    ],
    [
     "2025-12-31",
-    9590473111.0
+    40481387000.0
    ]
   ],
   "operativer_cf": [
    [
     "2020-12-31",
-    298895152.0
+    1328005000.0
    ],
    [
     "2021-12-31",
-    2366596086.0
+    10803934000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

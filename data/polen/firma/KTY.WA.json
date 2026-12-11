@@ -2,12 +2,23 @@
  "sym": "KTY.WA",
  "isin": "PLKETY000011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
+  "abschreibungen": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn; Steuerertrag negativ)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn laut Haupttabelle (EPS-Note nennt abweichend gesamten Konzerngewinn))",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich 2018, IFRS 15/9)",
+   "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
+   "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
+   "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
+   "2022": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung)",
+   "2023": "https://grupakety.com/wp-content/uploads/2025/04/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2024_ENG.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)",
+   "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)",
+   "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)"
+  },
   "aktien_verw": {
    "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 43 (Konzernabschluss 2017, gewichtete verwaesserte Aktien)",
    "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 43 (Konzernabschluss 2017, gewichtete verwaesserte Aktien)",
@@ -19,16 +30,10 @@
    "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 51 (Gewichtete verwaesserte Aktien)",
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 51 (Gewichtete verwaesserte Aktien)"
   },
-  "abschreibungen": {
-   "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
-   "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
-   "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
-   "2022": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung)",
-   "2023": "https://grupakety.com/wp-content/uploads/2025/04/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2024_ENG.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)",
-   "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)",
-   "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)"
-  },
   "bilanzsumme": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 6 (Konzernabschluss 2019, Vergleich 2018; IFRS16 erst 2019, Kredite ohne eindeutige Trennung alten Finanzleasings nicht als)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing; Restated 2019 Note 7.1)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 8 (Unternehmens-PDF, nicht bindende ESEF-Kopie; Vergleich 2021)",
@@ -38,6 +43,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 6 (Mio wie berichtet)"
   },
   "capex": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 9 (Konzernabschluss 2017, CF nach Steuern; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 9 (Konzernabschluss 2017, CF nach Steuern; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 9 (Konzernabschluss 2019, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 9 (Konzernabschluss 2020, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 9 (Konzernabschluss 2020, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 11 (Konzern-CF, Vergleichszahl; Erwerb Sachanlagen und immaterielle Vermoegenswerte laut CF)",
@@ -47,6 +55,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 10 (Mio wie berichtet; Erwerb Sachanlagen und immaterielle Vermoegenswerte laut CF)"
   },
   "dividende_je_aktie": {
+   "2016": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR Dividendenhistorie; Gewinnjahr 2016, Zahlung 2017, Gesamtbetrag je Aktie inkl zweier Raten)",
+   "2017": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR Dividendenhistorie; Gewinnjahr 2017, Zahlung 2018, Gesamtbetrag je Aktie inkl zweier Raten)",
+   "2018": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR Dividendenhistorie; Gewinnjahr 2018, Zahlung 2019, Gesamtbetrag je Aktie inkl zweier Raten)",
    "2019": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR Dividendenhistorie; Gewinnjahr 2019, Zahlung 2020, Gesamtbetrag je Aktie inkl zweier Raten)",
    "2020": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR Dividendenhistorie; Gewinnjahr 2020, Zahlung 2021, Gesamtbetrag je Aktie inkl zweier Raten)",
    "2021": "https://raportzintegrowany2022.grupakety.com/en/group-in-2022/grupa-kety-on-wse/dividend/ HTML (Gewinnjahr; zwei regulaere Raten; Zahltage 2022-08-02;2022-10-11; IR-Historie erneut geprueft)",
@@ -56,6 +67,9 @@
    "2025": "https://grupakety.com/en/raporty_biezace/registration-of-l-series-shares-in-the-securities-depository-and-increase-of-the-share-capital-of-the-company-and-update-of-information-on-the-number-of-shares-eligible-for-the-dividend-resolved-by-t/ HTML (Gewinnjahr; zwei regulaere Raten; Zahltage 2026-09-03;2026-11-04; IR-Historie erneut geprueft)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR-Historie, Muttergesellschaft, Zahlungsjahr; CF-Abgleich offen)",
+   "2017": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR-Historie, Muttergesellschaft, Zahlungsjahr; CF-Abgleich offen)",
+   "2018": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR-Historie, Muttergesellschaft, Zahlungsjahr; CF-Abgleich offen)",
    "2019": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR-Historie, Muttergesellschaft, Zahlungsjahr; CF-Abgleich offen)",
    "2020": "https://grupakety.com/en/investor-relations/why-grupa-kety/dividend/ HTML (IR-Historie, Muttergesellschaft, Zahlungsjahr; CF-Abgleich offen)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 11 (Konzern-CF, Vergleichszahl; Mutteraktionaere, Zahlungsjahr laut CF)",
@@ -64,16 +78,10 @@
    "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 10 (Mio wie berichtet; Mutteraktionaere, Zahlungsjahr laut CF)",
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 10 (Mio wie berichtet; Mutteraktionaere, Zahlungsjahr laut CF)"
   },
-  "ebitda": {
-   "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 36 (Konzernabschluss 2020, expliziter Konzernwert Segmentnote)",
-   "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 36 (Konzernabschluss 2020, expliziter Konzernwert Segmentnote)",
-   "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 93 (Unternehmens-PDF, nicht bindende ESEF-Kopie)",
-   "2022": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 93 (Unternehmens-PDF, nicht bindende ESEF-Kopie)",
-   "2023": "https://grupakety.com/wp-content/uploads/2026/03/ReportoftheManagementBoardofGrupaKetyS.A.ontheoperationsoftheCompanyandtheCapitalGroupin2025.pdf S. 51 (EBITDA wie berichtet)",
-   "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 81 (EBITDA wie berichtet)",
-   "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 81 (EBITDA wie berichtet)"
-  },
   "eigenkapital": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 6 (Konzernabschluss 2019, Vergleich 2018; IFRS16 erst 2019, Kredite ohne eindeutige Trennung alten Finanzleasings nicht als)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing; Restated 2019 Note 7.1)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 8 (Unternehmens-PDF, nicht bindende ESEF-Kopie; Vergleich 2021; gesamtes Konzerneigenkapital inkl. Minderheiten)",
@@ -83,6 +91,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 7 (Mio wie berichtet; gesamtes Konzerneigenkapital inkl. Minderheiten)"
   },
   "eps_verw": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, explizit wie berichtet; 2017 EPS-Note nennt abweichenden Gewinn)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, explizit wie berichtet; 2017 EPS-Note nennt abweichenden Gewinn)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 44 (Konzernabschluss 2020, Restated 2019)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 44 (Konzernabschluss 2020, Note 15)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 54 (Konzernabschluss 2022, Vergleich 2021, Note 15)",
@@ -92,6 +103,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 51 (EPS-Note)"
   },
   "gewinn": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn; Steuerertrag negativ)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn laut Haupttabelle (EPS-Note nennt abweichend gesamten Konzerngewinn))",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich 2018, IFRS 15/9)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
@@ -101,6 +115,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 51 (Zurechenbarer Gewinn in EPS-Note, dort Tsd. PLN)"
   },
   "liquide_mittel": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 6 (Konzernabschluss 2017, Bilanz; Gesamt-EK inkl Minderheiten; Schulden inkl Finanzleasing separat)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 6 (Konzernabschluss 2019, Vergleich 2018; IFRS16 erst 2019, Kredite ohne eindeutige Trennung alten Finanzleasings nicht als)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing; Restated 2019 Note 7.1)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 8 (Unternehmens-PDF, nicht bindende ESEF-Kopie; Vergleich 2021)",
@@ -110,6 +127,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 6 (Mio wie berichtet)"
   },
   "operativer_cf": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 9 (Konzernabschluss 2017, CF nach Steuern; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 9 (Konzernabschluss 2017, CF nach Steuern; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 9 (Konzernabschluss 2019, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 9 (Konzernabschluss 2020, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 9 (Konzernabschluss 2020, CF; Erwerb Sachanlagen und immaterielle Vermoegenswerte)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 11 (Konzern-CF, Vergleichszahl)",
@@ -119,6 +139,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 10 (Mio wie berichtet)"
   },
   "operatives_ergebnis": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn; Steuerertrag negativ)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn laut Haupttabelle (EPS-Note nennt abweichend gesamten Konzerngewinn))",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich 2018, IFRS 15/9)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
@@ -128,6 +151,8 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)"
   },
   "schulden_kurz": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 66 (Konzernabschluss 2017, Note 31.1; Kredite ohne Leasing bzw. Leasing separat)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 65 (Konzernabschluss 2017, Note 31.1; Kredite ohne Leasing bzw. Leasing separat)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing; Restated 2019 Note 7.1)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 8 (Unternehmens-PDF, nicht bindende ESEF-Kopie; Vergleich 2021; Kredite ohne separat ausgewiesene Leasingverbindlichkeiten)",
@@ -137,6 +162,8 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 7 (Mio wie berichtet; Kredite ohne separat ausgewiesene Leasingverbindlichkeiten)"
   },
   "schulden_lang": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 65 (Konzernabschluss 2017, Note 31.1; Kredite ohne Leasing bzw. Leasing separat)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 63 (Konzernabschluss 2017, Note 31.1; Kredite ohne Leasing bzw. Leasing separat)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing; Restated 2019 Note 7.1)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 6 (Konzernabschluss 2020, Kredite ohne separat ausgewiesenes Leasing)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 8 (Unternehmens-PDF, nicht bindende ESEF-Kopie; Vergleich 2021; Kredite ohne separat ausgewiesene Leasingverbindlichkeiten)",
@@ -146,6 +173,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 7 (Mio wie berichtet; Kredite ohne separat ausgewiesene Leasingverbindlichkeiten)"
   },
   "steuern": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn; Steuerertrag negativ)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn laut Haupttabelle (EPS-Note nennt abweichend gesamten Konzerngewinn))",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich 2018, IFRS 15/9)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
@@ -155,6 +185,9 @@
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)"
   },
   "umsatz": {
+   "2016": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn; Steuerertrag negativ)",
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 4 (Konzernabschluss 2017, GuV; Muttergewinn laut Haupttabelle (EPS-Note nennt abweichend gesamten Konzerngewinn))",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 4 (Konzernabschluss 2019, Vergleich 2018, IFRS 15/9)",
    "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, Restated 2019: Neubewertung Energieanlagen auf Anschaffungskosten, Note 7.1 S.16)",
    "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 3 (Konzernabschluss 2020, GuV)",
    "2021": "https://grupakety.com/wp-content/uploads/2023/04/ESEFGrupaKetyskonsolidowanesprawozdaniefinansowe2022ENG.pdf S. 6 (Konzernabschluss 2022, PDF-Uebersetzung; Vergleichszahl)",
@@ -163,11 +196,66 @@
    "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)",
    "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 4 (Konzern-PDF der Firma, nicht bindende ESEF-Kopie; Mio wie berichtet)"
   },
+  "ebitda": {
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 33 (Konzernabschluss 2017, expliziter Konzernwert Segmentnote)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 41 (Konzernabschluss 2019, explizite Konzernwerte Segmentnote)",
+   "2019": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 36 (Konzernabschluss 2020, expliziter Konzernwert Segmentnote)",
+   "2020": "https://grupakety.com/wp-content/uploads/2021/10/22consolidatedfinancialstatements1.pdf S. 36 (Konzernabschluss 2020, expliziter Konzernwert Segmentnote)",
+   "2021": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 93 (Unternehmens-PDF, nicht bindende ESEF-Kopie)",
+   "2022": "https://grupakety.com/wp-content/uploads/2023/03/ESEF_Grupa_Kety_skonsolidowane_sprawozdanie_2022dokumentnieoficjalny.pdf S. 93 (Unternehmens-PDF, nicht bindende ESEF-Kopie)",
+   "2023": "https://grupakety.com/wp-content/uploads/2026/03/ReportoftheManagementBoardofGrupaKetyS.A.ontheoperationsoftheCompanyandtheCapitalGroupin2025.pdf S. 51 (EBITDA wie berichtet)",
+   "2024": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 81 (EBITDA wie berichtet)",
+   "2025": "https://grupakety.com/wp-content/uploads/2026/03/Grupa_Kety_skonsolidowane_sprawozdanie__finansowe_2025_dokumentnieoficjalny.pdf S. 81 (EBITDA wie berichtet)"
+  },
   "zinsaufwand": {
+   "2017": "https://grupakety.com/wp-content/uploads/2023/01/grupaketybisconsolidatedfinacialreport217.pdf S. 33 (Konzernabschluss 2017, expliziter Konzernwert Interest costs Segmentnote)",
+   "2018": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 41 (Konzernabschluss 2019, explizite Konzernwerte Segmentnote)",
    "2019": "https://grupakety.com/wp-content/uploads/2023/01/2019_Skonsolidowane_sprawozdanie_finansowe_Grupy_Kety_SA.pdf S. 41 (Konzernabschluss 2019, Segmentnote expliziter Zinsaufwand; 2020 Vergleich gleiche Zahl inkl Discounts, keine eigene Summ)"
   }
  },
  "k": {
+  "abschreibungen": [
+   [
+    "2016-12-31",
+    111833000.0
+   ],
+   [
+    "2017-12-31",
+    119995000.0
+   ],
+   [
+    "2018-12-31",
+    125810000.0
+   ],
+   [
+    "2019-12-31",
+    137650000.0
+   ],
+   [
+    "2020-12-31",
+    146593000.0
+   ],
+   [
+    "2021-12-31",
+    153646000.0
+   ],
+   [
+    "2022-12-31",
+    166252000.0
+   ],
+   [
+    "2023-12-31",
+    181000000.0
+   ],
+   [
+    "2024-12-31",
+    211000000.0
+   ],
+   [
+    "2025-12-31",
+    237000000.0
+   ]
+  ],
   "aktien_verw": [
    [
     "2016-12-31",
@@ -206,492 +294,638 @@
     9886876.0
    ]
   ],
-  "abschreibungen": [
-   [
-    "2019-12-31",
-    32029365.0
-   ],
-   [
-    "2020-12-31",
-    32993804.0
-   ],
-   [
-    "2021-12-31",
-    33656076.0
-   ],
-   [
-    "2022-12-31",
-    35477639.0
-   ],
-   [
-    "2023-12-31",
-    39850586.0
-   ],
-   [
-    "2024-12-31",
-    49003718.0
-   ],
-   [
-    "2025-12-31",
-    55900740.0
-   ]
-  ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    2322835000.0
+   ],
+   [
+    "2017-12-31",
+    2499376000.0
+   ],
+   [
+    "2018-12-31",
+    2779848000.0
+   ],
+   [
     "2019-12-31",
-    652035802.0
+    2775586000.0
    ],
    [
     "2020-12-31",
-    633568875.0
+    2888884000.0
    ],
    [
     "2021-12-31",
-    767215950.0
+    3526815000.0
    ],
    [
     "2022-12-31",
-    830230516.0
+    3886143000.0
    ],
    [
     "2023-12-31",
-    842262934.0
+    3655000000.0
    ],
    [
     "2024-12-31",
-    987368421.0
+    4221000000.0
    ],
    [
     "2025-12-31",
-    986022270.0
+    4162000000.0
    ]
   ],
   "capex": [
    [
+    "2016-12-31",
+    261307000.0
+   ],
+   [
+    "2017-12-31",
+    189992000.0
+   ],
+   [
+    "2018-12-31",
+    231047000.0
+   ],
+   [
     "2019-12-31",
-    57145599.0
+    245590000.0
    ],
    [
     "2020-12-31",
-    32760181.0
+    145555000.0
    ],
    [
     "2021-12-31",
-    47866911.0
+    218521000.0
    ],
    [
     "2022-12-31",
-    66055475.0
+    309543000.0
    ],
    [
     "2023-12-31",
-    69573398.0
+    316000000.0
    ],
    [
     "2024-12-31",
-    63635160.0
+    274000000.0
    ],
    [
     "2025-12-31",
-    51890982.0
+    220000000.0
    ]
   ],
   "dividende_je_aktie": [
    [
+    "2016-12-31",
+    30.0
+   ],
+   [
+    "2017-12-31",
+    23.94
+   ],
+   [
+    "2018-12-31",
+    23.93
+   ],
+   [
     "2019-12-31",
-    8.1417
+    34.99
    ],
    [
     "2020-12-31",
-    10.0314
+    44.57
    ],
    [
     "2021-12-31",
-    11.4716
+    52.37
    ],
    [
     "2022-12-31",
-    13.3373
+    62.5
    ],
    [
     "2023-12-31",
-    12.1974
+    55.4
    ],
    [
     "2024-12-31",
-    12.8803
+    55.46
    ],
    [
     "2025-12-31",
-    11.5481
+    48.96
    ]
   ],
   "dividenden_gezahlt": [
    [
+    "2016-12-31",
+    170166474.0
+   ],
+   [
+    "2017-12-31",
+    284699400.0
+   ],
+   [
+    "2018-12-31",
+    228518001.0
+   ],
+   [
     "2019-12-31",
-    53287376.0
+    229008832.0
    ],
    [
     "2020-12-31",
-    75771083.0
+    336654431.0
    ],
    [
     "2021-12-31",
-    94207265.0
+    430073000.0
    ],
    [
     "2022-12-31",
-    107846031.0
+    505378000.0
    ],
    [
     "2023-12-31",
-    132761896.0
+    603000000.0
    ],
    [
     "2024-12-31",
-    125180115.0
+    539000000.0
    ],
    [
     "2025-12-31",
-    128548115.0
-   ]
-  ],
-  "ebitda": [
-   [
-    "2019-12-31",
-    121723452.0
-   ],
-   [
-    "2020-12-31",
-    151341659.0
-   ],
-   [
-    "2021-12-31",
-    197077500.0
-   ],
-   [
-    "2022-12-31",
-    220104894.0
-   ],
-   [
-    "2023-12-31",
-    191106675.0
-   ],
-   [
-    "2024-12-31",
-    216452443.0
-   ],
-   [
-    "2025-12-31",
-    240821332.0
+    545000000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    1405361000.0
+   ],
+   [
+    "2017-12-31",
+    1363378000.0
+   ],
+   [
+    "2018-12-31",
+    1397042000.0
+   ],
+   [
     "2019-12-31",
-    346771519.0
+    1476137000.0
    ],
    [
     "2020-12-31",
-    348035178.0
+    1586936000.0
    ],
    [
     "2021-12-31",
-    384920925.0
+    1769443000.0
    ],
    [
     "2022-12-31",
-    414797898.0
+    1941586000.0
    ],
    [
     "2023-12-31",
-    435534048.0
+    1890000000.0
    ],
    [
     "2024-12-31",
-    453099415.0
+    1937000000.0
    ],
    [
     "2025-12-31",
-    473821369.0
+    2000000000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    29.34
+   ],
+   [
+    "2017-12-31",
+    24.8
+   ],
+   [
+    "2018-12-31",
+    28.09
+   ],
+   [
     "2019-12-31",
-    7.1784
+    30.85
    ],
    [
     "2020-12-31",
-    10.0652
+    44.72
    ],
    [
     "2021-12-31",
-    13.4715
+    61.5
    ],
    [
     "2022-12-31",
-    14.9997
+    70.29
    ],
    [
     "2023-12-31",
-    12.2986
+    55.86
    ],
    [
     "2024-12-31",
-    13.375
+    57.59
    ],
    [
     "2025-12-31",
-    13.5506
+    57.45
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    277890000.0
+   ],
+   [
+    "2017-12-31",
+    236872000.0
+   ],
+   [
+    "2018-12-31",
+    268233000.0
+   ],
+   [
     "2019-12-31",
-    68728059.0
+    295367000.0
    ],
    [
     "2020-12-31",
-    96821183.0
+    430181000.0
    ],
    [
     "2021-12-31",
-    130255143.0
+    594638000.0
    ],
    [
     "2022-12-31",
-    144758977.0
+    678356000.0
    ],
    [
     "2023-12-31",
-    118688034.0
+    539077000.0
    ],
    [
     "2024-12-31",
-    130158985.0
+    560438000.0
    ],
    [
     "2025-12-31",
-    133977327.0
+    568018000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2016-12-31",
+    74942000.0
+   ],
+   [
+    "2017-12-31",
+    78912000.0
+   ],
+   [
+    "2018-12-31",
+    100681000.0
+   ],
+   [
     "2019-12-31",
-    24335651.0
+    103592000.0
    ],
    [
     "2020-12-31",
-    33153497.0
+    151170000.0
    ],
    [
     "2021-12-31",
-    22582610.0
+    103810000.0
    ],
    [
     "2022-12-31",
-    29785079.0
+    139418000.0
    ],
    [
     "2023-12-31",
-    20509275.0
+    89000000.0
    ],
    [
     "2024-12-31",
-    19415205.0
+    83000000.0
    ],
    [
     "2025-12-31",
-    15162284.0
+    64000000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2016-12-31",
+    315122000.0
+   ],
+   [
+    "2017-12-31",
+    276075000.0
+   ],
+   [
+    "2018-12-31",
+    293287000.0
+   ],
+   [
     "2019-12-31",
-    130962522.0
+    562827000.0
    ],
    [
     "2020-12-31",
-    143284575.0
+    636620000.0
    ],
    [
     "2021-12-31",
-    80829914.0
+    369003000.0
    ],
    [
     "2022-12-31",
-    156666517.0
+    734156000.0
    ],
    [
     "2023-12-31",
-    252753990.0
+    1148000000.0
    ],
    [
     "2024-12-31",
-    164197293.0
+    707000000.0
    ],
    [
     "2025-12-31",
-    221008411.0
+    937000000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2016-12-31",
+    282327000.0
+   ],
+   [
+    "2017-12-31",
+    301238000.0
+   ],
+   [
+    "2018-12-31",
+    337667000.0
+   ],
+   [
     "2019-12-31",
-    89694088.0
+    385471000.0
    ],
    [
     "2020-12-31",
-    118347855.0
+    525825000.0
    ],
    [
     "2021-12-31",
-    163421424.0
+    746048000.0
    ],
    [
     "2022-12-31",
-    184627255.0
+    865183000.0
    ],
    [
     "2023-12-31",
-    151256090.0
+    687000000.0
    ],
    [
     "2024-12-31",
-    167448725.0
+    721000000.0
    ],
    [
     "2025-12-31",
-    184920592.0
+    784000000.0
    ]
   ],
   "schulden_kurz": [
    [
+    "2016-12-31",
+    331756000.0
+   ],
+   [
+    "2017-12-31",
+    489191000.0
+   ],
+   [
     "2019-12-31",
-    86821791.0
+    369583000.0
    ],
    [
     "2020-12-31",
-    59822137.0
+    272771000.0
    ],
    [
     "2021-12-31",
-    116391699.0
+    535041000.0
    ],
    [
     "2022-12-31",
-    63112288.0
+    295416000.0
    ],
    [
     "2023-12-31",
-    117294619.0
+    509000000.0
    ],
    [
     "2024-12-31",
-    105029240.0
+    449000000.0
    ],
    [
     "2025-12-31",
-    80786543.0
+    341000000.0
    ]
   ],
   "schulden_lang": [
    [
+    "2016-12-31",
+    137308000.0
+   ],
+   [
+    "2017-12-31",
+    179001000.0
+   ],
+   [
     "2019-12-31",
-    102743845.0
+    437360000.0
    ],
    [
     "2020-12-31",
-    96516437.0
+    440086000.0
    ],
    [
     "2021-12-31",
-    91742914.0
+    421733000.0
    ],
    [
     "2022-12-31",
-    182458340.0
+    854051000.0
    ],
    [
     "2023-12-31",
-    101855052.0
+    442000000.0
    ],
    [
     "2024-12-31",
-    247719298.0
+    1059000000.0
    ],
    [
     "2025-12-31",
-    242833452.0
+    1025000000.0
    ]
   ],
   "steuern": [
    [
+    "2016-12-31",
+    -10410000.0
+   ],
+   [
+    "2017-12-31",
+    57360000.0
+   ],
+   [
+    "2018-12-31",
+    48218000.0
+   ],
+   [
     "2019-12-31",
-    15909508.0
+    68373000.0
    ],
    [
     "2020-12-31",
-    16816390.0
+    74716000.0
    ],
    [
     "2021-12-31",
-    30127408.0
+    137537000.0
    ],
    [
     "2022-12-31",
-    25459301.0
+    119305000.0
    ],
    [
     "2023-12-31",
-    18053856.0
+    82000000.0
    ],
    [
     "2024-12-31",
-    20437570.0
+    88000000.0
    ],
    [
     "2025-12-31",
-    32785666.0
+    139000000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    2267427000.0
+   ],
+   [
+    "2017-12-31",
+    2642613000.0
+   ],
+   [
+    "2018-12-31",
+    2993453000.0
+   ],
+   [
     "2019-12-31",
-    745451175.0
+    3203665000.0
    ],
    [
     "2020-12-31",
-    795251672.0
+    3533340000.0
    ],
    [
     "2021-12-31",
-    1007096396.0
+    4597575000.0
    ],
    [
     "2022-12-31",
-    1265627415.0
+    5930865000.0
    ],
    [
     "2023-12-31",
-    1149061912.0
+    5219000000.0
    ],
    [
     "2024-12-31",
-    1194668850.0
+    5144000000.0
    ],
    [
     "2025-12-31",
-    1295859349.0
+    5494000000.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2017-12-31",
+    421233000.0
+   ],
+   [
+    "2018-12-31",
+    463477000.0
+   ],
+   [
+    "2019-12-31",
+    523121000.0
+   ],
+   [
+    "2020-12-31",
+    672418000.0
+   ],
+   [
+    "2021-12-31",
+    899694000.0
+   ],
+   [
+    "2022-12-31",
+    1031435000.0
+   ],
+   [
+    "2023-12-31",
+    868000000.0
+   ],
+   [
+    "2024-12-31",
+    932000000.0
+   ],
+   [
+    "2025-12-31",
+    1021000000.0
    ]
   ],
   "zinsaufwand": [
    [
+    "2017-12-31",
+    10495000.0
+   ],
+   [
+    "2018-12-31",
+    15342000.0
+   ],
+   [
     "2019-12-31",
-    4332632.0
+    18620000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

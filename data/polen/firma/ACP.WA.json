@@ -2,12 +2,22 @@
  "sym": "ACP.WA",
  "isin": "PLSOFTB00016",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
+  "abschreibungen": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=15 S. 15 (Vergleich 2016; kein Erwerb von Anlageimmobilien berichtet)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Vergleich 2017)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Original 2018)",
+   "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Restated 2019; Note 2.10)",
+   "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
+   "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=10 S. 10 (Restated)",
+   "2022": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2023.pdf#page=10 S. 10 (Restated)",
+   "2023": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2023.pdf#page=10 S. 10 ()",
+   "2024": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=29 S. 29 (Gesamtkonzern vor IFRS-5-Abspaltung, Ueberleitung im Bericht 2025)"
+  },
   "aktien_verw": {
    "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=67 S. 67 (Note 6 S.66-67: explizit keine potenziell verwaessernden Instrumente; gewichtete Stammaktien entsprechen verwaesserter A)",
    "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=64 S. 64 (Note 5.6 S.63-64: keine potenziell verwaessernden Instrumente; gewichtete Stammaktien entsprechen verwaesserter Anzahl)",
@@ -20,15 +30,10 @@
    "2024": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=69 S. 69 (Keine verwaessernden Instrumente; gewichteter Durchschnitt)",
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=69 S. 69 (Keine verwaessernden Instrumente; gewichteter Durchschnitt)"
   },
-  "abschreibungen": {
-   "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Restated 2019; Note 2.10)",
-   "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
-   "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=10 S. 10 (Restated)",
-   "2022": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2023.pdf#page=10 S. 10 (Restated)",
-   "2023": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2023.pdf#page=10 S. 10 ()",
-   "2024": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=29 S. 29 (Gesamtkonzern vor IFRS-5-Abspaltung, Ueberleitung im Bericht 2025)"
-  },
   "bilanzsumme": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=11 S. 11 (Vergleich 2016)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=7 S. 7 (Restated 2017)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2019.pdf#page=6 S. 6 (Restated 2018)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=6 S. 6 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=6 S. 6 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=6 S. 6 (Restated)",
@@ -38,6 +43,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=7 S. 7 ()"
   },
   "bruttogewinn": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -47,6 +55,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=5 S. 5 (fortgefuehrte Bereiche (IFRS 5))"
   },
   "capex": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=15 S. 15 (Vergleich 2016; kein Erwerb von Anlageimmobilien berichtet; Cash-Erwerb Sachanlagen und immaterielle Anlagen inkl. ggf. )",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Vergleich 2017; Cash-Erwerb Sachanlagen und immaterielle Anlagen inkl. ggf. Anlageimmobilien)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Original 2018; Cash-Erwerb Sachanlagen und immaterielle Anlagen inkl. ggf. Anlageimmobilien)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Restated 2019; Note 2.10; Cash-Erwerb Sachanlagen und immaterielle Anlagen inkl. ggf. Anlageimmobilien)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Original 2020; spaetere Vergleichszahlen noch pruefen; Cash-Erwerb Sachanlagen und immaterielle Anlagen inkl. ggf. Anlag)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=11 S. 11 (Restated; Erwerb Sachanlagen und immaterielle Anlagen inkl. Entwicklung; 2021 inkl. Anlageimmobilien)",
@@ -55,6 +66,9 @@
    "2024": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=29 S. 29 (Gesamtkonzern vor IFRS-5-Abspaltung, Ueberleitung im Bericht 2025; Erwerb Sachanlagen und immaterielle Anlagen inkl. Ent)"
   },
   "dividende_je_aktie": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=64 S. 64 (Gewinnjahr 2016, Zahlung 2017-06-01)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=64 S. 64 (Gewinnjahr 2017, Zahlung 2018-06-07)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=53 S. 53 (Gewinnjahr 2018, Zahlung 2019-06-05)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=53 S. 53 (Gewinnjahr; Zahlung im Folgejahr)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=62 S. 62 (Gewinnjahr; Zahlung im Folgejahr)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2023.pdf#page=62 S. 62 (Gewinnjahr, Zahlung im Folgejahr; V10 erneut geprueft)",
@@ -64,6 +78,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Skonsolidowany_raport_kwartalny_za_trzy_kwartaly_2026.pdf#page=43 S. 43 (Gewinnjahr 2025; Zahlung 2026-05-22 bestaetigt; inkl. Altgewinne; keine explizite Sonderdividende oder getrennte DPS-Kom)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=16 S. 16 (Vergleich 2016; Muttergesellschaft im Zahlungsjahr ohne Minderheiten)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=12 S. 12 (Vergleich 2017; Muttergesellschaft im Zahlungsjahr ohne Minderheiten)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=12 S. 12 (Original 2018; Muttergesellschaft im Zahlungsjahr ohne Minderheiten)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=11 S. 11 (Restated 2019; Note 2.10; Muttergesellschaft im Zahlungsjahr ohne Minderheiten)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=11 S. 11 (Original 2020; spaetere Vergleichszahlen noch pruefen; Muttergesellschaft im Zahlungsjahr ohne Minderheiten)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=11 S. 11 (Restated; tatsaechliche Zahlung der Muttergesellschaft im Berichtsjahr, ohne Minderheiten)",
@@ -73,6 +90,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=12 S. 12 (tatsaechliche Zahlung der Muttergesellschaft im Berichtsjahr, ohne Minderheiten)"
   },
   "eigenkapital": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=12 S. 12 (Vergleich 2016)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=8 S. 8 (Restated 2017)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2019.pdf#page=7 S. 7 (Restated 2018; IFRS16 noch nicht angewendet im Vergleich)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=7 S. 7 (Restated; gesamtes Konzerneigenkapital inkl. Minderheiten)",
@@ -82,6 +102,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=8 S. 8 (gesamtes Konzerneigenkapital inkl. Minderheiten)"
   },
   "eps_verw": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -91,6 +114,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=5 S. 5 (inkl. aufgegebener Bereiche)"
   },
   "gewinn": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -100,6 +126,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=5 S. 5 (inkl. aufgegebener Bereiche)"
   },
   "liquide_mittel": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=11 S. 11 (Vergleich 2016; Bilanzwert inkl. Bankeinlagen, nicht Netto-Cashflow-Wert)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=7 S. 7 (Restated 2017; Bilanzwert inkl. Bankeinlagen, nicht Netto-Cashflow-Wert)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2019.pdf#page=6 S. 6 (Restated 2018; Bilanzwert inkl. Bankeinlagen, nicht Netto-Cashflow-Wert)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=6 S. 6 (Restated 2019; Note 2.10; Bilanzwert inkl. Bankeinlagen, nicht Netto-Cashflow-Wert)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=6 S. 6 (Original 2020; spaetere Vergleichszahlen noch pruefen; Bilanzwert inkl. Bankeinlagen, nicht Netto-Cashflow-Wert)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=6 S. 6 (Restated; Bilanzwert Zahlungsmittel und Bankeinlagen, nicht um Kontokorrent bereinigter CF-Wert)",
@@ -109,6 +138,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=7 S. 7 (Bilanzwert Zahlungsmittel und Bankeinlagen, nicht um Kontokorrent bereinigter CF-Wert)"
   },
   "operativer_cf": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=15 S. 15 (Vergleich 2016; kein Erwerb von Anlageimmobilien berichtet)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Vergleich 2017)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=11 S. 11 (Original 2018)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=10 S. 10 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=10 S. 10 (Restated)",
@@ -118,6 +150,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=11 S. 11 ()"
   },
   "operatives_ergebnis": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -127,6 +162,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=5 S. 5 (fortgefuehrte Bereiche (IFRS 5))"
   },
   "schulden_kurz": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=12 S. 12 (Vergleich 2016; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=8 S. 8 (Restated 2017; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2019.pdf#page=7 S. 7 (Restated 2018; IFRS16 noch nicht angewendet im Vergleich; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat a)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Restated 2019; Note 2.10; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Original 2020; spaetere Vergleichszahlen noch pruefen; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausg)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=7 S. 7 (Restated; Bankdarlehen und Schuldverschreibungen, ohne separat ausgewiesene Leasingverbindlichkeiten)",
@@ -136,6 +174,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=8 S. 8 (Bankdarlehen und Schuldverschreibungen, ohne separat ausgewiesene Leasingverbindlichkeiten)"
   },
   "schulden_lang": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=12 S. 12 (Vergleich 2016; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=8 S. 8 (Restated 2017; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2019.pdf#page=7 S. 7 (Restated 2018; IFRS16 noch nicht angewendet im Vergleich; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat a)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Restated 2019; Note 2.10; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausgewiesenes Leasing)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=7 S. 7 (Original 2020; spaetere Vergleichszahlen noch pruefen; Bankdarlehen, Kredite und Schuldverschreibungen ohne separat ausg)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=7 S. 7 (Restated; Bankdarlehen und Schuldverschreibungen, ohne separat ausgewiesene Leasingverbindlichkeiten)",
@@ -145,6 +186,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=8 S. 8 (Bankdarlehen und Schuldverschreibungen, ohne separat ausgewiesene Leasingverbindlichkeiten)"
   },
   "steuern": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -154,6 +198,9 @@
    "2025": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf#page=5 S. 5 (fortgefuehrte Bereiche (IFRS 5))"
   },
   "umsatz": {
+   "2016": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_Financial_Statements_of_Asseco_Group.pdf#page=9 S. 9 (Vergleich 2016 im Abschluss 2017; EPS fortgefuehrt laut GuV)",
+   "2017": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Restated 2017; Formula Systems Aug-Sep als assoziierte Gesellschaft)",
+   "2018": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_for_the_year_ended_31_December_2018.pdf#page=6 S. 6 (Original 2018; Vergleich 2019 fuer Bilanz separat)",
    "2019": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Restated 2019; Note 2.10)",
    "2020": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2020.pdf#page=5 S. 5 (Original 2020; spaetere Vergleichszahlen noch pruefen)",
    "2021": "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2022.pdf#page=5 S. 5 (Restated)",
@@ -177,6 +224,44 @@
   }
  },
  "k": {
+  "abschreibungen": [
+   [
+    "2016-12-31",
+    300100000.0
+   ],
+   [
+    "2017-12-31",
+    337100000.0
+   ],
+   [
+    "2018-12-31",
+    459500000.0
+   ],
+   [
+    "2019-12-31",
+    637000000.0
+   ],
+   [
+    "2020-12-31",
+    706700000.0
+   ],
+   [
+    "2021-12-31",
+    790300000.0
+   ],
+   [
+    "2022-12-31",
+    892900000.0
+   ],
+   [
+    "2023-12-31",
+    874400000.0
+   ],
+   [
+    "2024-12-31",
+    829900000.0
+   ]
+  ],
   "aktien_verw": [
    [
     "2016-12-31",
@@ -219,476 +304,630 @@
     71296459.0
    ]
   ],
-  "abschreibungen": [
-   [
-    "2019-12-31",
-    148221614.0
-   ],
-   [
-    "2020-12-31",
-    159057537.0
-   ],
-   [
-    "2021-12-31",
-    173114801.0
-   ],
-   [
-    "2022-12-31",
-    190541973.0
-   ],
-   [
-    "2023-12-31",
-    192515757.0
-   ],
-   [
-    "2024-12-31",
-    192740217.0
-   ]
-  ],
   "bilanzsumme": [
    [
+    "2016-12-31",
+    12791200000.0
+   ],
+   [
+    "2017-12-31",
+    11882400000.0
+   ],
+   [
+    "2018-12-31",
+    12646100000.0
+   ],
+   [
     "2019-12-31",
-    3428443902.0
+    14594200000.0
    ],
    [
     "2020-12-31",
-    3663508564.0
+    16704500000.0
    ],
    [
     "2021-12-31",
-    4039744175.0
+    18570300000.0
    ],
    [
     "2022-12-31",
-    4300653734.0
+    20130500000.0
    ],
    [
     "2023-12-31",
-    4341675308.0
+    18840700000.0
    ],
    [
     "2024-12-31",
-    4755391813.0
+    20329300000.0
    ],
    [
     "2025-12-31",
-    5463989576.0
+    23063500000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2016-12-31",
+    1866500000.0
+   ],
+   [
+    "2017-12-31",
+    1671800000.0
+   ],
+   [
+    "2018-12-31",
+    1989200000.0
+   ],
+   [
     "2019-12-31",
-    535040471.0
+    2299400000.0
    ],
    [
     "2020-12-31",
-    599633634.0
+    2664200000.0
    ],
    [
     "2021-12-31",
-    710333642.0
+    3242800000.0
    ],
    [
     "2022-12-31",
-    807386667.0
+    3783500000.0
    ],
    [
     "2023-12-31",
-    674553724.0
+    3063800000.0
    ],
    [
     "2024-12-31",
-    745344234.0
+    3209300000.0
    ],
    [
     "2025-12-31",
-    853417965.0
+    3618200000.0
    ]
   ],
   "capex": [
    [
+    "2016-12-31",
+    210700000.0
+   ],
+   [
+    "2017-12-31",
+    225900000.0
+   ],
+   [
+    "2018-12-31",
+    240300000.0
+   ],
+   [
     "2019-12-31",
-    74390032.0
+    319700000.0
    ],
    [
     "2020-12-31",
-    70672232.0
+    314000000.0
    ],
    [
     "2021-12-31",
-    65386269.0
+    298500000.0
    ],
    [
     "2022-12-31",
-    90245493.0
+    422900000.0
    ],
    [
     "2023-12-31",
-    75319808.0
+    342100000.0
    ],
    [
     "2024-12-31",
-    83352770.0
+    358900000.0
    ]
   ],
   "dividende_je_aktie": [
    [
+    "2016-12-31",
+    3.01
+   ],
+   [
+    "2017-12-31",
+    3.01
+   ],
+   [
+    "2018-12-31",
+    3.07
+   ],
+   [
     "2019-12-31",
-    0.7004
+    3.01
    ],
    [
     "2020-12-31",
-    0.7
+    3.11
    ],
    [
     "2021-12-31",
-    0.736
+    3.36
    ],
    [
     "2022-12-31",
-    0.7469
+    3.5
    ],
    [
     "2023-12-31",
-    0.8058
+    3.66
    ],
    [
     "2024-12-31",
-    0.915
+    3.94
    ],
    [
     "2025-12-31",
-    3.0781
+    13.05
    ]
   ],
   "dividenden_gezahlt": [
    [
+    "2016-12-31",
+    249800000.0
+   ],
+   [
+    "2017-12-31",
+    249800000.0
+   ],
+   [
+    "2018-12-31",
+    249800000.0
+   ],
+   [
     "2019-12-31",
-    59288646.0
+    254800000.0
    ],
    [
     "2020-12-31",
-    56222687.0
+    249800000.0
    ],
    [
     "2021-12-31",
-    56536670.0
+    258100000.0
    ],
    [
     "2022-12-31",
-    59516358.0
+    278900000.0
    ],
    [
     "2023-12-31",
-    63959089.0
+    290500000.0
    ],
    [
     "2024-12-31",
-    57968380.0
+    249600000.0
    ],
    [
     "2025-12-31",
-    63377759.0
+    268700000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    8670600000.0
+   ],
+   [
+    "2017-12-31",
+    7328500000.0
+   ],
+   [
+    "2018-12-31",
+    7662300000.0
+   ],
+   [
     "2019-12-31",
-    1875540312.0
+    7983800000.0
    ],
    [
     "2020-12-31",
-    1964449416.0
+    8957300000.0
    ],
    [
     "2021-12-31",
-    2098240118.0
+    9645400000.0
    ],
    [
     "2022-12-31",
-    2181849257.0
+    10212800000.0
    ],
    [
     "2023-12-31",
-    2091416062.0
+    9075700000.0
    ],
    [
     "2024-12-31",
-    2256374269.0
+    9646000000.0
    ],
    [
     "2025-12-31",
-    3054442075.0
+    12892800000.0
    ]
   ],
   "eps_verw": [
    [
+    "2016-12-31",
+    3.63
+   ],
+   [
+    "2017-12-31",
+    5.62
+   ],
+   [
+    "2018-12-31",
+    4.02
+   ],
+   [
     "2019-12-31",
-    0.9028
+    3.88
    ],
    [
     "2020-12-31",
-    1.0893
+    4.84
    ],
    [
     "2021-12-31",
-    1.2332
+    5.63
    ],
    [
     "2022-12-31",
-    1.2911
+    6.05
    ],
    [
     "2023-12-31",
-    1.3474
+    6.12
    ],
    [
     "2024-12-31",
-    1.7697
+    7.62
    ],
    [
     "2025-12-31",
-    3.7668
+    15.97
    ]
   ],
   "gewinn": [
    [
+    "2016-12-31",
+    301300000.0
+   ],
+   [
+    "2017-12-31",
+    466600000.0
+   ],
+   [
+    "2018-12-31",
+    333300000.0
+   ],
+   [
     "2019-12-31",
-    74901943.0
+    321900000.0
    ],
    [
     "2020-12-31",
-    90455956.0
+    401900000.0
    ],
    [
     "2021-12-31",
-    102427535.0
+    467600000.0
    ],
    [
     "2022-12-31",
-    107189196.0
+    502300000.0
    ],
    [
     "2023-12-31",
-    106297584.0
+    482800000.0
    ],
    [
     "2024-12-31",
-    120744233.0
+    519900000.0
    ],
    [
     "2025-12-31",
-    268583007.0
+    1138700000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2016-12-31",
+    1502600000.0
+   ],
+   [
+    "2017-12-31",
+    1547700000.0
+   ],
+   [
+    "2018-12-31",
+    1800500000.0
+   ],
+   [
     "2019-12-31",
-    505896448.0
+    2153500000.0
    ],
    [
     "2020-12-31",
-    635129504.0
+    2896000000.0
    ],
    [
     "2021-12-31",
-    666579652.0
+    3064200000.0
    ],
    [
     "2022-12-31",
-    776790292.0
+    3636000000.0
    ],
    [
     "2023-12-31",
-    688351193.0
+    2987100000.0
    ],
    [
     "2024-12-31",
-    771766082.0
+    3299300000.0
    ],
    [
     "2025-12-31",
-    1716654821.0
+    7246000000.0
    ]
   ],
   "operativer_cf": [
    [
+    "2016-12-31",
+    883200000.0
+   ],
+   [
+    "2017-12-31",
+    691400000.0
+   ],
+   [
+    "2018-12-31",
+    1000700000.0
+   ],
+   [
     "2019-12-31",
-    349332982.0
+    1501300000.0
    ],
    [
     "2020-12-31",
-    441296324.0
+    1960700000.0
    ],
    [
     "2021-12-31",
-    348945816.0
+    1593000000.0
    ],
    [
     "2022-12-31",
-    394527942.0
+    1848800000.0
    ],
    [
     "2023-12-31",
-    547956560.0
+    2488800000.0
    ],
    [
     "2024-12-31",
-    546286950.0
+    2352200000.0
    ],
    [
     "2025-12-31",
-    679441653.0
+    2880600000.0
    ]
   ],
   "operatives_ergebnis": [
    [
+    "2016-12-31",
+    769400000.0
+   ],
+   [
+    "2017-12-31",
+    584800000.0
+   ],
+   [
+    "2018-12-31",
+    796800000.0
+   ],
+   [
     "2019-12-31",
-    226776743.0
+    974600000.0
    ],
    [
     "2020-12-31",
-    273551054.0
+    1215400000.0
    ],
    [
     "2021-12-31",
-    318695083.0
+    1454900000.0
    ],
    [
     "2022-12-31",
-    382812460.0
+    1793900000.0
    ],
    [
     "2023-12-31",
-    291900035.0
+    1325800000.0
    ],
    [
     "2024-12-31",
-    338636596.0
+    1458100000.0
    ],
    [
     "2025-12-31",
-    380926984.0
+    1615000000.0
    ]
   ],
   "schulden_kurz": [
    [
+    "2016-12-31",
+    438800000.0
+   ],
+   [
+    "2017-12-31",
+    395300000.0
+   ],
+   [
+    "2018-12-31",
+    581600000.0
+   ],
+   [
     "2019-12-31",
-    161952640.0
+    689400000.0
    ],
    [
     "2020-12-31",
-    154198741.0
+    703100000.0
    ],
    [
     "2021-12-31",
-    221279558.0
+    1017200000.0
    ],
    [
     "2022-12-31",
-    243954025.0
+    1141900000.0
    ],
    [
     "2023-12-31",
-    253623689.0
+    1100600000.0
    ],
    [
     "2024-12-31",
-    277801170.0
+    1187600000.0
    ],
    [
     "2025-12-31",
-    269983416.0
+    1139600000.0
    ]
   ],
   "schulden_lang": [
    [
+    "2016-12-31",
+    837200000.0
+   ],
+   [
+    "2017-12-31",
+    1046300000.0
+   ],
+   [
+    "2018-12-31",
+    1082900000.0
+   ],
+   [
     "2019-12-31",
-    320945311.0
+    1366200000.0
    ],
    [
     "2020-12-31",
-    340417133.0
+    1552200000.0
    ],
    [
     "2021-12-31",
-    341708543.0
+    1570800000.0
    ],
    [
     "2022-12-31",
-    431934712.0
+    2021800000.0
    ],
    [
     "2023-12-31",
-    516603295.0
+    2241800000.0
    ],
    [
     "2024-12-31",
-    408935673.0
+    1748200000.0
    ],
    [
     "2025-12-31",
-    313432836.0
+    1323000000.0
    ]
   ],
   "steuern": [
    [
+    "2016-12-31",
+    179000000.0
+   ],
+   [
+    "2017-12-31",
+    122000000.0
+   ],
+   [
+    "2018-12-31",
+    182300000.0
+   ],
+   [
     "2019-12-31",
-    44350141.0
+    190600000.0
    ],
    [
     "2020-12-31",
-    48570279.0
+    215800000.0
    ],
    [
     "2021-12-31",
-    64006257.0
+    292200000.0
    ],
    [
     "2022-12-31",
-    82093736.0
+    384700000.0
    ],
    [
     "2023-12-31",
-    58873186.0
+    267400000.0
    ],
    [
     "2024-12-31",
-    66398877.0
+    285900000.0
    ],
    [
     "2025-12-31",
-    72529441.0
+    307500000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    7932000000.0
+   ],
+   [
+    "2017-12-31",
+    7829300000.0
+   ],
+   [
+    "2018-12-31",
+    9328600000.0
+   ],
+   [
     "2019-12-31",
-    2482165226.0
+    10667400000.0
    ],
    [
     "2020-12-31",
-    2743680612.0
+    12190300000.0
    ],
    [
     "2021-12-31",
-    3175801214.0
+    14498100000.0
    ],
    [
     "2022-12-31",
-    3706723177.0
+    17370100000.0
    ],
    [
     "2023-12-31",
-    3246149439.0
+    14743900000.0
    ],
    [
     "2024-12-31",
-    3488344788.0
+    15020100000.0
    ],
    [
     "2025-12-31",
-    3957819569.0
+    16779800000.0
    ]
   ],
   "aktienrueckkaeufe": [
@@ -698,33 +937,33 @@
    ],
    [
     "2023-12-31",
-    261164445.0
+    1186200000.0
    ]
   ],
   "ebitda": [
    [
     "2023-12-31",
-    448374130.0
+    2036500000.0
    ],
    [
     "2024-12-31",
-    503925441.0
+    2169800000.0
    ],
    [
     "2025-12-31",
-    555634487.0
+    2355700000.0
    ]
   ],
   "zinsaufwand": [
    [
     "2024-12-31",
-    47076084.0
+    202700000.0
    ],
    [
     "2025-12-31",
-    47433075.0
+    201100000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }
