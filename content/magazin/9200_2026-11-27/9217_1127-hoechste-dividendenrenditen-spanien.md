@@ -27,16 +27,16 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 | Firma | Rendite | Deckung | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 10,2 % | – | -0,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,0 % | 99 % | -5,2 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,2 % | 99 % | -5,2 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/5CI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="5CI.DE" data-ph="L"></span> [Logista Integral](/aktien-hub/logista-integral/) | 5,2 % | 60 % | +9,4 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/RED.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="RED.MC" data-ph="R"></span> Redeia | 4,7 % | – | +7,4 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/ES0122060314.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0122060314" data-ph="F"></span> [Fomento DE Construcciones Y Contratas](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) | 4,6 % | 27 % | +2,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,5 % | 39 % | -6,2 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,6 % | 39 % | -6,2 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/AENA.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AENA.MC" data-ph="A"></span> [Aena](/aktien-hub/aena/) | 3,5 % | 72 % | -1,4 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 3,3 % | 30 % | -6,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -48,7 +48,7 @@ Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien u
 
 ### 2. Banco DE Sabadell
 
-Banco Sabadell ist eine spanische Bank mit Privat- und Firmenkunden und der britischen Tochter TSB. Mit 7,0 % Rendite gehört Banco DE Sabadell zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 99 %. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 23,5 % pro Jahr.
+Banco Sabadell ist eine spanische Bank mit Privat- und Firmenkunden und der britischen Tochter TSB. Mit 7,2 % Rendite gehört Banco DE Sabadell zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 99 %. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 23,5 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-de-sabadell-s-a/" title="Kennzahlen und Charts zu Banco DE Sabadell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-de-sabadell-s-a/" title="Dividendenhistorie von Banco DE Sabadell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -70,7 +70,7 @@ FCC ist ein spanischer Konzern für Bau, Wasser, Abfall und Stadtreinigung. Anle
 
 ### 6. Fluidra
 
-Fluidra aus Spanien stellt Ausrüstung für Schwimmbäder her, von Pumpen und Filtern bis zu Reinigungsrobotern und Wasserpflege. Die Dividendenrendite beträgt 3,5 %, und der freie Cashflow deckt die Ausschüttung zu 39 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 %, der Gewinn wuchs um 12,8 % und die Dividende wuchs um 9,6 % jährlich. Fluidra steigerte im Geschäftsjahr 2025 den Umsatz um 4,1 % und den Gewinn um 27,5 %.
+Fluidra aus Spanien stellt Ausrüstung für Schwimmbäder her, von Pumpen und Filtern bis zu Reinigungsrobotern und Wasserpflege. Die Dividendenrendite beträgt 3,6 %, und der freie Cashflow deckt die Ausschüttung zu 39 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 %, der Gewinn wuchs um 12,8 % und die Dividende wuchs um 9,6 % jährlich. Fluidra steigerte im Geschäftsjahr 2025 den Umsatz um 4,1 % und den Gewinn um 27,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fluidra-s-a/" title="Kennzahlen und Charts zu Fluidra"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fluidra-s-a/" title="Dividendenhistorie von Fluidra"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

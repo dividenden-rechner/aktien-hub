@@ -28,17 +28,17 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 71,8 % | 3,1 % | +1,8 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYZDVK82.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYZDVK82" data-ph="S"></span> Softcat | 51,5 % | 2,6 % | +15,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> Ithaca Energy | 46,3 % | 9,4 % | -3,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> Ithaca Energy | 46,3 % | 9,3 % | -3,6 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/GB0007366395.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007366395" data-ph="R"></span> RIT Capital Partners | 41,6 % | 1,8 % | -1,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 5,9 % | -10,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,1 % | -1,8 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> Computacenter | 32,0 % | 1,5 % | -3,4 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,0 % | -4,2 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 6,1 % | -10,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,0 % | -1,8 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> Computacenter | 32,0 % | 1,6 % | -3,4 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,1 % | -4,2 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 30,3 % | 1,0 % | -9,2 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/AAF.L.png" alt="" width="30" height="30" loading="lazy" data-sym="AAF.L" data-ph="A"></span> [Airtel Africa](/aktien-hub/airtel-africa/) | 29,5 % | 1,8 % | -1,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -48,11 +48,11 @@ Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensions
 
 ### 2. Softcat
 
-Softcat ist ein britischer IT-Händler, der Software, Hardware und Cloud-Lizenzen an Unternehmen und öffentliche Auftraggeber verkauft. Ein Umsatzplus von 51,5 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Softcat steigerte im Geschäftsjahr 2025 den Umsatz um 51,5 % und den Gewinn um 11,7 %. Im Aktien-Hub stehen KGV 27,5, Rendite 2,6 %, Börsenwert 4,4 Mrd. €.
+Softcat ist ein britischer IT-Händler, der Software, Hardware und Cloud-Lizenzen an Unternehmen und öffentliche Auftraggeber verkauft. Ein Umsatzplus von 51,5 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Softcat steigerte im Geschäftsjahr 2025 den Umsatz um 51,5 % und den Gewinn um 11,7 %. Im Aktien-Hub stehen KGV 27,7, Rendite 2,6 %, Börsenwert 4,4 Mrd. €.
 
 ### 3. Ithaca Energy
 
-Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,4 %, Börsenwert 4,8 Mrd. €.
+Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,3 %, Börsenwert 4,9 Mrd. €.
 
 ### 4. RIT Capital Partners
 
@@ -76,7 +76,7 @@ Computacenter ist ein britischer IT-Dienstleister, der Hardware, Software und IT
 
 ### 8. Fresnillo
 
-Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz legte im letzten Geschäftsjahr um 30,5 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 37,8 % pro Jahr. Im Aktien-Hub stehen KGV 17,0, Rendite 4,0 %, Börsenwert 21,6 Mrd. €.
+Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz legte im letzten Geschäftsjahr um 30,5 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 30,5 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 13,4 %, der Gewinn wuchs um 29,9 % und die Dividende wuchs um 37,8 % pro Jahr. Im Aktien-Hub stehen KGV 16,7, Rendite 4,1 %, Börsenwert 21,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/fresnillo/" title="Kennzahlen und Charts zu Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/fresnillo/" title="Dividendenhistorie von Fresnillo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

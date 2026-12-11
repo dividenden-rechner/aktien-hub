@@ -27,18 +27,18 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 | Firma | Umsatz | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/OHB.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="OHB.DE" data-ph="O"></span> [OHB](/aktien-hub/ohb/) | 21,4 % | 0,3 % | -0,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/R3NK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="R3NK.DE" data-ph="R"></span> [Renk](/aktien-hub/renk-group/) | 19,8 % | 1,6 % | +3,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/R3NK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="R3NK.DE" data-ph="R"></span> [Renk](/aktien-hub/renk-group/) | 19,8 % | 1,5 % | +3,5 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 18,2 % | 1,0 % | -3,0 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/G24.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="G24.DE" data-ph="S"></span> [Scout24](/aktien-hub/scout24/) | 14,7 % | 1,7 % | -0,1 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/enr.de.png" alt="" width="30" height="30" loading="lazy" data-sym="ENR.DE" data-ph="O"></span> [Omterra](/aktien-hub/omterra/) | 13,4 % | 0,6 % | +5,6 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/hub/CBK.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="CBK.DE" data-ph="C"></span> [Commerzbank](/aktien-hub/commerzbank/) | 10,1 % | 3,5 % | -21,7 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/EVD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EVD.DE" data-ph="C"></span> [CTS Eventim AG & Co. KGaA](/aktien-hub/cts-eventim-und/) | 9,6 % | 2,1 % | +10,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> [SAP](/aktien-hub/sap/) | 7,7 % | 1,3 % | -8,9 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/EVD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="EVD.DE" data-ph="C"></span> [CTS Eventim AG & Co. KGaA](/aktien-hub/cts-eventim-und/) | 9,6 % | 2,0 % | +10,2 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/SAP.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SAP.DE" data-ph="S"></span> [SAP](/aktien-hub/sap/) | 7,7 % | 1,4 % | -8,9 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/SIX2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIX2.DE" data-ph="S"></span> [Sixt](/aktien-hub/sixt/) | 7,0 % | 4,2 % | +0,9 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/KRN.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="KRN.DE" data-ph="K"></span> [Krones](/aktien-hub/krones/) | 7,0 % | 2,7 % | -4,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -62,7 +62,7 @@ MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militär
 
 ### 4. Scout24
 
-Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Der Umsatz legte im letzten Geschäftsjahr um 14,7 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 %, der Gewinn schrumpfte um 36,7 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Plus von 48,1 %. Im Aktien-Hub stehen KGV 28,2, Rendite 1,7 %, Börsenwert 6,8 Mrd. €.
+Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Der Umsatz legte im letzten Geschäftsjahr um 14,7 % zu. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 12,9 %, der Gewinn schrumpfte um 36,7 % und die Dividende wuchs um 16,5 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 14,7 % und beim Gewinn ein Plus von 48,1 %. Im Aktien-Hub stehen KGV 27,9, Rendite 1,7 %, Börsenwert 6,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/scout24/" title="Kennzahlen und Charts zu Scout24"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/scout24/" title="Dividendenhistorie von Scout24"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

@@ -27,18 +27,18 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 | Firma | Ausschüttung | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,7 % | -6,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 9,2 Mrd. $ | 3,6 % | -0,9 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/NESN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NESN.SW" data-ph="N"></span> [Nestlé](/aktien-hub/nestl/) | 9,1 Mrd. $ | 3,6 % | -0,9 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/ROG.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="ROG.SW" data-ph="R"></span> [Roche](/aktien-hub/roche/) | 9,0 Mrd. $ | 2,4 % | +1,1 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/shel.png" alt="" width="30" height="30" loading="lazy" data-sym="SHEL" data-ph="S"></span> [Shell](/aktien-hub/shell/) | 8,5 Mrd. $ | 2,9 % | +5,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | 8,4 Mrd. $ | 3,9 % | +3,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/MC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="MC.PA" data-ph="L"></span> [Lvmh](/aktien-hub/lvmh/) | 8,0 Mrd. $ | 3,3 % | -1,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/TTE.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="TTE.PA" data-ph="T"></span> [TotalEnergies](/aktien-hub/totalenergies/) | 8,1 Mrd. $ | 3,9 % | +3,5 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/MC.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="MC.PA" data-ph="L"></span> [Lvmh](/aktien-hub/lvmh/) | 7,9 Mrd. $ | 3,4 % | -1,9 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/NOVN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVN.SW" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 7,8 Mrd. $ | 2,8 % | -2,1 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/NOVO-B.CO.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVO-B.CO" data-ph="N"></span> Novo Nordisk | 7,5 Mrd. $ | 4,1 % | +4,3 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/DTE.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DTE.DE" data-ph="D"></span> [Deutsche Telekom](/aktien-hub/deutsche-telekom/) | 7,0 Mrd. $ | 3,7 % | +4,2 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/BATS.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BATS.L" data-ph="B"></span> British American Tobacco | 6,9 Mrd. $ | 5,4 % | +0,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -50,7 +50,7 @@ Hsbc (Großbritannien) gehört zur Branche Banken. Hsbc schüttete zuletzt etwa 
 
 ### 2. Nestlé
 
-Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Nestlé schüttete zuletzt etwa 9,2 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,0 % unter und der Gewinn 17,0 % unter dem Vorjahr. Zur Bewertung: KGV 24,7, Rendite 3,6 %, Börsenwert 239,9 Mrd. €.
+Nestlé ist der weltgrößte Lebensmittelkonzern mit Nescafé, Nespresso, KitKat und Tierfutter. Nestlé schüttete zuletzt etwa 9,1 Mrd. US-Dollar an Dividenden aus. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,3 %, der Gewinn schrumpfte um 5,9 % und die Dividende wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,0 % unter und der Gewinn 17,0 % unter dem Vorjahr. Zur Bewertung: KGV 24,7, Rendite 3,6 %, Börsenwert 239,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/nestl/" title="Kennzahlen und Charts zu Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/nestl/" title="Dividendenhistorie von Nestlé"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,13 +68,13 @@ Shell ist einer der größten Energiekonzerne der Welt mit Öl, Flüssiggas, Raf
 
 ### 5. TotalEnergies
 
-TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. TotalEnergies schüttete zuletzt etwa 8,4 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2025 lag der Umsatz 6,2 % unter und der Gewinn 16,7 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % und die Dividende wuchs um 5,2 % pro Jahr.
+TotalEnergies ist ein französischer Energiekonzern mit Öl, Flüssiggas, Strom und Tankstellen. TotalEnergies schüttete zuletzt etwa 8,1 Mrd. US-Dollar an Dividenden aus. Im Geschäftsjahr 2025 lag der Umsatz 6,2 % unter und der Gewinn 16,7 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 7,4 % und die Dividende wuchs um 5,2 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/totalenergies/" title="Kennzahlen und Charts zu TotalEnergies"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/totalenergies/" title="Dividendenhistorie von TotalEnergies"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Lvmh
 
-LVMH ist der weltgrößte Luxuskonzern mit Marken wie Louis Vuitton, Dior, Moët & Chandon und Sephora. Die Ausschüttung summiert sich auf rund 8,0 Mrd. US-Dollar im Jahr. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 1,7 % und beim Gewinn ein Minus von 17,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 10,0 % und die Dividende wuchs um 13,0 % pro Jahr. Im Aktien-Hub stehen KGV 15,7, Rendite 3,3 %, Börsenwert 196,8 Mrd. €.
+LVMH ist der weltgrößte Luxuskonzern mit Marken wie Louis Vuitton, Dior, Moët & Chandon und Sephora. Die Ausschüttung summiert sich auf rund 7,9 Mrd. US-Dollar im Jahr. Das letzte Jahr (2024) brachte beim Umsatz ein Minus von 1,7 % und beim Gewinn ein Minus von 17,3 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 10,0 % und die Dividende wuchs um 13,0 % pro Jahr. Im Aktien-Hub stehen KGV 15,3, Rendite 3,4 %, Börsenwert 192,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/lvmh/" title="Kennzahlen und Charts zu Lvmh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/lvmh/" title="Dividendenhistorie von Lvmh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,7 +92,7 @@ Novo Nordisk ist der Hersteller von Insulin und Abnehmmitteln wie Ozempic und We
 
 ### 9. Deutsche Telekom
 
-Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom schüttete zuletzt etwa 7,0 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,4 %, der Gewinn wuchs um 18,2 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,9 % über und der Gewinn 14,3 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 13,8, Rendite 3,7 %, Börsenwert 132,9 Mrd. €.
+Die Deutsche Telekom betreibt Mobilfunk und Festnetz in Deutschland und Europa und hält die Mehrheit an T-Mobile US. Deutsche Telekom schüttete zuletzt etwa 7,0 Mrd. US-Dollar an Dividenden aus. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,4 %, der Gewinn wuchs um 18,2 % und die Dividende wuchs um 10,8 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,9 % über und der Gewinn 14,3 % unter dem Vorjahr. Die Hub-Kennzahlen: KGV 13,6, Rendite 3,7 %, Börsenwert 131,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/deutsche-telekom/" title="Kennzahlen und Charts zu Deutsche Telekom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/deutsche-telekom/" title="Dividendenhistorie von Deutsche Telekom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/deutsche-telekom-q3-2026-zahlen-prognose/" title="Deutsche Telekom: Umsatz +7,5 % auf 31,1 Mrd. Euro, Prognose leicht erhöht – 1,10 Euro Dividende vorgeschlagen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
