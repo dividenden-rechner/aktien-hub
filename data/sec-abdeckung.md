@@ -1,6 +1,6 @@
 # SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-11)
 
-Firmen mit Daten: **604** von 608. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **556**.
+Firmen mit Daten: **624** von 628. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **573**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -8,33 +8,35 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 
 | Kennzahl | mit Daten | davon aktuell |
 |---|---:|---:|
-| umsatz | 585 (97%) | 574 (95%) |
-| gewinn | 604 (100%) | 603 (100%) |
-| eps_verw | 586 (97%) | 574 (95%) |
-| dividende_je_aktie | 457 (76%) | 414 (69%) |
-| dividenden_gezahlt | 521 (86%) | 503 (83%) |
-| operativer_cf | 602 (100%) | 601 (100%) |
-| capex | 576 (95%) | 544 (90%) |
-| aktienrueckkauf | 562 (93%) | 478 (79%) |
-| aktien_verw | 589 (98%) | 580 (96%) |
-| schulden_lang | 548 (91%) | 519 (86%) |
-| liquide_mittel | 603 (100%) | 602 (100%) |
-| eigenkapital | 603 (100%) | 603 (100%) |
-| bruttogewinn | 267 (44%) | 223 (37%) |
-| operatives_ergebnis | 489 (81%) | 452 (75%) |
-| abschreibungen | 581 (96%) | 574 (95%) |
-| zinsaufwand | 554 (92%) | 443 (73%) |
-| steuern | 597 (99%) | 591 (98%) |
-| bilanzsumme | 603 (100%) | 602 (100%) |
-| umlaufvermoegen | 487 (81%) | 484 (80%) |
-| kurzfr_verbindl | 487 (81%) | 484 (80%) |
-| verbindlichkeiten | 445 (74%) | 433 (72%) |
-| vorraete | 366 (61%) | 341 (56%) |
-| gewinnruecklagen | 581 (96%) | 575 (95%) |
-| schulden_kurz | 481 (80%) | 394 (65%) |
+| umsatz | 603 (97%) | 591 (95%) |
+| gewinn | 624 (100%) | 623 (100%) |
+| eps_verw | 606 (97%) | 594 (95%) |
+| dividende_je_aktie | 477 (76%) | 434 (70%) |
+| dividenden_gezahlt | 541 (87%) | 523 (84%) |
+| operativer_cf | 622 (100%) | 621 (100%) |
+| capex | 594 (95%) | 561 (90%) |
+| aktienrueckkauf | 578 (93%) | 486 (78%) |
+| aktien_verw | 609 (98%) | 600 (96%) |
+| schulden_lang | 568 (91%) | 537 (86%) |
+| liquide_mittel | 623 (100%) | 622 (100%) |
+| eigenkapital | 623 (100%) | 623 (100%) |
+| bruttogewinn | 267 (43%) | 223 (36%) |
+| operatives_ergebnis | 501 (80%) | 458 (73%) |
+| abschreibungen | 600 (96%) | 592 (95%) |
+| zinsaufwand | 573 (92%) | 458 (73%) |
+| steuern | 612 (98%) | 604 (97%) |
+| bilanzsumme | 623 (100%) | 622 (100%) |
+| umlaufvermoegen | 490 (79%) | 486 (78%) |
+| kurzfr_verbindl | 490 (79%) | 486 (78%) |
+| verbindlichkeiten | 465 (75%) | 453 (73%) |
+| vorraete | 369 (59%) | 344 (55%) |
+| gewinnruecklagen | 595 (95%) | 587 (94%) |
+| schulden_kurz | 484 (78%) | 396 (63%) |
 
-## Lücken bei Kernkennzahlen (48)
+## Lücken bei Kernkennzahlen (51)
 
+- AGNC (AGNC INVESTMENT CORP., GJ 2025): umsatz
+- AMH (AMERICAN HOMES 4 RENT, GJ 2025): umsatz
 - APA (APA CORPORATION, GJ 2025): umsatz
 - ARCC (ARES CAPITAL CORP, GJ 2025): umsatz
 - ARES (ARES MANAGEMENT CORPORATION, GJ 2025): eps_verw
@@ -63,6 +65,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - LHX (L3HARRIS TECHNOLOGIES, INC. /DE/, GJ 2026): umsatz
 - MAIN (Main Street Capital Corporation, GJ 2025): umsatz
 - MGEE (MGE Energy, Inc., GJ 2025): umsatz
+- NLY (ANNALY CAPITAL MANAGEMENT INC, GJ 2025): umsatz
 - NVS (Novartis AG, GJ 2025): umsatz
 - PB (PROSPERITY BANCSHARES, INC., GJ 2025): umsatz
 - PHG (KONINKLIJKE PHILIPS NV, GJ 2025): operativer_cf
@@ -84,7 +87,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - WABC (WESTAMERICA BANCORPORATION, GJ 2025): umsatz
 - XEL (XCEL ENERGY INC, GJ 2025): umsatz
 
-## Ersatz-Namen und Split-Bereinigungen (174)
+## Ersatz-Namen und Split-Bereinigungen (183)
 
 - AAPL: Split 1:4 zwischen 2017 und 2018 bereinigt
 - AAPL: Split 1:7 zwischen 2011 und 2012 bereinigt
@@ -94,6 +97,9 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - ADSK dividenden_gezahlt: DividendsCommonStockCash
 - AFL schulden_lang: DebtInstrumentCarryingAmount
 - AFL: Split 1:2 zwischen 2015 und 2016 bereinigt
+- AGNC schulden_lang: OtherLongTermDebt
+- AHR schulden_lang: DebtInstrumentCarryingAmount
+- AHR: Split 1:2 zwischen 2023 und 2024 bereinigt
 - AMZN: Split 1:20 zwischen 2019 und 2020 bereinigt
 - ANET: Split 1:4 zwischen 2021 und 2022 bereinigt
 - AON aktienrueckkauf: PaymentsForRepurchaseOfEquity
@@ -114,6 +120,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - BEN: Split 1:3 zwischen 2010 und 2011 bereinigt
 - BF-B: Split 1:2 zwischen 2014 und 2015 bereinigt
 - BRO: Split 1:2 zwischen 2015 und 2016 bereinigt
+- BRX dividenden_gezahlt: DividendsCommonStockCash
 - BX: Split 1:2 zwischen 2014 und 2015 bereinigt
 - CBU schulden_lang: OtherLongTermDebt
 - CF: Split 1:5 zwischen 2012 und 2013 bereinigt
@@ -146,6 +153,8 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - DLTR: Split 1:2 zwischen 2010 und 2011 bereinigt
 - DVA: Split 1:2 zwischen 2010 und 2011 bereinigt
 - EL: Split 1:2 zwischen 2009 und 2010 bereinigt
+- ELS: Split 1:2 zwischen 2016 und 2017 bereinigt
+- ELS: Split 1:2 zwischen 2010 und 2011 bereinigt
 - EOG capex: PaymentsToAcquireOilAndGasPropertyAndEquipment
 - EOG: Split 1:2 zwischen 2011 und 2012 bereinigt
 - EPD dividenden_gezahlt: DistributionMadeToLimitedPartnerCashDistributionsPaid
@@ -167,7 +176,9 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - FTNT: Split 1:5 zwischen 2019 und 2020 bereinigt
 - GGG: Split 1:3 zwischen 2014 und 2015 bereinigt
 - GILD: Split 1:2 zwischen 2009 und 2010 bereinigt
+- GLPI capex: PaymentsToAcquireOtherPropertyPlantAndEquipment
 - GS schulden_lang: DebtLongtermAndShorttermCombinedAmount
+- HR: Split 1:2 zwischen 2021 und 2022 bereinigt
 - HRL: Split 1:2 zwischen 2013 und 2014 bereinigt
 - HRL: Split 1:2 zwischen 2008 und 2009 bereinigt
 - HSIC: Split 1:2 zwischen 2014 und 2015 bereinigt
@@ -222,6 +233,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - PII: Split 1:2 zwischen 2008 und 2009 bereinigt
 - PPG: Split 1:2 zwischen 2012 und 2013 bereinigt
 - REG capex: PaymentsToDevelopRealEstateAssets
+- RHP schulden_lang: DebtInstrumentCarryingAmount
 - RLI: Split 1:2 zwischen 2010 und 2011 bereinigt
 - ROST: Split 1:2 zwischen 2013 und 2014 bereinigt
 - ROST: Split 1:2 zwischen 2009 und 2010 bereinigt
