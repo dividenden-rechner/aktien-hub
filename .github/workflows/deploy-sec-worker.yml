@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - "tools/sec-worker/**"
-      - "data/sec/fundamentals.json"
+      - "data/universe.json"
       - ".github/workflows/deploy-sec-worker.yml"
   workflow_dispatch:
 concurrency:
@@ -24,8 +24,8 @@ jobs:
         run: |
           python3 -c "
           import json
-          d = json.load(open('data/sec/fundamentals.json'))['firmen']
-          ciks = sorted({int(v['cik']) for v in d.values() if v.get('cik')})
+          d = json.load(open('data/universe.json'))['firmen']
+          ciks = sorted({int(v['cik']) for v in d if v.get('cik')})
           json.dump(ciks, open('tools/sec-worker/ciks.json', 'w'))
           print(len(ciks), 'CIKs')"
       - name: Worker veröffentlichen

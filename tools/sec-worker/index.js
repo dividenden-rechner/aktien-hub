@@ -5,26 +5,29 @@ import CIKS from "./ciks.json";
 
 const REPO = "dividenden-rechner/aktien-hub";
 const WORKFLOW = "sec-schnell.yml";
-const FEED = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&owner=include&count=40&output=atom";
+const FORMEN = ["8-K", "6-K"];
+const feedUrl = (form) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=${form}&owner=include&count=100&output=atom`;
 const FENSTER_MS = 70 * 1000;
 
 export default {
   async scheduled(event, env, ctx) {
-    const antwort = await fetch(FEED, { headers: { "User-Agent": env.SEC_USER_AGENT, Accept: "application/atom+xml" } });
-    if (!antwort.ok) {
-      console.log("SEC-Feed Fehler", antwort.status);
-      return;
-    }
-    const xml = await antwort.text();
     const jetzt = Date.now();
     const erlaubt = new Set(CIKS.map(String));
     let treffer = false;
-    for (const eintrag of xml.split("<entry>").slice(1)) {
-      const aktualisiert = eintrag.match(/<updated>([^<]+)<\/updated>/);
-      const link = eintrag.match(/\/data\/(\d+)\//);
-      if (!aktualisiert || !link) continue;
-      if (jetzt - Date.parse(aktualisiert[1]) > FENSTER_MS) continue;
-      if (erlaubt.has(String(parseInt(link[1], 10)))) treffer = true;
+    for (const form of FORMEN) {
+      const antwort = await fetch(feedUrl(form), { headers: { "User-Agent": env.SEC_USER_AGENT, Accept: "application/atom+xml" } });
+      if (!antwort.ok) {
+        console.log("SEC-Feed Fehler", form, antwort.status);
+        continue;
+      }
+      const xml = await antwort.text();
+      for (const eintrag of xml.split("<entry>").slice(1)) {
+        const aktualisiert = eintrag.match(/<updated>([^<]+)<\/updated>/);
+        const link = eintrag.match(/\/data\/(\d+)\//);
+        if (!aktualisiert || !link) continue;
+        if (jetzt - Date.parse(aktualisiert[1]) > FENSTER_MS) continue;
+        if (erlaubt.has(String(parseInt(link[1], 10)))) treffer = true;
+      }
     }
     if (!treffer) return;
     const start = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
