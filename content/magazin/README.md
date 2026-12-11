@@ -22,10 +22,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (750)
+### Online (752)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 11.12.2026 22:34 | Pinnacle West beruft Mark F. Mulhern in den Verwaltungsrat | [79738788_2026-12-11/7765_2234-pinnacle-west-mark-mulhern-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7765_2234-pinnacle-west-mark-mulhern-verwaltungsrat.md) |
+| 11.12.2026 22:34 | International Paper schließt Abspaltung von DS Smith ab | [79738788_2026-12-11/7765_2234-international-paper-abspaltung-ds-smith.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7765_2234-international-paper-abspaltung-ds-smith.md) |
 | 11.12.2026 22:17 | DTE Energy: Trevor F. Lauer geht in den Ruhestand | [79738788_2026-12-11/7782_2217-dte-energy-trevor-lauer-ruhestand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7782_2217-dte-energy-trevor-lauer-ruhestand.md) |
 | 11.12.2026 22:08 | Best Buy nominiert Anand Varadarajan für den Verwaltungsrat | [79738788_2026-12-11/7791_2208-best-buy-anand-varadarajan-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7791_2208-best-buy-anand-varadarajan-verwaltungsrat.md) |
 | 11.12.2026 22:07 | Skyworks Solutions beschließt Vergütungsplan für das Geschäftsjahr 2027 | [79738788_2026-12-11/7792_2207-skyworks-solutions-verguetungsplan-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7792_2207-skyworks-solutions-verguetungsplan-2027.md) |
