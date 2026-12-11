@@ -1256,6 +1256,24 @@ def patch_sitemap(posts):
     s = s.replace("</urlset>", add + "</urlset>")
     open("sitemap.xml", "w", encoding="utf-8").write(s)
 
+def patch_news_sitemap(posts):
+    """Google-News-Sitemap: nur echte News der letzten 2 Tage (keine Vorschau, Ratgeber, Ranglisten)."""
+    nicht = {"ratgeber", "grundlagen", "wissen", "steuer"}
+    jetzt = datetime.datetime.now(ZoneInfo("Europe/Berlin")).replace(tzinfo=None)
+    out = []
+    for x in posts:
+        if x.get("typ") == "evergreen" or x.get("vorschau") or x.get("draft") or x.get("canonical_url"): continue
+        if (x.get("category") or "").lower() in nicht: continue
+        if not (datetime.timedelta(0) <= jetzt - x["dt"].replace(tzinfo=None) <= datetime.timedelta(days=2)): continue
+        out.append(f"<url><loc>{BASE}news/{x['slug']}/</loc><news:news><news:publication><news:name>Dividenden-Rechner</news:name><news:language>de</news:language></news:publication>"
+                   f"<news:publication_date>{iso(x['dt'])}</news:publication_date><news:title>{esc(x['title'])}</news:title></news:news></url>")
+    s = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+         + "\n".join(out[:1000]) + ("\n" if out else "") + "</urlset>\n")
+    open("sitemap-news.xml", "w", encoding="utf-8").write(s)
+    r = open("robots.txt", encoding="utf-8").read()
+    if "sitemap-news.xml" not in r:
+        open("robots.txt", "w", encoding="utf-8").write(r.rstrip("\n") + f"\nSitemap: {BASE}sitemap-news.xml\n")
+
 def patch_llms(posts):
     s = open("llms.txt", encoding="utf-8").read()
     s = re.sub(r"- \[[^\]]*\]\(%s(news|ranglisten)/[^)]*\)[^\n]*\n" % re.escape(BASE), "", s)
@@ -1465,7 +1483,7 @@ def main():
             if os.path.exists(f): os.remove(f)
     longp = [x for x in sicht if x.get("typ") != "kurz"]
     glossar.patch_erklaerseiten(longp)
-    patch_sitemap(posts); patch_llms(posts); patch_home(longp); patch_news(sicht); write_mag_index(sicht); patch_nav_everywhere(bool(posts))
+    patch_sitemap(posts); patch_news_sitemap(posts); patch_llms(posts); patch_home(longp); patch_news(sicht); write_mag_index(sicht); patch_nav_everywhere(bool(posts))
     pruefe_bildrechte(allp)
     write_overview(allp)
     write_redirects(posts)

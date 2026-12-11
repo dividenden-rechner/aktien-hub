@@ -77,7 +77,7 @@ def main():
                     s2 = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,nofollow">', s, count=1)
                     if s2 == s and "<head>" in s: s2 = s.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
                     open(p, "w", encoding="utf-8").write(s2)
-        for n in ("sitemap.xml", "robots.txt", "llms.txt", "CNAME"):
+        for n in ("sitemap.xml", "sitemap-news.xml", "robots.txt", "llms.txt", "CNAME"):
             p = os.path.join(t, n)
             if os.path.exists(p): os.remove(p)
     kopie(OUT)
