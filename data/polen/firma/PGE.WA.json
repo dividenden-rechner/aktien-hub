@@ -2,9 +2,8 @@
  "sym": "PGE.WA",
  "isin": "PLPGER000010",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
@@ -18,6 +17,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 72 (Keine Verwaesserung; Mutterdividende laut Note; Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "bilanzsumme": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Eroeffnungsbilanz 01.01.2021; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -27,6 +27,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 7 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "bruttogewinn": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=6 S. 6 (Vergleich 2021; spaetere GuV-Restatements nicht abgeglichen; Offizielles Unternehmens-PDF; Originaltext geprueft, Screen)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -36,6 +37,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "capex": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-przeplywow-pienieznych-2/ HTML: Konzern-Cashflow (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-przeplywow-pienieznych-2/ HTML: Konzern-Cashflow (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=9 S. 9 (Vergleich 2021; Offizielles Unternehmens-PDF; Originaltext geprueft, Screenshot nicht bestaetigt)",
    "2021": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=9 S. 9 (Originalwert 2021, spaeteres Capex-Restatement nicht geprueft; Offizielles Unternehmens-PDF; Originaltext geprueft, Scre)",
@@ -44,16 +46,8 @@
    "2024": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 9 (Vergleich 2025, Restatement Note 5 beachten; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 9 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
-  "dividende_je_aktie": {
-   "2019": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2020": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2021": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2022": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2023": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2024": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
-   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202606/DOC.20260618.54472732.zal01_PGE_content_of_resolutions_OGM2026.pdf#page=8 S. 8 (Gewinnjahr 2025, Verlustdeckung; HV 18.06.2026; HV-Beschluss 7; Screenshot geprueft)"
-  },
   "eigenkapital": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Eroeffnungsbilanz 01.01.2021; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -63,6 +57,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 7 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "eps_verw": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2022": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -71,6 +66,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "gewinn": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=6 S. 6 (Vergleich 2021; spaetere GuV-Restatements nicht abgeglichen; Offizielles Unternehmens-PDF; Originaltext geprueft, Screen)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -80,6 +76,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "liquide_mittel": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-sytuacji-finansowej-2/ HTML: Konzernbilanz (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Eroeffnungsbilanz 01.01.2021; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 7 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -89,6 +86,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 7 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "operativer_cf": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-przeplywow-pienieznych-2/ HTML: Konzern-Cashflow (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-przeplywow-pienieznych-2/ HTML: Konzern-Cashflow (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=2 S. 2 (Vergleich 2021; Verwaesserung nicht bestaetigt; Offizielles Unternehmens-PDF; Originaltext geprueft, Screenshot nicht be)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 9 (Restated Vergleich 2022; urspruenglich 7456 Mio; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -98,6 +96,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 9 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "operatives_ergebnis": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=6 S. 6 (Vergleich 2021; spaetere GuV-Restatements nicht abgeglichen; Offizielles Unternehmens-PDF; Originaltext geprueft, Screen)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -107,6 +106,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "steuern": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=6 S. 6 (Vergleich 2021; spaetere GuV-Restatements nicht abgeglichen; Offizielles Unternehmens-PDF; Originaltext geprueft, Screen)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -116,6 +116,7 @@
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
   },
   "umsatz": {
+   "2018": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2018 Vergleich restated laut Note 5; IFRS 16 ab 201)",
    "2019": "https://raportzintegrowany2019.gkpge.pl/en/noty_objasniajace/skonsolidowane-sprawozdanie-z-calkowitych-dochodow-2/ HTML: Konzern-GuV (PGE Konzernabschluss 2019, offizielle HTML-Fassung ohne Paginierung; 2019 Original; IFRS 16 eingefuehrt; spaetere Restat)",
    "2020": "https://www.gkpge.pl/en/content/download/51834b1563a78c5aa9f8199d16fe4b94/file/skonsolidowanesfgkpge2021en.pdf?contentId=91747&inLanguage=eng-GB&version=4#page=6 S. 6 (Vergleich 2021; spaetere GuV-Restatements nicht abgeglichen; Offizielles Unternehmens-PDF; Originaltext geprueft, Screen)",
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 6 (Restated Vergleich 2022; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -123,6 +124,15 @@
    "2023": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=68 S. 68 (Restatement laut Lagebericht beachten; Offizielles Unternehmens-PDF; Originaltext geprueft, Screenshot nicht bestaetigt)",
    "2024": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Restated laut Note 5; Vorjahresvergleich 2025; Original-ESEF, HTML-Spiegel; Text geprueft)",
    "2025": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2026/34602391/ S. 6 (Original-ESEF, HTML-Spiegel; Text geprueft)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2020": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2021": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2022": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2023": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2024": "https://www.gkpge.pl/en/content/download/1c17c9bb500a8cc7ea488bc573451f3e/file/pge_sz_2025_en.pdf?contentId=231076&inLanguage=eng-GB&version=3#page=140 S. 140 (Gewinnjahr; keine Dividende laut Historie der HV-Beschluesse; Offizielles Unternehmens-PDF; Originaltext geprueft, Scree)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202606/DOC.20260618.54472732.zal01_PGE_content_of_resolutions_OGM2026.pdf#page=8 S. 8 (Gewinnjahr 2025, Verlustdeckung; HV 18.06.2026; HV-Beschluss 7; Screenshot geprueft)"
   },
   "dividenden_gezahlt": {
    "2021": "https://financialfilings.com/filings/pge-polska-grupa-energetyczna-sa/annual-report-esef/2023/6183615/ S. 71 (Muttergesellschaft; Note 20.8; Original-ESEF, HTML-Spiegel; Text geprueft)",
@@ -165,92 +175,372 @@
   ],
   "bilanzsumme": [
    [
+    "2018-12-31",
+    75905000000.0
+   ],
+   [
     "2019-12-31",
-    18241401992.0
+    77650000000.0
    ],
    [
     "2020-12-31",
-    17948329934.0
+    81839000000.0
    ],
    [
     "2021-12-31",
-    19420479018.0
+    89274000000.0
    ],
    [
     "2022-12-31",
-    22598273799.0
+    105778000000.0
    ],
    [
     "2023-12-31",
-    26141951838.0
+    113443000000.0
    ],
    [
     "2024-12-31",
-    24326081871.0
+    103994000000.0
    ],
    [
     "2025-12-31",
-    24962805023.0
+    105368000000.0
    ]
   ],
   "bruttogewinn": [
    [
+    "2018-12-31",
+    4902000000.0
+   ],
+   [
     "2019-12-31",
-    -583346291.0
+    -2507000000.0
    ],
    [
     "2020-12-31",
-    935169187.0
+    4155000000.0
    ],
    [
     "2021-12-31",
-    790549560.0
+    3609000000.0
    ],
    [
     "2022-12-31",
-    1225110838.0
+    5741000000.0
    ],
    [
     "2023-12-31",
-    1850079947.0
+    8403000000.0
    ],
    [
     "2024-12-31",
-    579916042.0
+    2497000000.0
    ],
    [
     "2025-12-31",
-    382106324.0
+    1620000000.0
    ]
   ],
   "capex": [
    [
+    "2018-12-31",
+    6393000000.0
+   ],
+   [
     "2019-12-31",
-    1607169059.0
+    6907000000.0
    ],
    [
     "2020-12-31",
-    1334669863.0
+    5930000000.0
    ],
    [
     "2021-12-31",
-    1025589649.0
+    4682000000.0
    ],
    [
     "2022-12-31",
-    1421435863.0
+    6661000000.0
    ],
    [
     "2023-12-31",
-    2142904692.0
+    9733000000.0
    ],
    [
     "2024-12-31",
-    2402807916.0
+    10346000000.0
    ],
    [
     "2025-12-31",
-    2722625495.0
+    11543000000.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2018-12-31",
+    47801000000.0
+   ],
+   [
+    "2019-12-31",
+    43137000000.0
+   ],
+   [
+    "2020-12-31",
+    43501000000.0
+   ],
+   [
+    "2021-12-31",
+    48291000000.0
+   ],
+   [
+    "2022-12-31",
+    54383000000.0
+   ],
+   [
+    "2023-12-31",
+    47390000000.0
+   ],
+   [
+    "2024-12-31",
+    45529000000.0
+   ],
+   [
+    "2025-12-31",
+    42985000000.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2018-12-31",
+    0.8
+   ],
+   [
+    "2019-12-31",
+    -2.12
+   ],
+   [
+    "2021-12-31",
+    2.12
+   ],
+   [
+    "2022-12-31",
+    1.56
+   ],
+   [
+    "2023-12-31",
+    -2.23
+   ],
+   [
+    "2024-12-31",
+    -1.2
+   ],
+   [
+    "2025-12-31",
+    -1.56
+   ]
+  ],
+  "gewinn": [
+   [
+    "2018-12-31",
+    1498000000.0
+   ],
+   [
+    "2019-12-31",
+    -3961000000.0
+   ],
+   [
+    "2020-12-31",
+    110000000.0
+   ],
+   [
+    "2021-12-31",
+    3972000000.0
+   ],
+   [
+    "2022-12-31",
+    3328000000.0
+   ],
+   [
+    "2023-12-31",
+    -5012000000.0
+   ],
+   [
+    "2024-12-31",
+    -2698000000.0
+   ],
+   [
+    "2025-12-31",
+    -3497000000.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2018-12-31",
+    1281000000.0
+   ],
+   [
+    "2019-12-31",
+    1313000000.0
+   ],
+   [
+    "2020-12-31",
+    4189000000.0
+   ],
+   [
+    "2021-12-31",
+    6733000000.0
+   ],
+   [
+    "2022-12-31",
+    11887000000.0
+   ],
+   [
+    "2023-12-31",
+    6033000000.0
+   ],
+   [
+    "2024-12-31",
+    4363000000.0
+   ],
+   [
+    "2025-12-31",
+    10809000000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2018-12-31",
+    5102000000.0
+   ],
+   [
+    "2019-12-31",
+    6820000000.0
+   ],
+   [
+    "2020-12-31",
+    10256000000.0
+   ],
+   [
+    "2021-12-31",
+    7439000000.0
+   ],
+   [
+    "2022-12-31",
+    11609000000.0
+   ],
+   [
+    "2023-12-31",
+    3269000000.0
+   ],
+   [
+    "2024-12-31",
+    10806000000.0
+   ],
+   [
+    "2025-12-31",
+    13486000000.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2018-12-31",
+    2482000000.0
+   ],
+   [
+    "2019-12-31",
+    -4175000000.0
+   ],
+   [
+    "2020-12-31",
+    1408000000.0
+   ],
+   [
+    "2021-12-31",
+    5123000000.0
+   ],
+   [
+    "2022-12-31",
+    4299000000.0
+   ],
+   [
+    "2023-12-31",
+    -3431000000.0
+   ],
+   [
+    "2024-12-31",
+    400000000.0
+   ],
+   [
+    "2025-12-31",
+    -2460000000.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2018-12-31",
+    681000000.0
+   ],
+   [
+    "2019-12-31",
+    -775000000.0
+   ],
+   [
+    "2020-12-31",
+    166000000.0
+   ],
+   [
+    "2021-12-31",
+    926000000.0
+   ],
+   [
+    "2022-12-31",
+    720000000.0
+   ],
+   [
+    "2023-12-31",
+    847000000.0
+   ],
+   [
+    "2024-12-31",
+    2316000000.0
+   ],
+   [
+    "2025-12-31",
+    150000000.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2018-12-31",
+    25946000000.0
+   ],
+   [
+    "2019-12-31",
+    37627000000.0
+   ],
+   [
+    "2020-12-31",
+    45766000000.0
+   ],
+   [
+    "2021-12-31",
+    52772000000.0
+   ],
+   [
+    "2022-12-31",
+    73435000000.0
+   ],
+   [
+    "2023-12-31",
+    95964000000.0
+   ],
+   [
+    "2024-12-31",
+    64483000000.0
+   ],
+   [
+    "2025-12-31",
+    61434000000.0
    ]
   ],
   "dividende_je_aktie": [
@@ -283,242 +573,6 @@
     0.0
    ]
   ],
-  "eigenkapital": [
-   [
-    "2019-12-31",
-    10133668483.0
-   ],
-   [
-    "2020-12-31",
-    9540320635.0
-   ],
-   [
-    "2021-12-31",
-    10505123018.0
-   ],
-   [
-    "2022-12-31",
-    11618313109.0
-   ],
-   [
-    "2023-12-31",
-    10920612974.0
-   ],
-   [
-    "2024-12-31",
-    10650058480.0
-   ],
-   [
-    "2025-12-31",
-    10183605781.0
-   ]
-  ],
-  "eps_verw": [
-   [
-    "2019-12-31",
-    -0.4933
-   ],
-   [
-    "2021-12-31",
-    0.4644
-   ],
-   [
-    "2022-12-31",
-    0.3329
-   ],
-   [
-    "2023-12-31",
-    -0.491
-   ],
-   [
-    "2024-12-31",
-    -0.2787
-   ],
-   [
-    "2025-12-31",
-    -0.368
-   ]
-  ],
-  "gewinn": [
-   [
-    "2019-12-31",
-    -921673178.0
-   ],
-   [
-    "2020-12-31",
-    24757788.0
-   ],
-   [
-    "2021-12-31",
-    870064520.0
-   ],
-   [
-    "2022-12-31",
-    710184440.0
-   ],
-   [
-    "2023-12-31",
-    -1103486933.0
-   ],
-   [
-    "2024-12-31",
-    -626597309.0
-   ],
-   [
-    "2025-12-31",
-    -824830751.0
-   ]
-  ],
-  "liquide_mittel": [
-   [
-    "2019-12-31",
-    308447660.0
-   ],
-   [
-    "2020-12-31",
-    918700792.0
-   ],
-   [
-    "2021-12-31",
-    1464682721.0
-   ],
-   [
-    "2022-12-31",
-    2539523158.0
-   ],
-   [
-    "2023-12-31",
-    1390252333.0
-   ],
-   [
-    "2024-12-31",
-    1020584795.0
-   ],
-   [
-    "2025-12-31",
-    2560767591.0
-   ]
-  ],
-  "operativer_cf": [
-   [
-    "2019-12-31",
-    1586925291.0
-   ],
-   [
-    "2020-12-31",
-    2308326157.0
-   ],
-   [
-    "2021-12-31",
-    1629509055.0
-   ],
-   [
-    "2022-12-31",
-    2477323065.0
-   ],
-   [
-    "2023-12-31",
-    719732399.0
-   ],
-   [
-    "2024-12-31",
-    2509640667.0
-   ],
-   [
-    "2025-12-31",
-    3180917216.0
-   ]
-  ],
-  "operatives_ergebnis": [
-   [
-    "2019-12-31",
-    -971468195.0
-   ],
-   [
-    "2020-12-31",
-    316899691.0
-   ],
-   [
-    "2021-12-31",
-    1122190468.0
-   ],
-   [
-    "2022-12-31",
-    917392700.0
-   ],
-   [
-    "2023-12-31",
-    -755399774.0
-   ],
-   [
-    "2024-12-31",
-    92898044.0
-   ],
-   [
-    "2025-12-31",
-    -580235530.0
-   ]
-  ],
-  "steuern": [
-   [
-    "2019-12-31",
-    -180332419.0
-   ],
-   [
-    "2020-12-31",
-    37361753.0
-   ],
-   [
-    "2021-12-31",
-    202839815.0
-   ],
-   [
-    "2022-12-31",
-    153645672.0
-   ],
-   [
-    "2023-12-31",
-    186483127.0
-   ],
-   [
-    "2024-12-31",
-    537879677.0
-   ],
-   [
-    "2025-12-31",
-    35380215.0
-   ]
-  ],
-  "umsatz": [
-   [
-    "2019-12-31",
-    8755313476.0
-   ],
-   [
-    "2020-12-31",
-    10300590377.0
-   ],
-   [
-    "2021-12-31",
-    11559678969.0
-   ],
-   [
-    "2022-12-31",
-    15670791563.0
-   ],
-   [
-    "2023-12-31",
-    21128296092.0
-   ],
-   [
-    "2024-12-31",
-    14975861477.0
-   ],
-   [
-    "2025-12-31",
-    14490320944.0
-   ]
-  ],
   "dividenden_gezahlt": [
    [
     "2021-12-31",
@@ -542,5 +596,5 @@
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

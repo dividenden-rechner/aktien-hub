@@ -2,12 +2,22 @@
  "sym": "PZU.WA",
  "isin": "PLPZU0000011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
+  "dividende_je_aktie": {
+   "2016": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2017": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2018": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2020": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2021": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2022": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2023": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2024": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
+   "2025": "https://www.pzu.pl/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)"
+  },
   "aktien_verw": {
    "2017": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2018": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
@@ -20,6 +30,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 4 (PZU IFRS-Konzern; visuell geprueft; Operating profit nach Zinsen, nicht EBIT; Insurance revenue kein Gesamtumsatz.)"
   },
   "bilanzsumme": {
+   "2017": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
+   "2018": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2019": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2020": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2021": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; IFRS4 Stichtag, nicht IFRS17 Eroeffnung 2022; EK inkl Minderheiten; keine Kundeneinlagen, keine Fristi)",
@@ -29,6 +41,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 7 (PZU IFRS-Konzern; visuell; EK inkl Minderheiten; Schuldenkomponenten des Finanzkonglomerats ohne Kundeneinlagen, keine F)"
   },
   "eigenkapital": {
+   "2017": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
+   "2018": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2019": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2020": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2021": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; IFRS4 Stichtag, nicht IFRS17 Eroeffnung 2022; EK inkl Minderheiten; keine Kundeneinlagen, keine Fristi)",
@@ -38,6 +52,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 7 (PZU IFRS-Konzern; visuell; EK inkl Minderheiten; Schuldenkomponenten des Finanzkonglomerats ohne Kundeneinlagen, keine F)"
   },
   "eps_verw": {
+   "2017": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
+   "2018": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2019": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2020": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
    "2021": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
@@ -47,6 +63,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 4 (PZU IFRS-Konzern; visuell geprueft; Operating profit nach Zinsen, nicht EBIT; Insurance revenue kein Gesamtumsatz.)"
   },
   "gewinn": {
+   "2017": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
+   "2018": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2019": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2020": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
    "2021": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
@@ -56,6 +74,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 4 (PZU IFRS-Konzern; visuell geprueft; Operating profit nach Zinsen, nicht EBIT; Insurance revenue kein Gesamtumsatz.)"
   },
   "liquide_mittel": {
+   "2017": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
+   "2018": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2019": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2020": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; 2017-2020 restated (Assets); EK inkl Minderheiten; keine Kundeneinlagen, keine Fristigkeit.)",
    "2021": "https://raportroczny2021.pzu.pl/en/assets-and-liabilities-2016-2020.html HTML: assets and liabilities 2017-2021 (PZU IFRS-Konzern; IFRS4 Stichtag, nicht IFRS17 Eroeffnung 2022; EK inkl Minderheiten; keine Kundeneinlagen, keine Fristi)",
@@ -65,6 +85,8 @@
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 11 (PZU IFRS-Konzern; Originaltext; CF; Capex-Komponenten separat; Dividende Mutteraktionaere Zahlungsjahr.)"
   },
   "zinsaufwand": {
+   "2017": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
+   "2018": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2019": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; 2017-2019 restated; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein)",
    "2020": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
    "2021": "https://raportroczny2021.pzu.pl/en/consolidated-profit-and-loss-account-statement-2016-2020.html HTML: consolidated profit and loss 2017-2021 (PZU IFRS-Konzern; IFRS4; Operating profit nach Zinsen; Gross profit = Vorsteuergewinn; Praemien kein Gesamtumsatz.)",
@@ -80,14 +102,6 @@
    "2023": "https://raportroczny2024.pzu.pl/en/wp-content/uploads/sites/2/2025/07/Financial_statement_of_the_PZU_Group_2024.pdf 10 (PZU IFRS-Konzern; restated 2023; S.10 visuell, S.11 Originaltext; CF; Capex-Komponenten separat; Dividende Mutteraktiona)",
    "2024": "https://www.pzu.pl/_fileserver/item/1567945 10 (PZU IFRS-Konzern; Vergleich 2024; Originaltext; CF; Capex-Komponenten separat; Dividende Mutteraktionaere Zahlungsjahr.)",
    "2025": "https://www.pzu.pl/_fileserver/item/1567945 10 (PZU IFRS-Konzern; Originaltext; CF; Capex-Komponenten separat; Dividende Mutteraktionaere Zahlungsjahr.)"
-  },
-  "dividende_je_aktie": {
-   "2020": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
-   "2021": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
-   "2022": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
-   "2023": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
-   "2024": "https://www.pzu.pl/en/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)",
-   "2025": "https://www.pzu.pl/relacje-inwestorskie/akcje-i-obligacje/dywidenda HTML: Dividend / HV-Beschluss (PZU IFRS-Konzern; Formale Jahresdividende Gewinnjahr, nicht Zahlungsjahr; ab GJ2020 inkl Ruecklage aus Vorjahr; 2025 Vol)"
   },
   "dividenden_gezahlt": {
    "2020": "https://raportroczny2021.pzu.pl/en/results/financial-data-2021/cash-flow-statement HTML: consolidated cash flow statement (PZU IFRS-Konzern; CF; Kauf Sachanlagen und immaterielle Anlagen separat von Investment Properties; Dividende Mutteraktio)",
@@ -113,6 +127,44 @@
   }
  },
  "k": {
+  "dividende_je_aktie": [
+   [
+    "2016-12-31",
+    1.4
+   ],
+   [
+    "2017-12-31",
+    2.5
+   ],
+   [
+    "2018-12-31",
+    2.8
+   ],
+   [
+    "2020-12-31",
+    3.5
+   ],
+   [
+    "2021-12-31",
+    1.94
+   ],
+   [
+    "2022-12-31",
+    2.4
+   ],
+   [
+    "2023-12-31",
+    4.34
+   ],
+   [
+    "2024-12-31",
+    4.47
+   ],
+   [
+    "2025-12-31",
+    4.8
+   ]
+  ],
   "aktien_verw": [
    [
     "2017-12-31",
@@ -153,234 +205,256 @@
   ],
   "bilanzsumme": [
    [
+    "2017-12-31",
+    317458000000.0
+   ],
+   [
+    "2018-12-31",
+    328554000000.0
+   ],
+   [
     "2019-12-31",
-    80667402744.0
+    343385000000.0
    ],
    [
     "2020-12-31",
-    83113801347.0
+    378974000000.0
    ],
    [
     "2021-12-31",
-    87478300594.0
+    402129000000.0
    ],
    [
     "2022-12-31",
-    91694795761.0
+    429205000000.0
    ],
    [
     "2023-12-31",
-    107833851826.0
+    467945000000.0
    ],
    [
     "2024-12-31",
-    117720935673.0
+    503257000000.0
    ],
    [
     "2025-12-31",
-    126861644160.0
+    535483000000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2017-12-31",
+    37560000000.0
+   ],
+   [
+    "2018-12-31",
+    37407000000.0
+   ],
+   [
     "2019-12-31",
-    9229468145.0
+    39288000000.0
    ],
    [
     "2020-12-31",
-    9518827993.0
+    43403000000.0
    ],
    [
     "2021-12-31",
-    8700211012.0
+    39994000000.0
    ],
    [
     "2022-12-31",
-    10346735601.0
+    48431000000.0
    ],
    [
     "2023-12-31",
-    13953681300.0
+    60552000000.0
    ],
    [
     "2024-12-31",
-    15264795322.0
+    65257000000.0
    ],
    [
     "2025-12-31",
-    17212271973.0
+    72653000000.0
    ]
   ],
   "eps_verw": [
    [
+    "2017-12-31",
+    3.35
+   ],
+   [
+    "2018-12-31",
+    3.72
+   ],
+   [
     "2019-12-31",
-    0.8889
+    3.82
    ],
    [
     "2020-12-31",
-    0.4974
+    2.21
    ],
    [
     "2021-12-31",
-    0.8455
+    3.86
    ],
    [
     "2022-12-31",
-    0.9347
+    4.38
    ],
    [
     "2023-12-31",
-    1.4729
+    6.69
    ],
    [
     "2024-12-31",
-    1.4376
+    6.19
    ],
    [
     "2025-12-31",
-    1.8303
+    7.76
    ]
   ],
   "gewinn": [
    [
+    "2017-12-31",
+    2895000000.0
+   ],
+   [
+    "2018-12-31",
+    3213000000.0
+   ],
+   [
     "2019-12-31",
-    766703641.0
+    3295000000.0
    ],
    [
     "2020-12-31",
-    430335376.0
+    1912000000.0
    ],
    [
     "2021-12-31",
-    730749053.0
+    3336000000.0
    ],
    [
     "2022-12-31",
-    806853175.0
+    3781000000.0
    ],
    [
     "2023-12-31",
-    1272576710.0
+    5780000000.0
    ],
    [
     "2024-12-31",
-    1240653382.0
+    5342000000.0
    ],
    [
     "2025-12-31",
-    1580080412.0
+    6699000000.0
    ]
   ],
   "liquide_mittel": [
    [
+    "2017-12-31",
+    8239000000.0
+   ],
+   [
+    "2018-12-31",
+    17055000000.0
+   ],
+   [
     "2019-12-31",
-    1829543319.0
+    7788000000.0
    ],
    [
     "2020-12-31",
-    1741123320.0
+    7939000000.0
    ],
    [
     "2021-12-31",
-    2055080598.0
+    9447000000.0
    ],
    [
     "2022-12-31",
-    3409673560.0
+    15960000000.0
    ],
    [
     "2023-12-31",
-    4079271806.0
+    17702000000.0
    ],
    [
     "2024-12-31",
-    3538479532.0
+    15127000000.0
    ],
    [
     "2025-12-31",
-    3845771144.0
+    16233000000.0
    ]
   ],
   "zinsaufwand": [
    [
+    "2017-12-31",
+    1350000000.0
+   ],
+   [
+    "2018-12-31",
+    2046000000.0
+   ],
+   [
     "2019-12-31",
-    495390608.0
+    2129000000.0
    ],
    [
     "2020-12-31",
-    255230291.0
+    1134000000.0
    ],
    [
     "2021-12-31",
-    91562681.0
+    418000000.0
    ],
    [
     "2022-12-31",
-    1017262387.0
+    4767000000.0
    ],
    [
     "2023-12-31",
-    1957302241.0
+    8890000000.0
    ],
    [
     "2024-12-31",
-    1914396448.0
+    8243000000.0
    ],
    [
     "2025-12-31",
-    1748961972.0
+    7415000000.0
    ]
   ],
   "abschreibungen": [
    [
     "2020-12-31",
-    296868389.0
+    1319000000.0
    ],
    [
     "2021-12-31",
-    295278694.0
+    1348000000.0
    ],
    [
     "2022-12-31",
-    283390906.0
+    1328000000.0
    ],
    [
     "2023-12-31",
-    305154208.0
+    1386000000.0
    ],
    [
     "2024-12-31",
-    348135421.0
+    1499000000.0
    ],
    [
     "2025-12-31",
-    357811910.0
-   ]
-  ],
-  "dividende_je_aktie": [
-   [
-    "2020-12-31",
-    0.7877
-   ],
-   [
-    "2021-12-31",
-    0.425
-   ],
-   [
-    "2022-12-31",
-    0.5122
-   ],
-   [
-    "2023-12-31",
-    0.9555
-   ],
-   [
-    "2024-12-31",
-    1.0381
-   ],
-   [
-    "2025-12-31",
-    1.1322
+    1517000000.0
    ]
   ],
   "dividenden_gezahlt": [
@@ -390,69 +464,69 @@
    ],
    [
     "2021-12-31",
-    661967518.0
+    3022000000.0
    ],
    [
     "2022-12-31",
-    357439584.0
+    1675000000.0
    ],
    [
     "2023-12-31",
-    456190129.0
+    2072000000.0
    ],
    [
     "2024-12-31",
-    870454675.0
+    3748000000.0
    ],
    [
     "2025-12-31",
-    910215003.0
+    3859000000.0
    ]
   ],
   "operativer_cf": [
    [
     "2020-12-31",
-    6432298483.0
+    28579000000.0
    ],
    [
     "2021-12-31",
-    1623594719.0
+    7412000000.0
    ],
    [
     "2022-12-31",
-    4628575870.0
+    21690000000.0
    ],
    [
     "2023-12-31",
-    6219553544.0
+    28249000000.0
    ],
    [
     "2024-12-31",
-    6582058684.0
+    28341000000.0
    ],
    [
     "2025-12-31",
-    2481096559.0
+    10519000000.0
    ]
   ],
   "steuern": [
    [
     "2022-12-31",
-    527303411.0
+    2471000000.0
    ],
    [
     "2023-12-31",
-    798332725.0
+    3626000000.0
    ],
    [
     "2024-12-31",
-    809141966.0
+    3484000000.0
    ],
    [
     "2025-12-31",
-    909271531.0
+    3855000000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

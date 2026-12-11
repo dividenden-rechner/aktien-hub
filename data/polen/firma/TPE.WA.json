@@ -2,13 +2,15 @@
  "sym": "TPE.WA",
  "isin": "PLTAURN00011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
   "dividende_je_aktie": {
+   "2016": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2017": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2018": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
    "2019": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
    "2020": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
    "2021": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
@@ -18,6 +20,9 @@
    "2025": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Zahlung 02.07.2026, nicht 2025.)"
   },
   "dividenden_gezahlt": {
+   "2016": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2017": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2018": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
    "2019": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
    "2020": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
    "2021": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
@@ -135,6 +140,18 @@
  "k": {
   "dividende_je_aktie": [
    [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
+   [
     "2019-12-31",
     0.0
    ],
@@ -160,10 +177,22 @@
    ],
    [
     "2025-12-31",
-    0.0472
+    0.2
    ]
   ],
   "dividenden_gezahlt": [
+   [
+    "2016-12-31",
+    0.0
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.0
+   ],
    [
     "2019-12-31",
     0.0
@@ -196,319 +225,319 @@
   "abschreibungen": [
    [
     "2020-12-31",
-    453967810.0
+    2017000000.0
    ],
    [
     "2021-12-31",
-    460003900.0
+    2100000000.0
    ],
    [
     "2022-12-31",
-    472887235.0
+    2216000000.0
    ],
    [
     "2023-12-31",
-    490096152.0
+    2226000000.0
    ],
    [
     "2024-12-31",
-    545543765.0
+    2349000000.0
    ],
    [
     "2025-12-31",
-    586603968.0
+    2487000000.0
    ]
   ],
   "bilanzsumme": [
    [
     "2020-12-31",
-    8705835910.0
+    39696000000.0
    ],
    [
     "2021-12-31",
-    8717831582.0
+    40075000000.0
    ],
    [
     "2022-12-31",
-    9672705520.0
+    45276000000.0
    ],
    [
     "2023-12-31",
-    11323424358.0
+    49138000000.0
    ],
    [
     "2024-12-31",
-    10693333333.0
+    45714000000.0
    ],
    [
     "2025-12-31",
-    11541577825.0
+    48717000000.0
    ]
   ],
   "bruttogewinn": [
    [
     "2020-12-31",
-    -178256076.0
+    -792000000.0
    ],
    [
     "2021-12-31",
-    434156062.0
+    1982000000.0
    ],
    [
     "2023-12-31",
-    970504868.0
+    4408000000.0
    ],
    [
     "2024-12-31",
-    921548600.0
+    3968000000.0
    ],
    [
     "2025-12-31",
-    1556021865.0
+    6597000000.0
    ]
   ],
   "capex": [
    [
     "2020-12-31",
-    879576699.0
+    3908000000.0
    ],
    [
     "2021-12-31",
-    713006046.0
+    3255000000.0
    ],
    [
     "2022-12-31",
-    827766058.0
+    3879000000.0
    ],
    [
     "2023-12-31",
-    1065838037.0
+    4841000000.0
    ],
    [
     "2024-12-31",
-    1101074070.0
+    4741000000.0
    ],
    [
     "2025-12-31",
-    1423935728.0
+    6037000000.0
    ]
   ],
   "eigenkapital": [
    [
     "2020-12-31",
-    3668443099.0
+    16727000000.0
    ],
    [
     "2021-12-31",
-    3594596358.0
+    16524000000.0
    ],
    [
     "2022-12-31",
-    3539779525.0
+    16569000000.0
    ],
    [
     "2023-12-31",
-    4000000000.0
+    17358000000.0
    ],
    [
     "2024-12-31",
-    4152982456.0
+    17754000000.0
    ],
    [
     "2025-12-31",
-    4924425492.0
+    20786000000.0
    ]
   ],
   "eps_verw": [
    [
     "2020-12-31",
-    -0.2791
+    -1.24
    ],
    [
     "2021-12-31",
-    0.0416
+    0.19
    ],
    [
     "2022-12-31",
-    -0.0171
+    -0.08
    ],
    [
     "2023-12-31",
-    0.1409
+    0.64
    ],
    [
     "2024-12-31",
-    0.0766
+    0.33
    ],
    [
     "2025-12-31",
-    0.4458
+    1.89
    ]
   ],
   "gewinn": [
    [
     "2020-12-31",
-    -488403643.0
+    -2170000000.0
    ],
    [
     "2021-12-31",
-    74038723.0
+    338000000.0
    ],
    [
     "2022-12-31",
-    -28595167.0
+    -134000000.0
    ],
    [
     "2023-12-31",
-    247249766.0
+    1123000000.0
    ],
    [
     "2024-12-31",
-    135863390.0
+    585000000.0
    ],
    [
     "2025-12-31",
-    781431020.0
+    3313000000.0
    ]
   ],
   "liquide_mittel": [
    [
     "2020-12-31",
-    201986973.0
+    921000000.0
    ],
    [
     "2021-12-31",
-    177293393.0
+    815000000.0
    ],
    [
     "2022-12-31",
-    358485729.0
+    1678000000.0
    ],
    [
     "2023-12-31",
-    249798364.0
+    1084000000.0
    ],
    [
     "2024-12-31",
-    139415205.0
+    596000000.0
    ],
    [
     "2025-12-31",
-    115849325.0
+    489000000.0
    ]
   ],
   "operativer_cf": [
    [
     "2020-12-31",
-    909736186.0
+    4042000000.0
    ],
    [
     "2021-12-31",
-    1095685481.0
+    5002000000.0
    ],
    [
     "2022-12-31",
-    592176028.0
+    2775000000.0
    ],
    [
     "2023-12-31",
-    1016300016.0
+    4616000000.0
    ],
    [
     "2024-12-31",
-    1851458023.0
+    7972000000.0
    ],
    [
     "2025-12-31",
-    1646595216.0
+    6981000000.0
    ]
   ],
   "operatives_ergebnis": [
    [
     "2020-12-31",
-    -345933824.0
+    -1537000000.0
    ],
    [
     "2021-12-31",
-    200649320.0
+    916000000.0
    ],
    [
     "2023-12-31",
-    597538614.0
+    2714000000.0
    ],
    [
     "2024-12-31",
-    615681789.0
+    2651000000.0
    ],
    [
     "2025-12-31",
-    1201040373.0
+    5092000000.0
    ]
   ],
   "steuern": [
    [
     "2020-12-31",
-    -1350425.0
+    -6000000.0
    ],
    [
     "2021-12-31",
-    63524348.0
+    290000000.0
    ],
    [
     "2023-12-31",
-    108763477.0
+    494000000.0
    ],
    [
     "2024-12-31",
-    300989664.0
+    1296000000.0
    ],
    [
     "2025-12-31",
-    221244279.0
+    938000000.0
    ]
   ],
   "umsatz": [
    [
     "2020-12-31",
-    4692726246.0
+    20850000000.0
    ],
    [
     "2021-12-31",
-    5610733288.0
+    25614000000.0
    ],
    [
     "2023-12-31",
-    9242033315.0
+    41977000000.0
    ],
    [
     "2024-12-31",
-    7556094679.0
+    32535000000.0
    ],
    [
     "2025-12-31",
-    7848982812.0
+    33277000000.0
    ]
   ],
   "zinsaufwand": [
    [
     "2020-12-31",
-    64370250.0
+    286000000.0
    ],
    [
     "2021-12-31",
-    80610207.0
+    368000000.0
    ],
    [
     "2023-12-31",
-    175474678.0
+    797000000.0
    ],
    [
     "2024-12-31",
-    156068714.0
+    672000000.0
    ],
    [
     "2025-12-31",
-    149540376.0
+    634000000.0
    ]
   ],
   "aktien_verw": [
@@ -530,5 +559,5 @@
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }

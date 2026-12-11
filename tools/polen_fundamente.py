@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Polnische Firmen (WSE, Kürzel .WA) aus der Fundamentaldaten-CSV in data/polen/firma/<SYM>.json (Format wie data/asien/firma).
 
-- Umrechnung PLN -> EUR mit EZB-Referenzkurs des Geschäftsjahres: Jahresdurchschnitt für GuV/Cashflow/Dividende je Aktie,
-  Jahresendkurs (31.12.) für Bilanzwerte. Kurse aus data/wechselkurse-historie.json (ab 2019).
-- Jahre ohne EZB-Kurs (2016-2018) werden NICHT umgerechnet und nicht übernommen.
+- Werte bleiben in PLN (Originalwährung). Umrechnung in EUR erst bei der Anzeige, mit dem EZB-Kurs des Geschäftsjahres
+  (Jahresdurchschnitt für GuV/Cashflow/Dividende je Aktie, Jahresendkurs für Bilanzwerte; data/wechselkurse-historie.json, ab 2019).
 - Belege (Quelle, Seite) je Wert und Jahr bleiben erhalten.
+- Ältere Kurs-Umrechnung entfällt: die Datei hält nur Originalwerte.
 Aufruf: python3 tools/polen_fundamente.py <csv>
 """
 import csv, json, os, sys, collections
@@ -47,22 +47,16 @@ def main(csv_pfad):
             wert *= 1e6
         if z["einheit"] == "Stk":
             pass
-        if z["waehrung"] == "PLN" or z["einheit"] == "PLN/Aktie":
-            kurs = kurs_fuer(jahr, kz in BILANZ)
-            if kurs is None:
-                f["uebersprungen"].add(jahr)
-                continue
-            wert = wert / kurs      # PLN -> EUR
         f["k"][kz][f"{jahr}-12-31"] = round(wert, 4 if kz in FLUSS_STUECK or kz == "dividende_je_aktie" else 0)
         f["belege"][kz][jahr] = f"{z['quelle']} {z['seite']} ({z['hinweis'][:120]})"
     os.makedirs(OUT, exist_ok=True)
     for sym, f in firmen.items():
         k = {kz: sorted([d, v] for d, v in werte.items()) for kz, werte in f["k"].items() if werte}
-        daten = {"sym": sym, "isin": f["isin"], "land": "PL", "w": "EUR", "w_original": "PLN",
-                 "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+        daten = {"sym": sym, "isin": f["isin"], "land": "PL", "w": "PLN",
+                 "quelle": "Geschäftsberichte je Wert (siehe belege)",
                  "human_review": "pending", "verified": False,
                  "belege": {kz: dict(sorted(j.items())) for kz, j in f["belege"].items()},
-                 "k": k, "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."}
+                 "k": k, "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."}
         with open(os.path.join(OUT, f"{sym}.json"), "w", encoding="utf-8") as fh:
             json.dump(daten, fh, ensure_ascii=False, indent=1)
     print(f"{len(firmen)} Firmen geschrieben nach {OUT}")

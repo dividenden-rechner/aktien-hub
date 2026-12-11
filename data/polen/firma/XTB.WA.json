@@ -2,13 +2,15 @@
  "sym": "XTB.WA",
  "isin": "PLXTRDM00011",
  "land": "PL",
- "w": "EUR",
- "w_original": "PLN",
- "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "w": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege)",
  "human_review": "pending",
  "verified": false,
  "belege": {
   "bilanzsumme": {
+   "2016": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2017": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2018": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
    "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
@@ -18,6 +20,9 @@
    "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )"
   },
   "dividende_je_aktie": {
+   "2016": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2017": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
+   "2018": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. 0.35 Abschlag 18.12.2018 und 0.17 Rest 10.05.2019; 0.52 explizit)",
    "2019": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
    "2020": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
    "2021": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
@@ -26,16 +31,10 @@
    "2024": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie.)",
    "2025": "https://ir.xtb.com/wp-content/uploads/2026/05/RB-12-2026-Informacja-o-wyplacie-dywidendy-za-rok-2025-PL.pdf S. 1 (HV-Beschluss 08.05.2026; Zahltag 24.06.2026 beschlossen; keine unabhaengige Bestaetigung des Vollzugs.)"
   },
-  "dividenden_gezahlt": {
-   "2019": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Tatsaechlicher Zahlungsbetrag aus IR-Historie; Zahlungsjahr, nicht Gewinnjahr.)",
-   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
-   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
-   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
-   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
-   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
-   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)"
-  },
   "ebitda": {
+   "2016": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2017": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2018": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 93 (Vergleich; explizit berichtet, nicht berechnet.)",
    "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 93 (Berichtet; explizit berichtet, nicht berechnet.)",
@@ -45,6 +44,9 @@
    "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Lagebericht S. 104 (PDF-Text; explizit berichtet, nicht berechnet.)"
   },
   "eigenkapital": {
+   "2016": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2017": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2018": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
    "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 9 (Konzernabschluss 2021; 2020 Vergleich. )",
@@ -54,6 +56,9 @@
    "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 4 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. )"
   },
   "umsatz": {
+   "2016": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2017": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
+   "2018": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2019": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 71 (Historische Mehrjahresuebersicht im Konzernjahresbericht; Mio PLN gerundet wie berichtet; GJ-Enddatum anhand historische)",
    "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Broker: Total operating income, kein Industrieumsatz.)",
    "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. Broker: Total operating income, kein Industrieumsatz.)",
@@ -61,6 +66,17 @@
    "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/ConsolidatedAnnualReport2024.pdf S. 15 (Restated 2023: Nettozins auf Kundengelder aus Finanzergebnis ins operative Ergebnis umgegliedert. Urspruenglich Umsatz 1)",
    "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Broker: Total operating income, kein Industr)",
    "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 3 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text, Screenshot nicht abrufbar. Broker: Total operating income, kein Industr)"
+  },
+  "dividenden_gezahlt": {
+   "2017": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Tatsaechlicher Zahlungsbetrag aus IR-Historie; Zahlungsjahr, nicht Gewinnjahr.)",
+   "2018": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Tatsaechlicher Zahlungsbetrag aus IR-Historie; Zahlungsjahr, nicht Gewinnjahr.)",
+   "2019": "https://ircdn.xtb.com/files/2025/08/28120708/XTB-Dywidendy-wyplacone-PL.pdf S. 1 (Tatsaechlicher Zahlungsbetrag aus IR-Historie; Zahlungsjahr, nicht Gewinnjahr.)",
+   "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2021": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 12 (Konzernabschluss 2021; 2020 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2022": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2023": "https://ir.xtb.com/wp-content/uploads/2025/06/RaportGKXTB2023ENGwww.pdf S. 14 (Konzernabschluss 2023; 2022 Vergleich. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2024": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)",
+   "2025": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf Konzernabschluss S. 7 (interne Paginierung) (Konzernabschluss 2025; 2024 Vergleich; PDF-Text. Cashflow im Zahlungsjahr, nicht Gewinnjahr.)"
   },
   "abschreibungen": {
    "2020": "https://ircdn.xtb.com/files/2022/03/08233522/Raport-roczny-GK-XTB-2021-ENG.pdf S. 8 (Konzernabschluss 2021; 2020 Vergleichsspalte. )",
@@ -150,208 +166,276 @@
  "k": {
   "bilanzsumme": [
    [
+    "2016-12-31",
+    796800000.0
+   ],
+   [
+    "2017-12-31",
+    897700000.0
+   ],
+   [
+    "2018-12-31",
+    970100000.0
+   ],
+   [
     "2019-12-31",
-    267548393.0
+    1138900000.0
    ],
    [
     "2020-12-31",
-    500806193.0
+    2283526000.0
    ],
    [
     "2021-12-31",
-    684753421.0
+    3147743000.0
    ],
    [
     "2022-12-31",
-    878978593.0
+    4114323000.0
    ],
    [
     "2023-12-31",
-    1080460422.0
+    4688658000.0
    ],
    [
     "2024-12-31",
-    1554533801.0
+    6645632000.0
    ],
    [
     "2025-12-31",
-    2152728500.0
+    9086667000.0
    ]
   ],
   "dividende_je_aktie": [
    [
+    "2016-12-31",
+    0.32
+   ],
+   [
+    "2017-12-31",
+    0.0
+   ],
+   [
+    "2018-12-31",
+    0.52
+   ],
+   [
     "2019-12-31",
-    0.0558
+    0.24
    ],
    [
     "2020-12-31",
-    0.4029
+    1.79
    ],
    [
     "2021-12-31",
-    0.3286
+    1.5
    ],
    [
     "2022-12-31",
-    1.0371
+    4.86
    ],
    [
     "2023-12-31",
-    1.1052
+    5.02
    ],
    [
     "2024-12-31",
-    1.2657
+    5.45
    ],
    [
     "2025-12-31",
-    0.96
-   ]
-  ],
-  "dividenden_gezahlt": [
-   [
-    "2019-12-31",
-    4643320.0
-   ],
-   [
-    "2020-12-31",
-    6340695.0
-   ],
-   [
-    "2021-12-31",
-    46026019.0
-   ],
-   [
-    "2022-12-31",
-    37573836.0
-   ],
-   [
-    "2023-12-31",
-    125602881.0
-   ],
-   [
-    "2024-12-31",
-    137070600.0
-   ],
-   [
-    "2025-12-31",
-    151133194.0
+    4.07
    ]
   ],
   "ebitda": [
    [
+    "2016-12-31",
+    87500000.0
+   ],
+   [
+    "2017-12-31",
+    134300000.0
+   ],
+   [
+    "2018-12-31",
+    119700000.0
+   ],
+   [
     "2019-12-31",
-    16800001.0
+    72200000.0
    ],
    [
     "2020-12-31",
-    117824340.0
+    523499000.0
    ],
    [
     "2021-12-31",
-    62592074.0
+    285744000.0
    ],
    [
     "2022-12-31",
-    191561796.0
+    897679000.0
    ],
    [
     "2023-12-31",
-    207256290.0
+    941351000.0
    ],
    [
     "2024-12-31",
-    233787218.0
+    1006640000.0
    ],
    [
     "2025-12-31",
-    202323884.0
+    857784000.0
    ]
   ],
   "eigenkapital": [
    [
+    "2016-12-31",
+    355900000.0
+   ],
+   [
+    "2017-12-31",
+    400300000.0
+   ],
+   [
+    "2018-12-31",
+    455200000.0
+   ],
+   [
     "2019-12-31",
-    115274385.0
+    490700000.0
    ],
    [
     "2020-12-31",
-    194816545.0
+    888305000.0
    ],
    [
     "2021-12-31",
-    199169005.0
+    915560000.0
    ],
    [
     "2022-12-31",
-    321754615.0
+    1506069000.0
    ],
    [
     "2023-12-31",
-    399737988.0
+    1734663000.0
    ],
    [
     "2024-12-31",
-    468687953.0
+    2003641000.0
    ],
    [
     "2025-12-31",
-    473939114.0
+    2000497000.0
    ]
   ],
   "umsatz": [
    [
+    "2016-12-31",
+    250600000.0
+   ],
+   [
+    "2017-12-31",
+    273800000.0
+   ],
+   [
+    "2018-12-31",
+    288300000.0
+   ],
+   [
     "2019-12-31",
-    55681997.0
+    239300000.0
    ],
    [
     "2020-12-31",
-    179550233.0
+    797750000.0
    ],
    [
     "2021-12-31",
-    137036257.0
+    625595000.0
    ],
    [
     "2022-12-31",
-    308198067.0
+    1444249000.0
    ],
    [
     "2023-12-31",
-    356318176.0
+    1618385000.0
    ],
    [
     "2024-12-31",
-    435096351.0
+    1873436000.0
    ],
    [
     "2025-12-31",
-    506186154.0
+    2146056000.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2017-12-31",
+    37563763.0
+   ],
+   [
+    "2018-12-31",
+    41084272.0
+   ],
+   [
+    "2019-12-31",
+    19955218.0
+   ],
+   [
+    "2020-12-31",
+    28172000.0
+   ],
+   [
+    "2021-12-31",
+    210117000.0
+   ],
+   [
+    "2022-12-31",
+    176075000.0
+   ],
+   [
+    "2023-12-31",
+    570484000.0
+   ],
+   [
+    "2024-12-31",
+    590198000.0
+   ],
+   [
+    "2025-12-31",
+    640753000.0
    ]
   ],
   "abschreibungen": [
    [
     "2020-12-31",
-    1744974.0
+    7753000.0
    ],
    [
     "2021-12-31",
-    1954140.0
+    8921000.0
    ],
    [
     "2022-12-31",
-    2560121.0
+    11997000.0
    ],
    [
     "2023-12-31",
-    3786246.0
+    17197000.0
    ],
    [
     "2024-12-31",
-    4622839.0
+    19905000.0
    ],
    [
     "2025-12-31",
-    5992229.0
+    25405000.0
    ]
   ],
   "aktien_verw": [
@@ -383,221 +467,221 @@
   "capex_immateriell": [
    [
     "2020-12-31",
-    72923.0
+    324000.0
    ],
    [
     "2021-12-31",
-    46000.0
+    210000.0
    ],
    [
     "2022-12-31",
-    238364.0
+    1117000.0
    ],
    [
     "2023-12-31",
-    23338.0
+    106000.0
    ],
    [
     "2024-12-31",
-    320730.0
+    1381000.0
    ],
    [
     "2025-12-31",
-    3538.0
+    15000.0
    ]
   ],
   "capex_sachanlagen": [
    [
     "2020-12-31",
-    979733.0
+    4353000.0
    ],
    [
     "2021-12-31",
-    1709900.0
+    7806000.0
    ],
    [
     "2022-12-31",
-    2694134.0
+    12625000.0
    ],
    [
     "2023-12-31",
-    3184084.0
+    14462000.0
    ],
    [
     "2024-12-31",
-    4477453.0
+    19279000.0
    ],
    [
     "2025-12-31",
-    5159851.0
+    21876000.0
    ]
   ],
   "eps_verw": [
    [
     "2020-12-31",
-    0.772
+    3.43
    ],
    [
     "2021-12-31",
-    0.4447
+    2.03
    ],
    [
     "2022-12-31",
-    1.3935
+    6.53
    ],
    [
     "2023-12-31",
-    1.4817
+    6.73
    ],
    [
     "2024-12-31",
-    1.6931
+    7.29
    ],
    [
     "2025-12-31",
-    1.2926
+    5.48
    ]
   ],
   "gewinn": [
    [
     "2020-12-31",
-    90498044.0
+    402087000.0
    ],
    [
     "2021-12-31",
-    52096537.0
+    237830000.0
    ],
    [
     "2022-12-31",
-    163482409.0
+    766096000.0
    ],
    [
     "2023-12-31",
-    174191753.0
+    791173000.0
    ],
    [
     "2024-12-31",
-    199039866.0
+    857025000.0
    ],
    [
     "2025-12-31",
-    151944816.0
+    644194000.0
    ]
   ],
   "liquide_mittel": [
    [
     "2020-12-31",
-    345594447.0
+    1575807000.0
    ],
    [
     "2021-12-31",
-    516926842.0
+    2376261000.0
    ],
    [
     "2022-12-31",
-    675312340.0
+    3161002000.0
    ],
    [
     "2023-12-31",
-    847276414.0
+    3676756000.0
    ],
    [
     "2024-12-31",
-    1256330994.0
+    5370815000.0
    ],
    [
     "2025-12-31",
-    1861743663.0
+    7858420000.0
    ]
   ],
   "operativer_cf": [
    [
     "2020-12-31",
-    105588591.0
+    469135000.0
    ],
    [
     "2021-12-31",
-    43593036.0
+    199010000.0
    ],
    [
     "2022-12-31",
-    245215292.0
+    1149105000.0
    ],
    [
     "2023-12-31",
-    105516645.0
+    479253000.0
    ],
    [
     "2024-12-31",
-    192360032.0
+    828263000.0
    ],
    [
     "2025-12-31",
-    144904153.0
+    614344000.0
    ]
   ],
   "operatives_ergebnis": [
    [
     "2020-12-31",
-    116079366.0
+    515746000.0
    ],
    [
     "2021-12-31",
-    60637933.0
+    276823000.0
    ],
    [
     "2022-12-31",
-    189001675.0
+    885682000.0
    ],
    [
     "2023-12-31",
-    203470044.0
+    924154000.0
    ],
    [
     "2024-12-31",
-    229164379.0
+    986735000.0
    ],
    [
     "2025-12-31",
-    196331654.0
+    832379000.0
    ]
   ],
   "steuern": [
    [
     "2020-12-31",
-    21744090.0
+    96610000.0
    ],
    [
     "2021-12-31",
-    11527698.0
+    52626000.0
    ],
    [
     "2022-12-31",
-    36098624.0
+    169162000.0
    ],
    [
     "2023-12-31",
-    37224190.0
+    169071000.0
    ],
    [
     "2024-12-31",
-    44497002.0
+    191595000.0
    ],
    [
     "2025-12-31",
-    31415037.0
+    133189000.0
    ]
   ],
   "aktienrueckkaeufe": [
    [
     "2024-12-31",
-    1799900.0
+    7750000.0
    ],
    [
     "2025-12-31",
-    1740471.0
+    7379000.0
    ]
   ]
  },
- "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+ "hinweis": "Werte in PLN. Umrechnung in EUR bei der Anzeige mit EZB-Kurs (Jahresdurchschnitt bzw. Jahresende)."
 }
