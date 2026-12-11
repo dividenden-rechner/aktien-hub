@@ -389,11 +389,23 @@ def perf_stand():
     return f"{t}.{m}.{j}"
 
 
-def perf_seit(r):
+def _latam():
+    try:
+        return json.load(open("data/latam-kurse-sheet.json", encoding="utf-8")).get("kurse") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def perf_seit(r, sym=None):
     """Kursveraenderung in Prozent seit PERF_START, aus eigenen Daten; None wenn nicht vorhanden."""
     isin = r.get("isin")
     d = _perf_tabelle().get(isin) if isin else None
     if not d:
+        # Brasilien/Kanada: Kurs und Kurs vor 30 Tagen aus der eigenen Liste (Google Sheet)
+        x = _latam().get(sym) if sym else None
+        if x and x.get("kurs") and x.get("kurs_30t"):
+            v = (x["kurs"] / x["kurs_30t"] - 1) * 100
+            return ("+" if v >= 0 else "") + de(v) + " %"
         return None
     ende = max(d)
     grenze = (datetime.date.fromisoformat(ende) - datetime.timedelta(days=30)).isoformat()
@@ -772,9 +784,9 @@ def erzeuge(metrik, reg, W, nr):
         r = ok[s]
         v2 = c2[1](r) if c2[1] else zahlmonate_wert(s, r)
         if metrik == "beste":
-            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), serie_text(r), pct("gewinn_wachstum_5j")(r), perf_seit(r) or "–"])
+            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), serie_text(r), pct("gewinn_wachstum_5j")(r), perf_seit(r, s) or "–"])
         else:
-            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r) or "–"])
+            zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r, s) or "–"])
     body = intro(metrik, reg, ort_text, lo, len(top))
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
     body += (f"\\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), "
