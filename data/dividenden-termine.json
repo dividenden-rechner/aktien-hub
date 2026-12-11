@@ -1124,6 +1124,17 @@
 "ex_tag": "2026-10-30",
 "meldung": "2026-10-08",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000042/exhibit9914q2026dividendpr.htm"
+},
+{
+"betrag": 0.55,
+"waehrung": "USD",
+"zahltag": "2027-03-02",
+"stichtag": "2027-01-20",
+"art": "regulaer",
+"beleg": "The dividend will be paid on Tuesday, March 2, 2027, to all holders of record of the Company’s common stock as of the close of business on Wednesday, January 20, 2027.",
+"ex_tag": "2027-01-20",
+"meldung": "2026-12-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/exhibit9911q2027dividendpr.htm"
 }
 ],
 "STZ": [
@@ -1176,6 +1187,17 @@
 "ex_tag": "2026-09-28",
 "meldung": "2026-09-16",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000058/exhibit991keurigdrpepperde.htm"
+},
+{
+"betrag": 0.23,
+"waehrung": "USD",
+"zahltag": "2027-01-15",
+"stichtag": "2027-01-04",
+"art": "regulaer",
+"beleg": "The regular quarterly dividend will be paid on January 15, 2027, to shareholders of record on January 4, 2027.",
+"ex_tag": "2027-01-04",
+"meldung": "2026-12-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000071/exhibit991keurigdrpepperde.htm"
 }
 ],
 "AON": [
@@ -1215,6 +1237,17 @@
 "ex_tag": "2026-09-30",
 "meldung": "2026-09-10",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026061318/mpwr-ex991x09102026.htm"
+},
+{
+"betrag": 2.0,
+"waehrung": "USD",
+"zahltag": "2027-01-15",
+"stichtag": "2026-12-31",
+"art": "regulaer",
+"beleg": "...announced today its fourth quarter dividend of $2.00 per share of common stock to all stockholders of record as of the close of business on December 31, 2026.",
+"ex_tag": "2026-12-31",
+"meldung": "2026-12-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-ex991x12102026.htm"
 }
 ],
 "AVGO": [
@@ -1228,6 +1261,17 @@
 "ex_tag": "2026-09-30",
 "meldung": "2026-09-02",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+},
+{
+"betrag": 0.72,
+"zahltag": "2026-12-31",
+"stichtag": "2026-12-31",
+"art": "regulaer",
+"beleg": " Quarterly Dividends The Board of Directors of Broadcom Inc has approved a quarterly cash dividend of $0.72 per share. The dividend is payable on December 31, 2026 to stockholders of record at the close of business (5:00 p.",
+"waehrung": "USD",
+"ex_tag": "2026-12-31",
+"meldung": "2026-12-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
 }
 ],
 "HPE": [
@@ -1241,6 +1285,17 @@
 "ex_tag": "2026-09-17",
 "meldung": "2026-09-02",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000078/ex-991x922026x8k.htm"
+},
+{
+"betrag": 0.17,
+"zahltag": "2027-01-08",
+"stichtag": "2026-12-09",
+"art": "regulaer",
+"beleg": " Dividend and Share Repurchase Authorization The HPE Board of Directors declared a regular cash dividend of $0.17 per share on the company’s common stock, payable on or about January 8, 2027, to stockholders of record as of the close of business on December 9, 2026. HPE’s Board of Directors authoriz",
+"waehrung": "USD",
+"ex_tag": "2026-12-09",
+"meldung": "2026-11-23",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
 }
 ],
 "VRT": [
@@ -1278,6 +1333,17 @@
 "ex_tag": "2026-09-17",
 "meldung": "2026-08-27",
 "quelle": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000037/bby-fy27q2xexx99.htm"
+},
+{
+"betrag": 0.96,
+"zahltag": "2027-01-05",
+"stichtag": "2026-12-15",
+"art": "regulaer",
+"beleg": " Today, the company announced its board of directors has authorized the payment of a regular quarterly cash dividend of $0.96 per common share. The regular quarterly dividend is payable on January 5, 2027, to shareholders of record as of the close of business on December 15, 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-12-15",
+"meldung": "2026-11-24",
+"quelle": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-fy27q3xexx99.htm"
 }
 ],
 "DG": [
@@ -1291,6 +1357,17 @@
 "ex_tag": "2026-10-06",
 "meldung": "2026-08-27",
 "quelle": "https://www.sec.gov/Archives/edgar/data/29534/000110465926101918/tm2623914d1_ex99.htm"
+},
+{
+"betrag": 0.59,
+"zahltag": "2027-01-19",
+"stichtag": "2027-01-05",
+"art": "regulaer",
+"beleg": " Dividend On December 2, 2026, the Company's Board of Directors declared a quarterly cash dividend of $0.59 per share on the Company's common stock, payable on or before January 19, 2027 to shareholders of record on January 5, 2027.",
+"waehrung": "USD",
+"ex_tag": "2027-01-05",
+"meldung": "2026-12-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm"
 }
 ],
 "CINF": [
@@ -1406,27 +1483,439 @@
 "quelle": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-corporation-announces-increase-020000997.html",
 "eintrag": "manuell"
 }
+],
+"SEIC": [
+{
+"betrag": 0.56,
+"waehrung": "USD",
+"zahltag": "2027-01-11",
+"stichtag": "2026-12-22",
+"art": "regulaer",
+"beleg": "The cash dividend will be payable to shareholders of record on Dec. 22, 2026, with a payment date of Jan. 11, 2027.",
+"ex_tag": "2026-12-22",
+"meldung": "2026-12-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/ex991seic_dividendx12826.htm"
+}
+],
+"LAMR": [
+{
+"betrag": 1.65,
+"zahltag": "2026-12-31",
+"stichtag": "2026-12-31",
+"art": "sonder",
+"beleg": "htm EX-99.1 EX-99.1 Exhibit 99.1 5321 Corporate Boulevard Baton Rouge, LA 70808 Lamar Advertising Company Announces Cash Dividends on Common Stock Baton Rouge, LA – December 8, 2026 – Lamar Advertising Company (Nasdaq: LAMR), a leading owner and operator of outdoor advertising and logo sign displays",
+"waehrung": "USD",
+"ex_tag": "2026-12-31",
+"meldung": "2026-12-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1090425/000119312526491037/d204517dex991.htm"
+}
+],
+"RJF": [
+{
+"betrag": 0.6,
+"zahltag": "2027-01-15",
+"stichtag": "2027-01-04",
+"art": "regulaer",
+"beleg": " – On December 2, 2026, the Raymond James Financial, Inc (NYSE: RJF) Board of Directors declared a quarterly cash dividend on shares of its common stock of $0.60 per share, payable January 15, 2027 to shareholders of record on January 4, 2027. This is an 11% increase over the previous dividend of $0",
+"waehrung": "USD",
+"ex_tag": "2027-01-04",
+"meldung": "2026-12-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/ex991_rjf20261202prdivandr.htm"
+}
+],
+"DE": [
+{
+"betrag": 1.7,
+"zahltag": "2027-02-08",
+"stichtag": "2026-12-31",
+"art": "regulaer",
+"beleg": "htm EX-99.1 | ​ | ​ | ​ | Exhibit 99.1 | News Release | | ​ | ​ ​ ​ Deere & Company Announces Quarterly Dividend MOLINE, IL (December 2, 2026) –The Deere & Company (NYSE: DE) Board of Directors today declared a quarterly dividend of $1.70 per share payable February 8, 2027, to stockholders of record",
+"waehrung": "USD",
+"ex_tag": "2026-12-31",
+"meldung": "2026-12-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
+}
+],
+"HPQ": [
+{
+"betrag": 0.31,
+"zahltag": "2027-01-06",
+"stichtag": "2026-12-09",
+"art": "regulaer",
+"beleg": " The HP board of directors has declared a quarterly cash dividend of $0.31 per share on the Company’s common stock, payable on January 6, 2027 to stockholders of record as of the close of business on December 9, 2026. This is the first dividend of HP's 2027 fiscal year.",
+"waehrung": "USD",
+"ex_tag": "2026-12-09",
+"meldung": "2026-11-24",
+"quelle": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm"
+}
+],
+"ROST": [
+{
+"betrag": 0.445,
+"zahltag": "2026-12-31",
+"stichtag": "2026-12-08",
+"art": "regulaer",
+"beleg": " In addition, the Company's Board of Directors declared a regular quarterly cash dividend of $0.445 per common share, payable on December 31, 2026 to stockholders of record as of December 8, 2026. Fiscal 2026 Guidance Mr.",
+"waehrung": "USD",
+"ex_tag": "2026-12-08",
+"meldung": "2026-11-19",
+"quelle": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000047/q326exhibit991.htm"
+}
+],
+"MATW": [
+{
+"betrag": 0.26,
+"waehrung": "USD",
+"zahltag": "2026-12-14",
+"stichtag": "2026-11-30",
+"art": "regulaer",
+"beleg": "The dividend is payable December 14, 2026 to stockholders of record November 30, 2026.",
+"ex_tag": "2026-11-30",
+"meldung": "2026-11-19",
+"quelle": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000116/ex991_4q2026dividendpr.htm"
+}
+],
+"RBCAA": [
+{
+"betrag": 0.495,
+"zahltag": "2027-01-15",
+"stichtag": "2026-12-18",
+"art": "sonder",
+"beleg": "htm EX-99.1 EXHIBIT 99.1 ​ Republic Bancorp, Inc Declares Regular Quarterly Cash Dividend and Announces Special Cash Dividend LOUISVILLE, KY – Republic Bancorp, Inc (NASDAQ: RBCAA), parent company of Republic Bank & Trust Company, announced today that its Board of Directors declared a quarterly cash",
+"waehrung": "USD",
+"ex_tag": "2026-12-18",
+"meldung": "2026-11-18",
+"quelle": "https://www.sec.gov/Archives/edgar/data/921557/000110465926129688/rbcaa-ex99d1.htm"
+}
+],
+"AES": [
+{
+"betrag": 0.06369,
+"waehrung": "USD",
+"zahltag": "2026-12-07",
+"stichtag": "2026-12-01",
+"art": "sonder",
+"beleg": "declared, subject to the consummation of the Company’s previously announced acquisition, a “stub period” dividend of $0.06369 per share",
+"ex_tag": "2026-12-01",
+"meldung": "2026-11-18",
+"quelle": "https://www.sec.gov/Archives/edgar/data/874761/000114036126044617/ny20085743x2_ex99-1.htm"
+}
+],
+"DIS": [
+{
+"betrag": 1.0,
+"waehrung": "USD",
+"zahltag": "2027-01-22",
+"stichtag": "2026-12-16",
+"art": "regulaer",
+"beleg": "our Board of Directors has declared a dividend of $2.00 per share, payable in two installments of $1.00 per share on January 22, 2027 (record date December 16, 2026)",
+"ex_tag": "2026-12-16",
+"meldung": "2026-11-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm"
+},
+{
+"betrag": 1.0,
+"waehrung": "USD",
+"zahltag": "2027-07-13",
+"stichtag": "2027-06-11",
+"art": "regulaer",
+"beleg": "payable in two installments of $1.00 per share on January 22, 2027 (record date December 16, 2026) and on July 13, 2027 (record date June 11, 2027).",
+"ex_tag": "2027-06-11",
+"meldung": "2026-11-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm"
+}
+],
+"RLI": [
+{
+"betrag": 3.0,
+"zahltag": "2026-12-07",
+"stichtag": "2026-11-30",
+"art": "sonder",
+"beleg": "htm EX-99.1 Exhibit 99.1 | ​ | ​ RLI DECLARES REGULAR & SPECIAL DIVIDEND ​ PEORIA, ILLINOIS, November 11, 2026 -- RLI Corp (NYSE: RLI) announced today its Board of Directors has declared a special cash dividend of $3.00 per share of common stock, which is expected to total approximately $275 million",
+"waehrung": "USD",
+"ex_tag": "2026-11-30",
+"meldung": "2026-11-12",
+"quelle": "https://www.sec.gov/Archives/edgar/data/84246/000110465926125506/rli-ex99d1.htm"
+}
+],
+"WTRG": [
+{
+"betrag": 0.895,
+"zahltag": "2026-12-01",
+"stichtag": "2026-11-12",
+"art": "regulaer",
+"beleg": " On October 27, 2026, the Company’s Board of Directors declared a quarterly cash dividend payment of $0.8950 per share, payable on December 1, 2026, to shareholders of record as of November 12, 2026. Future dividends, when and as declared at the discretion of the Board of Directors, will be dependen",
+"waehrung": "USD",
+"ex_tag": "2026-11-12",
+"meldung": "2026-11-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/78128/000119312526449889/d180657dex991.htm"
+},
+{
+"betrag": 0.3606,
+"zahltag": "2026-12-01",
+"stichtag": "2026-11-10",
+"art": "regulaer",
+"beleg": " | | | | Dividend On October 21, 2026, Essential’s board of directors declared a quarterly dividend of $0.3606 per share of common stock. This dividend will be payable on December 1, 2026, to shareholders of record on November 10, 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-11-10",
+"meldung": "2026-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/78128/000155278126000537/e26437_ex99-1.htm"
+}
+],
+"NWN": [
+{
+"betrag": 0.5,
+"zahltag": "2026-11-13",
+"stichtag": "2026-10-30",
+"art": "regulaer",
+"beleg": " DIVIDEND DECLARED The board of directors of NW Natural Holdings declared a quarterly dividend of $0.50 per share on the Company’s common stock. The dividend is payable on Nov 13, 2026 to shareholders of record on Oct 30, 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-10-30",
+"meldung": "2026-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1733998/000173399826000151/a2026q3ex991pressreleasedo.htm"
+}
+],
+"MAC": [
+{
+"betrag": 0.17,
+"zahltag": "2026-12-28",
+"stichtag": "2026-12-14",
+"art": "regulaer",
+"beleg": " | | | | | | Fiscal Year 2024 Guidance Dividend: On November 2, 2026, we announced a quarterly cash dividend of $0.17 per share of common stock. The dividend is payable on December 28, 2026 to stockholders of record at the close of business on December 14, 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-12-14",
+"meldung": "2026-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/912242/000091224226000042/a2026q3-exhibit991.htm"
+}
+],
+"OHI": [
+{
+"betrag": 0.68,
+"waehrung": "USD",
+"zahltag": "2026-11-16",
+"stichtag": "2026-11-05",
+"art": "regulaer",
+"beleg": "declared a quarterly cash dividend of $0.68 per share, to be paid November 16, 2026, to common stockholders of record as of the close of business on November 5, 2026.",
+"ex_tag": "2026-11-05",
+"meldung": "2026-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/888491/000088849126000028/ohi-ex99d1.htm"
+}
+],
+"CUBE": [
+{
+"betrag": 0.53,
+"waehrung": "USD",
+"zahltag": "2026-10-15",
+"stichtag": "2026-10-01",
+"art": "regulaer",
+"beleg": "the Company declared a quarterly dividend of $0.53 per common share. The dividend was paid on October 15, 2026 to common shareholders of record on October 1, 2026.",
+"ex_tag": "2026-10-01",
+"meldung": "2026-10-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1298675/000129867526000047/cube-ex99d1.htm"
+}
+],
+"HR": [
+{
+"betrag": 0.24,
+"waehrung": "USD",
+"zahltag": "2026-11-20",
+"stichtag": "2026-11-10",
+"art": "regulaer",
+"beleg": "The Board unanimously approved a common stock dividend in the amount of $0.24 per share to be paid on November 20, 2026, to Class A common stockholders of record on November 10, 2026.",
+"ex_tag": "2026-11-10",
+"meldung": "2026-10-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1360604/000136060426000069/exhibit991thirdquarter2026.htm"
+}
+],
+"CFR": [
+{
+"betrag": 1.03,
+"zahltag": "2026-12-15",
+"stichtag": "2026-12-15",
+"art": "regulaer",
+"beleg": " The Cullen/Frost board declared a fourth-quarter cash dividend of $1.03 per common share. The dividend on common stock is payable December 15, 2026 to shareholders of record on November 30 of this year.",
+"waehrung": "USD",
+"ex_tag": "2026-12-15",
+"meldung": "2026-10-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000053/a3q26formxex991xpressrelea.htm"
+}
+],
+"AROW": [
+{
+"betrag": 0.3,
+"zahltag": "2026-11-23",
+"stichtag": "2026-11-11",
+"art": "regulaer",
+"beleg": " The Board of Directors of Arrow declared a quarterly cash dividend of $0.30 per share; payable November 23, 2026 to shareholders of record as of November 11, 2026. Arrow posted core EPS of $0.97 for the third quarter of 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-11-11",
+"meldung": "2026-10-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/717538/000071753826000134/ex99-earningsq32026.htm"
+}
+],
+"DGICA": [
+{
+"betrag": 0.1925,
+"zahltag": "2026-11-16",
+"stichtag": "2026-11-02",
+"art": "regulaer",
+"beleg": " Dividend Information On October 15, 2026, we declared a regular quarterly cash dividend of $0.1925 per share for our Class A common stock and $0.175 per share for our Class B common stock, which are payable on November 16, 2026 to stockholders of record as of the close of business on November 2, 20",
+"waehrung": "USD",
+"ex_tag": "2026-11-02",
+"meldung": "2026-10-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/800457/000117184326006950/exh_991.htm"
+},
+{
+"betrag": 0.175,
+"waehrung": "USD",
+"zahltag": "2026-11-16",
+"stichtag": "2026-11-02",
+"art": "regulaer",
+"beleg": "board of directors declared a regular quarterly cash dividend of $0.175 per share of the Company’s Class B common stock.",
+"ex_tag": "2026-11-02",
+"meldung": "2026-10-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/800457/000117184326006663/exh_991.htm"
+}
+],
+"CWT": [
+{
+"betrag": 0.335,
+"zahltag": "2026-11-20",
+"stichtag": "2026-11-09",
+"art": "regulaer",
+"beleg": ", October 28, 2026 — At its meeting on October 28, 2026, the California Water Service Group (Group, NYSE: CWT) Board of Directors declared the Company’s 327th consecutive quarterly dividend in the amount of $0.3350 per common share, payable on November 20, 2026, to stockholders of record as of the c",
+"waehrung": "USD",
+"ex_tag": "2026-11-09",
+"meldung": "2026-10-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1035201/000110465926119642/tm2628390d1_ex99-1.htm"
+}
+],
+"LECO": [
+{
+"betrag": 0.87,
+"zahltag": "2027-01-15",
+"stichtag": "2026-12-31",
+"art": "regulaer",
+"beleg": " ​ Dividend ​ The Company’s Board of Directors declared a quarterly cash dividend of $0.87 per share, or $3.48 per share on an annualized basis, a 10.1% increase from the prior quarterly cash dividend. The declared quarterly cash dividend of $0.87 per share is payable January 15, 2027 to shareholder",
+"waehrung": "USD",
+"ex_tag": "2026-12-31",
+"meldung": "2026-10-27",
+"quelle": "https://www.sec.gov/Archives/edgar/data/59527/000005952726000025/leco-ex99d1.htm"
+}
+],
+"CBU": [
+{
+"betrag": 0.49,
+"zahltag": "2027-01-11",
+"stichtag": "2026-12-15",
+"art": "regulaer",
+"beleg": " | | · | On October 21, 2026, the Company announced a quarterly cash dividend of $0.49 per share on its common stock, payable on January 11, 2027 to shareholders of record as of December 15, 2026, representing an annualized yield of 3.1% based upon on the $62.32 closing price of the Company’s stock ",
+"waehrung": "USD",
+"ex_tag": "2026-12-15",
+"meldung": "2026-10-27",
+"quelle": "https://www.sec.gov/Archives/edgar/data/723188/000110465926119002/tm2628320d1_ex99-1.htm"
+}
+],
+"HTO": [
+{
+"betrag": 0.44,
+"zahltag": "2026-12-01",
+"stichtag": "2026-11-09",
+"art": "regulaer",
+"beleg": " Dividend On October 23, 2026, the Board of Directors of H2O America declared a quarterly cash dividend on common stock of $0.44 per share, payable on December 1, 2026, to shareholders of record at the close of business on November 9, 2026. The 2026 annualized dividend is expected to be $1.76 per sh",
+"waehrung": "USD",
+"ex_tag": "2026-11-09",
+"meldung": "2026-10-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/766829/000162828026067295/exhibit991-3q2026.htm"
+}
+],
+"BRX": [
+{
+"betrag": 0.33,
+"zahltag": "2027-01-15",
+"stichtag": "2027-01-05",
+"art": "regulaer",
+"beleg": " Dividend •The Company’s Board of Directors declared a quarterly cash dividend of $0.3300 per common share (equivalent to $1.32 per annum), which represents a 7.3% increase. •The dividend is payable on January 15, 2027 to stockholders of record on January 5, 2027.",
+"waehrung": "USD",
+"ex_tag": "2027-01-05",
+"meldung": "2026-10-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1581068/000158106826000032/brx-20261026ex991.htm"
+}
+],
+"LARK": [
+{
+"betrag": 0.21,
+"waehrung": "USD",
+"zahltag": "2026-11-27",
+"stichtag": "2026-11-12",
+"art": "regulaer",
+"beleg": "declared a cash dividend of $0.21 per share, to be paid November 27, 2026, to common stockholders of record as of the close of business on November 12, 2026.",
+"ex_tag": "2026-11-12",
+"meldung": "2026-10-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1141688/000149315226048481/ex99-1.htm"
+}
+],
+"REXR": [
+{
+"betrag": 0.435,
+"zahltag": "2027-01-15",
+"stichtag": "2026-12-31",
+"art": "regulaer",
+"beleg": " Dividends On October 20, 2026, the Company’s Board of Directors authorized a dividend in the amount of $0.435 per share for the fourth quarter of 2026, payable in cash on January 15, 2027, to common stockholders and common unit holders of record as of December 31, 2026.",
+"waehrung": "USD",
+"ex_tag": "2026-12-31",
+"meldung": "2026-10-22",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1571283/000157128326000058/rexrex991q3-2026.htm"
+}
+],
+"WABC": [
+{
+"betrag": 0.48,
+"waehrung": "USD",
+"zahltag": "2026-11-13",
+"stichtag": "2026-11-02",
+"art": "regulaer",
+"beleg": "The Board of Directors of Westamerica Bancorporation (NASDAQ: WABC) today declared a quarterly cash dividend of $0.48 per share on common stock outstanding to shareholders of record at the close of business November 2, 2026.",
+"ex_tag": "2026-11-02",
+"meldung": "2026-10-22",
+"quelle": "https://www.sec.gov/Archives/edgar/data/311094/000117184326006773/exh_991.htm"
+}
+],
+"CASS": [
+{
+"betrag": 0.34,
+"zahltag": "2026-12-14",
+"stichtag": "2026-12-04",
+"art": "regulaer",
+"beleg": " Dividend - On October 20, 2026, the Company’s Board of Directors approved a quarterly dividend of $0.34 per share with the dividend payable on December 14, 2026 to shareholders of record on December 4, 2026. This represents a $0.02, or 6.3%, increase in the quarterly dividend reflecting the Board’s",
+"waehrung": "USD",
+"ex_tag": "2026-12-04",
+"meldung": "2026-10-22",
+"quelle": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000036/cass-20260930xexx991.htm"
+}
+],
+"RPM": [
+{
+"betrag": 0.57,
+"zahltag": "2026-10-30",
+"stichtag": "2026-10-20",
+"art": "regulaer",
+"beleg": "htm EX-99.1 EX-99.1 Exhibit 99.1 RPM Increases Cash Dividend for 53rd Consecutive Year • Quarterly payment of $0.57 per share is 5.6% increase over prior year • All nominees to the board of directors elected at annual meeting of stockholders MEDINA, Ohio – October 8, 2026 – RPM International Inc (NY",
+"waehrung": "USD",
+"ex_tag": "2026-10-20",
+"meldung": "2026-10-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/110621/000119312526420478/d147407dex991.htm"
+}
 ]
 },
 "stand": "2026-12-11",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-11 06:48",
-"kandidaten": 370,
-"abgerufen": 0,
-"mit_dividende": 0,
-"ki_aufrufe": 0,
-"fehler": [
-"HPQ: HTTP Error 403: Forbidden",
-"CRL: HTTP Error 403: Forbidden",
-"COST: HTTP Error 403: Forbidden",
-"ZTS: HTTP Error 403: Forbidden",
-"ERIE: HTTP Error 403: Forbidden",
-"MRVL: HTTP Error 403: Forbidden",
-"MPWR: HTTP Error 403: Forbidden",
-"EIX: HTTP Error 403: Forbidden",
-"PM: HTTP Error 403: Forbidden",
-"PCAR: HTTP Error 403: Forbidden"
-]
+"zeit": "2026-12-11 19:25",
+"kandidaten": 430,
+"abgerufen": 400,
+"mit_dividende": 39,
+"ki_aufrufe": 26,
+"fehler": []
 }
 }
