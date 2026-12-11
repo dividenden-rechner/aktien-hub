@@ -44,6 +44,34 @@ def main():
     if len(kurse) < 20:
         print("Zu wenige Kurse, nichts geschrieben:", len(kurse), file=sys.stderr); sys.exit(1)
     jetzt = datetime.now(timezone(timedelta(hours=1)))
+    # Archiv: Kurs von heute unter heute, Kurs vor 30 Tagen unter dem Tag vor 30 Tagen (nur wenn dort noch nichts steht).
+    # So entsteht Tag fuer Tag eine eigene Kurshistorie fuer Laender ohne Boersenarchiv. Datei je Monat: data/kurse/latam/JJJJ-MM.json
+    heute = jetzt.date()
+    def arch(datum, t, k, ueberschreiben):
+        pfad = f"data/kurse/latam/{datum.strftime('%Y-%m')}.json"
+        os.makedirs(os.path.dirname(pfad), exist_ok=True)
+        try:
+            a = json.load(open(pfad, encoding="utf-8"))
+        except (OSError, ValueError):
+            a = {"quelle": "Eigene Brasilien-/Kanada-Liste (Google Sheets, GOOGLEFINANCE)", "tage": {}}
+        tag = a["tage"].setdefault(datum.isoformat(), {})
+        if ueberschreiben or t not in tag:
+            tag[t] = k
+        return pfad, a
+    offen = {}
+    for t, v in kurse.items():
+        for datum, k, ue in ((heute, v["kurs"], True), (heute - timedelta(days=30), v.get("kurs_30t"), False)):
+            if not k:
+                continue
+            pfad = f"data/kurse/latam/{datum.strftime('%Y-%m')}.json"
+            if pfad not in offen:
+                offen[pfad] = arch(datum, t, k, ue)[1]
+            else:
+                tag = offen[pfad]["tage"].setdefault(datum.isoformat(), {})
+                if ue or t not in tag:
+                    tag[t] = k
+    for pfad, a in offen.items():
+        json.dump(a, open(pfad, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump({"stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)", "quelle": "Eigene Brasilien-Liste (Google Sheets)",
                "waehrung": "BRL", "anzahl": len(kurse), "kurse": kurse}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(kurse), "Kurse nach", OUT)
