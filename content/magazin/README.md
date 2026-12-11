@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (740)
+### Online (741)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 11.12.2026 12:05 | NXP Semiconductors übernimmt Garantie für Joint Venture in Singapur | [79738788_2026-12-11/8794_1205-nxp-semiconductors-garantie-vsmc.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8794_1205-nxp-semiconductors-garantie-vsmc.md) |
 | 11.12.2026 12:04 | GoDaddy kündigt Ausgabe von Wandelanleihen über 2 Milliarden US-Dollar an | [79738788_2026-12-11/8795_1204-godaddy-wandelanleihen-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8795_1204-godaddy-wandelanleihen-2026.md) |
 | 11.12.2026 11:30 | Japan Tobacco und Altria wollen Imperial Brands gemeinsam kaufen: Was das für Philip Morris und BAT bedeutet | [79738788_2026-12-11/8869_1130-altria-imperial-japan-tobacco-philip-morris-bat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8869_1130-altria-imperial-japan-tobacco-philip-morris-bat.md) |
 | 10.12.2026 23:17 | Citigroup gibt Registrierungsdaten zu Wertpapieren bekannt | [79738789_2026-12-10/7682_2317-citigroup-registrierung-wertpapiere-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/7682_2317-citigroup-registrierung-wertpapiere-dezember-2026.md) |
