@@ -4,7 +4,7 @@ name: SEC-Schnellmeldungen
 # Ein Lauf haelt knapp 6 Stunden und startet sich danach selbst neu. Der Zeitplan ist nur das Sicherheitsnetz.
 on:
   schedule:
-    - cron: "11 * * * *"
+    - cron: "11 */6 * * *"   # Sicherheitsnetz, der Worker startet die Läufe
   workflow_dispatch:
     inputs:
       test_sym:
@@ -49,9 +49,4 @@ jobs:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           GH_TOKEN: ${{ github.token }}
-        run: python3 tools/sec_schnell.py --minuten 340 --takt 60
-      - name: Nachfolger starten
-        if: ${{ always() && github.event.inputs.test_sym == '' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/sec-schnell.yml/dispatches -f ref=main || true
+        run: python3 tools/sec_schnell.py --minuten 3 --takt 60
