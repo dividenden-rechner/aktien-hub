@@ -52,6 +52,9 @@ Bei den Tabletten zeigt sich ein anderes Bild als bei den Spritzen. Die Wegovy-P
 
 ![Wöchentliche Verschreibungen von Wegovy-Pille und Foundayo in den USA 2026](/assets/magazin/novo-lilly-verschreibungen-pillen-woche.png)
 
+<!-- PRÜFEN: Foundayo-Zulassung bei Typ-2-Diabetes (11.12.2026 abends) und ACHIEVE-Zahlen aus der Lilly-Pressemitteilung (Screenshots von Divi); Zeitpunkt der Meldung nach US-Ortszeit prüfen. Kurzmeldung zur Zulassung nicht doppelt veröffentlichen. -->
+Ein neuer Schritt kam am Abend des 11. Dezember: Die US-Arzneimittelbehörde FDA hat Foundayo zusätzlich für Erwachsene mit Typ-2-Diabetes zugelassen, bisher galt die Zulassung für Adipositas. Beim Diabetes gibt es erstmals den direkten Vergleich zweier GLP-1-Tabletten. In der Studie ACHIEVE-3 senkte Foundayo den Langzeitblutzucker (A1C) um 1,7 Prozentpunkte bei 9 Milligramm und um 1,9 bei 17,2 Milligramm, die orale Variante von Semaglutid um 1,2 und 1,5 Prozentpunkte. Beim Gewicht verloren die Teilnehmer mit der höchsten Foundayo-Dosis im Schnitt 8,2 Prozent, mit Semaglutid 5,3 Prozent. Die Herz-Kreislauf-Studie ACHIEVE-4 mit 2.749 Erwachsenen fand kein erhöhtes Risiko für Herz-Kreislauf-Ereignisse gegenüber Insulin glargin. Zwei der drei großen Apothekenmanager in den USA wollen das Mittel gegen Diabetes erstatten.
+
 Die Zahlen aus den Verschreibungsdaten erfassen Telemedizin nur lückenhaft. Im Umsatz bleibt der Abstand groß: Die Wegovy-Pille setzte im dritten Quartal 5,4 Milliarden Dänische Kronen um, etwa 811 Millionen Dollar. Foundayo kam auf 184 Millionen Dollar, rund 50 Millionen weniger als erwartet.
 
 | | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Wegovy-Pille (Novo) | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/LLY.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=lilly.com&size=64'">Foundayo (Lilly) |
@@ -65,7 +68,7 @@ Die Zahlen aus den Verschreibungsdaten erfassen Telemedizin nur lückenhaft. Im 
 | Preis höhere Dosen | 199 bis 299 $ | 199 bis 349 $ |
 | Start in Europa | Seit 1. September in Deutschland | EMA-Empfehlung im Oktober |
 
-Die Studien lassen sich nicht direkt vergleichen, sie unterscheiden sich in Teilnehmern, Aufbau und Statistik. Eine Vergleichsstudie von Pille gegen Pille gibt es nicht. Foundayo hat den Vorteil, ohne Einnahmeregeln auszukommen, die Wegovy-Pille den Vorsprung bei der Wirkung und bei der Erstattung. Für Lilly liegt die größere Chance nach Einschätzung von Jefferies außerhalb der USA, in China ist Foundayo zugelassen und der Start steht bevor.
+Die Studien zur Adipositas lassen sich nicht direkt vergleichen, sie unterscheiden sich in Teilnehmern, Aufbau und Statistik. Eine Vergleichsstudie von Pille gegen Pille gibt es dort nicht. Foundayo hat den Vorteil, ohne Einnahmeregeln auszukommen, die Wegovy-Pille den Vorsprung bei der Wirkung und bei der Erstattung. Für Lilly liegt die größere Chance nach Einschätzung von Jefferies außerhalb der USA, in China ist Foundayo zugelassen und der Start steht bevor.
 
 ## Die Pipeline: wer was in der Hand hält
 
