@@ -30,6 +30,7 @@
 <p id="keyp" hidden><button class="sbtn" onclick="askKey()">🔑 Eigenen API-Key nutzen</button></p>
 <script>if(/key/.test(location.hash))document.getElementById("keyp").hidden=false</script>
 <p class="wlback" id="wlback" hidden><button class="sbtn" id="wlbackb" style="margin:0">← Zurück zur Watchlist</button></p>
+<style>#scrchips{position:relative}.regw{display:inline-block}.regm{position:absolute;left:0;top:100%;z-index:30;display:flex;background:var(--bg,#fff);border:1px solid var(--line,#ddd);box-shadow:0 6px 18px rgba(0,0,0,.12);width:min(100%,420px);max-height:340px}.regm[hidden]{display:none}.regc,.regl{display:flex;flex-direction:column;overflow-y:auto;padding:4px 0}.regc{flex:0 0 46%;border-right:1px solid var(--line,#ddd)}.regl{flex:1}.regm button{margin:0!important;display:flex;justify-content:space-between;gap:10px;width:100%;padding:9px 14px;border:0;background:none;font:inherit;font-size:14px;color:inherit;text-align:left;cursor:pointer;border-bottom:0!important}.regm button span{color:var(--mut,#888);font-size:12px}.regm button:hover,.regm button.on{background:rgba(31,122,77,.10)}.regm button.on{font-weight:600}</style>
 <section id="start">
   <nav class="subnav" id="scrchips" aria-label="Auswahl"></nav>
   <div id="wlsec">
@@ -569,6 +570,9 @@ const SCR={
  la:{t:"Lateinamerika",n:"Brasilien und Mexiko: Jahreszahlen liegen vor, Kurse bisher nicht, daher keine Rendite. Gelistet sind Firmen mit bekannter Ausschüttungsquote, sortiert danach.",sort:"aus"},
  as:{t:"Asien",n:"Japan, Südkorea, Hongkong, Singapur, China, Taiwan u. a. Sortiert nach Rendite."}
 };
+const LN={US:"USA",CA:"Kanada",MX:"Mexiko",BR:"Brasilien",GB:"Großbritannien",DE:"Deutschland",FR:"Frankreich",NL:"Niederlande",CH:"Schweiz",ES:"Spanien",IT:"Italien",SE:"Schweden",NO:"Norwegen",DK:"Dänemark",BE:"Belgien",FI:"Finnland",PL:"Polen",IE:"Irland",AT:"Österreich",LU:"Luxemburg",PT:"Portugal",GR:"Griechenland",CZ:"Tschechien",HU:"Ungarn",RO:"Rumänien",SI:"Slowenien",HR:"Kroatien",BG:"Bulgarien",LT:"Litauen",CY:"Zypern",JE:"Jersey",GG:"Guernsey",IM:"Isle of Man",JP:"Japan",KR:"Südkorea",HK:"Hongkong",SG:"Singapur",CN:"China",TW:"Taiwan",IN:"Indien",TH:"Thailand",MY:"Malaysia",ID:"Indonesien",PH:"Philippinen",VN:"Vietnam",AU:"Australien",NZ:"Neuseeland",BM:"Bermuda",KY:"Kaimaninseln",MH:"Marshallinseln"};
+const CONT=[["eu","Europa","GB FR DE NL CH ES IT SE NO DK BE FI PL IE AT LU PT GR CZ HU RO SI HR BG LT CY JE GG IM"],["na","Nordamerika","US CA"],["la","Lateinamerika","BR MX"],["as","Asien","JP KR HK SG CN TW IN TH MY ID PH VN"],["oz","Ozeanien","AU NZ"]].map(([k,t,c])=>({k,t,c:c.split(" ")}));
+let REGK=null;
 let SCRD=null,scrKey=null,scrSort="rendite",scrN=25;
 function scrLoad(){if(SCRD)return SCRD;const j=u=>fetch(u+"?v="+Math.floor(Date.now()/36e5)).then(r=>r.ok?r.json():null).catch(()=>null);
   return SCRD=Promise.all([kzLoad(),j("../data/universe.json"),j("../data/dividendenseiten.json"),j("../data/reit-kurse-sheet.json")]).then(([K,U,D,R])=>({RE:new Set(Object.keys((R&&R.kurse)||{})),K:(K&&K.werte)||{},sp:new Set(((U&&U.firmen)||[]).map(f=>f.sym)),ar:Object.fromEntries(((D&&D.firmen)||[]).filter(f=>f.serie&&f.serie.jahre>=25).map(f=>[f.sym,{n:f.name,j:f.serie.jahre}]))}))}
@@ -587,16 +591,19 @@ function scrRows(key,D){
     else if(key==="eu")ok=EUL.has(v.land)&&m>=5e9&&(a==null||a<=100);
     else if(key==="na")ok=(v.land==="US"||v.land==="CA")&&m>=10e9&&r>=1&&(a==null||a<=100);
     else if(key==="as")ok=ASL.has(v.land)&&(a==null||a<=100);
+    else if(key.startsWith("c:"))ok=v.land===key.slice(2)&&(a==null||a<=100);
     if(ok)out.push({s,n:scrName(D.ar[s]?D.ar[s].n:v.name)||s,land:v.land||"",rendite:r,aus:a,w5:w,kgv:v.kgv,j:D.ar[s]?D.ar[s].j:null})}
   if(key==="sp")out=out.sort((x,y)=>y.rendite-x.rendite).slice(0,50);
   return out}
+function scrMeta(key){if(SCR[key])return SCR[key];const c=key.slice(2);return {t:LN[c]||c,n:"Dividendenaktien aus "+(LN[c]||c)+" mit Rendite bis 15 % und Ausschüttungsquote bis 100 %. Sortiert nach Rendite."}}
 async function scrShow(key,more){
-  if(key==="wl"){scrKey="wl";$("wlsec").hidden=false;$("scrsec").hidden=true;document.querySelectorAll("#scrchips button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k==="wl")));return}
+  if(key==="wl"){scrKey="wl";$("wlsec").hidden=false;$("scrsec").hidden=true;document.querySelectorAll("#scrchips button[data-k]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k==="wl")));{const rb=$("regb");rb.setAttribute("aria-pressed","false");rb.textContent="Regionen ▾"}return}
   $("wlsec").hidden=true;$("scrsec").hidden=false;
-  if(key!==scrKey){scrKey=key;scrSort=SCR[key].sort||"rendite";scrN=25}
+  if(key!==scrKey){scrKey=key;scrSort=scrMeta(key).sort||"rendite";scrN=25}
   if(more)scrN+=25;
-  document.querySelectorAll("#scrchips button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===key)));
-  $("scrnote").textContent=SCR[key].n;const box=$("scrtab");box.innerHTML='<p class="scrnote">Lade …</p>';
+  document.querySelectorAll("#scrchips button[data-k]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===key)));
+  {const rb=$("regb"),ir=REGSKIP.has(key)||key.startsWith("c:");rb.setAttribute("aria-pressed",String(ir));rb.textContent=(ir?scrMeta(key).t:"Regionen")+" ▾"}
+  $("scrnote").textContent=scrMeta(key).n;const box=$("scrtab");box.innerHTML='<p class="scrnote">Lade …</p>';
   const D=await scrLoad(),rows=scrRows(key,D);
   if(scrKey!==key)return;
   const sk=scrSort,dir=sk==="kgv"?1:-1;
@@ -608,8 +615,25 @@ async function scrShow(key,more){
   const body=rows.slice(0,scrN).map(r=>`<div class="sr"><button class="it scr" data-s="${esc(r.s)}">${img(r.s)}<span class="nm"><b>${esc(r.n)}</b><small>${esc(r.s)}${r.land?" · "+esc(r.land):""}</small></span><span class="v">${pc(r.rendite)}</span><span class="v${key==="la"?"":" k"}">${r.aus==null?"–":num(r.aus,0)+" %"}</span><span class="v">${pc(r.w5)}</span><span class="v${isAr?"":" k"}">${isAr?(r.j==null?"–":r.j):(r.kgv==null?"–":num(r.kgv,1))}</span></button><button class="wlp" data-wl="${esc(r.s)}" data-n="${esc(r.n)}" aria-label="Watchlist umschalten"></button></div>`).join("");
   box.innerHTML=hd+body+(rows.length>scrN?`<p class="wlfoot"><button class="sbtn scrmore" id="scrmore">Mehr anzeigen (${rows.length-scrN} weitere)</button></p>`:"");
   renderWL()}
-$("scrchips").innerHTML=Object.entries(SCR).map(([k,o])=>`<button data-k="${k}" aria-pressed="${k==="wl"}">${o.t}</button>`).join("")+'<span class="sep"></span><a href="vergleich/">Vergleichen</a>';
-$("scrchips").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)scrShow(b.dataset.k)});
+const REGSKIP=new Set(["eu","na","la","as"]);
+$("scrchips").innerHTML=Object.entries(SCR).filter(([k])=>!REGSKIP.has(k)).map(([k,o])=>`<button data-k="${k}" aria-pressed="${k==="wl"}">${o.t}</button>`).join("")+'<span class="regw"><button id="regb" aria-haspopup="true" aria-expanded="false" aria-pressed="false">Regionen ▾</button><div id="regm" class="regm" hidden></div></span><span class="sep"></span><a href="vergleich/">Vergleichen</a>';
+$("scrchips").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){regClose();scrShow(b.dataset.k)}});
+async function regOpen(){
+  const m=$("regm"),D=await scrLoad(),cnt={};
+  for(const v of Object.values(D.K)){const r=v.rendite;if(v.land&&r!=null&&r>0&&r<=15)cnt[v.land]=(cnt[v.land]||0)+1}
+  const conts=CONT.map(c=>({...c,l:c.c.filter(x=>cnt[x]).sort((a,b)=>cnt[b]-cnt[a])})).filter(c=>c.l.length);
+  const rest=Object.keys(cnt).filter(x=>!CONT.some(c=>c.c.includes(x))&&LN[x]);
+  if(rest.length)conts.push({k:"",t:"Weitere",l:rest.sort((a,b)=>cnt[b]-cnt[a])});
+  if(!REGK||!conts.some(c=>c.t===REGK))REGK=((conts.find(c=>(scrKey||"").startsWith("c:")&&c.l.includes(scrKey.slice(2)))||conts.find(c=>c.k===scrKey))||conts[0]).t;
+  const draw=()=>{const cur=conts.find(c=>c.t===REGK);
+    m.innerHTML=`<div class="regc">${conts.map(c=>`<button data-rc="${esc(c.t)}" class="${c.t===REGK?"on":""}">${esc(c.t)}<span>›</span></button>`).join("")}</div><div class="regl">${cur.k&&SCR[cur.k]?`<button data-rk="${cur.k}">Alle in ${esc(cur.t)}</button>`:""}${cur.l.map(x=>`<button data-rk="c:${x}"${scrKey==="c:"+x?' class="on"':""}>${esc(LN[x]||x)}<span>${cnt[x]}</span></button>`).join("")}</div>`};
+  draw();m.hidden=false;$("regb").setAttribute("aria-expanded","true");
+  m.onclick=e=>{e.stopPropagation();const a=e.target.closest("[data-rc]");if(a){REGK=a.dataset.rc;draw();return}
+    const b=e.target.closest("[data-rk]");if(b){regClose();scrShow(b.dataset.rk)}}}
+function regClose(){const m=$("regm");if(m){m.hidden=true;$("regb").setAttribute("aria-expanded","false")}}
+$("regb").addEventListener("click",e=>{e.stopPropagation();$("regm").hidden?regOpen():regClose()});
+document.addEventListener("click",e=>{if(!e.target.closest(".regw"))regClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")regClose()});
 $("scrtab").addEventListener("click",e=>{
   const h=e.target.closest("[data-ss]");if(h){scrSort=h.dataset.ss;scrN=25;scrShow(scrKey);return}
   if(e.target.closest("#scrmore"))scrShow(scrKey,true)});
