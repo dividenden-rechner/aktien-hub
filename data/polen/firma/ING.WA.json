@@ -1,0 +1,549 @@
+{
+ "sym": "ING.WA",
+ "isin": "PLBSK0000017",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "abschreibungen": {
+   "2019": "https://en.ing.pl/_fileserver/item/slatxyt#page=67 S. 67 (Konzernlagebericht 2021, D&A in operating expenses; PDF-Text geoeffnet, Screenshot nicht abrufbar; CF-Abgleich offen)",
+   "2020": "https://en.ing.pl/_fileserver/item/slatxyt#page=67 S. 67 (Konzernlagebericht 2021, D&A in operating expenses; PDF-Text geoeffnet, Screenshot nicht abrufbar; CF-Abgleich offen)",
+   "2021": "https://en.ing.pl/_fileserver/item/slatxyt#page=67 S. 67 (Konzernlagebericht 2021, D&A in operating expenses; PDF-Text geoeffnet, Screenshot nicht abrufbar; CF-Abgleich offen)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Abschreibungen laut CF; positiver Auf)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Abschreibungen laut CF; positiver Auf)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Abschreibungen laut CF; positiver Auf)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Abschreibungen laut CF; positiver Auf)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr 2018, Zahlung 06.05.2019; Muttergesellschaft, CF-Abgleich offen)",
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 8-9 (Kapitalflussrechnung) (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Explizit 0; Zahlungsjahr, nicht Gewin)",
+   "2021": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr 2020, Zahlung 10.12.2021; Muttergesellschaft, CF-Abgleich offen)",
+   "2022": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr 2021, Zahlung 04.05.2022; Muttergesellschaft, CF-Abgleich offen)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Explizite Dividendenzeile mit Strich )",
+   "2024": "https://en.ing.pl/_fileserver/item/rli6qsj#page=14 S. 14 (Gewinnjahr 2023, Zahlung 06.05.2024; HV exakter Betrag; Muttergesellschaft, CF-Abgleich offen)",
+   "2025": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr 2024, Zahlung 12.05.2025; Muttergesellschaft, CF-Abgleich offen)"
+  },
+  "gewinn": {
+   "2019": "https://en.ing.pl/_fileserver/item/slatxyt#page=63 S. 63 (Konzernlagebericht 2021, analytische GuV; NCI null. 2018 IR-Historie nennt 1525.9; spaetere Vergleichsdarstellung 1523.8)",
+   "2020": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)",
+   "2021": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)",
+   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-2 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)",
+   "2023": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-2 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)",
+   "2024": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)",
+   "2025": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; zurechenbar Mutter)"
+  },
+  "steuern": {
+   "2019": "https://en.ing.pl/_fileserver/item/slatxyt#page=63 S. 63 (Konzernlagebericht 2021, analytische GuV, Ertragsteueraufwand positiv)",
+   "2020": "https://en.ing.pl/_fileserver/item/slatxyt#page=63 S. 63 (Konzernlagebericht 2021, analytische GuV, Ertragsteueraufwand positiv)",
+   "2021": "https://en.ing.pl/_fileserver/item/slatxyt#page=63 S. 63 (Konzernlagebericht 2021, analytische GuV, Ertragsteueraufwand positiv)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 58-59 (Note 12) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Praezisiert gerundeten Wert. V31: 689)",
+   "2023": "https://en.ing.pl/_fileserver/item/mgdhq9v#page=8 S. 8 (HV-Praesentation 16.04.2026, gerundete Konzernjahreswerte, keine Schaetzung)",
+   "2024": "https://en.ing.pl/_fileserver/item/mgdhq9v#page=8 S. 8 (HV-Praesentation 16.04.2026, gerundete Konzernjahreswerte, keine Schaetzung)",
+   "2025": "https://en.ing.pl/_fileserver/item/mgdhq9v#page=8 S. 8 (HV-Praesentation 16.04.2026, gerundete Konzernjahreswerte, keine Schaetzung)"
+  },
+  "aktien_verw": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Gewichtete Aktienzahl explizit genann)"
+  },
+  "bilanzsumme": {
+   "2020": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)",
+   "2021": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)",
+   "2022": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-2 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)",
+   "2023": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-2 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)",
+   "2024": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)",
+   "2025": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-4 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel)"
+  },
+  "capex_immateriell": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 8-9 (Kapitalflussrechnung) (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv.)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv.)"
+  },
+  "capex_sachanlagen": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 8-9 (Kapitalflussrechnung) (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv.)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv. Vergleichswert)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Auszahlungen, positiv.)"
+  },
+  "dividende_je_aktie": {
+   "2020": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr; Zahlung 10.12.2021)",
+   "2021": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr; Zahlung 04.05.2022)",
+   "2022": "https://en.ing.pl/_fileserver/item/9eiykmo#page=12 S. 12 (HV 26.04.2023 Beschluss 23: vollstaendig Ruecklagen, keine unmittelbare Dividende; 513.895 Mio. spaeter in GJ2023 Aussch)",
+   "2023": "https://en.ing.pl/_fileserver/item/rli6qsj#page=14 S. 14 (HV 11.04.2024 Beschluss 25: 3330.56 Mio. Gewinn 2023 plus 1008.275 Mio. Ruecklagen; Zahltag 06.05.2024; Gesamt-DPS expli)",
+   "2024": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr; Zahlung 12.05.2025)",
+   "2025": "https://en.ing.pl/company-profile/investor-relations/dividends HTML: Dividend story (Gewinnjahr; Zahlung 27.04.2026)"
+  },
+  "eigenkapital": {
+   "2020": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; NCI explizit null)",
+   "2021": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-raport-okresowy-roczny-skonsolidowany-srr-0 HTML: Wybrane dane finansowe (Emittentenmeldung ESPI SRR Konzern; original veroeffentlichte Vergleichswerte; PAP-Spiegel; NCI explizit null)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 4-6 (Konzernbilanz / Eigenkapitalspiegel) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Praezisiert bisher gerundeten Wert. U)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 4-6 (Konzernbilanz / Eigenkapitalspiegel) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Praezisiert bisher gerundeten Wert.  )",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 4-6 (Konzernbilanz / Eigenkapitalspiegel) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Praezisiert bisher gerundeten Wert.  )",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 4-6 (Konzernbilanz / Eigenkapitalspiegel) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Praezisiert bisher gerundeten Wert.  )"
+  },
+  "eps_verw": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 13 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). EPS explizit gleich unverwassertem EP)"
+  },
+  "liquide_mittel": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 8-9 (Kapitalflussrechnung) (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zahlungsmittel und -aequivalente am P)"
+  },
+  "operativer_cf": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 8-9 (Kapitalflussrechnung) (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel).  Vergleichswert.)",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Primaere Kapitalflussrechnung; abweic)",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). )",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 7-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel).  Vergleichswert. Vergleich 2023 im Ab)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel).  Vergleichswert.)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-7 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). )"
+  },
+  "zinsaufwand": {
+   "2020": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2022/6227999/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2021, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )",
+   "2021": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )",
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )",
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 2-4 (GuV); Note 2 (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Zinsaufwand der Bank einschliesslich )"
+  },
+  "capex": {
+   "2022": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report/2023/6184045/ Note 1 (Segmentberichterstattung), S. 50-52 (Konzernabschluss 2022, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Explizite Gesamtinvestitionen, stimme)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ Note 1 (Segmentberichterstattung), S. 50-52 (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Explizite Gesamtinvestitionen, stimme)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ Note 1 (Segmentberichterstattung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Explizite Gesamtinvestitionen, stimme)"
+  },
+  "aktienrueckkaeufe": {
+   "2023": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2025/6069480/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2024, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Kauf eigener Aktien fuer Mitarbeiterb)",
+   "2024": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Kauf eigener Aktien fuer Mitarbeiterb)",
+   "2025": "https://financialfilings.com/filings/ing-bank-slaski-sa/annual-report-esef/2026/32904658/ S. 6-8 (Kapitalflussrechnung) (Konzernabschluss 2025, Original-Emittentenbericht (XHTML-Text im Filings-Spiegel). Kauf eigener Aktien fuer Mitarbeiterb)"
+  }
+ },
+ "k": {
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    64407760.0
+   ],
+   [
+    "2020-12-31",
+    66215830.0
+   ],
+   [
+    "2021-12-31",
+    62713865.0
+   ],
+   [
+    "2022-12-31",
+    59601717.0
+   ],
+   [
+    "2023-12-31",
+    71995257.0
+   ],
+   [
+    "2024-12-31",
+    78963338.0
+   ],
+   [
+    "2025-12-31",
+    75949529.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    105965656.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    145339328.0
+   ],
+   [
+    "2022-12-31",
+    147137071.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    1007673215.0
+   ],
+   [
+    "2025-12-31",
+    772680314.0
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    385957915.0
+   ],
+   [
+    "2020-12-31",
+    301054706.0
+   ],
+   [
+    "2021-12-31",
+    505631906.0
+   ],
+   [
+    "2022-12-31",
+    365847417.0
+   ],
+   [
+    "2023-12-31",
+    977748428.0
+   ],
+   [
+    "2024-12-31",
+    1014678889.0
+   ],
+   [
+    "2025-12-31",
+    1092776914.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    139402777.0
+   ],
+   [
+    "2020-12-31",
+    129213148.0
+   ],
+   [
+    "2021-12-31",
+    154867980.0
+   ],
+   [
+    "2022-12-31",
+    146966353.0
+   ],
+   [
+    "2023-12-31",
+    281596127.0
+   ],
+   [
+    "2024-12-31",
+    273120250.0
+   ],
+   [
+    "2025-12-31",
+    305213323.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2020-12-31",
+    130100000.0
+   ],
+   [
+    "2021-12-31",
+    130100000.0
+   ],
+   [
+    "2022-12-31",
+    130100000.0
+   ],
+   [
+    "2023-12-31",
+    130117872.0
+   ],
+   [
+    "2024-12-31",
+    130143180.0
+   ],
+   [
+    "2025-12-31",
+    130189835.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2020-12-31",
+    40922801939.0
+   ],
+   [
+    "2021-12-31",
+    43867432400.0
+   ],
+   [
+    "2022-12-31",
+    46416445907.0
+   ],
+   [
+    "2023-12-31",
+    56541398779.0
+   ],
+   [
+    "2024-12-31",
+    60902690058.0
+   ],
+   [
+    "2025-12-31",
+    66814735845.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2020-12-31",
+    18253242.0
+   ],
+   [
+    "2021-12-31",
+    7863876.0
+   ],
+   [
+    "2022-12-31",
+    25202158.0
+   ],
+   [
+    "2023-12-31",
+    35667375.0
+   ],
+   [
+    "2024-12-31",
+    31120845.0
+   ],
+   [
+    "2025-12-31",
+    50004038.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2020-12-31",
+    18905947.0
+   ],
+   [
+    "2021-12-31",
+    19057304.0
+   ],
+   [
+    "2022-12-31",
+    32030855.0
+   ],
+   [
+    "2023-12-31",
+    34126192.0
+   ],
+   [
+    "2024-12-31",
+    29495129.0
+   ],
+   [
+    "2025-12-31",
+    23350942.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2020-12-31",
+    1.1479
+   ],
+   [
+    "2021-12-31",
+    1.161
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    7.3426
+   ],
+   [
+    "2024-12-31",
+    5.8479
+   ],
+   [
+    "2025-12-31",
+    6.3
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2020-12-31",
+    4083229160.0
+   ],
+   [
+    "2021-12-31",
+    2943592421.0
+   ],
+   [
+    "2022-12-31",
+    1996304051.0
+   ],
+   [
+    "2023-12-31",
+    3856665514.0
+   ],
+   [
+    "2024-12-31",
+    4016374269.0
+   ],
+   [
+    "2025-12-31",
+    5056147832.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    2.3137
+   ],
+   [
+    "2021-12-31",
+    3.8859
+   ],
+   [
+    "2022-12-31",
+    2.8126
+   ],
+   [
+    "2023-12-31",
+    7.5144
+   ],
+   [
+    "2024-12-31",
+    7.7965
+   ],
+   [
+    "2025-12-31",
+    8.3945
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    269337895.0
+   ],
+   [
+    "2021-12-31",
+    299680219.0
+   ],
+   [
+    "2022-12-31",
+    651533926.0
+   ],
+   [
+    "2023-12-31",
+    1622537159.0
+   ],
+   [
+    "2024-12-31",
+    1955789474.0
+   ],
+   [
+    "2025-12-31",
+    1731817105.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    4376096640.0
+   ],
+   [
+    "2021-12-31",
+    95724621.0
+   ],
+   [
+    "2022-12-31",
+    630608785.0
+   ],
+   [
+    "2023-12-31",
+    -521580316.0
+   ],
+   [
+    "2024-12-31",
+    -67583327.0
+   ],
+   [
+    "2025-12-31",
+    297193808.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    158697423.0
+   ],
+   [
+    "2021-12-31",
+    101354193.0
+   ],
+   [
+    "2022-12-31",
+    533043784.0
+   ],
+   [
+    "2023-12-31",
+    933076141.0
+   ],
+   [
+    "2024-12-31",
+    1018859301.0
+   ],
+   [
+    "2025-12-31",
+    1165424289.0
+   ]
+  ],
+  "capex": [
+   [
+    "2022-12-31",
+    57233013.0
+   ],
+   [
+    "2024-12-31",
+    60615974.0
+   ],
+   [
+    "2025-12-31",
+    73354980.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2023-12-31",
+    1981521.0
+   ],
+   [
+    "2024-12-31",
+    1393471.0
+   ],
+   [
+    "2025-12-31",
+    5189098.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

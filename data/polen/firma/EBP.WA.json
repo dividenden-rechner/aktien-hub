@@ -1,0 +1,422 @@
+{
+ "sym": "EBP.WA",
+ "isin": "PLBZ00000044",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
+   "2020": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Eroeffnungsbilanz 01.01.2021. Kundeneinlagen separat. )",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Kundeneinlagen separat. Keine Fristigkeit abgel)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20240131075933/download?id=166818&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2023 (ungeprueft); Restated Vergleich; urspruenglich Bilanzsumme 259167.215 Mio, E)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Restated Eroeffnungsbilanz 01.01.2024. Kundeneinlagen separat. Keine Fristigkeit abgelei)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Restated (Darstellung Cash, Note 2.5). Kundeneinlagen separat. Keine Fristigkeit abgelei)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Bilanz; Kundeneinlagen separat. Keine Fristigkeit abgeleitet.)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
+   "2020": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Eroeffnungsbilanz 01.01.2021. Kundeneinlagen separat. )",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Kundeneinlagen separat. Keine Fristigkeit abgel)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20240131075933/download?id=166818&lang=en_US 5 (Konzern; Vorlaeufige Q4/Jahresmeldung 2023 (ungeprueft); Restated Vergleich; urspruenglich Bilanzsumme 259167.215 Mio, E)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Restated Eroeffnungsbilanz 01.01.2024. Kundeneinlagen separat. Keine Fristigkeit abgelei)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Restated (Darstellung Cash, Note 2.5). Kundeneinlagen separat. Keine Fristigkeit abgelei)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 8 (Konzern; Konzernabschluss 2025; Bilanz; Kundeneinlagen separat. Keine Fristigkeit abgeleitet.)"
+  },
+  "gewinn": {
+   "2019": "https://www.santander.pl/regulation_file_server/download?id=160874&lang=pl_PL#page=14 Finanzkennzahlen (PDF-Anfang) (Konzern; Konzernabschluss 2019, Originaltext, Screenshot nicht abrufbar; Kundeneinlagen separat. Keine Fristigkeit abgel)",
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020.)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Vergleich 2021.)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Zurechenbarer Gewinn und verwaessertes EPS; Vergleich in Q4 202)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Vergleich im Abschluss 2024.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Zurechenbarer Gewinn und verwaessertes EPS.)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 6 (Konzern; Konzernabschluss 2025; Zurechenbarer Gewinn und verwaessertes EPS inklusive aufgegebenem Geschaeft.)"
+  },
+  "abschreibungen": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausga)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 10 (Konzern; Konzernabschluss 2024; Vergleich 2023. Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausgaben posit)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; Restated Darstellung, Gesamtbetraege unveraendert. Capex explizite gemeinsame Zeile. Abs)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; CF wie berichtet; Abgang SCB, IFRS 5, Vergleich nicht entsprechend umgegliedert. Capex e)"
+  },
+  "capex": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausga)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 10 (Konzern; Konzernabschluss 2024; Vergleich 2023. Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausgaben posit)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; Restated Darstellung, Gesamtbetraege unveraendert. Capex explizite gemeinsame Zeile. Abs)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; CF wie berichtet; Abgang SCB, IFRS 5, Vergleich nicht entsprechend umgegliedert. Capex e)"
+  },
+  "eps_verw": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020.)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Vergleich 2021.)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Zurechenbarer Gewinn und verwaessertes EPS; Vergleich in Q4 202)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Vergleich im Abschluss 2024.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Zurechenbarer Gewinn und verwaessertes EPS.)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 6 (Konzern; Konzernabschluss 2025; Zurechenbarer Gewinn und verwaessertes EPS inklusive aufgegebenem Geschaeft.)"
+  },
+  "liquide_mittel": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020, Cash-Endbestand und Finanzierungs-CF. Cash and )",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021, Cash-Endbestand und Finanzierungs-CF. Cash and )",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Cash-Endbestand und Finanzierungs-CF. Cash and cash equivalents)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 11 (Konzern; Konzernabschluss 2024; Vergleich 2023, Cash-Endbestand und Finanzierungs-CF. Cash and cash equivalents.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 11 (Konzern; Konzernabschluss 2025; Restated Vergleich, Cash-Endbestand und Finanzierungs-CF. Cash and cash equivalents.)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 11 (Konzern; Konzernabschluss 2025; Cash-Endbestand und Finanzierungs-CF. Cash and cash equivalents.)"
+  },
+  "operativer_cf": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Vergleich 2021. Capex explizite gemeinsame Zeile. Abschreibunge)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 8 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausga)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 10 (Konzern; Konzernabschluss 2024; Vergleich 2023. Capex explizite gemeinsame Zeile. Abschreibungen laut CF; Ausgaben posit)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; Restated Darstellung, Gesamtbetraege unveraendert. Capex explizite gemeinsame Zeile. Abs)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 10 (Konzern; Konzernabschluss 2025; CF wie berichtet; Abgang SCB, IFRS 5, Vergleich nicht entsprechend umgegliedert. Capex e)"
+  },
+  "steuern": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020.)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Vergleich.)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Jahreswerte.)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Vergleich 2023.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Gesamtkonzern vor IFRS-5-Vergleichsdarstellung 2025.)"
+  },
+  "zinsaufwand": {
+   "2020": "https://www.erste.pl/regulation_file_server/time20220202083828/download?id=163913&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2021 (ungeprueft); Vergleich 2020.)",
+   "2021": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Restated Vergleich.)",
+   "2022": "https://www.erste.pl/regulation_file_server/time20230202081219/download?id=165060&lang=en_US 3 (Konzern; Vorlaeufige Q4/Jahresmeldung 2022 (ungeprueft); Jahreswerte.)",
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Vergleich 2023.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 6 (Konzern; Konzernabschluss 2024; Gesamtkonzern vor IFRS-5-Vergleichsdarstellung 2025.)"
+  },
+  "dividende_je_aktie": {
+   "2021": "https://www.erste.pl/en/investor-relations/shares-quoted HTML (Konzern; offizielle Unternehmensmeldung; Gewinnjahr, Zahlung 01.06.2022.)",
+   "2023": "https://www.erste.pl/relacje-inwestorskie/raporty/raporty-lista/raport-biezacy-nr-39-2023?sr=1 ; https://www.erste.pl/relacje-inwestorskie/raporty/raporty-lista/raport-biezacy-nr-19-2024?sr=1 ; https://www.erste.pl/relacje-inwestorskie/raporty/raporty-lista/raport-biezacy-nr-23-2024?sr=1 HTML (Konzern; offizielle Unternehmensmeldung; Summe zweier explizit beschlossener DPS: 23.25 Abschlag formal GJ2023 aus GJ202)",
+   "2024": "https://www.erste.pl/relacje-inwestorskie/raporty/raporty-lista/raport-biezacy-nr-19-2025 HTML (Konzern; offizielle Unternehmensmeldung; Gewinnjahr, einheitlicher HV-Beschluss inkl. Reserve; Zahlung 20.05.2025.)",
+   "2025": "https://www.erste.pl/en/investor-relations/reports/reports-list/current-report-no-23-2026?sr=1 HTML (Konzern; offizielle Unternehmensmeldung; Gewinnjahr, einheitlicher HV-Beschluss inkl. Reserve; Zahlung 20.05.2026 vorges)"
+  },
+  "aktien_verw": {
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 82 (Konzern; Konzernabschluss 2024; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang.)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 85 (Konzern; Konzernabschluss 2025; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang.)",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 85 (Konzern; Konzernabschluss 2025; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang.)"
+  },
+  "aktienrueckkaeufe": {
+   "2023": "https://www.erste.pl/regulation_file_server/time20250307133917/download?id=168030&lang=en_US 11 (Konzern; Konzernabschluss 2024; Vergleich 2023, Cash-Endbestand und Finanzierungs-CF. Purchase of own shares, nicht zwin)",
+   "2024": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 11 (Konzern; Konzernabschluss 2025; Restated Vergleich, Cash-Endbestand und Finanzierungs-CF. Purchase of own shares, nicht )",
+   "2025": "https://www.erste.pl/regulation_file_server/time20260224092611/download?id=169109&lang=en_US 11 (Konzern; Konzernabschluss 2025; Cash-Endbestand und Finanzierungs-CF. Purchase of own shares, nicht zwingend Kapitalhera)"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    49209774009.0
+   ],
+   [
+    "2020-12-31",
+    50167523083.0
+   ],
+   [
+    "2021-12-31",
+    52865466728.0
+   ],
+   [
+    "2022-12-31",
+    55015643693.0
+   ],
+   [
+    "2023-12-31",
+    63752018666.0
+   ],
+   [
+    "2024-12-31",
+    71198577778.0
+   ],
+   [
+    "2025-12-31",
+    73004045724.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    6337979233.0
+   ],
+   [
+    "2020-12-31",
+    6285060421.0
+   ],
+   [
+    "2021-12-31",
+    5919984337.0
+   ],
+   [
+    "2022-12-31",
+    6081299778.0
+   ],
+   [
+    "2023-12-31",
+    7763801820.0
+   ],
+   [
+    "2024-12-31",
+    8056417778.0
+   ],
+   [
+    "2025-12-31",
+    8411567401.0
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    497565533.0
+   ],
+   [
+    "2020-12-31",
+    233436010.0
+   ],
+   [
+    "2021-12-31",
+    243513798.0
+   ],
+   [
+    "2022-12-31",
+    597318463.0
+   ],
+   [
+    "2023-12-31",
+    1063659905.0
+   ],
+   [
+    "2024-12-31",
+    1210631288.0
+   ],
+   [
+    "2025-12-31",
+    1528145558.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2020-12-31",
+    133600903.0
+   ],
+   [
+    "2021-12-31",
+    126823075.0
+   ],
+   [
+    "2022-12-31",
+    111731346.0
+   ],
+   [
+    "2023-12-31",
+    125381611.0
+   ],
+   [
+    "2024-12-31",
+    142645876.0
+   ],
+   [
+    "2025-12-31",
+    141220601.0
+   ]
+  ],
+  "capex": [
+   [
+    "2020-12-31",
+    87550292.0
+   ],
+   [
+    "2021-12-31",
+    92955179.0
+   ],
+   [
+    "2022-12-31",
+    95823898.0
+   ],
+   [
+    "2023-12-31",
+    139784405.0
+   ],
+   [
+    "2024-12-31",
+    146939856.0
+   ],
+   [
+    "2025-12-31",
+    151069273.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    2.2845
+   ],
+   [
+    "2021-12-31",
+    2.3833
+   ],
+   [
+    "2022-12-31",
+    5.8449
+   ],
+   [
+    "2023-12-31",
+    10.4096
+   ],
+   [
+    "2024-12-31",
+    11.8468
+   ],
+   [
+    "2025-12-31",
+    14.954
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    2989724105.0
+   ],
+   [
+    "2021-12-31",
+    3991030477.0
+   ],
+   [
+    "2022-12-31",
+    7369047812.0
+   ],
+   [
+    "2023-12-31",
+    7967552253.0
+   ],
+   [
+    "2024-12-31",
+    6784445848.0
+   ],
+   [
+    "2025-12-31",
+    7226898602.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    4697827926.0
+   ],
+   [
+    "2021-12-31",
+    2188066820.0
+   ],
+   [
+    "2022-12-31",
+    1862078633.0
+   ],
+   [
+    "2023-12-31",
+    2036668315.0
+   ],
+   [
+    "2024-12-31",
+    744196943.0
+   ],
+   [
+    "2025-12-31",
+    2512952433.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    144883253.0
+   ],
+   [
+    "2021-12-31",
+    176427267.0
+   ],
+   [
+    "2022-12-31",
+    286841959.0
+   ],
+   [
+    "2023-12-31",
+    418803674.0
+   ],
+   [
+    "2024-12-31",
+    469335784.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    218096084.0
+   ],
+   [
+    "2021-12-31",
+    87650238.0
+   ],
+   [
+    "2022-12-31",
+    615922180.0
+   ],
+   [
+    "2023-12-31",
+    1165543542.0
+   ],
+   [
+    "2024-12-31",
+    1220255526.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.5871
+   ],
+   [
+    "2023-12-31",
+    14.9451
+   ],
+   [
+    "2024-12-31",
+    10.7692
+   ],
+   [
+    "2025-12-31",
+    11.7887
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2023-12-31",
+    102189314.0
+   ],
+   [
+    "2024-12-31",
+    102189314.0
+   ],
+   [
+    "2025-12-31",
+    102189314.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2023-12-31",
+    10762740.0
+   ],
+   [
+    "2024-12-31",
+    16799218.0
+   ],
+   [
+    "2025-12-31",
+    19427748.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

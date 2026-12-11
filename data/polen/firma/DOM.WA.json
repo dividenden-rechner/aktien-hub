@@ -1,0 +1,682 @@
+{
+ "sym": "DOM.WA",
+ "isin": "PLDMDVL00012",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://inwestor.domd.pl/en/file/Dom%20Dev%202017consolidated%20financial%20statements.pdf 36 (Konzernabschluss 2017 EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2017": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20for%20the%20year%202018.pdf/ 34 (Konzernabschluss 2018 EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2018": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20for%20the%20year%202018.pdf/ 34 (Konzernabschluss 2018 EN, visuell geprueft; Gewichteter verwaesserter Durchschnitt)",
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 35 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 35 (Konzernabschluss 2020 EN, visuell geprueft; Gewichteter verwaesserter Durchschnitt)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 39 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 38 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 38 (Konzernabschluss 2023, EN, visuell geprueft; Gewichteter verwaesserter Durchschnitt)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 39 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Gewichteter verwaesserter Durchschnitt)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 39 (Konzernabschluss 2025, EN, visuell geprueft; Gewichteter verwaesserter Durchschnitt)"
+  },
+  "abschreibungen": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; CF-Anpassung Depreciation)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; CF-Anpassung Depreciation)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 8 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; CF-Anpassung)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; CF-Anpassung)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; CF-Anpassung)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; CF-Anpassung)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; CF-Anpassung)"
+  },
+  "bilanzsumme": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/Anleihen separat, )",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 5 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Bilanzposition)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Bilanzposition)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Bilanzposition)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Bilanzposition)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Bilanzposition)"
+  },
+  "bruttogewinn": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; )"
+  },
+  "capex": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke im)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke im Umlaufvermoegen)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 8 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke i)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke i)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke im Umlaufvermoegen )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke i)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Kauf Sachanlagen und immaterielle Anlagen; Grundstuecke im Umlaufvermoegen )"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://inwestor.domd.pl/en/dividend-history/index.html HTML (Gewinnjahr laut IR-Historie; 2025 7.00 Abschlag + 7.00 Rest, 14.00 auch Financial highlights; 2026-Abschlag nicht enthal)",
+   "2020": "https://inwestor.domd.pl/en/dividend-history/index.html HTML (Gewinnjahr laut IR-Historie; 2025 7.00 Abschlag + 7.00 Rest, 14.00 auch Financial highlights; 2026-Abschlag nicht enthal)",
+   "2021": "https://inwestor.domd.pl/en/dividend-history/index.html HTML (Gewinnjahr laut IR-Historie; 2025 7.00 Abschlag + 7.00 Rest, 14.00 auch Financial highlights; 2026-Abschlag nicht enthal)",
+   "2022": "https://inwestor.domd.pl/en/dividend-history/index.html HTML (Gewinnjahr laut IR-Historie; 2025 7.00 Abschlag + 7.00 Rest, 14.00 auch Financial highlights; 2026-Abschlag nicht enthal)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 27 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Gewinnjahr, inklusive Abschlag)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 27 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Gewinnjahr, inklusive Abschlag)",
+   "2025": "https://inwestor.domd.pl/en/dividend-history/index.html HTML (Gewinnjahr laut IR-Historie; 2025 7.00 Abschlag + 7.00 Rest, 14.00 auch Financial highlights; 2026-Abschlag nicht enthal)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Zahlungsjahr laut Konzern-CF; 2019 CF 226907 Tsd. vs IR 22)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Zahlungsjahr laut Konzern-CF)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 8 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Zahlungsjahr laut Konzern-CF)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Zahlungsjahr laut Konzern-CF)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Zahlungsjahr laut Konzern-CF)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Zahlungsjahr laut Konzern-CF)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Zahlungsjahr laut Konzern-CF)"
+  },
+  "eigenkapital": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/Anleihen separat, )",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 5 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. Minderheiten; Cash)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. Minderheiten; Cash)"
+  },
+  "eps_verw": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; )"
+  },
+  "gewinn": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Zurechenbar Mutter)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Zurechenbar Mutter)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Zurechenbar Mutter)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Zurechenbar Mutter)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Zurechenbar Mutter)"
+  },
+  "liquide_mittel": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 5 (Konzernabschluss 2020 EN, visuell geprueft; Bilanzposition; Eigenkapital inkl. Minderheiten; Darlehen/Anleihen separat, )",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 5 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. Minderheiten; Cash)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Explizit ausgewiesene Bilanzposition; Eigenkapital inkl. Minderheiten; Cash)"
+  },
+  "operativer_cf": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; Netto-CFO nach Zinsen und Steuern)",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 8 (Konzernabschluss 2020 EN, visuell geprueft; Netto-CFO nach Zinsen und Steuern)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 8 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Netto-CFO nach Zinsen und Steuern)",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Netto-CFO nach Zinsen und Steuern)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 8 (Konzernabschluss 2023, EN, visuell geprueft; Netto-CFO nach Zinsen und Steuern)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Netto-CFO nach Zinsen und Steuern)",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 8 (Konzernabschluss 2025, EN, visuell geprueft; Netto-CFO nach Zinsen und Steuern)"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; )"
+  },
+  "steuern": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; )"
+  },
+  "umsatz": {
+   "2019": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; Vergleichsspalte; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand )",
+   "2020": "https://inwestor.domd.pl/en/file/dom-SSF-4Q2020%20final-en.pdf 6 (Konzernabschluss 2020 EN, visuell geprueft; GuV; Gewinn zurechenbar Muttergesellschaft; Steueraufwand positiv.)",
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 6 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; )",
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; )",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 6 (Konzernabschluss 2023, EN, visuell geprueft; )",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; )",
+   "2025": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 6 (Konzernabschluss 2025, EN, visuell geprueft; )"
+  },
+  "ebitda": {
+   "2021": "https://inwestor.domd.pl/en/financial-highlights/ HTML (Offizielle IR-5-Jahres-Tabelle; gerundet auf 0.1 Mio)",
+   "2022": "https://inwestor.domd.pl/en/financial-highlights/ HTML (Offizielle IR-5-Jahres-Tabelle; gerundet auf 0.1 Mio)",
+   "2023": "https://inwestor.domd.pl/en/financial-highlights/ HTML (Offizielle IR-5-Jahres-Tabelle; gerundet auf 0.1 Mio)",
+   "2024": "https://inwestor.domd.pl/en/financial-highlights/ HTML (Offizielle IR-5-Jahres-Tabelle; gerundet auf 0.1 Mio)",
+   "2025": "https://inwestor.domd.pl/en/financial-highlights/ HTML (Offizielle IR-5-Jahres-Tabelle; gerundet auf 0.1 Mio)"
+  },
+  "schulden_kurz": {
+   "2021": "https://inwestor.domd.pl/en/file/CONSOLIDATED%20FINANCIAL%20STATEMENTS%20FOR%20THE%20YEAR%20ENDED%2031%20DECEMBER%202022.pdf 5 (Konzernabschluss 2022, EN, visuell geprueft; Vergleichsspalte; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing un)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing und aufgelaufene Zin)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing un)"
+  },
+  "schulden_lang": {
+   "2022": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Vergleichsspalte; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing un)",
+   "2023": "https://inwestor.domd.pl/en/file/DDSA-SSF%202023%20final-en.pdf 5 (Konzernabschluss 2023, EN, visuell geprueft; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing und aufgelaufene Zin)",
+   "2024": "https://inwestor.domd.pl/en/file/DDSA-SSF%202025%20EN.pdf 5 (Konzernabschluss 2025, EN, visuell geprueft; Vergleichsspalte; Nur Anleihen, Bankdarlehen explizit null; ohne Leasing un)"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    24800304.0
+   ],
+   [
+    "2017-12-31",
+    24876725.0
+   ],
+   [
+    "2018-12-31",
+    25102427.0
+   ],
+   [
+    "2019-12-31",
+    25200779.0
+   ],
+   [
+    "2020-12-31",
+    25374172.0
+   ],
+   [
+    "2021-12-31",
+    25534776.0
+   ],
+   [
+    "2022-12-31",
+    25578150.0
+   ],
+   [
+    "2023-12-31",
+    25772006.0
+   ],
+   [
+    "2024-12-31",
+    25786400.0
+   ],
+   [
+    "2025-12-31",
+    25798422.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    3477274.0
+   ],
+   [
+    "2020-12-31",
+    3316643.0
+   ],
+   [
+    "2021-12-31",
+    3343571.0
+   ],
+   [
+    "2022-12-31",
+    3522540.0
+   ],
+   [
+    "2023-12-31",
+    4558379.0
+   ],
+   [
+    "2024-12-31",
+    5750621.0
+   ],
+   [
+    "2025-12-31",
+    6315604.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    695577899.0
+   ],
+   [
+    "2020-12-31",
+    713470184.0
+   ],
+   [
+    "2021-12-31",
+    843534338.0
+   ],
+   [
+    "2022-12-31",
+    878472911.0
+   ],
+   [
+    "2023-12-31",
+    1051575988.0
+   ],
+   [
+    "2024-12-31",
+    1237080234.0
+   ],
+   [
+    "2025-12-31",
+    1417043828.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2019-12-31",
+    116371419.0
+   ],
+   [
+    "2020-12-31",
+    130266254.0
+   ],
+   [
+    "2021-12-31",
+    136946228.0
+   ],
+   [
+    "2022-12-31",
+    161279088.0
+   ],
+   [
+    "2023-12-31",
+    179448948.0
+   ],
+   [
+    "2024-12-31",
+    236695159.0
+   ],
+   [
+    "2025-12-31",
+    264439748.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    2948144.0
+   ],
+   [
+    "2020-12-31",
+    2532947.0
+   ],
+   [
+    "2021-12-31",
+    3098674.0
+   ],
+   [
+    "2022-12-31",
+    6258287.0
+   ],
+   [
+    "2023-12-31",
+    3807602.0
+   ],
+   [
+    "2024-12-31",
+    4999773.0
+   ],
+   [
+    "2025-12-31",
+    5769805.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    2.2105
+   ],
+   [
+    "2020-12-31",
+    2.2507
+   ],
+   [
+    "2021-12-31",
+    2.3
+   ],
+   [
+    "2022-12-31",
+    2.3474
+   ],
+   [
+    "2023-12-31",
+    2.642
+   ],
+   [
+    "2024-12-31",
+    3.0192
+   ],
+   [
+    "2025-12-31",
+    3.3022
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    52798307.0
+   ],
+   [
+    "2020-12-31",
+    53921338.0
+   ],
+   [
+    "2021-12-31",
+    55635062.0
+   ],
+   [
+    "2022-12-31",
+    57245390.0
+   ],
+   [
+    "2023-12-31",
+    93356932.0
+   ],
+   [
+    "2024-12-31",
+    75022138.0
+   ],
+   [
+    "2025-12-31",
+    85190369.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    254705647.0
+   ],
+   [
+    "2020-12-31",
+    253848060.0
+   ],
+   [
+    "2021-12-31",
+    271743566.0
+   ],
+   [
+    "2022-12-31",
+    301929798.0
+   ],
+   [
+    "2023-12-31",
+    334033875.0
+   ],
+   [
+    "2024-12-31",
+    398090292.0
+   ],
+   [
+    "2025-12-31",
+    471074390.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    2.3641
+   ],
+   [
+    "2020-12-31",
+    2.6806
+   ],
+   [
+    "2021-12-31",
+    2.806
+   ],
+   [
+    "2022-12-31",
+    3.4229
+   ],
+   [
+    "2023-12-31",
+    3.9322
+   ],
+   [
+    "2024-12-31",
+    5.1256
+   ],
+   [
+    "2025-12-31",
+    5.9816
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    59571360.0
+   ],
+   [
+    "2020-12-31",
+    68025850.0
+   ],
+   [
+    "2021-12-31",
+    71657655.0
+   ],
+   [
+    "2022-12-31",
+    87549011.0
+   ],
+   [
+    "2023-12-31",
+    101327710.0
+   ],
+   [
+    "2024-12-31",
+    132162564.0
+   ],
+   [
+    "2025-12-31",
+    154300666.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    59509021.0
+   ],
+   [
+    "2020-12-31",
+    128443538.0
+   ],
+   [
+    "2021-12-31",
+    132054428.0
+   ],
+   [
+    "2022-12-31",
+    64996582.0
+   ],
+   [
+    "2023-12-31",
+    65969351.0
+   ],
+   [
+    "2024-12-31",
+    84408421.0
+   ],
+   [
+    "2025-12-31",
+    63655295.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    37708091.0
+   ],
+   [
+    "2020-12-31",
+    152895098.0
+   ],
+   [
+    "2021-12-31",
+    86245036.0
+   ],
+   [
+    "2022-12-31",
+    43443954.0
+   ],
+   [
+    "2023-12-31",
+    58944740.0
+   ],
+   [
+    "2024-12-31",
+    87898272.0
+   ],
+   [
+    "2025-12-31",
+    50259719.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    74620392.0
+   ],
+   [
+    "2020-12-31",
+    86937424.0
+   ],
+   [
+    "2021-12-31",
+    90479043.0
+   ],
+   [
+    "2022-12-31",
+    107026801.0
+   ],
+   [
+    "2023-12-31",
+    122896784.0
+   ],
+   [
+    "2024-12-31",
+    161931278.0
+   ],
+   [
+    "2025-12-31",
+    188923273.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    14999934.0
+   ],
+   [
+    "2020-12-31",
+    17191133.0
+   ],
+   [
+    "2021-12-31",
+    17574997.0
+   ],
+   [
+    "2022-12-31",
+    21835397.0
+   ],
+   [
+    "2023-12-31",
+    24880196.0
+   ],
+   [
+    "2024-12-31",
+    31881448.0
+   ],
+   [
+    "2025-12-31",
+    36787876.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    386660862.0
+   ],
+   [
+    "2020-12-31",
+    408506209.0
+   ],
+   [
+    "2021-12-31",
+    415644410.0
+   ],
+   [
+    "2022-12-31",
+    516272505.0
+   ],
+   [
+    "2023-12-31",
+    561499814.0
+   ],
+   [
+    "2024-12-31",
+    735793618.0
+   ],
+   [
+    "2025-12-31",
+    767890776.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2021-12-31",
+    93818891.0
+   ],
+   [
+    "2022-12-31",
+    110539525.0
+   ],
+   [
+    "2023-12-31",
+    127455823.0
+   ],
+   [
+    "2024-12-31",
+    167680970.0
+   ],
+   [
+    "2025-12-31",
+    195228028.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2021-12-31",
+    11151646.0
+   ],
+   [
+    "2023-12-31",
+    11522065.0
+   ],
+   [
+    "2024-12-31",
+    23391813.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2022-12-31",
+    55546061.0
+   ],
+   [
+    "2023-12-31",
+    108307409.0
+   ],
+   [
+    "2024-12-31",
+    119298246.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

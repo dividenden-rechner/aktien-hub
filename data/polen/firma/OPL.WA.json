@@ -1,0 +1,473 @@
+{
+ "sym": "OPL.WA",
+ "isin": "PLTLKPL00017",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); Bilanz gedruckte S.6; Darlehen von verbundenen U)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; Bilanz gedruckte S.6; Darlehen von verbundenen Unternehmen, Leasing separat)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "capex": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=27 27 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); CF gedruckte S.8; Capex Zahlungen fuer Sachanlag)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=27 27 (Konzern; CF gedruckte S.8; Capex Zahlungen fuer Sachanlagen/immaterielle Anlagen; D&A inkl. Impairment und Nutzungsrecht)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/11/OPL-raport-zintegrowany-2022_eng_updt.pdf#page=145 145 (Integrierter Bericht 2022, CF Vergleich 2021; gedruckte S.288-289; Zahlungen fuer Sachanlagen und immaterielle Anlagen; )",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Cash)",
+   "2025": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Cash)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://www.orange-ir.pl/shares/ HTML (Offizielle IR-Tabelle Shareholder remuneration: explizit keine Dividende fuer Gewinnjahr)",
+   "2020": "https://www.orange-ir.pl/shares/ HTML (Offizielle IR-Tabelle Shareholder remuneration: explizit keine Dividende fuer Gewinnjahr)",
+   "2021": "https://www.orange-ir.pl/shares/ HTML (IR-Originaltabelle; Gewinnjahr; Zahltag 2022-07-06)",
+   "2022": "https://www.orange-ir.pl/shares/ HTML (IR-Originaltabelle; Gewinnjahr; Zahltag 2023-07-20)",
+   "2023": "https://www.orange-ir.pl/shares/ HTML (IR-Originaltabelle; Gewinnjahr; Zahltag 2024-07-10)",
+   "2024": "https://www.orange-ir.pl/shares/ HTML (IR-Originaltabelle; Gewinnjahr; Zahltag 2025-07-09)",
+   "2025": "https://www.orange-ir.pl/shares/ HTML (IR-Originaltabelle; Gewinnjahr; Zahltag 2026-07-08)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://www.orange-ir.pl/shares/ HTML (Offizielle IR-Tabelle Shareholder remuneration: keine Zahlung fuer vorheriges Gewinnjahr, keine Zahlung im betreffenden )",
+   "2020": "https://www.orange-ir.pl/shares/ HTML (Offizielle IR-Tabelle Shareholder remuneration: keine Zahlung fuer vorheriges Gewinnjahr, keine Zahlung im betreffenden )",
+   "2021": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=24 24 (Lagebericht 2025: erste Zahlung seit 2016 im Jahr 2022; daher 2021 keine Zahlung)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft; Zahlungsjahr)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft; Zahlungsjahr)",
+   "2024": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Zahl)",
+   "2025": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Zahl)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); Bilanz gedruckte S.6; Darlehen von verbundenen U)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; Bilanz gedruckte S.6; Darlehen von verbundenen Unternehmen, Leasing separat)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "gewinn": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); GuV gedruckte S.4)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; GuV gedruckte S.4)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "liquide_mittel": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); Bilanz gedruckte S.6; Darlehen von verbundenen U)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=25 25 (Konzern; Bilanz gedruckte S.6; Darlehen von verbundenen Unternehmen, Leasing separat)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=20 20 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "operativer_cf": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=27 27 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); CF gedruckte S.8; Capex Zahlungen fuer Sachanlag)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=27 27 (Konzern; CF gedruckte S.8; Capex Zahlungen fuer Sachanlagen/immaterielle Anlagen; D&A inkl. Impairment und Nutzungsrecht)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=22 22 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); GuV gedruckte S.4)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; GuV gedruckte S.4)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "steuern": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); GuV gedruckte S.4)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; GuV gedruckte S.4)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/11/OPL-raport-zintegrowany-2022_eng_updt.pdf#page=142 142 (Integrierter Bericht 2022, Konzern-GuV Vergleich 2021; gedruckte S.282-283; Originaltext geprueft)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Cash)",
+   "2025": "https://docs.publicnow.com/viewDoc?filename=33972%5CEXT%5CBD4856B58AE24DB4E1C4E79B03C7C6D4C01F56E2_404F3E597800CF8DC27E66F4E909645FFC49BFEC.PDF#page=25 25 (Offizieller IFRS-Konzernabschluss 2025 (Dokumentkopie via Publicnow); PDF-Text geprueft, Screenshot nicht abrufbar; Cash)"
+  },
+  "umsatz": {
+   "2019": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; 2019 Vergleich restated (Note 2.2, IFRS16 Landnutzungsrechte); GuV gedruckte S.4)",
+   "2020": "https://www.orange-ir.pl/wp-content/uploads/2021/02/consolidated-financial-report_EN.pdf#page=23 23 (Konzern; GuV gedruckte S.4)",
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  },
+  "eps_verw": {
+   "2021": "https://www.orange-ir.pl/wp-content/uploads/2023/02/financial-report-FY22.pdf#page=91 91 (Konzern; Lagebericht 2022, gedruckte S.5; Vergleich 2021)",
+   "2022": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2023": "https://www.orange-ir.pl/wp-content/uploads/2024/02/consolidated-financial-report-FY2023.pdf#page=19 19 (Konzern; IFRS-Abschluss 2023; PDF-Seite, visuell geprueft)",
+   "2024": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)",
+   "2025": "https://orange-ir.pl/wp-content/uploads/2026/03/MDA_2025_EN.pdf#page=25 25 (Konzern; Lagebericht 2025; berichtete Werte, nicht vergleichbar gerechnete EBITDAaL-Zahlen)"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    5854632588.0
+   ],
+   [
+    "2020-12-31",
+    5329297980.0
+   ],
+   [
+    "2021-12-31",
+    5690139007.0
+   ],
+   [
+    "2022-12-31",
+    5718253290.0
+   ],
+   [
+    "2023-12-31",
+    6181818182.0
+   ],
+   [
+    "2024-12-31",
+    6221754386.0
+   ],
+   [
+    "2025-12-31",
+    6398483772.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    528664848.0
+   ],
+   [
+    "2020-12-31",
+    453517668.0
+   ],
+   [
+    "2021-12-31",
+    437003705.0
+   ],
+   [
+    "2022-12-31",
+    478435551.0
+   ],
+   [
+    "2023-12-31",
+    493398686.0
+   ],
+   [
+    "2024-12-31",
+    548795197.0
+   ],
+   [
+    "2025-12-31",
+    667978463.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0548
+   ],
+   [
+    "2022-12-31",
+    0.0747
+   ],
+   [
+    "2023-12-31",
+    0.1057
+   ],
+   [
+    "2024-12-31",
+    0.1231
+   ],
+   [
+    "2025-12-31",
+    0.1439
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    69994139.0
+   ],
+   [
+    "2023-12-31",
+    101057562.0
+   ],
+   [
+    "2024-12-31",
+    146314420.0
+   ],
+   [
+    "2025-12-31",
+    164164199.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    2480031949.0
+   ],
+   [
+    "2020-12-31",
+    2324495033.0
+   ],
+   [
+    "2021-12-31",
+    2743370532.0
+   ],
+   [
+    "2022-12-31",
+    2874081354.0
+   ],
+   [
+    "2023-12-31",
+    3098513654.0
+   ],
+   [
+    "2024-12-31",
+    3190877193.0
+   ],
+   [
+    "2025-12-31",
+    3204453921.0
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    19080333.0
+   ],
+   [
+    "2020-12-31",
+    10353257.0
+   ],
+   [
+    "2021-12-31",
+    366250725.0
+   ],
+   [
+    "2022-12-31",
+    154499259.0
+   ],
+   [
+    "2023-12-31",
+    180098226.0
+   ],
+   [
+    "2024-12-31",
+    212039786.0
+   ],
+   [
+    "2025-12-31",
+    179731493.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    94906972.0
+   ],
+   [
+    "2020-12-31",
+    78513937.0
+   ],
+   [
+    "2021-12-31",
+    202962866.0
+   ],
+   [
+    "2022-12-31",
+    219193300.0
+   ],
+   [
+    "2023-12-31",
+    183431271.0
+   ],
+   [
+    "2024-12-31",
+    127719298.0
+   ],
+   [
+    "2025-12-31",
+    122719735.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    665019425.0
+   ],
+   [
+    "2020-12-31",
+    676337763.0
+   ],
+   [
+    "2021-12-31",
+    679272426.0
+   ],
+   [
+    "2022-12-31",
+    627386494.0
+   ],
+   [
+    "2023-12-31",
+    760243491.0
+   ],
+   [
+    "2024-12-31",
+    792188073.0
+   ],
+   [
+    "2025-12-31",
+    849361033.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    96565102.0
+   ],
+   [
+    "2020-12-31",
+    90928604.0
+   ],
+   [
+    "2021-12-31",
+    484318392.0
+   ],
+   [
+    "2022-12-31",
+    247753646.0
+   ],
+   [
+    "2023-12-31",
+    268826326.0
+   ],
+   [
+    "2024-12-31",
+    329555812.0
+   ],
+   [
+    "2025-12-31",
+    300495961.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    5817175.0
+   ],
+   [
+    "2020-12-31",
+    3601133.0
+   ],
+   [
+    "2021-12-31",
+    56514765.0
+   ],
+   [
+    "2022-12-31",
+    30515738.0
+   ],
+   [
+    "2023-12-31",
+    41832106.0
+   ],
+   [
+    "2024-12-31",
+    49932699.0
+   ],
+   [
+    "2025-12-31",
+    39389973.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    2654027839.0
+   ],
+   [
+    "2020-12-31",
+    2590114803.0
+   ],
+   [
+    "2021-12-31",
+    2612822154.0
+   ],
+   [
+    "2022-12-31",
+    2664898823.0
+   ],
+   [
+    "2023-12-31",
+    2855591683.0
+   ],
+   [
+    "2024-12-31",
+    2956944750.0
+   ],
+   [
+    "2025-12-31",
+    3097655776.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2021-12-31",
+    0.2782
+   ],
+   [
+    "2022-12-31",
+    0.1174
+   ],
+   [
+    "2023-12-31",
+    0.1365
+   ],
+   [
+    "2024-12-31",
+    0.1626
+   ],
+   [
+    "2025-12-31",
+    0.1368
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

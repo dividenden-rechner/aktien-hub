@@ -1,0 +1,361 @@
+{
+ "sym": "ALR.WA",
+ "isin": "PLALIOR00045",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 33 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft. Kundeneinlagen ausgesch)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 32 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 32 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "dividende_je_aktie": {
+   "2021": "https://www.aliorbank.pl/aktualnosci/2024-02-28-kolejne-rekordowe-wyniki-alior-bank-podsumowuje-2023.html HTML: Unternehmensmeldung (Gewinnjahr; erste Dividende laut Meldung 28.02.2024 fuer 2023.)",
+   "2022": "https://www.aliorbank.pl/aktualnosci/2024-02-28-kolejne-rekordowe-wyniki-alior-bank-podsumowuje-2023.html HTML: Unternehmensmeldung (Gewinnjahr; erste Dividende laut Meldung 28.02.2024 fuer 2023.)",
+   "2023": "https://www.aliorbank.pl/en/investor-relations/dividend.html HTML: dividend payment (Gewinnjahr, IR-Historie; Auszahlung GJ2025 laut IR, nicht gesondert auf Vollzug geprueft.)",
+   "2024": "https://www.aliorbank.pl/en/investor-relations/dividend.html HTML: dividend payment (Gewinnjahr, IR-Historie; Auszahlung GJ2025 laut IR, nicht gesondert auf Vollzug geprueft.)",
+   "2025": "https://www.aliorbank.pl/en/investor-relations/dividend.html HTML: dividend payment (Gewinnjahr, IR-Historie; Auszahlung GJ2025 laut IR, nicht gesondert auf Vollzug geprueft.)"
+  },
+  "dividenden_gezahlt": {
+   "2021": "https://www.aliorbank.pl/aktualnosci/2024-02-28-kolejne-rekordowe-wyniki-alior-bank-podsumowuje-2023.html HTML: Unternehmensmeldung (Zahlungsjahr; laut Unternehmensmeldung erste Dividende 2024, davor keine.)",
+   "2022": "https://www.aliorbank.pl/aktualnosci/2024-02-28-kolejne-rekordowe-wyniki-alior-bank-podsumowuje-2023.html HTML: Unternehmensmeldung (Zahlungsjahr; laut Unternehmensmeldung erste Dividende 2024, davor keine.)",
+   "2023": "https://www.aliorbank.pl/aktualnosci/2024-02-28-kolejne-rekordowe-wyniki-alior-bank-podsumowuje-2023.html HTML: Unternehmensmeldung (Zahlungsjahr; laut Unternehmensmeldung erste Dividende 2024, davor keine.)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "eigenkapital": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 33 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft. Kundeneinlagen ausgesch)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 33 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 33 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "gewinn": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 28 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft.)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 27 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 27 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "liquide_mittel": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 32 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft.)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 32 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 32 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 4 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "steuern": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 28 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft.)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 27 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 27 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "zinsaufwand": {
+   "2021": "https://www.aliorbank.pl/dam/jcr%3Aaa583329-e353-4468-8be2-678b44860016/Management%2520Board%2520Report%2520of%2520Alior%2520Bank%2520Group%2520for%25202022.pdf 27 (Management Board Report of Alior Bank Group 2022; Konzern; 2021 Vergleich; PDF visuell geprueft.)",
+   "2022": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 26 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2023": "https://www.aliorbank.pl/dam/jcr%3A187d23d7-a84a-4e4c-a80c-52b56441a61a/Management%20Board%20Report%20of%20Alior%20Bank%20Group%20for%202023.pdf 26 (Management Board Report of Alior Bank Group 2023; Konzern; 2022 Vergleich; Originaltext, Screenshot nicht abrufbar; 2022)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "abschreibungen": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=6 S. 6 (V50: Konzernabschluss 2024, Vergleich 2023 als restated markiert (Note 4.2); Kapitalflussrechnung visuell geprueft. PLN )",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "aktien_verw": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=36 S. 36, Note 17 (V50: Konzernabschluss 2024, Vergleich 2023; keine verwaessernden Instrumente, basic/diluted identisch; PDF-Text geoeffne)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 35 (Note 17.1/17.2: keine verwaessernden Instrumente; gewichtete Aktienzahl entspricht verwaessertem Nenner; Originaltext ge)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 35 (Note 17.1/17.2: keine verwaessernden Instrumente; gewichtete Aktienzahl entspricht verwaessertem Nenner; Originaltext ge)"
+  },
+  "capex_immateriell": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=6 S. 6 (V50: Konzernabschluss 2024, Vergleich 2023 als restated markiert (Note 4.2); Kapitalflussrechnung visuell geprueft. PLN )",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "capex_sachanlagen": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=6 S. 6 (V50: Konzernabschluss 2024, Vergleich 2023 als restated markiert (Note 4.2); Kapitalflussrechnung visuell geprueft. PLN )",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "eps_verw": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=36 S. 36, Note 17 (V50: Konzernabschluss 2024, Vergleich 2023; keine verwaessernden Instrumente, basic/diluted identisch; PDF-Text geoeffne)",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 3 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  },
+  "operativer_cf": {
+   "2023": "https://www.aliorbank.pl/dam/jcr%3Ac099a43e-80a5-4c1a-aad2-7e6b6c8852f4/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2024.pdf#page=6 S. 6 (V50: Konzernabschluss 2024, Vergleich 2023 als restated markiert (Note 4.2); Kapitalflussrechnung visuell geprueft. PLN )",
+   "2024": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)",
+   "2025": "https://www.aliorbank.pl/dam/jcr%3Ab76baa79-668e-45fc-b543-f31f42e945fc/audited-onsolidated-financial-statements-alior-bank-for-the-year-ended-31-dec-2025.pdf 6 (Consolidated Financial Statements of Alior Bank SA Group 2025; Konzern; 2024 Vergleich; Tsd. PLN in Mio umgerechnet; PDF)"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2021-12-31",
+    18066168940.0
+   ],
+   [
+    "2022-12-31",
+    17705770808.0
+   ],
+   [
+    "2023-12-31",
+    20770626570.0
+   ],
+   [
+    "2024-12-31",
+    21823037895.0
+   ],
+   [
+    "2025-12-31",
+    24111586117.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.9731
+   ],
+   [
+    "2024-12-31",
+    2.1343
+   ],
+   [
+    "2025-12-31",
+    2.1063
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    134016577.0
+   ],
+   [
+    "2025-12-31",
+    282992425.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2021-12-31",
+    1287650808.0
+   ],
+   [
+    "2022-12-31",
+    1318121902.0
+   ],
+   [
+    "2023-12-31",
+    2131487499.0
+   ],
+   [
+    "2024-12-31",
+    2621454737.0
+   ],
+   [
+    "2025-12-31",
+    3075805970.0
+   ]
+  ],
+  "gewinn": [
+   [
+    "2021-12-31",
+    105565419.0
+   ],
+   [
+    "2022-12-31",
+    145773679.0
+   ],
+   [
+    "2023-12-31",
+    446970553.0
+   ],
+   [
+    "2024-12-31",
+    567844405.0
+   ],
+   [
+    "2025-12-31",
+    558311118.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2021-12-31",
+    818680198.0
+   ],
+   [
+    "2022-12-31",
+    552072936.0
+   ],
+   [
+    "2023-12-31",
+    585150133.0
+   ],
+   [
+    "2024-12-31",
+    496690292.0
+   ],
+   [
+    "2025-12-31",
+    962547738.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2021-12-31",
+    65120343.0
+   ],
+   [
+    "2022-12-31",
+    75310493.0
+   ],
+   [
+    "2023-12-31",
+    149038988.0
+   ],
+   [
+    "2024-12-31",
+    174846893.0
+   ],
+   [
+    "2025-12-31",
+    134290796.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2021-12-31",
+    52223148.0
+   ],
+   [
+    "2022-12-31",
+    390579035.0
+   ],
+   [
+    "2023-12-31",
+    577635118.0
+   ],
+   [
+    "2024-12-31",
+    476103871.0
+   ],
+   [
+    "2025-12-31",
+    420519567.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2023-12-31",
+    56974448.0
+   ],
+   [
+    "2024-12-31",
+    62810458.0
+   ],
+   [
+    "2025-12-31",
+    60095890.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2023-12-31",
+    130553991.0
+   ],
+   [
+    "2024-12-31",
+    130553991.0
+   ],
+   [
+    "2025-12-31",
+    130553991.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2023-12-31",
+    16459833.0
+   ],
+   [
+    "2024-12-31",
+    22969738.0
+   ],
+   [
+    "2025-12-31",
+    23678799.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2023-12-31",
+    20885890.0
+   ],
+   [
+    "2024-12-31",
+    21007964.0
+   ],
+   [
+    "2025-12-31",
+    32605699.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2023-12-31",
+    3.4236
+   ],
+   [
+    "2024-12-31",
+    4.35
+   ],
+   [
+    "2025-12-31",
+    4.2763
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2023-12-31",
+    -965902015.0
+   ],
+   [
+    "2024-12-31",
+    4973994.0
+   ],
+   [
+    "2025-12-31",
+    1063798631.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

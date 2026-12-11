@@ -1,0 +1,385 @@
+{
+ "sym": "PEO.WA",
+ "isin": "PLPEKAO00016",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2019": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; Eroeffnungsbilanz 01.01.2020 restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN)",
+   "2020": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN, in Mio umgerechnet)",
+   "2021": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; Original; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN, in Mio umgerechnet)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 6 (Konzern; Vergleich restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated: Eroeffnungsbilanz 01.01.2024)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; Original)"
+  },
+  "eigenkapital": {
+   "2019": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; Eroeffnungsbilanz 01.01.2020 restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN)",
+   "2020": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN, in Mio umgerechnet)",
+   "2021": "https://raport-pekao.pl/2021/en/noty_objasniajace/iii-skonsolidowane-sprawozdanie-z-sytuacji-finansowej/ HTML: III Bilanz (Konzern; Original; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen; Original Tsd PLN, in Mio umgerechnet)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 6 (Konzern; Vergleich restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated: Eroeffnungsbilanz 01.01.2024)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; Original)"
+  },
+  "dividende_je_aktie": {
+   "2020": "https://www.pekao.com.pl/en/investors-relations/shares/dividend.html HTML: Dividende/HV (Konzern; Gewinnjahr, nicht Zahlungsjahr; HV/IR bestaetigt)",
+   "2021": "https://www.pekao.com.pl/en/investors-relations/reports/reports/a3a91c51-d6af-4b4d-bc83-d83ab4972c60/report-14-2022.html HTML: Dividende/HV (Konzern; Gewinnjahr, nicht Zahlungsjahr; HV/IR bestaetigt)",
+   "2022": "https://www.pekao.com.pl/en/investors-relations/reports/reports/f6798050-f54d-4d9f-bdc7-93dd5103cb13/ HTML: Dividende/HV (Konzern; Gewinnjahr, nicht Zahlungsjahr; HV/IR bestaetigt)",
+   "2024": "https://www.pekao.com.pl/en/investors-relations/reports/reports/ca9c80d7-de72-4903-8dd5-5dd6229f6d9d/report-23-2025.html HTML: Dividende/HV (Konzern; Gewinnjahr, nicht Zahlungsjahr; HV/IR bestaetigt)",
+   "2025": "https://www.pekao.com.pl/en/investors-relations/shares/dividend.html HTML: Dividende/HV (Konzern; Gewinnjahr, nicht Zahlungsjahr; Zahltag laut IR; Vollzug nicht unabhaengig bestaetigt)"
+  },
+  "gewinn": {
+   "2020": "https://www.raport-pekao.pl/en//the-bank-and-the-pekao-group-in-2025/selected-financial-data-and-indicators/ HTML: selected financial data (Konzern; Historischer Vergleich)",
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/17-2/ HTML: Note 17 (Konzern; 2021 Vergleich; Original Tsd PLN, in Mio umgerechnet)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))"
+  },
+  "liquide_mittel": {
+   "2020": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Eroeffnungsbestand 2021; Original Tsd PLN, in Mio umgerechnet)",
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Cashflow Endbestand; Original Tsd PLN, in Mio umgerechnet)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 6 (Konzern; Vergleich restated; Kundeneinlagen nicht Finanzschulden; Fristigkeit offen)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated: Eroeffnungsbilanz 01.01.2024)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; restated)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 6 (Konzern; Original)"
+  },
+  "abschreibungen": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)",
+   "2022": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)"
+  },
+  "aktien_verw": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/17-2/ HTML: Note 17 (Konzern; 2021 Vergleich)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 42 (Konzern; gewichteter verwaesserter Durchschnitt; PDF-Text)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 42 (Konzern; gewichteter verwaesserter Durchschnitt; PDF-Text)"
+  },
+  "capex": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)",
+   "2022": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)"
+  },
+  "eps_verw": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/17-2/ HTML: Note 17 (Konzern; 2021 Vergleich)",
+   "2022": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2023": "https://www.pekao.com.pl/dam/jcr%3A18f5dfc5-69a4-452e-b7df-0b25ff2d0011/SSF_Grupy_Banku_Pekao_31.12.2023.2024-02-22-01-59-12.pdf 45 (Konzern; Original 2023; 2022 Vergleich gerundet; 2023 neuer Lagebericht nennt 6659, Restatement-Abgleich offen; EPS Orig)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))"
+  },
+  "operativer_cf": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)",
+   "2022": "https://raport-pekao.pl/2022/en/noty_objasniajace/v-skonsolidowane-sprawozdanie-z-przeplywow-pienieznych/ HTML: V Cashflow (Konzern; Zahlungsjahr bei Dividenden; CF Position inkl. anderer Zahlungen an Aktionaere; Abgleich IR; 2022 Vergleich vor)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)"
+  },
+  "zinsaufwand": {
+   "2021": "https://raport-pekao.pl/2022/en/noty_objasniajace/7-2/ HTML: Note 7 (Konzern; 2021 Vergleich; Original Tsd PLN, in Mio umgerechnet)",
+   "2022": "https://raport-pekao.pl/2022/en/noty_objasniajace/7-2/ HTML: Note 7 (Konzern; 2021 Vergleich; Original Tsd PLN, in Mio umgerechnet)",
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))"
+  },
+  "capex_immateriell": {
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)"
+  },
+  "capex_sachanlagen": {
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 9 (Konzern; 2024 Vergleich restated; Capex nur Teilpositionen; PDF-Text)"
+  },
+  "dividenden_gezahlt": {
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 10 (Konzern; Zahlungsjahr; HV 2024 kombinierter Gewinn 2019/2023, 19.20 PLN je Aktie; Mutter-EK-Veränderung S. 8 bestaetigt )"
+  },
+  "steuern": {
+   "2024": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))",
+   "2025": "https://www.pekao.com.pl/dam/jcr%3Ad05870ff-2536-45a9-924c-a193a8d8ad3b/SSF_Grupy_Banku_Pekao_31_12_2025.2026-02-19-01-20-46.pdf 4 (Konzern; 2024 Vergleich im Abschluss 2025 (restated))"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    47764264001.0
+   ],
+   [
+    "2020-12-31",
+    51147483826.0
+   ],
+   [
+    "2021-12-31",
+    54507734560.0
+   ],
+   [
+    "2022-12-31",
+    60062168860.0
+   ],
+   [
+    "2023-12-31",
+    70466413181.0
+   ],
+   [
+    "2024-12-31",
+    78185263158.0
+   ],
+   [
+    "2025-12-31",
+    83447761194.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    5496623285.0
+   ],
+   [
+    "2020-12-31",
+    5591371581.0
+   ],
+   [
+    "2021-12-31",
+    5191169266.0
+   ],
+   [
+    "2022-12-31",
+    4865621261.0
+   ],
+   [
+    "2023-12-31",
+    7011867727.0
+   ],
+   [
+    "2024-12-31",
+    7465263158.0
+   ],
+   [
+    "2025-12-31",
+    8377635631.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2020-12-31",
+    0.7225
+   ],
+   [
+    "2021-12-31",
+    0.9419
+   ],
+   [
+    "2022-12-31",
+    1.1566
+   ],
+   [
+    "2024-12-31",
+    4.264
+   ],
+   [
+    "2025-12-31",
+    4.6631
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    248028025.0
+   ],
+   [
+    "2021-12-31",
+    476410049.0
+   ],
+   [
+    "2022-12-31",
+    366402248.0
+   ],
+   [
+    "2023-12-31",
+    1448271557.0
+   ],
+   [
+    "2024-12-31",
+    1480794826.0
+   ],
+   [
+    "2025-12-31",
+    1654614732.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    1536361603.0
+   ],
+   [
+    "2021-12-31",
+    1682791664.0
+   ],
+   [
+    "2022-12-31",
+    3779909417.0
+   ],
+   [
+    "2023-12-31",
+    3390943657.0
+   ],
+   [
+    "2024-12-31",
+    3337777778.0
+   ],
+   [
+    "2025-12-31",
+    2846718787.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2021-12-31",
+    141991813.0
+   ],
+   [
+    "2022-12-31",
+    131460944.0
+   ],
+   [
+    "2024-12-31",
+    163036068.0
+   ],
+   [
+    "2025-12-31",
+    174306527.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2021-12-31",
+    262470034.0
+   ],
+   [
+    "2022-12-31",
+    262470034.0
+   ],
+   [
+    "2023-12-31",
+    262470034.0
+   ],
+   [
+    "2024-12-31",
+    262470034.0
+   ],
+   [
+    "2025-12-31",
+    262470034.0
+   ]
+  ],
+  "capex": [
+   [
+    "2021-12-31",
+    163223184.0
+   ],
+   [
+    "2022-12-31",
+    109992376.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2021-12-31",
+    1.8159
+   ],
+   [
+    "2022-12-31",
+    1.3956
+   ],
+   [
+    "2023-12-31",
+    5.5174
+   ],
+   [
+    "2024-12-31",
+    5.6412
+   ],
+   [
+    "2025-12-31",
+    6.3048
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2021-12-31",
+    186317132.0
+   ],
+   [
+    "2022-12-31",
+    3943349249.0
+   ],
+   [
+    "2024-12-31",
+    5727164431.0
+   ],
+   [
+    "2025-12-31",
+    2186261432.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2021-12-31",
+    45911675.0
+   ],
+   [
+    "2022-12-31",
+    612777138.0
+   ],
+   [
+    "2024-12-31",
+    1412282519.0
+   ],
+   [
+    "2025-12-31",
+    1302463656.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2024-12-31",
+    93130289.0
+   ],
+   [
+    "2025-12-31",
+    84912517.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2024-12-31",
+    105439280.0
+   ],
+   [
+    "2025-12-31",
+    135860026.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2024-12-31",
+    1170283113.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2024-12-31",
+    405035473.0
+   ],
+   [
+    "2025-12-31",
+    458055853.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

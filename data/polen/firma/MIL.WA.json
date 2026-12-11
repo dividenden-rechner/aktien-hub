@@ -1,0 +1,392 @@
+{
+ "sym": "MIL.WA",
+ "isin": "PLBIG0000016",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "bilanzsumme": {
+   "2019": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 8 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 8 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 8 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://www.bankmillennium.pl/en/about-the-bank/investor-relations/main-financial-highlights/dividend HTML: Dividend payment history (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; IR-Historie explizit 0,00 PLN)",
+   "2020": "https://www.bankmillennium.pl/en/about-the-bank/investor-relations/main-financial-highlights/dividend HTML: Dividend payment history (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; IR-Historie explizit 0,00 PLN)",
+   "2021": "https://www.bankmillennium.pl/en/about-the-bank/investor-relations/main-financial-highlights/dividend HTML: Dividend payment history (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; IR-Historie explizit 0,00 PLN)",
+   "2022": "https://www.bankmillennium.pl/en/about-the-bank/investor-relations/main-financial-highlights/dividend HTML: Dividend payment history (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; IR-Historie explizit 0,00 PLN)",
+   "2023": "https://www.bankmillennium.pl/en/about-the-bank/investor-relations/main-financial-highlights/dividend HTML: Dividend payment history (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; IR-Historie explizit 0,00 PLN)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/1_attachment_to_the_raport_no_rb_17_2025_bm_gm_resolutions_2025 PDF 5 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; gesamter Jahresgewinn in Reservekapital)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202603/DOC.20260330.53885193.zal02_Attachment_to_the_raport_no_Rb_10_2026_BM_GM_Resolutions_2026.pdf PDF 5 (Offizielle Unternehmensveroeffentlichung; Gewinnjahr; gesamter Jahresgewinn in Reservekapital)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 9 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 9 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 9 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "abschreibungen": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 11 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 11 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "aktien_verw": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 126 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Keine verwaessernden Instrumente)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 126 (Konzernabschluss 2021 (engl. IR-Fassung); Keine verwaessernden Instrumente)"
+  },
+  "capex": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)"
+  },
+  "dividenden_gezahlt": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)"
+  },
+  "eps_verw": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 126 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Basis und verwaessert gleich, keine verwaessernden Instrum)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 126 (Konzernabschluss 2021 (engl. IR-Fassung); Basis und verwaessert gleich, keine verwaessernden Instrumente)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Explizite verw. EPS)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Explizite verw. EPS)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Explizit)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Explizite verw. EPS)"
+  },
+  "gewinn": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "liquide_mittel": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 12 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)"
+  },
+  "operativer_cf": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 11 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 11 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 133 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 131 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "steuern": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  },
+  "zinsaufwand": {
+   "2020": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Vergleich restated; Tsd. PLN in Mio umgerechnet)",
+   "2021": "https://www.bankmillennium.pl/documents/10184/30701655/2_MILLENNIUMGROUP_CFS_2021_EN.pdf/de4efe5c-f8e6-af2e-6bae-39296a657151?t=1645777077143 6 (Konzernabschluss 2021 (engl. IR-Fassung); Tsd. PLN in Mio umgerechnet)",
+   "2022": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2023": "https://www.bankmillennium.pl/documents/d/guest/base_prospectus_emtn_programme_bank_millennium_12_09_2024 134 (Emittenten-Basisprospekt 12.09.2024, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)",
+   "2024": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Vergleich restated (Effektivzinsmethode); Tsd. PLN)",
+   "2025": "https://www.bankmillennium.pl/documents/d/guest/base-prospectus-emtn-programme-bank-millennium-11-05-2026 132 (Emittenten-Basisprospekt 11.05.2026, explizite Konzernabschlussdaten; Tsd. PLN in Mio umgerechnet)"
+  }
+ },
+ "k": {
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    22985028895.0
+   ],
+   [
+    "2020-12-31",
+    21344120227.0
+   ],
+   [
+    "2021-12-31",
+    22605213949.0
+   ],
+   [
+    "2022-12-31",
+    23701497394.0
+   ],
+   [
+    "2023-12-31",
+    28924992280.0
+   ],
+   [
+    "2024-12-31",
+    32482892865.0
+   ],
+   [
+    "2025-12-31",
+    36880675432.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    2100525982.0
+   ],
+   [
+    "2020-12-31",
+    1993766257.0
+   ],
+   [
+    "2021-12-31",
+    1456904871.0
+   ],
+   [
+    "2022-12-31",
+    1173817723.0
+   ],
+   [
+    "2023-12-31",
+    1588868533.0
+   ],
+   [
+    "2024-12-31",
+    1796992047.0
+   ],
+   [
+    "2025-12-31",
+    2161955461.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2020-12-31",
+    47357373.0
+   ],
+   [
+    "2021-12-31",
+    44159279.0
+   ],
+   [
+    "2022-12-31",
+    44583279.0
+   ],
+   [
+    "2023-12-31",
+    46569482.0
+   ],
+   [
+    "2024-12-31",
+    52531754.0
+   ],
+   [
+    "2025-12-31",
+    52923613.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2020-12-31",
+    1213116777.0
+   ],
+   [
+    "2021-12-31",
+    1213116777.0
+   ]
+  ],
+  "capex": [
+   [
+    "2020-12-31",
+    16642861.0
+   ],
+   [
+    "2021-12-31",
+    20702366.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    0.0045
+   ],
+   [
+    "2021-12-31",
+    -0.241
+   ],
+   [
+    "2022-12-31",
+    -0.1793
+   ],
+   [
+    "2023-12-31",
+    0.1035
+   ],
+   [
+    "2024-12-31",
+    0.137
+   ],
+   [
+    "2025-12-31",
+    0.2335
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    5135441.0
+   ],
+   [
+    "2021-12-31",
+    -291744550.0
+   ],
+   [
+    "2022-12-31",
+    -216505104.0
+   ],
+   [
+    "2023-12-31",
+    126755025.0
+   ],
+   [
+    "2024-12-31",
+    167032774.0
+   ],
+   [
+    "2025-12-31",
+    283463690.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    347925083.0
+   ],
+   [
+    "2021-12-31",
+    733590898.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    -706182377.0
+   ],
+   [
+    "2021-12-31",
+    610565806.0
+   ],
+   [
+    "2022-12-31",
+    2132884038.0
+   ],
+   [
+    "2023-12-31",
+    3169502672.0
+   ],
+   [
+    "2024-12-31",
+    2387970473.0
+   ],
+   [
+    "2025-12-31",
+    3213938514.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    42339869.0
+   ],
+   [
+    "2021-12-31",
+    72488510.0
+   ],
+   [
+    "2022-12-31",
+    60564350.0
+   ],
+   [
+    "2023-12-31",
+    162213900.0
+   ],
+   [
+    "2024-12-31",
+    36187272.0
+   ],
+   [
+    "2025-12-31",
+    98586970.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    122330258.0
+   ],
+   [
+    "2021-12-31",
+    28246430.0
+   ],
+   [
+    "2022-12-31",
+    354794745.0
+   ],
+   [
+    "2023-12-31",
+    700640225.0
+   ],
+   [
+    "2024-12-31",
+    764825651.0
+   ],
+   [
+    "2025-12-31",
+    793610305.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

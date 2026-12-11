@@ -1,0 +1,648 @@
+{
+ "sym": "ENA.WA",
+ "isin": "PLENEA000013",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "abschreibungen": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Ohne separate Wertminderung.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Ohne separate Wertminderung.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Ohne separate Wertminderung.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Ohne separate Wertminderung.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "bilanzsumme": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=6 S. 6 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=6 S. 6 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung).)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=6 S. 6 (Englische Konzernabschlusskopie.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=6 S. 6 (Englische Konzernabschlusskopie.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=6 S. 6 (Englische Konzernabschlusskopie.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "capex": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=9 S. 9 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=9 S. 9 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Cash acquisition of PPE and intangibl)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Cash acquisition of PPE and intangible assets.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Cash acquisition of PPE and intangible assets.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Cash acquisition of PPE and intangible assets.)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=66 S. 66 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=69 S. 69 (Gewinnjahr; Gewinnverwendung laut Quelle.)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=69 S. 69 (Gewinnjahr; Gewinnverwendung laut Quelle.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=69 S. 69 (Gewinnjahr; Gewinnverwendung laut Quelle.)",
+   "2023": "https://ir.enea.pl/pr/854266/decyzja-zwyczajnego-walnego-zgromadzenia-enea-s-a-w-sprawie-wyplaty-dywidendy-za-2024-r HTML (Gewinnjahr; Gewinnverwendung laut Quelle.)",
+   "2024": "https://ir.enea.pl/pr/854266/decyzja-zwyczajnego-walnego-zgromadzenia-enea-s-a-w-sprawie-wyplaty-dywidendy-za-2024-r HTML (Gewinnjahr; Gewinnverwendung laut Quelle.)",
+   "2025": "https://ir.enea.pl/pr/870813/decyzja-zwyczajnego-walnego-zgromadzenia-enea-s-a-w-sprawie-wyplaty-dywidendy-za-2025-r HTML (Gewinnjahr; Gewinnverwendung laut Quelle.)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=66 S. 66 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=66 S. 66 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=8 S. 8 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Keine Mutter-Dividende laut EK-Tabell)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=8 S. 8 (Englische Konzernabschlusskopie. Keine Mutter-Dividende laut EK-Tabelle und IR-Historie https://ir.enea.pl/en/shares-and)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=8 S. 8 (Englische Konzernabschlusskopie. Keine Mutter-Dividende laut EK-Tabelle und IR-Historie https://ir.enea.pl/en/shares-and)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=8 S. 8 (Englische Konzernabschlusskopie. Keine Mutter-Dividende laut EK-Tabelle und IR-Historie https://ir.enea.pl/en/shares-and)",
+   "2025": "https://ir.enea.pl/en/shares-and-shareholders HTML (Zahlung 31.07.2025 fuer GJ2024, Mutter; CF inkl Minderheiten separat.)"
+  },
+  "eigenkapital": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Inkl. Minderheiten.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Inkl. Minderheiten.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Inkl. Minderheiten.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Inkl. Minderheiten.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "eps_verw": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung).)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "gewinn": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Mutteraktionaeren zurechenbar.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Mutteraktionaeren zurechenbar.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Mutteraktionaeren zurechenbar.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Mutteraktionaeren zurechenbar.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "liquide_mittel": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=6 S. 6 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=6 S. 6 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Cash and cash equivalents.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. Cash and cash equivalents.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. Cash and cash equivalents.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. Cash and cash equivalents.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=6 S. 6 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "operativer_cf": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=9 S. 9 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=9 S. 9 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung).)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=9 S. 9 (Englische Konzernabschlusskopie.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=9 S. 9 (Englische Konzernabschlusskopie.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung).)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "schulden_kurz": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Kredite und Anleihen ohne Leasing.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "schulden_lang": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=7 S. 7 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Kredite und Anleihen ohne Leasing.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. Kredite und Anleihen ohne Leasing.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=7 S. 7 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "steuern": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Steuerertrag negativ.)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Steuerertrag negativ.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Steuerertrag negativ.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Steuerertrag negativ.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "umsatz": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=5 S. 5 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Net sales; ohne separate Kompensation)",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Net sales; ohne separate Kompensation/Leasing.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Net sales; ohne separate Kompensation/Leasing.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Net sales; ohne separate Kompensation/Leasing.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "zinsaufwand": {
+   "2019": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=32 S. 32 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2020": "https://cdn-netpr.pl/cached-files/0/2800/1877593/enea_group_consolidated_financial_statements_31_12_2020.pdf?Expires=1794120292&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEUCICP7~5FzxqIR7S6A-BDqrY3gqar46wxoPMhIHH9EFqzIAiEAl7FkZiTE0fbzA1gmlaAk-T8fzDrWhxijHJj5FiBclPw_&asAttachment=true&filename=enea_group_consolidated_financial_statements_31_12_2020.pdf#page=32 S. 32 (Englischer Emittenten-Konzernbericht, Originaltext; PDF-Screenshot nicht abrufbar; signierter Link ggf. abgelaufen. Beri)",
+   "2021": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Restated (2022 Vergleich; IAS16 und Darstellung). Interest costs laut CF-Ueberleitung; )",
+   "2022": "https://cdn-netpr.pl/file/mediakit/2421133/62/enea_2022_12_31_en.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Interest costs laut CF-Ueberleitung; nicht gezahlte Zinsen.)",
+   "2023": "https://cdn-netpr.pl/file/mediakit/2671924/b1/consolidated_financial_statement_enea_2023.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Interest costs laut CF-Ueberleitung; nicht gezahlte Zinsen.)",
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. Interest costs laut CF-Ueberleitung; nicht gezahlte Zinsen.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=9 S. 9 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  },
+  "aktien_verw": {
+   "2024": "https://cdn-netpr.pl/file/mediakit/2827213/be/consolidated_financial_statement_enea_group_2024.pdf#page=5 S. 5 (Englische Konzernabschlusskopie. Keine verwaessernden Transaktionen laut Note 2025 S. 38.)",
+   "2025": "https://cdn-netpr.pl/cached-files/0/2800/2967624/consolidated_financial_statement_enea_group.pdf?Expires=1782085982&Key-Pair-Id=K3C1MSCX0H42VI&Signature=MEYCIQC4QRRlg2qRkT~Ci8iQ33T-gMiM~iiK8UhbgkHfMhkoAwIhAIwOqa001SURFW69RCqhggPkTAno4uBwaWwV188RnEuV&asAttachment=true&filename=consolidated_financial_statement_enea_group.pdf#page=38 S. 38 (Englische Konzernabschlusskopie. PDF-Originaltext geoeffnet, Screenshot nicht abrufbar; Wiederabruf via https://ir.enea.)"
+  }
+ },
+ "k": {
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    360261825.0
+   ],
+   [
+    "2020-12-31",
+    359677323.0
+   ],
+   [
+    "2021-12-31",
+    337179792.0
+   ],
+   [
+    "2022-12-31",
+    338231955.0
+   ],
+   [
+    "2023-12-31",
+    363701543.0
+   ],
+   [
+    "2024-12-31",
+    350343608.0
+   ],
+   [
+    "2025-12-31",
+    331506484.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    7715620654.0
+   ],
+   [
+    "2020-12-31",
+    6555225782.0
+   ],
+   [
+    "2021-12-31",
+    7539242315.0
+   ],
+   [
+    "2022-12-31",
+    7997558537.0
+   ],
+   [
+    "2023-12-31",
+    9012730729.0
+   ],
+   [
+    "2024-12-31",
+    9232246316.0
+   ],
+   [
+    "2025-12-31",
+    9449497512.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    483176867.0
+   ],
+   [
+    "2020-12-31",
+    536292408.0
+   ],
+   [
+    "2021-12-31",
+    421646147.0
+   ],
+   [
+    "2022-12-31",
+    552036523.0
+   ],
+   [
+    "2023-12-31",
+    646418330.0
+   ],
+   [
+    "2024-12-31",
+    709546205.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.1161
+   ],
+   [
+    "2025-12-31",
+    0.1321
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    62473334.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    3636480690.0
+   ],
+   [
+    "2020-12-31",
+    2871757572.0
+   ],
+   [
+    "2021-12-31",
+    3306989493.0
+   ],
+   [
+    "2022-12-31",
+    3449434071.0
+   ],
+   [
+    "2023-12-31",
+    3557921189.0
+   ],
+   [
+    "2024-12-31",
+    3820542222.0
+   ],
+   [
+    "2025-12-31",
+    4202471452.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    0.2234
+   ],
+   [
+    "2020-12-31",
+    -1.1569
+   ],
+   [
+    "2021-12-31",
+    0.839
+   ],
+   [
+    "2022-12-31",
+    0.0192
+   ],
+   [
+    "2023-12-31",
+    -0.2928
+   ],
+   [
+    "2024-12-31",
+    0.6108
+   ],
+   [
+    "2025-12-31",
+    0.809
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    98474299.0
+   ],
+   [
+    "2020-12-31",
+    -510553311.0
+   ],
+   [
+    "2021-12-31",
+    370385064.0
+   ],
+   [
+    "2022-12-31",
+    9667727.0
+   ],
+   [
+    "2023-12-31",
+    -155066775.0
+   ],
+   [
+    "2024-12-31",
+    324164706.0
+   ],
+   [
+    "2025-12-31",
+    428396619.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    883750000.0
+   ],
+   [
+    "2020-12-31",
+    425807400.0
+   ],
+   [
+    "2021-12-31",
+    903555222.0
+   ],
+   [
+    "2022-12-31",
+    334070244.0
+   ],
+   [
+    "2023-12-31",
+    697346008.0
+   ],
+   [
+    "2024-12-31",
+    1032078830.0
+   ],
+   [
+    "2025-12-31",
+    1071982706.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    499024015.0
+   ],
+   [
+    "2020-12-31",
+    710720480.0
+   ],
+   [
+    "2021-12-31",
+    1206963272.0
+   ],
+   [
+    "2022-12-31",
+    261660500.0
+   ],
+   [
+    "2023-12-31",
+    494588480.0
+   ],
+   [
+    "2024-12-31",
+    1242640935.0
+   ],
+   [
+    "2025-12-31",
+    1849482825.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    415143146.0
+   ],
+   [
+    "2020-12-31",
+    -384029084.0
+   ],
+   [
+    "2021-12-31",
+    432285818.0
+   ],
+   [
+    "2022-12-31",
+    123394546.0
+   ],
+   [
+    "2023-12-31",
+    210410872.0
+   ],
+   [
+    "2024-12-31",
+    710649137.0
+   ],
+   [
+    "2025-12-31",
+    688123722.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2019-12-31",
+    494012169.0
+   ],
+   [
+    "2020-12-31",
+    268452091.0
+   ],
+   [
+    "2021-12-31",
+    473752094.0
+   ],
+   [
+    "2022-12-31",
+    160287344.0
+   ],
+   [
+    "2023-12-31",
+    712071206.0
+   ],
+   [
+    "2024-12-31",
+    176837661.0
+   ],
+   [
+    "2025-12-31",
+    234903340.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2019-12-31",
+    1833093638.0
+   ],
+   [
+    "2020-12-31",
+    1449164638.0
+   ],
+   [
+    "2021-12-31",
+    969569492.0
+   ],
+   [
+    "2022-12-31",
+    873206930.0
+   ],
+   [
+    "2023-12-31",
+    988223528.0
+   ],
+   [
+    "2024-12-31",
+    1425588304.0
+   ],
+   [
+    "2025-12-31",
+    1380418384.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    76920270.0
+   ],
+   [
+    "2020-12-31",
+    -83098841.0
+   ],
+   [
+    "2021-12-31",
+    81606663.0
+   ],
+   [
+    "2022-12-31",
+    33389338.0
+   ],
+   [
+    "2023-12-31",
+    -14404776.0
+   ],
+   [
+    "2024-12-31",
+    334442482.0
+   ],
+   [
+    "2025-12-31",
+    152370086.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    3675593078.0
+   ],
+   [
+    "2020-12-31",
+    4091000579.0
+   ],
+   [
+    "2021-12-31",
+    4660187581.0
+   ],
+   [
+    "2022-12-31",
+    6418176212.0
+   ],
+   [
+    "2023-12-31",
+    9692048144.0
+   ],
+   [
+    "2024-12-31",
+    7254177893.0
+   ],
+   [
+    "2025-12-31",
+    6495690995.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2019-12-31",
+    59221167.0
+   ],
+   [
+    "2020-12-31",
+    54690405.0
+   ],
+   [
+    "2021-12-31",
+    35051640.0
+   ],
+   [
+    "2022-12-31",
+    44519260.0
+   ],
+   [
+    "2023-12-31",
+    64573140.0
+   ],
+   [
+    "2024-12-31",
+    96175023.0
+   ],
+   [
+    "2025-12-31",
+    95851371.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2024-12-31",
+    529731093.0
+   ],
+   [
+    "2025-12-31",
+    529731093.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

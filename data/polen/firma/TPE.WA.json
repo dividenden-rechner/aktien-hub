@@ -1,0 +1,534 @@
+{
+ "sym": "TPE.WA",
+ "isin": "PLTAURN00011",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "dividende_je_aktie": {
+   "2019": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2020": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2021": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2022": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2023": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2024": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Keine Bardividende laut IR-Historie.)",
+   "2025": "https://www.tauron.pl/tauron/relacje-inwestorskie/polityka-dywidendy HTML: Historia dywidendy (Gewinnjahr. Zahlung 02.07.2026, nicht 2025.)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2022": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2023": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=178 Lagebericht S.45 (Zahlungsjahr, Muttergesellschaft: letzte Dividendenzahlung bis Berichtsjahr 2025 war 2015 laut Lagebericht. Minderheiten)"
+  },
+  "abschreibungen": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Cashflow-Ueberleitung.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Cashflow-Ueberleitung.)",
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 8 (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. CF; Cash purchases bei Capex.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=25 8 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. CF-Ueberleitung.)"
+  },
+  "bilanzsumme": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=5 5 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Bilanzwert.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=5 5 (IFRS Konzernabschluss 2021, visuell geprueft. Bilanzwert.)",
+   "2022": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=22 5 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=22 5 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 6 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 6 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Bilanzwert.)"
+  },
+  "bruttogewinn": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Profit on sale, inkl. Kompensationen.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Profit on sale, inkl. Kompensationen.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "capex": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Cash purchases PPE/intangibles, positiv.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Cash purchases PPE/intangibles, positiv.)",
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 8 (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. CF; Cash purchases bei Capex.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=25 8 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Cash purchases PPE/intangibles/ROU inkl. aktivierte)"
+  },
+  "eigenkapital": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=6 6 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. )",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=6 6 (IFRS Konzernabschluss 2021, visuell geprueft. )",
+   "2022": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=23 6 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=23 6 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=25 7 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=25 7 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "eps_verw": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. )",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. )",
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 4 (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. Gesamtkonzern inkl. discontinued op)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "gewinn": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. )",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. )",
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 4 (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. Gesamtkonzern inkl. discontinued op)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "liquide_mittel": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=5 5 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Bilanzwert.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=5 5 (IFRS Konzernabschluss 2021, visuell geprueft. Bilanzwert.)",
+   "2022": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=22 5 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=22 5 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 6 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 6 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Bilanzwert.)"
+  },
+  "operativer_cf": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Cashflow-Ueberleitung.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=8 8 (IFRS Konzernabschluss 2021, visuell geprueft. Cashflow-Ueberleitung.)",
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 8 (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. CF; Cash purchases bei Capex.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=25 8 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=27 9 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. CF-Ueberleitung.)"
+  },
+  "operatives_ergebnis": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. )",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. )",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "steuern": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Steueraufwand; negativ = Steuerertrag.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Steueraufwand; negativ = Steuerertrag.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "umsatz": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Sales revenue ohne Kompensationen.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Sales revenue ohne Kompensationen.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. )"
+  },
+  "zinsaufwand": {
+   "2020": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Restated Vergleich 2020. Interest expense on debt; Aufwand positiv.)",
+   "2021": "https://en.tauron.pl/-/media/offer-documents/english/general-meetings/2022/documents-presented-to-ordinary-general-meeting/2_3_consolidated_financial_statements_of_tauron_cg_for_2021_.ashx#page=4 4 (IFRS Konzernabschluss 2021, visuell geprueft. Interest expense on debt; Aufwand positiv.)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 4 (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=23 5 (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Interest expense on debt.)"
+  },
+  "aktien_verw": {
+   "2022": "https://www.rns-pdf.londonstockexchange.com/rns/2385L_1-2024-4-18.pdf#page=118 Vorspann: Selected financial data (unnummeriert) (IFRS Konzernabschluss 2023, Vergleich 2022, Originaltext; Screenshot nicht abrufbar. Gewichtete verwaesserte Aktienanzah)",
+   "2023": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000117996/NI-000117996.pdf#page=21 Vorspann: Selected financial data (unnummeriert) (IFRS Konzernabschluss 2024, Restated Eroeffnungsbilanz 01.01.2023 bzw. Vergleich 2023; Originaltext, Screenshot nicht ab)",
+   "2024": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 Vorspann: Selected financial data (unnummeriert) (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Restated Vergleich 2024 (Darstellung GuV/CF); EBIT/)",
+   "2025": "https://en.tauron.pl/-/media/offer-documents/english/financial-reports/2025/annual-reports-for-2025/tauron-group-consolidated-report-2025.ashx#page=24 Vorspann: Selected financial data (unnummeriert) (IFRS Konzernabschluss 2025, Originaltext, Screenshot nicht abrufbar. Gewichtete verwaesserte Aktienanzahl explizit.)"
+  }
+ },
+ "k": {
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0472
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2020-12-31",
+    453967810.0
+   ],
+   [
+    "2021-12-31",
+    460003900.0
+   ],
+   [
+    "2022-12-31",
+    472887235.0
+   ],
+   [
+    "2023-12-31",
+    490096152.0
+   ],
+   [
+    "2024-12-31",
+    545543765.0
+   ],
+   [
+    "2025-12-31",
+    586603968.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2020-12-31",
+    8705835910.0
+   ],
+   [
+    "2021-12-31",
+    8717831582.0
+   ],
+   [
+    "2022-12-31",
+    9672705520.0
+   ],
+   [
+    "2023-12-31",
+    11323424358.0
+   ],
+   [
+    "2024-12-31",
+    10693333333.0
+   ],
+   [
+    "2025-12-31",
+    11541577825.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2020-12-31",
+    -178256076.0
+   ],
+   [
+    "2021-12-31",
+    434156062.0
+   ],
+   [
+    "2023-12-31",
+    970504868.0
+   ],
+   [
+    "2024-12-31",
+    921548600.0
+   ],
+   [
+    "2025-12-31",
+    1556021865.0
+   ]
+  ],
+  "capex": [
+   [
+    "2020-12-31",
+    879576699.0
+   ],
+   [
+    "2021-12-31",
+    713006046.0
+   ],
+   [
+    "2022-12-31",
+    827766058.0
+   ],
+   [
+    "2023-12-31",
+    1065838037.0
+   ],
+   [
+    "2024-12-31",
+    1101074070.0
+   ],
+   [
+    "2025-12-31",
+    1423935728.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2020-12-31",
+    3668443099.0
+   ],
+   [
+    "2021-12-31",
+    3594596358.0
+   ],
+   [
+    "2022-12-31",
+    3539779525.0
+   ],
+   [
+    "2023-12-31",
+    4000000000.0
+   ],
+   [
+    "2024-12-31",
+    4152982456.0
+   ],
+   [
+    "2025-12-31",
+    4924425492.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    -0.2791
+   ],
+   [
+    "2021-12-31",
+    0.0416
+   ],
+   [
+    "2022-12-31",
+    -0.0171
+   ],
+   [
+    "2023-12-31",
+    0.1409
+   ],
+   [
+    "2024-12-31",
+    0.0766
+   ],
+   [
+    "2025-12-31",
+    0.4458
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    -488403643.0
+   ],
+   [
+    "2021-12-31",
+    74038723.0
+   ],
+   [
+    "2022-12-31",
+    -28595167.0
+   ],
+   [
+    "2023-12-31",
+    247249766.0
+   ],
+   [
+    "2024-12-31",
+    135863390.0
+   ],
+   [
+    "2025-12-31",
+    781431020.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    201986973.0
+   ],
+   [
+    "2021-12-31",
+    177293393.0
+   ],
+   [
+    "2022-12-31",
+    358485729.0
+   ],
+   [
+    "2023-12-31",
+    249798364.0
+   ],
+   [
+    "2024-12-31",
+    139415205.0
+   ],
+   [
+    "2025-12-31",
+    115849325.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    909736186.0
+   ],
+   [
+    "2021-12-31",
+    1095685481.0
+   ],
+   [
+    "2022-12-31",
+    592176028.0
+   ],
+   [
+    "2023-12-31",
+    1016300016.0
+   ],
+   [
+    "2024-12-31",
+    1851458023.0
+   ],
+   [
+    "2025-12-31",
+    1646595216.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2020-12-31",
+    -345933824.0
+   ],
+   [
+    "2021-12-31",
+    200649320.0
+   ],
+   [
+    "2023-12-31",
+    597538614.0
+   ],
+   [
+    "2024-12-31",
+    615681789.0
+   ],
+   [
+    "2025-12-31",
+    1201040373.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    -1350425.0
+   ],
+   [
+    "2021-12-31",
+    63524348.0
+   ],
+   [
+    "2023-12-31",
+    108763477.0
+   ],
+   [
+    "2024-12-31",
+    300989664.0
+   ],
+   [
+    "2025-12-31",
+    221244279.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2020-12-31",
+    4692726246.0
+   ],
+   [
+    "2021-12-31",
+    5610733288.0
+   ],
+   [
+    "2023-12-31",
+    9242033315.0
+   ],
+   [
+    "2024-12-31",
+    7556094679.0
+   ],
+   [
+    "2025-12-31",
+    7848982812.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    64370250.0
+   ],
+   [
+    "2021-12-31",
+    80610207.0
+   ],
+   [
+    "2023-12-31",
+    175474678.0
+   ],
+   [
+    "2024-12-31",
+    156068714.0
+   ],
+   [
+    "2025-12-31",
+    149540376.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2022-12-31",
+    1752549394.0
+   ],
+   [
+    "2023-12-31",
+    1752549394.0
+   ],
+   [
+    "2024-12-31",
+    1752549394.0
+   ],
+   [
+    "2025-12-31",
+    1752549394.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

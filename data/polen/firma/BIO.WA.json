@@ -1,0 +1,606 @@
+{
+ "sym": "BIO.WA",
+ "isin": "PLBIOTN00029",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://bioton.com/wp-content/uploads/sprawozdania/__raporty/20180406_185214_1070293072_Sprawozdanie_finansowe_2017_skonsolidowane.pdf#page=28 PDF-S. 28 (Konzernabschluss 2017; explizit gewichtet verwaessert)",
+   "2017": "https://bioton.com/wp-content/uploads/sprawozdania/__raporty/20180406_185214_1070293072_Sprawozdanie_finansowe_2017_skonsolidowane.pdf#page=28 PDF-S. 28 (Konzernabschluss 2017; explizit gewichtet verwaessert)",
+   "2018": "https://bioton.com/wp-content/uploads/sprawozdania/__raporty/20190430_170958_0722382985_2018_Skonsolidowane_Sprawozdanie_Finansowe_GRUPA_BIOTON.pdf#page=35 PDF-S. 35 (Konzernabschluss 2018; explizit gewichtet verwaessert)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "bilanzsumme": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Restated im Vergleich 2022)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 5 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "bruttogewinn": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=14 PDF-S. 14 (Konzernlagebericht 2021; Vergleich 2020; kein Kontokorrent; GuV-Steueraufwand)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "eigenkapital": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Restated im Vergleich 2022)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 5 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "eps_verw": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "gewinn": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Zurechenbar den Mutteraktionaeren)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Zurechenbar den Mutteraktionaeren)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Zurechenbar den Mutteraktionaeren; 2275 Tsd. in Elternzeile und Gesamt)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Zurechenbar den Mutteraktionaeren)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Zurechenba)"
+  },
+  "liquide_mittel": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=12 PDF-S. 12 (Konzernlagebericht 2021; Vergleich 2020 Bilanz)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Restated im Vergleich 2022; Bilanzwert; CF-Endzeile widerspruechlich)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Bilanzwert; CF-Endzeile widerspruechlich)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 5 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "operativer_cf": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 6 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "operatives_ergebnis": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "schulden_kurz": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=14 PDF-S. 14 (Konzernlagebericht 2021; Vergleich 2020; kein Kontokorrent; GuV-Steueraufwand)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Restated im Vergleich 2022; Kredite/Darlehen/sonstige Schuldinstrument)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 5 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Kredite/Da)"
+  },
+  "schulden_lang": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=13 PDF-S. 13 (Konzernlagebericht 2021; Vergleich 2020; Kredite ohne Leasing)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Restated im Vergleich 2022; Kredite/Darlehen/sonstige Schuldinstrument)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 25 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 28 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Kredite/Darlehen/sonstige Schuldinstrumente, ohne Leasing)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 5 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Kredite/Da)"
+  },
+  "steuern": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=14 PDF-S. 14 (Konzernlagebericht 2021; Vergleich 2020; kein Kontokorrent; GuV-Steueraufwand)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Jahresabschluss 3777 Tsd.; Q4 2025 Vergleich 3778 Tsd.; Originaljahres)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "umsatz": {
+   "2020": "https://bioton.com/wp-content/uploads/sprawozdania/Management_Board_Report_2021_ENG.pdf#page=6 PDF-S. 6 (Konzernlagebericht 2021; Vergleich 2020, vor moeglichen spaeteren Restatements; Gewinn zurechenbar)",
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 24 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 26 (Konzernabschluss 2024 (geprueft; Vergleich 2023))",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 4 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen)"
+  },
+  "abschreibungen": {
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021))",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023); CF-Abschreibungen; Segmentwerte abweichend (2023: 34983, 2024: 36287, )",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023); CF-Abschreibungen; Segmentwerte abweichend (2023: 34983, 2024: 36287, )",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 6 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; CF-Abschre)"
+  },
+  "capex": {
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Cash-Ausgaben fuer Sachanlagen und immaterielle Vermoegenswerte)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 26 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Cash-Ausgaben fuer Sachanlagen und immaterielle Vermoegenswerte)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Cash-Ausgaben fuer Sachanlagen und immaterielle Vermoegenswerte)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 29 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Cash-Ausgaben fuer Sachanlagen und immaterielle Vermoegenswerte; 11183)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 6 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Cash-Ausga)"
+  },
+  "dividende_je_aktie": {
+   "2021": "https://pap-mediaroom.pl/sites/default/files/attachments/202206/DOC.20220630.42852286.Uchwaly_ZWZ_BIOTON_30.06.2022_1.pdf#page=6 S. 6 (Finaler HV-Beschluss; Gewinnjahr, nicht Zahlungsjahr; Gewinn zur Verlustdeckung bzw. Verlust auf Folgejahre; keine Bardi)",
+   "2024": "https://pap-mediaroom.pl/sites/default/files/attachments/202506/DOC.20250623.51867350.zal01_2025-06-23_Uchwaly_BIOTON_ZWZ.pdf#page=7 S. 7 (Finaler HV-Beschluss; Gewinnjahr, nicht Zahlungsjahr; Gewinn zur Verlustdeckung bzw. Verlust auf Folgejahre; keine Bardi)"
+  },
+  "ebitda": {
+   "2021": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf#page=29 PDF-S. 29 (Konzernabschluss 2022; Segmentnote; Gesamt fortgefuehrt; Tausenderdarstellung im englischen PDF mit ausgelassener Endnul)",
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 28 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Explizites EBITDA der Segmenttabelle; 2025 fortgefuehrte Aktivitaeten,)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 33 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Explizites EBITDA der Segmenttabelle; 2025 fortgefuehrte Aktivitaeten,)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 32 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Explizites EBITDA der Segmenttabelle; 2025 fortgefuehrte Aktivitaeten,)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 13 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Explizites)"
+  },
+  "dividenden_gezahlt": {
+   "2022": "https://bioton.com/wp-content/uploads/sprawozdania/consolidated-fs-bioton-group-eng.pdf PDF-S. 45 (Konzernabschluss 2022 (geprueft; Vergleich 2021); Keine Zahlung im Kalender-/Geschaeftsjahr explizit angegeben; nicht mi)",
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/Individual_FS_BiotonSA_2023_ENG.pdf S. 44 (Einzelabschluss Muttergesellschaft 2023; Keine Zahlung im Kalender-/Geschaeftsjahr explizit angegeben; nicht mit Gewinnj)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 52 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Keine Zahlung im Kalender-/Geschaeftsjahr explizit angegeben; nicht mi)"
+  },
+  "zinsaufwand": {
+   "2023": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 40 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Zinsaufwand laut Finanzkostennote; nicht gezahlte Zinsen)",
+   "2024": "https://bioton.com/wp-content/uploads/sprawozdania/ssf-bioton-group-2024.pdf S. 40 (Konzernabschluss 2024 (geprueft; Vergleich 2023); Zinsaufwand laut Finanzkostennote; nicht gezahlte Zinsen)",
+   "2025": "https://pap-mediaroom.pl/sites/default/files/attachments/202602/DOC.20260227.53629375.zal01_Skrocone_Skonsolidowane_SF_Grupa_Bioton_Q4.2025.pdf S. 18 (Offizieller ESPI-Q4-Bericht 27.02.2026, Gesamtjahr 2025, ungeprueft; Abgleich mit ESEF-Jahresabschluss offen; Zinsaufwan)"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    85864200.0
+   ],
+   [
+    "2017-12-31",
+    85864200.0
+   ],
+   [
+    "2018-12-31",
+    85864200.0
+   ],
+   [
+    "2021-12-31",
+    85864200.0
+   ],
+   [
+    "2022-12-31",
+    85864200.0
+   ],
+   [
+    "2023-12-31",
+    85864200.0
+   ],
+   [
+    "2024-12-31",
+    85864200.0
+   ],
+   [
+    "2025-12-31",
+    85864200.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2020-12-31",
+    190167555.0
+   ],
+   [
+    "2021-12-31",
+    184499772.0
+   ],
+   [
+    "2022-12-31",
+    173116989.0
+   ],
+   [
+    "2023-12-31",
+    189474363.0
+   ],
+   [
+    "2024-12-31",
+    185763275.0
+   ],
+   [
+    "2025-12-31",
+    181132907.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2020-12-31",
+    23564688.0
+   ],
+   [
+    "2021-12-31",
+    17039202.0
+   ],
+   [
+    "2022-12-31",
+    20432740.0
+   ],
+   [
+    "2023-12-31",
+    16039971.0
+   ],
+   [
+    "2024-12-31",
+    15059005.0
+   ],
+   [
+    "2025-12-31",
+    21651984.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2020-12-31",
+    135896002.0
+   ],
+   [
+    "2021-12-31",
+    131504710.0
+   ],
+   [
+    "2022-12-31",
+    129477867.0
+   ],
+   [
+    "2023-12-31",
+    139729923.0
+   ],
+   [
+    "2024-12-31",
+    138139883.0
+   ],
+   [
+    "2025-12-31",
+    140717839.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2020-12-31",
+    0.09
+   ],
+   [
+    "2021-12-31",
+    0.0066
+   ],
+   [
+    "2022-12-31",
+    0.0043
+   ],
+   [
+    "2023-12-31",
+    0.0066
+   ],
+   [
+    "2024-12-31",
+    -0.0418
+   ],
+   [
+    "2025-12-31",
+    0.0093
+   ]
+  ],
+  "gewinn": [
+   [
+    "2020-12-31",
+    7634402.0
+   ],
+   [
+    "2021-12-31",
+    631301.0
+   ],
+   [
+    "2022-12-31",
+    303237.0
+   ],
+   [
+    "2023-12-31",
+    500884.0
+   ],
+   [
+    "2024-12-31",
+    -3636494.0
+   ],
+   [
+    "2025-12-31",
+    800300.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2020-12-31",
+    4877295.0
+   ],
+   [
+    "2021-12-31",
+    1926733.0
+   ],
+   [
+    "2022-12-31",
+    1995172.0
+   ],
+   [
+    "2023-12-31",
+    894804.0
+   ],
+   [
+    "2024-12-31",
+    1628772.0
+   ],
+   [
+    "2025-12-31",
+    1962331.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2020-12-31",
+    9441495.0
+   ],
+   [
+    "2021-12-31",
+    1209591.0
+   ],
+   [
+    "2022-12-31",
+    11967717.0
+   ],
+   [
+    "2023-12-31",
+    8724196.0
+   ],
+   [
+    "2024-12-31",
+    8436536.0
+   ],
+   [
+    "2025-12-31",
+    5335336.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2020-12-31",
+    10933940.0
+   ],
+   [
+    "2021-12-31",
+    3141608.0
+   ],
+   [
+    "2022-12-31",
+    4536388.0
+   ],
+   [
+    "2023-12-31",
+    3367485.0
+   ],
+   [
+    "2024-12-31",
+    -1325887.0
+   ],
+   [
+    "2025-12-31",
+    3142942.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2020-12-31",
+    15567910.0
+   ],
+   [
+    "2021-12-31",
+    17103483.0
+   ],
+   [
+    "2022-12-31",
+    11816783.0
+   ],
+   [
+    "2023-12-31",
+    12179283.0
+   ],
+   [
+    "2024-12-31",
+    8645146.0
+   ],
+   [
+    "2025-12-31",
+    7617626.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2020-12-31",
+    7018883.0
+   ],
+   [
+    "2021-12-31",
+    3492136.0
+   ],
+   [
+    "2022-12-31",
+    1454880.0
+   ],
+   [
+    "2023-12-31",
+    392211.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    1723051.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2020-12-31",
+    1731020.0
+   ],
+   [
+    "2021-12-31",
+    1193601.0
+   ],
+   [
+    "2022-12-31",
+    753504.0
+   ],
+   [
+    "2023-12-31",
+    1091818.0
+   ],
+   [
+    "2024-12-31",
+    877190.0
+   ],
+   [
+    "2025-12-31",
+    1046783.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2020-12-31",
+    49918003.0
+   ],
+   [
+    "2021-12-31",
+    35712512.0
+   ],
+   [
+    "2022-12-31",
+    49755377.0
+   ],
+   [
+    "2023-12-31",
+    39990613.0
+   ],
+   [
+    "2024-12-31",
+    48251941.0
+   ],
+   [
+    "2025-12-31",
+    66637692.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2021-12-31",
+    6930287.0
+   ],
+   [
+    "2022-12-31",
+    7341489.0
+   ],
+   [
+    "2023-12-31",
+    7702392.0
+   ],
+   [
+    "2024-12-31",
+    8426549.0
+   ],
+   [
+    "2025-12-31",
+    9072667.0
+   ]
+  ],
+  "capex": [
+   [
+    "2021-12-31",
+    2823986.0
+   ],
+   [
+    "2022-12-31",
+    6311850.0
+   ],
+   [
+    "2023-12-31",
+    9723983.0
+   ],
+   [
+    "2024-12-31",
+    2597197.0
+   ],
+   [
+    "2025-12-31",
+    3081853.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2021-12-31",
+    10071895.0
+   ],
+   [
+    "2022-12-31",
+    11877877.0
+   ],
+   [
+    "2023-12-31",
+    11069656.0
+   ],
+   [
+    "2024-12-31",
+    7101591.0
+   ],
+   [
+    "2025-12-31",
+    12096024.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2023-12-31",
+    1814853.0
+   ],
+   [
+    "2024-12-31",
+    1749038.0
+   ],
+   [
+    "2025-12-31",
+    1196087.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

@@ -1,0 +1,470 @@
+{
+ "sym": "BHW.WA",
+ "isin": "PLBH00000012",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://www.citibank.pl/poland/homepage/raport_roczny_2017/english/files/skons_sprawozdanie_finansowe_2017_en.pdf 7 (Konzern-GuV 2017; fin_operatives_ergebnis ist kein Industrie-EBIT. Vergleichsspalte Vorjahr. Keine verwaessernden Instru)",
+   "2017": "https://www.citibank.pl/poland/homepage/raport_roczny_2017/english/files/skons_sprawozdanie_finansowe_2017_en.pdf 7 (Konzern-GuV 2017; fin_operatives_ergebnis ist kein Industrie-EBIT. Keine verwaessernden Instrumente laut EPS-Anhang; gew)",
+   "2018": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. )",
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT. Keine verwaessernden Instr)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Keine verwaessernden Instrume)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Keine verwaessernden Instrumente laut EPS-Anhang; gewic)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Keine verwaessernden Instr)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Keine verwaessernden Instrumente laut EPS-Anhang; ge)"
+  },
+  "abschreibungen": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwan)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwandsb)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwan)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)"
+  },
+  "bilanzsumme": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 21 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 9 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet. Vergleichsspalte Vorjahr.)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 9 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 8 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet. Vergleichsspalte Vorjahr. Restated laut Bericht 202)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 8 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2025": "https://www.citibank.pl/poland/files/26_q1en.pdf 7 (Offizieller Konzernzwischenbericht Q1 2026, Vergleich 31.12.2025; IFRS5 Verbindlichkeiten der Veraeusserungsgruppe separ)"
+  },
+  "capex_immateriell": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 23 (Konzern-Cashflow. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)"
+  },
+  "capex_sachanlagen": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 23 (Konzern-Cashflow. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 24 (Konzern-Cashflow; Zahlungsjahr; Cash and cash equivalents am Jahresende. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2024": "https://www.citihandlowy.pl/en-us/about-us/investor-relations.html HTML: dividend history (Explizite Ausschuettung der Mutter im Zahlungsjahr fuer GJ 2023; Konzern-Cashflow noch abzugleichen.)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 21 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 9 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet. Vergleichsspalte Vorjahr.)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 9 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 8 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet. Vergleichsspalte Vorjahr. Restated laut Bericht 202)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 8 (Konzernbilanz; Kundeneinlagen separat; keine Fristigkeit abgeleitet.)",
+   "2025": "https://www.citibank.pl/poland/files/26_q1en.pdf 7 (Offizieller Konzernzwischenbericht Q1 2026, Vergleich 31.12.2025; IFRS5 Verbindlichkeiten der Veraeusserungsgruppe separ)"
+  },
+  "eps_verw": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr.)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr.)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT.)"
+  },
+  "gewinn": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr.)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr.)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT.)"
+  },
+  "liquide_mittel": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 24 (Konzern-Cashflow; Zahlungsjahr; Cash and cash equivalents am Jahresende.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)"
+  },
+  "operativer_cf": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 23 (Konzern-Cashflow.)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)"
+  },
+  "steuern": {
+   "2019": "https://www.citibank.pl/poland/homepage/raport_roczny_2019/english/files/annual_report_2019_eng.pdf 19 (Konzern-GuV; ab 2019 Handlowy-Inwestycje vollkonsolidiert; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwan)",
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwandsb)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwan)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)"
+  },
+  "capex": {
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 11 (Konzern-Cashflow; Capex = explizite Summe der Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anla)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 10 (Konzern-Cashflow; Capex = explizite Investitionsauszahlungen ausschliesslich Sachanlagen und immaterielle Anlagen; Divid)"
+  },
+  "dividende_je_aktie": {
+   "2020": "https://www.citihandlowy.pl/en-us/about-us/investor-relations.html HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. Endgueltige HV-Beschluesse fuer fruehere Jahre nicht separat geo)",
+   "2021": "https://www.citihandlowy.pl/en-us/about-us/investor-relations.html HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. Endgueltige HV-Beschluesse fuer fruehere Jahre nicht separat geo)",
+   "2022": "https://www.citihandlowy.pl/en-us/about-us/investor-relations.html HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. Endgueltige HV-Beschluesse fuer fruehere Jahre nicht separat geo)",
+   "2023": "https://www.citihandlowy.pl/en-us/about-us/investor-relations.html HTML: dividend history (Gewinnjahr, nicht Zahlungsjahr; offizielle IR-Historie. Endgueltige HV-Beschluesse fuer fruehere Jahre nicht separat geo)",
+   "2024": "https://www.citibank.pl/poland/files/current-report-2025-22.pdf 1 (HV-Beschluss 27.06.2025; Gewinnjahr 2024; Zahlung 14.07.2025.)"
+  },
+  "zinsaufwand": {
+   "2020": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwandsb)",
+   "2021": "https://www.citibank.pl/poland/homepage/raport_roczny_2021/english/files/financial_statements_of_the_group_2021.pdf 7 (Konzern-GuV; EPS-Anhang S.57; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)",
+   "2022": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Vergleichsspalte Vorjahr. Positiver Ausgaben-/Aufwan)",
+   "2023": "https://www.citibank.pl/poland/homepage/raport_roczny_2023/english/files/financial_statements_of_the_group_2023.pdf 6 (Konzern-GuV; EPS-Anhang Note 15; fin_operatives_ergebnis kein EBIT. Positiver Ausgaben-/Aufwandsbetrag.)"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    130659600.0
+   ],
+   [
+    "2017-12-31",
+    130659600.0
+   ],
+   [
+    "2018-12-31",
+    130659600.0
+   ],
+   [
+    "2019-12-31",
+    130659600.0
+   ],
+   [
+    "2020-12-31",
+    130659600.0
+   ],
+   [
+    "2021-12-31",
+    130659600.0
+   ],
+   [
+    "2022-12-31",
+    130659600.0
+   ],
+   [
+    "2023-12-31",
+    130659600.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    20127192.0
+   ],
+   [
+    "2020-12-31",
+    24004476.0
+   ],
+   [
+    "2021-12-31",
+    24496960.0
+   ],
+   [
+    "2022-12-31",
+    21983281.0
+   ],
+   [
+    "2023-12-31",
+    24446463.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    12210708279.0
+   ],
+   [
+    "2020-12-31",
+    13365251661.0
+   ],
+   [
+    "2021-12-31",
+    13457497661.0
+   ],
+   [
+    "2022-12-31",
+    14912280379.0
+   ],
+   [
+    "2023-12-31",
+    16912667358.0
+   ],
+   [
+    "2025-12-31",
+    18680172708.0
+   ]
+  ],
+  "capex_immateriell": [
+   [
+    "2019-12-31",
+    16289253.0
+   ],
+   [
+    "2020-12-31",
+    20354503.0
+   ],
+   [
+    "2021-12-31",
+    13189845.0
+   ],
+   [
+    "2022-12-31",
+    17856828.0
+   ],
+   [
+    "2023-12-31",
+    19473066.0
+   ]
+  ],
+  "capex_sachanlagen": [
+   [
+    "2019-12-31",
+    7220510.0
+   ],
+   [
+    "2020-12-31",
+    6511523.0
+   ],
+   [
+    "2021-12-31",
+    5601752.0
+   ],
+   [
+    "2022-12-31",
+    12613243.0
+   ],
+   [
+    "2023-12-31",
+    26668848.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    113706455.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    34345206.0
+   ],
+   [
+    "2022-12-31",
+    152516376.0
+   ],
+   [
+    "2023-12-31",
+    258904851.0
+   ],
+   [
+    "2024-12-31",
+    337900520.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    1661965561.0
+   ],
+   [
+    "2020-12-31",
+    1662602145.0
+   ],
+   [
+    "2021-12-31",
+    1606168287.0
+   ],
+   [
+    "2022-12-31",
+    1700616348.0
+   ],
+   [
+    "2023-12-31",
+    2242076507.0
+   ],
+   [
+    "2025-12-31",
+    2379129827.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    0.854
+   ],
+   [
+    "2020-12-31",
+    0.2971
+   ],
+   [
+    "2021-12-31",
+    1.2026
+   ],
+   [
+    "2022-12-31",
+    2.5245
+   ],
+   [
+    "2023-12-31",
+    3.8023
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    111718610.0
+   ],
+   [
+    "2020-12-31",
+    38801081.0
+   ],
+   [
+    "2021-12-31",
+    157160990.0
+   ],
+   [
+    "2022-12-31",
+    329843114.0
+   ],
+   [
+    "2023-12-31",
+    496777840.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    891951936.0
+   ],
+   [
+    "2020-12-31",
+    991214334.0
+   ],
+   [
+    "2021-12-31",
+    1428475059.0
+   ],
+   [
+    "2022-12-31",
+    143423133.0
+   ],
+   [
+    "2023-12-31",
+    286178822.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    -722463561.0
+   ],
+   [
+    "2020-12-31",
+    188383812.0
+   ],
+   [
+    "2021-12-31",
+    492381604.0
+   ],
+   [
+    "2022-12-31",
+    -1074965513.0
+   ],
+   [
+    "2023-12-31",
+    313739917.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    41434107.0
+   ],
+   [
+    "2020-12-31",
+    32608708.0
+   ],
+   [
+    "2021-12-31",
+    51141043.0
+   ],
+   [
+    "2022-12-31",
+    95816855.0
+   ],
+   [
+    "2023-12-31",
+    133042611.0
+   ]
+  ],
+  "capex": [
+   [
+    "2020-12-31",
+    26866027.0
+   ],
+   [
+    "2021-12-31",
+    18791597.0
+   ],
+   [
+    "2022-12-31",
+    30470071.0
+   ],
+   [
+    "2023-12-31",
+    46141914.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2020-12-31",
+    0.2701
+   ],
+   [
+    "2021-12-31",
+    1.1982
+   ],
+   [
+    "2022-12-31",
+    1.9206
+   ],
+   [
+    "2023-12-31",
+    2.4549
+   ],
+   [
+    "2024-12-31",
+    2.3898
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2020-12-31",
+    26379423.0
+   ],
+   [
+    "2021-12-31",
+    7926962.0
+   ],
+   [
+    "2022-12-31",
+    126315948.0
+   ],
+   [
+    "2023-12-31",
+    246783448.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

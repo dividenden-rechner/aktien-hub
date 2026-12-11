@@ -1,0 +1,541 @@
+{
+ "sym": "KGH.WA",
+ "isin": "PLKGHM000017",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "abschreibungen": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=7 S. 6 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Erfolgswirksame D&A ohne Impairment)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; visuell geprueft. Erfolgswirksame D&A ohne Impairment)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=7 S. 6 (Konzernabschluss 2022; visuell geprueft. Erfolgswirksame D&A ohne Impairment)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=7 S. 6 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Erfolgswirksame D&A ohne Impairment)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=7 S. 6 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Erfolgswirksame D&A ohne Impairment)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=7 S. 6 (Konzernabschluss 2025; visuell geprueft. Erfolgswirksame D&A ohne Impairment)"
+  },
+  "bilanzsumme": {
+   "2019": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. )",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. )",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; visuell geprueft. )",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=8 S. 7 (Konzernabschluss 2022; visuell geprueft. )",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=9 S. 8 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. )",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. )",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; visuell geprueft. )"
+  },
+  "bruttogewinn": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=5 S. 4 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. )",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. )",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. )",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. )",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. )",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. )"
+  },
+  "capex": {
+   "2019": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. Explizite Cash-Ausgaben Sachanlagen und immaterielle An)",
+   "2020": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. Explizite Cash-Ausgaben Sachanlagen und immaterielle An)",
+   "2021": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. Explizite Cash-Ausgaben Sachanlagen und immaterielle An)",
+   "2022": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. Explizite Cash-Ausgaben Sachanlagen und immaterielle An)",
+   "2023": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. Explizite Cash-Ausgaben Sachanlagen und immaterielle An)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=34 S. 33 (Konzernabschluss 2025; Original bzw. Vergleich 2024; PDF visuell geprueft. Explizite Ausgaben Sachanlagen und immateriel)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=34 S. 33 (Konzernabschluss 2025; Original bzw. Vergleich 2024; PDF visuell geprueft. Explizite Ausgaben Sachanlagen und immateriel)"
+  },
+  "eigenkapital": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=8 S. 7 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Gesamt inkl. Minderheiten)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; visuell geprueft. Gesamt inkl. Minderheiten)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=8 S. 7 (Konzernabschluss 2022; visuell geprueft. Gesamt inkl. Minderheiten)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=9 S. 8 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Gesamt inkl. Minderheiten)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Gesamt inkl. Minderheiten)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; visuell geprueft. Gesamt inkl. Minderheiten)"
+  },
+  "eps_verw": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=5 S. 4 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Basic/diluted EPS)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. Basic/diluted EPS)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. Basic/diluted EPS)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Basic/diluted EPS)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Basic/diluted EPS)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. Basic/diluted EPS)"
+  },
+  "gewinn": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=5 S. 4 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Anteil der Mutteraktionaere)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. Anteil der Mutteraktionaere)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. Anteil der Mutteraktionaere)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Anteil der Mutteraktionaere)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Anteil der Mutteraktionaere)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. Anteil der Mutteraktionaere)"
+  },
+  "liquide_mittel": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=8 S. 7 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Bilanz Cash and cash equivalents)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=8 S. 8 (Konzernabschluss 2021; visuell geprueft. Bilanz Cash and cash equivalents; 20 Mio in disposal group separat)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=8 S. 7 (Konzernabschluss 2022; visuell geprueft. Bilanz Cash and cash equivalents)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=9 S. 8 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Bilanz Cash and cash equivalents)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Bilanz Cash and cash equivalents)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=9 S. 8 (Konzernabschluss 2025; visuell geprueft. Bilanz Cash and cash equivalents)"
+  },
+  "operativer_cf": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=7 S. 6 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. )",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; visuell geprueft. )",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=7 S. 6 (Konzernabschluss 2022; visuell geprueft. )",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=7 S. 6 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. )",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=7 S. 6 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. )",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=7 S. 6 (Konzernabschluss 2025; visuell geprueft. )"
+  },
+  "steuern": {
+   "2019": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2019.pdf#page=5 S. 4 (Konzernabschluss 2019; Original bzw. Vergleich 2018; IFRS 16 ab 2019, Vergleich 2018 nicht angepasst; spaetere Restateme)",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Ertragsteueraufwand)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. Ertragsteueraufwand)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. Ertragsteueraufwand)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Ertragsteueraufwand)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Ertragsteueraufwand)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. Ertragsteueraufwand)"
+  },
+  "umsatz": {
+   "2019": "https://kghm.com/sites/default/files/2024-10/MBs%20report%20on%20activities%20in%202023.pdf#page=5 S. 5 (Konzern-Lagebericht 2023, historische Tabelle; visuell geprueft. )",
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. )",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. )",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. )",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. )",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. )",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. )"
+  },
+  "aktien_verw": {
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Or)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=5 S. 5 (Konzernabschluss 2021; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Original in Mio St)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=5 S. 4 (Konzernabschluss 2022; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Original in Mio St)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=5 S. 4 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Or)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Or)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=5 S. 4 (Konzernabschluss 2025; visuell geprueft. Gewichtete Stammaktien 200 Mio; basic/diluted EPS identisch; Original in Mio St)"
+  },
+  "dividenden_gezahlt": {
+   "2020": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; Vergleichsjahr; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)",
+   "2021": "https://kghm.com/sites/default/files/consolidated_financial_statements_for_2021.pdf#page=7 S. 7 (Konzernabschluss 2021; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)",
+   "2022": "https://kghm.com/sites/default/files/document-attachments/consolidated_financial_statements_for_2022.pdf#page=7 S. 6 (Konzernabschluss 2022; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)",
+   "2023": "https://kghm.com/sites/default/files/2025-03/Consolidated%20Financial%20Statements%20for%202024.pdf#page=8 S. 7 (Konzernabschluss 2024; Vergleichsjahr; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=8 S. 7 (Konzernabschluss 2025; Vergleichsjahr; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)",
+   "2025": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=8 S. 7 (Konzernabschluss 2025; visuell geprueft. CF, Zahlungen an Mutteraktionaere im Zahlungsjahr)"
+  },
+  "dividende_je_aktie": {
+   "2021": "https://kghm.com/en/dividend-2021 HTML (Gewinnjahr; HV-Beschlussmeldung; Zahltag 2022-07-14)",
+   "2022": "https://kghm.com/en/dividend-2022 HTML (Gewinnjahr; HV-Beschlussmeldung; Zahltag 2023-08-10)",
+   "2023": "https://kghm.com/en/dividend-2023 HTML (Gewinnjahr; HV-Beschlussmeldung; Zahltag 2024-07-16; aus Gewinnen frueherer Jahre finanziert; formell GJ2023 laut Note 1)",
+   "2024": "https://kghm.com/sites/default/files/2026-03/Consolidated%20Financial%20Statements%20for%202025.pdf#page=152 S. 151 (Beschluss 6/2025 vom 18.06.2025: gesamter Gewinn Ruecklage; keine Dividende, Note 12.2 visuell geprueft)",
+   "2025": "https://kghm.com/en/dividend-2025 HTML (Gewinnjahr; HV-Beschlussmeldung; Zahltag 2026-07-09)"
+  }
+ },
+ "k": {
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    446759026.0
+   ],
+   [
+    "2020-12-31",
+    441813987.0
+   ],
+   [
+    "2021-12-31",
+    465042038.0
+   ],
+   [
+    "2022-12-31",
+    477795361.0
+   ],
+   [
+    "2023-12-31",
+    508810515.0
+   ],
+   [
+    "2024-12-31",
+    465883692.0
+   ],
+   [
+    "2025-12-31",
+    558063928.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    9257893253.0
+   ],
+   [
+    "2020-12-31",
+    9382196197.0
+   ],
+   [
+    "2021-12-31",
+    10447693011.0
+   ],
+   [
+    "2022-12-31",
+    11417706375.0
+   ],
+   [
+    "2023-12-31",
+    11840765065.0
+   ],
+   [
+    "2024-12-31",
+    12606315789.0
+   ],
+   [
+    "2025-12-31",
+    13797678275.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2019-12-31",
+    920509743.0
+   ],
+   [
+    "2020-12-31",
+    1046804305.0
+   ],
+   [
+    "2021-12-31",
+    1374316415.0
+   ],
+   [
+    "2022-12-31",
+    1345680011.0
+   ],
+   [
+    "2023-12-31",
+    123294629.0
+   ],
+   [
+    "2024-12-31",
+    1386967801.0
+   ],
+   [
+    "2025-12-31",
+    1471816953.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    752044361.0
+   ],
+   [
+    "2020-12-31",
+    778069767.0
+   ],
+   [
+    "2021-12-31",
+    852102463.0
+   ],
+   [
+    "2022-12-31",
+    878767885.0
+   ],
+   [
+    "2023-12-31",
+    1051527053.0
+   ],
+   [
+    "2024-12-31",
+    1359795124.0
+   ],
+   [
+    "2025-12-31",
+    1301756052.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    4745818455.0
+   ],
+   [
+    "2020-12-31",
+    4623330482.0
+   ],
+   [
+    "2021-12-31",
+    5903543692.0
+   ],
+   [
+    "2022-12-31",
+    6867629465.0
+   ],
+   [
+    "2023-12-31",
+    6597534278.0
+   ],
+   [
+    "2024-12-31",
+    7265029240.0
+   ],
+   [
+    "2025-12-31",
+    7793887704.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    1.6544
+   ],
+   [
+    "2020-12-31",
+    2.0256
+   ],
+   [
+    "2021-12-31",
+    6.7423
+   ],
+   [
+    "2022-12-31",
+    5.0916
+   ],
+   [
+    "2023-12-31",
+    -4.0709
+   ],
+   [
+    "2024-12-31",
+    3.3304
+   ],
+   [
+    "2025-12-31",
+    4.3494
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    330648217.0
+   ],
+   [
+    "2020-12-31",
+    405127446.0
+   ],
+   [
+    "2021-12-31",
+    1348468577.0
+   ],
+   [
+    "2022-12-31",
+    1018329371.0
+   ],
+   [
+    "2023-12-31",
+    -814184892.0
+   ],
+   [
+    "2024-12-31",
+    666078978.0
+   ],
+   [
+    "2025-12-31",
+    869645690.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    238676940.0
+   ],
+   [
+    "2020-12-31",
+    553106564.0
+   ],
+   [
+    "2021-12-31",
+    409841415.0
+   ],
+   [
+    "2022-12-31",
+    256366433.0
+   ],
+   [
+    "2023-12-31",
+    398432999.0
+   ],
+   [
+    "2024-12-31",
+    167251462.0
+   ],
+   [
+    "2025-12-31",
+    104951433.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    1174603939.0
+   ],
+   [
+    "2020-12-31",
+    1273000463.0
+   ],
+   [
+    "2021-12-31",
+    934465066.0
+   ],
+   [
+    "2022-12-31",
+    525809633.0
+   ],
+   [
+    "2023-12-31",
+    1332242504.0
+   ],
+   [
+    "2024-12-31",
+    1089229569.0
+   ],
+   [
+    "2025-12-31",
+    951727789.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    163113582.0
+   ],
+   [
+    "2020-12-31",
+    215842900.0
+   ],
+   [
+    "2021-12-31",
+    365593576.0
+   ],
+   [
+    "2022-12-31",
+    365975455.0
+   ],
+   [
+    "2023-12-31",
+    20035377.0
+   ],
+   [
+    "2024-12-31",
+    403642003.0
+   ],
+   [
+    "2025-12-31",
+    405929003.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    5287346536.0
+   ],
+   [
+    "2020-12-31",
+    5318873220.0
+   ],
+   [
+    "2021-12-31",
+    6528331545.0
+   ],
+   [
+    "2022-12-31",
+    7222840362.0
+   ],
+   [
+    "2023-12-31",
+    7368395287.0
+   ],
+   [
+    "2024-12-31",
+    8202897312.0
+   ],
+   [
+    "2025-12-31",
+    8577579377.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2020-12-31",
+    200000000.0
+   ],
+   [
+    "2021-12-31",
+    200000000.0
+   ],
+   [
+    "2022-12-31",
+    200000000.0
+   ],
+   [
+    "2023-12-31",
+    200000000.0
+   ],
+   [
+    "2024-12-31",
+    200000000.0
+   ],
+   [
+    "2025-12-31",
+    200000000.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    65714843.0
+   ],
+   [
+    "2022-12-31",
+    128038060.0
+   ],
+   [
+    "2023-12-31",
+    44033796.0
+   ],
+   [
+    "2024-12-31",
+    69673533.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2021-12-31",
+    0.6571
+   ],
+   [
+    "2022-12-31",
+    0.2134
+   ],
+   [
+    "2023-12-31",
+    0.3303
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.3538
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

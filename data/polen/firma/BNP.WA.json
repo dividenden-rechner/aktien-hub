@@ -1,0 +1,507 @@
+{
+ "sym": "BNP.WA",
+ "isin": "PLBGZ0000010",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2016": "https://www.bnpparibas.pl/_fileserver/item/1511990 46 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. Keine Verwaesserung laut Anhang.)",
+   "2017": "https://www.bnpparibas.pl/_fileserver/item/1511990 46 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. Keine Verwaesserung laut Anhang.)",
+   "2018": "https://www.bnpparibas.pl/_fileserver/item/1523838 43 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. Keine Verwaesserung laut Anhang.)",
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 43 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. Keine Verwaesserung laut Anhang.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 44 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. )",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 44 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. )",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 56 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. )",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 56 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. )",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 52 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang. )",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 52 (Konzern; Gewichtete verwaesserte Aktienzahl laut EPS-Anhang.  2025 wie explizit berichtet; Abgleich mit Jahresendbestand)"
+  },
+  "abschreibungen": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 6 (Konzern; GuV-Abschreibungen. CF weist 454148 Tsd aus; GuV 454147 Tsd verwendet.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; GuV-Abschreibungen. Vergleich 2020 in Bericht 2021 restated.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; GuV-Abschreibungen.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; GuV-Abschreibungen.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; GuV-Abschreibungen.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; GuV-Abschreibungen. Vergleich 2024 in Bericht 2025; Darstellung angepasst (Anhang 2.4).)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; GuV-Abschreibungen.)"
+  },
+  "bilanzsumme": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet. Restated Eroeffnungsbilanz 01.01.2022 laut Bericht 2023; entspricht 3)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet. Restated Vergleich 2022 laut Bericht 2023.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)"
+  },
+  "capex": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 11 (Konzern; Explizite gemeinsame Cashflow-Zeile Erwerb Sachanlagen und immaterielle Vermoegenswerte; positiver Ausgabenbetr)"
+  },
+  "eigenkapital": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet. Restated Eroeffnungsbilanz 01.01.2022 laut Bericht 2023; entspricht 3)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet. Restated Vergleich 2022 laut Bericht 2023.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 8 (Konzern; Bilanzwert; keine Fristigkeit abgeleitet.)"
+  },
+  "eps_verw": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 6 (Konzern; GuV, explizit ausgewiesen.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; GuV, explizit ausgewiesen. Vergleich 2020 in Bericht 2021 restated.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; GuV, explizit ausgewiesen.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; GuV, explizit ausgewiesen.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; GuV, explizit ausgewiesen.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; GuV, explizit ausgewiesen. Vergleich 2024 in Bericht 2025; Darstellung angepasst (Anhang 2.4).)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; GuV, explizit ausgewiesen.)"
+  },
+  "gewinn": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 6 (Konzern; Den Anteilseignern der Mutter zurechenbar.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Den Anteilseignern der Mutter zurechenbar. Vergleich 2020 in Bericht 2021 restated.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Den Anteilseignern der Mutter zurechenbar.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Den Anteilseignern der Mutter zurechenbar.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Den Anteilseignern der Mutter zurechenbar.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Den Anteilseignern der Mutter zurechenbar. Vergleich 2024 in Bericht 2025; Darstellung angepasst (Anhang 2.4).)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Den Anteilseignern der Mutter zurechenbar.)"
+  },
+  "liquide_mittel": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 11 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 11 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 11 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 11 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank. Vergleich 2022 restated)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 11 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 12 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 12 (Konzern; Cash und Cash Equivalents gemaess Cashflow-Rechnung, nicht nur Bilanzzeile Zentralbank.)"
+  },
+  "operativer_cf": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 10 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 10 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 10 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 10 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet. Vergleich 2022 restated in Bericht 2023.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 10 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 11 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 11 (Konzern; Cashflow aus operativer Taetigkeit, wie berichtet.)"
+  },
+  "steuern": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 6 (Konzern; Positiver Steueraufwand.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Positiver Steueraufwand. Vergleich 2020 in Bericht 2021 restated.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Positiver Steueraufwand.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Positiver Steueraufwand.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Positiver Steueraufwand.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Positiver Steueraufwand. Vergleich 2024 in Bericht 2025; Darstellung angepasst (Anhang 2.4).)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Positiver Steueraufwand.)"
+  },
+  "zinsaufwand": {
+   "2019": "https://www.bnpparibas.pl/_fileserver/item/1523838 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft.)",
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft. Vergleich 2020 in Bericht 2021 restated.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1536868 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1544153 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft. Vergleich 2024 in Bericht 2025; Darstellung angepasst (Anhang 2.4).)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 6 (Konzern; Positiver Aufwand, inklusive Bankgeschaeft.)"
+  },
+  "dividende_je_aktie": {
+   "2020": "https://www.bnpparibas.pl/_fileserver/item/1536868 84 (Konzern; Gewinnjahr, nicht Zahlungsjahr. Keine Dividende fuer GJ2020.)",
+   "2021": "https://www.bnpparibas.pl/_fileserver/item/1538505 6 (Konzern; Gewinnjahr, nicht Zahlungsjahr. HV 27.06.2022 Beschluss 6; gesamter Gewinn in Ruecklage.)",
+   "2022": "https://www.bnpparibas.pl/_fileserver/item/1544153 97 (Konzern; Gewinnjahr, nicht Zahlungsjahr. Gewinn 2022 vollstaendig Ruecklage laut Anhang 49.)",
+   "2023": "https://www.bnpparibas.pl/_fileserver/item/1549875 1 (Konzern; Gewinnjahr, nicht Zahlungsjahr. Zahlung 10.05.2024.)",
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1549875 1 (Konzern; Gewinnjahr, nicht Zahlungsjahr. Zahlung 09.05.2025.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1549875 1 (Konzern; Gewinnjahr, nicht Zahlungsjahr. Zahlung 11.05.2026.)"
+  },
+  "dividenden_gezahlt": {
+   "2024": "https://www.bnpparibas.pl/_fileserver/item/1550685 12 (Konzern; Cashflow: ausgezahlte Dividenden im Zahlungsjahr, positiver Betrag.)",
+   "2025": "https://www.bnpparibas.pl/_fileserver/item/1550685 12 (Konzern; Cashflow: ausgezahlte Dividenden im Zahlungsjahr, positiver Betrag.)"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2016-12-31",
+    84238318.0
+   ],
+   [
+    "2017-12-31",
+    84238318.0
+   ],
+   [
+    "2018-12-31",
+    99342968.0
+   ],
+   [
+    "2019-12-31",
+    147418918.0
+   ],
+   [
+    "2020-12-31",
+    147547562.0
+   ],
+   [
+    "2021-12-31",
+    147618931.0
+   ],
+   [
+    "2022-12-31",
+    147696660.0
+   ],
+   [
+    "2023-12-31",
+    147799532.0
+   ],
+   [
+    "2024-12-31",
+    147916224.0
+   ],
+   [
+    "2025-12-31",
+    148576428.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    105674100.0
+   ],
+   [
+    "2020-12-31",
+    82816603.0
+   ],
+   [
+    "2021-12-31",
+    87521875.0
+   ],
+   [
+    "2022-12-31",
+    87865905.0
+   ],
+   [
+    "2023-12-31",
+    100559100.0
+   ],
+   [
+    "2024-12-31",
+    119478497.0
+   ],
+   [
+    "2025-12-31",
+    124793567.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    25830234448.0
+   ],
+   [
+    "2020-12-31",
+    26224814790.0
+   ],
+   [
+    "2021-12-31",
+    28435160652.0
+   ],
+   [
+    "2022-12-31",
+    32069005726.0
+   ],
+   [
+    "2023-12-31",
+    37106981680.0
+   ],
+   [
+    "2024-12-31",
+    39190547135.0
+   ],
+   [
+    "2025-12-31",
+    42815746032.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    117460627.0
+   ],
+   [
+    "2020-12-31",
+    83538855.0
+   ],
+   [
+    "2021-12-31",
+    74998817.0
+   ],
+   [
+    "2022-12-31",
+    72136003.0
+   ],
+   [
+    "2023-12-31",
+    98139002.0
+   ],
+   [
+    "2024-12-31",
+    107942186.0
+   ],
+   [
+    "2025-12-31",
+    110380611.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    2621542708.0
+   ],
+   [
+    "2020-12-31",
+    2638447047.0
+   ],
+   [
+    "2021-12-31",
+    2471585416.0
+   ],
+   [
+    "2022-12-31",
+    2406046189.0
+   ],
+   [
+    "2023-12-31",
+    2963768867.0
+   ],
+   [
+    "2024-12-31",
+    3600948772.0
+   ],
+   [
+    "2025-12-31",
+    4169227197.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    0.9703
+   ],
+   [
+    "2020-12-31",
+    1.1164
+   ],
+   [
+    "2021-12-31",
+    0.2607
+   ],
+   [
+    "2022-12-31",
+    0.6381
+   ],
+   [
+    "2023-12-31",
+    1.5082
+   ],
+   [
+    "2024-12-31",
+    3.702
+   ],
+   [
+    "2025-12-31",
+    4.8542
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    143031298.0
+   ],
+   [
+    "2020-12-31",
+    164998280.0
+   ],
+   [
+    "2021-12-31",
+    38617985.0
+   ],
+   [
+    "2022-12-31",
+    94214032.0
+   ],
+   [
+    "2023-12-31",
+    222931221.0
+   ],
+   [
+    "2024-12-31",
+    547696213.0
+   ],
+   [
+    "2025-12-31",
+    721226631.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    1135408993.0
+   ],
+   [
+    "2020-12-31",
+    812623638.0
+   ],
+   [
+    "2021-12-31",
+    1199246449.0
+   ],
+   [
+    "2022-12-31",
+    2823720518.0
+   ],
+   [
+    "2023-12-31",
+    3658146330.0
+   ],
+   [
+    "2024-12-31",
+    4279047719.0
+   ],
+   [
+    "2025-12-31",
+    5051347074.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    75800580.0
+   ],
+   [
+    "2020-12-31",
+    1057690080.0
+   ],
+   [
+    "2021-12-31",
+    397737553.0
+   ],
+   [
+    "2022-12-31",
+    3285604077.0
+   ],
+   [
+    "2023-12-31",
+    1293616058.0
+   ],
+   [
+    "2024-12-31",
+    3399370990.0
+   ],
+   [
+    "2025-12-31",
+    2432795253.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    60093975.0
+   ],
+   [
+    "2020-12-31",
+    84957926.0
+   ],
+   [
+    "2021-12-31",
+    96344750.0
+   ],
+   [
+    "2022-12-31",
+    91852370.0
+   ],
+   [
+    "2023-12-31",
+    165260819.0
+   ],
+   [
+    "2024-12-31",
+    138359560.0
+   ],
+   [
+    "2025-12-31",
+    163206338.0
+   ]
+  ],
+  "zinsaufwand": [
+   [
+    "2019-12-31",
+    237183436.0
+   ],
+   [
+    "2020-12-31",
+    115522091.0
+   ],
+   [
+    "2021-12-31",
+    61305815.0
+   ],
+   [
+    "2022-12-31",
+    637928294.0
+   ],
+   [
+    "2023-12-31",
+    1013180882.0
+   ],
+   [
+    "2024-12-31",
+    1046049862.0
+   ],
+   [
+    "2025-12-31",
+    938950814.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.7508
+   ],
+   [
+    "2024-12-31",
+    1.8254
+   ],
+   [
+    "2025-12-31",
+    2.4059
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2024-12-31",
+    117051071.0
+   ],
+   [
+    "2025-12-31",
+    274159165.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

@@ -1,0 +1,736 @@
+{
+ "sym": "CAR.WA",
+ "isin": "PLINTCS00010",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "aktien_verw": {
+   "2017": "https://inwestor.intercars.com/wp-content/uploads/2019/04/Annualconsolidatedfinancialstatementsfortheperiodfrom1Januaryto31December2018.pdf#page=49 S. 49 (Konzernabschluss 2018, englische IR-PDF-Fassung; Vergleichsspalte; Note 15: keine verwaessernden Programme, identische E)",
+   "2018": "https://inwestor.intercars.com/wp-content/uploads/2019/04/Annualconsolidatedfinancialstatementsfortheperiodfrom1Januaryto31December2018.pdf#page=49 S. 49 (Konzernabschluss 2018, englische IR-PDF-Fassung; Note 15: keine verwaessernden Programme, identische EPS.)",
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=42 S. 42 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; Note 17: keine verwaessernden Programme.)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=42 S. 42 (Konzernabschluss 2020, englische IR-PDF-Fassung; Note 17: keine verwaessernden Programme.)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=45 S. 45 (Gewichtete Aktienanzahl, keine Verwaesserung ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=47 S. 47 (Gewichtete Aktienanzahl, keine Verwaesserung ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=44 S. 44 (Gewichtete Aktienanzahl, keine Verwaesserung ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=44 S. 44 (Gewichtete Aktienanzahl, keine Verwaesserung ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "abschreibungen": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=13 S. 13 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=14 S. 14 (Vergleichsspalte transformed; Dividendenzahlung Strich = keine. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizi)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=15 S. 15 (Restated CF-Komponenten, Summen unveraendert. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "bilanzsumme": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Eroeffnungsbilanz 01.01. des Folgejahr)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. ; Konzernabschluss, englische IR-PDF-K)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Eroeffnungsbilanz 01.01)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. ; Konzernabschluss, eng)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "bruttogewinn": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "capex": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=13 S. 13 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; CF Erwerb Sachanlagen, immaterielle Vermoegenswerte u)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=14 S. 14 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties Vergleichsspalte transformed; )",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=13 S. 13 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties ; Konzernabschluss, englische )",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=15 S. 15 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties Restated CF-Komponenten, Summe)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=16 S. 16 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties ; Konzernabschluss, englische )",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties ; Konzernabschluss, englische )",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Brutto-Cash-Auszahlungen fuer Sachanlagen, immaterielle Anlagen und Investment Properties ; Konzernabschluss, englische )"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://inwestor.intercars.com/en/dividends-distribution-policy/ o.S. (IR-Webseite) (Gewinnjahr; keine Dividende laut IR-Tabelle)",
+   "2020": "https://inwestor.intercars.com/en/dividends-distribution-policy/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2021-07-14)",
+   "2021": "https://inwestor.intercars.com/en/dividends-distribution-policy/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2022-07-14)",
+   "2022": "https://inwestor.intercars.com/en/dividends-distribution-policy/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2023-06-26)",
+   "2023": "https://inwestor.intercars.com/en/dividends-distribution-policy/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2024-06-19)",
+   "2024": "https://inwestor.intercars.com/en/current-report/dividend-payment-resolution-passed-by-annual-general-meeting-5/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2025-06-30; HV-Beschluss massgeblich, IR-Historie mit abweichendem Record Date)",
+   "2025": "https://inwestor.intercars.com/en/current-report/dividend-payment-resolution-passed-by-annual-general-meeting-6/ o.S. (IR-Webseite) (Gewinnjahr; Zahltag 2026-06-24; HV 28.05.2026, ohne eigene Aktien)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=13 S. 13 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; CF-Zahlungsjahr.)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=14 S. 14 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft Vergleichsspalte transformed; Dividendenzah)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=13 S. 13 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie )",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=15 S. 15 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft Restated CF-Komponenten, Summen unveraender)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=16 S. 16 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie )",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie )",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Auszahlung im Kalender-/Geschaeftsjahr, nicht Gewinnjahr; Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie )"
+  },
+  "ebitda": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=4 S. 4 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=4 S. 4 (Explizit Financial highlights, nicht berechnet ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung)"
+  },
+  "eigenkapital": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Eroeffnungsbilanz 01.01. des Folgejahr)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Gesamteigenkapital inkl. Minderheiten.)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Eroeffnungsbilanz 01.01)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Gesamteigenkapital inkl)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=12 S. 12 (Gesamteigenkapital inkl. Minderheiten. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Gesamteigenkapital inkl. Minderheiten. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Gesamteigenkapital inkl. Minderheiten. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "eps_verw": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Explizit verwaessertes EPS ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "gewinn": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Anteil der Aktionaere der Muttergesellschaft ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "liquide_mittel": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Eroeffnungsbilanz 01.01. des Folgejahr)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. ; Konzernabschluss, englische IR-PDF-K)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Eroeffnungsbilanz 01.01)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. ; Konzernabschluss, eng)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "operativer_cf": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=13 S. 13 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=14 S. 14 (Vergleichsspalte transformed; Dividendenzahlung Strich = keine. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizi)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=13 S. 13 (CF-Tabelle 33779 Tsd.; Financial highlights 33778 Tsd. abweichend. ; Konzernabschluss, englische IR-PDF-Kopie (nicht off)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=15 S. 15 (Restated CF-Komponenten, Summen unveraendert. ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "operatives_ergebnis": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "schulden_kurz": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Eroeffnungsbilanz 01.01. des Folgejahr)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Loans and borrowings; ohne separat aus)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Eroeffnungsbilanz 01.01)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Loans and borrowings; o)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)"
+  },
+  "schulden_lang": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Eroeffnungsbilanz 01.01. des Folgejahr)",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=10 S. 10 (Restated; fehlerhafte Verrechnung von Lieferantenrabatten korrigiert; Note S. 21. Loans and borrowings; ohne separat aus)",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Eroeffnungsbilanz 01.01)",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=11 S. 11 (Restated; fehlerhafte Verrechnung erwarteter Retouren mit Forderungen korrigiert; Note S. 19-20. Loans and borrowings; o)",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=12 S. 12 (Loans and borrowings; ohne separat ausgewiesenes Leasing, Unterleasing und Handelsverbindlichkeiten. ; Konzernabschluss,)"
+  },
+  "steuern": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Ertragsteueraufwand positiv ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "umsatz": {
+   "2019": "https://inwestor.intercars.com/wp-content/uploads/2021/04/ANNUAL_FINANCIAL_STATEMENTS.pdf#page=10 S. 10 (Konzernabschluss 2020, englische IR-PDF-Fassung; Vergleichsspalte; )",
+   "2020": "https://inwestor.intercars.com/wp-content/uploads/2022/04/IC_annual_financial_statements_2021.pdf#page=11 S. 11 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2021": "https://inwestor.intercars.com/wp-content/uploads/2023/04/IC_Annual_financial_statements_2022.pdf#page=10 S. 10 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2022": "https://inwestor.intercars.com/wp-content/uploads/2024/04/IC_2023_ANNUAL_FINANCIAL_STATEMENTS_2023.pdf#page=12 S. 12 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2023": "https://inwestor.intercars.com/wp-content/uploads/2025/05/ANNUALFINANCIALSTATEMENTS2024.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=13 S. 13 (Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  },
+  "aktienrueckkaeufe": {
+   "2024": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Expliziter Strich in Zeile Aktienrueckkaeufe ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))",
+   "2025": "https://inwestor.intercars.com/wp-content/uploads/2026/05/AnnualconsolidatedfinancialstatementsofInterCarsS.A.2025.pdf#page=16 S. 16 (Cash-Auszahlung inkl. Transaktionskosten ; Konzernabschluss, englische IR-PDF-Kopie (nicht offizielle XBRL-Fassung))"
+  }
+ },
+ "k": {
+  "aktien_verw": [
+   [
+    "2017-12-31",
+    14168100.0
+   ],
+   [
+    "2018-12-31",
+    14168100.0
+   ],
+   [
+    "2019-12-31",
+    14168100.0
+   ],
+   [
+    "2020-12-31",
+    14168100.0
+   ],
+   [
+    "2021-12-31",
+    14168100.0
+   ],
+   [
+    "2022-12-31",
+    14168100.0
+   ],
+   [
+    "2023-12-31",
+    14168100.0
+   ],
+   [
+    "2024-12-31",
+    14168100.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    30295846.0
+   ],
+   [
+    "2020-12-31",
+    29518036.0
+   ],
+   [
+    "2021-12-31",
+    28478841.0
+   ],
+   [
+    "2022-12-31",
+    33071377.0
+   ],
+   [
+    "2023-12-31",
+    40166088.0
+   ],
+   [
+    "2024-12-31",
+    48034095.0
+   ],
+   [
+    "2025-12-31",
+    61602144.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    1080732005.0
+   ],
+   [
+    "2020-12-31",
+    1081827752.0
+   ],
+   [
+    "2021-12-31",
+    1370239727.0
+   ],
+   [
+    "2022-12-31",
+    1716383097.0
+   ],
+   [
+    "2023-12-31",
+    2136452587.0
+   ],
+   [
+    "2024-12-31",
+    2518337544.0
+   ],
+   [
+    "2025-12-31",
+    2832555792.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2019-12-31",
+    600946037.0
+   ],
+   [
+    "2020-12-31",
+    617333877.0
+   ],
+   [
+    "2021-12-31",
+    821713291.0
+   ],
+   [
+    "2022-12-31",
+    993359175.0
+   ],
+   [
+    "2023-12-31",
+    1157790291.0
+   ],
+   [
+    "2024-12-31",
+    1323028400.0
+   ],
+   [
+    "2025-12-31",
+    1476852501.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    33752179.0
+   ],
+   [
+    "2020-12-31",
+    16503542.0
+   ],
+   [
+    "2021-12-31",
+    18209364.0
+   ],
+   [
+    "2022-12-31",
+    37796409.0
+   ],
+   [
+    "2023-12-31",
+    80448204.0
+   ],
+   [
+    "2024-12-31",
+    108034155.0
+   ],
+   [
+    "2025-12-31",
+    122712503.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2020-12-31",
+    0.3196
+   ],
+   [
+    "2021-12-31",
+    0.3111
+   ],
+   [
+    "2022-12-31",
+    0.1515
+   ],
+   [
+    "2023-12-31",
+    0.1563
+   ],
+   [
+    "2024-12-31",
+    0.3298
+   ],
+   [
+    "2025-12-31",
+    0.3349
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    2340598.0
+   ],
+   [
+    "2020-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    4407056.0
+   ],
+   [
+    "2022-12-31",
+    4293330.0
+   ],
+   [
+    "2023-12-31",
+    2214680.0
+   ],
+   [
+    "2024-12-31",
+    2336154.0
+   ],
+   [
+    "2025-12-31",
+    4745430.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2019-12-31",
+    107534665.0
+   ],
+   [
+    "2020-12-31",
+    143646038.0
+   ],
+   [
+    "2021-12-31",
+    227531948.0
+   ],
+   [
+    "2022-12-31",
+    255480316.0
+   ],
+   [
+    "2023-12-31",
+    268060578.0
+   ],
+   [
+    "2024-12-31",
+    293917103.0
+   ],
+   [
+    "2025-12-31",
+    335884432.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    480804125.0
+   ],
+   [
+    "2020-12-31",
+    525362634.0
+   ],
+   [
+    "2021-12-31",
+    672123388.0
+   ],
+   [
+    "2022-12-31",
+    815186507.0
+   ],
+   [
+    "2023-12-31",
+    1022575873.0
+   ],
+   [
+    "2024-12-31",
+    1195708070.0
+   ],
+   [
+    "2025-12-31",
+    1368401801.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    3.73
+   ],
+   [
+    "2020-12-31",
+    5.2959
+   ],
+   [
+    "2021-12-31",
+    10.8167
+   ],
+   [
+    "2022-12-31",
+    11.2311
+   ],
+   [
+    "2023-12-31",
+    10.883
+   ],
+   [
+    "2024-12-31",
+    11.8259
+   ],
+   [
+    "2025-12-31",
+    13.4634
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    52842285.0
+   ],
+   [
+    "2020-12-31",
+    75020600.0
+   ],
+   [
+    "2021-12-31",
+    153242633.0
+   ],
+   [
+    "2022-12-31",
+    159129542.0
+   ],
+   [
+    "2023-12-31",
+    154183677.0
+   ],
+   [
+    "2024-12-31",
+    167560203.0
+   ],
+   [
+    "2025-12-31",
+    190208754.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    33686572.0
+   ],
+   [
+    "2020-12-31",
+    51276619.0
+   ],
+   [
+    "2021-12-31",
+    52353760.0
+   ],
+   [
+    "2022-12-31",
+    76309605.0
+   ],
+   [
+    "2023-12-31",
+    84780274.0
+   ],
+   [
+    "2024-12-31",
+    108285146.0
+   ],
+   [
+    "2025-12-31",
+    128945747.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    106695596.0
+   ],
+   [
+    "2020-12-31",
+    100021240.0
+   ],
+   [
+    "2021-12-31",
+    7399272.0
+   ],
+   [
+    "2022-12-31",
+    -20990133.0
+   ],
+   [
+    "2023-12-31",
+    107149198.0
+   ],
+   [
+    "2024-12-31",
+    78161628.0
+   ],
+   [
+    "2025-12-31",
+    148021622.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2019-12-31",
+    77238818.0
+   ],
+   [
+    "2020-12-31",
+    114128003.0
+   ],
+   [
+    "2021-12-31",
+    199053107.0
+   ],
+   [
+    "2022-12-31",
+    222408939.0
+   ],
+   [
+    "2023-12-31",
+    227894490.0
+   ],
+   [
+    "2024-12-31",
+    245883008.0
+   ],
+   [
+    "2025-12-31",
+    274282288.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2019-12-31",
+    135419799.0
+   ],
+   [
+    "2020-12-31",
+    108148782.0
+   ],
+   [
+    "2021-12-31",
+    139882747.0
+   ],
+   [
+    "2022-12-31",
+    247514741.0
+   ],
+   [
+    "2023-12-31",
+    274322848.0
+   ],
+   [
+    "2024-12-31",
+    359974503.0
+   ],
+   [
+    "2025-12-31",
+    376036721.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2019-12-31",
+    132903590.0
+   ],
+   [
+    "2020-12-31",
+    117616291.0
+   ],
+   [
+    "2021-12-31",
+    126344275.0
+   ],
+   [
+    "2022-12-31",
+    155715690.0
+   ],
+   [
+    "2023-12-31",
+    214127664.0
+   ],
+   [
+    "2024-12-31",
+    244914620.0
+   ],
+   [
+    "2025-12-31",
+    328173656.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2019-12-31",
+    12200477.0
+   ],
+   [
+    "2020-12-31",
+    25017520.0
+   ],
+   [
+    "2021-12-31",
+    38916768.0
+   ],
+   [
+    "2022-12-31",
+    38433184.0
+   ],
+   [
+    "2023-12-31",
+    37183238.0
+   ],
+   [
+    "2024-12-31",
+    40089222.0
+   ],
+   [
+    "2025-12-31",
+    46852604.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2019-12-31",
+    2039329536.0
+   ],
+   [
+    "2020-12-31",
+    2061460848.0
+   ],
+   [
+    "2021-12-31",
+    2681613985.0
+   ],
+   [
+    "2022-12-31",
+    3261791132.0
+   ],
+   [
+    "2023-12-31",
+    3969714759.0
+   ],
+   [
+    "2024-12-31",
+    4522527157.0
+   ],
+   [
+    "2025-12-31",
+    5004226937.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    20353058.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}

@@ -1,0 +1,581 @@
+{
+ "sym": "MDV.WA",
+ "isin": "PLCCC0000016",
+ "land": "PL",
+ "w": "EUR",
+ "w_original": "PLN",
+ "quelle": "Geschäftsberichte je Wert (siehe belege); Umrechnung EZB-Referenzkurse",
+ "human_review": "pending",
+ "verified": false,
+ "belege": {
+  "abschreibungen": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Gesamt-CF; )",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Gesamt-CF; Capex Sachanlagen und immaterie)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=7 S. 7 (Konzernabschluss 2021; GJ 01.02.2021-31.01.2022; PDF visuell geprueft; Gesamt-CF, Wertminderungen separat. ISIN unveraen)",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterie)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterieller Vermoegenswerte; D&A l)"
+  },
+  "bilanzsumme": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Bankdarlehe)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasing.; I)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Eroeffnungsbilanz 01.02.2024 RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasi)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewi)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewiesenes Leasing; Leasing sep)"
+  },
+  "capex": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Gesamt-CF; )",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Gesamt-CF; Capex Sachanlagen und immaterie)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterie)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterieller Vermoegenswerte; D&A l)"
+  },
+  "dividende_je_aktie": {
+   "2019": "https://modivoplatform.com/polityka-dywidendowa HTML: tabela dywidend (Offizielle IR-Dividendenhistorie; Gewinnjahr; IR-Tabelle explizit; 2021-24 endgueltige HV-Beschluesse noch nicht separat)",
+   "2021": "https://modivoplatform.com/polityka-dywidendowa HTML: tabela dywidend (Offizielle IR-Dividendenhistorie; 13 Monate 01.01.2020-31.01.2021; Gewinnjahr; IR-Tabelle explizit; 2021-24 endgueltige )",
+   "2022": "https://modivoplatform.com/download/pobierz-zalacznik/zalacznik-do-rb-nr-15-2022-uchwaly-podjete-przez-zwza#page=5 S. 5 (V49: endgueltiger HV-Beschluss bestaetigt Null-DPS. 15.06.2022, Beschluss Nr. 5: gesamter Muttergewinn 442382615.92 PLN )",
+   "2023": "https://modivoplatform.com/download/pobierz-zalacznik/uchwaly-podjete-przez-zwza-w-dniu-12-06-2023#page=5 S. 5 (V49: endgueltiger HV-Beschluss bestaetigt Null-DPS. 12.06.2023, Beschluss Nr. 5: Mutterverlust 22734688.30 PLN vollstaen)",
+   "2024": "https://modivoplatform.com/news/pobierz-zalacznik/zalacznik-do-rb-nr-20-2024-uchwaly-podjete-przez-zwza-w-dniu-20-06-2024-r#page=5 S. 5 (V49: endgueltiger HV-Beschluss bestaetigt Null-DPS. 20.06.2024, Beschluss Nr. 5: gesamter Muttergewinn 220692273.16 PLN )",
+   "2025": "https://modivoplatform.com/polityka-dywidendowa HTML: tabela dywidend (Offizielle IR-Dividendenhistorie; Gewinnjahr; IR-Tabelle explizit; 2021-24 endgueltige HV-Beschluesse noch nicht separat)"
+  },
+  "dividenden_gezahlt": {
+   "2019": "https://modivoplatform.com/polityka-dywidendowa HTML: tabela dywidend (Offizielle IR-Dividendenhistorie; Expliziter IR-Gesamtbetrag der Mutter im Zahlungsjahr 01.10.2019 fuer GJ2018; PLN in M)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Kombinierte CF-Zeile null; IR bestaetigt k)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=36 S. 36 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)"
+  },
+  "eigenkapital": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=6 S. 6 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; ; ISIN unve)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=6 S. 6 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; ; ISIN unveraendert, neuer GPW-Ticker MDV )",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=6 S. 6 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=5 S. 5 (Konzernabschluss 2025; Eroeffnungsbilanz 01.02.2024 RESTATED; PDF visuell geprueft; ; ISIN unveraendert, neuer GPW-Ticke)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=5 S. 5 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; ; ISIN unveraendert, neuer GPW-Ticker MDV (vorhe)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=5 S. 5 (Konzernabschluss 2025; PDF visuell geprueft; ; ISIN unveraendert, neuer GPW-Ticker MDV (vorher CCC).)"
+  },
+  "eps_verw": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=4 S. 4 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Verwaessert)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=4 S. 4 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Verwaessertes EPS gesamt.; ISIN unveraende)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=4 S. 4 (Konzernabschluss 2021; GJ 01.02.2021-31.01.2022; PDF visuell geprueft; Gesamt, explizit verwaessert. ISIN unveraendert, )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=4 S. 4 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=4 S. 4 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Verwaessertes Ergebnis je Aktie.; ISIN unveraend)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Verwaessertes Ergebnis je Aktie.; ISIN unveraendert, neuer GPW-Ticker MDV ()"
+  },
+  "gewinn": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=3 S. 3 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Zurechenbar)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=3 S. 3 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Zurechenbarer Konzerngewinn inkl. aufgegeb)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=3 S. 3 (Konzernabschluss 2021; GJ 01.02.2021-31.01.2022; PDF visuell geprueft; Gesamt, den Eigentuemern der Mutter zurechenbar. )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; )",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; Gewinn Mutteraktionaere.; I)"
+  },
+  "liquide_mittel": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Bankdarlehe)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasing.; I)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Eroeffnungsbilanz 01.02.2024 RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasi)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewi)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewiesenes Leasing; Leasing sep)"
+  },
+  "operativer_cf": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Gesamt-CF; )",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=7 S. 7 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Gesamt-CF; Capex Sachanlagen und immaterie)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=7 S. 7 (Konzernabschluss 2021; GJ 01.02.2021-31.01.2022; PDF visuell geprueft; Gepruefter Abschluss; Lagebericht S.23 abweichend)",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=7 S. 7 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterie)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=6 S. 6 (Konzernabschluss 2025; PDF visuell geprueft; Cashflow; Capex Erwerb Sachanlagen und immaterieller Vermoegenswerte; D&A l)"
+  },
+  "schulden_kurz": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Bankdarlehe)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasing.; I)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Eroeffnungsbilanz 01.02.2024 RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasi)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewi)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewiesenes Leasing; Leasing sep)"
+  },
+  "schulden_lang": {
+   "2019": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; testierte 12-Monats-Vergleichsspalte, nicht 13-Monats-Proforma; PDF visuell geprueft; Bankdarlehe)",
+   "2021": "https://modivoplatform.com/media/files/raporty/ccc-consolidated-fs-2020.pdf#page=5 S. 5 (Konzernabschluss 2020; 13 Monate 01.01.2020-31.01.2021; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasing.; I)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=23 S. 23 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Bankdarlehen und Anleihen ohne Leasing )",
+   "2023": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=5 S. 5 (Konzernabschluss 2023; Vergleichsspalte; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Be)",
+   "2024": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Eroeffnungsbilanz 01.02.2024 RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne Leasi)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewi)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=4 S. 4 (Konzernabschluss 2025; PDF visuell geprueft; Bankdarlehen und Anleihen ohne gesondert ausgewiesenes Leasing; Leasing sep)"
+  },
+  "steuern": {
+   "2021": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=49 S. 49 (Konzernabschluss 2021; 13 Monate 01.01.2020-31.01.2021; gepruefte Vergleichsspalte; PDF visuell geprueft; Gesamter Ertra)",
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-3#page=49 S. 49 (Konzernabschluss 2021; GJ 01.02.2021-31.01.2022; PDF visuell geprueft; Gesamter Ertragsteueraufwand inklusive aufgegeben)",
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; )",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; Gewinn Mutteraktionaere.; I)"
+  },
+  "aktienrueckkaeufe": {
+   "2022": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-directors-report-of-the-ccc-group#page=123 S. 123 (Konzernlagebericht 2021; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Explizit keine Rueckkaeufe eigener Akti)"
+  },
+  "bruttogewinn": {
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; )",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; Gewinn Mutteraktionaere.; I)"
+  },
+  "ebitda": {
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=21 S. 21,22 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=23 S. 23,24 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Explizite Gesa)",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=23 S. 23,24 (Konzernabschluss 2025; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; Explizite Gesamtsumme Segmentberichtersta)"
+  },
+  "operatives_ergebnis": {
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; )",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; Gewinn Mutteraktionaere.; I)"
+  },
+  "umsatz": {
+   "2024": "https://modivoplatform.com/en/download/pobierz-zalacznik/consolidated-financial-statements-6#page=3 S. 3 (Konzernabschluss 2023; 2025 korrigiert Vorperioden (insb. Transporterloese 2022/23); hier damaliger Berichtswert; neuere)",
+   "2025": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; Vergleichsspalte RESTATED; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; )",
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3 (Konzernabschluss 2025; PDF visuell geprueft; Steuern: Aufwand positiv, Steuerertrag negativ; Gewinn Mutteraktionaere.; I)"
+  },
+  "aktien_verw": {
+   "2026": "https://modivoplatform.com/en/download/pobierz/consolidated-directors-report-of-the-ccc-group-for-the-fiscal-year-2025#page=3 S. 3,42 (Konzernabschluss 2025; PDF-Originaltext geprueft; Screenshot nicht bestaetigt; EPS-Note: keine verwaessernden Transaktio)"
+  }
+ },
+ "k": {
+  "abschreibungen": [
+   [
+    "2019-12-31",
+    166673693.0
+   ],
+   [
+    "2021-12-31",
+    149742222.0
+   ],
+   [
+    "2022-12-31",
+    123193953.0
+   ],
+   [
+    "2023-12-31",
+    128688769.0
+   ],
+   [
+    "2024-12-31",
+    138069718.0
+   ],
+   [
+    "2025-12-31",
+    141308580.0
+   ],
+   [
+    "2026-12-31",
+    176458007.0
+   ]
+  ],
+  "bilanzsumme": [
+   [
+    "2019-12-31",
+    1678185491.0
+   ],
+   [
+    "2021-12-31",
+    1446061476.0
+   ],
+   [
+    "2022-12-31",
+    1602439754.0
+   ],
+   [
+    "2023-12-31",
+    1627860353.0
+   ],
+   [
+    "2024-12-31",
+    1715391813.0
+   ],
+   [
+    "2025-12-31",
+    2131722341.0
+   ],
+   [
+    "2026-12-31",
+    2477751809.0
+   ]
+  ],
+  "capex": [
+   [
+    "2019-12-31",
+    115622167.0
+   ],
+   [
+    "2021-12-31",
+    45211812.0
+   ],
+   [
+    "2022-12-31",
+    66771848.0
+   ],
+   [
+    "2023-12-31",
+    100198903.0
+   ],
+   [
+    "2024-12-31",
+    75502886.0
+   ],
+   [
+    "2025-12-31",
+    112485498.0
+   ],
+   [
+    "2026-12-31",
+    188995690.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2019-12-31",
+    0.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2022-12-31",
+    0.0
+   ],
+   [
+    "2023-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ],
+   [
+    "2025-12-31",
+    0.0
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2019-12-31",
+    4598044.0
+   ],
+   [
+    "2021-12-31",
+    0.0
+   ],
+   [
+    "2024-12-31",
+    0.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2019-12-31",
+    255966924.0
+   ],
+   [
+    "2021-12-31",
+    67393243.0
+   ],
+   [
+    "2022-12-31",
+    246026320.0
+   ],
+   [
+    "2023-12-31",
+    134278143.0
+   ],
+   [
+    "2024-12-31",
+    218573099.0
+   ],
+   [
+    "2025-12-31",
+    444586591.0
+   ],
+   [
+    "2026-12-31",
+    476156232.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2019-12-31",
+    -0.1559
+   ],
+   [
+    "2021-12-31",
+    -5.6186
+   ],
+   [
+    "2022-12-31",
+    -0.8685
+   ],
+   [
+    "2023-12-31",
+    -1.6755
+   ],
+   [
+    "2024-12-31",
+    -0.1974
+   ],
+   [
+    "2025-12-31",
+    3.1677
+   ],
+   [
+    "2026-12-31",
+    0.0675
+   ]
+  ],
+  "gewinn": [
+   [
+    "2019-12-31",
+    -6375624.0
+   ],
+   [
+    "2021-12-31",
+    -280317615.0
+   ],
+   [
+    "2022-12-31",
+    -47672838.0
+   ],
+   [
+    "2023-12-31",
+    -91942566.0
+   ],
+   [
+    "2024-12-31",
+    -13028951.0
+   ],
+   [
+    "2025-12-31",
+    218201581.0
+   ],
+   [
+    "2026-12-31",
+    5070900.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2019-12-31",
+    127466642.0
+   ],
+   [
+    "2021-12-31",
+    99784637.0
+   ],
+   [
+    "2022-12-31",
+    201055375.0
+   ],
+   [
+    "2023-12-31",
+    91116488.0
+   ],
+   [
+    "2024-12-31",
+    62339181.0
+   ],
+   [
+    "2025-12-31",
+    109263208.0
+   ],
+   [
+    "2026-12-31",
+    97936986.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2019-12-31",
+    229568987.0
+   ],
+   [
+    "2021-12-31",
+    -13602972.0
+   ],
+   [
+    "2022-12-31",
+    10733857.0
+   ],
+   [
+    "2023-12-31",
+    119045368.0
+   ],
+   [
+    "2024-12-31",
+    190650011.0
+   ],
+   [
+    "2025-12-31",
+    309435362.0
+   ],
+   [
+    "2026-12-31",
+    293088701.0
+   ]
+  ],
+  "schulden_kurz": [
+   [
+    "2019-12-31",
+    195076114.0
+   ],
+   [
+    "2021-12-31",
+    260371120.0
+   ],
+   [
+    "2022-12-31",
+    116433088.0
+   ],
+   [
+    "2023-12-31",
+    266321005.0
+   ],
+   [
+    "2024-12-31",
+    331883041.0
+   ],
+   [
+    "2025-12-31",
+    76924899.0
+   ],
+   [
+    "2026-12-31",
+    125713515.0
+   ]
+  ],
+  "schulden_lang": [
+   [
+    "2019-12-31",
+    160449164.0
+   ],
+   [
+    "2021-12-31",
+    102830168.0
+   ],
+   [
+    "2022-12-31",
+    409032644.0
+   ],
+   [
+    "2023-12-31",
+    315819795.0
+   ],
+   [
+    "2024-12-31",
+    158269006.0
+   ],
+   [
+    "2025-12-31",
+    372423596.0
+   ],
+   [
+    "2026-12-31",
+    333745337.0
+   ]
+  ],
+  "steuern": [
+   [
+    "2021-12-31",
+    4424799.0
+   ],
+   [
+    "2022-12-31",
+    14318923.0
+   ],
+   [
+    "2024-12-31",
+    -3135309.0
+   ],
+   [
+    "2025-12-31",
+    -26087012.0
+   ],
+   [
+    "2026-12-31",
+    19609030.0
+   ]
+  ],
+  "aktienrueckkaeufe": [
+   [
+    "2022-12-31",
+    0.0
+   ]
+  ],
+  "bruttogewinn": [
+   [
+    "2024-12-31",
+    1020508241.0
+   ],
+   [
+    "2025-12-31",
+    1215074525.0
+   ],
+   [
+    "2026-12-31",
+    1202966290.0
+   ]
+  ],
+  "ebitda": [
+   [
+    "2024-12-31",
+    180779594.0
+   ],
+   [
+    "2025-12-31",
+    375549191.0
+   ],
+   [
+    "2026-12-31",
+    278178395.0
+   ]
+  ],
+  "operatives_ergebnis": [
+   [
+    "2024-12-31",
+    42709876.0
+   ],
+   [
+    "2025-12-31",
+    233320726.0
+   ],
+   [
+    "2026-12-31",
+    101697127.0
+   ]
+  ],
+  "umsatz": [
+   [
+    "2024-12-31",
+    2192463519.0
+   ],
+   [
+    "2025-12-31",
+    2414039258.0
+   ],
+   [
+    "2026-12-31",
+    2534449649.0
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2026-12-31",
+    75600000.0
+   ]
+  ]
+ },
+ "hinweis": "PLN in EUR umgerechnet: Jahresdurchschnitt (GuV, Cashflow, Dividende je Aktie), Jahresendkurs (Bilanz). Jahre vor 2019 ohne EZB-Kurs nicht übernommen."
+}
