@@ -1,0 +1,192 @@
+{
+  "n": "Partners Group Holding AG",
+  "isin": "CH0024608827",
+  "land": "CH",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "CHF",
+  "std": "IFRS",
+  "quelle": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.partnersgroup.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        1412000000
+      ],
+      [
+        "2021-12-31",
+        2629000000
+      ],
+      [
+        "2022-12-31",
+        1870000000
+      ],
+      [
+        "2023-12-31",
+        1942000000
+      ],
+      [
+        "2024-12-31",
+        2136000000
+      ],
+      [
+        "2025-12-31",
+        2563000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        875000000
+      ],
+      [
+        "2021-12-31",
+        1650000000
+      ],
+      [
+        "2022-12-31",
+        1268000000
+      ],
+      [
+        "2023-12-31",
+        1202000000
+      ],
+      [
+        "2024-12-31",
+        1309000000
+      ],
+      [
+        "2025-12-31",
+        1541000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        805000000
+      ],
+      [
+        "2021-12-31",
+        1464000000
+      ],
+      [
+        "2022-12-31",
+        1000000000
+      ],
+      [
+        "2023-12-31",
+        1003000000
+      ],
+      [
+        "2024-12-31",
+        1128000000
+      ],
+      [
+        "2025-12-31",
+        1261000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2021-12-31",
+        2898000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2021-12-31",
+        56.19
+      ],
+      [
+        "2022-12-31",
+        39.34
+      ],
+      [
+        "2023-12-31",
+        38.7
+      ],
+      [
+        "2024-12-31",
+        43.4
+      ],
+      [
+        "2025-12-31",
+        48.63
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        27.5
+      ],
+      [
+        "2021-12-31",
+        33.0
+      ],
+      [
+        "2022-12-31",
+        37.0
+      ],
+      [
+        "2023-12-31",
+        39.0
+      ],
+      [
+        "2024-12-31",
+        42.0
+      ],
+      [
+        "2025-12-31",
+        46.0
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2024-12-31",
+        49000000
+      ],
+      [
+        "2025-12-31",
+        69000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        124000000
+      ],
+      [
+        "2024-12-31",
+        242000000
+      ],
+      [
+        "2025-12-31",
+        270000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2024-12-31",
+        1357000000
+      ],
+      [
+        "2025-12-31",
+        1611000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "ebitda": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-11",
+  "human_review": "pending"
+}

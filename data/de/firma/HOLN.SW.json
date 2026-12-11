@@ -1,0 +1,513 @@
+{
+  "n": "Holcim Ltd",
+  "isin": "CH0012214059",
+  "land": "CH",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "CHF",
+  "std": "IFRS",
+  "quelle": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.holcim.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        23142000000
+      ],
+      [
+        "2021-12-31",
+        26834000000
+      ],
+      [
+        "2022-12-31",
+        29189000000
+      ],
+      [
+        "2023-12-31",
+        27009000000
+      ],
+      [
+        "2024-12-31",
+        26407000000
+      ],
+      [
+        "2025-12-31",
+        15724000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        3371000000
+      ],
+      [
+        "2021-12-31",
+        4401000000
+      ],
+      [
+        "2022-12-31",
+        3221000000
+      ],
+      [
+        "2023-12-31",
+        4577000000
+      ],
+      [
+        "2024-12-31",
+        4642000000
+      ],
+      [
+        "2025-12-31",
+        2543000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        1697000000
+      ],
+      [
+        "2021-12-31",
+        2298000000
+      ],
+      [
+        "2022-12-31",
+        3308000000
+      ],
+      [
+        "2023-12-31",
+        3060000000
+      ],
+      [
+        "2024-12-31",
+        2926000000
+      ],
+      [
+        "2025-12-31",
+        387000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        4618000000
+      ],
+      [
+        "2021-12-31",
+        5045000000
+      ],
+      [
+        "2022-12-31",
+        4562000000
+      ],
+      [
+        "2023-12-31",
+        5470000000
+      ],
+      [
+        "2024-12-31",
+        3115000000
+      ],
+      [
+        "2025-12-31",
+        3127000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        1114000000
+      ],
+      [
+        "2021-12-31",
+        1532000000
+      ],
+      [
+        "2022-12-31",
+        1549000000
+      ],
+      [
+        "2023-12-31",
+        1505000000
+      ],
+      [
+        "2024-12-31",
+        1085000000
+      ],
+      [
+        "2025-12-31",
+        1061000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-12-31",
+        27239000000
+      ],
+      [
+        "2025-12-31",
+        15377000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        5190000000
+      ],
+      [
+        "2021-12-31",
+        6682000000
+      ],
+      [
+        "2022-12-31",
+        9824000000
+      ],
+      [
+        "2023-12-31",
+        6082000000
+      ],
+      [
+        "2024-12-31",
+        5347000000
+      ],
+      [
+        "2025-12-31",
+        5440000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2024-12-31",
+        11231000000
+      ],
+      [
+        "2025-12-31",
+        7749000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2023-12-31",
+        1570000000
+      ],
+      [
+        "2024-12-31",
+        1714000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-12-31",
+        557600000
+      ],
+      [
+        "2025-12-31",
+        552700000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        2.74
+      ],
+      [
+        "2021-12-31",
+        3.73
+      ],
+      [
+        "2022-12-31",
+        5.51
+      ],
+      [
+        "2023-12-31",
+        5.37
+      ],
+      [
+        "2024-12-31",
+        5.24
+      ],
+      [
+        "2025-12-31",
+        0.7
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        2.0
+      ],
+      [
+        "2021-12-31",
+        2.2
+      ],
+      [
+        "2022-12-31",
+        2.5
+      ],
+      [
+        "2023-12-31",
+        2.8
+      ],
+      [
+        "2024-12-31",
+        3.1
+      ],
+      [
+        "2025-12-31",
+        1.7
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2024-12-31",
+        1000000000
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2021-12-31",
+        59885000000
+      ],
+      [
+        "2022-12-31",
+        57603000000
+      ],
+      [
+        "2023-12-31",
+        52686000000
+      ],
+      [
+        "2024-12-31",
+        54285000000
+      ],
+      [
+        "2025-12-31",
+        33605000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2021-12-31",
+        13696000000
+      ],
+      [
+        "2022-12-31",
+        16784000000
+      ],
+      [
+        "2023-12-31",
+        12842000000
+      ],
+      [
+        "2024-12-31",
+        12187000000
+      ],
+      [
+        "2025-12-31",
+        9805000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-12-31",
+        3117000000
+      ],
+      [
+        "2025-12-31",
+        1716000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2021-12-31",
+        9745000000
+      ],
+      [
+        "2022-12-31",
+        8857000000
+      ],
+      [
+        "2023-12-31",
+        8904000000
+      ],
+      [
+        "2024-12-31",
+        9754000000
+      ],
+      [
+        "2025-12-31",
+        7403000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2021-12-31",
+        29412000000
+      ],
+      [
+        "2022-12-31",
+        27989000000
+      ],
+      [
+        "2023-12-31",
+        25903000000
+      ],
+      [
+        "2024-12-31",
+        26330000000
+      ],
+      [
+        "2025-12-31",
+        17520000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        1940000000
+      ],
+      [
+        "2021-12-31",
+        1949000000
+      ],
+      [
+        "2022-12-31",
+        1802000000
+      ],
+      [
+        "2023-12-31",
+        1618000000
+      ],
+      [
+        "2024-12-31",
+        934000000
+      ],
+      [
+        "2025-12-31",
+        910000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2024-12-31",
+        517000000
+      ],
+      [
+        "2025-12-31",
+        406000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2024-12-31",
+        138000000
+      ],
+      [
+        "2025-12-31",
+        125000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2021-12-31",
+        963000000
+      ],
+      [
+        "2022-12-31",
+        1027000000
+      ],
+      [
+        "2023-12-31",
+        999000000
+      ],
+      [
+        "2024-12-31",
+        544000000
+      ],
+      [
+        "2025-12-31",
+        474000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2021-12-31",
+        11536000000
+      ],
+      [
+        "2022-12-31",
+        11614000000
+      ],
+      [
+        "2023-12-31",
+        11498000000
+      ],
+      [
+        "2024-12-31",
+        7066000000
+      ],
+      [
+        "2025-12-31",
+        6658000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        5976000000
+      ],
+      [
+        "2021-12-31",
+        6932000000
+      ],
+      [
+        "2022-12-31",
+        6912000000
+      ],
+      [
+        "2023-12-31",
+        6737000000
+      ],
+      [
+        "2024-12-31",
+        3966000000
+      ],
+      [
+        "2025-12-31",
+        3992000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "aktienrueckkauf": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "ebitda_ber": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-11",
+  "human_review": "pending"
+}
