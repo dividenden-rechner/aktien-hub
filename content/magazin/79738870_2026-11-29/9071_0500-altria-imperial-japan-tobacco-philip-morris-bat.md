@@ -1,6 +1,6 @@
 ---
 title: "Altria will zurück in die Welt: Was ein Zugriff auf Imperial Brands für Philip Morris und BAT bedeutet"
-description: "Altria prüft ein Barangebot für Imperial Brands, Japan Tobacco soll den Rest übernehmen. Gelingt der Deal, kehrt der Marlboro-Konzern nach 18 Jahren in die Märkte zurück, die er mit der Abspaltung von Philip Morris verlassen hat. Was dahintersteckt und wer verliert."
+description: "Update 11.12.: Japan Tobacco will noch im Dezember gemeinsam mit Altria ein Angebot für Imperial Brands vorlegen. Altria prüft ein Barangebot, Japan Tobacco soll den Rest übernehmen. Gelingt der Deal, kehrt der Marlboro-Konzern nach 18 Jahren in die Märkte zurück, die er mit der Abspaltung von Philip Morris verlassen hat. Was dahintersteckt und wer verliert."
 date: 2026-11-29 05:00
 author: "Kilian Treß"
 category: Analyse
@@ -19,6 +19,7 @@ instagram_vor: "Philip Morris"
 youtube: P7Wt-gEfZJQ
 youtube_vor: "Margen und Cashflow"
 youtube_hinweis: "Unser Video zur Bewertung der Altria-Aktie, aufgenommen vor Bekanntwerden des Deals am 26. November 2026"
+updated: 2026-12-11 11:30
 ---
 <!-- PRÜFEN: Aufteilung (Altria international, Japan Tobacco USA, Afrika, Naher Osten) ist ein Szenario von Analysten und Medien, von keinem der drei Konzerne bestätigt. Im Text so gekennzeichnet. -->
 <!-- PRÜFEN: Winston gehört außerhalb der USA bereits Japan Tobacco (aus der Übernahme von RJR International 1999); in den USA liegt die Marke bei Imperials Tochter ITG Brands. Vor Veröffentlichung gegenprüfen. -->
@@ -27,11 +28,16 @@ youtube_hinweis: "Unser Video zur Bewertung der Altria-Aktie, aufgenommen vor Be
 <!-- PRÜFEN: Das Rechenbeispiel mit 30 % Aufschlag ist eine eigene Überlegung, kein berichteter Preis. -->
 <!-- PRÜFEN: Hub-Kennzahlen Stand Schlusskurse 26.11.2026 (Imperial nach dem Kurssprung, Japan Tobacco Tradegate vor dem Plus vom Freitag). -->
 
+<!-- PRÜFEN: Update 11.12.: Nikkei-Bericht vom 11.12. (19:00 JST) mit Verweis auf mit der Sache vertraute Quellen; von keinem der Konzerne bestätigt. Imperial-Kurs aus Echtzeit-Indikation von Freitag 11:14 Uhr (43,43 Euro, +2,2 %), Sprung gegen 11 Uhr von rund 42,4 auf 43,4 Euro. Marktwert 26,5 Mrd. Pfund (34,3 Mrd. US-Dollar) nach Schlusskurs Donnerstag laut Nikkei. -->
+
 !!! kurz "Kurz gesagt"
+    **Update 11.12.:** Japan Tobacco will noch im Dezember gemeinsam mit Altria ein Übernahmeangebot für Imperial vorlegen. Die Imperial-Aktie legt am Freitagvormittag um gut 2 % zu.
     **Der Stand:** Altria prüft ein Barangebot für Imperial Brands und verhandelt mit einem Dritten über einen Teil des Geschäfts. Ein Angebot ist nicht sicher, Frist ist der 24. Dezember.
     **Das Szenario:** Analysten rechnen damit, dass Altria das internationale Geschäft von Imperial nimmt und Japan Tobacco das US-Geschäft sowie Afrika und den Nahen Osten. Bestätigt ist das nicht.
     **Die Börse:** Imperial steigt um 13 %, Japan Tobacco um 4,5 %, Altria gibt um 2 % nach. Philip Morris und BAT reagieren kaum.
     **Das Risiko:** Ein Barkauf in dieser Größe würde Altria so hoch verschulden wie nie zuvor, bei einer Ausschüttungsquote von schon jetzt 92 %.
+
+**Update, 11. Dezember 2026:** Aus dem Szenario wird ein Plan. Nach Informationen der japanischen Wirtschaftszeitung Nikkei will Japan Tobacco noch in diesem Monat ein Übernahmeangebot für Imperial Brands abgeben, gemeinsam mit Altria. Die beiden Konzerne wollen das Unternehmen demnach nach Regionen aufteilen: Japan Tobacco könnte das US-Geschäft übernehmen, Altria das Europageschäft. Mit dem gemeinsamen Vorgehen wollen sie die finanzielle Belastung für beide verringern und Konflikte mit dem Wettbewerbsrecht in den einzelnen Ländern vermeiden. Japan Tobacco muss nach dem Bericht sein Geschäft durch hohe Investitionen neu aufbauen, weil die Entkonsolidierung der russischen Aktivitäten die Umsatzbasis bedroht. Bestätigt haben die Konzerne den Bericht bislang nicht. Die Imperial-Aktie sprang am Freitag gegen 11 Uhr binnen Minuten von etwa 42,4 auf 43,4 Euro und lag zuletzt gut 2 % im Plus. Der Börsenwert beträgt nach dem Schlusskurs vom Donnerstag 26,5 Milliarden Pfund, umgerechnet 34,3 Milliarden Dollar.
 
 Altria hat in den USA ein Problem, das sich nicht wegverkaufen lässt: Der Markt schrumpft. Im dritten Quartal fiel der Zigarettenabsatz der Branche in den USA um rund 5 %, Altrias eigene Auslieferungen sanken um 2,9 %. Wer ein Geschäft hat, das jedes Jahr kleiner wird und trotzdem Milliarden abwirft, sucht irgendwann nach einem zweiten Standbein. Am Donnerstag hat der Konzern erstmals öffentlich gemacht, wo er es offenbar sucht: bei Imperial Brands, dem britischen Hersteller von Davidoff, Gauloises und West.
 
@@ -160,7 +166,7 @@ Die Kennzahlen stammen aus dem Aktien-Hub, Stand Schlusskurse vom 26. November, 
 
 ## Was jetzt passieren kann
 
-Der Kalender ist eng. Bis zum 24. Dezember muss Altria entscheiden, ob ein festes Angebot kommt. Die Aufsichtsbehörden in den USA, in der EU und in Großbritannien würden die Aufteilung prüfen, und in London könnte ein Kauf eines FTSE-100-Konzerns durch einen US-amerikanischen und einen japanischen Käufer politische Aufmerksamkeit bekommen. Der Imperial-Verwaltungsrat kann ein Angebot ablehnen oder höher verhandeln. Ein Aufschlag, der ihm hoch genug erscheint, muss Altria zugleich für die eigenen Aktionäre rechtfertigen: Die Altria-Aktie lag vor der Meldung seit Jahresbeginn fast 40 % im Plus und gab am Donnerstag nach.
+Der Kalender ist eng. Bis zum 24. Dezember muss Altria entscheiden, ob ein festes Angebot kommt. Nach dem Bericht vom 11. Dezember soll es noch im Dezember so weit sein. Die Aufsichtsbehörden in den USA, in der EU und in Großbritannien würden die Aufteilung prüfen, und in London könnte ein Kauf eines FTSE-100-Konzerns durch einen US-amerikanischen und einen japanischen Käufer politische Aufmerksamkeit bekommen. Der Imperial-Verwaltungsrat kann ein Angebot ablehnen oder höher verhandeln. Ein Aufschlag, der ihm hoch genug erscheint, muss Altria zugleich für die eigenen Aktionäre rechtfertigen: Die Altria-Aktie lag vor der Meldung seit Jahresbeginn fast 40 % im Plus und gab am Donnerstag nach.
 
 ## Fazit
 
