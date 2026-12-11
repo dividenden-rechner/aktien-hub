@@ -644,8 +644,16 @@ def ohne_kurs(out, rate):
     """Firmen mit Jahreszahlen, aber ohne deutschen Boersenkurs (Brasilien/CVM, Kanada/Mexiko/SEC, Korea/DART ...):
     nur kursunabhaengige Kennzahlen aus dem letzten Geschaeftsjahr; Kurs, Boersenwert, KGV, Rendite bleiben leer.
     USD-Betraege mit EZB-Referenzkurs umgerechnet (fx_quelle). Markiert mit ohne_kurs=True."""
+    import datetime
     def w(f, k, e):
         return wert_am(f, k, e)
+    try:
+        _l = json.load(open("data/latam-kurse-sheet.json", encoding="utf-8"))
+        LATAM = _l.get("kurse") or {}
+        _m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})", str(_l.get("stand", "")))
+        LATAM_STAND = f"{_m.group(3)}-{_m.group(2)}-{_m.group(1)}" if _m else None
+    except Exception:
+        LATAM, LATAM_STAND = {}, None
     for pf in sorted(glob.glob("data/americas/firma/*.json")) + sorted(glob.glob("data/asien/firma/*.json")) + sorted(glob.glob("data/esef/firma/*.json")):
         t = os.path.basename(pf)[:-5]
         if t.startswith("_") or t in out:
@@ -695,6 +703,22 @@ def ohne_kurs(out, rate):
              "ek_usd": U(ek), "dividenden_usd": U(abs(dg) if dg is not None else None), "schulden_ges_usd": U(schulden)}
         if f.get("land") == "BR" and f["k"].get("jcp_gezahlt"):
             o["jcp_usd"] = U(w(f, "jcp_gezahlt", gj))
+        # Brasilien: Kurs aus der eigenen Liste (Google Sheet, data/latam-kurse-sheet.json), in BRL
+        kb = LATAM.get(t)
+        if kb and kb.get("kurs") and kb["kurs"] > 0 and "BRL" in rate:
+            k = kb["kurs"]
+            o["kurs_eur"] = r2(k / rate["BRL"], 2); o["kurs_heimat"] = k; o["datum"] = LATAM_STAND; o["boerse"] = "B3 (eigene Liste)"
+            o["ohne_kurs"] = False
+            if eps and eps > 0:
+                o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None
+                if gew and gew > 0:
+                    o["boersenwert_eur"] = round(k * (gew / eps) / rate["BRL"])
+            # Rendite: Dividende je Aktie, sonst aus Ausschuettungsquote x EPS (Dividenden und JCP des letzten Geschaeftsjahrs)
+            d = dps or (eps * o["ausschuettung"] / 100 if eps and eps > 0 and o.get("ausschuettung") else None)
+            if d and d > 0 and int(gj[:4]) >= datetime.date.today().year - 2:
+                rd = r2(d / k * 100, 2)
+                if 0 < rd <= 15:
+                    o["rendite"] = rd; o["rendite_basis"] = "letztes Geschäftsjahr (Dividenden und JCP, brutto)"
         out[t] = o
 
 
