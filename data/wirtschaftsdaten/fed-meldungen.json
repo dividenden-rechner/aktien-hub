@@ -3,6 +3,13 @@
  "stand": "2026-12-11",
  "meldungen": [
   {
+   "quelle": "Rede: Lisa D. Cook",
+   "titel": "Cook, Continuous Improvement in Financial Stability Analysis",
+   "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "datum": "2026-12-11",
+   "datum_zeit_berlin": "2026-12-11 20:15"
+  },
+  {
    "quelle": "Pressemitteilungen Geldpolitik",
    "titel": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -414,13 +421,6 @@
    "link": "https://www.federalreserve.gov/newsevents/speech/barr20260606a.htm",
    "datum": "2026-06-06",
    "datum_zeit_berlin": "2026-06-06 18:00"
-  },
-  {
-   "quelle": "Anhörungen",
-   "titel": "Bowman, Supervision and Regulation",
-   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20260604a.htm",
-   "datum": "2026-06-03",
-   "datum_zeit_berlin": "2026-06-03 22:30"
   }
  ]
 }
