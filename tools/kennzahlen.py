@@ -703,22 +703,25 @@ def ohne_kurs(out, rate):
              "ek_usd": U(ek), "dividenden_usd": U(abs(dg) if dg is not None else None), "schulden_ges_usd": U(schulden)}
         if f.get("land") == "BR" and f["k"].get("jcp_gezahlt"):
             o["jcp_usd"] = U(w(f, "jcp_gezahlt", gj))
-        # Brasilien: Kurs aus der eigenen Liste (Google Sheet, data/latam-kurse-sheet.json), in BRL
+        # Brasilien (Kurs in BRL, B3) und Kanada (US-Notierung in USD): Kurs aus der eigenen Liste (Google Sheet, data/latam-kurse-sheet.json)
         kb = LATAM.get(t)
-        if kb and kb.get("kurs") and kb["kurs"] > 0 and "BRL" in rate:
-            k = kb["kurs"]
-            o["kurs_eur"] = r2(k / rate["BRL"], 2); o["kurs_heimat"] = k; o["datum"] = LATAM_STAND; o["boerse"] = "B3 (eigene Liste)"
+        pc = "BRL" if t.endswith(".SA") else ("USD" if f.get("land") == "CA" else None)
+        if kb and pc and kb.get("kurs") and kb["kurs"] > 0 and pc in rate and wae in rate:
+            k_eur = kb["kurs"] / rate[pc]
+            k = k_eur * rate[wae]      # Kurs in der Waehrung der Jahreszahlen (Dividende und Gewinn je Aktie)
+            o["kurs_eur"] = r2(k_eur, 2); o["kurs_heimat"] = kb["kurs"]; o["datum"] = LATAM_STAND
+            o["boerse"] = "B3 (eigene Liste)" if pc == "BRL" else "US-Notierung (eigene Liste)"
             o["ohne_kurs"] = False
             if eps and eps > 0:
                 o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None
                 if gew and gew > 0:
-                    o["boersenwert_eur"] = round(k * (gew / eps) / rate["BRL"])
+                    o["boersenwert_eur"] = round(k_eur * (gew / eps))
             # Rendite: Dividende je Aktie, sonst aus Ausschuettungsquote x EPS (Dividenden und JCP des letzten Geschaeftsjahrs)
             d = dps or (eps * o["ausschuettung"] / 100 if eps and eps > 0 and o.get("ausschuettung") else None)
             if d and d > 0 and int(gj[:4]) >= datetime.date.today().year - 2:
                 rd = r2(d / k * 100, 2)
                 if 0 < rd <= 15:
-                    o["rendite"] = rd; o["rendite_basis"] = "letztes Geschäftsjahr (Dividenden und JCP, brutto)"
+                    o["rendite"] = rd; o["rendite_basis"] = "letztes Geschäftsjahr" + (" (Dividende je Aktie)" if dps else " (Dividenden und Zinsen auf Eigenkapital, brutto)")
         out[t] = o
 
 
