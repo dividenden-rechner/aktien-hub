@@ -15,14 +15,14 @@ SEC_LISTE = os.environ.get("SEC_LISTE")
 SEC_AUSGABE = os.environ.get("SEC_AUSGABE") or "data/sec/fundamentals.json"
 SEC_ABDECKUNG = os.environ.get("SEC_ABDECKUNG") or "data/sec-abdeckung.md"
 # Zusaetzliche US-Werte ausserhalb des S&P 500 (Ticker -> CIK leer = aus SEC-Tickerliste)
-ZUSATZ = {"WPC": None, "VICI": None, "MAIN": None, "ARCC": None, "ADC": None, "STAG": None, "EPD": None, "ET": None, "KSPI": None, "HIMS": None, "CPB": None}
+ZUSATZ = {"WPC": None, "LAMR": None, "OHI": None, "SUI": None, "AHR": None, "NLY": None, "ELS": None, "AMH": None, "GLPI": None, "EGP": None, "AGNC": None, "CTRE": None, "CUBE": None, "RHP": None, "BRX": None, "REXR": None, "LINE": None, "FR": None, "VNO": None, "HR": None, "MAC": None, "VICI": None, "MAIN": None, "ARCC": None, "ADC": None, "STAG": None, "EPD": None, "ET": None, "KSPI": None, "HIMS": None, "CPB": None}
 # Dividenden-Aristokraten ausserhalb des S&P 500 (ab 17.11.2026, fuer die Dividendenseiten /dividende/)
 ZUSATZ.update({t: None for t in (
     "AWR NWN MZTI CWT HTO CBSH SCL FUL BKH NFG MSA UVV TNC MSEX RPM RLI UBSI MGEE CSL CTBI ORI DCI BRC UHT SRCE NC "
     "WABC GGG SON TMP MGRC CBU SEIC WTRG ABM ATR BMI FELE UMBF CFR AROW WLY BANF NJR ARTNA LECO RGCO PII OZK YORW "
     "MATW PB RBCAA NWFL LARK CASS DGICA").split()})
 # Feste Zuordnung, wo die SEC-Tickerliste auf eine falsche Gesellschaft zeigt
-CIK_FEST = {"XOM": 34088, "WPC": 1025378}
+CIK_FEST = {"XOM": 34088, "WPC": 1025378, "LAMR": 1090425, "OHI": 888491, "SUI": 912593, "AHR": 1632970, "NLY": 1043219, "ELS": 895417, "AMH": 1562401, "GLPI": 1575965, "EGP": 49600, "AGNC": 1423689, "CTRE": 1590717, "CUBE": 1298675, "RHP": 1040829, "BRX": 1581068, "REXR": 1571283, "LINE": 1868159, "FR": 921825, "VNO": 899689, "HR": 1360604, "MAC": 912242}
 
 K = {
     "umsatz": ("f", "USD", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax",
