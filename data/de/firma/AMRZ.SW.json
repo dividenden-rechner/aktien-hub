@@ -1,0 +1,233 @@
+{
+  "n": "Amrize AG",
+  "isin": "CH1430134226",
+  "land": "CH",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "USD",
+  "std": "US-GAAP",
+  "quelle": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.amrize.com",
+  "k": {
+    "umsatz": [
+      [
+        "2024-12-31",
+        11704000000
+      ],
+      [
+        "2025-12-31",
+        11815000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2024-12-31",
+        2195000000
+      ],
+      [
+        "2025-12-31",
+        1906000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2024-12-31",
+        1274000000
+      ],
+      [
+        "2025-12-31",
+        1182000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2024-12-31",
+        2282000000
+      ],
+      [
+        "2025-12-31",
+        2208000000
+      ]
+    ],
+    "capex": [
+      [
+        "2024-12-31",
+        642000000
+      ],
+      [
+        "2025-12-31",
+        788000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-12-31",
+        9915000000
+      ],
+      [
+        "2025-12-31",
+        13258000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2024-12-31",
+        1585000000
+      ],
+      [
+        "2025-12-31",
+        1922000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2024-12-31",
+        8632000000
+      ],
+      [
+        "2025-12-31",
+        5269000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-12-31",
+        553100000
+      ],
+      [
+        "2025-12-31",
+        553100000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2024-12-31",
+        2.3
+      ],
+      [
+        "2025-12-31",
+        2.14
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2025-12-31",
+        0.88
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2024-12-31",
+        23805000000
+      ],
+      [
+        "2025-12-31",
+        24249000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2024-12-31",
+        4781000000
+      ],
+      [
+        "2025-12-31",
+        4681000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-12-31",
+        1452000000
+      ],
+      [
+        "2025-12-31",
+        1551000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2024-12-31",
+        2550000000
+      ],
+      [
+        "2025-12-31",
+        2857000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2024-12-31",
+        13891000000
+      ],
+      [
+        "2025-12-31",
+        10995000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2024-12-31",
+        889000000
+      ],
+      [
+        "2025-12-31",
+        914000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2024-12-31",
+        368000000
+      ],
+      [
+        "2025-12-31",
+        326000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2024-12-31",
+        3070000000
+      ],
+      [
+        "2025-12-31",
+        3034000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2024-12-31",
+        3181000000
+      ],
+      [
+        "2025-12-31",
+        3007000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)",
+    "ebitda_ber": "Muse Schweiz SMI Paket CH-02 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-11",
+  "human_review": "pending"
+}
