@@ -30,15 +30,15 @@ Die Rangfolge richtet sich nach der Zahl der Jahre mit Dividendenerhöhung in Fo
 | 2. <span class="arlogo"><img src="../../assets/logos/pg.png" alt="" width="30" height="30" loading="lazy" data-sym="PG" data-ph="P"></span> [PROCTER & GAMBLE Co](/aktien-hub/procter-gamble/) | 70 Jahre | 2,5 % | +7,0 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/ph.png" alt="" width="30" height="30" loading="lazy" data-sym="PH" data-ph="P"></span> [Parker-hannifin](/aktien-hub/parker-hannifin/) | 70 Jahre | 0,8 % | +3,4 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/emr.png" alt="" width="30" height="30" loading="lazy" data-sym="EMR" data-ph="E"></span> [Emerson Electric Co.](/aktien-hub/emerson-electric/) | 70 Jahre | 1,5 % | -1,8 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/gpc.png" alt="" width="30" height="30" loading="lazy" data-sym="GPC" data-ph="G"></span> [Genuine Parts CO](/aktien-hub/genuine-parts/) | 70 Jahre | 3,3 % | +4,0 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/cinf.png" alt="" width="30" height="30" loading="lazy" data-sym="CINF" data-ph="C"></span> [Cincinnati Financial](/aktien-hub/cincinnati-financial/) | 66 Jahre | 2,0 % | +2,1 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 64 Jahre | 2,0 % | -3,7 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/gpc.png" alt="" width="30" height="30" loading="lazy" data-sym="GPC" data-ph="G"></span> [Genuine Parts CO](/aktien-hub/genuine-parts/) | 70 Jahre | 3,4 % | +4,0 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/cinf.png" alt="" width="30" height="30" loading="lazy" data-sym="CINF" data-ph="C"></span> [Cincinnati Financial](/aktien-hub/cincinnati-financial/) | 66 Jahre | 2,1 % | +2,1 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 64 Jahre | 2,1 % | -3,7 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/ko.png" alt="" width="30" height="30" loading="lazy" data-sym="KO" data-ph="C"></span> [Coca Cola CO](/aktien-hub/coca-cola/) | 64 Jahre | 2,1 % | +1,3 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/cl.png" alt="" width="30" height="30" loading="lazy" data-sym="CL" data-ph="C"></span> [Colgate-palmolive](/aktien-hub/colgate-palmolive/) | 64 Jahre | 2,1 % | +3,1 % |
 | 10. <span class="arlogo"><img src="../../assets/logos/ndsn.png" alt="" width="30" height="30" loading="lazy" data-sym="NDSN" data-ph="N"></span> [Nordson](/aktien-hub/nordson/) | 63 Jahre | 1,0 % | +4,9 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -80,7 +80,7 @@ Cincinnati Financial (USA) gehört zur Branche Versicherer. Über 66 Jahre hinwe
 
 ### 7. Johnson & Johnson
 
-Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Mit 64 Erhöhungen in Serie gehört Johnson & Johnson zur Spitzengruppe. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %. Im Aktien-Hub stehen KGV 40,1, Rendite 2,0 %, Börsenwert 589,6 Mrd. €.
+Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Mit 64 Erhöhungen in Serie gehört Johnson & Johnson zur Spitzengruppe. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 6,0 %, der Gewinn stieg um 90,6 %. Im Aktien-Hub stehen KGV 39,6, Rendite 2,1 %, Börsenwert 583,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/johnson-johnson/" title="Kennzahlen und Charts zu Johnson & Johnson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/johnson-johnson/" title="Dividendenhistorie von Johnson & Johnson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/johnson-johnson-talvey-fda-zulassung-2026/" title="FDA lässt Talvey-Kombination bei Multiplem Myelom früher zu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Colgate-palmolive (USA) gehört zur Branche Haushalt und Körperpflege. 64 Jahre
 
 ### 10. Nordson
 
-Nordson (USA) gehört zur Branche Maschinenbau. Über 63 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,6 %, der Gewinn wuchs um 14,2 % und die Dividende wuchs um 15,6 % pro Jahr. Nordson steigerte im Geschäftsjahr 2025 den Umsatz um 3,8 % und den Gewinn um 3,7 %. Die Hub-Kennzahlen: KGV 33,4, Rendite 1,0 %, Börsenwert 17,2 Mrd. €.
+Nordson (USA) gehört zur Branche Maschinenbau. Über 63 Jahre hinweg wurde die Dividende jedes Jahr angehoben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 5,6 %, der Gewinn wuchs um 14,2 % und die Dividende wuchs um 15,6 % pro Jahr. Nordson steigerte im Geschäftsjahr 2025 den Umsatz um 3,8 % und den Gewinn um 3,7 %. Die Hub-Kennzahlen: KGV 33,1, Rendite 1,0 %, Börsenwert 17,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/nordson/" title="Kennzahlen und Charts zu Nordson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/nordson/" title="Dividendenhistorie von Nordson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

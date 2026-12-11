@@ -26,8 +26,8 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 | Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,6 % | +1,1 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,0 % | -4,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,7 % | +1,1 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,1 % | -4,2 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/JD.L.png" alt="" width="30" height="30" loading="lazy" data-sym="JD.L" data-ph="J"></span> [JD Sports Fashion](/aktien-hub/jd-sports-fashion/) | 28,6 % | 1,2 % | -12,6 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 24,7 % | 1,0 % | -9,2 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/GB0001367019.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0001367019" data-ph="B"></span> British Land Company Public Limited Company(the) | 22,8 % | 5,3 % | +0,0 % |
@@ -35,10 +35,10 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYW0PQ60.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYW0PQ60" data-ph="L"></span> Land Securities | 19,1 % | 5,8 % | +2,5 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 16,8 % | 1,3 % | +13,1 % |
 | 9. <span class="arlogo"><img src="../../assets/logos/hub/GB00B0LCW083.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B0LCW083" data-ph="H"></span> Hikma Pharmaceuticals Public | 12,7 % | 3,8 % | +2,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB00B1VNSX38.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B1VNSX38" data-ph="D"></span> Drax | 10,2 % | 3,0 % | +2,3 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/GB00B1VNSX38.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B1VNSX38" data-ph="D"></span> Drax | 10,2 % | 2,9 % | +2,3 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -72,7 +72,7 @@ British Land ist ein britischer Immobilienkonzern mit Einzelhandels-, Büro- und
 
 ### 6. Coca-cola Europacific Partners
 
-Coca-Cola Europacific Partners füllt und vertreibt Coca-Cola-Getränke in Westeuropa, Australien und Teilen Asiens. Das Geschäft umfasst Abfüllung, Logistik und Verkauf an Handel und Gastronomie. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 19,1 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,3 % und beim Gewinn ein Plus von 37,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,5 % und der Gewinn wuchs um 31,3 % jährlich. Die Hub-Kennzahlen: KGV 26,1, Rendite 1,8 %, Börsenwert 50,6 Mrd. €.
+Coca-Cola Europacific Partners füllt und vertreibt Coca-Cola-Getränke in Westeuropa, Australien und Teilen Asiens. Das Geschäft umfasst Abfüllung, Logistik und Verkauf an Handel und Gastronomie. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 19,1 % pro Jahr gestiegen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,3 % und beim Gewinn ein Plus von 37,0 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,5 % und der Gewinn wuchs um 31,3 % jährlich. Die Hub-Kennzahlen: KGV 26,2, Rendite 1,8 %, Börsenwert 50,8 Mrd. €.
 
 ### 7. Land Securities
 
@@ -80,7 +80,7 @@ Land Securities ist einer der größten britischen Immobilienkonzerne mit Büros
 
 ### 8. London Stock Exchange
 
-London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Jahr für Jahr hob London Stock Exchange die Dividende zuletzt im Schnitt um 16,8 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 38,8 % und der Gewinn wuchs um 20,7 % jährlich. Die Hub-Kennzahlen: KGV 44,8, Rendite 1,3 %, Börsenwert 67,1 Mrd. €.
+London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Jahr für Jahr hob London Stock Exchange die Dividende zuletzt im Schnitt um 16,8 % an. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 38,8 % und der Gewinn wuchs um 20,7 % jährlich. Die Hub-Kennzahlen: KGV 44,3, Rendite 1,3 %, Börsenwert 66,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/london-stock-exchange-group/" title="Kennzahlen und Charts zu London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/london-stock-exchange-group/" title="Dividendenhistorie von London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/london-stock-exchange-group-schuldverschreibungen-rueckkauf-2026/" title="London Stock Exchange Group startet Rückkaufangebot für Anleihen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

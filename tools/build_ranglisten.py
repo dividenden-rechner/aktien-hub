@@ -789,7 +789,7 @@ def erzeuge(metrik, reg, W, nr):
             zeilen.append([firma_zelle(s, r, i), v2, c3[1](r), perf_seit(r, s) or "–"])
     body = intro(metrik, reg, ort_text, lo, len(top))
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
-    body += (f"\\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), "
+    body += (f"\\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), "
              f"Stand {perf_stand()}.\n\n")
     body += "## Die Firmen im Einzelnen\n\n"
     for i, s in enumerate(top, 1):

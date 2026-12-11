@@ -29,8 +29,8 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/SIX2.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="SIX2.DE" data-ph="S"></span> [Sixt](/aktien-hub/sixt/) | 22,8 % | 4,2 % | +0,9 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/MTX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="MTX.DE" data-ph="M"></span> [MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | 17,1 % | 1,0 % | -3,0 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/AIXA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="AIXA.DE" data-ph="A"></span> [Aixtron](/aktien-hub/aixtron/) | 15,6 % | 0,5 % | -9,6 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 14,5 % | 6,8 % | +7,1 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/RHM.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="RHM.DE" data-ph="R"></span> [Rheinmetall](/aktien-hub/rheinmetall/) | 12,9 % | 1,5 % | -7,9 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/VNA.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="VNA.DE" data-ph="V"></span> [Vonovia](/aktien-hub/vonovia/) | 14,5 % | 6,9 % | +7,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/RHM.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="RHM.DE" data-ph="R"></span> [Rheinmetall](/aktien-hub/rheinmetall/) | 12,9 % | 1,4 % | -7,9 % |
 | 6. <span class="arlogo"><img src="../../assets/logos/hub/G24.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="G24.DE" data-ph="S"></span> [Scout24](/aktien-hub/scout24/) | 12,9 % | 1,7 % | -0,1 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/DB1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="DB1.DE" data-ph="D"></span> [Deutsche Börse](/aktien-hub/deutsche-boerse/) | 11,4 % | 1,3 % | +0,2 % |
 | 8. <span class="arlogo"><img src="../../assets/logos/hub/IFX.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="IFX.DE" data-ph="I"></span> [Infineon](/aktien-hub/infineon/) | 11,3 % | 0,8 % | -7,2 % |
@@ -38,13 +38,13 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/LEG.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="LEG.DE" data-ph="L"></span> [LEG Immobilien](/aktien-hub/leg-immobilien/) | 9,9 % | 5,3 % | +9,4 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Sixt
 
-Sixt ist ein börsennotierter Konzern aus Deutschland. Mit 22,8 % Umsatzwachstum pro Jahr über fünf Jahre gehört Sixt zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn stieg um 17,2 %. Im Aktien-Hub stehen KGV 12,5, Rendite 4,2 %, Börsenwert 3,6 Mrd. €.
+Sixt ist ein börsennotierter Konzern aus Deutschland. Mit 22,8 % Umsatzwachstum pro Jahr über fünf Jahre gehört Sixt zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn stieg um 17,2 %. Im Aktien-Hub stehen KGV 12,4, Rendite 4,2 %, Börsenwert 3,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sixt/" title="Kennzahlen und Charts zu Sixt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
@@ -56,19 +56,19 @@ MTU Aero Engines baut und wartet Triebwerke für Passagierflugzeuge und Militär
 
 ### 3. Aixtron
 
-Aixtron ist ein börsennotierter Konzern aus Deutschland. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 12,1 % unter und der Gewinn 19,8 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 19,6 % und die Dividende wuchs um 6,4 % pro Jahr. Zur Bewertung: KGV 37,8, Rendite 0,5 %, Börsenwert 3,2 Mrd. €.
+Aixtron ist ein börsennotierter Konzern aus Deutschland. Der Umsatz wuchs über fünf Jahre im Schnitt um 15,6 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 12,1 % unter und der Gewinn 19,8 % unter dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 19,6 % und die Dividende wuchs um 6,4 % pro Jahr. Zur Bewertung: KGV 37,4, Rendite 0,5 %, Börsenwert 3,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/aixtron/" title="Kennzahlen und Charts zu Aixtron"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 4. Vonovia
 
-Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 14,5 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % jährlich. Die Hub-Kennzahlen: KGV 4,2, Rendite 6,8 %, Börsenwert 15,6 Mrd. €.
+Vonovia ist Deutschlands größter Wohnungsvermieter mit mehr als einer halben Million Wohnungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 14,5 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 4,9 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 2,9 % und die Dividende schrumpfte um 5,9 % jährlich. Die Hub-Kennzahlen: KGV 4,1, Rendite 6,9 %, Börsenwert 15,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/vonovia/" title="Kennzahlen und Charts zu Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/vonovia/" title="Dividendenhistorie von Vonovia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. Rheinmetall
 
-Rheinmetall baut Panzer, Munition, Militärfahrzeuge und Rüstungselektronik. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 12,9 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 1,9 %, der Gewinn sank um 2,9 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 41,9 % pro Jahr. Im Aktien-Hub stehen KGV 52,2, Rendite 1,5 %, Börsenwert 36,4 Mrd. €.
+Rheinmetall baut Panzer, Munition, Militärfahrzeuge und Rüstungselektronik. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 12,9 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 1,9 %, der Gewinn sank um 2,9 %. Auf fünf Jahre betrachtet gilt: die Dividende wuchs um 41,9 % pro Jahr. Im Aktien-Hub stehen KGV 53,3, Rendite 1,4 %, Börsenwert 37,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/rheinmetall/" title="Kennzahlen und Charts zu Rheinmetall"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/rheinmetall/" title="Dividendenhistorie von Rheinmetall"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -80,19 +80,19 @@ Scout24 betreibt ImmoScout24, Deutschlands größtes Immobilienportal. Seit fün
 
 ### 7. Deutsche Börse
 
-Deutsche Börse betreibt die Frankfurter Börse, den Terminmarkt Eurex und die Abwicklung Clearstream. Der Umsatz wuchs über fünf Jahre im Schnitt um 11,4 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,1 % und die Dividende wuchs um 7,0 % jährlich. Deutsche Börse steigerte im Geschäftsjahr 2025 den Umsatz um 3,4 % und den Gewinn um 2,4 %. Im Aktien-Hub stehen KGV 30,4, Rendite 1,3 %, Börsenwert 60,6 Mrd. €.
+Deutsche Börse betreibt die Frankfurter Börse, den Terminmarkt Eurex und die Abwicklung Clearstream. Der Umsatz wuchs über fünf Jahre im Schnitt um 11,4 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 13,1 % und die Dividende wuchs um 7,0 % jährlich. Deutsche Börse steigerte im Geschäftsjahr 2025 den Umsatz um 3,4 % und den Gewinn um 2,4 %. Im Aktien-Hub stehen KGV 29,9, Rendite 1,3 %, Börsenwert 59,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/deutsche-boerse/" title="Kennzahlen und Charts zu Deutsche Börse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/deutsche-boerse/" title="Dividendenhistorie von Deutsche Börse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Infineon
 
-Infineon stellt Leistungshalbleiter für Auto, Industrie und KI-Rechenzentren her und ist der größte deutsche Chipkonzern. Mit 11,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Infineon zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 sank der Umsatz um 2,0 %, der Gewinn sank um 22,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 22,5 % und die Dividende wuchs um 9,7 % jährlich. Im Aktien-Hub stehen KGV 59,1, Rendite 0,8 %, Börsenwert 60,2 Mrd. €.
+Infineon stellt Leistungshalbleiter für Auto, Industrie und KI-Rechenzentren her und ist der größte deutsche Chipkonzern. Mit 11,3 % Umsatzwachstum pro Jahr über fünf Jahre gehört Infineon zu den dynamischsten Firmen der Liste. Im Geschäftsjahr 2025 sank der Umsatz um 2,0 %, der Gewinn sank um 22,0 %. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 22,5 % und die Dividende wuchs um 9,7 % jährlich. Im Aktien-Hub stehen KGV 57,6, Rendite 0,8 %, Börsenwert 58,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/infineon/" title="Kennzahlen und Charts zu Infineon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/infineon/" title="Dividendenhistorie von Infineon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/infineon-aktie-kursrutsch-november-2026/" title="Infineon: Warum die Aktie im November fast ein Fünftel verloren hat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 9. Krones
 
-Krones ist ein börsennotierter Konzern aus Deutschland. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 11,3 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn stieg um 7,9 %. Die Hub-Kennzahlen: KGV 11,2, Rendite 2,7 %, Börsenwert 3,3 Mrd. €.
+Krones ist ein börsennotierter Konzern aus Deutschland. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 11,3 % zu. Im Geschäftsjahr 2025 stieg der Umsatz um 7,0 %, der Gewinn stieg um 7,9 %. Die Hub-Kennzahlen: KGV 10,8, Rendite 2,7 %, Börsenwert 3,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/krones/" title="Kennzahlen und Charts zu Krones"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 

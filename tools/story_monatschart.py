@@ -43,7 +43,7 @@ def main():
     fig.text(0.04, 0.84, f"{de(ys[-1])} {cur}", fontsize=58, fontweight="bold", color=TEXT)
     vz = "+" if chg >= 0 else "−"
     fig.text(0.47, 0.855, f"{vz}{de(abs(chg))} % in einem Monat", fontsize=22, fontweight="bold", color=farbe)
-    fig.text(0.04, 0.785, f"Deutsche Börse, Schlusskurse in Euro · {xs[0].day}. {MON[xs[0].month-1]} bis {ende.day}. {MON[ende.month-1]} {ende.year}",
+    fig.text(0.04, 0.785, f"Kursdaten (aggregiert), Schlusskurse in Euro · {xs[0].day}. {MON[xs[0].month-1]} bis {ende.day}. {MON[ende.month-1]} {ende.year}",
              fontsize=15, color=GRAU)
     ax = fig.add_axes([0.04, 0.08, 0.84, 0.66])
     lo, hi = min(ys), max(ys); pad = (hi - lo) * 0.15 or hi * 0.02

@@ -27,7 +27,7 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 | Firma | Umsatz 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
 | 1. <span class="arlogo"><img src="../../assets/logos/hub/LSEG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LSEG.L" data-ph="L"></span> [London Stock Exchange](/aktien-hub/london-stock-exchange-group/) | 38,8 % | 1,3 % | +13,1 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 30,6 % | 5,8 % | -2,0 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/GB00B4WFW713.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B4WFW713" data-ph="L"></span> Londonmetric Property | 30,6 % | 5,7 % | -2,0 % |
 | 3. <span class="arlogo"><img src="../../assets/logos/hub/GB00B62G9D36.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00B62G9D36" data-ph="S"></span> Shaftesbury Capital | 26,4 % | 2,5 % | +0,0 % |
 | 4. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 22,0 % | 3,1 % | +1,8 % |
 | 5. <span class="arlogo"><img src="../../assets/logos/hub/GB00BMJ6DW54.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BMJ6DW54" data-ph="I"></span> Informa | 19,5 % | 2,1 % | +5,8 % |
@@ -38,19 +38,19 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Umsatzwachstum der letzte
 | 10. <span class="arlogo"><img src="../../assets/logos/hub/NXT.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NXT.L" data-ph="N"></span> [Next](/aktien-hub/next/) | 16,0 % | 1,0 % | +0,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. London Stock Exchange
 
-London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr. Die Hub-Kennzahlen: KGV 44,8, Rendite 1,3 %, Börsenwert 67,1 Mrd. €.
+London Stock Exchange Group betreibt die Londoner Börse und verdient vor allem mit Finanzdaten über Refinitiv. Seit fünf Jahren legt der Umsatz jährlich um durchschnittlich 38,8 % zu. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 5,9 % und beim Gewinn ein Plus von 82,3 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 20,7 % und die Dividende wuchs um 16,8 % pro Jahr. Die Hub-Kennzahlen: KGV 44,3, Rendite 1,3 %, Börsenwert 66,3 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/london-stock-exchange-group/" title="Kennzahlen und Charts zu London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/london-stock-exchange-group/" title="Dividendenhistorie von London Stock Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/london-stock-exchange-group-schuldverschreibungen-rueckkauf-2026/" title="London Stock Exchange Group startet Rückkaufangebot für Anleihen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 2. Londonmetric Property
 
-LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 30,6 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 17,1 % über und der Gewinn 15,0 % unter dem Vorjahr. Zur Bewertung: KGV 14,3, Rendite 5,8 %, Börsenwert 5,1 Mrd. €.
+LondonMetric ist ein britischer Immobilienkonzern mit Logistik- und Einzelhandelsimmobilien. Die Einnahmen stammen aus langfristigen Mietverträgen. Der Umsatz wuchs über fünf Jahre im Schnitt um 30,6 % pro Jahr. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 2,8 % und die Dividende wuchs um 6,1 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 17,1 % über und der Gewinn 15,0 % unter dem Vorjahr. Zur Bewertung: KGV 14,5, Rendite 5,7 %, Börsenwert 5,1 Mrd. €.
 
 ### 3. Shaftesbury Capital
 
@@ -58,15 +58,15 @@ Shaftesbury Capital ist ein britischer Immobilienkonzern mit Einzelhandels- und 
 
 ### 4. Quilter
 
-Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Mit 22,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Quilter zu den dynamischsten Firmen der Liste. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 6,4 % und die Dividende wuchs um 5,9 % pro Jahr. Zur Bewertung: KGV 22,3, Rendite 3,1 %, Börsenwert 3,2 Mrd. €.
+Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Mit 22,0 % Umsatzwachstum pro Jahr über fünf Jahre gehört Quilter zu den dynamischsten Firmen der Liste. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 6,4 % und die Dividende wuchs um 5,9 % pro Jahr. Zur Bewertung: KGV 22,7, Rendite 3,1 %, Börsenwert 3,3 Mrd. €.
 
 ### 5. Informa
 
-Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,1 %, Börsenwert 15,1 Mrd. €.
+Informa ist ein britischer Konzern für Fachmessen, Verlagswesen und Forschungsdaten. Die Erlöse stammen aus Messeteilnahmen, Abonnements und Veranstaltungen. Der Umsatz wuchs über fünf Jahre im Schnitt um 19,5 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,7 %, der Gewinn sank um 96,3 %. Die Hub-Kennzahlen: Rendite 2,1 %, Börsenwert 15,0 Mrd. €.
 
 ### 6. Autotrader
 
-Auto Trader betreibt Britanniens größten Online-Marktplatz für Gebrauchtwagen und verdient an Händlerabos. Der Umsatz wuchs über fünf Jahre im Schnitt um 18,9 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,9 %, der Gewinn stieg um 4,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,1 % pro Jahr. Im Aktien-Hub stehen KGV 16,6, Rendite 1,9 %, Börsenwert 5,9 Mrd. €.
+Auto Trader betreibt Britanniens größten Online-Marktplatz für Gebrauchtwagen und verdient an Händlerabos. Der Umsatz wuchs über fünf Jahre im Schnitt um 18,9 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 3,9 %, der Gewinn stieg um 4,0 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 18,1 % pro Jahr. Im Aktien-Hub stehen KGV 17,3, Rendite 1,9 %, Börsenwert 6,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/autotrader-group/" title="Kennzahlen und Charts zu Autotrader"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/autotrader-group/" title="Dividendenhistorie von Autotrader"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -82,7 +82,7 @@ AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Schwerpunkten bei Kr
 
 ### 9. Intercontinental Hotels
 
-InterContinental Hotels Group betreibt Marken wie Holiday Inn, Crowne Plaza und Intercontinental, überwiegend im Franchise. Der Umsatz wuchs über fünf Jahre im Schnitt um 16,7 % pro Jahr. Intercontinental Hotels steigerte im Geschäftsjahr 2025 den Umsatz um 5,4 % und den Gewinn um 20,7 %. Zur Bewertung: KGV 37,5, Rendite 0,9 %, Börsenwert 26,1 Mrd. €.
+InterContinental Hotels Group betreibt Marken wie Holiday Inn, Crowne Plaza und Intercontinental, überwiegend im Franchise. Der Umsatz wuchs über fünf Jahre im Schnitt um 16,7 % pro Jahr. Intercontinental Hotels steigerte im Geschäftsjahr 2025 den Umsatz um 5,4 % und den Gewinn um 20,7 %. Zur Bewertung: KGV 37,4, Rendite 0,9 %, Börsenwert 26,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/intercontinental-hotels-group/" title="Kennzahlen und Charts zu Intercontinental Hotels"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/intercontinental-hotels-group/" title="Dividendenhistorie von Intercontinental Hotels"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

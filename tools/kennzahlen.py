@@ -710,7 +710,7 @@ def ohne_kurs(out, rate):
             k_eur = kb["kurs"] / rate[pc]
             k = k_eur * rate[wae]      # Kurs in der Waehrung der Jahreszahlen (Dividende und Gewinn je Aktie)
             o["kurs_eur"] = r2(k_eur, 2); o["kurs_heimat"] = kb["kurs"]; o["datum"] = LATAM_STAND
-            o["boerse"] = "B3 (eigene Liste)" if pc == "BRL" else "US-Notierung (eigene Liste)"
+            o["boerse"] = "B3" if pc == "BRL" else "US-Börse"
             o["ohne_kurs"] = False
             if eps and eps > 0:
                 o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None

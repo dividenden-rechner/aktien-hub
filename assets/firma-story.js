@@ -125,7 +125,7 @@
     else { c.fillStyle = "#e7f3ec"; c.fillRect(lx, ly, ls, ls); c.fillStyle = VERDE; c.font = "700 54px " + F; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(String(D.name || D.sym || "?").slice(0, 1).toUpperCase(), lx + ls / 2, ly + ls / 2); }
     c.textAlign = "left"; c.textBaseline = "top";
     c.fillStyle = INK; c.font = "700 46px " + F; c.fillText(D.name || D.sym, lx + ls + 26, ly + 10);
-    c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym + " · Xetra", lx + ls + 26, ly + 66);
+    c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym, lx + ls + 26, ly + 66);
     /* Kurs der letzten 30 Tage: Linie mit Start, Ende, Hoch und Tief beschriftet, Veraenderung in Prozent */
     var y = 370;
     c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kurs der letzten 30 Tage", 60, y);
