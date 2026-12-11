@@ -4,8 +4,8 @@ Die Firmenseite lädt nur diese eine Datei statt der großen Sammeldateien. Die 
 folgt genau der Logik von assets/firma-ansicht.js (secLoad, kzLoad, firmaNachladen):
   SEC -> ESEF -> Asien (nur fehlende Firmen) -> Deutsche Börse (fehlende Reihen/Jahre) -> Vorab-Zahlen
   danach je Firma die Einzeldateien (esef/asien/americas), wenn der Eintrag von Deutsche Börse stammt.
-  Ausnahme (CAC 40, 2026-12-10): Ticker in data/de/firma/_vorrang.json bekommen ihre eigene
-  Datei unter data/de/firma/ vor SEC/ESEF/Asien/boerse.de (gleiche Logik wie assets/firma-ansicht.js).
+  Ausnahme (CAC 40, 2026-12-10; Asien 0019.HK, 2026-12-11): Ticker in data/de/firma/_vorrang.json bekommen ihre eigene
+  Datei unter data/de/firma/ oder data/asien/firma/ vor SEC/ESEF/Asien/boerse.de (gleiche Logik wie assets/firma-ansicht.js).
 Kennzahlen: data/kennzahlen.json, sonst data/asien/kennzahlen.json.
 """
 import json, os, re
@@ -90,7 +90,7 @@ _VORRANG = None
 
 
 def vorrang_liste():
-    """Ticker, deren eigene Firmendatei (data/de/firma) Vorrang vor SEC/ESEF/Asien/boerse.de hat.
+    """Ticker, deren eigene Firmendatei (data/de/firma oder data/asien/firma) Vorrang vor SEC/ESEF/Asien/boerse.de hat.
 
     Einzige Quelle: data/de/firma/_vorrang.json. Nur diese Ticker ändern sich;
     alle anderen Firmen laufen durch das bisherige Verhalten. Fehlt die Datei,
@@ -111,9 +111,10 @@ def firmen_daten(s, sym):
     t = sym.upper()
     o = sec_fuer(s, sym)
     if t in vorrang_liste():
-        # Gezielter Vorrang (CAC 40, 2026-12-10): eigene Firmendatei gewinnt je
-        # Geschäftsjahr, die Sammeldatei füllt nur fehlende Jahre/Reihen (zusammen()).
-        f = lade(f"data/de/firma/{t}.json")
+        # Gezielter Vorrang (CAC 40, 2026-12-10; Asien 0019.HK, 2026-12-11): eigene
+        # Firmendatei (data/de/firma oder data/asien/firma) gewinnt je Geschäftsjahr,
+        # die Sammeldatei füllt nur fehlende Jahre/Reihen (zusammen()).
+        f = lade(f"data/de/firma/{t}.json") or lade(f"data/asien/firma/{t}.json")
         if f:
             if o is None:
                 return f

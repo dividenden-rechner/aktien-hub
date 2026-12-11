@@ -107,8 +107,8 @@ function quelleText(q,kurz){return q&&String(q).startsWith("SEC+vorab:")?(kurz?"
 const FIRMA={};let FIDX=null;
 function firmaIndex(){const v=Math.floor(Date.now()/864e5),j=u=>fetch(u+"?v="+v).then(r=>r.ok?r.json():{}).catch(()=>({}));
   return FIDX||(FIDX=Promise.all([j(FA_ROOT+"data/esef/firma/_index.json"),j(FA_ROOT+"data/asien/firma/_index.json"),j(FA_ROOT+"data/americas/firma/_index.json"),j(FA_ROOT+"data/de/firma/_index.json")]).then(([e,a,m,d])=>({...m,...a,...e,...d})))}
-/* Gezielter Vorrang für eigene Firmendateien (CAC 40, 2026-12-10): Nur die Ticker in
-   data/de/firma/_vorrang.json bekommen ihre eigene Datei unter data/de/firma/ vor
+/* Gezielter Vorrang für eigene Firmendateien (CAC 40, 2026-12-10; Asien 0019.HK, 2026-12-11): Nur die Ticker in
+   data/de/firma/_vorrang.json bekommen ihre eigene Datei unter data/de/firma/ oder data/asien/firma/ vor
    SEC/ESEF/Asien/boerse.de. Die eigene Datei gewinnt je Geschäftsjahr, die Sammeldatei
    füllt nur fehlende Jahre/Reihen. Alle anderen Firmen: Verhalten wie bisher – die
    Liste ist der einzige Schalter. Fehlt die Datei, bleibt die bisherige Anzeige. */
@@ -119,7 +119,7 @@ async function firmaNachladen(S,sym){if(!S||!S.firmen)return;const t=String(sym)
   const vorrang=(await vorrangLaden()).has(t);
   if(!vorrang&&o&&!/^boerse\.de/.test(o.quelle||""))return;
   if(!(t in FIRMA)){FIRMA[t]=null;const v=Math.floor(Date.now()/864e5);
-    for(const d of (vorrang?["de"]:["de","esef","asien","americas"])){const r=await fetch(FA_ROOT+`data/${d}/firma/${encodeURIComponent(t)}.json?v=${v}`).catch(()=>null);
+    for(const d of (vorrang?["de","asien"]:["de","esef","asien","americas"])){const r=await fetch(FA_ROOT+`data/${d}/firma/${encodeURIComponent(t)}.json?v=${v}`).catch(()=>null);
       if(r&&r.ok){FIRMA[t]=await r.json().catch(()=>null);if(FIRMA[t])break}}}
   const f=FIRMA[t];if(!f)return;if(!o){S.firmen[t]=f;return}
   const n={...f,k:{...f.k}};for(const k in o.k||{}){const have=new Set((n.k[k]||[]).map(([d])=>secJahr(d)));const add=o.k[k].filter(([d])=>!have.has(secJahr(d)));if(add.length)n.k[k]=(n.k[k]||[]).concat(add).sort((x,y)=>x[0]<y[0]?-1:1)}
