@@ -1,8 +1,8 @@
 ---
 title: "Beste Dividendenaktien Europa: Die Top 10 für 2026"
-description: "Beste Dividendenaktien Europa: Die Top 10 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-02 09:00
-updated: 2026-12-02
+description: "Beste Dividendenaktien Europa: Die Top 6 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-11 09:00
+updated: 2026-12-11
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,77 +16,69 @@ image_source: https://commons.wikimedia.org/wiki/File:Frankfurt_Skyline_2022.jpg
 image_artist_url: 
 ---
 
-Stand: 02.12.2026.
+Stand: 11.12.2026.
 
-Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur Firmen auf, die ihre Dividende in den Daten nie gekürzt haben, die mindestens einen Teil ihrer Dividende aus dem freien Cashflow decken und deren Cashflow nicht fällt. Danach ordnet sie nach Rendite, Dividendenwachstum und Deckung zu einer Punktzahl.
+Wer Dividendenaktien aus Europa sucht, braucht mehr als eine hohe Rendite. Die Liste nimmt nur große, bekannte Firmen auf, die ihre Dividende seit mindestens zehn Jahren jedes Jahr erhöht und nie gekürzt haben. Die Ausschüttung muss zu höchstens 80 Prozent aus dem freien Cashflow kommen, und Umsatz und Gewinn müssen wachsen, damit die Dividende auch künftig steigen kann. Danach ordnet die Liste nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum.
 
-Die Rangfolge richtet sich nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Berücksichtigt werden Aktien aus Europa mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
+Aufnahmekriterien: keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum. Berücksichtigt werden Aktien aus Europa mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
-## Die Top 10 im Überblick
+## Die Top 6 im Überblick
 
-| Firma | Rendite | Deckung | Seit 10.11.* |
-|---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 2,6 % | 34 % | -2,9 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/REL.L.png" alt="" width="30" height="30" loading="lazy" data-sym="REL.L" data-ph="R"></span> [Relx](/aktien-hub/relx/) | 2,1 % | 42 % | +4,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/UMI.BR.png" alt="" width="30" height="30" loading="lazy" data-sym="UMI.BR" data-ph="U"></span> [Umicore](/aktien-hub/umicore/) | 3,0 % | 16 % | -11,1 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/NOVN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVN.SW" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 2,9 % | 51 % | -3,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/sny.png" alt="" width="30" height="30" loading="lazy" data-sym="SNY" data-ph="S"></span> [Sanofi](/aktien-hub/sanofi/) | 4,0 % | 66 % | +13,3 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | 3,0 % | 60 % | -3,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/GEBN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="GEBN.SW" data-ph="G"></span> [Geberit](/aktien-hub/geberit/) | 2,2 % | 60 % | +0,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> Quilter | 3,2 % | 1 % | -1,8 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/VALMT.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="VALMT.HE" data-ph="V"></span> [Valmet OYJ](/aktien-hub/valmet/) | 4,9 % | 52 % | -3,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/POST.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="POST.VI" data-ph="Ö"></span> [Österreichische Post Aktiengesellschaft](/aktien-hub/oesterreichische-post-aktiengesellschaft/) | 5,9 % | 54 % | -2,3 % |
+| Firma | Rendite | Ausschüttung (FCF) | Serie | Gewinn 5 J. p. a. | 30 Tage* |
+|---|---|---|---|---|---|
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/ACN.png" alt="" width="30" height="30" loading="lazy" data-sym="ACN" data-ph="A"></span> [Accenture](/aktien-hub/accenture/) | 2,5 % | 34 % | 10+ Jahre | 7,2 % | +0,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/METSO.HE.png" alt="" width="30" height="30" loading="lazy" data-sym="METSO.HE" data-ph="M"></span> [Metso OYJ](/aktien-hub/metso/) | 2,6 % | 50 % | 5 Jahre | 25,1 % | -10,7 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/FPE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="FPE3.DE" data-ph="F"></span> [Fuchs](/aktien-hub/fuchs/) | 3,2 % | 51 % | 10+ Jahre | 6,8 % | +2,7 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/NOVN.SW.png" alt="" width="30" height="30" loading="lazy" data-sym="NOVN.SW" data-ph="N"></span> [Novartis](/aktien-hub/novartis/) | 2,8 % | 51 % | 6 Jahre | 11,6 % | -2,1 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/mdt.png" alt="" width="30" height="30" loading="lazy" data-sym="MDT" data-ph="M"></span> [Medtronic](/aktien-hub/medtronic/) | 3,1 % | 52 % | 49 Jahre | 5,9 % | -5,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/AXFO.ST.png" alt="" width="30" height="30" loading="lazy" data-sym="AXFO.ST" data-ph="A"></span> [Axfood](/aktien-hub/axfood/) | 3,2 % | 36 % | 5 Jahre | 4,2 % | -4,2 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 27.11.2026.
+\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Accenture
 
-Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Die Rendite liegt bei 2,6 %, die Dividende wuchs über fünf Jahre jährlich um 13,1 %, und der freie Cashflow deckt sie zu 34 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 % und der Gewinn wuchs um 7,2 % jährlich. Accenture steigerte im Geschäftsjahr 2026 den Umsatz um 6,5 % und den Gewinn um 9,0 %.
+Accenture berät Unternehmen und Behörden bei Digitalisierung, Cloud und KI und betreibt IT-Dienste für Kunden weltweit. Die Rendite liegt bei 2,5 %, die Dividende wuchs über fünf Jahre jährlich um 13,1 %, und der freie Cashflow deckt sie zu 34 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,0 % und der Gewinn wuchs um 7,2 % jährlich. Accenture steigerte im Geschäftsjahr 2026 den Umsatz um 6,5 % und den Gewinn um 9,0 %. In der Bilanz zeigt sich: die Firma hat mehr Geld als Schulden, die Eigenkapitalrendite liegt bei 26 %, von jedem Euro Umsatz bleiben 11 Cent als Gewinn.
 
-### 2. Relx
+<div class="mehr"><a class="mk" href="/aktien-hub/accenture/" title="Kennzahlen und Charts zu Accenture"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/accenture/" title="Dividendenhistorie von Accenture"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-RELX liefert Fachinformationen und Analysen für Wissenschaft, Recht und Risikomanagement. Relx punktet auf drei Feldern zugleich: 2,1 % Rendite, 7,1 % Dividendenplus im Schnitt und 42 % Cashflow-Deckung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,2 % und der Gewinn wuchs um 11,0 % jährlich. Relx steigerte im Geschäftsjahr 2025 den Umsatz um 1,7 % und den Gewinn um 6,8 %.
+### 2. Metso OYJ
 
-### 3. Umicore
+Metso OYJ (Finnland) gehört zur Branche Bau- und Landmaschinen. Die Rendite liegt bei 2,6 %, die Dividende wuchs über fünf Jahre jährlich um 15,0 %, und der freie Cashflow deckt sie zu 50 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 9,6 % und der Gewinn wuchs um 25,1 % jährlich. Im Geschäftsjahr 2025 stieg der Umsatz um 4,3 %, der Gewinn stieg um 28,6 %. In der Bilanz zeigt sich: die Eigenkapitalrendite liegt bei 16 %, von jedem Euro Umsatz bleiben 8 Cent als Gewinn.
 
-Umicore (Belgien) gehört zur Branche Metallverarbeitung. Mit 3,0 % Rendite, – % Dividendenwachstum pro Jahr und einer Deckung von 16 % durch den freien Cashflow ergibt Umicore eine ausgewogene Mischung. Der Umsatz lag im letzten Jahr (2025) 30,4 % über dem Vorjahr.
+<div class="mehr"><a class="mk" href="/aktien-hub/metso/" title="Kennzahlen und Charts zu Metso OYJ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/metso/" title="Dividendenhistorie von Metso OYJ"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
+### 3. Fuchs
+
+Fuchs ist ein börsennotierter Konzern aus Deutschland. Fuchs punktet auf drei Feldern zugleich: 3,2 % Rendite, 4,5 % Dividendenplus im Schnitt und 51 % Cashflow-Deckung. Fuchs steigerte im Geschäftsjahr 2025 den Umsatz um 1,1 % und den Gewinn um 1,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,4 % und der Gewinn wuchs um 6,8 % pro Jahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. In der Bilanz zeigt sich: die Firma hat mehr Geld als Schulden, die Eigenkapitalrendite liegt bei 16 %, von jedem Euro Umsatz bleiben 9 Cent als Gewinn.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/fuchs/" title="Kennzahlen und Charts zu Fuchs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ### 4. Novartis
 
-Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Mit 2,9 % Rendite, 4,3 % Dividendenwachstum pro Jahr und einer Deckung von 51 % durch den freien Cashflow ergibt Novartis eine ausgewogene Mischung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 9,6 % und beim Gewinn ein Plus von 17,1 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,1 % und der Gewinn wuchs um 11,6 % pro Jahr.
+Novartis ist ein Schweizer Pharmakonzern, der sich nach Abspaltung von Sandoz auf neue Medikamente konzentriert. Mit 2,8 % Rendite, 4,3 % Dividendenwachstum pro Jahr und einer Deckung von 51 % durch den freien Cashflow ergibt Novartis eine ausgewogene Mischung. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 9,6 % und beim Gewinn ein Plus von 17,1 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 3,1 % und der Gewinn wuchs um 11,6 % pro Jahr. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 1,0-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 30 %, von jedem Euro Umsatz bleiben 25 Cent als Gewinn.
 
-### 5. Sanofi
+<div class="mehr"><a class="mk" href="/aktien-hub/novartis/" title="Kennzahlen und Charts zu Novartis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/novartis/" title="Dividendenhistorie von Novartis"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/novartis-cosentyx-hs-zulassung-empfehlung-kurz/" title="Novartis: EU-Ausschuss empfiehlt Cosentyx für Jugendliche mit Hidradenitis suppurativa"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-Sanofi ist ein französischer Pharmakonzern mit Impfstoffen und dem Hautmittel Dupixent. Die Rendite liegt bei 4,0 %, die Dividende wuchs über fünf Jahre jährlich um 4,5 %, und der freie Cashflow deckt sie zu 66 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn schrumpfte um 8,7 % pro Jahr. Die Dividende wurde 99 Jahre in Folge erhöht.
+### 5. Medtronic
 
-### 6. Medtronic
+Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Mit 3,1 % Rendite, 4,1 % Dividendenwachstum pro Jahr und einer Deckung von 52 % durch den freien Cashflow ergibt Medtronic eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 % und der Gewinn wuchs um 5,9 % jährlich. Medtronic steigerte im Geschäftsjahr 2026 den Umsatz um 8,4 % und den Gewinn um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht. In der Bilanz zeigt sich: die Nettoschulden entsprechen dem 2,8-Fachen des EBITDA, die Eigenkapitalrendite liegt bei 10 %, von jedem Euro Umsatz bleiben 13 Cent als Gewinn.
 
-Medtronic stellt Herzschrittmacher, Insulinpumpen und chirurgische Geräte her. Mit 3,0 % Rendite, 4,1 % Dividendenwachstum pro Jahr und einer Deckung von 60 % durch den freien Cashflow ergibt Medtronic eine ausgewogene Mischung. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 3,8 % und der Gewinn wuchs um 5,9 % jährlich. Medtronic steigerte im Geschäftsjahr 2026 den Umsatz um 8,4 % und den Gewinn um 3,0 %. Die Dividende wurde 49 Jahre in Folge erhöht.
+<div class="mehr"><a class="mk" href="/aktien-hub/medtronic/" title="Kennzahlen und Charts zu Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/medtronic/" title="Dividendenhistorie von Medtronic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/medtronic-quartalszahlen-q2-2027/" title="Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 7. Geberit
+### 6. Axfood
 
-Geberit (Schweiz) gehört zur Branche Baustoffe. Die Rendite liegt bei 2,2 %, die Dividende wuchs über fünf Jahre jährlich um 2,5 %, und der freie Cashflow deckt sie zu 60 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 0,2 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 1,2 % und der Gewinn schrumpfte um 1,4 % pro Jahr.
+Axfood ist ein schwedischer Lebensmittelhändler, der Supermärkte und Großhandel betreibt. Die Erlöse stammen aus dem Verkauf von Lebensmitteln an Privatkunden. Die Rendite liegt bei 3,2 %, die Dividende wuchs über fünf Jahre jährlich um 4,5 %, und der freie Cashflow deckt sie zu 36 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 4,2 % pro Jahr. In der Bilanz zeigt sich: die Eigenkapitalrendite liegt bei 31 %.
 
-### 8. Quilter
-
-Quilter ist ein britischer Vermögensverwalter, der Anlagelösungen und Pensionspläne für Privatkunden und Berater anbietet. Die Erlöse stammen aus Gebühren auf das verwaltete Vermögen. Die Rendite liegt bei 3,2 %, die Dividende wuchs über fünf Jahre jährlich um – %, und der freie Cashflow deckt sie zu 1 %. Der Umsatz lag im letzten Jahr (2025) 71,8 % über dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 22,0 % und der Gewinn wuchs um 6,4 % pro Jahr.
-
-### 9. Valmet OYJ
-
-Valmet OYJ (Finnland) gehört zur Branche Maschinenbau. Die Rendite liegt bei 4,9 %, die Dividende wuchs über fünf Jahre jährlich um – %, und der freie Cashflow deckt sie zu 52 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,8 % und der Gewinn wuchs um 3,9 % pro Jahr. Im Geschäftsjahr 2025 sank der Umsatz um 3,0 %, der Gewinn stieg um 0,0 %.
-
-### 10. Österreichische Post Aktiengesellschaft
-
-Österreichische Post Aktiengesellschaft (Österreich) gehört zur Branche Paket- und Speditionsdienste. Österreichische Post Aktiengesellschaft punktet auf drei Feldern zugleich: 5,9 % Rendite, – % Dividendenplus im Schnitt und 54 % Cashflow-Deckung. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,8 % und der Gewinn wuchs um 2,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 2,6 % und beim Gewinn ein Minus von 4,1 %.
+<div class="mehr"><a class="mk" href="/aktien-hub/axfood/" title="Kennzahlen und Charts zu Axfood"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
 ## Häufige Fragen
 
 ### Welche sind die besten Dividendenaktien in Europa?
 
-Die Liste ordnet Dividendenaktien aus Europa nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 5 Jahren, Rendite zwischen 2 und 7 Prozent, Dividendenwachstum, Ausschüttung auf den freien Cashflow bis 80 Prozent (die Reihenfolge richtet sich nach Cashflow-Deckung, Wachstum und Serie), Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
+Die Liste ordnet Dividendenaktien aus Europa nach keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum. Die Zahlen stammen aus dem Aktien-Hub von Dividenden-Rechner.de und werden regelmäßig neu berechnet.
 
 ### Wie wird die Liste berechnet?
 

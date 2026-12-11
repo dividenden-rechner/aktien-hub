@@ -1,8 +1,8 @@
 ---
 title: "Monatszahler: Dividendenaktien, die jeden Monat zahlen"
 description: "Monatszahler: Die Top 3 aus den USA mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-11 09:00
+updated: 2026-12-11
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-calendar-with-red-push-buttons-pinne
 image_artist_url: https://unsplash.com/@towfiqu999999?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 07.12.2026.
+Stand: 11.12.2026.
 
 Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien aus den USA, die in jedem Monat zahlen.
 
@@ -24,14 +24,14 @@ Die Rangfolge richtet sich nach dem Börsenwert unter den Firmen mit zwölf Zahl
 
 ## Die Top 3 im Überblick
 
-| Firma | Zahlung | Rendite | Seit 10.11.* |
+| Firma | Zahlung | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/o.png" alt="" width="30" height="30" loading="lazy" data-sym="O" data-ph="R"></span> [Realty Income](/aktien-hub/realty-income/) | jeden Monat | 5,3 % | +3,4 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/o.png" alt="" width="30" height="30" loading="lazy" data-sym="O" data-ph="R"></span> [Realty Income](/aktien-hub/realty-income/) | jeden Monat | 5,4 % | +2,2 % |
 | 2. <span class="arlogo"><img src="../../assets/logos/hub/ADC.png" alt="" width="30" height="30" loading="lazy" data-sym="ADC" data-ph="A"></span> [Agree Realty](/aktien-hub/agree-realty/) | jeden Monat | 4,4 % | +5,8 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/main.png" alt="" width="30" height="30" loading="lazy" data-sym="MAIN" data-ph="M"></span> [Main Street Capital](/aktien-hub/main-street-capital/) | jeden Monat | 5,5 % | +5,3 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/main.png" alt="" width="30" height="30" loading="lazy" data-sym="MAIN" data-ph="M"></span> [Main Street Capital](/aktien-hub/main-street-capital/) | jeden Monat | 5,6 % | +2,0 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -49,7 +49,7 @@ Agree Realty besitzt Einzelhandelsimmobilien, die an Händler wie Walmart, Home 
 
 ### 3. Main Street Capital
 
-Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kleine und mittlere Firmen vergibt und die Dividende monatlich zahlt. Main Street Capital zahlt in jedem Monat des Jahres eine Dividende. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 75,8 % jährlich. Im Aktien-Hub stehen KGV 14,7, Rendite 5,5 %, Börsenwert 4,8 Mrd. €.
+Main Street Capital ist ein US-Finanzierer, der Kredite und Beteiligungen an kleine und mittlere Firmen vergibt und die Dividende monatlich zahlt. Main Street Capital zahlt in jedem Monat des Jahres eine Dividende. Im Fünfjahresschnitt gilt: der Gewinn wuchs um 75,8 % jährlich. Im Aktien-Hub stehen KGV 14,4, Rendite 5,6 %, Börsenwert 4,7 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/main-street-capital/" title="Kennzahlen und Charts zu Main Street Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/main-street-capital/" title="Dividendenhistorie von Main Street Capital"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/main-street-capital-q3-2026-substanzwert-dividende/" title="Main Street Capital: Gewinn je Aktie sinkt um 8 %, der Substanzwert wächst zum 17. Mal in Folge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

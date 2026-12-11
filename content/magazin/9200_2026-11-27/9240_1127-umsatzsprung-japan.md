@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Japan: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-07 09:00
-updated: 2026-12-07
+date: 2026-12-11 09:00
+updated: 2026-12-11
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://commons.wikimedia.org/wiki/File:A_Bealls,_Inc._retail_stor
 image_artist_url: 
 ---
 
-Stand: 07.12.2026.
+Stand: 11.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Japan mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -24,27 +24,27 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 ## Die Top 10 im Überblick
 
-| Firma | Umsatz | Rendite | Seit 10.11.* |
+| Firma | Umsatz | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 44,7 % | 0,2 % | +3,4 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/8303.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8303.T" data-ph="S"></span> [SBI Shinsei Bank](/aktien-hub/sbi-shinsei-bank/) | 26,1 % | 2,8 % | -6,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/2413.T.png" alt="" width="30" height="30" loading="lazy" data-sym="2413.T" data-ph="M"></span> [M3](/aktien-hub/m3/) | 23,3 % | 1,3 % | -8,7 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/8331.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8331.T" data-ph="T"></span> [The Chiba Bank](/aktien-hub/chiba-bank/) | 22,9 % | 2,1 % | -1,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/8697.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8697.T" data-ph="J"></span> [Japan Exchange](/aktien-hub/japan-exchange-group/) | 22,5 % | 2,7 % | +13,4 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/8308.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8308.T" data-ph="R"></span> [Resona](/aktien-hub/resona-holdings/) | 21,5 % | 1,4 % | -3,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 44,7 % | 0,2 % | -7,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/8303.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8303.T" data-ph="S"></span> [SBI Shinsei Bank](/aktien-hub/sbi-shinsei-bank/) | 26,1 % | 2,9 % | -12,1 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/2413.T.png" alt="" width="30" height="30" loading="lazy" data-sym="2413.T" data-ph="M"></span> [M3](/aktien-hub/m3/) | 23,3 % | 1,2 % | -4,4 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/8331.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8331.T" data-ph="T"></span> [The Chiba Bank](/aktien-hub/chiba-bank/) | 22,9 % | 2,2 % | -6,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/8697.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8697.T" data-ph="J"></span> [Japan Exchange](/aktien-hub/japan-exchange-group/) | 22,5 % | 2,7 % | +7,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/8308.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8308.T" data-ph="R"></span> [Resona](/aktien-hub/resona-holdings/) | 21,5 % | 1,4 % | -10,8 % |
 | 7. <span class="arlogo"><img src="../../assets/logos/hub/7453.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7453.T" data-ph="R"></span> [Ryohin Keikaku](/aktien-hub/ryohin-keikaku/) | 17,7 % | 0,8 % | -1,9 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/9766.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9766.T" data-ph="K"></span> [Konami](/aktien-hub/konami-group/) | 17,1 % | 0,7 % | +9,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/8591.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8591.T" data-ph="O"></span> [Orix](/aktien-hub/orix/) | 15,9 % | 2,9 % | +10,3 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 15,2 % | 5,8 % | +9,5 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/9766.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9766.T" data-ph="K"></span> [Konami](/aktien-hub/konami-group/) | 17,1 % | 0,7 % | +14,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/8591.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8591.T" data-ph="O"></span> [Orix](/aktien-hub/orix/) | 15,9 % | 3,0 % | +2,7 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/9602.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9602.T" data-ph="T"></span> [Toho](/aktien-hub/toho/) | 15,2 % | 6,0 % | +5,5 % |
 
 
-\* Kursveränderung seit dem 10.11.2026 aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 03.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den eigenen Schlusskursen (Deutsche Börse, in Euro, ohne Dividenden), Stand 09.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Advantest
 
-Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 44,7 % mehr Umsatz im Jahresvergleich steht Advantest weit oben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende schrumpfte um 6,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Zur Bewertung: KGV 53,5, Rendite 0,2 %, Börsenwert 115,1 Mrd. €.
+Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, und profitiert vom Bedarf an KI-Prozessoren. Mit 44,7 % mehr Umsatz im Jahresvergleich steht Advantest weit oben. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 29,3 %, der Gewinn wuchs um 40,0 % und die Dividende schrumpfte um 6,4 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 44,7 % und beim Gewinn ein Plus von 132,9 %. Zur Bewertung: KGV 52,8, Rendite 0,2 %, Börsenwert 112,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/advantest/" title="Kennzahlen und Charts zu Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/advantest/" title="Dividendenhistorie von Advantest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -56,7 +56,7 @@ SBI Shinsei Bank ist eine japanische Bank, die zur SBI-Gruppe gehört und Privat
 
 ### 3. M3
 
-M3 betreibt Online-Plattformen für Ärzte, über die Pharmafirmen Mediziner erreichen, dazu Dienste für klinische Studien und Gesundheitsdaten. Der Umsatz legte im letzten Geschäftsjahr um 23,3 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 23,3 % und beim Gewinn ein Plus von 21,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 5,4 % und die Dividende wuchs um 12,9 % jährlich. Zur Bewertung: KGV 22,8, Rendite 1,3 %, Börsenwert 6,4 Mrd. €.
+M3 betreibt Online-Plattformen für Ärzte, über die Pharmafirmen Mediziner erreichen, dazu Dienste für klinische Studien und Gesundheitsdaten. Der Umsatz legte im letzten Geschäftsjahr um 23,3 % zu. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 23,3 % und beim Gewinn ein Plus von 21,3 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 15,7 %, der Gewinn wuchs um 5,4 % und die Dividende wuchs um 12,9 % jährlich. Zur Bewertung: KGV 24,4, Rendite 1,2 %, Börsenwert 6,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/m3/" title="Kennzahlen und Charts zu M3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/m3/" title="Dividendenhistorie von M3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -68,19 +68,19 @@ Die Chiba Bank ist eine regionale Geschäftsbank in der Präfektur Chiba östlic
 
 ### 5. Japan Exchange
 
-Japan Exchange Group betreibt die Börse Tokio und verdient an Handelsgebühren, Börsengängen und Marktdaten. Mit 22,5 % mehr Umsatz im Jahresvergleich steht Japan Exchange weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,3 %, der Gewinn wuchs um 9,0 % und die Dividende schrumpfte um 2,1 % pro Jahr. Japan Exchange steigerte im Geschäftsjahr 2026 den Umsatz um 22,5 % und den Gewinn um 29,5 %. Die Hub-Kennzahlen: KGV 29,2, Rendite 2,7 %, Börsenwert 13,3 Mrd. €.
+Japan Exchange Group betreibt die Börse Tokio und verdient an Handelsgebühren, Börsengängen und Marktdaten. Mit 22,5 % mehr Umsatz im Jahresvergleich steht Japan Exchange weit oben. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 8,3 %, der Gewinn wuchs um 9,0 % und die Dividende schrumpfte um 2,1 % pro Jahr. Japan Exchange steigerte im Geschäftsjahr 2026 den Umsatz um 22,5 % und den Gewinn um 29,5 %. Die Hub-Kennzahlen: KGV 29,2, Rendite 2,7 %, Börsenwert 13,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/japan-exchange-group/" title="Kennzahlen und Charts zu Japan Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/japan-exchange-group/" title="Dividendenhistorie von Japan Exchange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Resona
 
-Resona Holdings ist eine japanische Bankengruppe mit Schwerpunkt auf Privatkunden und Mittelstand im Großraum Osaka und Tokio. Ein Umsatzplus von 21,5 % machte das Geschäftsjahr 2026 zum Sprung nach vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,5 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 6,7 % pro Jahr. Resona steigerte im Geschäftsjahr 2026 den Umsatz um 21,5 % und den Gewinn um 21,3 %. Die Hub-Kennzahlen: KGV 18,2, Rendite 1,4 %, Börsenwert 27,0 Mrd. €.
+Resona Holdings ist eine japanische Bankengruppe mit Schwerpunkt auf Privatkunden und Mittelstand im Großraum Osaka und Tokio. Ein Umsatzplus von 21,5 % machte das Geschäftsjahr 2026 zum Sprung nach vorn. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,5 %, der Gewinn wuchs um 15,8 % und die Dividende wuchs um 6,7 % pro Jahr. Resona steigerte im Geschäftsjahr 2026 den Umsatz um 21,5 % und den Gewinn um 21,3 %. Die Hub-Kennzahlen: KGV 17,9, Rendite 1,4 %, Börsenwert 26,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/resona-holdings/" title="Kennzahlen und Charts zu Resona"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/resona-holdings/" title="Dividendenhistorie von Resona"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Ryohin Keikaku
 
-Ryohin Keikaku betreibt die Einzelhandelskette Muji mit Haushaltswaren, Mode und Lebensmitteln in Japan und weltweit. Mit 17,7 % mehr Umsatz im Jahresvergleich steht Ryohin Keikaku weit oben. Im Geschäftsjahr 2026 stieg der Umsatz um 17,7 %, der Gewinn stieg um 50,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 15,3 %, der Gewinn wuchs um 17,7 % und die Dividende schrumpfte um 1,0 % pro Jahr. Zur Bewertung: KGV 33,3, Rendite 0,8 %, Börsenwert 14,6 Mrd. €.
+Ryohin Keikaku betreibt die Einzelhandelskette Muji mit Haushaltswaren, Mode und Lebensmitteln in Japan und weltweit. Mit 17,7 % mehr Umsatz im Jahresvergleich steht Ryohin Keikaku weit oben. Im Geschäftsjahr 2026 stieg der Umsatz um 17,7 %, der Gewinn stieg um 50,3 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 15,3 %, der Gewinn wuchs um 17,7 % und die Dividende schrumpfte um 1,0 % pro Jahr. Zur Bewertung: KGV 32,7, Rendite 0,8 %, Börsenwert 14,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/ryohin-keikaku/" title="Kennzahlen und Charts zu Ryohin Keikaku"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/ryohin-keikaku/" title="Dividendenhistorie von Ryohin Keikaku"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -92,7 +92,7 @@ Konami entwickelt Videospiele wie Pro Evolution Soccer und Metal Gear und betrei
 
 ### 9. Orix
 
-Orix ist ein börsennotierter Konzern aus Japan. Der Umsatz legte im letzten Geschäftsjahr um 15,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,8 %, der Gewinn wuchs um 18,4 % und die Dividende wuchs um 14,9 % pro Jahr. Orix steigerte im Geschäftsjahr 2026 den Umsatz um 15,9 % und den Gewinn um 27,2 %. Zur Bewertung: KGV 13,6, Rendite 2,9 %, Börsenwert 34,9 Mrd. €.
+Orix ist ein börsennotierter Konzern aus Japan. Der Umsatz legte im letzten Geschäftsjahr um 15,9 % zu. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 7,8 %, der Gewinn wuchs um 18,4 % und die Dividende wuchs um 14,9 % pro Jahr. Orix steigerte im Geschäftsjahr 2026 den Umsatz um 15,9 % und den Gewinn um 27,2 %. Zur Bewertung: KGV 13,2, Rendite 3,0 %, Börsenwert 33,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/orix/" title="Kennzahlen und Charts zu Orix"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a></div>
 
