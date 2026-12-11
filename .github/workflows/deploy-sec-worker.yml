@@ -36,4 +36,4 @@ jobs:
           GH_TOKEN_SECRET: ${{ secrets.GH_DISPATCH_TOKEN }}
         run: |
           echo "$GH_TOKEN_SECRET" | npx --yes wrangler@3 secret put GH_TOKEN
-          npx --yes wrangler@3 deploy --var SEC_USER_AGENT:"${{ vars.SEC_USER_AGENT }}"
+          npx --yes wrangler@3 deploy --var SEC_USER_AGENT:"${{ secrets.SEC_UA }}"
