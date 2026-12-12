@@ -1,12 +1,13 @@
 ---
 title: "Wochenausblick: EZB und Bank of England entscheiden, Oracle, Micron und Nike melden"
 description: "Was vom 14. bis 18. Dezember wichtig ist: Oracle am Montag, die EZB-Entscheidung am Donnerstag und mit Micron, Nike und Accenture ein dichter Berichtstag, dazu der große Verfallstag am Freitag."
-date: 2026-12-13 01:00
+date: 2026-12-13 00:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja
 vorschau: ja
+freigabe: 2026-12-13 00:00
 image: https://images.unsplash.com/photo-1728290838920-6031b893fb93?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8d2FsbCUyMHN0cmVldCUyMG5ldyUyMHlvcmslMjBmaW5hbmNpYWwlMjBkaXN0cmljdHxlbnwxfDB8fHwxNzk2OTA0MjQ3fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zur Börsenwoche: American flag waving over Wall Street, New York"
 image_credit: "Foto: Joseph Bobadilla auf Unsplash"

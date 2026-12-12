@@ -1,11 +1,12 @@
 ---
 title: "Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen?"
 description: "Der Tabakhändler zahlt seit 56 Jahren mehr Dividende, verdient aber kaum noch daran. Fünf Fragen zu Wachstum, Chancen, Schwächen, Dividende und den Problemen des Konzerns."
-date: 2026-12-10 13:00
+date: 2026-12-13 00:02
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 vorschau: ja
+freigabe: 2026-12-13 00:00
 quelle_name: "Universal Corporation, Berichte zum ersten und zweiten Quartal 2027 und zum Geschäftsjahr 2026"
 logo_name: "Universal Corp."
 logo_symbol: UVV

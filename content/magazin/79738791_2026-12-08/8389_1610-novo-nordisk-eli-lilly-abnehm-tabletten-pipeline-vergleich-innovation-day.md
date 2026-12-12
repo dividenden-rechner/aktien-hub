@@ -1,11 +1,12 @@
 ---
 title: "Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält"
 description: "Lilly zeigt mit Retatrutid den stärksten Wirkstoff, erhöht die Dividende und startet einen Rückkauf. Novo führt bei den Tabletten und holt bei der Prognose auf. Ein Vergleich der beiden Abnehm-Konzerne."
-date: 2026-12-08 16:10
+date: 2026-12-13 00:03
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 vorschau: ja
+freigabe: 2026-12-13 00:00
 quelle_name: "Eli Lilly, Innovation Day und Q3-Bericht 2026; Novo Nordisk, Q3-Bericht 2026"
 logo_name: "Eli Lilly"
 logo_symbol: LLY

@@ -1,7 +1,7 @@
 ---
 title: "Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das?"
 description: "Der britische REIT vermietet mehr als 130 Supermärkte an Tesco, Sainsbury's, Carrefour und Co. und zahlt rund 7,2 Prozent Dividende. Ein Vergleich mit Realty Income, Agree Realty und DEFAMA zeigt, was die Zahlen taugen und wo die Risiken liegen."
-date: 2026-12-07 12:30
+date: 2026-12-13 00:01
 author: "Kilian Treß"
 category: Analyse
 quelle_name: "Supermarket Income REIT (Jahreszahlen zum 30.06.2026), Edison Research, Gettex-Kurs, Hub-Kennzahlen vom 4.12.2026, RetailDetail"
@@ -9,6 +9,7 @@ logo_name: "Supermarket Income REIT"
 logo_symbol: GB00BF345X11
 logo_domain: supermarketincomereit.com
 vorschau: ja
+freigabe: 2026-12-13 00:00
 image: https://images.unsplash.com/photo-1670684684445-a4504dca0bbc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8cmV0YWlsJTIwc3RvcmUlMjBzaGVsZiUyMGRpc3BsYXklMjBzdG9ja3xlbnwxfDB8fHwxNzk2NjQwOTgzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema: Selves of snacks in a supermarket. London, UK."
 image_credit: "Foto: Jack Lee auf Unsplash"
