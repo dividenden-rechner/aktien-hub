@@ -769,10 +769,7 @@ def aristokraten(rs, kopf_links, kopf, fuss, jahr):
                      f'<th class="n" data-num="1">Rendite</th><th class="n" data-num="1" title="Durchschnittliches jährliches Wachstum der Dividende je Aktie (Zinseszins) über bis zu fünf Jahre. Mindestens zwei Jahre mit Dividende nötig, sonst Strich.">Dividendenwachstum p. a.</th></tr></thead><tbody>{z}</tbody></table></div>')
     n_king = sum(1 for r in rs if (r["serie_jahre"] or 0) >= 50); n_ari = sum(1 for r in rs if 25 <= (r["serie_jahre"] or 0) < 50)
     ohne = sorted([r for r in rs if r["serie_jahre"] is not None and r["serie_jahre"] < 10], key=lambda r: -r["serie_jahre"])
-    ohne_html = ""
-    if ohne:
-        ohne_html = ('<h2>Ohne lange Erhöhungsserie</h2><p>Diese Werte zahlen Dividende, haben sie aber nur kurz oder zuletzt gar nicht erhöht: '
-                     + ", ".join(f'<a href="/aktien-hub/{r["f"]["slug"]}/">{esc(r["f"]["name"])}</a>' for r in ohne) + ".</p>")
+    ohne_html = ""   # Werte ohne lange Erhöhungsserie gehören nicht auf die Aristokraten-Seite (13.12.2026)
     title = f"Dividend Kings und Dividendenaristokraten {jahr}: Liste mit Rendite"
     desc = "Dividend Kings und Dividendenaristokraten: US-Aktien mit 25 oder 50 Jahren Dividendenerhöhung in Folge, mit Rendite und Wachstum. Täglich aktualisiert."
     return f'''<!DOCTYPE html>
