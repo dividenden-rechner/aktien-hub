@@ -316,6 +316,24 @@ def main():
                 continue
             if f.get("isin"):
                 alle[t] = f
+        for pf in sorted(glob.glob("data/polen/firma/*.json")):   # Polen (WSE): Jahreszahlen in PLN, neuer als die ESEF-Zeilen mit gleicher ISIN
+            t = os.path.basename(pf)[:-5]
+            f = json.load(open(pf, encoding="utf-8"))
+            if f.get("isin") and f.get("k"):
+                if not f.get("gj"):
+                    jahre = [d for d, _ in f["k"].get("gewinn", [])]
+                    if not jahre:
+                        continue
+                    f["gj"] = max(jahre)
+                alt_namen = []
+                for alt in [x for x, v in alle.items() if v.get("isin") == f["isin"] and x != t]:
+                    alt_namen.append(alle[alt].get("n") or alle[alt].get("name") or "")
+                    del alle[alt]
+                if not f.get("n"):
+                    nm = (alt_namen[0] if alt_namen else t)
+                    nm = re.sub(r"\s+(SPÓŁKA AKCYJNA|SPOLKA AKCYJNA|S\.A\.|SA)$", "", nm.strip(), flags=re.I)
+                    f["n"] = nm.title() if nm.isupper() else nm
+                alle[t] = f
     except Exception:
         pass
     try:   # Asien aus Geschäftsberichten (asia-equity-hub, data/asien/fundamentals.json); Kurs über die deutsche ISIN
@@ -654,6 +672,7 @@ def ohne_kurs(out, rate):
         LATAM_STAND = f"{_m.group(3)}-{_m.group(2)}-{_m.group(1)}" if _m else None
     except Exception:
         LATAM, LATAM_STAND = {}, None
+    _isins_out = {v.get("isin") for v in out.values() if v.get("isin")}
     for pf in sorted(glob.glob("data/americas/firma/*.json")) + sorted(glob.glob("data/asien/firma/*.json")) + sorted(glob.glob("data/esef/firma/*.json")):
         t = os.path.basename(pf)[:-5]
         if t.startswith("_") or t in out:
@@ -662,6 +681,8 @@ def ohne_kurs(out, rate):
             f = json.load(open(pf, encoding="utf-8"))
         except Exception:
             continue
+        if f.get("isin") and f["isin"] in _isins_out:
+            continue   # gleiche Firma ist schon mit Kurs und neueren Zahlen drin (z. B. Polen: Kuerzel .WA statt ISIN)
         gj = f.get("gj")
         if not gj or not f.get("k"):
             continue
