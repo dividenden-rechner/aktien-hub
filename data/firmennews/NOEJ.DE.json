@@ -1,7 +1,15 @@
 {
  "hub": "NOEJ.DE",
  "name": "NORMA Group SE",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFR2eFpka1Z4UklnalFsd05hLUdQenNNTjdJc2xNaU9POGtYajB6X2RjVW9xekwyTmdvV3k5cGo3X0gtWE8xazRNWHY3Z1ItTUxGd1NMT2RIalI0RV94eG1TYWF2aW1MV091emlscHY4NXVac0R4LXd0NUUxTXZobkR0cEpMSGI5aVYxY0Izcmo?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  }
+ ]
 }

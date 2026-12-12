@@ -1,7 +1,7 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -29,18 +29,10 @@
   },
   {
    "titel": "Buffett’s Recipe for 96 Years: Coke, McDonald’s and Soft Serve",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTlFUEJoYk5BVC1sdmFIMllkUU9OVEV5bjRuMkV0NnRCZnpObUJSeG5yd1NMNjJ6VFd1TFpOWFRVbVZPOHcwODhMYTRKVUpZeEVTLWVxSFBuQUQ5bEZWWWVQbEJyaW5WVzBtcUdaRkUwVzdNTWRGRXdSR0djSFFhTTdXcHJzZTVvdXNpR1c3dENta3RQTkgtWFllZXlaUlByUTdZUWVMbnlFNmFKZzFPbQ?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"
-  },
-  {
-   "titel": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
-   "quelle": "Unternehmen",
-   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
-   "datum": "2026-11-27",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

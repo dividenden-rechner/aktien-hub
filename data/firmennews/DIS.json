@@ -1,9 +1,16 @@
 {
  "hub": "DIS",
  "name": "WALT DISNEY CO/",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Vail Resorts Battles a Hedge Fund and Disgruntled Skiing Fans",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkZCeVZtVUlCZHd1aXM4Q28xSkNDWGVQM3kydTluSGJZU1RtMUN5U2JFWUNUazEtSDVfZ1Z4NFRFMnZsVFZJN1lFRUNYSmQ1SDhkMnJXVzRoOXlPVkduVFQycVoyVmVGYnlCMFAzNklmM09ZUGwzSlkzX21QNloxRm54QmFwdDRyLVB1TFMzU1BkeXhlT1VUVzZwSEdfQkE0SlRHdXhXSEgzbG1tYy1kSzh2WVV1UQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Disney shares are nearing a once-improbable milestone",
    "quelle": "CNBC",
@@ -13,7 +20,7 @@
   },
   {
    "titel": "Disney to Offer More Subscriptions to Rival Streamers",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEFSQVJUbkpxd0RTZEZtZTc3QVkyVHltUHdDV1VLMkxQSVlDdFpzeGhBa1JnU2JxT1pHWW1hYm1GNTZ6ZW11TnZjMzVVRF9iZHJqUXI5T0lQeDZvRG5LSUotb2hGaTkxMF9NQ1lkTFlRZTRaeG0ySDZJOEtJMmQ5OGNwOTBscUpnTFpueTQzTF9PbGtxeXR6dTRPdm96a29lNFp6dl9HemkxYzh5VjJqTGFR?oc=5",
    "datum": "2026-12-01",
    "sprache": "en"

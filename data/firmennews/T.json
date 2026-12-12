@@ -1,9 +1,25 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Four Small Business Technology Trends Shaping 2027",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/small-business-tech-trends.html",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Coverage Designed to Follow You: AT&T and AST SpaceMobile Complete Industry First",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/ast-volte-call.html",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Führungswechsel",
    "quelle": "SEC-Meldung",
@@ -22,26 +38,10 @@
   },
   {
    "titel": "AT&T Shares Slip on Tepid Subscriber-Growth Forecasts",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjR0X3FmRzh1TjhDdTVkS2kwOG5CWVg0ME1WaUFzd1VOU3cyVWRVVlE2SXJDYXRFclVidWFEczJPRDUyRDFsaUw4RWprSWtaVmJMN2w0eXktZUR4dmVfQTAyZkJtdk9ZZ1FiVDZ1S015alkwejI2T2xnY0kyc0g5dDJGazloRmtValN2R2JlSlF6SVhieU1hSXZfUWZVdEk2TldYeEpjVQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
-  },
-  {
-   "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/story/2026/stankey-ubs-conference-summary.html",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AT&T Celebrates its Customers With 12 Days of Surprises and Up to 10,000 Chances to Win",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/story/2026/12-days-of-connection.html",
-   "datum": "2026-12-01",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

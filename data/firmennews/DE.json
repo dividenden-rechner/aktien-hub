@@ -1,7 +1,15 @@
 {
  "hub": "DE",
  "name": "DEERE & CO",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Equipment Maker Deere & Co. Hires Chief Legal Officer From CBRE",
+   "quelle": "news.bloombergtax.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkNCQVlQT1luWmllRFoxNC1FZjdXTE5oSUlMTXNndG9ydWxjU0QyZEhMRXdwYzlTdXdUVDN0ZXFOSFNKQjFkWGk0LU5YNGVqS3pNaTdqV0xUYjhWNHp3VmpmSk1SUTMtclg4SmJXc20yaGxSQ3Y0SjFVNDdnU2FDa19PRHNSb0dEWFpKSVcwcDhuMHBVSGtja09rOUVydzctRDdNUWVKRDN6SWI5UXJxTFAzbXVyMms?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
+  }
+ ]
 }

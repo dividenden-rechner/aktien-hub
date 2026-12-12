@@ -1,9 +1,16 @@
 {
  "hub": "DTG.DE",
  "name": "Daimler Truck",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Daimler Truck-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnV3T3Zpbm1nbWdvR1h6WFhjTGhTYmROTDRJX2szNGVHQV9pbkxkYUNPV29OWTAtMGZMZ2NaUGJ6dmV4Q3VIOG12R1VnVzNxbnRiTmRJaTJWNkMxQm16WDR5Y19GZHoxV0s2Nkk0WjVDWXYxeVU5YVFKcEpLSVdESVRNOERKdG05SS0xYmNGQ3ZQeDhJR1dxWjhFZTRJRGRTdGtQeDI5NnZfZE5IWUtYanU0MWM?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
   {
    "titel": "Daimler Truck-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",
@@ -16,13 +23,6 @@
    "quelle": "FAZ",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxwLWg5RFBWZ2c4SXd3MnpnZlVobmxJdEpvYjZULXVkdGk1TXowcDZYUzZCMmh1d0czZkZ3VFdTcVlFblpGd0xrQjJiZ0hQRktMakNxNDdrLVNodE9JSHRhOXllN05uNl9qcEptNUFCR0tFTmk3YUZtTmRtTGotOEprTDBoRUZvU2NBU3FGSnFIQW5FdVFTNFByWTB0UVFEU05GMnRuVWFtam1hdVE?oc=5",
    "datum": "2026-12-03",
-   "sprache": "de"
-  },
-  {
-   "titel": "Daimler Truck-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckNNdFlqdVlOMDVPUDl0bjRaZVNXcUY4eWZZQXpjZ0poWHBpTEVkMmt2NnZrUzg2TFZUdGtBVzIzSjE0UlRwUTA0Rk9vZ2dReUlRTnZaWTJHSFBCSDVsX0ZXWXBKZFVCNEs0S2RsOTYxbDdwUnVaUFV6TUJnbVA5dkl3UlFCUXVfWm1ScTZ5TXgzWEs3SkZpckVwdjRvTk9mb09WcjVBbVp0THk0OWktcFBIMEM?oc=5",
-   "datum": "2026-11-30",
    "sprache": "de"
   }
  ]

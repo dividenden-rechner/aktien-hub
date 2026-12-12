@@ -1,9 +1,32 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "From Springfield to Okinawa: XBOX’s biggest news from The Game Awards",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+   "datum": "2026-12-11",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Microsoft Gets Gamers’ Valve Kickback Deal Antitrust Claims Axed",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1VVdXBRZHJXa1Z3Y1RqSmRiMEE0S1VQQkVaTDh3VFdJY2dkRGt4OS1BLW9kV1lOTEllWTdPMlNObHh5ODJqQVZCbFBoQVBUUDVtU3RrTERuUkZFLUs0bXRhUm0xMFRmUXVhSDVKdUxNaUJXLVpTdVdqYVdNa1haZjEwdkV0eXI4YkxDVnh0b1JNRzNLRWRkTlRKMnBEdGRWYWhQWU1R?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+   "quelle": "Unternehmen",
+   "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Hauptversammlung",
    "quelle": "SEC-Meldung",
@@ -13,20 +36,19 @@
    "typ": "pm"
   },
   {
-   "titel": "What a Minecraft farm can teach kids about AI",
+   "titel": "Faster launches, smoother play: How Windows improved PC gaming in 2026",
    "quelle": "Unternehmen",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
-   "datum": "2026-12-08",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   },
   {
-   "titel": "AI safety can’t wait — We need bold action now to protect the public",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "titel": "Microsoft Seeks Government Limits on AI Model Development",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHVGWkNSM18zRHo4ZVU5Qy1YRGxrc0N2d0txaG1kZjVmRzdKUlpSaHpmaHRWWVFCRVliNFdLMlg0V3Y4ajN0RVNmdFRaNF9ZdGJnZ081QVFsS0o1MGhwN1VROFM2UTVxMVNFY2JKQU8wRk5VUE9FWWk0ZUUwZXYtWDJBeGI0NjN5dXZ6M3ZqWDVqdWN6aWdsNVg5TDRRZ3lXM0NV?oc=5",
    "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
+   "sprache": "en"
   },
   {
    "titel": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
@@ -37,31 +59,9 @@
   },
   {
    "titel": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJsQXZKR3hQWHBIOXByRTgzMUpTbDA2Z2pTU3l3clVNaDBxX01ySmsyekMwUWVpcF9aN1gwSUsxTVF5c1lyUlByRDNSa0IwandIN0hqb3h3QTRkNDg4ejFUY0RxRmh3VjN4UHE4eEZuWDdqcU1vTkdOTnlyVXNGRUJpSVE1QXR1bE5uQ0lxSzVXNGVXTGxhOWhSdGNKcEZQRDM2b3RMRDRuQQ?oc=5",
    "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds",
-   "quelle": "Unternehmen",
-   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "datum": "2026-12-04",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Microsoft announces quarterly dividend",
-   "quelle": "Microsoft Source",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
-   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

@@ -1,15 +1,7 @@
 {
  "hub": "WAF.DE",
  "name": "Siltronic AG",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTc5YVhWVERaTmM2eW5USWF3UEtsTUV6LVFrRzdkcUZ2eHVtNENBN1NjcmFOSVlmbkhwcWMtNk9rakZfUV92bkR0ejJKeVF6N2I2OVJQVWdkcWJoSEhNRDR2aTFsNkg4REJPNnFXLUJmV3hSTGl6UnR5ekFDSmppRDNMaFRCTXBHY2Q5Uzln?oc=5",
-   "datum": "2026-11-27",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

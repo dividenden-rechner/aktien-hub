@@ -1,35 +1,28 @@
 {
  "hub": "BLK",
  "name": "BlackRock, Inc.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Börsennachrichten & Aktienanalysen",
    "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWswYWFRaERMTnM5Mm5vbTktbWE1a0tRWXFrUmZ2MUNiMnBUSHd0cFc1VGdBeEhJTVJOcDZ2TW5rNEh6YmJLWHdhNTRNYnd1Y0dTaWpGRDVYQTlyeW1Ud3M1bFNULVRpeWVpdDFfemROTy00S0JYRkdPV3A0aGRGWWtGU1FKQ3BzYXhsYg?oc=5",
-   "datum": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkVFWmktZUs2aF9ZYmZSMGhTVGxpTnh0UUU2d3R6QVZLNzRTdmowSWpzcUhqRzlOVU5wRmNQM2ZpUFpBWXZwNjk0cjI5RTE0NXFVeDl3SF90QVFwdWFWMHB0MTlyVS1iVmVQY25KeHVWQl9KeDN3UlljMVhOUUxrcGx3WXhQLUphZGFQZGViRy1JcXZZc3ZsN0d1MA?oc=5",
+   "datum": "2026-12-11",
    "sprache": "de"
+  },
+  {
+   "titel": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjlrSklQVmFhNldDUmtTTjVGQnBnZnZyckRYcjRyQzJGeFc2QkV2MDVySnBCVTdBbkc2RFNYN3d5VkFZOGhQS2hJX05xeDlmbTZwX2dQRFhEUEl5QldfdmZTcjc5Q1RiSE82OU5QUGhaUFA1MFphc2U5OEFxY3k3NXlUM1lHdU5uNVpxakNXd0Z1SjZqU0xiWjlzdENPWjFmdkFrclFKb0RIZC1WR1lv?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
   },
   {
    "titel": "BlackRock, Banks Buy Part of Coal Miner GM3’s $619 Million Bond",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlBaakZzbHROaUVPUDlILWl2NV9KVGxuYkFxWkZ0NVdpU09DNXZCNHJ3d0ZGbmpmY1p0R0dWZEdoZlhoY1UwTlpEWEQxMjZheUIzVjJiU2dXQkRoTFpRdFBPbmJON1A4WkRPQUxaZG8yUlhHRmF4aUotZU8wRmFIN1dNZzNNMEVjZ2ZjdXE3VWh3cUpzMTRaanhvZTVxdGZpTWZ2VnpUeDhkSTBDcG5qZzJn?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "BlackRock Joins Modulaire’s Creditor Group Advised by Akin Gump",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQW42ZWg5bnZJOVpjLVZIN1lFTEVhZnp4TktEZEtXZGJsOG5vLWxpLWVsTk56NFY2cVlXMDdqV3JYX3RfUGI2dGxLNWxfNWJ6NEJReUliR1RwQmxsRjZScTltQWc3ZGpuM0ZOSGhGeFRsVkNzeFl5eHhQdXBQNDR0UFpzRWprOUpDaHJJbjgxalBzdlJEcDNncVpPa1NYQXVDRUFxVVJ0MGFweDR4dnU5ZnJZWlo?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Defense",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5",
-   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]

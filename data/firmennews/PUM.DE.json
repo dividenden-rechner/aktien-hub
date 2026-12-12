@@ -1,7 +1,15 @@
 {
  "hub": "PUM.DE",
  "name": "Puma SE",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Puma Projects Steeper Losses as Licensing Partner Unable to Pay",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjc4N214YlhCNGhHeHFtVVdwWVJaWk5TMldKYkNiZk1NdHZhb2s4Wml4MF9qLXBTUW85dzMtR05GanU1X0JqMTlIdUpTdlhIMmkwQ3lldC1rTTJYQm82REJXN05nX2pMSFBnMzVPZm9udEVscU9HVmYyY2RUdzROb05TMXhjTmZoRlFDVkllUFUzeV9KSC1QaW54Wm1ibGsyVG5OY3dQVXNIbVZ1X0V1cnBaNGY?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  }
+ ]
 }

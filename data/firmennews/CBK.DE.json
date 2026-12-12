@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "UniCredit's voting rights in Commerzbank exceed 50%, filing shows",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjVjLXZoY1MyMTZvUFZmQk1URFJhTFU4T2pnMzlBM0Jvd1J3SlBtYk1zZFRPRE5vSWUybEZtY0NkZVc2UWxsekpLMm5aWm1JT2dkNnI4VjhDTzJPT0YtckFhUTFUMllIY2FQREhPcktnMEhSWkYwU0d4TVN3cjdWcW9qN3N2QndkdVVRY2dKcE5sU2trMkthdXFjc2JHejhJb0doZndtUENSQ3htbVRCMUptNA?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
    "quelle": "Fortune",
@@ -51,13 +58,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlNMclRadkRHRDFLZDlZLWVvYjJCUXVpZ3paODlmbkM1UUdOM2V5V3l2aWtFOWRTLVlDYjYxRjliWjNyd1ItYWJETXgzcUQ4TXRRQUUtai1IMk9XZ2xWTDhBOUg3Y1p4MjJGME45cElIZmxJNjB0X3dheGQtRXhFYlphaWYwYjljNDQxRkZ1NDVYY3BSTWJlOHc0TXFrRkkycmlENHd6b1Fsa0Q4eEZiZHlrTQ?oc=5",
    "datum": "2026-12-03",
-   "sprache": "en"
-  },
-  {
-   "titel": "Italy’s Star Banker Scores a Big Away Win After Home Loss",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUJNTmxQSlRlb25BbXpNU1V0R1RiYUktS0FVWTcyMVVod1RDZHdhYXl4MFBTUXVDN2toSzZkLTBXVVlINlIxOGtsNWhUY3dJYzM4Yk0wUHZmLVJTOVVsQ3JRLVNEZVlIODlrQ0huZldEMmpRSC1NZENvY2xDbHFjSFpUOWxLLWN3bmR0SU41TWwza0E0c2lsT18wVk1LTUJNaFF5aHJWSlVJemFsX0tlcGx5elZ4V0RaczB6cVdzZ1lzOW5L?oc=5",
-   "datum": "2026-11-27",
    "sprache": "en"
   }
  ]

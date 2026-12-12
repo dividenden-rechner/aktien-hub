@@ -1,7 +1,22 @@
 {
  "hub": "DB1.DE",
  "name": "Deutsche Börse",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Deutsche Börse-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWJ3SkpwSHlhekxJV3RRdm9QdUFFd1hCVm92RThtQXV2N3NROWZ6LTUxek04NWVtcGhwSlZoZVhEc0RrdVRoQl9yMExEcnlzWjlEQnR0bFgzWE90aVFueWhqc3JKclNTZXl0N1ZsWURkelZrOE4wbERwODgyR3o2UnRYaHp4cDh2OUZfd2JBdlFpZDRmbXhCeGlDN21Kb2NmSGJZTGt4cVFqZUo1YWxoVXVMeENxS3J2SHc?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
+  {
+   "titel": "Deutsche Börse-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzNsY1MxLVhkd1BKQkFlM2h4dHE2c1BpaXJWeVNpOFowRjU1R3Z1THc3MVhnX2hPdGdCRldSLWwzWG9BNEVPUDh6b1ZWRGY0LUJ3a1NuN09qY2RGdmx0NHJQeS12cnAtMnZkdEh2b1lWNUlfTUdQcnVwR1hZaU9GRHJEOWRJcXZKY3VEc2t3R1NxREtVSFFMRlU1TWh1VUh0Y2VqQ2VvUzBuS3hrTzhPTTNSbnNWZGM?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  }
+ ]
 }

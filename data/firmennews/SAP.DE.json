@@ -1,29 +1,52 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
+   "datum": "2026-12-11",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "SAP-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlRuSTg2ME9ucWl3RnJMSjZZYVJseTBFV2J1TWtRcldhRVpoZ3JvYmpUczM5cnpHREE3S3JEZ2trQU9vU2VBOWxBUjAzWU9zam15ZzdnQ3lfVXYzYVNNS3JjSzVyRXZreWN3bjVQb0JkWTFSYzJmWXhXY1pwWVQtckNVdlZ1UXNaaUFTQlUzcnhvU3d6ZDMyVUlzY05jZkJhSHE5YmltZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0tZelhKQlU0TXJDNHdyaUdkRmZyUlRNSU1JOXJtT2dvdmphd19nSjk3SHpWNmt2eXdlal9VTmdxLXVhRk1TaXc5TC1EOUZ5SUV3Y3BGMllQNXg3T0N0QWYzRFJjNG9IOFZkMXNHMTFyUndZRXM1NzVxVHg5TkYyUzRvYnk1bWxkY19kQlpwTW8zbWNKTkJuVGxLQzl2dDg5SUxzUkc5OA?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
+  {
+   "titel": "Milliardenklage gegen SAP: Ex-Partner fordert Lizenznachzahlung",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVNEOUNRZFJhVVdoaE9qdy1PMWIyVFVrSGhzNkJxYUFmNlZraGFwUGcwTDMwaDFqckNHVHhOZDFkbU1PeC0wZGl1RnVsS1liT19LamttQ0w4Tm4zTVQ5U3hUVElmZHlvNWNiWU50WVVkd0F2RHdHVHczUVc2ZG5vSHBLRkZfc2hHZldvM25SSWVqcXFzcnlsUlBoOUxZd3ZaMWd1bUk1RzB0anFtYTVqX3d3?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
+  {
+   "titel": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Adobe-Zahlen brocken SAP Abschläge ein",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEZxZFEtb2R4dHo5eEJtM25IRTdRQTg4cXBXTkdjZ192Zi1hZFdXOUpkbHVpQWxOWDNkRnpLRWFGakxjbGJiNF92OERtajQ5SkhOdkRCZndNRlpiZzZzdzN1ZTdTaHA4RHlaY25wOUVuVHBZN1NVSGVqQTlwTGxiSzgtOWM1dHE2T0c0LXF3?oc=5",
    "datum": "2026-12-10",
    "sprache": "de"
   },
   {
-   "titel": "Start-up: Wie Conduct das größte Problem von SAP lösen will",
-   "quelle": "Handelsblatt",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmpvM3hUSlloMnRBRnlIcnpOQVRYN0pXQ3dOVXRHQmoyRDBhNVVjOFV3OTltODRZYWtjb00zcUhhRGlDYnlweUtuQnlhRmRIUlNwUXcwOVBURXN0bHhsYUJMUlJHcG5YbXF0bndWTkdxUDZkdDdKMlJPcW5yX3BfZTJmYkRZamlaMkNhdFg4c01SeHZpS3VlaHpPclROTlFSOHpheWY4Y2ZsQzdzM0hWSC1uY0Y3b3NXOFJHUGFxbVdxSGxCa2lv?oc=5",
+   "titel": "DSAG-Chef Thomas Henzler: Was SAP-Kunden bei KI und Kosten erwartet",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3dCa1prcDRXTE5FVjNoWjFIUDhuUWJPVjFOLW92R0laTm9yM25EMFVheDdNY2RRVFNlM2VLN2ktOVM4RjFxd3A5NzhmMzlMUXFGOWlOblpKVUNWUlBiVWQ2WXRuU2h0SWVXRVFDVDRCazRDVTJVNnE1d2RmUWlnVHJHMlpxVkZOMzFudXpRYXE2Wk1RSTB0UFpNcjl0d0gtb3lRcHJQTFJMQ2xsVXNVdXZiRUo0aUE?oc=5",
    "datum": "2026-12-10",
    "sprache": "de"
-  },
-  {
-   "titel": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
   },
   {
    "titel": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
@@ -40,29 +63,6 @@
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Promocean Puts AI to Work on Procurement with SAP Business AI",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUwwQXdTU0YybndSUWNNZk9na0tzVkZ1d1ZwTjFod0NidERrNmY1OE1WaDcySEk2aFFNdkhtOGprbV9fYlVzZVRGbDlwcERWbzdUTjJZSzBsb1k0OTJkQ3FQVUhoRTZYVlUyb1pjZlBaVDdlSE9PZTJobXFYVWRQYVM3U2pjV295VDRXNDM0Wm94b0M0bm54N0JRWmJVUmVCZk5TUnRQdUxmQQ?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "de"
   }
  ]
 }

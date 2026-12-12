@@ -1,9 +1,16 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "E.ON-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHlmX1Y2SUtxR1BnSl9zd1prcjZjOGIyeXpmZWU2N2Nva0JGaENvcDN4VWR0cVBJVi14SnBHN1c5OU0wUGk1RnBkZUhXY0lvNXNZQno2OExpLUV3LTlfT3ZOdGpUYWFJc1A4aTROZE0yS2pZRWE2VTc0ZXZfMFNuYnlHb0tTNkRwTWdfWFZxQkhjSEd5SlBvYWM3VS1tNC1lamhvUEFUWTc?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
   {
    "titel": "E.ON-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

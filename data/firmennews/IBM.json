@@ -1,9 +1,25 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3099",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3095",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
    "quelle": "Unternehmen",
@@ -17,22 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai",
    "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Five Forces Business Leaders Will Navigate in 2027",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/blog-five-forces-business-leaders-will-navigate-in-2027",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3085",
-   "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
   },

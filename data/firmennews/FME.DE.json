@@ -1,9 +1,16 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fresenius Medical Care Rejects Short-Seller Allegations",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0dPOEFUSWMzZEJIcjlnYWFNQkxEX243RUNsdEdZMVhHQnlpRFdGak9PdTRHYXE1WlVaMTRGcFE1a1FXZUdGTXpqdWc4Z2FOZWVKZV9xZkYzUXRwbDUxV0s3OFFrTjVEcmk1eldsRU05QWJ5aTlxRGstUUtZLVlHM1lzZ0RoVF9YZ2o4Um5MUnMzaGRyOXdyQlZ5bnZkVFoxWnR2MC1oMG9GUQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Fresenius Medical Care: Leerverkäufer Fraser Perring attackiert FMC, Aktie knickt ein",
    "quelle": "Manager Magazin",

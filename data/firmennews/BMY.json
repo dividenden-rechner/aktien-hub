@@ -1,9 +1,17 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bristol Myers Squibb to Acquire Halia Therapeutics",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
    "quelle": "Reuters",
@@ -18,6 +26,13 @@
    "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Big Pharma warns of impact from proposed US curbs on China biotech deals",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW9LNnlKNTVRcVVaYWN4UUh6Q3VKOVV1dXpKWmlnZHdlVFlJeDBleEhNSXBkeWZxMzlHNFViYzl2ZG5MSjF4bWFCUlE4T01kOVRyM1FrU05YdHlxcWc4a3NYb2NXeFlUd1JEaUJpcnFKZ04wNkN5aFZrZnBmbnNPMTJ6a29mdTZteFZmdEZlZS1vTDAwRGJnU21fcVNyMlRTcVNqZjIzNmFsbW5YS1Bja0lCOFpuMmlt?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
   },
   {
    "titel": "Führungswechsel",

@@ -1,7 +1,7 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -27,13 +27,6 @@
    "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Palantir: Rheinmetall und Telekom planen deutsche Alternative",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
-   "datum": "2026-11-28",
-   "sprache": "de"
   }
  ]
 }

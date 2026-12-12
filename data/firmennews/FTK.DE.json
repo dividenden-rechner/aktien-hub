@@ -1,29 +1,7 @@
 {
  "hub": "FTK.DE",
  "name": "flatexDEGIRO AG",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "flatexDEGIRO AG Company & People | FTK",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSHN2dGdVekFXa1dQZjNGdjA4T1RReWRub3FkMGpNcklEMmpuME43YUJTWHdWSzJIQ3NYZE90QXEwRk1aVFR6V3VjTHpvR0Nrc1N3VEJkcnlLdzhfQzdfQzQ2ZWxfTXI3Zzl0b1A2NFYtV213Zm0yLWZTMVJKdE5rMzBR?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "flatexDEGIRO AG Research & Ratings | FTK",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjl2cmk5amRSLUlSeURnVmt3Q0xRTlcxZHE2OGdIZTVTbHF0dUEzeFp3UWZoSHo2SERNRExMTlQyRXJIbWxBcmU5UEVFaHExMkI4WnUxSkdLYUtCc0FCU2c1UENfcVZJSVhDeTVkeEVyTGdFVHc2d0VweElIMkNJY2hpay1JQlRyaFc1bTJIV2h2NDg?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "flatexDEGIRO AG Advanced Charts | FTK",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWVyTnNpWVFGOVFVd04xdGxNMWVFY0ZwVjNtYnJIRXE1SGlVNTM0MHV3dVVhY0Z5ZktGWWg0MjE5WHdBM2JlYnRoRlNMbU9fWDBiUFl0U0tUOENXVmRrZFg1c2Qwc3dtdm1DMzhBNmFQS0JOWE0xLUxIVUQ1UmpPM3F6M0Rpdw?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

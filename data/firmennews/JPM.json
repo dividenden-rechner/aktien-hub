@@ -1,7 +1,7 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -12,16 +12,16 @@
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan sees growing sense of urgency in M&A activity, CFO says",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
+   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
+   "titel": "JPMorgan sees growing sense of urgency in M&A activity, CFO says",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"
   },
@@ -40,13 +40,6 @@
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
@@ -60,6 +53,13 @@
    "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+   "datum": "2026-11-29",
+   "sprache": "en"
   }
  ]
 }

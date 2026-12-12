@@ -1,9 +1,23 @@
 {
  "hub": "UBER",
  "name": "UBER TECHNOLOGIES, INC.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Uber hit with antitrust class action over drivers' insurance",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOG1ZVWdvRmRDcVhBVzNJTjZEQ2RKMXVGVm9uLV9iODJCSG9WZllLT2F2MWhqaExCSk1lc19YYUtQelctMFRyTFV1ZlJyaDgzMXlJMy1YTlU5NmtLVHJ4QzVSMGtQQlJoblBZUm1HcUFDOXB4X1ZWZjh4Zi1pTU9LU3ZOZ2lVVXFzOFVZTVR5ZWpGUDN1Tk5jZjZkbjNkR3RjSXNyWTVHc0pldzJDSE5HZGp3?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "OpenAI Hires Uber’s Georgie Jeffreys as Its Marketing Chief",
    "quelle": "Bloomberg",
@@ -13,16 +27,16 @@
   },
   {
    "titel": "Uber Leads $125 Million Round in Brazil Bike Rental Firm Mottu",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmVQdjhSVkZzMGp5OVk3LThFSDMxdWhrcnI5NGpRQnd6eFJDREZCYmlmUWU0QXlfOE9jaXY4aUNEVWZCR25ZclFpMHRjVUZrLUdPNTRkUXJOaVF0YW5peS1INFBzQnhCcndEeEc3bU9SNHFtR1luN3N4VzRxYXdNT0ZkalpiSVlIcUgtRUIyQ0ItMk1pRW0tZmlsejRHdHZLank3c2ZjakhNdHl4c2Y1Y0RR?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
   {
-   "titel": "Uber Technologies Inc. Advanced Charts | UBER",
+   "titel": "Uber Technologies Inc. Advanced Charts | UT8",
    "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5d0NLeHlwQ1NtdVl2ZHlzNVhiZjgwMXFJZXF6QWhSeHlGVXpyc3E0eUYzZzNSNUFUdk1fSEsza3puMVc4MmFTU1luZGE3VzNHNHlIeVBwSU42Q2JwRXJjTmE3NlJnWFRoSlc4M3o3QjZrN3M?oc=5",
-   "datum": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGc5eEVMNzdlNHlDcHVtU01Nejctcm82YW81OGNvSGVTZ2MyRGZRazVkV0xmdHl4X3o4X1g1dnRrODh4akRIRXpnWkNxVVNPYWd5T2o2amtxREJiYzVoZTY3NVRfamdTd3lGMkU4UkJCMUk1MTBEYVhPSUt1U3BDWFRxYjFRNEhqVVNoQmRrUGRZQQ?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
@@ -33,24 +47,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Uber Technologies Inc. Research & Ratings | UT8",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEVtQ1g1QkxkaEZtRHFfcmNPaENaQVR2b2N5cEpGQUxYNDdPWkpkLXdXNXhkd3VRWHlQTFVKUU5yNk41Qm9NOHkxZzRaOF9velI4SlIyc3lpY2JzS3l3U0NseXhLYmFya090V0RPcThfZDY5U0tfWjRUMFM3NHNNcUFaZDBrbU9oUXFfOWhfUjFFVmNvYjFZSWxtM3N6OUk?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
    "titel": "Uber Technologies Inc. Financials | UT8",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDRoS2Z3X2V0NHkyMUxBWjAyQmZjQ0xydlE5XzFhRXBXV0g5NEJJSkdiTTJPcXJJcnpVZFJONm5za3EzVVVaQjloYjJQWUVqaEFKVFIwQ05CeGZVblhadDBwZW9naGhteU5zemJuOTFncm00QThHMFB2cWZ3TXpRdFZhWUp2d25MNDEwZFJVU09mdWY0OHpv?oc=5",
    "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "Uber’s South African EV Partner Raises Funds to Expand Fleet",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUtURGhmYmhLNHRySXJxeThSdTdYMGFFQWpxOEs2bk1RZUJVM0plR2ZBZTFEUk93dGpuSXRuWXJ4ZzhLc1lzLXVBOXVxMWMzcVdKekFkT0IxaVRoX0hqaUczUnNzUkd3ZVFSRnBEN21jdEx5WFZrNEk0SldJdjVzU1czV1llOUxteVk2WmhEdEY3TmdoWjhNN19yeklPUXZCak9TelpVcXpPYTJCako3VjNWcjF1eWM?oc=5",
-   "datum": "2026-12-03",
    "sprache": "en"
   }
  ]

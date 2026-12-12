@@ -1,14 +1,42 @@
 {
  "hub": "NFLX",
  "name": "Netflix, Inc.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Netflix CEO Sees 2027 as ‘Important Year’ for Movie Strategy",
+   "titel": "Netflix Stock Rises After Winning 2030 and 2034 FIFA World Cup Streaming Rights",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reGdlbHV5Mmt0OVdLaHFtUWZyV01vUjh6UGo5MXhTMEdSR2NsNHd5ekdEenBYR3gxMUpQSUFYaXA0R3BnNXZRdTBxYmZZcEVoVndSMTYxUU9hTmhfa25RMVhZeXF1TWdtbm91X2VPUlJHcmVUOExMYlRJbw?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME5mS0dCOEotMWg0SDRhZGJoTTNvMGdEcVY2dEtGLW1TRGZCQjJNTUZLVFhwMFRPeFFHbDdYSGhTT0tJMkVFa0tSbFdJMUFMNG9Ycm93NHN6S2hhYnR5cGRaYXN1eDJJYV9IMTdKM204c3lQQWdzRkFvN3ItZV9xaUptdnhjZW9BREU0SXZnTzFTNjY1akZHWlVaaUI4UQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVcxbkl1dzduVWZPRnViRmV1ZlVpTUZ0R1BYcTd6NnFXcmlla1g0SmthNUR3c0FiM2x6cC1HV19OaHU4d3NiYmRpbE1pYWl1dWVha1Y4LTBhSkpiV2lyMkdZRGhWdzBka1JfTnE3UGU5dGxycGJRaVR4eUpHdVRidENqNFY3Z19EY1UzTDFzUW1oYTI3dThaMEU4a2dhbnY5bHRRVnNxaW9ZX2FHV1E?oc=5",
-   "datum": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Brazil Would Tax Netflix, Amazon, HBO Under Law Passed by Senate",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1lmOVUzMU82b0FYRHRnSHdOaVpVdno2YVFmWDNDREE2b21Mcmo3N3ZCX1E4VEgzdHZ5MmFUUno0SWtGUUJCQ1RiNU44dTF0NlhGYzVJZE12N3ZSdm1sLUlPNS1hU05zeXJNenF2TFVYTkt1S0N3SmpGakItdmNzdlFUdkN6WU9BcHphd2pJZ3FQNU9UZEFDaWZOWTdkbm40OWE4dFFBV255Ym1XQTBXVkxDdjl2NF9MREJqYndiS3hnOXFq?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Pakistan Asks Netflix to Bar Indian Content in Retaliatory Move",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkVlN0dyY1M3aGN1MkJUM1Z4SFFLUnphTXNpMlEzbzhnVkhvRHZHYmQwOUJhMHgtZ0xsUnJLbF9YakFaN0VCUFFsUFJuaC1iRWFNWWZyTEJiT0F6TF9IYlJpY2lmWVJCSXlCNEFINU9Sdy1nc0hqbjZMNlZIRGxmR3VyZjh4WmZQZnUwYUhPbHlqaUFfdnhjQnhjTEtUTGYxVW5BcFFka3A4N2RtMzNrRXlZYUQ?oc=5",
+   "datum": "2026-11-30",
    "sprache": "en"
   }
  ]

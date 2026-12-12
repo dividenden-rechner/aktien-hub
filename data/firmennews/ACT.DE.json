@@ -1,7 +1,15 @@
 {
  "hub": "ACT.DE",
  "name": "Alzchem Group AG",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVGhRUEFwMi1ZdzhjRHpSeUZaZlZ0MXQ1dVdvTlF6RmFKT3JYTTQ3LTFValg4UW9EU3lzUV9LVVBzX2pPMThMTTlxU05IZGhtcjBzb0ZsN0NtR0tVY0ZQblFQYzAzV1UxOHRZeFBJbW5nRDI1UGRtVDYta0x2R2Q4eWRhUlpVQ1lya0lFLU5WQXM5V1FoMnJzd0RPR2FrVF9XTWNNbHpVakFETG9heTBSajhuUDhWNGRuM2d3WHhfOEljZGJEXzUyOWZ1UWlEOUhqSGVvV0VxUUw1cFFJZWQ1N2JHVGJtS3ZIVFIwNEJNU0NGejRPbDhQb1JRTHI0em4tWlV6MllDblFRaUxIdUZIa0xjaWx1MC1kallRUFI4anZXX2F2M0E?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "de"
+  }
+ ]
 }

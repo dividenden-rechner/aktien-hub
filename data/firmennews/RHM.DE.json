@@ -1,9 +1,16 @@
 {
  "hub": "RHM.DE",
  "name": "Rheinmetall",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Rheinmetall-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzNXY2QyVVZneVprZmhnSGNPWGs3Nk1mdFlPRTFsUGtyanU2alBBS0JqSVZRbWt3bWc3S1dhb1lVNXJWY3hXU0lJcUNGZlNUcWVqd2wyRkxYZ0xRRFlqMWZhQXR0UnhBaGZpU2lGbExQUjhPd3EtTlNpQ0hIeVl6WGUyMGlfZk9DLVBNNnRoMEh3UERqWElCOEVEQWw4cHJscVJKVi1aSy13bjdvTGNCNGl6eW8?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
   {
    "titel": "Rheinmetall-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -41,7 +48,7 @@
   },
   {
    "titel": "Rheinmetall Completes First German-Made F-35 Center Fuselage",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHhaMllWc2pjN3B5TkdPYVM5TGVsV3dRNzBNT0ExSXExcVByVWRHMDZZVlg5Nk9Bempnc0N0ek4xbmtjd0MxbkRMYU84WGRoMER3aG9UMmt4cEdFYW5mMzV0SEUyb19GU1kwUTRJdWhBUUh4OGFOZ2wyT21vTFZkNEZld1dzQnZFWVFQLWNHLXNLRkNiU3d2aWoxYXY2NEoyTUt1T3Y5MkVWbUU5NTJ5ZA?oc=5",
    "datum": "2026-11-29",
    "sprache": "en"
@@ -51,13 +58,6 @@
    "quelle": "WirtschaftsWoche",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1htRTFxckhibEdmalVXMEdaWjFUNExjcldpMjNFam1iV3NsaW9BRUE4VFgtSjJ3c1U4UE04c3BRSWY5RzRKblA0QXI5RUVxSzlvRG5JYi1DOUp6TWk4YlNIblNtOGVTODNKV3llc2d3VW5HTTUyX0dxU3N1Vm9Za1FQQ1FkeUp6RlhWdzJUbnBRVGVka2F1czdjaHJ5XzVFbDZzdXRpQkYxYndqOTJBSEFPeDBhQTZH?oc=5",
    "datum": "2026-11-28",
-   "sprache": "de"
-  },
-  {
-   "titel": "Rheinmetall senkt Ziele: Armin Papperger will konservativer planen",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEw4YVZrRF9teDdKaEktMXFjdk1ia1JkdVg2MGdmS25vUF9lOWdRc1ZTcnQxSmlNaDBVUXlYTkJvcWt2dm9yVndCQmFGX05BYl9ORkJTa2JmX245S0k0RHlLX3ZKZVdGQ25GdVJZN3VkalFxTVl6Nk5iZUk1ZWhfeHdVdS1IU2pyRWNJdjZJTHlrLU5obUVlZktSeExuVmNBSFBZZl9SOG5vdXpCYllEVE1QUW9sN1U5cDdtUVVtS3c0WllZRWpGZUFBSQ?oc=5",
-   "datum": "2026-11-27",
    "sprache": "de"
   }
  ]

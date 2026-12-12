@@ -1,7 +1,15 @@
 {
  "hub": "R3NK.DE",
  "name": "Renk Group",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Renk-Chef Alexander Sagel baut das Rüstungsgeschäft aus",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUlPWHk3VlB4MDU3bHZ3Rk9wRXYxTzJPYW1TdzdiMnRVN1NPTk0xS3VoMUxGZTFhcVFUbjJsdGhVMkNDU0ZhMEp1OE1oUjJZQlRqMDJOS2djSk5NWEFqcENOdDN3cWkzcUM4czdscE9GX1BfZ1phTjVVenRNdVZISU9Ka3BGVW1XdTJWdGpLMkJfUElTTjNIbG1MVzV3OHJGajlPRFQyOWI1eVZYYU9YSUpFczZiYldiZm52NEZ5b0Q?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  }
+ ]
 }

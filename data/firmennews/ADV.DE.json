@@ -1,7 +1,15 @@
 {
  "hub": "ADV.DE",
  "name": "Adtran Networks SE",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Innovationspreis Thüringen 2026 verliehen",
+   "quelle": "Wirtschaftsspiegel Thüringen",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEU0UDhIWmxhOUtFWHUyMUs0SWVhUjZ2Zkp5ZTVYdlB1emJzZXdiRTA3N1NtUG53c3EzY0kxS09RTnlBWDBWOGpTSG11V0lrWTVJbU9mbDBYTVVHYlZweDZDVG1UZ3Z1R2d0eG5ldkdhMk5CUkxyZnJpd2ctY3VDU1kzWnBXOHdiWVVvSkxfT0g3bExnRVZEdkx1amc?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "de"
+  }
+ ]
 }

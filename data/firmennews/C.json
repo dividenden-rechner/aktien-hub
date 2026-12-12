@@ -1,20 +1,27 @@
 {
  "hub": "C",
  "name": "Citigroup Inc",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Citigroup adds Warburg Pincus chairman Charles Kaye to board",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkF1YkYzVGc1RFo5ekRWSHQ0RVpnWXN2TkYtS0tVV2ctUGtSeUFnSHYyYzQzV25JX3dDLU13dlRLOHpnd2N4WWNLNTdCaDEwYVVic3VhdWVaZzVzalNaWDk3ME5BZ2x6eFJiUGhiQTNSTkNteU5WUHhzV00zRjBZdFVRYUJ1YVFEcWJlWHliLWVTNld2a3dSSUJyMDhaV3JsZjVNMVhYWjVybmQ1WHFDdFcxSQ?oc=5",
-   "datum": "2026-12-10",
+   "titel": "Citigroup Injects Record $2.4 Billion to Expand India Business",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVdibnVQSFZFd3JiN1VVQk9IMXU4Y1dBQmhHOUs4Tmdtbk5UZHJXUnp0cUY5VXZZX2djN0duR3Aza0t3TGRkenpkZDhhbHRFM0Z1ZzdBTzktSnFSV3JIMkk2Qzh5al9oa3pmYXNISXJqOUFxdFNRUFVGU3hKNnBwanFZYVVkLTgyT18xclFOWEkzSzNCOVlYMXg5NXJUTk1mQmlvSUhYem5TYmlMUFVLR0Nn?oc=5",
+   "datum": "2026-12-11",
    "sprache": "en"
   },
   {
    "titel": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEpvZC05UEdqYUllN1VVOFBFc3hCQ0hoMVRjUUI5U2JpVDRIaVRwY0VEQTUtZWJONWVyYW5pcUp1U2d6cHI0bVFHZ2ZmQWxUNUJxOXFUOXloYjhLTFhZWXpFN3NkY0xlYWFCUWxyNkV4N09hX1dNZW5EdEpUc0lqLXVERzJtWENfbEhLSWFpQktUWThDMkhjSTZLZUZxSzRsT3ZaTk11SG9HR3lDaWY0dw?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "Citigroup adds Warburg Pincus chairman Charles Kaye to board",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkF1YkYzVGc1RFo5ekRWSHQ0RVpnWXN2TkYtS0tVV2ctUGtSeUFnSHYyYzQzV25JX3dDLU13dlRLOHpnd2N4WWNLNTdCaDEwYVVic3VhdWVaZzVzalNaWDk3ME5BZ2x6eFJiUGhiQTNSTkNteU5WUHhzV00zRjBZdFVRYUJ1YVFEcWJlWHliLWVTNld2a3dSSUJyMDhaV3JsZjVNMVhYWjVybmQ1WHFDdFcxSQ?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"
   },
@@ -41,9 +48,16 @@
   },
   {
    "titel": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZaX3JNRE82eDF2Nk92Y3F2TmlrNzF0WmZhYk14bzJkMXU2R0Y1SDhCZEtwREdzbk13Vzk3VlNEbVprMjFLdHdheTBiWVVpdndlelAwbTdCcHR4Ujk3WTBjM3VJMllzN0tEQXJBZXZRM1AyZ0szNzNpcjNaRGgzN01kZTNpWHNUUlVobnVIb3VJdmdvemR5MUFBNHlVZmVhZXdiSlNDQmpFaWV2MXB3UzhXZEU?oc=5",
    "datum": "2026-12-02",
+   "sprache": "en"
+  },
+  {
+   "titel": "Congratulations to Citi for winning ‘QIS house of the year’",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IeUhMNjFuUWc3YURzV1RWZm0tOWNPRm1xanYyTWZTcjlXWmRKNmlhcG5vOXN3Q1FaMWk5djJLc1dmOUx4UnlIbXpLenRUalk4eHFjQXpVNnlOQXMySUJMeDk5ckFNZmdUT3hTcXdEZ1Q?oc=5",
+   "datum": "2026-11-29",
    "sprache": "en"
   }
  ]

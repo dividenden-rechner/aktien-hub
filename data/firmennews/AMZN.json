@@ -1,9 +1,24 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "How Amazon is protecting air quality in Shelby County, Ohio",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/how-amazon-is-protecting-air-quality-in-shelby-county-ohio",
+   "datum": "2026-12-11",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Budding Protests Risk India’s Shot at Being AI Data Center Giant",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3hnZWpkWnpVdk5YM09fZVRTeGVZdjIzcGF3WFA0Sm9Qa2tOcnRXNjR1WFVKM1BMYnp5YlBCc1RqTHpsY2QzNGVJWFJscE4zekhhRGFnTUZQNVAwR0tUaktldFdHVW5XbjJTVFNrUldzVHphY2p0Ml82bl96eHFtRXZNaF9hSVhicjVPaGl5eWljX3RLZDV2RGIzbFAwamlwRWUzeExsZTNfYUFYRkxuclNZLWh6QQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "New York set to pass Amazon delivery worker bill",
    "quelle": "Reuters",
@@ -13,7 +28,7 @@
   },
   {
    "titel": "Amazon Buys 70 Launches From Relativity Space for Leo Satellites",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEFKTU5odXo1UW42NncwaXpIMFFLam4zaDlMZDB5Q3FkbkFqdzBsWXVPT1RmcVRVdUZVTWg5TlNpVVhyUUNidE5sTkhhLXc3bnIyTzBfQmNwOTNNOWpnVmRvNnhNVFpBbGEtMk1oOU4wVDE1MVE0SjY1N1JPX1BidXlwZVdNZ1IzYzdjSDJCbm1ZTVNKZmVRTU10RmdSeHg4VEdPQ2xMMHJSX3FxSjZYV2d6Z3Q4QQ?oc=5",
    "datum": "2026-12-10",
    "sprache": "en"
@@ -46,21 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
    "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Amazon’s $100 AI Notetaker Snaps Onto Your Phone But Has a Big Flaw",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGVTbjJxTXVYNzJpNEJ6QkdnaXpXTWtXOGNEX2pzZlRYME5UR21oTnNmcDRSWENnQzB4OXBLb3NvM1pkZ3BELVpfS2FMTGV1UHhaSFRBcmJhTlBkUjM0YmptdE1jYUNoSnNCeEd5bjVvSzRCUGVfU2RVODE4N0dsMEI3dTFJWlBtaW9SNG1LaC1YUmhJcGREMHpKRU1CeWIxUGhuMmtDZ0lwMmhlakM1Wnlibi1tanc?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "Amazon Same-Day Fresh Grocery Delivery Now Reaches 3,000+ Cities and Towns, Adds New Shopping and Delivery Features",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-same-day-fresh-grocery-delivery-now-reaches-3-000-cities-and-towns-adds-new-shopping-and-delivery-features",
-   "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
   }

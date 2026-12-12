@@ -1,9 +1,16 @@
 {
  "hub": "FTNT",
  "name": "FORTINET, INC.",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fortinet Reaches Settlement During ASU Tech Firm Patent Trial",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEpfc1VzQU5sSXFBNFZabjFkLUhERGI3MjJnQnVHenhhcDJwdGdMYWJNelBnekFsOWJTNmhrbFlNVzVaOHdER18zVFFId1BpMjB4Q21WVDRpcVVWYkZSQ216TF96WVB4a2dYNzkzcVZPOUFWWUl1ZzVTQzJUTjl5Z2Z2UHpFVjcydTJReTJYX1pUUWpoOXF4cXhSUl9FS3BwaWpoNGN3?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
    "quelle": "Reuters",

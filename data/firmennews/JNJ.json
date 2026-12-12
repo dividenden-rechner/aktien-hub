@@ -1,9 +1,17 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory multiple myeloma",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-receives-FDA-approval-for-TALVEY-talquetamab-tgvs-plus-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-the-first-and-only-GPRC5D-targeted-regimen-as-early-as-second-line-relapsed-or-refractory-multiple-myeloma/default.aspx",
+   "datum": "2026-12-10",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnson & Johnson to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
    "quelle": "Unternehmen",
@@ -36,9 +44,9 @@
    "sprache": "en"
   },
   {
-   "titel": "J&J sees faster sales growth in 2029, near-term profit outlook falls short",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjdQMU5WMEJMRVV3ZVMtcDlmRmtmd3MybUU0ak1MQjNxVmRWN1dfTENmUXc3NTFGVlN3SFJWZVN0Z08xUEpocUktZFpnZjFRSnJJT3piNHFrMjdCLUxyeG1WMEZNLVlmeWJSanp5cnQxQXhoQXFQcHhQdmttQ05DcVdPdUNFalNZTHZkMFpHdjFkTkxPMkNwazBOOXAxLVBpb3RCczJ0RGZGdHMxWDMweElYb2JzanBzQk1hbWs1amxLbUtLcVJUQnd0ZFhCY29tcTVJ?oc=5",
+   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
@@ -50,19 +58,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
+   "titel": "J&J sees faster sales growth in 2029, near-term profit outlook falls short",
+   "quelle": "BNN Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa2hESjQtM1U2Q0xkNHZycEtFVWdXOHE4UWxiaGZaS3dldXcwNHRHSGdlcDVzNW5IZ2VpMDNRWEVvLTdib0t0N282b2Z2WEdhUTFqOE5CbmZxZFctaHJ1SjRpV3IyLVFpNzNMVTYyc09CcUE0RVJHcDdOTWFKMFh0a2xDVVJCOHVFSHBQdDBCUUxyWWtaMlAxbFZPNUhqVXNtc0NKckhVdGszNEF1UTdteVVzamtDUG1zRHJBSHVyUHdLbzB4cVN2UG8ybHp3QTQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
-  },
-  {
-   "titel": "Johnson & Johnson reports statistically significant improvement in disease-free survival with erda-iDRS, the first locally delivered targeted therapy in intermediate-risk bladder cancer",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-iDRS-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer/default.aspx",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

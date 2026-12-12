@@ -1,9 +1,16 @@
 {
  "hub": "DWS.DE",
  "name": "DWS Group GmbH & Co. KGaA",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Asset Management Fund Hunts Overlooked AI Trade Names",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjJMaTJTZWgwLUFSU0l5YVNaTENBVVlvZDBMbnJqQ0czN0drdHc5a0tuRENVMndnQ2tnRzFjMW1xc3A4cjNkeGphYWhYdGtSY2h6MVZPcWhMOXRlamJncGpwaENKMTRYRHhZdjZ0ZUlVNjNYM1lTWmpfZll6SWdqSXJyUHJINTRHZktUOF9NWHN5SVlJdXo3SmJsQXhHX3Y2OVZKeGswc2FJZWV0Y1MxalpXWQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Deutsche Bank’s DWS Caps Redemptions at Next Property Fund",
    "quelle": "Bloomberg.com",

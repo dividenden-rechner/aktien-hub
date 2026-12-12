@@ -1,16 +1,9 @@
 {
  "hub": "BMW.DE",
  "name": "BMW",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "BMW launches fourth share buyback programme worth up to €500 million",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVVpVWN4OWx5cVE4TkNScmRsandCX0NLRWpnNDNwa1JldTdaN04wM3NWbE1tNlFWT0V5bEdoVjZ5NzVkTFZUYUVTVkRGUllBbWxidHMxaUtVdUU0VnRBQW5yRWVPWGc4Ymt1UFFPMXB5cDZFMXZFSjF1NzNReDJacThwMlk4eS02WnZXbkN6aVFRRVlUcVlLOGh2V19Ca3pNSm5DT3VVRXdBZVJ5Tmc?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
   {
    "titel": "BMW to pay $23.7 million over US customs duties on X7 roof rails",
    "quelle": "Reuters",

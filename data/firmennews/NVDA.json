@@ -1,35 +1,35 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHFSVk85NWlfWUZIUXNWb2QzREZZak5teE9CVVRFTHBRSy0tbEo1aGtRUHZheF9WemJOVXE0VWtNd19BQVRxdVlPNl9HNThDcDFsMXdxbVZua0FXbjFkTFFSSTQ0QThVampDenFldmRBMVZGb2RCR0JPa3hNWU9PeWxuSGxQdUZMV0pIc1h5eTBzWWx4Ym1IVEVrTGFkRnQtTVpucUVfLVJUVzdnZlhzaUI4Z2hVdw?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+   "titel": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5",
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Most Board Members Say Nvidia Mishandled Scandal, Survey Shows",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmxGT2JKYjNoaG00WDV6ZV9GTDI3eC1OeVZsamdLTm5kbzJDcjVydVRmQ0tBYTZLd19lUHhjVXQ5QkFoRWRpT2JkYmxJQVRDdmVsTTN2VVlHSUdzOWJXRTF5QkI2THZ1RTNndXF4enVsOXFrdjAwTVM3aWpyR0FfTmdNYVVvcjl3S1NKVUpOWHVmT3FCMkJ1TUY2VQ?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUgxMnhoZlE3YTY5dTQyQjFWc1gxZjVtYXJPeGZ5eFFhdDVDYmFFOHZyZkM5eFpHOFd2VXFwdUdYRk5rRWc3blhzbkNqY2UwM2d3dmhVQ1lacFBUYno0QjVrRU5PLXhwQlk1NG1WQ2xLR3IzQUk2cWJDejRMMnZuaHg3LUpMMWtkQWgyYTNmbmZCeC1sbVNsMHhZLWhzLWdXMExabGlSUnVjQ0VTZDBF?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd19iZnNwTmxFbU5sUGZXdnBTZk4wNnhscml1X1VBekxTbmtwUnprVFdZWUJuUkktbWs0VWFzR2FmZHdqZVUyX1QwQldESWZvR0RWMlZPSEdnWXlQZ0Z2MTZjUmtib182RGF4aExsaVVXM09sMFVROXNEMVRMYkEtX0hCS25zeEVIQXNIeEhHTTJpYWdGMzBjUHlmb3BBalA3Tk1yTU1oREI3NGNnbzM1OHZB?oc=5",
+   "datum": "2026-12-11",
    "sprache": "en"
   },
   {

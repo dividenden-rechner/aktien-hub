@@ -1,7 +1,7 @@
 {
  "hub": "MUV2.DE",
  "name": "Munich Re",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -19,13 +19,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Munich Re expects net profit of €6.4 billion in 2027",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR182SmpCeUNoX0RZcEhPRmU5NFFuSGx3Qk4ycE04WmIyZUFwVVFrNldKVXZBQ1ZJQVd2MTNkUE40OHc0QXR3blBaVmdKS3lfdm9lTlgzWEE5ejNPVnhJWGdpY1ppeU5JTzhkRkZ3akFDOXI5dGZtd3V2NFlXS2l4LXZsc1JYQUdEbDNub0NlOA?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
    "titel": "Munich Re Targets €6.4 Billion Profit in Jurecka’s Second Year",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY05Ra0ZfWnMwdHJGRHM2OENzMjY2R1c5dzhGWDYxa2UwZEk3bWo1dDBKN19yRUtxSHU2dGNDWDVrbVlRb2lSSXJ4b2dsZHdUQ3NsVTgyYVZ6dmhDMW1lNlQ2cXVSdjJXVUh5RXdQR1BkSGNnbU1JQThwdjI2bjFOMXpybFhIdldFdnpMb1ptdnlBR0FabE1BT2pKdkZod3ByZUlwM215cVhyUTdhLXN3REhR?oc=5",
@@ -33,11 +26,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Munich Re: Hackerangriff zwingt Rückversicherer zur Abschaltung von Online-Diensten",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZlR4UF8xZ3BidFljcEx6S1dPeTBPR0xMZzR2dEF5VEpzalVkam92bDFFa2o5b2EwWkZhQmItWjR6OGhqRENlUnV6cUtVelJXVUdUT09aZThydFU4bDlhbFRyR05pYXBPWjhRa0d5dU5ldEJ2NFNKZjlKU1pScHVGeHIxUVluVEFrb2dJV1hFNEE0ajlPZDNoQ0ZxX2xURl9zU2tBMzhEc28wLTFiUHl3NDBnZHRiRHZ2SmZTMmxzbmNIQThUa0JwTzAyRFE0amcydTdLYWN4Q0E1Njk4TDBYRmlrbTFqci1GOWMydC1zSzVkZi1aOHNyQ1FOQXVIZFpNUDhvbVJ0dW40dzA?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "de"
+   "titel": "Munich Re expects net profit of €6.4 billion in 2027",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR182SmpCeUNoX0RZcEhPRmU5NFFuSGx3Qk4ycE04WmIyZUFwVVFrNldKVXZBQ1ZJQVd2MTNkUE40OHc0QXR3blBaVmdKS3lfdm9lTlgzWEE5ejNPVnhJWGdpY1ppeU5JTzhkRkZ3akFDOXI5dGZtd3V2NFlXS2l4LXZsc1JYQUdEbDNub0NlOA?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
   },
   {
    "titel": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
@@ -47,18 +40,18 @@
    "sprache": "de"
   },
   {
+   "titel": "Munich Re: Hackerangriff zwingt Rückversicherer zur Abschaltung von Online-Diensten",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZlR4UF8xZ3BidFljcEx6S1dPeTBPR0xMZzR2dEF5VEpzalVkam92bDFFa2o5b2EwWkZhQmItWjR6OGhqRENlUnV6cUtVelJXVUdUT09aZThydFU4bDlhbFRyR05pYXBPWjhRa0d5dU5ldEJ2NFNKZjlKU1pScHVGeHIxUVluVEFrb2dJV1hFNEE0ajlPZDNoQ0ZxX2xURl9zU2tBMzhEc28wLTFiUHl3NDBnZHRiRHZ2SmZTMmxzbmNIQThUa0JwTzAyRFE0amcydTdLYWN4Q0E1Njk4TDBYRmlrbTFqci1GOWMydC1zSzVkZi1aOHNyQ1FOQXVIZFpNUDhvbVJ0dW40dzA?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
    "titel": "Munich Re erleidet Cyber-Angriffe, nimmt Systeme vom Netz",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTZJSk1meHowSEIzSDB3YUZ2Ry1sV1JiUldSMm9HSDd3dW9GRWd4VmtKa1pDb05ZdzZ3RHRIOEFNNjNWUGNsYVZTckRQTXdfRmZPUDQxOVZmaGFpQXRXczJnbWZkR1dLNW45c2xTTGFkaHN5aXA2TkNjd2VhTng0eEVyNjlfc3RpLWp0TWpadkNNdG55VGg3NEc4NEwxcUlyaU9LbzRMdG9CWTg?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
-  },
-  {
-   "titel": "Munich Re Took Systems Offline Last Week After Cyberattacks",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEFCNTBhZDIxSHJUTG4wUF9rbXVDd2xTZnNjc1BBTy1QS2tJZUpFVlJFZU55TVRfMnNzRDhDUHNTaDJGOUJEel9aXzhWazhTVHFlRHAxdjlTM3dTb2ZJYkw5SnRIOTBzYzdRM0R4dlhhOG9nclk0dzFKaDhDUGdqc3JQbVBZeDNlenRyeUh3cTFMRXJEMjVWalpUdG5YbjYtTENPcmJwU2JtNzBTN2hR?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
   }
  ]
 }
