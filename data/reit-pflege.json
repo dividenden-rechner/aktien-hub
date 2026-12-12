@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07",
+  "stand": "2026-12-12",
   "hinweis": "Manuell gepflegte Werte fuer REITs, bei denen die automatische Berechnung versagt. Jeder Eintrag hat eine Quelle. Werte gelten fuer das genannte Geschaeftsjahr und ueberschreiben die automatische Berechnung in tools/kennzahlen.py.",
   "firmen": {
     "ARE": {
@@ -26,6 +26,41 @@
       "geschaeftsjahr": "2026 (bis 30.06.2026)",
       "hinweis": "Dividende 6,18 p, Ziel 2027: 6,3 p; EPRA NTA 87,5 p; Net LTV 43,9 %. Aus Presseberichten zur RNS vom 16.09.2026, RNS selbst nicht abrufbar.",
       "quelle": "Hargreaves Lansdown, https://www.hl.co.uk/shares/stock-market-news/company--news/supermarket-income-reit-gives-confident-outlook-as-portfolio-tops-A2bn ; BusinessDay, https://www.businessday.co.za/companies/2026-09-17-supermarket-income-reit-rental-income-rises-as-market-grows/"
+    },
+    "GB00BYW0PQ60": {
+      "ffo_je_aktie": 0.514,
+      "ffo_art": "EPRA-Ergebnis je Aktie (EPRA EPS) in GBP, nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2026 (bis 31.03.2026)",
+      "hinweis": "Dividende 41,2 p; EPRA NTA 882 p; Group LTV 38,7 %.",
+      "quelle": "Landsec Full Year Results 2026 (RNS 14.05.2026), https://content.landsec.com/media/l3ooffzu/results-for-the-year-ended-31-march-2026.pdf"
+    },
+    "GB0001367019": {
+      "ffo_je_aktie": 0.289,
+      "ffo_art": "EPRA-Ergebnis je Aktie, verwaessert (EPRA Earnings diluted), in GBP, identisch mit Underlying EPS; nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2026 (bis 31.03.2026)",
+      "hinweis": "Dividende 23,12 p; EPRA NTA 590 p; LTV 39,2 % (EPRA LTV 41,8 %).",
+      "quelle": "British Land Full Year Results 2026 (RNS 20.05.2026), https://www.rns-pdf.londonstockexchange.com/rns/9898E_1-2026-5-19.pdf"
+    },
+    "GB00B4WFW713": {
+      "ffo_je_aktie": 0.135,
+      "ffo_art": "EPRA-Ergebnis je Aktie (EPRA EPS, Basic) in GBP, nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2026 (bis 31.03.2026)",
+      "hinweis": "Dividende 12,45 p; EPRA NTA 200,6 p; LTV 36,7 % (EPRA LTV 39,2 %).",
+      "quelle": "LondonMetric Full Year Results 2026 (RNS 21.05.2026), http://www.londonmetric.com/~/media/Files/L/londonmetric/press-release/lmp-rns-21-05-2026.pdf"
+    },
+    "GB00BG49KP99": {
+      "ffo_je_aktie": 0.0843,
+      "ffo_art": "EPRA-Ergebnis je Aktie (EPRA Earnings per share, Basic) in GBP, nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2025 (bis 31.12.2025)",
+      "hinweis": "Dividende 8,00 p; EPRA NTA 187,76 p; LTV 33,2 % (EPRA LTV 35,4 %).",
+      "quelle": "Tritax Big Box REIT Results FY2025 (RNS 27.02.2026), https://dev-tritax-big-box.euwest01.umbraco.io/media/stohwwkz/tritax-big-box-fy25-rns-final.pdf"
+    },
+    "GB00B1N7Z094": {
+      "ffo_je_aktie": 0.403,
+      "ffo_art": "Bereinigtes verwaessertes EPRA-Ergebnis je Aktie (Adjusted Diluted EPRA EPS) in GBP, nicht FFO im US-Sinn",
+      "geschaeftsjahr": "2025 (bis 31.10.2025)",
+      "hinweis": "Dividende 30,70 p; EPRA Basic NTA 1.129 p; LTV 28,1 %.",
+      "quelle": "Safestore Annual Report 2025, https://corporate.safestore.com/MediaLibrary/Corporate/Corporate-images/PDFs/Safestore-Holdings-plc-Annual-report-and-financial-statements-2025.pdf"
     }
   }
 }
