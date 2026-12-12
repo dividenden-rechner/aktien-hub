@@ -89,12 +89,13 @@ def lade_firmen(vorhanden_sym):
     for t, v in w.items():
         if t in vorhanden_sym or not v.get("name") or not v.get("kurs_eur"):
             continue
-        # Firmen aus data/de/firma bekommen immer eine Seite, auch ohne Dividende (Dividendenteil entfaellt dann)
+        # Jede Firma mit Jahreszahlen bekommt eine Seite, auch ohne Dividende (dann ohne Dividendenprofil und nicht in den
+        # Dividendenlisten); nur offensichtlich falsche Renditen bleiben draußen
         if t not in DE_FIRMA:
-            if not (v.get("dividende") or 0) > 0:
+            if (v.get("dividende") or 0) > 0 and ((v.get("rendite") or 0) <= 0 or v["rendite"] > 30):
                 continue
-            if (v.get("rendite") or 0) <= 0 or v["rendite"] > 30:
-                continue
+            if not (v.get("dividende") or 0) > 0 and not keine_dividende_belegt(t):
+                continue   # Nichtzahler nur, wenn die Jahreszahlen für 2024 oder später ausdrücklich null Dividende zeigen
         key = v.get("isin") or t
         if key in kand and (kand[key][1].get("umsatz_usd") or 0) >= (v.get("umsatz_usd") or 0):
             continue
@@ -184,6 +185,19 @@ def peers_fuer(f, alle, nach_sektor, nach_land):
 
 
 _QUELLEN = None
+
+
+def keine_dividende_belegt(sym):
+    """True nur, wenn eine Datenquelle für 2024 oder später Dividendenwerte enthält und alle davon null sind.
+    Fehlen die Werte (z. B. lückenhafte Hongkong-/China-Daten), bleibt die Firma ohne Seite, damit nicht fälschlich
+    „zahlt keine Dividende“ dasteht."""
+    werte = []
+    for q in datenquellen():
+        k = (q.get(sym) or {}).get("k") or {}
+        for feld in ("dividende_je_aktie", "dividenden_gezahlt"):
+            werte += [abs(float(x[1])) for x in (k.get(feld) or []) if len(x) > 1 and x[1] is not None and str(x[0]) >= "2024"]
+    return bool(werte) and max(werte) == 0
+
 
 def datenquellen():
     """Jahreszahlen je Firma: SEC zuerst, dann ESEF, Börse Deutschland, Asien (gleicher Aufbau: firmen[sym]['k'])."""
@@ -465,7 +479,8 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     wae = v.get("waehrung") or ""
     rend = v.get("rendite")
     reit_t = ist_reit(f)
-    title = f"{name} Aktie: Dividende, Kennzahlen, {'FFO' if reit_t else 'KGV'} | Aktien-Hub"
+    title = (f"{name} Aktie: Dividende, Kennzahlen, {'FFO' if reit_t else 'KGV'} | Aktien-Hub" if rend
+             else f"{name} Aktie: Kennzahlen, Bilanz und KGV | Aktien-Hub")
     teile = [f"{name} Aktie: {B.de(rend, 2)} % Dividendenrendite" if rend is not None else f"{name} Aktie: keine Dividende"]
     if reit_t:
         if v.get("kurs_ffo"): teile.append(f"Kurs/FFO {B.de(v['kurs_ffo'], 1)}")
@@ -562,7 +577,8 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
               + '<li><a href="/dividende/aristokraten/">Dividend Kings und Dividendenaristokraten</a></li><li><a href="../../">Dividendenrechner</a></li></ul></aside>')
     # Firmenansicht: Steckbrief, Bewertung, Diagramme und Meldungen kommen aus derselben Ansicht wie im Aktien-Hub (assets/firma-ansicht.js)
     view = build_firma_ansicht.ansicht_html(sym, stand, 2)
-    div_link = '<p><a class="btn alt" href="dividende/">Zum Dividendenprofil →</a></p>'
+    div_link = ('<p><a class="btn alt" href="dividende/">Zum Dividendenprofil →</a></p>'
+                if DIVSEITEN and DIVSEITEN[-1][5] == f["sym"] else "")
     body = (f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym)}{(" · " + esc(kennung)) if kennung else ""}</p><p class="lead">{lead}</p>'
             f'{view}{div_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
             f'<p class="meta">Quellen: ' + ("Tagesübersicht der Börse Indonesien (IDX), Prüfberichte der Unternehmen (IDX-XBRL), Wechselkurse der EZB. Die Dividende je Aktie ist aus den gezahlten Dividenden und der Aktienzahl geschätzt." if f["sym"].endswith(".JK") else "Börsenkurse deutscher Handelsplätze, Geschäftsberichte der Unternehmen und Behörden (SEC, ESEF, Börsenaufsichten), Wechselkurse der EZB.") + " Alle Werte stehen so in den Daten; fehlende Werte sind weggelassen.</p>")
@@ -587,9 +603,10 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
     firmen = lade_firmen(vorhanden)
     vergeben(firmen, reserviert_slugs)
     firmen = [f for f in firmen if not f.get("skip")]
+    zahler = [f for f in firmen if (f["v"].get("dividende") or 0) > 0]   # Dividendenlisten nur mit Zahlern
     kl3, k3, f3 = kl2, k2, f2
     nach_sektor, nach_land = {}, {}
-    for f in firmen:
+    for f in zahler:   # Listen und Vergleiche: nur Dividendenzahler
         nach_sektor.setdefault((f["sektor"], f["land"]), []).append(f)
         nach_sektor.setdefault((f["sektor"], None), []).append(f)
         nach_land.setdefault(f["land"], []).append(f)
@@ -630,17 +647,17 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
         open(os.path.join(ROOT, url, "index.html"), "w", encoding="utf-8").write(seite)
         eintraege.append((url, titel, desc))
     buchst = {}
-    for f in firmen:
+    for f in zahler:
         b = f["name"][:1].upper(); b = b if b.isalpha() and b.isascii() else "0"
         buchst.setdefault(b, []).append(f)
     # A-Z Uebersicht
     nav = "".join(f'<a href="{("0-9" if b == "0" else b.lower())}/" style="padding:6px 10px;border:1px solid #dfe3e8;border-radius:6px;margin:0 6px 6px 0;display:inline-block">{"0–9" if b == "0" else b}</a>' for b in sorted(buchst))
     sek = "".join(f'<li><a href="/dividende/sektor/{s}/">{esc(n)}</a></li>' for n, s in sorted(SEKTOR_SLUG.items()))
     lan = "".join(f'<li><a href="/dividende/land/{c.lower()}/">{esc(LAND[c] if c in LAND else c)}</a> ({len(nach_land[c])})</li>' for c in sorted(LAND_MIT_SEITE, key=lambda c: -len(nach_land[c])))
-    body = (f'<p class="lead">{len(firmen)} weitere Dividendenaktien mit Kennzahlen: Rendite, KGV, Ausschüttungsquote und Vergleich mit ähnlichen Werten.</p>'
+    body = (f'<p class="lead">{len(zahler)} weitere Dividendenaktien mit Kennzahlen: Rendite, KGV, Ausschüttungsquote und Vergleich mit ähnlichen Werten.</p>'
             f'<p>{nav}</p><h2>Nach Sektor</h2><ul>{sek}</ul><h2>Nach Land</h2><ul>{lan}</ul>')
     kl, k, fu = B.rahmen(3)
-    t, d = "Dividendenaktien von A bis Z: Firmen, Sektoren, Länder | Aktien-Hub", f"Dividendenaktien mit Kennzahlen von A bis Z, nach Sektor und Land. {len(firmen)} Firmen mit Rendite, KGV und Peer-Vergleich."
+    t, d = "Dividendenaktien von A bis Z: Firmen, Sektoren, Länder | Aktien-Hub", f"Dividendenaktien mit Kennzahlen von A bis Z, nach Sektor und Land. {len(zahler)} Firmen mit Rendite, KGV und Peer-Vergleich."
     seite = seitenrahmen(t, d, "dividende/firmen/", "<h1>Dividendenaktien von A bis Z</h1>",
                          '<a href="../../">Start</a> › <a href="../">Dividenden</a> › <span aria-current="page">Firmen A–Z</span>', body, *B.rahmen(2), 2)
     os.makedirs(os.path.join(ROOT, "dividende", "firmen"), exist_ok=True)
@@ -652,7 +669,7 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
                  f"{len(l)} Dividendenaktien ({'0–9' if b == '0' else b}) mit Rendite, KGV und Ausschüttungsquote.", f"Dividendenaktien {'0–9' if b == '0' else b}",
                  f"{len(l)} Firmen, sortierbar nach Rendite, KGV und Ausschüttung.", l, 3, f'<a href="../">Firmen A–Z</a> › {"0–9" if b == "0" else b}')
     for s, sl in SEKTOR_SLUG.items():
-        l = [f for f in firmen if f["sektor"] == s]
+        l = [f for f in zahler if f["sektor"] == s]
         schreibe(f"dividende/sektor/{sl}/", f"Dividendenaktien {s}: Rendite und Kennzahlen | Aktien-Hub", f"{len(l)} Dividendenaktien aus dem Sektor {s} mit Rendite, KGV und Ausschüttungsquote.",
                  f"Dividendenaktien: {s}", f"{len(l)} Firmen aus dem Bereich {esc(s)}.", l, 3, esc(s))
     for c in LAND_MIT_SEITE:

@@ -626,6 +626,11 @@
 "slug": "zijin-mining"
 },
 {
+"sym": "UBER",
+"name": "Uber Technologies, Inc.",
+"slug": "uber-technologies"
+},
+{
 "sym": "8002.T",
 "name": "Marubeni Corporation",
 "slug": "marubeni"
@@ -1631,6 +1636,11 @@
 "slug": "bank-of-new-york-mellon"
 },
 {
+"sym": "BSX",
+"name": "Boston Scientific Corp",
+"slug": "boston-scientific"
+},
+{
 "sym": "AMV0.DE",
 "name": "Aumovio SE",
 "slug": "aumovio"
@@ -1789,6 +1799,11 @@
 "sym": "RJF",
 "name": "Raymond James Financial, Inc.",
 "slug": "raymond-james-financial"
+},
+{
+"sym": "MGM",
+"name": "MGM Resorts International",
+"slug": "mgm-resorts-international"
 },
 {
 "sym": "SCMN.SW",
@@ -2226,6 +2241,11 @@
 "slug": "webuild-s-p-a"
 },
 {
+"sym": "DVA",
+"name": "Davita Inc.",
+"slug": "davita"
+},
+{
 "sym": "NAB.AX",
 "name": "National Australia Bank Limited",
 "slug": "national-australia-bank"
@@ -2354,6 +2374,11 @@
 "sym": "9532.T",
 "name": "Osaka Gas Co.,Ltd.",
 "slug": "osaka-gas"
+},
+{
+"sym": "ELUX-B.ST",
+"name": "Electrolux",
+"slug": "electrolux"
 },
 {
 "sym": "CCH.L",
@@ -3261,6 +3286,11 @@
 "slug": "barratt-redrow"
 },
 {
+"sym": "ADSK",
+"name": "Autodesk, Inc.",
+"slug": "autodesk"
+},
+{
 "sym": "ORK.OL",
 "name": "Orkla",
 "slug": "orkla"
@@ -3391,6 +3421,11 @@
 "slug": "porr"
 },
 {
+"sym": "GB00B1QH8P22",
+"name": "Frasers Group Plc",
+"slug": "frasers-group"
+},
+{
 "sym": "AENA.MC",
 "name": "Aena",
 "slug": "aena"
@@ -3499,6 +3534,11 @@
 "sym": "AAF.L",
 "name": "Airtel Africa Plc",
 "slug": "airtel-africa"
+},
+{
+"sym": "EMEIS.PA",
+"name": "EMEIS",
+"slug": "emeis"
 },
 {
 "sym": "6988.T",
@@ -4206,6 +4246,11 @@
 "slug": "crown-castle"
 },
 {
+"sym": "COO",
+"name": "the Cooper Companies, Inc.",
+"slug": "cooper-companies"
+},
+{
 "sym": "SOON.SW",
 "name": "Sonova",
 "slug": "sonova"
@@ -4344,6 +4389,11 @@
 "sym": "TRN.MI",
 "name": "Terna",
 "slug": "terna"
+},
+{
+"sym": "JHX.AX",
+"name": "James Hardie Industries plc",
+"slug": "james-hardie-industries"
 },
 {
 "sym": "BILI-A.ST",
@@ -4566,9 +4616,19 @@
 "slug": "cts-eventim-und"
 },
 {
+"sym": "DEMANT.CO",
+"name": "DEMANT A/S",
+"slug": "demant"
+},
+{
 "sym": "GB0009465807",
 "name": "Weir Plc",
 "slug": "weir"
+},
+{
+"sym": "LNW.AX",
+"name": "Light & Wonder, Inc.",
+"slug": "light-und-wonder"
 },
 {
 "sym": "URW.PA",
@@ -5906,6 +5966,11 @@
 "slug": "nanshan-al-intl"
 },
 {
+"sym": "XRO.AX",
+"name": "Xero Limited",
+"slug": "xero"
+},
+{
 "sym": "MLP.DE",
 "name": "MLP SE",
 "slug": "mlp"
@@ -6039,6 +6104,11 @@
 "sym": "GB00BJHPLV88",
 "name": "Ninety One Plc",
 "slug": "ninety-one"
+},
+{
+"sym": "1528.HK",
+"name": "RS MACALLINE",
+"slug": "rs-macalline"
 },
 {
 "sym": "0586.HK",
@@ -6491,6 +6561,11 @@
 "slug": "londonmetric-property"
 },
 {
+"sym": "GMD.AX",
+"name": "Genesis Minerals Limited",
+"slug": "genesis-minerals"
+},
+{
 "sym": "GB0002418548",
 "name": "Elementis Plc",
 "slug": "elementis"
@@ -6639,6 +6714,11 @@
 "sym": "GB0009292243",
 "name": "Victrex Plc",
 "slug": "victrex"
+},
+{
+"sym": "LYC.AX",
+"name": "Lynas Rare Earths Limited",
+"slug": "lynas-rare-earths"
 },
 {
 "sym": "FABG.ST",
@@ -6801,6 +6881,11 @@
 "slug": "planisware"
 },
 {
+"sym": "YUBICO.ST",
+"name": "Yubico AB",
+"slug": "yubico"
+},
+{
 "sym": "0184.HK",
 "name": "KECK SENG INV",
 "slug": "keck-seng-inv"
@@ -6899,6 +6984,11 @@
 "sym": "CRED-A.ST",
 "name": "Creades AB (publ)",
 "slug": "creades-publ"
+},
+{
+"sym": "EXEL.HE",
+"name": "Exel Composites Oyj",
+"slug": "exel-composites"
 },
 {
 "sym": "6117.HK",
