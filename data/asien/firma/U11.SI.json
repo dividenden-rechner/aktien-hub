@@ -1,0 +1,590 @@
+{
+  "n": "United Overseas Bank",
+  "isin": "SG1M31001969",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.uobgroup.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. Bank: Umsatz = Total income, EBIT = Ergebnis vor Steuern.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        9176000000
+      ],
+      [
+        "2021-12-31",
+        9789000000
+      ],
+      [
+        "2022-12-31",
+        11575000000
+      ],
+      [
+        "2023-12-31",
+        13932000000
+      ],
+      [
+        "2024-12-31",
+        14294000000
+      ],
+      [
+        "2025-12-31",
+        13808000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        3536000000
+      ],
+      [
+        "2021-12-31",
+        4937000000
+      ],
+      [
+        "2022-12-31",
+        5785000000
+      ],
+      [
+        "2023-12-31",
+        6863000000
+      ],
+      [
+        "2024-12-31",
+        7151000000
+      ],
+      [
+        "2025-12-31",
+        5657000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        2915000000
+      ],
+      [
+        "2021-12-31",
+        4075000000
+      ],
+      [
+        "2022-12-31",
+        4573000000
+      ],
+      [
+        "2023-12-31",
+        5711000000
+      ],
+      [
+        "2024-12-31",
+        6045000000
+      ],
+      [
+        "2025-12-31",
+        4682000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        9623000000
+      ],
+      [
+        "2021-12-31",
+        -2809000000
+      ],
+      [
+        "2022-12-31",
+        10104000000
+      ],
+      [
+        "2023-12-31",
+        10766000000
+      ],
+      [
+        "2024-12-31",
+        -14849000000
+      ],
+      [
+        "2025-12-31",
+        1318000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-12-31",
+        46983000000
+      ],
+      [
+        "2025-12-31",
+        48497000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        31364000000
+      ],
+      [
+        "2021-12-31",
+        30972000000
+      ],
+      [
+        "2022-12-31",
+        43265000000
+      ],
+      [
+        "2023-12-31",
+        45731000000
+      ],
+      [
+        "2024-12-31",
+        31805000000
+      ],
+      [
+        "2025-12-31",
+        28913000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        29608000000
+      ],
+      [
+        "2021-12-31",
+        34056000000
+      ],
+      [
+        "2022-12-31",
+        40593000000
+      ],
+      [
+        "2023-12-31",
+        36280000000
+      ],
+      [
+        "2024-12-31",
+        41367000000
+      ],
+      [
+        "2025-12-31",
+        44423000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        2007400000
+      ],
+      [
+        "2021-12-31",
+        2006400000
+      ],
+      [
+        "2022-12-31",
+        2260700000
+      ],
+      [
+        "2023-12-31",
+        2843100000
+      ],
+      [
+        "2024-12-31",
+        3008700000
+      ],
+      [
+        "2025-12-31",
+        3403500000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        1672800000
+      ],
+      [
+        "2021-12-31",
+        1672000000
+      ],
+      [
+        "2022-12-31",
+        1674600000
+      ],
+      [
+        "2023-12-31",
+        1672400000
+      ],
+      [
+        "2024-12-31",
+        1671500000
+      ],
+      [
+        "2025-12-31",
+        1652200000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        1.69
+      ],
+      [
+        "2021-12-31",
+        2.39
+      ],
+      [
+        "2022-12-31",
+        2.69
+      ],
+      [
+        "2023-12-31",
+        3.34
+      ],
+      [
+        "2024-12-31",
+        3.56
+      ],
+      [
+        "2025-12-31",
+        2.76
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        1.2
+      ],
+      [
+        "2021-12-31",
+        1.2
+      ],
+      [
+        "2022-12-31",
+        1.35
+      ],
+      [
+        "2023-12-31",
+        1.7
+      ],
+      [
+        "2024-12-31",
+        1.8
+      ],
+      [
+        "2025-12-31",
+        2.06
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2024-12-31",
+        102000000
+      ],
+      [
+        "2025-12-31",
+        770000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        431814000000
+      ],
+      [
+        "2021-12-31",
+        459323000000
+      ],
+      [
+        "2022-12-31",
+        504260000000
+      ],
+      [
+        "2023-12-31",
+        523520000000
+      ],
+      [
+        "2024-12-31",
+        537664000000
+      ],
+      [
+        "2025-12-31",
+        572061000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        390683000000
+      ],
+      [
+        "2021-12-31",
+        416462000000
+      ],
+      [
+        "2022-12-31",
+        460654000000
+      ],
+      [
+        "2023-12-31",
+        477052000000
+      ],
+      [
+        "2024-12-31",
+        487707000000
+      ],
+      [
+        "2025-12-31",
+        520568000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        454000000
+      ],
+      [
+        "2021-12-31",
+        489000000
+      ],
+      [
+        "2022-12-31",
+        537000000
+      ],
+      [
+        "2023-12-31",
+        621000000
+      ],
+      [
+        "2024-12-31",
+        675000000
+      ],
+      [
+        "2025-12-31",
+        779000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        3588000000
+      ],
+      [
+        "2021-12-31",
+        1816000000
+      ],
+      [
+        "2022-12-31",
+        4519000000
+      ],
+      [
+        "2023-12-31",
+        12563000000
+      ],
+      [
+        "2024-12-31",
+        13585000000
+      ],
+      [
+        "2025-12-31",
+        11321000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        9623000000
+      ],
+      [
+        "2021-12-31",
+        8204000000
+      ],
+      [
+        "2022-12-31",
+        12862000000
+      ],
+      [
+        "2023-12-31",
+        22242000000
+      ],
+      [
+        "2024-12-31",
+        23259000000
+      ],
+      [
+        "2025-12-31",
+        20676000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        606000000
+      ],
+      [
+        "2021-12-31",
+        850000000
+      ],
+      [
+        "2022-12-31",
+        1202000000
+      ],
+      [
+        "2023-12-31",
+        1138000000
+      ],
+      [
+        "2024-12-31",
+        1092000000
+      ],
+      [
+        "2025-12-31",
+        962000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "eigenkapital": {
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/5LYAHFWSD54MAF98/708106_UOB%20AR2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NRUBOQW2P72PWAJD/792534_UOB%20AR2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "aktienrueckkauf": {
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/CJ5LTSEV6VGWLF37/878788_UOB%20AR2025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

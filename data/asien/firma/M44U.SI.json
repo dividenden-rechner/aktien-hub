@@ -1,0 +1,834 @@
+{
+  "n": "Mapletree Logistics Trust",
+  "isin": "SG1S03926213",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-03-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.mapletreelogisticstrust.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.03. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-03-31",
+        490777000
+      ],
+      [
+        "2021-03-31",
+        561140000
+      ],
+      [
+        "2022-03-31",
+        678550000
+      ],
+      [
+        "2023-03-31",
+        730646000
+      ],
+      [
+        "2024-03-31",
+        733889000
+      ],
+      [
+        "2025-03-31",
+        727026000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-03-31",
+        519492000
+      ],
+      [
+        "2021-03-31",
+        644170000
+      ],
+      [
+        "2022-03-31",
+        1095510000
+      ],
+      [
+        "2023-03-31",
+        789078000
+      ],
+      [
+        "2024-03-31",
+        536105000
+      ],
+      [
+        "2025-03-31",
+        428006000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-03-31",
+        377169000
+      ],
+      [
+        "2021-03-31",
+        445712000
+      ],
+      [
+        "2022-03-31",
+        762936000
+      ],
+      [
+        "2023-03-31",
+        545076000
+      ],
+      [
+        "2024-03-31",
+        303135000
+      ],
+      [
+        "2025-03-31",
+        183540000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-03-31",
+        369265000
+      ],
+      [
+        "2021-03-31",
+        446640000
+      ],
+      [
+        "2022-03-31",
+        493928000
+      ],
+      [
+        "2023-03-31",
+        609742000
+      ],
+      [
+        "2024-03-31",
+        573488000
+      ],
+      [
+        "2025-03-31",
+        536029000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-03-31",
+        45499000
+      ],
+      [
+        "2021-03-31",
+        57515000
+      ],
+      [
+        "2022-03-31",
+        22175000
+      ],
+      [
+        "2023-03-31",
+        12527000
+      ],
+      [
+        "2024-03-31",
+        106255000
+      ],
+      [
+        "2025-03-31",
+        224030000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-03-31",
+        4580231000
+      ],
+      [
+        "2021-03-31",
+        5681267000
+      ],
+      [
+        "2022-03-31",
+        7069369000
+      ],
+      [
+        "2023-03-31",
+        6926920000
+      ],
+      [
+        "2024-03-31",
+        6884841000
+      ],
+      [
+        "2025-03-31",
+        6638824000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-03-31",
+        151210000
+      ],
+      [
+        "2021-03-31",
+        280765000
+      ],
+      [
+        "2022-03-31",
+        338622000
+      ],
+      [
+        "2023-03-31",
+        302504000
+      ],
+      [
+        "2024-03-31",
+        304816000
+      ],
+      [
+        "2025-03-31",
+        299011000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-03-31",
+        3425955000
+      ],
+      [
+        "2021-03-31",
+        4226100000
+      ],
+      [
+        "2022-03-31",
+        4958231000
+      ],
+      [
+        "2023-03-31",
+        4877393000
+      ],
+      [
+        "2024-03-31",
+        5309639000
+      ],
+      [
+        "2025-03-31",
+        5581855000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-03-31",
+        309418000
+      ],
+      [
+        "2021-03-31",
+        356620000
+      ],
+      [
+        "2022-03-31",
+        420256000
+      ],
+      [
+        "2023-03-31",
+        433970000
+      ],
+      [
+        "2024-03-31",
+        449606000
+      ],
+      [
+        "2025-03-31",
+        408024000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-03-31",
+        3800274000
+      ],
+      [
+        "2021-03-31",
+        4283206000
+      ],
+      [
+        "2022-03-31",
+        4782707000
+      ],
+      [
+        "2023-03-31",
+        4816004000
+      ],
+      [
+        "2024-03-31",
+        4993959000
+      ],
+      [
+        "2025-03-31",
+        5066733000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-03-31",
+        0.1019
+      ],
+      [
+        "2021-03-31",
+        0.1118
+      ],
+      [
+        "2022-03-31",
+        0.1723
+      ],
+      [
+        "2023-03-31",
+        0.1136
+      ],
+      [
+        "2024-03-31",
+        0.0611
+      ],
+      [
+        "2025-03-31",
+        0.0365
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-03-31",
+        0.08142
+      ],
+      [
+        "2021-03-31",
+        0.08326
+      ],
+      [
+        "2022-03-31",
+        0.08787
+      ],
+      [
+        "2023-03-31",
+        0.09011
+      ],
+      [
+        "2024-03-31",
+        0.09003
+      ],
+      [
+        "2025-03-31",
+        0.08053
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-03-31",
+        9051373000
+      ],
+      [
+        "2021-03-31",
+        11204673000
+      ],
+      [
+        "2022-03-31",
+        13689840000
+      ],
+      [
+        "2023-03-31",
+        13423195000
+      ],
+      [
+        "2024-03-31",
+        13812335000
+      ],
+      [
+        "2025-03-31",
+        13892867000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-03-31",
+        223414000
+      ],
+      [
+        "2021-03-31",
+        362868000
+      ],
+      [
+        "2022-03-31",
+        495966000
+      ],
+      [
+        "2023-03-31",
+        458478000
+      ],
+      [
+        "2024-03-31",
+        478897000
+      ],
+      [
+        "2025-03-31",
+        428737000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-03-31",
+        0
+      ],
+      [
+        "2021-03-31",
+        0
+      ],
+      [
+        "2022-03-31",
+        0
+      ],
+      [
+        "2023-03-31",
+        0
+      ],
+      [
+        "2024-03-31",
+        0
+      ],
+      [
+        "2025-03-31",
+        0
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-03-31",
+        428536000
+      ],
+      [
+        "2021-03-31",
+        474886000
+      ],
+      [
+        "2022-03-31",
+        903322000
+      ],
+      [
+        "2023-03-31",
+        709821000
+      ],
+      [
+        "2024-03-31",
+        621114000
+      ],
+      [
+        "2025-03-31",
+        740480000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-03-31",
+        4033882000
+      ],
+      [
+        "2021-03-31",
+        5085487000
+      ],
+      [
+        "2022-03-31",
+        6020063000
+      ],
+      [
+        "2023-03-31",
+        5900771000
+      ],
+      [
+        "2024-03-31",
+        6327903000
+      ],
+      [
+        "2025-03-31",
+        6646293000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-03-31",
+        2948000
+      ],
+      [
+        "2021-03-31",
+        2987000
+      ],
+      [
+        "2022-03-31",
+        3656000
+      ],
+      [
+        "2023-03-31",
+        4119000
+      ],
+      [
+        "2024-03-31",
+        4983000
+      ],
+      [
+        "2025-03-31",
+        5328000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-03-31",
+        82830000
+      ],
+      [
+        "2021-03-31",
+        85805000
+      ],
+      [
+        "2022-03-31",
+        103368000
+      ],
+      [
+        "2023-03-31",
+        134065000
+      ],
+      [
+        "2024-03-31",
+        145905000
+      ],
+      [
+        "2025-03-31",
+        156893000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-03-31",
+        9816000
+      ],
+      [
+        "2021-03-31",
+        7354000
+      ],
+      [
+        "2022-03-31",
+        1567000
+      ],
+      [
+        "2023-03-31",
+        2437000
+      ],
+      [
+        "2024-03-31",
+        2935000
+      ],
+      [
+        "2025-03-31",
+        2648000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-03-31",
+        51176000
+      ],
+      [
+        "2021-03-31",
+        101709000
+      ],
+      [
+        "2022-03-31",
+        210281000
+      ],
+      [
+        "2023-03-31",
+        88430000
+      ],
+      [
+        "2024-03-31",
+        63107000
+      ],
+      [
+        "2025-03-31",
+        64865000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-03-31",
+        438544000
+      ],
+      [
+        "2021-03-31",
+        499112000
+      ],
+      [
+        "2022-03-31",
+        592138000
+      ],
+      [
+        "2023-03-31",
+        634783000
+      ],
+      [
+        "2024-03-31",
+        634944000
+      ],
+      [
+        "2025-03-31",
+        625293000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-03-31",
+        301706000
+      ],
+      [
+        "2021-03-31",
+        333079000
+      ],
+      [
+        "2022-03-31",
+        390727000
+      ],
+      [
+        "2023-03-31",
+        432929000
+      ],
+      [
+        "2024-03-31",
+        447149000
+      ],
+      [
+        "2025-03-31",
+        406397000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-03-31",
+        0.08142
+      ],
+      [
+        "2021-03-31",
+        0.08326
+      ],
+      [
+        "2022-03-31",
+        0.08787
+      ],
+      [
+        "2023-03-31",
+        0.09011
+      ],
+      [
+        "2024-03-31",
+        0.09003
+      ],
+      [
+        "2025-03-31",
+        0.08053
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/S84YSDH3XT69M14J/671719_20210621-MLT_Annual%20Report%202020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WQEKME6QKGFRE0M7/763652_20230628-MLT-Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/W4WC665GQ77T049L/849338_20250620-MLT-Annual%20Report%202024-25.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

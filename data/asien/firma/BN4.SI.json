@@ -1,0 +1,736 @@
+{
+  "n": "Keppel",
+  "isin": "SG1U68934629",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.keppel.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. 2023 Ergebnis inkl. aufgegebener Bereiche; Sonderdividende 2023 = Sachdividende (Keppel-REIT-Anteile).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        6574000000
+      ],
+      [
+        "2021-12-31",
+        6611000000
+      ],
+      [
+        "2022-12-31",
+        6620000000
+      ],
+      [
+        "2023-12-31",
+        6967000000
+      ],
+      [
+        "2024-12-31",
+        5784100000
+      ],
+      [
+        "2025-12-31",
+        5983000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        8400000
+      ],
+      [
+        "2021-12-31",
+        1129000000
+      ],
+      [
+        "2022-12-31",
+        565000000
+      ],
+      [
+        "2023-12-31",
+        1076000000
+      ],
+      [
+        "2024-12-31",
+        1145600000
+      ],
+      [
+        "2025-12-31",
+        1122500000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -505900000
+      ],
+      [
+        "2021-12-31",
+        1022700000
+      ],
+      [
+        "2022-12-31",
+        926600000
+      ],
+      [
+        "2023-12-31",
+        4066700000
+      ],
+      [
+        "2024-12-31",
+        940200000
+      ],
+      [
+        "2025-12-31",
+        788500000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        202500000
+      ],
+      [
+        "2021-12-31",
+        -275600000
+      ],
+      [
+        "2022-12-31",
+        259600000
+      ],
+      [
+        "2023-12-31",
+        58400000
+      ],
+      [
+        "2024-12-31",
+        200300000
+      ],
+      [
+        "2025-12-31",
+        661500000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        487600000
+      ],
+      [
+        "2021-12-31",
+        538400000
+      ],
+      [
+        "2022-12-31",
+        279400000
+      ],
+      [
+        "2023-12-31",
+        355100000
+      ],
+      [
+        "2024-12-31",
+        254700000
+      ],
+      [
+        "2025-12-31",
+        253900000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        10728500000
+      ],
+      [
+        "2021-12-31",
+        11655100000
+      ],
+      [
+        "2022-12-31",
+        11178000000
+      ],
+      [
+        "2023-12-31",
+        10307000000
+      ],
+      [
+        "2024-12-31",
+        10754000000
+      ],
+      [
+        "2025-12-31",
+        10463000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        2479700000
+      ],
+      [
+        "2021-12-31",
+        3616600000
+      ],
+      [
+        "2022-12-31",
+        1142300000
+      ],
+      [
+        "2023-12-31",
+        1265700000
+      ],
+      [
+        "2024-12-31",
+        2301500000
+      ],
+      [
+        "2025-12-31",
+        2309400000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        12039200000
+      ],
+      [
+        "2021-12-31",
+        11455200000
+      ],
+      [
+        "2022-12-31",
+        10180800000
+      ],
+      [
+        "2023-12-31",
+        10959600000
+      ],
+      [
+        "2024-12-31",
+        11898000000
+      ],
+      [
+        "2025-12-31",
+        11315500000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        181800000
+      ],
+      [
+        "2021-12-31",
+        600500000
+      ],
+      [
+        "2022-12-31",
+        578200000
+      ],
+      [
+        "2023-12-31",
+        4758200000
+      ],
+      [
+        "2024-12-31",
+        614100000
+      ],
+      [
+        "2025-12-31",
+        846800000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        1817500000
+      ],
+      [
+        "2021-12-31",
+        1819600000
+      ],
+      [
+        "2022-12-31",
+        1752000000
+      ],
+      [
+        "2023-12-31",
+        1762300000
+      ],
+      [
+        "2024-12-31",
+        1806100000
+      ],
+      [
+        "2025-12-31",
+        1801700000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -0.278
+      ],
+      [
+        "2021-12-31",
+        0.562
+      ],
+      [
+        "2022-12-31",
+        0.521
+      ],
+      [
+        "2023-12-31",
+        2.276
+      ],
+      [
+        "2024-12-31",
+        0.523
+      ],
+      [
+        "2025-12-31",
+        0.435
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.1
+      ],
+      [
+        "2021-12-31",
+        0.33
+      ],
+      [
+        "2022-12-31",
+        0.33
+      ],
+      [
+        "2023-12-31",
+        2.7
+      ],
+      [
+        "2024-12-31",
+        0.34
+      ],
+      [
+        "2025-12-31",
+        0.47
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        32105900000
+      ],
+      [
+        "2021-12-31",
+        32322900000
+      ],
+      [
+        "2022-12-31",
+        31065000000
+      ],
+      [
+        "2023-12-31",
+        26837900000
+      ],
+      [
+        "2024-12-31",
+        27658400000
+      ],
+      [
+        "2025-12-31",
+        27087800000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        14388600000
+      ],
+      [
+        "2021-12-31",
+        14845700000
+      ],
+      [
+        "2022-12-31",
+        14849000000
+      ],
+      [
+        "2023-12-31",
+        6365700000
+      ],
+      [
+        "2024-12-31",
+        6619100000
+      ],
+      [
+        "2025-12-31",
+        7762800000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        4959400000
+      ],
+      [
+        "2021-12-31",
+        4604000000
+      ],
+      [
+        "2022-12-31",
+        2301000000
+      ],
+      [
+        "2023-12-31",
+        2109900000
+      ],
+      [
+        "2024-12-31",
+        1923700000
+      ],
+      [
+        "2025-12-31",
+        1098600000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        12086500000
+      ],
+      [
+        "2021-12-31",
+        11958300000
+      ],
+      [
+        "2022-12-31",
+        11360300000
+      ],
+      [
+        "2023-12-31",
+        6138800000
+      ],
+      [
+        "2024-12-31",
+        4771000000
+      ],
+      [
+        "2025-12-31",
+        5778700000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        20950000000
+      ],
+      [
+        "2021-12-31",
+        19881600000
+      ],
+      [
+        "2022-12-31",
+        19151600000
+      ],
+      [
+        "2023-12-31",
+        15821300000
+      ],
+      [
+        "2024-12-31",
+        16232700000
+      ],
+      [
+        "2025-12-31",
+        15901600000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        413500000
+      ],
+      [
+        "2021-12-31",
+        406400000
+      ],
+      [
+        "2022-12-31",
+        206600000
+      ],
+      [
+        "2023-12-31",
+        221400000
+      ],
+      [
+        "2024-12-31",
+        85200000
+      ],
+      [
+        "2025-12-31",
+        170500000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        292300000
+      ],
+      [
+        "2022-12-31",
+        146200000
+      ],
+      [
+        "2023-12-31",
+        328100000
+      ],
+      [
+        "2024-12-31",
+        402400000
+      ],
+      [
+        "2025-12-31",
+        420800000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        162100000
+      ],
+      [
+        "2022-12-31",
+        91300000
+      ],
+      [
+        "2023-12-31",
+        64900000
+      ],
+      [
+        "2024-12-31",
+        81900000
+      ],
+      [
+        "2025-12-31",
+        117300000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        253400000
+      ],
+      [
+        "2021-12-31",
+        325000000
+      ],
+      [
+        "2022-12-31",
+        245100000
+      ],
+      [
+        "2023-12-31",
+        289700000
+      ],
+      [
+        "2024-12-31",
+        231000000
+      ],
+      [
+        "2025-12-31",
+        305700000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2024-12-31",
+        1451000000
+      ],
+      [
+        "2025-12-31",
+        1791000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2021": "https://www.keppel.com/annualreport2021/theme/default/pdf/keppel-corporation-ar-21-financial-report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U7BSK97CTR9XX7KU/793453_1.%20Keppel%20Ltd._Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    },
+    "ebitda": {
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/DREF4X0USNN0P9HY/880868_1.%20Keppel%20Ltd._Annual%20Report%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

@@ -1,0 +1,834 @@
+{
+  "n": "Frasers Centrepoint Trust",
+  "isin": "SG1T60930966",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-09-30",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.frasersproperty.com/reits/fct",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 30.09. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-09-30",
+        164377000
+      ],
+      [
+        "2021-09-30",
+        341149000
+      ],
+      [
+        "2022-09-30",
+        356931000
+      ],
+      [
+        "2023-09-30",
+        369723000
+      ],
+      [
+        "2024-09-30",
+        351733000
+      ],
+      [
+        "2025-09-30",
+        389603000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-09-30",
+        177136000
+      ],
+      [
+        "2021-09-30",
+        217260000
+      ],
+      [
+        "2022-09-30",
+        247976000
+      ],
+      [
+        "2023-09-30",
+        292807000
+      ],
+      [
+        "2024-09-30",
+        280168000
+      ],
+      [
+        "2025-09-30",
+        285014000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-09-30",
+        151676000
+      ],
+      [
+        "2021-09-30",
+        168633000
+      ],
+      [
+        "2022-09-30",
+        207279000
+      ],
+      [
+        "2023-09-30",
+        211954000
+      ],
+      [
+        "2024-09-30",
+        197546000
+      ],
+      [
+        "2025-09-30",
+        199862000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-09-30",
+        78130000
+      ],
+      [
+        "2021-09-30",
+        198445000
+      ],
+      [
+        "2022-09-30",
+        233584000
+      ],
+      [
+        "2023-09-30",
+        243130000
+      ],
+      [
+        "2024-09-30",
+        215667000
+      ],
+      [
+        "2025-09-30",
+        256678000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-09-30",
+        11107000
+      ],
+      [
+        "2021-09-30",
+        5826000
+      ],
+      [
+        "2022-09-30",
+        5901000
+      ],
+      [
+        "2023-09-30",
+        8332000
+      ],
+      [
+        "2024-09-30",
+        41651000
+      ],
+      [
+        "2025-09-30",
+        33033000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-09-30",
+        2538276000
+      ],
+      [
+        "2021-09-30",
+        3918808000
+      ],
+      [
+        "2022-09-30",
+        3964077000
+      ],
+      [
+        "2023-09-30",
+        3973235000
+      ],
+      [
+        "2024-09-30",
+        4160666000
+      ],
+      [
+        "2025-09-30",
+        4543451000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-09-30",
+        28583000
+      ],
+      [
+        "2021-09-30",
+        42234000
+      ],
+      [
+        "2022-09-30",
+        38165000
+      ],
+      [
+        "2023-09-30",
+        32206000
+      ],
+      [
+        "2024-09-30",
+        26811000
+      ],
+      [
+        "2025-09-30",
+        107530000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-09-30",
+        1252308000
+      ],
+      [
+        "2021-09-30",
+        1808916000
+      ],
+      [
+        "2022-09-30",
+        1810126000
+      ],
+      [
+        "2023-09-30",
+        2195408000
+      ],
+      [
+        "2024-09-30",
+        2028170000
+      ],
+      [
+        "2025-09-30",
+        2585764000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-09-30",
+        101146000
+      ],
+      [
+        "2021-09-30",
+        204674000
+      ],
+      [
+        "2022-09-30",
+        208190000
+      ],
+      [
+        "2023-09-30",
+        207745000
+      ],
+      [
+        "2024-09-30",
+        214313000
+      ],
+      [
+        "2025-09-30",
+        233166000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-09-30",
+        1119447000
+      ],
+      [
+        "2021-09-30",
+        1699268000
+      ],
+      [
+        "2022-09-30",
+        1702057000
+      ],
+      [
+        "2023-09-30",
+        1708459000
+      ],
+      [
+        "2024-09-30",
+        1811673000
+      ],
+      [
+        "2025-09-30",
+        2029316000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-09-30",
+        0.1357
+      ],
+      [
+        "2021-09-30",
+        0.101
+      ],
+      [
+        "2022-09-30",
+        0.1218
+      ],
+      [
+        "2023-09-30",
+        0.1242
+      ],
+      [
+        "2024-09-30",
+        0.1112
+      ],
+      [
+        "2025-09-30",
+        0.1044
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-09-30",
+        0.09042
+      ],
+      [
+        "2021-09-30",
+        0.12085
+      ],
+      [
+        "2022-09-30",
+        0.12227
+      ],
+      [
+        "2023-09-30",
+        0.1215
+      ],
+      [
+        "2024-09-30",
+        0.12042
+      ],
+      [
+        "2025-09-30",
+        0.12113
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-09-30",
+        3883411000
+      ],
+      [
+        "2021-09-30",
+        5898797000
+      ],
+      [
+        "2022-09-30",
+        5941368000
+      ],
+      [
+        "2023-09-30",
+        6375182000
+      ],
+      [
+        "2024-09-30",
+        6378871000
+      ],
+      [
+        "2025-09-30",
+        7612232000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-09-30",
+        146269000
+      ],
+      [
+        "2021-09-30",
+        51229000
+      ],
+      [
+        "2022-09-30",
+        50353000
+      ],
+      [
+        "2023-09-30",
+        408931000
+      ],
+      [
+        "2024-09-30",
+        36494000
+      ],
+      [
+        "2025-09-30",
+        120581000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-09-30",
+        317113000
+      ],
+      [
+        "2021-09-30",
+        322198000
+      ],
+      [
+        "2022-09-30",
+        507361000
+      ],
+      [
+        "2023-09-30",
+        504004000
+      ],
+      [
+        "2024-09-30",
+        428741000
+      ],
+      [
+        "2025-09-30",
+        554355000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-09-30",
+        1345135000
+      ],
+      [
+        "2021-09-30",
+        1979989000
+      ],
+      [
+        "2022-09-30",
+        1977291000
+      ],
+      [
+        "2023-09-30",
+        2401947000
+      ],
+      [
+        "2024-09-30",
+        2218205000
+      ],
+      [
+        "2025-09-30",
+        2870363000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-09-30",
+        56000
+      ],
+      [
+        "2021-09-30",
+        58000
+      ],
+      [
+        "2022-09-30",
+        49000
+      ],
+      [
+        "2023-09-30",
+        43000
+      ],
+      [
+        "2024-09-30",
+        29000
+      ],
+      [
+        "2025-09-30",
+        29000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-09-30",
+        27603000
+      ],
+      [
+        "2021-09-30",
+        45938000
+      ],
+      [
+        "2022-09-30",
+        46832000
+      ],
+      [
+        "2023-09-30",
+        81042000
+      ],
+      [
+        "2024-09-30",
+        84168000
+      ],
+      [
+        "2025-09-30",
+        86163000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-09-30",
+        14000
+      ],
+      [
+        "2021-09-30",
+        119000
+      ],
+      [
+        "2022-09-30",
+        43000
+      ],
+      [
+        "2023-09-30",
+        439000
+      ],
+      [
+        "2024-09-30",
+        464000
+      ],
+      [
+        "2025-09-30",
+        624000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-09-30",
+        82000
+      ],
+      [
+        "2021-09-30",
+        3609000
+      ],
+      [
+        "2022-09-30",
+        -6092000
+      ],
+      [
+        "2023-09-30",
+        250000
+      ],
+      [
+        "2024-09-30",
+        -1082000
+      ],
+      [
+        "2025-09-30",
+        -387000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-09-30",
+        177192000
+      ],
+      [
+        "2021-09-30",
+        217318000
+      ],
+      [
+        "2022-09-30",
+        248025000
+      ],
+      [
+        "2023-09-30",
+        292850000
+      ],
+      [
+        "2024-09-30",
+        280197000
+      ],
+      [
+        "2025-09-30",
+        285043000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-09-30",
+        90841000
+      ],
+      [
+        "2021-09-30",
+        210857000
+      ],
+      [
+        "2022-09-30",
+        222401000
+      ],
+      [
+        "2023-09-30",
+        229715000
+      ],
+      [
+        "2024-09-30",
+        212771000
+      ],
+      [
+        "2025-09-30",
+        233403000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-09-30",
+        101146000
+      ],
+      [
+        "2021-09-30",
+        204674000
+      ],
+      [
+        "2022-09-30",
+        209884000
+      ],
+      [
+        "2023-09-30",
+        207135000
+      ],
+      [
+        "2024-09-30",
+        213221000
+      ],
+      [
+        "2025-09-30",
+        233180000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-09-30",
+        0.09042
+      ],
+      [
+        "2021-09-30",
+        0.12085
+      ],
+      [
+        "2022-09-30",
+        0.12227
+      ],
+      [
+        "2023-09-30",
+        0.1215
+      ],
+      [
+        "2024-09-30",
+        0.12042
+      ],
+      [
+        "2025-09-30",
+        0.12113
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "ebitda": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2021": "https://www.frasersproperty.com/content/dam/frasersproperty/feature/project/frasers-corporate/frasers-day-bangkok-2020/2021/FCT%20Interim%20Financial%20Statements%20(Unaudited)%202H%20Sep%202021_Revised.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QJ7Z96VRJNLU8WMI/781329_FCT_AnnualReport2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/PRKHJYNC42NYLKEL/870392_FCT%20AR%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

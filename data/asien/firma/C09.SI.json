@@ -1,0 +1,809 @@
+{
+  "n": "City Developments",
+  "isin": "SG1R89002252",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.cdl.com.sg",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. Sonderdividende 2021 war Sachdividende (CDLHT, 20,19 Cent).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        2108426000
+      ],
+      [
+        "2021-12-31",
+        2625853000
+      ],
+      [
+        "2022-12-31",
+        3293413000
+      ],
+      [
+        "2023-12-31",
+        4941121000
+      ],
+      [
+        "2024-12-31",
+        3271197000
+      ],
+      [
+        "2025-12-31",
+        3587092000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -851644000
+      ],
+      [
+        "2021-12-31",
+        321872000
+      ],
+      [
+        "2022-12-31",
+        1879729000
+      ],
+      [
+        "2023-12-31",
+        818528000
+      ],
+      [
+        "2024-12-31",
+        685667000
+      ],
+      [
+        "2025-12-31",
+        993815000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -1917391000
+      ],
+      [
+        "2021-12-31",
+        97657000
+      ],
+      [
+        "2022-12-31",
+        1285322000
+      ],
+      [
+        "2023-12-31",
+        317313000
+      ],
+      [
+        "2024-12-31",
+        201316000
+      ],
+      [
+        "2025-12-31",
+        629683000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        -356147000
+      ],
+      [
+        "2021-12-31",
+        1134245000
+      ],
+      [
+        "2022-12-31",
+        -125512000
+      ],
+      [
+        "2023-12-31",
+        950353000
+      ],
+      [
+        "2024-12-31",
+        929673000
+      ],
+      [
+        "2025-12-31",
+        -1511954000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        459963000
+      ],
+      [
+        "2021-12-31",
+        414157000
+      ],
+      [
+        "2022-12-31",
+        630980000
+      ],
+      [
+        "2023-12-31",
+        1130344000
+      ],
+      [
+        "2024-12-31",
+        867865000
+      ],
+      [
+        "2025-12-31",
+        1004687000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        8502208000
+      ],
+      [
+        "2021-12-31",
+        8413560000
+      ],
+      [
+        "2022-12-31",
+        9216335000
+      ],
+      [
+        "2023-12-31",
+        9180489000
+      ],
+      [
+        "2024-12-31",
+        9088291000
+      ],
+      [
+        "2025-12-31",
+        9591568000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        3126529000
+      ],
+      [
+        "2021-12-31",
+        2083165000
+      ],
+      [
+        "2022-12-31",
+        2363197000
+      ],
+      [
+        "2023-12-31",
+        2400431000
+      ],
+      [
+        "2024-12-31",
+        3001384000
+      ],
+      [
+        "2025-12-31",
+        2059919000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        11554680000
+      ],
+      [
+        "2021-12-31",
+        11139993000
+      ],
+      [
+        "2022-12-31",
+        9669422000
+      ],
+      [
+        "2023-12-31",
+        11625933000
+      ],
+      [
+        "2024-12-31",
+        13313149000
+      ],
+      [
+        "2025-12-31",
+        13396307000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        108828000
+      ],
+      [
+        "2021-12-31",
+        291932000
+      ],
+      [
+        "2022-12-31",
+        253932000
+      ],
+      [
+        "2023-12-31",
+        108828000
+      ],
+      [
+        "2024-12-31",
+        89340000
+      ],
+      [
+        "2025-12-31",
+        250152000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        906901000
+      ],
+      [
+        "2021-12-31",
+        906901000
+      ],
+      [
+        "2022-12-31",
+        906901000
+      ],
+      [
+        "2023-12-31",
+        906901000
+      ],
+      [
+        "2024-12-31",
+        893402000
+      ],
+      [
+        "2025-12-31",
+        893402000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -2.128
+      ],
+      [
+        "2021-12-31",
+        0.093
+      ],
+      [
+        "2022-12-31",
+        1.403
+      ],
+      [
+        "2023-12-31",
+        0.336
+      ],
+      [
+        "2024-12-31",
+        0.213
+      ],
+      [
+        "2025-12-31",
+        0.694
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.12
+      ],
+      [
+        "2021-12-31",
+        0.3219
+      ],
+      [
+        "2022-12-31",
+        0.28
+      ],
+      [
+        "2023-12-31",
+        0.12
+      ],
+      [
+        "2024-12-31",
+        0.1
+      ],
+      [
+        "2025-12-31",
+        0.28
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2024-12-31",
+        79399000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        23676792000
+      ],
+      [
+        "2021-12-31",
+        23893026000
+      ],
+      [
+        "2022-12-31",
+        22981043000
+      ],
+      [
+        "2023-12-31",
+        24234022000
+      ],
+      [
+        "2024-12-31",
+        25606887000
+      ],
+      [
+        "2025-12-31",
+        27049059000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        10812119000
+      ],
+      [
+        "2021-12-31",
+        11756754000
+      ],
+      [
+        "2022-12-31",
+        10579679000
+      ],
+      [
+        "2023-12-31",
+        10095955000
+      ],
+      [
+        "2024-12-31",
+        9971604000
+      ],
+      [
+        "2025-12-31",
+        11079029000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        5401566000
+      ],
+      [
+        "2021-12-31",
+        5850242000
+      ],
+      [
+        "2022-12-31",
+        5965728000
+      ],
+      [
+        "2023-12-31",
+        4886931000
+      ],
+      [
+        "2024-12-31",
+        4859312000
+      ],
+      [
+        "2025-12-31",
+        7152106000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        5044418000
+      ],
+      [
+        "2021-12-31",
+        7902218000
+      ],
+      [
+        "2022-12-31",
+        4917696000
+      ],
+      [
+        "2023-12-31",
+        5706905000
+      ],
+      [
+        "2024-12-31",
+        6303746000
+      ],
+      [
+        "2025-12-31",
+        4965773000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        14434335000
+      ],
+      [
+        "2021-12-31",
+        14560997000
+      ],
+      [
+        "2022-12-31",
+        13416221000
+      ],
+      [
+        "2023-12-31",
+        14694678000
+      ],
+      [
+        "2024-12-31",
+        16297889000
+      ],
+      [
+        "2025-12-31",
+        16789105000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        287129000
+      ],
+      [
+        "2021-12-31",
+        277545000
+      ],
+      [
+        "2022-12-31",
+        276426000
+      ],
+      [
+        "2023-12-31",
+        254030000
+      ],
+      [
+        "2024-12-31",
+        277323000
+      ],
+      [
+        "2025-12-31",
+        289738000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        262009000
+      ],
+      [
+        "2021-12-31",
+        237823000
+      ],
+      [
+        "2022-12-31",
+        284680000
+      ],
+      [
+        "2023-12-31",
+        491578000
+      ],
+      [
+        "2024-12-31",
+        559070000
+      ],
+      [
+        "2025-12-31",
+        498136000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        168618000
+      ],
+      [
+        "2021-12-31",
+        36206000
+      ],
+      [
+        "2022-12-31",
+        91554000
+      ],
+      [
+        "2023-12-31",
+        97970000
+      ],
+      [
+        "2024-12-31",
+        186637000
+      ],
+      [
+        "2025-12-31",
+        94546000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        87702000
+      ],
+      [
+        "2021-12-31",
+        87908000
+      ],
+      [
+        "2022-12-31",
+        542568000
+      ],
+      [
+        "2023-12-31",
+        123762000
+      ],
+      [
+        "2024-12-31",
+        162061000
+      ],
+      [
+        "2025-12-31",
+        135873000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        828942000
+      ],
+      [
+        "2021-12-31",
+        977713000
+      ],
+      [
+        "2022-12-31",
+        1246947000
+      ],
+      [
+        "2023-12-31",
+        1648571000
+      ],
+      [
+        "2024-12-31",
+        1461937000
+      ],
+      [
+        "2025-12-31",
+        1463152000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-12-31",
+        -564515000
+      ],
+      [
+        "2021-12-31",
+        599417000
+      ],
+      [
+        "2022-12-31",
+        2156155000
+      ],
+      [
+        "2023-12-31",
+        1072558000
+      ],
+      [
+        "2024-12-31",
+        962990000
+      ],
+      [
+        "2025-12-31",
+        1283553000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "aktienrueckkauf": {
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/1W4R2QDSIXZ8P65C/708913_City%20Developments_Limited_Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/QA5N2IXT9WUZMS9Q/793121_1_City%20Developments_Limited_Annual_Report_2023_web.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/2KR84UUXXP8LX0SX/881134_1-City%20Developments%20Limited%20-%20Annual%20Report%202025_Final.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

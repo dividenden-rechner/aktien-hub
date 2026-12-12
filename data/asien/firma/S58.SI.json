@@ -1,0 +1,809 @@
+{
+  "n": "SATS",
+  "isin": "SG1I52882764",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-03-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.sats.com.sg",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.03. WFS-Übernahme 09/2023 (Umsatz-/Schuldensprung FY24); EPS nach Bezugsrechtsemission neu berechnet.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-03-31",
+        1941216000
+      ],
+      [
+        "2021-03-31",
+        969997000
+      ],
+      [
+        "2022-03-31",
+        1176766000
+      ],
+      [
+        "2023-03-31",
+        1758329000
+      ],
+      [
+        "2024-03-31",
+        5149600000
+      ],
+      [
+        "2025-03-31",
+        5821100000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-03-31",
+        226225000
+      ],
+      [
+        "2021-03-31",
+        -10111000
+      ],
+      [
+        "2022-03-31",
+        -42627000
+      ],
+      [
+        "2023-03-31",
+        -48033000
+      ],
+      [
+        "2024-03-31",
+        244200000
+      ],
+      [
+        "2025-03-31",
+        475700000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-03-31",
+        168362000
+      ],
+      [
+        "2021-03-31",
+        -78929000
+      ],
+      [
+        "2022-03-31",
+        20400000
+      ],
+      [
+        "2023-03-31",
+        -26500000
+      ],
+      [
+        "2024-03-31",
+        56400000
+      ],
+      [
+        "2025-03-31",
+        243800000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-03-31",
+        243948000
+      ],
+      [
+        "2021-03-31",
+        117752000
+      ],
+      [
+        "2022-03-31",
+        62320000
+      ],
+      [
+        "2023-03-31",
+        79548000
+      ],
+      [
+        "2024-03-31",
+        512100000
+      ],
+      [
+        "2025-03-31",
+        891100000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-03-31",
+        75644000
+      ],
+      [
+        "2021-03-31",
+        61534000
+      ],
+      [
+        "2022-03-31",
+        77989000
+      ],
+      [
+        "2023-03-31",
+        119400000
+      ],
+      [
+        "2024-03-31",
+        185600000
+      ],
+      [
+        "2025-03-31",
+        221700000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-03-31",
+        1617491000
+      ],
+      [
+        "2021-03-31",
+        1546300000
+      ],
+      [
+        "2022-03-31",
+        1602600000
+      ],
+      [
+        "2023-03-31",
+        2333600000
+      ],
+      [
+        "2024-03-31",
+        2375000000
+      ],
+      [
+        "2025-03-31",
+        2586700000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-03-31",
+        549205000
+      ],
+      [
+        "2021-03-31",
+        879849000
+      ],
+      [
+        "2022-03-31",
+        786041000
+      ],
+      [
+        "2023-03-31",
+        374458000
+      ],
+      [
+        "2024-03-31",
+        659000000
+      ],
+      [
+        "2025-03-31",
+        694000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-03-31",
+        414835000
+      ],
+      [
+        "2021-03-31",
+        678143000
+      ],
+      [
+        "2022-03-31",
+        510812000
+      ],
+      [
+        "2023-03-31",
+        1146499000
+      ],
+      [
+        "2024-03-31",
+        2712200000
+      ],
+      [
+        "2025-03-31",
+        2537900000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-03-31",
+        212452000
+      ],
+      [
+        "2021-03-31",
+        0
+      ],
+      [
+        "2022-03-31",
+        0
+      ],
+      [
+        "2023-03-31",
+        0
+      ],
+      [
+        "2024-03-31",
+        22359000
+      ],
+      [
+        "2025-03-31",
+        74295000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-03-31",
+        1119693000
+      ],
+      [
+        "2021-03-31",
+        1119693000
+      ],
+      [
+        "2022-03-31",
+        1122088000
+      ],
+      [
+        "2023-03-31",
+        1487296000
+      ],
+      [
+        "2024-03-31",
+        1490631000
+      ],
+      [
+        "2025-03-31",
+        1485900000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-03-31",
+        0.151
+      ],
+      [
+        "2021-03-31",
+        -0.067
+      ],
+      [
+        "2022-03-31",
+        0.018
+      ],
+      [
+        "2023-03-31",
+        -0.022
+      ],
+      [
+        "2024-03-31",
+        0.038
+      ],
+      [
+        "2025-03-31",
+        0.164
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-03-31",
+        0.19
+      ],
+      [
+        "2021-03-31",
+        0.0
+      ],
+      [
+        "2022-03-31",
+        0.0
+      ],
+      [
+        "2023-03-31",
+        0.0
+      ],
+      [
+        "2024-03-31",
+        0.015
+      ],
+      [
+        "2025-03-31",
+        0.05
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2025-03-31",
+        33100000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-03-31",
+        3010500000
+      ],
+      [
+        "2021-03-31",
+        3091800000
+      ],
+      [
+        "2022-03-31",
+        3292300000
+      ],
+      [
+        "2023-03-31",
+        4673700000
+      ],
+      [
+        "2024-03-31",
+        8480000000
+      ],
+      [
+        "2025-03-31",
+        8882700000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-03-31",
+        1028400000
+      ],
+      [
+        "2021-03-31",
+        1322700000
+      ],
+      [
+        "2022-03-31",
+        1296000000
+      ],
+      [
+        "2023-03-31",
+        2722800000
+      ],
+      [
+        "2024-03-31",
+        1949700000
+      ],
+      [
+        "2025-03-31",
+        2051500000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-03-31",
+        67394000
+      ],
+      [
+        "2021-03-31",
+        130054000
+      ],
+      [
+        "2022-03-31",
+        83155000
+      ],
+      [
+        "2023-03-31",
+        68690000
+      ],
+      [
+        "2024-03-31",
+        73000000
+      ],
+      [
+        "2025-03-31",
+        85800000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-03-31",
+        561300000
+      ],
+      [
+        "2021-03-31",
+        565289000
+      ],
+      [
+        "2022-03-31",
+        630600000
+      ],
+      [
+        "2023-03-31",
+        606400000
+      ],
+      [
+        "2024-03-31",
+        2791000000
+      ],
+      [
+        "2025-03-31",
+        3493100000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-03-31",
+        1205000000
+      ],
+      [
+        "2021-03-31",
+        1393000000
+      ],
+      [
+        "2022-03-31",
+        1458600000
+      ],
+      [
+        "2023-03-31",
+        2158900000
+      ],
+      [
+        "2024-03-31",
+        5920500000
+      ],
+      [
+        "2025-03-31",
+        6113800000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-03-31",
+        117642000
+      ],
+      [
+        "2021-03-31",
+        130442000
+      ],
+      [
+        "2022-03-31",
+        119667000
+      ],
+      [
+        "2023-03-31",
+        175791000
+      ],
+      [
+        "2024-03-31",
+        536400000
+      ],
+      [
+        "2025-03-31",
+        560500000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-03-31",
+        7599000
+      ],
+      [
+        "2021-03-31",
+        20509000
+      ],
+      [
+        "2022-03-31",
+        17065000
+      ],
+      [
+        "2023-03-31",
+        18637000
+      ],
+      [
+        "2024-03-31",
+        258100000
+      ],
+      [
+        "2025-03-31",
+        245800000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-03-31",
+        3860000
+      ],
+      [
+        "2021-03-31",
+        4816000
+      ],
+      [
+        "2022-03-31",
+        3285000
+      ],
+      [
+        "2023-03-31",
+        9893000
+      ],
+      [
+        "2024-03-31",
+        21400000
+      ],
+      [
+        "2025-03-31",
+        14600000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-03-31",
+        38300000
+      ],
+      [
+        "2021-03-31",
+        -36152000
+      ],
+      [
+        "2022-03-31",
+        -31432000
+      ],
+      [
+        "2023-03-31",
+        -5177000
+      ],
+      [
+        "2024-03-31",
+        55800000
+      ],
+      [
+        "2025-03-31",
+        98900000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-03-31",
+        343867000
+      ],
+      [
+        "2021-03-31",
+        120331000
+      ],
+      [
+        "2022-03-31",
+        77040000
+      ],
+      [
+        "2023-03-31",
+        127758000
+      ],
+      [
+        "2024-03-31",
+        780600000
+      ],
+      [
+        "2025-03-31",
+        1036200000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-03-31",
+        355631000
+      ],
+      [
+        "2021-03-31",
+        72300000
+      ],
+      [
+        "2022-03-31",
+        94200000
+      ],
+      [
+        "2023-03-31",
+        173200000
+      ],
+      [
+        "2024-03-31",
+        890600000
+      ],
+      [
+        "2025-03-31",
+        1150500000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "aktienrueckkauf": {
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/QQRWJS4FWQO8FIAU/672988_SATS_Annual_Report_2020-21.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/NI527BT5WQCKL7V2/764523_SATS%20Annual%20Report%202022-23.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/W3MMBN64FUQKS777/808748_SATS_AR2023-24.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/JS0EYAZNYFZKKWK3/851472_SATS_Annual_Report_2025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
