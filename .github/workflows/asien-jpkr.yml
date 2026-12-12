@@ -37,4 +37,4 @@ jobs:
           git add data/asien/roh data/asien/firma data/asien/isin.json data/asien-jpkr-abdeckung.md
           if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
           git commit -q -m "Japan und Korea: Jahreszahlen aus EDINET und DART"
-          ok=0; for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ] || { echo "Push fehlgeschlagen"; exit 1; }
+          ok=0; for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && python3 tools/asien_index.py && { git diff --quiet -- data/asien/firma/_index.json || { git add data/asien/firma/_index.json && git commit -q -m "Asien-Index aus allen Firmendateien"; }; } && git push && ok=1 && break; sleep 5; done; [ "$ok" = 1 ] || { echo "Push fehlgeschlagen"; exit 1; }
