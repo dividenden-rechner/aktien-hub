@@ -21,7 +21,13 @@ def universum():
 def domains():
     # Domains aus assets/logos.js (BY-Map: Kuerzel -> Domain)
     js = open(os.path.join(ROOT, "assets", "logos.js"), encoding="utf-8").read()
-    return {m.group(2): m.group(3) for m in re.finditer(r'\["([^"]+)",\s*"([^"]+)",\s*"([^"]+)"\]', js)}
+    d = {m.group(2): m.group(3) for m in re.finditer(r'\["([^"]+)",\s*"([^"]+)",\s*"([^"]+)"\]', js)}
+    try:
+        for g in json.load(open(os.path.join(ROOT, "data", "griechenland.json"), encoding="utf-8"))["firmen"]:
+            d.setdefault(g["sym"], g["dom"])
+    except Exception:
+        pass
+    return d
 
 def laden(url):
     try:

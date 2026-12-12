@@ -1,0 +1,107 @@
+{
+ "hinweis": "Griechische Firmen: ISIN -> Athener Kuerzel, lateinischer Name, Domain (fuer Logo)",
+ "firmen": [
+  {
+   "isin": "GRS298343005",
+   "sym": "ELPE.AT",
+   "name": "HELLENiQ Energy",
+   "dom": "helleniq-energy.gr"
+  },
+  {
+   "isin": "GRS434003000",
+   "sym": "PPC.AT",
+   "name": "PPC (Public Power Corporation)",
+   "dom": "ppcgroup.com"
+  },
+  {
+   "isin": "GRS145003000",
+   "sym": "GEKTERNA.AT",
+   "name": "GEK Terna",
+   "dom": "gekterna.com"
+  },
+  {
+   "isin": "GRS829003003",
+   "sym": "EUROB.AT",
+   "name": "Eurobank",
+   "dom": "eurobank.gr"
+  },
+  {
+   "isin": "GRS495003006",
+   "sym": "AEGN.AT",
+   "name": "Aegean Airlines",
+   "dom": "aegeanair.com"
+  },
+  {
+   "isin": "GRS432003028",
+   "sym": "AKTR.AT",
+   "name": "Aktor",
+   "dom": "aktor.gr"
+  },
+  {
+   "isin": "GRS282183003",
+   "sym": "BELA.AT",
+   "name": "Jumbo",
+   "dom": "e-jumbo.gr"
+  },
+  {
+   "isin": "GRS533003000",
+   "sym": "OPTIMA.AT",
+   "name": "Optima Bank",
+   "dom": "optimabank.gr"
+  },
+  {
+   "isin": "GRS830003000",
+   "sym": "ALPHA.AT",
+   "name": "Alpha Bank",
+   "dom": "alpha.gr"
+  },
+  {
+   "isin": "GRS001003052",
+   "sym": "CREDIA.AT",
+   "name": "Credia Bank",
+   "dom": "crediabank.gr"
+  },
+  {
+   "isin": "GRS003003035",
+   "sym": "ETE.AT",
+   "name": "National Bank of Greece",
+   "dom": "nbg.gr"
+  },
+  {
+   "isin": "GRS120003009",
+   "sym": "KARE.AT",
+   "name": "Karelia Tobacco",
+   "dom": "karelia.gr"
+  },
+  {
+   "isin": "GRS260333000",
+   "sym": "HTO.AT",
+   "name": "OTE (Hellenic Telecommunications)",
+   "dom": "ote.gr"
+  },
+  {
+   "isin": "GRS281003004",
+   "sym": "ELHA.AT",
+   "name": "Elvalhalcor",
+   "dom": "elvalhalcor.com"
+  },
+  {
+   "isin": "GRS359353000",
+   "sym": "EYDAP.AT",
+   "name": "EYDAP",
+   "dom": "eydap.gr"
+  },
+  {
+   "isin": "GRS426003000",
+   "sym": "MOH.AT",
+   "name": "Motor Oil Hellas",
+   "dom": "moh.gr"
+  },
+  {
+   "isin": "GRS831003009",
+   "sym": "TPEIR.AT",
+   "name": "Piraeus Bank",
+   "dom": "piraeusbankgroup.com"
+  }
+ ]
+}
