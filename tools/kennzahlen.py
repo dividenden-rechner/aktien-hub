@@ -343,6 +343,14 @@ def main():
                     nm = re.sub(r"\s+(SPÓŁKA AKCYJNA|SPOLKA AKCYJNA|S\.A\.|SA)$", "", nm.strip(), flags=re.I)
                     f["n"] = nm.title() if nm.isupper() else nm
                 alle[t] = f
+        try:   # Griechenland: ISIN-Zeilen mit griechischen Namen -> Athener Kuerzel und lateinischer Name (data/griechenland.json)
+            for g in json.load(open("data/griechenland.json", encoding="utf-8"))["firmen"]:
+                for alt in [x for x, v in alle.items() if v.get("isin") == g["isin"]]:
+                    f = alle.pop(alt)
+                    f["n"] = g["name"]
+                    alle[g["sym"]] = f
+        except Exception:
+            pass
     except Exception:
         pass
     try:   # Asien aus Geschäftsberichten (asia-equity-hub, data/asien/fundamentals.json); Kurs über die deutsche ISIN
