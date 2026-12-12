@@ -416,6 +416,11 @@
 "slug": "morgan-stanley"
 },
 {
+"sym": "F34.SI",
+"name": "Wilmar International",
+"slug": "wilmar-international"
+},
+{
 "sym": "BG",
 "name": "BUNGE GLOBAL SA",
 "slug": "bunge-global"
@@ -1772,7 +1777,7 @@
 },
 {
 "sym": "D05.SI",
-"name": "DBS Group Holdings Ltd",
+"name": "DBS Group Holdings",
 "slug": "dbs-group-holdings"
 },
 {
@@ -2074,6 +2079,11 @@
 "sym": "FE",
 "name": "Firstenergy Corp",
 "slug": "firstenergy"
+},
+{
+"sym": "C6L.SI",
+"name": "Singapore Airlines",
+"slug": "singapore-airlines"
 },
 {
 "sym": "EL",
@@ -2571,6 +2581,11 @@
 "slug": "mitsui-o-s-k-lines"
 },
 {
+"sym": "O39.SI",
+"name": "OCBC Bank",
+"slug": "ocbc-bank"
+},
+{
 "sym": "ORG.AX",
 "name": "Origin Energy Limited",
 "slug": "origin-energy"
@@ -2641,6 +2656,11 @@
 "slug": "insurance-australia-group"
 },
 {
+"sym": "Z74.SI",
+"name": "Singtel",
+"slug": "singtel"
+},
+{
 "sym": "IFF",
 "name": "International Flavors & Fragrances Inc",
 "slug": "international-flavors-und-fragrances"
@@ -2679,6 +2699,11 @@
 "sym": "BEI.DE",
 "name": "Beiersdorf",
 "slug": "beiersdorf"
+},
+{
+"sym": "U11.SI",
+"name": "United Overseas Bank",
+"slug": "united-overseas-bank"
 },
 {
 "sym": "AMT",
@@ -2776,6 +2801,11 @@
 "slug": "ajinomoto"
 },
 {
+"sym": "Y92.SI",
+"name": "Thai Beverage",
+"slug": "thai-beverage"
+},
+{
 "sym": "AKE.PA",
 "name": "ARKEMA",
 "slug": "arkema"
@@ -2804,6 +2834,11 @@
 "sym": "MMB.PA",
 "name": "LAGARDERE SA",
 "slug": "lagardere"
+},
+{
+"sym": "S63.SI",
+"name": "ST Engineering",
+"slug": "st-engineering"
 },
 {
 "sym": "MTX.DE",
@@ -2899,6 +2934,11 @@
 "sym": "AVY",
 "name": "Avery Dennison Corporation",
 "slug": "avery-dennison"
+},
+{
+"sym": "5E2.SI",
+"name": "Seatrium",
+"slug": "seatrium"
 },
 {
 "sym": "AG1.DE",
@@ -4116,6 +4156,11 @@
 "slug": "hugo-boss"
 },
 {
+"sym": "BN4.SI",
+"name": "Keppel",
+"slug": "keppel"
+},
+{
 "sym": "GFL",
 "name": "GFL Environmental Inc.",
 "slug": "gfl-environmental"
@@ -4171,9 +4216,19 @@
 "slug": "deme-group"
 },
 {
+"sym": "S58.SI",
+"name": "SATS",
+"slug": "sats"
+},
+{
 "sym": "1U1.DE",
 "name": "1&1 AG",
 "slug": "1-und-1"
+},
+{
+"sym": "U96.SI",
+"name": "Sembcorp Industries",
+"slug": "sembcorp-industries"
 },
 {
 "sym": "HUSQ-A.ST",
@@ -4239,6 +4294,11 @@
 "sym": "7456.T",
 "name": "MATSUDA SANGYO Co.,Ltd.",
 "slug": "matsuda-sangyo"
+},
+{
+"sym": "BS6.SI",
+"name": "Yangzijiang Shipbuilding Holdings",
+"slug": "yangzijiang-shipbuilding-holdings"
 },
 {
 "sym": "CCI",
@@ -4936,6 +4996,11 @@
 "slug": "stolt-nielsen"
 },
 {
+"sym": "C09.SI",
+"name": "City Developments",
+"slug": "city-developments"
+},
+{
 "sym": "SALM.OL",
 "name": "SALMAR ASA",
 "slug": "salmar"
@@ -5094,6 +5159,11 @@
 "sym": "0683.HK",
 "name": "KERRY PPT",
 "slug": "kerry-ppt"
+},
+{
+"sym": "U14.SI",
+"name": "UOL Group",
+"slug": "uol-group"
 },
 {
 "sym": "GB00B0WMWD03",
@@ -5421,6 +5491,11 @@
 "slug": "als"
 },
 {
+"sym": "V03.SI",
+"name": "Venture Corporation",
+"slug": "venture"
+},
+{
 "sym": "ACAD.ST",
 "name": "AcadeMedia AB",
 "slug": "academedia"
@@ -5429,6 +5504,11 @@
 "sym": "GB00BJ62K685",
 "name": "Pets At Home Group Plc",
 "slug": "pets-at-home-group"
+},
+{
+"sym": "G13.SI",
+"name": "Genting Singapore",
+"slug": "genting-singapore"
 },
 {
 "sym": "FII.PA",
@@ -5636,6 +5716,11 @@
 "slug": "verisign"
 },
 {
+"sym": "9CI.SI",
+"name": "CapitaLand Investment",
+"slug": "capitaland-investment"
+},
+{
 "sym": "S92.DE",
 "name": "SMA Solar Technology AG",
 "slug": "sma-solar-technology"
@@ -5754,6 +5839,11 @@
 "sym": "VOS.DE",
 "name": "Vossloh AG",
 "slug": "vossloh"
+},
+{
+"sym": "H78.SI",
+"name": "Hongkong Land",
+"slug": "hongkong-land"
 },
 {
 "sym": "SWON.OL",
@@ -5906,6 +5996,11 @@
 "slug": "vat-group"
 },
 {
+"sym": "C38U.SI",
+"name": "CapitaLand Integrated Commercial Trust",
+"slug": "capitaland-integrated-commercial-trust"
+},
+{
 "sym": "8697.T",
 "name": "Japan Exchange Group,Inc.",
 "slug": "japan-exchange-group"
@@ -5934,6 +6029,11 @@
 "sym": "OHI",
 "name": "Omega Healthcare Investors, Inc.",
 "slug": "omega-healthcare-investors"
+},
+{
+"sym": "A17U.SI",
+"name": "CapitaLand Ascendas REIT",
+"slug": "capitaland-ascendas-reit"
 },
 {
 "sym": "HR",
@@ -6099,6 +6199,11 @@
 "sym": "ALIF-B.ST",
 "name": "AddLife AB",
 "slug": "addlife"
+},
+{
+"sym": "S68.SI",
+"name": "Singapore Exchange",
+"slug": "singapore-exchange"
 },
 {
 "sym": "GB00BJHPLV88",
@@ -6421,6 +6526,11 @@
 "slug": "scout24"
 },
 {
+"sym": "N2IU.SI",
+"name": "Mapletree Pan Asia Commercial Trust",
+"slug": "mapletree-pan-asia-commercial-trust"
+},
+{
 "sym": "0215.HK",
 "name": "HUTCHTEL HK",
 "slug": "hutchtel-hk"
@@ -6591,6 +6701,11 @@
 "slug": "vetoquinol-s-a"
 },
 {
+"sym": "M44U.SI",
+"name": "Mapletree Logistics Trust",
+"slug": "mapletree-logistics-trust"
+},
+{
 "sym": "GB00BZ0D6727",
 "name": "Kainos Group Plc",
 "slug": "kainos-group"
@@ -6599,6 +6714,11 @@
 "sym": "GB00BGDT3G23",
 "name": "Rightmove Plc",
 "slug": "rightmove"
+},
+{
+"sym": "ME8U.SI",
+"name": "Mapletree Industrial Trust",
+"slug": "mapletree-industrial-trust"
 },
 {
 "sym": "GB0006650450",
@@ -6716,6 +6836,11 @@
 "slug": "victrex"
 },
 {
+"sym": "BUOU.SI",
+"name": "Frasers Logistics & Commercial Trust",
+"slug": "frasers-logistics-und-commercial-trust"
+},
+{
 "sym": "LYC.AX",
 "name": "Lynas Rare Earths Limited",
 "slug": "lynas-rare-earths"
@@ -6744,6 +6869,11 @@
 "sym": "ALTRA.ST",
 "name": "Altra Fastigheter AB",
 "slug": "altra-fastigheter"
+},
+{
+"sym": "AJBU.SI",
+"name": "Keppel DC REIT",
+"slug": "keppel-dc-reit"
 },
 {
 "sym": "SECT-B.ST",
