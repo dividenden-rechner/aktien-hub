@@ -58,15 +58,23 @@ def item(n, tag, title, slug, img, alt, text):
             f'</td></tr><tr><td style="padding-top:26px;border-bottom:1px solid #dfe5ea;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>')
 
 # YouTube-Kasten: direkt unter der Einleitung, gut sichtbar
+VID = 'https://www.youtube.com/watch?v=Minpl-yvHj8'
+VID_BILD = 'https://i.ytimg.com/vi/Minpl-yvHj8/maxresdefault.jpg'
 youtube = (f'<tr><td style="padding:22px 28px 0 28px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef7f1;border:1px solid #cfe6d8;border-radius:10px;">'
-           f'<tr><td style="padding:18px 18px 18px 18px;vertical-align:top;width:72px;"><a href="{YT_ABO}"><img src="{B}/assets/newsletter/icons/youtube-gross.png" width="56" height="40" alt="YouTube" style="display:block;border:0;"></a></td>'
-           f'<td style="padding:16px 18px 18px 0;vertical-align:top;">'
-           f'<div style="font-size:12px;font-weight:bold;color:#2f9e5b;letter-spacing:1px;">NEU AUF YOUTUBE</div>'
-           f'<div style="font-size:19px;font-weight:bold;line-height:1.3;padding-top:4px;color:#14202b;">Der 7-Punkte-Check</div>'
-           f'<div style="font-size:15px;line-height:1.55;color:#33414d;padding-top:6px;">Eine Aktie, sieben Kriterien, bis zu 21 Punkte: Umsatz, Dividende, Free Cashflow und Schulden, in wenigen Minuten erklärt. '
+           f'<tr><td style="padding:16px 18px 0 18px;"><table role="presentation" cellpadding="0" cellspacing="0"><tr>'
+           f'<td style="vertical-align:middle;padding-right:12px;"><a href="{YT_ABO}"><img src="{B}/assets/newsletter/icons/youtube-gross.png" width="42" height="30" alt="YouTube" style="display:block;border:0;"></a></td>'
+           f'<td style="vertical-align:middle;"><div style="font-size:12px;font-weight:bold;color:#2f9e5b;letter-spacing:1px;">NEU AUF YOUTUBE</div>'
+           f'<div style="font-size:19px;font-weight:bold;line-height:1.3;color:#14202b;">Der 7-Punkte-Check</div></td></tr></table></td></tr>'
+           f'<tr><td style="padding:14px 18px 0 18px;"><a href="{VID}"><img src="{VID_BILD}" width="506" alt="Philip Morris im Sieben-Punkte-Check: Was taugt die Aktie nach dem Umbau? (Video)" style="display:block;width:100%;max-width:506px;height:auto;border:0;border-radius:6px;"></a>'
+           f'<div style="font-size:15px;font-weight:bold;line-height:1.4;color:#14202b;padding-top:10px;"><a href="{VID}" style="color:#14202b;text-decoration:none;">&#9654; Philip Morris im Sieben-Punkte-Check: Was taugt die Aktie nach dem Umbau?</a></div></td></tr>'
+           f'<tr><td style="padding:8px 18px 18px 18px;">'
+           f'<div style="font-size:15px;line-height:1.55;color:#33414d;">Eine Aktie, sieben Kriterien, bis zu 21 Punkte: Umsatz, Dividende, Free Cashflow und Schulden, in wenigen Minuten erklärt. '
            f'Abonniere den Kanal, dann verpasst du keine Folge.</div>'
-           f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:14px;"><tr><td style="background:#ff0000;border-radius:22px;"><a href="{YT_ABO}" style="display:inline-block;padding:10px 22px;color:#ffffff;font-weight:bold;font-size:15px;text-decoration:none;">Kanal abonnieren</a></td></tr></table>'
-           f'</td></tr></table></td></tr>')
+           f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:14px;"><tr>'
+           f'<td style="background:#ff0000;border-radius:22px;"><a href="{VID}" style="display:inline-block;padding:10px 16px;color:#ffffff;font-weight:bold;font-size:14px;text-decoration:none;white-space:nowrap;">Video ansehen</a></td>'
+           f'<td style="width:10px;">&nbsp;</td>'
+           f'<td style="border:2px solid #ff0000;border-radius:22px;background:#ffffff;"><a href="{YT_ABO}" style="display:inline-block;padding:8px 14px;color:#ff0000;font-weight:bold;font-size:14px;text-decoration:none;white-space:nowrap;">Kanal abonnieren</a></td>'
+           f'</tr></table></td></tr></table></td></tr>')
 
 UA = f"{B}/news/wochenausblick-14-bis-18-dezember-2026/"
 days = [("Montag", "Oracle nach US-Börsenschluss, der Prüfstein für das KI-Geschäft. In Florida beginnt der G20-Gipfel."),
