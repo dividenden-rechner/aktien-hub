@@ -3,16 +3,11 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (0)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
-| Datum | Titel | Datei |
-|---|---|---|
-| 13.12.2026 00:03 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
-| 13.12.2026 00:02 | Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen? | [79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md) |
-| 13.12.2026 00:01 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
-| 13.12.2026 00:00 | Wochenausblick: EZB und Bank of England entscheiden, Oracle, Micron und Nike melden | [79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md) |
+_Keine Vorschau-Artikel._
 
 ### Zur Freigabe: Entwürfe (1)
 
@@ -22,10 +17,17 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (756)
+### Online (760)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 13.12.2026 09:00 | Dividendenaristokraten weltweit: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md) |
+| 13.12.2026 09:00 | Dividendenaristokraten USA: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md) |
+| 13.12.2026 09:00 | Dividend Kings USA: Die Top 10 mit mehr als 50 Jahren Dividendenerhöhung | [9200_2026-11-27/9247_1127-dividend-kings-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9247_1127-dividend-kings-usa.md) |
+| 13.12.2026 00:03 | Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält | [79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/8389_1610-novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day.md) |
+| 13.12.2026 00:02 | Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen? | [79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738789_2026-12-10/8699_1300-universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler.md) |
+| 13.12.2026 00:01 | Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das? | [79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738793_2026-12-07/9030_1230-supermarket-income-reit-dividende-supermarkt-immobilien-england.md) |
+| 13.12.2026 00:00 | Wochenausblick: EZB und Bank of England entscheiden, Oracle, Micron und Nike melden | [79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738786_2026-12-13/9899_0100-wochenausblick-14-bis-18-dezember-2026.md) |
 | 12.12.2026 08:00 | EU verschärft Tabaksteuer: Was höhere Abgaben auf Vapes und Nikotinbeutel für BAT, Philip Morris und Altria bedeuten | [79741212_2026-12-12/1000_0800-eu-tabaksteuer-vapes-nikotinbeutel-bat-philip-morris-altria-imperial.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741212_2026-12-12/1000_0800-eu-tabaksteuer-vapes-nikotinbeutel-bat-philip-morris-altria-imperial.md) |
 | 11.12.2026 23:22 | Principal Financial Group ändert Kreditfazilität und richtet Geldmarktprogramm ein | [79738788_2026-12-11/7677_2322-principal-financial-kreditfazilitaet-geldmarktprogramm.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7677_2322-principal-financial-kreditfazilitaet-geldmarktprogramm.md) |
 | 11.12.2026 22:41 | Johnson Controls: Jean Blackwell geht 2027 in den Ruhestand | [79738788_2026-12-11/7758_2241-johnson-controls-jean-blackwell-ruhestand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7758_2241-johnson-controls-jean-blackwell-ruhestand.md) |
@@ -103,12 +105,9 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 11.12.2026 09:00 | Größte Dividendenzahler Europa: Wer am meisten ausschüttet | [9200_2026-11-27/9250_1127-groesste-dividendenzahler-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9250_1127-groesste-dividendenzahler-europa.md) |
 | 11.12.2026 09:00 | Größte Dividendenzahler Deutschland: Wer am meisten ausschüttet | [9200_2026-11-27/9251_1127-groesste-dividendenzahler-deutschland.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9251_1127-groesste-dividendenzahler-deutschland.md) |
 | 11.12.2026 09:00 | Dividendenrendite über 10 % in Europa: Welche Aktien es gibt | [9200_2026-11-27/9274_1127-dividendenrendite-ueber-10-in-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9274_1127-dividendenrendite-ueber-10-in-europa.md) |
-| 11.12.2026 09:00 | Dividendenaristokraten weltweit: Die längsten Erhöhungsserien | [9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md) |
-| 11.12.2026 09:00 | Dividendenaristokraten USA: Die längsten Erhöhungsserien | [9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md) |
 | 11.12.2026 09:00 | Dividendenaktien weltweit mit hohen Gewinnmargen: Die Top 10 | [9200_2026-11-27/9262_1127-dividendenaktien-weltweit-mit-hohen-gewinnmargen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9262_1127-dividendenaktien-weltweit-mit-hohen-gewinnmargen.md) |
 | 11.12.2026 09:00 | Dividendenaktien USA mit hohen Gewinnmargen: Die Top 10 | [9200_2026-11-27/9265_1127-dividendenaktien-usa-mit-hohen-gewinnmargen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9265_1127-dividendenaktien-usa-mit-hohen-gewinnmargen.md) |
 | 11.12.2026 09:00 | Dividendenaktien Europa mit hohen Gewinnmargen: Die Top 10 | [9200_2026-11-27/9268_1127-dividendenaktien-europa-mit-hohen-gewinnmargen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9268_1127-dividendenaktien-europa-mit-hohen-gewinnmargen.md) |
-| 11.12.2026 09:00 | Dividend Kings USA: Aktien mit mehr als 50 Jahren Dividendenerhöhung | [9200_2026-11-27/9247_1127-dividend-kings-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9247_1127-dividend-kings-usa.md) |
 | 11.12.2026 09:00 | Beste Techaktien: Die Top 10 für 2026 | [9200_2026-11-27/9083_1201-beste-techaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9083_1201-beste-techaktien.md) |
 | 11.12.2026 09:00 | Beste Gesundheitsaktien: Die Top 10 für 2026 | [9200_2026-11-27/9085_1201-beste-gesundheitsaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9085_1201-beste-gesundheitsaktien.md) |
 | 11.12.2026 09:00 | Beste Dividendenaktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9201_1127-beste-dividendenaktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9201_1127-beste-dividendenaktien-weltweit.md) |
