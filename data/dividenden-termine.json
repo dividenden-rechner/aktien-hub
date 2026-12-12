@@ -1906,16 +1906,55 @@
 "meldung": "2026-10-13",
 "quelle": "https://www.sec.gov/Archives/edgar/data/110621/000119312526420478/d147407dex991.htm"
 }
+],
+"NWFL": [
+{
+"betrag": 0.32,
+"zahltag": "2026-11-02",
+"stichtag": "2026-10-15",
+"art": "regulaer",
+"beleg": "htm EX-99.1 Exhibit 991 NORWOOD FINANCIAL CORP ANNOUNCES CASH DIVIDEND ﻿ ﻿ HONESDALE, PENNSYLVANIA- September 16, 2026 (GLOBE NEWSWIRE) -- Norwood Financial Corp (NASDAQ Global Market - NWFL) and its subsidiary Wayne Bank, announced that the Board of Directors has declared a $0.32 per share cash div",
+"waehrung": "USD",
+"ex_tag": "2026-10-15",
+"meldung": "2026-09-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000020/nwfl-20260916xex99_1.htm"
+}
+],
+"ABM": [
+{
+"betrag": 0.29,
+"zahltag": "2026-11-02",
+"stichtag": "2026-10-01",
+"art": "regulaer",
+"beleg": " Quarterly Cash Dividend After the quarter’s close, the Board declared a cash dividend of $0.29 per common share, payable on November 2, 2026, to shareholders of record on October 1, 2026. Outlook The Company's full year organic revenue growth outlook remains unchanged, with performance expected nea",
+"waehrung": "USD",
+"ex_tag": "2026-10-01",
+"meldung": "2026-09-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/771497/000119312526384364/abm-ex99_1.htm"
+}
+],
+"CPB": [
+{
+"betrag": 0.25,
+"zahltag": "2026-11-02",
+"stichtag": "2026-10-01",
+"art": "regulaer",
+"beleg": " Resetting Dividend To help accelerate the path to reducing debt on the company's balance sheet, the company announced today that its Board of Directors approved a quarterly dividend payment of $0.25 per share, or $1.00 on an annualized basis, a reduction of 36% from the prior quarterly dividend pay",
+"waehrung": "USD",
+"ex_tag": "2026-10-01",
+"meldung": "2026-09-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000020/exhibit991-q42026.htm"
+}
 ]
 },
-"stand": "2026-12-11",
+"stand": "2026-12-12",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-11 19:40",
-"kandidaten": 430,
-"abgerufen": 400,
-"mit_dividende": 39,
-"ki_aufrufe": 26,
+"zeit": "2026-12-12 02:03",
+"kandidaten": 37,
+"abgerufen": 37,
+"mit_dividende": 3,
+"ki_aufrufe": 0,
 "fehler": []
 }
 }
