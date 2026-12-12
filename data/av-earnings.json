@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 11:58 UTC",
+ "updated": "2026-12-12 21:01 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -195,7 +195,11 @@
    "rev_est": 30629578930.0,
    "rev_n": 21,
    "est_stand": "2026-11-14",
-   "act_try": "2026-11-16"
+   "act_try": "2026-12-12",
+   "eps_act": 0.58,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-16",
+   "rev_act": 30805309000.0
   },
   {
    "sym": "TCOM",
@@ -209,7 +213,11 @@
    "rev_est": 18927296580.0,
    "rev_n": 16,
    "est_stand": "2026-11-14",
-   "act_try": "2026-11-16"
+   "act_try": "2026-12-12",
+   "eps_act": 1.17,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-01",
+   "rev_act": 19251942962.0
   },
   {
    "sym": "TSN",
@@ -223,7 +231,11 @@
    "rev_est": 14096286810.0,
    "rev_n": 9,
    "est_stand": "2026-11-14",
-   "act_try": "2026-11-16"
+   "act_try": "2026-12-12",
+   "eps_act": 0.61,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-16",
+   "rev_act": 14585000000.0
   },
   {
    "sym": "XPEV",
@@ -237,7 +249,11 @@
    "rev_est": 23169986570.0,
    "rev_n": 9,
    "est_stand": "2026-11-14",
-   "act_try": "2026-11-16"
+   "act_try": "2026-12-12",
+   "eps_act": -0.93,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-11-16",
+   "rev_act": 24276048000.0
   },
   {
    "sym": "AS",
@@ -269,7 +285,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-17",
-   "act_try": "2026-12-11"
+   "act_try": "2026-12-12"
   },
   {
    "sym": "DIS",
@@ -1070,7 +1086,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-12-11"
+   "act_try": "2026-12-12"
   },
   {
    "sym": "DELL",
@@ -1225,7 +1241,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-11"
+   "act_try": "2026-12-12"
   },
   {
    "sym": "CPRT",
@@ -1473,7 +1489,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-08",
-   "act_try": "2026-12-11"
+   "act_try": "2026-12-12"
   },
   {
    "sym": "CASY",
@@ -1577,10 +1593,11 @@
    "rev_est": 1760253580.0,
    "rev_n": 14,
    "est_stand": "2026-12-10",
-   "act_try": "2026-12-11",
+   "act_try": "2026-12-12",
    "eps_act": 1.89,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-12-10"
+   "rep_date": "2026-12-10",
+   "rev_act": 1797581000.0
   },
   {
    "sym": "COST",
@@ -1594,10 +1611,11 @@
    "rev_est": 74846942970.0,
    "rev_n": 28,
    "est_stand": "2026-12-10",
-   "act_try": "2026-12-11",
+   "act_try": "2026-12-12",
    "eps_act": 5.66,
    "eps_act_basis": "GAAP laut AV",
-   "rep_date": "2026-12-10"
+   "rep_date": "2026-12-10",
+   "rev_act": 75767000000.0
   },
   {
    "sym": "LULU",
