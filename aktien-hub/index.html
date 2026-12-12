@@ -575,7 +575,7 @@ const CONT=[["eu","Europa","GB FR DE NL CH ES IT SE NO DK BE FI PL IE AT LU PT G
 let REGK=null;
 let SCRD=null,scrKey=null,scrSort="rendite",scrN=25;
 function scrLoad(){if(SCRD)return SCRD;const j=u=>fetch(u+"?v="+Math.floor(Date.now()/36e5)).then(r=>r.ok?r.json():null).catch(()=>null);
-  return SCRD=Promise.all([kzLoad(),j("../data/universe.json"),j("../data/dividendenseiten.json"),j("../data/reit-kurse-sheet.json")]).then(([K,U,D,R])=>({RE:new Set(Object.keys((R&&R.kurse)||{})),K:(K&&K.werte)||{},sp:new Set(((U&&U.firmen)||[]).map(f=>f.sym)),ar:Object.fromEntries(((D&&D.firmen)||[]).filter(f=>f.serie&&f.serie.jahre>=25).map(f=>[f.sym,{n:f.name,j:f.serie.jahre}]))}))}
+  return SCRD=Promise.all([kzLoad(),j("../data/universe.json"),j("../data/dividendenseiten.json"),j("../data/reit-kurse-sheet.json"),j("../data/reit-liste.json")]).then(([K,U,D,R,RL])=>({RE:new Set([...Object.keys((R&&R.kurse)||{}),...((RL&&RL.ticker)||[])]),K:(K&&K.werte)||{},sp:new Set(((U&&U.firmen)||[]).map(f=>f.sym)),ar:Object.fromEntries(((D&&D.firmen)||[]).filter(f=>f.serie&&f.serie.jahre>=25).map(f=>[f.sym,{n:f.name,j:f.serie.jahre}]))}))}
 function scrName(n){return n&&n===n.toUpperCase()?n.toLowerCase().replace(/\b[a-zà-ÿ]+/g,w=>w.length<=2?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):n}
 function scrRows(key,D){
   let out=[];
