@@ -284,6 +284,53 @@
    "stand": "2026-12-11"
   },
   {
+   "ticker": "PM",
+   "name": "Philip Morris",
+   "datum": "2026-12-12",
+   "seite": "aktien-hub/philip-morris-international/",
+   "video": null,
+   "summe": 11,
+   "kriterien": {
+    "umsatz": {
+     "wert": 7.2,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 7.1,
+     "punkte": 2,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 3.51,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 3.5,
+     "punkte": 1,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 73.0,
+     "punkte": 1,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 2.39,
+     "punkte": 1,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 4.78,
+     "punkte": 2,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 168.6,
+   "stand": "2026-12-11"
+  },
+  {
    "ticker": "CPB",
    "name": "Campbell's",
    "datum": "2026-12-09",

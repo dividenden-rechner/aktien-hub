@@ -827,6 +827,8 @@ def dividenden_korrektur(out):
                     o["fcf_ausschuettung"] = r2(dps * st / o["fcf_usd"] * 100, 0)
                 if zahl(ko.get("div_wachstum_5j")):
                     o["div_wachstum_5j"] = ko["div_wachstum_5j"]
+                for feld, wert in (ko.get("felder") or {}).items():   # belegte Einzelkorrekturen, z. B. Umsatz ohne Tabaksteuer
+                    o[feld] = wert
             b = o.get("bdc")
             if b and not b.get("dividende_regulaer"):   # BDC-Auslesung ohne regulaere Dividende (z. B. Monatszahler): ergaenzen
                 q = reg * rh / 4
