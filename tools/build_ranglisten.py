@@ -483,8 +483,8 @@ def titel_und_slug(metrik, reg):
         "umsatz5": f"Größtes Umsatzwachstum {ort}: Top 10 Dividendenaktien",
         "umsatz1": f"Umsatzsprung {ort}: Dividendenaktien mit dem größten Plus im letzten Jahr",
         "gewinn5": f"Größtes Gewinnwachstum {ort}: Top 10 Dividendenaktien über fünf Jahre",
-        "serie": f"Dividendenaristokraten {ort}: Die längsten Erhöhungsserien",
-        "kings": f"Dividend Kings {ort}: Aktien mit mehr als 50 Jahren Dividendenerhöhung",
+        "serie": f"Dividendenaristokraten {ort}: Die Top 10 mit den längsten Erhöhungsserien",
+        "kings": f"Dividend Kings {ort}: Die Top 10 mit mehr als 50 Jahren Dividendenerhöhung",
         "zahler": f"Größte Dividendenzahler {ort}: Wer am meisten ausschüttet",
         "guenstig": f"Günstige Dividendenaktien {ort}: Niedriges KGV und solide Rendite",
         "sicher": f"Sichere Dividenden {ort}: Aktien mit viel Luft beim Cashflow",
@@ -754,6 +754,8 @@ def intro(metrik, reg, ort_text, lo, n):
          "halb": f"Halbjährliche Dividenden sind in Europa verbreitet. Diese Liste zeigt Aktien {ort_text}, die zweimal im Jahr im Abstand von sechs Monaten zahlen.",
          "quartal": f"Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler {ort_text} mit der höchsten Rendite.",
          "ueber10": f"Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien {ort_text}, die diese Marke erreichen.", "banken": f"Banken zahlen oft hohe Dividenden, aber ihr Gewinn schwankt mit Zinsen und Kreditrisiken. Diese Liste zeigt Banken {ort_text}, deren Dividende nicht gekürzt wurde und die nur einen Teil ihres Gewinns ausschütten."}.get(metrik, f"Diese Liste zeigt die besten Dividendenaktien {ort_text} dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.")
+    if metrik in ("serie", "kings"):   # vollständige Liste ist die Hauptseite zum Thema (13.12.2026)
+        a += " Alle Dividend Kings und Dividendenaristokraten stehen in der [vollständigen Liste](/dividende/aristokraten/)."
     return (f"Stand: {HEUTE.strftime('%d.%m.%Y')}.\n\n{a}\n\n"
             f"{'Aufnahmekriterien:' if metrik == 'beste' else 'Die Rangfolge richtet sich nach'} {k}. Berücksichtigt werden Aktien {ort_text} mit einem Börsenwert ab {de(lo / 1e9, 0)} Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.\n\n")
 
