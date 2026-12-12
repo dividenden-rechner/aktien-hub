@@ -26,7 +26,10 @@ WAEHR = {"USD": "US-Dollar", "EUR": "Euro", "GBP": "Pfund", "GBp": "Pence", "JPY
 
 
 NAMEN = {"hp inc.": "HP Inc.", "bhp group limited": "BHP Group", "mol magyar olaj- és gáziparai nyilvánosan működő részvénytársaság": "MOL",
-         "mol magyar olaj- és gáziparai nyilvánosan müködö részvénytársaság": "MOL"}
+         "mol magyar olaj- és gáziparai nyilvánosan müködö részvénytársaság": "MOL",
+         "supermarket income reit plc": "Supermarket Income REIT", "tritax big box reit plc": "Tritax Big Box REIT",
+         "londonmetric property plc": "LondonMetric Property", "british land company public limited company(the)": "British Land",
+         "land securities group plc": "Land Securities Group"}
 
 
 def sauber(n):
@@ -41,6 +44,7 @@ def _sauber(n):
     if n.isupper() and re.search(r"\b(INC|CORP|CORPORATION|LTD|CO|COMPANY|PLC|LLC|LP|TRUST|HOLDINGS|BANCORP|FINANCIAL|GROUP)\b", n):
         n = n.title()
         n = re.sub(r"\b(Of|And|The|For)\b", lambda m: m.group(1).lower(), n)
+        n = re.sub(r"\bReit\b", "REIT", n)
         n = re.sub(r"\b(Inc|Corp|Ltd|Plc|Llc|Lp|Se|Ag|Sa|Nv|Co|Spa|Ab|Asa)\b", lambda m: m.group(1) if m.group(1) in ("Inc", "Corp", "Ltd", "Plc", "Co") else m.group(1).upper(), n)
     return n.strip(" ,")
 
@@ -213,6 +217,21 @@ def datenquellen():
             except Exception:
                 pass
         _QUELLEN.append(de)
+        # Einzeldateien je Firma (ESEF-Universum Europa, Amerika): gleicher Aufbau, zuletzt, damit jede Firma mit
+        # Jahreszahlen eine volle Seite samt Dividendenprofil bekommt (sonst nur die schlanke Seite)
+        for ordner in ("esef", "americas"):
+            ein = {}
+            for f in glob.glob(os.path.join(B.ROOT, "data", ordner, "firma", "*.json")):
+                tk = os.path.basename(f)[:-5]
+                if tk.startswith("_"):
+                    continue
+                try:
+                    x = json.load(open(f, encoding="utf-8"))
+                except Exception:
+                    continue
+                if isinstance(x, dict) and isinstance(x.get("k"), dict):
+                    ein[tk] = x
+            _QUELLEN.append(ein)
     return _QUELLEN
 
 
@@ -377,18 +396,26 @@ def diagramme_html(sym, k, prog=None):
             '<script src="../../assets/chart.umd.js" defer></script><script src="../../assets/firma-diagramme.js" defer></script>')
 
 
-def zeile(f, prefix, wert=True):
+def ist_reit(f):
+    """REITs werden mit FFO-Kennzahlen verglichen (Kurs/FFO, FFO-Ausschüttung), nicht mit KGV."""
+    v = f.get("v") or {}
+    return v.get("kurs_ffo") is not None and ("reit" in (f.get("name") or "").lower() or gruppe_fuer(f["sym"]) is not None and "REIT" in gruppe_fuer(f["sym"])["name"])
+
+
+def zeile(f, prefix, wert=True, reit=False):
     v = f["v"]
     def c(x, fmt, vz=False):
         return f'<td class="n" data-v="{x if x is not None else ""}">{fmt(x) if x is not None else "–"}</td>'
+    k2, q = ("kurs_ffo", "kbv") if reit else ("kgv", "ausschuettung")
     return (f'<tr><td class="fi" data-v="{esc(f["name"])}"><a href="/aktien-hub/{f["slug"]}/">{B.logo_span(f["sym"], f["name"], prefix + "../../")}<span class="nm">{esc(f["name"])}</span></a></td>'
-            + c(v.get("rendite"), lambda x: B.de(x, 2) + " %") + c(v.get("kgv"), lambda x: B.de(x, 1))
-            + c(v.get("ausschuettung"), lambda x: B.de(x, 0) + " %") + "</tr>")
+            + c(v.get("rendite"), lambda x: B.de(x, 2) + " %") + c(v.get(k2), lambda x: B.de(x, 1))
+            + (c(v.get(q), lambda x: B.de(x, 2)) if reit else c(v.get(q), lambda x: B.de(x, 0) + " %")) + "</tr>")
 
 
-def kopf_tabelle(zeilen, spalten="Aktie"):
+def kopf_tabelle(zeilen, spalten="Aktie", reit=False):
+    sp2, sp3 = (("Kurs/FFO", "Kurs zu Buchwert (Nettovermögen je Aktie)") if reit else ("KGV", "Ausschüttungsquote"))
     return (B.TAB_CSS + '<div class="tablewrap"><table class="sortable ari-tab">' + B.COLS4 + f'<thead><tr><th class="fi">{spalten}</th><th class="n" data-num="1">Rendite</th>'
-            '<th class="n" data-num="1">KGV</th><th class="n" data-num="1" title="Ausschüttungsquote">Quote</th></tr></thead><tbody>'
+            f'<th class="n" data-num="1">{sp2}</th><th class="n" data-num="1" title="{sp3}">{"KBV" if reit else "Quote"}</th></tr></thead><tbody>'
             + "".join(zeilen) + '</tbody></table></div>')
 
 
@@ -437,10 +464,15 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     land = LAND.get(f["land"], f["land"])
     wae = v.get("waehrung") or ""
     rend = v.get("rendite")
-    title = f"{name} Aktie: Dividende, Kennzahlen, KGV | Aktien-Hub"
+    reit_t = ist_reit(f)
+    title = f"{name} Aktie: Dividende, Kennzahlen, {'FFO' if reit_t else 'KGV'} | Aktien-Hub"
     teile = [f"{name} Aktie: {B.de(rend, 2)} % Dividendenrendite" if rend is not None else f"{name} Aktie: keine Dividende"]
-    if v.get("kgv"): teile.append(f"KGV {B.de(v['kgv'], 1)}")
-    if v.get("ausschuettung"): teile.append(f"Ausschüttungsquote {B.de(v['ausschuettung'], 0)} %")
+    if reit_t:
+        if v.get("kurs_ffo"): teile.append(f"Kurs/FFO {B.de(v['kurs_ffo'], 1)}")
+        if v.get("ffo_ausschuettung"): teile.append(f"FFO-Ausschüttung {B.de(v['ffo_ausschuettung'], 0)} %")
+    else:
+        if v.get("kgv"): teile.append(f"KGV {B.de(v['kgv'], 1)}")
+        if v.get("ausschuettung"): teile.append(f"Ausschüttungsquote {B.de(v['ausschuettung'], 0)} %")
     desc = ", ".join(teile) + ". Kennzahlen, Vergleich mit ähnlichen Aktien und News."
     kennung = ", ".join(x for x in (f"ISIN {v['isin']}" if v.get("isin") else "", f"WKN {wkn}" if wkn else "") if x)
     heim = f"aus {land}" if land else ""
@@ -498,12 +530,13 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
         fin_html = f'<p>{satz}</p>' + fin_html
     teil_html = ('<p class="note" style="font-size:13px">Daten unvollständig, noch auf der Suche.</p>' if f.get("teil") else "")
     if peers:
-        zeilen = [zeile(f, "")] + [zeile(g, "") for g in peers]
+        reit = ist_reit(f)
+        zeilen = [zeile(f, "", reit=reit)] + [zeile(g, "", reit=reit) for g in peers]
         if art.startswith("GRUPPE:"):
-            peer_html = (f'<h2>Vergleich mit ähnlichen Aktien</h2><p>Vergleichbare Werte aus der Gruppe „{esc(art[7:])}“.</p>' + kopf_tabelle(zeilen))
+            peer_html = (f'<h2>Vergleich mit ähnlichen Aktien</h2><p>Vergleichbare Werte aus der Gruppe „{esc(art[7:])}“.</p>' + kopf_tabelle(zeilen, reit=reit))
         else:
             peer_html = (f'<h2>Vergleich mit ähnlichen Aktien</h2><p>Gegenübergestellt sind {len(peers)} Dividendenwerte aus der Gruppe „{esc(art)}“ mit ähnlichem Umsatz. '
-                         f'Die Auswahl entsteht automatisch aus Sektor, Land und Größe.</p>' + kopf_tabelle(zeilen))
+                         f'Die Auswahl entsteht automatisch aus Sektor, Land und Größe.</p>' + kopf_tabelle(zeilen, reit=reit))
         peer_html += '<p><a href="../../aktien-hub/vergleich/">Kennzahlen aller Firmen im Vergleich</a></p>'
     news_html = ""
     if news:

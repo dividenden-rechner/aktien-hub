@@ -47,9 +47,9 @@ function kzTabelle(K){
   const wUmsatz=`letztes Jahr: ${pc(K.umsatz_wachstum)}<br>pro Jahr, 5 Jahre: ${pc(K.umsatz_wachstum_5j)}`+(F0.umsatz_wachstum_erwartet!=null?`<br>${esc(F0.umsatz_jahr||"Prognose")} erwartet: ${pc(F0.umsatz_wachstum_erwartet)}`:"");
   const wGewinn=`letztes Jahr: ${pc(K.gewinn_wachstum)}<br>pro Jahr, 5 Jahre: ${pc(K.gewinn_wachstum_5j)}`+(F0.eps_wachstum_erwartet!=null?`<br>${esc(F0.eps_jahr||"Prognose")} erwartet: ${pc(F0.eps_wachstum_erwartet)}`:"");
   const kgv=K.kgv!=null?x(K.kgv):verlust?'<span class="neg">negativ</span>':"–";
-  const reit=K.sektor==="Real Estate";
+  const reit=K.sektor==="Real Estate"||(K.kurs_ffo!=null&&/\bREIT\b/i.test(K.name||""));
   const B=[
-   ["Bewertung",[["KGV",kgv,verlust?"Verlust im letzten Geschäftsjahr, KGV nicht sinnvoll":"Kurs / Gewinn je Aktie"],...(K.prognose&&K.prognose.kgv_forward!=null?[["Forward-KGV",x(K.prognose.kgv_forward),"Kurs / erwarteter Gewinn je Aktie für "+esc(K.prognose.eps_jahr)]]:[]),["KBV",x(K.kbv,2),"Börsenwert / Eigenkapital"],["KUV",x(K.kuv,2),"Börsenwert / Umsatz"],
+   ["Bewertung",[...(reit?[]:[["KGV",kgv,verlust?"Verlust im letzten Geschäftsjahr, KGV nicht sinnvoll":"Kurs / Gewinn je Aktie"]]),...(!reit&&K.prognose&&K.prognose.kgv_forward!=null?[["Forward-KGV",x(K.prognose.kgv_forward),"Kurs / erwarteter Gewinn je Aktie für "+esc(K.prognose.eps_jahr)]]:[]),["KBV",x(K.kbv,2),"Börsenwert / Eigenkapital"],["KUV",x(K.kuv,2),"Börsenwert / Umsatz"],
      ["Kurs / Cashflow",x(K.kcv),"Börsenwert / operativer Cashflow"],["Kurs / freier Cashflow",x(K.kfcf),"Börsenwert / freier Cashflow"],["EV / EBITDA",x(K.ev_ebitda),"Unternehmenswert / EBITDA"],
      ["EV / Umsatz",x(K.ev_umsatz,2),"Unternehmenswert / Umsatz"],["PEG",x(K.peg,2),"KGV / Gewinnwachstum je Aktie (5 J.)"],["FCF-Rendite",pc(K.fcf_rendite,2),"Freier Cashflow / Börsenwert"]]],
    ["Dividende",[["Dividendenrendite",K.dividende_basis==="ausgesetzt"?"ausgesetzt":pc(K.rendite,2),K.dividende_basis==="ausgesetzt"?esc(K.dividende_hinweis||"keine laufende Dividende"):""],
