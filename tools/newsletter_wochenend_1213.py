@@ -39,7 +39,7 @@ items = [
      "Tabakpflanzen auf einem Feld, große gelbgrüne Blätter in Nahaufnahme",
      "Seit 56 Jahren erhöht ein Tabakhändler aus Virginia jedes Jahr seine Dividende. Er kauft Rohtabak bei Bauern in über 30 Ländern und beliefert die großen Zigarettenkonzerne. "
      "Doch der Gewinn trägt die Ausschüttung kaum noch, und zwei Kunden halten die Fäden in der Hand."),
-    ("SUPERMARKET INCOME REIT", "Über 7 Prozent, weil jeder einkaufen muss",
+    ("SUPERMARKET INCOME REIT", "Über 7 Prozent Rendite: Ist die Dividende sicher?",
      "supermarket-income-reit-dividende-supermarkt-immobilien-england",
      uns("https://images.unsplash.com/photo-1670684684445-a4504dca0bbc"),
      "Supermarktgang mit Snacks in London",
