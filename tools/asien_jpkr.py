@@ -505,7 +505,18 @@ def main():
         jahre = sorted({d[:4] for d, _ in fa["k"].get("umsatz", []) + fa["k"].get("gewinn", [])})
         zeilen.append(f"| {t} | {fa['n']} | {jahre[0]}–{jahre[-1]} ({len(jahre)}) | {len(fa['k'])} Reihen | "
                       f"{'ja' if (isins.get(t) or {}).get('in_de_gehandelt') else 'nein'} |")
-    schreibe(os.path.join(OUT, "_index.json"), dict(sorted(index.items())))
+    # Der Index gilt für den ganzen Ordner (Hongkong, China, Australien, Singapur u. a.): andere Märkte aus ihren Dateien
+    # übernehmen, nur Japan/Korea hier neu setzen (sonst fallen fremde Firmen bei jedem Lauf aus dem Index)
+    gesamt = {}
+    for dn in sorted(os.listdir(OUT)):
+        t = dn[:-5]
+        if not dn.endswith(".json") or dn.startswith("_") or t.endswith((".T", ".KS", ".KQ")):
+            continue
+        x = lade(os.path.join(OUT, dn)) or {}
+        if isinstance(x.get("k"), dict):
+            gesamt[t] = [x.get("n"), x.get("isin"), x.get("land"), x.get("gj")]
+    gesamt.update(index)
+    schreibe(os.path.join(OUT, "_index.json"), dict(sorted(gesamt.items())))
     md = [f"# Japan (EDINET) und Korea (DART): Abdeckung (Stand {heute})", "",
           "Amtliche Offenlegungssysteme, maschinell ausgelesen, ungeprüft (human_review: pending).", "",
           f"- Firmen (bestätigt in der offiziellen Liste): {len([z for z in zeilen])}, mit Jahreszahlen: **{len(index)}**",
