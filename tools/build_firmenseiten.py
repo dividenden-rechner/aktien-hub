@@ -217,9 +217,9 @@ def datenquellen():
             except Exception:
                 pass
         _QUELLEN.append(de)
-        # Einzeldateien je Firma (ESEF-Universum Europa, Amerika): gleicher Aufbau, zuletzt, damit jede Firma mit
+        # Einzeldateien je Firma (ESEF-Universum Europa, Amerika, Asien-Pazifik): gleicher Aufbau, zuletzt, damit jede Firma mit
         # Jahreszahlen eine volle Seite samt Dividendenprofil bekommt (sonst nur die schlanke Seite)
-        for ordner in ("esef", "americas"):
+        for ordner in ("esef", "americas", "asien"):
             ein = {}
             for f in glob.glob(os.path.join(B.ROOT, "data", ordner, "firma", "*.json")):
                 tk = os.path.basename(f)[:-5]
