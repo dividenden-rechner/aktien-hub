@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-11 11:36 UTC",
+ "stand": "2026-12-12 11:53 UTC",
  "kurse": {
   "HTGC": {
-   "kurs": 15.18,
+   "kurs": 15.19,
    "boerse": "NYSE"
   },
   "TSLX": {
-   "kurs": 16.43,
+   "kurs": 16.52,
    "boerse": "NYSE"
   },
   "MSDL": {
-   "kurs": 12.23,
+   "kurs": 12.14,
    "boerse": "NYSE"
   },
   "PSEC": {
@@ -18,23 +18,23 @@
    "boerse": "NASDAQ"
   },
   "CSWC": {
-   "kurs": 23.01,
+   "kurs": 23.38,
    "boerse": "NASDAQ"
   },
   "NMFC": {
-   "kurs": 6.26,
+   "kurs": 6.29,
    "boerse": "NASDAQ"
   },
   "CGBD": {
-   "kurs": 10.46,
+   "kurs": 10.66,
    "boerse": "NASDAQ"
   },
   "SLRC": {
-   "kurs": 10.37,
+   "kurs": 10.66,
    "boerse": "NASDAQ"
   },
   "NCDL": {
-   "kurs": 10.66,
+   "kurs": 10.77,
    "boerse": "NYSE"
   },
   "MSIF": {
@@ -42,47 +42,47 @@
    "boerse": "NYSE"
   },
   "CCAP": {
-   "kurs": 9.65,
+   "kurs": 9.7,
    "boerse": "NASDAQ"
   },
   "CION": {
-   "kurs": 5.19,
+   "kurs": 5.16,
    "boerse": "NYSE"
   },
   "PSBD": {
-   "kurs": 9,
+   "kurs": 8.99,
    "boerse": "NYSE"
   },
   "SAR": {
-   "kurs": 9.53,
+   "kurs": 9.48,
    "boerse": "NYSE"
   },
   "SCM": {
-   "kurs": 5.85,
+   "kurs": 5.83,
    "boerse": "NYSE"
   },
   "HRZN": {
-   "kurs": 3.12,
+   "kurs": 3.09,
    "boerse": "NASDAQ"
   },
   "LIEN": {
-   "kurs": 8.535,
+   "kurs": 8.5,
    "boerse": "NASDAQ"
   },
   "TPVG": {
-   "kurs": 3.67,
+   "kurs": 3.5,
    "boerse": "NYSE"
   },
   "WHF": {
-   "kurs": 8.41,
+   "kurs": 8.46,
    "boerse": "NASDAQ"
   },
   "GECC": {
-   "kurs": 4.98,
+   "kurs": 5,
    "boerse": "NASDAQ"
   },
   "OFS": {
-   "kurs": 3.28,
+   "kurs": 3.19,
    "boerse": "NASDAQ"
   },
   "ICMB": {
@@ -90,59 +90,59 @@
    "boerse": "NASDAQ"
   },
   "RAND": {
-   "kurs": 8.94,
+   "kurs": 8.9,
    "boerse": "NASDAQ"
   },
   "GBDC": {
-   "kurs": 11.85,
+   "kurs": 11.97,
    "boerse": "NASDAQ"
   },
   "ARCC": {
-   "kurs": 18.29,
+   "kurs": 18.45,
    "boerse": "NASDAQ"
   },
   "MAIN": {
-   "kurs": 55.81,
+   "kurs": 55.93,
    "boerse": "NYSE"
   },
   "OBDC": {
-   "kurs": 10.22,
+   "kurs": 10.2,
    "boerse": "NYSE"
   },
   "BXSL": {
-   "kurs": 21.92,
+   "kurs": 21.85,
    "boerse": "NYSE"
   },
   "FSK": {
-   "kurs": 10.83,
+   "kurs": 10.82,
    "boerse": "NYSE"
   },
   "OCSL": {
-   "kurs": 11.39,
+   "kurs": 11.55,
    "boerse": "NASDAQ"
   },
   "GSBD": {
-   "kurs": 7.04,
+   "kurs": 7.22,
    "boerse": "NYSE"
   },
   "MFIC": {
-   "kurs": 9.58,
+   "kurs": 9.65,
    "boerse": "NASDAQ"
   },
   "TRIN": {
-   "kurs": 16.64,
+   "kurs": 16.23,
    "boerse": "NYSE"
   },
   "BBDC": {
-   "kurs": 7.82,
+   "kurs": 7.85,
    "boerse": "NYSE"
   },
   "BCSF": {
-   "kurs": 9.77,
+   "kurs": 9.99,
    "boerse": "NYSE"
   },
   "PFLT": {
-   "kurs": 6.15,
+   "kurs": 6.24,
    "boerse": "NYSE"
   },
   "FDUS": {
@@ -150,23 +150,23 @@
    "boerse": "NASDAQ"
   },
   "GAIN": {
-   "kurs": 13.3,
+   "kurs": 13.32,
    "boerse": "NASDAQ"
   },
   "TCPC": {
-   "kurs": 3.92,
+   "kurs": 3.98,
    "boerse": "NASDAQ"
   },
   "GLAD": {
-   "kurs": 17.4,
+   "kurs": 17.47,
    "boerse": "NASDAQ"
   },
   "PNNT": {
-   "kurs": 2.87,
+   "kurs": 2.8,
    "boerse": "NYSE"
   },
   "RWAY": {
-   "kurs": 6.16,
+   "kurs": 6.19,
    "boerse": "NASDAQ"
   },
   "SSSS": {
@@ -178,19 +178,19 @@
    "boerse": "NASDAQ"
   },
   "OXSQ": {
-   "kurs": 0.6999,
+   "kurs": 0.73,
    "boerse": "NASDAQ"
   },
   "KBDC": {
-   "kurs": 11.55,
+   "kurs": 11.79,
    "boerse": "NYSE"
   },
   "PFX": {
-   "kurs": 38.55,
+   "kurs": 41.6,
    "boerse": "NASDAQ"
   },
   "NSLR": {
-   "kurs": 4.78,
+   "kurs": 4.75,
    "boerse": "NASDAQ"
   }
  },
