@@ -837,6 +837,12 @@
 "kuerzel": "CIT",
 "quelle": "openfigi"
 },
+"CTRE": {
+"isin": "US14174T1079",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "CTSH": {
 "isin": "US1924461023",
 "xetra": "COGNIZANT TECH. SOL.A",
@@ -1069,6 +1075,12 @@
 "isin": "US2091151041",
 "xetra": "CONSOLIDATED EDISON",
 "kuerzel": "EDC",
+"quelle": "openfigi"
+},
+"EGP": {
+"isin": "US2772761019",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "EGP": {
