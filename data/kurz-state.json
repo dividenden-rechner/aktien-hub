@@ -769,11 +769,13 @@
 "feed:https://newsroom.kddi.com/english/ir-news/assets/2026/kddi_ir-1269_4863/kddi_ir-1269_4863_pdf_01.pdf": "2026-12-11",
 "feed:https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911": "2026-12-11",
 "feed:https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran": "2026-12-11",
-"feed:http://localhost/en/jp/news/release/2026/group/21890": "2026-12-11"
+"feed:http://localhost/en/jp/news/release/2026/group/21890": "2026-12-11",
+"feed:https://www.roche.com/investors/updates/inv-update-2026-12-12": "2026-12-12",
+"feed:https://www.roche.com/media/releases/med-cor-2026-12-12": "2026-12-12"
 },
 "budget": {
-"day": "2026-12-11",
-"n": 6
+"day": "2026-12-12",
+"n": 2
 },
 "fails": {
 "ir:0000804328-26-000127": 1
