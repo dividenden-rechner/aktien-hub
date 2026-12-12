@@ -5,6 +5,14 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
+   "datum": "2026-12-12",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Bristol Myers Squibb to Acquire Halia Therapeutics",
    "quelle": "Unternehmen",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
@@ -38,14 +46,6 @@
    "titel": "Führungswechsel",
    "quelle": "SEC-Meldung",
    "link": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm",
-   "datum": "2026-12-04",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Bristol Myers Squibb Opens New Flagship Science Facility in San Diego",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Opens-New-Flagship-Science-Facility-in-San-Diego/default.aspx",
    "datum": "2026-12-04",
    "sprache": "en",
    "typ": "pm"

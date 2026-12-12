@@ -1,9 +1,23 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Werder Bremen vs Bayer 04 Leverkusen: German Bundesliga stats & head-to-head",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sQzFRTFR5ZWF5bEhGSmhOMWJ4R3JyZ3JFLUZCWHppMTI1TTgweUY2bUZzejhYWWNyN2ZhZld4YmFROGs1V3A0TzlUNENVRjc1RjhXZ3lTUnZfQzVWTEk0ZXphc2VaUQ?oc=5",
+   "datum": "2026-12-12",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer's Monsanto settles Minnesota PCB claims for over $64 million",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjNSWi1Db04wX3YwTG14andhZHY3N0R1NHBBRXRoZ1JqelRvb0EzMW5uWW5mYmV4Sk9ZTkFrYTJRX1hwUDZaUHBBMk1wNlN1S1EtNVJwMGZCSVBMMUppX2xFRUpwanZNRWpuellMM2M3MzBvUVdsRFZrSGJWeEcwdUt0U2FKNUY5Uk93TnhPSEMtOXpKLTVkd05ia2pJLUd5MlFLcEQycmE2V051MDRxd1Z0OA?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
   {
    "titel": "Bayer 04 Leverkusen vs Beşiktaş: UEFA Europa League stats & head-to-head",
    "quelle": "BBC",
@@ -12,15 +26,8 @@
    "sprache": "en"
   },
   {
-   "titel": "Bayer Advances Patent Suit Against J&J Unit Over Covid Vaccine",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkUzV2cydHFBSzR3Q0tmSHFmajVtMmxGaTdoVG1QQmJwa1hfOGR0ejlaY0N5NERQZ2FoUXEySWRTR1BpWEZsVjFKcVpDY0MxbnJmeGx0dGliM0MxS1VXRFVvNVpCVVA4R2t1emw4M2lnWkxjX2cxYmllOWFsbHQwSS12SDFWYzZWVGdkMWFQb2dUSUhKbGI1X1lpM1hGU09l?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
    "titel": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
@@ -40,24 +47,17 @@
    "sprache": "de"
   },
   {
+   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2hoOFUtS3BXZDFjZVlRVzA3a0o0RXZjdUViQ0RHZ1pWM2Y3VHdEUnYzOGZfQl9lZ3pDYXdBRTRQcGZ1Qmc3YXlGdUtBZWRBWUtCbGFCTDdrNjdVTE5Nc0N4Q0I4WnI3alMxdENYQXVTVDVBUnhDS3pRSld6bGdqTkxzVXEtRHNWb3ZveTFSMzFpT0dTRV9jeC1JUDNIRmhMWHExblI4X2ZmWXI2LTN4WnZ3aEdURm1YTWY1V3VkNDBveHE3RHBoLUREN0tKVkh5ZFpN?oc=5",
+   "datum": "2026-12-05",
+   "sprache": "de"
+  },
+  {
    "titel": "How to watch Borussia Mönchengladbach vs. Bayer Leverkusen in the U.S.: TV channel and streaming options for December 5",
    "quelle": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHpoYW1uMEFxcnFIaDF1Ul9VSEtSRC1tXzJLVEVaQkhhSVdVa2ZEMElsZDc2b0phUXhvZGxfQy1ubjU4TndEUklHaHZBc1BuSHZtdDEyRl9NTVpaZElMeHNEa01kVjdKblJWV1ZCWkstdWNGT0JtT2dpRkw4WTZ2WHU5dnlHbGU5cnFadURnekpMM25yM3ZHWWpsaGNsazZ6THMtUFNCSWd6SGUtbU5uemRCMnVUcHozc213bVJMMlpzN2h3Vmp1S1AxeGNkVVE?oc=5",
    "datum": "2026-12-05",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer 04 Leverkusen vs Borussia M'gladbach: German Bundesliga stats & head-to-head",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OYTdGdUlHMWtHQWhTdFJJMDFZT0RyVFJ5b0o3aTl6TFdyRDVuREZneXJFWG9fTXBGNzlmRjZKSHUwOXdRVUJZVUwyTzNTNTVGSnNjckJULVhIVThEY2NsazlhRQ?oc=5",
-   "datum": "2026-12-05",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
-   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

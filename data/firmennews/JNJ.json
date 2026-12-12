@@ -5,6 +5,29 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Johnson & Johnson reports 100% overall response rate with investigational trispecific antibody ramantamig in combination with daratumumab and lenalidomide in newly diagnosed multiple myeloma",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma/default.aspx",
+   "datum": "2026-12-12",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Johnson & Johnson reports unprecedented 89% progression free survival and 91% overall survival benefit at one year with TECVAYLI (teclistamab-cqyv) plus TALVEY (talquetamab-tgvs) versus standard of care",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-TECVAYLI-teclistamab-cqyv-plus-TALVEY-talquetamab-tgvs-versus-standard-of-care/default.aspx",
+   "datum": "2026-12-12",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "J&J blood cancer drug combo shrank cancer in all patients in small study",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
+   "datum": "2026-12-12",
+   "sprache": "en"
+  },
+  {
    "titel": "Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory multiple myeloma",
    "quelle": "Unternehmen",
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-receives-FDA-approval-for-TALVEY-talquetamab-tgvs-plus-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-the-first-and-only-GPRC5D-targeted-regimen-as-early-as-second-line-relapsed-or-refractory-multiple-myeloma/default.aspx",
@@ -21,29 +44,6 @@
    "typ": "pm"
   },
   {
-   "titel": "Mitteilung (Reg FD)",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
-   "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-outlines-strategy-for-accelerating-growth-and-innovation/default.aspx",
-   "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0lENTZwQ0EtSjVoTG1UTklrWmxEX2JKMW5XTVFGa1F3QVNLLXFYV3dYTExzemN0UUxVLTkxOTljMXBEa2tEUE1BYnFqakpaRDlqbUljVGc1SG1uSWVFaGV4Uk9zYnRQRGgyeXROV2lhWVhZNVNFYnIwV0pzdTRIZThpT09BNG9BR0h0MlJfVjFfb1RXeHJ1SmNWYlg1azZ6LW52VnVzd2FXdw?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
@@ -52,16 +52,16 @@
   },
   {
    "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
   {
-   "titel": "J&J sees faster sales growth in 2029, near-term profit outlook falls short",
-   "quelle": "BNN Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa2hESjQtM1U2Q0xkNHZycEtFVWdXOHE4UWxiaGZaS3dldXcwNHRHSGdlcDVzNW5IZ2VpMDNRWEVvLTdib0t0N282b2Z2WEdhUTFqOE5CbmZxZFctaHJ1SjRpV3IyLVFpNzNMVTYyc09CcUE0RVJHcDdOTWFKMFh0a2xDVVJCOHVFSHBQdDBCUUxyWWtaMlAxbFZPNUhqVXNtc0NKckhVdGszNEF1UTdteVVzamtDUG1zRHJBSHVyUHdLbzB4cVN2UG8ybHp3QTQ?oc=5",
-   "datum": "2026-12-08",
+   "titel": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG9nWS1kRVB5ZWdRblNrdGxjTlJUa0hqaUVFdnNRUXpqZUM1bjJISHVIMjJrNEhfWEJXQ3JGeEFKQnkxRTFtcUFjbmlmTjJ3cF9odFZ2N29NaHY0ZnYySFlPbG9RdFNpb3c4VFl0dTU0UVEtVVRWbUlJOVl6Q1pTZkNPTENyVzVsWlN3SG4xeVRUM0pEQTZYZE1Uejc0RHlIYXIxNVZENGdRZFF6elB6elJqS3VuN3FfdXJQczliQWNKbmlHZXR0UA?oc=5",
+   "datum": "2026-12-01",
    "sprache": "en"
   }
  ]

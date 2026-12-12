@@ -1,9 +1,23 @@
 {
  "hub": "BEI.DE",
  "name": "Beiersdorf",
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Beiersdorf-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkZrbVlnRGF1S3A2dUlGdDloZ1AwX0ZvQjJ2QmRPSmFXQWI5VXczNEZsbktnb1U4dkN5M1ZqMi1udl8xUHRNUXBmbE5SOWpIcUduM0NNQ1dzNUdiamMzMFgyd0VqQm1HRDNQWGRud0M4SHF5OVdXTV9wcmNxZXNuREdoR1VhdzhsRmxxRnE4aTJvdG5SRE04dW8xVnRldXp3Y0pZTGxmRFh0OE55MjJKYndTNA?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
+  {
+   "titel": "Licensable picture: Guided production tour of Beiersdorf Manufacturing Berlin",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPXzNqOVg1eDV4dlpQYlY0OHg3endUVEp3QlZzUEhqQlA4NWpUZjZIYWFQM1VkMjl2clJVQ0ZfYmg5UWNQN1ZVamVKVWFfWXNiaWRFeUdFQWx5VTJybDBFNU8zUlVTVDZmaU9fVkpmV3NYbnJiVTJrekhyUjBDdHZTN2NvbHhkS2VBc3UwMjR6X2NDUWRDLXh3X3pESXdnYjRJRWRGNE1mNUIzUGJfQ3Q0T05RQi1ZR3Z0aF93TmxHWm5kM2tFeHFHMVJIVzR3Z2VtcG1tTXJQUWtaNndZSVNxdmFB?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Beiersdorf-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",

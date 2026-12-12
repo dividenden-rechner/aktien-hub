@@ -5,13 +5,6 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
    "titel": "Thyssenkrupp: Aktie fällt, vorsichtiger Ausblick verunsichert Anleger",
    "quelle": "Manager Magazin",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdXd6ZnlyeF94dXpRUXZEQTB2MmpzV00wdzdHOUFFYXJNRGxHbHJfQ2FzTTFVVFA3M2xjVFFMc3JEQXAwc1A1Q1ZRTlNPWG1Lczd1Rmc0cnJOb3BTa21KeG9GVkh0SzhzN1lhVXllNjhTU3NXdVRJekxOSHp3U1NIM0FkQkdJaXJPZnMyQV9TU01pVy1aRGlPNXVhMy1MSjVINnVJRndCZzlrbVlGYlZfU0dOQW9TNWExcEVXZTBJMDhTMFBFRGhLZ2dSNHA1YnQ2VUpSb1k0c1U3WlRqV0pTRG5samJKUFE1aWxKM0Q0SGtSdw?oc=5",
@@ -26,13 +19,6 @@
    "sprache": "de"
   },
   {
-   "titel": "Thyssenkrupp: Der Chef kritisiert die AfD und enttäuscht die Aktionäre - Wirtschaft - SZ.de",
-   "quelle": "SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXNUbW5ETE1qZnMxQ0hjSEVrU05HY0ZVWXh5WmluZGFVdElEblphZmw5VTdXek9iTlZIZVkzWWh4V2F0WTFiYlpFT2RYSDhVR0Exem5ZdlJCajE0ek1KWDRnRWpNWTB3Sjh2VkZMV1N4WnFMSFh5ZHg4VUlWNmJFaFZVZ2VBRHMtRjdFVlN1S3k?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "de"
-  },
-  {
    "titel": "Germany's Thyssenkrupp warns of cash burn as auto crisis hits hard",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaENsdW5tZUV3cF9PMWtBRF9YSWVvaThSRDBKaDRsc1JjdTR3OXJnNnpyYUwtZXRKeUVrTDZ1dmRTTkgyajRsczREYjNFcUxKTTFhUDNZa0xhVmhZNk5pM2xsZjNCMnQ4UzNCYklqZGllVVlSYVVNUXc1bXRGNFBQaWxmMURhdjVTREdKZ2RYQndiTTZ4dFlKWDktVG5kUmlJVmVTajdtZkEzaVRRaUx2T09UYWs?oc=5",
@@ -40,9 +26,23 @@
    "sprache": "en"
   },
   {
+   "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
    "titel": "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFhwWVMyWFN3MlIxQy0ydWJRa2k0VE5TZGROZGJFSG1YbXlKcjhJdVR2aXJzdGJzWE92c2ZvUm1WTlJ5a2FyZWhDTWk4TE9DV0hHMGhmQlQwZWZkR1hrYThCa1gxZWIzdFpfX0YzMzAyZlQ2UnIybHMzckpERTZ4WkgyMnhLcVNudUFBMUZoVm96UGpmSWFpVzhOT0luRlI5d1lidkpoSzgtZlg5bjZEQ1UzNnIxZw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "German Steel Giant Thyssenkrupp Shares Plunge On Overhaul Costs",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMElQT0pjU1dOSWJLN1JFdXlmTk16b2p5ZXVfUG5FSDNER0Q4aGpNWjBJVUxmdWRsWEZhSC1wMmZ4ZVpRUVMwRTI1N0k5OUY5dW5Pd18ycVJkaUlJR09DNUtmRnNVMHNuSlg0ZFJKLUhpcFkwbG5acUFCN3Z5MGlTRXdNc2xUekttd3BTUHhlWTY1VUdZcnV5OHRfQzRoU0RwQWVn?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
