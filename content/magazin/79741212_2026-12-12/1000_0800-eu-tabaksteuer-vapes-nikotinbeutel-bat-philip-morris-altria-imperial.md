@@ -85,6 +85,14 @@ Philip Morris verdient besonders viel dort, wo die Reform ansetzt: in Europa. De
 
 Zugleich ist Europa das Herz des IQOS-Geschäfts. Philip Morris lieferte dort 2025 rund 59,3 Milliarden Tabakstücke für den Erhitzer aus, ein Plus von 10,5 Prozent. Die Zigarettenlieferungen sanken um 5,5 Prozent auf 153,8 Milliarden Stück. Im vierten Quartal erreichte IQOS in Europa einen bereinigten Marktanteil von 12,0 Prozent bei erhitztem Tabak. Im dritten Quartal 2026 waren es 11,6 Prozent, ein Plus von 0,9 Prozentpunkten. Das Wachstum kam vor allem aus Deutschland, Griechenland, Spanien und Rumänien. In Polen bremst ein Verbot aromatisierter Produkte.
 
+Im dritten Quartal 2026 wuchsen IQOS, ZYN und VEEV in Europa zusammen um 8,9 Prozent. Bei IQOS lag der bereinigte Absatz im Handel um 6,0 Prozent über dem Vorjahr, ohne Polen um rund 8 Prozent. Die E-Zigarette VEEV legte bei den Auslieferungen um 66 Prozent zu.
+
+![Europa: IQOS, ZYN und VEEV wachsen im dritten Quartal 2026 um 8,9 Prozent (Folie 16, Quelle: Philip Morris International, Präsentation zum dritten Quartal 2026)](/assets/magazin/pmi-q3-2026-europa-folie.jpg)
+
+Wie tief IQOS in einzelnen europäischen Großstädten sitzt, zeigt der Marktanteil beim Verkauf von Tabakerhitzern und Zigaretten: In Athen kommt Philip Morris mit erhitztem Tabak auf 33,7 Prozent, in Rom auf 32,4 Prozent, in Prag auf 21,7 Prozent und in München auf 14,2 Prozent. In Madrid sind es erst 9,1 Prozent.
+
+![Marktanteil von IQOS in Großstädten im dritten Quartal 2026 (Folie 13, Quelle: Philip Morris International, Präsentation zum dritten Quartal 2026)](/assets/magazin/pmi-q3-2026-iqos-staedte-folie.jpg)
+
 Seit dem 1. Januar 2026 berichtet Philip Morris in den Segmenten International Smoke-Free, International Combustibles und USA. Eine eigene Europa-Zeile gibt es nicht mehr, die jüngsten Regionalzahlen stammen deshalb aus dem Geschäftsjahr 2025. Weltweit machen rauchfreie Produkte im Jahr 2026 bisher rund 42 Prozent des Umsatzes aus. Im Segment International Smoke-Free stieg der Nettoumsatz in den ersten neun Monaten um 12,3 Prozent auf 11,6 Milliarden Dollar.
 
 Die EU-Pläne treffen diesen Kern direkt: Erhitzter Tabak soll künftig mit 55 Prozent des Verkaufspreises, alternativ 240 Euro je Kilogramm oder 80 Euro je 1.000 Stück, in den gemeinsamen Rahmen fallen. Wie stark das den Absatz bremst, hängt davon ab, wie viel Philip Morris über die Preise weitergeben kann. Die Preissetzung hat bislang das Wachstum getragen. Genau dieser Spielraum entscheidet über die Margen der Region.
