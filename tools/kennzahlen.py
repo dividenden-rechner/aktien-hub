@@ -182,6 +182,15 @@ def cagr(reihe, jahre):
     return round(((b / a) ** (1 / jahre) - 1) * 100, 1) if a and b and a > 0 and b > 0 else None
 
 
+def cagr_best(reihe, jahre=5):
+    """Wachstum ueber 5 Jahre, sonst ueber den laengsten vorhandenen Zeitraum (mind. 2 Jahre). Liefert (Prozent, Jahre)."""
+    for j in range(min(jahre, len(reihe or []) - 1), 1, -1):
+        c = cagr(reihe, j)
+        if c is not None:
+            return c, j
+    return None, None
+
+
 def r2(v, n=2):
     return None if v is None else round(v, n)
 
@@ -421,7 +430,7 @@ def main():
              "kbv": r2(bw / ek, 2) if bw and ek and ek > 0 else None,
              "ausschuettung": r2(dps / eps * 100, 0) if dps and eps and eps > 0 else None,
              "fcf_rendite": r2(fcf / bw * 100) if fcf is not None and bw else None,
-             "div_wachstum_5j": cagr(dps_r, 5), "div_wachstum_10j": cagr(dps_r, 9),
+             "div_wachstum_5j": cagr_best(dps_r)[0], "div_wachstum_jahre": cagr_best(dps_r)[1], "div_wachstum_10j": cagr(dps_r, 9),
              "dividende_berechnet": "dividende_je_aktie" not in f["k"], "cf_basis": cf_basis}
         # Erweiterte Werte fuer den Screener (Geldbetraege zusaetzlich in USD, damit sie vergleichbar sind)
         usd = (rate["USD"] / rate[w]) if w != "EUR" and w in rate else rate.get("USD", 1.0)   # 1 Einheit Berichtswaehrung in USD

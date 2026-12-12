@@ -592,7 +592,7 @@ function scrRows(key,D){
     else if(key==="na")ok=(v.land==="US"||v.land==="CA")&&m>=10e9&&r>=1&&(a==null||a<=100);
     else if(key==="as")ok=ASL.has(v.land)&&(a==null||a<=100);
     else if(key.startsWith("c:"))ok=v.land===key.slice(2)&&(a==null||a<=100);
-    if(ok)out.push({s,n:scrName(D.ar[s]?D.ar[s].n:v.name)||s,land:v.land||"",rendite:r,aus:a,w5:w,kgv:v.kgv,j:D.ar[s]?D.ar[s].j:null})}
+    if(ok)out.push({s,n:scrName(D.ar[s]?D.ar[s].n:v.name)||s,land:v.land||"",rendite:r,aus:a,w5:w,wj:v.div_wachstum_jahre,kgv:v.kgv,j:D.ar[s]?D.ar[s].j:null})}
   if(key==="sp")out=out.sort((x,y)=>y.rendite-x.rendite).slice(0,50);
   return out}
 function scrMeta(key){if(SCR[key])return SCR[key];const c=key.slice(2);return {t:LN[c]||c,n:"Dividendenaktien aus "+(LN[c]||c)+" mit Rendite bis 15 % und Ausschüttungsquote bis 100 %. Sortiert nach Rendite."}}
@@ -612,8 +612,8 @@ async function scrShow(key,more){
   const isAr=key==="ar",cols=[["rendite","Rendite"],["aus","Quote"],["w5","Wachst."],isAr?["j","Jahre"]:["kgv","KGV"]];
   const hd=`<div class="scrh"><span class="nm">${rows.length} Aktien</span>${cols.map(([k,t],i)=>`<span class="v${(i===1&&key!=="la")||(i===3&&!isAr)?" k":""}"><button data-ss="${k}"${k===sk?` aria-sort="${dir<0?"descending":"ascending"}"`:""}>${t}${k===sk?(dir<0?" ↓":" ↑"):""}</button></span>`).join("")}</div>`;
   const pc=v=>v==null?"–":num(v,1)+" %";
-  const body=rows.slice(0,scrN).map(r=>`<div class="sr"><button class="it scr" data-s="${esc(r.s)}">${img(r.s)}<span class="nm"><b>${esc(r.n)}</b><small>${esc(r.s)}${r.land?" · "+esc(r.land):""}</small></span><span class="v">${pc(r.rendite)}</span><span class="v${key==="la"?"":" k"}">${r.aus==null?"–":num(r.aus,0)+" %"}</span><span class="v">${pc(r.w5)}</span><span class="v${isAr?"":" k"}">${isAr?(r.j==null?"–":r.j):(r.kgv==null?"–":num(r.kgv,1))}</span></button><button class="wlp" data-wl="${esc(r.s)}" data-n="${esc(r.n)}" aria-label="Watchlist umschalten"></button></div>`).join("");
-  box.innerHTML=hd+body+(rows.length>scrN?`<p class="wlfoot"><button class="sbtn scrmore" id="scrmore">Mehr anzeigen (${rows.length-scrN} weitere)</button></p>`:"");
+  const body=rows.slice(0,scrN).map(r=>`<div class="sr"><button class="it scr" data-s="${esc(r.s)}">${img(r.s)}<span class="nm"><b>${esc(r.n)}</b><small>${esc(r.s)}${r.land?" · "+esc(r.land):""}</small></span><span class="v">${pc(r.rendite)}</span><span class="v${key==="la"?"":" k"}">${r.aus==null?"–":num(r.aus,0)+" %"}</span><span class="v">${pc(r.w5)}${r.w5!=null&&r.wj&&r.wj<5?"*":""}</span><span class="v${isAr?"":" k"}">${isAr?(r.j==null?"–":r.j):(r.kgv==null?"–":num(r.kgv,1))}</span></button><button class="wlp" data-wl="${esc(r.s)}" data-n="${esc(r.n)}" aria-label="Watchlist umschalten"></button></div>`).join("");
+  box.innerHTML=hd+body+`<p class="scrnote">Rendite = Dividende je Aktie des letzten Geschäftsjahres geteilt durch den aktuellen Kurs. Wachstum = jährliche Steigerung der Dividende je Aktie über fünf Jahre; * kürzerer Zeitraum, weil weniger Jahre vorliegen.</p>`+(rows.length>scrN?`<p class="wlfoot"><button class="sbtn scrmore" id="scrmore">Mehr anzeigen (${rows.length-scrN} weitere)</button></p>`:"");
   renderWL()}
 const REGSKIP=new Set(["eu","na","la","as"]);
 $("scrchips").innerHTML=Object.entries(SCR).filter(([k])=>!REGSKIP.has(k)).map(([k,o])=>`<button data-k="${k}" aria-pressed="${k==="wl"}">${o.t}</button>`).join("")+'<span class="regw"><button id="regb" aria-haspopup="true" aria-expanded="false" aria-pressed="false">Regionen ▾</button><div id="regm" class="regm" hidden></div></span><span class="sep"></span><a href="vergleich/">Vergleichen</a>';
