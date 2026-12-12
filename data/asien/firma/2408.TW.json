@@ -1,0 +1,834 @@
+{
+  "n": "Nanya Technology",
+  "isin": "TW0002408002",
+  "land": "TW",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "TWD",
+  "std": "IFRS",
+  "quelle": "Muse Taiwan Top 30 Paket TW-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.nanya.com",
+  "hinweis": "Währung TWD wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        61005514000
+      ],
+      [
+        "2021-12-31",
+        85604158000
+      ],
+      [
+        "2022-12-31",
+        56952275000
+      ],
+      [
+        "2023-12-31",
+        29892306000
+      ],
+      [
+        "2024-12-31",
+        34131667000
+      ],
+      [
+        "2025-12-31",
+        66586520000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        8434474000
+      ],
+      [
+        "2021-12-31",
+        27186323000
+      ],
+      [
+        "2022-12-31",
+        11002469000
+      ],
+      [
+        "2023-12-31",
+        -14460191000
+      ],
+      [
+        "2024-12-31",
+        -10554628000
+      ],
+      [
+        "2025-12-31",
+        5243288000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        7686041000
+      ],
+      [
+        "2021-12-31",
+        22849015000
+      ],
+      [
+        "2022-12-31",
+        14619031000
+      ],
+      [
+        "2023-12-31",
+        -7439634000
+      ],
+      [
+        "2024-12-31",
+        -5083350000
+      ],
+      [
+        "2025-12-31",
+        6613772000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        22612037000
+      ],
+      [
+        "2021-12-31",
+        44107461000
+      ],
+      [
+        "2022-12-31",
+        21081738000
+      ],
+      [
+        "2023-12-31",
+        -6095024000
+      ],
+      [
+        "2024-12-31",
+        1951879000
+      ],
+      [
+        "2025-12-31",
+        18568388000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        8476438000
+      ],
+      [
+        "2021-12-31",
+        11260234000
+      ],
+      [
+        "2022-12-31",
+        20711174000
+      ],
+      [
+        "2023-12-31",
+        13244557000
+      ],
+      [
+        "2024-12-31",
+        16142714000
+      ],
+      [
+        "2025-12-31",
+        13445504000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        153812027000
+      ],
+      [
+        "2021-12-31",
+        172978068000
+      ],
+      [
+        "2022-12-31",
+        180958050000
+      ],
+      [
+        "2023-12-31",
+        166924155000
+      ],
+      [
+        "2024-12-31",
+        165053275000
+      ],
+      [
+        "2025-12-31",
+        170399852000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        51725906000
+      ],
+      [
+        "2021-12-31",
+        80699971000
+      ],
+      [
+        "2022-12-31",
+        73593262000
+      ],
+      [
+        "2023-12-31",
+        58812043000
+      ],
+      [
+        "2024-12-31",
+        61902779000
+      ],
+      [
+        "2025-12-31",
+        58074065000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        11181000000
+      ],
+      [
+        "2024-12-31",
+        25264990000
+      ],
+      [
+        "2025-12-31",
+        19255600000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        4000000000
+      ],
+      [
+        "2021-12-31",
+        11470000000
+      ],
+      [
+        "2022-12-31",
+        6600000000
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        4647942000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        3073594000
+      ],
+      [
+        "2021-12-31",
+        3096875000
+      ],
+      [
+        "2022-12-31",
+        3098008000
+      ],
+      [
+        "2023-12-31",
+        3098121000
+      ],
+      [
+        "2024-12-31",
+        3098628000
+      ],
+      [
+        "2025-12-31",
+        3098628000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        2.51
+      ],
+      [
+        "2021-12-31",
+        7.4
+      ],
+      [
+        "2022-12-31",
+        4.72
+      ],
+      [
+        "2023-12-31",
+        -2.4
+      ],
+      [
+        "2024-12-31",
+        -1.64
+      ],
+      [
+        "2025-12-31",
+        2.13
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        1.29660236
+      ],
+      [
+        "2021-12-31",
+        3.70281307
+      ],
+      [
+        "2022-12-31",
+        2.13036346
+      ],
+      [
+        "2023-12-31",
+        0.0
+      ],
+      [
+        "2024-12-31",
+        0.0
+      ],
+      [
+        "2025-12-31",
+        1.5
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        165631980000
+      ],
+      [
+        "2021-12-31",
+        191420863000
+      ],
+      [
+        "2022-12-31",
+        202235750000
+      ],
+      [
+        "2023-12-31",
+        192350673000
+      ],
+      [
+        "2024-12-31",
+        206706317000
+      ],
+      [
+        "2025-12-31",
+        208452718000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        76744601000
+      ],
+      [
+        "2021-12-31",
+        106459698000
+      ],
+      [
+        "2022-12-31",
+        105512317000
+      ],
+      [
+        "2023-12-31",
+        96510066000
+      ],
+      [
+        "2024-12-31",
+        107945837000
+      ],
+      [
+        "2025-12-31",
+        108540791000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        14126982000
+      ],
+      [
+        "2021-12-31",
+        11611235000
+      ],
+      [
+        "2022-12-31",
+        23384447000
+      ],
+      [
+        "2023-12-31",
+        27634399000
+      ],
+      [
+        "2024-12-31",
+        35318045000
+      ],
+      [
+        "2025-12-31",
+        27287519000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        8778672000
+      ],
+      [
+        "2021-12-31",
+        15691562000
+      ],
+      [
+        "2022-12-31",
+        16178823000
+      ],
+      [
+        "2023-12-31",
+        20117564000
+      ],
+      [
+        "2024-12-31",
+        32779981000
+      ],
+      [
+        "2025-12-31",
+        19019912000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        11819953000
+      ],
+      [
+        "2021-12-31",
+        18442795000
+      ],
+      [
+        "2022-12-31",
+        21277700000
+      ],
+      [
+        "2023-12-31",
+        25426518000
+      ],
+      [
+        "2024-12-31",
+        41653042000
+      ],
+      [
+        "2025-12-31",
+        37914362000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        14450715000
+      ],
+      [
+        "2021-12-31",
+        15293790000
+      ],
+      [
+        "2022-12-31",
+        15246537000
+      ],
+      [
+        "2023-12-31",
+        15325620000
+      ],
+      [
+        "2024-12-31",
+        16143789000
+      ],
+      [
+        "2025-12-31",
+        14281018000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        13117000
+      ],
+      [
+        "2021-12-31",
+        23667000
+      ],
+      [
+        "2022-12-31",
+        49125000
+      ],
+      [
+        "2023-12-31",
+        145936000
+      ],
+      [
+        "2024-12-31",
+        386243000
+      ],
+      [
+        "2025-12-31",
+        571540000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        681235000
+      ],
+      [
+        "2021-12-31",
+        273852000
+      ],
+      [
+        "2022-12-31",
+        1394766000
+      ],
+      [
+        "2023-12-31",
+        3159638000
+      ],
+      [
+        "2024-12-31",
+        3360514000
+      ],
+      [
+        "2025-12-31",
+        2478205000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        1305176000
+      ],
+      [
+        "2021-12-31",
+        4918415000
+      ],
+      [
+        "2022-12-31",
+        2258309000
+      ],
+      [
+        "2023-12-31",
+        -3265043000
+      ],
+      [
+        "2024-12-31",
+        -1473774000
+      ],
+      [
+        "2025-12-31",
+        1269321000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        15691578000
+      ],
+      [
+        "2021-12-31",
+        37043948000
+      ],
+      [
+        "2022-12-31",
+        21342094000
+      ],
+      [
+        "2023-12-31",
+        -4482840000
+      ],
+      [
+        "2024-12-31",
+        -420585000
+      ],
+      [
+        "2025-12-31",
+        14984454000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        22885189000
+      ],
+      [
+        "2021-12-31",
+        42480113000
+      ],
+      [
+        "2022-12-31",
+        26249006000
+      ],
+      [
+        "2023-12-31",
+        865429000
+      ],
+      [
+        "2024-12-31",
+        5589161000
+      ],
+      [
+        "2025-12-31",
+        19524306000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "gewinn": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "operativer_cf": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "capex": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "eigenkapital": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "liquide_mittel": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "schulden_lang": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "aktien_verw": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "eps_verw": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "bilanzsumme": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "vorraete": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "abschreibungen": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "zinsaufwand": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "zinsertrag": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "steuern": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "bruttogewinn": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    },
+    "ebitda_ber": {
+      "2020": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2021": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2021.pdf",
+      "2022": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2022.pdf",
+      "2023": "https://companiesmarketcap.com/financial-reports/9257.fr.en.2023.pdf",
+      "2024": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078",
+      "2025": "https://www.nanya.com/en/Activity?Action=Get_IRshareholdermeeting_FileName&Id=1078"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

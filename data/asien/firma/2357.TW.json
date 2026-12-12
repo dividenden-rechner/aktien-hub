@@ -1,0 +1,766 @@
+{
+  "n": "ASUSTeK Computer",
+  "isin": "TW0002357001",
+  "land": "TW",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "TWD",
+  "std": "IFRS",
+  "quelle": "Muse Taiwan Top 30 Paket TW-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.asus.com",
+  "hinweis": "Währung TWD wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        412780439000
+      ],
+      [
+        "2021-12-31",
+        535238735000
+      ],
+      [
+        "2022-12-31",
+        537191932000
+      ],
+      [
+        "2023-12-31",
+        482314429000
+      ],
+      [
+        "2024-12-31",
+        587087097000
+      ],
+      [
+        "2025-12-31",
+        738904787000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        24957063000
+      ],
+      [
+        "2021-12-31",
+        49325602000
+      ],
+      [
+        "2022-12-31",
+        12982232000
+      ],
+      [
+        "2023-12-31",
+        11164032000
+      ],
+      [
+        "2024-12-31",
+        29595372000
+      ],
+      [
+        "2025-12-31",
+        39656071000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        26557672000
+      ],
+      [
+        "2021-12-31",
+        44549798000
+      ],
+      [
+        "2022-12-31",
+        14690785000
+      ],
+      [
+        "2023-12-31",
+        15928283000
+      ],
+      [
+        "2024-12-31",
+        31393856000
+      ],
+      [
+        "2025-12-31",
+        44557824000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        -2093587000
+      ],
+      [
+        "2021-12-31",
+        32691143000
+      ],
+      [
+        "2022-12-31",
+        -15721365000
+      ],
+      [
+        "2023-12-31",
+        52087108000
+      ],
+      [
+        "2024-12-31",
+        8030374000
+      ],
+      [
+        "2025-12-31",
+        30330334000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        3015775000
+      ],
+      [
+        "2021-12-31",
+        2397476000
+      ],
+      [
+        "2022-12-31",
+        1747999000
+      ],
+      [
+        "2023-12-31",
+        2032247000
+      ],
+      [
+        "2024-12-31",
+        2562438000
+      ],
+      [
+        "2025-12-31",
+        2831692000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        214641551000
+      ],
+      [
+        "2021-12-31",
+        246436466000
+      ],
+      [
+        "2022-12-31",
+        226888831000
+      ],
+      [
+        "2023-12-31",
+        258981982000
+      ],
+      [
+        "2024-12-31",
+        297197518000
+      ],
+      [
+        "2025-12-31",
+        297563197000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        56779464000
+      ],
+      [
+        "2021-12-31",
+        67812243000
+      ],
+      [
+        "2022-12-31",
+        69322700000
+      ],
+      [
+        "2023-12-31",
+        79226605000
+      ],
+      [
+        "2024-12-31",
+        94037992000
+      ],
+      [
+        "2025-12-31",
+        90078729000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        5875775000
+      ],
+      [
+        "2021-12-31",
+        9562342000
+      ],
+      [
+        "2022-12-31",
+        49052745000
+      ],
+      [
+        "2023-12-31",
+        16434295000
+      ],
+      [
+        "2024-12-31",
+        25662529000
+      ],
+      [
+        "2025-12-31",
+        30047740000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        19311767000
+      ],
+      [
+        "2021-12-31",
+        31195932000
+      ],
+      [
+        "2022-12-31",
+        11141404000
+      ],
+      [
+        "2023-12-31",
+        12626925000
+      ],
+      [
+        "2024-12-31",
+        25253849000
+      ],
+      [
+        "2025-12-31",
+        31195932000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        742760000
+      ],
+      [
+        "2021-12-31",
+        742760000
+      ],
+      [
+        "2022-12-31",
+        742760000
+      ],
+      [
+        "2023-12-31",
+        742760000
+      ],
+      [
+        "2024-12-31",
+        742760000
+      ],
+      [
+        "2025-12-31",
+        742760000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        35.76
+      ],
+      [
+        "2021-12-31",
+        59.98
+      ],
+      [
+        "2022-12-31",
+        19.78
+      ],
+      [
+        "2023-12-31",
+        21.44
+      ],
+      [
+        "2024-12-31",
+        42.27
+      ],
+      [
+        "2025-12-31",
+        59.99
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        26.0
+      ],
+      [
+        "2021-12-31",
+        42.0
+      ],
+      [
+        "2022-12-31",
+        15.0
+      ],
+      [
+        "2023-12-31",
+        17.0
+      ],
+      [
+        "2024-12-31",
+        34.0
+      ],
+      [
+        "2025-12-31",
+        42.0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        396514716000
+      ],
+      [
+        "2021-12-31",
+        504152814000
+      ],
+      [
+        "2022-12-31",
+        471164714000
+      ],
+      [
+        "2023-12-31",
+        480081800000
+      ],
+      [
+        "2024-12-31",
+        556523635000
+      ],
+      [
+        "2025-12-31",
+        631656719000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        260584730000
+      ],
+      [
+        "2021-12-31",
+        348705042000
+      ],
+      [
+        "2022-12-31",
+        322198121000
+      ],
+      [
+        "2023-12-31",
+        307176626000
+      ],
+      [
+        "2024-12-31",
+        379242975000
+      ],
+      [
+        "2025-12-31",
+        453833805000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        97309753000
+      ],
+      [
+        "2021-12-31",
+        167315529000
+      ],
+      [
+        "2022-12-31",
+        142472215000
+      ],
+      [
+        "2023-12-31",
+        122790339000
+      ],
+      [
+        "2024-12-31",
+        152619677000
+      ],
+      [
+        "2025-12-31",
+        197642474000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        166172007000
+      ],
+      [
+        "2021-12-31",
+        238182510000
+      ],
+      [
+        "2022-12-31",
+        222677278000
+      ],
+      [
+        "2023-12-31",
+        197552357000
+      ],
+      [
+        "2024-12-31",
+        231867316000
+      ],
+      [
+        "2025-12-31",
+        307346983000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        181873165000
+      ],
+      [
+        "2021-12-31",
+        257716348000
+      ],
+      [
+        "2022-12-31",
+        244275883000
+      ],
+      [
+        "2023-12-31",
+        221099818000
+      ],
+      [
+        "2024-12-31",
+        259326117000
+      ],
+      [
+        "2025-12-31",
+        334093522000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        3403789000
+      ],
+      [
+        "2021-12-31",
+        3587899000
+      ],
+      [
+        "2022-12-31",
+        2620731000
+      ],
+      [
+        "2023-12-31",
+        2771383000
+      ],
+      [
+        "2024-12-31",
+        2893953000
+      ],
+      [
+        "2025-12-31",
+        3117156000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        166409000
+      ],
+      [
+        "2021-12-31",
+        171037000
+      ],
+      [
+        "2022-12-31",
+        762532000
+      ],
+      [
+        "2023-12-31",
+        693006000
+      ],
+      [
+        "2024-12-31",
+        739472000
+      ],
+      [
+        "2025-12-31",
+        989310000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        639852000
+      ],
+      [
+        "2021-12-31",
+        527999000
+      ],
+      [
+        "2022-12-31",
+        920455000
+      ],
+      [
+        "2023-12-31",
+        2855322000
+      ],
+      [
+        "2024-12-31",
+        3460979000
+      ],
+      [
+        "2025-12-31",
+        3872320000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        7317181000
+      ],
+      [
+        "2021-12-31",
+        12483328000
+      ],
+      [
+        "2022-12-31",
+        4784079000
+      ],
+      [
+        "2023-12-31",
+        4203772000
+      ],
+      [
+        "2024-12-31",
+        7951474000
+      ],
+      [
+        "2025-12-31",
+        6791433000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        73210173000
+      ],
+      [
+        "2021-12-31",
+        110305475000
+      ],
+      [
+        "2022-12-31",
+        74140851000
+      ],
+      [
+        "2023-12-31",
+        72394136000
+      ],
+      [
+        "2024-12-31",
+        103470497000
+      ],
+      [
+        "2025-12-31",
+        111615500000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "gewinn": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "capex": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "vorraete": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "steuern": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2021": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2021.pdf",
+      "2022": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2023": "https://cdn.companiesmarketcap.com/financial-statements/9059.fs.en.2023.pdf",
+      "2024": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf",
+      "2025": "https://www.asus.com/EVENT/Investor/Content/attachment_en/2025_Annual_Report_en.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

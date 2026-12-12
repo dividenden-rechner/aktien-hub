@@ -1,0 +1,834 @@
+{
+  "n": "Accton Technology",
+  "isin": "TW0002345006",
+  "land": "TW",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "TWD",
+  "std": "IFRS",
+  "quelle": "Muse Taiwan Top 30 Paket TW-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.accton.com",
+  "hinweis": "Währung TWD wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        54462872000
+      ],
+      [
+        "2021-12-31",
+        59598681000
+      ],
+      [
+        "2022-12-31",
+        77205223000
+      ],
+      [
+        "2023-12-31",
+        84188426000
+      ],
+      [
+        "2024-12-31",
+        110424744000
+      ],
+      [
+        "2025-12-31",
+        248319703000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        6402663000
+      ],
+      [
+        "2021-12-31",
+        5440726000
+      ],
+      [
+        "2022-12-31",
+        9632608000
+      ],
+      [
+        "2023-12-31",
+        11501097000
+      ],
+      [
+        "2024-12-31",
+        13601477000
+      ],
+      [
+        "2025-12-31",
+        32134644000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        5048353000
+      ],
+      [
+        "2021-12-31",
+        4705059000
+      ],
+      [
+        "2022-12-31",
+        8165812000
+      ],
+      [
+        "2023-12-31",
+        8920165000
+      ],
+      [
+        "2024-12-31",
+        11999671000
+      ],
+      [
+        "2025-12-31",
+        26341712000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        3472405000
+      ],
+      [
+        "2021-12-31",
+        1367997000
+      ],
+      [
+        "2022-12-31",
+        9723362000
+      ],
+      [
+        "2023-12-31",
+        18371245000
+      ],
+      [
+        "2024-12-31",
+        9942227000
+      ],
+      [
+        "2025-12-31",
+        34852264000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        581114000
+      ],
+      [
+        "2021-12-31",
+        480256000
+      ],
+      [
+        "2022-12-31",
+        951531000
+      ],
+      [
+        "2023-12-31",
+        2244885000
+      ],
+      [
+        "2024-12-31",
+        2761702000
+      ],
+      [
+        "2025-12-31",
+        4894199000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        14480340000
+      ],
+      [
+        "2021-12-31",
+        15552951000
+      ],
+      [
+        "2022-12-31",
+        20428161000
+      ],
+      [
+        "2023-12-31",
+        25187789000
+      ],
+      [
+        "2024-12-31",
+        36326560000
+      ],
+      [
+        "2025-12-31",
+        57539530000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        4894509000
+      ],
+      [
+        "2021-12-31",
+        6257744000
+      ],
+      [
+        "2022-12-31",
+        8695372000
+      ],
+      [
+        "2023-12-31",
+        14070421000
+      ],
+      [
+        "2024-12-31",
+        18116346000
+      ],
+      [
+        "2025-12-31",
+        27890576000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        1163470000
+      ],
+      [
+        "2021-12-31",
+        1178743000
+      ],
+      [
+        "2022-12-31",
+        3530890000
+      ],
+      [
+        "2023-12-31",
+        971558000
+      ],
+      [
+        "2024-12-31",
+        756888000
+      ],
+      [
+        "2025-12-31",
+        576290000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        3636538000
+      ],
+      [
+        "2021-12-31",
+        3359576000
+      ],
+      [
+        "2022-12-31",
+        4201117000
+      ],
+      [
+        "2023-12-31",
+        5603834000
+      ],
+      [
+        "2024-12-31",
+        6172297000
+      ],
+      [
+        "2025-12-31",
+        8416768000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        557246000
+      ],
+      [
+        "2021-12-31",
+        557710000
+      ],
+      [
+        "2022-12-31",
+        557930000
+      ],
+      [
+        "2023-12-31",
+        558146000
+      ],
+      [
+        "2024-12-31",
+        558908000
+      ],
+      [
+        "2025-12-31",
+        558908000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        9.07
+      ],
+      [
+        "2021-12-31",
+        8.44
+      ],
+      [
+        "2022-12-31",
+        14.64
+      ],
+      [
+        "2023-12-31",
+        15.99
+      ],
+      [
+        "2024-12-31",
+        21.49
+      ],
+      [
+        "2025-12-31",
+        47.13
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        6.4956
+      ],
+      [
+        "2021-12-31",
+        5.9987
+      ],
+      [
+        "2022-12-31",
+        7.4998
+      ],
+      [
+        "2023-12-31",
+        9.9956
+      ],
+      [
+        "2024-12-31",
+        11.0
+      ],
+      [
+        "2025-12-31",
+        15.0
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        31122969000
+      ],
+      [
+        "2021-12-31",
+        35021369000
+      ],
+      [
+        "2022-12-31",
+        46060809000
+      ],
+      [
+        "2023-12-31",
+        56575589000
+      ],
+      [
+        "2024-12-31",
+        86466500000
+      ],
+      [
+        "2025-12-31",
+        143231079000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        28440301000
+      ],
+      [
+        "2021-12-31",
+        31782233000
+      ],
+      [
+        "2022-12-31",
+        41882761000
+      ],
+      [
+        "2023-12-31",
+        49991316000
+      ],
+      [
+        "2024-12-31",
+        70639495000
+      ],
+      [
+        "2025-12-31",
+        121067470000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        8179022000
+      ],
+      [
+        "2021-12-31",
+        13245641000
+      ],
+      [
+        "2022-12-31",
+        12788108000
+      ],
+      [
+        "2023-12-31",
+        13550704000
+      ],
+      [
+        "2024-12-31",
+        19370957000
+      ],
+      [
+        "2025-12-31",
+        30201828000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        14831457000
+      ],
+      [
+        "2021-12-31",
+        17643456000
+      ],
+      [
+        "2022-12-31",
+        21567677000
+      ],
+      [
+        "2023-12-31",
+        29079532000
+      ],
+      [
+        "2024-12-31",
+        46919790000
+      ],
+      [
+        "2025-12-31",
+        82183538000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        16639896000
+      ],
+      [
+        "2021-12-31",
+        19468418000
+      ],
+      [
+        "2022-12-31",
+        25632648000
+      ],
+      [
+        "2023-12-31",
+        31387800000
+      ],
+      [
+        "2024-12-31",
+        50031564000
+      ],
+      [
+        "2025-12-31",
+        85595896000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        674998000
+      ],
+      [
+        "2021-12-31",
+        766518000
+      ],
+      [
+        "2022-12-31",
+        866654000
+      ],
+      [
+        "2023-12-31",
+        953449000
+      ],
+      [
+        "2024-12-31",
+        1162680000
+      ],
+      [
+        "2025-12-31",
+        1726782000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        38094000
+      ],
+      [
+        "2021-12-31",
+        42388000
+      ],
+      [
+        "2022-12-31",
+        68062000
+      ],
+      [
+        "2023-12-31",
+        72971000
+      ],
+      [
+        "2024-12-31",
+        87458000
+      ],
+      [
+        "2025-12-31",
+        100002000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        90044000
+      ],
+      [
+        "2021-12-31",
+        32470000
+      ],
+      [
+        "2022-12-31",
+        179228000
+      ],
+      [
+        "2023-12-31",
+        639337000
+      ],
+      [
+        "2024-12-31",
+        869845000
+      ],
+      [
+        "2025-12-31",
+        1086778000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        1164255000
+      ],
+      [
+        "2021-12-31",
+        1026093000
+      ],
+      [
+        "2022-12-31",
+        2110111000
+      ],
+      [
+        "2023-12-31",
+        2812296000
+      ],
+      [
+        "2024-12-31",
+        3135041000
+      ],
+      [
+        "2025-12-31",
+        6610914000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        11554062000
+      ],
+      [
+        "2021-12-31",
+        11344596000
+      ],
+      [
+        "2022-12-31",
+        16518262000
+      ],
+      [
+        "2023-12-31",
+        19262801000
+      ],
+      [
+        "2024-12-31",
+        22791101000
+      ],
+      [
+        "2025-12-31",
+        44918858000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        7077661000
+      ],
+      [
+        "2021-12-31",
+        6207244000
+      ],
+      [
+        "2022-12-31",
+        10499262000
+      ],
+      [
+        "2023-12-31",
+        12454546000
+      ],
+      [
+        "2024-12-31",
+        14764157000
+      ],
+      [
+        "2025-12-31",
+        33861426000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "capex": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "vorraete": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/80162.fs.en.2023.pdf",
+      "2024": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf",
+      "2025": "https://www.accton.com/download/quarterly-results-2025q4/?wpdmdl=8238&ind=8199&refresh=90667f11&filename=Accton-Financial-Reports-2025Q4-EN.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
