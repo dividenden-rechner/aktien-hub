@@ -530,7 +530,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
 
     peer_html = ""
     fin_html = diagramme_html(sym, reihen_fuer(sym)[0], prognose_fuer(sym, v, reihen_fuer(sym)[0]))
-    div_html = dividende_fuer(f)
+    div_html = "" if keine_dividende_belegt(sym) and not (v.get("dividende") or 0) > 0 else dividende_fuer(f)   # belegte Nichtzahler: kein Dividendenprofil
     if div_html:
         # Dividenden-Profil als eigene Seite: eine Ebene tiefer, daher Pfade um eine Ebene verlängern
         d_html = div_html.replace('href="../', 'href="../../').replace('src="../', 'src="../../')
@@ -620,6 +620,9 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
         h, t, d, u = firmenseite(f, peers, art, news_by_sym.get(sym_n, []), kl2, k2, f2, stand)
         os.makedirs(os.path.join(ROOT, u), exist_ok=True)
         open(os.path.join(ROOT, u, "index.html"), "w", encoding="utf-8").write(h)
+        if not (f["v"].get("dividende") or 0) > 0 and keine_dividende_belegt(f["sym"]):
+            import shutil   # Nichtzahler: altes Dividendenprofil (z. B. der schlanken Seite) entfernen
+            shutil.rmtree(os.path.join(ROOT, u, "dividende"), ignore_errors=True)
         eintraege.append((u, t, d))
     for url_d, t_d, d_d, nm_d, html_d, sym_d in DIVSEITEN:
         h1_d = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym_d, nm_d, "../../../")}<h1>{esc(nm_d)}: Dividenden-Profil</h1></div>'
