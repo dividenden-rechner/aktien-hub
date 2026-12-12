@@ -1,5 +1,5 @@
 ---
-title: "Supermarket Income REIT: Über 7 Prozent Dividende, weil jeder in den Supermarkt muss. Wie sicher ist das?"
+title: "Supermarket Income REIT: Wie sicher sind über 7 Prozent Dividendenrendite?"
 description: "Der britische REIT vermietet mehr als 130 Supermärkte an Tesco, Sainsbury's, Carrefour und Co. und zahlt rund 7,2 Prozent Dividende. Ein Vergleich mit Realty Income, Agree Realty und DEFAMA zeigt, was die Zahlen taugen und wo die Risiken liegen."
 date: 2026-12-13 00:01
 author: "Kilian Treß"
