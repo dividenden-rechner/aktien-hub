@@ -27,12 +27,12 @@ def uns(u):
     return re.sub(r'&w=\d+&h=\d+', '&w=1088&h=612', u).split('?')[0] + '?' + 'ixlib=rb-4.1.0&amp;w=1088&amp;h=612&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg'
 
 items = [
-    ("ABNEHMMARKT", "Novo hat die Pille, Lilly die Pipeline",
+    ("ABNEHMMARKT", "Das Rennen um die Abnehmpille ist offen",
      "novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day",
-     uns("https://images.unsplash.com/photo-1732690233982-1d4567384ea1"),
-     "Labor: Person in Kittel und Handschuhen an einem Gerät",
-     "Ein Jahr lang schien das Rennen entschieden: Lilly zog davon, Novo Nordisk senkte die Prognose. Nach dem Innovation Day liegen beide Aktien wieder dicht beieinander. "
-     "Der eine hat den stärksten Wirkstoff, der andere verkauft die meisten Tabletten. Wer hält die besseren Karten?"),
+     f"{B}/assets/newsletter/wegovy-foundayo-verschreibungen.jpg",
+     "Packungen der Wegovy-Pille und von Foundayo vor einem Chart der wöchentlichen Verschreibungen in den USA",
+     "Wer abnehmen will, muss sich nicht mehr spritzen. Seit diesem Jahr gibt es die Wirkstoffe auch als Tablette, und in den USA greifen Ärzte bislang meist zum Präparat von Novo Nordisk. "
+     "Eli Lilly kam später auf den Markt, gewinnt aber stetig Patienten hinzu und hat die Zulassung gerade erweitert. Ein Blick auf zwei Konzerne, die sich gegenseitig antreiben."),
     ("UNIVERSAL CORP.", "Muss der Dividendenkönig kürzen?",
      "universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler",
      f"{B}/assets/magazin/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler-foto.jpg",
