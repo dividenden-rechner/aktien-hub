@@ -16,6 +16,9 @@ image_alt: "Mann mit Basecap dampft an einer Ladentheke in einem Vape-Shop und s
 image_credit: "Foto: E-Liquids UK auf Unsplash"
 image_source: "https://unsplash.com/de/fotos/ru0zr5_RNDY?utm_source=dividenden-rechner&utm_medium=referral"
 image_lizenz: Unsplash
+youtube: "Minpl-yvHj8"
+youtube_vor: "Was bedeutet das für Dividendenanleger"
+youtube_hinweis: "Das Video zum Artikel auf unserem YouTube-Kanal"
 updated: 2026-12-12 08:00
 ---
 !!! kurz "Kurz gesagt"
