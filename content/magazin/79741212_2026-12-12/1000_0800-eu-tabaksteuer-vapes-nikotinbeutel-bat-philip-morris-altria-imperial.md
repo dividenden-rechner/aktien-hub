@@ -81,7 +81,13 @@ Im Geschäftsjahr 2025 erzielte PMI einen Umsatz von 40,6 Milliarden US-Dollar. 
 
 Zu den wichtigsten Marken gehören IQOS bei erhitztem Tabak, ZYN bei Nikotinbeuteln und VEEV bei E-Zigaretten. Genau diese Kategorien sind von der neuen EU-Regulierung betroffen. PMI hat damit zwar einen deutlichen Vorsprung beim Aufbau des neuen Geschäfts, muss aber ebenfalls kalkulieren, wie sich höhere Steuern auf Preise, Absatz und die weitere Verbreitung der Produkte auswirken.
 
-Die Zahlen zeigen zugleich, warum der Konzern an der Börse anders bewertet wird als klassische Tabakunternehmen: Ein größerer Anteil des Geschäfts kommt bereits aus rauchfreien Produkten, und PMI hat in diesem Bereich eine starke internationale Position aufgebaut.
+Philip Morris verdient besonders viel dort, wo die Reform ansetzt: in Europa. Der Konzern weist die EU nicht einzeln aus. Die Region Europa, die neben den EU-Staaten auch die Schweiz, Großbritannien, die Ukraine und Südosteuropa umfasst, erzielte 2025 einen Nettoumsatz von 17,1 Milliarden Dollar. Das sind gut 42 Prozent des Konzernumsatzes. Das Betriebsergebnis der Region lag bei 7,2 Milliarden Dollar.
+
+Zugleich ist Europa das Herz des IQOS-Geschäfts. Philip Morris lieferte dort 2025 rund 59,3 Milliarden Tabakstücke für den Erhitzer aus, ein Plus von 10,5 Prozent. Die Zigarettenlieferungen sanken um 5,5 Prozent auf 153,8 Milliarden Stück. Im vierten Quartal erreichte IQOS in Europa einen bereinigten Marktanteil von 12,0 Prozent bei erhitztem Tabak. Im dritten Quartal 2026 waren es 11,6 Prozent, ein Plus von 0,9 Prozentpunkten. Das Wachstum kam vor allem aus Deutschland, Griechenland, Spanien und Rumänien. In Polen bremst ein Verbot aromatisierter Produkte.
+
+Seit dem 1. Januar 2026 berichtet Philip Morris in den Segmenten International Smoke-Free, International Combustibles und USA. Eine eigene Europa-Zeile gibt es nicht mehr, die jüngsten Regionalzahlen stammen deshalb aus dem Geschäftsjahr 2025. Weltweit machen rauchfreie Produkte im Jahr 2026 bisher rund 42 Prozent des Umsatzes aus. Im Segment International Smoke-Free stieg der Nettoumsatz in den ersten neun Monaten um 12,3 Prozent auf 11,6 Milliarden Dollar.
+
+Die EU-Pläne treffen diesen Kern direkt: Erhitzter Tabak soll künftig mit 55 Prozent des Verkaufspreises, alternativ 240 Euro je Kilogramm oder 80 Euro je 1.000 Stück, in den gemeinsamen Rahmen fallen. Wie stark das den Absatz bremst, hängt davon ab, wie viel Philip Morris über die Preise weitergeben kann. Die Preissetzung hat bislang das Wachstum getragen. Genau dieser Spielraum entscheidet über die Margen der Region.
 
 ## Was bedeutet das für Dividendenanleger?
 
@@ -109,6 +115,9 @@ Für Dividendenanleger zählt deshalb nicht nur die Höhe der aktuellen Rendite.
 - [Bundesfinanzministerium: Steuerschätzung Oktober 2026, Tabelle 3](https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/Steuerschaetzung/2026-10-22-ergebnisse-171-steuerschaetzung-dl.pdf?__blob=publicationFile&v=2)
 - [Bundesfinanzministerium: Änderung des Tabaksteuergesetzes – Fragen und Antworten](https://www.bundesfinanzministerium.de/Content/DE/FAQ/aenderung-des-tabaksteuergesetzes.html)
 - [Deutscher Bundestag: Haushaltsberatungen zum Einzelplan Allgemeine Finanzverwaltung](https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-epl-60-1237684)
+- [Philip Morris International: Ergebnisse zum vierten Quartal und Gesamtjahr 2025 (Region Europa)](https://www.businesswire.com/news/home/20260205612890/en/Philip-Morris-International-Reports-2025-Fourth-Quarter-Full-Year-Results)
+- [Philip Morris International: Quartalsbericht 10-Q zum 30.09.2026 (neue Segmente)](https://www.sec.gov/Archives/edgar/data/0001413329/000162828026066976/pm-20260930.htm)
+- [Philip Morris International: Ergebnisse zum dritten Quartal 2026](https://finviz.com/news/405122/philip-morris-international-reports-2026-third-quarter-first-nine-months-results-and-updates-2026-full-year-adjusted-diluted-eps-forecast-for-currency-only)
 - [Philip Morris International: Geschäftsbericht 2025](https://www.pmi.com/content/dam/pmicom/global/docs/investor_relation/pmi-2025-annual-report.pdf)
 
 *Dieser Beitrag dient der Information und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr.*
