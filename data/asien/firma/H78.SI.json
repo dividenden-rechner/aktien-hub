@@ -1,0 +1,775 @@
+{
+  "n": "Hongkong Land",
+  "isin": "BMG4587L1090",
+  "land": "BM",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "USD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.hkland.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 31.12. EBIT 2024 negativ durch Fair-Value-Verluste; ab 2024 Build-to-sell als Non-trading.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        2094200000
+      ],
+      [
+        "2021-12-31",
+        2384300000
+      ],
+      [
+        "2022-12-31",
+        2244400000
+      ],
+      [
+        "2023-12-31",
+        1844300000
+      ],
+      [
+        "2024-12-31",
+        2002100000
+      ],
+      [
+        "2025-12-31",
+        1448300000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -2483400000
+      ],
+      [
+        "2021-12-31",
+        -429500000
+      ],
+      [
+        "2022-12-31",
+        286700000
+      ],
+      [
+        "2023-12-31",
+        -512600000
+      ],
+      [
+        "2024-12-31",
+        -1311700000
+      ],
+      [
+        "2025-12-31",
+        892700000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -2647400000
+      ],
+      [
+        "2021-12-31",
+        -349200000
+      ],
+      [
+        "2022-12-31",
+        202700000
+      ],
+      [
+        "2023-12-31",
+        -582300000
+      ],
+      [
+        "2024-12-31",
+        -1384900000
+      ],
+      [
+        "2025-12-31",
+        1263400000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        981100000
+      ],
+      [
+        "2021-12-31",
+        528600000
+      ],
+      [
+        "2022-12-31",
+        858300000
+      ],
+      [
+        "2023-12-31",
+        701600000
+      ],
+      [
+        "2024-12-31",
+        670600000
+      ],
+      [
+        "2025-12-31",
+        584400000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        129100000
+      ],
+      [
+        "2021-12-31",
+        98900000
+      ],
+      [
+        "2022-12-31",
+        94600000
+      ],
+      [
+        "2023-12-31",
+        85300000
+      ],
+      [
+        "2024-12-31",
+        78500000
+      ],
+      [
+        "2025-12-31",
+        164200000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        35709100000
+      ],
+      [
+        "2021-12-31",
+        34583800000
+      ],
+      [
+        "2022-12-31",
+        33303400000
+      ],
+      [
+        "2023-12-31",
+        31965400000
+      ],
+      [
+        "2024-12-31",
+        29940100000
+      ],
+      [
+        "2025-12-31",
+        30798400000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        1990400000
+      ],
+      [
+        "2021-12-31",
+        1476100000
+      ],
+      [
+        "2022-12-31",
+        1173400000
+      ],
+      [
+        "2023-12-31",
+        1195600000
+      ],
+      [
+        "2024-12-31",
+        1067200000
+      ],
+      [
+        "2025-12-31",
+        2564100000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        6564900000
+      ],
+      [
+        "2021-12-31",
+        6583200000
+      ],
+      [
+        "2022-12-31",
+        6990500000
+      ],
+      [
+        "2023-12-31",
+        6566900000
+      ],
+      [
+        "2024-12-31",
+        6165300000
+      ],
+      [
+        "2025-12-31",
+        6141700000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        513500000
+      ],
+      [
+        "2021-12-31",
+        505500000
+      ],
+      [
+        "2022-12-31",
+        489900000
+      ],
+      [
+        "2023-12-31",
+        485500000
+      ],
+      [
+        "2024-12-31",
+        507500000
+      ],
+      [
+        "2025-12-31",
+        496500000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        2333900000
+      ],
+      [
+        "2021-12-31",
+        2297500000
+      ],
+      [
+        "2022-12-31",
+        2227000000
+      ],
+      [
+        "2023-12-31",
+        2206600000
+      ],
+      [
+        "2024-12-31",
+        2206600000
+      ],
+      [
+        "2025-12-31",
+        2158900000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -1.1343
+      ],
+      [
+        "2021-12-31",
+        -0.15
+      ],
+      [
+        "2022-12-31",
+        0.0899
+      ],
+      [
+        "2023-12-31",
+        -0.2629
+      ],
+      [
+        "2024-12-31",
+        -0.6276
+      ],
+      [
+        "2025-12-31",
+        0.5785
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.22
+      ],
+      [
+        "2021-12-31",
+        0.22
+      ],
+      [
+        "2022-12-31",
+        0.22
+      ],
+      [
+        "2023-12-31",
+        0.22
+      ],
+      [
+        "2024-12-31",
+        0.23
+      ],
+      [
+        "2025-12-31",
+        0.23
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        191900000
+      ],
+      [
+        "2022-12-31",
+        352300000
+      ],
+      [
+        "2023-12-31",
+        83200000
+      ],
+      [
+        "2025-12-31",
+        279300000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        44261800000
+      ],
+      [
+        "2021-12-31",
+        43862600000
+      ],
+      [
+        "2022-12-31",
+        42596800000
+      ],
+      [
+        "2023-12-31",
+        40767900000
+      ],
+      [
+        "2024-12-31",
+        39052400000
+      ],
+      [
+        "2025-12-31",
+        40057400000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        5041500000
+      ],
+      [
+        "2021-12-31",
+        5507700000
+      ],
+      [
+        "2022-12-31",
+        4686000000
+      ],
+      [
+        "2023-12-31",
+        4556200000
+      ],
+      [
+        "2024-12-31",
+        3872800000
+      ],
+      [
+        "2025-12-31",
+        6795700000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        1948800000
+      ],
+      [
+        "2021-12-31",
+        2970500000
+      ],
+      [
+        "2022-12-31",
+        2910700000
+      ],
+      [
+        "2023-12-31",
+        2926100000
+      ],
+      [
+        "2024-12-31",
+        2359700000
+      ],
+      [
+        "2025-12-31",
+        1014500000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        2414500000
+      ],
+      [
+        "2021-12-31",
+        3262800000
+      ],
+      [
+        "2022-12-31",
+        2415000000
+      ],
+      [
+        "2023-12-31",
+        2677300000
+      ],
+      [
+        "2024-12-31",
+        2576500000
+      ],
+      [
+        "2025-12-31",
+        1834800000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        8523300000
+      ],
+      [
+        "2021-12-31",
+        9244400000
+      ],
+      [
+        "2022-12-31",
+        9267900000
+      ],
+      [
+        "2023-12-31",
+        8780500000
+      ],
+      [
+        "2024-12-31",
+        9083900000
+      ],
+      [
+        "2025-12-31",
+        9224200000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        15300000
+      ],
+      [
+        "2021-12-31",
+        16300000
+      ],
+      [
+        "2022-12-31",
+        17500000
+      ],
+      [
+        "2023-12-31",
+        16500000
+      ],
+      [
+        "2024-12-31",
+        12700000
+      ],
+      [
+        "2025-12-31",
+        14100000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        194900000
+      ],
+      [
+        "2021-12-31",
+        222200000
+      ],
+      [
+        "2022-12-31",
+        234900000
+      ],
+      [
+        "2023-12-31",
+        265900000
+      ],
+      [
+        "2024-12-31",
+        245000000
+      ],
+      [
+        "2025-12-31",
+        217600000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        79000000
+      ],
+      [
+        "2021-12-31",
+        67000000
+      ],
+      [
+        "2022-12-31",
+        66800000
+      ],
+      [
+        "2023-12-31",
+        81500000
+      ],
+      [
+        "2024-12-31",
+        78800000
+      ],
+      [
+        "2025-12-31",
+        54600000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        144600000
+      ],
+      [
+        "2021-12-31",
+        195600000
+      ],
+      [
+        "2022-12-31",
+        123800000
+      ],
+      [
+        "2023-12-31",
+        132800000
+      ],
+      [
+        "2024-12-31",
+        152100000
+      ],
+      [
+        "2025-12-31",
+        173100000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        1111600000
+      ],
+      [
+        "2021-12-31",
+        1100400000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2021": "https://links.sgx.com/FileOpen/HKLH%20-%20Annual%20Report%202021%20Locked.ashx?App=Announcement&FileID=710625",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/KFDA48QQZ0PMQS1H/795517_HKLH%20AR2023%20locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "vorraete": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/ZQYFLT4DC3YZPEYB/882529_HKLH_ar2025_locked.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf",
+      "2021": "https://www.bsx.com/CompanyDocuments/131/HKLH%20-%202021%20Preliminary%20Announcement%20of%20Results.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

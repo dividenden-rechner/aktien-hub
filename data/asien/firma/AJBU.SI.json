@@ -1,0 +1,834 @@
+{
+  "n": "Keppel DC REIT",
+  "isin": "SG1AF6000009",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.keppeldcreit.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        265571000
+      ],
+      [
+        "2021-12-31",
+        271065000
+      ],
+      [
+        "2022-12-31",
+        277322000
+      ],
+      [
+        "2023-12-31",
+        281207000
+      ],
+      [
+        "2024-12-31",
+        310287000
+      ],
+      [
+        "2025-12-31",
+        441362000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        191035000
+      ],
+      [
+        "2021-12-31",
+        371406000
+      ],
+      [
+        "2022-12-31",
+        286986000
+      ],
+      [
+        "2023-12-31",
+        175367000
+      ],
+      [
+        "2024-12-31",
+        376929000
+      ],
+      [
+        "2025-12-31",
+        506351000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        168152000
+      ],
+      [
+        "2021-12-31",
+        313656000
+      ],
+      [
+        "2022-12-31",
+        230905000
+      ],
+      [
+        "2023-12-31",
+        118530000
+      ],
+      [
+        "2024-12-31",
+        300669000
+      ],
+      [
+        "2025-12-31",
+        427820000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        234984000
+      ],
+      [
+        "2021-12-31",
+        191501000
+      ],
+      [
+        "2022-12-31",
+        218291000
+      ],
+      [
+        "2023-12-31",
+        210784000
+      ],
+      [
+        "2024-12-31",
+        223735000
+      ],
+      [
+        "2025-12-31",
+        262829000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        83021000
+      ],
+      [
+        "2021-12-31",
+        112741000
+      ],
+      [
+        "2022-12-31",
+        48091000
+      ],
+      [
+        "2023-12-31",
+        26436000
+      ],
+      [
+        "2024-12-31",
+        57918000
+      ],
+      [
+        "2025-12-31",
+        42224000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        1944652000
+      ],
+      [
+        "2021-12-31",
+        2293247000
+      ],
+      [
+        "2022-12-31",
+        2414118000
+      ],
+      [
+        "2023-12-31",
+        2310980000
+      ],
+      [
+        "2024-12-31",
+        3372016000
+      ],
+      [
+        "2025-12-31",
+        4168455000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        244387000
+      ],
+      [
+        "2021-12-31",
+        195941000
+      ],
+      [
+        "2022-12-31",
+        190399000
+      ],
+      [
+        "2023-12-31",
+        149733000
+      ],
+      [
+        "2024-12-31",
+        316691000
+      ],
+      [
+        "2025-12-31",
+        351869000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        1163765000
+      ],
+      [
+        "2021-12-31",
+        1287166000
+      ],
+      [
+        "2022-12-31",
+        1462487000
+      ],
+      [
+        "2023-12-31",
+        1467788000
+      ],
+      [
+        "2024-12-31",
+        1680265000
+      ],
+      [
+        "2025-12-31",
+        2368902000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        149757000
+      ],
+      [
+        "2021-12-31",
+        168995000
+      ],
+      [
+        "2022-12-31",
+        175543000
+      ],
+      [
+        "2023-12-31",
+        161522000
+      ],
+      [
+        "2024-12-31",
+        208780000
+      ],
+      [
+        "2025-12-31",
+        253372000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        1633121000
+      ],
+      [
+        "2021-12-31",
+        1715512000
+      ],
+      [
+        "2022-12-31",
+        1718650000
+      ],
+      [
+        "2023-12-31",
+        1721430000
+      ],
+      [
+        "2024-12-31",
+        2209075000
+      ],
+      [
+        "2025-12-31",
+        2440733000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        0.103
+      ],
+      [
+        "2021-12-31",
+        0.1887
+      ],
+      [
+        "2022-12-31",
+        0.1344
+      ],
+      [
+        "2023-12-31",
+        0.0689
+      ],
+      [
+        "2024-12-31",
+        0.1709
+      ],
+      [
+        "2025-12-31",
+        0.1871
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.0917
+      ],
+      [
+        "2021-12-31",
+        0.09851
+      ],
+      [
+        "2022-12-31",
+        0.10214
+      ],
+      [
+        "2023-12-31",
+        0.09383
+      ],
+      [
+        "2024-12-31",
+        0.09451
+      ],
+      [
+        "2025-12-31",
+        0.10381
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        3349828000
+      ],
+      [
+        "2021-12-31",
+        3780150000
+      ],
+      [
+        "2022-12-31",
+        4107663000
+      ],
+      [
+        "2023-12-31",
+        4006551000
+      ],
+      [
+        "2024-12-31",
+        5543233000
+      ],
+      [
+        "2025-12-31",
+        6881182000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        304561000
+      ],
+      [
+        "2021-12-31",
+        262188000
+      ],
+      [
+        "2022-12-31",
+        262606000
+      ],
+      [
+        "2023-12-31",
+        209432000
+      ],
+      [
+        "2024-12-31",
+        431208000
+      ],
+      [
+        "2025-12-31",
+        556503000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        233618000
+      ],
+      [
+        "2021-12-31",
+        220609000
+      ],
+      [
+        "2022-12-31",
+        244640000
+      ],
+      [
+        "2023-12-31",
+        148614000
+      ],
+      [
+        "2024-12-31",
+        386757000
+      ],
+      [
+        "2025-12-31",
+        458409000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        1367586000
+      ],
+      [
+        "2021-12-31",
+        1444474000
+      ],
+      [
+        "2022-12-31",
+        1650745000
+      ],
+      [
+        "2023-12-31",
+        1652590000
+      ],
+      [
+        "2024-12-31",
+        2116285000
+      ],
+      [
+        "2025-12-31",
+        2651066000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        5626000
+      ],
+      [
+        "2021-12-31",
+        2723000
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        18730000
+      ],
+      [
+        "2021-12-31",
+        21215000
+      ],
+      [
+        "2022-12-31",
+        31072000
+      ],
+      [
+        "2023-12-31",
+        48518000
+      ],
+      [
+        "2024-12-31",
+        51509000
+      ],
+      [
+        "2025-12-31",
+        48943000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        445000
+      ],
+      [
+        "2021-12-31",
+        558000
+      ],
+      [
+        "2022-12-31",
+        9254000
+      ],
+      [
+        "2023-12-31",
+        10929000
+      ],
+      [
+        "2024-12-31",
+        15390000
+      ],
+      [
+        "2025-12-31",
+        15311000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        21022000
+      ],
+      [
+        "2021-12-31",
+        29176000
+      ],
+      [
+        "2022-12-31",
+        30994000
+      ],
+      [
+        "2023-12-31",
+        15574000
+      ],
+      [
+        "2024-12-31",
+        26832000
+      ],
+      [
+        "2025-12-31",
+        38037000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        244166000
+      ],
+      [
+        "2021-12-31",
+        248154000
+      ],
+      [
+        "2022-12-31",
+        252545000
+      ],
+      [
+        "2023-12-31",
+        244951000
+      ],
+      [
+        "2024-12-31",
+        260286000
+      ],
+      [
+        "2025-12-31",
+        383260000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-12-31",
+        156915000
+      ],
+      [
+        "2021-12-31",
+        171606000
+      ],
+      [
+        "2022-12-31",
+        184872000
+      ],
+      [
+        "2023-12-31",
+        167718000
+      ],
+      [
+        "2024-12-31",
+        172733000
+      ],
+      [
+        "2025-12-31",
+        268051000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-12-31",
+        0.0917
+      ],
+      [
+        "2021-12-31",
+        0.09851
+      ],
+      [
+        "2022-12-31",
+        0.10214
+      ],
+      [
+        "2023-12-31",
+        0.09383
+      ],
+      [
+        "2024-12-31",
+        0.09451
+      ],
+      [
+        "2025-12-31",
+        0.10381
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2021": "https://links.sgx.com/FileOpen/KDCR_AR2021_full%20report.ashx?App=Announcement&FileID=708723",
+      "2022": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2023": "https://www.keppeldcreit.com/en/file/investor-relations/publications/annual-report/kdcr-ar-2023.pdf",
+      "2024": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf",
+      "2025": "https://wpcms.keppel.com/wm/cms-site/kpl/file/media/2026/Apr/07-apr-kdcreit/keppel-dc-reit-ar2025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

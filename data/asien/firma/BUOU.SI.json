@@ -1,0 +1,834 @@
+{
+  "n": "Frasers Logistics & Commercial Trust",
+  "isin": "SG1CI9000006",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-09-30",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://flct.frasersproperty.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 30.09. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-09-30",
+        332029000
+      ],
+      [
+        "2021-09-30",
+        469328000
+      ],
+      [
+        "2022-09-30",
+        450187000
+      ],
+      [
+        "2023-09-30",
+        420782000
+      ],
+      [
+        "2024-09-30",
+        446674000
+      ],
+      [
+        "2025-09-30",
+        471486000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-09-30",
+        571369000
+      ],
+      [
+        "2021-09-30",
+        925418000
+      ],
+      [
+        "2022-09-30",
+        898877000
+      ],
+      [
+        "2023-09-30",
+        -66779000
+      ],
+      [
+        "2024-09-30",
+        238087000
+      ],
+      [
+        "2025-09-30",
+        330333000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-09-30",
+        454722000
+      ],
+      [
+        "2021-09-30",
+        731106000
+      ],
+      [
+        "2022-09-30",
+        728645000
+      ],
+      [
+        "2023-09-30",
+        -103034000
+      ],
+      [
+        "2024-09-30",
+        147525000
+      ],
+      [
+        "2025-09-30",
+        205073000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-09-30",
+        214860000
+      ],
+      [
+        "2021-09-30",
+        301815000
+      ],
+      [
+        "2022-09-30",
+        306945000
+      ],
+      [
+        "2023-09-30",
+        302255000
+      ],
+      [
+        "2024-09-30",
+        311372000
+      ],
+      [
+        "2025-09-30",
+        302264000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-09-30",
+        13079000
+      ],
+      [
+        "2021-09-30",
+        28886000
+      ],
+      [
+        "2022-09-30",
+        127619000
+      ],
+      [
+        "2023-09-30",
+        161270000
+      ],
+      [
+        "2024-09-30",
+        88209000
+      ],
+      [
+        "2025-09-30",
+        50577000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-09-30",
+        3770460000
+      ],
+      [
+        "2021-09-30",
+        4574641000
+      ],
+      [
+        "2022-09-30",
+        4838844000
+      ],
+      [
+        "2023-09-30",
+        4379701000
+      ],
+      [
+        "2024-09-30",
+        4269537000
+      ],
+      [
+        "2025-09-30",
+        4174585000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-09-30",
+        168652000
+      ],
+      [
+        "2021-09-30",
+        140367000
+      ],
+      [
+        "2022-09-30",
+        220728000
+      ],
+      [
+        "2023-09-30",
+        152737000
+      ],
+      [
+        "2024-09-30",
+        133571000
+      ],
+      [
+        "2025-09-30",
+        299104000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-09-30",
+        2445883000
+      ],
+      [
+        "2021-09-30",
+        2523321000
+      ],
+      [
+        "2022-09-30",
+        1972560000
+      ],
+      [
+        "2023-09-30",
+        2033480000
+      ],
+      [
+        "2024-09-30",
+        2279585000
+      ],
+      [
+        "2025-09-30",
+        2506765000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-09-30",
+        201080000
+      ],
+      [
+        "2021-09-30",
+        270075000
+      ],
+      [
+        "2022-09-30",
+        281753000
+      ],
+      [
+        "2023-09-30",
+        262339000
+      ],
+      [
+        "2024-09-30",
+        255515000
+      ],
+      [
+        "2025-09-30",
+        224654000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-09-30",
+        3424069000
+      ],
+      [
+        "2021-09-30",
+        3686126000
+      ],
+      [
+        "2022-09-30",
+        3711605000
+      ],
+      [
+        "2023-09-30",
+        3744537000
+      ],
+      [
+        "2024-09-30",
+        3762202000
+      ],
+      [
+        "2025-09-30",
+        3790771000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-09-30",
+        0.1646
+      ],
+      [
+        "2021-09-30",
+        0.2084
+      ],
+      [
+        "2022-09-30",
+        0.1974
+      ],
+      [
+        "2023-09-30",
+        -0.0277
+      ],
+      [
+        "2024-09-30",
+        0.0393
+      ],
+      [
+        "2025-09-30",
+        0.0544
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-09-30",
+        0.0712
+      ],
+      [
+        "2021-09-30",
+        0.0768
+      ],
+      [
+        "2022-09-30",
+        0.0762
+      ],
+      [
+        "2023-09-30",
+        0.0704
+      ],
+      [
+        "2024-09-30",
+        0.068
+      ],
+      [
+        "2025-09-30",
+        0.0595
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-09-30",
+        6734647000
+      ],
+      [
+        "2021-09-30",
+        7680178000
+      ],
+      [
+        "2022-09-30",
+        7409713000
+      ],
+      [
+        "2023-09-30",
+        6937659000
+      ],
+      [
+        "2024-09-30",
+        7136884000
+      ],
+      [
+        "2025-09-30",
+        7340358000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-09-30",
+        348225000
+      ],
+      [
+        "2021-09-30",
+        181232000
+      ],
+      [
+        "2022-09-30",
+        312590000
+      ],
+      [
+        "2023-09-30",
+        208229000
+      ],
+      [
+        "2024-09-30",
+        178206000
+      ],
+      [
+        "2025-09-30",
+        345484000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-09-30",
+        784950000
+      ],
+      [
+        "2021-09-30",
+        360681000
+      ],
+      [
+        "2022-09-30",
+        279442000
+      ],
+      [
+        "2023-09-30",
+        609234000
+      ],
+      [
+        "2024-09-30",
+        668141000
+      ],
+      [
+        "2025-09-30",
+        608649000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-09-30",
+        2927970000
+      ],
+      [
+        "2021-09-30",
+        3060723000
+      ],
+      [
+        "2022-09-30",
+        2521549000
+      ],
+      [
+        "2023-09-30",
+        2512621000
+      ],
+      [
+        "2024-09-30",
+        2814788000
+      ],
+      [
+        "2025-09-30",
+        3071974000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-09-30",
+        40000
+      ],
+      [
+        "2021-09-30",
+        73000
+      ],
+      [
+        "2022-09-30",
+        61000
+      ],
+      [
+        "2023-09-30",
+        57000
+      ],
+      [
+        "2024-09-30",
+        57000
+      ],
+      [
+        "2025-09-30",
+        21000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-09-30",
+        41169000
+      ],
+      [
+        "2021-09-30",
+        45687000
+      ],
+      [
+        "2022-09-30",
+        41595000
+      ],
+      [
+        "2023-09-30",
+        46763000
+      ],
+      [
+        "2024-09-30",
+        65658000
+      ],
+      [
+        "2025-09-30",
+        83000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-09-30",
+        277000
+      ],
+      [
+        "2021-09-30",
+        924000
+      ],
+      [
+        "2022-09-30",
+        727000
+      ],
+      [
+        "2023-09-30",
+        1620000
+      ],
+      [
+        "2024-09-30",
+        1948000
+      ],
+      [
+        "2025-09-30",
+        1081000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-09-30",
+        71719000
+      ],
+      [
+        "2021-09-30",
+        140897000
+      ],
+      [
+        "2022-09-30",
+        119268000
+      ],
+      [
+        "2023-09-30",
+        -6581000
+      ],
+      [
+        "2024-09-30",
+        23700000
+      ],
+      [
+        "2025-09-30",
+        36013000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-09-30",
+        571409000
+      ],
+      [
+        "2021-09-30",
+        925491000
+      ],
+      [
+        "2022-09-30",
+        898938000
+      ],
+      [
+        "2023-09-30",
+        -66722000
+      ],
+      [
+        "2024-09-30",
+        238144000
+      ],
+      [
+        "2025-09-30",
+        330354000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-09-30",
+        238540000
+      ],
+      [
+        "2021-09-30",
+        318790000
+      ],
+      [
+        "2022-09-30",
+        303375000
+      ],
+      [
+        "2023-09-30",
+        275318000
+      ],
+      [
+        "2024-09-30",
+        279019000
+      ],
+      [
+        "2025-09-30",
+        295366000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-09-30",
+        201080000
+      ],
+      [
+        "2021-09-30",
+        270075000
+      ],
+      [
+        "2022-09-30",
+        281753000
+      ],
+      [
+        "2023-09-30",
+        262339000
+      ],
+      [
+        "2024-09-30",
+        255515000
+      ],
+      [
+        "2025-09-30",
+        224654000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-09-30",
+        0.0712
+      ],
+      [
+        "2021-09-30",
+        0.0768
+      ],
+      [
+        "2022-09-30",
+        0.0762
+      ],
+      [
+        "2023-09-30",
+        0.0704
+      ],
+      [
+        "2024-09-30",
+        0.068
+      ],
+      [
+        "2025-09-30",
+        0.0595
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/THN4C319HQK3XCQK/695348_FLCT_Annual%20Report%20FY2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CCL33QRUTX2KVYQV/781334_FLCT_Annual_Report_2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/531D1L1A4ZGIBBAO/870400_FLCT%20-%20Annual%20Report%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

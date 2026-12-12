@@ -1,0 +1,557 @@
+{
+  "n": "Singapore Exchange",
+  "isin": "SG1J26887955",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.sgx.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 30.06. Umsatz = Operating revenue, EBIT = Ergebnis vor Steuern (teils Banken-Mapping); keine Borrowings.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        1052700000
+      ],
+      [
+        "2021-06-30",
+        1056000000
+      ],
+      [
+        "2022-06-30",
+        1030000000
+      ],
+      [
+        "2023-06-30",
+        1121000000
+      ],
+      [
+        "2024-06-30",
+        1162000000
+      ],
+      [
+        "2025-06-30",
+        1298200000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        565800000
+      ],
+      [
+        "2021-06-30",
+        530700000
+      ],
+      [
+        "2022-06-30",
+        537000000
+      ],
+      [
+        "2023-06-30",
+        590000000
+      ],
+      [
+        "2024-06-30",
+        606000000
+      ],
+      [
+        "2025-06-30",
+        742800000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        471800000
+      ],
+      [
+        "2021-06-30",
+        445400000
+      ],
+      [
+        "2022-06-30",
+        451000000
+      ],
+      [
+        "2023-06-30",
+        571000000
+      ],
+      [
+        "2024-06-30",
+        598000000
+      ],
+      [
+        "2025-06-30",
+        648100000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2022-06-30",
+        584000000
+      ],
+      [
+        "2023-06-30",
+        447000000
+      ],
+      [
+        "2024-06-30",
+        616000000
+      ],
+      [
+        "2025-06-30",
+        841700000
+      ]
+    ],
+    "capex": [
+      [
+        "2021-06-30",
+        51100000
+      ],
+      [
+        "2025-06-30",
+        68100000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2022-06-30",
+        1549000000
+      ],
+      [
+        "2023-06-30",
+        1704000000
+      ],
+      [
+        "2024-06-30",
+        1961000000
+      ],
+      [
+        "2025-06-30",
+        2200000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2022-06-30",
+        752000000
+      ],
+      [
+        "2023-06-30",
+        777000000
+      ],
+      [
+        "2024-06-30",
+        796000000
+      ],
+      [
+        "2025-06-30",
+        919300000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        0
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        0
+      ],
+      [
+        "2024-06-30",
+        0
+      ],
+      [
+        "2025-06-30",
+        0
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        326000000
+      ],
+      [
+        "2021-06-30",
+        342100000
+      ],
+      [
+        "2022-06-30",
+        341800000
+      ],
+      [
+        "2023-06-30",
+        347100000
+      ],
+      [
+        "2024-06-30",
+        368800000
+      ],
+      [
+        "2025-06-30",
+        400900000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        1069000000
+      ],
+      [
+        "2021-06-30",
+        1069000000
+      ],
+      [
+        "2022-06-30",
+        1068000000
+      ],
+      [
+        "2023-06-30",
+        1068000000
+      ],
+      [
+        "2024-06-30",
+        1069000000
+      ],
+      [
+        "2025-06-30",
+        1069000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        0.441
+      ],
+      [
+        "2021-06-30",
+        0.416
+      ],
+      [
+        "2022-06-30",
+        0.422
+      ],
+      [
+        "2023-06-30",
+        0.534
+      ],
+      [
+        "2024-06-30",
+        0.559
+      ],
+      [
+        "2025-06-30",
+        0.606
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        0.305
+      ],
+      [
+        "2021-06-30",
+        0.32
+      ],
+      [
+        "2022-06-30",
+        0.32
+      ],
+      [
+        "2023-06-30",
+        0.325
+      ],
+      [
+        "2024-06-30",
+        0.345
+      ],
+      [
+        "2025-06-30",
+        0.375
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2025-06-30",
+        26300000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2022-06-30",
+        3848000000
+      ],
+      [
+        "2023-06-30",
+        3781000000
+      ],
+      [
+        "2024-06-30",
+        3985000000
+      ],
+      [
+        "2025-06-30",
+        4144000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2022-06-30",
+        2299000000
+      ],
+      [
+        "2023-06-30",
+        2078000000
+      ],
+      [
+        "2024-06-30",
+        2024000000
+      ],
+      [
+        "2025-06-30",
+        1944000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        89900000
+      ],
+      [
+        "2021-06-30",
+        94500000
+      ],
+      [
+        "2022-06-30",
+        97000000
+      ],
+      [
+        "2023-06-30",
+        98000000
+      ],
+      [
+        "2024-06-30",
+        96000000
+      ],
+      [
+        "2025-06-30",
+        84900000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2025-06-30",
+        17300000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2025-06-30",
+        37100000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        99000000
+      ],
+      [
+        "2021-06-30",
+        90700000
+      ],
+      [
+        "2025-06-30",
+        137800000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        655700000
+      ],
+      [
+        "2021-06-30",
+        625200000
+      ],
+      [
+        "2022-06-30",
+        634000000
+      ],
+      [
+        "2023-06-30",
+        688000000
+      ],
+      [
+        "2024-06-30",
+        702000000
+      ],
+      [
+        "2025-06-30",
+        827800000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-06-30",
+        659700000
+      ],
+      [
+        "2021-06-30",
+        623900000
+      ],
+      [
+        "2025-06-30",
+        832000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "operativer_cf": {
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "capex": {
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "eigenkapital": {
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "liquide_mittel": {
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/86V4OIX4V4KIR38A/625696_SGXNet_FY2020.pdf",
+      "2021": "https://links.sgx.com/FileOpen/1.%20SGX%20reports%20FY2021%20net%20profit%20of%20S$447%20million.ashx?App=Announcement&FileID=677393",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/ZKUWAQNHJ1GIMNTH/769568_3.%20FY2023%20SGX%20Group%20financial%20results.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GTCOCBFOZQZKF1MR/814673_1.%20SGX%20Group%20reports%20FY2024%20net%20profit%20of%20S%24525.9%20million.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "aktienrueckkauf": {
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "bilanzsumme": {
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "verbindlichkeiten": {
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "zinsaufwand": {
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "zinsertrag": {
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/3P89U7PMS3FBQJWK/905317_2026%20SGX%20Annual%20Report.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

@@ -1,0 +1,800 @@
+{
+  "n": "CapitaLand Ascendas REIT",
+  "isin": "SG1M77906915",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://investor.capitaland-ascendasreit.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        1049460000
+      ],
+      [
+        "2021-12-31",
+        1226525000
+      ],
+      [
+        "2022-12-31",
+        1352686000
+      ],
+      [
+        "2023-12-31",
+        1479778000
+      ],
+      [
+        "2024-12-31",
+        1523046000
+      ],
+      [
+        "2025-12-31",
+        1538574000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        653725000
+      ],
+      [
+        "2021-12-31",
+        1202391000
+      ],
+      [
+        "2022-12-31",
+        1032539000
+      ],
+      [
+        "2023-12-31",
+        418617000
+      ],
+      [
+        "2024-12-31",
+        1017511000
+      ],
+      [
+        "2025-12-31",
+        1113298000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        441936000
+      ],
+      [
+        "2021-12-31",
+        948039000
+      ],
+      [
+        "2022-12-31",
+        751386000
+      ],
+      [
+        "2023-12-31",
+        159274000
+      ],
+      [
+        "2024-12-31",
+        755082000
+      ],
+      [
+        "2025-12-31",
+        769696000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        729480000
+      ],
+      [
+        "2021-12-31",
+        726761000
+      ],
+      [
+        "2022-12-31",
+        1017925000
+      ],
+      [
+        "2023-12-31",
+        956282000
+      ],
+      [
+        "2024-12-31",
+        947832000
+      ],
+      [
+        "2025-12-31",
+        1068870000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        245537000
+      ],
+      [
+        "2021-12-31",
+        273526000
+      ],
+      [
+        "2022-12-31",
+        192454000
+      ],
+      [
+        "2023-12-31",
+        188072000
+      ],
+      [
+        "2024-12-31",
+        215192000
+      ],
+      [
+        "2025-12-31",
+        353182000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        8891615000
+      ],
+      [
+        "2021-12-31",
+        9978230000
+      ],
+      [
+        "2022-12-31",
+        9967684000
+      ],
+      [
+        "2023-12-31",
+        9911129000
+      ],
+      [
+        "2024-12-31",
+        10008906000
+      ],
+      [
+        "2025-12-31",
+        10550108000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        277979000
+      ],
+      [
+        "2021-12-31",
+        368549000
+      ],
+      [
+        "2022-12-31",
+        217018000
+      ],
+      [
+        "2023-12-31",
+        221579000
+      ],
+      [
+        "2024-12-31",
+        167741000
+      ],
+      [
+        "2025-12-31",
+        209444000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        4681964000
+      ],
+      [
+        "2021-12-31",
+        6084348000
+      ],
+      [
+        "2022-12-31",
+        6141993000
+      ],
+      [
+        "2023-12-31",
+        6520882000
+      ],
+      [
+        "2024-12-31",
+        6524812000
+      ],
+      [
+        "2025-12-31",
+        7320228000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        590581000
+      ],
+      [
+        "2021-12-31",
+        640520000
+      ],
+      [
+        "2022-12-31",
+        664146000
+      ],
+      [
+        "2023-12-31",
+        666071000
+      ],
+      [
+        "2024-12-31",
+        669067000
+      ],
+      [
+        "2025-12-31",
+        692023000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        4020843000
+      ],
+      [
+        "2021-12-31",
+        4197930000
+      ],
+      [
+        "2022-12-31",
+        4203991000
+      ],
+      [
+        "2023-12-31",
+        4393607000
+      ],
+      [
+        "2024-12-31",
+        4400309000
+      ],
+      [
+        "2025-12-31",
+        4611952000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        0.12055
+      ],
+      [
+        "2021-12-31",
+        0.22968
+      ],
+      [
+        "2022-12-31",
+        0.17891
+      ],
+      [
+        "2023-12-31",
+        0.0369
+      ],
+      [
+        "2024-12-31",
+        0.17178
+      ],
+      [
+        "2025-12-31",
+        0.16951
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.14688
+      ],
+      [
+        "2021-12-31",
+        0.15258
+      ],
+      [
+        "2022-12-31",
+        0.15798
+      ],
+      [
+        "2023-12-31",
+        0.1516
+      ],
+      [
+        "2024-12-31",
+        0.15205
+      ],
+      [
+        "2025-12-31",
+        0.15005
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        15123219000
+      ],
+      [
+        "2021-12-31",
+        17730491000
+      ],
+      [
+        "2022-12-31",
+        17875989000
+      ],
+      [
+        "2023-12-31",
+        18273663000
+      ],
+      [
+        "2024-12-31",
+        18269010000
+      ],
+      [
+        "2025-12-31",
+        19794388000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        352927000
+      ],
+      [
+        "2021-12-31",
+        455621000
+      ],
+      [
+        "2022-12-31",
+        362554000
+      ],
+      [
+        "2023-12-31",
+        377195000
+      ],
+      [
+        "2024-12-31",
+        350213000
+      ],
+      [
+        "2025-12-31",
+        386092000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        843066000
+      ],
+      [
+        "2021-12-31",
+        1771326000
+      ],
+      [
+        "2022-12-31",
+        1301852000
+      ],
+      [
+        "2023-12-31",
+        1632577000
+      ],
+      [
+        "2024-12-31",
+        1520504000
+      ],
+      [
+        "2025-12-31",
+        2394424000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        5932666000
+      ],
+      [
+        "2021-12-31",
+        7453323000
+      ],
+      [
+        "2022-12-31",
+        7609367000
+      ],
+      [
+        "2023-12-31",
+        8063596000
+      ],
+      [
+        "2024-12-31",
+        7960495000
+      ],
+      [
+        "2025-12-31",
+        8940082000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        159489000
+      ],
+      [
+        "2021-12-31",
+        158880000
+      ],
+      [
+        "2022-12-31",
+        187762000
+      ],
+      [
+        "2023-12-31",
+        256665000
+      ],
+      [
+        "2024-12-31",
+        271265000
+      ],
+      [
+        "2025-12-31",
+        277812000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        37158000
+      ],
+      [
+        "2021-12-31",
+        86472000
+      ],
+      [
+        "2022-12-31",
+        84391000
+      ],
+      [
+        "2023-12-31",
+        -6322000
+      ],
+      [
+        "2024-12-31",
+        -17861000
+      ],
+      [
+        "2025-12-31",
+        55770000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        776246000
+      ],
+      [
+        "2021-12-31",
+        920750000
+      ],
+      [
+        "2022-12-31",
+        968753000
+      ],
+      [
+        "2023-12-31",
+        1023151000
+      ],
+      [
+        "2024-12-31",
+        1049925000
+      ],
+      [
+        "2025-12-31",
+        1067560000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-12-31",
+        538428000
+      ],
+      [
+        "2021-12-31",
+        629981000
+      ],
+      [
+        "2022-12-31",
+        663901000
+      ],
+      [
+        "2023-12-31",
+        654382000
+      ],
+      [
+        "2024-12-31",
+        668833000
+      ],
+      [
+        "2025-12-31",
+        678268000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-12-31",
+        0.14688
+      ],
+      [
+        "2021-12-31",
+        0.15258
+      ],
+      [
+        "2022-12-31",
+        0.15798
+      ],
+      [
+        "2023-12-31",
+        0.1516
+      ],
+      [
+        "2024-12-31",
+        0.15205
+      ],
+      [
+        "2025-12-31",
+        0.15005
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/XL9PQ1EL65OP1UPZ/701315_2_Ascendas%20Reit%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/CTPT51VRNUYT400D/794056_1.%20CapitaLand%20Ascendas%20REIT%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/VLMUR6L61OAEVKHB/881419_CLAR%20-%20AR%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

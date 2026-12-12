@@ -1,0 +1,726 @@
+{
+  "n": "CapitaLand Investment",
+  "isin": "SGXE62145532",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.capitalandinvest.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. Börsengang 20.09.2021 (Abspaltung); 2020 Aktien/Dividende/Ausschüttung leer.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        1983000000
+      ],
+      [
+        "2021-12-31",
+        2293000000
+      ],
+      [
+        "2022-12-31",
+        2876000000
+      ],
+      [
+        "2023-12-31",
+        2784000000
+      ],
+      [
+        "2024-12-31",
+        2815000000
+      ],
+      [
+        "2025-12-31",
+        2133000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -182000000
+      ],
+      [
+        "2021-12-31",
+        2309000000
+      ],
+      [
+        "2022-12-31",
+        1820000000
+      ],
+      [
+        "2023-12-31",
+        962000000
+      ],
+      [
+        "2024-12-31",
+        1281000000
+      ],
+      [
+        "2025-12-31",
+        604000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -559000000
+      ],
+      [
+        "2021-12-31",
+        1349000000
+      ],
+      [
+        "2022-12-31",
+        861000000
+      ],
+      [
+        "2023-12-31",
+        181000000
+      ],
+      [
+        "2024-12-31",
+        479000000
+      ],
+      [
+        "2025-12-31",
+        145000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        183000000
+      ],
+      [
+        "2021-12-31",
+        667000000
+      ],
+      [
+        "2022-12-31",
+        735000000
+      ],
+      [
+        "2023-12-31",
+        682000000
+      ],
+      [
+        "2024-12-31",
+        561000000
+      ],
+      [
+        "2025-12-31",
+        491000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        280000000
+      ],
+      [
+        "2021-12-31",
+        1279000000
+      ],
+      [
+        "2022-12-31",
+        1427000000
+      ],
+      [
+        "2023-12-31",
+        624000000
+      ],
+      [
+        "2024-12-31",
+        282000000
+      ],
+      [
+        "2025-12-31",
+        139000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        11875000000
+      ],
+      [
+        "2021-12-31",
+        16044000000
+      ],
+      [
+        "2022-12-31",
+        15133000000
+      ],
+      [
+        "2023-12-31",
+        13961000000
+      ],
+      [
+        "2024-12-31",
+        13546000000
+      ],
+      [
+        "2025-12-31",
+        12579000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        1736000000
+      ],
+      [
+        "2021-12-31",
+        3877000000
+      ],
+      [
+        "2022-12-31",
+        2668000000
+      ],
+      [
+        "2023-12-31",
+        2460000000
+      ],
+      [
+        "2024-12-31",
+        2308000000
+      ],
+      [
+        "2025-12-31",
+        2022000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        7718000000
+      ],
+      [
+        "2021-12-31",
+        12777000000
+      ],
+      [
+        "2022-12-31",
+        11931000000
+      ],
+      [
+        "2023-12-31",
+        11862000000
+      ],
+      [
+        "2024-12-31",
+        7322000000
+      ],
+      [
+        "2025-12-31",
+        7824000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2021-12-31",
+        771180000
+      ],
+      [
+        "2022-12-31",
+        925664000
+      ],
+      [
+        "2023-12-31",
+        612051000
+      ],
+      [
+        "2024-12-31",
+        922379000
+      ],
+      [
+        "2025-12-31",
+        598506000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2021-12-31",
+        5141200000
+      ],
+      [
+        "2022-12-31",
+        5114165000
+      ],
+      [
+        "2023-12-31",
+        5100421000
+      ],
+      [
+        "2024-12-31",
+        4983140000
+      ],
+      [
+        "2025-12-31",
+        4987549000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -0.199
+      ],
+      [
+        "2021-12-31",
+        0.383
+      ],
+      [
+        "2022-12-31",
+        0.168
+      ],
+      [
+        "2023-12-31",
+        0.035
+      ],
+      [
+        "2024-12-31",
+        0.095
+      ],
+      [
+        "2025-12-31",
+        0.029
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2021-12-31",
+        0.15
+      ],
+      [
+        "2022-12-31",
+        0.181
+      ],
+      [
+        "2023-12-31",
+        0.12
+      ],
+      [
+        "2024-12-31",
+        0.1851
+      ],
+      [
+        "2025-12-31",
+        0.12
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2021-12-31",
+        208000000
+      ],
+      [
+        "2022-12-31",
+        133000000
+      ],
+      [
+        "2023-12-31",
+        64000000
+      ],
+      [
+        "2024-12-31",
+        358000000
+      ],
+      [
+        "2025-12-31",
+        7000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        38223000000
+      ],
+      [
+        "2021-12-31",
+        37646000000
+      ],
+      [
+        "2022-12-31",
+        35110000000
+      ],
+      [
+        "2023-12-31",
+        34133000000
+      ],
+      [
+        "2024-12-31",
+        24710000000
+      ],
+      [
+        "2025-12-31",
+        24211000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        6243000000
+      ],
+      [
+        "2021-12-31",
+        5822000000
+      ],
+      [
+        "2022-12-31",
+        4421000000
+      ],
+      [
+        "2023-12-31",
+        4447000000
+      ],
+      [
+        "2024-12-31",
+        3621000000
+      ],
+      [
+        "2025-12-31",
+        3230000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        7137000000
+      ],
+      [
+        "2021-12-31",
+        5616000000
+      ],
+      [
+        "2022-12-31",
+        4162000000
+      ],
+      [
+        "2023-12-31",
+        3544000000
+      ],
+      [
+        "2024-12-31",
+        2862000000
+      ],
+      [
+        "2025-12-31",
+        2266000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        22489000000
+      ],
+      [
+        "2021-12-31",
+        17545000000
+      ],
+      [
+        "2022-12-31",
+        16181000000
+      ],
+      [
+        "2023-12-31",
+        15896000000
+      ],
+      [
+        "2024-12-31",
+        10299000000
+      ],
+      [
+        "2025-12-31",
+        10687000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        377000000
+      ],
+      [
+        "2021-12-31",
+        353000000
+      ],
+      [
+        "2022-12-31",
+        432000000
+      ],
+      [
+        "2023-12-31",
+        488000000
+      ],
+      [
+        "2024-12-31",
+        507000000
+      ],
+      [
+        "2025-12-31",
+        323000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        114000000
+      ],
+      [
+        "2021-12-31",
+        396000000
+      ],
+      [
+        "2022-12-31",
+        318000000
+      ],
+      [
+        "2023-12-31",
+        141000000
+      ],
+      [
+        "2024-12-31",
+        80000000
+      ],
+      [
+        "2025-12-31",
+        111000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        872000000
+      ],
+      [
+        "2021-12-31",
+        1058000000
+      ],
+      [
+        "2022-12-31",
+        1290000000
+      ],
+      [
+        "2023-12-31",
+        1260000000
+      ],
+      [
+        "2024-12-31",
+        1265000000
+      ],
+      [
+        "2025-12-31",
+        1001000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-12-31",
+        -33000000
+      ],
+      [
+        "2021-12-31",
+        2469000000
+      ],
+      [
+        "2022-12-31",
+        1966000000
+      ],
+      [
+        "2023-12-31",
+        1104000000
+      ],
+      [
+        "2024-12-31",
+        1421000000
+      ],
+      [
+        "2025-12-31",
+        735000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2024-12-31",
+        1161000000
+      ],
+      [
+        "2025-12-31",
+        1149000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "aktien_verw": {
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "aktienrueckkauf": {
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/69KRUAI5XYEQI0WD/703662_CLI%20FY2021%20Financial%20Statements.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/KJP3FW0EE2MK7U1C/752128_CapitaLand%20Investment%20Limited%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/YN1GIEMZ58VLBW3P/838577_CapitaLand%20Investment%20Limited%20AR%202024.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    },
+    "ebitda_ber": {
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/HROO9CGRX120MTCE/881700_CLI%20-%20AR%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

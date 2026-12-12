@@ -1,0 +1,853 @@
+{
+  "n": "Mapletree Pan Asia Commercial Trust",
+  "isin": "SG2D18969584",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-03-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.mapletreepanasiacommercialtrust.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.03. REIT: FFO in ffo_i/ffo_je_aktie; REIT-Schema per Delegation 2026-12-12 bestätigt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-03-31",
+        482825000
+      ],
+      [
+        "2021-03-31",
+        478997000
+      ],
+      [
+        "2022-03-31",
+        499475000
+      ],
+      [
+        "2023-03-31",
+        826185000
+      ],
+      [
+        "2024-03-31",
+        958088000
+      ],
+      [
+        "2025-03-31",
+        908841000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-03-31",
+        621071000
+      ],
+      [
+        "2021-03-31",
+        144703000
+      ],
+      [
+        "2022-03-31",
+        419315000
+      ],
+      [
+        "2023-03-31",
+        647183000
+      ],
+      [
+        "2024-03-31",
+        828034000
+      ],
+      [
+        "2025-03-31",
+        799570000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-03-31",
+        543095000
+      ],
+      [
+        "2021-03-31",
+        68606000
+      ],
+      [
+        "2022-03-31",
+        347019000
+      ],
+      [
+        "2023-03-31",
+        482596000
+      ],
+      [
+        "2024-03-31",
+        577940000
+      ],
+      [
+        "2025-03-31",
+        584181000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-03-31",
+        370216000
+      ],
+      [
+        "2021-03-31",
+        355435000
+      ],
+      [
+        "2022-03-31",
+        363625000
+      ],
+      [
+        "2023-03-31",
+        605308000
+      ],
+      [
+        "2024-03-31",
+        725032000
+      ],
+      [
+        "2025-03-31",
+        634034000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-03-31",
+        17304000
+      ],
+      [
+        "2021-03-31",
+        14417000
+      ],
+      [
+        "2022-03-31",
+        18726000
+      ],
+      [
+        "2023-03-31",
+        43581000
+      ],
+      [
+        "2024-03-31",
+        65116000
+      ],
+      [
+        "2025-03-31",
+        57802000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-03-31",
+        5786948000
+      ],
+      [
+        "2021-03-31",
+        5708968000
+      ],
+      [
+        "2022-03-31",
+        5793537000
+      ],
+      [
+        "2023-03-31",
+        9220257000
+      ],
+      [
+        "2024-03-31",
+        9209163000
+      ],
+      [
+        "2025-03-31",
+        9363997000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-03-31",
+        65857000
+      ],
+      [
+        "2021-03-31",
+        192543000
+      ],
+      [
+        "2022-03-31",
+        124170000
+      ],
+      [
+        "2023-03-31",
+        216147000
+      ],
+      [
+        "2024-03-31",
+        157235000
+      ],
+      [
+        "2025-03-31",
+        171395000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-03-31",
+        3008020000
+      ],
+      [
+        "2021-03-31",
+        3029625000
+      ],
+      [
+        "2022-03-31",
+        3004334000
+      ],
+      [
+        "2023-03-31",
+        6783558000
+      ],
+      [
+        "2024-03-31",
+        6650343000
+      ],
+      [
+        "2025-03-31",
+        5997117000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-03-31",
+        243218000
+      ],
+      [
+        "2021-03-31",
+        314720000
+      ],
+      [
+        "2022-03-31",
+        316982000
+      ],
+      [
+        "2023-03-31",
+        445598000
+      ],
+      [
+        "2024-03-31",
+        468569000
+      ],
+      [
+        "2025-03-31",
+        423022000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-03-31",
+        3307511000
+      ],
+      [
+        "2021-03-31",
+        3316204000
+      ],
+      [
+        "2022-03-31",
+        3323514000
+      ],
+      [
+        "2023-03-31",
+        5239332000
+      ],
+      [
+        "2024-03-31",
+        5252985000
+      ],
+      [
+        "2025-03-31",
+        5267580000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-03-31",
+        0.1774
+      ],
+      [
+        "2021-03-31",
+        0.0207
+      ],
+      [
+        "2022-03-31",
+        0.1045
+      ],
+      [
+        "2023-03-31",
+        0.1045
+      ],
+      [
+        "2024-03-31",
+        0.1102
+      ],
+      [
+        "2025-03-31",
+        0.111
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-03-31",
+        0.08
+      ],
+      [
+        "2021-03-31",
+        0.0949
+      ],
+      [
+        "2022-03-31",
+        0.0953
+      ],
+      [
+        "2023-03-31",
+        0.0961
+      ],
+      [
+        "2024-03-31",
+        0.0891
+      ],
+      [
+        "2025-03-31",
+        0.0802
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-03-31",
+        9007071000
+      ],
+      [
+        "2021-03-31",
+        8950584000
+      ],
+      [
+        "2022-03-31",
+        8984523000
+      ],
+      [
+        "2023-03-31",
+        16828820000
+      ],
+      [
+        "2024-03-31",
+        16662291000
+      ],
+      [
+        "2025-03-31",
+        16141607000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-03-31",
+        73260000
+      ],
+      [
+        "2021-03-31",
+        206551000
+      ],
+      [
+        "2022-03-31",
+        133393000
+      ],
+      [
+        "2023-03-31",
+        296867000
+      ],
+      [
+        "2024-03-31",
+        200879000
+      ],
+      [
+        "2025-03-31",
+        202893000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2023-03-31",
+        410000
+      ],
+      [
+        "2024-03-31",
+        110000
+      ],
+      [
+        "2025-03-31",
+        130000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-03-31",
+        264795000
+      ],
+      [
+        "2021-03-31",
+        186437000
+      ],
+      [
+        "2022-03-31",
+        568036000
+      ],
+      [
+        "2023-03-31",
+        985558000
+      ],
+      [
+        "2024-03-31",
+        1252545000
+      ],
+      [
+        "2025-03-31",
+        684535000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-03-31",
+        3220123000
+      ],
+      [
+        "2021-03-31",
+        3241616000
+      ],
+      [
+        "2022-03-31",
+        3190986000
+      ],
+      [
+        "2023-03-31",
+        7346440000
+      ],
+      [
+        "2024-03-31",
+        7191089000
+      ],
+      [
+        "2025-03-31",
+        6517064000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-03-31",
+        70000
+      ],
+      [
+        "2021-03-31",
+        148000
+      ],
+      [
+        "2022-03-31",
+        148000
+      ],
+      [
+        "2023-03-31",
+        831000
+      ],
+      [
+        "2024-03-31",
+        1072000
+      ],
+      [
+        "2025-03-31",
+        678000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-03-31",
+        78787000
+      ],
+      [
+        "2021-03-31",
+        76848000
+      ],
+      [
+        "2022-03-31",
+        72575000
+      ],
+      [
+        "2023-03-31",
+        163762000
+      ],
+      [
+        "2024-03-31",
+        227994000
+      ],
+      [
+        "2025-03-31",
+        220443000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-03-31",
+        813000
+      ],
+      [
+        "2021-03-31",
+        754000
+      ],
+      [
+        "2022-03-31",
+        284000
+      ],
+      [
+        "2023-03-31",
+        1603000
+      ],
+      [
+        "2024-03-31",
+        2512000
+      ],
+      [
+        "2025-03-31",
+        2061000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-03-31",
+        2000
+      ],
+      [
+        "2021-03-31",
+        3000
+      ],
+      [
+        "2022-03-31",
+        5000
+      ],
+      [
+        "2023-03-31",
+        -1725000
+      ],
+      [
+        "2024-03-31",
+        19482000
+      ],
+      [
+        "2025-03-31",
+        -6113000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-03-31",
+        621141000
+      ],
+      [
+        "2021-03-31",
+        144851000
+      ],
+      [
+        "2022-03-31",
+        419463000
+      ],
+      [
+        "2023-03-31",
+        648014000
+      ],
+      [
+        "2024-03-31",
+        829106000
+      ],
+      [
+        "2025-03-31",
+        800248000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-03-31",
+        341550000
+      ],
+      [
+        "2021-03-31",
+        337271000
+      ],
+      [
+        "2022-03-31",
+        349173000
+      ],
+      [
+        "2023-03-31",
+        595078000
+      ],
+      [
+        "2024-03-31",
+        680922000
+      ],
+      [
+        "2025-03-31",
+        633371000
+      ]
+    ],
+    "ffo_i": [
+      [
+        "2020-03-31",
+        243218000
+      ],
+      [
+        "2021-03-31",
+        314720000
+      ],
+      [
+        "2022-03-31",
+        316982000
+      ],
+      [
+        "2023-03-31",
+        445598000
+      ],
+      [
+        "2024-03-31",
+        468569000
+      ],
+      [
+        "2025-03-31",
+        423022000
+      ]
+    ],
+    "ffo_je_aktie": [
+      [
+        "2020-03-31",
+        0.08
+      ],
+      [
+        "2021-03-31",
+        0.0949
+      ],
+      [
+        "2022-03-31",
+        0.0953
+      ],
+      [
+        "2023-03-31",
+        0.0961
+      ],
+      [
+        "2024-03-31",
+        0.0891
+      ],
+      [
+        "2025-03-31",
+        0.0802
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "vorraete": {
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "ffo_i": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    },
+    "ffo_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/GV8KRE7P4MV81CHS/662996_20210427%20-%20MCT%20-%202H%20and%20FY20_21%20SGX%20Announcement.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/9K5HMUCZ8K906C0K/764529_20230706_MPACT%20AR202223.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/A865ED2W965R9N0P/850083_20250627-MPACT_Annual%20Report%202024_25.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

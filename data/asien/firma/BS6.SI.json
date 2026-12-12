@@ -1,0 +1,825 @@
+{
+  "n": "Yangzijiang Shipbuilding Holdings",
+  "isin": "SG1U76934819",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "CNY",
+  "dps_w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.yzjship.com",
+  "hinweis": "Währung CNY wie berichtet; GJ-Ende 31.12. Dividende in SGD bei w=CNY; Ausschüttung in RMB wie berichtet.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        14841266000
+      ],
+      [
+        "2021-12-31",
+        15137154000
+      ],
+      [
+        "2022-12-31",
+        20705076000
+      ],
+      [
+        "2023-12-31",
+        24112330000
+      ],
+      [
+        "2024-12-31",
+        26541716000
+      ],
+      [
+        "2025-12-31",
+        28504820000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        3365283000
+      ],
+      [
+        "2021-12-31",
+        2691861000
+      ],
+      [
+        "2022-12-31",
+        3409270000
+      ],
+      [
+        "2023-12-31",
+        5226606000
+      ],
+      [
+        "2024-12-31",
+        8302123000
+      ],
+      [
+        "2025-12-31",
+        10791992000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        2516404000
+      ],
+      [
+        "2021-12-31",
+        3698632000
+      ],
+      [
+        "2022-12-31",
+        2807480000
+      ],
+      [
+        "2023-12-31",
+        4101548000
+      ],
+      [
+        "2024-12-31",
+        6633616000
+      ],
+      [
+        "2025-12-31",
+        8637076000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        -611542000
+      ],
+      [
+        "2021-12-31",
+        6142591000
+      ],
+      [
+        "2022-12-31",
+        4632391000
+      ],
+      [
+        "2023-12-31",
+        7973309000
+      ],
+      [
+        "2024-12-31",
+        12961071000
+      ],
+      [
+        "2025-12-31",
+        4464550000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        291428000
+      ],
+      [
+        "2021-12-31",
+        669066000
+      ],
+      [
+        "2022-12-31",
+        904847000
+      ],
+      [
+        "2023-12-31",
+        790100000
+      ],
+      [
+        "2024-12-31",
+        1097290000
+      ],
+      [
+        "2025-12-31",
+        2134064000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        32342355000
+      ],
+      [
+        "2021-12-31",
+        35923416000
+      ],
+      [
+        "2022-12-31",
+        17573131000
+      ],
+      [
+        "2023-12-31",
+        20940553000
+      ],
+      [
+        "2024-12-31",
+        26277952000
+      ],
+      [
+        "2025-12-31",
+        32141914000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        6633416000
+      ],
+      [
+        "2021-12-31",
+        12363193000
+      ],
+      [
+        "2022-12-31",
+        10778393000
+      ],
+      [
+        "2023-12-31",
+        16560685000
+      ],
+      [
+        "2024-12-31",
+        28119740000
+      ],
+      [
+        "2025-12-31",
+        20075701000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        4244053000
+      ],
+      [
+        "2021-12-31",
+        4456593000
+      ],
+      [
+        "2022-12-31",
+        4567540000
+      ],
+      [
+        "2023-12-31",
+        5594646000
+      ],
+      [
+        "2024-12-31",
+        6800000000
+      ],
+      [
+        "2025-12-31",
+        5500000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        854923000
+      ],
+      [
+        "2021-12-31",
+        925868000
+      ],
+      [
+        "2022-12-31",
+        1013482000
+      ],
+      [
+        "2023-12-31",
+        1380600000
+      ],
+      [
+        "2024-12-31",
+        2522720000
+      ],
+      [
+        "2025-12-31",
+        4296561000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        3852516000
+      ],
+      [
+        "2021-12-31",
+        3923414000
+      ],
+      [
+        "2022-12-31",
+        3950589000
+      ],
+      [
+        "2023-12-31",
+        3950589000
+      ],
+      [
+        "2024-12-31",
+        3950589000
+      ],
+      [
+        "2025-12-31",
+        3935589000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        0.6439
+      ],
+      [
+        "2021-12-31",
+        0.9579
+      ],
+      [
+        "2022-12-31",
+        0.7125
+      ],
+      [
+        "2023-12-31",
+        1.0382
+      ],
+      [
+        "2024-12-31",
+        1.6791
+      ],
+      [
+        "2025-12-31",
+        2.1923
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.045
+      ],
+      [
+        "2021-12-31",
+        0.05
+      ],
+      [
+        "2022-12-31",
+        0.05
+      ],
+      [
+        "2023-12-31",
+        0.065
+      ],
+      [
+        "2024-12-31",
+        0.12
+      ],
+      [
+        "2025-12-31",
+        0.2
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        310322000
+      ],
+      [
+        "2021-12-31",
+        170776000
+      ],
+      [
+        "2022-12-31",
+        60369000
+      ],
+      [
+        "2025-12-31",
+        158213000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        44910661000
+      ],
+      [
+        "2021-12-31",
+        51612264000
+      ],
+      [
+        "2022-12-31",
+        32967103000
+      ],
+      [
+        "2023-12-31",
+        40864327000
+      ],
+      [
+        "2024-12-31",
+        54556325000
+      ],
+      [
+        "2025-12-31",
+        58333847000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        30454008000
+      ],
+      [
+        "2021-12-31",
+        38552836000
+      ],
+      [
+        "2022-12-31",
+        23009989000
+      ],
+      [
+        "2023-12-31",
+        29249979000
+      ],
+      [
+        "2024-12-31",
+        42145417000
+      ],
+      [
+        "2025-12-31",
+        43275580000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        1677846000
+      ],
+      [
+        "2021-12-31",
+        1639809000
+      ],
+      [
+        "2022-12-31",
+        1231116000
+      ],
+      [
+        "2023-12-31",
+        918839000
+      ],
+      [
+        "2024-12-31",
+        1876400000
+      ],
+      [
+        "2025-12-31",
+        3557854000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        7962835000
+      ],
+      [
+        "2021-12-31",
+        11798621000
+      ],
+      [
+        "2022-12-31",
+        12256720000
+      ],
+      [
+        "2023-12-31",
+        17576293000
+      ],
+      [
+        "2024-12-31",
+        24884385000
+      ],
+      [
+        "2025-12-31",
+        24540409000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        11534146000
+      ],
+      [
+        "2021-12-31",
+        15550699000
+      ],
+      [
+        "2022-12-31",
+        15262343000
+      ],
+      [
+        "2023-12-31",
+        19721377000
+      ],
+      [
+        "2024-12-31",
+        28179196000
+      ],
+      [
+        "2025-12-31",
+        26076025000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        495105000
+      ],
+      [
+        "2021-12-31",
+        500591000
+      ],
+      [
+        "2022-12-31",
+        457033000
+      ],
+      [
+        "2023-12-31",
+        495370000
+      ],
+      [
+        "2024-12-31",
+        461267000
+      ],
+      [
+        "2025-12-31",
+        529884000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        75264000
+      ],
+      [
+        "2021-12-31",
+        69901000
+      ],
+      [
+        "2022-12-31",
+        106776000
+      ],
+      [
+        "2023-12-31",
+        96089000
+      ],
+      [
+        "2024-12-31",
+        118772000
+      ],
+      [
+        "2025-12-31",
+        115420000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        264767000
+      ],
+      [
+        "2021-12-31",
+        338046000
+      ],
+      [
+        "2022-12-31",
+        350248000
+      ],
+      [
+        "2023-12-31",
+        484484000
+      ],
+      [
+        "2024-12-31",
+        735144000
+      ],
+      [
+        "2025-12-31",
+        850482000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        671966000
+      ],
+      [
+        "2021-12-31",
+        622311000
+      ],
+      [
+        "2022-12-31",
+        677508000
+      ],
+      [
+        "2023-12-31",
+        1061019000
+      ],
+      [
+        "2024-12-31",
+        1549088000
+      ],
+      [
+        "2025-12-31",
+        2044680000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        4222147000
+      ],
+      [
+        "2021-12-31",
+        2084327000
+      ],
+      [
+        "2022-12-31",
+        3197198000
+      ],
+      [
+        "2023-12-31",
+        5410253000
+      ],
+      [
+        "2024-12-31",
+        7608147000
+      ],
+      [
+        "2025-12-31",
+        9760973000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        3860388000
+      ],
+      [
+        "2021-12-31",
+        3192452000
+      ],
+      [
+        "2022-12-31",
+        3866303000
+      ],
+      [
+        "2023-12-31",
+        5721976000
+      ],
+      [
+        "2024-12-31",
+        8763390000
+      ],
+      [
+        "2025-12-31",
+        11321876000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/89B90IXZD4A642BA/654795_YZJ_Annual_Report_2020.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/Z4403G04XDNY3S7C/",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/AMXY6YPZXJS7HP96/752703_YZJ%20-%20Annual%20Report%202022.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/SN55CMXSYD8CT6MS/795315_Yangzijiang_Shipbuilding_Annual%20Report%20FY2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

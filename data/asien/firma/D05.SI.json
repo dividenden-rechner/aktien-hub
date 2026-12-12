@@ -1,0 +1,600 @@
+{
+  "n": "DBS Group Holdings",
+  "isin": "SG1L01001701",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.dbs.com",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12. Bank: Umsatz = Total income, EBIT = Ergebnis vor Steuern; Bonus Issue 1:10 (26.04.2024).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        14592000000
+      ],
+      [
+        "2021-12-31",
+        14188000000
+      ],
+      [
+        "2022-12-31",
+        16502000000
+      ],
+      [
+        "2023-12-31",
+        20180000000
+      ],
+      [
+        "2024-12-31",
+        22297000000
+      ],
+      [
+        "2025-12-31",
+        22900000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        5368000000
+      ],
+      [
+        "2021-12-31",
+        7776000000
+      ],
+      [
+        "2022-12-31",
+        9382000000
+      ],
+      [
+        "2023-12-31",
+        11739000000
+      ],
+      [
+        "2024-12-31",
+        13007000000
+      ],
+      [
+        "2025-12-31",
+        13099000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        4721000000
+      ],
+      [
+        "2021-12-31",
+        6801000000
+      ],
+      [
+        "2022-12-31",
+        8193000000
+      ],
+      [
+        "2023-12-31",
+        10286000000
+      ],
+      [
+        "2024-12-31",
+        11408000000
+      ],
+      [
+        "2025-12-31",
+        11033000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        24881000000
+      ],
+      [
+        "2021-12-31",
+        7731000000
+      ],
+      [
+        "2022-12-31",
+        2769000000
+      ],
+      [
+        "2023-12-31",
+        5166000000
+      ],
+      [
+        "2024-12-31",
+        15341000000
+      ],
+      [
+        "2025-12-31",
+        11024000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2021-12-31",
+        57526000000
+      ],
+      [
+        "2022-12-31",
+        56887000000
+      ],
+      [
+        "2023-12-31",
+        62065000000
+      ],
+      [
+        "2024-12-31",
+        66394000000
+      ],
+      [
+        "2025-12-31",
+        68867000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        42202000000
+      ],
+      [
+        "2021-12-31",
+        46690000000
+      ],
+      [
+        "2022-12-31",
+        43976000000
+      ],
+      [
+        "2023-12-31",
+        39875000000
+      ],
+      [
+        "2024-12-31",
+        47352000000
+      ],
+      [
+        "2025-12-31",
+        46382000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        47247000000
+      ],
+      [
+        "2021-12-31",
+        57206000000
+      ],
+      [
+        "2022-12-31",
+        51600000000
+      ],
+      [
+        "2023-12-31",
+        49398000000
+      ],
+      [
+        "2024-12-31",
+        69168000000
+      ],
+      [
+        "2025-12-31",
+        79551000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        2216000000
+      ],
+      [
+        "2021-12-31",
+        3077500000
+      ],
+      [
+        "2022-12-31",
+        5149500000
+      ],
+      [
+        "2023-12-31",
+        4961800000
+      ],
+      [
+        "2024-12-31",
+        6309000000
+      ],
+      [
+        "2025-12-31",
+        8681000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        2805000000
+      ],
+      [
+        "2021-12-31",
+        2823400000
+      ],
+      [
+        "2022-12-31",
+        2829400000
+      ],
+      [
+        "2023-12-31",
+        2835300000
+      ],
+      [
+        "2024-12-31",
+        2843000000
+      ],
+      [
+        "2025-12-31",
+        2838000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        1.65
+      ],
+      [
+        "2021-12-31",
+        2.38
+      ],
+      [
+        "2022-12-31",
+        2.86
+      ],
+      [
+        "2023-12-31",
+        3.52
+      ],
+      [
+        "2024-12-31",
+        3.94
+      ],
+      [
+        "2025-12-31",
+        3.84
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.79
+      ],
+      [
+        "2021-12-31",
+        1.09
+      ],
+      [
+        "2022-12-31",
+        1.82
+      ],
+      [
+        "2023-12-31",
+        1.75
+      ],
+      [
+        "2024-12-31",
+        2.22
+      ],
+      [
+        "2025-12-31",
+        3.06
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2025-12-31",
+        371000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        649938000000
+      ],
+      [
+        "2021-12-31",
+        686073000000
+      ],
+      [
+        "2022-12-31",
+        743368000000
+      ],
+      [
+        "2023-12-31",
+        739301000000
+      ],
+      [
+        "2024-12-31",
+        827219000000
+      ],
+      [
+        "2025-12-31",
+        897488000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        595295000000
+      ],
+      [
+        "2021-12-31",
+        628359000000
+      ],
+      [
+        "2022-12-31",
+        686296000000
+      ],
+      [
+        "2023-12-31",
+        677054000000
+      ],
+      [
+        "2024-12-31",
+        758386000000
+      ],
+      [
+        "2025-12-31",
+        828572000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        648000000
+      ],
+      [
+        "2021-12-31",
+        669000000
+      ],
+      [
+        "2022-12-31",
+        701000000
+      ],
+      [
+        "2023-12-31",
+        737000000
+      ],
+      [
+        "2024-12-31",
+        829000000
+      ],
+      [
+        "2025-12-31",
+        847000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        3132000000
+      ],
+      [
+        "2021-12-31",
+        1745000000
+      ],
+      [
+        "2022-12-31",
+        4986000000
+      ],
+      [
+        "2023-12-31",
+        14220000000
+      ],
+      [
+        "2024-12-31",
+        16503000000
+      ],
+      [
+        "2025-12-31",
+        13768000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        12208000000
+      ],
+      [
+        "2021-12-31",
+        10185000000
+      ],
+      [
+        "2022-12-31",
+        15927000000
+      ],
+      [
+        "2023-12-31",
+        27862000000
+      ],
+      [
+        "2024-12-31",
+        30927000000
+      ],
+      [
+        "2025-12-31",
+        28268000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        612000000
+      ],
+      [
+        "2021-12-31",
+        973000000
+      ],
+      [
+        "2022-12-31",
+        1188000000
+      ],
+      [
+        "2023-12-31",
+        1423000000
+      ],
+      [
+        "2024-12-31",
+        1594000000
+      ],
+      [
+        "2025-12-31",
+        2065000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "eigenkapital": {
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2021": "https://links.sgx.com/FileOpen/DBS_AR21_LR.ashx?App=Announcement&FileID=706510",
+      "2022": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2023": "https://www.dbs.com/annualreports/2023/files/media/dbs-annual-report-2023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "aktienrueckkauf": {
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/U6RBLH1JFNDV1QZT/877753_DBS%20Annual%20Report%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

@@ -1,0 +1,834 @@
+{
+  "n": "UOL Group",
+  "isin": "SG1S83002349",
+  "land": "SG",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SGD",
+  "std": "IFRS",
+  "quelle": "Muse Singapur STI 30 Paket SG-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.uol.com.sg",
+  "hinweis": "Währung SGD wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        1866294000
+      ],
+      [
+        "2021-12-31",
+        2504604000
+      ],
+      [
+        "2022-12-31",
+        3201711000
+      ],
+      [
+        "2023-12-31",
+        2681701000
+      ],
+      [
+        "2024-12-31",
+        2794764000
+      ],
+      [
+        "2025-12-31",
+        3234085000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        523637000
+      ],
+      [
+        "2021-12-31",
+        506735000
+      ],
+      [
+        "2022-12-31",
+        710249000
+      ],
+      [
+        "2023-12-31",
+        648287000
+      ],
+      [
+        "2024-12-31",
+        688358000
+      ],
+      [
+        "2025-12-31",
+        810127000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        13141000
+      ],
+      [
+        "2021-12-31",
+        307411000
+      ],
+      [
+        "2022-12-31",
+        491869000
+      ],
+      [
+        "2023-12-31",
+        707708000
+      ],
+      [
+        "2024-12-31",
+        358185000
+      ],
+      [
+        "2025-12-31",
+        481729000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        579594000
+      ],
+      [
+        "2021-12-31",
+        751259000
+      ],
+      [
+        "2022-12-31",
+        141711000
+      ],
+      [
+        "2023-12-31",
+        808801000
+      ],
+      [
+        "2024-12-31",
+        811262000
+      ],
+      [
+        "2025-12-31",
+        1291974000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        205534000
+      ],
+      [
+        "2021-12-31",
+        229940000
+      ],
+      [
+        "2022-12-31",
+        244609000
+      ],
+      [
+        "2023-12-31",
+        523700000
+      ],
+      [
+        "2024-12-31",
+        352145000
+      ],
+      [
+        "2025-12-31",
+        711472000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        9788141000
+      ],
+      [
+        "2021-12-31",
+        10168323000
+      ],
+      [
+        "2022-12-31",
+        10638386000
+      ],
+      [
+        "2023-12-31",
+        11041820000
+      ],
+      [
+        "2024-12-31",
+        11534843000
+      ],
+      [
+        "2025-12-31",
+        11775503000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        976942000
+      ],
+      [
+        "2021-12-31",
+        1489683000
+      ],
+      [
+        "2022-12-31",
+        1467898000
+      ],
+      [
+        "2023-12-31",
+        1390146000
+      ],
+      [
+        "2024-12-31",
+        1509897000
+      ],
+      [
+        "2025-12-31",
+        1246936000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        5126319000
+      ],
+      [
+        "2021-12-31",
+        5278679000
+      ],
+      [
+        "2022-12-31",
+        5426352000
+      ],
+      [
+        "2023-12-31",
+        5131135000
+      ],
+      [
+        "2024-12-31",
+        5211525000
+      ],
+      [
+        "2025-12-31",
+        4650483000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        126632000
+      ],
+      [
+        "2021-12-31",
+        126670000
+      ],
+      [
+        "2022-12-31",
+        152073000
+      ],
+      [
+        "2023-12-31",
+        168987000
+      ],
+      [
+        "2024-12-31",
+        152088000
+      ],
+      [
+        "2025-12-31",
+        211486000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        843893000
+      ],
+      [
+        "2021-12-31",
+        844343000
+      ],
+      [
+        "2022-12-31",
+        844719000
+      ],
+      [
+        "2023-12-31",
+        844935000
+      ],
+      [
+        "2024-12-31",
+        844935000
+      ],
+      [
+        "2025-12-31",
+        846595000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        0.0156
+      ],
+      [
+        "2021-12-31",
+        0.3641
+      ],
+      [
+        "2022-12-31",
+        0.5824
+      ],
+      [
+        "2023-12-31",
+        0.8376
+      ],
+      [
+        "2024-12-31",
+        0.4239
+      ],
+      [
+        "2025-12-31",
+        0.57
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.15
+      ],
+      [
+        "2021-12-31",
+        0.15
+      ],
+      [
+        "2022-12-31",
+        0.18
+      ],
+      [
+        "2023-12-31",
+        0.2
+      ],
+      [
+        "2024-12-31",
+        0.18
+      ],
+      [
+        "2025-12-31",
+        0.25
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        20373494000
+      ],
+      [
+        "2021-12-31",
+        21274971000
+      ],
+      [
+        "2022-12-31",
+        21938463000
+      ],
+      [
+        "2023-12-31",
+        22198975000
+      ],
+      [
+        "2024-12-31",
+        22836191000
+      ],
+      [
+        "2025-12-31",
+        22479755000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        4506397000
+      ],
+      [
+        "2021-12-31",
+        4996563000
+      ],
+      [
+        "2022-12-31",
+        5318928000
+      ],
+      [
+        "2023-12-31",
+        5048601000
+      ],
+      [
+        "2024-12-31",
+        4953629000
+      ],
+      [
+        "2025-12-31",
+        4005448000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        1242000
+      ],
+      [
+        "2021-12-31",
+        2488000
+      ],
+      [
+        "2022-12-31",
+        2084000
+      ],
+      [
+        "2023-12-31",
+        3609000
+      ],
+      [
+        "2024-12-31",
+        3568000
+      ],
+      [
+        "2025-12-31",
+        3360000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        2336770000
+      ],
+      [
+        "2021-12-31",
+        2479344000
+      ],
+      [
+        "2022-12-31",
+        1756179000
+      ],
+      [
+        "2023-12-31",
+        1531350000
+      ],
+      [
+        "2024-12-31",
+        1214407000
+      ],
+      [
+        "2025-12-31",
+        1688868000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        6272346000
+      ],
+      [
+        "2021-12-31",
+        6658896000
+      ],
+      [
+        "2022-12-31",
+        6645850000
+      ],
+      [
+        "2023-12-31",
+        6399251000
+      ],
+      [
+        "2024-12-31",
+        6436409000
+      ],
+      [
+        "2025-12-31",
+        5812208000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        117880000
+      ],
+      [
+        "2021-12-31",
+        111220000
+      ],
+      [
+        "2022-12-31",
+        126819000
+      ],
+      [
+        "2023-12-31",
+        127492000
+      ],
+      [
+        "2024-12-31",
+        131908000
+      ],
+      [
+        "2025-12-31",
+        134474000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        83360000
+      ],
+      [
+        "2021-12-31",
+        67552000
+      ],
+      [
+        "2022-12-31",
+        128330000
+      ],
+      [
+        "2023-12-31",
+        200396000
+      ],
+      [
+        "2024-12-31",
+        204069000
+      ],
+      [
+        "2025-12-31",
+        175880000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        12546000
+      ],
+      [
+        "2021-12-31",
+        15295000
+      ],
+      [
+        "2022-12-31",
+        25517000
+      ],
+      [
+        "2023-12-31",
+        37271000
+      ],
+      [
+        "2024-12-31",
+        53933000
+      ],
+      [
+        "2025-12-31",
+        40477000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        23367000
+      ],
+      [
+        "2021-12-31",
+        92424000
+      ],
+      [
+        "2022-12-31",
+        120969000
+      ],
+      [
+        "2023-12-31",
+        85499000
+      ],
+      [
+        "2024-12-31",
+        94969000
+      ],
+      [
+        "2025-12-31",
+        121617000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        727585000
+      ],
+      [
+        "2021-12-31",
+        807582000
+      ],
+      [
+        "2022-12-31",
+        1072286000
+      ],
+      [
+        "2023-12-31",
+        1055862000
+      ],
+      [
+        "2024-12-31",
+        1114629000
+      ],
+      [
+        "2025-12-31",
+        1276164000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-12-31",
+        641517000
+      ],
+      [
+        "2021-12-31",
+        617955000
+      ],
+      [
+        "2022-12-31",
+        837068000
+      ],
+      [
+        "2023-12-31",
+        775779000
+      ],
+      [
+        "2024-12-31",
+        820266000
+      ],
+      [
+        "2025-12-31",
+        944601000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        651532000
+      ],
+      [
+        "2021-12-31",
+        637015000
+      ],
+      [
+        "2022-12-31",
+        881047000
+      ],
+      [
+        "2023-12-31",
+        801467000
+      ],
+      [
+        "2024-12-31",
+        841387000
+      ],
+      [
+        "2025-12-31",
+        1023969000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/A8EVG1BTDL9G3JXC/709978_UOL%20Annual_Report_2021.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/WURFKOPL53DER3CY/794163_UOL%20Group%20Limited%20-%20Annual%20Report%202023.pdf",
+      "2024": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf",
+      "2025": "https://links.sgx.com/1.0.0/corporate-announcements/GSGPQQKRNQO7UO10/882264_UOL%20Annual%20Report%202025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
