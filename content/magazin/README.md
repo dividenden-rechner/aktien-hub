@@ -22,7 +22,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (754)
+### Online (755)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -35,6 +35,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 11.12.2026 22:07 | Skyworks Solutions beschließt Vergütungsplan für das Geschäftsjahr 2027 | [79738788_2026-12-11/7792_2207-skyworks-solutions-verguetungsplan-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7792_2207-skyworks-solutions-verguetungsplan-2027.md) |
 | 11.12.2026 22:03 | Waste Management legt künftige Vergütung für Morris fest | [79738788_2026-12-11/7796_2203-waste-management-verguetung-morris.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7796_2203-waste-management-verguetung-morris.md) |
 | 11.12.2026 21:44 | Lilly erhält FDA-Zulassung für die Abnehmtablette Foundayo auch bei Typ-2-Diabetes | [79738788_2026-12-11/7855_2144-eli-lilly-foundayo-zulassung-typ-2-diabetes.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/7855_2144-eli-lilly-foundayo-zulassung-typ-2-diabetes.md) |
+| 11.12.2026 20:15 | Cook: Cook, Continuous Improvement in Financial Stability Analysis | [79741211_2026-12-11/9600_2015-fed-rede-lisa-d-cook-2026-12-11.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741211_2026-12-11/9600_2015-fed-rede-lisa-d-cook-2026-12-11.md) |
 | 11.12.2026 17:36 | Stellantis schließt Dreijahresabkommen für Werk Brampton in Kanada | [79738788_2026-12-11/8263_1736-stellantis-brampton-abkommen-kanada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8263_1736-stellantis-brampton-abkommen-kanada.md) |
 | 11.12.2026 15:35 | Constellation Energy beruft Roger Crandall in zwei Verwaltungsratsausschüsse | [79738788_2026-12-11/8464_1535-constellation-energy-roger-crandall-ausschuesse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8464_1535-constellation-energy-roger-crandall-ausschuesse.md) |
 | 11.12.2026 13:21 | CDW Corporation: Mukesh Kumar scheidet aus der Geschäftsführung aus | [79738788_2026-12-11/8678_1321-cdw-mukesh-kumar-abschied.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738788_2026-12-11/8678_1321-cdw-mukesh-kumar-abschied.md) |
