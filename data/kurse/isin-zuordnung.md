@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2347
-Zugeordnet: **605** von 603. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
+Zugeordnet: **615** von 624. Unsicher (zum Prüfen): 34. Ohne Treffer: 47.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -55,16 +55,25 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - CFR (Cullen/Frost Bankers, Inc.): bester Kandidat ABN AMRO BANK EO1 NL0011540547 (0.58)
 - CRH (CRH PUBLIC LTD CO): bester Kandidat PUBLICIS GRP INH. EO 0,40 FR0000130577 (0.58)
 - CTBI (COMMUNITY TRUST BANCORP, INC.): bester Kandidat COMMERZBANK AG DE000CBK1001 (0.53)
+- CTRE (CareTrust REIT, Inc.): bester Kandidat SARTORIUS AG O.N. DE0007165607 (0.70)
 - DGICA (Donegal Group Inc.): bester Kandidat DANONE S.A. EO -,25 FR0000120644 (0.65)
+- EFX (EQUIFAX INC): bester Kandidat AEDIFICA S.A. BE0003851681 (0.56)
 - EG (EVEREST GROUP, LTD.): bester Kandidat LEVERAGE SHARES SL ETP XS3299469752 (0.67)
 - EPD (ENTERPRISE PRODUCTS PARTNERS L.P.): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.51)
 - ET (Energy Transfer LP): bester Kandidat ENERGEAN PLC      LS -,01 GB00BG12Y042 (0.64)
+- ETR (ENTERGY CORP /DE/): bester Kandidat 2G ENERGY AG DE000A0HL8N9 (0.78)
+- EVRG (Evergy, Inc.): bester Kandidat 2G ENERGY AG DE000A0HL8N9 (0.70)
+- EXC (EXELON CORPORATION): bester Kandidat REXEL S.A.     INH. EO 5 FR0010451203 (0.70)
+- EXPE (EXPEDIA GROUP, INC.): bester Kandidat EPH GROUP AG IA AT0000A34DM3 (0.65)
+- FDS (FACTSET RESEARCH SYSTEMS INC): bester Kandidat BAE SYSTEMS PLC   LS-,025 GB0002634946 (0.60)
 - FLEX (FLEX LTD.): bester Kandidat VOLEX PLC         LS -,25 GB0009390070 (0.70)
 - IVZ (Invesco Ltd.): bester Kandidat IVECO GROUP N.V.  EO 1 NL0015000LU4 (0.86)
 - KSPI (Joint Stock Company Kaspi.kz): bester Kandidat OTTOBOCK SE+CO.KGAA  O.N. DE000BCK2223 (0.58)
 - KVUE (Kenvue Inc.): bester Kandidat ENEL S.P.A.          EO 1 IT0003128367 (0.63)
 - LARK (LANDMARK BANCORP, INC.): bester Kandidat SCAND.TOBACCO GROUP DK 1 DK0060696300 (0.58)
+- LINE (Lineage, Inc.): bester Kandidat LINDE PLC        EO -,001 IE000S9YS762 (0.70)
 - LYB (LYONDELLBASELL INDUSTRIES N.V.): bester Kandidat LYONDELLBAS.IND.A EO -,04 NL0009434992 (0.78)
+- META (Meta Platforms, Inc.): bester Kandidat THE PLATFORM GROUP NA ON DE000A40ZW88 (0.67)
 - MSEX (MIDDLESEX WATER COMPANY): bester Kandidat HEIDELBERG MATERIALS O.N. DE0006047004 (0.54)
 - NC (NACCO INDUSTRIES, INC.): bester Kandidat MS INDUSTRIE AG DE0005855183 (0.74)
 - NCLH (NORWEGIAN CRUISE LINE HOLDINGS LTD.): bester Kandidat ORANGE INH.          EO 4 FR0000133308 (0.55)
@@ -81,3 +90,5 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)
 - TT (TRANE TECHNOLOGIES PLC): bester Kandidat BERTRANDT AG O.N. DE0005232805 (0.60)
+- WTRG (Essential Utilities, Inc.): bester Kandidat WUESTENROT+WUERTT.AG O.N. DE0008051004 (0.53)
+- XOM (Exxon Mobil Corporation): bester Kandidat LION E-MOBILITY AG SF-,13 CH0560888270 (0.65)

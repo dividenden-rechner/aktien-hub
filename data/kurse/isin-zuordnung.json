@@ -100,6 +100,18 @@
 "kuerzel": "AFL",
 "quelle": "openfigi"
 },
+"AGNC": {
+"isin": "US00123Q1040",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
+"AHR": {
+"isin": "US3981823038",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "AIG": {
 "isin": "US0268747849",
 "xetra": "AMER.INTL GRP NEW DL 2,50",
@@ -171,6 +183,12 @@
 "isin": "US0311621009",
 "xetra": "AMGEN INC.       DL-,0001",
 "kuerzel": "AMG",
+"quelle": "openfigi"
+},
+"AMH": {
+"isin": "US02665T3068",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "AMP": {
@@ -482,6 +500,12 @@
 "isin": "US1152361010",
 "xetra": "BROWN + BROWN      DL-,10",
 "kuerzel": "BTW",
+"quelle": "openfigi"
+},
+"BRX": {
+"isin": "US11120U1051",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "BSX": {
@@ -819,6 +843,12 @@
 "kuerzel": "COZ",
 "quelle": "openfigi"
 },
+"CUBE": {
+"isin": "US2296631094",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "CVNA": {
 "isin": "US1468691027",
 "xetra": "CARVANA CO.",
@@ -1041,10 +1071,10 @@
 "kuerzel": "EDC",
 "quelle": "openfigi"
 },
-"EFX": {
-"isin": "US2944291051",
-"xetra": "EQUIFAX INC.      DL 1,25",
-"kuerzel": "EFX",
+"EGP": {
+"isin": "US2772761019",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "EIX": {
@@ -1057,6 +1087,12 @@
 "isin": "US5184391044",
 "xetra": "ESTEE LAUDER COS A DL-,01",
 "kuerzel": "ELAA",
+"quelle": "openfigi"
+},
+"ELS": {
+"isin": "US29472R1086",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "ELV": {
@@ -1124,28 +1160,10 @@
 "quelle": "name",
 "treffer": 1.03
 },
-"ETR": {
-"isin": "US29364G1031",
-"xetra": "ENTERGY CORP.      DL-,01",
-"kuerzel": "ETY",
-"quelle": "openfigi"
-},
-"EVRG": {
-"isin": "US30034W1062",
-"xetra": "EVERGY INC.",
-"kuerzel": "3E7",
-"quelle": "openfigi"
-},
 "EW": {
 "isin": "US28176E1082",
 "xetra": "EDWARDS LIFESCIENCES",
 "kuerzel": "EWL",
-"quelle": "openfigi"
-},
-"EXC": {
-"isin": "US30161N1019",
-"xetra": "EXELON CORP.",
-"kuerzel": "PEO",
 "quelle": "openfigi"
 },
 "EXE": {
@@ -1158,12 +1176,6 @@
 "isin": "US3021301094",
 "xetra": "",
 "kuerzel": "",
-"quelle": "openfigi"
-},
-"EXPE": {
-"isin": "US30212P3038",
-"xetra": "EXPEDIA GRP INC. DL-,0001",
-"kuerzel": "E3X1",
 "quelle": "openfigi"
 },
 "EXR": {
@@ -1194,12 +1206,6 @@
 "isin": "US35671D8570",
 "xetra": "FREEPORT-MCMORAN INC.",
 "kuerzel": "FPMB",
-"quelle": "openfigi"
-},
-"FDS": {
-"isin": "US3030751057",
-"xetra": "FACTSET RESH SYS   DL-,01",
-"kuerzel": "FA1",
 "quelle": "openfigi"
 },
 "FDX": {
@@ -1278,6 +1284,12 @@
 "isin": "US35137L1052",
 "xetra": "FOX CORP. A        DL-,01",
 "kuerzel": "FO5",
+"quelle": "openfigi"
+},
+"FR": {
+"isin": "US32054K1034",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "FRT": {
@@ -1368,6 +1380,12 @@
 "isin": "US37959E1029",
 "xetra": "GLOBE LIFE INC.      DL 1",
 "kuerzel": "TMJ",
+"quelle": "openfigi"
+},
+"GLPI": {
+"isin": "US36467J1088",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "GLW": {
@@ -1518,6 +1536,12 @@
 "isin": "US40434L1052",
 "xetra": "HP INC            DL -,01",
 "kuerzel": "7HP",
+"quelle": "openfigi"
+},
+"HR": {
+"isin": "US42226K1051",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "HRL": {
@@ -1805,6 +1829,12 @@
 "kuerzel": "LTR",
 "quelle": "openfigi"
 },
+"LAMR": {
+"isin": "US5128161099",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "LDOS": {
 "isin": "US5253271028",
 "xetra": "LEIDOS HOLDINGS  DL-,0001",
@@ -1924,6 +1954,12 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
+"MAC": {
+"isin": "US5543821012",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "MAIN": {
 "isin": "US56035L1044",
 "xetra": "",
@@ -1989,12 +2025,6 @@
 "isin": "US59156R1086",
 "xetra": "METLIFE INC.       DL-,01",
 "kuerzel": "MWZ",
-"quelle": "openfigi"
-},
-"META": {
-"isin": "US30303M1027",
-"xetra": "META PLATF.  A DL-,000006",
-"kuerzel": "FB2A",
 "quelle": "openfigi"
 },
 "MGEE": {
@@ -2199,6 +2229,12 @@
 "kuerzel": "NKE",
 "quelle": "openfigi"
 },
+"NLY": {
+"isin": "US0357108390",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "NNN": {
 "isin": "US6374171063",
 "xetra": "",
@@ -2315,6 +2351,12 @@
 "isin": "US6795801009",
 "xetra": "OLD DOMIN.FR.LINE  DL-,10",
 "kuerzel": "ODF",
+"quelle": "openfigi"
+},
+"OHI": {
+"isin": "US6819361006",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "OKE": {
@@ -2582,10 +2624,22 @@
 "kuerzel": "RGO",
 "quelle": "openfigi"
 },
+"REXR": {
+"isin": "US76169C1009",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "RF": {
 "isin": "US7591EP1005",
 "xetra": "REGIONS FINANCIAL  DL-,01",
 "kuerzel": "RN7",
+"quelle": "openfigi"
+},
+"RHP": {
+"isin": "US78377T1079",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "RIO": {
@@ -2837,6 +2891,12 @@
 "isin": "US21036P1084",
 "xetra": "CONST.BRANDS A     DL-,01",
 "kuerzel": "CB1A",
+"quelle": "openfigi"
+},
+"SUI": {
+"isin": "US8666741041",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "SW": {
@@ -3184,6 +3244,12 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
+"VNO": {
+"isin": "US9290421091",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "VOD": {
 "isin": "GB00BH4HKS39",
 "quelle": "fest"
@@ -3308,6 +3374,12 @@
 "kuerzel": "WMT",
 "quelle": "openfigi"
 },
+"WPC": {
+"isin": "US92936U1097",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "WRB": {
 "isin": "US0844231029",
 "xetra": "",
@@ -3324,12 +3396,6 @@
 "isin": "US9553061055",
 "xetra": "",
 "kuerzel": "",
-"quelle": "openfigi"
-},
-"WTRG": {
-"isin": "US29670G1022",
-"xetra": "ESSENTIAL UTILIC.  DL-,50",
-"kuerzel": "A2A",
 "quelle": "openfigi"
 },
 "WTW": {
@@ -3355,12 +3421,6 @@
 "isin": "US98389B1008",
 "xetra": "XCEL ENERGY       DL 2,50",
 "kuerzel": "NRN",
-"quelle": "openfigi"
-},
-"XOM": {
-"isin": "US30233Q1085",
-"xetra": "EXX.HO.COR. O.N.",
-"kuerzel": "7DZ",
 "quelle": "openfigi"
 },
 "XYL": {
@@ -3671,5 +3731,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-11"
+"_stand": "2026-12-12"
 }
