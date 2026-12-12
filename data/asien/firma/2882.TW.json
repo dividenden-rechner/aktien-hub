@@ -1,0 +1,562 @@
+{
+  "n": "Cathay Financial Holding",
+  "isin": "TW0002882008",
+  "land": "TW",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "TWD",
+  "std": "IFRS",
+  "quelle": "Muse Taiwan Top 30 Paket TW-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.cathayholdings.com",
+  "hinweis": "Währung TWD wie berichtet; GJ-Ende 31.12. IFRS-17-Bruch 2023 (Umsatz-Zeilen nicht vergleichbar).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        629914485000
+      ],
+      [
+        "2021-12-31",
+        625962605000
+      ],
+      [
+        "2022-12-31",
+        341433658000
+      ],
+      [
+        "2023-12-31",
+        304172639000
+      ],
+      [
+        "2024-12-31",
+        357716917000
+      ],
+      [
+        "2025-12-31",
+        350404915000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        74579460000
+      ],
+      [
+        "2021-12-31",
+        139514082000
+      ],
+      [
+        "2022-12-31",
+        37359360000
+      ],
+      [
+        "2023-12-31",
+        50928865000
+      ],
+      [
+        "2024-12-31",
+        110269745000
+      ],
+      [
+        "2025-12-31",
+        107141920000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        196186447000
+      ],
+      [
+        "2021-12-31",
+        72515605000
+      ],
+      [
+        "2022-12-31",
+        -26254905000
+      ],
+      [
+        "2023-12-31",
+        -59249597000
+      ],
+      [
+        "2024-12-31",
+        -92142061000
+      ],
+      [
+        "2025-12-31",
+        188257172000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        893061216000
+      ],
+      [
+        "2021-12-31",
+        902038146000
+      ],
+      [
+        "2022-12-31",
+        598840340000
+      ],
+      [
+        "2023-12-31",
+        788054685000
+      ],
+      [
+        "2024-12-31",
+        888691521000
+      ],
+      [
+        "2025-12-31",
+        928286508000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        536716255000
+      ],
+      [
+        "2021-12-31",
+        467635057000
+      ],
+      [
+        "2022-12-31",
+        412013900000
+      ],
+      [
+        "2023-12-31",
+        320831824000
+      ],
+      [
+        "2024-12-31",
+        331924124000
+      ],
+      [
+        "2025-12-31",
+        361911485000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        189977494000
+      ],
+      [
+        "2021-12-31",
+        206939351000
+      ],
+      [
+        "2022-12-31",
+        218791111000
+      ],
+      [
+        "2023-12-31",
+        265457804000
+      ],
+      [
+        "2024-12-31",
+        380741950000
+      ],
+      [
+        "2025-12-31",
+        421345166000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        32923025000
+      ],
+      [
+        "2021-12-31",
+        46092235000
+      ],
+      [
+        "2022-12-31",
+        13202289000
+      ],
+      [
+        "2023-12-31",
+        29338420000
+      ],
+      [
+        "2024-12-31",
+        51342235000
+      ],
+      [
+        "2025-12-31",
+        51342235000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        13169210000
+      ],
+      [
+        "2021-12-31",
+        13169210000
+      ],
+      [
+        "2022-12-31",
+        14669210000
+      ],
+      [
+        "2023-12-31",
+        14669210000
+      ],
+      [
+        "2024-12-31",
+        14669210000
+      ],
+      [
+        "2025-12-31",
+        14669210000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        5.41
+      ],
+      [
+        "2021-12-31",
+        10.34
+      ],
+      [
+        "2022-12-31",
+        2.58
+      ],
+      [
+        "2023-12-31",
+        3.24
+      ],
+      [
+        "2024-12-31",
+        7.29
+      ],
+      [
+        "2025-12-31",
+        7.06
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        2.5
+      ],
+      [
+        "2021-12-31",
+        3.5
+      ],
+      [
+        "2022-12-31",
+        0.9
+      ],
+      [
+        "2023-12-31",
+        2.0
+      ],
+      [
+        "2024-12-31",
+        3.5
+      ],
+      [
+        "2025-12-31",
+        3.5
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        10950472444000
+      ],
+      [
+        "2021-12-31",
+        11594361461000
+      ],
+      [
+        "2022-12-31",
+        12070885583000
+      ],
+      [
+        "2023-12-31",
+        12811120326000
+      ],
+      [
+        "2024-12-31",
+        13767150337000
+      ],
+      [
+        "2025-12-31",
+        14341618353000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        10045696763000
+      ],
+      [
+        "2021-12-31",
+        10680322734000
+      ],
+      [
+        "2022-12-31",
+        11459177548000
+      ],
+      [
+        "2023-12-31",
+        12009674674000
+      ],
+      [
+        "2024-12-31",
+        12860623632000
+      ],
+      [
+        "2025-12-31",
+        13407230263000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        7358416000
+      ],
+      [
+        "2021-12-31",
+        7397795000
+      ],
+      [
+        "2022-12-31",
+        7544064000
+      ],
+      [
+        "2023-12-31",
+        8635961000
+      ],
+      [
+        "2024-12-31",
+        8435914000
+      ],
+      [
+        "2025-12-31",
+        8840057000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        17319732000
+      ],
+      [
+        "2021-12-31",
+        12930863000
+      ],
+      [
+        "2022-12-31",
+        24356980000
+      ],
+      [
+        "2023-12-31",
+        61947352000
+      ],
+      [
+        "2024-12-31",
+        67423542000
+      ],
+      [
+        "2025-12-31",
+        70438925000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        208249264000
+      ],
+      [
+        "2021-12-31",
+        207813024000
+      ],
+      [
+        "2022-12-31",
+        250519506000
+      ],
+      [
+        "2023-12-31",
+        307577036000
+      ],
+      [
+        "2024-12-31",
+        329545489000
+      ],
+      [
+        "2025-12-31",
+        337809583000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        5657558000
+      ],
+      [
+        "2021-12-31",
+        18637061000
+      ],
+      [
+        "2022-12-31",
+        11985678000
+      ],
+      [
+        "2023-12-31",
+        6955472000
+      ],
+      [
+        "2024-12-31",
+        16625802000
+      ],
+      [
+        "2025-12-31",
+        5338904000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2021": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2021.pdf",
+      "2022": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2023": "https://www.companiesmarketcap.com/financial-statements/10539.ar.en.2023.pdf",
+      "2024": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf",
+      "2025": "https://www.companiesmarketcap.com/financial-statements/10539.fs.en.2025.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
