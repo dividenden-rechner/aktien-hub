@@ -1,0 +1,834 @@
+{
+  "n": "Telstra Group Limited",
+  "isin": "AU000000TLS2",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.telstra.com.au",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.06.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        23710000000
+      ],
+      [
+        "2021-06-30",
+        21558000000
+      ],
+      [
+        "2022-06-30",
+        21277000000
+      ],
+      [
+        "2023-06-30",
+        22702000000
+      ],
+      [
+        "2024-06-30",
+        22928000000
+      ],
+      [
+        "2025-06-30",
+        23125000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        3567000000
+      ],
+      [
+        "2021-06-30",
+        2992000000
+      ],
+      [
+        "2022-06-30",
+        2898000000
+      ],
+      [
+        "2023-06-30",
+        3392000000
+      ],
+      [
+        "2024-06-30",
+        3049000000
+      ],
+      [
+        "2025-06-30",
+        3916000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        1819000000
+      ],
+      [
+        "2021-06-30",
+        1857000000
+      ],
+      [
+        "2022-06-30",
+        1688000000
+      ],
+      [
+        "2023-06-30",
+        1928000000
+      ],
+      [
+        "2024-06-30",
+        1622000000
+      ],
+      [
+        "2025-06-30",
+        2172000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        7010000000
+      ],
+      [
+        "2021-06-30",
+        7231000000
+      ],
+      [
+        "2022-06-30",
+        7249000000
+      ],
+      [
+        "2023-06-30",
+        6802000000
+      ],
+      [
+        "2024-06-30",
+        7049000000
+      ],
+      [
+        "2025-06-30",
+        7324000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        3442000000
+      ],
+      [
+        "2021-06-30",
+        3140000000
+      ],
+      [
+        "2022-06-30",
+        3094000000
+      ],
+      [
+        "2023-06-30",
+        3870000000
+      ],
+      [
+        "2024-06-30",
+        5064000000
+      ],
+      [
+        "2025-06-30",
+        3874000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        14473000000
+      ],
+      [
+        "2021-06-30",
+        14588000000
+      ],
+      [
+        "2022-06-30",
+        15349000000
+      ],
+      [
+        "2023-06-30",
+        15407000000
+      ],
+      [
+        "2024-06-30",
+        14922000000
+      ],
+      [
+        "2025-06-30",
+        13899000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        499000000
+      ],
+      [
+        "2021-06-30",
+        1125000000
+      ],
+      [
+        "2022-06-30",
+        1040000000
+      ],
+      [
+        "2023-06-30",
+        932000000
+      ],
+      [
+        "2024-06-30",
+        1046000000
+      ],
+      [
+        "2025-06-30",
+        1012000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        15829000000
+      ],
+      [
+        "2021-06-30",
+        14136000000
+      ],
+      [
+        "2022-06-30",
+        10982000000
+      ],
+      [
+        "2023-06-30",
+        12675000000
+      ],
+      [
+        "2024-06-30",
+        13860000000
+      ],
+      [
+        "2025-06-30",
+        14896000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        1903000000
+      ],
+      [
+        "2021-06-30",
+        1902000000
+      ],
+      [
+        "2022-06-30",
+        1888000000
+      ],
+      [
+        "2023-06-30",
+        1964000000
+      ],
+      [
+        "2024-06-30",
+        2022000000
+      ],
+      [
+        "2025-06-30",
+        2137000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        11893298000
+      ],
+      [
+        "2021-06-30",
+        11893298000
+      ],
+      [
+        "2022-06-30",
+        11554427000
+      ],
+      [
+        "2023-06-30",
+        11554427000
+      ],
+      [
+        "2024-06-30",
+        11554427000
+      ],
+      [
+        "2025-06-30",
+        11385029000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        0.153
+      ],
+      [
+        "2021-06-30",
+        0.156
+      ],
+      [
+        "2022-06-30",
+        0.144
+      ],
+      [
+        "2023-06-30",
+        0.167
+      ],
+      [
+        "2024-06-30",
+        0.141
+      ],
+      [
+        "2025-06-30",
+        0.189
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        0.16
+      ],
+      [
+        "2021-06-30",
+        0.16
+      ],
+      [
+        "2022-06-30",
+        0.165
+      ],
+      [
+        "2023-06-30",
+        0.17
+      ],
+      [
+        "2024-06-30",
+        0.18
+      ],
+      [
+        "2025-06-30",
+        0.19
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        0
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        1350000000
+      ],
+      [
+        "2023-06-30",
+        0
+      ],
+      [
+        "2024-06-30",
+        0
+      ],
+      [
+        "2025-06-30",
+        751000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        44403000000
+      ],
+      [
+        "2021-06-30",
+        42525000000
+      ],
+      [
+        "2022-06-30",
+        41628000000
+      ],
+      [
+        "2023-06-30",
+        45029000000
+      ],
+      [
+        "2024-06-30",
+        45550000000
+      ],
+      [
+        "2025-06-30",
+        44968000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        6534000000
+      ],
+      [
+        "2021-06-30",
+        7114000000
+      ],
+      [
+        "2022-06-30",
+        6260000000
+      ],
+      [
+        "2023-06-30",
+        6733000000
+      ],
+      [
+        "2024-06-30",
+        6107000000
+      ],
+      [
+        "2025-06-30",
+        6495000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        446000000
+      ],
+      [
+        "2021-06-30",
+        406000000
+      ],
+      [
+        "2022-06-30",
+        504000000
+      ],
+      [
+        "2023-06-30",
+        582000000
+      ],
+      [
+        "2024-06-30",
+        680000000
+      ],
+      [
+        "2025-06-30",
+        585000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        10094000000
+      ],
+      [
+        "2021-06-30",
+        10424000000
+      ],
+      [
+        "2022-06-30",
+        9860000000
+      ],
+      [
+        "2023-06-30",
+        10092000000
+      ],
+      [
+        "2024-06-30",
+        11526000000
+      ],
+      [
+        "2025-06-30",
+        11521000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        29256000000
+      ],
+      [
+        "2021-06-30",
+        27250000000
+      ],
+      [
+        "2022-06-30",
+        24791000000
+      ],
+      [
+        "2023-06-30",
+        27213000000
+      ],
+      [
+        "2024-06-30",
+        28198000000
+      ],
+      [
+        "2025-06-30",
+        28652000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        5338000000
+      ],
+      [
+        "2021-06-30",
+        4646000000
+      ],
+      [
+        "2022-06-30",
+        4358000000
+      ],
+      [
+        "2023-06-30",
+        4470000000
+      ],
+      [
+        "2024-06-30",
+        4479000000
+      ],
+      [
+        "2025-06-30",
+        4691000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        1045000000
+      ],
+      [
+        "2021-06-30",
+        654000000
+      ],
+      [
+        "2022-06-30",
+        527000000
+      ],
+      [
+        "2023-06-30",
+        630000000
+      ],
+      [
+        "2024-06-30",
+        696000000
+      ],
+      [
+        "2025-06-30",
+        742000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        274000000
+      ],
+      [
+        "2021-06-30",
+        103000000
+      ],
+      [
+        "2022-06-30",
+        110000000
+      ],
+      [
+        "2023-06-30",
+        101000000
+      ],
+      [
+        "2024-06-30",
+        112000000
+      ],
+      [
+        "2025-06-30",
+        103000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        957000000
+      ],
+      [
+        "2021-06-30",
+        539000000
+      ],
+      [
+        "2022-06-30",
+        667000000
+      ],
+      [
+        "2023-06-30",
+        812000000
+      ],
+      [
+        "2024-06-30",
+        677000000
+      ],
+      [
+        "2025-06-30",
+        934000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        8905000000
+      ],
+      [
+        "2021-06-30",
+        7638000000
+      ],
+      [
+        "2022-06-30",
+        7256000000
+      ],
+      [
+        "2023-06-30",
+        7862000000
+      ],
+      [
+        "2024-06-30",
+        7528000000
+      ],
+      [
+        "2025-06-30",
+        8607000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-06-30",
+        7409000000
+      ],
+      [
+        "2021-06-30",
+        6689000000
+      ],
+      [
+        "2022-06-30",
+        7251000000
+      ],
+      [
+        "2023-06-30",
+        7950000000
+      ],
+      [
+        "2024-06-30",
+        8243000000
+      ],
+      [
+        "2025-06-30",
+        8621000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "capex": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "vorraete": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "ebitda": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2021": "https://www.Telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/0821-TEL-AR-2021-FINAL-Singles.pdf",
+      "2022": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2023": "https://newsfile.futunn.com/public/NN-PersistNewsContentImage/7781/20230901/ASX-2924-02706421-3A625169.PDF",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250825/pdf/06n8xx2n6qtbk4.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

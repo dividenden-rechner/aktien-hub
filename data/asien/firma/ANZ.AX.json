@@ -1,0 +1,630 @@
+{
+  "n": "ANZ Group Holdings Limited",
+  "isin": "AU000000ANZ3",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-09-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.anz.com",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.09. Bank: Umsatz = Operating income, EBIT = Ergebnis vor Steuern.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-09-30",
+        17637000000
+      ],
+      [
+        "2021-09-30",
+        17420000000
+      ],
+      [
+        "2022-09-30",
+        19426000000
+      ],
+      [
+        "2023-09-30",
+        20459000000
+      ],
+      [
+        "2024-09-30",
+        20547000000
+      ],
+      [
+        "2025-09-30",
+        22186000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-09-30",
+        5516000000
+      ],
+      [
+        "2021-09-30",
+        8936000000
+      ],
+      [
+        "2022-09-30",
+        10079000000
+      ],
+      [
+        "2023-09-30",
+        10075000000
+      ],
+      [
+        "2024-09-30",
+        9400000000
+      ],
+      [
+        "2025-09-30",
+        8722000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-09-30",
+        3577000000
+      ],
+      [
+        "2021-09-30",
+        6162000000
+      ],
+      [
+        "2022-09-30",
+        7119000000
+      ],
+      [
+        "2023-09-30",
+        7098000000
+      ],
+      [
+        "2024-09-30",
+        6535000000
+      ],
+      [
+        "2025-09-30",
+        5891000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-09-30",
+        40282000000
+      ],
+      [
+        "2021-09-30",
+        43822000000
+      ],
+      [
+        "2022-09-30",
+        20176000000
+      ],
+      [
+        "2023-09-30",
+        6488000000
+      ],
+      [
+        "2024-09-30",
+        9952000000
+      ],
+      [
+        "2025-09-30",
+        26110000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-09-30",
+        61287000000
+      ],
+      [
+        "2021-09-30",
+        63665000000
+      ],
+      [
+        "2022-09-30",
+        65907000000
+      ],
+      [
+        "2023-09-30",
+        69524000000
+      ],
+      [
+        "2024-09-30",
+        69857000000
+      ],
+      [
+        "2025-09-30",
+        71128000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-09-30",
+        107923000000
+      ],
+      [
+        "2021-09-30",
+        151260000000
+      ],
+      [
+        "2022-09-30",
+        168132000000
+      ],
+      [
+        "2023-09-30",
+        168154000000
+      ],
+      [
+        "2024-09-30",
+        150967000000
+      ],
+      [
+        "2025-09-30",
+        155211000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-09-30",
+        119668000000
+      ],
+      [
+        "2021-09-30",
+        101054000000
+      ],
+      [
+        "2022-09-30",
+        93734000000
+      ],
+      [
+        "2023-09-30",
+        116014000000
+      ],
+      [
+        "2024-09-30",
+        156388000000
+      ],
+      [
+        "2025-09-30",
+        169274000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-09-30",
+        2922000000
+      ],
+      [
+        "2021-09-30",
+        2928000000
+      ],
+      [
+        "2022-09-30",
+        3965000000
+      ],
+      [
+        "2023-09-30",
+        4559000000
+      ],
+      [
+        "2024-09-30",
+        5220000000
+      ],
+      [
+        "2025-09-30",
+        4847000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-09-30",
+        2840000000
+      ],
+      [
+        "2021-09-30",
+        2824000000
+      ],
+      [
+        "2022-09-30",
+        2990000000
+      ],
+      [
+        "2023-09-30",
+        3005000000
+      ],
+      [
+        "2024-09-30",
+        2979000000
+      ],
+      [
+        "2025-09-30",
+        2984000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-09-30",
+        1.264
+      ],
+      [
+        "2021-09-30",
+        2.171
+      ],
+      [
+        "2022-09-30",
+        2.5
+      ],
+      [
+        "2023-09-30",
+        2.368
+      ],
+      [
+        "2024-09-30",
+        2.179
+      ],
+      [
+        "2025-09-30",
+        1.982
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-09-30",
+        0.6
+      ],
+      [
+        "2021-09-30",
+        1.42
+      ],
+      [
+        "2022-09-30",
+        1.46
+      ],
+      [
+        "2023-09-30",
+        1.75
+      ],
+      [
+        "2024-09-30",
+        1.66
+      ],
+      [
+        "2025-09-30",
+        1.66
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-09-30",
+        0
+      ],
+      [
+        "2021-09-30",
+        654000000
+      ],
+      [
+        "2022-09-30",
+        846000000
+      ],
+      [
+        "2023-09-30",
+        0
+      ],
+      [
+        "2024-09-30",
+        883000000
+      ],
+      [
+        "2025-09-30",
+        291000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-09-30",
+        1042286000000
+      ],
+      [
+        "2021-09-30",
+        978857000000
+      ],
+      [
+        "2022-09-30",
+        1085729000000
+      ],
+      [
+        "2023-09-30",
+        1105620000000
+      ],
+      [
+        "2024-09-30",
+        1229115000000
+      ],
+      [
+        "2025-09-30",
+        1297108000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-09-30",
+        980989000000
+      ],
+      [
+        "2021-09-30",
+        915181000000
+      ],
+      [
+        "2022-09-30",
+        1019328000000
+      ],
+      [
+        "2023-09-30",
+        1035574000000
+      ],
+      [
+        "2024-09-30",
+        1158487000000
+      ],
+      [
+        "2025-09-30",
+        1225241000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-09-30",
+        1391000000
+      ],
+      [
+        "2021-09-30",
+        1087000000
+      ],
+      [
+        "2022-09-30",
+        1008000000
+      ],
+      [
+        "2023-09-30",
+        923000000
+      ],
+      [
+        "2024-09-30",
+        926000000
+      ],
+      [
+        "2025-09-30",
+        1083000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-09-30",
+        10377000000
+      ],
+      [
+        "2021-09-30",
+        5368000000
+      ],
+      [
+        "2022-09-30",
+        8735000000
+      ],
+      [
+        "2023-09-30",
+        33321000000
+      ],
+      [
+        "2024-09-30",
+        44570000000
+      ],
+      [
+        "2025-09-30",
+        45962000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-09-30",
+        24426000000
+      ],
+      [
+        "2021-09-30",
+        19529000000
+      ],
+      [
+        "2022-09-30",
+        23609000000
+      ],
+      [
+        "2023-09-30",
+        49902000000
+      ],
+      [
+        "2024-09-30",
+        60639000000
+      ],
+      [
+        "2025-09-30",
+        63923000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-09-30",
+        1840000000
+      ],
+      [
+        "2021-09-30",
+        2756000000
+      ],
+      [
+        "2022-09-30",
+        2940000000
+      ],
+      [
+        "2023-09-30",
+        2949000000
+      ],
+      [
+        "2024-09-30",
+        2830000000
+      ],
+      [
+        "2025-09-30",
+        2790000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2021": "https://www.anz.com/content/dam/anzcom/debtinvestors/anzbgl-2021-audited-financial-statements.pdf",
+      "2022": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2023": "https://www.anz.com/content/dam/anzcom/debtinvestors/audited-financial-statements-anz-annual-report-2023.pdf",
+      "2024": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf",
+      "2025": "https://www.rns-pdf.londonstockexchange.com/rns/8423G_1-2025-11-9.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

@@ -1,0 +1,630 @@
+{
+  "n": "Macquarie Group Limited",
+  "isin": "AU000000MQG1",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-03-31",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.macquarie.com",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 31.03. Bank: Umsatz = Operating income, EBIT = Ergebnis vor Steuern.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-03-31",
+        12325000000
+      ],
+      [
+        "2021-03-31",
+        12774000000
+      ],
+      [
+        "2022-03-31",
+        17324000000
+      ],
+      [
+        "2023-03-31",
+        19122000000
+      ],
+      [
+        "2024-03-31",
+        16887000000
+      ],
+      [
+        "2025-03-31",
+        17208000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-03-31",
+        3454000000
+      ],
+      [
+        "2021-03-31",
+        3907000000
+      ],
+      [
+        "2022-03-31",
+        6539000000
+      ],
+      [
+        "2023-03-31",
+        6992000000
+      ],
+      [
+        "2024-03-31",
+        4826000000
+      ],
+      [
+        "2025-03-31",
+        5068000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-03-31",
+        2731000000
+      ],
+      [
+        "2021-03-31",
+        3015000000
+      ],
+      [
+        "2022-03-31",
+        4706000000
+      ],
+      [
+        "2023-03-31",
+        5182000000
+      ],
+      [
+        "2024-03-31",
+        3522000000
+      ],
+      [
+        "2025-03-31",
+        3715000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-03-31",
+        12119000000
+      ],
+      [
+        "2021-03-31",
+        2826000000
+      ],
+      [
+        "2022-03-31",
+        50451000000
+      ],
+      [
+        "2023-03-31",
+        -11380000000
+      ],
+      [
+        "2024-03-31",
+        -7825000000
+      ],
+      [
+        "2025-03-31",
+        6334000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-03-31",
+        21063000000
+      ],
+      [
+        "2021-03-31",
+        22048000000
+      ],
+      [
+        "2022-03-31",
+        28561000000
+      ],
+      [
+        "2023-03-31",
+        33155000000
+      ],
+      [
+        "2024-03-31",
+        33481000000
+      ],
+      [
+        "2025-03-31",
+        35356000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-03-31",
+        9717000000
+      ],
+      [
+        "2021-03-31",
+        18425000000
+      ],
+      [
+        "2022-03-31",
+        52754000000
+      ],
+      [
+        "2023-03-31",
+        45656000000
+      ],
+      [
+        "2024-03-31",
+        31855000000
+      ],
+      [
+        "2025-03-31",
+        26385000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-03-31",
+        81649000000
+      ],
+      [
+        "2021-03-31",
+        70797000000
+      ],
+      [
+        "2022-03-31",
+        113423000000
+      ],
+      [
+        "2023-03-31",
+        109461000000
+      ],
+      [
+        "2024-03-31",
+        119878000000
+      ],
+      [
+        "2025-03-31",
+        135172000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-03-31",
+        2108000000
+      ],
+      [
+        "2021-03-31",
+        1123000000
+      ],
+      [
+        "2022-03-31",
+        2229000000
+      ],
+      [
+        "2023-03-31",
+        2495000000
+      ],
+      [
+        "2024-03-31",
+        2716000000
+      ],
+      [
+        "2025-03-31",
+        2452000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-03-31",
+        354400000
+      ],
+      [
+        "2021-03-31",
+        361800000
+      ],
+      [
+        "2022-03-31",
+        383600000
+      ],
+      [
+        "2023-03-31",
+        386500000
+      ],
+      [
+        "2024-03-31",
+        383000000
+      ],
+      [
+        "2025-03-31",
+        381100000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-03-31",
+        7.91
+      ],
+      [
+        "2021-03-31",
+        8.429
+      ],
+      [
+        "2022-03-31",
+        12.717
+      ],
+      [
+        "2023-03-31",
+        13.537
+      ],
+      [
+        "2024-03-31",
+        9.166
+      ],
+      [
+        "2025-03-31",
+        9.794
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-03-31",
+        4.3
+      ],
+      [
+        "2021-03-31",
+        4.7
+      ],
+      [
+        "2022-03-31",
+        6.22
+      ],
+      [
+        "2023-03-31",
+        7.5
+      ],
+      [
+        "2024-03-31",
+        6.4
+      ],
+      [
+        "2025-03-31",
+        6.5
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-03-31",
+        0
+      ],
+      [
+        "2021-03-31",
+        0
+      ],
+      [
+        "2022-03-31",
+        0
+      ],
+      [
+        "2023-03-31",
+        0
+      ],
+      [
+        "2024-03-31",
+        644000000
+      ],
+      [
+        "2025-03-31",
+        369000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-03-31",
+        255802000000
+      ],
+      [
+        "2021-03-31",
+        245653000000
+      ],
+      [
+        "2022-03-31",
+        399176000000
+      ],
+      [
+        "2023-03-31",
+        387872000000
+      ],
+      [
+        "2024-03-31",
+        403404000000
+      ],
+      [
+        "2025-03-31",
+        445221000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-03-31",
+        234018000000
+      ],
+      [
+        "2021-03-31",
+        223302000000
+      ],
+      [
+        "2022-03-31",
+        370370000000
+      ],
+      [
+        "2023-03-31",
+        353766000000
+      ],
+      [
+        "2024-03-31",
+        369408000000
+      ],
+      [
+        "2025-03-31",
+        409432000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-03-31",
+        1453000000
+      ],
+      [
+        "2021-03-31",
+        925000000
+      ],
+      [
+        "2022-03-31",
+        819000000
+      ],
+      [
+        "2023-03-31",
+        899000000
+      ],
+      [
+        "2024-03-31",
+        997000000
+      ],
+      [
+        "2025-03-31",
+        1073000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-03-31",
+        3297000000
+      ],
+      [
+        "2021-03-31",
+        1770000000
+      ],
+      [
+        "2022-03-31",
+        1465000000
+      ],
+      [
+        "2023-03-31",
+        7111000000
+      ],
+      [
+        "2024-03-31",
+        13033000000
+      ],
+      [
+        "2025-03-31",
+        14629000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-03-31",
+        5156000000
+      ],
+      [
+        "2021-03-31",
+        3965000000
+      ],
+      [
+        "2022-03-31",
+        4325000000
+      ],
+      [
+        "2023-03-31",
+        10139000000
+      ],
+      [
+        "2024-03-31",
+        16492000000
+      ],
+      [
+        "2025-03-31",
+        18136000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-03-31",
+        728000000
+      ],
+      [
+        "2021-03-31",
+        899000000
+      ],
+      [
+        "2022-03-31",
+        1586000000
+      ],
+      [
+        "2023-03-31",
+        1824000000
+      ],
+      [
+        "2024-03-31",
+        1291000000
+      ],
+      [
+        "2025-03-31",
+        1326000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2021": "https://www.macquarie.com/assets/macq/investor/reports/2021/sections/macquarie-group-fy21-financial-report.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230505/pdf/05pd9dp2ghf1sr.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250509/pdf/06jkn3zbl6x6xd.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

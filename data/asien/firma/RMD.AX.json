@@ -1,0 +1,814 @@
+{
+  "n": "ResMed Inc.",
+  "isin": "AU000000RMD6",
+  "land": "US",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "USD",
+  "std": "US GAAP",
+  "quelle": "Muse Australien ASX 50 Paket AU-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.resmed.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 30.06. ASX-CDI; Aktienzahl = Common Shares gesamt (CSV).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        2957013000
+      ],
+      [
+        "2021-06-30",
+        3196825000
+      ],
+      [
+        "2022-06-30",
+        3578127000
+      ],
+      [
+        "2023-06-30",
+        4222993000
+      ],
+      [
+        "2024-06-30",
+        4685297000
+      ],
+      [
+        "2025-06-30",
+        5146327000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        809659000
+      ],
+      [
+        "2021-06-30",
+        903678000
+      ],
+      [
+        "2022-06-30",
+        1000286000
+      ],
+      [
+        "2023-06-30",
+        1131871000
+      ],
+      [
+        "2024-06-30",
+        1319893000
+      ],
+      [
+        "2025-06-30",
+        1685363000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        621674000
+      ],
+      [
+        "2021-06-30",
+        474505000
+      ],
+      [
+        "2022-06-30",
+        779437000
+      ],
+      [
+        "2023-06-30",
+        897556000
+      ],
+      [
+        "2024-06-30",
+        1020951000
+      ],
+      [
+        "2025-06-30",
+        1400723000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        802255000
+      ],
+      [
+        "2021-06-30",
+        736718000
+      ],
+      [
+        "2022-06-30",
+        351147000
+      ],
+      [
+        "2023-06-30",
+        693299000
+      ],
+      [
+        "2024-06-30",
+        1401260000
+      ],
+      [
+        "2025-06-30",
+        1751588000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        105938000
+      ],
+      [
+        "2021-06-30",
+        116826000
+      ],
+      [
+        "2022-06-30",
+        156036000
+      ],
+      [
+        "2023-06-30",
+        134000000
+      ],
+      [
+        "2024-06-30",
+        114856000
+      ],
+      [
+        "2025-06-30",
+        100642000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        2497027000
+      ],
+      [
+        "2021-06-30",
+        2885679000
+      ],
+      [
+        "2022-06-30",
+        3360751000
+      ],
+      [
+        "2023-06-30",
+        4129903000
+      ],
+      [
+        "2024-06-30",
+        4864043000
+      ],
+      [
+        "2025-06-30",
+        5967859000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        463156000
+      ],
+      [
+        "2021-06-30",
+        295278000
+      ],
+      [
+        "2022-06-30",
+        273710000
+      ],
+      [
+        "2023-06-30",
+        227891000
+      ],
+      [
+        "2024-06-30",
+        238361000
+      ],
+      [
+        "2025-06-30",
+        1209450000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        1176120000
+      ],
+      [
+        "2021-06-30",
+        655351000
+      ],
+      [
+        "2022-06-30",
+        775241000
+      ],
+      [
+        "2023-06-30",
+        1441136000
+      ],
+      [
+        "2024-06-30",
+        707213000
+      ],
+      [
+        "2025-06-30",
+        668292000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        225093000
+      ],
+      [
+        "2021-06-30",
+        226713000
+      ],
+      [
+        "2022-06-30",
+        245341000
+      ],
+      [
+        "2023-06-30",
+        258276000
+      ],
+      [
+        "2024-06-30",
+        282320000
+      ],
+      [
+        "2025-06-30",
+        310880000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        144887000
+      ],
+      [
+        "2021-06-30",
+        145648000
+      ],
+      [
+        "2022-06-30",
+        146411000
+      ],
+      [
+        "2023-06-30",
+        147064000
+      ],
+      [
+        "2024-06-30",
+        146901000
+      ],
+      [
+        "2025-06-30",
+        146385000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        4.31
+      ],
+      [
+        "2021-06-30",
+        3.27
+      ],
+      [
+        "2022-06-30",
+        5.34
+      ],
+      [
+        "2023-06-30",
+        6.12
+      ],
+      [
+        "2024-06-30",
+        6.94
+      ],
+      [
+        "2025-06-30",
+        9.55
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        1.56
+      ],
+      [
+        "2021-06-30",
+        1.56
+      ],
+      [
+        "2022-06-30",
+        1.68
+      ],
+      [
+        "2023-06-30",
+        1.76
+      ],
+      [
+        "2024-06-30",
+        1.92
+      ],
+      [
+        "2025-06-30",
+        2.12
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        0
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        0
+      ],
+      [
+        "2024-06-30",
+        150011000
+      ],
+      [
+        "2025-06-30",
+        300025000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        4587376000
+      ],
+      [
+        "2021-06-30",
+        4728125000
+      ],
+      [
+        "2022-06-30",
+        5095853000
+      ],
+      [
+        "2023-06-30",
+        6751708000
+      ],
+      [
+        "2024-06-30",
+        6872394000
+      ],
+      [
+        "2025-06-30",
+        8174391000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        1523459000
+      ],
+      [
+        "2021-06-30",
+        1574757000
+      ],
+      [
+        "2022-06-30",
+        1931478000
+      ],
+      [
+        "2023-06-30",
+        2367830000
+      ],
+      [
+        "2024-06-30",
+        2357719000
+      ],
+      [
+        "2025-06-30",
+        3505605000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        416915000
+      ],
+      [
+        "2021-06-30",
+        457033000
+      ],
+      [
+        "2022-06-30",
+        743910000
+      ],
+      [
+        "2023-06-30",
+        998012000
+      ],
+      [
+        "2024-06-30",
+        822250000
+      ],
+      [
+        "2025-06-30",
+        927711000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        602761000
+      ],
+      [
+        "2021-06-30",
+        911766000
+      ],
+      [
+        "2022-06-30",
+        689299000
+      ],
+      [
+        "2023-06-30",
+        758533000
+      ],
+      [
+        "2024-06-30",
+        910655000
+      ],
+      [
+        "2025-06-30",
+        1019120000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        2090349000
+      ],
+      [
+        "2021-06-30",
+        1842446000
+      ],
+      [
+        "2022-06-30",
+        1735102000
+      ],
+      [
+        "2023-06-30",
+        2621805000
+      ],
+      [
+        "2024-06-30",
+        2008351000
+      ],
+      [
+        "2025-06-30",
+        2206532000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        154850000
+      ],
+      [
+        "2021-06-30",
+        156758000
+      ],
+      [
+        "2022-06-30",
+        159609000
+      ],
+      [
+        "2023-06-30",
+        165156000
+      ],
+      [
+        "2024-06-30",
+        176870000
+      ],
+      [
+        "2025-06-30",
+        198473000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        40377000
+      ],
+      [
+        "2021-06-30",
+        23989000
+      ],
+      [
+        "2022-06-30",
+        22312000
+      ],
+      [
+        "2023-06-30",
+        47379000
+      ],
+      [
+        "2024-06-30",
+        45708000
+      ],
+      [
+        "2025-06-30",
+        28415000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        1021000
+      ],
+      [
+        "2021-06-30",
+        362000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        111414000
+      ],
+      [
+        "2021-06-30",
+        409157000
+      ],
+      [
+        "2022-06-30",
+        181046000
+      ],
+      [
+        "2023-06-30",
+        204108000
+      ],
+      [
+        "2024-06-30",
+        243847000
+      ],
+      [
+        "2025-06-30",
+        276843000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-06-30",
+        1717786000
+      ],
+      [
+        "2021-06-30",
+        1839100000
+      ],
+      [
+        "2022-06-30",
+        2024311000
+      ],
+      [
+        "2023-06-30",
+        2355662000
+      ],
+      [
+        "2024-06-30",
+        2655303000
+      ],
+      [
+        "2025-06-30",
+        3054970000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        964509000
+      ],
+      [
+        "2021-06-30",
+        1060436000
+      ],
+      [
+        "2022-06-30",
+        1159895000
+      ],
+      [
+        "2023-06-30",
+        1297027000
+      ],
+      [
+        "2024-06-30",
+        1496763000
+      ],
+      [
+        "2025-06-30",
+        1883836000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "gewinn": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "capex": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "vorraete": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf"
+    },
+    "steuern": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    },
+    "ebitda": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2021-08-18_1d4f9463.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2023-08-14_5c218996.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/RMD/annual_report_2025-08-11_36b6cfd2.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

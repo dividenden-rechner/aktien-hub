@@ -1,0 +1,824 @@
+{
+  "n": "BlueScope Steel Limited",
+  "isin": "AU000000BSL0",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-04 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.bluescope.com",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.06.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        11324200000
+      ],
+      [
+        "2021-06-30",
+        12902200000
+      ],
+      [
+        "2022-06-30",
+        19029900000
+      ],
+      [
+        "2023-06-30",
+        18242500000
+      ],
+      [
+        "2024-06-30",
+        17112000000
+      ],
+      [
+        "2025-06-30",
+        16326800000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        310000000
+      ],
+      [
+        "2021-06-30",
+        1759000000
+      ],
+      [
+        "2022-06-30",
+        3848900000
+      ],
+      [
+        "2023-06-30",
+        1487300000
+      ],
+      [
+        "2024-06-30",
+        1276000000
+      ],
+      [
+        "2025-06-30",
+        295800000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        96500000
+      ],
+      [
+        "2021-06-30",
+        1193300000
+      ],
+      [
+        "2022-06-30",
+        2810100000
+      ],
+      [
+        "2023-06-30",
+        1009200000
+      ],
+      [
+        "2024-06-30",
+        805700000
+      ],
+      [
+        "2025-06-30",
+        83800000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        817900000
+      ],
+      [
+        "2021-06-30",
+        1658200000
+      ],
+      [
+        "2022-06-30",
+        2472000000
+      ],
+      [
+        "2023-06-30",
+        2150900000
+      ],
+      [
+        "2024-06-30",
+        1410000000
+      ],
+      [
+        "2025-06-30",
+        1412900000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        579800000
+      ],
+      [
+        "2021-06-30",
+        760400000
+      ],
+      [
+        "2022-06-30",
+        763700000
+      ],
+      [
+        "2023-06-30",
+        808700000
+      ],
+      [
+        "2024-06-30",
+        976300000
+      ],
+      [
+        "2025-06-30",
+        1233400000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        6543100000
+      ],
+      [
+        "2021-06-30",
+        7629600000
+      ],
+      [
+        "2022-06-30",
+        9782500000
+      ],
+      [
+        "2023-06-30",
+        10467400000
+      ],
+      [
+        "2024-06-30",
+        10721400000
+      ],
+      [
+        "2025-06-30",
+        10666500000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        1399500000
+      ],
+      [
+        "2021-06-30",
+        1961900000
+      ],
+      [
+        "2022-06-30",
+        1682700000
+      ],
+      [
+        "2023-06-30",
+        1489800000
+      ],
+      [
+        "2024-06-30",
+        1085500000
+      ],
+      [
+        "2025-06-30",
+        857600000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        784000000
+      ],
+      [
+        "2021-06-30",
+        622500000
+      ],
+      [
+        "2022-06-30",
+        777200000
+      ],
+      [
+        "2023-06-30",
+        244800000
+      ],
+      [
+        "2024-06-30",
+        185200000
+      ],
+      [
+        "2025-06-30",
+        279700000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        71500000
+      ],
+      [
+        "2021-06-30",
+        70500000
+      ],
+      [
+        "2022-06-30",
+        344000000
+      ],
+      [
+        "2023-06-30",
+        233100000
+      ],
+      [
+        "2024-06-30",
+        224900000
+      ],
+      [
+        "2025-06-30",
+        263300000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        502600000
+      ],
+      [
+        "2021-06-30",
+        503800000
+      ],
+      [
+        "2022-06-30",
+        470600000
+      ],
+      [
+        "2023-06-30",
+        455600000
+      ],
+      [
+        "2024-06-30",
+        439089000
+      ],
+      [
+        "2025-06-30",
+        438555000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        0.19
+      ],
+      [
+        "2021-06-30",
+        2.37
+      ],
+      [
+        "2022-06-30",
+        5.715
+      ],
+      [
+        "2023-06-30",
+        2.174
+      ],
+      [
+        "2024-06-30",
+        1.8
+      ],
+      [
+        "2025-06-30",
+        0.191
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        0.14
+      ],
+      [
+        "2021-06-30",
+        0.5
+      ],
+      [
+        "2022-06-30",
+        0.5
+      ],
+      [
+        "2023-06-30",
+        0.5
+      ],
+      [
+        "2024-06-30",
+        0.55
+      ],
+      [
+        "2025-06-30",
+        0.6
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        228500000
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        638100000
+      ],
+      [
+        "2023-06-30",
+        284900000
+      ],
+      [
+        "2024-06-30",
+        323300000
+      ],
+      [
+        "2025-06-30",
+        29900000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        11560300000
+      ],
+      [
+        "2021-06-30",
+        13149000000
+      ],
+      [
+        "2022-06-30",
+        16610500000
+      ],
+      [
+        "2023-06-30",
+        15935100000
+      ],
+      [
+        "2024-06-30",
+        15678000000
+      ],
+      [
+        "2025-06-30",
+        15781000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        4592900000
+      ],
+      [
+        "2021-06-30",
+        6138800000
+      ],
+      [
+        "2022-06-30",
+        7864200000
+      ],
+      [
+        "2023-06-30",
+        6757800000
+      ],
+      [
+        "2024-06-30",
+        6096500000
+      ],
+      [
+        "2025-06-30",
+        5923800000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        1921600000
+      ],
+      [
+        "2021-06-30",
+        2318200000
+      ],
+      [
+        "2022-06-30",
+        3679400000
+      ],
+      [
+        "2023-06-30",
+        3141000000
+      ],
+      [
+        "2024-06-30",
+        3186200000
+      ],
+      [
+        "2025-06-30",
+        3068100000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        2541000000
+      ],
+      [
+        "2021-06-30",
+        3281000000
+      ],
+      [
+        "2022-06-30",
+        4743100000
+      ],
+      [
+        "2023-06-30",
+        3474400000
+      ],
+      [
+        "2024-06-30",
+        3088000000
+      ],
+      [
+        "2025-06-30",
+        3029400000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        4520700000
+      ],
+      [
+        "2021-06-30",
+        4988600000
+      ],
+      [
+        "2022-06-30",
+        6162400000
+      ],
+      [
+        "2023-06-30",
+        4904400000
+      ],
+      [
+        "2024-06-30",
+        4392500000
+      ],
+      [
+        "2025-06-30",
+        4508300000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        534600000
+      ],
+      [
+        "2021-06-30",
+        487800000
+      ],
+      [
+        "2022-06-30",
+        549500000
+      ],
+      [
+        "2023-06-30",
+        658300000
+      ],
+      [
+        "2024-06-30",
+        692900000
+      ],
+      [
+        "2025-06-30",
+        713900000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        77000000
+      ],
+      [
+        "2021-06-30",
+        71900000
+      ],
+      [
+        "2022-06-30",
+        72400000
+      ],
+      [
+        "2023-06-30",
+        72400000
+      ],
+      [
+        "2024-06-30",
+        64400000
+      ],
+      [
+        "2025-06-30",
+        69600000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2022-06-30",
+        13300000
+      ],
+      [
+        "2023-06-30",
+        35600000
+      ],
+      [
+        "2024-06-30",
+        56700000
+      ],
+      [
+        "2025-06-30",
+        32400000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        128000000
+      ],
+      [
+        "2021-06-30",
+        388100000
+      ],
+      [
+        "2022-06-30",
+        806700000
+      ],
+      [
+        "2023-06-30",
+        351700000
+      ],
+      [
+        "2024-06-30",
+        320100000
+      ],
+      [
+        "2025-06-30",
+        69600000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        844000000
+      ],
+      [
+        "2021-06-30",
+        2246000000
+      ],
+      [
+        "2022-06-30",
+        4398400000
+      ],
+      [
+        "2023-06-30",
+        2145600000
+      ],
+      [
+        "2024-06-30",
+        1968900000
+      ],
+      [
+        "2025-06-30",
+        1009700000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-06-30",
+        1099000000
+      ],
+      [
+        "2021-06-30",
+        2212000000
+      ],
+      [
+        "2022-06-30",
+        4336700000
+      ],
+      [
+        "2023-06-30",
+        2266000000
+      ],
+      [
+        "2024-06-30",
+        2025800000
+      ],
+      [
+        "2025-06-30",
+        1452100000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "gewinn": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "operativer_cf": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "capex": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "eigenkapital": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "liquide_mittel": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "schulden_lang": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "aktien_verw": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "eps_verw": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "bilanzsumme": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "vorraete": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "abschreibungen": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "zinsaufwand": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "zinsertrag": {
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "steuern": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "ebitda": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    },
+    "ebitda_ber": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pqsdbwby1ny.pdf",
+      "2022": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2023": "https://dev.bluescope.com/content/dam/bluescope/corporate/bluescope-com/investor/documents/2023_bluescope_fy_report_annual_report.pdf",
+      "2024": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF",
+      "2025": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-04/non-confidential-attachment-a-2.9.2-fy2025.PDF"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

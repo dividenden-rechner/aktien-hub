@@ -1,0 +1,785 @@
+{
+  "n": "Rio Tinto Limited",
+  "isin": "AU000000RIO1",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "USD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.riotinto.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 31.12. Aktienzahl nur Rio Tinto Limited (371,216 Mio.), nicht DLC-gesamt.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        44611000000
+      ],
+      [
+        "2021-12-31",
+        63495000000
+      ],
+      [
+        "2022-12-31",
+        55554000000
+      ],
+      [
+        "2023-12-31",
+        54041000000
+      ],
+      [
+        "2024-12-31",
+        53658000000
+      ],
+      [
+        "2025-12-31",
+        57638000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        17142000000
+      ],
+      [
+        "2021-12-31",
+        30859000000
+      ],
+      [
+        "2022-12-31",
+        20508000000
+      ],
+      [
+        "2023-12-31",
+        15498000000
+      ],
+      [
+        "2024-12-31",
+        16491000000
+      ],
+      [
+        "2025-12-31",
+        16414000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        9769000000
+      ],
+      [
+        "2021-12-31",
+        21094000000
+      ],
+      [
+        "2022-12-31",
+        12420000000
+      ],
+      [
+        "2023-12-31",
+        10058000000
+      ],
+      [
+        "2024-12-31",
+        11552000000
+      ],
+      [
+        "2025-12-31",
+        9966000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        15875000000
+      ],
+      [
+        "2021-12-31",
+        25345000000
+      ],
+      [
+        "2022-12-31",
+        16134000000
+      ],
+      [
+        "2023-12-31",
+        15160000000
+      ],
+      [
+        "2024-12-31",
+        15599000000
+      ],
+      [
+        "2025-12-31",
+        16832000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        6189000000
+      ],
+      [
+        "2021-12-31",
+        7384000000
+      ],
+      [
+        "2022-12-31",
+        6750000000
+      ],
+      [
+        "2023-12-31",
+        7086000000
+      ],
+      [
+        "2024-12-31",
+        9621000000
+      ],
+      [
+        "2025-12-31",
+        12335000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        47054000000
+      ],
+      [
+        "2021-12-31",
+        51432000000
+      ],
+      [
+        "2022-12-31",
+        50175000000
+      ],
+      [
+        "2023-12-31",
+        54586000000
+      ],
+      [
+        "2024-12-31",
+        55246000000
+      ],
+      [
+        "2025-12-31",
+        62203000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        10381000000
+      ],
+      [
+        "2021-12-31",
+        12807000000
+      ],
+      [
+        "2022-12-31",
+        6775000000
+      ],
+      [
+        "2023-12-31",
+        9673000000
+      ],
+      [
+        "2024-12-31",
+        8495000000
+      ],
+      [
+        "2025-12-31",
+        8872000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        12653000000
+      ],
+      [
+        "2021-12-31",
+        12168000000
+      ],
+      [
+        "2022-12-31",
+        11071000000
+      ],
+      [
+        "2023-12-31",
+        13001000000
+      ],
+      [
+        "2024-12-31",
+        12442000000
+      ],
+      [
+        "2025-12-31",
+        21931000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        6132000000
+      ],
+      [
+        "2021-12-31",
+        15357000000
+      ],
+      [
+        "2022-12-31",
+        11727000000
+      ],
+      [
+        "2023-12-31",
+        6470000000
+      ],
+      [
+        "2024-12-31",
+        7025000000
+      ],
+      [
+        "2025-12-31",
+        6145000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        371216000
+      ],
+      [
+        "2021-12-31",
+        371216000
+      ],
+      [
+        "2022-12-31",
+        371216000
+      ],
+      [
+        "2023-12-31",
+        371216000
+      ],
+      [
+        "2024-12-31",
+        371216000
+      ],
+      [
+        "2025-12-31",
+        371216000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        6.04
+      ],
+      [
+        "2021-12-31",
+        13.034
+      ],
+      [
+        "2022-12-31",
+        7.668
+      ],
+      [
+        "2023-12-31",
+        6.203
+      ],
+      [
+        "2024-12-31",
+        7.117
+      ],
+      [
+        "2025-12-31",
+        6.137
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        5.569999999999999
+      ],
+      [
+        "2021-12-31",
+        10.4
+      ],
+      [
+        "2022-12-31",
+        4.92
+      ],
+      [
+        "2023-12-31",
+        4.35
+      ],
+      [
+        "2024-12-31",
+        4.02
+      ],
+      [
+        "2025-12-31",
+        4.02
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        208000000
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        97390000000
+      ],
+      [
+        "2021-12-31",
+        102896000000
+      ],
+      [
+        "2022-12-31",
+        96744000000
+      ],
+      [
+        "2023-12-31",
+        103549000000
+      ],
+      [
+        "2024-12-31",
+        102786000000
+      ],
+      [
+        "2025-12-31",
+        128102000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        20855000000
+      ],
+      [
+        "2021-12-31",
+        24432000000
+      ],
+      [
+        "2022-12-31",
+        18973000000
+      ],
+      [
+        "2023-12-31",
+        21510000000
+      ],
+      [
+        "2024-12-31",
+        19120000000
+      ],
+      [
+        "2025-12-31",
+        21569000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        3917000000
+      ],
+      [
+        "2021-12-31",
+        5436000000
+      ],
+      [
+        "2022-12-31",
+        6213000000
+      ],
+      [
+        "2023-12-31",
+        6659000000
+      ],
+      [
+        "2024-12-31",
+        5860000000
+      ],
+      [
+        "2025-12-31",
+        6968000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        11607000000
+      ],
+      [
+        "2021-12-31",
+        12627000000
+      ],
+      [
+        "2022-12-31",
+        11603000000
+      ],
+      [
+        "2023-12-31",
+        12743000000
+      ],
+      [
+        "2024-12-31",
+        11743000000
+      ],
+      [
+        "2025-12-31",
+        14930000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        45487000000
+      ],
+      [
+        "2021-12-31",
+        46306000000
+      ],
+      [
+        "2022-12-31",
+        44470000000
+      ],
+      [
+        "2023-12-31",
+        47208000000
+      ],
+      [
+        "2024-12-31",
+        44821000000
+      ],
+      [
+        "2025-12-31",
+        61078000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        4279000000
+      ],
+      [
+        "2021-12-31",
+        4697000000
+      ],
+      [
+        "2022-12-31",
+        5010000000
+      ],
+      [
+        "2023-12-31",
+        5334000000
+      ],
+      [
+        "2024-12-31",
+        5918000000
+      ],
+      [
+        "2025-12-31",
+        6577000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        268000000
+      ],
+      [
+        "2021-12-31",
+        243000000
+      ],
+      [
+        "2022-12-31",
+        335000000
+      ],
+      [
+        "2023-12-31",
+        967000000
+      ],
+      [
+        "2024-12-31",
+        763000000
+      ],
+      [
+        "2025-12-31",
+        1062000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        141000000
+      ],
+      [
+        "2021-12-31",
+        64000000
+      ],
+      [
+        "2022-12-31",
+        179000000
+      ],
+      [
+        "2023-12-31",
+        536000000
+      ],
+      [
+        "2024-12-31",
+        514000000
+      ],
+      [
+        "2025-12-31",
+        465000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        4991000000
+      ],
+      [
+        "2021-12-31",
+        8258000000
+      ],
+      [
+        "2022-12-31",
+        5586000000
+      ],
+      [
+        "2023-12-31",
+        3832000000
+      ],
+      [
+        "2024-12-31",
+        4041000000
+      ],
+      [
+        "2025-12-31",
+        4319000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        23902000000
+      ],
+      [
+        "2021-12-31",
+        37720000000
+      ],
+      [
+        "2022-12-31",
+        26272000000
+      ],
+      [
+        "2023-12-31",
+        23892000000
+      ],
+      [
+        "2024-12-31",
+        23314000000
+      ],
+      [
+        "2025-12-31",
+        25363000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "gewinn": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "operativer_cf": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "capex": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "eigenkapital": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "schulden_lang": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "aktien_verw": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "eps_verw": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "vorraete": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "abschreibungen": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "zinsertrag": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "steuern": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    },
+    "ebitda_ber": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/863064/000162828021003713/rio-20201231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/863064/000162828023004989/rio-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/863064/000162828026009531/rio-20251231.htm"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

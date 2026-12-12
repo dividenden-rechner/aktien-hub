@@ -1,0 +1,805 @@
+{
+  "n": "Computershare Limited",
+  "isin": "AU000000CPU5",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "USD",
+  "dps_w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.computershare.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 30.06. Dividende in AUD je Aktie.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        2277281000
+      ],
+      [
+        "2021-06-30",
+        2283161000
+      ],
+      [
+        "2022-06-30",
+        2565053000
+      ],
+      [
+        "2023-06-30",
+        3200845000
+      ],
+      [
+        "2024-06-30",
+        2972811000
+      ],
+      [
+        "2025-06-30",
+        3114600000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        390688000
+      ],
+      [
+        "2021-06-30",
+        324999000
+      ],
+      [
+        "2022-06-30",
+        369488000
+      ],
+      [
+        "2023-06-30",
+        751530000
+      ],
+      [
+        "2024-06-30",
+        829104000
+      ],
+      [
+        "2025-06-30",
+        906825000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        232657000
+      ],
+      [
+        "2021-06-30",
+        188974000
+      ],
+      [
+        "2022-06-30",
+        227659000
+      ],
+      [
+        "2023-06-30",
+        444744000
+      ],
+      [
+        "2024-06-30",
+        352624000
+      ],
+      [
+        "2025-06-30",
+        607009000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        608805000
+      ],
+      [
+        "2021-06-30",
+        306636000
+      ],
+      [
+        "2022-06-30",
+        494535000
+      ],
+      [
+        "2023-06-30",
+        600998000
+      ],
+      [
+        "2024-06-30",
+        728964000
+      ],
+      [
+        "2025-06-30",
+        823653000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        211583000
+      ],
+      [
+        "2021-06-30",
+        141281000
+      ],
+      [
+        "2022-06-30",
+        108473000
+      ],
+      [
+        "2023-06-30",
+        112599000
+      ],
+      [
+        "2024-06-30",
+        118832000
+      ],
+      [
+        "2025-06-30",
+        43576000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        1588692000
+      ],
+      [
+        "2021-06-30",
+        2277659000
+      ],
+      [
+        "2022-06-30",
+        2157976000
+      ],
+      [
+        "2023-06-30",
+        2139940000
+      ],
+      [
+        "2024-06-30",
+        1947477000
+      ],
+      [
+        "2025-06-30",
+        2152305000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        597313000
+      ],
+      [
+        "2021-06-30",
+        816810000
+      ],
+      [
+        "2022-06-30",
+        1000817000
+      ],
+      [
+        "2023-06-30",
+        1141695000
+      ],
+      [
+        "2024-06-30",
+        1193939000
+      ],
+      [
+        "2025-06-30",
+        1255669000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        2029820000
+      ],
+      [
+        "2021-06-30",
+        1709986000
+      ],
+      [
+        "2022-06-30",
+        2402351000
+      ],
+      [
+        "2023-06-30",
+        2357867000
+      ],
+      [
+        "2024-06-30",
+        1655294000
+      ],
+      [
+        "2025-06-30",
+        1783575000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        167403000
+      ],
+      [
+        "2021-06-30",
+        184750000
+      ],
+      [
+        "2022-06-30",
+        206253000
+      ],
+      [
+        "2023-06-30",
+        243535000
+      ],
+      [
+        "2024-06-30",
+        312000000
+      ],
+      [
+        "2025-06-30",
+        333530000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        540880000
+      ],
+      [
+        "2021-06-30",
+        603729000
+      ],
+      [
+        "2022-06-30",
+        603729000
+      ],
+      [
+        "2023-06-30",
+        603729000
+      ],
+      [
+        "2024-06-30",
+        591049000
+      ],
+      [
+        "2025-06-30",
+        578387000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        0.425
+      ],
+      [
+        "2021-06-30",
+        0.338
+      ],
+      [
+        "2022-06-30",
+        0.377
+      ],
+      [
+        "2023-06-30",
+        0.737
+      ],
+      [
+        "2024-06-30",
+        0.589
+      ],
+      [
+        "2025-06-30",
+        1.034
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        0.46
+      ],
+      [
+        "2021-06-30",
+        0.46
+      ],
+      [
+        "2022-06-30",
+        0.54
+      ],
+      [
+        "2023-06-30",
+        0.7
+      ],
+      [
+        "2024-06-30",
+        0.82
+      ],
+      [
+        "2025-06-30",
+        0.93
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        22098000
+      ],
+      [
+        "2024-06-30",
+        211132000
+      ],
+      [
+        "2025-06-30",
+        279330000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        4989751000
+      ],
+      [
+        "2021-06-30",
+        5251885000
+      ],
+      [
+        "2022-06-30",
+        6058300000
+      ],
+      [
+        "2023-06-30",
+        6146385000
+      ],
+      [
+        "2024-06-30",
+        5118619000
+      ],
+      [
+        "2025-06-30",
+        5335428000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        1431991000
+      ],
+      [
+        "2021-06-30",
+        1718710000
+      ],
+      [
+        "2022-06-30",
+        2007905000
+      ],
+      [
+        "2023-06-30",
+        2173445000
+      ],
+      [
+        "2024-06-30",
+        1987204000
+      ],
+      [
+        "2025-06-30",
+        2066442000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        5113000
+      ],
+      [
+        "2021-06-30",
+        5452000
+      ],
+      [
+        "2022-06-30",
+        5263000
+      ],
+      [
+        "2023-06-30",
+        6310000
+      ],
+      [
+        "2025-06-30",
+        0
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        1024606000
+      ],
+      [
+        "2021-06-30",
+        995668000
+      ],
+      [
+        "2022-06-30",
+        1270110000
+      ],
+      [
+        "2023-06-30",
+        1292365000
+      ],
+      [
+        "2024-06-30",
+        675356000
+      ],
+      [
+        "2025-06-30",
+        941255000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        3399432000
+      ],
+      [
+        "2021-06-30",
+        2972288000
+      ],
+      [
+        "2022-06-30",
+        3898894000
+      ],
+      [
+        "2023-06-30",
+        4005403000
+      ],
+      [
+        "2024-06-30",
+        3170016000
+      ],
+      [
+        "2025-06-30",
+        3181336000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        206168000
+      ],
+      [
+        "2021-06-30",
+        239290000
+      ],
+      [
+        "2022-06-30",
+        274020000
+      ],
+      [
+        "2023-06-30",
+        280012000
+      ],
+      [
+        "2024-06-30",
+        183109000
+      ],
+      [
+        "2025-06-30",
+        164512000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        66325000
+      ],
+      [
+        "2021-06-30",
+        54867000
+      ],
+      [
+        "2022-06-30",
+        60045000
+      ],
+      [
+        "2023-06-30",
+        133839000
+      ],
+      [
+        "2024-06-30",
+        134659000
+      ],
+      [
+        "2025-06-30",
+        116095000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        3627000
+      ],
+      [
+        "2021-06-30",
+        781000
+      ],
+      [
+        "2022-06-30",
+        2494000
+      ],
+      [
+        "2023-06-30",
+        29346000
+      ],
+      [
+        "2024-06-30",
+        53485000
+      ],
+      [
+        "2025-06-30",
+        47846000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        91632000
+      ],
+      [
+        "2021-06-30",
+        80933000
+      ],
+      [
+        "2022-06-30",
+        81663000
+      ],
+      [
+        "2023-06-30",
+        172973000
+      ],
+      [
+        "2024-06-30",
+        201275000
+      ],
+      [
+        "2025-06-30",
+        185133000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        596856000
+      ],
+      [
+        "2021-06-30",
+        564289000
+      ],
+      [
+        "2022-06-30",
+        643508000
+      ],
+      [
+        "2023-06-30",
+        1031542000
+      ],
+      [
+        "2024-06-30",
+        1012213000
+      ],
+      [
+        "2025-06-30",
+        1071337000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-06-30",
+        646400000
+      ],
+      [
+        "2021-06-30",
+        628200000
+      ],
+      [
+        "2022-06-30",
+        720200000
+      ],
+      [
+        "2023-06-30",
+        1216300000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "gewinn": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "capex": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "vorraete": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "steuern": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "ebitda": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf",
+      "2025": "https://storage.googleapis.com/shorted-financial-reports/reports/CPU/annual_report_2025-09-23_896045ae.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2021": "https://announcements.asx.com.au/asxpdf/20210921/pdf/450pyn5j3651lx.pdf",
+      "2022": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf",
+      "2023": "https://www.aspecthuntley.com.au/asxdata/20230929/pdf/02718635.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

@@ -1,0 +1,834 @@
+{
+  "n": "Qantas Airways Limited",
+  "isin": "AU000000QAN2",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-04 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.qantas.com",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.06. FY21 aus ungeprüftem 4E.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        14257000000
+      ],
+      [
+        "2021-06-30",
+        5934000000
+      ],
+      [
+        "2022-06-30",
+        9108000000
+      ],
+      [
+        "2023-06-30",
+        19815000000
+      ],
+      [
+        "2024-06-30",
+        21939000000
+      ],
+      [
+        "2025-06-30",
+        23823000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        -2437000000
+      ],
+      [
+        "2021-06-30",
+        -2050000000
+      ],
+      [
+        "2022-06-30",
+        -890000000
+      ],
+      [
+        "2023-06-30",
+        2689000000
+      ],
+      [
+        "2024-06-30",
+        2085000000
+      ],
+      [
+        "2025-06-30",
+        2507000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        -1964000000
+      ],
+      [
+        "2021-06-30",
+        -1728000000
+      ],
+      [
+        "2022-06-30",
+        -860000000
+      ],
+      [
+        "2023-06-30",
+        1746000000
+      ],
+      [
+        "2024-06-30",
+        1255000000
+      ],
+      [
+        "2025-06-30",
+        1605000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        1083000000
+      ],
+      [
+        "2021-06-30",
+        -386000000
+      ],
+      [
+        "2022-06-30",
+        2670000000
+      ],
+      [
+        "2023-06-30",
+        5085000000
+      ],
+      [
+        "2024-06-30",
+        3441000000
+      ],
+      [
+        "2025-06-30",
+        4253000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        1549000000
+      ],
+      [
+        "2021-06-30",
+        747000000
+      ],
+      [
+        "2022-06-30",
+        906000000
+      ],
+      [
+        "2023-06-30",
+        2563000000
+      ],
+      [
+        "2024-06-30",
+        2673000000
+      ],
+      [
+        "2025-06-30",
+        3805000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        1523000000
+      ],
+      [
+        "2021-06-30",
+        513000000
+      ],
+      [
+        "2022-06-30",
+        -197000000
+      ],
+      [
+        "2023-06-30",
+        5000000
+      ],
+      [
+        "2024-06-30",
+        289000000
+      ],
+      [
+        "2025-06-30",
+        778000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        3520000000
+      ],
+      [
+        "2021-06-30",
+        2221000000
+      ],
+      [
+        "2022-06-30",
+        3343000000
+      ],
+      [
+        "2023-06-30",
+        3171000000
+      ],
+      [
+        "2024-06-30",
+        1718000000
+      ],
+      [
+        "2025-06-30",
+        2213000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        6693000000
+      ],
+      [
+        "2021-06-30",
+        6830000000
+      ],
+      [
+        "2022-06-30",
+        5960000000
+      ],
+      [
+        "2023-06-30",
+        5169000000
+      ],
+      [
+        "2024-06-30",
+        5035000000
+      ],
+      [
+        "2025-06-30",
+        6400000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        204000000
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        0
+      ],
+      [
+        "2024-06-30",
+        0
+      ],
+      [
+        "2025-06-30",
+        400000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        1863491000
+      ],
+      [
+        "2021-06-30",
+        1886045000
+      ],
+      [
+        "2022-06-30",
+        1886045000
+      ],
+      [
+        "2023-06-30",
+        1707751000
+      ],
+      [
+        "2024-06-30",
+        1558337000
+      ],
+      [
+        "2025-06-30",
+        1513199000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        -1.296
+      ],
+      [
+        "2021-06-30",
+        -0.918
+      ],
+      [
+        "2022-06-30",
+        -0.456
+      ],
+      [
+        "2023-06-30",
+        0.96
+      ],
+      [
+        "2024-06-30",
+        0.759
+      ],
+      [
+        "2025-06-30",
+        1.052
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        0.0
+      ],
+      [
+        "2021-06-30",
+        0.0
+      ],
+      [
+        "2022-06-30",
+        0.0
+      ],
+      [
+        "2023-06-30",
+        0.0
+      ],
+      [
+        "2024-06-30",
+        0.0
+      ],
+      [
+        "2025-06-30",
+        0.528
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        443000000
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        1000000000
+      ],
+      [
+        "2024-06-30",
+        869000000
+      ],
+      [
+        "2025-06-30",
+        431000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        20026000000
+      ],
+      [
+        "2021-06-30",
+        17880000000
+      ],
+      [
+        "2022-06-30",
+        19653000000
+      ],
+      [
+        "2023-06-30",
+        20354000000
+      ],
+      [
+        "2024-06-30",
+        20564000000
+      ],
+      [
+        "2025-06-30",
+        23356000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        4952000000
+      ],
+      [
+        "2021-06-30",
+        3430000000
+      ],
+      [
+        "2022-06-30",
+        5633000000
+      ],
+      [
+        "2023-06-30",
+        5105000000
+      ],
+      [
+        "2024-06-30",
+        3979000000
+      ],
+      [
+        "2025-06-30",
+        4515000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        306000000
+      ],
+      [
+        "2021-06-30",
+        279000000
+      ],
+      [
+        "2022-06-30",
+        269000000
+      ],
+      [
+        "2023-06-30",
+        290000000
+      ],
+      [
+        "2024-06-30",
+        343000000
+      ],
+      [
+        "2025-06-30",
+        405000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        8304000000
+      ],
+      [
+        "2021-06-30",
+        7595000000
+      ],
+      [
+        "2022-06-30",
+        10558000000
+      ],
+      [
+        "2023-06-30",
+        12097000000
+      ],
+      [
+        "2024-06-30",
+        11744000000
+      ],
+      [
+        "2025-06-30",
+        12716000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        18500000000
+      ],
+      [
+        "2021-06-30",
+        17364000000
+      ],
+      [
+        "2022-06-30",
+        19843000000
+      ],
+      [
+        "2023-06-30",
+        20344000000
+      ],
+      [
+        "2024-06-30",
+        20270000000
+      ],
+      [
+        "2025-06-30",
+        22573000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        2045000000
+      ],
+      [
+        "2021-06-30",
+        1929000000
+      ],
+      [
+        "2022-06-30",
+        1801000000
+      ],
+      [
+        "2023-06-30",
+        1762000000
+      ],
+      [
+        "2024-06-30",
+        1773000000
+      ],
+      [
+        "2025-06-30",
+        2012000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        304000000
+      ],
+      [
+        "2021-06-30",
+        321000000
+      ],
+      [
+        "2022-06-30",
+        318000000
+      ],
+      [
+        "2023-06-30",
+        355000000
+      ],
+      [
+        "2024-06-30",
+        318000000
+      ],
+      [
+        "2025-06-30",
+        354000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        33000000
+      ],
+      [
+        "2021-06-30",
+        20000000
+      ],
+      [
+        "2022-06-30",
+        17000000
+      ],
+      [
+        "2023-06-30",
+        138000000
+      ],
+      [
+        "2024-06-30",
+        117000000
+      ],
+      [
+        "2025-06-30",
+        109000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        -744000000
+      ],
+      [
+        "2021-06-30",
+        -623000000
+      ],
+      [
+        "2022-06-30",
+        -331000000
+      ],
+      [
+        "2023-06-30",
+        728000000
+      ],
+      [
+        "2024-06-30",
+        633000000
+      ],
+      [
+        "2025-06-30",
+        657000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        -392000000
+      ],
+      [
+        "2021-06-30",
+        -121000000
+      ],
+      [
+        "2022-06-30",
+        911000000
+      ],
+      [
+        "2023-06-30",
+        4451000000
+      ],
+      [
+        "2024-06-30",
+        3858000000
+      ],
+      [
+        "2025-06-30",
+        4519000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-06-30",
+        2437000000
+      ],
+      [
+        "2021-06-30",
+        410000000
+      ],
+      [
+        "2022-06-30",
+        281000000
+      ],
+      [
+        "2023-06-30",
+        4445000000
+      ],
+      [
+        "2024-06-30",
+        4052000000
+      ],
+      [
+        "2025-06-30",
+        4651000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "gewinn": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "capex": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "vorraete": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "steuern": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "ebitda": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    },
+    "ebitda_ber": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2021-08-26_d9ff27cc.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/QAN/annual_results_2023-08-24_0ad4ebdd.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250905/pdf/06nvzzng8k5g8d.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
