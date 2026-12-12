@@ -133,7 +133,10 @@ def kennzahlen(f, sec, kurse, iz, usd_je_eur, termine, wae="USD", fx_wae=1.0):
         r["kurs_eur"] = r["kurs_usd"] = None
     # Wachstum
     vals = [v for _, v in dps]
-    r["cagr5"] = (vals[-1] / vals[-6]) ** (1 / 5) - 1 if len(vals) >= 6 and vals[-6] > 0 else None
+    # Wachstum über bis zu fünf Jahre, mindestens zwei Jahre (kürzere Historien zählen mit)
+    n_jahre = min(5, len(vals) - 1)
+    r["cagr_jahre"] = n_jahre if n_jahre >= 2 and vals[-1 - n_jahre] > 0 else None
+    r["cagr5"] = (vals[-1] / vals[-1 - n_jahre]) ** (1 / n_jahre) - 1 if r["cagr_jahre"] else None
     r["veraenderung"] = vals[-1] / vals[-2] - 1 if len(vals) >= 2 and vals[-2] > 0 else None
     serie = 0
     for a, b in zip(vals[-2::-1], vals[::-1]):
@@ -445,7 +448,7 @@ def seite(r, kopf_links, kopf, fuss, mag, kurs_datum, sec_stand, usd_je_eur, jah
         else:
             s.append(f"Im Geschäftsjahr {r['gj_letzt']} blieb die Dividende mit {de(r['dps_letzt'])} US-Dollar je Aktie unverändert.")
     if r["cagr5"] is not None:
-        s.append(f"Über fünf Jahre wuchs sie im Schnitt um {proz(r['cagr5'])} pro Jahr.")
+        s.append(f"Über {r['cagr_jahre']} Jahre wuchs sie im Schnitt um {proz(r['cagr5'])} pro Jahr.")
     lead = " ".join(s)
 
     # Kennzahlen-Tabelle
@@ -469,7 +472,7 @@ def seite(r, kopf_links, kopf, fuss, mag, kurs_datum, sec_stand, usd_je_eur, jah
     if r["veraenderung"] is not None:
         zeilen.append(("Veränderung zum Vorjahr", proz(r["veraenderung"], vz=True), ""))
     if r["cagr5"] is not None:
-        zeilen.append(("Dividendenwachstum (5 Jahre, pro Jahr)", proz(r["cagr5"], vz=True), ""))
+        zeilen.append((f"Dividendenwachstum ({r['cagr_jahre']} Jahre, pro Jahr)", proz(r["cagr5"], vz=True), ""))
     se, sj = r["serie"], r["serie_jahre"]
     if se:
         wert = jahre_text(sj) if sj is not None else "nie gesenkt"
@@ -733,9 +736,9 @@ def uebersicht(rs, kopf_links, kopf, fuss, jahr):
 <main class="wrap"><article>
 <nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › <span aria-current="page">Dividenden</span></nav>
 <h1>US-Dividendenaktien im Überblick</h1>
-<p class="lead">Eine Auswahl der beliebtesten US-Dividendenaktien mit Rendite, letzter Jahresdividende und Dividendenwachstum über fünf Jahre (pro Jahr, Zinseszins). Ein Strich bedeutet: zu wenige Jahre mit Dividende für eine Berechnung. Ein Klick auf den Namen führt zur ausführlichen Seite mit Historie, Terminen und Rechner.</p>
+<p class="lead">Eine Auswahl der beliebtesten US-Dividendenaktien mit Rendite, letzter Jahresdividende und Dividendenwachstum pro Jahr (Zinseszins) über bis zu fünf Jahre. Ein Strich bedeutet: weniger als zwei Jahre mit Dividende. Ein Klick auf den Namen führt zur ausführlichen Seite mit Historie, Terminen und Rechner.</p>
 {TAB_CSS}
-<div class="tablewrap"><table class="sortable ari-tab">{COLS6}<thead><tr><th class="fi">Aktie</th><th class="n" data-num="1">Rendite</th><th class="n" data-num="1">Dividende je Aktie (USD)</th><th class="n" data-num="1" title="Durchschnittliches jährliches Wachstum der Dividende je Aktie über fünf Jahre (Zinseszins). Nur wenn mindestens sechs Geschäftsjahre mit Dividende vorliegen.">Dividendenwachstum 5 J. p. a.</th><th class="n" data-num="1">Erhöhungen in Folge (Jahre)</th><th>Zahlweise</th></tr></thead><tbody>
+<div class="tablewrap"><table class="sortable ari-tab">{COLS6}<thead><tr><th class="fi">Aktie</th><th class="n" data-num="1">Rendite</th><th class="n" data-num="1">Dividende je Aktie (USD)</th><th class="n" data-num="1" title="Durchschnittliches jährliches Wachstum der Dividende je Aktie (Zinseszins) über bis zu fünf Jahre. Mindestens zwei Jahre mit Dividende nötig, sonst Strich.">Dividendenwachstum p. a.</th><th class="n" data-num="1">Erhöhungen in Folge (Jahre)</th><th>Zahlweise</th></tr></thead><tbody>
 {"".join(zeilen)}
 </tbody></table></div>
 <p>Welche dieser Werte ihre Dividende seit mindestens 25 oder 50 Jahren erhöhen, zeigt die <a href="aristokraten/">Liste der Dividend Kings und Dividendenaristokraten</a>.</p>
@@ -763,7 +766,7 @@ def aristokraten(rs, kopf_links, kopf, fuss, jahr):
                     f'<td class="n" data-v="{r["cagr5"] if r["cagr5"] is not None else ""}">{proz(r["cagr5"], vz=True) if r["cagr5"] is not None else "–"}</td></tr>'
                     for r in g)
         teile.append(f'<h2>{esc(titel)}</h2><div class="tablewrap"><table class="sortable ari-tab">{COLS4}<thead><tr><th class="fi">Aktie</th><th class="n" data-num="1">Jahre in Folge</th>'
-                     f'<th class="n" data-num="1">Rendite</th><th class="n" data-num="1" title="Durchschnittliches jährliches Wachstum der Dividende je Aktie über fünf Jahre (Zinseszins). Nur wenn mindestens sechs Geschäftsjahre mit Dividende vorliegen.">Dividendenwachstum 5 J. p. a.</th></tr></thead><tbody>{z}</tbody></table></div>')
+                     f'<th class="n" data-num="1">Rendite</th><th class="n" data-num="1" title="Durchschnittliches jährliches Wachstum der Dividende je Aktie (Zinseszins) über bis zu fünf Jahre. Mindestens zwei Jahre mit Dividende nötig, sonst Strich.">Dividendenwachstum p. a.</th></tr></thead><tbody>{z}</tbody></table></div>')
     n_king = sum(1 for r in rs if (r["serie_jahre"] or 0) >= 50); n_ari = sum(1 for r in rs if 25 <= (r["serie_jahre"] or 0) < 50)
     ohne = sorted([r for r in rs if r["serie_jahre"] is not None and r["serie_jahre"] < 10], key=lambda r: -r["serie_jahre"])
     ohne_html = ""
