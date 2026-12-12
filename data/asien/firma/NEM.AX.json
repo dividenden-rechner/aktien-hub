@@ -1,0 +1,824 @@
+{
+  "n": "Newmont Corporation",
+  "isin": "AU0000297962",
+  "land": "US",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "USD",
+  "std": "US GAAP",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.newmont.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 31.12. ASX-CDI (1:1 je Aktie); Aktienzahl = gesamte ausstehende Aktien lt. 10-K.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        11497000000
+      ],
+      [
+        "2021-12-31",
+        12222000000
+      ],
+      [
+        "2022-12-31",
+        11915000000
+      ],
+      [
+        "2023-12-31",
+        11812000000
+      ],
+      [
+        "2024-12-31",
+        18682000000
+      ],
+      [
+        "2025-12-31",
+        22669000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        3451000000
+      ],
+      [
+        "2021-12-31",
+        1382000000
+      ],
+      [
+        "2022-12-31",
+        176000000
+      ],
+      [
+        "2023-12-31",
+        -1788000000
+      ],
+      [
+        "2024-12-31",
+        4952000000
+      ],
+      [
+        "2025-12-31",
+        11571000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        2829000000
+      ],
+      [
+        "2021-12-31",
+        1166000000
+      ],
+      [
+        "2022-12-31",
+        -429000000
+      ],
+      [
+        "2023-12-31",
+        -2494000000
+      ],
+      [
+        "2024-12-31",
+        3348000000
+      ],
+      [
+        "2025-12-31",
+        7085000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        4890000000
+      ],
+      [
+        "2021-12-31",
+        4266000000
+      ],
+      [
+        "2022-12-31",
+        3198000000
+      ],
+      [
+        "2023-12-31",
+        2754000000
+      ],
+      [
+        "2024-12-31",
+        6318000000
+      ],
+      [
+        "2025-12-31",
+        10334000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        1302000000
+      ],
+      [
+        "2021-12-31",
+        1653000000
+      ],
+      [
+        "2022-12-31",
+        2131000000
+      ],
+      [
+        "2023-12-31",
+        2666000000
+      ],
+      [
+        "2024-12-31",
+        3402000000
+      ],
+      [
+        "2025-12-31",
+        3035000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        23008000000
+      ],
+      [
+        "2021-12-31",
+        22022000000
+      ],
+      [
+        "2022-12-31",
+        19354000000
+      ],
+      [
+        "2023-12-31",
+        29027000000
+      ],
+      [
+        "2024-12-31",
+        29928000000
+      ],
+      [
+        "2025-12-31",
+        33867000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        5540000000
+      ],
+      [
+        "2021-12-31",
+        4992000000
+      ],
+      [
+        "2022-12-31",
+        2877000000
+      ],
+      [
+        "2023-12-31",
+        3002000000
+      ],
+      [
+        "2024-12-31",
+        3619000000
+      ],
+      [
+        "2025-12-31",
+        7647000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        6031000000
+      ],
+      [
+        "2021-12-31",
+        5652000000
+      ],
+      [
+        "2022-12-31",
+        5571000000
+      ],
+      [
+        "2023-12-31",
+        8874000000
+      ],
+      [
+        "2024-12-31",
+        8476000000
+      ],
+      [
+        "2025-12-31",
+        5115000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        834000000
+      ],
+      [
+        "2021-12-31",
+        1757000000
+      ],
+      [
+        "2022-12-31",
+        1746000000
+      ],
+      [
+        "2023-12-31",
+        1415000000
+      ],
+      [
+        "2024-12-31",
+        1145000000
+      ],
+      [
+        "2025-12-31",
+        1106000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        800000000
+      ],
+      [
+        "2021-12-31",
+        792000000
+      ],
+      [
+        "2022-12-31",
+        793000000
+      ],
+      [
+        "2023-12-31",
+        1152000000
+      ],
+      [
+        "2024-12-31",
+        1127000000
+      ],
+      [
+        "2025-12-31",
+        1089000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        3.52
+      ],
+      [
+        "2021-12-31",
+        1.46
+      ],
+      [
+        "2022-12-31",
+        -0.54
+      ],
+      [
+        "2023-12-31",
+        -2.97
+      ],
+      [
+        "2024-12-31",
+        2.92
+      ],
+      [
+        "2025-12-31",
+        6.41
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        1.45
+      ],
+      [
+        "2021-12-31",
+        2.2
+      ],
+      [
+        "2022-12-31",
+        2.05
+      ],
+      [
+        "2023-12-31",
+        1.45
+      ],
+      [
+        "2024-12-31",
+        1.0
+      ],
+      [
+        "2025-12-31",
+        1.01
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-12-31",
+        521000000
+      ],
+      [
+        "2021-12-31",
+        525000000
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        1246000000
+      ],
+      [
+        "2025-12-31",
+        2303000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        41369000000
+      ],
+      [
+        "2021-12-31",
+        40564000000
+      ],
+      [
+        "2022-12-31",
+        38482000000
+      ],
+      [
+        "2023-12-31",
+        55506000000
+      ],
+      [
+        "2024-12-31",
+        56349000000
+      ],
+      [
+        "2025-12-31",
+        57121000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        8505000000
+      ],
+      [
+        "2021-12-31",
+        7696000000
+      ],
+      [
+        "2022-12-31",
+        6515000000
+      ],
+      [
+        "2023-12-31",
+        7512000000
+      ],
+      [
+        "2024-12-31",
+        12275000000
+      ],
+      [
+        "2025-12-31",
+        13066000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        963000000
+      ],
+      [
+        "2021-12-31",
+        930000000
+      ],
+      [
+        "2022-12-31",
+        979000000
+      ],
+      [
+        "2023-12-31",
+        1663000000
+      ],
+      [
+        "2024-12-31",
+        1423000000
+      ],
+      [
+        "2025-12-31",
+        1512000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        3369000000
+      ],
+      [
+        "2021-12-31",
+        2654000000
+      ],
+      [
+        "2022-12-31",
+        2926000000
+      ],
+      [
+        "2023-12-31",
+        5998000000
+      ],
+      [
+        "2024-12-31",
+        7543000000
+      ],
+      [
+        "2025-12-31",
+        5712000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        17490000000
+      ],
+      [
+        "2021-12-31",
+        18703000000
+      ],
+      [
+        "2022-12-31",
+        18949000000
+      ],
+      [
+        "2023-12-31",
+        26301000000
+      ],
+      [
+        "2024-12-31",
+        26240000000
+      ],
+      [
+        "2025-12-31",
+        23079000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        2300000000
+      ],
+      [
+        "2021-12-31",
+        2323000000
+      ],
+      [
+        "2022-12-31",
+        2185000000
+      ],
+      [
+        "2023-12-31",
+        2108000000
+      ],
+      [
+        "2024-12-31",
+        2576000000
+      ],
+      [
+        "2025-12-31",
+        2521000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        308000000
+      ],
+      [
+        "2021-12-31",
+        274000000
+      ],
+      [
+        "2022-12-31",
+        227000000
+      ],
+      [
+        "2023-12-31",
+        243000000
+      ],
+      [
+        "2024-12-31",
+        375000000
+      ],
+      [
+        "2025-12-31",
+        229000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2022-12-31",
+        78000000
+      ],
+      [
+        "2023-12-31",
+        148000000
+      ],
+      [
+        "2024-12-31",
+        152000000
+      ],
+      [
+        "2025-12-31",
+        214000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        704000000
+      ],
+      [
+        "2021-12-31",
+        1098000000
+      ],
+      [
+        "2022-12-31",
+        455000000
+      ],
+      [
+        "2023-12-31",
+        526000000
+      ],
+      [
+        "2024-12-31",
+        1397000000
+      ],
+      [
+        "2025-12-31",
+        4596000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-12-31",
+        5751000000
+      ],
+      [
+        "2021-12-31",
+        3705000000
+      ],
+      [
+        "2022-12-31",
+        2361000000
+      ],
+      [
+        "2023-12-31",
+        320000000
+      ],
+      [
+        "2024-12-31",
+        7528000000
+      ],
+      [
+        "2025-12-31",
+        14092000000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2020-12-31",
+        5537000000
+      ],
+      [
+        "2021-12-31",
+        5963000000
+      ],
+      [
+        "2022-12-31",
+        4550000000
+      ],
+      [
+        "2023-12-31",
+        4215000000
+      ],
+      [
+        "2024-12-31",
+        8675000000
+      ],
+      [
+        "2025-12-31",
+        13480000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "gewinn": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "operativer_cf": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "capex": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "eigenkapital": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "schulden_lang": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "aktien_verw": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "eps_verw": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "vorraete": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "abschreibungen": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "zinsertrag": {
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "steuern": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "ebitda": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    },
+    "ebitda_ber": {
+      "2020": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2021": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2022": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "2023": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2024": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "2025": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

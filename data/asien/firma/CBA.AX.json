@@ -1,0 +1,586 @@
+{
+  "n": "Commonwealth Bank of Australia",
+  "isin": "AU000000CBA7",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.commbank.com.au",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.06. Bank: Umsatz = Operating income, EBIT = Ergebnis vor Steuern.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        23926000000
+      ],
+      [
+        "2021-06-30",
+        24414000000
+      ],
+      [
+        "2022-06-30",
+        25143000000
+      ],
+      [
+        "2023-06-30",
+        27428000000
+      ],
+      [
+        "2024-06-30",
+        26921000000
+      ],
+      [
+        "2025-06-30",
+        28290000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        10378000000
+      ],
+      [
+        "2021-06-30",
+        12375000000
+      ],
+      [
+        "2022-06-30",
+        13684000000
+      ],
+      [
+        "2023-06-30",
+        14241000000
+      ],
+      [
+        "2024-06-30",
+        13782000000
+      ],
+      [
+        "2025-06-30",
+        14549000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        9592000000
+      ],
+      [
+        "2021-06-30",
+        10181000000
+      ],
+      [
+        "2022-06-30",
+        10771000000
+      ],
+      [
+        "2023-06-30",
+        9998000000
+      ],
+      [
+        "2024-06-30",
+        9394000000
+      ],
+      [
+        "2025-06-30",
+        10116000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        37307000000
+      ],
+      [
+        "2021-06-30",
+        41312000000
+      ],
+      [
+        "2022-06-30",
+        23240000000
+      ],
+      [
+        "2023-06-30",
+        -8390000000
+      ],
+      [
+        "2024-06-30",
+        -25623000000
+      ],
+      [
+        "2025-06-30",
+        -825000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        71933000000
+      ],
+      [
+        "2021-06-30",
+        78683000000
+      ],
+      [
+        "2022-06-30",
+        72833000000
+      ],
+      [
+        "2023-06-30",
+        71628000000
+      ],
+      [
+        "2024-06-30",
+        73088000000
+      ],
+      [
+        "2025-06-30",
+        78776000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        44165000000
+      ],
+      [
+        "2021-06-30",
+        100041000000
+      ],
+      [
+        "2022-06-30",
+        161154000000
+      ],
+      [
+        "2023-06-30",
+        116619000000
+      ],
+      [
+        "2024-06-30",
+        83080000000
+      ],
+      [
+        "2025-06-30",
+        83819000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        142503000000
+      ],
+      [
+        "2021-06-30",
+        103003000000
+      ],
+      [
+        "2022-06-30",
+        116902000000
+      ],
+      [
+        "2023-06-30",
+        122267000000
+      ],
+      [
+        "2024-06-30",
+        144530000000
+      ],
+      [
+        "2025-06-30",
+        170509000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        7629000000
+      ],
+      [
+        "2021-06-30",
+        4396000000
+      ],
+      [
+        "2022-06-30",
+        6535000000
+      ],
+      [
+        "2023-06-30",
+        7117000000
+      ],
+      [
+        "2024-06-30",
+        7623000000
+      ],
+      [
+        "2025-06-30",
+        7949000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        1768144000
+      ],
+      [
+        "2021-06-30",
+        1772431000
+      ],
+      [
+        "2022-06-30",
+        1699938000
+      ],
+      [
+        "2023-06-30",
+        1674519000
+      ],
+      [
+        "2024-06-30",
+        1672070000
+      ],
+      [
+        "2025-06-30",
+        1671842000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        5.42
+      ],
+      [
+        "2021-06-30",
+        5.75
+      ],
+      [
+        "2022-06-30",
+        6.25
+      ],
+      [
+        "2023-06-30",
+        5.92
+      ],
+      [
+        "2024-06-30",
+        5.61
+      ],
+      [
+        "2025-06-30",
+        6.05
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        2.98
+      ],
+      [
+        "2021-06-30",
+        3.5
+      ],
+      [
+        "2022-06-30",
+        3.85
+      ],
+      [
+        "2023-06-30",
+        4.5
+      ],
+      [
+        "2024-06-30",
+        4.65
+      ],
+      [
+        "2025-06-30",
+        4.85
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2022-06-30",
+        6471000000
+      ],
+      [
+        "2023-06-30",
+        2533000000
+      ],
+      [
+        "2024-06-30",
+        282000000
+      ],
+      [
+        "2025-06-30",
+        18000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        1015484000000
+      ],
+      [
+        "2021-06-30",
+        1091975000000
+      ],
+      [
+        "2022-06-30",
+        1215260000000
+      ],
+      [
+        "2023-06-30",
+        1252423000000
+      ],
+      [
+        "2024-06-30",
+        1254076000000
+      ],
+      [
+        "2025-06-30",
+        1353799000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        943576000000
+      ],
+      [
+        "2021-06-30",
+        1013287000000
+      ],
+      [
+        "2022-06-30",
+        1142422000000
+      ],
+      [
+        "2023-06-30",
+        1180790000000
+      ],
+      [
+        "2024-06-30",
+        1180988000000
+      ],
+      [
+        "2025-06-30",
+        1275023000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        2529000000
+      ],
+      [
+        "2021-06-30",
+        960000000
+      ],
+      [
+        "2022-06-30",
+        997000000
+      ],
+      [
+        "2023-06-30",
+        4873000000
+      ],
+      [
+        "2024-06-30",
+        7822000000
+      ],
+      [
+        "2025-06-30",
+        8544000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        30567000000
+      ],
+      [
+        "2021-06-30",
+        25121000000
+      ],
+      [
+        "2022-06-30",
+        24293000000
+      ],
+      [
+        "2023-06-30",
+        44475000000
+      ],
+      [
+        "2024-06-30",
+        61044000000
+      ],
+      [
+        "2025-06-30",
+        65110000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        2990000000
+      ],
+      [
+        "2021-06-30",
+        3532000000
+      ],
+      [
+        "2022-06-30",
+        4011000000
+      ],
+      [
+        "2023-06-30",
+        4145000000
+      ],
+      [
+        "2024-06-30",
+        4301000000
+      ],
+      [
+        "2025-06-30",
+        4416000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "gewinn": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "aktienrueckkauf": {
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    },
+    "steuern": {
+      "2020": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2021": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/about-us/2021-08/2021-annual-report_spreads.pdf",
+      "2022": "https://mobile-app-redirect.commbank.com.au/content/dam/commbank-assets/about-us/2022-08/2022-annual-report_spreads.pdf",
+      "2023": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2024": "https://redirect.secure.staging.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy24/2024-Annual-Report_spreads.pdf",
+      "2025": "https://www.commbank.com.au/content/dam/commbank-assets/investors/docs/results/fy25/2025-annual-report.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

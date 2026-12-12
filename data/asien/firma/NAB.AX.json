@@ -1,0 +1,591 @@
+{
+  "n": "National Australia Bank Limited",
+  "isin": "AU000000NAB4",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-09-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.nab.com.au",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.09. Bank: Umsatz = Operating income, EBIT = Ergebnis vor Steuern; Cash-Definitionsbruch (s. Staging).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-09-30",
+        17136000000
+      ],
+      [
+        "2021-09-30",
+        16729000000
+      ],
+      [
+        "2022-09-30",
+        18570000000
+      ],
+      [
+        "2023-09-30",
+        20648000000
+      ],
+      [
+        "2024-09-30",
+        20646000000
+      ],
+      [
+        "2025-09-30",
+        20872000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-09-30",
+        5163000000
+      ],
+      [
+        "2021-09-30",
+        9068000000
+      ],
+      [
+        "2022-09-30",
+        9744000000
+      ],
+      [
+        "2023-09-30",
+        10450000000
+      ],
+      [
+        "2024-09-30",
+        9879000000
+      ],
+      [
+        "2025-09-30",
+        9691000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-09-30",
+        2559000000
+      ],
+      [
+        "2021-09-30",
+        6364000000
+      ],
+      [
+        "2022-09-30",
+        6891000000
+      ],
+      [
+        "2023-09-30",
+        7414000000
+      ],
+      [
+        "2024-09-30",
+        6960000000
+      ],
+      [
+        "2025-09-30",
+        6759000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-09-30",
+        33892000000
+      ],
+      [
+        "2021-09-30",
+        759000000
+      ],
+      [
+        "2022-09-30",
+        28221000000
+      ],
+      [
+        "2023-09-30",
+        -26699000000
+      ],
+      [
+        "2024-09-30",
+        -35781000000
+      ],
+      [
+        "2025-09-30",
+        8511000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-09-30",
+        61292000000
+      ],
+      [
+        "2021-09-30",
+        62779000000
+      ],
+      [
+        "2022-09-30",
+        59032000000
+      ],
+      [
+        "2023-09-30",
+        61154000000
+      ],
+      [
+        "2024-09-30",
+        61455000000
+      ],
+      [
+        "2025-09-30",
+        62922000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-09-30",
+        64388000000
+      ],
+      [
+        "2021-09-30",
+        50832000000
+      ],
+      [
+        "2022-09-30",
+        56451000000
+      ],
+      [
+        "2023-09-30",
+        24699000000
+      ],
+      [
+        "2024-09-30",
+        2499000000
+      ],
+      [
+        "2025-09-30",
+        2604000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-09-30",
+        126384000000
+      ],
+      [
+        "2021-09-30",
+        109154000000
+      ],
+      [
+        "2022-09-30",
+        119283000000
+      ],
+      [
+        "2023-09-30",
+        135645000000
+      ],
+      [
+        "2024-09-30",
+        156294000000
+      ],
+      [
+        "2025-09-30",
+        174307000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-09-30",
+        3256000000
+      ],
+      [
+        "2021-09-30",
+        2939000000
+      ],
+      [
+        "2022-09-30",
+        4506000000
+      ],
+      [
+        "2023-09-30",
+        5027000000
+      ],
+      [
+        "2024-09-30",
+        5191000000
+      ],
+      [
+        "2025-09-30",
+        5177000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-09-30",
+        3284540000
+      ],
+      [
+        "2021-09-30",
+        3275998000
+      ],
+      [
+        "2022-09-30",
+        3147494000
+      ],
+      [
+        "2023-09-30",
+        3120821000
+      ],
+      [
+        "2024-09-30",
+        3065396000
+      ],
+      [
+        "2025-09-30",
+        3055569000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-09-30",
+        0.82
+      ],
+      [
+        "2021-09-30",
+        1.93
+      ],
+      [
+        "2022-09-30",
+        2.14
+      ],
+      [
+        "2023-09-30",
+        2.36
+      ],
+      [
+        "2024-09-30",
+        2.25
+      ],
+      [
+        "2025-09-30",
+        2.21
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-09-30",
+        0.6
+      ],
+      [
+        "2021-09-30",
+        1.27
+      ],
+      [
+        "2022-09-30",
+        1.51
+      ],
+      [
+        "2023-09-30",
+        1.67
+      ],
+      [
+        "2024-09-30",
+        1.69
+      ],
+      [
+        "2025-09-30",
+        1.7
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2021-09-30",
+        486000000
+      ],
+      [
+        "2022-09-30",
+        3917000000
+      ],
+      [
+        "2023-09-30",
+        904000000
+      ],
+      [
+        "2024-09-30",
+        2077000000
+      ],
+      [
+        "2025-09-30",
+        616000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-09-30",
+        866565000000
+      ],
+      [
+        "2021-09-30",
+        925968000000
+      ],
+      [
+        "2022-09-30",
+        1055126000000
+      ],
+      [
+        "2023-09-30",
+        1059083000000
+      ],
+      [
+        "2024-09-30",
+        1080248000000
+      ],
+      [
+        "2025-09-30",
+        1109062000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-09-30",
+        805272000000
+      ],
+      [
+        "2021-09-30",
+        863189000000
+      ],
+      [
+        "2022-09-30",
+        996094000000
+      ],
+      [
+        "2023-09-30",
+        997580000000
+      ],
+      [
+        "2024-09-30",
+        1018035000000
+      ],
+      [
+        "2025-09-30",
+        1045415000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-09-30",
+        2118000000
+      ],
+      [
+        "2021-09-30",
+        1157000000
+      ],
+      [
+        "2022-09-30",
+        1726000000
+      ],
+      [
+        "2023-09-30",
+        7083000000
+      ],
+      [
+        "2024-09-30",
+        9539000000
+      ],
+      [
+        "2025-09-30",
+        9361000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-09-30",
+        23111000000
+      ],
+      [
+        "2021-09-30",
+        18034000000
+      ],
+      [
+        "2022-09-30",
+        22378000000
+      ],
+      [
+        "2023-09-30",
+        48072000000
+      ],
+      [
+        "2024-09-30",
+        58297000000
+      ],
+      [
+        "2025-09-30",
+        56779000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-09-30",
+        1665000000
+      ],
+      [
+        "2021-09-30",
+        2597000000
+      ],
+      [
+        "2022-09-30",
+        2684000000
+      ],
+      [
+        "2023-09-30",
+        2980000000
+      ],
+      [
+        "2024-09-30",
+        2798000000
+      ],
+      [
+        "2025-09-30",
+        2864000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "aktienrueckkauf": {
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/2021-annual-financial-report.pdf",
+      "2021": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2022": "https://miblinks.nab.com.au/content/dam/nab/documents/reports/corporate/2022-annual-report.pdf",
+      "2023": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2024": "https://m.nab.com.au/content/dam/nab/documents/reports/corporate/2024-annual-report.pdf",
+      "2025": "https://www.nabcapital.com.au/content/dam/nab-capital/documents/funding-programmes/2025-Annual-Report.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

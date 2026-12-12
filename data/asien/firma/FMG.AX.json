@@ -1,0 +1,835 @@
+{
+  "n": "Fortescue Ltd",
+  "isin": "AU000000FMG4",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "USD",
+  "dps_w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-02 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.fortescue.com",
+  "hinweis": "Währung USD wie berichtet; GJ-Ende 30.06. Dividende in AUD je Aktie.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-06-30",
+        12820000000
+      ],
+      [
+        "2021-06-30",
+        22284000000
+      ],
+      [
+        "2022-06-30",
+        17390000000
+      ],
+      [
+        "2023-06-30",
+        16871000000
+      ],
+      [
+        "2024-06-30",
+        18220000000
+      ],
+      [
+        "2025-06-30",
+        15541000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-06-30",
+        6912000000
+      ],
+      [
+        "2021-06-30",
+        14946000000
+      ],
+      [
+        "2022-06-30",
+        9000000000
+      ],
+      [
+        "2023-06-30",
+        7020000000
+      ],
+      [
+        "2024-06-30",
+        8489000000
+      ],
+      [
+        "2025-06-30",
+        5208000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-06-30",
+        4735000000
+      ],
+      [
+        "2021-06-30",
+        10295000000
+      ],
+      [
+        "2022-06-30",
+        6197000000
+      ],
+      [
+        "2023-06-30",
+        4798000000
+      ],
+      [
+        "2024-06-30",
+        5683000000
+      ],
+      [
+        "2025-06-30",
+        3373000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-06-30",
+        6415000000
+      ],
+      [
+        "2021-06-30",
+        12594000000
+      ],
+      [
+        "2022-06-30",
+        6646000000
+      ],
+      [
+        "2023-06-30",
+        7432000000
+      ],
+      [
+        "2024-06-30",
+        7919000000
+      ],
+      [
+        "2025-06-30",
+        6474000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-06-30",
+        1945000000
+      ],
+      [
+        "2021-06-30",
+        3382000000
+      ],
+      [
+        "2022-06-30",
+        2803000000
+      ],
+      [
+        "2023-06-30",
+        2901000000
+      ],
+      [
+        "2024-06-30",
+        2834000000
+      ],
+      [
+        "2025-06-30",
+        3263000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-06-30",
+        13244000000
+      ],
+      [
+        "2021-06-30",
+        17735000000
+      ],
+      [
+        "2022-06-30",
+        17345000000
+      ],
+      [
+        "2023-06-30",
+        17998000000
+      ],
+      [
+        "2024-06-30",
+        19531000000
+      ],
+      [
+        "2025-06-30",
+        19956000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-06-30",
+        4855000000
+      ],
+      [
+        "2021-06-30",
+        6930000000
+      ],
+      [
+        "2022-06-30",
+        5224000000
+      ],
+      [
+        "2023-06-30",
+        4287000000
+      ],
+      [
+        "2024-06-30",
+        4903000000
+      ],
+      [
+        "2025-06-30",
+        4328000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-06-30",
+        4234000000
+      ],
+      [
+        "2021-06-30",
+        3442000000
+      ],
+      [
+        "2022-06-30",
+        5348000000
+      ],
+      [
+        "2023-06-30",
+        4587000000
+      ],
+      [
+        "2024-06-30",
+        4585000000
+      ],
+      [
+        "2025-06-30",
+        4835000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-06-30",
+        1925000000
+      ],
+      [
+        "2021-06-30",
+        5684000000
+      ],
+      [
+        "2022-06-30",
+        6699000000
+      ],
+      [
+        "2023-06-30",
+        3922000000
+      ],
+      [
+        "2024-06-30",
+        4140000000
+      ],
+      [
+        "2025-06-30",
+        2851000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-06-30",
+        3077714000
+      ],
+      [
+        "2021-06-30",
+        3077304000
+      ],
+      [
+        "2022-06-30",
+        3076540000
+      ],
+      [
+        "2023-06-30",
+        3075886000
+      ],
+      [
+        "2024-06-30",
+        3075965000
+      ],
+      [
+        "2025-06-30",
+        3074571000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-06-30",
+        1.539
+      ],
+      [
+        "2021-06-30",
+        3.346
+      ],
+      [
+        "2022-06-30",
+        2.014
+      ],
+      [
+        "2023-06-30",
+        1.56
+      ],
+      [
+        "2024-06-30",
+        1.848
+      ],
+      [
+        "2025-06-30",
+        1.097
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-06-30",
+        1.76
+      ],
+      [
+        "2021-06-30",
+        3.58
+      ],
+      [
+        "2022-06-30",
+        2.07
+      ],
+      [
+        "2023-06-30",
+        1.75
+      ],
+      [
+        "2024-06-30",
+        1.97
+      ],
+      [
+        "2025-06-30",
+        1.1
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2020-06-30",
+        0
+      ],
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        0
+      ],
+      [
+        "2024-06-30",
+        0
+      ],
+      [
+        "2025-06-30",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-06-30",
+        23398000000
+      ],
+      [
+        "2021-06-30",
+        28383000000
+      ],
+      [
+        "2022-06-30",
+        28375000000
+      ],
+      [
+        "2023-06-30",
+        28218000000
+      ],
+      [
+        "2024-06-30",
+        30060000000
+      ],
+      [
+        "2025-06-30",
+        30515000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-06-30",
+        6297000000
+      ],
+      [
+        "2021-06-30",
+        8959000000
+      ],
+      [
+        "2022-06-30",
+        6899000000
+      ],
+      [
+        "2023-06-30",
+        6085000000
+      ],
+      [
+        "2024-06-30",
+        7165000000
+      ],
+      [
+        "2025-06-30",
+        6619000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-06-30",
+        828000000
+      ],
+      [
+        "2021-06-30",
+        1212000000
+      ],
+      [
+        "2022-06-30",
+        1084000000
+      ],
+      [
+        "2023-06-30",
+        1189000000
+      ],
+      [
+        "2024-06-30",
+        1527000000
+      ],
+      [
+        "2025-06-30",
+        1609000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-06-30",
+        2795000000
+      ],
+      [
+        "2021-06-30",
+        3880000000
+      ],
+      [
+        "2022-06-30",
+        2417000000
+      ],
+      [
+        "2023-06-30",
+        2467000000
+      ],
+      [
+        "2024-06-30",
+        2686000000
+      ],
+      [
+        "2025-06-30",
+        2728000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-06-30",
+        10154000000
+      ],
+      [
+        "2021-06-30",
+        10648000000
+      ],
+      [
+        "2022-06-30",
+        11030000000
+      ],
+      [
+        "2023-06-30",
+        10220000000
+      ],
+      [
+        "2024-06-30",
+        10529000000
+      ],
+      [
+        "2025-06-30",
+        10559000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-06-30",
+        1400000000
+      ],
+      [
+        "2021-06-30",
+        1366000000
+      ],
+      [
+        "2022-06-30",
+        1528000000
+      ],
+      [
+        "2023-06-30",
+        1744000000
+      ],
+      [
+        "2024-06-30",
+        2144000000
+      ],
+      [
+        "2025-06-30",
+        2506000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-06-30",
+        272000000
+      ],
+      [
+        "2021-06-30",
+        240000000
+      ],
+      [
+        "2022-06-30",
+        174000000
+      ],
+      [
+        "2023-06-30",
+        275000000
+      ],
+      [
+        "2024-06-30",
+        386000000
+      ],
+      [
+        "2025-06-30",
+        371000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-06-30",
+        50000000
+      ],
+      [
+        "2021-06-30",
+        16000000
+      ],
+      [
+        "2022-06-30",
+        14000000
+      ],
+      [
+        "2023-06-30",
+        149000000
+      ],
+      [
+        "2024-06-30",
+        218000000
+      ],
+      [
+        "2025-06-30",
+        174000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-06-30",
+        1955000000
+      ],
+      [
+        "2021-06-30",
+        4427000000
+      ],
+      [
+        "2022-06-30",
+        2649000000
+      ],
+      [
+        "2023-06-30",
+        2090000000
+      ],
+      [
+        "2024-06-30",
+        2636000000
+      ],
+      [
+        "2025-06-30",
+        1624000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-06-30",
+        7078000000
+      ],
+      [
+        "2021-06-30",
+        15490000000
+      ],
+      [
+        "2022-06-30",
+        9741000000
+      ],
+      [
+        "2023-06-30",
+        9054000000
+      ],
+      [
+        "2024-06-30",
+        9547000000
+      ],
+      [
+        "2025-06-30",
+        6439000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-06-30",
+        8312000000
+      ],
+      [
+        "2021-06-30",
+        16312000000
+      ],
+      [
+        "2022-06-30",
+        10528000000
+      ],
+      [
+        "2023-06-30",
+        8764000000
+      ],
+      [
+        "2024-06-30",
+        10633000000
+      ],
+      [
+        "2025-06-30",
+        7714000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "gewinn": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "capex": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "aktienrueckkauf": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "vorraete": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "steuern": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    },
+    "ebitda": {
+      "2020": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2020-08-24_d57b8805.pdf",
+      "2021": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_results_2021-08-30_60402673.pdf",
+      "2022": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2022-08-29_0792df5d.pdf",
+      "2023": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2023-08-28_e9e76f0d.pdf",
+      "2024": "https://storage.googleapis.com/shorted-financial-reports/reports/FMG/annual_report_2024-08-28_23a8de50.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20250826/pdf/06nb2wg528z4fy.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

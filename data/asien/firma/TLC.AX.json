@@ -1,0 +1,656 @@
+{
+  "n": "The Lottery Corporation Limited",
+  "isin": "AU0000219529",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-06-30",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-04 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.thelotterycorporation.com",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 30.06. FY20 leer (Demerger 2022).",
+  "k": {
+    "umsatz": [
+      [
+        "2021-06-30",
+        2951100000
+      ],
+      [
+        "2022-06-30",
+        3278600000
+      ],
+      [
+        "2023-06-30",
+        3513100000
+      ],
+      [
+        "2024-06-30",
+        3996600000
+      ],
+      [
+        "2025-06-30",
+        3682700000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2021-06-30",
+        539400000
+      ],
+      [
+        "2022-06-30",
+        538400000
+      ],
+      [
+        "2023-06-30",
+        508400000
+      ],
+      [
+        "2024-06-30",
+        663400000
+      ],
+      [
+        "2025-06-30",
+        649400000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2021-06-30",
+        399300000
+      ],
+      [
+        "2022-06-30",
+        346600000
+      ],
+      [
+        "2023-06-30",
+        264800000
+      ],
+      [
+        "2024-06-30",
+        414000000
+      ],
+      [
+        "2025-06-30",
+        365500000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2021-06-30",
+        308900000
+      ],
+      [
+        "2022-06-30",
+        624400000
+      ],
+      [
+        "2023-06-30",
+        456500000
+      ],
+      [
+        "2024-06-30",
+        492800000
+      ],
+      [
+        "2025-06-30",
+        541700000
+      ]
+    ],
+    "capex": [
+      [
+        "2021-06-30",
+        21200000
+      ],
+      [
+        "2022-06-30",
+        24400000
+      ],
+      [
+        "2023-06-30",
+        79600000
+      ],
+      [
+        "2024-06-30",
+        68500000
+      ],
+      [
+        "2025-06-30",
+        71600000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2021-06-30",
+        272300000
+      ],
+      [
+        "2022-06-30",
+        242800000
+      ],
+      [
+        "2023-06-30",
+        264800000
+      ],
+      [
+        "2024-06-30",
+        363100000
+      ],
+      [
+        "2025-06-30",
+        321800000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2021-06-30",
+        211900000
+      ],
+      [
+        "2022-06-30",
+        316200000
+      ],
+      [
+        "2023-06-30",
+        434500000
+      ],
+      [
+        "2024-06-30",
+        445900000
+      ],
+      [
+        "2025-06-30",
+        476900000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        2389200000
+      ],
+      [
+        "2023-06-30",
+        2459800000
+      ],
+      [
+        "2024-06-30",
+        2391100000
+      ],
+      [
+        "2025-06-30",
+        2420300000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2021-06-30",
+        0
+      ],
+      [
+        "2022-06-30",
+        0
+      ],
+      [
+        "2023-06-30",
+        200400000
+      ],
+      [
+        "2024-06-30",
+        311600000
+      ],
+      [
+        "2025-06-30",
+        411800000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2021-06-30",
+        2225800000
+      ],
+      [
+        "2022-06-30",
+        2225800000
+      ],
+      [
+        "2023-06-30",
+        2224400000
+      ],
+      [
+        "2024-06-30",
+        2225200000
+      ],
+      [
+        "2025-06-30",
+        2224900000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2021-06-30",
+        0.179
+      ],
+      [
+        "2022-06-30",
+        0.156
+      ],
+      [
+        "2023-06-30",
+        0.119
+      ],
+      [
+        "2024-06-30",
+        0.186
+      ],
+      [
+        "2025-06-30",
+        0.164
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2021-06-30",
+        0.0
+      ],
+      [
+        "2022-06-30",
+        0.0
+      ],
+      [
+        "2023-06-30",
+        0.15000000000000002
+      ],
+      [
+        "2024-06-30",
+        0.185
+      ],
+      [
+        "2025-06-30",
+        0.165
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2021-06-30",
+        2711200000
+      ],
+      [
+        "2022-06-30",
+        4217300000
+      ],
+      [
+        "2023-06-30",
+        4370900000
+      ],
+      [
+        "2024-06-30",
+        4364200000
+      ],
+      [
+        "2025-06-30",
+        4405200000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2021-06-30",
+        458000000
+      ],
+      [
+        "2022-06-30",
+        706700000
+      ],
+      [
+        "2023-06-30",
+        926400000
+      ],
+      [
+        "2024-06-30",
+        706300000
+      ],
+      [
+        "2025-06-30",
+        768700000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2021-06-30",
+        2069400000
+      ],
+      [
+        "2022-06-30",
+        966300000
+      ],
+      [
+        "2023-06-30",
+        1058400000
+      ],
+      [
+        "2024-06-30",
+        1025800000
+      ],
+      [
+        "2025-06-30",
+        1227500000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2021-06-30",
+        2438900000
+      ],
+      [
+        "2022-06-30",
+        3974500000
+      ],
+      [
+        "2023-06-30",
+        4106100000
+      ],
+      [
+        "2024-06-30",
+        4001100000
+      ],
+      [
+        "2025-06-30",
+        4083400000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2021-06-30",
+        56900000
+      ],
+      [
+        "2022-06-30",
+        61900000
+      ],
+      [
+        "2023-06-30",
+        98200000
+      ],
+      [
+        "2024-06-30",
+        108300000
+      ],
+      [
+        "2025-06-30",
+        105100000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2021-06-30",
+        2700000
+      ],
+      [
+        "2022-06-30",
+        12200000
+      ],
+      [
+        "2023-06-30",
+        124000000
+      ],
+      [
+        "2024-06-30",
+        132100000
+      ],
+      [
+        "2025-06-30",
+        129400000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2021-06-30",
+        300000
+      ],
+      [
+        "2022-06-30",
+        100000
+      ],
+      [
+        "2023-06-30",
+        2100000
+      ],
+      [
+        "2024-06-30",
+        19000000
+      ],
+      [
+        "2025-06-30",
+        11000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2021-06-30",
+        137700000
+      ],
+      [
+        "2022-06-30",
+        179700000
+      ],
+      [
+        "2023-06-30",
+        121700000
+      ],
+      [
+        "2024-06-30",
+        136300000
+      ],
+      [
+        "2025-06-30",
+        165500000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2021-06-30",
+        596300000
+      ],
+      [
+        "2022-06-30",
+        609100000
+      ],
+      [
+        "2023-06-30",
+        611400000
+      ],
+      [
+        "2024-06-30",
+        770600000
+      ],
+      [
+        "2025-06-30",
+        749300000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2021-06-30",
+        521900000
+      ],
+      [
+        "2022-06-30",
+        609700000
+      ],
+      [
+        "2023-06-30",
+        713200000
+      ],
+      [
+        "2024-06-30",
+        827100000
+      ],
+      [
+        "2025-06-30",
+        749300000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "operatives_ergebnis": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "gewinn": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "operativer_cf": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "capex": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "eigenkapital": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "liquide_mittel": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "schulden_lang": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "aktien_verw": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "eps_verw": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "dividende_je_aktie": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "bilanzsumme": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "umlaufvermoegen": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "verbindlichkeiten": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "abschreibungen": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "zinsaufwand": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "zinsertrag": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "steuern": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "ebitda": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    },
+    "ebitda_ber": {
+      "2021": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2022": "https://announcements.asx.com.au/asxpdf/20220824/pdf/45d6bkr9hc810h.pdf",
+      "2023": "https://announcements.asx.com.au/asxpdf/20230823/pdf/05sy8fgd9wp6xt.pdf",
+      "2024": "https://announcements.asx.com.au/asxpdf/20240821/pdf/066v3nwbzcnf6k.pdf",
+      "2025": "https://announcements.asx.com.au/asxpdf/20260819/pdf/072xg6xpltglc6.pdf"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}

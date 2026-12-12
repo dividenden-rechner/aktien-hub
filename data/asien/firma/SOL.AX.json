@@ -1,0 +1,766 @@
+{
+  "n": "Washington H. Soul Pattinson and Company Limited",
+  "isin": "AU000000SOL3",
+  "land": "AU",
+  "sektor": "",
+  "gj": "2025-07-31",
+  "w": "AUD",
+  "std": "AASB/IFRS",
+  "quelle": "Muse Australien ASX 50 Paket AU-04 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.soulpatts.com.au",
+  "hinweis": "Währung AUD wie berichtet; GJ-Ende 31.07. FY25 Pre-Merger-Standalone (Brickworks-Fusion 15.09.2025).",
+  "k": {
+    "umsatz": [
+      [
+        "2020-07-31",
+        1368467000
+      ],
+      [
+        "2021-07-31",
+        1501778000
+      ],
+      [
+        "2022-07-31",
+        2784562000
+      ],
+      [
+        "2023-07-31",
+        629464000
+      ],
+      [
+        "2024-07-31",
+        831900000
+      ],
+      [
+        "2025-07-31",
+        954600000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-07-31",
+        1123183000
+      ],
+      [
+        "2021-07-31",
+        442275000
+      ],
+      [
+        "2022-07-31",
+        1257073000
+      ],
+      [
+        "2023-07-31",
+        716197000
+      ],
+      [
+        "2024-07-31",
+        470600000
+      ],
+      [
+        "2025-07-31",
+        439500000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-07-31",
+        952967000
+      ],
+      [
+        "2021-07-31",
+        273196000
+      ],
+      [
+        "2022-07-31",
+        -12941000
+      ],
+      [
+        "2023-07-31",
+        690720000
+      ],
+      [
+        "2024-07-31",
+        498800000
+      ],
+      [
+        "2025-07-31",
+        364200000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-07-31",
+        341769000
+      ],
+      [
+        "2021-07-31",
+        514715000
+      ],
+      [
+        "2022-07-31",
+        1192522000
+      ],
+      [
+        "2023-07-31",
+        773541000
+      ],
+      [
+        "2024-07-31",
+        429300000
+      ],
+      [
+        "2025-07-31",
+        328400000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-07-31",
+        205543000
+      ],
+      [
+        "2021-07-31",
+        167006000
+      ],
+      [
+        "2022-07-31",
+        162321000
+      ],
+      [
+        "2023-07-31",
+        177298000
+      ],
+      [
+        "2024-07-31",
+        173600000
+      ],
+      [
+        "2025-07-31",
+        122600000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-07-31",
+        4239793000
+      ],
+      [
+        "2021-07-31",
+        4093433000
+      ],
+      [
+        "2022-07-31",
+        8448387000
+      ],
+      [
+        "2023-07-31",
+        8721872000
+      ],
+      [
+        "2024-07-31",
+        8989200000
+      ],
+      [
+        "2025-07-31",
+        9405600000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-07-31",
+        344813000
+      ],
+      [
+        "2021-07-31",
+        610324000
+      ],
+      [
+        "2022-07-31",
+        506327000
+      ],
+      [
+        "2023-07-31",
+        311811000
+      ],
+      [
+        "2024-07-31",
+        261100000
+      ],
+      [
+        "2025-07-31",
+        238800000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-07-31",
+        823635000
+      ],
+      [
+        "2021-07-31",
+        1042632000
+      ],
+      [
+        "2022-07-31",
+        505216000
+      ],
+      [
+        "2023-07-31",
+        347479000
+      ],
+      [
+        "2024-07-31",
+        669800000
+      ],
+      [
+        "2025-07-31",
+        906300000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-07-31",
+        141243000
+      ],
+      [
+        "2021-07-31",
+        146031000
+      ],
+      [
+        "2022-07-31",
+        234563000
+      ],
+      [
+        "2023-07-31",
+        339309000
+      ],
+      [
+        "2024-07-31",
+        328500000
+      ],
+      [
+        "2025-07-31",
+        354600000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-07-31",
+        239395000
+      ],
+      [
+        "2021-07-31",
+        239395000
+      ],
+      [
+        "2022-07-31",
+        360723000
+      ],
+      [
+        "2023-07-31",
+        360806000
+      ],
+      [
+        "2024-07-31",
+        360688000
+      ],
+      [
+        "2025-07-31",
+        367666000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-07-31",
+        3.9807
+      ],
+      [
+        "2021-07-31",
+        1.1412
+      ],
+      [
+        "2022-07-31",
+        -0.0434
+      ],
+      [
+        "2023-07-31",
+        2.158
+      ],
+      [
+        "2024-07-31",
+        1.5582
+      ],
+      [
+        "2025-07-31",
+        1.1155
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-07-31",
+        0.6
+      ],
+      [
+        "2021-07-31",
+        0.62
+      ],
+      [
+        "2022-07-31",
+        1.02
+      ],
+      [
+        "2023-07-31",
+        0.87
+      ],
+      [
+        "2024-07-31",
+        0.95
+      ],
+      [
+        "2025-07-31",
+        1.03
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-07-31",
+        7210833000
+      ],
+      [
+        "2021-07-31",
+        7498487000
+      ],
+      [
+        "2022-07-31",
+        9705619000
+      ],
+      [
+        "2023-07-31",
+        9797187000
+      ],
+      [
+        "2024-07-31",
+        10397700000
+      ],
+      [
+        "2025-07-31",
+        11181400000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-07-31",
+        966207000
+      ],
+      [
+        "2021-07-31",
+        1335986000
+      ],
+      [
+        "2022-07-31",
+        1416461000
+      ],
+      [
+        "2023-07-31",
+        1717298000
+      ],
+      [
+        "2024-07-31",
+        1159800000
+      ],
+      [
+        "2025-07-31",
+        1530400000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-07-31",
+        114102000
+      ],
+      [
+        "2021-07-31",
+        126966000
+      ],
+      [
+        "2022-07-31",
+        47500000
+      ],
+      [
+        "2023-07-31",
+        63118000
+      ],
+      [
+        "2024-07-31",
+        83900000
+      ],
+      [
+        "2025-07-31",
+        80200000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-07-31",
+        466491000
+      ],
+      [
+        "2021-07-31",
+        547119000
+      ],
+      [
+        "2022-07-31",
+        402320000
+      ],
+      [
+        "2023-07-31",
+        375241000
+      ],
+      [
+        "2024-07-31",
+        350100000
+      ],
+      [
+        "2025-07-31",
+        1154900000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-07-31",
+        2098846000
+      ],
+      [
+        "2021-07-31",
+        2344906000
+      ],
+      [
+        "2022-07-31",
+        1246720000
+      ],
+      [
+        "2023-07-31",
+        1062174000
+      ],
+      [
+        "2024-07-31",
+        1398900000
+      ],
+      [
+        "2025-07-31",
+        1771300000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-07-31",
+        249200000
+      ],
+      [
+        "2021-07-31",
+        247036000
+      ],
+      [
+        "2022-07-31",
+        220476000
+      ],
+      [
+        "2023-07-31",
+        41691000
+      ],
+      [
+        "2024-07-31",
+        61200000
+      ],
+      [
+        "2025-07-31",
+        74100000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-07-31",
+        35474000
+      ],
+      [
+        "2021-07-31",
+        35652000
+      ],
+      [
+        "2022-07-31",
+        37381000
+      ],
+      [
+        "2023-07-31",
+        20238000
+      ],
+      [
+        "2024-07-31",
+        36600000
+      ],
+      [
+        "2025-07-31",
+        60600000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-07-31",
+        8242000
+      ],
+      [
+        "2021-07-31",
+        12742000
+      ],
+      [
+        "2022-07-31",
+        20577000
+      ],
+      [
+        "2023-07-31",
+        86988000
+      ],
+      [
+        "2024-07-31",
+        124800000
+      ],
+      [
+        "2025-07-31",
+        170700000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-07-31",
+        248728000
+      ],
+      [
+        "2021-07-31",
+        121836000
+      ],
+      [
+        "2022-07-31",
+        764630000
+      ],
+      [
+        "2023-07-31",
+        17523000
+      ],
+      [
+        "2024-07-31",
+        -25500000
+      ],
+      [
+        "2025-07-31",
+        76000000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-07-31",
+        1372383000
+      ],
+      [
+        "2021-07-31",
+        689311000
+      ],
+      [
+        "2022-07-31",
+        1477549000
+      ],
+      [
+        "2023-07-31",
+        757888000
+      ],
+      [
+        "2024-07-31",
+        531800000
+      ],
+      [
+        "2025-07-31",
+        513600000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "gewinn": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "operativer_cf": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "capex": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "eigenkapital": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "liquide_mittel": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "schulden_lang": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "aktien_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "eps_verw": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "bilanzsumme": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "vorraete": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "abschreibungen": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "zinsaufwand": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "zinsertrag": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "steuern": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    },
+    "ebitda": {
+      "2020": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2021": "https://links.sgx.com/1.0.0/corporate-announcements/EF1HCKMFKIFT5VJY/684316_Appendix%204E%20and%20Preliminary%20Final%20Report.pdf",
+      "2022": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2023": "https://links.sgx.com/1.0.0/corporate-announcements/DOLKWBAWF37XCMET/773399_1.%202023.09.28_SOL_Appendix%204E%20and%20Annual%20Report_For%20Lodging.pdf",
+      "2024": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267",
+      "2025": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03000571-2A1625267"
+    }
+  },
+  "abgerufen": "2026-12-12",
+  "human_review": "pending"
+}
