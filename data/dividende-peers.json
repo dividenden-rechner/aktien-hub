@@ -266,6 +266,18 @@
     "FUL",
     "NUE"
    ]
+  },
+  {
+   "id": "uk-reits-mietvertraege",
+   "name": "Britische REITs mit langen Mietverträgen",
+   "members": [
+    "GB00BF345X11",
+    "GB00B4WFW713",
+    "GB00BG49KP99",
+    "GB00BYW0PQ60",
+    "GB0001367019",
+    "GB00B1N7Z094"
+   ]
   }
  ]
 }
