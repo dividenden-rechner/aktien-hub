@@ -27,12 +27,12 @@ def uns(u):
     return re.sub(r'&w=\d+&h=\d+', '&w=1088&h=612', u).split('?')[0] + '?' + 'ixlib=rb-4.1.0&amp;w=1088&amp;h=612&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg'
 
 items = [
-    ("ABNEHMMARKT", "Wegovy-Pille liegt vorn, Foundayo holt auf",
+    ("ABNEHMMARKT", "Das Rennen um die Abnehmpille ist offen",
      "novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day",
      f"{B}/assets/newsletter/wegovy-foundayo-verschreibungen.jpg",
      "Packungen der Wegovy-Pille und von Foundayo vor einem Chart der wöchentlichen Verschreibungen in den USA",
-     "Seit Januar gibt es die Abnehmspritze als Tablette, und Novo Nordisk war als Erster im Regal. Die Wegovy-Pille wird in den USA noch immer mehr als doppelt so oft verschrieben wie Lillys Foundayo. "
-     "Bei neuen Patienten rückt Lilly aber Woche für Woche näher, und seit Freitag darf Foundayo auch gegen Diabetes verordnet werden. Wer am Ende vorn liegt, entscheidet die Pipeline."),
+     "Wer abnehmen will, muss sich nicht mehr spritzen. Seit diesem Jahr gibt es die Wirkstoffe auch als Tablette, und in den USA greifen Ärzte bislang meist zum Präparat von Novo Nordisk. "
+     "Eli Lilly kam später auf den Markt, gewinnt aber stetig Patienten hinzu und hat die Zulassung gerade erweitert. Ein Blick auf zwei Konzerne, die sich gegenseitig antreiben."),
     ("UNIVERSAL CORP.", "Muss der Dividendenkönig kürzen?",
      "universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler",
      f"{B}/assets/magazin/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler-foto.jpg",
