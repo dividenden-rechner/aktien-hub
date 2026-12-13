@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "tools/sheet_latam_kurse.py"
+      - "tools/kursarchiv.py"
       - "data/latam-sheet-url.txt"
       - ".github/workflows/latam-sheet-kurse.yml"
   schedule:

@@ -39,6 +39,9 @@ BILANZ_SPALTEN = {
 }
 
 
+import kursarchiv
+
+
 def ticker(s):
     s = (s or "").strip()
     return re.sub(r"^[A-Z]+:", "", s)
@@ -90,7 +93,8 @@ def main():
         i = idx[name]
         return r[i] if i < len(r) else ""
 
-    firmen = {}
+    hist_idx = idx.get("Historie")
+    firmen, eintraege = {}, {}
     for r in rows[1:]:
         t = ticker(feld(r, "Original-Ticker"))
         if not t:
@@ -124,10 +128,16 @@ def main():
             "marktkap_mrd": zahl(feld(r, "Marketcap (Mrd.)")),
             "kgv": zahl(feld(r, "KGV")),
         }
+        # Archiv nur fuer Zeilen mit Kurs in Landeswaehrung (ADR- und Frankfurt-Ersatzkurse in USD/EUR nicht)
+        w = feld(r, "Währung").strip()
+        if w and w not in ("USD", "EUR"):
+            eintraege[t] = {"w": w, "heute": kurs,
+                            "hist": kursarchiv.historie(r[hist_idx]) if hist_idx is not None and hist_idx < len(r) else {}}
     jetzt = datetime.now(timezone(timedelta(hours=1)))
+    print("Archiv:", kursarchiv.schreiben("asien", "Eigene Asien-Liste (Google Sheets)", jetzt.date().isoformat(), eintraege), "Monatsdateien")
     daten = {
         "stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)",
-        "quelle": "Eigene Asien-Liste (Google Sheets, Japan, Korea, Taiwan)",
+        "quelle": "Eigene Asien-Liste (Google Sheets, Japan, Korea, Taiwan, China, Hongkong)",
         "anzahl": len(firmen),
         "jpy_je_usd": jpy_kurs,
         "fx_je_eur": fx_je_eur,

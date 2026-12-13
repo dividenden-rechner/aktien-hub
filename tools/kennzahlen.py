@@ -763,7 +763,7 @@ def ohne_kurs(out, rate):
             o["jcp_usd"] = U(w(f, "jcp_gezahlt", gj))
         # Brasilien (Kurs in BRL, B3) und Kanada (US-Notierung in USD): Kurs aus der eigenen Liste (Google Sheet, data/latam-kurse-sheet.json)
         kb = LATAM.get(t)
-        pc = "BRL" if t.endswith(".SA") else ("USD" if f.get("land") == "CA" else None)
+        pc = (kb or {}).get("waehrung") or ("BRL" if t.endswith(".SA") else ("USD" if f.get("land") == "CA" else None))
         ka = ASIA.get(t)
         if not (kb and pc) and ka and ka.get("kurs") and (ka.get("waehrung") or "") in ("TWD", "HKD", "CNY", "KRW", "JPY", "SGD", "AUD"):
             kb, pc = {"kurs": ka["kurs"]}, ka["waehrung"]   # Heimatbörsen-Kurs aus der Asien-Liste
@@ -772,7 +772,7 @@ def ohne_kurs(out, rate):
             k = k_eur * rate[wae]      # Kurs in der Waehrung der Jahreszahlen (Dividende und Gewinn je Aktie)
             o["kurs_eur"] = r2(k_eur, 2); o["kurs_heimat"] = kb["kurs"]
             o["datum"] = LATAM_STAND if t in LATAM else ASIA_STAND
-            o["boerse"] = "B3" if pc == "BRL" else ("US-Börse" if pc == "USD" else "Heimatbörse")
+            o["boerse"] = {"BRL": "B3", "USD": "US-Börse", "CAD": "Toronto", "MXN": "Mexiko-Stadt"}.get(pc, "Heimatbörse") if t in LATAM else "Heimatbörse"
             o["ohne_kurs"] = False
             if eps and eps > 0:
                 o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None
