@@ -213,7 +213,9 @@ td.co .logo{width:28px;height:28px}
 <script src="../../assets/logos.js"></script>
 <main>
 <h1 style="font-size:26px;margin:4px 0 6px">Aktien vergleichen</h1>
-<p class="lead">Wähle eine Aktie. Die Peer-Gruppe aus ihrer Branche ist schon eingestellt. Du kannst Firmen entfernen oder eigene hinzufügen und dann eine Kennzahl auswählen.</p>
+<nav class="vtabs" aria-label="Vergleichsart"><a href="#peer">Peer-Vergleich</a><a href="#jv">Einzelaktienvergleich</a></nav>
+<h2 id="peer">Peer-Vergleich</h2>
+<p class="lead">Wähle eine Aktie. Vergleichsfirmen mit ähnlichem Geschäftsmodell sind schon eingestellt, aus derselben Region zuerst, dann international. Du kannst Firmen entfernen oder eigene hinzufügen und dann eine Kennzahl auswählen.</p>
 <div class="ctls">
   <label>Aktie<select id="selc" aria-label="Aktie wählen"></select></label>
   <label>Kennzahl<select id="selm" aria-label="Kennzahl wählen"></select></label>
@@ -226,17 +228,14 @@ td.co .logo{width:28px;height:28px}
 <section class="card" id="chart" aria-live="polite"></section>
 <h2>Kennzahlen im Überblick</h2>
 <div class="tablewrap"><table id="tab"></table></div>
-<p class="desc" id="srcnote">Kurse: Schluss des letzten Handelstags an der Deutschen Börse (Xetra, Tradegate oder Frankfurt), verzögert. Jahreszahlen aus den Geschäftsberichten bei der US-Börsenaufsicht SEC und im europäischen Einheitsformat ESEF. Bewertung und Quoten beziehen sich auf das letzte abgeschlossene Geschäftsjahr. Umsatz, Gewinn und Cashflow im Verlauf stehen in der jeweiligen Berichtswährung, vergleiche deshalb besser Quoten und Wachstumsraten. Alle Angaben ohne Gewähr, keine Anlageberatung.</p>
-<p class="desc"><a href="../">← Zurück zum Aktien-Hub</a></p>
-</main>
 <section class="jv" id="jv" aria-labelledby="jvh">
-<h2 id="jvh">Firmen im Jahresvergleich</h2>
-<p class="desc">Bis zu sechs Firmen und bis zu vier Kennzahlen. Die Werte stammen aus den Geschäftsberichten, Kurse sind nicht nötig. „Normiert“ setzt das erste gemeinsame Jahr auf 100.</p>
+<h2 id="jvh">Einzelaktienvergleich</h2>
+<p class="desc">Stell dir deinen eigenen Chart zusammen: bis zu sechs Firmen und bis zu vier Kennzahlen, alles in einer Grafik. Beträge stehen auf der linken Achse, Werte je Aktie auf der rechten. „Normiert“ setzt das erste gemeinsame Jahr auf 100. Die Linienfarben kommen aus dem Firmenlogo und lassen sich in der Legende ändern.</p>
 <div class="jv-box">
 <div class="jv-lbl" id="jvFl">Firmen</div>
 <div class="jv-chips" id="jvF" aria-labelledby="jvFl"></div>
 <input id="jvIn" class="jv-in" list="jvlist" autocomplete="off" placeholder="Firma hinzufügen: Name oder Ticker" aria-label="Firma hinzufügen">
-<div class="jv-lbl" id="jvKl">Kennzahlen</div>
+<div class="jv-lbl" id="jvKl">Kennzahlen (bis zu vier)</div>
 <div class="jv-chips" id="jvK" aria-labelledby="jvKl"></div>
 <div class="jv-seg" role="group" aria-label="Darstellung"><button type="button" id="jvO" aria-pressed="true">Original</button><button type="button" id="jvN" aria-pressed="false">Normiert</button></div>
 </div>
@@ -244,7 +243,12 @@ td.co .logo{width:28px;height:28px}
 <div id="jvmsg" role="status"></div>
 <div id="jvout"></div>
 </section>
+<p class="desc" id="srcnote">Kurse: Kursdaten (aggregiert), Schluss des letzten Handelstags. Jahreszahlen aus den Geschäftsberichten der Unternehmen. Bewertung und Quoten beziehen sich auf das letzte abgeschlossene Geschäftsjahr. Umsatz, Gewinn und Cashflow im Verlauf stehen in der jeweiligen Berichtswährung, vergleiche deshalb besser Quoten und Wachstumsraten. Alle Angaben ohne Gewähr, keine Anlageberatung.</p>
+<p class="desc"><a href="../">← Zurück zum Aktien-Hub</a></p>
+</main>
+
 <style>
+.vtabs{display:flex;gap:0;margin:6px 0 14px;border-bottom:1px solid #dfe5ea}.vtabs a{padding:8px 14px;font-weight:600;color:#14202b;text-decoration:none;border-bottom:3px solid transparent}.vtabs a:hover{border-bottom-color:#2f9e5b}
 .jv{max-width:100%;min-width:0;box-sizing:border-box;overflow-wrap:anywhere}
 .jv h2{margin:0 0 6px}
 .jv-box{display:flex;flex-direction:column;gap:10px;margin:8px 0 14px;padding:12px;border:1px solid #dfe5ea;border-radius:4px;background:#fff;box-sizing:border-box;max-width:100%}
@@ -266,6 +270,7 @@ td.co .logo{width:28px;height:28px}
 .jv-leg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin:6px 0;min-width:0}
 .jv-leg span{overflow-wrap:anywhere}
 .jv-leg i{display:inline-block;width:14px;height:4px;vertical-align:middle;margin-right:6px}
+.jv-li{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.jv-li input[type=color]{width:26px;height:20px;padding:0;border:1px solid #bfc9d1;border-radius:3px;background:#fff;cursor:pointer}.jv-trenn{flex-basis:100%;height:0}.jv-reset{font:inherit;font-size:12px;padding:2px 8px;border:1px solid #bfc9d1;border-radius:3px;background:#fff;cursor:pointer}.jv-card svg{width:100%;height:auto;display:block}
 .jv-tw{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
 .jv-tw table{width:100%;border-collapse:collapse;font-size:13px}
 .jv-tw th,.jv-tw td{padding:6px 8px;border-bottom:1px solid #e3e9ee;text-align:right;white-space:nowrap}
@@ -283,7 +288,7 @@ const pct=v=>v==null||isNaN(v)?"–":num(v*100,1)+" %";
 const pp=v=>v==null||isNaN(v)?"–":num(v,1)+" %";   // Werte schon in Prozent
 const big=v=>{if(v==null||isNaN(v))return "–";const a=Math.abs(v);return a>=1e12?num(v/1e12)+" Bio.":a>=1e9?num(v/1e9)+" Mrd.":a>=1e6?num(v/1e6)+" Mio.":num(v,0)};
 const MAXN=8,NAMES={};
-/* Eigene Daten: data/kennzahlen.json (Kurs Deutsche Börse + Jahreszahlen SEC/ESEF) und die Jahresreihen */
+/* Eigene Daten: data/kennzahlen.json und die Jahresreihen */
 const TAG=Math.floor(Date.now()/36e5),J=u=>fetch(u+"?v="+TAG).then(r=>r.ok?r.json():null).catch(()=>null);
 let KZ=null,FU=null;
 const kzP=J("../../data/kennzahlen.json").then(j=>KZ=(j&&j.werte)||{});
@@ -331,7 +336,10 @@ const logoImg=(s,w)=>window.HubLogos?HubLogos.img("logo",s,w?String(w).replace(/
 const all=()=>[S.sel,...S.peers.filter(x=>x!==S.sel)].filter(Boolean);
 
 function setUrl(){try{const u=new URL(location.href);u.search="";u.searchParams.set("s",S.sel);u.searchParams.set("m",S.met);u.searchParams.set("p",S.peers.join(","));history.replaceState(null,"",u)}catch(e){}}
-function presets(sel){const g=groupOf(sel);return g?g.members.map(m=>m[0]).filter(x=>x!==sel).slice(0,MAXN-1):[]}
+const REG={US:"am",CA:"am",BR:"am",MX:"am",GB:"eu",DE:"eu",FR:"eu",NL:"eu",CH:"eu",IT:"eu",ES:"eu",BE:"eu",SE:"eu",DK:"eu",NO:"eu",FI:"eu",AT:"eu",PT:"eu",IE:"eu",JP:"as",KR:"as",HK:"as",CN:"as",SG:"as",AU:"as",TW:"as",IN:"as",ID:"as"};
+const reg=s=>{const l=KZ&&KZ[s]&&KZ[s].land;return REG[l]||l||"?"};
+function presets(sel){const g=groupOf(sel);if(!g)return[];const r=reg(sel),m=g.members.map(x=>x[0]).filter(x=>x!==sel);
+  const gleich=m.filter(x=>reg(x)===r),rest=m.filter(x=>reg(x)!==r);return [...gleich,...rest].slice(0,MAXN-1)}
 
 /* ---- Daten laden ---- */
 async function loadCo(s){
@@ -340,7 +348,9 @@ async function loadCo(s){
 }
 async function loadHist(s){
   if(HD[s])return;await fuLoad();
-  const f=FU[s]||FU[s.replace(/\./g,"-")];if(!f){HD[s]={inc:[],cash:[]};return}
+  let f=FU[s]||FU[s.replace(/\./g,"-")];
+  if(!f){const a=await J("../../data/firma-ansicht/"+encodeURIComponent(s)+".json");f=a&&a.sec&&a.sec.k?{k:a.sec.k}:null}
+  if(!f){HD[s]={inc:[],cash:[]};return}
   const r=k=>Object.fromEntries((f.k[k]||[]).map(([e,v])=>[e,v])),U=r("umsatz"),G=r("gewinn"),O=r("operativer_cf"),C=r("capex");
   const ends=[...new Set([...Object.keys(U),...Object.keys(G)])].sort().slice(-6);
   HD[s]={inc:ends.map(e=>({y:e.slice(0,4),revenue:U[e]??null,netIncome:G[e]??null})),
@@ -437,12 +447,12 @@ async function search(t){
   $("sug").hidden=false;
 }
 
-let rw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-rw)>60){rw=innerWidth;if(S.sel)render()}});
+let rw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-rw)>60){rw=innerWidth;if(S.sel)render();window.jvNeu&&window.jvNeu()}});
 /* ---- Start ---- */
-fetch("../../data/peers.json").then(r=>r.json()).then(j=>{
+fetch("../../data/vergleich-peers.json?v="+TAG).then(r=>r.json()).then(async j=>{
   GROUPS=j.gruppen;
   const q=new URLSearchParams(location.search),s0=(q.get("s")||"").toUpperCase();
-  S.sel=s0||"KO";S.met=MET.some(m=>m.k===q.get("m"))?q.get("m"):"pe";
+  await kzP;S.sel=s0||"KO";S.met=MET.some(m=>m.k===q.get("m"))?q.get("m"):"pe";
   S.peers=q.get("p")!==null&&s0?q.get("p").split(",").map(x=>x.trim().toUpperCase()).filter(Boolean).slice(0,MAXN-1):presets(S.sel);
   render();
 }).catch(()=>{$("msg").className="err";$("msg").textContent="Die Peer-Gruppen konnten nicht geladen werden."});
@@ -452,16 +462,24 @@ fetch("../../data/peers.json").then(r=>r.json()).then(j=>{
 (function(){
 const LBL={umsatz:"Umsatz",gewinn:"Gewinn",operatives_ergebnis:"Operatives Ergebnis",operativer_cf:"Operativer Cashflow",capex:"Investitionen (Capex)",dividende_je_aktie:"Dividende je Aktie",dividenden_gezahlt:"Gezahlte Dividenden",aktienrueckkauf:"Aktienrückkäufe",eigenkapital:"Eigenkapital",bilanzsumme:"Bilanzsumme",liquide_mittel:"Liquide Mittel",abschreibungen:"Abschreibungen",bruttogewinn:"Bruttogewinn",eps_verw:"Gewinn je Aktie (verwässert)",aktien_verw:"Aktien (verwässert)",steuern:"Steuern",zinsaufwand:"Zinsaufwand",schulden_lang:"Langfristige Schulden",schulden_kurz:"Kurzfristige Schulden",verbindlichkeiten:"Verbindlichkeiten",umlaufvermoegen:"Umlaufvermögen",vorraete:"Vorräte",gewinnruecklagen:"Gewinnrücklagen",kurzfr_verbindl:"Kurzfristige Verbindlichkeiten"};
 const JE_AKTIE=new Set(["dividende_je_aktie","eps_verw","eps_ber"]);
-const FARBEN=["#2f9e5b","#3a6ea5","#d9822b","#8e44ad","#c0392b","#16a085"];
+const STUECK=new Set(["aktien_verw"]);
+const PALETTE=["#2f9e5b","#3a6ea5","#d9822b","#8e44ad","#c0392b","#16a085","#7a6f63","#b7950b"];
+const STRICH=["","7 4","2 3","10 4 2 4"];
 const MAX_F=6,MAX_K=4;
 const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const nf=(v,n)=>v.toLocaleString("de-DE",{maximumFractionDigits:n==null?2:n});
-let IDX=[],FIRMEN=[],KENN=[],MODE="o",cache={},rennen=0;
+let IDX=[],FIRMEN=[],KENN=[],MODE="o",cache={},rennen=0,LOGO={},EIGEN={};
+try{EIGEN=JSON.parse(localStorage.getItem("jvFarben")||"{}")}catch(e){EIGEN={}}
+function speichern(){try{localStorage.setItem("jvFarben",JSON.stringify(EIGEN))}catch(e){}}
 function find(q){q=(q||"").trim().toLowerCase();if(!q)return null;return IDX.find(f=>f.sym.toLowerCase()===q)||IDX.find(f=>f.n.toLowerCase()===q)||IDX.find(f=>f.n.toLowerCase().includes(q))||null}
-function fmt(v,w,key){if(v==null)return"–";if(JE_AKTIE.has(key))return nf(v)+" "+w;if(Math.abs(v)>=1e9)return nf(v/1e9)+" Mrd. "+w;if(Math.abs(v)>=1e6)return nf(v/1e6)+" Mio. "+w;return nf(v,0)+" "+w}
+function fmt(v,w,key){if(v==null||!isFinite(v))return"–";if(STUECK.has(key))return nf(v/1e6,1)+" Mio.";if(JE_AKTIE.has(key))return nf(v)+" "+w;if(Math.abs(v)>=1e9)return nf(v/1e9)+" Mrd. "+w;if(Math.abs(v)>=1e6)return nf(v/1e6)+" Mio. "+w;return nf(v,0)+" "+w}
 async function lade(f){if(cache[f.sym])return cache[f.sym];const r=await fetch("../../data/firma-ansicht/"+encodeURIComponent(f.sym)+".json");if(!r.ok)throw new Error("Daten fehlen");return cache[f.sym]=await r.json()}
 function reihe(d,k){const m={};for(const p of ((d.sec&&d.sec.k&&d.sec.k[k])||[])){if(!p||p[1]==null)continue;m[String(p[0]).slice(0,4)]=p[1]}return m}
 function setMsg(t){$("jvmsg").textContent=t||""}
+/* Farben: mehrere Firmen -> Farbe je Firma (Logo), Kennzahl per Linienart; eine Firma -> Farbe je Kennzahl */
+function farbeFirma(f,i){return EIGEN["f:"+f.sym]||(LOGO[f.sym]&&LOGO[f.sym][0])||PALETTE[i%PALETTE.length]}
+function farbeKenn(k,i){if(EIGEN["k:"+k])return EIGEN["k:"+k];if(i===0&&FIRMEN[0])return farbeFirma(FIRMEN[0],0);return PALETTE[(i+1)%PALETTE.length]}
 function kennzahlenWahl(){
   const verfuegbar=new Set();FIRMEN.forEach(f=>f.k.forEach(k=>{if(LBL[k])verfuegbar.add(k)}));
   const liste=[...verfuegbar].sort((a,b)=>LBL[a].localeCompare(LBL[b],"de"));
@@ -469,65 +487,85 @@ function kennzahlenWahl(){
   $("jvK").innerHTML=liste.map(k=>{const on=KENN.includes(k);const dis=!on&&KENN.length>=MAX_K;return `<button type="button" data-k="${k}" aria-pressed="${on}"${dis?" disabled":""}>${LBL[k]}</button>`}).join("")||'<span class="jv-lbl">Zuerst Firmen wählen.</span>';
 }
 function firmenWahl(){
-  $("jvF").innerHTML=FIRMEN.map((f,i)=>`<button type="button" class="jv-x" data-i="${i}" aria-label="${f.n} entfernen">${f.n}</button>`).join("");
+  $("jvF").innerHTML=FIRMEN.map((f,i)=>`<button type="button" class="jv-x" data-i="${i}" aria-label="${esc(f.n)} entfernen">${esc(f.n)}</button>`).join("");
   $("jvIn").disabled=FIRMEN.length>=MAX_F;
   $("jvIn").placeholder=FIRMEN.length>=MAX_F?"Maximal sechs Firmen":"Firma hinzufügen: Name oder Ticker";
 }
 async function zeichneAlles(){
-  const my=++rennen;
-  setMsg("");
+  const my=++rennen;setMsg("");
   if(FIRMEN.length<1){$("jvout").innerHTML="";setMsg("Bitte mindestens eine Firma wählen.");return}
   if(!KENN.length){$("jvout").innerHTML="";setMsg("Bitte mindestens eine Kennzahl wählen.");return}
   let daten;
   try{daten=await Promise.all(FIRMEN.map(lade))}catch(e){setMsg("Die Daten einer Firma konnten nicht geladen werden.");return}
   if(my!==rennen)return;
-  let html="";
-  for(const k of KENN)html+=karte(k,daten);
-  $("jvout").innerHTML=html;
+  $("jvout").innerHTML=chart(daten);
 }
-function karte(k,daten){
-  const reihen=FIRMEN.map((f,i)=>reihe(daten[i],k));
-  let jahre=Object.keys(reihen[0]);
-  reihen.forEach(r=>{jahre=jahre.filter(y=>r[y]!=null)});
-  jahre=jahre.sort();
-  const titel=LBL[k];
-  if(jahre.length<2)return `<div class="jv-card"><h3>${titel}</h3><p class="jv-lbl">Für diese Kennzahl gibt es bei allen gewählten Firmen nicht genug gemeinsame Jahre.</p></div>`;
-  let serien,einheit,hinweis="";
-  if(MODE==="n"){
-    const j0=jahre.find(y=>reihen.every(r=>r[y]>0));
-    if(!j0)return `<div class="jv-card"><h3>${titel}</h3><p class="jv-lbl">Normierung nicht möglich: im ersten gemeinsamen Jahr ist ein Wert null oder negativ.</p></div>`;
-    serien=reihen.map(r=>jahre.map(y=>r[y]/r[j0]*100));einheit="Index (Start "+j0+" = 100)";
-  }else{
-    serien=reihen.map(r=>jahre.map(y=>r[y]));
-    const w=[...new Set(FIRMEN.map(f=>f.w||""))];
-    einheit=w.length===1?"in "+w[0]:"in unterschiedlichen Währungen, deshalb besser „Normiert“";
-  }
-  const alle=serien.flat().filter(v=>isFinite(v));
-  const lo=Math.min(0,...alle),hi=Math.max(0,...alle);
-  const pad=(hi-lo)*0.08||1,ymin=lo<0?lo-pad:0,ymax=hi+pad;
-  const W=640,H=260,L=64,R=12,T=12,B=30;
+function chart(daten){
+  const mehrere=FIRMEN.length>1;
+  /* Linien: jede Firma x jede Kennzahl */
+  let linien=[];
+  KENN.forEach((k,ki)=>FIRMEN.forEach((f,fi)=>{const r=reihe(daten[fi],k);if(Object.keys(r).length>=2)linien.push({f,fi,k,ki,r})}));
+  const fehlen=[];KENN.forEach(k=>FIRMEN.forEach((f,fi)=>{if(!linien.some(l=>l.k===k&&l.fi===fi))fehlen.push(f.n+" ("+LBL[k]+")")}));
+  if(!linien.length)return `<div class="jv-card"><p class="jv-lbl">Für diese Auswahl gibt es nicht genug Jahreswerte.</p></div>`;
+  let jahre=[...new Set(linien.flatMap(l=>Object.keys(l.r)))].sort();
+  /* Normiert: erstes Jahr mit positivem Wert je Linie = 100 */
+  if(MODE==="n"){linien=linien.map(l=>{const j0=jahre.find(y=>l.r[y]>0);if(!j0)return null;const r={};for(const y in l.r)r[y]=l.r[y]/l.r[j0]*100;return{...l,r,j0}}).filter(Boolean);
+    if(!linien.length)return `<div class="jv-card"><p class="jv-lbl">Normierung nicht möglich: keine positiven Startwerte.</p></div>`}
+  /* Achsen: links Beträge, rechts Werte je Aktie (nur im Original und nur wenn beide Arten vorkommen) */
+  const rechts=l=>MODE==="o"&&(JE_AKTIE.has(l.k));
+  const zweiAchsen=MODE==="o"&&linien.some(rechts)&&linien.some(l=>!rechts(l));
+  const achse=l=>zweiAchsen&&rechts(l)?"R":"L";
+  const bereich=a=>{const v=linien.filter(l=>achse(l)===a).flatMap(l=>Object.values(l.r)).filter(isFinite);if(!v.length)return null;const lo=Math.min(0,...v),hi=Math.max(0,...v),pad=(hi-lo)*0.08||1;return{min:lo<0?lo-pad:0,max:hi+pad,abs:Math.max(Math.abs(lo),Math.abs(hi))}};
+  const BL=bereich("L"),BR=zweiAchsen?bereich("R"):null;
+  const W=Math.max(320,Math.min(760,($("jvout").clientWidth||720)-26)),H=W<520?300:340,L=W<520?52:70,R=zweiAchsen?(W<520?44:60):16,T=26,B=30;
   const x=i=>L+(W-L-R)*(jahre.length===1?0.5:i/(jahre.length-1));
-  const y=v=>T+(H-T-B)*(1-(v-ymin)/((ymax-ymin)||1));
-  const teiler=Math.max(Math.abs(hi),Math.abs(lo))>=1e9&&MODE==="o"?1e9:(Math.max(Math.abs(hi),Math.abs(lo))>=1e6&&MODE==="o"?1e6:1);
-  let gitter="";
-  for(let i=0;i<=4;i++){const v=ymin+(ymax-ymin)*i/4;gitter+=`<line x1="${L}" x2="${W-R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#e3e9ee"/><text x="${L-6}" y="${(y(v)+4).toFixed(1)}" text-anchor="end" font-size="11" fill="#5d6b78">${nf(v/teiler,teiler>1?1:0)}</text>`}
-  const step=Math.ceil(jahre.length/7);
-  const xl=jahre.map((j,i)=>(i%step===0||i===jahre.length-1)?`<text x="${x(i).toFixed(1)}" y="${H-8}" text-anchor="middle" font-size="11" fill="#5d6b78">${j}</text>`:"").join("");
-  const pfad=s=>s.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join(" ");
-  const linien=serien.map((s,fi)=>`<path d="${pfad(s)}" fill="none" stroke="${FARBEN[fi]}" stroke-width="2.4"/>`+s.map((v,i)=>`<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="2.8" fill="${FARBEN[fi]}"><title>${FIRMEN[fi].n} ${jahre[i]}: ${MODE==="n"?nf(v,1):fmt(v,FIRMEN[fi].w||"",k)}</title></circle>`).join("")).join("");
-  const leg=FIRMEN.map((f,fi)=>`<span><i style="background:${FARBEN[fi]}"></i>${f.n}</span>`).join("");
-  const kopf=FIRMEN.map((f,fi)=>`<th scope="col" style="color:${FARBEN[fi]}">${f.n}</th>`).join("");
-  const zeilen=jahre.map((j,i)=>`<tr><td>${j}</td>${serien.map((s,fi)=>`<td>${MODE==="n"?nf(s[i],1):fmt(s[i],FIRMEN[fi].w||"",k)}</td>`).join("")}</tr>`).join("");
-  return `<div class="jv-card"><h3>${titel}</h3><div class="jv-leg">${leg}</div><div class="jv-leg"><span>${einheit}</span></div>${hinweis}
-<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${titel}">${gitter}${xl}${linien}</svg>
+  const y=(v,b)=>T+(H-T-B)*(1-(v-b.min)/((b.max-b.min)||1));
+  const teiler=b=>MODE==="o"&&b&&b.abs>=1e9?1e9:(MODE==="o"&&b&&b.abs>=1e6?1e6:1);
+  const tL=teiler(BL),tR=1;
+  let g="";
+  for(let i=0;i<=4;i++){const v=BL.min+(BL.max-BL.min)*i/4,yy=y(v,BL).toFixed(1);
+    g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="#e3e9ee"/><text x="${L-6}" y="${+yy+4}" text-anchor="end" font-size="11" fill="#5d6b78">${nf(v/tL,tL>1?1:(MODE==="n"?0:2))}</text>`;
+    if(BR){const vr=BR.min+(BR.max-BR.min)*i/4;g+=`<text x="${W-R+6}" y="${+yy+4}" text-anchor="start" font-size="11" fill="#5d6b78">${nf(vr/tR,2)}</text>`}}
+  const step=Math.ceil(jahre.length/(W<520?5:8));
+  g+=jahre.map((j,i)=>((i%step===0&&jahre.length-1-i>=Math.ceil(step/2+0.5))||i===jahre.length-1)?`<text x="${x(i).toFixed(1)}" y="${H-8}" text-anchor="middle" font-size="11" fill="#5d6b78">${j}</text>`:"").join("");
+  const waehr=[...new Set(FIRMEN.map(f=>f.w||""))];
+  const einhL=MODE==="n"?"Index (erstes Jahr = 100)":(tL===1e9?"Mrd. ":tL===1e6?"Mio. ":"")+(waehr.length===1?waehr[0]:"Berichtswährung");
+  g+=`<text x="${L}" y="10" font-size="11" fill="#5d6b78">${esc(einhL)}</text>`;
+  if(BR)g+=`<text x="${W-R+6}" y="10" font-size="11" fill="#5d6b78">je Aktie</text>`;
+  const farbe=l=>mehrere?farbeFirma(l.f,l.fi):farbeKenn(l.k,l.ki);
+  const strich=l=>mehrere?STRICH[l.ki%STRICH.length]:"";
+  const pfade=linien.map(l=>{const b=achse(l)==="R"?BR:BL;const pts=jahre.map((j,i)=>l.r[j]!=null?[x(i),y(l.r[j],b),j,l.r[j]]:null).filter(Boolean);
+    const d=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+    return `<path d="${d}" fill="none" stroke="${farbe(l)}" stroke-width="2.6"${strich(l)?` stroke-dasharray="${strich(l)}"`:""}/>`+
+      pts.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="2.8" fill="${farbe(l)}"><title>${esc(l.f.n)} · ${LBL[l.k]} ${p[2]}: ${MODE==="n"?nf(p[3],1):fmt(p[3],l.f.w||"",l.k)}</title></circle>`).join("")}).join("");
+  /* Legende mit Farbwahl */
+  let leg="";
+  if(mehrere){
+    leg+=FIRMEN.map((f,fi)=>`<label class="jv-li"><input type="color" data-farbe="f:${esc(f.sym)}" value="${farbeFirma(f,fi)}" aria-label="Farbe für ${esc(f.n)}"><span>${esc(f.n)}</span></label>`).join("");
+    if(KENN.length>1)leg+=`<span class="jv-trenn"></span>`+KENN.map((k,ki)=>`<span class="jv-li"><svg width="30" height="10" aria-hidden="true"><line x1="1" x2="29" y1="5" y2="5" stroke="#14202b" stroke-width="2.4"${STRICH[ki]?` stroke-dasharray="${STRICH[ki]}"`:""}/></svg>${esc(LBL[k])}${achse({k})==="R"?" (rechte Achse)":""}</span>`).join("");
+    else leg+=`<span class="jv-li">${esc(LBL[KENN[0]])}</span>`;
+  }else{
+    leg+=`<span class="jv-li"><b>${esc(FIRMEN[0].n)}</b></span>`+KENN.map((k,ki)=>`<label class="jv-li"><input type="color" data-farbe="k:${k}" value="${farbeKenn(k,ki)}" aria-label="Farbe für ${esc(LBL[k])}"><span>${esc(LBL[k])}${zweiAchsen&&JE_AKTIE.has(k)?" (rechte Achse)":""}</span></label>`).join("");
+  }
+  if(Object.keys(EIGEN).length)leg+=`<button type="button" class="jv-reset" id="jvFR">Logofarben</button>`;
+  /* Tabelle */
+  const kopf=linien.map(l=>`<th scope="col" style="color:${farbe(l)}">${mehrere?esc(l.f.n)+(KENN.length>1?"<br>"+esc(LBL[l.k]):""):esc(LBL[l.k])}</th>`).join("");
+  const zeilen=jahre.map(j=>`<tr><td>${j}</td>${linien.map(l=>`<td>${l.r[j]==null?"–":MODE==="n"?nf(l.r[j],1):fmt(l.r[j],l.f.w||"",l.k)}</td>`).join("")}</tr>`).join("");
+  const hinweis=(MODE==="o"&&waehr.length>1?`<p class="jv-lbl">Die Firmen berichten in unterschiedlichen Währungen (${waehr.map(esc).join(", ")}), für den Vergleich besser „Normiert“ nutzen.</p>`:"")+(fehlen.length?`<p class="jv-lbl">Keine ausreichenden Jahreswerte: ${fehlen.map(esc).join(", ")}.</p>`:"");
+  const titel=mehrere?KENN.map(k=>LBL[k]).join(", "):FIRMEN[0].n;
+  return `<div class="jv-card"><h3>${esc(titel)}</h3>
+<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf ${esc(titel)}">${g}${pfade}</svg>
+<div class="jv-leg">${leg}</div>${hinweis}
 <div class="jv-tw"><table><thead><tr><th scope="col">Jahr</th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table></div></div>`;
 }
+window.jvNeu=()=>zeichneAlles();
 function setModus(m){MODE=m;$("jvO").setAttribute("aria-pressed",String(m==="o"));$("jvN").setAttribute("aria-pressed",String(m==="n"));zeichneAlles()}
 async function start(){
-  try{IDX=(await (await fetch("../../data/vergleich-index.json")).json()).firmen}catch(e){setMsg("Die Firmenliste konnte nicht geladen werden.");return}
+  try{IDX=(await (await fetch("../../data/vergleich-index.json?v="+Math.floor(Date.now()/36e5))).json()).firmen}catch(e){setMsg("Die Firmenliste konnte nicht geladen werden.");return}
+  try{LOGO=await (await fetch("../../data/firmenfarben.json?v="+Math.floor(Date.now()/36e5))).json()}catch(e){LOGO={}}
   $("jvlist").innerHTML=IDX.map(f=>`<option value="${f.n.replace(/"/g,"&quot;")}"></option>`).join("");
-  FIRMEN=[find("MO"),find("KO")].filter(Boolean);
-  KENN=["umsatz"];
+  FIRMEN=[find("KO")].filter(Boolean);
+  KENN=["umsatz","gewinn","dividende_je_aktie"];
   firmenWahl();kennzahlenWahl();
   $("jvIn").addEventListener("change",()=>{const f=find($("jvIn").value);$("jvIn").value="";
     if(!f){setMsg("Diese Firma gibt es nicht in der Liste.");return}
@@ -537,6 +575,8 @@ async function start(){
   $("jvF").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(!b)return;FIRMEN.splice(+b.dataset.i,1);firmenWahl();kennzahlenWahl();zeichneAlles()});
   $("jvK").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b||b.disabled)return;const k=b.dataset.k;
     KENN=KENN.includes(k)?KENN.filter(x=>x!==k):[...KENN,k];kennzahlenWahl();zeichneAlles()});
+  $("jvout").addEventListener("change",e=>{const i=e.target.closest("input[data-farbe]");if(!i)return;EIGEN[i.dataset.farbe]=i.value;speichern();zeichneAlles()});
+  $("jvout").addEventListener("click",e=>{if(e.target.id==="jvFR"){EIGEN={};speichern();zeichneAlles()}});
   $("jvO").addEventListener("click",()=>setModus("o"));$("jvN").addEventListener("click",()=>setModus("n"));
   zeichneAlles();
 }
