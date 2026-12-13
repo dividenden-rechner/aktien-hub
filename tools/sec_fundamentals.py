@@ -59,6 +59,9 @@ K = {
                                   "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
                      r"^(StockholdersEquity\w*|PartnersCapital\w*|MembersEquity)$"),
     # Fuer Margen, EBITDA, Bilanzkennzahlen, Altman-Z und Piotroski (ab 11.11.2026)
+    "einmal_forschungskauf": ("f", "USD", ["ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+                                           "ResearchAndDevelopmentInProcess"],
+                              r"^(ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff|ResearchAndDevelopmentInProcess)$"),
     "bruttogewinn": ("f", "USD", ["GrossProfit"], r"^GrossProfit$"),
     "operatives_ergebnis": ("f", "USD", ["OperatingIncomeLoss"], r"^OperatingIncomeLoss$"),
     "abschreibungen": ("f", "USD", ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization",

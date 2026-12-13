@@ -400,6 +400,12 @@ def main():
         if tt.get("eps_verw") and tt["eps_verw"] > 0: eps = tt["eps_verw"]          # KGV und Gewinnrendite aus den letzten vier Quartalen
         if tt.get("dividende_je_aktie") and tt["dividende_je_aktie"] > 0: dps = tt["dividende_je_aktie"]
         aktien = wert_am(f, "aktien_verw", gj)
+        # Einmalkosten für zugekaufte Forschungsprojekte (SEC: ResearchAndDevelopmentAssetAcquired..., z. B. Merck/Cidara 2026)
+        # verzerren das KGV. Für KGV und Gewinnrendite werden sie herausgerechnet; sie sind steuerlich meist nicht absetzbar.
+        einmal = tt.get("einmal_forschungskauf") if tt.get("eps_verw") else wert_am(f, "einmal_forschungskauf", gj)
+        eps_kgv = eps
+        if einmal and einmal > 0 and aktien and eps is not None:
+            eps_kgv = eps + einmal / aktien
         ek = wert_am(f, "eigenkapital", gj)
         ocf, cx = wert_am(f, "operativer_cf", gj), wert_am(f, "capex", gj)
         cf_basis = str(gj)[:4]   # Geschaeftsjahr, wenn kein TTM-Cashflow vorliegt
@@ -434,7 +440,7 @@ def main():
         o = {"isin": z["isin"], "kurs_eur": k_eur, "boerse": {"DETR": "Xetra", "DGAT": "Tradegate", "DFRA": "Frankfurt"}.get(boerse, boerse), "veraenderung": veraend, "datum": tag, "waehrung": w, "fx": 1.0 if w == "EUR" else rate[w], "gj": gj[:4],
              "boersenwert_eur": round(k_eur * aktien) if aktien else None,
              "dividende": r2(dps, 4), "rendite": r2(dps / kurs * 100) if dps and kurs else None,
-             "kgv": r2(kurs / eps, 1) if eps and eps > 0 else None,
+             "kgv": r2(kurs / eps_kgv, 1) if eps_kgv and eps_kgv > 0 else None,
              "kbv": r2(bw / ek, 2) if bw and ek and ek > 0 else None,
              "ausschuettung": r2(dps / eps * 100, 0) if dps and eps and eps > 0 else None,
              "fcf_rendite": r2(fcf / bw * 100) if fcf is not None and bw else None,
@@ -473,7 +479,8 @@ def main():
             "kuv": r2(bw / ums, 2) if bw and ums and ums > 0 else None,
             "kcv": r2(bw / ocf, 1) if bw and ocf and ocf > 0 else None,
             "kfcf": r2(bw / fcf, 1) if bw and fcf and fcf > 0 else None,
-            "gewinnrendite": r2(eps / kurs * 100) if eps and kurs else None,
+            "gewinnrendite": r2(eps_kgv / kurs * 100) if eps_kgv and kurs else None,
+            "kgv_ohne_einmal_usd": U(einmal) if einmal and einmal > 0 and eps_kgv != eps else None,
             "nettomarge": r2(gew / ums * 100, 1) if gew is not None and ums and ums > 0 else None,
             "roe": r2(gew / ek * 100, 1) if gew is not None and ek and ek > 0 else None,
             "schulden_ek": r2(sch / ek, 2) if sch is not None and ek and ek > 0 else None,
