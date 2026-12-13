@@ -77,3 +77,55 @@
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bau); else bau();
   } catch (e) {}
 })();
+/* Wasserzeichen: dezent mittig auf jedem eigenen Diagramm (SVG-Diagramme, Chart.js-Canvas, eigene Artikelgrafiken *-grafik.png).
+   Liegt als halbdurchsichtige Ebene ueber dem Diagramm, faengt keine Klicks ab und passt sich bei Groessenaenderungen an. */
+(function () {
+  try {
+    var s = document.querySelector('script[src*="assets/navigation.js"]'); if (!s) return;
+    var root = new URL(s.getAttribute("src").split("assets/navigation.js")[0] || "./", location.href).href;
+    if (/story-werkstatt/.test(location.pathname)) return;
+    var st = document.createElement("style");
+    st.textContent = ".wz-mark{position:absolute;z-index:1;display:flex;align-items:center;gap:5px;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-select:none;opacity:.38;white-space:nowrap;font:600 11px/1 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#14202b;text-shadow:0 1px 2px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9),0 1px 1px rgba(0,0,0,.25)}.wz-mark img{width:16px;height:16px;display:block;border-radius:50%;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}.wz-mark i{font-style:normal;color:#1a7a45}@media(max-width:420px){.wz-mark{font-size:10px;gap:4px}.wz-mark img{width:14px;height:14px}}@media print{.wz-mark{opacity:.3}}";
+    document.head.appendChild(st);
+    var SEL = 'svg[role="img"][viewBox], canvas, img[src*="assets/magazin/"][src$="-grafik.png"]';
+    var liste = [];
+    function setze(o) {
+      var el = o.el, host = o.host, m = o.mark;
+      if (!el.isConnected || !host.isConnected) { if (m.parentNode) m.parentNode.removeChild(m); return false; }
+      var r = el.getBoundingClientRect(), h = host.getBoundingClientRect();
+      if (r.width < 160 || r.height < 90) { m.style.display = "none"; return true; }
+      m.style.display = "";
+      m.style.left = (r.left - h.left - host.clientLeft + host.scrollLeft + r.width / 2) + "px";
+      m.style.top = (r.top - h.top - host.clientTop + host.scrollTop + r.height / 2) + "px";
+      return true;
+    }
+    var ro = window.ResizeObserver ? new ResizeObserver(function () { alle(); }) : null;
+    function alle() { liste = liste.filter(setze); }
+    function pruefe() {
+      var els = document.querySelectorAll(SEL);
+      for (var i = 0; i < els.length; i++) {
+        var el = els[i];
+        if (el.__wz || el.closest(".wz-aus, #intro, [aria-hidden=true]")) continue;
+        var host = el.parentNode; if (!host || host.nodeType !== 1) continue;
+        el.__wz = 1;
+        if (getComputedStyle(host).position === "static") host.style.position = "relative";
+        var m = document.createElement("span"); m.className = "wz-mark"; m.setAttribute("aria-hidden", "true");
+        m.innerHTML = '<img src="' + root + 'assets/logo.png" alt="" width="16" height="16">Dividenden-Rechner <i>Aktien-Hub</i>';
+        host.appendChild(m);
+        var o = { el: el, host: host, mark: m }; liste.push(o); setze(o);
+        if (ro) { ro.observe(el); ro.observe(host); }
+        if (el.tagName === "IMG" && !el.complete) el.addEventListener("load", alle);
+      }
+    }
+    var t = 0;
+    function spaeter() { clearTimeout(t); t = setTimeout(function () { pruefe(); alle(); }, 120); }
+    function start() {
+      pruefe();
+      new MutationObserver(function (ms) {
+        for (var i = 0; i < ms.length; i++) for (var j = 0; j < ms[i].addedNodes.length; j++) { var n = ms[i].addedNodes[j]; if (n.nodeType === 1 && !(n.classList && n.classList.contains("wz-mark"))) return spaeter(); }
+      }).observe(document.body, { childList: true, subtree: true });
+      window.addEventListener("resize", alle); window.addEventListener("load", spaeter);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+  } catch (e) {}
+})();
