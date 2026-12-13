@@ -1,4 +1,4 @@
-"""Trennt Sonderdividenden aus der Dividendenreihe der Firmendateien (Australien, Singapur).
+"""Trennt Sonderdividenden aus der Dividendenreihe der Firmendateien (Muse-Pakete: Australien, Singapur, Asien Top 50, Taiwan).
 
 Beim Import der Muse-Pakete wurde die Sonderdividende in `dividende_je_aktie` hineingerechnet. Dadurch waren
 Dividendenrendite und Dividendenwachstum überhöht (z. B. DBS 2025: 2,46 SGD regulär + 0,60 SGD Kapitalrückgabe
@@ -25,15 +25,20 @@ def zahl(x):
 def main():
     sonder = {}   # (ISIN, Stichtag) -> (regulär, sonder)
     for p in sorted(glob.glob(os.path.join(ROOT, "data", "import", "australien-paket-*.json"))
-                    + glob.glob(os.path.join(ROOT, "data", "import", "singapur-paket-*.json"))):
+                    + glob.glob(os.path.join(ROOT, "data", "import", "singapur-paket-*.json"))
+                    + glob.glob(os.path.join(ROOT, "data", "import", "asien-paket-*.json"))
+                    + glob.glob(os.path.join(ROOT, "data", "import", "taiwan-paket-*.json"))):
         for z in json.load(open(p, encoding="utf-8"))["zeilen"]:
             s = zahl(z.get("Sonderdividende_je_Aktie"))
             if s:
                 sonder[(z["ISIN"], z["Bilanzstichtag"][:10])] = (zahl(z.get("Dividende_je_Aktie")), s)
     geaendert = 0
-    for p in sorted(glob.glob(os.path.join(ROOT, "data", "asien", "firma", "*.AX.json"))
-                    + glob.glob(os.path.join(ROOT, "data", "asien", "firma", "*.SI.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "data", "asien", "firma", "*.json"))):
+        if os.path.basename(p).startswith("_"):
+            continue
         f = json.load(open(p, encoding="utf-8"))
+        if "dividende_sonder_je_aktie" in (f.get("k") or {}):
+            continue   # schon getrennt
         k = f.get("k") or {}
         reihe = k.get("dividende_je_aktie") or []
         neu, sond = [], []
