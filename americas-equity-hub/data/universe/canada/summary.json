@@ -1,12 +1,12 @@
 {
- "erstellt": "2026-12-06T15:47:05+00:00",
+ "erstellt": "2026-12-13T21:52:59+00:00",
  "land": "CA",
  "quelle": "SEC EDGAR + GLEIF",
- "emittenten": 604,
- "wertpapiere": 604,
- "notierungen": 764,
- "mit_lei": 351,
+ "emittenten": 601,
+ "wertpapiere": 601,
+ "notierungen": 759,
+ "mit_lei": 352,
  "mit_isin": 0,
- "mit_us_notierung": 597,
+ "mit_us_notierung": 594,
  "nicht_enthalten": "Emittenten ohne SEC-Meldung (nur Heimatbörse) – keine Quelle mit Freigabe"
 }

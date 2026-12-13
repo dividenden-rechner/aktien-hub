@@ -119,5 +119,16 @@
   "quellen": [],
   "verified": false,
   "human_review": "pending"
+ },
+ {
+  "security_id": "SEC:CIK:2155175:STAMM",
+  "issuer_id": "SEC:CIK:2155175",
+  "isin": null,
+  "isin_methode": "kein_lei",
+  "isin_kandidaten": null,
+  "gattung": null,
+  "quellen": [],
+  "verified": false,
+  "human_review": "pending"
  }
 ]

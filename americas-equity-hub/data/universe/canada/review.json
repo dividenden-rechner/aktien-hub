@@ -1265,12 +1265,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1548958",
-  "name": "Brixton Metals Corp",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1555980",
   "name": "Falco Resources Ltd.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -2553,12 +2547,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1861233",
-  "name": "illumin Holdings Inc.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1861479",
   "name": "Terra Rossa Gold Ltd.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -2685,12 +2673,6 @@
  {
   "issuer_id": "SEC:CIK:1889823",
   "name": "DEFSEC Technologies Inc.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
-  "issuer_id": "SEC:CIK:1891512",
-  "name": "Adastra Holdings Ltd.",
   "grund": "ISIN offen (kein_lei)",
   "kandidaten": null
  },
@@ -3110,12 +3092,6 @@
  {
   "issuer_id": "SEC:CIK:2002326",
   "name": "North Shore Uranium Ltd.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
-  "issuer_id": "SEC:CIK:2003813",
-  "name": "Nuvau Minerals Corp",
   "grund": "ISIN offen (kein_lei)",
   "kandidaten": null
  },
@@ -3620,6 +3596,12 @@
   "issuer_id": "SEC:CIK:2132461",
   "name": "Titiminas Silver Inc.",
   "grund": "ISIN offen (kein_lei)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2137291",
+  "name": "Krait Critical Minerals Corp.",
+  "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
   "kandidaten": null
  },
  {

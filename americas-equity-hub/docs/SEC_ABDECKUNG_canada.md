@@ -1,37 +1,38 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-06)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-13)
 
-Firmen mit Daten: **264** von 604. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **162**.
+Firmen mit Daten: **262** von 601. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **160**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
-Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Aktie nur nachgerechnet (gezahlte Dividenden / Aktien): 54.
+Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Aktie nur nachgerechnet (gezahlte Dividenden / Aktien): 54.
 
 | Kennzahl | mit Daten | davon aktuell |
 |---|---:|---:|
-| umsatz | 192 (73%) | 179 (68%) |
-| gewinn | 263 (100%) | 263 (100%) |
-| eps_verw | 241 (91%) | 218 (83%) |
+| umsatz | 190 (73%) | 177 (68%) |
+| gewinn | 261 (100%) | 261 (100%) |
+| eps_verw | 239 (91%) | 216 (82%) |
 | dividende_je_aktie | 22 (8%) | 16 (6%) |
-| dividenden_gezahlt | 80 (30%) | 67 (25%) |
-| operativer_cf | 254 (96%) | 250 (95%) |
-| capex | 216 (82%) | 185 (70%) |
-| aktienrueckkauf | 84 (32%) | 55 (21%) |
-| aktien_verw | 244 (92%) | 234 (89%) |
-| schulden_lang | 150 (57%) | 118 (45%) |
-| liquide_mittel | 258 (98%) | 254 (96%) |
-| eigenkapital | 258 (98%) | 258 (98%) |
-| bruttogewinn | 120 (45%) | 106 (40%) |
-| operatives_ergebnis | 186 (70%) | 176 (67%) |
-| abschreibungen | 173 (66%) | 148 (56%) |
-| zinsaufwand | 204 (77%) | 164 (62%) |
-| steuern | 226 (86%) | 205 (78%) |
-| bilanzsumme | 256 (97%) | 254 (96%) |
-| umlaufvermoegen | 246 (93%) | 243 (92%) |
-| kurzfr_verbindl | 243 (92%) | 238 (90%) |
-| verbindlichkeiten | 239 (91%) | 231 (88%) |
-| vorraete | 136 (52%) | 123 (47%) |
-| gewinnruecklagen | 245 (93%) | 242 (92%) |
-| schulden_kurz | 100 (38%) | 61 (23%) |
+| dividenden_gezahlt | 80 (31%) | 67 (26%) |
+| operativer_cf | 252 (96%) | 248 (95%) |
+| capex | 214 (82%) | 183 (70%) |
+| aktienrueckkauf | 83 (32%) | 54 (21%) |
+| aktien_verw | 242 (92%) | 232 (89%) |
+| schulden_lang | 149 (57%) | 117 (45%) |
+| liquide_mittel | 257 (98%) | 253 (97%) |
+| eigenkapital | 256 (98%) | 256 (98%) |
+| einmal_forschungskauf | 2 (1%) | 0 (0%) |
+| bruttogewinn | 118 (45%) | 104 (40%) |
+| operatives_ergebnis | 184 (70%) | 174 (66%) |
+| abschreibungen | 171 (65%) | 146 (56%) |
+| zinsaufwand | 202 (77%) | 162 (62%) |
+| steuern | 224 (85%) | 203 (77%) |
+| bilanzsumme | 254 (97%) | 252 (96%) |
+| umlaufvermoegen | 244 (93%) | 241 (92%) |
+| kurzfr_verbindl | 241 (92%) | 236 (90%) |
+| verbindlichkeiten | 237 (90%) | 229 (87%) |
+| vorraete | 135 (52%) | 122 (47%) |
+| gewinnruecklagen | 244 (93%) | 241 (92%) |
+| schulden_kurz | 99 (38%) | 60 (23%) |
 
 ## Lücken bei Kernkennzahlen (102)
 
@@ -276,7 +277,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - CIK1544770: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1544883: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1547452: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1548958: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1555980: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1557440: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1566073: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -431,7 +431,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - CIK2000684: keine Finanzdaten (CIK 2000684)
 - CIK2001201: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2002326: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK2003813: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2006413: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2008257: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2011589: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -494,6 +493,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 147. Dividende je Akti
 - CIK2129284: keine Finanzdaten (CIK 2129284)
 - CIK2130027: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2132461: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- CIK2137291: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2139482: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2139627: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2141493: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

@@ -2310,17 +2310,6 @@
   "human_review": "pending"
  },
  {
-  "security_id": "SEC:CIK:1548958:STAMM",
-  "issuer_id": "SEC:CIK:1548958",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "security_id": "SEC:CIK:1555980:STAMM",
   "issuer_id": "SEC:CIK:1555980",
   "isin": null,
@@ -4653,17 +4642,6 @@
   "human_review": "pending"
  },
  {
-  "security_id": "SEC:CIK:1861233:STAMM",
-  "issuer_id": "SEC:CIK:1861233",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "security_id": "SEC:CIK:1861479:STAMM",
   "issuer_id": "SEC:CIK:1861479",
   "isin": null,
@@ -4875,17 +4853,6 @@
  {
   "security_id": "SEC:CIK:1889823:STAMM",
   "issuer_id": "SEC:CIK:1889823",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "security_id": "SEC:CIK:1891512:STAMM",
-  "issuer_id": "SEC:CIK:1891512",
   "isin": null,
   "isin_methode": "kein_lei",
   "isin_kandidaten": null,
@@ -5645,17 +5612,6 @@
  {
   "security_id": "SEC:CIK:2002326:STAMM",
   "issuer_id": "SEC:CIK:2002326",
-  "isin": null,
-  "isin_methode": "kein_lei",
-  "isin_kandidaten": null,
-  "gattung": null,
-  "quellen": [],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "security_id": "SEC:CIK:2003813:STAMM",
-  "issuer_id": "SEC:CIK:2003813",
   "isin": null,
   "isin_methode": "kein_lei",
   "isin_kandidaten": null,
@@ -6571,6 +6527,17 @@
   "issuer_id": "SEC:CIK:2132461",
   "isin": null,
   "isin_methode": "kein_lei",
+  "isin_kandidaten": null,
+  "gattung": null,
+  "quellen": [],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "security_id": "SEC:CIK:2137291:STAMM",
+  "issuer_id": "SEC:CIK:2137291",
+  "isin": null,
+  "isin_methode": "keine_aktien_isin_bei_gleif",
   "isin_kandidaten": null,
   "gattung": null,
   "quellen": [],

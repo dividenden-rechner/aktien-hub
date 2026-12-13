@@ -175,5 +175,21 @@
   ],
   "verified": false,
   "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2155175",
+  "cik": 2155175,
+  "name": "Vinte Viviendas Integrales, S.A.B. DE C.V./ADR",
+  "lei": null,
+  "sitz_sec_code": "O5",
+  "sitzland": "MX",
+  "geschaeftsadresse_sec": "NY",
+  "land": "MX",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
+  ],
+  "verified": false,
+  "human_review": "pending"
  }
 ]

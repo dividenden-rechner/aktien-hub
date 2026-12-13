@@ -1,6 +1,6 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-06)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-13)
 
-Firmen mit Daten: **10** von 11. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **8**.
+Firmen mit Daten: **10** von 12. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **8**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -20,6 +20,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 10. Dividende je Aktie
 | schulden_lang | 10 (100%) | 10 (100%) |
 | liquide_mittel | 10 (100%) | 10 (100%) |
 | eigenkapital | 10 (100%) | 10 (100%) |
+| einmal_forschungskauf | 0 (0%) | 0 (0%) |
 | bruttogewinn | 6 (60%) | 6 (60%) |
 | operatives_ergebnis | 7 (70%) | 7 (70%) |
 | abschreibungen | 9 (90%) | 9 (90%) |
@@ -44,3 +45,4 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 10. Dividende je Aktie
 ## Hinweise
 
 - AERO: keine Finanzdaten (CIK 1561861)
+- CIK2155175: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

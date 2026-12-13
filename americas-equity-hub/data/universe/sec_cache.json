@@ -48299,6 +48299,42 @@
    "Brookfield Corp Ltd.",
    "6512",
    "NY"
+  ],
+  "1415306": [
+   "DE",
+   "Valiant Eagle, Inc.",
+   "7361",
+   "CA"
+  ],
+  "2065462": [
+   "DE",
+   "Ace Green Recycling, Inc.",
+   "4955",
+   "TX"
+  ],
+  "2137291": [
+   "A1",
+   "Krait Critical Minerals Corp.",
+   "",
+   ""
+  ],
+  "2149535": [
+   "DE",
+   "Sonic Holdco, Inc.",
+   "2834",
+   "MA"
+  ],
+  "2155175": [
+   "O5",
+   "Vinte Viviendas Integrales, S.A.B. DE C.V./ADR",
+   "",
+   "NY"
+  ],
+  "2167500": [
+   "M0",
+   "ARE Holdings, Inc./ADR",
+   "",
+   ""
   ]
  },
  "gleif": {
@@ -60707,6 +60743,18 @@
    "isins": []
   },
   "HK:2049717": {
+   "lei": null,
+   "isins": []
+  },
+  "CA:2137291": {
+   "lei": [
+    "2549003H45H6WWCJN056",
+    "Krait Critical Minerals Corp.",
+    "ACTIVE"
+   ],
+   "isins": []
+  },
+  "MX:2155175": {
    "lei": null,
    "isins": []
   }
