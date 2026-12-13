@@ -1,0 +1,150 @@
+{
+ "_hinweis": "Internationale Ergänzung der Peer-Gruppen im Aktienvergleich (gleiches Geschäftsmodell, über Ländergrenzen). Wird von tools/build_vergleich_index.py an die Gruppe gleichen Namens angehängt. Keine Doppelnotierungen zu Firmen, die schon als US-Notierung drin sind.",
+ "gruppen": {
+  "Banken": [
+   "D05.SI",
+   "O39.SI",
+   "U11.SI",
+   "CBA.AX",
+   "WBC.AX",
+   "ANZ.AX",
+   "NAB.AX",
+   "BNP.PA",
+   "SAN.MC",
+   "INGA.AS",
+   "DBK.DE",
+   "CBK.DE",
+   "LLOY.L",
+   "8306.T",
+   "UCG.MI",
+   "ISP.MI",
+   "NDA-FI.HE"
+  ],
+  "Versicherer & Makler": [
+   "ALV.DE",
+   "MUV2.DE",
+   "CS.PA",
+   "G.MI",
+   "ZURN.SW",
+   "SREN.SW",
+   "HNR1.DE",
+   "LGEN.L",
+   "AV.L",
+   "IAG.AX",
+   "QBE.AX",
+   "8766.T"
+  ],
+  "Pharma & Gesundheit": [
+   "ROG.SW",
+   "SAN.PA",
+   "BAYN.DE",
+   "MRK.DE",
+   "GSK.L",
+   "4502.T",
+   "CSL.AX"
+  ],
+  "Chemie und Grundstoffe": [
+   "BAS.DE",
+   "EVK.DE",
+   "AKZA.AS",
+   "AI.PA",
+   "SIKA.SW",
+   "4063.T",
+   "LXS.DE",
+   "SY1.DE",
+   "WCH.DE"
+  ],
+  "Automobil": [
+   "VOW3.DE",
+   "BMW.DE",
+   "MBG.DE",
+   "P911.DE",
+   "RNO.PA",
+   "7267.T",
+   "005380.KS"
+  ],
+  "Telekommunikation": [
+   "DTE.DE",
+   "ORA.PA",
+   "TEF.MC",
+   "TLS.AX",
+   "Z74.SI",
+   "9432.T",
+   "9433.T",
+   "SCMN.SW",
+   "KPN.AS"
+  ],
+  "Versorger": [
+   "EOAN.DE",
+   "RWE.DE",
+   "ENGI.PA",
+   "ENEL.MI",
+   "IBE.MC",
+   "NG.L",
+   "SSE.L",
+   "EDP.LS"
+  ],
+  "Öl & Gas": [
+   "ENI.MI",
+   "EQNR.OL",
+   "WDS.AX",
+   "REP.MC",
+   "OMV.VI"
+  ],
+  "Tabak & Konsum": [
+   "IMB.L"
+  ],
+  "Getränke & Basiskonsum": [
+   "NESN.SW",
+   "ULVR.L",
+   "BN.PA",
+   "HEIA.AS",
+   "ABI.BR",
+   "RI.PA",
+   "HEN3.DE",
+   "BEI.DE"
+  ],
+  "Handel und Vertrieb": [
+   "TSCO.L",
+   "SBRY.L",
+   "CA.PA",
+   "AD.AS",
+   "WES.AX",
+   "WOW.AX",
+   "COL.AX"
+  ],
+  "Industrie & Logistik": [
+   "SIE.DE",
+   "SU.PA",
+   "ABBN.SW",
+   "ATCO-A.ST",
+   "6301.T",
+   "DHL.DE",
+   "KNIN.SW"
+  ],
+  "Luftfahrt & Rüstung": [
+   "AIR.PA",
+   "RHM.DE",
+   "SAF.PA",
+   "BA.L",
+   "HO.PA",
+   "MTX.DE"
+  ],
+  "Technologie": [
+   "SAP.DE",
+   "ASML.AS",
+   "IFX.DE",
+   "6758.T",
+   "005930.KS"
+  ],
+  "Immobilien (REITs)": [
+   "VNA.DE",
+   "LEG.DE",
+   "SGRO.L",
+   "GMG.AX",
+   "C38U.SI",
+   "A17U.SI",
+   "SCG.AX"
+  ]
+ }
+}

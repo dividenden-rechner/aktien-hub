@@ -1071,6 +1071,8 @@ def main():
     stub_schreiben([u for u, _, _ in eintraege] + [u for u, _, _ in neu])
     json.dump(OG_MERK, open(OG_MERK_PFAD, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"{len(rs)} Dividendenseiten gebaut")
+    import build_vergleich_index   # Aktienvergleich: Firmenliste, Peer-Gruppen, Logofarben immer aktuell
+    build_vergleich_index.main()
 
 
 if __name__ == "__main__":
