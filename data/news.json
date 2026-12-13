@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-12T14:48:01.880448+00:00",
+ "updated": "2026-12-13T05:57:43.033975+00:00",
  "items": [
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
+   "link": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
+   "date": "2026-12-12T23:30:00+00:00",
+   "text": "▪ Recognized for product competitiveness, vision, leadership, and market performance ▪ Expands HBM technology leadership across AI memory portfolio and achieves record-high earnings ▪ Prepares for future growth through next-generation memory R&D, global partnerships, and domestic and overseas fab expansion",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-deep-durable-responses-with-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up/default.aspx",
+   "date": "2026-12-12T16:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "ROG.SW",
    "name": "Roche",
@@ -1709,15 +1727,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-ICOTYDE-icotrokinra-study-met-primary-endpoint-in-first-Crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-Week-12/default.aspx",
-   "date": "2026-12-01T12:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "VZ",
    "name": "Verizon",
    "title": "Your guide to screen free family time this holiday",
@@ -2373,15 +2382,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Super Computing 2026",
-   "link": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition-12/",
-   "date": "2026-11-20T07:38:41+00:00",
-   "text": "▲ The company introduction section, presenting SK hynix’s history and vision along with its HBM development journey and latest product status",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "SPARK Launches AI-era Knowledge Management as Its Second OfferingConnecting Institutional Knowledge to Enhance Business Operations with AI Agents",
@@ -2973,15 +2973,6 @@
    "title": "Bristol Myers Squibb Announces Evolution of Research & Development Organization",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Evolution-of-Research--Development-Organization/default.aspx",
    "date": "2026-11-12T11:59:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "Chugai Receives the IR Grand Prix",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261112160000_1298.html",
-   "date": "2026-11-12T07:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -4578,26 +4569,6 @@
    "date": "2026-10-14T08:00:00+00:00",
    "text": "BT’s AI-ready networking platform now offers optimised connectivity to security service edge (SSE) solutions from Cisco, Fortinet, Netskope and Zscaler.\nThe new capability can help customers rapidly scale use of AI agents, cloud applications and autonomous digital workflows.\nBT International today announced the expansion of its Global Fabric network-as-a-service (NaaS) platform with a choice of security service edge (SSE) solutions to support multinational customers’ rapid deployment and scaling of AI agents, cloud applications and autonomous digital workflows.\nAs organisations adopt AI at scale, traffic patterns across the network are dramatically changing. A growing number of users, AI agents, applications and devices are demanding more bandwidth, lower latency and access to multiple clouds from more locations. Many CIOs now find that traditional network and security architectures lack the performance, scale, visibility and control needed to support these new demands.\nBy providing optimised connectivity between Global Fabric and SSE solutions from leading vendors Cisco, Fortinet, Netskope and Zscaler, BT International enables customers to select more predictable, high-performance routes for their traffic, improving application responsiveness and delivering the best user experience.\nIt does this thanks to Global Fabric’s cloud-centric architecture. Unlike traditional SSE deployments, where traffic may cross many third-party internet networks before reaching a security inspection point, Global Fabric provides optimised connectivity to the vendors’ security and cloud ecosystems at a choice of strategic cloud locations around the world.\nThe new capability extends Global Fabric’s growing ecosystem of networking, cloud and security services. It is the latest step in the expansion of the platform, which offers consistent security, optimised application performance and proactive network management in a single controlled environment built on a brand-new network underlay.\nYash Jethani, Principal Analyst, ISG, said: “The convergence of networking and security is ultimately about enabling trust at scale. Global enterprises increasingly require a cloud-delivered operating model that provides resilient connectivity, consistent security enforcement and simplified operations across users, applications, AI agents and digital ecosystems worldwide. The ability to deliver that trust consistently across markets will be a key competitive differentiator.”\nMatt Swinden, managing director, strategy & product, BT International, said: “Agentic AI is changing what organisations need from networks. AI agents depend on secure, reliable access to applications, data and cloud services in real time, creating new demands for performance, resilience and security. By bringing together SSE with Global Fabric, we're helping customers build an AI-ready network foundation upon which they can scale innovation and automation and choose the best security services to meet their needs.”\nENDS\nNotes to editors\nBT International managed SASE services\nBT International works with a carefully selected ecosystem of leading secure access service edge (SASE) technology partners and has deep experience delivering managed security services at scale, defending its own network and customers against thousands of cyber threats every day. SASE includes SD-WAN and SSE solutions.\nBy integrating SSE with Global Fabric, BT International is offering customers:\nEnhanced SD-WAN & SSE (SASE) service quality via Internet exchange point (IXP) peering - strengthening BT’s SD-WAN internet breakout performance by minimising path latency and propagation delay.\nStronger vendor ecosystem integration - peering enables tight integration with infrastructure-as-a-service (IaaS) providers, SaaS providers and security vendors.\nImproved network resilience and path diversity between Global Fabric sites and SSE PoPs - delivered via a scalable global interconnect fabric and moving towards a deterministic self-healing network.\nImproved quality of experience for end users through a performance-focused minimised data path (intelligent routing).\nConsistent global security and networking experience - the same experience regardless of user location, with predictable latency and security policy application for traffic on Global Fabric.\nThe ability to avoid many third-party ISPs, providing an optimal path and associated benefits that the Global Fabric platform offers.\nA choice of BT managed SASE solutions from leading vendors, with a cloud-native architecture, consistent security, optimised application performance and proactive network management in a single environment controlled by BT International’s Global Fabric-SASE managed service.",
    "quelle": "RSS"
-  },
-  {
-   "sym": "9433.T",
-   "name": "KDDI",
-   "title": "\"Distributed AI\" Achieves Autonomous Area Optimization in Line with Changing Congestion throughout the Day",
-   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1206_4773.html",
-   "date": "2026-10-14T01:00:00+00:00",
-   "text": "\"Distributed AI\" Achieves Autonomous Area Optimization in Line with Changing Congestion throughout the Day",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MRK",
-   "name": "Merck & Co.",
-   "title": "Führungswechsel",
-   "link": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/mrk-20261009.htm",
-   "date": "2026-10-13T16:36:57+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Führungswechsel",
-   "form": "8-K"
   }
  ],
  "errors": [
