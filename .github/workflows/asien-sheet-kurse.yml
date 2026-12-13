@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "tools/sheet_asien_kurse.py"
+      - "tools/kursarchiv.py"
       - ".github/workflows/asien-sheet-kurse.yml"
   schedule:
     # 20:00 Berlin: zweimal, damit die Sommerzeit mit abgedeckt ist; der Lauf prueft die Ortszeit
@@ -41,7 +42,7 @@ jobs:
         run: |
           git config user.name "kurse-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/asien-kurse-sheet.json
+          git add data/asien-kurse-sheet.json data/kurse/asien
           if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
           git commit -m "Asien-Kurse aus eigener Liste (Sheet)"
           for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done

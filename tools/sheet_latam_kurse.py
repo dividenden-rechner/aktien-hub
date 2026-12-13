@@ -2,6 +2,7 @@
 und schreibt die Kurse in Reais nach data/latam-kurse-sheet.json  {"stand", "kurse": {"ABEV3.SA": {"kurs": 14.2}}}.
 Spalten: Ticker (z. B. ABEV3.SA), Kurs (Zahl). Weitere Spalten werden ignoriert."""
 import csv, io, json, os, sys, urllib.request
+import kursarchiv
 from datetime import datetime, timezone, timedelta
 
 URL = os.environ.get("LATAM_SHEET_CSV", "")
@@ -31,49 +32,24 @@ def main():
     if "Ticker" not in kopf or "Kurs" not in kopf:
         print("Spalten fehlen:", kopf, file=sys.stderr); sys.exit(1)
     it, ik = kopf.index("Ticker"), kopf.index("Kurs")
-    i30 = kopf.index("Kurs30") if "Kurs30" in kopf else None   # optional: Schlusskurs vor 30 Tagen
-    kurse = {}
+    iw = kopf.index("Währung") if "Währung" in kopf else None       # optional: Waehrung der Zeile (CAD, MXN ...)
+    ih = kopf.index("Historie") if "Historie" in kopf else None     # optional: "JJJJ-MM-TT=kurs ..." der letzten Wochen
+    kurse, eintraege = {}, {}
     for r in rows[1:]:
         if len(r) <= max(it, ik):
             continue
         t, k = r[it].strip(), zahl(r[ik])
-        if t and k and k > 0:
-            kurse[t] = {"kurs": k}
-            if i30 is not None and len(r) > i30 and zahl(r[i30]) and zahl(r[i30]) > 0:
-                kurse[t]["kurs_30t"] = zahl(r[i30])
+        if not t or not k or k <= 0:
+            continue
+        w = (r[iw].strip() if iw is not None and len(r) > iw else "") or ("BRL" if t.endswith(".SA") else "USD")
+        kurse[t] = {"kurs": k, "waehrung": w}
+        eintraege[t] = {"w": w, "heute": k, "hist": kursarchiv.historie(r[ih]) if ih is not None and len(r) > ih else {}}
     if len(kurse) < 20:
         print("Zu wenige Kurse, nichts geschrieben:", len(kurse), file=sys.stderr); sys.exit(1)
     jetzt = datetime.now(timezone(timedelta(hours=1)))
-    # Archiv: Kurs von heute unter heute, Kurs vor 30 Tagen unter dem Tag vor 30 Tagen (nur wenn dort noch nichts steht).
-    # So entsteht Tag fuer Tag eine eigene Kurshistorie fuer Laender ohne Boersenarchiv. Datei je Monat: data/kurse/latam/JJJJ-MM.json
-    heute = jetzt.date()
-    def arch(datum, t, k, ueberschreiben):
-        pfad = f"data/kurse/latam/{datum.strftime('%Y-%m')}.json"
-        os.makedirs(os.path.dirname(pfad), exist_ok=True)
-        try:
-            a = json.load(open(pfad, encoding="utf-8"))
-        except (OSError, ValueError):
-            a = {"quelle": "Eigene Brasilien-/Kanada-Liste (Google Sheets, GOOGLEFINANCE)", "tage": {}}
-        tag = a["tage"].setdefault(datum.isoformat(), {})
-        if ueberschreiben or t not in tag:
-            tag[t] = k
-        return pfad, a
-    offen = {}
-    for t, v in kurse.items():
-        for datum, k, ue in ((heute, v["kurs"], True), (heute - timedelta(days=30), v.get("kurs_30t"), False)):
-            if not k:
-                continue
-            pfad = f"data/kurse/latam/{datum.strftime('%Y-%m')}.json"
-            if pfad not in offen:
-                offen[pfad] = arch(datum, t, k, ue)[1]
-            else:
-                tag = offen[pfad]["tage"].setdefault(datum.isoformat(), {})
-                if ue or t not in tag:
-                    tag[t] = k
-    for pfad, a in offen.items():
-        json.dump(a, open(pfad, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    json.dump({"stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)", "quelle": "Eigene Brasilien-Liste (Google Sheets)",
-               "waehrung": "BRL", "anzahl": len(kurse), "kurse": kurse}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    n = kursarchiv.schreiben("latam", "Eigene Amerika-Liste (Google Sheets)", jetzt.date().isoformat(), eintraege)
+    print("Archiv:", n, "Monatsdateien")
+    json.dump({"stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)", "quelle": "Eigene Amerika-Liste (Google Sheets)", "anzahl": len(kurse), "kurse": kurse}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(kurse), "Kurse nach", OUT)
 
 

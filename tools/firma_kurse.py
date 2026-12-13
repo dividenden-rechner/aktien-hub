@@ -31,6 +31,20 @@ def archiv():
     return out
 
 
+def sheet_archiv():
+    """Symbol -> {datum: (kurs, waehrung)} aus den eigenen Sheet-Archiven (data/kurse/latam, data/kurse/asien)."""
+    out = {}
+    for ordner in ("latam", "asien"):
+        for pfad in sorted(glob.glob(os.path.join(ROOT, "data", "kurse", ordner, "*.json"))):
+            a = lade(os.path.relpath(pfad, ROOT))
+            wae = a.get("waehrung") or {}
+            for tag, werte in (a.get("tage") or {}).items():
+                for sym, k in werte.items():
+                    w = wae.get(sym) or ("BRL" if sym.endswith(".SA") else "USD")
+                    out.setdefault(sym, {})[tag] = (k, w)
+    return out
+
+
 def kurs_am(ecb, w, tag):
     if w == "EUR":
         return 1.0
@@ -48,6 +62,11 @@ def main():
     iz = lade("data/kurse/isin-zuordnung.json")
     ecb = lade("data/wechselkurse-historie.json").get("kurse", {})
     arch = archiv()
+    sarch = sheet_archiv()
+    try:   # Waehrungen ohne EZB-Referenzkurs (TWD) aus der eigenen Asien-Liste, fester Kurs von heute
+        fx_fest = lade("data/asien-kurse-sheet.json").get("fx_je_eur") or {}
+    except Exception:
+        fx_fest = {}
     os.makedirs(ZIEL, exist_ok=True)
     n = 0
     syms = set(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, "data", "kurse", "fmp-historie", "*.json")))
@@ -67,12 +86,22 @@ def main():
                 r = kurs_am(ecb, fmp.get("waehrung", "EUR"), tag)
                 if r:
                     davor[tag] = schluss / r
-        reihe = {**davor, **eigen}
+        liste = {}
+        for tag, (k, w) in (sarch.get(sym) or {}).items():
+            if tag in eigen:
+                continue
+            r = kurs_am(ecb, w, tag) or fx_fest.get(w)
+            if r:
+                liste[tag] = k / r
+        if liste:
+            davor = {t: v for t, v in davor.items() if t < min(liste)}
+        reihe = {**davor, **liste, **eigen}
         if len(reihe) < 2:
             continue
         kurse = [[t, round(reihe[t], 4)] for t in sorted(reihe)]
         quelle = []
         if davor: quelle.append("Financial Modeling Prep, umgerechnet mit EZB-Referenzkurs")
+        if liste: quelle.append("Kursdaten (aggregiert) in Landeswährung, umgerechnet mit EZB-Referenzkurs")
         if eigen: quelle.append("Deutsche Börse (Schlusskurse, Archiv seit " + min(eigen) + ")")
         json.dump({"sym": sym, "stand": date.today().isoformat(), "waehrung": "EUR", "quelle": "; ".join(quelle), "kurse": kurse},
                   open(os.path.join(ZIEL, sym.replace("/", "_") + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
