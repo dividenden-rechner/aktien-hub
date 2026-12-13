@@ -53,13 +53,15 @@ Wer bei Supermärkten und Einzelhandelsimmobilien auf Dividende setzt, landet in
 | Dividendenrendite | 7,2 % | 5,4 % | 4,4 % | 3,6 % |
 | Ausschüttung in % von FFO | 108 % | 82 % | 77 % | 28 % |
 | Kurs zu FFO | 15,0 | 15,2 | 18,2 | 7,8 |
-| Verschuldung (LTV) | 43,9 % | n. a. | n. a. | n. a. |
-| Vermietung | 100 % | n. a. | 99,8 % | rund 95 % |
+| Verschuldung | 43,9 % LTV | 5,4-fach EBITDA | 3,9-fach EBITDA | 57,8 % LTV |
+| Vermietung | 100 % | 98,8 % | 99,8 % | 92,9 % |
 | Mieter | Tesco, Sainsbury's, Asda, Aldi, Carrefour | Einzelhandel breit | Walmart u. a. | Fachmärkte, Nahversorger |
 
-Beim Lesen der Tabelle gilt: SUPR zahlt die höchste Rendite, aber als einziger der drei Dividendenzahler mehr aus, als das operative Ergebnis hergibt. Beim FFO-Wert für SUPR haben wir das EPRA-Ergebnis von 5,7 Pence genommen, die Kennzahl der europäischen REITs. Die US-Zahlen sind nach der FFO-Definition des Hubs gerechnet und nicht direkt vergleichbar mit den unternehmenseigenen AFFO-Zahlen.
+Beim Lesen der Tabelle gilt: SUPR zahlt die höchste Rendite, aber als einziger der drei Dividendenzahler mehr aus, als das operative Ergebnis hergibt. Beim FFO-Wert für SUPR haben wir das EPRA-Ergebnis von 5,7 Pence genommen, die Kennzahl der europäischen REITs. Die US-Zahlen sind nach der FFO-Definition des Aktien-Hubs gerechnet und nicht direkt vergleichbar mit den unternehmenseigenen AFFO-Zahlen. Bei der Verschuldung messen die Länder unterschiedlich: Europäische REITs geben den Beleihungsauslauf an (Loan-to-Value, Schulden im Verhältnis zum Immobilienwert), die US-REITs die Nettoschulden im Verhältnis zum operativen Ergebnis (EBITDA). Vermietung und Verschuldung stammen aus den jeweils letzten Berichten: SUPR zum 30. Juni 2026, Realty Income und Agree zum 30. September 2026, DEFAMA zum Jahresende 2025.
 
-Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 77 Prozent bleibt ein Puffer für Wachstum und Zukäufe. Dafür zahlen Anleger bei Agree mehr, 18-mal FFO. DEFAMA ist das andere Ende der Skala: Das Unternehmen schüttet nur gut ein Viertel des FFO aus, hat die Dividende zuletzt zum elften Mal in Folge angehoben (auf 0,63 Euro) und wird mit dem knapp Achtfachen des FFO bewertet, deutlich unter dem Wert der Immobilien. Die Rendite fällt mit 3,6 Prozent allerdings nur halb so hoch aus wie bei SUPR. Dazu ist das Unternehmen klein, Anleger müssen mit dünnem Handel leben, und der Ausfall eines einzigen Mieters kostete zuletzt rund 1 Million Euro FFO.
+Realty Income ist mit Abstand der Größte im Vergleich. Im dritten Quartal 2026 stieg das AFFO je Aktie um 3,7 Prozent auf 1,12 Dollar. Vermietet waren 98,8 Prozent der Objekte, das Management hob seine Prognose für das Gesamtjahr auf über 98,5 Prozent an. Rund zwei Drittel der Mieten (65 Prozent) kommen von Mietern mit Investment-Grade-Rating, die Verträge laufen im Schnitt noch 7,8 Jahre. Die Nettoschulden liegen beim 5,4-Fachen des EBITDA, ein solider Wert für einen REIT dieser Größe, Agree kommt mit dem 3,9-Fachen aus. Schwächer ist das Wachstum im Bestand: Die Mieten auf vergleichbarer Fläche legten nur um 1,1 Prozent zu. Das Plus kommt vor allem aus Zukäufen, allein im dritten Quartal investierte Realty Income 2,6 Mrd. Dollar.
+
+Realty Income und Agree verdienen ihre Dividende mit Luft nach oben: Bei 82 und 77 Prozent bleibt ein Puffer für Wachstum und Zukäufe. Dafür zahlen Anleger bei Agree mehr, 18-mal FFO. DEFAMA ist das andere Ende der Skala: Das Unternehmen schüttet nur gut ein Viertel des FFO aus, hat die Dividende zuletzt zum elften Mal in Folge angehoben (auf 0,63 Euro) und wird mit dem knapp Achtfachen des FFO bewertet, deutlich unter dem Wert der Immobilien. Dafür arbeitet DEFAMA mit mehr Fremdkapital: Der Beleihungsauslauf lag Ende 2025 bei 57,8 Prozent, deutlich über SUPR. Die Vermietungsquote fiel nach dem Auszug eines Baumarkts auf 92,9 Prozent, das Unternehmen will wieder auf über 96 Prozent kommen. Die Rendite fällt mit 3,6 Prozent allerdings nur halb so hoch aus wie bei SUPR. Dazu ist das Unternehmen klein, Anleger müssen mit dünnem Handel leben, und der Ausfall eines einzigen Mieters kostete zuletzt rund 1 Million Euro FFO.
 
 ## Die Zahlen von SUPR im Detail
 
@@ -103,4 +105,9 @@ Zur Diversifizierung in Europa passt SUPR, weil die Aktie kaum von Konjunktur un
 - [DEFAMA: Geschäftsbericht 2025 (EQS-Mitteilung)](https://www.boerse-online.de/dpa-afx/eqs-news-defama-veroeffentlicht-geschaeftsbericht-2025-deutsch-525816.html)
 - [Quartr: DEFAMA Q4 2025](https://quartr.com/events/defama-deutsche-fachmarkt-ag-def-q4-2025_F9djIBn8)
 - [Ariva: DEFAMA Aktie, Kurs und Marktkapitalisierung](https://www.ariva.de/aktien/defama-ag-aktie)
+- [Realty Income: Ergebnisse zum dritten Quartal 2026](https://last10k.com/sec-filings/o/0000726728-26-000056.htm)
+- [Realty Income: Telefonkonferenz zum dritten Quartal 2026](https://www.webull.com/news/15857967513312256)
+- [Agree Realty: Ergebnisse zum dritten Quartal 2026](https://www.morningstar.com/news/business-wire/20261020945016/agree-realty-corporation-reports-third-quarter-2026-results)
+- [Quartr: Agree Realty Q3 2026](https://quartr.com/events/agree-realty-corporation-adc-q3-2026_o0qikrND)
+- [DEFAMA: Geschäftsbericht 2025 (PDF)](https://www.hauptversammlung.de/fileadmin/public/user_upload/Defama_GB25.pdf)
 - Kennzahlen: Aktien-Hub (dividenden-rechner.de), Stand 4.12.2026
