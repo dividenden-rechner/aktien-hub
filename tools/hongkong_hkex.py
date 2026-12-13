@@ -284,6 +284,15 @@ def lade(p, leer=None):
 
 
 def schreibe(p, obj):
+    # Geprüfte Firmendateien (z. B. Muse-Pakete) nie überschreiben: eine Firmendatei, deren Quelle nicht dieser Bot ist,
+    # bleibt stehen (sonst fielen am 11.12.2026 34 geprüfte Asien-Dateien auf die Maschinenwerte zurück)
+    if isinstance(obj, dict) and isinstance(obj.get("k"), dict) and obj.get("quelle") and os.path.exists(p):
+        try:
+            alt = json.load(open(p, encoding="utf-8"))
+        except Exception:
+            alt = {}
+        if alt.get("quelle") and alt.get("quelle") != obj.get("quelle"):
+            return False
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p + ".tmp", "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
