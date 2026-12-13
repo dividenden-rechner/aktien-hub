@@ -65,6 +65,16 @@ def main():
                     if j >= 0 and zahl(r[j]):
                         jpy_kurs = zahl(r[j])
                         break
+    # Weitere Wechselkurse über der Tabelle, z. B. "EUR/TWD Wechselkurs: | 35,77 | TWD pro EUR" (Taiwan-Dollar fehlt bei der EZB)
+    fx_je_eur = {}
+    for r in rows[:start]:
+        for i, c in enumerate(r):
+            m = re.match(r"^([A-Z]{3}) pro EUR$", c.strip())
+            if m:
+                for j in (i - 1, i - 2):
+                    if j >= 0 and zahl(r[j]):
+                        fx_je_eur[m.group(1)] = zahl(r[j])
+                        break
     rows = rows[start:]
     kopf = [c.strip() for c in rows[0]]
     idx = {k: i for i, k in enumerate(kopf)}
@@ -117,9 +127,10 @@ def main():
     jetzt = datetime.now(timezone(timedelta(hours=1)))
     daten = {
         "stand": jetzt.strftime("%d.%m.%Y %H:%M") + " (Berlin)",
-        "quelle": "Eigene Asien-Liste (Google Sheets, Japan und Korea)",
+        "quelle": "Eigene Asien-Liste (Google Sheets, Japan, Korea, Taiwan)",
         "anzahl": len(firmen),
         "jpy_je_usd": jpy_kurs,
+        "fx_je_eur": fx_je_eur,
         "firmen": firmen,
     }
     os.makedirs("data", exist_ok=True)

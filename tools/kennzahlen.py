@@ -272,7 +272,13 @@ def main():
         PROG = {}
     tag = kurse["datum"]
     fx_tag = max((d for d in fx if d <= tag), default=max(fx))
-    rate = fx[fx_tag]
+    rate = dict(fx[fx_tag])
+    try:   # Währungen ohne EZB-Referenzkurs (z. B. TWD) aus der eigenen Asien-Liste
+        for _w, _v in (json.load(open("data/asien-kurse-sheet.json", encoding="utf-8")).get("fx_je_eur") or {}).items():
+            if _v and _w not in rate:
+                rate[_w] = _v
+    except Exception:
+        pass
     out = {}
     BDX = {}
     try:
@@ -696,6 +702,13 @@ def ohne_kurs(out, rate):
         LATAM_STAND = f"{_m.group(3)}-{_m.group(2)}-{_m.group(1)}" if _m else None
     except Exception:
         LATAM, LATAM_STAND = {}, None
+    try:   # Kurse aus der eigenen Asien-Liste (Taiwan u. a.) für Firmen ohne Kurs an einer deutschen Börse
+        _a = json.load(open("data/asien-kurse-sheet.json", encoding="utf-8"))
+        ASIA = _a.get("firmen") or {}
+        _m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})", str(_a.get("stand", "")))
+        ASIA_STAND = f"{_m.group(3)}-{_m.group(2)}-{_m.group(1)}" if _m else None
+    except Exception:
+        ASIA, ASIA_STAND = {}, None
     _isins_out = {v.get("isin") for v in out.values() if v.get("isin")}
     for pf in sorted(glob.glob("data/americas/firma/*.json")) + sorted(glob.glob("data/asien/firma/*.json")) + sorted(glob.glob("data/esef/firma/*.json")):
         t = os.path.basename(pf)[:-5]
@@ -751,11 +764,15 @@ def ohne_kurs(out, rate):
         # Brasilien (Kurs in BRL, B3) und Kanada (US-Notierung in USD): Kurs aus der eigenen Liste (Google Sheet, data/latam-kurse-sheet.json)
         kb = LATAM.get(t)
         pc = "BRL" if t.endswith(".SA") else ("USD" if f.get("land") == "CA" else None)
+        ka = ASIA.get(t)
+        if not (kb and pc) and ka and ka.get("kurs") and (ka.get("waehrung") or "") in ("TWD", "HKD", "CNY", "KRW", "JPY", "SGD", "AUD"):
+            kb, pc = {"kurs": ka["kurs"]}, ka["waehrung"]   # Heimatbörsen-Kurs aus der Asien-Liste
         if kb and pc and kb.get("kurs") and kb["kurs"] > 0 and pc in rate and wae in rate:
             k_eur = kb["kurs"] / rate[pc]
             k = k_eur * rate[wae]      # Kurs in der Waehrung der Jahreszahlen (Dividende und Gewinn je Aktie)
-            o["kurs_eur"] = r2(k_eur, 2); o["kurs_heimat"] = kb["kurs"]; o["datum"] = LATAM_STAND
-            o["boerse"] = "B3" if pc == "BRL" else "US-Börse"
+            o["kurs_eur"] = r2(k_eur, 2); o["kurs_heimat"] = kb["kurs"]
+            o["datum"] = LATAM_STAND if t in LATAM else ASIA_STAND
+            o["boerse"] = "B3" if pc == "BRL" else ("US-Börse" if pc == "USD" else "Heimatbörse")
             o["ohne_kurs"] = False
             if eps and eps > 0:
                 o["kgv"] = r2(k / eps, 1) if k / eps < 200 else None
