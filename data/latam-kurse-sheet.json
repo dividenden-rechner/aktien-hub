@@ -1,1001 +1,1967 @@
 {
- "stand": "11.12.2026 13:31 (Berlin)",
- "quelle": "Eigene Brasilien-Liste (Google Sheets)",
- "waehrung": "BRL",
- "anzahl": 331,
+ "stand": "13.12.2026 23:19 (Berlin)",
+ "quelle": "Eigene Amerika-Liste (Google Sheets)",
+ "anzahl": 490,
  "kurse": {
   "AALR3.SA": {
-   "kurs": 0.45
+   "kurs": 0.46,
+   "waehrung": "BRL"
   },
   "ABCB4.SA": {
-   "kurs": 23.15
+   "kurs": 22.9,
+   "waehrung": "BRL"
   },
   "ABEV3.SA": {
-   "kurs": 15.59
+   "kurs": 15.51,
+   "waehrung": "BRL"
   },
   "AERI3.SA": {
-   "kurs": 1.62
+   "kurs": 1.62,
+   "waehrung": "BRL"
   },
   "AFLT3.SA": {
-   "kurs": 6.7
+   "kurs": 6.7,
+   "waehrung": "BRL"
   },
   "AGRO3.SA": {
-   "kurs": 15.19
+   "kurs": 15.22,
+   "waehrung": "BRL"
   },
   "AGXY3.SA": {
-   "kurs": 0.19
+   "kurs": 0.17,
+   "waehrung": "BRL"
   },
   "AHEB3.SA": {
-   "kurs": 23.0
+   "kurs": 23.0,
+   "waehrung": "BRL"
   },
   "ALLD3.SA": {
-   "kurs": 7.4
+   "kurs": 7.27,
+   "waehrung": "BRL"
   },
   "ALOS3.SA": {
-   "kurs": 26.86
+   "kurs": 27.16,
+   "waehrung": "BRL"
   },
   "ALPA3.SA": {
-   "kurs": 8.8
+   "kurs": 8.83,
+   "waehrung": "BRL"
   },
   "ALPK3.SA": {
-   "kurs": 3.7
+   "kurs": 3.73,
+   "waehrung": "BRL"
   },
   "ALUP11.SA": {
-   "kurs": 32.46
+   "kurs": 32.51,
+   "waehrung": "BRL"
   },
   "AMBP3.SA": {
-   "kurs": 0.11
+   "kurs": 0.11,
+   "waehrung": "BRL"
   },
   "AMER3.SA": {
-   "kurs": 3.7
+   "kurs": 3.69,
+   "waehrung": "BRL"
   },
   "AMOB3.SA": {
-   "kurs": 9.85
+   "kurs": 9.91,
+   "waehrung": "BRL"
   },
   "ANIM3.SA": {
-   "kurs": 2.69
+   "kurs": 2.81,
+   "waehrung": "BRL"
   },
   "ARML3.SA": {
-   "kurs": 4.47
+   "kurs": 4.35,
+   "waehrung": "BRL"
   },
   "ARND3.SA": {
-   "kurs": 0.73
+   "kurs": 0.73,
+   "waehrung": "BRL"
   },
   "ASAI3.SA": {
-   "kurs": 9.87
+   "kurs": 9.91,
+   "waehrung": "BRL"
   },
   "ATED3.SA": {
-   "kurs": 0.69
+   "kurs": 0.68,
+   "waehrung": "BRL"
   },
   "AUAU3.SA": {
-   "kurs": 4.5
+   "kurs": 4.45,
+   "waehrung": "BRL"
   },
   "AURE3.SA": {
-   "kurs": 11.57
+   "kurs": 11.61,
+   "waehrung": "BRL"
   },
   "AVLL3.SA": {
-   "kurs": 4.59
+   "kurs": 4.64,
+   "waehrung": "BRL"
   },
   "AXIA3.SA": {
-   "kurs": 46.47
+   "kurs": 47.65,
+   "waehrung": "BRL"
   },
   "AZEV3.SA": {
-   "kurs": 10.25
+   "kurs": 10.97,
+   "waehrung": "BRL"
   },
   "AZTE3.SA": {
-   "kurs": 0.62
+   "kurs": 0.62,
+   "waehrung": "BRL"
   },
   "AZUL3.SA": {
-   "kurs": 11.37
+   "kurs": 11.79,
+   "waehrung": "BRL"
   },
   "AZZA3.SA": {
-   "kurs": 13.63
+   "kurs": 13.92,
+   "waehrung": "BRL"
   },
   "B1003.SA": {
-   "kurs": 37.0
+   "kurs": 37.0,
+   "waehrung": "BRL"
   },
   "B3SA3.SA": {
-   "kurs": 14.95
+   "kurs": 14.96,
+   "waehrung": "BRL"
   },
   "BALM3.SA": {
-   "kurs": 22.0
+   "kurs": 22.0,
+   "waehrung": "BRL"
   },
   "BAZA3.SA": {
-   "kurs": 59.95
+   "kurs": 59.96,
+   "waehrung": "BRL"
   },
   "BBAS3.SA": {
-   "kurs": 15.62
+   "kurs": 15.3,
+   "waehrung": "BRL"
   },
   "BBDC3.SA": {
-   "kurs": 12.6
+   "kurs": 12.51,
+   "waehrung": "BRL"
   },
   "BBSE3.SA": {
-   "kurs": 35.16
+   "kurs": 35.19,
+   "waehrung": "BRL"
   },
   "BDLL3.SA": {
-   "kurs": 4.4
+   "kurs": 4.4,
+   "waehrung": "BRL"
   },
   "BEEF3.SA": {
-   "kurs": 3.73
+   "kurs": 3.76,
+   "waehrung": "BRL"
   },
   "BEES3.SA": {
-   "kurs": 9.01
+   "kurs": 9.08,
+   "waehrung": "BRL"
   },
   "BGIP3.SA": {
-   "kurs": 48.3
+   "kurs": 48.3,
+   "waehrung": "BRL"
   },
   "BHIA3.SA": {
-   "kurs": 0.6
+   "kurs": 0.6,
+   "waehrung": "BRL"
   },
   "BIED3.SA": {
-   "kurs": 2.64
+   "kurs": 2.21,
+   "waehrung": "BRL"
   },
   "BIOM3.SA": {
-   "kurs": 5.25
+   "kurs": 5.1,
+   "waehrung": "BRL"
   },
   "BLAU3.SA": {
-   "kurs": 9.9
+   "kurs": 10.28,
+   "waehrung": "BRL"
   },
   "BMEB3.SA": {
-   "kurs": 42.01
+   "kurs": 41.51,
+   "waehrung": "BRL"
   },
   "BMGB4.SA": {
-   "kurs": 4.58
+   "kurs": 4.57,
+   "waehrung": "BRL"
   },
   "BMIN3.SA": {
-   "kurs": 19.5
+   "kurs": 19.5,
+   "waehrung": "BRL"
   },
   "BMKS3.SA": {
-   "kurs": 331.51
+   "kurs": 337.42,
+   "waehrung": "BRL"
   },
   "BMOB3.SA": {
-   "kurs": 25.86
+   "kurs": 26.46,
+   "waehrung": "BRL"
   },
   "BNBR3.SA": {
-   "kurs": 103.78
+   "kurs": 101.0,
+   "waehrung": "BRL"
   },
   "BPAR3.SA": {
-   "kurs": 180.0
+   "kurs": 180.0,
+   "waehrung": "BRL"
   },
   "BRAP3.SA": {
-   "kurs": 14.8
+   "kurs": 14.57,
+   "waehrung": "BRL"
   },
   "BRAV3.SA": {
-   "kurs": 11.18
+   "kurs": 10.83,
+   "waehrung": "BRL"
   },
   "BRBI11.SA": {
-   "kurs": 9.37
+   "kurs": 9.2,
+   "waehrung": "BRL"
   },
   "BRKM3.SA": {
-   "kurs": 3.22
+   "kurs": 3.15,
+   "waehrung": "BRL"
   },
   "BRSR3.SA": {
-   "kurs": 16.8
+   "kurs": 16.7,
+   "waehrung": "BRL"
   },
   "BSLI3.SA": {
-   "kurs": 1.89
+   "kurs": 1.89,
+   "waehrung": "BRL"
   },
   "CALI3.SA": {
-   "kurs": 28.12
+   "kurs": 28.12,
+   "waehrung": "BRL"
   },
   "CAMB3.SA": {
-   "kurs": 6.47
+   "kurs": 6.48,
+   "waehrung": "BRL"
   },
   "CAML3.SA": {
-   "kurs": 5.18
+   "kurs": 5.19,
+   "waehrung": "BRL"
   },
   "CASH3.SA": {
-   "kurs": 3.69
+   "kurs": 3.65,
+   "waehrung": "BRL"
   },
   "CASN3.SA": {
-   "kurs": 4.64
+   "kurs": 4.64,
+   "waehrung": "BRL"
   },
   "CBAV3.SA": {
-   "kurs": 11.41
+   "kurs": 11.4,
+   "waehrung": "BRL"
   },
   "CBEE3.SA": {
-   "kurs": 7.57
+   "kurs": 7.5,
+   "waehrung": "BRL"
   },
   "CCTY3.SA": {
-   "kurs": 4.15
+   "kurs": 4.0,
+   "waehrung": "BRL"
   },
   "CEBR3.SA": {
-   "kurs": 23.11
+   "kurs": 23.18,
+   "waehrung": "BRL"
   },
   "CEDO3.SA": {
-   "kurs": 7.0
+   "kurs": 7.0,
+   "waehrung": "BRL"
   },
   "CEEB3.SA": {
-   "kurs": 45.0
+   "kurs": 45.0,
+   "waehrung": "BRL"
   },
   "CEED3.SA": {
-   "kurs": 9.0
+   "kurs": 9.0,
+   "waehrung": "BRL"
   },
   "CEGR3.SA": {
-   "kurs": 94.9
+   "kurs": 94.9,
+   "waehrung": "BRL"
   },
   "CGAS3.SA": {
-   "kurs": 114.0
+   "kurs": 114.0,
+   "waehrung": "BRL"
   },
   "CGRA3.SA": {
-   "kurs": 21.68
+   "kurs": 21.69,
+   "waehrung": "BRL"
   },
   "CLSC3.SA": {
-   "kurs": 156.11
+   "kurs": 153.02,
+   "waehrung": "BRL"
   },
   "CMIG3.SA": {
-   "kurs": 17.0
+   "kurs": 16.75,
+   "waehrung": "BRL"
   },
   "COCE3.SA": {
-   "kurs": 30.5
+   "kurs": 30.5,
+   "waehrung": "BRL"
   },
   "COGN3.SA": {
-   "kurs": 1.71
+   "kurs": 1.7,
+   "waehrung": "BRL"
   },
   "CPFE3.SA": {
-   "kurs": 41.31
+   "kurs": 41.87,
+   "waehrung": "BRL"
   },
   "CPLE3.SA": {
-   "kurs": 14.83
+   "kurs": 14.84,
+   "waehrung": "BRL"
   },
   "CRPG3.SA": {
-   "kurs": 17.0
+   "kurs": 17.0,
+   "waehrung": "BRL"
   },
   "CSAN3.SA": {
-   "kurs": 3.15
+   "kurs": 3.15,
+   "waehrung": "BRL"
   },
   "CSED3.SA": {
-   "kurs": 3.29
+   "kurs": 3.38,
+   "waehrung": "BRL"
   },
   "CSMG3.SA": {
-   "kurs": 60.8
+   "kurs": 61.55,
+   "waehrung": "BRL"
   },
   "CSUD3.SA": {
-   "kurs": 13.67
+   "kurs": 13.77,
+   "waehrung": "BRL"
   },
   "CTAX3.SA": {
-   "kurs": 1.02
+   "kurs": 1.02,
+   "waehrung": "BRL"
   },
   "CTKA3.SA": {
-   "kurs": 34.16
+   "kurs": 34.16,
+   "waehrung": "BRL"
   },
   "CURY3.SA": {
-   "kurs": 24.28
+   "kurs": 25.16,
+   "waehrung": "BRL"
   },
   "CVCB3.SA": {
-   "kurs": 0.73
+   "kurs": 0.67,
+   "waehrung": "BRL"
   },
   "CXSE3.SA": {
-   "kurs": 18.6
+   "kurs": 18.57,
+   "waehrung": "BRL"
   },
   "CYRE3.SA": {
-   "kurs": 19.8
+   "kurs": 20.1,
+   "waehrung": "BRL"
   },
   "DASA3.SA": {
-   "kurs": 3.0
+   "kurs": 2.99,
+   "waehrung": "BRL"
   },
   "DESK3.SA": {
-   "kurs": 20.08
+   "kurs": 20.2,
+   "waehrung": "BRL"
   },
   "DEXP3.SA": {
-   "kurs": 6.65
+   "kurs": 6.69,
+   "waehrung": "BRL"
   },
   "DIRR3.SA": {
-   "kurs": 8.69
+   "kurs": 8.75,
+   "waehrung": "BRL"
   },
   "DMVF3.SA": {
-   "kurs": 4.32
+   "kurs": 4.35,
+   "waehrung": "BRL"
   },
   "DOHL3.SA": {
-   "kurs": 6.17
+   "kurs": 6.17,
+   "waehrung": "BRL"
   },
   "DOTZ3.SA": {
-   "kurs": 4.6
+   "kurs": 4.72,
+   "waehrung": "BRL"
   },
   "DTCY3.SA": {
-   "kurs": 1.75
+   "kurs": 1.75,
+   "waehrung": "BRL"
   },
   "DXCO3.SA": {
-   "kurs": 4.58
+   "kurs": 4.59,
+   "waehrung": "BRL"
   },
   "EALT3.SA": {
-   "kurs": 10.36
+   "kurs": 9.91,
+   "waehrung": "BRL"
   },
   "ECOM3.SA": {
-   "kurs": 0.8
+   "kurs": 0.82,
+   "waehrung": "BRL"
   },
   "ECOR3.SA": {
-   "kurs": 6.43
+   "kurs": 6.58,
+   "waehrung": "BRL"
   },
   "EGIE3.SA": {
-   "kurs": 25.15
+   "kurs": 25.25,
+   "waehrung": "BRL"
   },
   "EKTR3.SA": {
-   "kurs": 51.52
+   "kurs": 51.52,
+   "waehrung": "BRL"
   },
   "EMBJ3.SA": {
-   "kurs": 111.2
+   "kurs": 113.01,
+   "waehrung": "BRL"
   },
   "ENEV3.SA": {
-   "kurs": 27.4
+   "kurs": 27.25,
+   "waehrung": "BRL"
   },
   "ENGI3.SA": {
-   "kurs": 12.17
+   "kurs": 12.3,
+   "waehrung": "BRL"
   },
   "ENJU3.SA": {
-   "kurs": 6.26
+   "kurs": 6.66,
+   "waehrung": "BRL"
   },
   "ENMT3.SA": {
-   "kurs": 29.39
+   "kurs": 27.89,
+   "waehrung": "BRL"
   },
   "EQTL3.SA": {
-   "kurs": 34.59
+   "kurs": 34.84,
+   "waehrung": "BRL"
   },
   "ESPA3.SA": {
-   "kurs": 5.38
+   "kurs": 6.79,
+   "waehrung": "BRL"
   },
   "ESTR4.SA": {
-   "kurs": 1.5
+   "kurs": 1.5,
+   "waehrung": "BRL"
   },
   "ETER3.SA": {
-   "kurs": 3.53
+   "kurs": 3.55,
+   "waehrung": "BRL"
   },
   "EUCA3.SA": {
-   "kurs": 18.15
+   "kurs": 18.15,
+   "waehrung": "BRL"
   },
   "EVEN3.SA": {
-   "kurs": 2.81
+   "kurs": 2.79,
+   "waehrung": "BRL"
   },
   "EZTC3.SA": {
-   "kurs": 9.72
+   "kurs": 9.77,
+   "waehrung": "BRL"
   },
   "FASA3.SA": {
-   "kurs": 3.01
+   "kurs": 3.01,
+   "waehrung": "BRL"
   },
   "FESA3.SA": {
-   "kurs": 7.86
+   "kurs": 8.38,
+   "waehrung": "BRL"
   },
   "FHER3.SA": {
-   "kurs": 2.51
+   "kurs": 2.53,
+   "waehrung": "BRL"
   },
   "FIGE3.SA": {
-   "kurs": 32.94
+   "kurs": 32.94,
+   "waehrung": "BRL"
   },
   "FIQE3.SA": {
-   "kurs": 7.0
+   "kurs": 7.02,
+   "waehrung": "BRL"
   },
   "FLRY3.SA": {
-   "kurs": 21.23
+   "kurs": 21.34,
+   "waehrung": "BRL"
   },
   "FRAS3.SA": {
-   "kurs": 19.71
+   "kurs": 19.63,
+   "waehrung": "BRL"
   },
   "FRIO3.SA": {
-   "kurs": 205.0
+   "kurs": 205.0,
+   "waehrung": "BRL"
   },
   "GEPA3.SA": {
-   "kurs": 34.0
+   "kurs": 34.0,
+   "waehrung": "BRL"
   },
   "GFSA3.SA": {
-   "kurs": 0.2
+   "kurs": 0.2,
+   "waehrung": "BRL"
   },
   "GGBR3.SA": {
-   "kurs": 20.91
+   "kurs": 20.75,
+   "waehrung": "BRL"
   },
   "GGPS3.SA": {
-   "kurs": 10.2
+   "kurs": 10.31,
+   "waehrung": "BRL"
   },
   "GMAT3.SA": {
-   "kurs": 4.03
+   "kurs": 4.1,
+   "waehrung": "BRL"
   },
   "GOAU3.SA": {
-   "kurs": 9.74
+   "kurs": 9.64,
+   "waehrung": "BRL"
   },
   "GPAR3.SA": {
-   "kurs": 19.96
+   "kurs": 19.96,
+   "waehrung": "BRL"
   },
   "GRND3.SA": {
-   "kurs": 3.6
+   "kurs": 3.6,
+   "waehrung": "BRL"
   },
   "HAPV3.SA": {
-   "kurs": 6.64
+   "kurs": 5.95,
+   "waehrung": "BRL"
   },
   "HBOR3.SA": {
-   "kurs": 1.17
+   "kurs": 1.1,
+   "waehrung": "BRL"
   },
   "HBRE3.SA": {
-   "kurs": 1.43
+   "kurs": 1.46,
+   "waehrung": "BRL"
   },
   "HBSA3.SA": {
-   "kurs": 3.45
+   "kurs": 3.34,
+   "waehrung": "BRL"
   },
   "HBTS5.SA": {
-   "kurs": 32.52
+   "kurs": 32.52,
+   "waehrung": "BRL"
   },
   "HETA3.SA": {
-   "kurs": 96.0
+   "kurs": 96.0,
+   "waehrung": "BRL"
   },
   "HOOT4.SA": {
-   "kurs": 7.28
+   "kurs": 7.29,
+   "waehrung": "BRL"
   },
   "HYPE3.SA": {
-   "kurs": 22.47
+   "kurs": 22.65,
+   "waehrung": "BRL"
   },
   "IFCM3.SA": {
-   "kurs": 0.68
+   "kurs": 0.67,
+   "waehrung": "BRL"
   },
   "IGTI3.SA": {
-   "kurs": 2.81
+   "kurs": 2.79,
+   "waehrung": "BRL"
   },
   "INEP3.SA": {
-   "kurs": 0.93
+   "kurs": 0.91,
+   "waehrung": "BRL"
   },
   "INTB3.SA": {
-   "kurs": 16.8
+   "kurs": 16.19,
+   "waehrung": "BRL"
   },
   "IRBR3.SA": {
-   "kurs": 60.41
+   "kurs": 60.79,
+   "waehrung": "BRL"
   },
   "ISAE3.SA": {
-   "kurs": 34.2
+   "kurs": 33.62,
+   "waehrung": "BRL"
   },
   "ITSA3.SA": {
-   "kurs": 13.06
+   "kurs": 13.16,
+   "waehrung": "BRL"
   },
   "ITUB3.SA": {
-   "kurs": 42.7
+   "kurs": 42.93,
+   "waehrung": "BRL"
   },
   "JALL3.SA": {
-   "kurs": 2.12
+   "kurs": 2.12,
+   "waehrung": "BRL"
   },
   "JFEN3.SA": {
-   "kurs": 2.41
+   "kurs": 2.33,
+   "waehrung": "BRL"
   },
   "JHSF3.SA": {
-   "kurs": 9.58
+   "kurs": 9.65,
+   "waehrung": "BRL"
   },
   "JOPA3.SA": {
-   "kurs": 19.94
+   "kurs": 19.94,
+   "waehrung": "BRL"
   },
   "JSLG3.SA": {
-   "kurs": 5.94
+   "kurs": 5.99,
+   "waehrung": "BRL"
   },
   "KEPL3.SA": {
-   "kurs": 8.16
+   "kurs": 8.22,
+   "waehrung": "BRL"
   },
   "KLBN11.SA": {
-   "kurs": 14.16
+   "kurs": 14.24,
+   "waehrung": "BRL"
   },
   "LAND3.SA": {
-   "kurs": 8.25
+   "kurs": 8.54,
+   "waehrung": "BRL"
   },
   "LAVV3.SA": {
-   "kurs": 8.56
+   "kurs": 8.72,
+   "waehrung": "BRL"
   },
   "LEVE3.SA": {
-   "kurs": 31.34
+   "kurs": 31.72,
+   "waehrung": "BRL"
   },
   "LIGT3.SA": {
-   "kurs": 2.37
+   "kurs": 2.32,
+   "waehrung": "BRL"
   },
   "LJQQ3.SA": {
-   "kurs": 1.03
+   "kurs": 1.01,
+   "waehrung": "BRL"
   },
   "LOGG3.SA": {
-   "kurs": 18.79
+   "kurs": 19.07,
+   "waehrung": "BRL"
   },
   "LOGN3.SA": {
-   "kurs": 26.7
+   "kurs": 27.07,
+   "waehrung": "BRL"
   },
   "LPSB3.SA": {
-   "kurs": 0.97
+   "kurs": 0.97,
+   "waehrung": "BRL"
   },
   "LREN3.SA": {
-   "kurs": 8.67
+   "kurs": 8.76,
+   "waehrung": "BRL"
   },
   "LUPA3.SA": {
-   "kurs": 3.85
+   "kurs": 4.04,
+   "waehrung": "BRL"
   },
   "LWSA3.SA": {
-   "kurs": 3.16
+   "kurs": 3.21,
+   "waehrung": "BRL"
   },
   "MATD3.SA": {
-   "kurs": 4.79
+   "kurs": 4.89,
+   "waehrung": "BRL"
   },
   "MDIA3.SA": {
-   "kurs": 14.89
+   "kurs": 15.35,
+   "waehrung": "BRL"
   },
   "MDNE3.SA": {
-   "kurs": 17.14
+   "kurs": 17.85,
+   "waehrung": "BRL"
   },
   "MEAL3.SA": {
-   "kurs": 0.74
+   "kurs": 0.77,
+   "waehrung": "BRL"
   },
   "MELK3.SA": {
-   "kurs": 2.11
+   "kurs": 2.19,
+   "waehrung": "BRL"
   },
   "MGLU3.SA": {
-   "kurs": 8.5
+   "kurs": 8.63,
+   "waehrung": "BRL"
   },
   "MILS3.SA": {
-   "kurs": 16.57
+   "kurs": 16.57,
+   "waehrung": "BRL"
   },
   "MMAQ3.SA": {
-   "kurs": 2550.01
+   "kurs": 2550.01,
+   "waehrung": "BRL"
   },
   "MNDL3.SA": {
-   "kurs": 18.5
+   "kurs": 18.5,
+   "waehrung": "BRL"
   },
   "MNPR3.SA": {
-   "kurs": 3.64
+   "kurs": 3.77,
+   "waehrung": "BRL"
   },
   "MOTV3.SA": {
-   "kurs": 15.91
+   "kurs": 15.9,
+   "waehrung": "BRL"
   },
   "MOVI3.SA": {
-   "kurs": 5.42
+   "kurs": 5.43,
+   "waehrung": "BRL"
   },
   "MRVE3.SA": {
-   "kurs": 5.16
+   "kurs": 5.17,
+   "waehrung": "BRL"
   },
   "MSPA3.SA": {
-   "kurs": 37.4
+   "kurs": 37.4,
+   "waehrung": "BRL"
   },
   "MTRE3.SA": {
-   "kurs": 3.22
+   "kurs": 3.28,
+   "waehrung": "BRL"
   },
   "MTSA3.SA": {
-   "kurs": 76.0
+   "kurs": 76.0,
+   "waehrung": "BRL"
   },
   "MULT3.SA": {
-   "kurs": 27.68
+   "kurs": 28.12,
+   "waehrung": "BRL"
   },
   "MWET3.SA": {
-   "kurs": 24.5
+   "kurs": 24.5,
+   "waehrung": "BRL"
   },
   "MYPK3.SA": {
-   "kurs": 9.86
+   "kurs": 9.89,
+   "waehrung": "BRL"
   },
   "NATU3.SA": {
-   "kurs": 4.27
+   "kurs": 4.17,
+   "waehrung": "BRL"
   },
   "NUTR3.SA": {
-   "kurs": 2.79
+   "kurs": 2.92,
+   "waehrung": "BRL"
   },
   "OFSA3.SA": {
-   "kurs": 25.8
+   "kurs": 25.8,
+   "waehrung": "BRL"
   },
   "ONCO3.SA": {
-   "kurs": 0.44
+   "kurs": 0.38,
+   "waehrung": "BRL"
   },
   "OPCT3.SA": {
-   "kurs": 8.33
+   "kurs": 8.27,
+   "waehrung": "BRL"
   },
   "ORVR3.SA": {
-   "kurs": 18.03
+   "kurs": 18.02,
+   "waehrung": "BRL"
   },
   "OSXB3.SA": {
-   "kurs": 1.6
+   "kurs": 1.62,
+   "waehrung": "BRL"
   },
   "PASS3.SA": {
-   "kurs": 21.81
+   "kurs": 21.92,
+   "waehrung": "BRL"
   },
   "PATI3.SA": {
-   "kurs": 29.01
+   "kurs": 29.01,
+   "waehrung": "BRL"
   },
   "PCAR3.SA": {
-   "kurs": 3.95
+   "kurs": 3.85,
+   "waehrung": "BRL"
   },
   "PDGR3.SA": {
-   "kurs": 0.14
+   "kurs": 0.14,
+   "waehrung": "BRL"
   },
   "PEAB3.SA": {
-   "kurs": 33.25
+   "kurs": 33.25,
+   "waehrung": "BRL"
   },
   "PETR3.SA": {
-   "kurs": 46.92
+   "kurs": 45.0,
+   "waehrung": "BRL"
   },
   "PFRM3.SA": {
-   "kurs": 7.99
+   "kurs": 8.14,
+   "waehrung": "BRL"
   },
   "PGMN3.SA": {
-   "kurs": 2.62
+   "kurs": 2.57,
+   "waehrung": "BRL"
   },
   "PINE3.SA": {
-   "kurs": 9.73
+   "kurs": 9.77,
+   "waehrung": "BRL"
   },
   "PLPL3.SA": {
-   "kurs": 4.09
+   "kurs": 4.27,
+   "waehrung": "BRL"
   },
   "PMAM3.SA": {
-   "kurs": 0.13
+   "kurs": 0.13,
+   "waehrung": "BRL"
   },
   "PNVL3.SA": {
-   "kurs": 11.61
+   "kurs": 11.66,
+   "waehrung": "BRL"
   },
   "POMO3.SA": {
-   "kurs": 2.92
+   "kurs": 2.92,
+   "waehrung": "BRL"
   },
   "POSI3.SA": {
-   "kurs": 3.38
+   "kurs": 3.25,
+   "waehrung": "BRL"
   },
   "PRIO3.SA": {
-   "kurs": 58.9
+   "kurs": 55.07,
+   "waehrung": "BRL"
   },
   "PSSA3.SA": {
-   "kurs": 41.21
+   "kurs": 41.15,
+   "waehrung": "BRL"
   },
   "PTBL3.SA": {
-   "kurs": 1.28
+   "kurs": 1.25,
+   "waehrung": "BRL"
   },
   "QUAL3.SA": {
-   "kurs": 1.68
+   "kurs": 1.64,
+   "waehrung": "BRL"
   },
   "RADL3.SA": {
-   "kurs": 15.81
+   "kurs": 15.77,
+   "waehrung": "BRL"
   },
   "RAIL3.SA": {
-   "kurs": 15.33
+   "kurs": 15.32,
+   "waehrung": "BRL"
   },
   "RANI3.SA": {
-   "kurs": 7.37
+   "kurs": 7.34,
+   "waehrung": "BRL"
   },
   "RAPT3.SA": {
-   "kurs": 6.18
+   "kurs": 6.31,
+   "waehrung": "BRL"
   },
   "RCSL3.SA": {
-   "kurs": 1.3
+   "kurs": 1.39,
+   "waehrung": "BRL"
   },
   "RDOR3.SA": {
-   "kurs": 36.0
+   "kurs": 36.15,
+   "waehrung": "BRL"
   },
   "RECV3.SA": {
-   "kurs": 9.52
+   "kurs": 9.15,
+   "waehrung": "BRL"
   },
   "REDE3.SA": {
-   "kurs": 5.05
+   "kurs": 5.08,
+   "waehrung": "BRL"
   },
   "RENT3.SA": {
-   "kurs": 27.16
+   "kurs": 27.61,
+   "waehrung": "BRL"
   },
   "RIAA3.SA": {
-   "kurs": 5.04
+   "kurs": 5.15,
+   "waehrung": "BRL"
   },
   "RNEW3.SA": {
-   "kurs": 0.63
+   "kurs": 0.68,
+   "waehrung": "BRL"
   },
   "ROMI3.SA": {
-   "kurs": 5.48
+   "kurs": 5.48,
+   "waehrung": "BRL"
   },
   "RPAD3.SA": {
-   "kurs": 7.5
+   "kurs": 7.5,
+   "waehrung": "BRL"
   },
   "RSID3.SA": {
-   "kurs": 1.84
+   "kurs": 1.84,
+   "waehrung": "BRL"
   },
   "RVEE3.SA": {
-   "kurs": 0.56
+   "kurs": 0.57,
+   "waehrung": "BRL"
   },
   "SANB3.SA": {
-   "kurs": 13.32
+   "kurs": 13.5,
+   "waehrung": "BRL"
   },
   "SAPR3.SA": {
-   "kurs": 7.27
+   "kurs": 7.29,
+   "waehrung": "BRL"
   },
   "SAUD3.SA": {
-   "kurs": 15.23
+   "kurs": 15.42,
+   "waehrung": "BRL"
   },
   "SBFG3.SA": {
-   "kurs": 3.62
+   "kurs": 3.71,
+   "waehrung": "BRL"
   },
   "SBSP3.SA": {
-   "kurs": 27.56
+   "kurs": 27.74,
+   "waehrung": "BRL"
   },
   "SCAR3.SA": {
-   "kurs": 10.63
+   "kurs": 10.48,
+   "waehrung": "BRL"
   },
   "SEER3.SA": {
-   "kurs": 11.04
+   "kurs": 11.38,
+   "waehrung": "BRL"
   },
   "SEQL3.SA": {
-   "kurs": 5.02
+   "kurs": 5.1,
+   "waehrung": "BRL"
   },
   "SHUL3.SA": {
-   "kurs": 30.0
+   "kurs": 30.0,
+   "waehrung": "BRL"
   },
   "SIMH3.SA": {
-   "kurs": 5.71
+   "kurs": 5.78,
+   "waehrung": "BRL"
   },
   "SLCE3.SA": {
-   "kurs": 17.11
+   "kurs": 17.58,
+   "waehrung": "BRL"
   },
   "SMFT3.SA": {
-   "kurs": 19.22
+   "kurs": 19.19,
+   "waehrung": "BRL"
   },
   "SMTO3.SA": {
-   "kurs": 15.45
+   "kurs": 15.18,
+   "waehrung": "BRL"
   },
   "SNSY3.SA": {
-   "kurs": 9.89
+   "kurs": 9.89,
+   "waehrung": "BRL"
   },
   "SOJA3.SA": {
-   "kurs": 4.15
+   "kurs": 4.2,
+   "waehrung": "BRL"
   },
   "SOND3.SA": {
-   "kurs": 38.66
+   "kurs": 38.66,
+   "waehrung": "BRL"
   },
   "SUZB3.SA": {
-   "kurs": 50.34
+   "kurs": 50.83,
+   "waehrung": "BRL"
   },
   "SYNE3.SA": {
-   "kurs": 2.81
+   "kurs": 2.83,
+   "waehrung": "BRL"
   },
   "TAEE3.SA": {
-   "kurs": 12.8
+   "kurs": 12.75,
+   "waehrung": "BRL"
   },
   "TASA3.SA": {
-   "kurs": 4.91
+   "kurs": 4.75,
+   "waehrung": "BRL"
   },
   "TCSA3.SA": {
-   "kurs": 6.35
+   "kurs": 5.95,
+   "waehrung": "BRL"
   },
   "TECN3.SA": {
-   "kurs": 8.97
+   "kurs": 8.93,
+   "waehrung": "BRL"
   },
   "TELB3.SA": {
-   "kurs": 10.21
+   "kurs": 10.7,
+   "waehrung": "BRL"
   },
   "TEND3.SA": {
-   "kurs": 14.55
+   "kurs": 14.86,
+   "waehrung": "BRL"
   },
   "TFCO4.SA": {
-   "kurs": 9.04
+   "kurs": 9.05,
+   "waehrung": "BRL"
   },
   "TGMA3.SA": {
-   "kurs": 31.2
+   "kurs": 31.66,
+   "waehrung": "BRL"
   },
   "TIMS3.SA": {
-   "kurs": 21.63
+   "kurs": 21.52,
+   "waehrung": "BRL"
   },
   "TOKY3.SA": {
-   "kurs": 4.8
+   "kurs": 5.06,
+   "waehrung": "BRL"
   },
   "TOTS3.SA": {
-   "kurs": 31.02
+   "kurs": 31.03,
+   "waehrung": "BRL"
   },
   "TPIS3.SA": {
-   "kurs": 14.0
+   "kurs": 14.0,
+   "waehrung": "BRL"
   },
   "TRIS3.SA": {
-   "kurs": 4.72
+   "kurs": 4.74,
+   "waehrung": "BRL"
   },
   "TTEN3.SA": {
-   "kurs": 10.71
+   "kurs": 10.76,
+   "waehrung": "BRL"
   },
   "TUPY3.SA": {
-   "kurs": 20.81
+   "kurs": 20.87,
+   "waehrung": "BRL"
   },
   "UCAS3.SA": {
-   "kurs": 0.89
+   "kurs": 0.89,
+   "waehrung": "BRL"
   },
   "UGPA3.SA": {
-   "kurs": 31.01
+   "kurs": 30.91,
+   "waehrung": "BRL"
   },
   "UNIP3.SA": {
-   "kurs": 43.2
+   "kurs": 43.3,
+   "waehrung": "BRL"
   },
   "USIM3.SA": {
-   "kurs": 4.41
+   "kurs": 4.35,
+   "waehrung": "BRL"
   },
   "VALE3.SA": {
-   "kurs": 57.33
+   "kurs": 57.99,
+   "waehrung": "BRL"
   },
   "VAMO3.SA": {
-   "kurs": 2.73
+   "kurs": 2.75,
+   "waehrung": "BRL"
   },
   "VBBR3.SA": {
-   "kurs": 32.59
+   "kurs": 32.4,
+   "waehrung": "BRL"
   },
   "VITT3.SA": {
-   "kurs": 2.64
+   "kurs": 2.55,
+   "waehrung": "BRL"
   },
   "VIVA3.SA": {
-   "kurs": 14.23
+   "kurs": 14.49,
+   "waehrung": "BRL"
   },
   "VIVR3.SA": {
-   "kurs": 2.57
+   "kurs": 2.57,
+   "waehrung": "BRL"
   },
   "VIVT3.SA": {
-   "kurs": 34.7
+   "kurs": 34.91,
+   "waehrung": "BRL"
   },
   "VLID3.SA": {
-   "kurs": 15.13
+   "kurs": 15.32,
+   "waehrung": "BRL"
   },
   "VSTE3.SA": {
-   "kurs": 2.42
+   "kurs": 2.52,
+   "waehrung": "BRL"
   },
   "VTRU3.SA": {
-   "kurs": 13.25
+   "kurs": 13.64,
+   "waehrung": "BRL"
   },
   "VULC3.SA": {
-   "kurs": 9.22
+   "kurs": 9.15,
+   "waehrung": "BRL"
   },
   "VVEO3.SA": {
-   "kurs": 0.5
+   "kurs": 0.49,
+   "waehrung": "BRL"
   },
   "WEGE3.SA": {
-   "kurs": 47.53
+   "kurs": 47.48,
+   "waehrung": "BRL"
   },
   "WEST3.SA": {
-   "kurs": 3.65
+   "kurs": 3.6,
+   "waehrung": "BRL"
   },
   "WHRL3.SA": {
-   "kurs": 2.27
+   "kurs": 2.38,
+   "waehrung": "BRL"
   },
   "WIZC3.SA": {
-   "kurs": 6.43
+   "kurs": 6.45,
+   "waehrung": "BRL"
   },
   "WLMM3.SA": {
-   "kurs": 16.26
+   "kurs": 16.26,
+   "waehrung": "BRL"
   },
   "YDUQ3.SA": {
-   "kurs": 9.9
+   "kurs": 10.45,
+   "waehrung": "BRL"
   },
   "AAUC": {
-   "kurs": 21.71
+   "kurs": 21.71,
+   "waehrung": "USD"
   },
   "AG": {
-   "kurs": 12.07
+   "kurs": 12.18,
+   "waehrung": "USD"
   },
   "AGI": {
-   "kurs": 28.17
+   "kurs": 28.28,
+   "waehrung": "USD"
   },
   "AQN": {
-   "kurs": 5.71
+   "kurs": 5.71,
+   "waehrung": "USD"
   },
   "ASTL": {
-   "kurs": 4.62
+   "kurs": 4.58,
+   "waehrung": "USD"
   },
   "BAM": {
-   "kurs": 50.98
+   "kurs": 51.21,
+   "waehrung": "USD"
   },
   "BEPC": {
-   "kurs": 33.5
+   "kurs": 33.61,
+   "waehrung": "USD"
   },
   "BGSI": {
-   "kurs": 73.38
+   "kurs": 75.88,
+   "waehrung": "USD"
   },
   "BMO": {
-   "kurs": 153.01
+   "kurs": 149.99,
+   "waehrung": "USD"
   },
   "BNH": {
-   "kurs": 13.28
+   "kurs": 13.5,
+   "waehrung": "USD"
   },
   "BNS": {
-   "kurs": 80.3
+   "kurs": 79.63,
+   "waehrung": "USD"
   },
   "BTG": {
-   "kurs": 4.86
+   "kurs": 4.89,
+   "waehrung": "USD"
   },
   "CIGI": {
-   "kurs": 90.09
+   "kurs": 90.47,
+   "waehrung": "USD"
   },
   "CNI": {
-   "kurs": 121.66
+   "kurs": 121.95,
+   "waehrung": "USD"
   },
   "CNQ": {
-   "kurs": 46.64
+   "kurs": 44.26,
+   "waehrung": "USD"
   },
   "CP": {
-   "kurs": 89.6
+   "kurs": 90.12,
+   "waehrung": "USD"
   },
   "CRON": {
-   "kurs": 3.05
+   "kurs": 3.02,
+   "waehrung": "USD"
   },
   "CVEO": {
-   "kurs": 33.14
+   "kurs": 32.82,
+   "waehrung": "USD"
   },
   "DOO": {
-   "kurs": 56.64
+   "kurs": 59.45,
+   "waehrung": "USD"
   },
   "ENB": {
-   "kurs": 47.81
+   "kurs": 46.7,
+   "waehrung": "USD"
   },
   "EPSN": {
-   "kurs": 5.39
+   "kurs": 5.25,
+   "waehrung": "USD"
   },
   "FNV": {
-   "kurs": 257.22
+   "kurs": 250.54,
+   "waehrung": "USD"
   },
   "FSV": {
-   "kurs": 157.22
+   "kurs": 158.3,
+   "waehrung": "USD"
   },
   "FTS": {
-   "kurs": 59.13
+   "kurs": 58.86,
+   "waehrung": "USD"
   },
   "GFL": {
-   "kurs": 41.31
+   "kurs": 41.13,
+   "waehrung": "USD"
   },
   "GIL": {
-   "kurs": 32.82
+   "kurs": 34.41,
+   "waehrung": "USD"
   },
   "HITI": {
-   "kurs": 2.15
+   "kurs": 2.13,
+   "waehrung": "USD"
   },
   "IAG": {
-   "kurs": 17.6
+   "kurs": 17.72,
+   "waehrung": "USD"
   },
   "MEOH": {
-   "kurs": 60.48
+   "kurs": 57.37,
+   "waehrung": "USD"
   },
   "NOA": {
-   "kurs": 9.0
+   "kurs": 8.83,
+   "waehrung": "USD"
   },
   "NTR": {
-   "kurs": 66.19
+   "kurs": 64.36,
+   "waehrung": "USD"
   },
   "OTEX": {
-   "kurs": 21.04
+   "kurs": 20.96,
+   "waehrung": "USD"
   },
   "QSR": {
-   "kurs": 78.67
+   "kurs": 79.83,
+   "waehrung": "USD"
   },
   "RBA": {
-   "kurs": 92.12
+   "kurs": 92.75,
+   "waehrung": "USD"
   },
   "RY": {
-   "kurs": 181.17
+   "kurs": 182.21,
+   "waehrung": "USD"
   },
   "SII": {
-   "kurs": 99.64
+   "kurs": 100.02,
+   "waehrung": "USD"
   },
   "SLF": {
-   "kurs": 67.92
+   "kurs": 67.14,
+   "waehrung": "USD"
   },
   "SOBO": {
-   "kurs": 35.34
+   "kurs": 34.01,
+   "waehrung": "USD"
   },
   "SU": {
-   "kurs": 67.66
+   "kurs": 64.17,
+   "waehrung": "USD"
   },
   "TD": {
-   "kurs": 110.69
+   "kurs": 108.57,
+   "waehrung": "USD"
   },
   "TECK": {
-   "kurs": 53.51
+   "kurs": 54.0,
+   "waehrung": "USD"
   },
   "TFII": {
-   "kurs": 91.12
+   "kurs": 93.45,
+   "waehrung": "USD"
   },
   "TFPM": {
-   "kurs": 31.23
+   "kurs": 31.25,
+   "waehrung": "USD"
   },
   "TRI": {
-   "kurs": 106.39
+   "kurs": 105.0,
+   "waehrung": "USD"
   },
   "TRP": {
-   "kurs": 66.16
+   "kurs": 64.15,
+   "waehrung": "USD"
   },
   "TU": {
-   "kurs": 9.94
+   "kurs": 9.81,
+   "waehrung": "USD"
   },
   "VET": {
-   "kurs": 10.69
+   "kurs": 9.91,
+   "waehrung": "USD"
   },
   "VOXR": {
-   "kurs": 4.24
+   "kurs": 4.26,
+   "waehrung": "USD"
   },
   "VZLA": {
-   "kurs": 3.03
+   "kurs": 3.12,
+   "waehrung": "USD"
   },
   "WCN": {
-   "kurs": 177.02
+   "kurs": 175.94,
+   "waehrung": "USD"
   },
   "WFG": {
-   "kurs": 64.11
+   "kurs": 65.39,
+   "waehrung": "USD"
   },
   "WPM": {
-   "kurs": 132.85
+   "kurs": 133.46,
+   "waehrung": "USD"
+  },
+  "ABCL": {
+   "kurs": 10.52,
+   "waehrung": "USD"
+  },
+  "ABUS": {
+   "kurs": 4.14,
+   "waehrung": "USD"
+  },
+  "ACB": {
+   "kurs": 3.76,
+   "waehrung": "USD"
+  },
+  "ACOG": {
+   "kurs": 8.94,
+   "waehrung": "USD"
+  },
+  "ADUR": {
+   "kurs": 7.37,
+   "waehrung": "USD"
+  },
+  "AEC": {
+   "kurs": 1.91,
+   "waehrung": "USD"
+  },
+  "AEM": {
+   "kurs": 173.8,
+   "waehrung": "USD"
+  },
+  "AETR": {
+   "kurs": 1.33,
+   "waehrung": "USD"
+  },
+  "AKAN": {
+   "kurs": 1.45,
+   "waehrung": "USD"
+  },
+  "ALM": {
+   "kurs": 7.21,
+   "waehrung": "USD"
+  },
+  "ARIS": {
+   "kurs": 14.07,
+   "waehrung": "USD"
+  },
+  "ATS": {
+   "kurs": 17.49,
+   "waehrung": "USD"
+  },
+  "AUST": {
+   "kurs": 0.44,
+   "waehrung": "USD"
+  },
+  "AVX": {
+   "kurs": 2.8,
+   "waehrung": "USD"
+  },
+  "AZ": {
+   "kurs": 5.27,
+   "waehrung": "USD"
+  },
+  "B": {
+   "kurs": 35.25,
+   "waehrung": "USD"
+  },
+  "BBUC": {
+   "kurs": 28.07,
+   "waehrung": "USD"
+  },
+  "BCTX": {
+   "kurs": 2.09,
+   "waehrung": "USD"
+  },
+  "BHST": {
+   "kurs": 0.91,
+   "waehrung": "USD"
+  },
+  "BRAG": {
+   "kurs": 0.46,
+   "waehrung": "USD"
+  },
+  "CEF": {
+   "kurs": 34.75,
+   "waehrung": "USD"
+  },
+  "CGAU": {
+   "kurs": 19.86,
+   "waehrung": "USD"
+  },
+  "CGC": {
+   "kurs": 0.43,
+   "waehrung": "USD"
+  },
+  "CHAI": {
+   "kurs": 1.1,
+   "waehrung": "USD"
+  },
+  "CLS": {
+   "kurs": 202.33,
+   "waehrung": "USD"
+  },
+  "CMND": {
+   "kurs": 2.85,
+   "waehrung": "USD"
+  },
+  "CNL": {
+   "kurs": 10.04,
+   "waehrung": "USD"
+  },
+  "CRDL": {
+   "kurs": 0.87,
+   "waehrung": "USD"
+  },
+  "CSIQ": {
+   "kurs": 3.62,
+   "waehrung": "USD"
+  },
+  "DCBO": {
+   "kurs": 34.27,
+   "waehrung": "USD"
+  },
+  "DFSC": {
+   "kurs": 4.68,
+   "waehrung": "USD"
+  },
+  "DFTX": {
+   "kurs": 30.9,
+   "waehrung": "USD"
+  },
+  "DGXX": {
+   "kurs": 1.93,
+   "waehrung": "USD"
+  },
+  "DMAC": {
+   "kurs": 9.17,
+   "waehrung": "USD"
+  },
+  "DNN": {
+   "kurs": 1.85,
+   "waehrung": "USD"
+  },
+  "DPRO": {
+   "kurs": 2.33,
+   "waehrung": "USD"
+  },
+  "DRK": {
+   "kurs": 0.91,
+   "waehrung": "USD"
+  },
+  "DRUG": {
+   "kurs": 33.0,
+   "waehrung": "USD"
+  },
+  "DSGX": {
+   "kurs": 87.45,
+   "waehrung": "USD"
+  },
+  "EDSA": {
+   "kurs": 2.22,
+   "waehrung": "USD"
+  },
+  "EFXT": {
+   "kurs": 19.12,
+   "waehrung": "USD"
+  },
+  "EGO": {
+   "kurs": 30.24,
+   "waehrung": "USD"
+  },
+  "ELBM": {
+   "kurs": 0.35,
+   "waehrung": "USD"
+  },
+  "ELE": {
+   "kurs": 13.87,
+   "waehrung": "USD"
+  },
+  "ELVA": {
+   "kurs": 3.28,
+   "waehrung": "USD"
+  },
+  "ENGN": {
+   "kurs": 1.99,
+   "waehrung": "USD"
+  },
+  "EPRX": {
+   "kurs": 2.72,
+   "waehrung": "USD"
+  },
+  "EQX": {
+   "kurs": 9.5,
+   "waehrung": "USD"
+  },
+  "ERO": {
+   "kurs": 20.45,
+   "waehrung": "USD"
+  },
+  "EU": {
+   "kurs": 0.36,
+   "waehrung": "USD"
+  },
+  "EXK": {
+   "kurs": 6.84,
+   "waehrung": "USD"
+  },
+  "FENC": {
+   "kurs": 15.14,
+   "waehrung": "USD"
+  },
+  "FMST": {
+   "kurs": 0.32,
+   "waehrung": "USD"
+  },
+  "FNUC": {
+   "kurs": 7.61,
+   "waehrung": "USD"
+  },
+  "FSM": {
+   "kurs": 8.38,
+   "waehrung": "USD"
+  },
+  "FURY": {
+   "kurs": 0.37,
+   "waehrung": "USD"
+  },
+  "GAU": {
+   "kurs": 2.13,
+   "waehrung": "USD"
+  },
+  "GFR": {
+   "kurs": 7.6,
+   "waehrung": "USD"
+  },
+  "GLAS": {
+   "kurs": 1.78,
+   "waehrung": "USD"
+  },
+  "GLDG": {
+   "kurs": 0.62,
+   "waehrung": "USD"
+  },
+  "GOOS": {
+   "kurs": 7.35,
+   "waehrung": "USD"
+  },
+  "GP": {
+   "kurs": 0.9,
+   "waehrung": "USD"
+  },
+  "GRO": {
+   "kurs": 1.47,
+   "waehrung": "USD"
+  },
+  "GROY": {
+   "kurs": 2.69,
+   "waehrung": "USD"
+  },
+  "HELP": {
+   "kurs": 7.86,
+   "waehrung": "USD"
+  },
+  "HIVE": {
+   "kurs": 1.24,
+   "waehrung": "USD"
+  },
+  "HOVR": {
+   "kurs": 1.32,
+   "waehrung": "USD"
+  },
+  "HSLV": {
+   "kurs": 3.72,
+   "waehrung": "USD"
+  },
+  "HYFT": {
+   "kurs": 0.54,
+   "waehrung": "USD"
+  },
+  "IAUX": {
+   "kurs": 1.17,
+   "waehrung": "USD"
+  },
+  "IMAX": {
+   "kurs": 50.89,
+   "waehrung": "USD"
+  },
+  "IMCC": {
+   "kurs": 0.4,
+   "waehrung": "USD"
+  },
+  "ISOU": {
+   "kurs": 6.12,
+   "waehrung": "USD"
+  },
+  "ITRG": {
+   "kurs": 1.54,
+   "waehrung": "USD"
+  },
+  "JAGU": {
+   "kurs": 0.54,
+   "waehrung": "USD"
+  },
+  "LAC": {
+   "kurs": 1.12,
+   "waehrung": "USD"
+  },
+  "LCU": {
+   "kurs": 6.54,
+   "waehrung": "USD"
+  },
+  "LGO": {
+   "kurs": 0.19,
+   "waehrung": "USD"
+  },
+  "LSPD": {
+   "kurs": 9.45,
+   "waehrung": "USD"
+  },
+  "MDCX": {
+   "kurs": 1.11,
+   "waehrung": "USD"
+  },
+  "MIST": {
+   "kurs": 0.37,
+   "waehrung": "USD"
+  },
+  "MSLE": {
+   "kurs": 6.2,
+   "waehrung": "USD"
+  },
+  "MTA": {
+   "kurs": 6.8,
+   "waehrung": "USD"
+  },
+  "MTRI": {
+   "kurs": 17.5,
+   "waehrung": "USD"
+  },
+  "NAK": {
+   "kurs": 0.28,
+   "waehrung": "USD"
+  },
+  "NB": {
+   "kurs": 2.23,
+   "waehrung": "USD"
+  },
+  "NEWP": {
+   "kurs": 4.27,
+   "waehrung": "USD"
+  },
+  "NEXM": {
+   "kurs": 0.74,
+   "waehrung": "USD"
+  },
+  "NFGC": {
+   "kurs": 1.3,
+   "waehrung": "USD"
+  },
+  "NG": {
+   "kurs": 5.27,
+   "waehrung": "USD"
+  },
+  "NMG": {
+   "kurs": 0.7,
+   "waehrung": "USD"
+  },
+  "NOVT": {
+   "kurs": 121.1,
+   "waehrung": "USD"
+  },
+  "NXE": {
+   "kurs": 7.14,
+   "waehrung": "USD"
+  },
+  "OBE": {
+   "kurs": 7.97,
+   "waehrung": "USD"
+  },
+  "OGG": {
+   "kurs": 2.02,
+   "waehrung": "USD"
+  },
+  "OGI": {
+   "kurs": 0.59,
+   "waehrung": "USD"
+  },
+  "OR": {
+   "kurs": 35.22,
+   "waehrung": "USD"
+  },
+  "ORIO": {
+   "kurs": 1.01,
+   "waehrung": "USD"
+  },
+  "PBA": {
+   "kurs": 49.68,
+   "waehrung": "USD"
+  },
+  "PBM": {
+   "kurs": 1.33,
+   "waehrung": "USD"
+  },
+  "PDS": {
+   "kurs": 87.36,
+   "waehrung": "USD"
+  },
+  "PHOS": {
+   "kurs": 9.81,
+   "waehrung": "USD"
+  },
+  "PLG": {
+   "kurs": 0.73,
+   "waehrung": "USD"
+  },
+  "PMN": {
+   "kurs": 3.1,
+   "waehrung": "USD"
+  },
+  "POET": {
+   "kurs": 3.91,
+   "waehrung": "USD"
+  },
+  "POWB": {
+   "kurs": 1.34,
+   "waehrung": "USD"
+  },
+  "PPTA": {
+   "kurs": 16.85,
+   "waehrung": "USD"
+  },
+  "PROF": {
+   "kurs": 6.77,
+   "waehrung": "USD"
+  },
+  "PSLV": {
+   "kurs": 14.21,
+   "waehrung": "USD"
+  },
+  "PTIV": {
+   "kurs": 0.26,
+   "waehrung": "USD"
+  },
+  "QNC": {
+   "kurs": 1.48,
+   "waehrung": "USD"
+  },
+  "QNTM": {
+   "kurs": 1.11,
+   "waehrung": "USD"
+  },
+  "SA": {
+   "kurs": 21.53,
+   "waehrung": "USD"
+  },
+  "SANG": {
+   "kurs": 4.68,
+   "waehrung": "USD"
+  },
+  "SGML": {
+   "kurs": 3.76,
+   "waehrung": "USD"
+  },
+  "SHOP": {
+   "kurs": 161.28,
+   "waehrung": "USD"
+  },
+  "SKE": {
+   "kurs": 28.72,
+   "waehrung": "USD"
+  },
+  "SLI": {
+   "kurs": 1.01,
+   "waehrung": "USD"
+  },
+  "SNDL": {
+   "kurs": 1.32,
+   "waehrung": "USD"
+  },
+  "SNT": {
+   "kurs": 1.94,
+   "waehrung": "USD"
+  },
+  "SPPP": {
+   "kurs": 10.21,
+   "waehrung": "USD"
+  },
+  "SSRM": {
+   "kurs": 25.46,
+   "waehrung": "USD"
+  },
+  "STKE": {
+   "kurs": 0.73,
+   "waehrung": "USD"
+  },
+  "STRZ": {
+   "kurs": 24.37,
+   "waehrung": "USD"
+  },
+  "SVM": {
+   "kurs": 7.27,
+   "waehrung": "USD"
+  },
+  "TGB": {
+   "kurs": 5.97,
+   "waehrung": "USD"
+  },
+  "THM": {
+   "kurs": 1.22,
+   "waehrung": "USD"
+  },
+  "TII": {
+   "kurs": 1.42,
+   "waehrung": "USD"
+  },
+  "TMC": {
+   "kurs": 1.94,
+   "waehrung": "USD"
+  },
+  "TMQ": {
+   "kurs": 1.23,
+   "waehrung": "USD"
+  },
+  "TREO": {
+   "kurs": 2.95,
+   "waehrung": "USD"
+  },
+  "TRLV": {
+   "kurs": 9.2,
+   "waehrung": "USD"
+  },
+  "TRX": {
+   "kurs": 0.76,
+   "waehrung": "USD"
+  },
+  "TSAT": {
+   "kurs": 45.72,
+   "waehrung": "USD"
+  },
+  "URG": {
+   "kurs": 0.38,
+   "waehrung": "USD"
+  },
+  "USAS": {
+   "kurs": 1.91,
+   "waehrung": "USD"
+  },
+  "UUUU": {
+   "kurs": 5.31,
+   "waehrung": "USD"
+  },
+  "VFF": {
+   "kurs": 2.28,
+   "waehrung": "USD"
+  },
+  "VMAR": {
+   "kurs": 4.06,
+   "waehrung": "USD"
+  },
+  "VMD": {
+   "kurs": 9.11,
+   "waehrung": "USD"
+  },
+  "VS": {
+   "kurs": 0.59,
+   "waehrung": "USD"
+  },
+  "WRN": {
+   "kurs": 1.25,
+   "waehrung": "USD"
+  },
+  "XBIT": {
+   "kurs": 2.3,
+   "waehrung": "USD"
+  },
+  "XENE": {
+   "kurs": 41.32,
+   "waehrung": "USD"
+  },
+  "XRTX": {
+   "kurs": 0.95,
+   "waehrung": "USD"
+  },
+  "ZENA": {
+   "kurs": 0.38,
+   "waehrung": "USD"
+  },
+  "CIK1712356": {
+   "kurs": 58.37,
+   "waehrung": "CAD"
+  },
+  "CIK915191": {
+   "kurs": 2802.5,
+   "waehrung": "CAD"
+  },
+  "CIK1518419": {
+   "kurs": 2.2,
+   "waehrung": "CAD"
+  },
+  "CIK1788348": {
+   "kurs": 42.82,
+   "waehrung": "USD"
+  },
+  "CIK1641229": {
+   "kurs": 0.63,
+   "waehrung": "CAD"
+  },
+  "CIK1862461": {
+   "kurs": 9.59,
+   "waehrung": "USD"
+  },
+  "AMX": {
+   "kurs": 24.29,
+   "waehrung": "MXN"
+  },
+  "FMX": {
+   "kurs": 237.74,
+   "waehrung": "MXN"
+  },
+  "OMAB": {
+   "kurs": 249.32,
+   "waehrung": "MXN"
+  },
+  "PAC": {
+   "kurs": 437.23,
+   "waehrung": "MXN"
+  },
+  "VIST": {
+   "kurs": 49.3,
+   "waehrung": "USD"
+  },
+  "VTMX": {
+   "kurs": 68.66,
+   "waehrung": "MXN"
+  },
+  "CIK1163560": {
+   "kurs": 10.8,
+   "waehrung": "MXN"
   }
  }
 }
