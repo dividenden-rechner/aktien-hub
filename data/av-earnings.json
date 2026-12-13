@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 21:01 UTC",
+ "updated": "2026-12-13 20:18 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -37,7 +37,7 @@
    "fiscal": "2026-09-30",
    "cur": "USD",
    "zeit": "vor",
-   "act_try": "2026-11-16"
+   "act_try": "2026-12-13"
   },
   {
    "sym": "TECH",
@@ -285,7 +285,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-17",
-   "act_try": "2026-12-12"
+   "act_try": "2026-12-13"
   },
   {
    "sym": "DIS",
@@ -1086,7 +1086,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-12-12"
+   "act_try": "2026-12-13"
   },
   {
    "sym": "DELL",
@@ -1241,7 +1241,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-12"
+   "act_try": "2026-12-13"
   },
   {
    "sym": "CPRT",
@@ -1489,7 +1489,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-08",
-   "act_try": "2026-12-12"
+   "act_try": "2026-12-13"
   },
   {
    "sym": "CASY",
