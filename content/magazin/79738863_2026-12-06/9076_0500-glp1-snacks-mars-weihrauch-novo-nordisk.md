@@ -13,8 +13,8 @@ image_credit: "Foto: Allef Vinicius auf Unsplash"
 image_source: https://unsplash.com/photos/U3rUX-UtmTQ?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@seteph?utm_source=dividenden-rechner&utm_medium=referral
 youtube: zDPtMfHPWr8
-youtube_hinweis: "Das Video zum Artikel auf unserem YouTube-Kanal"
-youtube_vor: "Warum Protein plötzlich überall ist"
+youtube_hinweis: "Unser Video: Hershey im Sieben-Punkte-Check – starke Dividende trotz Kakaokrise?"
+youtube_vor: "Was das für Aktionäre bedeutet"
 ---
 <!-- PRÜFEN: Neufassung 6.12.2026 nach Divis Kritik: weniger Zahlen, mehr Deutung und Studien, klare Brücke zu Mars/Novo (Mars hängt nach dem Kellanova-Kauf stärker an Salzgebäck, Novo kennt die Nutzer). -->
 <!-- PRÜFEN: Hershey/BUILT (3.12.2026): Kaufpreis 2,8 Mrd. $, Abschluss im ersten Quartal 2027, Zukauf soll im ersten Jahr den Gewinn je Aktie erhöhen: Pressemitteilung (SEC Form 8-K). Einzelhandelsumsatz 18 Mio. $ (2022) und 523 Mio. $ (52 Wochen bis 27.9.2026), 62 % Wiederkaufrate, 6 % gegen 47 % Haushaltsdurchdringung, 33 % auf über 40 %: Hershey-Folien aus deinen Quartr-Screenshots. 523/18 = 29,1, also „fast dreißigmal“. -->
