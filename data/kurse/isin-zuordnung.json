@@ -955,6 +955,12 @@
 "isin": "DE0005140008",
 "quelle": "fest"
 },
+"DCI": {
+"isin": "US2576511099",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "DD": {
 "isin": "US26614N2018",
 "xetra": "DUPONT DE NEMO. NEW O.N.",
@@ -1028,6 +1034,12 @@
 "kuerzel": "WDP",
 "quelle": "openfigi"
 },
+"DLR": {
+"isin": "US2538681030",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "DLTR": {
 "isin": "US2567461080",
 "xetra": "DOLLAR TREE INC.   DL-,01",
@@ -1058,6 +1070,12 @@
 "kuerzel": "EZV",
 "quelle": "openfigi"
 },
+"DRH": {
+"isin": "US2527843013",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "DRI": {
 "isin": "US2371941053",
 "xetra": "DARDEN REST. INC.",
@@ -1080,6 +1098,12 @@
 "isin": "US23918K1088",
 "xetra": "DAVITA INC.      DL -,001",
 "kuerzel": "TRL",
+"quelle": "openfigi"
+},
+"DVN": {
+"isin": "US25179M1036",
+"xetra": "",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "DX": {

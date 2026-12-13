@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2347
-Zugeordnet: **661** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 42.
+Zugeordnet: **665** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 38.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -56,11 +56,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - CFR (Cullen/Frost Bankers, Inc.): bester Kandidat ABN AMRO BANK EO1 NL0011540547 (0.58)
 - CRH (CRH PUBLIC LTD CO): bester Kandidat PUBLICIS GRP INH. EO 0,40 FR0000130577 (0.58)
 - CTBI (COMMUNITY TRUST BANCORP, INC.): bester Kandidat COMMERZBANK AG DE000CBK1001 (0.53)
-- DCI (DONALDSON COMPANY, INC.): bester Kandidat DALDRUP+SOEHNE AG DE0007830572 (0.64)
 - DGICA (Donegal Group Inc.): bester Kandidat DANONE S.A. EO -,25 FR0000120644 (0.65)
-- DLR (DIGITAL REALTY TRUST, INC.): bester Kandidat CLIQ DIGITAL AG  NA O.N. DE000A35JS40 (0.65)
-- DRH (DIAMONDROCK HOSPITALITY CO): bester Kandidat ROCK TECH LITHIUM CA77273P2017 (0.48)
-- DVN (DEVON ENERGY CORP/DE): bester Kandidat PHOTON ENERGY NV   EO-,01 NL0010391108 (0.75)
 - EG (EVEREST GROUP, LTD.): bester Kandidat LEVERAGE SHARES SL ETP XS3299469752 (0.67)
 - EPD (ENTERPRISE PRODUCTS PARTNERS L.P.): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.51)
 - ET (Energy Transfer LP): bester Kandidat ENERGEAN PLC      LS -,01 GB00BG12Y042 (0.64)
