@@ -1,16 +1,9 @@
 {
  "hub": "BA",
  "name": "THE BOEING COMPANY",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Boeing Layoffs Are Symptomatic of Its Issues. What the Stock Needs.",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UVlYanJhZmxyaUNRRnY3Y0draktFUVQzc185MjY1SVVYUkxXbnNqX2ZzWURCeTBOTWFoNkdKUU5LeXVwWmk2ck1iQkZ2cHRUUFUwMlFXRTFlb3VTb1E5eWdQczJvc3dfdHl5MzZ3SlBJZ0doWUM5ZTBYb3g?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
   {
    "titel": "Boeing says layoffs will not affect 737 MAX production",
    "quelle": "Reuters",

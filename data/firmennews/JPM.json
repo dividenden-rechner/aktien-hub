@@ -1,7 +1,7 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,13 +9,6 @@
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzgyTlFyOFdma2hFRFpfUVR1UFhkUDZhcFRKYkN1RVdKX3pnbkFsaGFjb3B0OXBfVGdoYzhoRmhwTGJvWlJXN1M2WTR0ZEpwUUFabGJqcVFoaXV2UDB4OXhMLW5mcENzUllma0FUZGJVejkzR3VqaUhCeHU3c3VXTlJta2JBT1EwczJsa3dRWHNhd1FZOXRkSWNqZHJsWHRvZEtxUmtMNmJFOGNOVDMyQjRwakU1dw?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
-   "datum": "2026-12-09",
    "sprache": "en"
   },
   {
@@ -33,10 +26,24 @@
    "sprache": "en"
   },
   {
+   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
    "titel": "Jamie Dimon, David Solomon to attend White House AI security meeting",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55X2s3bHZRQ0MyS2JHa2d2Rno1M3lSN01rbmNuUjd6UzZCMXZTbWs2aEVORmJ6UkR3c2JwMXNYS25qSTJEUkpLQTdKUEw4TWZ3a2tPb0V4eTMzTUhSRGZTbGlUeEYzcmF6U2VuVDJRVzBZb0ljNXMw0gF8QVVfeXFMTjZJeXNycHRvSnRHV1lkSXN1NVZpUFpUa1VNUl9ORHFmWHhNUjEydUlNa0hpYTVHajFKYUI5TDM0OGxKMFgxSDRkRkxsZ0V6VVNZTnptVUdlc0Jrdmp5LWdhTWZSRUgyaTE5S2QyRU1lZlpvS0JodG4tRDIzcQ?oc=5",
    "datum": "2026-12-09",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
@@ -53,13 +60,6 @@
    "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
-   "datum": "2026-11-29",
-   "sprache": "en"
   }
  ]
 }

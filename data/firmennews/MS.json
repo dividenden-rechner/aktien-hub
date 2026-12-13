@@ -1,13 +1,27 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LaXRXSFhuZlM2RkR6ZW9Md3J0TG9XbEdPdVVpb29VLVB5aE95WmlKUGtoZEVzblRxTGdRb2xhcGhJNmgxYjhKdE1RWXMyOXp6MDczN0FBbzV4S2JCVlNySGo4WUY4bDdhb1A0aU5uaG1BNGk5?oc=5",
+   "datum": "2026-12-13",
+   "sprache": "en"
+  },
   {
    "titel": "Morgan Stanley's private credit fund sees drop in redemption requests",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkwwX0JSWU1IUnNBaDBMeXpmOC1JMUxpdWRSckEwOGxmSGQwQzhhbEpCZ0NBUEZEX20ybDNoaTIzNzNZRW9XcFo2Q3NKeGZQck85MG5sYV80QzJTLTEzN1dhZWVnQ2RUTnVwRXJjZ1ZuVU80bDFJbjJZaXZGWXdNNFZfMW9uckVPUl9BRlJaRXZWTXhYczlHS0xnZkJYVDE4UWxvMDl5elhOdzQ0dWVaMXJ6aFBTcFdpOTVLUUlR?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
+  {
+   "titel": "Higher rates mean more discipline in credit markets: Morgan Stanley Investment Management",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWNKcG1INjRIU0JzMGM4cl9JQnFmaGd0d2Z6d1F3SDhvTmF1SkNOYmw5SnFQbWtZMl9wbXZ6N1JCdEdBbkR5VmJpRXAwVUhUYkpJOE0xY3hVck1ScENGVWt2clpHd1F1N2RGLVhFUnRQX182RVBpZ0JrZDVZX3F0cE1HX0ZES0JlOUkzX2d2VzJ5Y3FZcTlFXzVRdFl1VTBvMmFqNUl1Q1c0M1lucW1nQnJB?oc=5",
    "datum": "2026-12-10",
    "sprache": "en"
   },
@@ -20,7 +34,7 @@
   },
   {
    "titel": "Watch India Could Be the Biggest Winner From AI, Morgan Stanley’s Desai Says",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU9WZWJUS0RfQ0JxVXpYWnh5cE00TklKYUZEMEZ4bjA3dEFtR3JKOFI3d2RuUmhvZElYMXdyUVdCeWJ1azNlMmFoTmlTTlkxREczNzlGejBsZ1BvLUZiaVU1N2pmd3VTb24ySlE2Tm5LdlhlanMtZWlQV2tueG1QWFhkSWlCRGp0M2ItSkZBWmtWZnV4YlRlRW5IQlZEaEZoRElGUkRSWndfdHM?oc=5",
    "datum": "2026-12-10",
    "sprache": "en"
@@ -34,7 +48,7 @@
   },
   {
    "titel": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"
@@ -44,20 +58,6 @@
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkJhWUQyU3hCcWRGRmZpNURjQnVXbEdISjc5Rm94RU16am16ZU5LYlU3ZXFhMXJvb2UzNTRUODRCbmduMXJSSE9FS0tfMngyMzNRbXhONDV3NlQxYTk0VkQyQWF2QXlMeW1COEJ1V3Y3RlhFZWJkRzdyamdNTnJrYnRTQ2xnY2UyMkEyYm9xcTFnUGJrNEJTR0pwTEhhTF9CRGZCTkNmeXlBcUY3QXRCT2JrSWs?oc=5",
    "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch Morgan Stanley Sees Many Ways to Play AI Through Real Assets: Women, Money & Power",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUNJclVsUW5COFYxRTU0Z1A3WE43SEhkRzEwb2dEb2x4c2pCQlFKRldFdlVEd3MzNzc0NkFuQ3FjZ081bFNiUWtBMTUxWkgwVVo2akx6bjhsaDlGWEFCNk9DOUF2YWhQUEdjMGI3VDRqY2prUm81YjJoTHR0Mld4NGFQODhhQVBwTXBRd0ZCY2ItMDBtbnYzRFJZYlNycWd1bVI4bTZlWElBX1F1MXc?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "A new cyclical bull market just started in November, says Morgan Stanley's Mike Wilson",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGFvY1ppSUx3TjFTS1VCWWJKT1c4N1V5SUM0ZkZWdk0tTFZWSk94S2laVV8zd2xTTVlmcE5WOFk3UUxTM2xvV0xPejhaLTNnQ3Jxa0xnRkFFY1d3ckR1X19tOFdOaXBDQXB3MmNlMEVvMG1jSW1lUDZvcTd5dzM1a3pETFpDdnhBMGUwaFRtLUFTcTFhTkRIQm80eGpNdWtmZFh2c1pWdGhwb1FNSTF4MnhjZ3dpUE9mWTYyWjFYQkY2dXdoTEE?oc=5",
-   "datum": "2026-12-08",
    "sprache": "en"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -49,13 +49,6 @@
    "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Apple taps news publishers to power responses from Siri AI",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
-   "datum": "2026-11-30",
-   "sprache": "en"
   },
   {
    "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",

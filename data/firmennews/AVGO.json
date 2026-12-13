@@ -1,9 +1,16 @@
 {
  "hub": "AVGO",
  "name": "Broadcom Inc.",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  },
   {
    "titel": "avgo-11012026x8kxex99.htm",
    "quelle": "SEC-Meldung",
@@ -11,13 +18,6 @@
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Nvidia’s troubles could be Broadcom’s gain",
-   "quelle": "The Economist",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0pWV0kwTU9FX19RRXVscG9pb0VoNENoUGNQeTQ5VHNhNEs3M1FZbUIxdi11aEZKT3ZFUFR0UHdJb0pCTzMwQUpUMTItWUdxXzFNX0pnejdxNmtjckZHWEdRUDExOGo3LUxtb2UweXVWQVNpdjcyV2Z5R1RZanhYU0JRdVRHRDQ5bmpNSi1MZGpUY0dobnl3?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
   }
  ]
 }

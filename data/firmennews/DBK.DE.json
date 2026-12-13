@@ -1,12 +1,12 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW9MaW1BRnNHRGFhdDRqeTZDckZUYnRDT2trQmZldTZ5R19ZZFNKWW43VTdUWldybGprcmxxYjBxYWtQYmcwMzdQdDJPSGhWZGo4WGJWc08tTzBMeEVhcG5hMXhITWo1T0czMTUxd3BXYk1CSmxkYUFYdVduU2REX2hiR3V1VmF1bE5SUTZ1QXF6NEN0eWd3UEQxSFJCNDh4VXpNbEE4STdNSTlCS3kyNmYxNA?oc=5",
    "datum": "2026-12-10",
    "sprache": "en"
@@ -17,13 +17,6 @@
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjlVcEFMSkhpcEFRaWhnQTg3WmdNQ2ItV0lQQ3RlMnZJTDlreHFCYzZzWTE5c2s2akRFY2JJNzhDa1VUT1V1ZExMN3pLaGVqXzVHTnJuMTJfYkUyaml0OTd6STZjMVlaSDRmY0xZQUJCSHRhU0FCbmVhZm1QUkI2WXhOWTNjSUkyQ3BiYVVJSllEUld5bkZKX1VfLWx4OHhsc29EOUZpT21Xd1dKUTFkWHFYTVlnXzhwWWZZeTZZWFZmblRWMW1OamduSzh4VUlWaGRnUjRtYWxxMkhBdDRvS3VqSU5aVUlka0E3QllCUF9rX21NcGtYaw?oc=5",
    "datum": "2026-12-09",
    "sprache": "de"
-  },
-  {
-   "titel": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlhjQ1dlcDNkYk1hcXpxUDVxUDVydHdRcnUzU2NqTHk3aFJZRTJYMm4ycEJTajU0VDFLWGVyRUxVYUVReFhINzQxNHp1clhtZ0pXQ0dJMjFuY0IzUHhrLWgwaTZhS3MyV3hNTVloUjJTb0l1NmN2amI1UjN1ZHZVNEMyRG9DanMzNWx4cFhaTXo1bUFqYjB2WXJ6VG9xc2t2ZERN?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
   },
   {
    "titel": "Deutsche Bank-Aktie: Unternehmen erholt sich",
@@ -40,10 +33,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says | Economic growth (GDP)",
-   "quelle": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUlORm1kdmFYSEY5Z196MGhIcFVIQmstOXk1cVFkREtvOXlNY1BDZUR3X1dIVGU3Nk5IcDdoMGxyNndkSEhzOXVSbk5qOE0taHhtajRFQ1I1V0NLTlc3S1NPSGs3SVhQbk5wOFJqb09JTHJiaVRlb3VNWGJsYzQxRzF5ZkRMWWJDaU41eU1OaWJFUmpUWWtGUWhzWFNsWTlVal9JdTdkOA?oc=5",
-   "datum": "2026-11-29",
+   "titel": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5",
+   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]
