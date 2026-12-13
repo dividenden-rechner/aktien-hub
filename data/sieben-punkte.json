@@ -312,7 +312,7 @@
      "feld": "div_wachstum_5j"
     },
     "deckung": {
-     "wert": 44.0,
+     "wert": 47.0,
      "punkte": 3,
      "feld": "fcf_ausschuettung"
     },
@@ -322,7 +322,7 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 10.25,
+     "wert": 9.62,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
