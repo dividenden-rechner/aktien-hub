@@ -85,7 +85,7 @@
     var root = new URL(s.getAttribute("src").split("assets/navigation.js")[0] || "./", location.href).href;
     if (/story-werkstatt/.test(location.pathname)) return;
     var st = document.createElement("style");
-    st.textContent = ".wz-mark{position:absolute;z-index:1;display:flex;align-items:center;gap:5px;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-select:none;opacity:.38;white-space:nowrap;font:600 11px/1 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#14202b;text-shadow:0 1px 2px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9),0 1px 1px rgba(0,0,0,.25)}.wz-mark img{width:16px;height:16px;display:block;border-radius:50%;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}.wz-mark i{font-style:normal;color:#1a7a45}@media(max-width:420px){.wz-mark{font-size:10px;gap:4px}.wz-mark img{width:14px;height:14px}}@media print{.wz-mark{opacity:.3}}";
+    st.textContent = ".wz-mark{position:absolute;z-index:1;display:flex;align-items:center;gap:7px;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-select:none;opacity:.32;white-space:nowrap;font:700 12.5px/1 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#14202b;letter-spacing:-.01em;text-shadow:0 0 1px #fff,0 0 3px #fff,0 0 6px rgba(255,255,255,.9),0 1px 2px rgba(0,0,0,.22)}.wz-mark img{width:26px;height:26px;display:block;border-radius:50%;filter:grayscale(.25) drop-shadow(0 1px 2px rgba(0,0,0,.3))}.wz-mark span{display:flex;flex-direction:column;gap:3px;padding-left:7px;border-left:1px solid rgba(20,32,43,.45)}.wz-mark i{font-style:normal;font-weight:700;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#14202b}@media(max-width:420px){.wz-mark{font-size:11px;gap:6px}.wz-mark img{width:22px;height:22px}.wz-mark i{font-size:8px}}@media print{.wz-mark{opacity:.25}}";
     document.head.appendChild(st);
     var SEL = 'svg[role="img"][viewBox], canvas, img[src*="assets/magazin/"][src$="-grafik.png"]';
     var liste = [];
@@ -110,7 +110,7 @@
         el.__wz = 1;
         if (getComputedStyle(host).position === "static") host.style.position = "relative";
         var m = document.createElement("span"); m.className = "wz-mark"; m.setAttribute("aria-hidden", "true");
-        m.innerHTML = '<img src="' + root + 'assets/logo.png" alt="" width="16" height="16">Dividenden-Rechner <i>Aktien-Hub</i>';
+        m.innerHTML = '<img src="' + root + 'assets/logo.png" alt="" width="26" height="26"><span>dividenden-rechner.de<i>Aktien-Hub</i></span>';
         host.appendChild(m);
         var o = { el: el, host: host, mark: m }; liste.push(o); setze(o);
         if (ro) { ro.observe(el); ro.observe(host); }
