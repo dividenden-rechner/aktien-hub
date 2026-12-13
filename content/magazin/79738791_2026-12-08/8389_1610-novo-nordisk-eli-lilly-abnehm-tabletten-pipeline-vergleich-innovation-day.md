@@ -11,11 +11,9 @@ quelle_name: "Eli Lilly, Innovation Day und Q3-Bericht 2026; Novo Nordisk, Q3-Be
 logo_name: "Eli Lilly"
 logo_symbol: LLY
 logo_domain: lilly.com
-image: https://images.unsplash.com/photo-1732690233982-1d4567384ea1?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8cGhhcm1hY2V1dGljYWwlMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDI1ODd8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zu Eli Lilly: A person in a lab coat and gloves working on a machine"
-image_credit: "Foto: Mina Rad auf Unsplash"
-image_source: https://unsplash.com/photos/a-person-in-a-lab-coat-and-gloves-working-on-a-machine-y6zGvWKU6sE?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@miinrad?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/novo-lilly-abnehmpillen-verschreibungen.jpg
+image_alt: "Packungen der Wegovy-Pille und von Foundayo vor einem Chart der wöchentlichen Verschreibungen in den USA"
+image_credit: "Bild: dividenden-rechner.de"
 logo_file: assets/logos/lly.png
 ---
 <!-- PRÜFEN: Newsletter-Vorschau (vorschau: ja). Aufmacherfoto kommt über die Foto-Anfrage in tools/asset.request (Unsplash). Erst nach Sichtung durch Divi freischalten. -->
