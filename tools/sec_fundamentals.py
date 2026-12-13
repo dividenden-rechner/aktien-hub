@@ -244,7 +244,7 @@ def main():
         waehrung = max(zaehl, key=zaehl.get) if zaehl else "USD"
         if not gaap:
             notizen.append(f"{t}: keine Finanzdaten (CIK {cik})"); continue
-        reihen = {k: (reihe_max if k == "umsatz" else reihe)(gaap, a, e, (K_IFRS[k] if ifrs else tags), waehrung) for k, (a, e, tags, _) in K.items()}
+        reihen = {k: (reihe_max if k == "umsatz" else reihe)(gaap, a, e, (K_IFRS.get(k, []) if ifrs else tags), waehrung) for k, (a, e, tags, _) in K.items()}
         enden = set(reihen["umsatz"]) | set(reihen["gewinn"])
         if not enden:
             notizen.append(f"{t}: keine Jahreswerte"); continue
