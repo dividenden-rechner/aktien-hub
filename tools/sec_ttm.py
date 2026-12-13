@@ -66,7 +66,7 @@ def quartale_aus_kumuliert(eintraege):
     return [out[k] for k in sorted(out)]
 
 
-KUM_METRIKEN = {"ocf": "operativer_cf", "capex": "capex", "div": "dividenden_gezahlt"}
+KUM_METRIKEN = {"ocf": "operativer_cf", "capex": "capex", "div": "dividenden_gezahlt", "ipr_d": "einmal_forschungskauf"}
 
 
 def main():
@@ -88,6 +88,9 @@ def main():
             quartale_neu[m] = alle
             aktuell = bool(alle) and (datetime.date.today() - d(alle[-1][0])).days <= 200
             werte[m] = ttm(alle) if aktuell else None
+            if m == "einmal_forschungskauf" and werte.get(m) is None and alle:   # Lücken = Quartale ohne Einmalkosten
+                letzte4 = [x for x in alle[-4:] if (datetime.date.today() - d(x[0])).days <= 400]
+                werte[m] = round(sum(x[1] for x in letzte4), 4) if letzte4 else None
         if werte.get("operativer_cf") is not None and werte.get("capex") is not None:
             werte["fcf"] = round(werte["operativer_cf"] - abs(werte["capex"]), 4)
             if werte.get("dividenden_gezahlt") is not None and werte["fcf"] > 0:

@@ -73,6 +73,9 @@ KUMULIERT = {
     "ocf": ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
     "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
     "div": ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends", "PaymentsOfOrdinaryDividends"],
+    # Einmalkosten für gekaufte Forschungsprojekte (z. B. Merck/Cidara 2026), um das KGV zu bereinigen
+    "ipr_d": ["ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff",
+              "ResearchAndDevelopmentInProcess"],
 }
 DAUER_MONATE = [(80, 100, 3), (170, 200, 6), (260, 290, 9), (350, 380, 12)]
 
