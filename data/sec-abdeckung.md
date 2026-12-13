@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-12)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-13)
 
 Firmen mit Daten: **665** von 679. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **609**.
 
@@ -20,6 +20,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 | schulden_lang | 607 (91%) | 573 (86%) |
 | liquide_mittel | 664 (100%) | 663 (100%) |
 | eigenkapital | 664 (100%) | 664 (100%) |
+| einmal_forschungskauf | 37 (6%) | 7 (1%) |
 | bruttogewinn | 270 (41%) | 226 (34%) |
 | operatives_ergebnis | 533 (80%) | 476 (72%) |
 | abschreibungen | 640 (96%) | 628 (94%) |
