@@ -6,8 +6,8 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz
-quelle_url: https://firstwordpharma.com/story/8563811
-quelle_name: "Bristol Myers Squibb: Pressemitteilung zu Breyanzi (Business Wire), 13. Dezember 2026"
+quelle_url: https://www.businesswire.com/news/home/20261211249781/en/
+quelle_name: "Bristol Myers Squibb: Pressemitteilung zu Breyanzi-Fünf-Jahres-Daten (TRANSFORM), 13. Dezember 2026 (Business Wire)"
 logo_symbol: BMY
 logo_name: "Bristol Myers Squibb"
 logo_file: assets/logos/bmy.png
