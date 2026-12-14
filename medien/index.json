@@ -529,7 +529,10 @@
    "zeile": "Bill Anderson | CEO Bayer"
   },
   "logo": "medien/logo/bayn-de.png",
-  "name": "Bayer AG"
+  "name": "Bayer AG",
+  "aufmacher": [
+   "medien/aufmacher/bayn-de/bayer-kreuz-leverkusen-nacht.jpg"
+  ]
  },
  "BBVA": {
   "logo": "medien/logo/bbva.png",
