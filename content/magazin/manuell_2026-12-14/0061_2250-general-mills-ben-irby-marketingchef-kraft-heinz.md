@@ -18,6 +18,7 @@ image_lizenz: Pressebild
 ---
 <!-- PRÜFEN: Vorschau für die Wochenendnotizen, geht Sonntag 20.12. um 1:10 Uhr online. Am 17.12. legt General Mills die Zahlen zum zweiten Geschäftsquartal vor: organisches Umsatzwachstum, Werbeausgaben, Prognose und ggf. Dividendenbeschluss nachtragen, Kurs und Rendite aktualisieren. -->
 <!-- PRÜFEN: Foto von Divi geliefert (Business-Wire-Mitteilung vom 14.12.2026), liegt nur in 480 × 320 px vor und wurde auf 1200 × 675 hochgerechnet. Wirkt es zu weich, bitte die Originaldatei in voller Auflösung nachreichen. -->
+<!-- PRÜFEN: Betty-Crocker-Porträts (1936–1969) von Divi geliefert, als Pressebild von General Mills gekennzeichnet; Herkunft/Rechte bitte bestätigen. Liegt auch unter medien/aufmacher/gis/. -->
 <!-- PRÜFEN: Zitat Irby aus der Pressemitteilung vom 14.12.2026 (eigene Übersetzung, gekürzt), also nicht vom Erscheinungstag. Wenn das nicht passt, Zitat streichen. -->
 <!-- PRÜFEN: Werbe- und Medienausgaben aus der Fünfjahresübersicht GJ 2026 (873,6 Mio. $ bei 18,42 Mrd. $ Umsatz = 4,7 %; 2022: 690,1 Mio. $ = 3,6 %). Kraft Heinz: Marketing anfangs ~5,5 %, laut Q3-Unterlagen mindestens 6 % vom Umsatz 2026; Abgrenzung beider Firmen nicht identisch. Aufteilung 700 Mio. $: 325 Mio. Marketing, 250 Mio. Preise, 75 Mio. Personal, 50 Mio. Produkt/Verpackung (Investor Day 12.11.2026). Hub-Kennzahlen Stand 8.12. (GIS 32,69 $, Rendite 7,5 %, FCF-Ausschüttung 85 %, ttm), Kurse seit 10.11. bis 11.12. -->
 
@@ -29,6 +30,9 @@ image_lizenz: Pressebild
 ## Eine Frau, die es nie gab
 
 Wer in den USA einen Kuchen backt, vertraut seit gut hundert Jahren einer Frau, die nie gelebt hat. Betty Crocker ist eine Erfindung der Firma, aus der General Mills hervorging, mit Unterschrift, Radiosendung und später einem gemalten Gesicht. Der Konzern beschreibt sie heute als frühes Modell dessen, was man Creator-Marketing nennt. Dazu kommt die lange Reihe von Sportlern auf der Wheaties-Packung. Marketing war bei General Mills immer Kerngeschäft.
+
+![Porträts von Betty Crocker aus den Jahren 1936, 1955, 1965 und 1969](/assets/magazin/general-mills-betty-crocker-1936-1969.jpg)
+*Betty Crocker in den Porträts von 1936, 1955, 1965 und 1969. Das Gesicht der Kunstfigur wurde immer wieder dem Zeitgeist angepasst. Abbildung: General Mills (Pressebild)*
 
 Umso deutlicher ist das Signal, das der Konzern jetzt sendet. Zum 1. Januar übernimmt Ben Irby als Chief Marketing Officer, zur selben Zeit, zu der Dana McNabb Konzernchefin wird und der langjährige Chef Jeff Harmening in den Verwaltungsrat wechselt. Irby leitet bisher die Snacksparte mit Nature Valley, Chex Mix und Gushers, war Marketing- und Strategiechef von Cereal Partners Worldwide, dem Frühstücksflocken-Gemeinschaftsunternehmen mit Nestlé aus der Schweiz, und hat Pillsbury, Betty Crocker und Totino's geführt. Er berichtet an Josh Yates, den neuen Chef einer Commercial-Einheit, die Marketing, Vertrieb und Verbraucherforschung erstmals bündelt.
 
