@@ -1,6 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 14 Dec 2026 19:50:42 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 14 Dec 2026 21:14:32 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Oracle übertrifft die Prognose, doch der freie Cashflow fällt auf minus 24 Milliarden Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/oracle-q2-fy27-quartalszahlen-cashflow-dividende/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/oracle-q2-fy27-quartalszahlen-cashflow-dividende/</guid><pubDate>Mon, 14 Dec 2026 22:20:00 +0100</pubDate><category>Quartalszahlen</category><dc:creator>Kilian Treß</dc:creator><description>Oracle steigert den Umsatz im zweiten Quartal um 38 Prozent und die Cloud-Infrastruktur um 146 Prozent. Der freie Cashflow liegt bei minus 24,4 Milliarden Dollar. Was das für die Dividende bedeutet.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/oracle-q2-fy27-quartalszahlen-cashflow-dividende.png" type="image/png" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Umsatz:</strong> 22,1 Mrd. USD (+38 %)<br />
+<strong><a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> (bereinigt):</strong> 2,04 USD (+33 % ohne Einmaleffekt im Vorjahr)</p>
+<ol>
+<li><strong>Treiber:</strong> Die Cloud wächst um 80 Prozent auf 14,3 Mrd. USD, die Cloud-Infrastruktur um 146 Prozent auf 10,0 Mrd. USD. Software, Hardware und Dienstleistungen schrumpfen leicht.</li>
+<li><strong>Preis des Wachstums:</strong> Der freie Cashflow liegt im Quartal bei minus 24,4 Mrd. USD. Oracle zieht Rechenzentren vor und hält an 90 bis 95 Mrd. USD Investitionen im Geschäftsjahr fest.</li>
+<li><strong>Dividende:</strong> 0,50 USD je Aktie, Stichtag 8. Januar, Zahlung am 25. Januar. Gedeckt ist sie vorerst nur durch Kapitalaufnahme, der Cashflow soll ab Ende 2027 positiv werden.</li>
+</ol>
+</div>
+<h2 id="mehr-wachstum-als-oracle-selbst-erwartet-hat">Mehr Wachstum, als Oracle selbst erwartet hat</h2>
+<p>Oracle hat im zweiten Quartal des Geschäftsjahres 2027 (September bis November) den Umsatz um 38 Prozent auf <strong>22,1 Mrd. USD</strong> gesteigert. Damit übertrifft Oracle die eigene Prognose von 30 bis 34 Prozent Wachstum, also rund 21 Mrd. USD, um fast eine Milliarde, und auch den Konsens von rund 21,3 Mrd. USD. Der bereinigte Gewinn je Aktie erreicht 2,04 USD und liegt über der Spanne von 1,85 bis 1,93 USD. Gegenüber dem Vorjahr sieht das nach einem Minus von 10 Prozent aus, weil damals ein Einmalgewinn von 2,7 Mrd. USD aus dem Verkauf der Beteiligung an Ampere enthalten war. Ohne ihn wächst der Gewinn je Aktie um 33 Prozent.</p>
+<p>Das Wachstum kommt aus der Cloud. Die Umsätze mit Cloud-Diensten steigen um 80 Prozent auf 14,3 Mrd. USD und machen damit fast zwei Drittel des Konzernumsatzes aus. Die <strong>Cloud-Infrastruktur</strong> für KI-Kunden wächst um 146 Prozent auf 10,0 Mrd. USD, die Anwendungen (SaaS) um 10 Prozent auf 4,3 Mrd. USD. Das klassische Geschäft schrumpft: Software minus 4 Prozent auf 5,6 Mrd. USD, Hardware minus 7 Prozent auf 0,7 Mrd. USD, Dienstleistungen minus 2 Prozent auf 1,4 Mrd. USD. Der operative Gewinn nach US-Rechnungslegung steigt um 57 Prozent auf 7,4 Mrd. USD, bereinigt um 39 Prozent auf 9,3 Mrd. USD. Der Nettogewinn sinkt wegen des Vorjahreseffekts um 19 Prozent auf 5,0 Mrd. USD.</p>
+<p>Oracle meldet außerdem die Fertigstellung des Rechenzentrumscampus im texanischen Abilene mit einer Leistung im Gigawattbereich. Die vorzeitige Lieferung von Kapazität an Kunden hat nach Angaben des Konzerns das schnelle Cloud-Wachstum im Quartal getragen.</p>
+<p><img alt="Wachstum der Cloud-Infrastruktur von Oracle je Quartal" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/oracle-q2-fy27-quartalszahlen-f1.png" />
+<em>Umsatz der Cloud-Infrastruktur und Wachstum je Quartal bis zum ersten Quartal des Geschäftsjahres 2027. Quelle: Oracle, Q1 FY27 Earnings (10. September 2026), Folie 5. Ausschnitt nur zugeschnitten. Im zweiten Quartal steigt das Wachstum auf 146 Prozent.</em></p>
+<h2 id="der-preis-free-cashflow-von-minus-24-milliarden-dollar">Der Preis: Free Cashflow von minus 24 Milliarden Dollar</h2>
+<p>Dasselbe Vorziehen erklärt die Kehrseite. Der operative Cashflow liegt bei 6,4 Mrd. USD, der freie Cashflow bei <strong>minus 24,4 Mrd. USD</strong>. Die Investitionen im Quartal betragen damit rund 31 Milliarden Dollar. Für das gesamte Geschäftsjahr bestätigt Oracle 90 bis 95 Mrd. USD Investitionen, netto nach Vorauszahlungen von Kunden und Lieferantenfinanzierung rund 70 Mrd. USD. Für die zweite Jahreshälfte erwartet der Konzern einen freien Cashflow von etwa minus 5 Mrd. USD.</p>
+<p>Finanziert wird das über den Kapitalmarkt. Im Quartal hat Oracle 10 Mrd. USD in neuen Anleihen und 10 Mrd. USD in neuen Aktien aufgenommen, 86,2 Millionen Aktien zu 116 USD. Damit sieht Oracle die Investitionen bis zum Geschäftsjahr 2030 als finanziert an, ohne die Refinanzierung bestehender Schulden. Hinzu kommen vertraglich zugesagte Entlastungen von rund 110 Mrd. USD: 40 Mrd. USD Kundenvorauszahlungen, 45 Mrd. USD von Kunden gestellte Hardware und 25 Mrd. USD Lieferantenfinanzierung.</p>
+<p>Der Konzern hält an seinem Zeitplan fest. Ab der zweiten Hälfte des Geschäftsjahres 2028 soll der freie Cashflow positiv sein, im Geschäftsjahr 2029 sollen es mehr als 30 Mrd. USD werden. Beim Umsatz peilt Oracle mindestens 225 Mrd. USD im Geschäftsjahr 2030 an, ein jährliches Wachstum von mehr als 35 Prozent seit 2026.</p>
+<h2 id="der-auftragsbestand-wachst-im-jahresvergleich-um-115-milliarden-dollar">Der Auftragsbestand wächst im Jahresvergleich um 115 Milliarden Dollar</h2>
+<p>Der Auftragsbestand (RPO) liegt bei <strong>638 Mrd. USD</strong>, 115 Mrd. USD mehr als vor einem Jahr. Im Quartal kamen neue Verträge über 42 Mrd. USD in der Cloud-Infrastruktur hinzu, unter anderem mit Google und Meta. Zum Ende des ersten Quartals hatte der Bestand bei 664 Mrd. USD gelegen. Er ist damit gegenüber dem Vorquartal offenbar gesunken, obwohl neue Verträge hinzukamen.</p>
+<h2 id="ist-die-dividende-gedeckt">Ist die Dividende gedeckt?</h2>
+<p>Oracle zahlt 0,50 USD je Aktie im Quartal, also 2,00 USD im Jahr. Bei 97 USD Kurs im Aktien-Hub (Stand 11. Dezember) sind das 2,1 Prozent Rendite. Das Dividendenwachstum der vergangenen fünf Jahre liegt bei 14 Prozent im Jahr. Stichtag der nächsten Zahlung ist der 8. Januar 2027, gezahlt wird am 25. Januar.</p>
+<p>Die Dividende kostet Oracle rund 5,9 Mrd. USD im Jahr, der freie Cashflow der letzten zwölf Monate liegt bei minus 28,7 Mrd. USD. Eine <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ausschuettungsquote/" title="Ausschüttungsquote (Payout Ratio): Wie sicher ist die Dividende?">Ausschüttungsquote</a> auf den freien Cashflow lässt sich damit nicht berechnen, gedeckt ist die Dividende derzeit durch Kapitalaufnahme und nicht durch Überschüsse. Auf den bereinigten Gewinn gerechnet, den Oracle für das Geschäftsjahr mit mehr als 8,10 USD je Aktie erwartet, entspricht sie rund 25 Prozent. Die 86,2 Millionen neuen Aktien erhöhen die jährliche Ausschüttung um rund 170 Mio. USD. Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/verschuldung/" title="Verschuldung bewerten: Net Debt/EBITDA, Zinsdeckung und Eigenkapitalquote">Nettoverschuldung</a> liegt laut Aktien-Hub bei 98,8 Mrd. USD.</p>
+<p>Wo das Wachstum entsteht, ist klar: in der Cloud-Infrastruktur für KI-Kunden. Ob es sich in Cashflow verwandelt, entscheidet sich ab Mitte 2027. Bis dahin hängt die Dividende am Zugang zum Kapitalmarkt.</p>
+<h2 id="ausblick-und-einordnung">Ausblick und Einordnung</h2>
+<p>Für das dritte Quartal erwartet Oracle ein Umsatzwachstum von 36 bis 40 Prozent in US-Dollar und einen bereinigten Gewinn je Aktie von 2,03 bis 2,11 USD. Das Cloud-Wachstum soll bei 75 bis 81 Prozent liegen. Für das Geschäftsjahr 2027 bleibt es bei mehr als 90 Mrd. USD Umsatz und mehr als 8,10 USD bereinigtem Gewinn je Aktie.</p>
+<p>Die Aktie schloss am Montag bei 98,63 USD (+1,5 Prozent) und legte nach den Zahlen im nachbörslichen Handel um gut 4 Prozent auf 102,91 USD zu. Im Aktien-Hub liegt sie seit dem 10. November (Stand 11. Dezember) rund 14 Prozent im Minus und hat sich im laufenden Jahr etwa halbiert. Der Vergleich mit anderen Cloud- und Softwarekonzernen zeigt den Sonderfall.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th style="text-align: right;">Dividendenrendite</th>
+<th style="text-align: right;">Ausschüttung auf FCF</th>
+<th style="text-align: right;">KGV</th>
+<th style="text-align: right;">Free Cashflow 12 Monate (Mrd. USD)</th>
+<th style="text-align: right;">Kurs seit 10.11.*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ORCL.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=oracle.com&size=64'">Oracle</td>
+<td style="text-align: right;">2,1 %</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">−28,7</td>
+<td style="text-align: right;">−14,0 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/MSFT.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=microsoft.com&size=64'"><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a></td>
+<td style="text-align: right;">0,9 %</td>
+<td style="text-align: right;">45 %</td>
+<td style="text-align: right;">23,2</td>
+<td style="text-align: right;">+60,0</td>
+<td style="text-align: right;">+39,3 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/GOOGL.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=abc.xyz&size=64'"><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a></td>
+<td style="text-align: right;">0,3 %</td>
+<td style="text-align: right;">51 %</td>
+<td style="text-align: right;">14,1</td>
+<td style="text-align: right;">+19,7</td>
+<td style="text-align: right;">+90,7 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AMZN.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=amazon.com&size=64'">Amazon</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">20,5</td>
+<td style="text-align: right;">−46,9</td>
+<td style="text-align: right;">−3,5 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/IBM.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=ibm.com&size=64'">IBM</td>
+<td style="text-align: right;">2,4 %</td>
+<td style="text-align: right;">43 %</td>
+<td style="text-align: right;">23,6</td>
+<td style="text-align: right;">+14,7</td>
+<td style="text-align: right;">+17,4 %</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/SAP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=sap.com&size=64'">SAP</td>
+<td style="text-align: right;">1,3 %</td>
+<td style="text-align: right;">33 %</td>
+<td style="text-align: right;">29,9</td>
+<td style="text-align: right;">+9,1</td>
+<td style="text-align: right;">−12,9 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kursdaten (aggregiert) des Aktien-Hub, Stand 11. Dezember 2026. Der Aktien-Hub hat eigene Kurse seit dem 10. November 2026. Kennzahlen auf Basis der letzten zwölf Monate bzw. des letzten Geschäftsjahres.</em></p>
+<p>Alle Wettbewerber erwirtschaften einen positiven Cashflow, bis auf Amazon, das keine Dividende zahlt. Oracle ist der einzige Wert der Gruppe, der eine Dividende zahlt und zugleich einen negativen freien Cashflow ausweist.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Oracle, Pressemitteilung zum zweiten Quartal des Geschäftsjahres 2027 (14. Dezember 2026)</li>
+<li>Aktien-Hub von dividenden-rechner.de: Kennzahlen und Kursdaten (aggregiert), Stand 11.12.2026</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Erie Indemnity legt Vergütung für Interim-Chef Brian W. Bolash fest</title><link>https://dividenden-rechner.github.io/aktien-hub/news/erie-indemnity-verguetung-interim-ceo/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/erie-indemnity-verguetung-interim-ceo/</guid><pubDate>Mon, 14 Dec 2026 22:13:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>Erie Indemnity hat die Vergütung für den interimistischen Chef Brian W. Bolash geregelt. Sein Grundgehalt für den Zeitraum der Interimsführung steigt auf 850.000 US-Dollar.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/erie-indemnity-verguetung-interim-ceo.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Erie Indemnity hat Einzelheiten zur Vergütungsregelung für den interimistischen Präsidenten und Vorstandsvorsitzenden Brian W. Bolash mitgeteilt. Das Unternehmen hatte zuvor den Rücktritt des bisherigen Präsidenten und Vorstandsvorsitzenden Timothy G. NeCastro sowie die Ernennung von Bolash zum interimistischen Nachfolger gemeldet.</p>
+<p>Am 9. Dezember 2026 schloss das Unternehmen eine Vereinbarung mit Brian W. Bolash bezüglich seiner Vergütung ab. Die Vereinbarung erhöht sein Grundgehalt für den Zeitraum, in dem er als interimistischer Präsident und Vorstandsvorsitzender amtiert, auf 850.000 US-Dollar.</p>
+<p>Bolash nimmt bereits an den jährlichen und langfristigen Anreizplänen des Unternehmens teil. An den ihm im Rahmen dieser Pläne zustehenden Leistungen ändert sich nichts, außer insoweit, als sich die Änderung seines Grundgehalts gemäß den jeweiligen Planbestimmungen auf die Anreize auswirkt.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Flex plant Abspaltung der Sparte Cloud and Power Infrastructure als Axiom</title><link>https://dividenden-rechner.github.io/aktien-hub/news/flex-abspaltung-axiom/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/flex-abspaltung-axiom/</guid><pubDate>Mon, 14 Dec 2026 22:12:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Flex plant die Abspaltung des Geschäftsbereichs Cloud and Power Infrastructure als eigenständiges Unternehmen Axiom Solutions. Aktionäre von Flex erhalten für jede Stammaktie eine Axiom-Aktie.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/flex-abspaltung-axiom.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Flex plant die Abspaltung des Geschäftsbereichs Cloud und Power Infrastructure in die unabhängige, börsennotierte Gesellschaft Axiom Solutions International, Inc. Die Transaktion steht unter dem Vorbehalt der Zustimmung des Verwaltungsrats von Flex, der Aktionäre sowie der Genehmigung durch den High Court von Singapur. Nach dem Vollzug setzt Flex seine Geschäftstätigkeit als Partner für Technologie, Fertigung und Lieferketten fort, während Axiom als eigenständiges Unternehmen für digitale und elektrische Infrastruktur von KI-Rechenzentren agiert.</p>
+<p>Die Abspaltung erfolgt über die Ausschüttung von etwa 88,0 Prozent aller ausgegebenen und ausstehenden Stammaktien von Axiom im Wege einer Sachdividende an die Flex-Aktionäre. Stichtag für den Anspruch auf die Ausschüttung ist der 21. Dezember 2026. Für jede gehaltene Flex-Stammaktie erhalten Aktionäre eine Stammaktie von Axiom. Die Ausschüttung soll voraussichtlich am 4. Januar 2027 durchgeführt werden. Der Vorgang wird durch eine gerichtlich genehmigte Kapitalherabsetzung nach dem singapurischen Aktiengesetz umgesetzt.</p>
+<p>Nach der Trennung werden die Stammaktien von Flex weiterhin an der Nasdaq unter dem Symbol FLEX gehandelt. Die Stammaktien von Axiom sollen voraussichtlich unter dem Symbol AXM an der Nasdaq notiert werden. Für Flex-Aktionäre erfordert der Erhalt der Axiom-Aktien keine Gegenleistung, Zuzahlung oder den Umtausch bestehender Aktien. Für US-amerikanische Bundeseinkommensteuerzwecke wird die Ausschüttung mit Ausnahme von Barauszahlungen für Aktienteile voraussichtlich steuerfrei sein.</p>
+<p>Der Nettoumsatz des Bereichs Cloud und Power Infrastructure stieg im Geschäftsjahr 2026 um 38 Prozent beziehungsweise 1,8 Milliarden US-Dollar auf 6,6 Milliarden US-Dollar. Davon entfielen 4,5 Milliarden US-Dollar auf das Segment Cloud und Cooling sowie 2,1 Milliarden US-Dollar auf das Segment Power. Zudem schloss Flex am 14. Oktober 2026 die Übernahme von EPC Power Corp. für 4,4 Milliarden US-Dollar in bar ab. Zur Refinanzierung der für die Übernahme aufgenommenen Schulden plant Axiom die Ausgabe von Wandlungsvorzugsaktien im Umfang von 2,0 Milliarden US-Dollar.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Chugai und Frontier schließen Lizenzdeal für Krebs-Wirkstoffsuche – bis zu 1,0 Milliarden Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/chugai-frontier-lizenz-onkologie-103-milliarden-dollar/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/chugai-frontier-lizenz-onkologie-103-milliarden-dollar/</guid><pubDate>Mon, 14 Dec 2026 18:10:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Chugai Pharmaceutical lizenziert die KI-gestützte Wirkstoffsuche von Frontier Medicines für mehrere Krebs-Ziele: 20 Millionen Dollar sofort, bis zu 1,0 Milliarden Dollar an Meilensteinen plus Umsatzbeteiligung.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/chugai-frontier-lizenz-onkologie-103-milliarden-dollar.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Chugai Pharmaceutical und Frontier Medicines haben eine Lizenzvereinbarung für die Wirkstoffsuche in der Onkologie geschlossen. Chugai zahlt 20 Millionen Dollar sofort und bis zu 1,0 Milliarden Dollar an Meilensteinen, dazu eine Umsatzbeteiligung, falls ein Produkt auf den Markt kommt. Im Gegenzug erhält Chugai die weltweiten Exklusivrechte für mehrere Krebs-Ziele. Frontier bringt seine KI-gestützte CovalentAI-Plattform ein und forscht bis zur Identifizierung von Leitstrukturen; Chugai übernimmt Forschung und Entwicklung ab der Leitstrukturoptimierung sowie die Vermarktung. Es ist eine frühe Forschungszusammenarbeit ohne klinische Ergebnisse oder Produktumsatz.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Johnson &amp; Johnson: Finanzchef Wolk wird Vize-Vorsitzender, MedTech-Chef Schmid geht</title><link>https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-wolk-vize-vorsitzender-schmid-ruecktritt/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-wolk-vize-vorsitzender-schmid-ruecktritt/</guid><pubDate>Mon, 14 Dec 2026 18:05:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Johnson &amp; Johnson baut sein Executive Committee um: Finanzchef Joe Wolk wird ab 4. Januar 2027 zusätzlich Vize-Vorsitzender, MedTech-Chef Tim Schmid geht nach über 30 Jahren, Kathryn Wengel geht im dritten Quartal 2027.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/johnson-johnson-wolk-vize-vorsitzender-schmid-ruecktritt.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Johnson &amp; Johnson baut sein Executive Committee um: Finanzchef Joe Wolk wird ab 4. Januar 2027 zusätzlich Vize-Vorsitzender des Gremiums und behält sein Amt als Finanzchef. Er übernimmt dabei die Verantwortung für Engineering und Property Services, Aviation, Global Security und die globalen Lieferketten-Services. MedTech-Chef Tim Schmid geht nach über 30 Jahren im Konzern, Kathryn Wengel, Chefin für Technical Operations und Risiko, geht im dritten Quartal 2027. Die MedTech-Spartenleiter berichten künftig direkt an Konzernchef Joaquin Duato; Chirurgie-Chef Hani Abouhalka rückt zusätzlich ins Executive Committee auf.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Roche Aktie: Die erste neue Brustkrebs-Hormontherapie seit über 20 Jahren soll Roches nächstes Milliardenmittel werden</title><link>https://dividenden-rechner.github.io/aktien-hub/news/roche-onkologie-investorentag-wilserdly/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/roche-onkologie-investorentag-wilserdly/</guid><pubDate>Mon, 14 Dec 2026 17:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Beim Onkologie-Investorentag stellt Roche Wilserdly ins Zentrum: 30 % weniger Rückfälle als die Standardtherapie, breite US-Zulassung, große Studienpläne. Was das für Umsatz, Pipeline und Dividende bedeutet.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/roche-onkologie-investorentag-wilserdly-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
@@ -311,365 +416,4 @@
 <item><title>Johnson &amp; Johnson: DARZALEX FASPRO zeigt nach fast sieben Jahren dauerhafte Remissionen</title><link>https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-darzalex-faspro-perseus-langzeitdaten/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-darzalex-faspro-perseus-langzeitdaten/</guid><pubDate>Mon, 14 Dec 2026 10:15:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Langzeitdaten der Phase-3-Studie PERSEUS: Mehr als 73 Prozent der Patienten erreichten eine komplette Remission mit anhaltender MRD-Negativität und konnten die Behandlung nach dem Protokoll beenden.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/johnson-johnson-darzalex-faspro-perseus-langzeitdaten.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Langzeitdaten der Phase-3-Studie PERSEUS bei neu diagnostiziertem multiplem Myelom: Mehr als 73 Prozent der Patienten, die mit der DARZALEX-FASPRO-Vierfachtherapie in die Erhaltung gingen, erreichten eine komplette Remission oder besser mit anhaltender MRD-Negativität über mindestens zwölf Monate und konnten die Behandlung nach dem Protokoll nach mindestens zwei Jahren Erhaltung beenden. Das Risiko für Fortschreiten oder Tod sank um 65 Prozent; das progressionsfreie Überleben nach sechs Jahren lag bei 81,1 Prozent gegenüber 56,1 Prozent in der Vergleichsgruppe. Die Studie ist die erste Phase-3-Studie mit einem MRD-gesteuerten, an das Ansprechen angepassten Ansatz bei transplantationsgeeigneten Patienten.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Johnson &amp; Johnson: TECVAYLI plus TALVEY – 89 Prozent ohne Fortschreiten nach einem Jahr</title><link>https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-tecvayli-talvey-myelom-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-tecvayli-talvey-myelom-2026/</guid><pubDate>Mon, 14 Dec 2026 10:10:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>In einer Phase-3-Studie bei multiplem Myelom erreichte die Kombination aus TECVAYLI und TALVEY nach einem Jahr ein progressionsfreies Überleben von 89 Prozent und ein Gesamtüberleben von 91 Prozent.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/johnson-johnson-tecvayli-talvey-myelom-2026.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Johnson &amp; Johnson meldet aus einer Phase-3-Studie bei rückfällig oder therapierefraktär multiplem Myelom: Die Kombination aus TECVAYLI (Teclistamab) und TALVEY (Talquetamab) erreichte nach einem Jahr ein progressionsfreies Überleben von 89 Prozent und ein Gesamtüberleben von 91 Prozent gegenüber der Standardtherapie. Die Hazard Ratio für das progressionsfreie Überleben lag bei 0,11 – der niedrigste Wert, der je in einer Phase-3-Studie mit bispezifischen Therapien gemessen wurde. 65 Prozent der Patienten erreichten eine komplette Remission oder besser. Es ist die fünfte positive Phase-3-Studie im J&amp;J-Myelom-Portfolio in der zweiten Linie.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Johnson &amp; Johnson: IMAAVY hält Hämoglobin hoch und senkt Steroide um 60 Prozent</title><link>https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-imaavy-langzeitdaten-waiha-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/johnson-johnson-imaavy-langzeitdaten-waiha-2026/</guid><pubDate>Mon, 14 Dec 2026 10:05:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Auf der Hämatologen-Tagung ASH hat J&amp;J Langzeitdaten zu IMAAVY bei warmer autoimmuner hämolytischer Anämie vorgelegt: Das Hämoglobin blieb über 48 Wochen stabil, die Steroid-Dosis sank im Schnitt um 60 Prozent.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/johnson-johnson-imaavy-langzeitdaten-waiha-2026.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Johnson &amp; Johnson hat auf der Hämatologen-Tagung ASH Langzeitdaten zu IMAAVY (Nipocalimab) bei warmer autoimmuner hämolytischer Anämie vorgelegt. Die Behandlung hielt die Hämoglobin-Werte über 48 Wochen stabil, und die Kortikosteroid-Dosis konnte im Schnitt um 60 Prozent gesenkt werden. 60 Prozent der weiterbehandelten Patienten hielten ihren Hämoglobin-Wert mindestens 28 Tage lang bei oder über dem Zielwert von 10 g/dL. IMAAVY ist die erste und einzige von der FDA zugelassene Behandlung für diese Erkrankung; die Daten stammen aus der offenen Verlängerung der Phase-2/3-Studie ENERGY.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Rio Tinto Aktie: Borates-Verkauf finanziert die Kupfer-Offensive, die Dividende bleibt der Prüfstein</title><link>https://dividenden-rechner.github.io/aktien-hub/news/rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update/</guid><pubDate>Mon, 14 Dec 2026 07:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Rio Tinto Aktie im Check: Der Konzern verkauft die Mehrheit an Borates, verpachtet Silber aus Kennecott und monetarisiert Stromnetze. Was das für Kupfer, Bilanz und Dividende bedeutet, und wie Rio im Vergleich zu BHP, Glencore, Anglo American, Freeport und Fortescue dasteht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/rio-tinto-hochhaus-perth-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Der Plan:</strong> Rio Tinto hat 2026 rund zwölf Milliarden Dollar Kapital freigesetzt, fast das Zweieinhalbfache des ursprünglichen Ziels von fünf Milliarden. Heute kommt der Verkauf von 60 % der Borates-Sparte dazu.</p>
-<p><strong>Die Verwendung:</strong> Etwa 40 % fließen in den Kupferausbau, 40 % in die Bilanz und 20 % an die Aktionäre.</p>
-<p><strong>Das Kupfer:</strong> 2027 sollen 890 bis 980 Tausend Tonnen anfallen, etwa 8 % mehr als für 2026 erwartet. Ab 2030 peilt der Konzern mehr als eine Million Tonnen an, während BHP 2027 weniger fördern dürfte.</p>
-<p><strong>Das Risiko:</strong> Gold und Molybdän brechen 2027 ein, und 2025 deckte der freie Cashflow die Dividende nicht.</p>
-</div>
-<p>Rio Tinto baut sich zum Kupferkonzern um und bezahlt das mit Verkäufen. Beim Investorentag am 14. Dezember hat der Konzern vorgerechnet, wie aus den drei jüngsten Bausteinen, dem Teilverkauf der Borates-Sparte, dem Silberstrom aus Kennecott und der Verwertung von Stromnetzen, zusätzlich rund zehn Milliarden Dollar werden. Zusammen mit den bereits im Oktober angekündigten zwei Milliarden kommt die Kapitalfreisetzung auf rund zwölf Milliarden Dollar. Für 2026 hatte sich Rio Tinto vorgenommen, rund fünf Milliarden aus einer Spanne von fünf bis zehn Milliarden anzukündigen.</p>
-<p>Ob das Geld am Ende tatsächlich fließt, entscheiden verbindliche Verträge und Genehmigungen. Für Aktionäre ist die Frage nach dem Wofür wichtiger als die Summe.</p>
-<h2 id="drei-verkaufe-ein-muster">Drei Verkäufe, ein Muster</h2>
-<p>Rio Tinto verkauft Teile des Konzerns, die nicht zum Kupferkern gehören, und behält jeweils die Kontrolle über die Substanz.</p>
-<p><img alt="Zusätzliche Mittelzuflüsse 2027 und Verwendung (Folie 12, Quelle: Rio Tinto, Year-end investor update, 14.12.2026)" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/rio-tinto-update-2026-folie-12.png" /></p>
-<p><strong>Borates.</strong> Rio Tinto hat eine unverbindliche Absichtserklärung (Heads of Agreement) für den Verkauf von 60 % der Borates-Sparte an Freedom Borates unterzeichnet. Das ist ein neues US-Unternehmen, das gemeinsam von Fonds der Orion Resource Partners und der Ciner Group gehalten wird. Der Unternehmenswert liegt bei 1,7 Milliarden Dollar, Rio Tinto behält 40 %. Die Verträge sollen im ersten Quartal 2027 stehen, der Abschluss ist für das dritte Quartal 2027 vorgesehen. Die Sparte betreibt die Boron-Mine in Kalifornien und Verarbeitungsanlagen in Europa. Handelsvorstand Bold Baatar nennt Borates ein Geschäft von hoher Qualität. Der Verkauf spiegele zugleich den disziplinierten Umgang des Konzerns mit seinem Portfolio.</p>
-<p><strong>Silber aus Kennecott.</strong> Franco-Nevada zahlt im Dezember 2,8 Milliarden Dollar im Voraus und erhält dafür Anspruch auf 95 % des Silbers aus dem Konzentrat der Mine, von dem 90 % vergütet werden. Die Lieferung kostet das Unternehmen 15 % des Spotpreises. Nach 95 Millionen Unzen sinkt der Anspruch auf 63,3 %. Rio Tinto behält die Mine zu 100 % und damit das Kupfer-, Gold- und Molybdänrisiko. In den vergangenen zehn Jahren förderte die Mine im Schnitt 2,1 Millionen Unzen Silber im Jahr. Wie der Konzern das bilanziell behandelt, steht noch nicht fest, erwartet wird keine Einordnung als Schulden.</p>
-<p><strong>Strom.</strong> Das größte Paket läuft unter dem Namen Infrastruktur-Monetarisierung und soll 6,0 Milliarden Dollar bringen, davon rund 3,5 Milliarden aus dem Stromnetz in der Pilbara in Westaustralien und rund 2,5 Milliarden aus Stromanlagen in British Columbia. Investoren zahlen im Voraus und bekommen über etwa 20 beziehungsweise 12 Jahre regelmäßige Zahlungen, die an die Leistung der Anlagen gekoppelt sind, mit Kündigungsrecht ab dem zehnten Jahr. Rio Tinto bleibt Eigentümer und Betreiber. Die Kosten dieser Finanzierung sollen zwischen denen einer Rio-Anleihe und dem durchschnittlichen Kapitalkostensatz des Konzerns liegen. Der Konzern erwartet, dass Rating-Agenturen und Rechnungslegung das Ganze als Eigenkapital behandeln. Das steht noch unter Prüfung.</p>
-<p>Zusammen ergibt das etwa zehn Milliarden Dollar in der Spitze. Nach dem Plan fließen davon etwa 40 % in das Kupferwachstum, etwa 40 % in die Bilanz und etwa 20 %, rund zwei Milliarden Dollar, als zusätzliche Ausschüttung an die Aktionäre, vorbehaltlich der Zustimmung des Verwaltungsrats. Das entspricht rund einem Drittel der 6,1 Milliarden Dollar, die der Konzern 2025 an Dividenden gezahlt hat.</p>
-<h2 id="das-kupfer-soll-die-lucke-schlieen">Das Kupfer soll die Lücke schließen</h2>
-<p>Wohin es gehen soll, zeigt die Produktionsplanung. Rio Tinto rechnet 2026 mit 800 bis 870 Tausend Tonnen Kupfer, am oberen Ende der Spanne. Für 2027 sind 890 bis 980 Tausend Tonnen vorgesehen, etwa 8 % mehr. Gegenüber 2021 entspricht das einem Plus von 42 % bis 2026. Ab 2030 peilt der Konzern mehr als eine Million Tonnen im Jahr an.</p>
-<p><img alt="Kupfer: Produktion und Projekte (Folie 8, Quelle: Rio Tinto, Year-end investor update, 14.12.2026)" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/rio-tinto-update-2026-folie-08.png" /></p>
-<p>Getragen wird das vom Untertagebau in Oyu Tolgoi in der Mongolei, wo die Kupferproduktion in den ersten elf Monaten um mehr als 20 % gestiegen ist. Dazu kommen Kennecott in Utah, wo der Konzern 2,9 Milliarden Dollar in die Erweiterung Apex investiert und die Laufzeit bis mindestens 2041 verlängert, bei einer internen Rendite von 18 %. In Arizona liegt das Resolution-Projekt, dessen Ressource inzwischen 1,9 Milliarden Tonnen mit 1,52 % Kupfer umfasst. Winu in Westaustralien soll Anfang 2027 die Baufreigabe bekommen. In Argentinien hat Rio Tinto eine Einigung erzielt, den Anteil an McEwen Copper von rund 17 % ungefähr zu verdoppeln und damit stärker am Projekt Los Azules beteiligt zu sein. Der Konzern erwartet für 2026 einen Rekord beim freien Cashflow.</p>
-<p>Die Konkurrenz entwickelt sich gegenläufig. BHP förderte im Geschäftsjahr bis Juni 2026 noch 2,0 Millionen Tonnen Kupfer, gut doppelt so viel wie Rio Tinto, rechnet aber für 2027 mit 1,65 bis 1,8 Millionen Tonnen, vor allem wegen sinkender Erzgehalte in Escondida. Glencore kommt auf 810 bis 830 Tausend Tonnen und wächst erst ab 2028, wie im <a href="https://dividenden-rechner.github.io/aktien-hub/news/glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026/">Glencore-Artikel zum Investorentag</a> nachzulesen ist. Rio Tinto zieht damit bei der Wachstumsrichtung vorbei, auch wenn der Abstand zu BHP bei der absoluten Menge groß bleibt.</p>
-<h2 id="was-dafur-nachlasst">Was dafür nachlässt</h2>
-<p>Der Umbau hat seinen Preis in der Nebenproduktion. Die Goldproduktion fällt 2027 um rund 30 %, weil das hochgradige Erz im Tagebau von Oyu Tolgoi ausläuft. Die Molybdänproduktion bricht um rund 85 % ein, weil der Minenplan von Kennecott das so vorsieht. Auch das Silber aus Kennecott gehört künftig überwiegend Franco-Nevada.</p>
-<p><img alt="Gold und Molybdän: Ausblick 2027 (Folie 22, Quelle: Rio Tinto, Year-end investor update, 14.12.2026)" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/rio-tinto-update-2026-folie-22.png" /></p>
-<p>Beim Eisenerz wächst die Absatzprognose 2027 um etwa 4 % auf 358 bis 383 Millionen Tonnen, nur weil Simandou von 5 bis 10 auf 20 bis 30 Millionen Tonnen hochfährt. In der Pilbara bleibt die Spanne mit 323 bis 338 Millionen Tonnen unverändert. Beim Aluminium (3,3 bis 3,5 Millionen Tonnen) und beim Lithium (67 bis 75 Tausend Tonnen Lithiumcarbonat-Äquivalent, plus 12 %) geht es um Stabilität und Hochlauf. Die Investitionen in die Anlage Becancour in Kanada hat Rio Tinto pausiert. Der Buchwert liegt bei rund 1,4 Milliarden Dollar, davon hält der Konzern gut die Hälfte. Eine Wertminderung prüft Rio Tinto bis zu den Jahreszahlen im Februar.</p>
-<p>Die Investitionen bleiben hoch. Der Konzern plant 2026 und 2027 mit bis zu 11 Milliarden Dollar, davon zwei bis drei Milliarden für Wachstum, mittelfristig bis zu zehn Milliarden im Jahr. Parallel läuft ein Produktivitätsprogramm, das bis Ende 2026 mehr als 1,8 Milliarden Dollar und bis Ende 2027 mehr als 2,8 Milliarden Dollar jährlich bringen soll. Bis Ende Juni waren davon 870 Millionen Dollar tatsächlich verbucht.</p>
-<h2 id="was-bleibt-fur-die-dividende">Was bleibt für die Dividende?</h2>
-<p>Die Ausschüttungspolitik sieht 40 bis 60 % des bereinigten Gewinns über den Zyklus vor. Der Aktien-Hub zeigt, dass diese Spanne 2025 überschritten wurde. Auf den Gewinn gerechnet lag die Ausschüttung bei 62 %, auf den freien Cashflow von 4,5 Milliarden Dollar bei 137 %. Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> beträgt 4,7 %, das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> liegt bei 13,1. Die zusätzlichen zwei Milliarden aus der Kapitalfreisetzung sind ein Zuschlag, der von den Verkäufen abhängt. Ein Dauerzustand ergibt sich daraus offenbar nicht.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Aktie</th>
-<th>Kurs 11.12.</th>
-<th>Kurs 30 Tage*</th>
-<th>Rendite</th>
-<th>Ausschüttung (FCF)</th>
-<th>FCF 2025 (Mrd. $)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/RIO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=riotinto.com&size=64'">Rio Tinto</td>
-<td>73,50&nbsp;€</td>
-<td>−4,2 %</td>
-<td>4,7 %</td>
-<td>137 %</td>
-<td>+4,5</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=bhp.com&size=64'">BHP</td>
-<td>34,36&nbsp;€</td>
-<td>−7,1 %</td>
-<td>3,4 %</td>
-<td>69 %</td>
-<td>+9,3</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/GLEN.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=glencore.com&size=64'">Glencore</td>
-<td>5,68&nbsp;€</td>
-<td>−8,5 %</td>
-<td>1,6 %</td>
-<td>–</td>
-<td>−0,3</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AAL.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=angloamerican.com&size=64'">Anglo American</td>
-<td>41,72&nbsp;€</td>
-<td>−11,0 %</td>
-<td>0,7 %</td>
-<td>16 %</td>
-<td>+2,2</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FCX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=fcx.com&size=64'">Freeport-McMoRan</td>
-<td>47,48&nbsp;€</td>
-<td>−15,0 %</td>
-<td>1,2 %</td>
-<td>78 %</td>
-<td>+1,1</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FMG.AX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=fmgl.com.au&size=64'">Fortescue</td>
-<td>8,38&nbsp;€</td>
-<td>−11,6 %</td>
-<td>7,9 %</td>
-<td>89 %</td>
-<td>+3,2</td>
-</tr>
-</tbody>
-</table></div>
-<p>* Kursveränderung der letzten 30 Tage (11.11. bis 11.12.2026) aus den Schlusskursen, Kursdaten aggregiert, in Euro, ohne Dividenden. Freier Cashflow: Geschäftsjahr 2025 in US-Dollar, die Quote nur bei positivem Cashflow ausgewiesen.</p>
-<p>Rio Tinto hielt sich im Monat bis zum 11. Dezember mit minus 4,2 % besser als die gesamte Gruppe, in der Freeport-McMoRan (minus 15,0 %), Fortescue (minus 11,6 %) und Anglo American (minus 11,0 %) deutlicher nachgaben. Bei der Dividende zeigt der Vergleich das Spannungsfeld: Fortescue (7,9 %) und Rio Tinto (4,7 %) zahlen am meisten, wobei Rio Tinto im Gegensatz zu BHP (69 % Ausschüttung auf den freien Cashflow) 2025 mehr ausschüttete, als frei hereinkam. Mehr zu den Aktien: <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/rio-tinto/">Rio Tinto</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/bhp-group/">BHP</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/glencore/">Glencore</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/anglo-american/">Anglo American</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/freeport-mcmoran/">Freeport-McMoRan</a>, <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/fortescue/">Fortescue</a>. Zum Hintergrund der Kupferinvestition lesen Sie auch die Meldung zu <a href="https://dividenden-rechner.github.io/aktien-hub/news/rio-tinto-kennecott-apex-investition/">Kennecott und Apex</a>.</p>
-<h2 id="fazit-der-umbau-finanziert-sich-selbst-bis-er-cashflow-liefert">Fazit: Der Umbau finanziert sich selbst, bis er Cashflow liefert</h2>
-<p>Rio Tinto geht vom Rohstoffkonzern zum Kupferkonzern mit Eisenerz-Kern, und die Finanzierung kommt aus dem Bestand. Das ist elegant, solange die Verkäufe gelingen. Der Konzern behält dabei die Kontrolle über die Anlagen und gibt Erträge aus Nebenprodukten, Silber, Gold und Molybdän, an Dritte ab oder verliert sie durch den Minenplan.</p>
-<p>Für Dividendenanleger hängt es an zwei Dingen: Der Rekord beim freien Cashflow 2026 muss die Lücke von 2025 schließen, und das Kupfer muss ab 2027 den Rückgang bei Gold und Molybdän mehr als ausgleichen. Kommt beides, trägt die Dividende von heute. Verzögert sich einer der Verkäufe oder fallen die Rohstoffpreise, dürfte die Zusatzausschüttung zuerst wackeln.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li><a href="https://www.riotinto.com/en/invest" rel="noopener">Rio Tinto: Year-end investor update, Präsentation vom 14.12.2026</a></li>
-<li><a href="https://www.businesswire.com/news/home/20261213699248/en/" rel="noopener">Rio Tinto: Heads of Agreement für den Verkauf von 60 % der Borates-Sparte, Pressemitteilung vom 14.12.2026</a></li>
-<li><a href="https://www.bhp.com/-/media/documents/media/reports-and-presentations/2026/260716_bhpoperationalreviewfortheyearended30june2026.pdf" rel="noopener">BHP: Operational review for the year ended 30 June 2026</a></li>
-<li>Aktien-Hub von dividenden-rechner.de: Kennzahlen Geschäftsjahr 2025 (Beträge in US-Dollar, freier Cashflow als operativer Cashflow abzüglich Investitionen) und Kursdaten (aggregiert) bis 11.12.2026</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Novo hat die Pille, Lilly die Pipeline: Wer im Abnehmmarkt nach dem Innovation Day die besseren Karten hält</title><link>https://dividenden-rechner.github.io/aktien-hub/news/novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day/</guid><pubDate>Sun, 13 Dec 2026 00:03:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Lilly zeigt mit Retatrutid den stärksten Wirkstoff, erhöht die Dividende und startet einen Rückkauf. Novo führt bei den Tabletten und holt bei der Prognose auf. Ein Vergleich der beiden Abnehm-Konzerne.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/novo-lilly-abnehmpillen-verschreibungen.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Eli Lilly hat am Montag auf dem Innovation Day gezeigt, wie weit der Vorsprung bei Abnehm-Medikamenten reicht, und Novo Nordisk bleibt trotzdem der Anbieter, der die meisten Tabletten verkauft. Beide Aussagen stimmen gleichzeitig, und sie erklären, warum die Aktien nach einem Jahr mit sehr unterschiedlichem Verlauf wieder dicht beieinander liegen. Lilly führt bei der Spritze und bei der Pipeline, Novo bei der Pille und bei der Bewertung.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Lilly:</strong> Retatrutid schlägt Zepbound im direkten Vergleich, die Dividende steigt um 15 Prozent, ein neues <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Rückkaufprogramm</a> über 30 Milliarden Dollar ist angekündigt. Der Umsatz soll 2026 bei 91 bis 92 Milliarden Dollar liegen.</p>
-<p><strong>Novo:</strong> Die Wegovy-Pille bleibt mit rund 72 Prozent des oralen Marktes vorn, die Prognose wurde im Jahresverlauf angehoben. Die Aktie ist mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 12 und 4,2 Prozent Rendite deutlich günstiger.</p>
-<p><strong>Offen:</strong> Foundayo wächst schneller, bleibt aber hinter den Erwartungen. Bei CagriSema steht in diesem Quartal die FDA-Entscheidung an.</p>
-</div>
-<h2 id="was-lilly-gezeigt-hat">Was Lilly gezeigt hat</h2>
-<p>Den Anlass lieferte die Studie TRIUMPH-5. Erstmals hat Lilly Retatrutid direkt gegen die eigene Spritze Zepbound getestet, bei 863 Erwachsenen mit schwerer Adipositas über 80 Wochen. Die Retatrutid-Gruppe verlor im Schnitt 25,7 Prozent ihres Gewichts, die Zepbound-Gruppe 20,3 Prozent. Bei Teilnehmern ohne Diabetes waren es 28,9 gegenüber 23,5 Prozent.</p>
-<p><img alt="Gewichtsverlust unter Retatrutid und Zepbound in der Studie TRIUMPH-5 nach 80 Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/novo-lilly-triumph5-retatrutid-zepbound.png" /></p>
-<p>Der Preis dafür sind mehr Nebenwirkungen. Wegen Nebenwirkungen brachen 7,9 Prozent der Retatrutid-Teilnehmer die Behandlung ab, bei Zepbound waren es 3,9 Prozent. Hautempfindungsstörungen traten bei 9,1 Prozent auf, gegenüber 2,6 Prozent. Die vollständigen Daten sind noch nicht in einer Fachzeitschrift erschienen. Lilly will die Zulassung für Adipositas bis Ende März 2027 beantragen.</p>
-<p>Die Börse reagierte gelassen. Der Erfolg galt am Markt als erwartet. Dazu kamen Zusagen an die Aktionäre: Die Quartalsdividende steigt um 15 Prozent auf 1,99 Dollar je Aktie, und ein neues Rückkaufprogramm über 30 Milliarden Dollar soll anlaufen, sobald das laufende Programm ausgeschöpft ist.</p>
-<p>Lilly hat inzwischen 131 Produkte in der Entwicklung, 2021 waren es 64. Bis 2030 plant der Konzern bis zu vier weitere Adipositas-Medikamente: Retatrutid, Eloralintid und Brenipatid, dazu die Tablette Foundayo. Außerhalb der Adipositas setzt Lilly auf Krebsmedizin, Neurowissenschaften und Immunologie, wo die Forschungsausgaben verdoppelt wurden.</p>
-<h2 id="die-tabletten-novo-vorn-lilly-holt-auf">Die Tabletten: Novo vorn, Lilly holt auf</h2>
-<p>Bei den Tabletten zeigt sich ein anderes Bild als bei den Spritzen. Die Wegovy-Pille von Novo ist seit Januar auf dem Markt, Lillys Foundayo seit April. In der Woche bis zum 20. November wurden in den USA rund 176.000 Wegovy-Pillen und etwa 69.000 Foundayo-Packungen verschrieben. Der Vorsprung von Novo schrumpft dennoch: Lillys Anteil am oralen Markt stieg auf 28,3 Prozent, bei den neuen Patienten liegt Foundayo bei etwa 40 Prozent.</p>
-<p><img alt="Wöchentliche Verschreibungen von Wegovy-Pille und Foundayo in den USA 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/novo-lilly-verschreibungen-pillen-woche.png" /></p>
-<p>Ein neuer Schritt kam am Abend des 11. Dezember: Die US-Arzneimittelbehörde FDA hat Foundayo zusätzlich für Erwachsene mit Typ-2-Diabetes zugelassen, bisher galt die Zulassung für Adipositas. Beim Diabetes gibt es erstmals den direkten Vergleich zweier GLP-1-Tabletten. In der Studie ACHIEVE-3 senkte Foundayo den Langzeitblutzucker (A1C) um 1,7 Prozentpunkte bei 9 Milligramm und um 1,9 bei 17,2 Milligramm, die orale Variante von Semaglutid um 1,2 und 1,5 Prozentpunkte. Beim Gewicht verloren die Teilnehmer mit der höchsten Foundayo-Dosis im Schnitt 8,2 Prozent, mit Semaglutid 5,3 Prozent. Die Herz-Kreislauf-Studie ACHIEVE-4 mit 2.749 Erwachsenen fand kein erhöhtes Risiko für Herz-Kreislauf-Ereignisse gegenüber Insulin glargin. Zwei der drei großen Apothekenmanager in den USA wollen das Mittel gegen Diabetes erstatten.</p>
-<p>Die Zahlen aus den Verschreibungsdaten erfassen Telemedizin nur lückenhaft. Im Umsatz bleibt der Abstand groß: Die Wegovy-Pille setzte im dritten Quartal 5,4 Milliarden Dänische Kronen um, etwa 811 Millionen Dollar. Foundayo kam auf 184 Millionen Dollar, rund 50 Millionen weniger als erwartet.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th></th>
-<th><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Wegovy-Pille (Novo)</th>
-<th><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/LLY.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=lilly.com&size=64'">Foundayo (Lilly)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Wirkstoff</td>
-<td>Semaglutid, Eiweiß-Wirkstoff</td>
-<td>Orforglipron, kleines Molekül</td>
-</tr>
-<tr>
-<td>Einnahme</td>
-<td>Nüchtern mit wenig Wasser, danach warten</td>
-<td>Mit oder ohne Essen, jederzeit</td>
-</tr>
-<tr>
-<td>US-Start</td>
-<td>Januar 2026</td>
-<td>April 2026</td>
-</tr>
-<tr>
-<td>Gewichtsverlust in der Zulassungsstudie</td>
-<td>13,6 % (OASIS 4)</td>
-<td>11,1 % (ATTAIN-1)</td>
-</tr>
-<tr>
-<td>Gewichtsverlust bei Einnahme laut Plan</td>
-<td>16,6 %</td>
-<td>12,4 %</td>
-</tr>
-<tr>
-<td>Preis für Selbstzahler (Einstieg)</td>
-<td>149&nbsp;$ im Monat</td>
-<td>149&nbsp;$ im Monat</td>
-</tr>
-<tr>
-<td>Preis höhere Dosen</td>
-<td>199 bis 299&nbsp;$</td>
-<td>199 bis 349&nbsp;$</td>
-</tr>
-<tr>
-<td>Start in Europa</td>
-<td>Seit 1. September in Deutschland</td>
-<td>EMA-Empfehlung im Oktober</td>
-</tr>
-</tbody>
-</table></div>
-<p>Die Studien zur Adipositas lassen sich nicht direkt vergleichen, sie unterscheiden sich in Teilnehmern, Aufbau und Statistik. Eine Vergleichsstudie von Pille gegen Pille gibt es dort nicht. Foundayo hat den Vorteil, ohne Einnahmeregeln auszukommen, die Wegovy-Pille den Vorsprung bei der Wirkung und bei der Erstattung. Für Lilly liegt die größere Chance nach Einschätzung von Jefferies außerhalb der USA, in China ist Foundayo zugelassen und der Start steht bevor.</p>
-<h2 id="die-pipeline-wer-was-in-der-hand-halt">Die Pipeline: wer was in der Hand hält</h2>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Wirkstoff</th>
-<th>Konzern</th>
-<th>Stand</th>
-<th>Bester Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Retatrutid</td>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/LLY.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=lilly.com&size=64'">Lilly</td>
-<td>Zulassungsantrag bis Ende Q1 2027</td>
-<td>25,7 % in 80 Wochen (TRIUMPH-5)</td>
-</tr>
-<tr>
-<td>Eloralintid</td>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/LLY.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=lilly.com&size=64'">Lilly</td>
-<td>Phase 3</td>
-<td>Phase-3-Start für die Kombination EloraTZP im Q4 2026</td>
-</tr>
-<tr>
-<td>CagriSema</td>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Novo</td>
-<td>FDA-Entscheidung im Q4 2026 erwartet</td>
-<td>20,4 % in 68 Wochen (REDEFINE 1)</td>
-</tr>
-<tr>
-<td>Amycretin</td>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Novo</td>
-<td>Phase 3 (Spritze), Tablette in Vorbereitung</td>
-<td>bis 24,3 % in 36 Wochen (frühe Studie)</td>
-</tr>
-<tr>
-<td>Ozempic-Tablette 25 mg</td>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Novo</td>
-<td>In den USA zugelassen, Start Januar 2027</td>
-<td>Typ-2-Diabetes</td>
-</tr>
-</tbody>
-</table></div>
-<p>Lilly hat bei der Spritze den stärkeren Wirkstoff und mit Retatrutid einen klaren Schritt nach vorn. Novo hält mit CagriSema und Amycretin dagegen, beide mit Wirkung im Bereich von 20 Prozent und mehr, aber die Daten sind älter oder aus frühen Studien. Die FDA-Entscheidung zu CagriSema, die Novo für das laufende Quartal erwartet, ist der nächste Test.</p>
-<h2 id="die-zahlen-im-aktien-hub">Die Zahlen im Aktien-Hub</h2>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Aktie</th>
-<th>Kurs</th>
-<th>Seit 10.11.*</th>
-<th>Rendite</th>
-<th>KGV</th>
-<th>Dividenden / FCF</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/LLY.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=lilly.com&size=64'">Eli Lilly</td>
-<td>1.310&nbsp;€</td>
-<td>+2,8 %</td>
-<td>0,4 %</td>
-<td>46,2</td>
-<td>60 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NVO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=novonordisk.com&size=64'">Novo Nordisk</td>
-<td>37,56&nbsp;€</td>
-<td>+3,6 %</td>
-<td>4,2 %</td>
-<td>12,2</td>
-<td>88 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>* Kursveränderung seit 10. November 2026, dem Beginn der Hub-Kurse. Ausschüttung bezogen auf den freien Cashflow, Jahreszahlen 2025.</em></p>
-<p><img alt="Kursverlauf von Eli Lilly und Novo Nordisk seit 10. November 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/novo-lilly-kurs-hub.png" /></p>
-<p>Lilly ist mit einem KGV von 46 das teurere der beiden Papiere, die Dividende wirkt mit 0,4 Prozent Rendite wie ein Zusatz. Dafür verteilt Lilly nur gut die Hälfte seines freien Cashflows. Novo zahlt 88 Prozent des freien Cashflows aus, kommt auf 4,2 Prozent Rendite und wird mit dem Zwölffachen des Gewinns bewertet.</p>
-<h2 id="einordnung">Einordnung</h2>
-<p>Bei Novo spricht für die Aktie, dass die Prognose angehoben wurde und die Wegovy-Pille den oralen Markt anführt. Die Bewertung rechnet viel Gegenwind ein, das Umsatzwachstum soll 2026 zwischen minus 2 und plus 2 Prozent liegen. Der Konzern verliert in der Spritze Marktanteile an Zepbound, das nach Schätzungen etwa 60 Prozent des Adipositas-Marktes hält.</p>
-<p>Bei Lilly spricht die Pipeline für den Konzern, aber der Kurs hat sie weitgehend eingepreist. Foundayo bleibt hinter den Erwartungen, und die doppelt so hohe Abbruchrate bei Retatrutid kann die Verbreitung bremsen. Die Analysten sind uneinig: Bei Novo senkte die Bank of America ihr Ziel und stufte auf Underperform ab, Scotiabank hob die Aktie dagegen an. Für Dividendenanleger bringt Novo heute mehr laufende Rendite, Lilly mehr Wachstum und, wie die Erhöhung um 15 Prozent zeigt, eine Dividende, die schnell wächst, aber von niedrigem Niveau aus.</p>
-<p><em>Dieser Beitrag ist keine Anlageberatung. Die Angaben beruhen auf den genannten Quellen und auf den Kennzahlen des Aktien-Hubs.</em></p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Eli Lilly, Pressemitteilungen zum Innovation Day (7.12.2026) und zum dritten Quartal 2026 (29.10.2026)</li>
-<li>Novo Nordisk, Bericht zum dritten Quartal 2026 und Pressemitteilung zu den STEP-Auswertungen (8.12.2026)</li>
-<li>Fierce Pharma: Oral GLP-1 Tracker (IQVIA-Daten, Citi, Jefferies), Stand Anfang Dezember 2026</li>
-<li>BioSpace, Motley Fool, Yahoo Finance: Berichte zum Innovation Day vom 7.12.2026</li>
-<li>Aktien-Hub von dividenden-rechner.de: Kennzahlen Stand 7.12.2026 und Schlusskurse der Deutschen Börse (10.11. bis 7.12.2026)</li>
-</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Universal Corp.: Muss der Dividendenkönig seine Dividende kürzen?</title><link>https://dividenden-rechner.github.io/aktien-hub/news/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler/</guid><pubDate>Sun, 13 Dec 2026 00:02:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Der Tabakhändler zahlt seit 56 Jahren mehr Dividende, verdient aber kaum noch daran. Fünf Fragen zu Wachstum, Chancen, Schwächen, Dividende und den Problemen des Konzerns.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/universal-corp-dividendenkoenig-dividende-kuerzung-tabakhaendler-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Wer <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/universal-corp/">Universal Corp.</a> kauft, bekommt aktuell 9,4 Prozent <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> und ein Unternehmen, das im Geschäftsjahr bis März 2026 gut ein Drittel dieser Dividende verdient hat. Seit 56 Jahren erhöht der Tabakhändler aus Richmond in Virginia die Ausschüttung jedes Jahr. Die Frage, ob dieser Dividendenkönig das auf Dauer durchhält, stellt sich jetzt zum ersten Mal ernsthaft.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Wachstum:</strong> Kurzfristig nein. Das erste Halbjahr brachte 15 Prozent weniger Umsatz, alles hängt am zweiten Halbjahr.</p>
-<p><strong>Chancen:</strong> Der Überschuss an Tabak schrumpft, Kunden zeigen wieder Interesse an zusätzlichen Mengen, und das Zinsniveau lässt sich über weniger gebundenes Kapital senken.</p>
-<p><strong>Schwächen:</strong> Zwei Kunden stehen für mehr als 20 Prozent des Umsatzes, die Marge liegt bei knapp 6 Prozent, das Zutatengeschäft verliert Geld.</p>
-<p><strong>Dividende:</strong> Eine Kürzung ist in den nächsten zwölf Monaten unwahrscheinlich. Wahrscheinlicher ist, dass die Erhöhung im Mai 2027 ausfällt oder nur noch symbolisch ausfällt.</p>
-<p><strong>Probleme:</strong> Zinsen von 74 Millionen Dollar, Schulden von 1,2 Milliarden Dollar und ein Gewinn, der die Dividende nicht trägt.</p>
-</div>
-<h2 id="was-universal-macht-und-warum-es-auf-zwei-kunden-ankommt">Was Universal macht und warum es auf zwei Kunden ankommt</h2>
-<p>Universal verkauft keine Zigaretten. Der Konzern kauft Rohtabak, vor allem die Sorten Flue-cured und Burley, direkt bei Bauern in über 30 Ländern, verarbeitet ihn, lagert ihn und liefert ihn an die Zigarettenhersteller. Rund 25.000 Mitarbeiter arbeiten dafür, die Firma gibt es seit 1886. Daneben hat Universal ein kleineres Geschäft mit Zutaten für Lebensmittel (Fruchtzutaten und Extrakte), das etwa ein Achtel des Umsatzes ausmacht.</p>
-<p>Die Kundenliste ist kurz und mächtig. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/imperial-brands/">Imperial Brands</a> und Philip Morris International stehen jeweils für mindestens 10 Prozent des Umsatzes, die fünf größten Kunden zusammen für mehr als die Hälfte. Ohne Universal und die wenigen anderen Händler käme der Tabak nicht in die Fabriken, die Konzerne sind auf verlässliche Lieferungen angewiesen. Umgekehrt bestimmen sie die Preise und die Zeitpunkte der Abrufe.</p>
-<p>Das erklärt die Marge. Mit einem operativen Ergebnis von 5,8 Prozent des Umsatzes verdient Universal etwa so viel wie ein Rohstoffhändler, nicht wie ein Markenkonzern. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/altria/">Altria</a>, British American Tobacco und Philip Morris International kommen auf 37 bis 43 Prozent.</p>
-<p><img alt="Operative Marge von Universal im Vergleich zu den Tabakkonzernen und zwei Agrarhändlern" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/universal-marge-vergleich.png" /></p>
-<p>Am Ende bleiben 1,1 Prozent des Umsatzes als Nettogewinn, also gut ein Cent von jedem Dollar. Jede Verschiebung bei Menge oder Preis schlägt auf das Ergebnis durch.</p>
-<h2 id="wird-universal-wieder-wachsen">Wird Universal wieder wachsen?</h2>
-<p>Kurzfristig sieht es nicht danach aus. Im zweiten Quartal bis Ende September sank der Umsatz um 18 Prozent auf rund 620 Millionen Dollar, im ersten Halbjahr um 15 Prozent auf 1,1 Milliarden. Das operative Ergebnis fiel im Halbjahr von 102 auf 45 Millionen Dollar. Der Grund liegt bei den Kunden: Sie bestellen später und weniger, solange weltweit zu viel Tabak auf dem Markt ist. Im ersten Quartal sank die verkaufte Menge um 9 Prozent, die Preise um 6 Prozent.</p>
-<p>Die Konzernführung rechnet damit, dass sich Lieferungen und Ergebnis auf das dritte und vierte Quartal konzentrieren, wie in früheren Jahren. Das dritte Quartal endet im Dezember, der Bericht dazu folgt im Februar. Dann zeigt sich, ob die Verschiebung tatsächlich nachgeholt wird. Auf Sicht von drei Jahren sind Analysten optimistisch: Sie sehen den Gewinn bis 2029 auf rund 236 Millionen Dollar steigen, während der Umsatz weiter um etwa ein Prozent im Jahr sinken würde. Das ist eine Erholung der Marge, kein Wachstum.</p>
-<p>Strukturell trägt der Markt wenig. Der Zigarettenabsatz sinkt seit Jahren, der Markt für Rohtabak schrumpft mit. Wachstum müsste aus Marktanteilen, höheren Preisen oder neuen Produkten kommen, etwa aus flüssigem Nikotin, das Universal bereits an Hersteller neuartiger Produkte liefert.</p>
-<h2 id="wo-liegen-die-chancen">Wo liegen die Chancen?</h2>
-<p>Die erste Chance liegt im Abbau des Überangebots. Die unverkauften Bestände an Flue-cured und Burley sind zwischen Juni und September um rund 45 Millionen Kilo auf etwa 134 Millionen Kilo gesunken. Der Anteil ungebundenen Tabaks liegt mit 19 Prozent wieder im Zielbereich von 10 bis 20 Prozent. Kleinere Ernten in der kommenden Saison würden dafür sorgen, dass Universal weniger Kapital binden muss.</p>
-<p>Die zweite Chance sind zusätzliche Mengen. Kunden zeigen Interesse, sich wegen möglicher Wetterrisiken durch El Niño mit mehr Tabak einzudecken. Wie groß das wird, lässt sich noch nicht beziffern. Größere Ernten eröffnen außerdem Aufträge, bei denen Universal Tabak für Dritte verarbeitet.</p>
-<p>Die dritte Chance liegt in den Zahlen selbst. Die Aktie kostet mit 62 Prozent des Buchwerts weniger als das Eigenkapital im Konzern. Das spricht für eine Erholung, falls das zweite Halbjahr liefert, und gegen sie, falls nicht.</p>
-<h2 id="wo-liegen-die-schwachen">Wo liegen die Schwächen?</h2>
-<p>Die Schwäche Nummer eins ist die Abhängigkeit von wenigen Abnehmern, die wegen ihrer Marktmacht den Takt vorgeben. Verzögern sie Abrufe, trifft das den Händler sofort, wie die letzten drei Quartale zeigen.</p>
-<p>Nummer zwei ist die Marge. Von 17 bis 19 Prozent Bruttomarge, die das Management im Tabakgeschäft für normal hält, bleiben nach 300 bis 310 Millionen Dollar Verwaltungskosten und Zinsen kaum 6 Prozent operativ übrig. Es reicht ein schwaches Jahr, um den Gewinn zu halbieren, wie im Geschäftsjahr 2026 geschehen.</p>
-<p>Nummer drei ist das Zutatengeschäft. Es sollte den Tabak ergänzen, erwirtschaftet aber kaum Ergebnis: Im Geschäftsjahr 2026 blieben von 348 Millionen Dollar Umsatz drei Millionen operativ übrig, im zweiten Quartal 2027 steht ein Verlust von zwei Millionen. Die Tochter Shank's wurde im Frühjahr mit 41 Millionen Dollar abgeschrieben.</p>
-<h2 id="wird-die-dividende-gekappt">Wird die Dividende gekappt?</h2>
-<p>Die Zahlen sprechen zunächst dafür. Im Geschäftsjahr 2026 verdiente Universal 1,30 Dollar je Aktie und zahlte 3,28 Dollar. In den letzten vier Quartalen liegt der <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> bei minus 0,10 Dollar, die Dividende bei 3,30 Dollar.</p>
-<p><img alt="Gewinn je Aktie und Dividende je Aktie von Universal Corp. seit dem Geschäftsjahr 2019" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/universal-dividende-gewinn-je-aktie.png" /></p>
-<p>Die Dividende kostet rund 82 Millionen Dollar im Jahr. In den letzten vier Quartalen brachte das Geschäft einen operativen Cashflow von 88 Millionen Dollar, nach Investitionen blieben 24 Millionen. Gedeckt ist die Dividende aus dem laufenden Cashflow also nicht. Das Management verweist darauf, dass sie über fünf Jahre bereinigt unter 75 Prozent des Gewinns liegt, im Geschäftsjahr 2026 lag sie über 100 Prozent des ausgewiesenen Ergebnisses.</p>
-<p>Dagegen spricht, dass der Cashflow bei einem Händler stark vom Zeitpunkt der Ernteankäufe abhängt. In den Geschäftsjahren 2023 und 2024 war der operative Cashflow negativ, im Jahr 2025 betrug er 327 Millionen Dollar. Die Dividende wurde in allen Jahren gezahlt und erhöht. Die Firma hat die Dividende im Mai trotz des schwachen Jahres um einen Cent auf 83 Cent je Quartal angehoben. Die Führung nennt den Abbau der Schulden und der Zinsen ausdrücklich als Ziel, um Gewinn und Dividendendeckung zu stützen. Die Liquidität von rund 945 Millionen Dollar übersteigt die Jahresdividende um ein Vielfaches.</p>
-<p>Eine Rendite von 9,4 Prozent zeigt, dass der Markt trotzdem Zweifel hat. Meine Einschätzung: Eine Kürzung ist in den nächsten zwölf Monaten unwahrscheinlich, weil die Serie von 56 Erhöhungen für das Unternehmen und seinen Aktionärskreis viel Gewicht hat und die Liquidität reicht. Wahrscheinlicher ist, dass die Erhöhung im Mai 2027 ausfällt oder wieder nur einen Cent beträgt. Das würde die Serie kosten, aber kein Geld. Drei Dinge würden diese Einschätzung ändern: ein drittes Quartal ohne Erholung beim operativen Ergebnis, Nettoschulden, die zum März nicht unter den Wert von 845 Millionen Dollar des Vorjahres fallen, und weiter steigende Zinsen.</p>
-<h2 id="wo-liegen-die-probleme">Wo liegen die Probleme?</h2>
-<p>Das größte Problem sind die Schulden und der Zins. Die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/verschuldung/" title="Verschuldung bewerten: Net Debt/EBITDA, Zinsdeckung und Eigenkapitalquote">Nettoverschuldung</a> lag im September bei 1,2 Milliarden Dollar, 82 Millionen mehr als ein Jahr zuvor. Im Frühjahr, wenn die Ernteankäufe bezahlt sind, steht sie niedriger, zuletzt bei 845 Millionen Dollar. Der Zinsaufwand ist seit 2018 von 16 auf 74 Millionen Dollar gestiegen, das operative Ergebnis blieb mit 168 Millionen Dollar auf dem Niveau von damals. Der Zins verschlingt damit gut 40 Prozent des operativen Ergebnisses.</p>
-<p><img alt="Operatives Ergebnis und Zinsaufwand von Universal Corp. seit dem Geschäftsjahr 2018" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/universal-zinsaufwand-operatives-ergebnis.png" /></p>
-<p>Das zweite Problem ist die Qualität der Gewinne. Im Geschäftsjahr 2026 mussten allein im Tabakgeschäft Vorräte für 43 Millionen Dollar abgeschrieben werden, im Schnitt der fünf Jahre davor waren es 14 Millionen. Wenn Lager wegen des Überangebots dauerhaft an Wert verlieren, schlägt das direkt auf die Dividendenfähigkeit durch.</p>
-<p>Das dritte Problem ist das Vertrauen. Die Aktie hat seit dem 10. November in Euro 8,8 Prozent* verloren und liegt in Dollar bei knapp 35. Der Konzern muss im Februar zeigen, dass die Verzögerungen nachgeholt werden.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>Dividendenrendite</th>
-<th>KGV</th>
-<th>Ausschüttung auf den Free Cashflow</th>
-<th>Operative Marge</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/UVV.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=universalcorp.com&size=64'">Universal Corp.</td>
-<td>9,4 %</td>
-<td>26,9</td>
-<td>336 %</td>
-<td>5,8 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/MO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=altria.com&size=64'">Altria</td>
-<td>5,7 %</td>
-<td>16,1</td>
-<td>78 %</td>
-<td>42,5 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BTI.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=bat.com&size=64'">British American Tobacco</td>
-<td>5,2 %</td>
-<td>13,1</td>
-<td>90 %</td>
-<td>39,0 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/PM.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=pmi.com&size=64'">Philip Morris International</td>
-<td>3,2 %</td>
-<td>27,2</td>
-<td>68 %</td>
-<td>36,6 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ADM.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=adm.com&size=64'"><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/archer-daniels-midland/">Archer-Daniels-Midland</a></td>
-<td>3,2 %</td>
-<td>12,4</td>
-<td>291 %</td>
-<td>2,3 %</td>
-</tr>
-<tr>
-<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BG.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=bunge.com&size=64'">Bunge</td>
-<td>3,2 %</td>
-<td>16,3</td>
-<td>–</td>
-<td>2,5 %</td>
-</tr>
-</tbody>
-</table></div>
-<p>*Der Aktien-Hub hat eigene Kurse seit dem 10. November 2026. Kennzahlen auf Basis der letzten vier berichteten Quartale, bei British American Tobacco auf Basis des Geschäftsjahres 2025.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Universal Corporation: Berichte zum ersten und zweiten Quartal des Geschäftsjahres 2027 (August und November 2026) und zum Geschäftsjahr 2026 (Mai 2026), Jahresbericht (10-K) 2026</li>
-<li>Zusammenfassungen und Protokolle der Telefonkonferenzen sowie Presseberichte zur Kursbewegung (August bis November 2026)</li>
-<li>Analystenschätzungen zu Umsatz und Gewinn bis 2029 (Oktober 2026)</li>
-<li>Aktien-Hub von dividenden-rechner.de: Kennzahlen Stand 9.12.2026 und Schlusskurse der Deutschen Börse (10.11. bis 8.12.2026)</li>
-</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

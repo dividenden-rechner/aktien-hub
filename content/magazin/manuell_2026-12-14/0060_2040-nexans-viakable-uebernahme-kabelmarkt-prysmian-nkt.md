@@ -14,6 +14,7 @@ image_alt: "Foto zum Thema: Several large spools of black cable on a concrete su
 image_credit: "Foto: boris misevic auf Unsplash"
 image_source: https://unsplash.com/photos/several-large-spools-of-black-cable-on-a-concrete-surface-_jVZcb-Aovs?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@borisview?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/nex-pa.png
 ---
 <!-- PRÜFEN: Fotoanfrage (Unsplash) wird nach dem Anlegen gestellt, Bild folgt per Workflow. Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
 

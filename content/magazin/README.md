@@ -19,10 +19,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (788)
+### Online (791)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 22:20 | Oracle übertrifft die Prognose, doch der freie Cashflow fällt auf minus 24 Milliarden Dollar | [manuell_2026-12-14/0070_2220-oracle-q2-fy27-quartalszahlen-cashflow-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0070_2220-oracle-q2-fy27-quartalszahlen-cashflow-dividende.md) |
+| 14.12.2026 22:13 | Erie Indemnity legt Vergütung für Interim-Chef Brian W. Bolash fest | [79738785_2026-12-14/7786_2213-erie-indemnity-verguetung-interim-ceo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7786_2213-erie-indemnity-verguetung-interim-ceo.md) |
+| 14.12.2026 22:12 | Flex plant Abspaltung der Sparte Cloud and Power Infrastructure als Axiom | [79738785_2026-12-14/7787_2212-flex-abspaltung-axiom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7787_2212-flex-abspaltung-axiom.md) |
 | 14.12.2026 18:10 | Chugai und Frontier schließen Lizenzdeal für Krebs-Wirkstoffsuche – bis zu 1,0 Milliarden Dollar | [manuell_2026-12-14/0015_1810-chugai-frontier-lizenz-onkologie-103-milliarden-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0015_1810-chugai-frontier-lizenz-onkologie-103-milliarden-dollar.md) |
 | 14.12.2026 18:05 | Johnson & Johnson: Finanzchef Wolk wird Vize-Vorsitzender, MedTech-Chef Schmid geht | [manuell_2026-12-14/0014_1805-johnson-johnson-wolk-vize-vorsitzender-schmid-ruecktritt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0014_1805-johnson-johnson-wolk-vize-vorsitzender-schmid-ruecktritt.md) |
 | 14.12.2026 17:30 | Roche Aktie: Die erste neue Brustkrebs-Hormontherapie seit über 20 Jahren soll Roches nächstes Milliardenmittel werden | [manuell_2026-12-14/0052_1730-roche-onkologie-investorentag-wilserdly.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0052_1730-roche-onkologie-investorentag-wilserdly.md) |

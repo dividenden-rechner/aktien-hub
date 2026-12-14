@@ -14,6 +14,7 @@ story_portrait: assets/magazin/clay-magouyrk-oracle.png
 story_portrait_seite: rechts
 story_portrait_schnitt: unten
 story_text: "Oracle wächst so schnell wie nie: Der Umsatz steigt um 38 % auf 22,1 Mrd. USD, die Cloud-Infrastruktur legt um 146 % zu. Die Prognose für Umsatz und Gewinn wird deutlich übertroffen.\nDer Preis dafür ist hoch. Der freie Cashflow liegt im Quartal bei minus 24,4 Mrd. USD, weil Rechenzentren früher fertig wurden als geplant. Für das Geschäftsjahr bleiben 90 bis 95 Mrd. USD Investitionen eingeplant.\nDie Dividende von 0,50 USD je Quartal wird aus dem laufenden Cashflow noch nicht gedeckt. Positiv soll er in der zweiten Hälfte des Geschäftsjahres 2028 werden, im Jahr danach sollen es mehr als 30 Mrd. USD sein."
+logo_file: assets/logos/orcl.png
 ---
 <!-- PRÜFEN: Fotoanfrage (Unsplash, Rechenzentrum) wird nach dem Anlegen gestellt, Bild folgt per Workflow. -->
 <!-- PRÜFEN: Kursreaktion aus Divis Screenshot (22:08 Uhr): Schluss 98,63 USD (+1,49 %), nachbörslich 102,91 USD (+4,34 %), 16:08 Uhr New York. Der Chart nutzt dafür einen Euro-Wert von 95,20 (eigene Umrechnung: Xetra-Schluss 11.12. 89,90 Euro x 102,91 / 97,18). Nach der Telefonkonferenz (23 Uhr MEZ) bitte Kurs prüfen. -->
