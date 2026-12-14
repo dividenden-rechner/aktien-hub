@@ -3265,5 +3265,22 @@
   "aufmacher": [
    "medien/aufmacher/adbe/adobe-summit-aufmacher.jpg"
   ]
+ },
+ "ROG.SW": {
+  "aufmacher": [
+   "medien/aufmacher/rog-sw/roche-gebaeude-spiegelnde-skulptur.jpg",
+   "medien/aufmacher/rog-sw/roche-diagnostics-rotkreuz-hochhaus-hochformat.jpg",
+   "medien/aufmacher/rog-sw/roche-turm-blauer-himmel-hochformat.jpg"
+  ],
+  "aufmacher_hinweis": "Pressefotos Roche, Bildnachweis „Foto: Roche“; Hochformat-Fotos vor Verwendung auf 16:9 zuschneiden",
+  "ceo": {
+   "datei": "medien/ceo/rog-sw.png",
+   "name": "Thomas Schinecker",
+   "rolle": "CEO Roche",
+   "stand": "Foto von Divi, 14.12.2026",
+   "zeile": "Dr. Thomas Schinecker | CEO Roche"
+  },
+  "logo": "medien/logo/rog-sw.png",
+  "name": "Roche"
  }
 }
