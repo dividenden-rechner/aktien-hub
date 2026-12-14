@@ -1054,7 +1054,7 @@ def main():
         view = build_firma_ansicht.ansicht_html(sym, datetime.date.today().isoformat(), 2)
         h1 = f'<div class="titlerow" style="gap:12px">{logo_span(sym, name, "../../")}<h1>{esc(name)} Aktie</h1></div>'
         crumbs = f'<a href="../../">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <span aria-current="page">{esc(name)}</span>'
-        body = (view
+        body = (view + knopfzeile(sym, True)
                 + PEER_BLOCKS.get(sym, "") + '<p class="note"><strong>Hinweis:</strong> Diese Seite dient der allgemeinen Information und ist keine Anlageberatung.</p>')
         seite_f = build_firmenseiten.seitenrahmen(titel, beschr, u, h1, crumbs, body, kl1, k1, f1, 2, "")
         open(os.path.join(ROOT, u, "index.html"), "w", encoding="utf-8").write(seite_f)
@@ -1075,10 +1075,6 @@ def main():
     build_vergleich_index.main()
 
 
-if __name__ == "__main__":
-    main()
-
-
 _VGL = None
 def knopfzeile(sym, mit_div):
     """Zwei gleich grosse Buttons auf der Firmenseite: Dividendenprofil und Aktie vergleichen (Link in den Aktien-Vergleich mit der Firma vorbelegt)."""
@@ -1093,3 +1089,8 @@ def knopfzeile(sym, mit_div):
     b = ('<a class="btn alt" href="../vergleich/?s=%s">Aktie vergleichen \u2192</a>' % urllib.parse.quote(sym, safe=".-")) if sym in _VGL else ""
     if not (a or b): return ""
     return '<p class="btnrow">%s%s</p>' % (a, b)
+
+
+if __name__ == "__main__":
+    main()
+
