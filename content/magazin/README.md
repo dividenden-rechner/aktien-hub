@@ -17,10 +17,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (767)
+### Online (769)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 10:40 | TotalEnergies verkauft 65 Prozent an den Kongo-Feldern Yanga und Sendji | [manuell_2026-12-14/0009_1040-totalenergies-yanga-sendji-verkauf-65-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0009_1040-totalenergies-yanga-sendji-verkauf-65-prozent.md) |
+| 14.12.2026 10:35 | TotalEnergies erhöht Anteil an Casa dos Ventos auf 49 Prozent | [manuell_2026-12-14/0008_1035-totalenergies-casa-dos-ventos-anteil-49-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0008_1035-totalenergies-casa-dos-ventos-anteil-49-prozent.md) |
 | 14.12.2026 10:30 | Luye Pharma: FDA lässt Sechs-Wochen-Dosierung für ERZOFRI zu | [manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md) |
 | 14.12.2026 10:25 | Bristol Myers Squibb erhöht Dividende auf 0,635 Dollar je Quartal | [manuell_2026-12-14/0006_1025-bristol-myers-squibb-dividende-erhoehung-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0006_1025-bristol-myers-squibb-dividende-erhoehung-2027.md) |
 | 14.12.2026 10:20 | Bristol Myers Squibb: Breyanzi – nach fünf Jahren lebt über die Hälfte der Patienten | [manuell_2026-12-14/0005_1020-bristol-myers-squibb-breyanzi-fuenf-jahres-daten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0005_1020-bristol-myers-squibb-breyanzi-fuenf-jahres-daten.md) |
