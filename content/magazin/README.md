@@ -17,10 +17,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (760)
+### Online (761)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 07:45 | Rio Tinto holt zwölf Milliarden Dollar aus dem Bestand und steckt sie ins Kupfer | [manuell_2026-12-14/0001_0745-rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0001_0745-rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update.md) |
 | 13.12.2026 09:00 | Dividendenaristokraten weltweit: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md) |
 | 13.12.2026 09:00 | Dividendenaristokraten USA: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md) |
 | 13.12.2026 09:00 | Dividend Kings USA: Die Top 10 mit mehr als 50 Jahren Dividendenerhöhung | [9200_2026-11-27/9247_1127-dividend-kings-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9247_1127-dividend-kings-usa.md) |
