@@ -3,12 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (1)
+### Vorschau auf der Testseite (2)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
 | 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
 
 ### Zur Freigabe: Entwürfe (1)
