@@ -6,8 +6,8 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Recht & Regulierung
 typ: kurz
-quelle_url: https://sg.etasphere.com/news/1169584851
-quelle_name: "Luye Pharma Group: Freiwillige Mitteilung an die HKEX zur FDA-Zulassung von ERZOFRI, 13. Dezember 2026"
+quelle_url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1213/2026121300023.pdf
+quelle_name: "Luye Pharma Group: Freiwillige Mitteilung an die HKEX zur FDA-Zulassung von ERZOFRI, 13. Dezember 2026 (Original, PDF)"
 logo_symbol: "2186"
 logo_name: "Luye Pharma Group"
 logo_domain: luye-pharma.com

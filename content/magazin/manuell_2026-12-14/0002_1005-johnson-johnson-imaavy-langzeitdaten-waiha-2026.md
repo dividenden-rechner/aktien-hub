@@ -6,8 +6,8 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: kurz
-quelle_url: https://www.wcia.com/business/press-releases/cision/20261213NY17403/johnson-johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/
-quelle_name: "Johnson & Johnson: Pressemitteilung zu IMAAVY (Nipocalimab), 13. Dezember 2026 (PRNewswire)"
+quelle_url: https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html
+quelle_name: "Johnson & Johnson: Pressemitteilung zu IMAAVY (Nipocalimab), 13. Dezember 2026, PRNewswire (Original)"
 logo_symbol: JNJ
 logo_name: "Johnson & Johnson"
 logo_file: assets/logos/jnj.png
