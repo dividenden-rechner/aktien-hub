@@ -1,6 +1,6 @@
 ---
 title: "Oracle übertrifft die Prognose, doch der freie Cashflow fällt auf minus 24 Milliarden Dollar"
-description: "Oracle steigert den Umsatz im zweiten Quartal um 38 Prozent und die Cloud-Infrastruktur um 146 Prozent. Der freie Cashflow liegt bei minus 24,4 Milliarden Dollar. Was das für die Dividende bedeutet."
+description: "Oracle steigert den Umsatz um 38 Prozent, doch im Auftragsbestand fehlen rund 46 Milliarden Dollar und der freie Cashflow liegt bei minus 24,4 Milliarden. Wer hat gebremst, und was heißt das für die Dividende?"
 date: 2026-12-14 22:20
 author: "Kilian Treß"
 category: Quartalszahlen
@@ -24,7 +24,7 @@ logo_file: assets/logos/orcl.png
 <!-- PRÜFEN: Fotoanfrage (Unsplash, Rechenzentrum) wird nach dem Anlegen gestellt, Bild folgt per Workflow. -->
 <!-- PRÜFEN: Kursreaktion aus Divis Screenshot (22:08 Uhr): Schluss 98,63 USD (+1,49 %), nachbörslich 102,91 USD (+4,34 %), 16:08 Uhr New York. Der Chart nutzt dafür einen Euro-Wert von 95,20 (eigene Umrechnung: Xetra-Schluss 11.12. 89,90 Euro x 102,91 / 97,18). Nach der Telefonkonferenz (23 Uhr MEZ) bitte Kurs prüfen. -->
 <!-- PRÜFEN: Folie f1 stammt aus den Q1-Folien (10.9.2026, Folie 5), die Q2-Folien lagen nicht vor. Sobald sie da sind, Folie austauschen. -->
-<!-- PRÜFEN: Der Auftragsbestand (RPO) von 638 Mrd. USD liegt unter dem Wert des Vorquartals von 664 Mrd. USD (Stand 31.8.), obwohl 42 Mrd. USD neue Verträge hinzukamen. Die 664 Mrd. (+26 Mrd. zum Vorquartal) stehen in den Q1-Folien von Oracle, der Rückgang um 26 Mrd. ist damit belegt, der Grund nicht. -->
+<!-- PRÜFEN: RPO 638 Mrd. USD gegen 664 Mrd. im Vorquartal. Konsens je nach Umfrage 680,9 Mrd. (Bloomberg-Umfeld) bzw. 691,83 Mrd. (StreetAccount laut CNBC). Lücke 46 Mrd. ist eigene Rechnung (664 + 42 − 22 = 684). Vorauszahlungen 11,4 → 0,5 Mrd. aus Presseberichten zur Mitteilung, bitte in der Bilanz prüfen. OpenAI-Anteil (~die Hälfte, S&P), 300-Mrd.-Vertrag und WSJ-Bericht vom 3./4.12. (Jahresumsatz ~50 Mrd., ~20 % unter Ziel, Aktie −9,4 % am 4.12.) aus Presseberichten. Grund für den Rückgang nennt Oracle in der Mitteilung nicht; Telefonkonferenz (23 Uhr MEZ) auswerten und nachtragen. -->
 <!-- PRÜFEN: Eigene Rechnungen: Investitionen im Quartal rund 31 Mrd. USD (operativer Cashflow 6,4 Mrd. minus freier Cashflow −24,4 Mrd.), Dividende je Aktie 2,00 USD geteilt durch bereinigten Gewinn von mehr als 8,10 USD = rund 25 %, Mehrausschüttung durch neue Aktien rund 170 Mio. USD (86,2 Mio. Aktien x 2 USD). -->
 <!-- PRÜFEN: Konsens (Umsatz 21,3 Mrd. USD, Gewinn je Aktie 1,89 USD) aus Vorschauen. Kursdaten und Kennzahlen aus dem Aktien-Hub, Stand 11.12.2026. Amazon-Cashflow (−46,9 Mrd. USD) bitte prüfen. -->
 <!-- PRÜFEN: Kein aktuelles CEO-Zitat in der Pressemitteilung, daher keines im Artikel. Foto der Co-CEO Clay Magouyrk aus medien/ceo. -->
@@ -35,7 +35,8 @@ logo_file: assets/logos/orcl.png
 
     1. **Treiber:** Die Cloud wächst um 80 Prozent auf 14,3 Mrd. USD, die Cloud-Infrastruktur um 146 Prozent auf 10,0 Mrd. USD. Software, Hardware und Dienstleistungen schrumpfen leicht.
     2. **Preis des Wachstums:** Der freie Cashflow liegt im Quartal bei minus 24,4 Mrd. USD. Oracle zieht Rechenzentren vor und hält an 90 bis 95 Mrd. USD Investitionen im Geschäftsjahr fest.
-    3. **Dividende:** 0,50 USD je Aktie, Stichtag 8. Januar, Zahlung am 25. Januar. Gedeckt ist sie vorerst nur durch Kapitalaufnahme, der Cashflow soll ab Ende 2027 positiv werden.
+    3. **Auftragsbestand:** Mit 638 Mrd. USD liegt er gut 40 Mrd. USD unter der Erwartung und erstmals unter dem Vorquartal. Wer gebremst hat, sagt Oracle nicht.
+    4. **Dividende:** 0,50 USD je Aktie, Stichtag 8. Januar, Zahlung am 25. Januar. Gedeckt ist sie vorerst nur durch Kapitalaufnahme, der Cashflow soll ab Ende 2027 positiv werden.
 
 ## Mehr Wachstum, als Oracle selbst erwartet hat
 
@@ -56,15 +57,21 @@ Finanziert wird das über den Kapitalmarkt. Im Quartal hat Oracle 10 Mrd. USD in
 
 Der Konzern hält an seinem Zeitplan fest. Ab der zweiten Hälfte des Geschäftsjahres 2028 soll der freie Cashflow positiv sein, im Geschäftsjahr 2029 sollen es mehr als 30 Mrd. USD werden. Beim Umsatz peilt Oracle mindestens 225 Mrd. USD im Geschäftsjahr 2030 an, ein jährliches Wachstum von mehr als 35 Prozent seit 2026.
 
-## Der Auftragsbestand wächst im Jahresvergleich um 115 Milliarden Dollar
+## Im Auftragsbestand fehlen rund 46 Milliarden Dollar
 
-Der Auftragsbestand (RPO) liegt bei **638 Mrd. USD**, 115 Mrd. USD mehr als vor einem Jahr. Im Quartal kamen neue Verträge über 42 Mrd. USD in der Cloud-Infrastruktur hinzu, unter anderem mit Google und Meta. Zum Ende des ersten Quartals hatte der Bestand bei 664 Mrd. USD gelegen. Er ist damit gegenüber dem Vorquartal offenbar gesunken, obwohl neue Verträge hinzukamen.
+Die eigentliche Überraschung des Abends steckt im Auftragsbestand (RPO), dem Wert aller unterschriebenen Verträge, die noch nicht als Umsatz verbucht sind. Oracle meldet **638 Mrd. USD**. Analysten hatten im Schnitt mit 681 bis 692 Mrd. USD gerechnet, die Lücke zur Erwartung liegt also bei 43 bis 54 Mrd. USD. Zum Ende des ersten Quartals im August standen noch 664 Mrd. USD in den Büchern. Zum ersten Mal, seit der Großauftrag von OpenAI den Bestand im September 2025 nach oben schießen ließ, ist er im Quartalsvergleich gesunken.
+
+Eine einfache Rechnung zeigt, wie groß das Loch ist. Zu den 664 Mrd. USD kamen im Quartal neue Cloud-Verträge über 42 Mrd. USD hinzu, unter anderem mit Google und Meta. Abgearbeitet und als Umsatz verbucht wurden rund 22 Mrd. USD. Übrig bleiben müssten damit gut 684 Mrd. USD. Gemeldet sind 638 Mrd. USD, es fehlen also rund 46 Mrd. USD. Auffällig ist auch eine zweite Zahl: Die Vorauszahlungen von Kunden schrumpften im Quartal von 11,4 Mrd. USD auf 0,5 Mrd. USD. In der Pressemitteilung erklärt Oracle den Rückgang nicht.
+
+Wer gebremst hat, ist damit offen. Der naheliegende Verdacht fällt auf OpenAI. Der ChatGPT-Anbieter steht mit einem Vertrag über rund 300 Mrd. USD auf fünf Jahre für etwa die Hälfte des Bestands. Anfang Dezember hatte ein Zeitungsbericht die Aktie um gut 9 Prozent gedrückt: OpenAI habe den November mit einem hochgerechneten Jahresumsatz von etwa 50 Mrd. USD beendet, fast ein Fünftel unter dem eigenen Ziel. Allein der Oracle-Vertrag kostet OpenAI rechnerisch rund 60 Mrd. USD im Jahr, mehr als der Konzern derzeit umsetzt. Eine Kündigung oder Kürzung durch OpenAI ist allerdings nicht bekannt. Denkbar sind auch andere Gründe, etwa Verträge, die umgebaut wurden, weil Kunden die Chips selbst stellen, oder geänderte Laufzeiten. Beides würde den Vertragswert senken, ohne dass Nachfrage verloren geht.
+
+Für die Frage, wie gut die KI-Autobahn ausgelastet ist, ist die Zahl trotzdem ein wichtiges Signal. Der Auftragsbestand ist die Brücke zwischen den heutigen Milliardeninvestitionen und den Einnahmen von morgen. Schrumpft er, obwohl neue Kunden unterschreiben, zahlt mindestens ein großer Kunde weniger oder später als gedacht. Gegen ein Abbremsen der Branche spricht das laufende Geschäft: Die Cloud-Infrastruktur wächst um 146 Prozent, mit Google und Meta kamen zwei Konzerne mit hohen eigenen Gewinnen als Kunden hinzu, und im Jahresvergleich liegt der Bestand noch 115 Mrd. USD höher. Antworten dürfte die Telefonkonferenz am Abend liefern, die wir nachtragen.
 
 ## Ist die Dividende gedeckt?
 
 Oracle zahlt 0,50 USD je Aktie im Quartal, also 2,00 USD im Jahr. Bei 97 USD Kurs im Aktien-Hub (Stand 11. Dezember) sind das 2,1 Prozent Rendite. Das Dividendenwachstum der vergangenen fünf Jahre liegt bei 14 Prozent im Jahr. Stichtag der nächsten Zahlung ist der 8. Januar 2027, gezahlt wird am 25. Januar.
 
-Die Dividende kostet Oracle rund 5,9 Mrd. USD im Jahr, der freie Cashflow der letzten zwölf Monate liegt bei minus 28,7 Mrd. USD. Eine Ausschüttungsquote auf den freien Cashflow lässt sich damit nicht berechnen, gedeckt ist die Dividende derzeit durch Kapitalaufnahme und nicht durch Überschüsse. Auf den bereinigten Gewinn gerechnet, den Oracle für das Geschäftsjahr mit mehr als 8,10 USD je Aktie erwartet, entspricht sie rund 25 Prozent. Die 86,2 Millionen neuen Aktien erhöhen die jährliche Ausschüttung um rund 170 Mio. USD. Die Nettoverschuldung liegt laut Aktien-Hub bei 98,8 Mrd. USD.
+Die Dividende kostet Oracle rund 5,9 Mrd. USD im Jahr, der freie Cashflow der letzten zwölf Monate liegt bei minus 28,7 Mrd. USD. Eine Ausschüttungsquote auf den freien Cashflow lässt sich damit nicht berechnen, gedeckt ist die Dividende derzeit durch Kapitalaufnahme, Überschüsse dafür gibt es noch keine. Auf den bereinigten Gewinn gerechnet, den Oracle für das Geschäftsjahr mit mehr als 8,10 USD je Aktie erwartet, entspricht sie rund 25 Prozent. Die 86,2 Millionen neuen Aktien erhöhen die jährliche Ausschüttung um rund 170 Mio. USD. Die Nettoverschuldung liegt laut Aktien-Hub bei 98,8 Mrd. USD.
 
 Wo das Wachstum entsteht, ist klar: in der Cloud-Infrastruktur für KI-Kunden. Ob es sich in Cashflow verwandelt, entscheidet sich ab Mitte 2027. Bis dahin hängt die Dividende am Zugang zum Kapitalmarkt.
 
@@ -90,6 +97,7 @@ Alle Wettbewerber erwirtschaften einen positiven Cashflow, bis auf Amazon, das k
 ## Quellen
 
 - Oracle, Pressemitteilung zum zweiten Quartal des Geschäftsjahres 2027 (14. Dezember 2026)
+- Presseberichte zu Kursreaktion, Auftragsbestand und Analystenerwartungen sowie zu OpenAI (u. a. Wall Street Journal), 4. bis 14.12.2026
 - Aktien-Hub von dividenden-rechner.de: Kennzahlen und Kursdaten (aggregiert), Stand 11.12.2026
 
 *Dieser Beitrag dient der Information und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr.*
