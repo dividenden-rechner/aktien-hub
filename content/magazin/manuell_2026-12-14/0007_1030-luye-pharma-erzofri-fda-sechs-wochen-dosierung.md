@@ -11,5 +11,6 @@ quelle_name: "Luye Pharma Group: Freiwillige Mitteilung an die HKEX zur FDA-Zula
 logo_symbol: "2186"
 logo_name: "Luye Pharma Group"
 logo_domain: luye-pharma.com
+logo_file: assets/logos/2186.mono.png
 ---
 Die US-Arzneimittelbehörde FDA hat einen ergänzenden Zulassungsantrag für ERZOFRI, das langwirksame Schizophrenie-Medikament von Luye Pharma, genehmigt: Eine Erhaltungsdosis von 351 mg kann jetzt alle sechs Wochen gegeben werden statt monatlich. ERZOFRI ist damit das erste und einzige langwirksame Paliperidon-Präparat in den USA mit einer Sechs-Wochen-Dosierung. Das Mittel war im Juli 2024 erstmals zugelassen worden.

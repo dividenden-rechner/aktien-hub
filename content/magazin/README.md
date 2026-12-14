@@ -17,10 +17,16 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (761)
+### Online (767)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 10:30 | Luye Pharma: FDA lässt Sechs-Wochen-Dosierung für ERZOFRI zu | [manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md) |
+| 14.12.2026 10:25 | Bristol Myers Squibb erhöht Dividende auf 0,635 Dollar je Quartal | [manuell_2026-12-14/0006_1025-bristol-myers-squibb-dividende-erhoehung-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0006_1025-bristol-myers-squibb-dividende-erhoehung-2027.md) |
+| 14.12.2026 10:20 | Bristol Myers Squibb: Breyanzi – nach fünf Jahren lebt über die Hälfte der Patienten | [manuell_2026-12-14/0005_1020-bristol-myers-squibb-breyanzi-fuenf-jahres-daten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0005_1020-bristol-myers-squibb-breyanzi-fuenf-jahres-daten.md) |
+| 14.12.2026 10:15 | Johnson & Johnson: DARZALEX FASPRO zeigt nach fast sieben Jahren dauerhafte Remissionen | [manuell_2026-12-14/0004_1015-johnson-johnson-darzalex-faspro-perseus-langzeitdaten.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0004_1015-johnson-johnson-darzalex-faspro-perseus-langzeitdaten.md) |
+| 14.12.2026 10:10 | Johnson & Johnson: TECVAYLI plus TALVEY – 89 Prozent ohne Fortschreiten nach einem Jahr | [manuell_2026-12-14/0003_1010-johnson-johnson-tecvayli-talvey-myelom-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0003_1010-johnson-johnson-tecvayli-talvey-myelom-2026.md) |
+| 14.12.2026 10:05 | Johnson & Johnson: IMAAVY hält Hämoglobin hoch und senkt Steroide um 60 Prozent | [manuell_2026-12-14/0002_1005-johnson-johnson-imaavy-langzeitdaten-waiha-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0002_1005-johnson-johnson-imaavy-langzeitdaten-waiha-2026.md) |
 | 14.12.2026 07:45 | Rio Tinto Aktie: Borates-Verkauf finanziert die Kupfer-Offensive, die Dividende bleibt der Prüfstein | [manuell_2026-12-14/0001_0745-rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0001_0745-rio-tinto-kapitalfreisetzung-kupfer-borates-investor-update.md) |
 | 13.12.2026 09:00 | Dividendenaristokraten weltweit: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9246_1127-dividendenaristokraten-weltweit.md) |
 | 13.12.2026 09:00 | Dividendenaristokraten USA: Die Top 10 mit den längsten Erhöhungsserien | [9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9245_1127-dividendenaristokraten-usa.md) |
