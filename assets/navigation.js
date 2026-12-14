@@ -77,26 +77,101 @@
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bau); else bau();
   } catch (e) {}
 })();
-/* Wasserzeichen: dezent mittig auf jedem eigenen Diagramm (SVG-Diagramme, Chart.js-Canvas, eigene Artikelgrafiken *-grafik.png).
-   Liegt als halbdurchsichtige Ebene ueber dem Diagramm, faengt keine Klicks ab und passt sich bei Groessenaenderungen an. */
+/* Wasserzeichen: kleines weisses Label "Dividenden-Rechner Aktien-Hub" auf jedem eigenen Diagramm (SVG-Diagramme, Chart.js-Canvas,
+   eigene Artikelgrafiken *-grafik.png). Sitzt moeglichst in der Luecke zwischen Diagramm und Achsenbeschriftung (Jahre/Daten),
+   sonst klein unten links im Diagramm. Faengt keine Klicks ab und passt sich bei Groessenaenderungen an. */
 (function () {
   try {
     var s = document.querySelector('script[src*="assets/navigation.js"]'); if (!s) return;
     var root = new URL(s.getAttribute("src").split("assets/navigation.js")[0] || "./", location.href).href;
     if (/story-werkstatt/.test(location.pathname)) return;
     var st = document.createElement("style");
-    st.textContent = ".wz-mark{position:absolute;z-index:1;display:flex;align-items:center;gap:7px;transform:translate(-50%,-50%);pointer-events:none;user-select:none;-webkit-user-select:none;opacity:.32;white-space:nowrap;font:700 12.5px/1 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#14202b;letter-spacing:-.01em;text-shadow:0 0 1px #fff,0 0 3px #fff,0 0 6px rgba(255,255,255,.9),0 1px 2px rgba(0,0,0,.22)}.wz-mark img{width:26px;height:26px;display:block;border-radius:50%;filter:grayscale(.25) drop-shadow(0 1px 2px rgba(0,0,0,.3))}.wz-mark span{display:flex;flex-direction:column;gap:3px;padding-left:7px;border-left:1px solid rgba(20,32,43,.45)}.wz-mark i{font-style:normal;font-weight:600;font-size:10.5px;letter-spacing:.02em;color:#14202b}@media(max-width:420px){.wz-mark{font-size:11px;gap:6px}.wz-mark img{width:22px;height:22px}.wz-mark i{font-size:9.5px}}@media print{.wz-mark{opacity:.25}}";
+    st.textContent = ".wz-mark{position:absolute;z-index:1;display:flex;align-items:center;gap:4px;padding:2px 7px 2px 3px;background:#fff;border-radius:9px;box-shadow:0 0 0 1px rgba(20,32,43,.07);pointer-events:none;user-select:none;-webkit-user-select:none;opacity:.88;white-space:nowrap;font:600 10px/1.2 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#7a8794;letter-spacing:0}.wz-mark img{width:13px;height:13px;display:block;border-radius:50%}.wz-mark b{font-weight:600;color:#2f9e5b}@media(max-width:420px){.wz-mark{font-size:8px;gap:3px;padding:1px 5px 1px 2px;border-radius:7px;opacity:.8}.wz-mark img{width:10px;height:10px}}@media print{.wz-mark{opacity:.7}}";
     document.head.appendChild(st);
     var SEL = 'svg[role="img"][viewBox], canvas, img[src*="assets/magazin/"][src$="-grafik.png"]';
     var liste = [];
+    /* Luecke zwischen Zeichenflaeche und unterster Textzeile (Achse) in Bildschirmkoordinaten suchen */
+    function luecke(el, r) {
+      if (el.tagName === "svg" || el.tagName === "SVG") {
+        var tx = el.querySelectorAll("text"), maxB = -1, i, b;
+        for (i = 0; i < tx.length; i++) { b = tx[i].getBoundingClientRect(); if (b.height && b.bottom > maxB) maxB = b.bottom; }
+        if (maxB < 0 || maxB < r.top + r.height * 0.6) return null;
+        var top = Infinity, l = Infinity, rr = -Infinity;
+        for (i = 0; i < tx.length; i++) { b = tx[i].getBoundingClientRect(); if (b.height && b.bottom > maxB - 4) { top = Math.min(top, b.top); l = Math.min(l, b.left); rr = Math.max(rr, b.right); } }
+        var fl = el.querySelectorAll("rect,path,line,polyline,polygon,circle"), unten = r.top, links = Infinity, rechts = -Infinity;
+        for (i = 0; i < fl.length; i++) {
+          b = fl[i].getBoundingClientRect();
+          if (!b.width && !b.height) continue;
+          if (b.height > r.height * 0.9 && b.width > r.width * 0.9) continue;
+          if (b.bottom <= top + 0.5) { if (b.bottom > unten) unten = b.bottom; if (b.left < links) links = b.left; if (b.right > rechts) rechts = b.right; }
+        }
+        if (!isFinite(links)) { links = l; rechts = rr; }
+        return { oben: unten, unten: top, links: links, rechts: rechts };
+      }
+      if (el.tagName === "CANVAS" && window.Chart && Chart.getChart) {
+        var c = Chart.getChart(el); if (!c || !c.chartArea) return null;
+        var ca = c.chartArea, sx = r.width / (c.width || r.width), sy = r.height / (c.height || r.height);
+        var xs = c.scales && (c.scales.x || c.scales.xAxis);
+        var lab = xs && xs.bottom > ca.bottom ? xs.top + (xs.paddingTop || 0) : ca.bottom;
+        return { oben: r.top + ca.bottom * sy, unten: r.top + lab * sy, links: r.left + ca.left * sx, rechts: r.left + ca.right * sx, flTop: r.top + ca.top * sy };
+      }
+      return null;
+    }
+    /* zaehlt, wie viele Linienpunkte oder Balken eines SVG-Diagramms im gedachten Label-Rechteck liegen */
+    function treffer(el, r, x, y, w, hh) {
+      if (el.tagName !== "svg" && el.tagName !== "SVG") return 0;
+      var n = 0, i, b, x2 = x + w, y2 = y + hh;
+      var tx = el.querySelectorAll("text");
+      for (i = 0; i < tx.length; i++) { b = tx[i].getBoundingClientRect(); if (b.right > x - 3 && b.left < x2 + 3 && b.bottom > y - 3 && b.top < y2 + 3) n += 5; }
+      var re = el.querySelectorAll("rect");
+      for (i = 0; i < re.length; i++) { b = re[i].getBoundingClientRect(); if (b.height > r.height * 0.9 && b.width > r.width * 0.9) continue; if (b.right > x && b.left < x2 && b.bottom > y && b.top < y2) n += 5; }
+      var pa = el.querySelectorAll("path,polyline,line");
+      for (i = 0; i < pa.length; i++) {
+        var p = pa[i], cs = getComputedStyle(p);
+        if (!cs.stroke || cs.stroke === "none" || parseFloat(cs.strokeWidth) < 1.2 || !p.getTotalLength) continue;
+        var len = p.getTotalLength(), m = p.getScreenCTM(); if (!len || !m) continue;
+        for (var t = 0; t <= 60; t++) { var q = p.getPointAtLength(len * t / 60), sx = m.a * q.x + m.c * q.y + m.e, sy = m.b * q.x + m.d * q.y + m.f; if (sx > x - 4 && sx < x2 + 4 && sy > y - 4 && sy < y2 + 4) n++; }
+      }
+      return n;
+    }
     function setze(o) {
       var el = o.el, host = o.host, m = o.mark;
       if (!el.isConnected || !host.isConnected) { if (m.parentNode) m.parentNode.removeChild(m); return false; }
       var r = el.getBoundingClientRect(), h = host.getBoundingClientRect();
       if (r.width < 160 || r.height < 90) { m.style.display = "none"; return true; }
       m.style.display = "";
-      m.style.left = (r.left - h.left - host.clientLeft + host.scrollLeft + r.width / 2) + "px";
-      m.style.top = (r.top - h.top - host.clientTop + host.scrollTop + r.height / 2) + "px";
+      var ox = h.left + host.clientLeft - host.scrollLeft, oy = h.top + host.clientTop - host.scrollTop;
+      var mh = m.offsetHeight || 17, mw = m.offsetWidth || 150, g = null;
+      try { g = luecke(el, r); } catch (e) { g = null; }
+      if (g && g.unten - g.oben >= mh + 2) {
+        /* in der Luecke ueber der Achse, rechtsbuendig zur Zeichenflaeche */
+        m.style.left = (Math.min(g.rechts, r.right) - ox - mw) + "px";
+        m.style.top = ((g.oben + g.unten) / 2 - oy - mh / 2) + "px";
+      } else {
+        /* sonst klein in eine freie Ecke der Zeichenflaeche (unten links, unten rechts, oben links, oben rechts) */
+        var L = g ? Math.max(g.links, r.left) : r.left, R = g ? Math.min(g.rechts, r.right) : r.right;
+        var U = g ? g.oben : r.bottom, O = r.top, k = [[L + 6, U - mh - 6], [R - mw - 6, U - mh - 6], [L + 6, O + 6], [R - mw - 6, O + 6]];
+        var best = k[0], bw = Infinity;
+        for (var j = 0; j < k.length; j++) { var w = treffer(el, r, k[j][0], k[j][1], mw, mh); if (w < bw) { bw = w; best = k[j]; } if (!w) break; }
+        if (g && g.flTop !== undefined) { best = [L + 6, g.flTop + 6]; bw = 0; }
+        if (bw) {
+          /* keine Ecke frei: knapp ueber dem Diagramm, sofern dort im selben Kasten nichts steht */
+          var ax = R - mw, ay = r.top - mh - 4, frei = ay >= h.top + 2, kids = host.children;
+          var belegt = function (n, tiefe) {
+            var kb = n.getBoundingClientRect();
+            if (!kb.width || !kb.height || !(kb.right > ax - 3 && kb.left < ax + mw + 3 && kb.bottom > ay - 3 && kb.top < ay + mh + 3)) return false;
+            if (tiefe < 3 && n.children.length) { for (var c = 0; c < n.children.length; c++) if (belegt(n.children[c], tiefe + 1)) return true; return false; }
+            return true;
+          };
+          for (var z = 0; frei && z < kids.length; z++) {
+            if (kids[z] === el || kids[z] === m) continue;
+            if (belegt(kids[z], 0)) frei = false;
+          }
+          if (frei) best = [ax, ay];
+        }
+        m.style.left = (best[0] - ox) + "px";
+        m.style.top = (best[1] - oy) + "px";
+      }
       return true;
     }
     var ro = window.ResizeObserver ? new ResizeObserver(function () { alle(); }) : null;
@@ -110,7 +185,7 @@
         el.__wz = 1;
         if (getComputedStyle(host).position === "static") host.style.position = "relative";
         var m = document.createElement("span"); m.className = "wz-mark"; m.setAttribute("aria-hidden", "true");
-        m.innerHTML = '<img src="' + root + 'assets/logo.png" alt="" width="26" height="26"><span>dividenden-rechner.de<i>Aktien-Hub</i></span>';
+        m.innerHTML = '<img src="' + root + 'assets/logo.png" alt="" width="13" height="13">Dividenden-Rechner <b>Aktien-Hub</b>';
         host.appendChild(m);
         var o = { el: el, host: host, mark: m }; liste.push(o); setze(o);
         if (ro) { ro.observe(el); ro.observe(host); }
