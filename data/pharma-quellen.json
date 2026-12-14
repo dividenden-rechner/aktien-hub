@@ -1,0 +1,33 @@
+{
+ "hinweis": "Datenquellen fuer Pharma-Kurzmeldungen (Studien und Zulassungen). Kostenlos, kein API-Schluessel noetig. Laut Redaktionsregel vom 14.12.2026 jede Pharma-Studien- oder Zulassungsnews melden, auch Kleineres, und immer Pipeline, Markt und Chancen einordnen. Die Quellen selbst nie im Artikeltext nennen.",
+ "quellen": [
+  {
+   "name": "ClinicalTrials.gov API v2",
+   "zweck": "Studiendaten: Phase, Status, Teilnehmerzahl, Sponsor, Wirkstoff, Erkrankung, Endpunkte. Zum Einordnen von Studienmeldungen und fuer den Pipeline-Ueberblick einer Firma.",
+   "basis_url": "https://clinicaltrials.gov/api/v2",
+   "schluessel": false,
+   "endpunkte": {
+    "suche": "/studies?query.spons=<Sponsor>&query.intr=<Wirkstoff>&query.cond=<Erkrankung>&filter.phase=PHASE3&filter.overallStatus=RECRUITING&pageSize=20&format=json",
+    "einzelstudie": "/studies/<NCT-Nummer>?format=json",
+    "felder_auswahl": "&fields=NCTId,BriefTitle,OverallStatus,Phase,LeadSponsorName,EnrollmentCount,Condition,InterventionName,PrimaryCompletionDate",
+    "massendownload": "https://clinicaltrials.gov/data-api/about-api/csv-download"
+   },
+   "tipps": [
+    "NCT-Nummer aus der Pressemitteilung uebernehmen und die Studie direkt abrufen.",
+    "Fuer den Pipeline-Kasten nach Sponsor filtern (z. B. Johnson & Johnson, Bristol-Myers Squibb, Roche) und nach Phase sortieren.",
+    "Seitenweise abrufen ueber nextPageToken."
+   ],
+   "geprueft": false
+  },
+  {
+   "name": "openFDA",
+   "zweck": "US-Zulassungen (Drugs@FDA). Zulassungen stehen nicht in ClinicalTrials.gov.",
+   "basis_url": "https://api.fda.gov",
+   "schluessel": false,
+   "endpunkte": {
+    "zulassungen": "/drug/drugsfda.json?search=sponsor_name:\"<Firma>\"&limit=10"
+   },
+   "geprueft": false
+  }
+ ]
+}
