@@ -19,11 +19,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (793)
+### Online (796)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 22:30 | Steel Dynamics beruft Paul Edgerley in den Verwaltungsrat | [79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md) |
 | 14.12.2026 22:25 | WM erhöht die Dividende zum 24. Mal in Folge und genehmigt Aktienrückkäufe über 3 Milliarden Dollar | [manuell_2026-12-14/0071_2225-wm-dividende-erhoehung-2027-aktienrueckkauf-3-milliarden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0071_2225-wm-dividende-erhoehung-2027-aktienrueckkauf-3-milliarden.md) |
+| 14.12.2026 22:22 | Equinix platziert 750 Millionen US-Dollar an Schuldverschreibungen | [79738785_2026-12-14/7777_2222-equinix-schuldverschreibungen-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7777_2222-equinix-schuldverschreibungen-dezember-2026.md) |
+| 14.12.2026 22:22 | Air Products legt Vergütung für Finanzchef Hussa fest | [79738785_2026-12-14/7777_2222-air-products-verguetung-finanzchef-hussa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7777_2222-air-products-verguetung-finanzchef-hussa.md) |
 | 14.12.2026 22:20 | Oracle übertrifft die Prognose, doch der freie Cashflow fällt auf minus 24 Milliarden Dollar | [manuell_2026-12-14/0070_2220-oracle-q2-fy27-quartalszahlen-cashflow-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0070_2220-oracle-q2-fy27-quartalszahlen-cashflow-dividende.md) |
 | 14.12.2026 22:18 | Air Products legt Vergütung für neuen Finanzchef Hussa fest | [79738785_2026-12-14/7781_2218-air-products-verguetung-cfo-hussa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7781_2218-air-products-verguetung-cfo-hussa.md) |
 | 14.12.2026 22:13 | Erie Indemnity legt Vergütung für Interim-Chef Brian W. Bolash fest | [79738785_2026-12-14/7786_2213-erie-indemnity-verguetung-interim-ceo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7786_2213-erie-indemnity-verguetung-interim-ceo.md) |
