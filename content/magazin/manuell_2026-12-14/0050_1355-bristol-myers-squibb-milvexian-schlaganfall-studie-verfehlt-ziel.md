@@ -13,6 +13,11 @@ image_alt: "Pipette befüllt Reagenzgefäße in einem Labortablett"
 image_credit: "Foto: Louis Reed auf Unsplash"
 image_source: https://unsplash.com/de/@_louisreed?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/de/@_louisreed?utm_source=dividenden-rechner&utm_medium=referral
+story_chart: assets/magazin/bristol-myers-squibb-milvexian-monat.png
+story_portrait: medien/ceo/bmy.png
+story_portrait_seite: rechts
+story_portrait_schnitt: unten
+story_text: "Milvexian, das Schlaganfall-Mittel von Bristol Myers Squibb und Johnson & Johnson, verfehlt in der Phase-III-Studie das Hauptziel. Die Sicherheit überzeugt, die Wirkung reicht aber nicht für den Nachweis.\nBesonders bitter: Bayer hat in derselben Indikation mit einem Konkurrenzmittel bereits Erfolg gemeldet. Die Hoffnung ruht jetzt auf der Vorhofflimmern-Studie, Ergebnis im ersten Quartal 2027.\nDie Dividende bleibt gedeckt, sie entspricht gut der Hälfte des freien Cashflows. Offen ist, woher das Wachstum nach dem Eliquis-Patentende 2028 kommt."
 ---
 
 !!! kurz "Kurz gesagt"

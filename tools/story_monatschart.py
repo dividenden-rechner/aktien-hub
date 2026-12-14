@@ -24,11 +24,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("sym"); ap.add_argument("out"); ap.add_argument("--name", default="")
     ap.add_argument("--tage", type=int, default=31)
+    ap.add_argument("--extra", default="", help="Zusatzpunkt DATUM:KURS (z. B. 2026-12-14:52.33) fuer den heutigen Stand")
+    ap.add_argument("--note", default="", help="Hinweis unter dem Namen statt der Standardzeile")
     a = ap.parse_args()
     d = json.load(open(f"data/firma-kurse/{a.sym}.json", encoding="utf-8"))
     rows = [(dt.date.fromisoformat(t), float(v)) for t, v in d["kurse"] if v]
     if not rows:
         sys.exit("keine Kurse")
+    if a.extra:
+        ed, ev = a.extra.split(":"); rows.append((dt.date.fromisoformat(ed), float(ev)))
     ende = rows[-1][0]
     start = ende - dt.timedelta(days=a.tage)
     rows = [r for r in rows if r[0] >= start]
@@ -43,7 +47,7 @@ def main():
     fig.text(0.04, 0.84, f"{de(ys[-1])} {cur}", fontsize=58, fontweight="bold", color=TEXT)
     vz = "+" if chg >= 0 else "−"
     fig.text(0.47, 0.855, f"{vz}{de(abs(chg))} % in einem Monat", fontsize=22, fontweight="bold", color=farbe)
-    fig.text(0.04, 0.785, f"Kursdaten (aggregiert), Schlusskurse in Euro · {xs[0].day}. {MON[xs[0].month-1]} bis {ende.day}. {MON[ende.month-1]} {ende.year}",
+    fig.text(0.04, 0.785, a.note or f"Kursdaten (aggregiert), Schlusskurse in Euro · {xs[0].day}. {MON[xs[0].month-1]} bis {ende.day}. {MON[ende.month-1]} {ende.year}",
              fontsize=15, color=GRAU)
     ax = fig.add_axes([0.04, 0.08, 0.84, 0.66])
     lo, hi = min(ys), max(ys); pad = (hi - lo) * 0.15 or hi * 0.02
