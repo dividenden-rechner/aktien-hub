@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "slug": "baker-hughes-ssps-verkauf-expro",
+   "title": "Baker Hughes verkauft Unterwassergeschäft für 3,5 Milliarden US-Dollar an Expro",
+   "sym": "BKR",
+   "date": "2026-12-14T12:36:00+01:00"
+  },
+  {
+   "slug": "aflac-cfo-wechsel-broden-tachikawa",
+   "title": "Aflac ernennt Alan Tachikawa zum neuen Finanzchef",
+   "sym": "AFL",
+   "date": "2026-12-14T12:36:00+01:00"
+  },
+  {
+   "slug": "stanley-black-decker-handelssperre-2026",
+   "title": "Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus",
+   "sym": "SWK",
+   "date": "2026-12-14T12:35:00+01:00"
+  },
+  {
+   "slug": "regency-centers-handelssperre",
+   "title": "Regency Centers informiert über Handelssperre für Führungskräfte",
+   "sym": "REG",
+   "date": "2026-12-14T12:35:00+01:00"
+  },
+  {
+   "slug": "diamondback-energy-kredit-uebernahme",
+   "title": "Diamondback Energy sichert sich 1,5 Milliarden US-Dollar Kredit für Übernahmen",
+   "sym": "FANG",
+   "date": "2026-12-14T12:34:00+01:00"
+  },
+  {
+   "slug": "darden-restaurants-handelssperre-fuehrungskraefte",
+   "title": "Darden Restaurants verhängt Handelssperre für Führungskräfte",
+   "sym": "DRI",
+   "date": "2026-12-14T12:32:00+01:00"
+  },
+  {
    "slug": "totalenergies-yanga-sendji-verkauf-65-prozent",
    "title": "TotalEnergies verkauft 65 Prozent an den Kongo-Feldern Yanga und Sendji",
    "sym": "TTE",

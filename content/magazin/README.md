@@ -17,10 +17,16 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (769)
+### Online (775)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 12:36 | Baker Hughes verkauft Unterwassergeschäft für 3,5 Milliarden US-Dollar an Expro | [79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md) |
+| 14.12.2026 12:36 | Aflac ernennt Alan Tachikawa zum neuen Finanzchef | [79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md) |
+| 14.12.2026 12:35 | Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus | [79738785_2026-12-14/8764_1235-stanley-black-decker-handelssperre-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8764_1235-stanley-black-decker-handelssperre-2026.md) |
+| 14.12.2026 12:35 | Regency Centers informiert über Handelssperre für Führungskräfte | [79738785_2026-12-14/8764_1235-regency-centers-handelssperre.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8764_1235-regency-centers-handelssperre.md) |
+| 14.12.2026 12:34 | Diamondback Energy sichert sich 1,5 Milliarden US-Dollar Kredit für Übernahmen | [79738785_2026-12-14/8765_1234-diamondback-energy-kredit-uebernahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8765_1234-diamondback-energy-kredit-uebernahme.md) |
+| 14.12.2026 12:32 | Darden Restaurants verhängt Handelssperre für Führungskräfte | [79738785_2026-12-14/8767_1232-darden-restaurants-handelssperre-fuehrungskraefte.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8767_1232-darden-restaurants-handelssperre-fuehrungskraefte.md) |
 | 14.12.2026 10:40 | TotalEnergies verkauft 65 Prozent an den Kongo-Feldern Yanga und Sendji | [manuell_2026-12-14/0009_1040-totalenergies-yanga-sendji-verkauf-65-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0009_1040-totalenergies-yanga-sendji-verkauf-65-prozent.md) |
 | 14.12.2026 10:35 | TotalEnergies erhöht Anteil an Casa dos Ventos auf 49 Prozent | [manuell_2026-12-14/0008_1035-totalenergies-casa-dos-ventos-anteil-49-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0008_1035-totalenergies-casa-dos-ventos-anteil-49-prozent.md) |
 | 14.12.2026 10:30 | Luye Pharma: FDA lässt Sechs-Wochen-Dosierung für ERZOFRI zu | [manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0007_1030-luye-pharma-erzofri-fda-sechs-wochen-dosierung.md) |
