@@ -204,3 +204,14 @@
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   } catch (e) {}
 })();
+/* Google AdSense: laedt das AdSense-Skript auf jeder Seite, die es nicht schon im <head> hat (Startseite hat es fest eingebaut). */
+(function () {
+  try {
+    if (/story-werkstatt|intern-|vorschau/.test(location.pathname)) return;
+    if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
+    var g = document.createElement("script");
+    g.async = true; g.crossOrigin = "anonymous";
+    g.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5536616724453008";
+    document.head.appendChild(g);
+  } catch (e) {}
+})();
