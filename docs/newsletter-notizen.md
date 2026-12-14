@@ -63,3 +63,9 @@ Bild: Aufmacher des Artikels (Unsplash-Anfrage läuft).
 3. Target und TJX: Das Zollgeld wiegt bei Target zehnmal so schwer (online, target-tjx-zollrueckerstattung-dividende-vergleich), Bild: Unsplash-Anfrage
 4. Realty Income: Agree Realty im Vergleich (Entwurf, Freigabe nötig)
 5. Ausblick: Wochenvorschau
+
+## Wochenendnotizen 19./20.12.2026: General Mills (Notiz vom 14.12.)
+
+- Zweiter Newsletter-Artikel: General Mills holt Ben Irby als Marketingchef (ab 1.1.2027), Vergleich mit der Marketingoffensive von Kraft Heinz (600, später 700 Mio. $) und Studien zu Werbung in schwachen Zeiten (BCG 2023, Analytic Partners 2022, Kantar). Vorschau, online So 20.12. 01:10.
+- Foto von Divi (Pressebild Business Wire, nur 480 × 320 px): assets/magazin/general-mills-ben-irby-foto.jpg, dauerhaft unter medien/aufmacher/gis/.
+- Nach den Q2-Zahlen am 17.12. Zahlen, Kurs und Rendite nachtragen.
