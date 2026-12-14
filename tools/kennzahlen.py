@@ -900,6 +900,10 @@ def modellwerte(out):
         po = k.get("ffo_ausschuettung") if sek == "Real Estate" and zahl(k.get("ffo_ausschuettung")) else k.get("ausschuettung")
         if sek == "Real Estate" and zahl(k.get("ffo_ausschuettung")):   # REITs: Ausschüttung auf FFO statt auf Gewinn
             k["ausschuettung"] = k["ffo_ausschuettung"]
+            k["ausschuettung_basis"] = "FFO"
+        elif bdc and zahl((k.get("bdc") or {}).get("deckung")) and k["bdc"]["deckung"] > 0:   # BDCs: Ausschuettung auf das Nettoanlageergebnis (NII) statt auf den Gewinn
+            k["ausschuettung"] = r2(10000 / k["bdc"]["deckung"], 0)
+            k["ausschuettung_basis"] = "NII"
         m = []
         eps = kurs / k["kgv"] if zahl(k.get("kgv")) and k["kgv"] > 0 else None       # Gewinn je Aktie in USD
         nav = kurs / k["kbv"] if zahl(k.get("kbv")) and k["kbv"] > 0 else None       # Buchwert je Aktie in USD
