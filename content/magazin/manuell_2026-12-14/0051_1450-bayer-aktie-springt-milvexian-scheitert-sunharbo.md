@@ -8,8 +8,11 @@ logo_symbol: BAYN.DE
 logo_domain: bayer.com
 logo_name: "Bayer"
 logo_file: assets/logos/bayn-de.png
-foto_fokus: "Arzneimittel Tabletten Labor, Pharmaforschung"
-foto_branche: "Pharma"
+image: assets/magazin/unitedhealth-cms-aufmacher.jpg
+image_alt: "Arzt mit Stift und Klemmbrett bei einem Patientengespräch"
+image_credit: "Foto: Vitaly Gariev / Unsplash"
+image_source: "https://unsplash.com/@vitalygariev"
+image_lizenz: Unsplash
 story_chart: assets/magazin/bayer-aktie-milvexian-sunharbo-monat.png
 story_portrait: medien/ceo/bayn-de.png
 story_portrait_seite: rechts
