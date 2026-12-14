@@ -1,7 +1,7 @@
 {
  "quelle": "FRED, Federal Reserve Bank of St. Louis",
  "quelle_url": "https://fred.stlouisfed.org/",
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "reihen": {
   "DFEDTARU": {
    "name": "Fed-Zielspanne, obere Grenze",
@@ -17465,6 +17465,10 @@
     ],
     [
      "2026-12-13",
+     4.25
+    ],
+    [
+     "2026-12-14",
      4.25
     ]
    ]
@@ -34931,6 +34935,10 @@
     ],
     [
      "2026-12-13",
+     4.0
+    ],
+    [
+     "2026-12-14",
      4.0
     ]
    ]
