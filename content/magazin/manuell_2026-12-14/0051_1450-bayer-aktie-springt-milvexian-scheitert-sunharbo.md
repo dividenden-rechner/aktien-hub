@@ -4,6 +4,8 @@ description: "Bayer-Aktie mit dem größten Tagesplus seit einem halben Jahr: Br
 date: 2026-12-14 14:50
 author: "Kilian Treß"
 category: Analyse
+foto_fokus: "pharmacy pills blister pack, medicine tablets"
+foto_branche: "Pharma"
 logo_symbol: BAYN.DE
 logo_domain: bayer.com
 logo_name: "Bayer"
