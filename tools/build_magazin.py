@@ -1072,6 +1072,7 @@ def rubrik_of(cat):
 
 def rubrik_html(posts, pre):
     """Filterleiste: Rubriken, Watchlist und Suchfeld (Firma oder Branche) als Textleiste; die Ergebnisse zeigt ein kleines Skript im Browser."""
+    kurz_n = sum(1 for x in posts if x.get("typ") == "kurz")
     cnt = {}
     for x in posts: cnt[rubrik_of(x["category"])] = cnt.get(rubrik_of(x["category"]), 0) + 1
     names = [n for n, _ in RUBRIKEN if n in cnt] + (["Weitere Meldungen"] if "Weitere Meldungen" in cnt else [])
@@ -1083,6 +1084,7 @@ def rubrik_html(posts, pre):
     h = '<nav class="rubriken" aria-label="Nach Rubrik filtern"><button type="button" class="rb on" data-r="">Alle</button>'
     h += '<button type="button" class="rb" data-r="__rel">Wichtig für Anleger</button>'
     h += '<button type="button" class="rb" data-r="__wl">Watchlist</button>'
+    if kurz_n: h += '<a class="rb rkurz" href="#kurzmeldungen" style="text-decoration:none;display:inline-block">Kurzmeldungen ↓</a>'
     h += "".join('<button type="button" class="rb" data-r="%s">%s</button>' % (esc(n), esc(n)) for n in top)
     h += '<button type="button" class="rb" id="rmore" aria-expanded="false">Sonstige ▾</button>' if sub else ""
     h += ('<span class="rsw"><button type="button" class="rb rlupe" id="rlupe" aria-label="Nach Firma oder Branche suchen" title="Suchen">'
@@ -1215,15 +1217,12 @@ def build_index(posts):
         def kurz_li(x):
             return (f'<li><a href="{x["slug"]}/">{mini_logo(x, pre)}<span class="artx"><span class="kicker">{esc(x["category"])} · {de_dt_kurz(x["dt"])}{rel_html(x)}</span>'
                     f'<strong>{esc(x["title"])}</strong></span></a></li>\n')
-        o += '<h2 class="mag-more-h">Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_posts[:6]) + '</ul>\n'
+        o += '<h2 class="mag-more-h" id="kurzmeldungen" style="scroll-margin-top:80px">Kurzmeldungen</h2>\n<ul class="mag-archiv mag-kurz">\n' + "".join(kurz_li(x) for x in kurz_posts[:6]) + '</ul>\n'
         mehr = kurz_posts[6:24]
         if mehr:
             o += ('<details class="mag-kurz-mehr"><summary>Weitere Kurzmeldungen</summary>\n<ul class="mag-archiv mag-kurz">\n'
                   + "".join(kurz_li(x) for x in mehr) + '</ul></details>\n')
     o += '</div>\n'
-    o += ('<section class="ek-embed" aria-label="Unternehmensmeldungen"><h2 class="mag-more-h">Unternehmensmeldungen</h2>\n'
-          '<p class="meta">Aktuelle Meldungen und Investorenberichte aus den Investor-Relations-Feeds. <a href="../unternehmensmeldungen/">Seite einzeln öffnen</a></p>\n'
-          '<iframe src="../unternehmensmeldungen/?embed=1" title="Unternehmensmeldungen" loading="lazy" style="width:100%;height:900px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe></section>\n')
     o += '<p class="meta"><a href="feed.xml">RSS-Feed abonnieren</a></p>\n' + HINT + "\n</main>\n" + footer_html(depth) + "\n</body>\n</html>\n"
     open("news/index.html", "w", encoding="utf-8").write(o)
 
