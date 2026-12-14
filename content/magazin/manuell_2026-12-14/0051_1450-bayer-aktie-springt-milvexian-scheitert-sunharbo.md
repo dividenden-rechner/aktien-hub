@@ -16,7 +16,7 @@ story_portrait_seite: rechts
 story_portrait_schnitt: unten
 story_text: "Bayer springt an die Dax-Spitze. Auslöser ist ein Fehlschlag in den USA: Bristol Myers Squibb und Johnson & Johnson scheitern mit ihrem Gerinnungshemmer Milvexian in der großen Schlaganfall-Studie.\nDamit bleibt Bayers Sunharbo das einzige Mittel seiner Klasse zur Vorbeugung erneuter Schlaganfälle. Zugelassen ist es seit Oktober in China und seit November in den USA, Europa und Japan prüfen noch.\nGanz vom Tisch ist die Konkurrenz nicht. Im deutlich größeren Markt für Vorhofflimmern läuft die Milvexian-Studie weiter, Ergebnisse kommen im ersten Quartal 2027."
 image: https://images.unsplash.com/photo-1580281657527-47f249e8f4df?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8cGhhcm1hY3klMjBzaGVsdmVzJTIwbWVkaWNhdGlvbnxlbnwxfDB8fHwxNzk3MjU5NzM2fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: A female pharmacist is selecting a drug from the pharmacy inventory."
+image_alt: "Apothekerin greift nach einem Medikament im Regal"
 image_credit: "Foto: National Cancer Institute auf Unsplash"
 image_source: https://unsplash.com/photos/pharmacist-reaching-for-medication-on-shelf-byGTytEGjBo?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_medium=referral
