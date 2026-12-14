@@ -79,7 +79,7 @@ CTX_SCHEMA = {
     "required": ["einordnung_titel", "einordnung_markdown"],
     "properties": {
         "einordnung_titel": {"type": "STRING", "description": "Kurze, konkrete Zwischenueberschrift (3 bis 8 Woerter), die den Kern der Einordnung benennt; nicht 'Einordnung'"},
-        "einordnung_markdown": {"type": "STRING", "description": "Ein bis zwei Absaetze, zusammen 70 bis 140 Woerter"},
+        "einordnung_markdown": {"type": "STRING", "description": "Ein bis zwei Absaetze, zusammen 70 bis 140 Woerter; bei Studien- und Zulassungsmeldungen bis zu drei Absaetze und 180 Woerter"},
     },
 }
 CTX_PROMPT = """Schreibe die Einordnung zu dieser Kurzmeldung fuer ein deutsches Finanzportal fuer Privatanleger.
@@ -102,7 +102,9 @@ RELEVANT: Dividendenbeschluss oder -aenderung, Quartals- und Jahreszahlen, Progn
 Verkaeufe, Wechsel in der Fuehrung, grosse Auftraege oder Vertraege, wesentliche Rechtsfragen, Kapitalmassnahmen.
 Bei Pharma, Biotech und Medizintechnik ausserdem: Zulassungen und Zulassungsempfehlungen (FDA, EU-Kommission, CHMP, Japan, China),
 Ergebnisse von Phase-2- und Phase-3-Studien (auch Ausfaelle und Rueckschlaege), Studienabbrueche, Rueckrufe, Lizenz- und Kooperationsvertraege.
-Dort NICHT RELEVANT: reine Phase-1-Daten, Einladungen zu Kongressen oder Investorenveranstaltungen, Wiederholung bereits gemeldeter Daten ohne neue Ergebnisse.
+Studienmeldungen sind auch dann relevant, wenn sie fuer sich genommen klein wirken (neue Auswertungen, Langzeitdaten, Phase-1-Ergebnisse,
+Zulassungsantraege, Zulassungen in weiteren Laendern oder Indikationen): sie zeigen, wie die Pipeline vorankommt.
+Dort NICHT RELEVANT: reine Einladungen zu Kongressen oder Investorenveranstaltungen ohne neue Daten.
 Bei Studien und Zulassungen: Wirkstoff und Krankheit verstaendlich auf Deutsch nennen, die wichtigste Studienzahl (z. B. Ansprechrate, Risikosenkung) exakt aus dem Text.
 NICHT RELEVANT: Produktwerbung, Veranstaltungs- und Webinar-Einladungen, Nachhaltigkeits- und Imagemeldungen, Preise und Auszeichnungen,
 Routine (Hauptversammlungs-Einladung, Abstimmungsergebnisse, Satzungsaenderung, kleine Anleiheemissionen), Meldungen ohne Zahlen oder Folgen.
@@ -267,12 +269,6 @@ def mentions_theme(it):
     return any(re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", text) for t in MARKT_THEMEN)
 
 
-def grosse_gesundheit(firmen, ab_mrd=100):
-    """Die wichtigsten Pharma- und Medizinwerte des S&P 500: Sektor Health Care, Boersenwert ab 100 Mrd. Euro."""
-    kz = load_json(os.path.join(ROOT, "data", "kennzahlen.json"), {}).get("werte", {})
-    return {f["sym"] for f in firmen if f.get("sektor") == "Health Care" and ((kz.get(f["sym"]) or {}).get("boersenwert_eur") or 0) >= ab_mrd * 1e9}
-
-
 def feed_candidates(sp_syms, done, gesundheit=()):
     sp_syms = set(sp_syms) | set(ADR.values())
     """Eintraege aus data/news.json fuer Titel, die nicht ueber die SEC laufen (Europa, Asien, ...), dazu Studien- und Zulassungsmeldungen aller Titel."""
@@ -409,14 +405,31 @@ def generate(c, text):
     return out
 
 
-def background(c, text):
+PHARMA_BG = ("Es geht um eine Studien- oder Zulassungsmeldung. Recherchiere dazu gezielt, mit Zahlen und Zeitangaben: "
+             "(1) Pipeline: In welcher Phase steht der Wirkstoff, welche naechsten Schritte und Termine (Daten, Zulassungsantrag, Entscheidung) sind angekuendigt, "
+             "welche weiteren Indikationen laufen, wie wichtig ist der Wirkstoff fuer das Unternehmen (z. B. als Ersatz fuer Umsaetze mit auslaufendem Patentschutz). "
+             "(2) Markt: Krankheit verstaendlich erklaert, Zahl der Patienten, bisherige Standardtherapie, konkurrierende Mittel und Firmen mit deren Stand, "
+             "Marktgroesse oder erwartete Spitzenumsaetze laut Unternehmen oder Analysten (mit Quelle). "
+             "(3) Chancen und Risiken: Was die Daten zeigen und was noch fehlt (Studiendesign, Vergleich mit Konkurrenzdaten, Nebenwirkungen), "
+             "typische Erfolgswahrscheinlichkeit in dieser Phase, offene Fragen zu Preis und Erstattung. ")
+
+
+def background(c, text, pharma=False):
     """Websuche (Gemini) mit Hintergrund zu Peers, Vergangenheit, aktuellen Themen und Finanzlage. Liefert (Text, Quellen)."""
     if os.environ.get("KURZ_MOCK"):
         m = json.load(open(os.environ["KURZ_MOCK"], encoding="utf-8")).get("_hintergrund", "")
         return m, []
     prompt = (f"Recherchiere mit der Websuche knappen Hintergrund zu {c['name']} ({c['sym']}) zu dieser Meldung: {text[:1500]}\n\n"
+              + (PHARMA_BG if pharma else "") +
               "Finde zuerst heraus, was fuer dieses Unternehmen gerade die entscheidenden Themen sind, und liefere dazu Stichpunkte auf Deutsch mit Zahlen und Zeitangaben. Beruecksichtige, soweit sie jetzt wichtig sind: Vergleich mit den konkreten Wettbewerbern und der Branche, Entwicklung der letzten Quartale und Jahre, aktuelle Unternehmensthemen (Strategie, Fuehrungswechsel, Rechtsstreit, Regulierung, Zoelle, Uebernahmen) und Finanzlage (Schulden, Cashflow, Rating, Dividendenhistorie). Die Gewichtung richtet sich nach der aktuellen Lage dieses Unternehmens, nicht nach einem festen Schema. Berichte sachlich und kritisch. Nenne zu jeder Zahl Jahr oder Quartal. Erfinde nichts; was du nicht findest, laesst du weg.")
     return ia.ground(prompt, ia.api_key())
+
+
+CTX_PHARMA = """
+DIES IST EINE STUDIEN- ODER ZULASSUNGSMELDUNG. Die Einordnung beantwortet dann immer drei Fragen, in eigenen Worten und ohne Aufzaehlungszeichen:
+Wo steht der Wirkstoff in der Pipeline und was kommt als Naechstes? Wie gross ist der Markt, wer sind die Konkurrenten und wie schlaegt sich das Mittel im Vergleich?
+Wie stehen die Chancen, und was ist noch offen oder riskant? Bei diesen Meldungen darf die Einordnung bis 180 Woerter lang sein.
+Zahlen zu Markt und Spitzenumsatz nur aus dem HINTERGRUND und mit Quelle im Satz ('laut Unternehmen', 'Analysten erwarten'); Unbelegtes weglassen."""
 
 
 def context_part(c, text, out, bg):
@@ -425,7 +438,8 @@ def context_part(c, text, out, bg):
     if mock:
         d = json.load(open(mock, encoding="utf-8")).get("_einordnung")
         return d
-    prompt = (f"{CTX_PROMPT}\n\nUNTERNEHMEN: {c['name']} ({c['sym']})\n\nKURZMELDUNG (bereits geschrieben):\n{out['body_markdown']}\n\n"
+    pharma = out.get("category") == "Studien & Zulassungen"
+    prompt = (f"{CTX_PROMPT}{CTX_PHARMA if pharma else ''}\n\nUNTERNEHMEN: {c['name']} ({c['sym']})\n\nKURZMELDUNG (bereits geschrieben):\n{out['body_markdown']}\n\n"
               f"PRESSEMITTEILUNG (Auszug):\n{text[:8000]}\n\nHINTERGRUND (per Websuche):\n{bg[:8000] or '(keiner verfuegbar)'}")
     return ia._generate([{"text": prompt}], CTX_SCHEMA, ia.api_key())
 
@@ -800,7 +814,7 @@ def main():
         if not uni:
             ia.fail("data/universe.json fehlt: erst --update-universe ausfuehren.")
         firmen = uni["firmen"]
-        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done, grosse_gesundheit(firmen)) + nsm.candidates(MAX_AGE_H, done, log)
+        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done, {f["sym"] for f in firmen if f.get("sektor") == "Health Care"}) + nsm.candidates(MAX_AGE_H, done, log)
     watch = set(load_json(WATCHLIST, {}).get("tickers", []))
     big = {f["sym"] for f in load_json(os.path.join(ia.ROOT, "data", "feeds.json"), {"feeds": []})["feeds"]}
     if not a.offline and not a.dry and not os.environ.get("KURZ_MOCK"):
@@ -903,7 +917,7 @@ def main():
         ctx = None
         try:
             bud["n"] += 2
-            bg, srcs = background(c, text)
+            bg, srcs = background(c, text, out.get("category") == "Studien & Zulassungen")
             ctx = context_part(c, text, out, bg)
         except SystemExit:
             log("  Einordnung: Modell-Fehler")
