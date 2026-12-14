@@ -17,10 +17,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (775)
+### Online (776)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 13:55 | Bristol Myers Squibb: Schlaganfall-Studie verfehlt das Ziel, die Aktie verliert fast ein Zehntel | [manuell_2026-12-14/0050_1355-bristol-myers-squibb-milvexian-schlaganfall-studie-verfehlt-ziel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0050_1355-bristol-myers-squibb-milvexian-schlaganfall-studie-verfehlt-ziel.md) |
 | 14.12.2026 12:36 | Baker Hughes verkauft Unterwassergeschäft für 3,5 Milliarden US-Dollar an Expro | [79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md) |
 | 14.12.2026 12:36 | Aflac ernennt Alan Tachikawa zum neuen Finanzchef | [79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md) |
 | 14.12.2026 12:35 | Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus | [79738785_2026-12-14/8764_1235-stanley-black-decker-handelssperre-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8764_1235-stanley-black-decker-handelssperre-2026.md) |
