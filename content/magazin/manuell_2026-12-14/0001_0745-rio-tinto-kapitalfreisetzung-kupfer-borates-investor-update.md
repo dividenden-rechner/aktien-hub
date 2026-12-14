@@ -1,6 +1,6 @@
 ---
-title: "Rio Tinto holt zwölf Milliarden Dollar aus dem Bestand und steckt sie ins Kupfer"
-description: "Rio Tinto verkauft die Mehrheit an Borates, verpachtet Silber aus Kennecott und monetarisiert Stromnetze. Was das Geld für Kupfer, Bilanz und Aktionäre bedeutet, was dafür wegfällt und wie sich der Konzern im Vergleich zu BHP, Glencore und Co. schlägt."
+title: "Rio Tinto Aktie: Borates-Verkauf finanziert die Kupfer-Offensive, die Dividende bleibt der Prüfstein"
+description: "Rio Tinto Aktie im Check: Der Konzern verkauft die Mehrheit an Borates, verpachtet Silber aus Kennecott und monetarisiert Stromnetze. Was das für Kupfer, Bilanz und Dividende bedeutet, und wie Rio im Vergleich zu BHP, Glencore, Anglo American, Freeport und Fortescue dasteht."
 date: 2026-12-14 07:45
 author: "Kilian Treß"
 category: Analyse
@@ -8,12 +8,11 @@ logo_symbol: RIO
 logo_domain: riotinto.com
 logo_name: "Rio Tinto"
 logo_file: assets/logos/rio.png
-image: assets/magazin/rio-tinto-kennecott-apex-investition-foto.jpg
-image_alt: "Kupfertagebau Bingham Canyon bei Salt Lake City, Utah, Betriebsstandort der Mine Kennecott"
-image_credit: "Foto: Spencer Musick / Wikimedia Commons, Public Domain"
-image_source: "https://commons.wikimedia.org/wiki/File:Bingham_mine_5-10-03.jpg"
+image: assets/magazin/rio-tinto-hochhaus-perth-foto.jpg
+image_alt: "Rio-Tinto-Hochhaus mit rotem Firmenschriftzug vor blauem Himmel in Perth"
+image_credit: "Foto: Mikolaj Felinski auf Unsplash"
+image_source: "https://unsplash.com/de/@mikolaj_felinski"
 ---
-<!-- PRÜFEN: Aufmacherfoto ist das Kennecott-Foto aus der Kurzmeldung vom 8.12. (Wikimedia Commons, Public Domain), Symbolbild. Neues Foto (z. B. Unsplash, Kupfermine/Bergbau) per Anfrage nachreichen, falls gewünscht. -->
 <!-- PRÜFEN: Alle Angaben zu Kapitalfreisetzung, Verwendung, Produktion, Capex, Gold/Molybdän, Produktivität und Ausschüttungsrahmen stammen aus der Präsentation "Year-end investor update" vom 14.12.2026 (Folien 5, 6, 8, 9, 11 bis 16, 18, 21 bis 23). Borates-Details aus der Pressemitteilung vom 14.12.2026 (Business Wire). -->
 <!-- PRÜFEN: Hub-Daten (Aktien-Hub, Geschäftsjahr 2025, Beträge in US-Dollar): Rio Tinto FCF 4,50 Mrd., Dividenden 6,15 Mrd. (Quote auf FCF 137 %), Rendite 4,7 %, KGV 13,1. Die Dividendensumme enthält möglicherweise Ausschüttungen an Minderheiten. Vergleichswerte BHP, Glencore, Anglo American, Freeport-McMoRan, Fortescue aus derselben Datenbasis. Kursveränderung: Schlusskurse 11.11. bis 11.12.2026 in Euro. -->
 <!-- PRÜFEN: "Rund ein Drittel der Dividendensumme 2025" ist eigene Rechnung: 2 Mrd. / 6,15 Mrd. = 33 %. -->
