@@ -25,7 +25,7 @@ logo_file: assets/logos/orcl.png
 <!-- PRÜFEN: Kursreaktion aus Divis Screenshot (22:08 Uhr): Schluss 98,63 USD (+1,49 %), nachbörslich 102,91 USD (+4,34 %), 16:08 Uhr New York. Der Chart nutzt dafür einen Euro-Wert von 95,20 (eigene Umrechnung: Xetra-Schluss 11.12. 89,90 Euro x 102,91 / 97,18). Nach der Telefonkonferenz (23 Uhr MEZ) bitte Kurs prüfen. -->
 <!-- PRÜFEN: Folie f1 stammt aus den Q1-Folien (10.9.2026, Folie 5), die Q2-Folien lagen nicht vor. Sobald sie da sind, Folie austauschen. -->
 <!-- PRÜFEN: RPO 638 Mrd. USD gegen 664 Mrd. im Vorquartal. Konsens je nach Umfrage 680,9 Mrd. (Bloomberg-Umfeld) bzw. 691,83 Mrd. (StreetAccount laut CNBC). Lücke 46 Mrd. ist eigene Rechnung (664 + 42 − 22 = 684). Vorauszahlungen 11,4 → 0,5 Mrd. aus Presseberichten zur Mitteilung, bitte in der Bilanz prüfen. OpenAI-Anteil (~die Hälfte, S&P), 300-Mrd.-Vertrag und WSJ-Bericht vom 3./4.12. (Jahresumsatz ~50 Mrd., ~20 % unter Ziel, Aktie −9,4 % am 4.12.) aus Presseberichten. Grund für den Rückgang nennt Oracle in der Mitteilung nicht; Telefonkonferenz (23 Uhr MEZ) auswerten und nachtragen. -->
-<!-- PRÜFEN: Eigene Rechnungen: Investitionen im Quartal rund 31 Mrd. USD (operativer Cashflow 6,4 Mrd. minus freier Cashflow −24,4 Mrd.), Dividende je Aktie 2,00 USD geteilt durch bereinigten Gewinn von mehr als 8,10 USD = rund 25 %, Mehrausschüttung durch neue Aktien rund 170 Mio. USD (86,2 Mio. Aktien x 2 USD). -->
+<!-- PRÜFEN: Investitionen 30,8 Mrd. USD gegen Konsens 20,2 Mrd. (höchste Schätzung 24,2 Mrd.), Vorquartal 28,5 Mrd. gegen Konsens 22,3 Mrd., FCF-Erwartung −14,5 Mrd.: aus Presseberichten zu den Zahlen, Konsens bitte gegenprüfen. Eigene Rechnungen: Dividende je Aktie 2,00 USD geteilt durch bereinigten Gewinn von mehr als 8,10 USD = rund 25 %, Mehrausschüttung durch neue Aktien rund 170 Mio. USD (86,2 Mio. Aktien x 2 USD). -->
 <!-- PRÜFEN: Konsens (Umsatz 21,3 Mrd. USD, Gewinn je Aktie 1,89 USD) aus Vorschauen. Kursdaten und Kennzahlen aus dem Aktien-Hub, Stand 11.12.2026. Amazon-Cashflow (−46,9 Mrd. USD) bitte prüfen. -->
 <!-- PRÜFEN: Kein aktuelles CEO-Zitat in der Pressemitteilung, daher keines im Artikel. Foto der Co-CEO Clay Magouyrk aus medien/ceo. -->
 
@@ -34,7 +34,7 @@ logo_file: assets/logos/orcl.png
     **Gewinn je Aktie (bereinigt):** 2,04 USD (+33 % ohne Einmaleffekt im Vorjahr)
 
     1. **Treiber:** Die Cloud wächst um 80 Prozent auf 14,3 Mrd. USD, die Cloud-Infrastruktur um 146 Prozent auf 10,0 Mrd. USD. Software, Hardware und Dienstleistungen schrumpfen leicht.
-    2. **Preis des Wachstums:** Der freie Cashflow liegt im Quartal bei minus 24,4 Mrd. USD. Oracle zieht Rechenzentren vor und hält an 90 bis 95 Mrd. USD Investitionen im Geschäftsjahr fest.
+    2. **Preis des Wachstums:** Die Investitionen liegen mit 30,8 Mrd. USD rund die Hälfte über der Erwartung von etwa 20 Mrd. USD, der freie Cashflow bei minus 24,4 Mrd. USD statt erwarteter minus 14,5 Mrd. Oracle zieht Rechenzentren vor und hält an 90 bis 95 Mrd. USD Investitionen im Geschäftsjahr fest.
     3. **Auftragsbestand:** Mit 638 Mrd. USD liegt er gut 40 Mrd. USD unter der Erwartung und erstmals unter dem Vorquartal. Wer gebremst hat, sagt Oracle nicht.
     4. **Dividende:** 0,50 USD je Aktie, Stichtag 8. Januar, Zahlung am 25. Januar. Gedeckt ist sie vorerst nur durch Kapitalaufnahme, der Cashflow soll ab Ende 2027 positiv werden.
 
@@ -51,7 +51,7 @@ Oracle meldet außerdem die Fertigstellung des Rechenzentrumscampus im texanisch
 
 ## Der Preis: Free Cashflow von minus 24 Milliarden Dollar
 
-Dasselbe Vorziehen erklärt die Kehrseite. Der operative Cashflow liegt bei 6,4 Mrd. USD, der freie Cashflow bei **minus 24,4 Mrd. USD**. Die Investitionen im Quartal betragen damit rund 31 Milliarden Dollar. Für das gesamte Geschäftsjahr bestätigt Oracle 90 bis 95 Mrd. USD Investitionen, netto nach Vorauszahlungen von Kunden und Lieferantenfinanzierung rund 70 Mrd. USD. Für die zweite Jahreshälfte erwartet der Konzern einen freien Cashflow von etwa minus 5 Mrd. USD.
+Dasselbe Vorziehen erklärt die Kehrseite. Die Investitionen im Quartal erreichen mit **30,8 Mrd. USD** einen Rekord. Analysten hatten im Schnitt mit rund 20 Mrd. USD gerechnet, selbst die höchste Schätzung lag bei gut 24 Mrd. USD. Oracle hat also rund die Hälfte mehr ausgegeben als erwartet, nach 28,5 Mrd. USD im Vorquartal, als die Erwartung ebenfalls klar übertroffen worden war. Der operative Cashflow liegt bei 6,4 Mrd. USD, der freie Cashflow damit bei **minus 24,4 Mrd. USD**. Erwartet waren etwa minus 14,5 Mrd. USD. Für das gesamte Geschäftsjahr bestätigt Oracle 90 bis 95 Mrd. USD Investitionen, netto nach Vorauszahlungen von Kunden und Lieferantenfinanzierung rund 70 Mrd. USD. Für die zweite Jahreshälfte erwartet der Konzern einen freien Cashflow von etwa minus 5 Mrd. USD.
 
 Finanziert wird das über den Kapitalmarkt. Im Quartal hat Oracle 10 Mrd. USD in neuen Anleihen und 10 Mrd. USD in neuen Aktien aufgenommen, 86,2 Millionen Aktien zu 116 USD. Damit sieht Oracle die Investitionen bis zum Geschäftsjahr 2030 als finanziert an, ohne die Refinanzierung bestehender Schulden. Hinzu kommen vertraglich zugesagte Entlastungen von rund 110 Mrd. USD: 40 Mrd. USD Kundenvorauszahlungen, 45 Mrd. USD von Kunden gestellte Hardware und 25 Mrd. USD Lieferantenfinanzierung.
 
