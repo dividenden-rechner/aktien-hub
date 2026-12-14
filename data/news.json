@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-13T21:35:29.999556+00:00",
+ "updated": "2026-12-14T14:04:22.396038+00:00",
  "items": [
+  {
+   "sym": "BBVA.MC",
+   "name": "BBVA",
+   "title": "BBVA Provincial Named Bank of the Year 2026 in Venezuela by The Banker",
+   "link": "https://www.bbva.com/en/economy-and-finance/bbva-provincial-named-bank-of-the-year-2026-in-venezuela-by-the-banker/",
+   "date": "2026-12-14T14:51:54+00:00",
+   "text": "The Financial Times Group publication recognized the bank’s financial performance, digital transformation, and efforts to champion productive and sustainable financing in the Venezuelan market.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Executive-Committee-Retirements-and-Appointments/default.aspx",
+   "date": "2026-12-14T13:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Chugai and Frontier Medicines Enter into a License Agreement for Covalent Drug Discovery in Oncology",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261214210000_1314.html",
+   "date": "2026-12-14T12:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Update on Phase 3 LIBREXIA Stroke Trial",
+   "link": "https://news.bms.com/news/details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+   "date": "2026-12-14T11:59:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+   "date": "2026-12-14T11:15:00+00:00",
+   "text": "CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BT-A.L",
+   "name": "BT Group",
+   "title": "Umlaut Connect names EE as the UK's best network for 12th straight year",
+   "link": "https://newsroom.bt.com/umlaut-connect-names-ee-as-the-uks-best-network-for-12th-straight-year/",
+   "date": "2026-12-14T10:15:00+00:00",
+   "text": "By Greg McCall, Chief Security and Networks Officer, BT Group",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAN.MC",
+   "name": "Santander",
+   "title": "Amazon and Santander launch new instalment options for customers in Ireland",
+   "link": "https://www.santander.com/en/press-room/press-releases/2026/12/amazon-and-santander-launch-new-instalment-options-for-customers-in-ireland",
+   "date": "2026-12-14T10:00:00+00:00",
+   "text": "Amazon and Santander launch Openbank Pay instalment options on Amazon.ie, offering three interest-free payments or monthly instalments over 3 to 48 months.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BT-A.L",
+   "name": "BT Group",
+   "title": "BT strengthens cyber resilience by delivering the UK’s first intercity quantum-safe connectivity with Ciena",
+   "link": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena/",
+   "date": "2026-12-14T09:00:00+00:00",
+   "text": "BT future-proofs critical infrastructure against cyber threats with the UK’s first intercity quantum-safe connection over a 510km fibre route between Manchester and Croydon\nThe trial connection protects data in transit against ‘harvest now, decrypt later’ attacks, supporting preparations for the transition to post-quantum cryptography\nThe trial deployment helps support the National Cyber Security Centre’s call for organisations to have a post-quantum cryptography discovery and migration plan in place by 2028\nLONDON – December 14, 2026 – BT today announced the UK’s first intercity quantum-safe connection on its fixed network across the 510 kilometre fibre route between Manchester and Croydon. Using Ciena’s Waveserver high-speed encryption, the technology strengthens BT’s cyber resilience and protection against the long-term threat posed by quantum computers.\nQuantum-safe encryption is designed to protect data against the future threat posed by quantum computers, which could one day crack classical public-key algorithms that are widely used to secure sensitive information today.\nCiena’s Waveserver combines high-speed Layer 1 encryption with the NIST-standardised ML-KEM (FIPS 203) post-quantum cryptography algorithm, strengthening protection for data in transit along the Manchester to Croydon route against future quantum threats.\nThis new deployment is part of BT’s protection options for the ‘harvest now, decrypt later’ threat posed by quantum computers and follows guidelines issued by the UK’s National Cyber Security Centre (NCSC).\nAs investment in AI, cloud services and data centres grows, deploying this technology will underpin stronger encryption across a range of services on BT’s UK fibre network. This includes linking cloud and AI facilities, providing secure low-latency connections for financial services and resilient UK connectivity for public services and critical infrastructure.\nThis work builds on over a decade of research and innovation leadership in quantum-secure communications at BT, including the world’s first commercial trial of a quantum-secured network in London. BT is embedding Post-Quantum Cryptography (PQC) across our products and services, ensuring secure modern connectivity for all our customers.\nBT Business also offers a number of solutions and services to support organisations in their transition to a quantum-safe future. These include assessment of current quantum-readiness, creating tailored PQC migration strategies, quantum-safe connectivity and platforms, and providing ongoing managed services to enable long-term quantum planning.\nPeter Bell, MD, Fixed Networks, BT Group said:\n\"BT is committed to protecting customers and enabling UK-wide cyber-resilience by keeping data-safe while it travels on the UK’s best network. To mitigate the threat of quantum computers in the future, it’s vital to protect data today against the risk of decryption by a bad actor in the future.\n“While cryptographically relevant quantum computers do not yet exist, data is already vulnerable to ‘harvest now, decrypt later’ attacks, where encrypted information is stolen today to be decrypted in the future. That’s why the NCSC is urging UK organisations to act now, with an initial discovery and migration plan to post-quantum cryptography (PQC) in place by 2028. Our demonstration of quantum-secure link layer encryption provides an important tool to help meet that commitment as we enter the quantum era.”\n-ENDS-\nAbout Ciena\nCiena is the global leader in high-speed connectivity. With a focus on optical networking, we deliver an AI advantage built on decades of expertise and innovation shaped by customer co-creation. Our portfolio addresses evolving requirements for AI-ready networks at scale with proven capabilities across systems, interconnects, automation software, and services. For updates on Ciena, follow us on LinkedIn or visit the Ciena website.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Wochenauslick: „Unruhe statt Besinnlichkeit“",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/unruhe-statt-besinnlichkeit",
+   "date": "2026-12-14T08:23:54+00:00",
+   "text": "Die Anspannung bleibt hoch in der letzten vollen Handelswoche in diesem Jahr. Die KI-Story verfängt nicht mehr richtig, dazu kommen die hohen Zinsen. Gute Nachrichten kommen allerdings vom Ölmarkt.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
+   "link": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
+   "date": "2026-12-14T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-Five-Year-Landmark-Survival-Data-for-Breyanzi-in-Second-Line-Large-B-Cell-Lymphoma-and-Highlights-Progress-Across-Its-Next-Generation-CAR-T-Cell-Therapy-Pipeline-at-the-2026-ASH-Annual-Meeting/default.aspx",
+   "date": "2026-12-14T00:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Hyundai Motor to Acquire Majority Stake in Hyundai Motor Argentina, Strengthening Central and South American Presence",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001319",
+   "date": "2026-12-13T23:00:00+00:00",
+   "text": "Acquisition to strengthen Hyundai Motor’s business foundation in Argentina and support long-term growth in Central and South America\nNew ownership structure to enhance market responsiveness, customer support and product offerings, including electrified vehicles\nExpanded presence in Argentina to complement Hyundai Motor’s established regional operations in Brazil",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx",
+   "date": "2026-12-13T22:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
@@ -1347,39 +1464,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Launches-MONARCH-Platform-for-Urology-in-the-U-S--First-Commercial-Cases-Completed/default.aspx",
-   "date": "2026-12-03T13:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "COP31: After Antalya, the Economy Leads",
    "link": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
    "date": "2026-12-03T12:15:00+00:00",
    "text": "Clean energy is advancing for resilience, competitiveness, and security—with or without a political deal.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Auslandsaktien: Die Gewinner abseits der Wall Street",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/auslandsaktien-die-gewinner-abseits-der-wall-street",
-   "date": "2026-12-03T11:41:50+00:00",
-   "text": "Die Turbulenzen im Technologiesektor haben im November weltweit Spuren hinterlassen. Dennoch zählen Taiwan und Südkorea zu den großen Gewinnern des bisherigen Börsenjahres. Noch höhere Kurszuwächse verzeichnen einige Aktienmärkte in Osteuropa.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
-   "link": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
-   "date": "2026-12-03T11:15:00+00:00",
-   "text": "One in three consumers delegate purchase decisions to AI, but 51% of shoppers continue to buy from the same brands year after year.",
    "quelle": "RSS"
   },
   {
@@ -1488,15 +1578,6 @@
    "link": "https://www.hoya.com/en/news/named-to-cdps-a-list-for-climate-change-for-the-first-time/",
    "date": "2026-12-03T01:04:16+00:00",
    "text": "HOYA Corporation has received an “A,” the highest score in CDP’s 2026 climate change assessment, and has been named to the CDP A List for the first time. CDP is a global nonprofit that operates the world’s only independent environmental disclosure system. Its A List recognizes companies leading the way in environmental action and transparency. In 2026, 1,032 companies were named to CDP’s Corporate A List, representing 6% of all companies scored by CDP. The HOYA Group considers climate change a key priority and is taking action to reduce greenhouse gas emissions, increase the use of renewable energy, identify and assess climate-related risks and opportunities, and reduce environmental impacts […]\n投稿 Named to CDP’s A List for Climate Change for the First Time は HOYA Corporation に最初に表示されました。",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-24-month-data-for-INLEXZO-gemcitabine-intravesical-system-in-BCG-unresponsive-papillary-only-high-risk-NMIBC/default.aspx",
-   "date": "2026-12-03T00:09:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2485,15 +2566,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung TV Plus Brings 2026 MAMA AWARDS to K-pop Fans Around the World",
-   "link": "https://news.samsung.com/global/samsung-tv-plus-brings-2026-mama-awards-to-k-pop-fans-around-the-world",
-   "date": "2026-11-19T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "VOW3.DE",
    "name": "Volkswagen",
    "title": "2026 collective bargaining negotiations: Volkswagen AG calls for significant relief in labor costs",
@@ -3441,15 +3513,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Outlines Future Mobility Technology Roadmap at FISITA World Mobility Summit 2026",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001304",
-   "date": "2026-11-04T23:30:00+00:00",
-   "text": "Hyundai Motor Group co-hosts the FISITA World Mobility Summit 2026 in Korea with the International Federation of Automotive Engineering Societies (FISITA)\nGroup leaders present the electrification strategy and approach to AI-based future vehicle development\nGlobal automotive leaders discuss software-defined vehicles, AI, autonomous driving, batteries and energy infrastructure\nGroup exhibits Genesis GV90 and Hyundai TUCSON, along with a battery pack, hydrogen tank and robotics platform",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MSFT",
    "name": "Microsoft",
    "title": "Sonstige Ereignisse",
@@ -3639,6 +3702,17 @@
    "form": "8-K"
   },
   {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926121322/tm2628215d1_8k.htm",
+   "date": "2026-11-02T21:05:38+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
@@ -3711,6 +3785,17 @@
    "date": "2026-10-30T16:45:00+00:00",
    "text": "The subscription prices for AXA’s 2026 employee share offering (Shareplan 2026) have been set today by the Chief Executive Officer.\nThe subscription prices are based on a reference price of Euro 42.31 (the “Reference Price”), which is equal to the arithmetical average of the daily volume-weighted average price (VWAP1) of AXA’s shares over the course of 20 trading days, from October 2, 2026 (inclusive) to October 29, 2026 (inclusive).\nUnder the Classic offer, the subscription price is equal to 80% of the Reference Price, i.e., Euro 33.86.\nUnder the Guarantee Plus offer, the subscription price is equal to 93.95% of the Reference Price, i.e., Euro 39.75.\nFurther information on each of these offers can be found in the press release relating to Shareplan 2026 dated September 9, 2026, and published on axa.com.\nContact\nFor questions relating to Shareplan 2026, the employees may contact their Human Resources Department.\n1.The VWAP (volume-weighted average price) is the average of the prices at which AXA shares are traded on a given trading day, weighted by the number of AXA shares traded at each price. The VWAP calculation is based on trades executed on Compartment A of Euronext Paris (excluding opening and closing prices).",
    "quelle": "RSS"
+  },
+  {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "Quartalszahlen",
+   "link": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20261030.htm",
+   "date": "2026-10-30T11:51:51+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Quartalszahlen",
+   "form": "8-K"
   },
   {
    "sym": "XOM",
@@ -4103,15 +4188,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Presents Results from Phase 1 Breakfree-2 Study of Zolacabtagene Autoleucel (BMS-986353) in Patients with Highly Active Relapsing and Progressive Forms of Multiple Sclerosis at MSToronto 2026",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-Results-from-Phase-1-Breakfree-2-Study-of-Zolacabtagene-Autoleucel-BMS-986353-in-Patients-with-Highly-Active-Relapsing-and-Progressive-Forms-of-Multiple-Sclerosis-at-MSToronto-2026/default.aspx",
-   "date": "2026-10-23T14:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "WMT",
    "name": "Walmart",
    "title": "Sonstige Ereignisse",
@@ -4121,15 +4197,6 @@
    "quelle": "SEC",
    "kat": "Sonstige Ereignisse",
    "form": "8-K"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Izalontamab Brengitecan (Iza-Bren) Reduced Risk of Disease Progression or Death by 59% versus Chemotherapy in Patients with Advanced HR+/HER2- Breast Cancer in Phase 3 PANKU-Breast01 Study",
-   "link": "https://news.bms.com/news/details/2026/Izalontamab-Brengitecan-Iza-Bren-Reduced-Risk-of-Disease-Progression-or-Death-by-59-versus-Chemotherapy-in-Patients-with-Advanced-HRHER2--Breast-Cancer-in-Phase-3-PANKU-Breast01-Study/default.aspx",
-   "date": "2026-10-23T11:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   },
   {
    "sym": "9433.T",
@@ -4491,6 +4558,17 @@
    "quelle": "RSS"
   },
   {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "Führungswechsel",
+   "link": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926116227/tm2627361d1_8k.htm",
+   "date": "2026-10-15T20:00:53+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Führungswechsel",
+   "form": "8-K"
+  },
+  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Coca-Cola Board of Directors Declares Regular Quarterly Dividend",
@@ -4498,45 +4576,16 @@
    "date": "2026-10-15T18:00:00+00:00",
    "text": "",
    "quelle": "RSS"
-  },
-  {
-   "sym": "TSM",
-   "name": "Taiwan Semiconductor",
-   "title": "Meldung (6-K)",
-   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm",
-   "date": "2026-10-15T10:40:56+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Meldung (6-K)",
-   "form": "6-K"
-  },
-  {
-   "sym": "SY1.DE",
-   "name": "Symrise",
-   "title": "Symrise expands global production platform for sustainable musk fragrance ingredient",
-   "link": "/newsroom/article/symrise-expands-global-production-platform-for-sustainable-musk-fragrance-ingredient/",
-   "date": "2026-10-15T09:00:00+00:00",
-   "text": "– Investment in world-scale capacity expansion in India for Globalide® to strengthen global supply\n– Sustainable macrocyclic musk fragrance ingredient supports customers in developing future-ready fragrance formulations\n– Globalide® strengthens portfolio of differentiated specialties and supports ONE Symrise strategy",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BT-A.L",
-   "name": "BT Group",
-   "title": "BT TV - Simply Brilliant: Making it easier to watch the TV, sports and movies you love",
-   "link": "https://newsroom.bt.com/bt-tv---simply-brilliant-making-it-easier-to-watch-the-tv-sports-and-movies-you-love/",
-   "date": "2026-10-15T08:30:00+00:00",
-   "text": "Matt Hughes, Marketing and Commercial Director, Consumer, BT",
-   "quelle": "RSS"
   }
  ],
  "errors": [
   {
    "sym": "PEP",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "PG",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "LLY",
@@ -4544,23 +4593,19 @@
   },
   {
    "sym": "ABBV",
-   "fehler": "SEC: <urlopen error _ssl.c:994: The handshake operation timed out>"
-  },
-  {
-   "sym": "ABBV",
    "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "PFE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MRK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "O",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "V",
@@ -4568,23 +4613,23 @@
   },
   {
    "sym": "JPM",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "CVX",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MCD",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "HD",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TXN",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AVGO",
@@ -4592,7 +4637,7 @@
   },
   {
    "sym": "CSCO",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MDLZ",
@@ -4604,163 +4649,159 @@
   },
   {
    "sym": "GOOGL",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SIE.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ALV.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MBG.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BMW.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BAS.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MUV2.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DHL.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ADS.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "RWE.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "EOAN.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DBK.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ASML.AS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "MC.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "OR.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TTE.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SAN.PA",
-   "fehler": "HTTP Error 402: Payment Required"
-  },
-  {
-   "sym": "AIR.PA",
-   "fehler": "not well-formed (invalid token): line 1, column 0"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
@@ -4776,15 +4817,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AAL.L",
@@ -4792,7 +4833,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
