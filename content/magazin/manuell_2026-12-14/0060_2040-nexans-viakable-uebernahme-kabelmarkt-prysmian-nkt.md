@@ -1,0 +1,84 @@
+---
+title: "Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt"
+description: "Der französische Kabelkonzern übernimmt Viakable aus Mexiko für 4,4 Milliarden Dollar und finanziert das mit einer Kapitalerhöhung. Wie groß ist der Kabelmarkt, wie stark wächst er, und was zahlt Nexans seinen Aktionären?"
+date: 2026-12-20 01:00
+author: "Kilian Treß"
+category: Analyse
+logo_symbol: NEX.PA
+logo_domain: nexans.com
+logo_name: "Nexans"
+vorschau: ja
+freigabe: 2026-12-20 01:00
+---
+
+<!-- PRÜFEN: Fotoanfrage (Unsplash) wird nach dem Anlegen gestellt, Bild folgt per Workflow. Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
+
+!!! kurz "Kurz gesagt"
+- Nexans übernimmt Viakable aus Mexiko für 4,4 Milliarden Dollar, die größte Übernahme der Firmengeschichte. Die Aktie verlor am Tag der Ankündigung gut ein Fünftel, der vermutlich größte Tagesverlust seiner Geschichte.
+- Die Anleger stören der Preis von rund dem 11-Fachen des operativen Gewinns (EBITDA) und eine Kapitalerhöhung von 2,1 Milliarden Euro. Das entspricht knapp der Hälfte des Börsenwerts nach dem Kursrutsch.
+- Der Kabelmarkt wächst auf Jahre, weil Stromnetze, Windparks und Rechenzentren Kapazität brauchen. Nexans kauft damit Zugang zum größten Wachstumsmarkt, die Dividende ist gedeckt, aber die Bilanz wird enger.
+
+## Ein Rekorddeal mit schwerer Finanzierung
+
+Am 9. Dezember hat Nexans angekündigt, Viakable vom Familienkonzern Xignux zu kaufen. Der Kabelhersteller aus Mexiko wurde 1956 gegründet, hat rund 4.900 Beschäftigte und setzt etwa zwei Drittel seines Umsatzes in den USA um. Für 2026 erwartet Nexans bei Viakable rund 3,4 Milliarden Euro Umsatz und 370 Millionen Euro bereinigtes EBITDA. Der Kaufpreis von 4,4 Milliarden Dollar, umgerechnet 4,1 Milliarden Euro, entspricht dem 11-Fachen dieses EBITDA und nach den geplanten Synergien dem 7,8-Fachen. Die Synergien beziffert der Konzern auf 150 Millionen Euro im Jahr bis 2030, vier Fünftel davon schon 2029.
+
+Mit dem Zukauf steigt der Konzernumsatz 2026 auf gut 12 Milliarden Euro, und Nordamerika wächst von 24 auf 43 Prozent des Geschäfts. Nexans wird damit in den USA zu einem Schwergewicht, nach den Zukäufen von Electro Cables und Republic Wire im vergangenen Jahr. Der Abschluss ist für das zweite Quartal 2027 geplant. Zuvor müssen die Aktionäre auf einer außerordentlichen Hauptversammlung am 28. Januar der Kapitalerhöhung zustimmen. Die Staatsbank Bpifrance, mit gut 5 Prozent beteiligt, hat ihre Unterstützung zugesagt.
+
+Bezahlt wird mit einer Kapitalerhöhung mit Bezugsrecht über rund 2,1 Milliarden Euro und neuen Anleihen über etwa 2 Milliarden Euro. Bis dahin sichert ein Brückenkredit über 4,4 Milliarden Dollar die Zahlung. Die Nettoverschuldung steigt zunächst auf rund das 2,8-Fache des EBITDA und soll binnen drei Jahren nach dem Abschluss auf das 1,5-Fache sinken. <!-- PRÜFEN: Verschuldung: Die Quellen nennen 2,8x (30.6.2026, kombiniert) und Ziel 1,5x in drei Jahren; eine französische Meldung formuliert den Anstieg missverständlich. Börsenwert Nexans 4,6 Mrd. € (Hub, 11.12.); 2,1 Mrd. = rund 45 % ist eigene Rechnung. -->
+
+## Warum die Anleger verkaufen
+
+Der Kurs fiel am 9. Dezember zeitweise um mehr als 23 Prozent und schloss rund 21 Prozent im Minus bei etwa 98 Euro. Es war voraussichtlich der größte Tagesverlust in der Geschichte des Konzerns. Die Kritik der Investoren fällt einheitlich aus. Der Preis gilt als hoch im Vergleich zu den Multiplikatoren, mit denen Nexans selbst an der Börse bewertet wird. Die Kapitalerhöhung verwässert stark, weil sie knapp die Hälfte des heutigen Börsenwerts ausmacht. Und die Bilanz, bisher kaum belastet, wird auf einen Schlag deutlich enger. Das Analysehaus AlphaValue hält den Zukauf für zu groß, um ihn ohne Reibung zu verdauen. Kepler Cheuvreux verweist darauf, dass Nexans bisher nur kleinere Zukäufe gestemmt hat. Hinzu kommt ein technischer Effekt: Vor einer Kapitalerhöhung verkaufen Fonds häufig Aktien und kaufen Bezugsrechte, das drückt zusätzlich.
+
+Es gibt auch die andere Seite. Die Ratingagentur Fitch sieht die Übernahme im Einklang mit der Strategie, sich auf Elektrifizierung zu konzentrieren, und verweist auf günstige Nachfrage in den USA. Die Deutsche Bank hält an ihrer Kaufempfehlung mit einem Kursziel von 168 Euro fest und nennt die Sorgen übertrieben. Sie spielt zwei Szenarien durch: Stimmen die Aktionäre am 28. Januar zu, dürften die strategischen Vorteile in sechs bis zwölf Monaten sichtbarer werden. Lehnen sie ab, fällt die Aktie vorher weiter, die Übernahme platzt, und eine Erleichterungsrallye wäre möglich. Auch Jefferies hatte Nexans im Oktober auf „Kaufen“ hochgestuft, mit einem Kursziel von 158 Euro, damals bei 132 Euro. <!-- PRÜFEN: Einstufungen und Kursziele von Deutscher Bank (11.12.) und Jefferies (12.10.) aus Pressemeldungen. -->
+
+Konzernchef Julien Hueber setzt auf das US-Stromnetz, wo alternde Leitungen auf wachsenden Strombedarf treffen. Rechenzentren machen bei Nexans bisher rund 5 Prozent des Geschäfts aus.
+
+## Wie groß der Kabelmarkt ist und wie stark er wächst
+
+Eine einzige verlässliche Marktgröße gibt es nicht, die Schätzungen hängen stark davon ab, was mitgezählt wird. Als Anker taugt die Netzinvestition: Die Internationale Energieagentur rechnet damit, dass die weltweiten Ausgaben für Stromnetze von rund 400 Milliarden Dollar im Jahr auf etwa 600 Milliarden Dollar bis 2030 steigen. Daraus speist sich die Nachfrage nach Kabeln. Für Hochspannungskabel, den margenstarken Teil, beziffern Marktforscher das Volumen 2025 auf rund 42 Milliarden Dollar und rechnen bis 2030 mit etwa 55 Milliarden Dollar, ein Plus von knapp 6 Prozent im Jahr. Für Seekabel, die Windparks und Länder verbinden, liegen die Schätzungen bei knapp 20 Milliarden Dollar 2025 und gut 33 Milliarden Dollar 2030, gut 11 Prozent Wachstum im Jahr. <!-- PRÜFEN: Marktgrößen stammen von Marktforschern (Hochspannung: 41,7 Mrd. $ 2025 auf 55,3 Mrd. $ 2030, Seekabel: 19,95 Mrd. $ auf 33,75 Mrd. $), Spannen sind groß; keine Unternehmensangaben. -->
+
+Entscheidender als die Marktgröße ist das Angebot. Fabriken für Hochspannungskabel zu bauen dauert vier bis fünf Jahre, die Kapazitäten in Europa sind offenbar bis etwa 2030 ausgebucht, und die Zahl der Spezialschiffe zum Verlegen ist klein. Die Energieagentur hat festgestellt, dass sich Preise und Lieferzeiten für Kabel und Transformatoren binnen vier Jahren fast verdoppelt haben. Wer produzieren kann, bestimmt die Preise.
+
+Das zeigen die Zahlen der Großen. Prysmian aus Italien meldete für das dritte Quartal das beste Quartal seiner Geschichte: 6,4 Milliarden Euro Umsatz, ein bereinigtes EBITDA von 851 Millionen Euro und eine Marge von 16,8 Prozent. Im Übertragungsgeschäft liegt die Marge bei 20 Prozent. Die Prognose für 2026 wurde erneut auf 3,075 bis 3,125 Milliarden Euro EBITDA angehoben. NKT aus Dänemark hat einen Auftragsbestand im Übertragungsgeschäft von 12,4 Milliarden Euro, dazu kommen Rahmenverträge mit dem Netzbetreiber TenneT. Bei Nexans liegt der Auftragsbestand im Übertragungsgeschäft bei 7,8 Milliarden Euro, die Sparte Netze wuchs im dritten Quartal um knapp 15 Prozent, die Sparte Anschlusstechnik um gut 10 Prozent. Nur das Übertragungsgeschäft mit Hochspannungs- und Seekabeln schwächelte mit einem Minus von 4 Prozent.
+
+## Wo Nexans im Vergleich steht
+
+Die Kapitalmarktreaktion macht Nexans zum Außenseiter unter den Kabelwerten. Seit dem 10. November hat die Aktie im Aktien-Hub knapp 20 Prozent verloren, NKT rund 17 Prozent, Prysmian nur gut 2 Prozent.
+
+![Kursvergleich Nexans, Prysmian und NKT seit 10. November](/assets/magazin/nexans-viakable-kabelwerte-kursvergleich.png)
+
+| Unternehmen | Dividendenrendite | Ausschüttung auf FCF | KGV | Umsatzwachstum | Kurs seit 10.11.* |
+|---|---:|---:|---:|---:|---:|
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NEX.PA.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=nexans.com&size=64'">[Nexans](/aktien-hub/nexans/) | 2,8 % | – | 13,1 | +12,9 % | −19,7 % |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/PRY.MI.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=prysmian.com&size=64'">[Prysmian](/aktien-hub/prysmian-s-p-a/) | 0,8 % | 17 % | 41,3 | +10,9 % | −2,2 % |
+| <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/NKT.CO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=nkt.com&size=64'">[NKT](/aktien-hub/nkt/) | – | – | 19,6 | +9,6 % | −16,9 % |
+
+*Kursdaten (aggregiert) des Aktien-Hub, Stand 11. Dezember 2026. Der Aktien-Hub hat eigene Kurse seit dem 10. November 2026. Kennzahlen auf Basis der letzten berichteten Geschäftsjahre (Nexans 2025, Prysmian 2024, NKT 2025). Für Nexans und NKT liegt keine Free-Cashflow-Quote vor, NKT zahlt bisher keine Dividende.*
+
+Mit einem KGV von 13 ist Nexans der günstigste der drei Werte, Prysmian kommt auf 41. Den Abschlag erklärt die Börse nun mit der Finanzierung. NKT fiel zuletzt ebenfalls, bei dem Konzern mit Nettoliquidität gab es allerdings keinen Deal. Daneben spielen Konzerne wie Sumitomo Electric aus Japan oder Southwire aus den USA im Markt mit, für die der Aktien-Hub aktuell keine vergleichbaren Kennzahlen führt. <!-- PRÜFEN: Sumitomo/Furukawa-Kennzahlen im Hub wirken unplausibel (KGV 3), deshalb nicht in der Tabelle. Ursache des NKT-Rückgangs am 11.12. nicht geprüft, im Text nicht erklärt. -->
+
+## Ist die Dividende von Nexans gedeckt?
+
+Nexans zahlt für 2025 eine Dividende von 2,90 Euro je Aktie, das sind bei 103 Euro Kurs rund 2,8 Prozent Rendite. Die Ausschüttung entspricht 37 Prozent des Gewinns. Auch der freie Cashflow reicht: Für 2026 stellt der Konzern 235 bis 325 Millionen Euro in Aussicht, die Dividendensumme liegt bei gut 110 Millionen Euro, also bei weniger als der Hälfte. Der Aktien-Hub zeigt ein Dividendenwachstum von gut 11 Prozent im vergangenen Jahr. <!-- PRÜFEN: Dividendensumme ca. 116 Mio. € aus Hub (125,5 Mio. $ im GJ 2025), Quote zum Mittel der Cashflow-Prognose ca. 41 % ist eigene Rechnung. -->
+
+Die Kapitalerhöhung ändert die Rechnung. Mit rund 45 Prozent mehr Aktien (grob, je nach Bezugspreis) muss dieselbe Dividende je Aktie auf deutlich mehr Papiere verteilt werden, die Gesamtsumme steigt, und der Gewinn je Aktie wird zunächst verdünnt. Nexans stellt dafür einen Anstieg des Gewinns je Aktie ab 2027 in Aussicht und eine Kapitalrendite oberhalb der Kapitalkosten ab 2030. Das Wachstum soll aus Nordamerika kommen, aus den 150 Millionen Euro Synergien und aus der Nachfrage der Netzbetreiber. Ob das reicht, um das 11-Fache des EBITDA zu rechtfertigen, hängt an der Integration. Mit Republic Wire hat Nexans erst im Juni für 680 Millionen Euro eine Firma übernommen, die noch nicht verdaut ist. <!-- PRÜFEN: "rund 45 % mehr Aktien" ist eine grobe Näherung (2,1 Mrd. € Emissionsvolumen / Börsenwert 4,6 Mrd. €); der Bezugspreis steht noch nicht fest. EPS-Aussage (ab 2027 steigend, über 10 % auf Sicht) und ROIC ab 2030 aus Presseberichten zur Ankündigung. -->
+
+## Was Anleger jetzt beobachten
+
+- Die Hauptversammlung am 28. Januar 2027, auf der über die Kapitalerhöhung entschieden wird, und den Bezugspreis der neuen Aktien.
+- Die Zahlen für 2026 im Februar und die Prognose für ein Jahr, in dem Viakable noch nicht dabei ist.
+- Mögliche Handelshürden für Kabel aus Mexiko, da Viakable offenbar einen großen Teil des US-Geschäfts aus Mexiko heraus bedient und das Handelsabkommen USMCA 2026 überprüft wird. <!-- PRÜFEN: Zoll-/USMCA-Risiko ist eine eigene Einordnung, von Nexans nicht angesprochen; Produktionsstandorte von Viakable nicht belegt. -->
+- Das Übertragungsgeschäft, in dem Nexans zuletzt schrumpfte, während Prysmian zweistellig wuchs.
+
+## Quellen
+
+- Nexans, Pressemitteilung zur Übernahme von Viakable (9.12.2026) und Zwischenbericht 9M 2026 (22.10.2026)
+- Prysmian, Pressemitteilung zum dritten Quartal 2026 (29.10.2026)
+- NKT, Zwischenbericht Q1–Q3 2026 (19.11.2026)
+- Meldungen zu Kursreaktion und Analystenkommentaren (Deutsche Bank, Jefferies, Kepler Cheuvreux, AlphaValue, Fitch), 9. bis 12.12.2026
+- Internationale Energieagentur: Berichte zu Netzinvestitionen und Lieferketten
+- Marktstudien zu Hochspannungs- und Seekabeln (2025/2026)
+- Aktien-Hub von dividenden-rechner.de: Kennzahlen und Kursdaten (aggregiert), Stand 11.12.2026
+
+*Dieser Beitrag dient der Information und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr.*
