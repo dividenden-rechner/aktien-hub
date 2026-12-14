@@ -42,6 +42,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .btn{display:inline-block;background:var(--acc);color:#fff;padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px;border:0;cursor:pointer;font-family:inherit}
 .btn:hover{background:var(--accd);color:#fff}
 .btn.alt{background:#fff;color:var(--accd);border:1px solid var(--acc)}
+.btnrow{display:flex;gap:10px;flex-wrap:nowrap}.btnrow .btn{flex:1 1 0;min-width:0;text-align:center;box-sizing:border-box;padding-left:8px;padding-right:8px}@media(max-width:420px){.btnrow .btn{font-size:14.5px}}
 .btn.alt:hover{background:var(--soft);color:var(--accd)}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 details{border:1px solid var(--line);border-radius:12px;padding:0 16px;margin:10px 0;background:#fff}

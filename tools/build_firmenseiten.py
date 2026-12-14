@@ -577,8 +577,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
               + '<li><a href="/dividende/aristokraten/">Dividend Kings und Dividendenaristokraten</a></li><li><a href="../../">Dividendenrechner</a></li></ul></aside>')
     # Firmenansicht: Steckbrief, Bewertung, Diagramme und Meldungen kommen aus derselben Ansicht wie im Aktien-Hub (assets/firma-ansicht.js)
     view = build_firma_ansicht.ansicht_html(sym, stand, 2)
-    div_link = ('<p><a class="btn alt" href="dividende/">Zum Dividendenprofil →</a></p>'
-                if DIVSEITEN and DIVSEITEN[-1][5] == f["sym"] else "")
+    div_link = B.knopfzeile(f["sym"], bool(DIVSEITEN and DIVSEITEN[-1][5] == f["sym"]))
     body = (f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym)}{(" · " + esc(kennung)) if kennung else ""}</p><p class="lead">{lead}</p>'
             f'{view}{div_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
             f'<p class="meta">Quellen: ' + ("Tagesübersicht der Börse Indonesien (IDX), Prüfberichte der Unternehmen (IDX-XBRL), Wechselkurse der EZB. Die Dividende je Aktie ist aus den gezahlten Dividenden und der Aktienzahl geschätzt." if f["sym"].endswith(".JK") else "Börsenkurse deutscher Handelsplätze, Geschäftsberichte der Unternehmen und Behörden (SEC, ESEF, Börsenaufsichten), Wechselkurse der EZB.") + " Alle Werte stehen so in den Daten; fehlende Werte sind weggelassen.</p>")

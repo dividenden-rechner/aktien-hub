@@ -1077,3 +1077,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+_VGL = None
+def knopfzeile(sym, mit_div):
+    """Zwei gleich grosse Buttons auf der Firmenseite: Dividendenprofil und Aktie vergleichen (Link in den Aktien-Vergleich mit der Firma vorbelegt)."""
+    global _VGL
+    import urllib.parse
+    if _VGL is None:
+        try:
+            _VGL = {x["sym"] for x in json.load(open(os.path.join(ROOT, "data", "vergleich-index.json"), encoding="utf-8"))["firmen"]}
+        except Exception:
+            _VGL = set()
+    a = '<a class="btn alt" href="dividende/">Zum Dividendenprofil \u2192</a>' if mit_div else ""
+    b = ('<a class="btn alt" href="../vergleich/?s=%s">Aktie vergleichen \u2192</a>' % urllib.parse.quote(sym, safe=".-")) if sym in _VGL else ""
+    if not (a or b): return ""
+    return '<p class="btnrow">%s%s</p>' % (a, b)
