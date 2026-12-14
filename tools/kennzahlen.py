@@ -845,6 +845,8 @@ def dividenden_korrektur(out):
                 o["ausschuettung"] = r2(dps / eps * 100, 0)
             if ko and ko.get("text"):
                 o["dividende_hinweis"] = ko["text"]
+            if ko and isinstance(ko.get("balken"), dict):   # angekündigte Jahresdividenden als eigene Balken im Diagramm
+                o["dividende_balken"] = {str(j): v for j, v in sorted(ko["balken"].items())}
             if ko:   # Kürzung/Erhöhung: FCF-Ausschüttung auf die aktuelle Dividende, Wachstum aus der Recherche
                 st = o.get("boersenwert_usd") / kurs if zahl(o.get("boersenwert_usd")) else None
                 if st and zahl(o.get("fcf_usd")) and o["fcf_usd"] > 0:
