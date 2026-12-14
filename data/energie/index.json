@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13 09:11 UTC",
+ "stand": "2026-12-14 01:09 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -119,217 +119,217 @@
    "name": "Gasspeicher EU: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 58.0,
-   "vorher": 58.4
+   "stand": "2026-12-12",
+   "letzter": 57.7,
+   "vorher": 58.0
   },
   "gasspeicher-fr": {
    "name": "Gasspeicher Frankreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 55.5,
-   "vorher": 56.0
+   "stand": "2026-12-12",
+   "letzter": 55.0,
+   "vorher": 55.5
   },
   "gasspeicher-it": {
    "name": "Gasspeicher Italien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 76.4,
-   "vorher": 77.0
+   "stand": "2026-12-12",
+   "letzter": 76.0,
+   "vorher": 76.4
   },
   "gasspeicher-es": {
    "name": "Gasspeicher Spanien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 72.7,
-   "vorher": 73.2
+   "stand": "2026-12-12",
+   "letzter": 72.2,
+   "vorher": 72.7
   },
   "gasspeicher-nl": {
    "name": "Gasspeicher Niederlande: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 49.6,
-   "vorher": 50.0
+   "stand": "2026-12-12",
+   "letzter": 49.3,
+   "vorher": 49.6
   },
   "gasspeicher-at": {
    "name": "Gasspeicher Österreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 53.1,
-   "vorher": 53.5
+   "stand": "2026-12-12",
+   "letzter": 52.8,
+   "vorher": 53.1
   },
   "gasspeicher-pl": {
    "name": "Gasspeicher Polen: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 83.9,
-   "vorher": 84.2
+   "stand": "2026-12-12",
+   "letzter": 83.5,
+   "vorher": 83.9
   },
   "gasspeicher-be": {
    "name": "Gasspeicher Belgien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 58.8,
-   "vorher": 59.1
+   "stand": "2026-12-12",
+   "letzter": 58.5,
+   "vorher": 58.8
   },
   "gasspeicher-dk": {
    "name": "Gasspeicher Dänemark: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 74.5,
-   "vorher": 75.3
+   "stand": "2026-12-12",
+   "letzter": 74.1,
+   "vorher": 74.5
   },
   "gasspeicher-de": {
    "name": "Gasspeicher Deutschland: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-11",
-   "letzter": 45.3,
-   "vorher": 45.5
+   "stand": "2026-12-12",
+   "letzter": 45.2,
+   "vorher": 45.3
   },
   "strom-de": {
    "name": "Strompreis Großhandel Deutschland",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 145.52,
-   "vorher": 186.68
+   "stand": "2026-12-14",
+   "letzter": 201.55,
+   "vorher": 146.64
   },
   "strom-fr": {
    "name": "Strompreis Großhandel Frankreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 156.29,
-   "vorher": 188.9
+   "stand": "2026-12-14",
+   "letzter": 191.56,
+   "vorher": 156.99
   },
   "strom-es": {
    "name": "Strompreis Großhandel Spanien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 200.44,
-   "vorher": 202.05
+   "stand": "2026-12-14",
+   "letzter": 214.74,
+   "vorher": 201.26
   },
   "strom-it": {
    "name": "Strompreis Großhandel Italien (Norden)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 209.87,
-   "vorher": 217.06
+   "stand": "2026-12-14",
+   "letzter": 237.35,
+   "vorher": 209.0
   },
   "strom-nl": {
    "name": "Strompreis Großhandel Niederlande",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 154.21,
-   "vorher": 186.75
+   "stand": "2026-12-14",
+   "letzter": 193.21,
+   "vorher": 154.98
   },
   "strom-be": {
    "name": "Strompreis Großhandel Belgien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 153.45,
-   "vorher": 187.33
+   "stand": "2026-12-14",
+   "letzter": 192.1,
+   "vorher": 154.26
   },
   "strom-at": {
    "name": "Strompreis Großhandel Österreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 213.21,
-   "vorher": 209.38
+   "stand": "2026-12-14",
+   "letzter": 261.35,
+   "vorher": 211.68
   },
   "strom-pl": {
    "name": "Strompreis Großhandel Polen",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 225.59,
-   "vorher": 198.67
+   "stand": "2026-12-14",
+   "letzter": 374.86,
+   "vorher": 223.28
   },
   "strom-ch": {
    "name": "Strompreis Großhandel Schweiz",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 205.94,
-   "vorher": 207.59
+   "stand": "2026-12-14",
+   "letzter": 230.58,
+   "vorher": 205.11
   },
   "strom-dk": {
    "name": "Strompreis Großhandel Dänemark (West)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 166.22,
-   "vorher": 187.01
+   "stand": "2026-12-14",
+   "letzter": 202.81,
+   "vorher": 166.62
   },
   "strom-no": {
    "name": "Strompreis Großhandel Norwegen (Süd)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 180.24,
-   "vorher": 191.65
+   "stand": "2026-12-14",
+   "letzter": 201.97,
+   "vorher": 180.29
   },
   "strom-se": {
    "name": "Strompreis Großhandel Schweden (Mitte)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 146.15,
-   "vorher": 125.91
+   "stand": "2026-12-14",
+   "letzter": 234.56,
+   "vorher": 145.92
   },
   "strom-gb": {
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-12",
-   "letzter": 173.11,
-   "vorher": 185.41
+   "stand": "2026-12-13",
+   "letzter": 147.9,
+   "vorher": 173.11
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-12",
-   "letzter": 19.8,
-   "vorher": 28.6
+   "stand": "2026-12-13",
+   "letzter": 26.8,
+   "vorher": 19.8
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-12",
-   "letzter": 1.7,
-   "vorher": 2.3
+   "stand": "2026-12-13",
+   "letzter": 0.6,
+   "vorher": 1.7
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-12",
-   "letzter": 9.9,
-   "vorher": 10.3
+   "stand": "2026-12-13",
+   "letzter": 8.8,
+   "vorher": 9.9
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-12",
-   "letzter": 11.2,
-   "vorher": 11.8
+   "stand": "2026-12-13",
+   "letzter": 9.0,
+   "vorher": 11.2
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
