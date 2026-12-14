@@ -18,6 +18,11 @@ story_portrait: medien/ceo/bayn-de.png
 story_portrait_seite: rechts
 story_portrait_schnitt: unten
 story_text: "Bayer springt an die Dax-Spitze. Auslöser ist ein Fehlschlag in den USA: Bristol Myers Squibb und Johnson & Johnson scheitern mit ihrem Gerinnungshemmer Milvexian in der großen Schlaganfall-Studie.\nDamit bleibt Bayers Sunharbo das einzige Mittel seiner Klasse zur Vorbeugung erneuter Schlaganfälle. Zugelassen ist es seit Oktober in China und seit November in den USA, Europa und Japan prüfen noch.\nGanz vom Tisch ist die Konkurrenz nicht. Im deutlich größeren Markt für Vorhofflimmern läuft die Milvexian-Studie weiter, Ergebnisse kommen im ersten Quartal 2027."
+image: https://images.unsplash.com/photo-1748000970909-845f4aa144d2?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2xlYW5yb29tJTIwcGhhcm1hY2V1dGljYWwlMjBjb252ZXlvciUyMGJlbHR8ZW58MXwwfHx8MTc5NzI1NjAxNXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Production clean room with operators working under controlled conditions, handling materials with full protective equipment and visible manufacturing machinery."
+image_credit: "Foto: TECNIC Bioprocess Solutions auf Unsplash"
+image_source: https://unsplash.com/photos/workers-are-inside-a-clean-room-manufacturing-something-6RyofJC3sUw?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@tecnic?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
 !!! kurz "Kurz gesagt"
