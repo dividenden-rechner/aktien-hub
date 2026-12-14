@@ -564,7 +564,7 @@ async function start(){
   try{IDX=(await (await fetch("../../data/vergleich-index.json?v="+Math.floor(Date.now()/36e5))).json()).firmen}catch(e){setMsg("Die Firmenliste konnte nicht geladen werden.");return}
   try{LOGO=await (await fetch("../../data/firmenfarben.json?v="+Math.floor(Date.now()/36e5))).json()}catch(e){LOGO={}}
   $("jvlist").innerHTML=IDX.map(f=>`<option value="${f.n.replace(/"/g,"&quot;")}"></option>`).join("");
-  FIRMEN=[find("KO")].filter(Boolean);
+  {const s1=(new URLSearchParams(location.search).get("s")||"").toUpperCase();FIRMEN=[IDX.find(f=>String(f.sym).toUpperCase()===s1)||find("KO")].filter(Boolean)}
   KENN=["umsatz","gewinn","dividende_je_aktie"];
   firmenWahl();kennzahlenWahl();
   $("jvIn").addEventListener("change",()=>{const f=find($("jvIn").value);$("jvIn").value="";
