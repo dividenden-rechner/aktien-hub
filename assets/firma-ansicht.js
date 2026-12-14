@@ -56,7 +56,7 @@ function kzTabelle(K){
      ["Dividende je Aktie",K.dividende==null?"–":x(K.dividende,2)+" "+esc(K.waehrung),K.dividende_basis==="ausgesetzt"?"":(K.dividende_basis==="aktuell"?"pro Jahr, aufs Jahr gerechnet":"Geschäftsjahr")+(K.dividende_berechnet?" (nachgerechnet)":"")],
      ["Zahlweise",K.zahlweise?esc(K.zahlweise):"–",K.zahlmonate&&K.zahlmonate.length?"Zahlmonate: "+esc(Array.isArray(K.zahlmonate)?K.zahlmonate.join(", "):String(K.zahlmonate)):"Monate offen"],
      ...(K.dividende_sonder?[["Sonderdividenden (12 Monate)",x(K.dividende_sonder,2)+" "+esc(K.waehrung),`zusätzlich ${pc(K.rendite_sonder,2)} Rendite, in der Dividendenrendite nicht enthalten`]]:[]),
-     ["Ausschüttungsquote",verlust&&K.dividende?'<span class="neg">über Gewinn</span>':pc(K.ausschuettung,0),"Dividende / Gewinn je Aktie"],["Ausschüttung / freier Cashflow",pc(K.fcf_ausschuettung,0)+(K.fcf_ausschuettung>100?"*":""),"Gezahlte Dividenden / freier Cashflow"+(K.fcf_ausschuettung>100?"<br>* Über 100 % deutet oft auf Sondereffekte hin, etwa Zahlungen für zugekaufte Firmen, Steuernachzahlungen oder andere Einmalzahlungen.":"")],
+     ["Ausschüttungsquote"+(K.ausschuettung_basis==="FFO"?" (FFO)":K.ausschuettung_basis==="NII"?" (NII)":""),verlust&&K.dividende&&!K.ausschuettung_basis?'<span class="neg">über Gewinn</span>':pc(K.ausschuettung,0),K.ausschuettung_basis==="FFO"?"Dividende / FFO je Aktie (bei REITs aussagekräftiger als der Gewinn)":K.ausschuettung_basis==="NII"?"Dividende / Nettoanlageergebnis (NII), bei BDCs aussagekräftiger als der Gewinn":"Dividende / Gewinn je Aktie"],["Ausschüttung / freier Cashflow",pc(K.fcf_ausschuettung,0)+(K.fcf_ausschuettung>100?"*":""),"Gezahlte Dividenden / freier Cashflow"+(K.fcf_ausschuettung>100?"<br>* Über 100 % deutet oft auf Sondereffekte hin, etwa Zahlungen für zugekaufte Firmen, Steuernachzahlungen oder andere Einmalzahlungen.":"")],
      ["Dividendenwachstum",`1 Jahr: ${pc(K.div_wachstum_1j)}<br>5 Jahre: ${pc(K.div_wachstum_5j)}<br>10 Jahre: ${pc(K.div_wachstum_10j)}`,"pro Jahr"],
      ["Erhöhungen in Folge",K.dividendenserie==null?"–":K.dividendenserie>=99?"9+ Jahre":K.dividendenserie+" Jahre","innerhalb der letzten zehn Jahre"]]],
    ["Profitabilität",[["Bruttomarge",pc(K.bruttomarge),"Bruttogewinn / Umsatz"],["Operative Marge",pc(K.operative_marge),"Operatives Ergebnis / Umsatz"+(K.ebit_berechnet?" (nachgerechnet)":"")],
@@ -248,7 +248,7 @@ function epsChart(inc,cur,H0){
   return `<div class="card">${kern(epsT,num(D[n-1].v)+" "+esc(cur),D[n-1].v<0?"var(--neg)":"var(--c-gewinn)",g!=null?pcs(g):"")}${s}</svg></div>`;
 }
 /* Zusätzliche SEC-Diagramme (Geschäftsjahre): Ausschüttungsquote, Eigenkapital und Schulden, Rückkäufe */
-function secCharts(SD,cur,eps=""){
+function secCharts(SD,cur,eps="",KZ=null){
   if(!SD)return eps?`<div class="grid sec">${eps}</div>`:"";
   const epsM=Object.fromEntries(SD.inc.filter(x=>x.epsDiluted!=null).map(x=>[x.y,x.epsDiluted]));
   const quoteAlle=SD.dy.filter(x=>x.v!=null&&epsM[x.y]>0).map(x=>({y:x.y,v:x.v/epsM[x.y]*100}));
@@ -260,6 +260,17 @@ function secCharts(SD,cur,eps=""){
   const debt=SD.bs.filter(x=>x.longTermDebt!=null).map(x=>({y:x.y,v:x.longTermDebt}));
   const buy=SD.cf.filter(x=>x.commonStockRepurchased!=null).map(x=>({y:x.y,v:Math.abs(x.commonStockRepurchased)}));
   const q=SD.q?quelleText(SD.q,true):"";
+  /* REITs: Ausschüttung auf FFO (Nettogewinn plus Abschreibungen je Aktie, Näherung), BDCs: auf das Nettoanlageergebnis (NII) je Quartal */
+  let quoteT="Ausschüttungsquote",quoteN=`Dividende je Aktie geteilt durch Gewinn je Aktie (GAAP, unbereinigt), je Geschäftsjahr.${quoteNotiz} Quelle: ${q}`;
+  if(KZ&&KZ.ausschuettung_basis==="FFO"){
+    const ffoJ={};SD.inc.forEach(x=>{if(x.netIncome!=null&&x.depreciationAndAmortization!=null&&x.weightedAverageShsOutDil>0)ffoJ[x.y]=(x.netIncome+x.depreciationAndAmortization)/x.weightedAverageShsOutDil});
+    const qf=SD.dy.filter(x=>x.v!=null&&ffoJ[x.y]>0).map(x=>({y:x.y,v:x.v/ffoJ[x.y]*100}));
+    if(KZ.gj&&KZ.ausschuettung!=null){const l=qf.find(x=>String(x.y)===String(KZ.gj));if(l)l.v=KZ.ausschuettung}
+    if(qf.length){quote.length=0;qf.filter(x=>x.v<=200).forEach(x=>quote.push(x));quoteT="Ausschüttungsquote auf FFO";quoteN=`Dividende je Aktie geteilt durch FFO je Aktie, je Geschäftsjahr. FFO ist hier Nettogewinn plus Abschreibungen (Näherung, AFFO nicht erfasst). Quelle: ${q}`}
+  }else if(KZ&&KZ.ausschuettung_basis==="NII"&&KZ.bdc&&KZ.bdc.verlauf){
+    const qn=KZ.bdc.verlauf.filter(v=>v[2]>0&&v[3]>0).map(v=>{const d=String(v[0]);return{y:"Q"+Math.ceil(+d.slice(5,7)/3)+" "+d.slice(2,4),v:v[3]/v[2]*100}});
+    if(qn.length){quote.length=0;qn.forEach(x=>quote.push(x));quoteT="Ausschüttung auf NII";quoteN="Reguläre Dividende je Aktie geteilt durch das Nettoanlageergebnis (NII) je Aktie, je Quartal. Bei BDCs ist das die passende Basis, weil der Gewinn durch Bewertungsänderungen schwankt."}
+  }
   const letzt=a=>a[a.length-1],vor=a=>a[a.length-2];
   const kopf=(main,sub,col)=>`<div class="kern" style="color:${col}">${main}${sub?`<small>${sub}</small>`:""}</div>`;
   const qL=letzt(quote),qV=vor(quote);
@@ -270,7 +281,7 @@ function secCharts(SD,cur,eps=""){
   const kB=kopf(bL?big(bL.v)+" "+esc(cur):"–",bL&&bV?pcs(bL.v/bV.v-1)+" zum Vorjahr":"","var(--c-cash)");
   return `<div class="grid sec">
    ${eps}
-   ${bars("Ausschüttungsquote",`Dividende je Aktie geteilt durch Gewinn je Aktie (GAAP, unbereinigt), je Geschäftsjahr.${quoteNotiz} Quelle: ${q}`,quote,"var(--c-gold)",v=>num(v,0)+" %",kQ)}
+   ${bars(quoteT,quoteN,quote,"var(--c-gold)",v=>num(v,0)+" %",kQ)}
    ${paarBars("Eigenkapital und langfristige Schulden",`In ${esc(cur)}, je Geschäftsjahr. Quelle: ${q}`,eq,debt,"Eigenkapital","Langfristige Schulden",kE)}
    ${bars("Aktienrückkäufe",`Ausgaben je Geschäftsjahr, in Mrd. ${esc(cur)}. Quelle: ${q}`,buy,"var(--c-cash-l)",v=>num(v/1e9,1),kB)}
   </div>`;
@@ -374,7 +385,7 @@ function steckbrief(sym,p,r,m,inc,cf,KZ,SD){
   const K=KZ||{},k100=v=>v==null?undefined:v/100;
   const f=(o,...ks)=>{for(const k of ks)if(o&&o[k]!=null&&isFinite(o[k]))return +o[k]};
   const pe=f(r,"priceToEarningsRatioTTM","peRatioTTM"),pb=f(r,"priceToBookRatioTTM"),ev=f(m,"evToEBITDATTM")??f(r,"enterpriseValueMultipleTTM");
-  const dyl=f(r,"dividendYieldTTM")??k100(K.rendite),po=f(r,"dividendPayoutRatioTTM")??k100(K.ausschuettung),fy=f(m,"freeCashFlowYieldTTM")??k100(K.fcf_rendite);
+  const dyl=f(r,"dividendYieldTTM")??k100(K.rendite),po=K.ausschuettung_basis?k100(K.ausschuettung):(f(r,"dividendPayoutRatioTTM")??k100(K.ausschuettung)),fy=f(m,"freeCashFlowYieldTTM")??k100(K.fcf_rendite);
   const roic=f(m,"returnOnInvestedCapitalTTM")??k100(K.roic),roe=f(m,"returnOnEquityTTM")??k100(K.roe),om=f(r,"operatingProfitMarginTTM")??k100(K.operative_marge);
   const ic=f(r,"interestCoverageRatioTTM")??K.zinsdeckung??undefined,nd=f(m,"netDebtToEBITDATTM")??K.nettoschulden_ebitda??undefined;
   const fin=/financ|real estate/i.test(p.sector||"");
@@ -401,7 +412,7 @@ function steckbrief(sym,p,r,m,inc,cf,KZ,SD){
     /* Gewinn- und Cashflow-Ausschüttung nebeneinander, mit dem Zeitraum, auf den sie sich beziehen */
     const base=K.cf_basis==="ttm"?"letzte 4 Quartale":K.cf_basis?"Geschäftsjahr "+K.cf_basis:"";
     const cfPo=K.fcf_ausschuettung!=null?K.fcf_ausschuettung:(fy>0?dyl/fy*100:null);
-    dc=["Rendite "+P(dyl),po!=null?"Ausschüttung vom Gewinn "+P(po,0):"Ausschüttung vom Gewinn: noch nicht erfasst",cfPo!=null?"vom freien Cashflow "+num(cfPo,0)+" % ("+base+")":"Cashflow-Ausschüttung: noch nicht erfasst"].join(" · ");
+    dc=["Rendite "+P(dyl),po!=null?"Ausschüttung "+(K.ausschuettung_basis==="FFO"?"vom FFO ":K.ausschuettung_basis==="NII"?"vom NII ":"vom Gewinn ")+P(po,0):"Ausschüttung vom Gewinn: noch nicht erfasst",cfPo!=null?"vom freien Cashflow "+num(cfPo,0)+" % ("+base+")":"Cashflow-Ausschüttung: noch nicht erfasst"].join(" · ");
     if(cov!=null){dg=cov>=1.5?"g":cov>=1?"y":"r";dv=cov>=1.5?"Cashflow deckt Dividende":cov>=1?"Cashflow knapp":"Cashflow reicht nicht"}
     else if(po!=null){/* Kein Free Cashflow: Ersatz ist die Ausschüttungsquote, Richtwert 75 % */
       if(po<=.75){dg="g";dv="Gedeckt*"}else if(po<=.85){dg="y";dv="Hoch*"}else if(po<=1){dg="o";dv="Sehr hoch*"}else{dg="r";dv="Nicht gedeckt*"}
@@ -708,7 +719,7 @@ async function firmaAnsicht(sym,ceo){
   </div>
   ${faStoryMerken(SD,KZ,sym)}
   ${kzTabelle(KZ)}
-  ${secCharts(SD,cur,epsChart(inc,cur))}
+  ${secCharts(SD,cur,epsChart(inc,cur),KZ)}
   <div id="fin"></div>
   <div id="nr"></div>
   <div id="nw"></div>
