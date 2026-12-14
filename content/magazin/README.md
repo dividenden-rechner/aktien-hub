@@ -19,10 +19,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (797)
+### Online (798)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 22:43 | Cencora schließt Transaktion mit EyeSouth Partners für 900 Millionen US-Dollar ab | [79738785_2026-12-14/7756_2243-cencora-transaktion-eyesouth-partners.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7756_2243-cencora-transaktion-eyesouth-partners.md) |
 | 14.12.2026 22:38 | Mettler-Toledo ernennt Roland Rott zum neuen Vorstandsvorsitzenden | [79738785_2026-12-14/7761_2238-mettler-toledo-ceo-wechsel-rott.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7761_2238-mettler-toledo-ceo-wechsel-rott.md) |
 | 14.12.2026 22:30 | Steel Dynamics beruft Paul Edgerley in den Verwaltungsrat | [79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md) |
 | 14.12.2026 22:25 | WM erhöht die Dividende zum 24. Mal in Folge und genehmigt Aktienrückkäufe über 3 Milliarden Dollar | [manuell_2026-12-14/0071_2225-wm-dividende-erhoehung-2027-aktienrueckkauf-3-milliarden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0071_2225-wm-dividende-erhoehung-2027-aktienrueckkauf-3-milliarden.md) |
