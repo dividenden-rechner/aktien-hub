@@ -17,10 +17,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (785)
+### Online (786)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 14.12.2026 17:30 | Roche Aktie: Die erste neue Brustkrebs-Hormontherapie seit über 20 Jahren soll Roches nächstes Milliardenmittel werden | [manuell_2026-12-14/0052_1730-roche-onkologie-investorentag-wilserdly.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0052_1730-roche-onkologie-investorentag-wilserdly.md) |
 | 14.12.2026 16:56 | British American Tobacco: The Capital Group Companies senkt Stimmrechtsanteil | [79738785_2026-12-14/8343_1656-british-american-tobacco-stimmrechte-capital-group.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8343_1656-british-american-tobacco-stimmrechte-capital-group.md) |
 | 14.12.2026 16:41 | CME Group informiert Kunden über Preisänderungen | [79738785_2026-12-14/8358_1641-cme-group-preisanderungen-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8358_1641-cme-group-preisanderungen-dezember-2026.md) |
 | 14.12.2026 16:36 | Regency Centers schränkt Aktienhandel für Führungskräfte nach IT-Vorfall ein | [79738785_2026-12-14/8363_1636-regency-centers-aktienhandel-sperre-it-vorfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8363_1636-regency-centers-aktienhandel-sperre-it-vorfall.md) |
