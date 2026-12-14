@@ -163,7 +163,7 @@ function bars(title,note,data,color="var(--bar)",f=short,kopf=""){
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;
   data.forEach((d,i)=>{
     const x=gap+i*(bw+gap),yy=y(d.v),h=Math.max(1,Math.abs(yy-z)),top=d.v>=0?yy:z;
-    s+=`<rect x="${x}" y="${top}" width="${bw}" height="${h}" rx="2" fill="${d.v<0?"var(--neg)":color}"${d.part?' opacity=".45"':""}><title>${d.y}: ${f(d.v)}</title></rect>`;
+    s+=`<rect x="${x}" y="${top}" width="${bw}" height="${h}" rx="2" fill="${d.v<0?"var(--neg)":d.plan?"#2563eb":color}"${d.part?' opacity=".45"':""}><title>${d.y}: ${f(d.v)}</title></rect>`;
     s+=`<text x="${x+bw/2}" y="${d.v>=0?top-4:top+h+11}" text-anchor="middle">${f(d.v)}</text>`;
     s+=`<text x="${x+bw/2}" y="${H-6}" text-anchor="middle">${String(d.y).slice(-n>8?-2:0)}</text>`;
   });
@@ -697,6 +697,12 @@ async function firmaAnsicht(sym,ceo){
   if(SD&&SD.dy.length&&KZ&&KZ.dividende_basis==="aktuell"&&KZ.dividende>0&&(!KZ.waehrung||KZ.waehrung===SD.cur)){
     const ny=+divs[divs.length-1].y+1;
     if(ny<=+thisY){divs=divs.concat([{y:String(ny),v:KZ.dividende,part:true}]).slice(-10);divNote+="; "+ny+" blass: aktuelle Jahresrate aus dem jüngsten Dividendenbeschluss"}}
+  /* Angekündigte Jahresdividenden (data/dividenden-korrekturen.json, Feld balken): eigene blaue Balken */
+  if(divs.length&&KZ&&KZ.dividende_balken&&(!KZ.waehrung||KZ.waehrung===SD.cur)){
+    const B=Object.entries(KZ.dividende_balken).map(([y,v])=>({y,v,part:false,plan:true})),ab=Math.min(...B.map(b=>+b.y));
+    divs=divs.filter(x=>+x.y<ab).concat(B).slice(-10);
+    divNote=divNote.replace(/; \d{4} blass:[^;]*/,"");divNote+="; blau: bereits angekündigte Jahresdividende ("+B.map(b=>b.y).join(", ")+")";
+  }
   /* Kurs: eigener Schlusskurs in Euro (Deutsche Börse, verzögert) */
   const price=KZ?KZ.kurs_eur:null,chg=KZ?KZ.veraenderung:null;
   if(KZ)p.currency="EUR";

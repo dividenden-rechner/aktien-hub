@@ -12,6 +12,11 @@ logo_symbol: WM
 logo_name: "WM"
 logo_domain: wm.com
 logo_file: assets/logos/wm.png
+image: assets/magazin/wm-dividende-erhoehung-2027-aktienrueckkauf-foto.jpg
+image_alt: "Zwei grüne WM-Müllcontainer vor einem Gebäude"
+image_credit: "Foto: Andi Arbeit"
+image_source: 
+image_artist_url: 
 ---
 WM, der größte Entsorger Nordamerikas, hebt die Dividende zum 24. Mal in Folge an. Der Verwaltungsrat hat für 2027 eine Jahresdividende von 4,13 Dollar je Aktie beschlossen, ein Plus von 9,3 Prozent oder 0,35 Dollar. Die Quartalsdividende steigt von 0,945 auf 1,0325 Dollar. Die erste erhöhte Zahlung ist für März 2027 geplant, jede Dividende bleibt wie üblich vom Beschluss des Verwaltungsrats abhängig.
 
