@@ -11,5 +11,6 @@ quelle_name: "Progentos Therapeutics: Pressemitteilung zur Übernahme durch Roch
 logo_symbol: ROP
 logo_name: "Roche"
 logo_domain: roche.com
+logo_file: assets/logos/rop.png
 ---
 Roche hat das Biotech-Unternehmen Progentos Therapeutics übernommen. Der Kaufpreis liegt bei bis zu 1,45 Milliarden Dollar, inklusive einer bereits geleisteten Vorauszahlung und weiterer Zahlungen bei Erreichen von Entwicklungs-, Zulassungs- und Vermarktungsmeilensteinen. Roche übernimmt die Entwicklung von PRO-1562, einem oral einzunehmenden Wirkstoff, der bei Multipler Sklerose das Myelin – die Schutzhülle der Nervenfasern – neu bilden soll. Der Wirkstoff hat in präklinischen Modellen eine starke Remyelinisierung gezeigt und befindet sich seit Kurzem in einer Phase-1-Studie.

@@ -17,12 +17,16 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (778)
+### Online (782)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 14.12.2026 15:40 | Johnson & Johnson: Tim Schmid geht in den Ruhestand | [79738785_2026-12-14/8459_1540-johnson-and-johnson-tim-schmid-ruhestand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8459_1540-johnson-and-johnson-tim-schmid-ruhestand.md) |
 | 14.12.2026 14:50 | Bayer Aktie springt an die Dax-Spitze: Der Rückschlag der Konkurrenz macht Sunharbo zum Alleinläufer | [manuell_2026-12-14/0051_1450-bayer-aktie-springt-milvexian-scheitert-sunharbo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0051_1450-bayer-aktie-springt-milvexian-scheitert-sunharbo.md) |
+| 14.12.2026 14:35 | FDA prüft wöchentliche HIV-Tablette von Gilead und Merck, EMA auch | [manuell_2026-12-14/0013_1435-gilead-merck-islatravir-lenacapavir-fda-ema-antrag.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0013_1435-gilead-merck-islatravir-lenacapavir-fda-ema-antrag.md) |
+| 14.12.2026 14:30 | FDA lässt Roche-Medikament Gazyva bei systemischem Lupus zu | [manuell_2026-12-14/0012_1430-roche-gazyva-fda-zulassung-systemischer-lupus.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0012_1430-roche-gazyva-fda-zulassung-systemischer-lupus.md) |
+| 14.12.2026 14:25 | Verizon kauft Fidium für 6,5 Milliarden Dollar und Spektrum für 1,5 Milliarden | [manuell_2026-12-14/0011_1425-verizon-fidium-array-spektrum-8-milliarden-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0011_1425-verizon-fidium-array-spektrum-8-milliarden-dollar.md) |
+| 14.12.2026 14:20 | Roche übernimmt Progentos für bis zu 1,5 Milliarden Dollar | [manuell_2026-12-14/0010_1420-roche-progentos-uebernahme-145-milliarden-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0010_1420-roche-progentos-uebernahme-145-milliarden-dollar.md) |
 | 14.12.2026 13:55 | Bristol Myers Squibb: Schlaganfall-Studie verfehlt das Ziel, die Aktie verliert fast ein Zehntel | [manuell_2026-12-14/0050_1355-bristol-myers-squibb-milvexian-schlaganfall-studie-verfehlt-ziel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0050_1355-bristol-myers-squibb-milvexian-schlaganfall-studie-verfehlt-ziel.md) |
 | 14.12.2026 12:36 | Baker Hughes verkauft Unterwassergeschäft für 3,5 Milliarden US-Dollar an Expro | [79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-baker-hughes-ssps-verkauf-expro.md) |
 | 14.12.2026 12:36 | Aflac ernennt Alan Tachikawa zum neuen Finanzchef | [79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/8763_1236-aflac-cfo-wechsel-broden-tachikawa.md) |
