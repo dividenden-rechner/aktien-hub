@@ -9,7 +9,11 @@ logo_domain: nexans.com
 logo_name: "Nexans"
 vorschau: ja
 freigabe: 2026-12-20 01:00
-logo_file: assets/logos/nex-pa.png
+image: https://images.unsplash.com/photo-1775714351784-51e93e4c12a7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8aGlnaCUyMHZvbHRhZ2UlMjBjYWJsZSUyMGRydW18ZW58MXwwfHx8MTc5NzI3Njk1Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Several large spools of black cable on a concrete surface"
+image_credit: "Foto: boris misevic auf Unsplash"
+image_source: https://unsplash.com/photos/several-large-spools-of-black-cable-on-a-concrete-surface-_jVZcb-Aovs?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@borisview?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Fotoanfrage (Unsplash) wird nach dem Anlegen gestellt, Bild folgt per Workflow. Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
 
