@@ -1059,7 +1059,8 @@ def rel_html(x):
 
 RUBRIKEN = [("Quartalszahlen & Berichte", {"Quartalszahlen", "Zahlen", "Jahresbericht", "Halbjahreszahlen"}), ("Dividende", {"Dividende"}),
             ("Fusionen & Übernahmen", {"Übernahme", "Fusion & Übernahme", "Fusion"}), ("Kapitalmaßnahmen", {"Aktienrückkauf", "Kapitalmaßnahme", "Kapitalerhöhung", "Aktiensplit"}),
-            ("Management", {"Management"}), ("Ausblick", {"Ausblick"}), ("Recht & Regulierung", {"Recht & Regulierung"})]
+            ("Management", {"Management"}), ("Ausblick", {"Ausblick"}), ("Recht & Regulierung", {"Recht & Regulierung"}),
+            ("Studien & Zulassungen", {"Studien & Zulassungen"})]
 RUBRIK_OBEN = 3  # so viele Rubriken stehen direkt in der Leiste, der Rest unter "Sonstige"
 
 

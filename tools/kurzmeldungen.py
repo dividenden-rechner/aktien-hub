@@ -40,7 +40,13 @@ ADR = {"NVO": "NOVO-B.CO", "ASML": "ASML.AS", "SAP": "SAP.DE", "SHEL": "SHEL.L",
        "GSK": "GSK.L", "SNY": "SAN.PA", "TTE": "TTE.PA", "DEO": "DGE.L", "BTI": "BATS.L", "RIO": "RIO.L", "BHP": "BHP.AX", "HMC": "7267.T",
        "ING": "INGA.AS", "PHG": "PHIA.AS", "ERIC": "ERIC-B.ST", "NOK": "NOKIA.HE", "STLA": "STLAM.MI", "E": "ENI.MI", "BCS": "BARC.L",
        "LYG": "LLOY.L", "DB": "DBK.DE", "MUFG": "8306.T", "SMFG": "8316.T", "TEF": "TEF.MC", "BBVA": "BBVA.MC", "ABBNY": "ABBN.SW", "VOD": "VOD.L"}
-CATEGORIES = ["Dividende", "Quartalszahlen", "Ausblick", "Aktienrückkauf", "Übernahme", "Management", "Geschäft", "Recht & Regulierung", "Sonstige Meldung"]
+CATEGORIES = ["Dividende", "Quartalszahlen", "Ausblick", "Aktienrückkauf", "Übernahme", "Management", "Geschäft", "Studien & Zulassungen", "Recht & Regulierung", "Sonstige Meldung"]
+# Studien und Zulassungen melden US-Konzerne fast nie per 8-K, nur ueber ihren eigenen Presse-Feed. Diese Feed-Eintraege
+# werden deshalb auch fuer S&P-500- und ADR-Titel genommen (andere Themen kommen dort weiter nur ueber die SEC, sonst doppelt).
+STUDIE_RE = re.compile(r"\b(FDA|EMA|CHMP|European Commission|EU approval|approv\w*|authori[sz]ation|clearance|Phase\s*(2|3|II|III)|"
+                       r"pivotal|trial|study|studies|data|survival|respons\w*|achiev\w*|efficacy|patients|progression|endpoint|topline|label expansion|breakthrough therapy|priority review|"
+                       r"Zulassung|Studie)\b", re.I)
+PHARMA_ADR = {"NOVO-B.CO", "NOVN.SW", "AZN.L", "GSK.L", "SAN.PA"}   # europaeische Pharmawerte mit US-Notierung
 SKIP_ITEMS = {"5.07", "5.03", "9.01", "3.03", "2.04", "5.08"}   # Abstimmungsergebnisse, Satzung, nur Anlagen usw.
 MAX_AGE_H = 40
 SCHEMA = {
@@ -94,6 +100,10 @@ Unten steht eine Pressemitteilung. Entscheide zuerst, ob sie fuer Anleger releva
 
 RELEVANT: Dividendenbeschluss oder -aenderung, Quartals- und Jahreszahlen, Prognoseaenderung, Aktienrueckkauf, Uebernahmen und
 Verkaeufe, Wechsel in der Fuehrung, grosse Auftraege oder Vertraege, wesentliche Rechtsfragen, Kapitalmassnahmen.
+Bei Pharma, Biotech und Medizintechnik ausserdem: Zulassungen und Zulassungsempfehlungen (FDA, EU-Kommission, CHMP, Japan, China),
+Ergebnisse von Phase-2- und Phase-3-Studien (auch Ausfaelle und Rueckschlaege), Studienabbrueche, Rueckrufe, Lizenz- und Kooperationsvertraege.
+Dort NICHT RELEVANT: reine Phase-1-Daten, Einladungen zu Kongressen oder Investorenveranstaltungen, Wiederholung bereits gemeldeter Daten ohne neue Ergebnisse.
+Bei Studien und Zulassungen: Wirkstoff und Krankheit verstaendlich auf Deutsch nennen, die wichtigste Studienzahl (z. B. Ansprechrate, Risikosenkung) exakt aus dem Text.
 NICHT RELEVANT: Produktwerbung, Veranstaltungs- und Webinar-Einladungen, Nachhaltigkeits- und Imagemeldungen, Preise und Auszeichnungen,
 Routine (Hauptversammlungs-Einladung, Abstimmungsergebnisse, Satzungsaenderung, kleine Anleiheemissionen), Meldungen ohne Zahlen oder Folgen.
 
@@ -257,16 +267,18 @@ def mentions_theme(it):
     return any(re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", text) for t in MARKT_THEMEN)
 
 
-def feed_candidates(sp_syms, done):
+def feed_candidates(sp_syms, done, gesundheit=()):
     sp_syms = set(sp_syms) | set(ADR.values())
-    """Eintraege aus data/news.json fuer Titel, die nicht ueber die SEC laufen (Europa, Asien, ...)."""
+    """Eintraege aus data/news.json fuer Titel, die nicht ueber die SEC laufen (Europa, Asien, ...), dazu Studien- und Zulassungsmeldungen aller Titel."""
     d = load_json(NEWS, {"items": []})
     cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_H)
     out = []
     names = None
     for it in d.get("items", []):
         sym = it.get("sym", "")
-        if not sym or sym in sp_syms:
+        if not sym:
+            continue
+        if sym in sp_syms and not ((sym in gesundheit or sym in PHARMA_ADR) and STUDIE_RE.search(it.get("title", ""))):
             continue
         if sym == MARKT_FEED_SYM:
             if names is None:
@@ -782,7 +794,7 @@ def main():
         if not uni:
             ia.fail("data/universe.json fehlt: erst --update-universe ausfuehren.")
         firmen = uni["firmen"]
-        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done) + nsm.candidates(MAX_AGE_H, done, log)
+        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done, {f["sym"] for f in firmen if f.get("sektor") == "Health Care"}) + nsm.candidates(MAX_AGE_H, done, log)
     watch = set(load_json(WATCHLIST, {}).get("tickers", []))
     big = {f["sym"] for f in load_json(os.path.join(ia.ROOT, "data", "feeds.json"), {"feeds": []})["feeds"]}
     if not a.offline and not a.dry and not os.environ.get("KURZ_MOCK"):
