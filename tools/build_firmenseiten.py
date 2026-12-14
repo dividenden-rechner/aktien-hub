@@ -20,6 +20,18 @@ LAND = {"US": "USA", "JP": "Japan", "GB": "Großbritannien", "SE": "Schweden", "
         "IN": "Indien", "BR": "Brasilien", "MX": "Mexiko", "ZA": "Südafrika", "LU": "Luxemburg", "PL": "Polen", "TH": "Thailand", "MY": "Malaysia",
         "ID": "Indonesien", "CL": "Chile", "CO": "Kolumbien", "PE": "Peru", "AR": "Argentinien", "GR": "Griechenland", "NZ": "Neuseeland", "IL": "Israel",
         "BM": "Bermuda", "KY": "Kaimaninseln", "VG": "Britische Jungferninseln", "MH": "Marshallinseln", "GI": "Gibraltar", "CW": "Curaçao", "JE": "Jersey", "GG": "Guernsey"}
+# Laendernamen mit Artikel im Dativ ("aus der Schweiz", "aus den USA"); alle anderen ohne Artikel
+LAND_DATIV = {"USA": "den USA", "Schweiz": "der Schweiz", "Niederlande": "den Niederlanden", "Kaimaninseln": "den Kaimaninseln",
+              "Britische Jungferninseln": "den Britischen Jungferninseln", "Marshallinseln": "den Marshallinseln",
+              "Türkei": "der Türkei", "Slowakei": "der Slowakei", "Philippinen": "den Philippinen",
+              "Vereinigte Arabische Emirate": "den Vereinigten Arabischen Emiraten", "Tschechien": "Tschechien"}
+
+
+def aus_land(n):
+    """'aus der Schweiz', 'aus den USA', 'aus Deutschland'"""
+    return "aus " + LAND_DATIV.get(n, n)
+
+
 SUFFIX = r"\b(inc|incorporated|corp|corporation|ltd|limited|plc|se|ag|sa|nv|co|company|spa|oyj|ab|asa|as|a/s|kgaa|llc|lp|the)\b\.?"
 WAEHR = {"USD": "US-Dollar", "EUR": "Euro", "GBP": "Pfund", "GBp": "Pence", "JPY": "Yen", "SEK": "Schwedische Kronen", "CHF": "Franken", "CAD": "Kanadische Dollar",
          "KRW": "Won", "DKK": "Dänische Kronen", "NOK": "Norwegische Kronen", "AUD": "Australische Dollar", "HKD": "HK-Dollar", "TWD": "Taiwan-Dollar"}
@@ -171,13 +183,13 @@ def peers_fuer(f, alle, nach_sektor, nach_land):
             return mit[:5], "GRUPPE:" + gr["name"]
     mc = f["v"].get("umsatz_usd") or 0
     pool = [g for g in nach_sektor.get((f["sektor"], f["land"]), []) if g is not f] if f["sektor"] else []
-    art = f"{f['sektor']} aus {LAND.get(f['land'], f['land'])}" if pool else ""
+    art = f"{f['sektor']} {aus_land(LAND.get(f['land'], f['land']))}" if pool else ""
     if len(pool) < 3 and f["sektor"]:
         pool = [g for g in nach_sektor.get((f["sektor"], None), []) if g is not f]
         art = f"{f['sektor']} (weltweit)"
     if len(pool) < 3:
         pool = [g for g in nach_land.get(f["land"], []) if g is not f]
-        art = f"ähnlich große Dividendenwerte aus {LAND.get(f['land'], f['land'])}"
+        art = f"ähnlich große Dividendenwerte {aus_land(LAND.get(f['land'], f['land']))}"
     if not pool: return [], ""
     if mc:
         pool = sorted(pool, key=lambda g: abs(math.log((g["v"].get("umsatz_usd") or mc) / mc)))
@@ -490,7 +502,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
         if v.get("ausschuettung"): teile.append(f"Ausschüttungsquote {B.de(v['ausschuettung'], 0)} %")
     desc = ", ".join(teile) + ". Kennzahlen, Vergleich mit ähnlichen Aktien und News."
     kennung = ", ".join(x for x in (f"ISIN {v['isin']}" if v.get("isin") else "", f"WKN {wkn}" if wkn else "") if x)
-    heim = f"aus {land}" if land else ""
+    heim = aus_land(land) if land else ""
     hat_kurs = v.get("kurs_eur") is not None
     lead = (f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". "
             + (f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} € ({esc(v.get('boerse') or 'Börse')}). "
@@ -572,7 +584,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld)
     sk = (f'<a href="/dividende/sektor/{SEKTOR_SLUG[f["sektor"]]}/">{esc(f["sektor"])}</a>' if f["sektor"] in SEKTOR_SLUG else "")
     weiter = (f'<aside class="related"><h2>Weiterlesen</h2><ul><li><a href="/dividende/firmen/">Alle Firmen von A bis Z</a></li>'
-              + (f'<li><a href="/dividende/land/{f["land"].lower()}/">Dividendenaktien aus {esc(land)}</a></li>' if f["land"] in LAND_MIT_SEITE else "")
+              + (f'<li><a href="/dividende/land/{f["land"].lower()}/">Dividendenaktien {esc(aus_land(land))}</a></li>' if f["land"] in LAND_MIT_SEITE else "")
               + (f"<li>Sektor: {sk}</li>" if sk else "")
               + '<li><a href="/dividende/aristokraten/">Dividend Kings und Dividendenaristokraten</a></li><li><a href="../../">Dividendenrechner</a></li></ul></aside>')
     # Firmenansicht: Steckbrief, Bewertung, Diagramme und Meldungen kommen aus derselben Ansicht wie im Aktien-Hub (assets/firma-ansicht.js)
@@ -676,8 +688,8 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
                  f"Dividendenaktien: {s}", f"{len(l)} Firmen aus dem Bereich {esc(s)}.", l, 3, esc(s))
     for c in LAND_MIT_SEITE:
         l = nach_land[c]; n = LAND.get(c, c)
-        schreibe(f"dividende/land/{c.lower()}/", f"Dividendenaktien aus {n}: Rendite und Kennzahlen | Aktien-Hub", f"{len(l)} Dividendenaktien aus {n} mit Rendite, KGV und Ausschüttungsquote.",
-                 f"Dividendenaktien aus {n}", f"{len(l)} Firmen aus {esc(n)}.", l, 3, esc(n))
+        schreibe(f"dividende/land/{c.lower()}/", f"Dividendenaktien {aus_land(n)}: Rendite und Kennzahlen | Aktien-Hub", f"{len(l)} Dividendenaktien {aus_land(n)} mit Rendite, KGV und Ausschüttungsquote.",
+                 f"Dividendenaktien {aus_land(n)}", f"{len(l)} Firmen {esc(aus_land(n))}.", l, 3, esc(n))
     json.dump({"firmen": [{"sym": f["sym"], "name": f["name"], "slug": f["slug"]} for f in firmen]},
               open(os.path.join(ROOT, "data", "firmenseiten.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     import shutil

@@ -46,7 +46,7 @@ def fragen(f, name, profil, dividende_url):
     out = [(f"Was macht {name}?", profil)] if profil else []
     if f.get("land"):
         out.append((f"Woher stammt {name}?",
-                    f"{name} ist im Land {land_name(f['land'])} ansässig bzw. dort registriert." +
+                    f"{name} ist in {land_name(f['land'])} ansässig bzw. dort registriert." +
                     (f" Die Aktie lässt sich über {f['boerse']} handeln." if f.get("boerse") else "")))
     if f.get("umsatz") is not None and f.get("umsatz") > 0:
         out.append((f"Wie hoch ist der Umsatz von {name}?",
