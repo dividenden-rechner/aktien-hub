@@ -9,8 +9,8 @@ logo_domain: nexans.com
 logo_name: "Nexans"
 vorschau: ja
 freigabe: 2026-12-20 01:00
+logo_file: assets/logos/nex-pa.png
 ---
-
 <!-- PRÜFEN: Fotoanfrage (Unsplash) wird nach dem Anlegen gestellt, Bild folgt per Workflow. Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
 
 !!! kurz "Kurz gesagt"
