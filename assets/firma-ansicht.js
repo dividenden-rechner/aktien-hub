@@ -698,7 +698,7 @@ async function firmaAnsicht(sym,ceo){
   </div>
   <div class="kurszeile"><span class="price">${num(price)} ${esc(p.currency||"")}<small class="${sg(chg)}">${chg==null?"":(chg>0?"+":"")+num(chg)+" % heute"}</small></span></div>
   ${steckbrief(sym,p,r,m,inc,cf,KZ,SD)}
-  <p class="dlink"><a class="dbtn" href="dividende/">Dividenden-Profil: Termine, Historie und Rechner <span aria-hidden="true">→</span></a></p>
+  <p class="dlink dbtns"><a class="dbtn" href="dividende/">Dividenden-Profil: Termine, Historie und Rechner <span aria-hidden="true">→</span></a>${SF?`<a class="dbtn dbtn-alt" href="${esc(FA_ROOT+"aktien-hub/vergleich/?s="+encodeURIComponent(sym))}">Aktie vergleichen <span aria-hidden="true">→</span></a>`:""}</p>
   ${pr.length>1?KC.html:""}
   <div class="grid">
    ${bars("Dividende je Aktie",divNote,divs,"var(--c-gold)",v=>v===0?"keine":num(v))}
