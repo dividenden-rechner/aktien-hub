@@ -12,6 +12,12 @@ image: assets/magazin/rio-tinto-hochhaus-perth-foto.jpg
 image_alt: "Rio-Tinto-Hochhaus mit rotem Firmenschriftzug vor blauem Himmel in Perth"
 image_credit: "Foto: Mikolaj Felinski auf Unsplash"
 image_source: "https://unsplash.com/de/@mikolaj_felinski"
+story_image: assets/magazin/rio-tinto-update-2026-folie-12.png
+story_chart: assets/magazin/rio-tinto-update-2026-monat.png
+story_portrait: medien/ceo/rio.png
+story_portrait_seite: rechts
+story_portrait_schnitt: unten
+story_text: "Rio Tinto trennt sich von der Mehrheit an der Borates-Sparte und holt mit zwei weiteren Geschäften insgesamt rund 12 Mrd. Dollar aus dem Bestand. Das Geld soll vor allem in Kupfer fließen und die Bilanz stärken.\nDafür wird es bei Gold, Molybdän und Eisenerz ruhiger. Kupfer soll bis 2030 auf mehr als eine Million Tonnen wachsen und die Lücke schließen.\nFür Dividendenanleger bleibt die Frage, wie lange die hohe Ausschüttung hält. 2025 lag sie über dem freien Cashflow, jetzt soll ein Teil des Erlöses zusätzlich an die Aktionäre gehen."
 ---
 <!-- PRÜFEN: Alle Angaben zu Kapitalfreisetzung, Verwendung, Produktion, Capex, Gold/Molybdän, Produktivität und Ausschüttungsrahmen stammen aus der Präsentation "Year-end investor update" vom 14.12.2026 (Folien 5, 6, 8, 9, 11 bis 16, 18, 21 bis 23). Borates-Details aus der Pressemitteilung vom 14.12.2026 (Business Wire). -->
 <!-- PRÜFEN: Hub-Daten (Aktien-Hub, Geschäftsjahr 2025, Beträge in US-Dollar): Rio Tinto FCF 4,50 Mrd., Dividenden 6,15 Mrd. (Quote auf FCF 137 %), Rendite 4,7 %, KGV 13,1. Die Dividendensumme enthält möglicherweise Ausschüttungen an Minderheiten. Vergleichswerte BHP, Glencore, Anglo American, Freeport-McMoRan, Fortescue aus derselben Datenbasis. Kursveränderung: Schlusskurse 11.11. bis 11.12.2026 in Euro. -->
