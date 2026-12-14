@@ -8,6 +8,11 @@ logo_symbol: BMY
 logo_domain: bms.com
 logo_name: "Bristol Myers Squibb"
 logo_file: assets/logos/bmy.png
+image: https://images.unsplash.com/photo-1758691461973-553db5285280?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8YnJhaW4lMjBNUkklMjBzY2FuJTIwc2NyZWVufGVufDF8MHx8fDE3OTcyNTIzNDh8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Doctor and patient attractive young woman are discussing health looking at mri images on tablet screen in office. Consultation, medicine and devices concept."
+image_credit: "Foto: Vitaly Gariev auf Unsplash"
+image_source: https://unsplash.com/photos/doctor-shows-patient-medical-scan-on-tablet-EXOkTjoKkoU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@silverkblack?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
 <!-- PRÜFEN: Fotoanfrage (Unsplash) ist gestellt, Bild folgt per Workflow. -->
