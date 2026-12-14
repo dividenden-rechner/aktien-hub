@@ -699,9 +699,9 @@ async function firmaAnsicht(sym,ceo){
     if(ny<=+thisY){divs=divs.concat([{y:String(ny),v:KZ.dividende,part:true}]).slice(-10);divNote+="; "+ny+" blass: aktuelle Jahresrate aus dem jüngsten Dividendenbeschluss"}}
   /* Angekündigte Jahresdividenden (data/dividenden-korrekturen.json, Feld balken): eigene blaue Balken */
   if(divs.length&&KZ&&KZ.dividende_balken&&(!KZ.waehrung||KZ.waehrung===SD.cur)){
-    const B=Object.entries(KZ.dividende_balken).map(([y,v])=>({y,v,part:false,plan:true})),ab=Math.min(...B.map(b=>+b.y));
+    const B=Object.entries(KZ.dividende_balken).map(([y,v])=>({y,v,part:+y<=+thisY,plan:+y>+thisY})),ab=Math.min(...B.map(b=>+b.y));
     divs=divs.filter(x=>+x.y<ab).concat(B).slice(-10);
-    divNote=divNote.replace(/; \d{4} blass:[^;]*/,"");divNote+="; blau: bereits angekündigte Jahresdividende ("+B.map(b=>b.y).join(", ")+")";
+    divNote=divNote.replace(/; \d{4} blass:[^;]*/,"");divNote+="; blau: bereits angekündigte Jahresdividende ("+B.filter(b=>b.plan).map(b=>b.y).join(", ")+")";
   }
   /* Kurs: eigener Schlusskurs in Euro (Deutsche Börse, verzögert) */
   const price=KZ?KZ.kurs_eur:null,chg=KZ?KZ.veraenderung:null;
