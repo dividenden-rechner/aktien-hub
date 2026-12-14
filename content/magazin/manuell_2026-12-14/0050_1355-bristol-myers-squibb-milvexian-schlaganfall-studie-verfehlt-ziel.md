@@ -29,7 +29,7 @@ story_text: "Milvexian, das Schlaganfall-Mittel von Bristol Myers Squibb und Joh
 
 Bristol Myers Squibb und Johnson & Johnson teilen mit, dass Milvexian in LIBREXIA Stroke den primären Endpunkt nicht erreicht. Geprüft wurde der Faktor-XIa-Hemmer mit 25 mg zweimal täglich zusätzlich zu einer ein- oder zweifachen Plättchenhemmung, um erneute Schlaganfälle zu verhindern. Die Zahl der Ereignisse sank zwar numerisch, ein statistisch belegter Vorteil blieb aber aus. Die Sicherheit überzeugt: Schwere Blutungen nahmen nicht zu, andere Nebenwirkungen lagen auf Placebo-Niveau. Details sollen auf einem späteren Kongress folgen.
 
-Das macht den Befund bitter. Ein Mittel, das gefahrlos ist, aber nicht wirkt, hat im Markt keinen Platz. Der Gegenspieler Bayer hat in derselben Indikation mit Asundexian rund 26 % weniger ischämische Schlaganfälle gezeigt, bei vergleichbarer Blutungsrate, und strebt die Zulassung an. Bristol und J&J haben damit den Wettlauf in der Schlaganfall-Prävention vorerst verloren. Bereits im November 2025 war die Schwesterstudie LIBREXIA ACS vorzeitig gestoppt worden.
+Das macht den Befund bitter. Ein Mittel, das gefahrlos ist, aber nicht wirkt, hat im Markt keinen Platz. Der Gegenspieler Bayer hat in derselben Indikation mit Asundexian rund 26 % weniger ischämische Schlaganfälle gezeigt, bei vergleichbarer Blutungsrate, und ist damit seit November in den USA zugelassen. Bristol und J&J haben damit den Wettlauf in der Schlaganfall-Prävention vorerst verloren. Bereits im November 2025 war die Schwesterstudie LIBREXIA ACS vorzeitig gestoppt worden.
 
 ## Was von der Milvexian-Hoffnung bleibt
 
