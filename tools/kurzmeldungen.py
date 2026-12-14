@@ -267,6 +267,12 @@ def mentions_theme(it):
     return any(re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", text) for t in MARKT_THEMEN)
 
 
+def grosse_gesundheit(firmen, ab_mrd=100):
+    """Die wichtigsten Pharma- und Medizinwerte des S&P 500: Sektor Health Care, Boersenwert ab 100 Mrd. Euro."""
+    kz = load_json(os.path.join(ROOT, "data", "kennzahlen.json"), {}).get("werte", {})
+    return {f["sym"] for f in firmen if f.get("sektor") == "Health Care" and ((kz.get(f["sym"]) or {}).get("boersenwert_eur") or 0) >= ab_mrd * 1e9}
+
+
 def feed_candidates(sp_syms, done, gesundheit=()):
     sp_syms = set(sp_syms) | set(ADR.values())
     """Eintraege aus data/news.json fuer Titel, die nicht ueber die SEC laufen (Europa, Asien, ...), dazu Studien- und Zulassungsmeldungen aller Titel."""
@@ -794,7 +800,7 @@ def main():
         if not uni:
             ia.fail("data/universe.json fehlt: erst --update-universe ausfuehren.")
         firmen = uni["firmen"]
-        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done, {f["sym"] for f in firmen if f.get("sektor") == "Health Care"}) + nsm.candidates(MAX_AGE_H, done, log)
+        cands = edgar_candidates(firmen, done) + feed_candidates({f["sym"] for f in firmen}, done, grosse_gesundheit(firmen)) + nsm.candidates(MAX_AGE_H, done, log)
     watch = set(load_json(WATCHLIST, {}).get("tickers", []))
     big = {f["sym"] for f in load_json(os.path.join(ia.ROOT, "data", "feeds.json"), {"feeds": []})["feeds"]}
     if not a.offline and not a.dry and not os.environ.get("KURZ_MOCK"):
