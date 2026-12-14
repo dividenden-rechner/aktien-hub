@@ -11,5 +11,6 @@ quelle_name: "Chugai Pharmaceutical und Frontier Medicines: Pressemitteilung zur
 logo_symbol: 4519
 logo_name: "Chugai Pharmaceutical"
 logo_domain: chugai-pharm.co.jp
+logo_file: assets/logos/4519.mono.png
 ---
 Chugai Pharmaceutical und Frontier Medicines haben eine Lizenzvereinbarung für die Wirkstoffsuche in der Onkologie geschlossen. Chugai zahlt 20 Millionen Dollar sofort und bis zu 1,026 Milliarden Dollar an Meilensteinen, dazu eine Umsatzbeteiligung, falls ein Produkt auf den Markt kommt. Im Gegenzug erhält Chugai die weltweiten Exklusivrechte für mehrere Krebs-Ziele. Frontier bringt seine KI-gestützte CovalentAI-Plattform ein und forscht bis zur Identifizierung von Leitstrukturen; Chugai übernimmt Forschung und Entwicklung ab der Leitstrukturoptimierung sowie die Vermarktung. Es ist eine frühe Forschungszusammenarbeit ohne klinische Ergebnisse oder Produktumsatz.
