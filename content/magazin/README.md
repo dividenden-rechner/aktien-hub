@@ -20,10 +20,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (813)
+### Online (815)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 14:29 | Nucor ernennt Stephen D. Laxton zum neuen CEO | [79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md) |
+| 15.12.2026 14:28 | MetLife stellt Datenoffenlegung nach Cyber-Vorfall in US-Portalen fest | [79738784_2026-12-15/8571_1428-metlife-datenoffenlegung-cyber-vorfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8571_1428-metlife-datenoffenlegung-cyber-vorfall.md) |
 | 15.12.2026 14:11 | Kraft Heinz ernennt CEO Steve Cahillane zum Verwaltungsratschef | [79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md) |
 | 15.12.2026 14:07 | Cencora schließt Übernahme bei EyeSouth ab und bestätigt Prognose | [79738784_2026-12-15/8592_1407-cencora-eyesouth-uebernahme-prognose.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8592_1407-cencora-eyesouth-uebernahme-prognose.md) |
 | 15.12.2026 13:31 | Pfizer bestätigt Prognose für 2026 und gibt Ausblick auf 2027 | [79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md) |
