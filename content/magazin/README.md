@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (812)
+### Online (813)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 23:25 | Principal Financial Group verhängt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter | [79738784_2026-12-15/7674_2325-principal-financial-group-handelssperre-planverwalter.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7674_2325-principal-financial-group-handelssperre-planverwalter.md) |
 | 15.12.2026 23:15 | Casey's hebt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter auf | [79738784_2026-12-15/7684_2315-caseys-handelssperre-aufgehoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7684_2315-caseys-handelssperre-aufgehoben.md) |
 | 15.12.2026 23:05 | Allstate stellt Cyberangriffe fest und ergreift Gegenmaßnahmen | [79738784_2026-12-15/7694_2305-allstate-cyberangriffe-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7694_2305-allstate-cyberangriffe-dezember-2026.md) |
 | 15.12.2026 22:38 | Paccar und Dana gründen Gemeinschaftsunternehmen für Achsenfertigung | [79738784_2026-12-15/7761_2238-paccar-dana-gemeinschaftsunternehmen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7761_2238-paccar-dana-gemeinschaftsunternehmen.md) |
