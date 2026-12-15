@@ -76,6 +76,7 @@ def main():
     os.makedirs(TMP)
     for p in liste: aufbereiten(p)
     subprocess.run([sys.executable, "tools/analytics_einbauen.py", TMP], check=False)
+    subprocess.run([sys.executable, "tools/adsense_einbauen.py", TMP], check=False)
     subprocess.run([sys.executable, "tools/social_links.py", TMP], check=False)
     sums = {p: ds.sha(os.path.join(TMP, p)) for p in liste}
     if a.trocken:
