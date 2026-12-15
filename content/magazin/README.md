@@ -20,13 +20,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (804)
+### Online (805)
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 15.12.2026 22:12 | Tyler Technologies legt Handelsplan für Aktienrückkäufe auf | [79738784_2026-12-15/7787_2212-tyler-technologies-aktienrueckkauf-plan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7787_2212-tyler-technologies-aktienrueckkauf-plan.md) |
-| 15.12.2026 22:12 | Realty Income reorganisiert sich in UPREIT-Struktur | [79738784_2026-12-15/7787_2212-realty-income-upreit-reorganisation.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7787_2212-realty-income-upreit-reorganisation.md) |
-| 15.12.2026 22:10 | Lowe's informiert über Handelssperre für Führungskräfte | [79738784_2026-12-15/7789_2210-lowes-handelsruhephase-fuehrungskraefte-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7789_2210-lowes-handelsruhephase-fuehrungskraefte-dezember-2026.md) |
+| 15.12.2026 22:20 | PPL Corporation: Tochtergesellschaft nimmt Kredit über 900 Millionen US-Dollar auf | [79738784_2026-12-15/7779_2220-ppl-kreditvereinbarung-900-millionen-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7779_2220-ppl-kreditvereinbarung-900-millionen-dollar.md) |
+| 15.12.2026 22:18 | Tyler Technologies vereinbart Handelsplan für Aktienrückkauf über 150 Millionen Dollar | [79738784_2026-12-15/7781_2218-tyler-technologies-aktienrueckkauf-10b5-1.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7781_2218-tyler-technologies-aktienrueckkauf-10b5-1.md) |
+| 15.12.2026 22:17 | Realty Income plant Umstrukturierung in UPREIT-Struktur | [79738784_2026-12-15/7782_2217-realty-income-upreit-umstrukturierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7782_2217-realty-income-upreit-umstrukturierung.md) |
+| 15.12.2026 22:16 | Lowe's verhängt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter | [79738784_2026-12-15/7783_2216-lowes-handelssperre-fuehrungskraefte-vorsorgeplan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7783_2216-lowes-handelssperre-fuehrungskraefte-vorsorgeplan.md) |
 | 15.12.2026 18:13 | American Express veröffentlicht Kreditkennzahlen für November 2026 | [79738784_2026-12-15/8186_1813-american-express-kreditkennzahlen-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8186_1813-american-express-kreditkennzahlen-november-2026.md) |
 | 15.12.2026 17:43 | British American Tobacco: Verwaltungsrat Kandy Anand kauft ADRs | [79738784_2026-12-15/8256_1743-british-american-tobacco-aktienkauf-kandy-anand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8256_1743-british-american-tobacco-aktienkauf-kandy-anand.md) |
 | 15.12.2026 14:51 | General Motors beruft Mark Reuss zum Vice Chair und Sterling Anderson zum President | [79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md) |
