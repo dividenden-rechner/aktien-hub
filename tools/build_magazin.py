@@ -1409,6 +1409,7 @@ ENTFERNTE_DUPLIKATE = {
     "adobe-rekordumsatz-geschaeftsjahr-2026": "adobe-q4-2026-ausblick-abo-wachstum",
     "broadcom-quartalszahlen-q4-2026": "broadcom-q4-2026-ki-umsatz-dividende",
     "nvidia-vorstandsverguetung-haltepraemien-2026": "nvidia-10q-huang-gehalt-ermittlungen",
+    "pfizer-ausblick-2027": "pfizer-ausblick-2027-umsatz-patentablauf-dividende",
 }
 
 def write_redirects(posts):
