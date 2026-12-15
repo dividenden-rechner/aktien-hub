@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (815)
+### Online (816)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 14:51 | General Motors beruft Mark Reuss zum Vice Chair und Sterling Anderson zum President | [79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md) |
 | 15.12.2026 14:29 | Nucor ernennt Stephen D. Laxton zum neuen CEO | [79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md) |
 | 15.12.2026 14:28 | MetLife stellt Datenoffenlegung nach Cyber-Vorfall in US-Portalen fest | [79738784_2026-12-15/8571_1428-metlife-datenoffenlegung-cyber-vorfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8571_1428-metlife-datenoffenlegung-cyber-vorfall.md) |
 | 15.12.2026 14:11 | Kraft Heinz ernennt CEO Steve Cahillane zum Verwaltungsratschef | [79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md) |
