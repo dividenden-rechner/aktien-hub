@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 23:20 UTC",
+ "updated": "2026-12-15 16:13 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -37,7 +37,7 @@
    "fiscal": "2026-09-30",
    "cur": "USD",
    "zeit": "vor",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15"
   },
   {
    "sym": "TECH",
@@ -285,7 +285,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-17",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15"
   },
   {
    "sym": "DIS",
@@ -1086,7 +1086,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-11-24",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15"
   },
   {
    "sym": "DELL",
@@ -1241,7 +1241,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-01",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15"
   },
   {
    "sym": "CPRT",
@@ -1489,7 +1489,7 @@
    "rev_est": 0.0,
    "rev_n": 0,
    "est_stand": "2026-12-08",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15"
   },
   {
    "sym": "CASY",
@@ -1647,7 +1647,11 @@
    "rev_est": 21320372610.0,
    "rev_n": 29,
    "est_stand": "2026-12-12",
-   "act_try": "2026-12-14"
+   "act_try": "2026-12-15",
+   "eps_act": 2.04,
+   "eps_act_basis": "GAAP laut AV",
+   "rep_date": "2026-12-14",
+   "rev_act": 22089000000.0
   },
   {
    "sym": "BHP",
@@ -1660,7 +1664,8 @@
    "eps_n": 0,
    "rev_est": 0.0,
    "rev_n": 0,
-   "est_stand": "2026-12-12"
+   "est_stand": "2026-12-12",
+   "act_try": "2026-12-15"
   },
   {
    "sym": "LEN",
@@ -1673,7 +1678,8 @@
    "eps_n": 11,
    "rev_est": 8765866660.0,
    "rev_n": 7,
-   "est_stand": "2026-12-12"
+   "est_stand": "2026-12-12",
+   "act_try": "2026-12-15"
   },
   {
    "sym": "NDSN",
@@ -1686,7 +1692,8 @@
    "eps_n": 6,
    "rev_est": 828750000.0,
    "rev_n": 6,
-   "est_stand": "2026-12-12"
+   "est_stand": "2026-12-12",
+   "act_try": "2026-12-15"
   },
   {
    "sym": "JBL",
