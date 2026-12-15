@@ -67,9 +67,23 @@
    "regulaer": 1.0325,
    "rhythmus": 4,
    "text": "für 2027 geplant: 1,0325 USD je Quartal (+9,3 %), die erhöhte Zahlung beginnt im März 2027, bis dahin 0,945 USD",
-   "balken": {"2026": 3.78, "2027": 4.13},
+   "balken": {
+    "2026": 3.78,
+    "2027": 4.13
+   },
    "quelle": "https://www.businesswire.com/news/home/20261214848155/en/",
    "stand": "2026-12-14"
+  },
+  "PFE": {
+   "regulaer": 0.43,
+   "rhythmus": 4,
+   "text": "für das 1. Quartal 2027 unverändert 0,43 USD je Quartal beschlossen (seit 2025 ohne Erhöhung)",
+   "balken": {
+    "2026": 1.72,
+    "2027": 1.72
+   },
+   "quelle": "https://www.businesswire.com/news/home/20261210792518/en/Pfizer-Declares-First-Quarter-2027-Dividend",
+   "stand": "2026-12-15"
   }
  }
 }

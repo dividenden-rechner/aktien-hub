@@ -2323,8 +2323,8 @@
 ]
 },
 "PFE": {
-"datum": "2026-11-03",
-"quelle": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+"datum": "2026-12-15",
+"quelle": "https://www.pfizer.com/investors",
 "prognosen": [
 {
 "kennzahl": "umsatz",
@@ -2332,8 +2332,8 @@
 "von": 62000000000,
 "bis": 64000000000,
 "einheit": "USD",
-"veraendert": "angehoben",
-"beleg": "Raises full-year 2026 Revenue guidance by $1.5 billion at the midpoint to a range of $62.0 to $64.0 billion"
+"veraendert": "bestaetigt",
+"beleg": "Reaffirms all components of its November 3, 2026 full-year 2026 guidance"
 },
 {
 "kennzahl": "eps_bereinigt",
@@ -2341,8 +2341,26 @@
 "von": 2.95,
 "bis": 3.05,
 "einheit": "USD",
-"veraendert": "angehoben",
-"beleg": "Raises and narrows full-year 2026 Adjusted diluted EPS guidance to a range of $2.95 to $3.05"
+"veraendert": "bestaetigt",
+"beleg": "Full-year 2026 Adjusted diluted EPS guidance of $2.95 to $3.05 now absorbs an anticipated acquired in-process R&D charge of approximately $0.05"
+},
+{
+"kennzahl": "umsatz",
+"geschaeftsjahr": "2027",
+"von": 58000000000,
+"bis": 61000000000,
+"einheit": "USD",
+"veraendert": "neu",
+"beleg": "Full-Year 2027 Revenue Guidance Range of $58.0 to $61.0 Billion"
+},
+{
+"kennzahl": "eps_bereinigt",
+"geschaeftsjahr": "2027",
+"von": 2.7,
+"bis": 2.9,
+"einheit": "USD",
+"veraendert": "neu",
+"beleg": "Full-Year 2027 Adjusted Diluted EPS Guidance Range of $2.70 to $2.90"
 }
 ]
 },
