@@ -284,6 +284,53 @@
    "stand": "2026-12-14"
   },
   {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "datum": "2026-12-15",
+   "seite": "aktien-hub/pfizer/",
+   "video": null,
+   "summe": 11,
+   "kriterien": {
+    "umsatz": {
+     "wert": 8.5,
+     "punkte": 3,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": -3.2,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 6.18,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 2.4,
+     "punkte": 1,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 83.0,
+     "punkte": 1,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 3.79,
+     "punkte": 0,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 7.41,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 25.88,
+   "stand": "2026-12-14"
+  },
+  {
    "ticker": "CPB",
    "name": "Campbell's",
    "datum": "2026-12-09",
