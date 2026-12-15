@@ -177,6 +177,22 @@ def main():
     rp = lambda k: posixpath.join(base, k) if base else k
     made, lock, done, fails = set(), threading.Lock(), [0], []
     tl = threading.local()
+    fertig = set()
+    ZWISCHENSTAND = 400   # alle n Dateien das Manifest sichern, damit ein Abbruch (Zeitlimit) den Fortschritt nicht verliert
+
+    def zwischenstand():
+        # Manifest = alter Stand plus alles, was in diesem Lauf schon sicher oben ist
+        with lock:
+            stand = dict(old)
+            for k in fertig:
+                stand[k] = sums[k]
+        try:
+            cz = connect()
+            upload_manifest(cz, rp(MANIFEST), json.dumps(stand).encode("utf-8"))
+            cz.close()
+            print(f"  Zwischenstand gesichert ({len(fertig)} Dateien)", flush=True)
+        except Exception as e:
+            print("  Zwischenstand nicht gesichert:", str(e)[:100], flush=True)
 
     def up(k):
         if not hasattr(tl, "c"):
@@ -188,7 +204,11 @@ def main():
                 tl.c.put(files[k], rp(k))
                 with lock:
                     done[0] += 1
-                    if done[0] % 200 == 0: print(f"  {done[0]}/{len(todo)}", flush=True)
+                    fertig.add(k)
+                    n = done[0]
+                    if n % 200 == 0: print(f"  {n}/{len(todo)}", flush=True)
+                if n % ZWISCHENSTAND == 0:
+                    zwischenstand()
                 return
             except Exception as e:
                 try: tl.c = connect()
@@ -197,7 +217,7 @@ def main():
         fails.append((k, err))
 
     mkdirs(c, base, made)
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(8) as ex:
         list(ex.map(up, todo))
     try: c.close()
     except Exception: pass

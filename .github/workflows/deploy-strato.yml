@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
       - if: steps.cfg.outputs.an == 'true'
-        run: pip install paramiko
+        run: pip install paramiko pillow
       - if: steps.cfg.outputs.an == 'true'
         continue-on-error: true
         run: python3 tools/build_dividendenseiten.py
@@ -57,7 +57,7 @@ jobs:
           STRATO_SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
           STRATO_SFTP_PASS: ${{ secrets.STRATO_SFTP_PASS }}
           STRATO_SFTP_DIR: seite
-        timeout-minutes: 20
+        timeout-minutes: 75
         run: python3 tools/deploy_strato.py _site
       - if: steps.cfg.outputs.an == 'true'
         continue-on-error: true
