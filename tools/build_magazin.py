@@ -782,6 +782,22 @@ def share_html(p, url, img):
     return h
 
 
+def _google_folgen():
+    """Leiste unter jedem Artikel: Seite bei Google als bevorzugte Quelle hinzufuegen (offizieller Knopf von Google,
+    wirkt in Suche, Discover und News). Google-News-Link nur, wenn google_news_url in tools/site.json steht."""
+    try:
+        news = json.load(open("tools/site.json", encoding="utf-8")).get("google_news_url", "")
+    except Exception:
+        news = ""
+    h = ('<div class="gfolgen"><span class="gfolgen-lab">Dividenden-Rechner bei Google folgen</span>'
+         '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
+         '<div google-add-preferred-source-btn></div>'
+         '<noscript><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener nofollow" target="_blank">Als bevorzugte Quelle bei Google hinzufügen</a></noscript>')
+    if news.startswith("https://"):
+        h += '<a class="gfolgen-news" href="%s" rel="noopener nofollow" target="_blank">Bei Google News folgen</a>' % esc(news)
+    return h + "</div>\n"
+
+
 SHARE_JS = r"""<script src="../../assets/story.js"></script>
 <script src="../../assets/kurse.js"></script>
 <script>(function(){document.querySelectorAll(".sharebar").forEach(function(bar){var m=bar.querySelector(".sharemsg"),pg=bar.getAttribute("data-url"),S=JSON.parse(bar.getAttribute("data-story")||"{}"),cp=bar.querySelector(".js-cp"),ig=bar.querySelector(".js-ig");
@@ -914,6 +930,7 @@ def build_post(p, posts, ordner="news"):
     o += nl_nach_absatz(body, NL_BOX.replace("@P@", pre)) + "\n"
     if kurz and p.get("quelle_url", "").startswith("http"):
         o += (f'<p class="kurzquelle">Quelle: <a href="{esc(p["quelle_url"])}" rel="noopener nofollow" target="_blank">{esc(p.get("quelle_name") or "Originalmeldung des Unternehmens")}</a></p>\n')
+    o += _google_folgen()
     o += glossar.box(hits, pre)
     bio = p.get("author_bio") or 'Die Redaktion von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus.'
     aimg = f'<img class="authorimg" src="{pre}{p["author_img"]}" alt="{esc(author)}" width="64" height="64" loading="lazy">' if p.get("author_img") else ""
