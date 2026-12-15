@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14 19:42 UTC",
+ "stand": "2026-12-15 15:32 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -79,25 +79,25 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 5.9,
-   "vorher": 5.7
+   "stand": "2026-12-15",
+   "letzter": 5.8,
+   "vorher": 5.9
   },
   "benzin": {
    "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-07",
-   "letzter": 3.464,
-   "vorher": 3.505
+   "stand": "2026-12-14",
+   "letzter": 3.393,
+   "vorher": 3.464
   },
   "diesel": {
    "name": "Dieselpreis USA (Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-07",
-   "letzter": 5.286,
-   "vorher": 5.474
+   "stand": "2026-12-14",
+   "letzter": 5.015,
+   "vorher": 5.286
   },
   "prognose-brent": {
    "name": "Prognose Ölpreis Brent (EIA-Monatsprognose STEO)",
@@ -199,137 +199,137 @@
    "name": "Strompreis Großhandel Deutschland",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 201.55,
-   "vorher": 146.64
+   "stand": "2026-12-15",
+   "letzter": 165.4,
+   "vorher": 198.55
   },
   "strom-fr": {
    "name": "Strompreis Großhandel Frankreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 191.56,
-   "vorher": 156.99
+   "stand": "2026-12-15",
+   "letzter": 171.68,
+   "vorher": 189.37
   },
   "strom-es": {
    "name": "Strompreis Großhandel Spanien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 214.74,
-   "vorher": 201.26
+   "stand": "2026-12-15",
+   "letzter": 207.07,
+   "vorher": 215.03
   },
   "strom-it": {
    "name": "Strompreis Großhandel Italien (Norden)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 237.35,
-   "vorher": 209.0
+   "stand": "2026-12-15",
+   "letzter": 231.93,
+   "vorher": 236.42
   },
   "strom-nl": {
    "name": "Strompreis Großhandel Niederlande",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 193.21,
-   "vorher": 154.98
+   "stand": "2026-12-15",
+   "letzter": 166.77,
+   "vorher": 190.57
   },
   "strom-be": {
    "name": "Strompreis Großhandel Belgien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 192.1,
-   "vorher": 154.26
+   "stand": "2026-12-15",
+   "letzter": 169.01,
+   "vorher": 189.64
   },
   "strom-at": {
    "name": "Strompreis Großhandel Österreich",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 261.35,
-   "vorher": 211.68
+   "stand": "2026-12-15",
+   "letzter": 255.47,
+   "vorher": 260.56
   },
   "strom-pl": {
    "name": "Strompreis Großhandel Polen",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 374.86,
-   "vorher": 223.28
+   "stand": "2026-12-15",
+   "letzter": 232.21,
+   "vorher": 365.99
   },
   "strom-ch": {
    "name": "Strompreis Großhandel Schweiz",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 230.58,
-   "vorher": 205.11
+   "stand": "2026-12-15",
+   "letzter": 222.31,
+   "vorher": 229.23
   },
   "strom-dk": {
    "name": "Strompreis Großhandel Dänemark (West)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 202.81,
-   "vorher": 166.62
+   "stand": "2026-12-15",
+   "letzter": 166.4,
+   "vorher": 199.81
   },
   "strom-no": {
    "name": "Strompreis Großhandel Norwegen (Süd)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 201.97,
-   "vorher": 180.29
+   "stand": "2026-12-15",
+   "letzter": 173.09,
+   "vorher": 200.06
   },
   "strom-se": {
    "name": "Strompreis Großhandel Schweden (Mitte)",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 234.56,
-   "vorher": 145.92
+   "stand": "2026-12-15",
+   "letzter": 132.08,
+   "vorher": 230.18
   },
   "strom-gb": {
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-14",
-   "letzter": 168.23,
-   "vorher": 147.9
+   "stand": "2026-12-15",
+   "letzter": 161.41,
+   "vorher": 165.9
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 26.8,
-   "vorher": 19.8
+   "stand": "2026-12-14",
+   "letzter": 15.0,
+   "vorher": 26.8
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 0.6,
-   "vorher": 1.7
+   "stand": "2026-12-14",
+   "letzter": 0.7,
+   "vorher": 0.6
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 8.8,
-   "vorher": 9.9
+   "stand": "2026-12-14",
+   "letzter": 10.6,
+   "vorher": 8.8
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-13",
-   "letzter": 9.0,
-   "vorher": 11.2
+   "stand": "2026-12-14",
+   "letzter": 14.1,
+   "vorher": 9.0
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
