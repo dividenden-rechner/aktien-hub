@@ -239,3 +239,4 @@ article p,article li,article td{overflow-wrap:anywhere}
   .post table,.post table:has(.arlogo) th,.post table:has(.arlogo) td,.post table:has(img.tlogo) th,.post table:has(img.tlogo) td{font-size:.69rem}
   .post table th,.post table td{padding-left:3px;padding-right:3px}
 }
+.gfolgen{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:22px 0;padding:12px 0;border-top:1px solid var(--line,#e3e8ec);border-bottom:1px solid var(--line,#e3e8ec)}.gfolgen-lab{font-size:14px;font-weight:600;color:var(--ink,#14202b)}.gfolgen-news{font-size:14px;color:var(--acc)}
