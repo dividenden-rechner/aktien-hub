@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install markdown pillow numpy scipy
+      - run: pip install markdown pillow numpy scipy matplotlib
       - name: Test mit einer Firma
         if: ${{ github.event.inputs.test_sym != '' }}
         env:
