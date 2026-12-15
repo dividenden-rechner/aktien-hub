@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "slug": "chipotle-aktienrueckkauf-dezember-2026",
+   "title": "Chipotle stockt Aktienrückkaufprogramm um 1,3 Milliarden US-Dollar auf",
+   "sym": "CMG",
+   "date": "2026-12-15T12:21:00+01:00"
+  },
+  {
+   "slug": "capital-one-kreditkennzahlen-november-2026",
+   "title": "Capital One veröffentlicht Kreditkennzahlen für November 2026",
+   "sym": "COF",
+   "date": "2026-12-15T12:18:00+01:00"
+  },
+  {
    "slug": "astrazeneca-rhythm-uebernahme-seltene-adipositas-markt",
    "title": "AstraZeneca kauft Rhythm mit 48 % Aufschlag: Der Angriff zielt auf eine Nische, die Novo Nordisk und Lilly übrig lassen",
    "sym": "AZN",
@@ -89,6 +101,12 @@
    "title": "Flex plant Abspaltung der Sparte Cloud and Power Infrastructure als Axiom",
    "sym": "FLEX",
    "date": "2026-12-14T22:12:00+01:00"
+  },
+  {
+   "slug": "fed-anhoerung-2026-12-14",
+   "title": "Fed-Anhörung: Bowman, Supervision and Regulation",
+   "sym": "",
+   "date": "2026-12-14T22:00:00+01:00"
   },
   {
    "slug": "chugai-frontier-lizenz-onkologie-103-milliarden-dollar",
