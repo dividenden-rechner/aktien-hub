@@ -1,0 +1,15 @@
+---
+title: "American Express veröffentlicht Kreditkennzahlen für November 2026"
+description: "American Express hat die Kredit- und Ausfallkennzahlen für US-Privatkunden- und Kleinunternehmens-Kartenportfolios für den Zeitraum bis November 2026 vorgelegt."
+date: 2026-12-15 18:13
+author: "Kilian Treß"
+author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
+category: Geschäft
+typ: kurz
+quelle_url: https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm
+quelle_name: "Pressemitteilung American Express (SEC-Meldung)"
+logo_symbol: AXP
+logo_name: "American Express"
+logo_file: assets/logos/axp.png
+---
+American Express hat die Kennzahlen zu überzogenen Zahlungen und Abschreibungen für die US-Privatkunden- und Kleinunternehmenskartenbestände für die Monate zum 30. November, 31. Oktober und 30. September 2026 veröffentlicht. Bei den US-Privatkundenkarten beliefen sich die Gesamtkartenbestände im November 2026 auf 118,0 Milliarden US-Dollar, nach 115,1 Milliarden US-Dollar im Oktober und 114,3 Milliarden US-Dollar im September 2026. Der Anteil der über 30 Tage überfälligen Forderungen lag in allen drei Monaten unverändert bei 1,2 Prozent. Die durchschnittlichen Kartenbestände betrugen 116,6 Milliarden US-Dollar im November, 114,7 Milliarden US-Dollar im Oktober und 114,2 Milliarden US-Dollar im September 2026. Die Nettoabschreibungsquote, bezogen ausschließlich auf das Kapital, lag im November bei 1,7 Prozent, im Oktober bei 1,6 Prozent und im September 2026 bei 1,5 Prozent. Bei den US-Kleinunternehmenskarten beliefen sich die Gesamtkartenbestände im November auf 46,5 Milliarden US-Dollar, im Oktober auf 48,1 Milliarden US-Dollar und im September 2026 auf 46,6 Milliarden US-Dollar. Der Anteil der über 30 Tage überfälligen Forderungen lag im November bei 1,4 Prozent, im Oktober bei 1,3 Prozent und im September 2026 bei 1,4 Prozent. Die durchschnittlichen Kartenbestände betrugen im November und Oktober jeweils 47,3 Milliarden US-Dollar sowie im September 2026 46,3 Milliarden US-Dollar. Die Nettoabschreibungsquote belief sich im November auf 2,3 Prozent, im Oktober auf 2,0 Prozent und im September 2026 auf 2,1 Prozent. Die Gesamtkartenbestände beider Portfolios zusammen beliefen sich im November 2026 auf 164,5 Milliarden US-Dollar, nach 163,2 Milliarden US-Dollar im Oktober und 160,9 Milliarden US-Dollar im September 2026. Die präsentierten Statistiken bieten zusätzliche Informationen zu den Daten, die vom American Express Credit Account Master Trust in dessen monatlichen Berichten bei der Börsenaufsicht eingereicht wurden. Die verbrieften Kartenbestände weichen aufgrund unterschiedlicher Einbeziehungen von revolvierenden und vollständig zu zahlenden Salden ab. Zudem kann die ausgewiesene Kreditperformance des Kreditpools von Monat zu Monat aufgrund von Faktoren wie Zusammensetzung, Laufzeit und Berechnungsmethoden variieren.

@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (816)
+### Online (818)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 18:13 | American Express veröffentlicht Kreditkennzahlen für November 2026 | [79738784_2026-12-15/8186_1813-american-express-kreditkennzahlen-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8186_1813-american-express-kreditkennzahlen-november-2026.md) |
 | 15.12.2026 17:43 | British American Tobacco: Verwaltungsrat Kandy Anand kauft ADRs | [79738784_2026-12-15/8256_1743-british-american-tobacco-aktienkauf-kandy-anand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8256_1743-british-american-tobacco-aktienkauf-kandy-anand.md) |
 | 15.12.2026 14:51 | General Motors beruft Mark Reuss zum Vice Chair und Sterling Anderson zum President | [79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8548_1451-general-motors-fuehrungswechsel-reuss-anderson.md) |
 | 15.12.2026 14:29 | Nucor ernennt Stephen D. Laxton zum neuen CEO | [79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8570_1429-nucor-ceo-wechsel-laxton.md) |
