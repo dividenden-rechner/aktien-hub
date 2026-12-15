@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "slug": "british-american-tobacco-aktienkauf-kandy-anand",
+   "title": "British American Tobacco: Verwaltungsrat Kandy Anand kauft ADRs",
+   "sym": "BTI",
+   "date": "2026-12-15T17:43:00+01:00"
+  },
+  {
    "slug": "general-motors-fuehrungswechsel-reuss-anderson",
    "title": "General Motors beruft Mark Reuss zum Vice Chair und Sterling Anderson zum President",
    "sym": "GM",
@@ -29,12 +35,6 @@
    "title": "Cencora schließt Übernahme bei EyeSouth ab und bestätigt Prognose",
    "sym": "COR",
    "date": "2026-12-15T14:07:00+01:00"
-  },
-  {
-   "slug": "pfizer-ausblick-2027",
-   "title": "Pfizer bestätigt Prognose für 2026 und gibt Ausblick auf 2027",
-   "sym": "PFE",
-   "date": "2026-12-15T13:31:00+01:00"
   },
   {
    "slug": "pfizer-ausblick-2027-umsatz-patentablauf-dividende",
