@@ -37,21 +37,9 @@
    "date": "2026-12-15T14:11:00+01:00"
   },
   {
-   "slug": "cencora-eyesouth-uebernahme-prognose",
-   "title": "Cencora schließt Übernahme bei EyeSouth ab und bestätigt Prognose",
-   "sym": "COR",
-   "date": "2026-12-15T14:07:00+01:00"
-  },
-  {
    "slug": "pfizer-ausblick-2027-umsatz-patentablauf-dividende",
    "title": "Pfizer rechnet 2027 mit fast sechs Prozent weniger Umsatz – warum die Börse trotzdem kaum reagiert",
    "sym": "PFE",
-   "date": "2026-12-15T13:30:00+01:00"
-  },
-  {
-   "slug": "metlife-sicherheitsvorfall-portale",
-   "title": "MetLife informiert über Sicherheitsvorfall in US-Kundenportalen",
-   "sym": "MET",
    "date": "2026-12-15T13:30:00+01:00"
   },
   {
@@ -61,22 +49,10 @@
    "date": "2026-12-15T13:20:00+01:00"
   },
   {
-   "slug": "metlife-it-sicherheitsvorfall",
-   "title": "MetLife informiert über IT-Sicherheitsvorfall im US-Geschäft",
-   "sym": "MET",
-   "date": "2026-12-15T13:13:00+01:00"
-  },
-  {
    "slug": "fed-rede-michelle-w-bowman-2026-12-15",
    "title": "Bowman: Bowman, Introductory Remarks",
    "sym": "",
    "date": "2026-12-15T13:00:00+01:00"
-  },
-  {
-   "slug": "chipotle-aktienrueckkauf-dezember-2026",
-   "title": "Chipotle stockt Aktienrückkaufprogramm um 1,3 Milliarden US-Dollar auf",
-   "sym": "CMG",
-   "date": "2026-12-15T12:21:00+01:00"
   },
   {
    "slug": "capital-one-kreditkennzahlen-november-2026",
@@ -145,12 +121,6 @@
    "date": "2026-12-14T22:22:00+01:00"
   },
   {
-   "slug": "air-products-verguetung-finanzchef-hussa",
-   "title": "Air Products legt Vergütung für Finanzchef Hussa fest",
-   "sym": "APD",
-   "date": "2026-12-14T22:22:00+01:00"
-  },
-  {
    "slug": "oracle-q2-fy27-quartalszahlen-cashflow-dividende",
    "title": "Oracle übertrifft die Prognose, doch der freie Cashflow fällt auf minus 24 Milliarden Dollar",
    "sym": "ORCL",
@@ -209,12 +179,6 @@
    "title": "CME Group informiert Kunden über Preisänderungen",
    "sym": "CME",
    "date": "2026-12-14T16:41:00+01:00"
-  },
-  {
-   "slug": "regency-centers-aktienhandel-sperre-it-vorfall",
-   "title": "Regency Centers schränkt Aktienhandel für Führungskräfte nach IT-Vorfall ein",
-   "sym": "REG",
-   "date": "2026-12-14T16:36:00+01:00"
   },
   {
    "slug": "johnson-and-johnson-tim-schmid-ruhestand",
@@ -685,12 +649,6 @@
    "date": "2026-12-09T20:00:00+01:00"
   },
   {
-   "slug": "british-american-tobacco-aktienrueckkauf-2027",
-   "title": "British American Tobacco weitet Aktienrückkaufprogramm um bis zu 1,5 Milliarden GBP aus",
-   "sym": "BTI",
-   "date": "2026-12-09T18:16:00+01:00"
-  },
-  {
    "slug": "sanofi-wachstumsstrategie-forschung",
    "title": "Sanofi stellt neue Wachstumsstrategie vor und richtet Forschung neu aus",
    "sym": "SNY",
@@ -731,12 +689,6 @@
    "title": "Lowe's will Marktanteile im 1-Billion-Dollar-Heimwerkermarkt steigern",
    "sym": "LOW",
    "date": "2026-12-09T12:11:00+01:00"
-  },
-  {
-   "slug": "lowes-wachstumsstrategie-investorenkonferenz-2026",
-   "title": "Lowe's stellt Wachstumsstrategie für US-Heimwerkermarkt vor und bestätigt Prognose",
-   "sym": "LOW",
-   "date": "2026-12-09T12:09:00+01:00"
   },
   {
    "slug": "dominion-energy-nextera-einigung-south-carolina",
@@ -1213,12 +1165,6 @@
    "date": "2026-12-03T09:24:00+01:00"
   },
   {
-   "slug": "salesforce-q3-geschaeftsjahr-2027-zahlen",
-   "title": "Salesforce steigert bereinigten Gewinn je Aktie im dritten Quartal auf 4,14 US-Dollar",
-   "sym": "CRM",
-   "date": "2026-12-03T09:24:00+01:00"
-  },
-  {
    "slug": "merck-kgaa-schliesst-bio-techne-uebernahme-ab",
    "title": "Bio-Techne: Merck KGaA vollzieht Uebernahme im Wert von 11,3 Milliarden US-Dollar",
    "sym": "TECH",
@@ -1531,12 +1477,6 @@
    "date": "2026-11-25T08:30:00+01:00"
   },
   {
-   "slug": "hewlett-packard-enterprise-q4-2026-zahlen-prognose",
-   "title": "Hewlett Packard Enterprise übertrifft Gewinnerwartung im Q4 und hebt Prognose an",
-   "sym": "HPE",
-   "date": "2026-11-25T02:16:00+01:00"
-  },
-  {
    "slug": "medtronic-quartalszahlen-q2-2027",
    "title": "Medtronic übertrifft im zweiten Quartal die Gewinnerwartung und bestätigt Jahresprognose",
    "sym": "MDT",
@@ -1799,12 +1739,6 @@
    "title": "Novartis vor dem größten Patentverlust: Trägt die Pipeline das Wachstum bis 2031?",
    "sym": "NOVN",
    "date": "2026-11-19T08:00:00+01:00"
-  },
-  {
-   "slug": "novartis-mittelfristziele-bestaetigt",
-   "title": "Novartis bekräftigt Ziele: fünf Prozent Umsatzwachstum bis 2031, Kernmarge über 40 Prozent",
-   "sym": "NOVN",
-   "date": "2026-11-19T07:30:00+01:00"
   },
   {
    "slug": "meta-aktienstruktur-eis",
@@ -2189,18 +2123,6 @@
    "title": "Mitsubishi UFJ Financial Group erhöht Zwischendividende auf 48 Yen",
    "sym": "MUFG",
    "date": "2026-11-13T17:55:00+01:00"
-  },
-  {
-   "slug": "mufg-erhoeht-gewinnziel-und-dividende-2027",
-   "title": "Mitsubishi UFJ Financial Group hebt Gewinnziel an und erhöht Jahresdividende auf 100 Yen",
-   "sym": "MUFG",
-   "date": "2026-11-13T17:54:00+01:00"
-  },
-  {
-   "slug": "sumitomo-mitsui-financial-group-erhoehst-dividende-2026",
-   "title": "Sumitomo Mitsui Financial Group erhöht Zwischendividende auf 100 Yen",
-   "sym": "SMFG",
-   "date": "2026-11-13T17:53:00+01:00"
   },
   {
    "slug": "sumitomo-mitsui-financial-group-ergebnisse-h1-2026",
@@ -3217,12 +3139,6 @@
    "date": "2026-11-04T17:52:00+01:00"
   },
   {
-   "slug": "cvs-health-plant-aufspaltung-in-zwei-unternehmen-bis-2028",
-   "title": "CVS Health plant Aufspaltung in zwei eigenständige Unternehmen bis 2028",
-   "sym": "CVS",
-   "date": "2026-11-04T17:50:00+01:00"
-  },
-  {
    "slug": "zimmer-biomet-q3-2026-zahlen-prognose",
    "title": "Zimmer Biomet steigert Q3-Umsatz auf 2,1 Mrd. US-Dollar und hebt Prognose an",
    "sym": "ZBH",
@@ -3545,12 +3461,6 @@
    "title": "HSBC Holdings Plc kauft am 02. November 2026 eigene Aktien zurück",
    "sym": "HSBC",
    "date": "2026-11-02T21:38:00+01:00"
-  },
-  {
-   "slug": "marvell-technology-uebernimmt-lumentum-fuer-115-mrd-usd",
-   "title": "Marvell Technology schluckt Lumentum für 115 Mrd. US-Dollar",
-   "sym": "MRVL",
-   "date": "2026-11-02T21:37:00+01:00"
   },
   {
    "slug": "marvell-technolog-uebernahme-lumentum-115-mrd-usd",
@@ -3901,12 +3811,6 @@
    "date": "2026-10-30T10:02:00+01:00"
   },
   {
-   "slug": "shell-dividende-q3-2026",
-   "title": "Shell plc: Interimsdividende von 0,3906 US-Dollar für Q3 2026",
-   "sym": "SHEL",
-   "date": "2026-10-30T00:28:00+01:00"
-  },
-  {
    "slug": "hershey-q3-2026-zahlen",
    "title": "Hershey Company verbucht 580,8 Millionen US-Dollar Nettogewinn im Q3 2026",
    "sym": "HSY",
@@ -4000,12 +3904,6 @@
    "slug": "vodafone-wechsel-executive-committee-dezember-2026",
    "title": "Vodafone Group: Wechsel im Executive Committee zum 31. Dezember 2026",
    "sym": "VOD",
-   "date": "2026-10-30T00:25:00+01:00"
-  },
-  {
-   "slug": "hsbc-holdings-plc-aktienrueckkauf-oktober-2026",
-   "title": "HSBC Holdings plc kündigt Aktienrückkauf über bis zu 1.000.000.000 US-Dollar an",
-   "sym": "HSBC",
    "date": "2026-10-30T00:25:00+01:00"
   },
   {

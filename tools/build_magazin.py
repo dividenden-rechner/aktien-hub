@@ -1412,6 +1412,11 @@ ENTFERNTE_DUPLIKATE = {
     "pfizer-ausblick-2027": "pfizer-ausblick-2027-umsatz-patentablauf-dividende",
 }
 
+try:   # automatisch und von Hand entfernte Doppelmeldungen (tools/dedupe_kurz.py)
+    ENTFERNTE_DUPLIKATE.update(json.load(open("data/duplikate-weiterleitungen.json", encoding="utf-8")))
+except Exception:
+    pass
+
 def write_redirects(posts):
     """Alte Adressen /magazin/... -> /news/... (GitHub Pages kennt keine 301: Meta-Refresh mit Canonical, noindex)."""
     import shutil

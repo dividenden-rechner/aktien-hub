@@ -2,8 +2,8 @@
 """SEC-Schnellmeldungen: Pressemitteilungen (8-K / 6-K, Anlage EX-99) der Firmen aus data/universe.json
 werden innerhalb von etwa zwei Minuten als Kurzmeldung veroeffentlicht.
 
-Unterschied zu tools/kurzmeldungen.py: keine Relevanzpruefung, keine Hintergrundrecherche, kein Zahlen-Check.
-Der Text kommt vom Unternehmen selbst und wird nur ins Deutsche uebertragen (ein Modellaufruf je Meldung).
+Unterschied zu tools/kurzmeldungen.py: keine Relevanzpruefung. Der Text kommt vom Unternehmen selbst und wird ins Deutsche uebertragen;
+danach baut tools/kurz_ausbau.py den Artikel aus (Hintergrund, Kontext, Aktien-Hub, Monatschart, Einordnung; mindestens 300 Woerter).
 
 Ablauf pro Durchgang
   1. Eine Abfrage der SEC-Liste "aktuelle Einreichungen" (8-K und 6-K, je ein Atom-Feed, neueste 100).
@@ -179,14 +179,27 @@ def verarbeiten(cands, state, test=False):
         if not test: done[c["key"]] = now_iso()
         if K.cat_group(out.get("category", "")) == "zahlen" and K.duplicate_of(c["sym"], out.get("category", "")):
             log("  Zahlen schon behandelt"); continue
-        dup = gleiche_meldung(c["sym"], out)
+        dup = K.gleiche_einreichung(url) or gleiche_meldung(c["sym"], out)
         if dup:
             pf = os.path.join(K.OUT_DIR, dup)
             if len(out["body_markdown"]) > 1.2 * len(open(pf, encoding="utf-8").read()) and not test:
                 os.remove(pf); log("  ausfuehrlichere Fassung ersetzt:", dup)
             else:
                 log("  gleiches Ereignis schon online:", dup); continue
-        p = K.write_post(c, out, url, [], None, None, None, None)
+        # Ausbau zum vollstaendigen Artikel: Kontext zur Firma, Kennzahlen aus dem Aktien-Hub, Monatschart, fruehere Meldungen, Einordnung
+        bg, srcs = "", []
+        try:
+            bg, srcs = K.background(c, text, out.get("category") == "Studien & Zulassungen")
+        except SystemExit:
+            log("  Hintergrund: Modell-Fehler")
+        except Exception as e:
+            log(f"  Hintergrund nicht moeglich: {str(e)[:100]}")
+        out["_slug"] = K.slugify(out.get("slug") or out["title"])
+        voll, ok = K.ausbau(c, text, out, bg)
+        entwurf = "" if ok else f"Artikel hat weniger als {K.KA.MIN_WOERTER} Woerter und geht so nicht online."
+        if not ok:
+            log("  unter", K.KA.MIN_WOERTER, "Woertern, nur als Entwurf")
+        p = K.write_post(c, out, url, [], None, srcs, None, None, body=voll, entwurf=entwurf)
         if p:
             log("  geschrieben:", os.path.basename(p))
             written.append(p)
@@ -207,7 +220,7 @@ def veroeffentlichen(n):
     r = sh("git", "pull", "--rebase", "--autostash", "-q", check=False)
     if r.returncode:
         log(f"  Vorab-Pull fehlgeschlagen: {r.stderr[-200:]}")
-    for step in (["python3", "tools/fetch_logos.py"], ["python3", "tools/build_magazin.py"]):
+    for step in (["python3", "tools/dedupe_kurz.py"], ["python3", "tools/fetch_logos.py"], ["python3", "tools/build_magazin.py"]):
         r = sh(*step, check=False)
         if r.returncode:
             log(f"  Schritt {step[1]} fehlgeschlagen: {r.stderr[-200:]}")
@@ -231,9 +244,9 @@ def veroeffentlichen(n):
 
 
 def gleiche_meldung(sym, out):
-    """Datei einer heutigen Meldung zur selben Firma und zum selben Ereignis (gleiche Themengruppe oder sehr aehnliche Ueberschrift), sonst ''.
+    """Datei einer Meldung der letzten drei Tage zur selben Firma und zum selben Ereignis (gleiche Themengruppe oder sehr aehnliche Ueberschrift), sonst ''.
     Ein Ereignis kommt oft als 8-K, Pressemitteilung und Nachtrag: es bleibt die ausfuehrlichere Fassung."""
-    heute = datetime.now().strftime("%Y-%m-%d")
+    seit = (datetime.now() - timedelta(days=3)).strftime("%Y-%m-%d")
     wort = lambda t: {w for w in re.findall(r"[a-zäöüß0-9]{4,}", t.lower())}
     neu = wort(out.get("title", ""))
     for f in K.A.rel_all():
@@ -246,7 +259,7 @@ def gleiche_meldung(sym, out):
         if not re.search(rf"^logo_symbol:\s*\"?{re.escape(sym)}\"?\s*$", t, re.M):
             continue
         md = re.search(r"^date:\s*(\d{4}-\d{2}-\d{2})", t, re.M)
-        if not md or md.group(1) != heute:
+        if not md or md.group(1) < seit:
             continue
         mc = re.search(r"^category:\s*\"?([^\"\n]+?)\"?\s*$", t, re.M)
         mt = re.search(r"^title:\s*\"?(.+?)\"?\s*$", t, re.M)

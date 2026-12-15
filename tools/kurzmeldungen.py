@@ -22,6 +22,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ir_agent as ia
+import kurz_ausbau as KA
 import nsm
 
 ROOT = ia.ROOT
@@ -60,7 +61,7 @@ SCHEMA = {
         "category": {"type": "STRING", "enum": CATEGORIES},
         "title": {"type": "STRING", "description": "Sachlicher deutscher Titel, hoechstens 90 Zeichen, Kernzahl nennen"},
         "description": {"type": "STRING", "description": "Ein bis zwei Saetze, hoechstens 200 Zeichen"},
-        "body_markdown": {"type": "STRING", "description": "Drei bis fuenf Saetze Fliesstext auf Deutsch, hoechstens 120 Woerter"},
+        "body_markdown": {"type": "STRING", "description": "Vier bis sieben Saetze Fliesstext auf Deutsch, 80 bis 160 Woerter"},
         "slug": {"type": "STRING", "description": "kurze URL-Kennung in Kleinbuchstaben, z. B. altria-dividende-q4-2026"},
         "foto_person": {"type": "STRING", "description": "Voller Name einer Person, die im Mittelpunkt der Meldung steht (neuer CEO, neuer Finanzchef, Ruecktritt), sonst leer"},
         "ist": {"type": "OBJECT", "description": "Nur bei Meldungen mit Quartals-, Halbjahres- oder Jahreszahlen: Ist-Zahlen des Berichtszeitraums exakt wie im Text, sonst weglassen",
@@ -110,7 +111,7 @@ NICHT RELEVANT: Produktwerbung, Veranstaltungs- und Webinar-Einladungen, Nachhal
 Routine (Hauptversammlungs-Einladung, Abstimmungsergebnisse, Satzungsaenderung, kleine Anleiheemissionen), Meldungen ohne Zahlen oder Folgen.
 
 Wenn relevant, schreibe:
-- Titel, Beschreibung und 3 bis 5 Saetze Text auf Deutsch, sachlich und ohne Wertung, Kaufempfehlung oder Prognose.
+- Titel, Beschreibung und 4 bis 7 Saetze Text auf Deutsch, sachlich und ohne Wertung, Kaufempfehlung oder Prognose.
 - Nenne nur Fakten und Zahlen, die woertlich im Text stehen. Zahlen exakt uebernehmen, Waehrung und Zeitraum nennen
   (zum Beispiel '1,02 US-Dollar je Aktie', 'im dritten Quartal 2026'). Nichts hinzuerfinden, nichts umrechnen.
 - Erster Satz: Was ist passiert? Danach die wichtigsten Zahlen, zuletzt ein Satz mit dem naechsten Termin (zum Beispiel Zahltag), falls genannt.
@@ -444,6 +445,17 @@ def context_part(c, text, out, bg):
     return ia._generate([{"text": prompt}], CTX_SCHEMA, ia.api_key())
 
 
+def ausbau(c, text, out, bg):
+    """Kurzmeldung zum vollstaendigen Artikel ausbauen (tools/kurz_ausbau.py). Liefert (Text, ok)."""
+    if os.environ.get("KURZ_MOCK"):
+        m = json.load(open(os.environ["KURZ_MOCK"], encoding="utf-8")).get("_ausbau")
+        gen = lambda p, sch: m
+    else:
+        gen = lambda p, sch: ia._generate([{"text": p}], sch, ia.api_key())
+    body, _, ok = KA.ausbauen(c, text, out, bg, gen, strip=strip_unverified)
+    return body, ok
+
+
 def person_photo(c, person, slug):
     """Portraet der genannten Person von Wikimedia Commons (freie Lizenz); None, wenn keins eindeutig passt."""
     import urllib.parse
@@ -611,7 +623,7 @@ def esc_yaml(s):
     return str(s).replace("\\", " ").replace('"', "'").replace("\n", " ").strip()
 
 
-def write_post(c, out, url, bad, ctx=None, srcs=None, photo=None, slides=None):
+def write_post(c, out, url, bad, ctx=None, srcs=None, photo=None, slides=None, body=None, entwurf=""):
     now = datetime.now(ZoneInfo("Europe/Berlin"))
     slug = slugify(out.get("slug") or out["title"])
     existing = A.find(slug)
@@ -625,18 +637,22 @@ def write_post(c, out, url, bad, ctx=None, srcs=None, photo=None, slides=None):
             "typ: kurz", f'quelle_url: {url}', f'quelle_name: "{esc_yaml(name)}"', f'logo_symbol: {c["sym"]}', f'logo_name: "{esc_yaml(c["name"])}"']
     if photo:
         head += [f'image: {photo["rel"]}', f'image_alt: "{esc_yaml(photo["alt"])}"', f'image_credit: "{esc_yaml(photo["credit"])}"', f'image_source: {photo["source"]}']
-    if bad:
+    if bad or entwurf:
         head.append("draft: true")
     head.append("---")
-    body = out["body_markdown"].strip()
+    fertig = body is not None
+    body = (body if fertig else out["body_markdown"]).strip()
     if slides:
         first, _, rest = body.partition("\n\n")
         figs = "".join(f"\n\n![{esc_yaml(sl['alt'])}](/{sl['rel']})\n*Folie aus der Ergebnispraesentation von {c['name']} (Quelle: Unternehmen)*" for sl in slides)
         body = first + figs + ("\n\n" + rest if rest else "")
-    if ctx:
+    if ctx and not fertig:
         body += f"\n\n## {ctx['einordnung_titel'].strip()}\n\n{ctx['einordnung_markdown'].strip()}"
-        if srcs:
+    if (ctx or fertig) and srcs:
+        if True:
             body += "\n\nWeitere Quellen zum Hintergrund: " + " · ".join(f"[{(ti or u)[:60]}]({u})" for ti, u in srcs[:5])
+    if entwurf:
+        body = f"<!-- PRÜFEN: {entwurf} -->\n\n" + body
     if bad:
         body = f"<!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: {', '.join(bad)}. Bitte pruefen, dann 'draft: true' loeschen. -->\n\n" + body
     open(path, "w", encoding="utf-8").write("\n".join(head) + "\n" + body + "\n")
@@ -665,6 +681,32 @@ _ZAHLEN = {"Quartalszahlen", "Zahlen", "Jahresbericht", "Halbjahreszahlen", "Aus
 
 def cat_group(cat):
     return "zahlen" if cat in _ZAHLEN else cat
+
+
+def sec_nummer(url):
+    """Einreichungsnummer (accession) aus einer SEC-Adresse, sonst ''."""
+    m = re.search(r"edgar/data/\d+/(\d{18})", url or "")
+    return m.group(1) if m else ""
+
+
+def gleiche_einreichung(url, days=5):
+    """Datei einer Meldung aus derselben SEC-Einreichung (gleiches Ereignis, nur andere Anlage oder Fassung), sonst ''."""
+    acc = sec_nummer(url)
+    if not acc:
+        return ""
+    cut = datetime.now() - timedelta(days=days)
+    for f in A.rel_all():
+        if not f.endswith(".md") or f.startswith(("_", "README")):
+            continue
+        try:
+            t = open(os.path.join(OUT_DIR, f), encoding="utf-8").read(3000)
+        except Exception:
+            continue
+        mq = re.search(r"^quelle_url:\s*(\S+)", t, re.M)
+        md = re.search(r"^date:\s*(\d{4}-\d{2}-\d{2})", t, re.M)
+        if mq and sec_nummer(mq.group(1)) == acc and md and datetime.strptime(md.group(1), "%Y-%m-%d") >= cut:
+            return f
+    return ""
 
 
 def duplicate_of(sym, category, days=3):
@@ -780,7 +822,7 @@ def long_article(c, state):
 
 DAILY_CALLS = int(os.environ.get("KURZ_DAILY_CALLS", "400"))   # Gemini-Aufrufe pro Tag, die der Agent insgesamt einplant
 DAY_SHARE = float(os.environ.get("KURZ_DAY_SHARE", "0.5"))      # Anteil, der tagsueber (Berlin 6 bis 20 Uhr) verbraucht werden darf; Rest bleibt fuer den Abend
-CALLS_PER_POST = 3                                              # Auswahl und Text, Hintergrundrecherche, Einordnung
+CALLS_PER_POST = 3                                              # Auswahl und Text, Hintergrundrecherche, Ausbau (Kontext, Kennzahlen, Einordnung)
 
 
 def budget_day():
@@ -888,7 +930,7 @@ def main():
             log("  nicht relevant:", (out or {}).get("reason", "")[:100]); continue
         if not (out.get("title") and out.get("body_markdown") and out.get("description")):
             log("  Antwort unvollstaendig"); continue
-        dup = duplicate_of(c["sym"], out.get("category", ""))
+        dup = duplicate_of(c["sym"], out.get("category", "")) or gleiche_einreichung(url)
         if dup:
             log("  schon behandelt in:", dup); continue
         slides = []
@@ -914,30 +956,25 @@ def main():
             out["description"] = (_sentences(body_clean.replace("\n", " "))[0])[:240]
         removed_log = list(rem_body)
         bg, srcs = "", []
-        ctx = None
         try:
             bud["n"] += 2
             bg, srcs = background(c, text, out.get("category") == "Studien & Zulassungen")
-            ctx = context_part(c, text, out, bg)
         except SystemExit:
-            log("  Einordnung: Modell-Fehler")
-        if ctx and ctx.get("einordnung_markdown") and ctx.get("einordnung_titel"):
-            ein, rem_ein = strip_unverified(ctx["einordnung_markdown"], text + " " + bg)
-            removed_log += ["Einordnung: " + t for t in rem_ein]
-            if len(ein) >= 150:
-                ctx["einordnung_markdown"] = ein
-            else:
-                log("  Einordnung nach Zahlenpruefung zu duenn, weggelassen"); ctx = None
-        else:
-            ctx = None
+            log("  Hintergrund: Modell-Fehler")
         if removed_log:
             log("  Unbelegte Zahlen entfernt:", removed_log)
+        out["_slug"] = slugify(out.get("slug") or out["title"])
+        voll, ok = ausbau(c, text, out, bg) if not a.dry else (None, True)
+        entwurf = "" if ok else f"Artikel hat weniger als {KA.MIN_WOERTER} Woerter und geht so nicht online."
+        if not ok:
+            log("  unter", KA.MIN_WOERTER, "Woertern, nur als Entwurf")
+        ctx = None
         bad = []
         slug_guess = slugify(out.get("slug") or out["title"])
         photo = person_photo(c, out["foto_person"].strip(), slug_guess) if (out.get("foto_person") or "").strip() and not a.dry else None
         if a.dry:
             log("  [dry]", out["title"], "| ungeprueft:", bad); continue
-        p = write_post(c, out, url, bad, ctx, srcs, photo, slides)
+        p = write_post(c, out, url, bad, ctx, srcs, photo, slides, body=voll, entwurf=entwurf)
         if p:
             made += 1; log("  geschrieben:", os.path.basename(p), "(Entwurf)" if bad else "")
     cut = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")
