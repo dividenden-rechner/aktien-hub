@@ -1,10 +1,34 @@
 {
  "items": [
   {
+   "slug": "pfizer-ausblick-2027",
+   "title": "Pfizer bestätigt Prognose für 2026 und gibt Ausblick auf 2027",
+   "sym": "PFE",
+   "date": "2026-12-15T13:31:00+01:00"
+  },
+  {
+   "slug": "metlife-sicherheitsvorfall-portale",
+   "title": "MetLife informiert über Sicherheitsvorfall in US-Kundenportalen",
+   "sym": "MET",
+   "date": "2026-12-15T13:30:00+01:00"
+  },
+  {
+   "slug": "chipotle-erweitert-aktienrueckkaeufe",
+   "title": "Chipotle erweitert Rahmen für Aktienrückkäufe",
+   "sym": "CMG",
+   "date": "2026-12-15T13:20:00+01:00"
+  },
+  {
    "slug": "metlife-it-sicherheitsvorfall",
    "title": "MetLife informiert über IT-Sicherheitsvorfall im US-Geschäft",
    "sym": "MET",
    "date": "2026-12-15T13:13:00+01:00"
+  },
+  {
+   "slug": "fed-rede-michelle-w-bowman-2026-12-15",
+   "title": "Bowman: Bowman, Introductory Remarks",
+   "sym": "",
+   "date": "2026-12-15T13:00:00+01:00"
   },
   {
    "slug": "chipotle-aktienrueckkauf-dezember-2026",

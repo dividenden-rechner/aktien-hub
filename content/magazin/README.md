@@ -20,11 +20,15 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (807)
+### Online (811)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 13:31 | Pfizer bestätigt Prognose für 2026 und gibt Ausblick auf 2027 | [79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md) |
+| 15.12.2026 13:30 | MetLife informiert über Sicherheitsvorfall in US-Kundenportalen | [79738784_2026-12-15/8669_1330-metlife-sicherheitsvorfall-portale.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8669_1330-metlife-sicherheitsvorfall-portale.md) |
+| 15.12.2026 13:20 | Chipotle erweitert Rahmen für Aktienrückkäufe | [79738784_2026-12-15/8679_1320-chipotle-erweitert-aktienrueckkaeufe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8679_1320-chipotle-erweitert-aktienrueckkaeufe.md) |
 | 15.12.2026 13:13 | MetLife informiert über IT-Sicherheitsvorfall im US-Geschäft | [79738784_2026-12-15/8686_1313-metlife-it-sicherheitsvorfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8686_1313-metlife-it-sicherheitsvorfall.md) |
+| 15.12.2026 13:00 | Bowman: Bowman, Introductory Remarks | [79741215_2026-12-15/9600_1300-fed-rede-michelle-w-bowman-2026-12-15.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741215_2026-12-15/9600_1300-fed-rede-michelle-w-bowman-2026-12-15.md) |
 | 15.12.2026 12:21 | Chipotle stockt Aktienrückkaufprogramm um 1,3 Milliarden US-Dollar auf | [79738784_2026-12-15/8778_1221-chipotle-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8778_1221-chipotle-aktienrueckkauf-dezember-2026.md) |
 | 15.12.2026 12:18 | Capital One veröffentlicht Kreditkennzahlen für November 2026 | [79738784_2026-12-15/8781_1218-capital-one-kreditkennzahlen-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8781_1218-capital-one-kreditkennzahlen-november-2026.md) |
 | 15.12.2026 09:45 | AstraZeneca kauft Rhythm mit 48 % Aufschlag: Der Angriff zielt auf eine Nische, die Novo Nordisk und Lilly übrig lassen | [manuell_2026-12-15/0003_0945-astrazeneca-rhythm-uebernahme-seltene-adipositas-markt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-15/0003_0945-astrazeneca-rhythm-uebernahme-seltene-adipositas-markt.md) |
