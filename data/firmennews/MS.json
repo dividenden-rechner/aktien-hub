@@ -1,13 +1,55 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+   "titel": "What could go right – or wrong – for Asia markets in 2027? Morgan Stanley weighs in",
    "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LaXRXSFhuZlM2RkR6ZW9Md3J0TG9XbEdPdVVpb29VLVB5aE95WmlKUGtoZEVzblRxTGdRb2xhcGhJNmgxYjhKdE1RWXMyOXp6MDczN0FBbzV4S2JCVlNySGo4WUY4bDdhb1A0aU5uaG1BNGk5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2dxYVdrUjhsaFZhbUZFOTI1V0RqYlNJR3g4NHR0cEhEVW1zbXU2RWdHMXRHdC1vaWI4dWhrT1M0aE9JaExjZXJnM08tMFdzLWl3RnNyVTJTR3BNTXJPaTFBZEhybFVUV2tMZXZqY3hCaEtWYW1nZVJxRW16NkJIZDVqTjhVUFVxbS1kcWxKSElDSUZVdEMxZS1pLVdNbXJCR2VRRjRRbk9tSFE?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Morgan Stanley's Tom Miles shares his M&A outlook for 2027",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWFiS1c1aUMyWE4xbF9iM0pFLVhWQXpYV0tua3JQRWUxRjNOX2kyZ1pwWTQ4MFZJdGlaeDhWUllGcGxhTHcxTFladmR6MVFUbUk1NUtaWkc5UTl6LXNuemZaWUNtWUR4cUpuQk5RaVBhSkJYZHNVeUxxWlZCVm5vM1BfZFFIZU5QLU5Ta1NuMnJMUE5vem1BMEJPX1NEdDJ4?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTNSd3FmYTdlck5NbHJ0aFJQcFhOVHMzSUdpdWZnWG1pSlFEaFBDUEllTnBERzViMzhVSzRyckhRRFhCendKQ05QNE5JUEJZSnY5THBoY0s2YUgxaTlRN1dDVUFITTJOai15MGFlV0llRjRNSXVLZkFacmVHUkxSY0pPYk5hSlQ1eldzLWc1X1dQLUZCdUg2ZFRSWDd4eEVNNEVmTWM4d1VLaTRuSEZoY3Q2UzQxZEJ6cFJuTTNR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch CNBC's full interview with Morgan Stanley's Tom Miles",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTE1oS3lXSzJhaDNFa1JSTGdRY0lTMkZja0dWaGlsODUtREVIUF9qT3BGV2hIbW1OM1ZmQ0FvdnlYTVZTVlBQdDFXMDZSWHB2ckRETkZ6d0RGY0J3eWYtelgzUkhTMmpETWRKREJuNllZYjJlSkd5TWlhbHl4bHNQVVo4enZHT0xoQXpDZzdhNll5S1loOWwzb09obTNURFdOWVE?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Market already pricing in two additional hikes from the Fed, says Morgan Stanley's Ellen Zentner",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaktZNmpUT2VYSUViNTZ2S2lGa1NoMkhLMVdLSnpwbVRiQTBVNGxSUVJUTUMyNW0zNE5tQzFyS3lkMkpYTDRDQUpqcEhoYmxOd3Fic0hoUWJHdS1fWFZsUHRCS1U2T3VOaXRwS3VKZnR1bjdEQjlRT2xpNmdDQ1JBZTdBNkNIWUhfd09pcFdVLURONnYwUnU0RjRXOHlETU5oN1lJZEhUdzNjUVBwUDQxbmtuSHVBT25LSmI3MlBFV1RVTE9CYnFCWUYxSUdpczloZkY0?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
    "datum": "2026-12-13",
    "sprache": "en"
   },
@@ -16,48 +58,6 @@
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkwwX0JSWU1IUnNBaDBMeXpmOC1JMUxpdWRSckEwOGxmSGQwQzhhbEpCZ0NBUEZEX20ybDNoaTIzNzNZRW9XcFo2Q3NKeGZQck85MG5sYV80QzJTLTEzN1dhZWVnQ2RUTnVwRXJjZ1ZuVU80bDFJbjJZaXZGWXdNNFZfMW9uckVPUl9BRlJaRXZWTXhYczlHS0xnZkJYVDE4UWxvMDl5elhOdzQ0dWVaMXJ6aFBTcFdpOTVLUUlR?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Higher rates mean more discipline in credit markets: Morgan Stanley Investment Management",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWNKcG1INjRIU0JzMGM4cl9JQnFmaGd0d2Z6d1F3SDhvTmF1SkNOYmw5SnFQbWtZMl9wbXZ6N1JCdEdBbkR5VmJpRXAwVUhUYkpJOE0xY3hVck1ScENGVWt2clpHd1F1N2RGLVhFUnRQX182RVBpZ0JrZDVZX3F0cE1HX0ZES0JlOUkzX2d2VzJ5Y3FZcTlFXzVRdFl1VTBvMmFqNUl1Q1c0M1lucW1nQnJB?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Trade Tracker: Bill Baruch sells Citigroup and buys more Morgan Stanley",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTlZRN0hPUHZGYk1vTno0ZnJKY0ZOcTJWaTFoT29KbnNHejBqNVhoNEJLMTNGTWphTXo2cGpEOVQ4MWVaZjNOaElWVlVjaEpLYW1FUDE5bFA3cFNkR0dfeVhRUlhrR2U3T2xYZC0wVUh6MHVhWnVleGMwaHlTUC05cjl0OVczQzFGRjRfLVJveURLSVNJZ3EzeU84MEpRcW1xdUtSSzUyMHk1akRubGlrLTE2Zw?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Watch India Could Be the Biggest Winner From AI, Morgan Stanley’s Desai Says",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU9WZWJUS0RfQ0JxVXpYWnh5cE00TklKYUZEMEZ4bjA3dEFtR3JKOFI3d2RuUmhvZElYMXdyUVdCeWJ1azNlMmFoTmlTTlkxREczNzlGejBsZ1BvLUZiaVU1N2pmd3VTb24ySlE2Tm5LdlhlanMtZWlQV2tueG1QWFhkSWlCRGp0M2ItSkZBWmtWZnV4YlRlRW5IQlZEaEZoRElGUkRSWndfdHM?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Brokerages bump up rate-hike forecasts on hawkish Fed stance",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzk3X2FPbWJoTG1lc0lnMGFoVkVSRVlEUFJUVmFBTTlveTVHQko1dTZlRzhVbHBKVU11a19PN1h4bl80bk54N1JYeTl5M2lWY21ubWFCUHQ3TTNuRkNyQVRNY2JtNGtQSFItY2pEVnFJS2xxU0NlXzQ5Z3dVUFJ5YVJfQjltS1ktNGVUTWdtdjNNWk14VEVZVzBxMTZUMGhnRzl5eVlnSjBoc3NkNjh5LVhycVV3V19tekp0a2RTcWk2NGs?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkJhWUQyU3hCcWRGRmZpNURjQnVXbEdISjc5Rm94RU16am16ZU5LYlU3ZXFhMXJvb2UzNTRUODRCbmduMXJSSE9FS0tfMngyMzNRbXhONDV3NlQxYTk0VkQyQWF2QXlMeW1COEJ1V3Y3RlhFZWJkRzdyamdNTnJrYnRTQ2xnY2UyMkEyYm9xcTFnUGJrNEJTR0pwTEhhTF9CRGZCTkNmeXlBcUY3QXRCT2JrSWs?oc=5",
-   "datum": "2026-12-09",
    "sprache": "en"
   }
  ]

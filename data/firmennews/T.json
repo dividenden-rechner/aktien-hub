@@ -1,9 +1,16 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "AT&T, State Street Pension Risk Transfer Suit Given Quick Appeal",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUhMaHZlOWJ4SFktWEFhb3pWdHBfakFXNHE3amdKajBKZm54eGIyQmVGSURyN3Z4elBEY0RBQ0xwTG05NXNDdG1Tc01mZE1ka28tYlVzUkJERmRiTnZONUgyR0t2YzB3WGx3NTVRNzcwUGMtZHMtR3lubExfWjQ0dGxnM3FqYmxWbTlVRFJoandPZS10SWlkUWdENFhvekRlSVdNT3RoZkF2a3JHejgzVw?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
   {
    "titel": "Four Small Business Technology Trends Shaping 2027",
    "quelle": "Unternehmen",

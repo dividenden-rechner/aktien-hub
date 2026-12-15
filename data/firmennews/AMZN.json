@@ -1,9 +1,16 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Amazon-backed X-energy is eager to build its next-gen nuclear plant—next to a Texas chemical complex",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZnSkR6VVlBaTJpZ25lNGZKaHdNWl9DUUNiMm5UV1hPTHR2WHVtSkc1dGJWbXFLRVNaU2liV0FmcjZyQ2MxQm5YTVVvU25OeVV2UHdaV1lzZ1A3Z1lNSlduTGtTSy02TVpXa010ai1HNC03RUVQN0xxenBwcFZobjdYSGtneXBKSTFKalB5UTNHLXl3S0NUVlB0Ni0?oc=5",
+   "datum": "2026-12-12",
+   "sprache": "en"
+  },
   {
    "titel": "How Amazon is protecting air quality in Shelby County, Ohio",
    "quelle": "Unternehmen",
@@ -13,31 +20,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Budding Protests Risk India’s Shot at Being AI Data Center Giant",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3hnZWpkWnpVdk5YM09fZVRTeGVZdjIzcGF3WFA0Sm9Qa2tOcnRXNjR1WFVKM1BMYnp5YlBCc1RqTHpsY2QzNGVJWFJscE4zekhhRGFnTUZQNVAwR0tUaktldFdHVW5XbjJTVFNrUldzVHphY2p0Ml82bl96eHFtRXZNaF9hSVhicjVPaGl5eWljX3RLZDV2RGIzbFAwamlwRWUzeExsZTNfYUFYRkxuclNZLWh6QQ?oc=5",
+   "titel": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
    "datum": "2026-12-11",
-   "sprache": "en"
-  },
-  {
-   "titel": "New York set to pass Amazon delivery worker bill",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Amazon Buys 70 Launches From Relativity Space for Leo Satellites",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEFKTU5odXo1UW42NncwaXpIMFFLam4zaDlMZDB5Q3FkbkFqdzBsWXVPT1RmcVRVdUZVTWg5TlNpVVhyUUNidE5sTkhhLXc3bnIyTzBfQmNwOTNNOWpnVmRvNnhNVFpBbGEtMk1oOU4wVDE1MVE0SjY1N1JPX1BidXlwZVdNZ1IzYzdjSDJCbm1ZTVNKZmVRTU10RmdSeHg4VEdPQ2xMMHJSX3FxSjZYV2d6Z3Q4QQ?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGFYcTlCNzVYZnoxU2ZiQTRiemlHclRMRENhOXRHc2dkNWdlN25GNU5HT0RfOHN0aG41cDZ6Rzl6TTJHU3JlNEVWMS1pUkpERWhUUm1nM1NvZENNN1hfR21EdzNqV3hhekk5UG5YamhmTmZUUXJwRG1aUl9nNEl5LXhVQnZISVowRmhKc0ZpQmIyRGdWSmhsMVVTa29oTkdNZHdjbVBsRWVZOXh0RUV4VmNaOUREMmVOQzUw?oc=5",
-   "datum": "2026-12-10",
    "sprache": "en"
   },
   {
@@ -63,6 +49,13 @@
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
+   "datum": "2026-12-01",
+   "sprache": "en"
   }
  ]
 }

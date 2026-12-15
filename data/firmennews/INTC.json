@@ -1,15 +1,7 @@
 {
  "hub": "INTC",
  "name": "Intel Corporation",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Lutnick, Intel CEO Defend Trump’s Deal to Take $11 Billion Stake",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbHZfeXZsUTVuZ1hmTFZyQ3VPdmxEclNodnhENU5EQUdiYWQ5ZjVuSm9pRHM2Z0xRYWdEakVWeTVqaWNRd2Fsbm45ODNudmlwWVdGMnNxbGZURlU1Wm5Yekd2NV96d05XcEJ4aFBCazktVjFuSHVYQ3QtZzFXODdjR3djWlI5RnR0VFBXdDg2TmV2UmJIQW5vYlIwNA?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

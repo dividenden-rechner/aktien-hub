@@ -1,7 +1,7 @@
 {
  "hub": "TKA.DE",
  "name": "thyssenkrupp",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -12,9 +12,16 @@
    "sprache": "de"
   },
   {
-   "titel": "Thyssenkrupp: Aktie fällt, vorsichtiger Ausblick verunsichert Anleger",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdXd6ZnlyeF94dXpRUXZEQTB2MmpzV00wdzdHOUFFYXJNRGxHbHJfQ2FzTTFVVFA3M2xjVFFMc3JEQXAwc1A1Q1ZRTlNPWG1Lczd1Rmc0cnJOb3BTa21KeG9GVkh0SzhzN1lhVXllNjhTU3NXdVRJekxOSHp3U1NIM0FkQkdJaXJPZnMyQV9TU01pVy1aRGlPNXVhMy1MSjVINnVJRndCZzlrbVlGYlZfU0dOQW9TNWExcEVXZTBJMDhTMFBFRGhLZ2dSNHA1YnQ2VUpSb1k0c1U3WlRqV0pTRG5samJKUFE1aWxKM0Q0SGtSdw?oc=5",
+   "titel": "Thyssenkrupp: Umstrukturierung und Sparkurs sollen wieder Wachstum bringen",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ18zQkhXX1M0Vk84Q3dUUDIwa1VxMFpveEhjaGRJT3pOZ0FoUHpOVDAyWVhDaVd1X29UeHB0SXk1UVI2NkhKaUN1b050YzJza2QxczF1TFdmTEZnQjJvenpwNmpGQVRZczNpczBCSkU5UnJUU2tlTVVvSHBmRDlaaUJwc25XUERxWF9sM3JGU2o3NUhhaDc0eFJlVEg2RVF3cUJzaVE3M2pLbGtaMHBVeXJMWFhGTmdqN21EZE1EcS10eFZadUY5b0NB?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp: Der Chef kritisiert die AfD und enttäuscht die Aktionäre - Wirtschaft - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXNUbW5ETE1qZnMxQ0hjSEVrU05HY0ZVWXh5WmluZGFVdElEblphZmw5VTdXek9iTlZIZVkzWWh4V2F0WTFiYlpFT2RYSDhVR0Exem5ZdlJCajE0ek1KWDRnRWpNWTB3Sjh2VkZMV1N4WnFMSFh5ZHg4VUlWNmJFaFZVZ2VBRHMtRjdFVlN1S3k?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
   },
@@ -40,13 +47,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Licensable picture: Thyssenkrupp - Earnings Press Conference",
-   "quelle": "Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1ZCZE5VenRlNlRkamFpX0REaTVwYThSX3hhd19USWtPWWJGLXRaZ3hMSEJIeEx4VFNhcWlkSUVBYmpIN1lhVFRpbFJoX1hiX0FBZjFhZnE4U1NieDZjRFZXVk85MjRhUm9EbVhKQktRMVo5UXRYV3lYVzA4emlab29XLTVXeHFhdVd1ZDFNNE94eGlkcGc2RVN5dS1yUEpYVG16aGpNMTN0VWMtWTg2MUtLSHlZaVpPVlF4ODM4dU8zenk1d2RGamFFT3ZoVEJYN3pLSmtPQ3RKcnM?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHRrQmJIN1dqV2t4SHdseWRkNTNCSXFiQTVOZGhfQWNFVDdyNVhHQTQySmNxM3ZjUjhqM080MlA3V1NvaFNlVlp2bmlDdTAzNEUtd1Ytb1JzdHZfd2JGbENtRnlORjR6NzNwVXVZRDJnRUs5NDA5THZRMmh0a1JPWUVldVFKb0ZFSDUwa1JhWWMwOFpuaTlDUXpXUENrb0E3bm5SWmZCXzJKSjlDLW5TOW1QQ0tKeTV4aFE?oc=5",
@@ -54,9 +54,9 @@
    "sprache": "en"
   },
   {
-   "titel": "German industrial output falls more than expected in October",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0k5X2FvZEI0RU1rZWVkQXZTZlN5UG9Pb1BEaDY3ZmhhX0JGSER5a3hyVy1FRklqZy1wUW5VMUdUMTFtMGNCNi1pN1VYbmVUdXduejYzWDhaSzhwN2FaMXZVNHQ0NHJkVlA4eTBUc0IzSkxwVl9oM0dpZ2U3UF91NThNN1JSbm1FUXdkLWh6NU5iZGQtVkc4Mk8xY2dGRXRCNlRmdDFsQ0Q5UGlH?oc=5",
+   "titel": "Licensable picture: Thyssenkrupp - Earnings Press Conference",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1ZCZE5VenRlNlRkamFpX0REaTVwYThSX3hhd19USWtPWWJGLXRaZ3hMSEJIeEx4VFNhcWlkSUVBYmpIN1lhVFRpbFJoX1hiX0FBZjFhZnE4U1NieDZjRFZXVk85MjRhUm9EbVhKQktRMVo5UXRYV3lYVzA4emlab29XLTVXeHFhdVd1ZDFNNE94eGlkcGc2RVN5dS1yUEpYVG16aGpNMTN0VWMtWTg2MUtLSHlZaVpPVlF4ODM4dU8zenk1d2RGamFFT3ZoVEJYN3pLSmtPQ3RKcnM?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   }

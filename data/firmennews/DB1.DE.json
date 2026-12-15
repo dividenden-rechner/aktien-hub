@@ -1,9 +1,16 @@
 {
  "hub": "DB1.DE",
  "name": "Deutsche Börse",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Börse-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGJaUVdZcEdlMGgyWTBTY2FReEhMX25DMjY1TUNhbmF6NFE4a01WTUJhTkUwNndEWlRxU0tXMU1PNTRmM3ZuQXExZ0FHaTBDcjE5c0ZWLURHdHhoRm5JZUJDT3RYMldwY2NWUG4xQzRSbnhFSkVmWWdrYzlVWlVRbk5jMm5VeU9XRjlJbTR0cnRMcHF3UWJIZTB2T1lsRVFNSl9tNzdrQ2JHWl9yaWZpV2ZUODNRUnVjY2c?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
   {
    "titel": "Deutsche Börse-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",

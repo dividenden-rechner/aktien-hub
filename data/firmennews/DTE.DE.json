@@ -1,9 +1,23 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-12",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Telekom-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGxmTXExX3BTdm43SmVmSFRvNnkwMVhtTndpWG9ISmdUQzhFd0N2eEZqbUg3WkUxU1FxWVdFSjdRZXNnTnpfbmdWb0hFNmMzdUJJTVdEQV9Wd1hBYVA3dVk0QzctakVOYTc0dnVtRU9MZ2Q1ekQ2cV8zLTAxTVlHQjdjVUZTQUdBT3dsZk9kc1hnenpPMXQxWlRUNDVaTDctT1Exam53MWc5dV85eVY3Q3NXV0xzU05HODdv?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
+  {
+   "titel": "Telekom startet KI-Assistenten für Handytelefonate",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX09GdXhkdmpaRHJqeHBZN3dQeDNuSlZNX1pTaFh3ODJfTkJMNU5ZMFRGYzNuellQd0dEWW5uZk1WTEhwY0ZBeXpJdnY5cWRld2NmaTFtVXBWM3JBcUZYdFFacVEtOFJfS2EwVDJtbnRhNkkwX3RtVEJ4RWxCMFFEV0NBbWR6WTlVMHg0TVFoRWpqbEJjQ0tBMGN4N01CSlNvZGkxZ3VvNjYwZXNCS2gzM1hhY2RhRGN5ZDFrM01Xcw?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
   {
    "titel": "Telekom partners with Vanea Defence",
    "quelle": "Unternehmen",
@@ -17,14 +31,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/staying-aligned-in-wind-and-heat-new-multiband-antenna-adjusts-automatically",
    "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Deutsche Telekom completes the acquisition of Fiberhost and INEA",
-   "quelle": "Unternehmen",
-   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-completes-the-acquisition-of-fiberhost-and-inea",
-   "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
   }

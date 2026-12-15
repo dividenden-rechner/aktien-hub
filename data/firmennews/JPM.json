@@ -1,14 +1,35 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "JPMorgan Planning Pyramid-Like Glass Tower for New London Office",
+   "titel": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan’s Jamie Dimon Dropped From Trump ‘Debanking’ Lawsuit",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzgyTlFyOFdma2hFRFpfUVR1UFhkUDZhcFRKYkN1RVdKX3pnbkFsaGFjb3B0OXBfVGdoYzhoRmhwTGJvWlJXN1M2WTR0ZEpwUUFabGJqcVFoaXV2UDB4OXhMLW5mcENzUllma0FUZGJVejkzR3VqaUhCeHU3c3VXTlJta2JBT1EwczJsa3dRWHNhd1FZOXRkSWNqZHJsWHRvZEtxUmtMNmJFOGNOVDMyQjRwakU1dw?oc=5",
-   "datum": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWktsYnhtY3pYMGRMNHU4YlRUeDNmZTdleTBJenV2MExGbVRxbG5od0RLMFpOdV9UVjVKQzZxdXc1LTVsbmN1aklvMFBGaUl0QzdCbmNsVHJsSG4tMnAxVFV4SHRjbklOWWkzbHlsYjk0dU9HVjFaOTIwZXZLT2ExWWNZeDYzRmhIYjNrb3hmYzB0RzFJaHlIRngzei1XTnhka3dyOGdfMzFyMnFyZmg0?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Zeroes In on ‘Biggest Geopolitical Weakness’ in Europe",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWU4bHozUDdWX2VfVXgydzRKQ0d4ZDNXSkVNdUNtZWxYWWlJb0JjVlRMbGRKWjhiWktmajJXeEpkc0xMc1B0ZGhzRE5GSGd0S2RTcC1Oelc0UFZBUHNVS3U3SlpYbElMSzh0aFlHbV9QQ1plajduNndRQTAtdjlxNzllb2M5X3dSRVdyN203WG82c1M0NlFhN2g5N3dWU2lPa3RyODhkNi1Ob2liRTBiODB3?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
+   "datum": "2026-12-09",
    "sprache": "en"
   },
   {
@@ -26,30 +47,9 @@
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+   "titel": "JPMorgan’s Reddit-Savvy Credit-Card Boss Heads to Wells Fargo",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55X2s3bHZRQ0MyS2JHa2d2Rno1M3lSN01rbmNuUjd6UzZCMXZTbWs2aEVORmJ6UkR3c2JwMXNYS25qSTJEUkpLQTdKUEw4TWZ3a2tPb0V4eTMzTUhSRGZTbGlUeEYzcmF6U2VuVDJRVzBZb0ljNXMw0gF8QVVfeXFMTjZJeXNycHRvSnRHV1lkSXN1NVZpUFpUa1VNUl9ORHFmWHhNUjEydUlNa0hpYTVHajFKYUI5TDM0OGxKMFgxSDRkRkxsZ0V6VVNZTnptVUdlc0Jrdmp5LWdhTWZSRUgyaTE5S2QyRU1lZlpvS0JodG4tRDIzcQ?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUI2VHRreGpuUFE5bUdlbVVWZVdfbk40QU9uY3dvNi1iWmNxblBQWmtxbzEtb05LQkE3RlZMak9CR3NMLUJ4YzJVTkI1TmZGOGgyVUpfWEwtR3ktYnNiTmVQQzdZQ2J3WkdkcXJPdzJsRzZLekx2dHE2Si02LTM3VHB6ZzdSc3JJV0FQbmgyaUQwUUFNdkdISHkxU2p0NjR1dWNJZVlOYjdEaDhyakRxTmFnelI?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXMzNndMOG9HNUdFQWFVTVdIZ2dtQjJsWE8wcVg4RVFSTUNxWlZjZUp5YTBXb1B3U2xORGlycDI1eXNpQUp5NEplaEtLSm5KRFRjSGxEU1o4aXlaTXFjSzdSX3hDUF9rSnIxcW4xU0NTVVNQcFl4RHNWYzNMY2d1THoybVBJcVhfMDZjREFlMzN6dmhoYzRzMGlCLUVCazNhU2lKMWtYTGgxS1BPU3NXa193?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },

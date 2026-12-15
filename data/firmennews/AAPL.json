@@ -1,14 +1,28 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case",
+   "titel": "Cramer’s Stop Trading: Apple Inc.",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oanlnc1NIWHFPN0JHT05DMEpaSXRPaTBTQ2ZsMjNNZi1RNkdELUc5eVlwZl9vT2htQkgtMjRDQkZnRlJPLTdrNW5MZzl0TDBYQ3FKMlplaUUxSVI2OThKaVlFeGRTUWs5QWctWm04LU9lekg4c1BnWGdzZWstTEU?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzg1U1dHbm0xVDk1Vko5eTFvR0xNVlU3OVIzSmJqRjF0YXRvZ2NxUGNNTFVTaXpYY0M3Q2VjOHFyRWpuX1pnRFFFVzU5NmhWcUhqcXdEYTczdFFST3VLbHZhdV9KTktGQ3lRdEZTMUJtUmZ2U2I2OVdGdUpONEhyTEszVTNHZnpwdDZ1V09PendERWdXMWMwVzFHekQwbmZ5b0tpM0plNThSZlpwVnpqTkV2dG5ZeUxfT1E?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "US Supreme Court turns down Apple Watch import ban case",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc28yZ2dyeDRVTjZvTGFPTzVhUVR2RWtkb0duaEFScUwtbWJ3R0loMUEwN2Q0MDlkVzM1M0JTcmFlNnpCLUtOci1JQUM4anFJSktQOUU2aXlQdDFNTWFLVF9xSF8xdVdTX0N5MXlBMUVKMHo1Qm5jUnBiN2NPUGNpcEtHSUwtS1EtYS1HdG4tSmlNNW9hYnhPT3RVaGEySjFhbUlWZXRHemc5RGtUQV9vVERRQ0sxeWhyZ2prXzNveUNjRENL?oc=5",
-   "datum": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWEJwTGsyNTBjb241eTdlS2p6anY3ck8talJtTmlKaTk4QjkxdUU0YlFtcDlFNU5wQ25GbXRNaDlmUTlvWkZtV0dTS1RYTFFtRUJWX1o0Nl9GQlJfS2x3aFNBaWxsZUZ2XzdXd1ZOZ0V1Q3NUS2ZrRllxMU9CM2tyY0s5VzZoOG5MamJXMU1OYTV4OWNTdko4N0tFTGNSQQ?oc=5",
+   "datum": "2026-12-14",
    "sprache": "en"
   },
   {
@@ -20,13 +34,6 @@
    "typ": "pm"
   },
   {
-   "titel": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "Apple reveals the winners of the 2026 App Store Awards",
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
@@ -35,26 +42,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Apple Music Replay launches redesigned highlight reel and all-time view",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-   "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple partnerships expand access to news content in Siri AI responses",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-   "datum": "2026-11-30",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple Debuts Product(RED) HomePod Mini, AirPods Max and AirTag",
+   "titel": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3R0TFNRcVkxV0ZQSXRLZVhfWGN4VTdJNy13aXJWeWhyRkV1SVlSM3RGUHVDVEZMTi1HTlNMT3FpUm5talI0V0o3enVQLURxUFlBT0lLY245elI3ZFlFVzRzVzFSeGdRcXllX3dPaDRsME1xZF9Qby1sQnZJbzdxMlpCYWRjRFgyb3F3SmdQcDZEVTV1MEFlZ2MzbkpDeTdwZkNyTGk0ZGJXdlM3TTB2TQ?oc=5",
-   "datum": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5",
+   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

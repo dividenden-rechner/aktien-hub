@@ -1,9 +1,46 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Update on Phase 3 LIBREXIA Stroke Trial",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-Five-Year-Landmark-Survival-Data-for-Breyanzi-in-Second-Line-Large-B-Cell-Lymphoma-and-Highlights-Progress-Across-Its-Next-Generation-CAR-T-Cell-Therapy-Pipeline-at-the-2026-ASH-Annual-Meeting/default.aspx",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbl9xN2ZwUVlJVnl3Z0FiMGtHYkMteTRXeVVaVnBYWmhQYkwxeDRWd1gyUllXZTNnYW4yTmVER2k5d01RVTBvd2hkSFNEOVhGSlJfbmxsMnE1U1pKdk5wckw3c3d3ZDB4QXRZaGNmVzhUb0VMM2t4QWttZFYzY01ZX0Y4QU9JZklZRFBiaHhhUmZ6T1BKNnB2VlRYVGsyMEpaX1ZuaTRCX3hBckhCaDVoTmJPcGhPMEFWSkRxWFNZTHpaT2lCMkNyNkQ2bFJ4dw?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bristol Myers and J&J’s Stroke Drug Fails in Late-Stage Study",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3dzLTB6cFFQNVd4RXRueDhEMDMxcDQycWwxWHUzV3M1VU04YVZuM2dUXy03YzNEbGhNRk1UcWwzcG1XWnQ3OWk1NjZjUndHRDlNc0Y3T0lLSGl5c1FXNkFXSUJEa0NQR04tNk9kNWk5UmVBZ1NBTndGUmZ4dkpqYU9ieUx2eHNmeUc3NWdtdERMb1lkY3k2YlBNcF9CRU1pREVvWGhlYlI0UUQ3UGlWVlJR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
+   "quelle": "BNN Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR0tTUG4yM0hhZkc1NDJSMV91RnNheXFXYm5LVXRPTm9SZVF5UzAwYV9OSGFwY01iV1F1V3V5c1VtWExZa1NuTUpIaEx2ZS1FVXhZTU1JQnM0a1lOUWZVYXJ1VWlPZ21KbHpBM0xKaEZqS2dib2ZKWGJFVFBkdVZmZU9uWGZxbHd0R1hPMnFEZnFHTkwtOWQxOVZ1QXh3Zk92bUtQYkZWLUE5T1RLeHFPR2JTTVFfQURqVldONFJHWjFjaXFqUTVQWWNfQmR0TmZqeGc?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
   {
    "titel": "ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial",
    "quelle": "Unternehmen",
@@ -25,36 +62,6 @@
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazg2b1VLOFJZZ2RUcXN2NFhtaGpiSUJMaTQ5T1VpemlTT0hfMEgtTFJINGNNTDVCWENtYUVNN1pVSk9XSGtWcUozZlI0bzZaVmVfNWZUWkxsTEdhRUpvMXZLRzBMWVFsdTY2d3VWNjJLcUhxYmRWWTB6dzFJMTdQVG95Q1hJMkNTdGJ1RW82ZHJtQmtYdjA0eVZqVERBVm5MSHJnRk81cE01bnJIVjkwQTB5ODUtd0Rm?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bristol Myers Squibb Announces Dividend Increase",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
-   "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Big Pharma warns of impact from proposed US curbs on China biotech deals",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdW9LNnlKNTVRcVVaYWN4UUh6Q3VKOVV1dXpKWmlnZHdlVFlJeDBleEhNSXBkeWZxMzlHNFViYzl2ZG5MSjF4bWFCUlE4T01kOVRyM1FrU05YdHlxcWc4a3NYb2NXeFlUd1JEaUJpcnFKZ04wNkN5aFZrZnBmbnNPMTJ6a29mdTZteFZmdEZlZS1vTDAwRGJnU21fcVNyMlRTcVNqZjIzNmFsbW5YS1Bja0lCOFpuMmlt?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Führungswechsel",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm",
-   "datum": "2026-12-04",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
-   "datum": "2026-11-30",
    "sprache": "en"
   }
  ]

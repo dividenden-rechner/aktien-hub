@@ -1,9 +1,39 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Executive-Committee-Retirements-and-Appointments/default.aspx",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "J&J names CFO Joe Wolk as vice chairman, medtech chief retires",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSW0wTmprRkZ0T0JQcHBvYVVXdFc0NFBQYXQ1aWJLbWJHSTNzc015aC1idnBJZVN2OEZnZEFsbzRyTmtEeVZTa2RFa2xMdVRwMllDRnBxQVd5REl1dFc2S0FncEtnbGhXQkl2WnVGS3cxUUMyQ3hGR1FuWEo3NmF5WFNDcEszNnYyOHplZjd1bmxfNjJTNThYVDUyOEpsSnkzanRxSEFPRm5fUWdYVXU3NjlpX3RKVUoyOUc1ZllGYmttY3BBWl91MEF4MGdTOVp1TmUwYVUzWHJuR1JjM3E4?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bristol Myers and J&J’s Stroke Drug Fails in Late-Stage Study",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3dzLTB6cFFQNVd4RXRueDhEMDMxcDQycWwxWHUzV3M1VU04YVZuM2dUXy03YzNEbGhNRk1UcWwzcG1XWnQ3OWk1NjZjUndHRDlNc0Y3T0lLSGl5c1FXNkFXSUJEa0NQR04tNk9kNWk5UmVBZ1NBTndGUmZ4dkpqYU9ieUx2eHNmeUc3NWdtdERMb1lkY3k2YlBNcF9CRU1pREVvWGhlYlI0UUQ3UGlWVlJR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx",
+   "datum": "2026-12-13",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnson & Johnson announces IMAAVY (nipocalimab-aahu) achieved and maintained hemoglobin improvements with a 60% steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
    "quelle": "Unternehmen",
@@ -21,26 +51,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Johnson & Johnson reports 100% overall response rate with investigational trispecific antibody ramantamig in combination with daratumumab and lenalidomide in newly diagnosed multiple myeloma",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma/default.aspx",
-   "datum": "2026-12-12",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson reports unprecedented 89% progression free survival and 91% overall survival benefit at one year with TECVAYLI (teclistamab-cqyv) plus TALVEY (talquetamab-tgvs) versus standard of care",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-TECVAYLI-teclistamab-cqyv-plus-TALVEY-talquetamab-tgvs-versus-standard-of-care/default.aspx",
-   "datum": "2026-12-12",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "J&J blood cancer drug combo shrank cancer in all patients in small study",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
-   "datum": "2026-12-12",
+   "titel": "J&J Offers Soft 2027 Outlook but Raises Long-Term Goals",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZmxEaXJFYWFDR1R1TmJQd0FDZmVMX2RnOWFNNWlHdVRLZFlwZ2hEVlF1MWlWbjdtQU5IbVVGRWpBU2E1c3pnaFE1ZFZtU2ZlbW5LTUF1cEZzQ2FZWWdFcHVMSFNYOGV5Z2FFMGo2VnV0dlk2bFk0R2xQVm9pam0tbkE3T1FkOXgxOFoxTE1qNHVhbGtYbmgzOENqYkdhOVplalZaUlRUN0lLOUxZbmNYNWdqeC02cmY4Rkw1RkIyR25HSnRnSzhEcXNPZXliTEk2ak8wdXVkUWhOV2ZGZmw4bkJtekRaVER0QTk3SWJ1X2FBSWJR?oc=5",
+   "datum": "2026-12-08",
    "sprache": "en"
   },
   {
@@ -48,20 +62,6 @@
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
    "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG9nWS1kRVB5ZWdRblNrdGxjTlJUa0hqaUVFdnNRUXpqZUM1bjJISHVIMjJrNEhfWEJXQ3JGeEFKQnkxRTFtcUFjbmlmTjJ3cF9odFZ2N29NaHY0ZnYySFlPbG9RdFNpb3c4VFl0dTU0UVEtVVRWbUlJOVl6Q1pTZkNPTENyVzVsWlN3SG4xeVRUM0pEQTZYZE1Uejc0RHlIYXIxNVZENGdRZFF6elB6elJqS3VuN3FfdXJQczliQWNKbmlHZXR0UA?oc=5",
-   "datum": "2026-12-01",
    "sprache": "en"
   }
  ]

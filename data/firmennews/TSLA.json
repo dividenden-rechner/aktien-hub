@@ -1,14 +1,14 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares",
+   "titel": "'Elon Take the Wheel': A Tesla Critic Pleas for Safer Self-Driving",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5",
-   "datum": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXQ4YlVBZl9GaWtUZHRiVWRzUEdjTllHcklpS0V0bFhkd0sxMXNVVklibmU0SW1JQmw3RnVLRERGZFdzVW44MHJMN2FVV091SE5Wd2FOQ0k1QmNqbXl6MUxGSmdlOXd1MlpSOXk0c0NaX1VnSmpDUk5jbEdORFNxckNIa00tQWM4alVDZGZTR3FCT3lpMDJvTGtyUE42VE5NcmRWTmdUMXJaWmRwX1FmdUx1X3lLZw?oc=5",
+   "datum": "2026-12-14",
    "sprache": "en"
   },
   {
@@ -27,16 +27,9 @@
   },
   {
    "titel": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
    "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
-   "datum": "2026-12-02",
    "sprache": "en"
   },
   {
@@ -47,10 +40,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Tesla registrations rise across Europe in November, Norway bucks trend",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
-   "datum": "2026-12-01",
+   "titel": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
+   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

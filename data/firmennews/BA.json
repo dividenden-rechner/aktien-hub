@@ -1,14 +1,28 @@
 {
  "hub": "BA",
  "name": "THE BOEING COMPANY",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Boeing says layoffs will not affect 737 MAX production",
+   "titel": "Boeing to lay off 835 workers in Washington state next year, notice shows",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
-   "datum": "2026-12-09",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnJnNkg4blNRSHI4OU1pS3hNV3llNmtmM1hjWkMwTVNDY0s0dEdfZkRGSTNMZXotVlpiMkxvWU5lZDNBU1FYb0ZfMFBSMUx5OE1XcDlseTNzaWlFU3JEMUh0c29MamZUQXlsRDlmZloyaHVtT3M2Zy1JbUxiSFR5MGVKaFdLQ3BtWGRLaVZ5LVFoQThqMG5vLXU2S0Nqc2t4a0Y2bFhIblRDeHd1T0E0eVZQYkl6aFUzZUtR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFVhazJ1WnlOTXhXblZVdmFrVWJVN3NkV1Qtd3VvTEFwTFdpSE1udjBMZ1BfMjdLdTJrbDd0MTlwX19LV2YwdlZaYm1YRlBPQTR0dm5ZZWRMU2VWekJJdmxFZC0wVG9NNzBacGJTdGdMTFBHcmowdGtYVGVRUUZBWDdweEMtdEJzMU01el9mTkg2dWs0TTdMVVIxbmhBVjRKQ29ac2FqTVpvUUFmSFpod20zWQ?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Vietnam’s Sun PhuQuoc Airways Inks $19.5 Billion Boeing Jet Deal",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXRwR3c5S3RaQkVrS3QzekZwRTUyWFVNdjJlZUNuUDY0azcxbXMxdWk3MlAtRFpITmNCbmhUV1lpaWMwSjhHalpTTnN2QU12VnpnTzIzQ3JPcmtDa2ZkZGM1TTQ5QnhNOEFEWVVUSnplUGNBalNTU3ZiLWRNN3ZhWUlpd09xTW1IdmpDRkg3US1EX3RPU2JibjZwVFctSTF5OXFSQW12WFRNWmdPNHpldVdVMXU?oc=5",
+   "datum": "2026-12-13",
    "sprache": "en"
   }
  ]

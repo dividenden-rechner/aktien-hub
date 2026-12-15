@@ -1,7 +1,7 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -25,14 +25,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906",
    "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
-   "datum": "2026-11-30",
    "sprache": "en",
    "typ": "pm"
   }

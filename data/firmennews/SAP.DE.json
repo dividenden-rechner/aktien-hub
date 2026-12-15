@@ -1,9 +1,38 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnhQRmlSdWhWSUM0Mk43bWxPemdMZ19LRHdxMFdWZnBUakFaZVBNeDhpcXpyTVVTdTNqMkZqNHVscG9VMzZMZkYwSmxaS24wRWdyUDZ6a1JFSDdrVVhJOEhKV0toOHVpeHpwVDJfelNqNGV1aVlHblRHYVpOcDVqS0dKNzBFT1ZiZ3laV3VldERIeHV0eUlmTXBhc21qTWRUZmhOSHVYUUhvdw?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
+  {
+   "titel": "Christian Klein streicht erneut 10.000 Stellen: Macht KI SAP überflüssig?",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmZBYUMyMUhwVUJSZ1dSUlVDcHhOOFpONk9UanJnNXFJUDd3aG0xZjYxc2NoUmQxcjFQdml3aFA2enZyQjN6SUhyVXlMTTMyRi05cF9jeUVadVhwMHJoUGhpSFVrRktCSl9Qc2ljc2RCOVJidzlBUm1JN2pRcVg2SHktY3RLdDlsa25NNWFKcUpsdVM1RkRZejRRUUk3RGhrX0h0UE9jc3hOenp2cGxSQkZFWHJwbGlVakxkc3RJVVhpOHUwczFIUUhZY0dwU2d1SzNHMnJrZlluUUxZ?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP: Rekordzahl von Updates setzt Kunden unter Druck",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3NZMDJjZ2JSMXhXSzlQUVBCaTFUVlA3WTdUbjhvT09rSnhfVHZxOXFvNkdEMTJ5YlNOdjJEeS00SmxldEc5U1c4QV95eDh2akp2N1hxT0dXcld1TkZFa0pCRXNoYXJTR1BJX1ozZmNRWDNyM2hrQnN1Z1RfakR1blBKWlpZY3l1S3FZQlVYNFI3VTRYdzhiekh3OFRCTGdZNXQ5MjUxZzVmckdlM0FGS1FCYWFROW56Znc?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
   {
    "titel": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
    "quelle": "Unternehmen",
@@ -20,20 +49,6 @@
    "sprache": "de"
   },
   {
-   "titel": "Milliardenklage gegen SAP: Ex-Partner fordert Lizenznachzahlung",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcVNEOUNRZFJhVVdoaE9qdy1PMWIyVFVrSGhzNkJxYUFmNlZraGFwUGcwTDMwaDFqckNHVHhOZDFkbU1PeC0wZGl1RnVsS1liT19LamttQ0w4Tm4zTVQ5U3hUVElmZHlvNWNiWU50WVVkd0F2RHdHVHczUVc2ZG5vSHBLRkZfc2hHZldvM25SSWVqcXFzcnlsUlBoOUxZd3ZaMWd1bUk1RzB0anFtYTVqX3d3?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "de"
-  },
-  {
-   "titel": "Tonbridge home care service put into special measures by CQC",
-   "quelle": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYW1PYnNyRkhacUxpMlJSTXFpUWx2ak5RVGlKdEk1XzBoZzN4Ymt6X3lKZ3NOMlhSNFdMa1FqMnNyalhKcGdXYTZpM1VfRWNoZ0p1NE5sLU9HbkU?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "en"
-  },
-  {
    "titel": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
@@ -42,24 +57,9 @@
    "typ": "pm"
   },
   {
-   "titel": "DSAG-Chef Thomas Henzler: Was SAP-Kunden bei KI und Kosten erwartet",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3dCa1prcDRXTE5FVjNoWjFIUDhuUWJPVjFOLW92R0laTm9yM25EMFVheDdNY2RRVFNlM2VLN2ktOVM4RjFxd3A5NzhmMzlMUXFGOWlOblpKVUNWUlBiVWQ2WXRuU2h0SWVXRVFDVDRCazRDVTJVNnE1d2RmUWlnVHJHMlpxVkZOMzFudXpRYXE2Wk1RSTB0UFpNcjl0d0gtb3lRcHJQTFJMQ2xsVXNVdXZiRUo0aUE?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "de"
-  },
-  {
    "titel": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"

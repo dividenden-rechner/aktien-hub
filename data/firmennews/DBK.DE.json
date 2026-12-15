@@ -1,9 +1,16 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Bank-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2FLWmhmZHUxQU9UTGpXS1Z5bjF6TnRMMXBBM2V6ZkswMk5VcENoUlRTSWFuQktoTHhVYTRRRDdHYktrODhGTXNJNVNjOUpmRGc2MWtTeEtpamZHMnktOV9pb3FvMENtMVQ3c2h2dzE3MEw2dmhZaFdJbWZ3T3VpbEJqWlVsbGlPaXFrVW43VWJXMWVmNmFEeG5ZbXoyejZsaEhWbzR5cEVtTU10UHdTOXhSVVlIcm8?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  },
   {
    "titel": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says",
    "quelle": "Bloomberg.com",
@@ -19,17 +26,10 @@
    "sprache": "de"
   },
   {
-   "titel": "Deutsche Bank-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGVYMmZ1d1NmdklwdTM0UFlZSWx1SlJCa0J4cFRzWjd4UmJaWUo2M01oVm9fbExjY0RuQlExZEthMjd6bldJVmdvWjVsM2pIWk1SLUVwSlhXMlE3ZWdZbWhnRkNOU2JDMHhFZkFBS25Sa2RLZkcxbUpQaFRTdVFiRlhnRzRFWG1iTGdobTFEMXcwVEo2YVF3dngtMHAyR0JmTVpqUkI5b3k2eDN0NGhTTTBFeWs5b1k?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "de"
-  },
-  {
-   "titel": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+   "titel": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
    "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFJ5djhtM25WOWR6bThpMzA0aUhINl9OYllGSDJOSWdFdFU0akdPaGduQlBYbFFlTmZZTmppY1RIVXh3Q2hON0duV1hpbGxsM0pKWU1JTnd1YUtLSElJc0pDa1pNNDI2SWRKazVPRGdPT194RHhhOUJ6UmFGTVk?oc=5",
-   "datum": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlhjQ1dlcDNkYk1hcXpxUDVxUDVydHdRcnUzU2NqTHk3aFJZRTJYMm4ycEJTajU0VDFLWGVyRUxVYUVReFhINzQxNHp1clhtZ0pXQ0dJMjFuY0IzUHhrLWgwaTZhS3MyV3hNTVloUjJTb0l1NmN2amI1UjN1ZHZVNEMyRG9DanMzNWx4cFhaTXo1bUFqYjB2WXJ6VG9xc2t2ZERN?oc=5",
+   "datum": "2026-12-09",
    "sprache": "en"
   },
   {

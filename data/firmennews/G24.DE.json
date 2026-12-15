@@ -1,7 +1,15 @@
 {
  "hub": "G24.DE",
  "name": "Scout24",
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Scout24-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSG9ld0N1dE1TT0lWUzhSeEFjbm9Mcno4bGNCWUMtdl9qSUVuOVc3R1pEWlVfWlZWVDFsNmRMYlQzeTh1czA4SHd0Sk5FT2VkSkJaTWVTMHNBT1lvNHY4aVItTFRtZFNTVE9wWEF1MUZiNnpEMkpjNTZwRnVCQk5ZN3V1a2NCWlIxVXZvOTh0R0x5aHIxZTZ5Z042WDJQclY4SndDMWY0elEzWTZCcmRR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
+  }
+ ]
 }

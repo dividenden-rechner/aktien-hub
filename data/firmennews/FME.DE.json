@@ -1,12 +1,12 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-12",
+ "stand": "2026-12-15",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Fresenius Medical Care Rejects Short-Seller Allegations",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0dPOEFUSWMzZEJIcjlnYWFNQkxEX243RUNsdEdZMVhHQnlpRFdGak9PdTRHYXE1WlVaMTRGcFE1a1FXZUdGTXpqdWc4Z2FOZWVKZV9xZkYzUXRwbDUxV0s3OFFrTjVEcmk1eldsRU05QWJ5aTlxRGstUUtZLVlHM1lzZ0RoVF9YZ2o4Um5MUnMzaGRyOXdyQlZ5bnZkVFoxWnR2MC1oMG9GUQ?oc=5",
    "datum": "2026-12-11",
    "sprache": "en"
@@ -22,6 +22,13 @@
    "titel": "Fresenius Medical Care: Leerverkäufer Viceroy nimmt Dialysekonzern FMC ins Visier",
    "quelle": "WirtschaftsWoche",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcW1sSXYzQVZwanYxY3lEUm9MYm5ScEZrMTh0MGlQR3A4SndoT2d3YjFxbEZTcHNGRHFTNDFTTjY4OWotamw0SHB5WTR0RXRDSWNhZ0hkanU5Z1pmQm9zdTVwbzM0SnN2ekhpdE9WTXNCSC1DY3pXcjhMOWZLX2VIU0wyUEVfYVNMSWdnSVVmaGY3MGVLU0pGODNPbDI1WHA1RGpFVy04UEY2a3JLUWwzQnJEaE5VczRSNUtSRlc2aFBsODZJMjFFbUtxMzZFaFBaSUE3WGdvU3lEQQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "de"
+  },
+  {
+   "titel": "Leerverkäufer Viceroy nimmt FMC ins Visier",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZm9rWFdIMFpCdzdULUgwdFVmOXdSUlZnYzlna0lTQmhRMFVwc0YtNjdZTXNzZ05ucTZDRGtvcm1SNzV4cnVaQmJPYktDYXowclp4UHhPRzJTMEJyV2oycUVhRzdBdk8xZm5MX0pXQzBPTE1ndm1JelU4N0ltZm1wRl9QZkpOUTl5TzU4MG90cldSMDFLQS1aTExINVBic3hMR3RZMUxVTkQtSTVoNlJNU253?oc=5",
    "datum": "2026-12-09",
    "sprache": "de"
   },
