@@ -20,10 +20,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (808)
+### Online (810)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 22:38 | Paccar und Dana gründen Gemeinschaftsunternehmen für Achsenfertigung | [79738784_2026-12-15/7761_2238-paccar-dana-gemeinschaftsunternehmen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7761_2238-paccar-dana-gemeinschaftsunternehmen.md) |
+| 15.12.2026 22:38 | Nordson Corporation meldet Rekordergebnisse für das vierte Quartal und das Geschäftsjahr 2026 | [79738784_2026-12-15/7761_2238-nordson-q4-geschaeftsjahr-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7761_2238-nordson-q4-geschaeftsjahr-2026.md) |
 | 15.12.2026 22:30 | Sempra ernennt Robert J. Borthwick zum neuen Chefjuristen | [79738784_2026-12-15/7769_2230-sempra-ernennt-robert-j-borthwick-zum-chefjuristen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7769_2230-sempra-ernennt-robert-j-borthwick-zum-chefjuristen.md) |
 | 15.12.2026 22:30 | Huntington Bancshares beschließt Dividende auf Vorzugsaktien | [79738784_2026-12-15/7769_2230-huntington-bancshares-dividende-vorzugsaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7769_2230-huntington-bancshares-dividende-vorzugsaktien.md) |
 | 15.12.2026 22:28 | UnitedHealth Group gibt Ausblick auf 2027 und aktualisiert Prognose für 2026 | [79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md) |
