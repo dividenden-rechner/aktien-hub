@@ -20,10 +20,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (798)
+### Online (800)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 15.12.2026 05:52 | Sigma Healthcare legt Halbjahresergebnisse am 18. Februar 2027 vor | [manuell_2026-12-15/0002_0552-sigma-healthcare-halbjahresergebnisse-18-februar-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-15/0002_0552-sigma-healthcare-halbjahresergebnisse-18-februar-2027.md) |
+| 15.12.2026 05:52 | Macquarie: Kapitalnote MQGPF schüttet 1,81 australische Dollar aus | [manuell_2026-12-15/0001_0552-macquarie-kapitalnote-mqgpf-ausschuettung-1-81-aud.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-15/0001_0552-macquarie-kapitalnote-mqgpf-ausschuettung-1-81-aud.md) |
 | 14.12.2026 22:43 | Cencora schließt Transaktion mit EyeSouth Partners für 900 Millionen US-Dollar ab | [79738785_2026-12-14/7756_2243-cencora-transaktion-eyesouth-partners.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7756_2243-cencora-transaktion-eyesouth-partners.md) |
 | 14.12.2026 22:38 | Mettler-Toledo ernennt Roland Rott zum neuen Vorstandsvorsitzenden | [79738785_2026-12-14/7761_2238-mettler-toledo-ceo-wechsel-rott.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7761_2238-mettler-toledo-ceo-wechsel-rott.md) |
 | 14.12.2026 22:30 | Steel Dynamics beruft Paul Edgerley in den Verwaltungsrat | [79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738785_2026-12-14/7769_2230-steel-dynamics-paul-edgerley-verwaltungsrat.md) |
