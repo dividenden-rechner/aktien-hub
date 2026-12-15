@@ -20,11 +20,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (805)
+### Online (808)
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 15.12.2026 22:20 | PPL Corporation: Tochtergesellschaft nimmt Kredit über 900 Millionen US-Dollar auf | [79738784_2026-12-15/7779_2220-ppl-kreditvereinbarung-900-millionen-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7779_2220-ppl-kreditvereinbarung-900-millionen-dollar.md) |
+| 15.12.2026 22:30 | Sempra ernennt Robert J. Borthwick zum neuen Chefjuristen | [79738784_2026-12-15/7769_2230-sempra-ernennt-robert-j-borthwick-zum-chefjuristen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7769_2230-sempra-ernennt-robert-j-borthwick-zum-chefjuristen.md) |
+| 15.12.2026 22:30 | Huntington Bancshares beschließt Dividende auf Vorzugsaktien | [79738784_2026-12-15/7769_2230-huntington-bancshares-dividende-vorzugsaktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7769_2230-huntington-bancshares-dividende-vorzugsaktien.md) |
+| 15.12.2026 22:28 | UnitedHealth Group gibt Ausblick auf 2027 und aktualisiert Prognose für 2026 | [79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md) |
+| 15.12.2026 22:25 | PPL-Tochter LG&E schließt Kreditvertrag über 900 Millionen US-Dollar ab | [79738784_2026-12-15/7774_2225-ppl-lg-e-kreditvertrag-900-millionen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7774_2225-ppl-lg-e-kreditvertrag-900-millionen.md) |
 | 15.12.2026 22:18 | Tyler Technologies vereinbart Handelsplan für Aktienrückkauf über 150 Millionen Dollar | [79738784_2026-12-15/7781_2218-tyler-technologies-aktienrueckkauf-10b5-1.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7781_2218-tyler-technologies-aktienrueckkauf-10b5-1.md) |
 | 15.12.2026 22:17 | Realty Income plant Umstrukturierung in UPREIT-Struktur | [79738784_2026-12-15/7782_2217-realty-income-upreit-umstrukturierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7782_2217-realty-income-upreit-umstrukturierung.md) |
 | 15.12.2026 22:16 | Lowe's verhängt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter | [79738784_2026-12-15/7783_2216-lowes-handelssperre-fuehrungskraefte-vorsorgeplan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7783_2216-lowes-handelssperre-fuehrungskraefte-vorsorgeplan.md) |
