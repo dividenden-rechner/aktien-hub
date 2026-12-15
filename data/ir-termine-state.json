@@ -2,73 +2,73 @@
  "AAPL": {
   "hash": "c7963b412ee83ff5",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "V": {
   "hash": "b0451e15b4cb9de1",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "MA": {
   "hash": "11131554b04bad75",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "O": {
   "hash": "f8e935d563714570",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "PFE": {
   "hash": "717ca938626471a4",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "AMGN": {
-  "status": "ok",
-  "stand": "2026-12-14",
+  "status": "Seite nicht lesbar",
+  "stand": "2026-12-15",
   "hash": "8d3e84a79a0e06c9",
   "gefunden": 0
  },
  "MCD": {
-  "hash": "c1aab6b8f889bb43",
+  "hash": "26ecfda4148b5d7c",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "KHC": {
-  "hash": "57fae48e38c09000",
+  "hash": "f419a81f27b6e81b",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "KMB": {
-  "status": "ok",
-  "stand": "2026-12-14",
+  "status": "Seite nicht lesbar",
+  "stand": "2026-12-15",
   "hash": "d3ac2b6a73a05f68",
   "gefunden": 0
  },
  "QCOM": {
   "hash": "c18d6febb86cff3f",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "AMD": {
   "hash": "df9a0eb47c25446f",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  },
  "ENB": {
-  "hash": "dd57f93d89460059",
+  "hash": "1cb868db5d9a47c8",
   "status": "ok",
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "gefunden": 0
  }
 }
