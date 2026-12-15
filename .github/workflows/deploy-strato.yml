@@ -48,6 +48,8 @@ jobs:
       - if: steps.cfg.outputs.an == 'true'
         run: python3 tools/analytics_einbauen.py _site
       - if: steps.cfg.outputs.an == 'true'
+        run: python3 tools/adsense_einbauen.py _site
+      - if: steps.cfg.outputs.an == 'true'
         run: python3 tools/social_links.py _site
       - if: steps.cfg.outputs.an == 'true'
         env:
