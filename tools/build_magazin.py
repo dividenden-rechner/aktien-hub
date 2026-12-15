@@ -789,13 +789,13 @@ def _google_folgen():
         news = json.load(open("tools/site.json", encoding="utf-8")).get("google_news_url", "")
     except Exception:
         news = ""
-    h = ('<div class="gfolgen"><span class="gfolgen-lab">Dividenden-Rechner bei Google folgen</span>'
+    h = ('<div class="gfolgen">'
          '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
          '<div google-add-preferred-source-btn></div>'
          '<noscript><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener nofollow" target="_blank">Als bevorzugte Quelle bei Google hinzufügen</a></noscript>')
     if news.startswith("https://"):
         h += '<a class="gfolgen-news" href="%s" rel="noopener nofollow" target="_blank">Bei Google News folgen</a>' % esc(news)
-    return h + "</div>\n"
+    return h + "</div>"
 
 
 SHARE_JS = r"""<script src="../../assets/story.js"></script>
@@ -918,7 +918,9 @@ def build_post(p, posts, ordner="news"):
     o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <a href="{pre}{'ranglisten' if p.get('typ') == 'evergreen' else 'news'}/">{'Ranglisten' if p.get('typ') == 'evergreen' else 'News'}</a> › <span aria-current="page">{esc(p["title"])}</span></nav>\n'
     o += f'<p class="kicker">{esc(p["category"])}</p>\n{logo_html(p)}{kurs_chip(p)}<p class="lead">{esc(p["description"])}</p>\n'
     upd = f' · Aktualisiert: <time datetime="{iso(p["upd"])}">{de_date(p["upd"])}</time>' if (p["upd"].date() > p["dt"].date() and not p.get("veroeffentlicht")) else ""
+    o += '<div class="bylinerow">'
     o += f'<p class="byline">{('<strong><a href="' + pre + 'ueber-uns/">Aus der Redaktion</a></strong>') if 'redaktion' in author.lower() else 'Von <strong>' + esc(author) + '</strong>'} · {('Aktualisiert: ' if p.get("veroeffentlicht") else '')}<time datetime="{iso(p["dt"])}">{de_dt(p["dt"])}</time>{upd} · {mins} Min. Lesezeit</p>\n'
+    o += _google_folgen() + '</div>\n'
     o += share_html(p, url, img if ext(img) else pre + img)
     alt = p.get("image_alt") or p["title"]
     cred = credit_html(p)
@@ -930,7 +932,6 @@ def build_post(p, posts, ordner="news"):
     o += nl_nach_absatz(body, NL_BOX.replace("@P@", pre)) + "\n"
     if kurz and p.get("quelle_url", "").startswith("http"):
         o += (f'<p class="kurzquelle">Quelle: <a href="{esc(p["quelle_url"])}" rel="noopener nofollow" target="_blank">{esc(p.get("quelle_name") or "Originalmeldung des Unternehmens")}</a></p>\n')
-    o += _google_folgen()
     o += glossar.box(hits, pre)
     bio = p.get("author_bio") or 'Die Redaktion von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus.'
     aimg = f'<img class="authorimg" src="{pre}{p["author_img"]}" alt="{esc(author)}" width="64" height="64" loading="lazy">' if p.get("author_img") else ""
