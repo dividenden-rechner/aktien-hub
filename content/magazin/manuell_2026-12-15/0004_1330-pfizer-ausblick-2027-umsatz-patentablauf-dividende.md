@@ -17,6 +17,7 @@ story_portrait: medien/ceo/pfe.png
 story_portrait_seite: rechts
 story_portrait_schnitt: unten
 story_text: "Pfizer schrumpft 2027. Der Konzern erwartet 58 bis 61 Mrd. Dollar Umsatz, rund sechs Prozent weniger als 2026, weil Eliquis, Ibrance und Xtandi ihren Patentschutz verlieren.\nDie neuen Mittel wachsen um rund ein Fünftel, gleichen den Ausfall aber noch nicht aus. 2028 wird es härter: Dann fehlen weitere 7,5 Mrd. Dollar Umsatz.\nDie Börse reagiert gelassen, denn Analysten hatten mit ähnlichen Zahlen gerechnet. Die Dividende bleibt gedeckt, Aktienrückkäufe gibt es 2027 keine. Konzernchef Albert Bourla verspricht die Rückkehr zum Wachstum gegen Ende des Jahrzehnts."
+youtube: f446Lwwjq7c
 ---
 <!-- PRÜFEN: Alle Prognosezahlen aus der Pressemitteilung vom 15.12.2026 und der Präsentation "Full-Year 2027 Financial Guidance" (Folien 7 bis 14). Zitat Bourla aus der Pressemitteilung vom 15.12.2026. -->
 <!-- PRÜFEN: Konsens vorab: Umsatz 2027 rund 59,8 Mrd. Dollar, Gewinn je Aktie rund 2,90 Dollar (Investing.com, Anfang Nov.), zuletzt 2,94 Dollar (HSBC-Bericht). Vorbörslich am 15.12. rund minus 0,3 % (Screenshot Divi, 6:56 Uhr New Yorker Zeit). -->
