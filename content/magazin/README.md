@@ -20,7 +20,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (816)
+### Online (817)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -30,6 +30,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 15.12.2026 14:11 | Kraft Heinz ernennt CEO Steve Cahillane zum Verwaltungsratschef | [79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8588_1411-kraft-heinz-ceo-cahillane-verwaltungsrat.md) |
 | 15.12.2026 14:07 | Cencora schließt Übernahme bei EyeSouth ab und bestätigt Prognose | [79738784_2026-12-15/8592_1407-cencora-eyesouth-uebernahme-prognose.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8592_1407-cencora-eyesouth-uebernahme-prognose.md) |
 | 15.12.2026 13:31 | Pfizer bestätigt Prognose für 2026 und gibt Ausblick auf 2027 | [79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8668_1331-pfizer-ausblick-2027.md) |
+| 15.12.2026 13:30 | Pfizer rechnet 2027 mit fast sechs Prozent weniger Umsatz – warum die Börse trotzdem kaum reagiert | [manuell_2026-12-15/0004_1330-pfizer-ausblick-2027-umsatz-patentablauf-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-15/0004_1330-pfizer-ausblick-2027-umsatz-patentablauf-dividende.md) |
 | 15.12.2026 13:30 | MetLife informiert über Sicherheitsvorfall in US-Kundenportalen | [79738784_2026-12-15/8669_1330-metlife-sicherheitsvorfall-portale.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8669_1330-metlife-sicherheitsvorfall-portale.md) |
 | 15.12.2026 13:20 | Chipotle erweitert Rahmen für Aktienrückkäufe | [79738784_2026-12-15/8679_1320-chipotle-erweitert-aktienrueckkaeufe.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8679_1320-chipotle-erweitert-aktienrueckkaeufe.md) |
 | 15.12.2026 13:13 | MetLife informiert über IT-Sicherheitsvorfall im US-Geschäft | [79738784_2026-12-15/8686_1313-metlife-it-sicherheitsvorfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/8686_1313-metlife-it-sicherheitsvorfall.md) |
