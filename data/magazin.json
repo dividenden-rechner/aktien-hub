@@ -1,16 +1,22 @@
 {
  "items": [
   {
-   "slug": "vylor-hauptversammlung-2027",
-   "title": "Vylor terminiert erste Hauptversammlung auf den 23. April 2027",
-   "sym": "VYLR",
-   "date": "2026-12-16T16:49:00+01:00"
+   "slug": "progressive-november-ergebnisse-2026",
+   "title": "Progressive Corporation: Gewinn sinkt im November auf 595 Millionen US-Dollar",
+   "sym": "PGR",
+   "date": "2026-12-16T17:01:00+01:00"
   },
   {
-   "slug": "progressive-geschaeftszahlen-november-2026",
-   "title": "Progressive steigert Nettoprämien im November und erzielt 595 Millionen Dollar Gewinn",
-   "sym": "PGR",
-   "date": "2026-12-16T16:49:00+01:00"
+   "slug": "eni-aktienrueckkauf-dezember-2026",
+   "title": "Eni investiert rund 124 Millionen Euro in eigene Aktien",
+   "sym": "E",
+   "date": "2026-12-16T17:01:00+01:00"
+  },
+  {
+   "slug": "roche-lunsumio-phase-3-ergebnisse-follicular-lymphoma",
+   "title": "Roche: Lunsumio-Studie senkt Risiko bei Lymphom um 30 Prozent",
+   "sym": "ROG.SW",
+   "date": "2026-12-16T16:56:00+01:00"
   },
   {
    "slug": "unitedhealth-prognose-2027",
