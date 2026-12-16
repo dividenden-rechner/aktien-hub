@@ -23,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 15:00 | Equinor: Europas Gasanker | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (834)
+### Online (835)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 18:55 | Bankaktien aus den USA im Bärenmarkt: Drei Viertel des Rutsches kamen vor dem Zinsschritt der Fed | [manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md) |
 | 16.12.2026 18:18 | Pernod Ricard: 63 Prozent der Aktionäre nehmen die Restdividende in Aktien | [manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md) |
 | 16.12.2026 17:01 | Progressive Corporation: Gewinn sinkt im November auf 595 Millionen US-Dollar | [79738783_2026-12-16/8298_1701-progressive-november-ergebnisse-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8298_1701-progressive-november-ergebnisse-2026.md) |
 | 16.12.2026 17:01 | Eni investiert rund 124 Millionen Euro in eigene Aktien | [79738783_2026-12-16/8298_1701-eni-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8298_1701-eni-aktienrueckkauf-dezember-2026.md) |
