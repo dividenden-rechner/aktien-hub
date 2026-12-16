@@ -83,9 +83,9 @@
     var werte = kurs.map(function (k) { return k[1]; }), n = werte.length;
     var lo = Math.min.apply(null, werte), hi = Math.max.apply(null, werte), span = (hi - lo) || hi * 0.01 || 1;
     var top = y + 40, bot = y + h - 80;
-    function X(i) { return x + 50 + i * (w - 100) / (n - 1); }
+    function X(i) { return x + i * w / (n - 1); }
     function Y(v) { return bot - (v - lo) / span * (bot - top); }
-    c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot + 52); c.lineTo(x + w - 10, bot + 52); c.stroke();
+    c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x, bot + 52); c.lineTo(x + w, bot + 52); c.stroke();
     var pfad = glatt(werte.map(function (v, i) { return [X(i), Y(v)]; }));
     flaeche(c, pfad, X(0), X(n - 1), top, bot + 52, VERDE);
     c.save(); schatten(c); c.strokeStyle = VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.lineCap = "round"; c.stroke(new Path2D(pfad)); c.restore();
@@ -96,13 +96,13 @@
     Object.keys(mark).forEach(function (k) {
       var i = +k, v = werte[i], oben = (i === iHi) || (i !== iLo && Y(v) > (top + bot) / 2);
       c.textAlign = i === 0 ? "left" : i === n - 1 ? "right" : "center";
-      var tx = i === 0 ? X(i) - 20 : i === n - 1 ? X(i) + 20 : X(i);
+      var tx = X(i);
       c.fillText(de(v, 2) + " €", tx, oben ? Y(v) - 38 : Y(v) + 14);
     });
     c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center";
     var schritt = Math.max(1, Math.round((n - 1) / 4));
-    for (var i = 0; i < n; i += schritt) { if (n - 1 - i < schritt / 2 && i !== n - 1) continue; c.fillText(kurs[i][0].slice(8, 10) + "." + kurs[i][0].slice(5, 7) + ".", X(i), bot + 62); }
-    c.fillText(kurs[n - 1][0].slice(8, 10) + "." + kurs[n - 1][0].slice(5, 7) + ".", X(n - 1), bot + 62);
+    for (var i = 0; i < n; i += schritt) { if (n - 1 - i < schritt / 2 && i !== n - 1) continue; c.textAlign = i === 0 ? "left" : "center"; c.fillText(kurs[i][0].slice(8, 10) + "." + kurs[i][0].slice(5, 7) + ".", X(i), bot + 62); }
+    c.textAlign = "right"; c.fillText(kurs[n - 1][0].slice(8, 10) + "." + kurs[n - 1][0].slice(5, 7) + ".", X(n - 1), bot + 62);
     c.textAlign = "left";
   }
 
@@ -158,7 +158,7 @@
     c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym, lx + ls + 26, ly + 66);
     /* Kurs der letzten 30 Tage: Linie mit Start, Ende, Hoch und Tief beschriftet, Veraenderung in Prozent */
     var y = 370;
-    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kursverlauf", 60, y);
+    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kursverlauf 1M", 60, y);
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
       var ch = (werte[werte.length - 1] / werte[0] - 1) * 100;
