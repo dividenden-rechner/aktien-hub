@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (825)
+### Online (826)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 14:44 | Sysco schließt Übernahme von Jetro Restaurant Depot ab | [79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md) |
 | 16.12.2026 14:29 | AppLovin unterbreitet Übernahmeangebot für Criteo über 1,5 Milliarden US-Dollar | [79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md) |
 | 16.12.2026 14:24 | Omnicom Group: Co-Präsident Philippe Krakowsky legt operative Ämter nieder | [79738783_2026-12-16/8575_1424-omnicom-ruecktritt-philippe-krakowsky.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8575_1424-omnicom-ruecktritt-philippe-krakowsky.md) |
 | 16.12.2026 13:41 | Jabil steigert Quartalsgewinn deutlich und hebt Jahresprognose an | [79738783_2026-12-16/8658_1341-jabil-quartalszahlen-q1-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8658_1341-jabil-quartalszahlen-q1-2027.md) |
