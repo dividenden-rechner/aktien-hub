@@ -1,11 +1,10 @@
 ---
 title: "Bankaktien aus den USA im Bärenmarkt: Drei Viertel des Rutsches kamen vor dem Zinsschritt der Fed"
 description: "Der KBW-Bankenindex liegt rund ein Viertel unter seinem Hoch vom August. Die Fed hob den Leitzins am 9. Dezember auf 4,00 bis 4,25 %, doch der größte Teil der Verluste war da schon passiert. Die Analyse zeigt, was die Banken belastet und wie gut die Dividenden gedeckt sind."
-date: 2026-12-16 19:00
+date: 2026-12-16 18:55
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-vorschau: ja
 image: assets/magazin/boerse-wall-street-fahnen-pietro-stanga.jpg
 image_alt: "Häuserschlucht an der Wall Street mit US-Flaggen"
 image_credit: "Foto: Pietro Stanga auf Unsplash"
