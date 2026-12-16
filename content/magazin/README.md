@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 20:00 | Equinor: Europas Gaslieferant unter Druck | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (835)
+### Online (836)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 22:19 | Fox Corporation schließt Übernahme von Roku ab und passt Segmente an | [79738783_2026-12-16/7780_2219-fox-uebernahme-roku-abgeschlossen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7780_2219-fox-uebernahme-roku-abgeschlossen.md) |
 | 16.12.2026 22:11 | Public Storage ernennt Karl Sanft zum neuen Chief Operating Officer | [79738783_2026-12-16/7788_2211-public-storage-karl-sanft-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7788_2211-public-storage-karl-sanft-coo.md) |
 | 16.12.2026 18:55 | Bankaktien aus den USA im Bärenmarkt: Drei Viertel des Rutsches kamen vor dem Zinsschritt der Fed | [manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md) |
 | 16.12.2026 18:18 | Pernod Ricard: 63 Prozent der Aktionäre nehmen die Restdividende in Aktien | [manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md) |
