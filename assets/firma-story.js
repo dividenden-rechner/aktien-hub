@@ -11,6 +11,22 @@
   }
   function jahr(d) { return String(d || "").slice(0, 4); }
   function letzte(reihe, n) { return (reihe || []).slice(-n); }
+  /* Weicher Schatten, Farbverlauf und abgerundete Balken wie auf den Diagrammen im Aktien-Hub */
+  function schatten(c) { c.shadowColor = "rgba(15,23,42,.20)"; c.shadowBlur = 22; c.shadowOffsetX = 0; c.shadowOffsetY = 10; }
+  function ohneSchatten(c) { c.shadowColor = "rgba(0,0,0,0)"; c.shadowBlur = 0; c.shadowOffsetX = 0; c.shadowOffsetY = 0; }
+  function flaeche(c, pfad, x0, x1, oben, bot, farbe) {
+    var g = c.createLinearGradient(0, oben, 0, bot);
+    g.addColorStop(0, farbe + "47"); g.addColorStop(1, farbe + "00");
+    c.save(); ohneSchatten(c); c.fillStyle = g; c.fill(new Path2D(pfad + "L" + x1 + "," + bot + "L" + x0 + "," + bot + "Z")); c.restore();
+  }
+  function punkt(c, x, y, r, farbe) {
+    c.save(); schatten(c); c.fillStyle = farbe; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill(); c.restore();
+    c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.lineWidth = 3; c.strokeStyle = "#ffffff"; c.stroke();
+  }
+  function balken(c, x, y, w, h, r) {
+    r = Math.min(r, w / 2, h); c.beginPath(); c.moveTo(x, y + h); c.lineTo(x, y + r); c.arcTo(x, y, x + w, y, r); c.arcTo(x + w, y, x + w, y + h, r); c.lineTo(x + w, y + h); c.closePath();
+  }
+
   function loadImg(url) {
     return new Promise(function (res) { if (!url) return res(null); var i = new Image(); i.onload = function () { res(i); }; i.onerror = function () { res(null); }; i.src = url; });
   }
@@ -40,9 +56,10 @@
     function Y(v) { return bot - (v - lo) / span * (bot - top); }
     c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot); c.lineTo(x + w - 10, bot); c.stroke();
     var pfad = ""; pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; pfad += (pfad ? "L" : "M") + X(i) + "," + Y(v); });
-    c.strokeStyle = farbe || VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(new Path2D(pfad));
-    c.fillStyle = farbe || VERDE;
-    pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.beginPath(); c.arc(X(i), Y(v), 7, 0, Math.PI * 2); c.fill(); });
+    var ersterI = pts.findIndex(function (v) { return v !== null && !isNaN(v); }), letzterI = pts.length - 1;
+    flaeche(c, pfad, X(ersterI), X(letzterI), top, bot, farbe || VERDE);
+    c.save(); schatten(c); c.strokeStyle = farbe || VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.lineCap = "round"; c.stroke(new Path2D(pfad)); c.restore();
+    pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; punkt(c, X(i), Y(v), 7, farbe || VERDE); });
     c.fillStyle = INK; c.font = "600 " + (w < 600 ? 19 : 22) + "px " + F; c.textAlign = "center";
     pts.forEach(function (v, i) { if (v === null || isNaN(v)) return; c.fillText(fmt(v), X(i), Y(v) - 36); });
     c.fillStyle = GRAU; c.font = "400 20px " + F;
@@ -59,11 +76,11 @@
     function Y(v) { return bot - (v - lo) / span * (bot - top); }
     c.strokeStyle = LINIE; c.lineWidth = 2; c.beginPath(); c.moveTo(x + 10, bot + 52); c.lineTo(x + w - 10, bot + 52); c.stroke();
     var pfad = ""; werte.forEach(function (v, i) { pfad += (i ? "L" : "M") + X(i) + "," + Y(v); });
-    c.strokeStyle = VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(new Path2D(pfad));
+    flaeche(c, pfad, X(0), X(n - 1), top, bot + 52, VERDE);
+    c.save(); schatten(c); c.strokeStyle = VERDE; c.lineWidth = 6; c.lineJoin = "round"; c.lineCap = "round"; c.stroke(new Path2D(pfad)); c.restore();
     var iHi = werte.indexOf(hi), iLo = werte.indexOf(lo), mark = {};
     [0, n - 1, iHi, iLo].forEach(function (i) { mark[i] = 1; });
-    c.fillStyle = VERDE;
-    Object.keys(mark).forEach(function (k) { var i = +k; c.beginPath(); c.arc(X(i), Y(werte[i]), 8, 0, Math.PI * 2); c.fill(); });
+    Object.keys(mark).forEach(function (k) { var i = +k; punkt(c, X(i), Y(werte[i]), 8, VERDE); });
     c.fillStyle = INK; c.font = "600 22px " + F; c.textBaseline = "top";
     Object.keys(mark).forEach(function (k) {
       var i = +k, v = werte[i], oben = (i === iHi) || (i !== iLo && Y(v) > (top + bot) / 2);
@@ -88,7 +105,9 @@
       var cx = x + 20 + (i + 0.5) * (w - 40) / n;
       if (v === null || isNaN(v)) { c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center"; c.fillText("–", cx, bot - 30); return; }
       var bh = Math.max(4, v / hi * (bot - top - 60));
-      c.fillStyle = farbe || VERDE; c.fillRect(cx - bw / 2, bot - bh, bw, bh);
+      var basis = farbe || VERDE, gr = c.createLinearGradient(0, bot - bh, 0, bot);
+      gr.addColorStop(0, basis); gr.addColorStop(1, basis + "a6");
+      c.save(); schatten(c); c.fillStyle = gr; balken(c, cx - bw / 2, bot - bh, bw, bh, 12); c.fill(); c.restore();
       c.fillStyle = INK; c.font = "600 20px " + F; c.textAlign = "center"; c.fillText(fmt(v), cx, bot - bh - 30);
     });
     c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center";
