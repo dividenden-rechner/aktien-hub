@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 20:00 | Equinor: Europas Gaslieferant unter Druck | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (842)
+### Online (843)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 00:18 | BT Group erhält behördliche Genehmigung für TalkTalk-Übernahme | [79738782_2026-12-17/9981_0018-bt-group-erhaelt-genehmigung-fuer-talktalk-uebernahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/9981_0018-bt-group-erhaelt-genehmigung-fuer-talktalk-uebernahme.md) |
 | 16.12.2026 23:31 | Lennar meldet sinkenden Quartalsgewinn und 77.670 Auslieferungen im Gesamtjahr | [79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md) |
 | 16.12.2026 23:31 | AutoZone genehmigt weiteren Aktienrückkauf im Wert von 1,5 Milliarden US-Dollar | [79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md) |
 | 16.12.2026 23:20 | Hormel Foods: Der Cashflow deckt die Dividende wieder, doch Brakebush und höhere Zinsen kosten Spielraum | [manuell_2026-12-16/0005_2320-hormel-cashflow-dividende-brakebush.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0005_2320-hormel-cashflow-dividende-brakebush.md) |

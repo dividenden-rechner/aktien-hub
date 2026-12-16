@@ -785,11 +785,31 @@
 "sec:0001174947-26-001047": "2026-12-16",
 "sec:0001193125-26-498698": "2026-12-16",
 "sec:0000080661-26-000393": "2026-12-16",
-"nsm:2fc8480d-2b8f-459c-ba23-2da7979ffda3": "2026-12-16"
+"nsm:2fc8480d-2b8f-459c-ba23-2da7979ffda3": "2026-12-16",
+"sec:0001654954-26-010580": "2026-12-16",
+"sec:0001654954-26-010583": "2026-12-16",
+"sec:0000063754-26-000360": "2026-12-16",
+"sec:0001193125-26-499346": "2026-12-16",
+"sec:0001628280-26-079728": "2026-12-16",
+"sec:0001193125-26-499372": "2026-12-16",
+"sec:0001104659-26-137888": "2026-12-16",
+"sec:0001193125-26-499406": "2026-12-16",
+"sec:0000940944-26-000071": "2026-12-16",
+"sec:0000092230-26-000135": "2026-12-16",
+"sec:0001628280-26-079770": "2026-12-16",
+"sec:0001193125-26-499455": "2026-12-16",
+"sec:0000320335-26-000240": "2026-12-16",
+"sec:0001171843-26-008122": "2026-12-16",
+"feed:https://www.home.sandvik/en/news-and-media/news/2026/12/meet-sandvik-22026-published/": "2026-12-16",
+"feed:https://www.home.sandvik/en/news-and-media/news/2026/12/sandvik-to-acquire-mining-technology-company-ms4m/": "2026-12-16",
+"feed:https://newsroom.bt.com/bt-group-welcomes-secretary-of-states-approval-of-talktalk-and-platformx-acquisition/": "2026-12-16",
+"feed:https://newsroom.bt.com/bt-becomes-the-uks-first-sovereign-partner-cloud-provider-of-servicenow/": "2026-12-16",
+"feed:https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914": "2026-12-16",
+"nsm:a7f6de64-8839-42a8-b926-5b958412c9df": "2026-12-16"
 },
 "budget": {
 "day": "2026-12-16",
-"n": 16
+"n": 21
 },
 "fails": {
 "ir:0000804328-26-000127": 1
