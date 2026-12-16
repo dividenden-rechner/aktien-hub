@@ -5,10 +5,10 @@ date: 2026-12-16 01:05
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Dividenden
-image: medien/ceo/gev.png
-image_alt: "Scott Strazik, CEO von GE Vernova"
+image: https://www.gevernova.com/news/sites/default/files/2026-04/58-charles-1.jpg
+image_alt: "Hauptsitz von GE Vernova in der 58 Charles Street in Cambridge, Massachusetts"
 image_credit: "Foto: GE Vernova"
-image_source: https://www.gevernova.com/investors
+image_source: https://www.gevernova.com/news/articles/two-years-ge-vernova-reshaping-energy-future
 logo_name: "GE Vernova"
 logo_symbol: GEV
 logo_domain: gevernova.com
