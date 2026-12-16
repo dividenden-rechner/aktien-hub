@@ -30,6 +30,9 @@ Für 2026 erwartet UnitedHealth jetzt einen bereinigten Gewinn von rund 20,75 Do
 
 Das Gewinnwachstum entsteht an drei Stellen. Erstens steigt die operative Marge von rund 6,0 auf rund 6,5 Prozent, vor allem weil die Verwaltungskosten von 13,2 auf 12,5 Prozent des Umsatzes sinken sollen. Zweitens wächst das operative Ergebnis in beiden Sparten, bei UnitedHealthcare auf mehr als 14,3 und bei Optum auf mehr als 15,2 Milliarden Dollar. Drittens kauft UnitedHealth 2027 Aktien für rund 5 Milliarden Dollar zurück, die Zahl der Aktien sinkt von 905 auf 897 Millionen.
 
+![Folie: Ausblick 2026 und 2027 der UnitedHealth Group mit Umsatz, operativem Ergebnis, Gewinn je Aktie und Cashflow](/assets/magazin/unitedhealth-ausblick-folie-konzern.png)
+*Folie 3: Ausblick 2026 und 2027, UnitedHealth Group, Enterprise Summit 2026*
+
 ![Operatives Ergebnis von UnitedHealthcare, Optum und dem Konzern 2026 und 2027](/assets/magazin/unitedhealth-ausblick-sparten.png)
 *Prognose des Unternehmens vom 15. Dezember 2026, 2027 jeweils Untergrenze*
 
@@ -38,6 +41,9 @@ Finanzchef Wayne Deveydt nennt das ein vernünftiges Startniveau: Mit gut 13 Pro
 ## Das Geschäft schrumpft an den Rändern
 
 Der schwache Umsatz hat Gründe, die im Zahlenwerk des Konzerns stehen. UnitedHealthcare rechnet 2027 mit 1,7 bis 2,4 Millionen weniger Versicherten. Den größten Teil machen Firmenkunden aus, hier fallen 1,2 bis 1,5 Millionen Versicherte weg, bei Medicaid 0,5 bis 0,7 Millionen. Der Umsatz mit Arbeitgebern und Privatversicherten sinkt von rund 81 auf mehr als 74 Milliarden Dollar. Das Wachstum kommt aus dem Geschäft mit Senioren, wo die Einnahmen von rund 169 auf mehr als 179 Milliarden Dollar steigen sollen. Bei Medicare Advantage erwartet der Konzern 2027 zwischen 250.000 Versicherten weniger und einem unveränderten Bestand.
+
+![Folie: Ausblick 2026 und 2027 von UnitedHealthcare mit Umsatz nach Segmenten und Versichertenzahlen](/assets/magazin/unitedhealth-ausblick-folie-unitedhealthcare.png)
+*Folie 4: UnitedHealthcare, Umsatz nach Segmenten und erwartete Versichertenzahlen 2027*
 
 Bei Optum sinkt der Umsatz leicht von rund 265 auf mehr als 260 Milliarden Dollar. Dafür verdient Optum mehr: Die Marge steigt von 5,3 auf 5,8 Prozent. Das passt zur Linie, die Hemsley seit Monaten verfolgt. UnitedHealth verkauft Randgeschäfte, schließt unrentable Verträge und setzt auf Künstliche Intelligenz, wofür der Konzern 2026 und 2027 zusammen 3,6 Milliarden Dollar ausgibt.
 
