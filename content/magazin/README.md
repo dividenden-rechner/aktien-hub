@@ -20,10 +20,14 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (814)
+### Online (818)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 05:02 | Samsung Electronics präsentiert UFS 5.0 Speicher für KI-Anwendungen | [79738783_2026-12-16/9497_0502-samsung-ufs-5-0-speichertechnologie-fuer-ki.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9497_0502-samsung-ufs-5-0-speichertechnologie-fuer-ki.md) |
+| 16.12.2026 05:02 | BT Group schließt Glasfaser-Ausbau für über 600 Schulen erfolgreich ab | [79738783_2026-12-16/9497_0502-bt-group-schliesst-gigabit-schulprojekt-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9497_0502-bt-group-schliesst-gigabit-schulprojekt-ab.md) |
+| 16.12.2026 05:01 | Johnson & Johnson: Phase-1-Daten zu Antikörper gegen Blutkrebs zeigen 99 Prozent Reduktion | [79738783_2026-12-16/9498_0501-johnson-and-johnson-studiendaten-jnj-9968-thrombozythaemie.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9498_0501-johnson-and-johnson-studiendaten-jnj-9968-thrombozythaemie.md) |
+| 16.12.2026 05:00 | Pfizer stellt Ausblick auf das Geschäftsjahr 2027 vor | [79738783_2026-12-16/9499_0500-pfizer-ausblick-2027-prognose-bestaetigung-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9499_0500-pfizer-ausblick-2027-prognose-bestaetigung-2026.md) |
 | 16.12.2026 01:05 | GE Vernova verdoppelt Dividende: Wie viel Cashflow steckt dahinter? | [79739116_2026-12-16/9901_0105-ge-vernova-verdoppelt-dividende-omterra-vergleich.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79739116_2026-12-16/9901_0105-ge-vernova-verdoppelt-dividende-omterra-vergleich.md) |
 | 15.12.2026 23:25 | Principal Financial Group verhängt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter | [79738784_2026-12-15/7674_2325-principal-financial-group-handelssperre-planverwalter.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7674_2325-principal-financial-group-handelssperre-planverwalter.md) |
 | 15.12.2026 23:15 | Casey's hebt Handelssperre für Führungskräfte nach Vorfall bei Planverwalter auf | [79738784_2026-12-15/7684_2315-caseys-handelssperre-aufgehoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7684_2315-caseys-handelssperre-aufgehoben.md) |
