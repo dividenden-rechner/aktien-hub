@@ -1942,6 +1942,17 @@
 "ex_tag": "2026-10-01",
 "meldung": "2026-09-08",
 "quelle": "https://www.sec.gov/Archives/edgar/data/771497/000119312526384364/abm-ex99_1.htm"
+},
+{
+"betrag": 0.3225,
+"zahltag": "2027-02-01",
+"stichtag": "2027-01-14",
+"art": "regulaer",
+"beleg": " Quarterly Cash Dividend After the quarter closed, ABM's Board of Directors approved a quarterly cash dividend of $0.3225 per common share, representing an 11% increase over the prior quarterly cash dividend of $0.29 per common share. The increased dividend is payable on February 1, 2027, to shareho",
+"waehrung": "USD",
+"ex_tag": "2027-01-14",
+"meldung": "2026-12-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm"
 }
 ],
 "CPB": [
@@ -2065,10 +2076,10 @@
 "stand": "2026-12-16",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-16 09:26",
-"kandidaten": 10,
-"abgerufen": 10,
-"mit_dividende": 0,
+"zeit": "2026-12-16 21:32",
+"kandidaten": 16,
+"abgerufen": 16,
+"mit_dividende": 1,
 "ki_aufrufe": 0,
 "fehler": []
 }
