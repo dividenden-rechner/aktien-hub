@@ -23,4 +23,8 @@ Der Restbetrag der Dividende wird am 18. Dezember 2026 in bar an die Aktionäre 
 
 Die Restdividende von 2,35 Euro je Aktie ist der zweite Teil der Jahresdividende von 4,70 Euro je Aktie für das Geschäftsjahr 2026; eine Zwischendividende von 2,35 Euro je Aktie war bereits am 24. Juli 2026 gezahlt worden. Die Aktie wurde am 25. November 2026 ex Dividende gehandelt, Stichtag war der 26. November 2026.
 
+## Einordnung: Ein Vertrauensbeweis der Aktionäre
+
+Dass fast zwei Drittel der Dividendenberechtigten die Aktien statt des Bargelds nehmen, ist ein Vertrauensbeweis für Pernod Ricard. Wer auf 2,35 Euro in bar verzichtet und dafür neue Aktien zum Ausgabepreis von 60,83 Euro nimmt, setzt darauf, dass die Aktie mehr wert wird und die Dividende weiter fließt – und kassiert künftig auch auf die zusätzlichen Aktien wieder Dividende. Für den Konzern ist die hohe Aktienquote ebenfalls gut: Er muss nur 218,8 Millionen Euro in bar zahlen, der Rest der Restdividende bleibt als Eigenkapital in der Firma. Die Kehrseite tragen die Aktionäre, die bar genommen haben: Ihr Anteil verwässert sich um die 6,13 Millionen neuen Aktien, rund 2,4 Prozent mehr Aktien im Umlauf.
+
 Pernod Ricard ist ein weltweit führendes Unternehmen der Spirituosen- und Champagnerbranche. Zum Portfolio gehören unter anderem Absolut Vodka, Ricard Pastis, Ballantine's, Chivas Regal, Jameson Irish Whiskey, Martell Cognac, Havana Club Rum und Mumm Champagner. Der konsolidierte Umsatz belief sich im Geschäftsjahr 2026 auf 9.404 Millionen Euro. Pernod Ricard ist an der Euronext notiert (Ticker: RI; ISIN: FR0000120693) und gehört zum CAC-40-Index. Im Aktien-Hub hat Pernod Ricard eine eigene Firmenseite.
