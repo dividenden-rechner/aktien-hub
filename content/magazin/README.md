@@ -22,10 +22,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 15:00 | Equinor: Europas Gasanker | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (826)
+### Online (828)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 16:49 | Vylor terminiert erste Hauptversammlung auf den 23. April 2027 | [79738783_2026-12-16/8350_1649-vylor-hauptversammlung-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8350_1649-vylor-hauptversammlung-2027.md) |
+| 16.12.2026 16:49 | Progressive steigert Nettoprämien im November und erzielt 595 Millionen Dollar Gewinn | [79738783_2026-12-16/8350_1649-progressive-geschaeftszahlen-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8350_1649-progressive-geschaeftszahlen-november-2026.md) |
 | 16.12.2026 15:15 | UnitedHealth plant 2027 mit mehr Gewinn bei kaum wachsendem Umsatz: Die Sanierung trägt, die Aktie bleibt unter Druck | [79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738784_2026-12-15/7771_2228-unitedhealth-prognose-2027.md) |
 | 16.12.2026 14:44 | Sysco schließt Übernahme von Jetro Restaurant Depot ab | [79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md) |
 | 16.12.2026 14:29 | AppLovin unterbreitet Übernahmeangebot für Criteo über 1,5 Milliarden US-Dollar | [79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md) |
