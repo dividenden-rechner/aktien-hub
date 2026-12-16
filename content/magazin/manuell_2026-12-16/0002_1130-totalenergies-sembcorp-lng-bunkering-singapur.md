@@ -11,6 +11,7 @@ quelle_name: "TotalEnergies: TotalEnergies and Sembcorp Partner to Develop LNG B
 logo_symbol: TTE.PA
 logo_name: "TotalEnergies"
 logo_domain: totalenergies.com
+logo_file: assets/logos/tte-pa.png
 ---
 TotalEnergies und Sembcorp Fuels haben eine Vereinbarung zur Gründung eines 50:50-Joint-Ventures für LNG-Bunkering in Singapur unterzeichnet. Das gab TotalEnergies am Mittwoch, 16. Dezember 2026, in einer Mitteilung bekannt. Das Gemeinschaftsunternehmen heißt Sembcorp TotalEnergies LNG Bunkering Pte. Ltd. und soll Reedereien in Singapur mit Flüssigerdgas (LNG) als Schiffskraftstoff versorgen.
 

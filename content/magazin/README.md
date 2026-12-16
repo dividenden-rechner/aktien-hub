@@ -20,12 +20,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (821)
+### Online (822)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 16.12.2026 12:19 | Flex Ltd.: Axiom schließt Finanzierung über 2 Milliarden US-Dollar ab | [79738783_2026-12-16/8780_1219-flex-axiom-finanzierung-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8780_1219-flex-axiom-finanzierung-abspaltung.md) |
 | 16.12.2026 12:18 | Stanley Black & Decker hebt Handelssperre für Führungskräfte auf | [79738783_2026-12-16/8781_1218-stanley-black-decker-handelssperre-aufgehoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8781_1218-stanley-black-decker-handelssperre-aufgehoben.md) |
+| 16.12.2026 11:30 | TotalEnergies und Sembcorp gründen Joint Venture für LNG-Bunkering in Singapur | [manuell_2026-12-16/0002_1130-totalenergies-sembcorp-lng-bunkering-singapur.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0002_1130-totalenergies-sembcorp-lng-bunkering-singapur.md) |
 | 16.12.2026 07:49 | Bureau Veritas übernimmt Everoze, Skyray und BrightWind und stärkt die Erneuerbaren Energien | [manuell_2026-12-16/0001_0749-bureau-veritas-uebernahme-everoze-skyray-brightwind.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0001_0749-bureau-veritas-uebernahme-everoze-skyray-brightwind.md) |
 | 16.12.2026 05:02 | Samsung Electronics präsentiert UFS 5.0 Speicher für KI-Anwendungen | [79738783_2026-12-16/9497_0502-samsung-ufs-5-0-speichertechnologie-fuer-ki.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9497_0502-samsung-ufs-5-0-speichertechnologie-fuer-ki.md) |
 | 16.12.2026 05:02 | BT Group schließt Glasfaser-Ausbau für über 600 Schulen erfolgreich ab | [79738783_2026-12-16/9497_0502-bt-group-schliesst-gigabit-schulprojekt-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/9497_0502-bt-group-schliesst-gigabit-schulprojekt-ab.md) |
