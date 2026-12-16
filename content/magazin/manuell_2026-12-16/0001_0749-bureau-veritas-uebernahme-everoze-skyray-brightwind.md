@@ -11,6 +11,7 @@ quelle_name: "Bureau Veritas: Bureau Veritas Acquires a Leading Technical Due Di
 logo_symbol: BVI.PA
 logo_name: "Bureau Veritas"
 logo_domain: bureauveritas.com
+logo_file: assets/logos/bvi-pa.png
 ---
 Bureau Veritas hat die Übernahme einer führenden europäischen Beratungsplattform für erneuerbare Energien abgeschlossen. Das gab der französische Konzern für Prüf-, Inspektions- und Zertifizierungsdienstleistungen am Mittwoch, 16. Dezember 2026, in einer Mitteilung bekannt. Die Plattform mit Hauptsitz im britischen Bristol bündelt drei komplementäre Einheiten: Everoze für technische Beratung und Due Diligence, Skyray für Engineering- und Projektunterstützung sowie BrightWind für Windanalyse, Daten und die Überwachung der Anlagenleistung.
 
