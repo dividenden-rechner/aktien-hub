@@ -107,7 +107,7 @@
       var bh = Math.max(4, v / hi * (bot - top - 60));
       var basis = farbe || VERDE, gr = c.createLinearGradient(0, bot - bh, 0, bot);
       gr.addColorStop(0, basis); gr.addColorStop(1, basis + "a6");
-      c.save(); schatten(c); c.fillStyle = gr; balken(c, cx - bw / 2, bot - bh, bw, bh, 12); c.fill(); c.restore();
+      c.save(); schatten(c); c.fillStyle = gr; balken(c, cx - bw / 2, bot - bh, bw, bh, 18); c.fill(); c.restore();
       c.fillStyle = INK; c.font = "600 20px " + F; c.textAlign = "center"; c.fillText(fmt(v), cx, bot - bh - 30);
     });
     c.fillStyle = GRAU; c.font = "400 20px " + F; c.textAlign = "center";
