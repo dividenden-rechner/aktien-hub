@@ -1,9 +1,16 @@
 {
  "hub": "TKA.DE",
  "name": "thyssenkrupp",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  },
   {
    "titel": "Thyssenkrupp plant Spin-off der Stahlsparte, Aktie bricht ein",
    "quelle": "FAZ",
@@ -12,16 +19,16 @@
    "sprache": "de"
   },
   {
-   "titel": "Thyssenkrupp: Umstrukturierung und Sparkurs sollen wieder Wachstum bringen",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ18zQkhXX1M0Vk84Q3dUUDIwa1VxMFpveEhjaGRJT3pOZ0FoUHpOVDAyWVhDaVd1X29UeHB0SXk1UVI2NkhKaUN1b050YzJza2QxczF1TFdmTEZnQjJvenpwNmpGQVRZczNpczBCSkU5UnJUU2tlTVVvSHBmRDlaaUJwc25XUERxWF9sM3JGU2o3NUhhaDc0eFJlVEg2RVF3cUJzaVE3M2pLbGtaMHBVeXJMWFhGTmdqN21EZE1EcS10eFZadUY5b0NB?oc=5",
+   "titel": "Thyssenkrupp legt operativ zu und hält Dividende stabil",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMThHNTByR2syMUxqclBqWmFIcUdMRXZNbHdQb2lpaGpSUTV0UGRoX3JRS2xMYURFbTZtaUk2RHotVUhmNEwzSEJlNjJja19NdnAyX2ZZaVNPS3NNaXJMcTNaQlpuZGVoeTRKaFp3SHhYR2ZVZHhkTnM2ME1lNEJSRGFhclVlOWZ5VTZzZVRjS3paMG1tekoxUFNDb3U4dGN3bDdIZWVIcWRuNjk2Vm5v?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
   },
   {
-   "titel": "Thyssenkrupp: Der Chef kritisiert die AfD und enttäuscht die Aktionäre - Wirtschaft - SZ.de",
-   "quelle": "SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXNUbW5ETE1qZnMxQ0hjSEVrU05HY0ZVWXh5WmluZGFVdElEblphZmw5VTdXek9iTlZIZVkzWWh4V2F0WTFiYlpFT2RYSDhVR0Exem5ZdlJCajE0ek1KWDRnRWpNWTB3Sjh2VkZMV1N4WnFMSFh5ZHg4VUlWNmJFaFZVZ2VBRHMtRjdFVlN1S3k?oc=5",
+   "titel": "Thyssenkrupp: Aktie fällt, vorsichtiger Ausblick verunsichert Anleger",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdXd6ZnlyeF94dXpRUXZEQTB2MmpzV00wdzdHOUFFYXJNRGxHbHJfQ2FzTTFVVFA3M2xjVFFMc3JEQXAwc1A1Q1ZRTlNPWG1Lczd1Rmc0cnJOb3BTa21KeG9GVkh0SzhzN1lhVXllNjhTU3NXdVRJekxOSHp3U1NIM0FkQkdJaXJPZnMyQV9TU01pVy1aRGlPNXVhMy1MSjVINnVJRndCZzlrbVlGYlZfU0dOQW9TNWExcEVXZTBJMDhTMFBFRGhLZ2dSNHA1YnQ2VUpSb1k0c1U3WlRqV0pTRG5samJKUFE1aWxKM0Q0SGtSdw?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
   },
@@ -33,13 +40,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
    "titel": "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFhwWVMyWFN3MlIxQy0ydWJRa2k0VE5TZGROZGJFSG1YbXlKcjhJdVR2aXJzdGJzWE92c2ZvUm1WTlJ5a2FyZWhDTWk4TE9DV0hHMGhmQlQwZWZkR1hrYThCa1gxZWIzdFpfX0YzMzAyZlQ2UnIybHMzckpERTZ4WkgyMnhLcVNudUFBMUZoVm96UGpmSWFpVzhOT0luRlI5d1lidkpoSzgtZlg5bjZEQ1UzNnIxZw?oc=5",
@@ -47,18 +47,18 @@
    "sprache": "en"
   },
   {
-   "titel": "European shares end lower as caution sets in ahead of Fed decision; Thyssenkrupp falls",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHRrQmJIN1dqV2t4SHdseWRkNTNCSXFiQTVOZGhfQWNFVDdyNVhHQTQySmNxM3ZjUjhqM080MlA3V1NvaFNlVlp2bmlDdTAzNEUtd1Ytb1JzdHZfd2JGbENtRnlORjR6NzNwVXVZRDJnRUs5NDA5THZRMmh0a1JPWUVldVFKb0ZFSDUwa1JhWWMwOFpuaTlDUXpXUENrb0E3bm5SWmZCXzJKSjlDLW5TOW1QQ0tKeTV4aFE?oc=5",
+   "titel": "Licensable picture: Thyssenkrupp - Earnings Press Conference",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZENqbzZrQ2psQll0MVVkeXZVZW1PcFVsUlY4SmNRZm1ZUEI1Y0NUV3FoSGc2TTZ4LVYxRVRZRVJ2bkYzczJGNTc1NmN6NVpaVHFRQmdhUWRKTXoxSUFRU2RDdjdTc0FJTmJwUGZERjRrQ2tGd3dYSTltREg2MmNPUnRXWE1WVXF5ejViaXZKQjVGYmNxWWxlOEtjcVdCeUMyNWRxQVg5WHBiQlloaERaWW1DR0xlejNBUVdnaDBLOU5Pdm8ydDdEcHhQb25nY0NvWWh3ekdab3pER2s?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
   },
   {
-   "titel": "Licensable picture: Thyssenkrupp - Earnings Press Conference",
-   "quelle": "Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1ZCZE5VenRlNlRkamFpX0REaTVwYThSX3hhd19USWtPWWJGLXRaZ3hMSEJIeEx4VFNhcWlkSUVBYmpIN1lhVFRpbFJoX1hiX0FBZjFhZnE4U1NieDZjRFZXVk85MjRhUm9EbVhKQktRMVo5UXRYV3lYVzA4emlab29XLTVXeHFhdVd1ZDFNNE94eGlkcGc2RVN5dS1yUEpYVG16aGpNMTN0VWMtWTg2MUtLSHlZaVpPVlF4ODM4dU8zenk1d2RGamFFT3ZoVEJYN3pLSmtPQ3RKcnM?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
+   "titel": "Thyssenkrupp-Töchter: TKMS und TK Accelis profitieren von Rüstung und Metallpreisen",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2JwN2t3N0xZSmF0V2FEZVlWZk1mWi1JZ2pYcm1jVFhHT05odlpwVHM2RTl0bWxrVVJRRTVLUVR0RzVWOEFhMHN1UFBWalc3MXBfTTRZQXh5ZUwyYjNCZU90YXVVX00wamFzelZxSTg1bTlPMUpjRXFSeHVYNWlHdTNpamRCdXNRLVBSck1DcURjM1p1M3o2cER3WnNFbEtoNGwtX2pDazZqVS1ITElYMmp0LXdtTTYyWnBCWjdtdmdvMDhHSGJNTzNRLWtmWVRDdDJXaVl3Q04?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "de"
   }
  ]
 }

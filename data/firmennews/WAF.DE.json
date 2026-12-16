@@ -1,7 +1,15 @@
 {
  "hub": "WAF.DE",
  "name": "Siltronic AG",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Siltronic AG Company & People | WAF",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWF9mTDZoY0Qzb3dUS19SRWpES3pXc1k2VDJZN2hZVjR4N00xc2ZrMWlEX29YTUxnelBISmNnT3pEeFBuV002ZVVmaS1yc1BGUnRKSjRTZG0zNnZGYktiV0pSOFVLRGs4Nm9MUkxrZWU3RjFDbnlWOEpNWVp0Z1pQaC1R?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
+  }
+ ]
 }

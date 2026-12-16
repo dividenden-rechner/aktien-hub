@@ -1,15 +1,30 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Amazon-backed X-energy is eager to build its next-gen nuclear plant—next to a Texas chemical complex",
-   "quelle": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZnSkR6VVlBaTJpZ25lNGZKaHdNWl9DUUNiMm5UV1hPTHR2WHVtSkc1dGJWbXFLRVNaU2liV0FmcjZyQ2MxQm5YTVVvU25OeVV2UHdaV1lzZ1A3Z1lNSlduTGtTSy02TVpXa010ai1HNC03RUVQN0xxenBwcFZobjdYSGtneXBKSTFKalB5UTNHLXl3S0NUVlB0Ni0?oc=5",
-   "datum": "2026-12-12",
+   "titel": "Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2xybFhsWmo2SEx0bHNBRUlMX3NkOVRNcHh1OHc2V1JOVG9kdjJEM0c0UmFnVEZSZUFyc1lDMUZlRzNhWllrbE50WkMtZ3p2ZnZBSzI1UmhqWDdMd056d2lVUm1VUFR4X1JpQW9HME5sZVVxb0V0SEdRcFpfU0ZoTVlSblVJSmQ3eXFZYjZkYlhCbDlsRjhxcmhSYVFnNU9KMlo2ZFNSSDBpOWxnU3MzdVBfYWk0T1JYZGY1UWI4QQ?oc=5",
+   "datum": "2026-12-15",
    "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "AWS and EDB sign Memorandum of Understanding on proposed 100MW of new data centre capacity in Singapore",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "How Amazon is protecting air quality in Shelby County, Ohio",
@@ -18,13 +33,6 @@
    "datum": "2026-12-11",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "en"
   },
   {
    "titel": "CIMB Niaga Migrates Its OCTO App to AWS with Kiro, Bringing Faster Services to Its Customers",
@@ -41,21 +49,6 @@
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
-   "datum": "2026-12-01",
-   "sprache": "en"
   }
  ]
 }

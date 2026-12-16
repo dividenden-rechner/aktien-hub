@@ -1,9 +1,23 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmRsUURFemhwbmJpMmRxQnFrVEQwUEdEZENRYy1QZ0FIS25yZllNbXBiakhWb0g1WVItOWg0S0d3VU93OWpFRVhPZVhFaUtaQ2t6SDExemdnX255aEU0ZnUyb3ZpbzJuMEdDWXIwTTZjVnlweVhkYmFNOTU1b0xLVENxOVZSNnQ1b1VQQjB3OFdLOUJsNll0dlZMUnVGTXRXZ1JtUDVGTFJRQVUzR1lCTA?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "JPMorgan Zeroes In on ‘Biggest Geopolitical Weakness’ in Europe",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWU4bHozUDdWX2VfVXgydzRKQ0d4ZDNXSkVNdUNtZWxYWWlJb0JjVlRMbGRKWjhiWktmajJXeEpkc0xMc1B0ZGhzRE5GSGd0S2RTcC1Oelc0UFZBUHNVS3U3SlpYbElMSzh0aFlHbV9QQ1plajduNndRQTAtdjlxNzllb2M5X3dSRVdyN203WG82c1M0NlFhN2g5N3dWU2lPa3RyODhkNi1Ob2liRTBiODB3?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
   {
    "titel": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "quelle": "CNBC",
@@ -19,20 +33,6 @@
    "sprache": "en"
   },
   {
-   "titel": "JPMorgan Zeroes In on ‘Biggest Geopolitical Weakness’ in Europe",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWU4bHozUDdWX2VfVXgydzRKQ0d4ZDNXSkVNdUNtZWxYWWlJb0JjVlRMbGRKWjhiWktmajJXeEpkc0xMc1B0ZGhzRE5GSGd0S2RTcC1Oelc0UFZBUHNVS3U3SlpYbElMSzh0aFlHbV9QQ1plajduNndRQTAtdjlxNzllb2M5X3dSRVdyN203WG82c1M0NlFhN2g5N3dWU2lPa3RyODhkNi1Ob2liRTBiODB3?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
    "titel": "JPMorgan sees growing sense of urgency in M&A activity, CFO says",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
@@ -41,7 +41,7 @@
   },
   {
    "titel": "JPMorgan Sees 2027 Expenses as High as $117 Billion, CFO Says",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmZxMTJUOTdhaTJsLWViNG0tYUpYeUZQRHFPYUotVFF4SHlPR192dDdhYzFZM0g0MTl0YklOSlgwMjc5N0NfVzZXcGIzeVVla05Zc0hsQ1B4M0JtY2thOElkb0RNUnIwVVFycU5IYlFlUXpNWDFLNm1wbmd5OG9mTUVUdzV2amEzeldrY2ROMG9VcmotS3BfRVJ5cmNsMnVuSDRVWmctR18tLWpOSGFN?oc=5",
    "datum": "2026-12-09",
    "sprache": "en"

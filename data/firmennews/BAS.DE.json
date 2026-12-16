@@ -1,9 +1,16 @@
 {
  "hub": "BAS.DE",
  "name": "BASF",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "BASF Deal Resolving NJ Pollution Claims Upheld by Appeals Court",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2draFowa3k1azh3OTVWN2FVYzFDTHFyTERBS3Fya3JCSTRydFNFWndPODFjU3pJTURpZTdVdlRRQXNqYW1fcUtDLVQ0dXVXM1BySm84eWRTQnR2eHJrRkY3cFFnaTFWYnBNYzU3XzJ2Y0Y0clJnc1MtVXZreGxrTDVLaE5QVDZEY3BrTm1QMlFrZlJVMHpYLTVlTEc0TF81VlNndjVzTQ?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
   {
    "titel": "BASF-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",

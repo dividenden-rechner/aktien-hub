@@ -1,63 +1,63 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+   "titel": "Oracle Sits on an AI Knife-Edge",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
   {
-   "titel": "Larry Ellison Back In Top-10 Richest As Oracle Rallies Ahead Of Earnings—Adding $5 Billion To His Net Worth",
+   "titel": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Billionaire Larry Ellison Back In Top 10 Richest As Oracle Rallies Post-Earnings",
    "quelle": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbWlFWW9HWHowTEgwa2NKZl9jTnFnMUs4cHp1SVhZVjJvTmd5b3BMODdvOW83WnhYYWxzck96cXVzYkN4ZjF1V250NVZ0eVM2ODcxWFVSREQteEptdjhORUJqR282MUpmRzJZZS1pNmFBdVFoNEpabTc0S0d2MHY3VzZVWUNjWDQ0RG00YTNhbW9RSzJqalNheVJNeVpwNFVyWS13YTZicjRCZXd6RkdqOG05WklxajZzTXN1LUFJNXhRYzVyTjdsMG5QY3pGeGVQSlNiV3FsQnhLMkpEQzdteUh4N1RuYXZyYWQwcHNZVy1Jdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWFRLTBTUkhnZVEyNDBOSWNzSWtDQklVbVh6Z1VkQ0QyZm5TR25hVUJ2bUFYWEJqZ1pPTEJEMUtBSzZOWVlpWXJDaTNEZGRUMEU2aTcwT0ZPVFRBX3BlYzBwR2N2SG02bjVXbWdnVGFENVltN1hoVjFIbzVDU0ZOSE1yUWVxSWJENVluR0htdTBnemR3Rzg2M0xhMXJmcjZsQ0EzRVJKeWlwN1VuaHlzNENjN3lldi1qTkZhQndMZTBiVjJKWEhFZWVjWXhyNGlUM3A0?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle Earnings: AI Spending Continues But is Generating Returns",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWE4ZUphcU85Y2F2ZjlQOGdqTWlDdVpEaWZ3QTJkNzZ1OUtjUjlFMThGalJ1WGFqMzRpSlQ4OU1ZdTQ2T19fZDFCamhkQ2xFUHVBOV9mbnFUM1hzTlQ5QTZOX016RXB4THJIczVwc0VNU0dXY3d4bWFNTXA4VDhxbHZyX0oySDdiOFRrVGJwbjZHR2UyQS1WMWs2MEVzZkZ3VTJNQVNYckZyeGJDdHFFM2Z2R201UQ?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05Rld5OVdoTWpGRXZ6YjAtYXpFWXc3VndSbV9nb1pkWEdMNGl2ZnlCQnBranVwRS15TlBIWW92dVAyMkd3S254MTdZX0d2SGM1LTZ6aUpBbG8ybUxCSl9fQVg3TzRQVElvXzZ2VGZqaVpYc1hXZnJyRnBiMmjSAYIBQVVfeXFMTWpaLWJMcjNQUlhycFpSWi1DdzBWNFdGOExVaV9Jc0M0NGVLTzh6MWthWjItdzFBMXlLd0pNYWIxdmFibEdqb3hyZFYwRkphSXpYakc0QmUwVnBMZ2R1WlFycFU4cGdseGtGT0ItZWhyLVNCbHcwR3lERDZtNnJFV3M0Zw?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   },
   {
-   "titel": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnNLRUxqN1NUQ3dORFZ3TmZoWFlRaFMwWF9uc28tcUg1T1ZqTDR1Mnh1T3N1ODdOOTFuaG1HNm5BUVp1aFN3OWNmS2o2a0hvdnIxMFY5YkxNbmt5bVFuZUp0S3p4eXMxRVhYNXk5c2FydWxJTVhtM1N0V19Ub3Y4UHc5Ty1oalQ0cENpdkVIQmhaY25QREpzTGdOaDV5ZjZLOGYxc3VEc3U3YkZQNHA4?oc=5",
+   "titel": "Oracle says it completed OpenAI project early, boosting investor outlook",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
    "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0pKNHcyZ1J5QTY4SFN5dzhnSC0wcTRyQl9vOWhuQy1GUEV0R0FOWDBLUlg3eXplUF9VeUZvVEZDMmMwbXozekhZMXVSYXlFczYzelIwaWZWNmlsQ3laRzFNZDkxSFplRmhEWWlERnN1S0hfVjFvdTFScGR3bkFJbTJZdWNRRVR5MWpfQmhDU3NmTUtHOEFSdTF2Q2pxNXc0VTc4SXhKQ3YwSTZOZFhGNnlPU3g?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Oracle’s Ellison Defends Costly US Contract for Health Records",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRF9WSkk5V04zR2dEZEJHT19UN1ZYd0JMXzk2cjRCWTdoWHpxYzVKTW02NFg1NHM2WVRhSVJUd0thbUdPSXh0dzg0QWkzVk51TUdJSzBkTHVoYnhxVVdYanVLdlFPWjdyVmlFR196S2VpRVBPSGZJQjRHMnZtbnNMdF9vdFZTbmtlNk82c1RFWkcxQkdiUnYzQVcyQ3RpcFk3enBsTjlOZXllS0pNazQ0a0s4VQ?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Ellison, Oracle Leaders Hit With $2 Billion Data Center Lawsuit",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjZoT3pKSEhKRzl1bDZ0Znp5N1FpVDRpcG5Xc0M3bW9BTGFidFB3MUpGTjMzdXkxcjVzeTFaZ1FMaUJvNkpxSlNoNGJvekZQSUdKblJJdGdlVnhka1VMUU5DVjU3cGRlbzRJSmJZcXpLS0c0UjVfY0dFakIweFV2dkZVYlg1SXZURHhIYjNmc3ZCRmJkNDF5dTRtcw?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "en"
-  },
-  {
-   "titel": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcy1LQnRZbGhYZF9VLXEyNVQ5QklqVlZQcUJkV2c5bS1LdmRERTh2UExodjhYR1hDRldHd2RLQTQ2WnhackJKWU9tdFR0U1Mwa3pQZ1ktMkRBcDFBdVBQMHlvTHdkQldGRmhaQ2tUSUtZM2Z0VDNfbGpNZkZ4MHJGTjVFcjZkTGZmTDRROWpjdEQxQ0hpTUdvQW9SelZfTURXNERvMXoybHRyb2kxeVE?oc=5",
-   "datum": "2026-12-03",
    "sprache": "en"
   }
  ]

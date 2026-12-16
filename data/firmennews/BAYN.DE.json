@@ -1,9 +1,23 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEdiMHRHUWxmbmNDZzR4TUtvV3Q1UTJsZnA1TURhdC1zV0JNaHRZcmlpY2hzU0g5WXdLWG40UVZaMzNNaU81YUJKYnJBZ0JYSHI4N2ZlaXUwS3VpZlB3bjVOX2dBenYtRktTajY1eno2bUV0TFNSR09TX0hvZUEyQ0RCcmtnYWl0a1ZDU2NvRVF1dEpDWXgzd09UMVZINTJadTNteFRhV1dnZ19uNF9IcVUtOXJoczFmUzNKVGZCVnVIRUdkYU05NXZJUjNPNl9lUFctTVVqb3FnS3Jq?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer: Funktioniert das Arbeiten ohne Chefs? - Wirtschaft - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2ZvSkRhbTEtd241QWR3Y3I5cUlDcWVvbG1qYS05X0pwYzItMnlsRUF4R09KUW9TSXp2TGtnRlhMRTU3TlpFSW16Tzd6REwxeG4wRU84OGRrbVNfZ0FCZm5PWWFSd1BEUEFNbDZoT0gzdlk2dldMNkdDQW15U0RXRm5QQk1NX3NrbnhOTFdMcDctdw?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "de"
+  },
   {
    "titel": "Bayer-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -26,13 +40,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Bayer's Monsanto settles Minnesota PCB claims for over $64 million",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjNSWi1Db04wX3YwTG14andhZHY3N0R1NHBBRXRoZ1JqelRvb0EzMW5uWW5mYmV4Sk9ZTkFrYTJRX1hwUDZaUHBBMk1wNlN1S1EtNVJwMGZCSVBMMUppX2xFRUpwanZNRWpuellMM2M3MzBvUVdsRFZrSGJWeEcwdUt0U2FKNUY5Uk93TnhPSEMtOXpKLTVkd05ia2pJLUd5MlFLcEQycmE2V051MDRxd1Z0OA?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "en"
-  },
-  {
    "titel": "Bayer 04 Leverkusen vs Beşiktaş: UEFA Europa League stats & head-to-head",
    "quelle": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwZWxIMDlZTU9NTy1aM3hJWnZlMzk0bnZIUHEtTWhwQmtqb1d0RGRNY2JPaWZ3OC1VTTZVWTdsOUJYc0FtbTd0NnFGOUVpSUp4cGRQa0V1TVYyV3VzTDVnUHBvWQ?oc=5",
@@ -41,7 +48,7 @@
   },
   {
    "titel": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
@@ -50,13 +57,6 @@
    "titel": "Dax-Konzern: Bayer rechnet mit Befreiung von US-Zöllen",
    "quelle": "DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNi0za19IUFVjakpDejlxRkZFSzhIQ3MtUFZpc3NvT1hsQThaSm10WmJ4NWVnbmRqNWFjSzZxS0k4SURYTHk2X2owMTVWbVNkS0RRRGNqQ1ZheVpCTk16S0lhanRMZXo0OGc5NXVaeU5rY2RwS1JBcU9HWmZ1WnQ5THhKUXg?oc=5",
-   "datum": "2026-12-05",
-   "sprache": "de"
-  },
-  {
-   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
-   "quelle": "Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2hoOFUtS3BXZDFjZVlRVzA3a0o0RXZjdUViQ0RHZ1pWM2Y3VHdEUnYzOGZfQl9lZ3pDYXdBRTRQcGZ1Qmc3YXlGdUtBZWRBWUtCbGFCTDdrNjdVTE5Nc0N4Q0I4WnI3alMxdENYQXVTVDVBUnhDS3pRSld6bGdqTkxzVXEtRHNWb3ZveTFSMzFpT0dTRV9jeC1JUDNIRmhMWHExblI4X2ZmWXI2LTN4WnZ3aEdURm1YTWY1V3VkNDBveHE3RHBoLUREN0tKVkh5ZFpN?oc=5",
    "datum": "2026-12-05",
    "sprache": "de"
   }

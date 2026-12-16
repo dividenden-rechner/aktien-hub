@@ -1,9 +1,17 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meyer Turku Sets Course for SAP Cloud ERP",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+   "datum": "2026-12-15",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
    "quelle": "Unternehmen",
@@ -23,13 +31,6 @@
    "titel": "Christian Klein streicht erneut 10.000 Stellen: Macht KI SAP überflüssig?",
    "quelle": "FAZ",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmZBYUMyMUhwVUJSZ1dSUlVDcHhOOFpONk9UanJnNXFJUDd3aG0xZjYxc2NoUmQxcjFQdml3aFA2enZyQjN6SUhyVXlMTTMyRi05cF9jeUVadVhwMHJoUGhpSFVrRktCSl9Qc2ljc2RCOVJidzlBUm1JN2pRcVg2SHktY3RLdDlsa25NNWFKcUpsdVM1RkRZejRRUUk3RGhrX0h0UE9jc3hOenp2cGxSQkZFWHJwbGlVakxkc3RJVVhpOHUwczFIUUhZY0dwU2d1SzNHMnJrZlluUUxZ?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP: Rekordzahl von Updates setzt Kunden unter Druck",
-   "quelle": "Handelsblatt",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3NZMDJjZ2JSMXhXSzlQUVBCaTFUVlA3WTdUbjhvT09rSnhfVHZxOXFvNkdEMTJ5YlNOdjJEeS00SmxldEc5U1c4QV95eDh2akp2N1hxT0dXcld1TkZFa0pCRXNoYXJTR1BJX1ozZmNRWDNyM2hrQnN1Z1RfakR1blBKWlpZY3l1S3FZQlVYNFI3VTRYdzhiekh3OFRCTGdZNXQ5MjUxZzVmckdlM0FGS1FCYWFROW56Znc?oc=5",
    "datum": "2026-12-14",
    "sprache": "de"
   },
@@ -57,12 +58,11 @@
    "typ": "pm"
   },
   {
-   "titel": "Angelini Technologies – Fameccanica Selects RISE with SAP to Drive Future Growth",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "Adobe-Zahlen brocken SAP Abschläge ein",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEZxZFEtb2R4dHo5eEJtM25IRTdRQTg4cXBXTkdjZ192Zi1hZFdXOUpkbHVpQWxOWDNkRnpLRWFGakxjbGJiNF92OERtajQ5SkhOdkRCZndNRlpiZzZzdzN1ZTdTaHA4RHlaY25wOUVuVHBZN1NVSGVqQTlwTGxiSzgtOWM1dHE2T0c0LXF3?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
   }
  ]
 }

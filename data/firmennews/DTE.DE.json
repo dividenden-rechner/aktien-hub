@@ -1,9 +1,17 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Magenta AI Assistant Revolutionizes Phone Calls",
+   "quelle": "Unternehmen",
+   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Deutsche Telekom-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -33,6 +41,13 @@
    "datum": "2026-12-03",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "Die Telekom bietet jetzt Drohnenabwehr für jedermann",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORW9taUdCTzZBRlI4QnhjaGVIMDNvNVFnVVJMVC14aVFLZlNjRndhRGdremJiNkdHN3pPRFRBYW4ybTNFVkRrUVNZS2U5Njh6SlpmcHR3MXpVU0VQRlExYjY3elMwZk45c2g0eVM1MTV3dmZqX1luTkVVOGd6eklVdHVjWUFzbUdSbThMaHBVb1hFV2QwQ04tdlRRcEl3NzlsTnZ4R014anZuN3NxZnY3NzNCcF82cU9helRmZQ?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
   }
  ]
 }

@@ -1,16 +1,9 @@
 {
  "hub": "NFLX",
  "name": "Netflix, Inc.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME5mS0dCOEotMWg0SDRhZGJoTTNvMGdEcVY2dEtGLW1TRGZCQjJNTUZLVFhwMFRPeFFHbDdYSGhTT0tJMkVFa0tSbFdJMUFMNG9Ycm93NHN6S2hhYnR5cGRaYXN1eDJJYV9IMTdKM204c3lQQWdzRkFvN3ItZV9xaUptdnhjZW9BREU0SXZnTzFTNjY1akZHWlVaaUI4UQ?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "en"
-  },
   {
    "titel": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
    "quelle": "Bloomberg",

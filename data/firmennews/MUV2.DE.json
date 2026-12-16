@@ -1,9 +1,16 @@
 {
  "hub": "MUV2.DE",
  "name": "Munich Re",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Cyberattacke: Ergo-Webseiten bleiben abgeschaltet - Wirtschaft - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFVOazhCeEZVMk4yeFB6bDY2VkNPZlhiVE1iRm01RWxNLV9lOEIxYTBNbjlZUjRFQUdGMjFzTTNJVzNxWEg0RHBqZEF0WUlBcEZzSUVCcFlfakxKWTRIZ3Qzbk5xQUJSOFlaRGd0SHV4UEl1T18zUVdNMWxoaTZsbHZlaXd6RzBJZEE?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "de"
+  },
   {
    "titel": "Munich Re Expects Net Profit to Fall Next Year",
    "quelle": "WSJ",
@@ -45,13 +52,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTZJSk1meHowSEIzSDB3YUZ2Ry1sV1JiUldSMm9HSDd3dW9GRWd4VmtKa1pDb05ZdzZ3RHRIOEFNNjNWUGNsYVZTckRQTXdfRmZPUDQxOVZmaGFpQXRXczJnbWZkR1dLNW45c2xTTGFkaHN5aXA2TkNjd2VhTng0eEVyNjlfc3RpLWp0TWpadkNNdG55VGg3NEc4NEwxcUlyaU9LbzRMdG9CWTg?oc=5",
    "datum": "2026-12-08",
    "sprache": "de"
-  },
-  {
-   "titel": "Munich Re Took Systems Offline Last Week After Cyberattacks",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEFCNTBhZDIxSHJUTG4wUF9rbXVDd2xTZnNjc1BBTy1QS2tJZUpFVlJFZU55TVRfMnNzRDhDUHNTaDJGOUJEel9aXzhWazhTVHFlRHAxdjlTM3dTb2ZJYkw5SnRIOTBzYzdRM0R4dlhhOG9nclk0dzFKaDhDUGdqc3JQbVBZeDNlenRyeUh3cTFMRXJEMjVWalpUdG5YbjYtTENPcmJwU2JtNzBTN2hR?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
   }
  ]
 }

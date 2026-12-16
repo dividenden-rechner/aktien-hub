@@ -1,13 +1,27 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
   {
    "titel": "Meta says issues 'resolved' after problems reported with Instagram, Facebook and WhatsApp",
    "quelle": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rLXA3X0NrcEx5VmY0TmN0S0JOd1FzS3M3cXhrT3lEWk9QV2pXLUJUSHhKZGMyRktiQ3laSW5zbHJ6Q0Ntc3Y1MnhJbHBINFFLaWZFN3RR?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   },
@@ -19,8 +33,15 @@
    "sprache": "en"
   },
   {
-   "titel": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+   "titel": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
    "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHN2XzVXa21HakxBTjFHd0R2MVJMWWgzYWVjcS1SNjNVNkRGd0ZQYkxBSlhTY1ZFRWVwSGtUMWNNSmpEYW84WDAwU3NFWE1sOV96UU5zRTN6VXBJbHZpbjduUFRibHV5ZnlaV0J0TkdsZHlMbGFhcGhwbDllWUNPal9xcjk2WkRKaHUtTHQ4a1lEeWJMTVZkNWZvZHA2MlU3SHQ0NkVWZEhEMU1BWkRYakNjc3NzNW9waGFtaldEbWQzc3N6UXc?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVFFZkVMaE16Nm5KdVpuS0IxbHdXaDl5NGZfYkdyajlDbXJzX0dMdjltMGs3Mk4zM3JRUEFaMDYxSXY5ZWNEdWhEWGJ2OWVUdzlKU1hzYkdoR011MGhiT2Rjd05vX0U1MkIzdFljczdKNzgxcm9uQmVlSEx1SGx4dkFjdVp6LUhTdm1iTFE0RTJjUGJkOEdZV0R4U0hoR2RFYVZ3VjdBY0ZlUU5NOWdpa0dWbzU0Zw?oc=5",
    "datum": "2026-12-02",
    "sprache": "en"

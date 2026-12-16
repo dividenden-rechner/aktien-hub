@@ -1,16 +1,9 @@
 {
  "hub": "ILM1.DE",
  "name": "Medios AG",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSzJuV0tfYkVDV0IwQUZpSDk0aWluVGlGdFdNSDZWVm1KWTVTbVZmc1Q1U2RIMzVJekxDRFZSWXp3MWt4WUk3T2dUVG85WXBKUVBENWx4T2NURDM0N1d2Z2xrYlF1MkRFbXlOZ0RjLXZKQVVVR3V5Z3ljcklKeDhqdlBrbFUxX21nelE?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "de"
-  },
   {
    "titel": "Medios AG Company & People | ILM1",
    "quelle": "Barron's",

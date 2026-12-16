@@ -1,7 +1,15 @@
 {
  "hub": "HABA.DE",
  "name": "Hamborner REIT AG",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMGRHZjFNYW5YSkk5M0hRNUhIN1NVZFM5TDc0ejZWMGl0aXBreVJ3YzAzUUt1Q3BadGs3a1pHeElENklFUlJzNklRX2s4YTc2ZXNGUlpIWnBMTkJZS0gzeW1qN19kS0FZVzd6b2Q3V0NSTFViTEZtTWxEVWp5bndxRldGWlY3QjlYZ3Z5N181aUpCRFEzN2RNU2xvSTYtREt4bk1DNTZ2ajlzUVBRS1d1ZHhTZXRiNTVpanc3Yjg1cw?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  }
+ ]
 }

@@ -1,9 +1,24 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "A fresh take on a Windows classic: Meet the new wallpaper collections",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
    "quelle": "Bloomberg",
@@ -19,6 +34,22 @@
    "sprache": "en"
   },
   {
+   "titel": "Making AI smarter, more efficient and more reliable: New research from Microsoft",
+   "quelle": "Unternehmen",
+   "link": "https://www.microsoft.com/en-us/research/event/neurips-2026/",
+   "datum": "2026-12-12",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "How the workday changed in a year of AI",
+   "quelle": "Unternehmen",
+   "link": "https://microsoft.github.io/nfw-reader/infinite-workday",
+   "datum": "2026-12-11",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "From Springfield to Okinawa: XBOX’s biggest news from The Game Awards",
    "quelle": "Unternehmen",
    "link": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
@@ -27,41 +58,10 @@
    "typ": "pm"
   },
   {
-   "titel": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-   "quelle": "Unternehmen",
-   "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
-   "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Hauptversammlung",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Faster launches, smoother play: How Windows improved PC gaming in 2026",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
    "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Microsoft announces quarterly dividend",
-   "quelle": "Microsoft Source",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd08xVnNtODBRaUxCUkUzTkdyTnFMcXpHTGRQeEdtSGppeXVha3JraklJcXQteENWcWxaZW1xRk1GMGVPTXFzY2N5QkVlMnlFbkVmblQ3a2E4RWZDY01TOHBPNkFTVDlvRDU5WHdiUWZRSWt1cF9QdHE3WUpaV1JLWVNmSGMtS21iYm1kSVRVeEk?oc=5",
-   "datum": "2026-12-02",
    "sprache": "en"
   }
  ]

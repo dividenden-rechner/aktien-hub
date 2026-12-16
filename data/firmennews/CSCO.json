@@ -1,9 +1,16 @@
 {
  "hub": "CSCO",
  "name": "CISCO SYSTEMS, INC.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Cisco names Turing Award winner Richard Sutton to lead new $9M Agentic AI research consortium with the University of Alberta – Company Announcement - FT.com",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkdCWnJsTy1PNHRLNXpnc2MzMHBEZFphcFdCVnhvV0E4RzFmYnREd21yWGZsc2VwbFFtZnBwZTBaY29kOV9nRWh4RFlwNmVfenhtakd5c3hEUmVnU2ozVEVrV0phSFNDOFZfZjJTUGhaR3BoTlBsLVRsMTNUY0JpMUJ6cDdBdm5FcXlWLWFnWWxGXzhwOGc?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
   {
    "titel": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
    "quelle": "Reuters",

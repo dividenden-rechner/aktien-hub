@@ -1,7 +1,22 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGp5MTJyZjIta3dKWFB4cHpnNWRFazB5M0xSZU4teEJFYUxQa2VOaDJDdEc4NW5vSndoejAxcGtKODZVbTBnMXQzVDNMb0lhRk5xQ1ZKTGpMcU5GV3FYbjQwOUhsOGlXRnZZMnVObWxPMmRydFdSM2lNSXZpd0VucC0zRWZJaWFHeU0taDFfMUVCWktrSGtiTg?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Walmart’s PhonePe Said to Plan Update to IPO Filing This Month",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2hLSlp0OW1HSnVmZmJZNzY5SzRlYmFDQnM1MG90OWQ4dFJTX0xlZXpvZlc4V09BTWctNVFCRVVrU1NXRU5fTUhzcS1rdDE1RUNHM1RDaGVlSDBsZGcyX2dXM2FGYXJyQ2NnM3ZucGZJaDJZR0IwNWRTMGh4UnQ5eWY4c1lncU9Pb2tDN0tBOV9PT2Q5YW5COERlbzI3UW5IZ1c3NEs3NFJfNEZSa1ZpdTBCUQ?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  }
+ ]
 }

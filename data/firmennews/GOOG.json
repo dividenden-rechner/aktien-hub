@@ -1,22 +1,29 @@
 {
  "hub": "GOOG",
  "name": "Alphabet Inc.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDVkX0Q1bk1BQ2N2d19HM2pKWGVLaUxja2g0cm1IWDd5V1ZFM2dFZnlqd0FNYjhtQVV2ZzhMVmg2bl90QVJ3VWw3RlkxRE9pOUpUZllFVDQxT3Jmdy1LYzNGa0NsTGR1MHJjc1UwOWdtNjd4ekVuRWdXSHVpWnMyU0RLVnpqUQ?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "New York Times signs expanded AI content deal with Google",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NWcGV4Sl8xLXhXb2Q1WVhHTU9HMHZLZ0FTWDRMWVpVcld6MEFSdjZ2dnZFbTdGdnZsWTJ0NlZxX3Z0amUxc25kLXU5XzBEMmdTcjNOZ1AxN21TMWdsNzBXWm5tNUxtMlZDVFlMVjJGZURPQUJCd3BpQXB0VjVtR2pmV2lVQ3EwMm5KbUNFSVB5RzlRbFphQ2daeUQwamRVY0kwRFVwVDFrVkxTaksw?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
   {
    "titel": "Amazon oder Alphabet: Welche Aktie ist der bessere Kauf für 2027?",
    "quelle": "Börse Online",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDVTWi1fQWlHbU15amh4M0F6aW9udmlIaEhJS2dpWWxuYzA4WktjalprRk10d0I0Rm5jWUdkdGE4c1JLZjJ4Q3c2elM0QV9RREdwTzVKbnFtRUpCZHByYUlrem5fVUtWNWRmVVR4emttM3dSa2FtQTNHNlFQQWdnX09ub3RWbEE4RE92VjJoYnltSGJTT19YZUwxTlNzcGlBQWkxX0R5R3lzSGM3RHhUSHduUnN4RVl4WnhlNEhIeDF1TVdD?oc=5",
    "datum": "2026-12-14",
    "sprache": "de"
-  },
-  {
-   "titel": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
   }
  ]
 }

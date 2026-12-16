@@ -1,22 +1,22 @@
 {
  "hub": "HEN3.DE",
  "name": "Henkel Vz",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Henkel receives FINAT Sustainability Award 2026 for bio-based pressure-sensitive adhesives",
+   "quelle": "Unternehmen",
+   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-15-henkel-receives-finat-sustainability-award-2026-for-bio-based-pressure-sensitive-adhesives-2299234",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Henkel expands European hub for non-PSA hot melts",
    "quelle": "Unternehmen",
    "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-expands-european-hub-for-non-psa-hot-melts-2283008",
    "datum": "2026-12-02",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Henkel advances cost-efficient printed electronics with silver-plated copper ink technology",
-   "quelle": "Unternehmen",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-advances-cost-efficient-printed-electronics-with-silver-plated-copper-ink-technology-2282344",
-   "datum": "2026-12-01",
    "sprache": "en",
    "typ": "pm"
   }

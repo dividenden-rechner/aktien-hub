@@ -1,9 +1,33 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "10 things to try with Siri AI",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "The redesigned Apple Health app is now available",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Cramer’s Stop Trading: Apple Inc.",
    "quelle": "CNBC",
@@ -26,27 +50,19 @@
    "sprache": "en"
   },
   {
+   "titel": "Apple Delays Its Controversial Smartwatch AI Listening Features",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGtQLUpYSWhMYnJNangzbC1KdFpzaFBrUkd0bUdaTk9SWGsyRTdXOWxTU1l4R3JHSC1IM2EyUlZjQjZaVkhwNVFlcWNaVnp1UV8yNW5XZy1xaUNjWFFFc2RGekNFQXZIbUg0Y3BMa29xUmNiQ0c1RlhvYjJtMDNSeUY4dDE2LTNMU0IydUFoSE0xRDMxTTl4RC1LNHBGMnl2dkItY1g2SFlwaldVck1DX1VqOEc?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
    "titel": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
    "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Apple reveals the winners of the 2026 App Store Awards",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-   "datum": "2026-12-03",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple Faces Shortage of iPhone Duo Screens After Displays Crack",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTk1fVGNoWXFBY2lFMkdSNmJJMVczaFBtdVBfSW4xU3drZWlTdmRQanJzWUhPM3BPbllQaGlrLTNOMEFEWmRlSXJNYjJfSHR3YkZRVTR2UEVpTS05TXlqUEZUelJHVGNSZzlPVWY0SDE4TGltVkVqSklQOUlSTUlMTW0wWktXZGNVcHBGNVNMMmdGTm81ZEpkV0dkT1N2YTgtTllXZUNXT184MTNiT0NkX0NRbkZDUHJBTVZNbGdfTUVqRnEyTE9UbA?oc=5",
-   "datum": "2026-12-02",
-   "sprache": "en"
   }
  ]
 }

@@ -1,9 +1,25 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-promising-first-data-for-novel-investigational-CALRmutCD3-T-cell-engaging-antibody-in-essential-thrombocythemia/default.aspx",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Führungswechsel",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
    "quelle": "Unternehmen",
@@ -20,8 +36,15 @@
    "sprache": "en"
   },
   {
+   "titel": "Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMENKdDdTbGIzUHU5b29sNDBLcEdEYmRyZEkwR2ZjLWk1V0gzSUVMUmVMZFpDajJ0bkJ2WUU3QlpMY0pvWUJtY1hLZVZWdmNKMVZOT3Q2ZXUyTmhSS0hwTDRhSm15aFpoVF9DbDhlN3VOMjlJdGZBRzVBNG5HRWJUR1BGWlhWT1JyNVdDNlV5VW5JZk4wRmllbkdUeUZZYk01YnRucUk3bk9OVjIxdlp0ZWZiQjVOczBScXBHYkFiM2h3ZFE?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
    "titel": "Bristol Myers and J&J’s Stroke Drug Fails in Late-Stage Study",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3dzLTB6cFFQNVd4RXRueDhEMDMxcDQycWwxWHUzV3M1VU04YVZuM2dUXy03YzNEbGhNRk1UcWwzcG1XWnQ3OWk1NjZjUndHRDlNc0Y3T0lLSGl5c1FXNkFXSUJEa0NQR04tNk9kNWk5UmVBZ1NBTndGUmZ4dkpqYU9ieUx2eHNmeUc3NWdtdERMb1lkY3k2YlBNcF9CRU1pREVvWGhlYlI0UUQ3UGlWVlJR?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
@@ -33,29 +56,6 @@
    "datum": "2026-12-13",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson announces IMAAVY (nipocalimab-aahu) achieved and maintained hemoglobin improvements with a 60% steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-IMAAVY-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/default.aspx",
-   "datum": "2026-12-13",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-deep-durable-responses-with-DARZALEX-FASPRO-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up/default.aspx",
-   "datum": "2026-12-12",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "J&J Offers Soft 2027 Outlook but Raises Long-Term Goals",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZmxEaXJFYWFDR1R1TmJQd0FDZmVMX2RnOWFNNWlHdVRLZFlwZ2hEVlF1MWlWbjdtQU5IbVVGRWpBU2E1c3pnaFE1ZFZtU2ZlbW5LTUF1cEZzQ2FZWWdFcHVMSFNYOGV5Z2FFMGo2VnV0dlk2bFk0R2xQVm9pam0tbkE3T1FkOXgxOFoxTE1qNHVhbGtYbmgzOENqYkdhOVplalZaUlRUN0lLOUxZbmNYNWdqeC02cmY4Rkw1RkIyR25HSnRnSzhEcXNPZXliTEk2ak8wdXVkUWhOV2ZGZmw4bkJtekRaVER0QTk3SWJ1X2FBSWJR?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
   },
   {
    "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
