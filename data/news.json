@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T05:57:01.660950+00:00",
+ "updated": "2026-12-16T17:14:27.056187+00:00",
  "items": [
+  {
+   "sym": "SAND.ST",
+   "name": "Sandvik",
+   "title": "Meet Sandvik 2/2026 published",
+   "link": "https://www.home.sandvik/en/news-and-media/news/2026/12/meet-sandvik-22026-published/",
+   "date": "2026-12-16T14:31:47+00:00",
+   "text": "Drive growth is one of the strategic objectives in our Advancing to 2030 strategy. In this issue of our corporate magazine, Meet Sandvik, we focus on how we aim to achieve this growth.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Op-Ed: America Modernized Its Satellite Rules. It’s Time to Scale Reform Globally",
+   "link": "https://press.aboutamazon.com/amazon-leo/2026/12/op-ed-america-modernized-its-satellite-rules-its-time-to-scale-reform-globally",
+   "date": "2026-12-16T14:28:03+00:00",
+   "text": "By Ashleigh de la Torre, Vice President of Public Policy, Amazon",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "date": "2026-12-16T14:15:02.969000+00:00",
+   "text": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "AT&T Achieves Open RAN Goal, Building a More Flexible Network",
+   "link": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+   "date": "2026-12-16T14:15:00+00:00",
+   "text": "AT&T reaches a major network milestone, with 70% of wireless traffic now running on open-capable platforms, right on schedule.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -11,12 +47,68 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple Home Collection available starting today",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+   "date": "2026-12-16T13:59:05.309000+00:00",
+   "text": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
    "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
    "date": "2026-12-16T13:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+   "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+   "date": "2026-12-16T11:15:00+00:00",
+   "text": "At the wind energy pioneer, behind every turbine installation is an HR function.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "TSM",
+   "name": "Taiwan Semiconductor",
+   "title": "Meldung (6-K)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+   "date": "2026-12-16T11:08:35+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Meldung (6-K)",
+   "form": "6-K"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Scale-Marktbericht: Gewinne wieder abgegeben",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/scale-marktbericht-gewinne-wieder-abgegeben",
+   "date": "2026-12-16T11:08:00+00:00",
+   "text": "Während die Zahl der Scale-Mitglieder wächst und wächst, ist die Kursentwicklung derzeit eher dürftig – jedenfalls gemessen am Index. Viele Unternehmen reüssieren aber weiter, ganz vorne steht Vanea.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAN.MC",
+   "name": "Santander",
+   "title": "Santander X challenge seeks solutions to help younger generations lead safer, healthier digital lives",
+   "link": "https://www.santander.com/en/press-room/press-releases/2026/12/santander-x-challenge-seeks-solutions-to-help-younger-generations-lead-safer-healthier-digital-lives",
+   "date": "2026-12-16T09:00:00+00:00",
+   "text": "The new global challenge, launched in collaboration with Google for Education, Openbank and Oxentia Foundation, is looking for startups and scaleups from 10 countries offering solutions in AI-powered learning, online safety, digital wellbeing and smart money management.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAND.ST",
+   "name": "Sandvik",
+   "title": "Sandvik to acquire mining technology company MS4M",
+   "link": "https://www.home.sandvik/en/news-and-media/news/2026/12/sandvik-to-acquire-mining-technology-company-ms4m/",
+   "date": "2026-12-16T09:00:00+00:00",
+   "text": "Sandvik has signed an agreement to acquire the Peru-based mining technology company MS4M, a provider of hardware and software solutions for fleet management systems (FMS) and high-precision machine guidance.",
    "quelle": "RSS"
   },
   {
@@ -38,6 +130,24 @@
    "quelle": "RSS"
   },
   {
+   "sym": "BT-A.L",
+   "name": "BT Group",
+   "title": "BT Group welcomes Secretary of State’s approval of TalkTalk and PlatformX acquisition",
+   "link": "https://newsroom.bt.com/bt-group-welcomes-secretary-of-states-approval-of-talktalk-and-platformx-acquisition/",
+   "date": "2026-12-16T07:12:37+00:00",
+   "text": "The Secretary of State has today approved BT’s acquisition of TalkTalk Telecommunications Limited and PlatformX Communications Limited out of administration.\nThis decision follows a 10-week regulatory review of the transaction by the Secretary of State for Digital, Culture, Media and Sport.\nAs the Secretary of State has noted, the risk to TalkTalk Group and its customers has remained ongoing.\nBT can now continue to ensure continuity of service for TalkTalk’s 2.5 million customers, avoiding the risk of material harm to vulnerable customers and key emergency services.\nBT notes that today the Secretary of State has approved BT’s acquisition of both the TalkTalk consumer business and the PXC wholesale business.\nBT acquired the TalkTalk businesses out of administration on 05 October 2026, to protect continuity of service for 1.5 million retail and one million wholesale customers across the UK. Today’s approval means BT can now begin the process of fully stabilising the TalkTalk businesses and further supporting millions of customers, including vulnerable households, and connections that support critical national infrastructure providers across health, emergency services, defence, education, transport, banking and government.\nBT has appointed Clive Selley as CEO of the TalkTalk businesses to lead the stabilisation and integration process, succeeding TalkTalk Group CEO, James Smith, who will be leaving the business shortly.\nAllison Kirkby, Chief Executive of BT Group, said: “We welcome the Secretary of State’s decision to approve our acquisition of TalkTalk and PXC. With the company at immediate risk of liquidation, and the potential for catastrophic impact on millions of citizens and businesses, BT stepped in to buy both businesses in the public interest, to keep all TalkTalk’s customers connected and supported.\n“As the Secretary of State has noted, risks remain ongoing, and with the approval process concluded, BT can now get on with properly looking after TalkTalk’s many customers, stabilising and securing the wider business, and integrating it into BT. There is nothing TalkTalk customers need to do, as their services will continue as normal.”\nJames Smith, outgoing TalkTalk Group CEO, added: “Today’s government approval of the BT acquisition provides certainty and stability for both TalkTalk Group businesses, which play a critical role in the UK’s telecoms sector. As they enter this next chapter under BT’s stewardship and Clive Selley’s leadership, I am confident that our customers and colleagues will be very well supported.”\nENDS\nNotes to editors:\nBT has estimated the total cash impact of the transaction in FY27 to be c£400m, comprising both consideration and other cash impacts\nExcluding the effects of the transaction, BT reconfirms all FY27 and multi-year financial outlook metrics\nSee more here: BT Group has acquired TalkTalk and PlatformX ensuring continuity of service for millions of customers.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BT-A.L",
+   "name": "BT Group",
+   "title": "BT becomes the UK’s first Sovereign Partner Cloud provider of ServiceNow",
+   "link": "https://newsroom.bt.com/bt-becomes-the-uks-first-sovereign-partner-cloud-provider-of-servicenow/",
+   "date": "2026-12-16T07:11:00+00:00",
+   "text": "London, UK, 16 December 2026 - BT has today announced a partnership with ServiceNow (NYSE: NOW) to become the first sovereign provider of its service management platform in the UK.\nBy bringing together BT's sovereign capabilities with ServiceNow’s AI platform, the partnership enables customers to modernise essential services while retaining greater UK control over their data and operations.\nThe announcement expands BT’s longstanding partnership with ServiceNow and will see the telecoms firm add ServiceNow to the UK’s first full suite of dedicated sovereign services for UK businesses.\nServiceNow’s AI-powered technology is used by millions of users worldwide to manage and automate essential services, from IT support and customer service, to internal business processes.\nBT has been selected as ServiceNow's first UK Sovereign Partner Cloud provider because of its combination of British infrastructure, experience managing critical networks and services, and access to secure facilities and security-cleared personnel.\nThe new offering is designed to support organisations with changing UK sovereignty, security and resilience requirements, including those working in regulated sectors like government, financial services, healthcare and critical national infrastructure.\nBT currently uses ServiceNow to improve its own customer services, bringing first-hand experience of the technology to its work with other organisations.\nJon James, BT Business CEO, said: “For decades, BT has built and managed the networks and services that the UK depends on every day.\n“Our sovereign infrastructure, combined with our experience supporting the UK's most critical organisations, makes BT uniquely placed to deliver ServiceNow's technology with UK-based operational control and sovereignty.\n“This agreement builds on our longstanding partnership with ServiceNow, giving customers greater choice over how their technology is managed and the level of sovereignty they need.”\nCathy Mauzaize, President EMEA at ServiceNow, said: “Sovereignty is fast becoming a priority for our UK customers, who want to modernise while keeping greater control over their data and operations. As a long-standing ServiceNow customer and partner, BT is a natural choice as our first UK Sovereign Partner Cloud provider. Together, we can give British organisations across government, financial services, healthcare and critical national infrastructure the confidence to move faster to embrace AI transformation across their business when the offering becomes available to customers next year.”\nAs a Sovereign Partner Cloud provider, BT will be solely responsible for the full end-to-end delivery of ServiceNow to customers, including:\nAssessing customers' sovereignty requirements\nDesigning services around those requirements\nMigrating existing services\nManaging and optimising operations\nThe new sovereign ServiceNow offering will be available for UK business customers next year.\nThe agreement builds on BT's position as the first UK telecoms provider to launch a dedicated suite of sovereign services, including Sovereign Voice, Cloud and AI solutions.\nThe launch follows BT-commissioned research revealing that greater digital sovereignty could deliver an estimated £18 billion in productivity benefits to the economy.\nFor more information about BT’s sovereign services visit: business.bt.com/connectivity/sovereign/\nENDS\nAbout ServiceNow\nServiceNow (NYSE: NOW) is the Super Intelligence Control Tower for business reinvention. The ServiceNow platform integrates with any model, any cloud, and any data source to orchestrate, govern, and secure work across the agentic enterprise. ServiceNow gives customers the enterprise context and control to build and scale confidently. With more than 100 billion workflows running on the platform each year, ServiceNow helps organizations turn fragmented operations into coordinated, autonomous work for IT, CRM, Security, Employee Experience, and more. Learn how ServiceNow puts AI to work for people at www.servicenow.com.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "9433.T",
    "name": "KDDI",
    "title": "KDDI to Deploy Virtualized Base Stations with Next-Generation CPU Enabling AI Radio Control Nationwide from 2027",
@@ -53,6 +163,15 @@
    "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261216113000_1318.html",
    "date": "2026-12-16T02:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VOW3.DE",
+   "name": "Volkswagen",
+   "title": "Moving Forward Together: Supervisory Board Approves Audi Plant in the US State of Georgia",
+   "link": "https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914",
+   "date": "2026-12-16T00:00:00+00:00",
+   "text": "At its extraordinary meeting today, the Supervisory Board of Volkswagen AG unanimously approved the planned Audi plant in the US state of Georgia. This marks another important step for the Volkswagen Group in implementing its Group Target Picture and strategically repositioning the company.\nRead on",
    "quelle": "RSS"
   },
   {
@@ -298,7 +417,7 @@
   {
    "sym": "BFSE",
    "name": "Börse Frankfurt",
-   "title": "28 neue ETFs und ETNs",
+   "title": "36 neue ETFs und ETNs",
    "link": "https://www.boerse-frankfurt.de/nachrichten/28-neue-etfs-und-etns",
    "date": "2026-12-15T07:50:02+00:00",
    "text": "Diese Anlageschwerpunkte sind neu im Handel: Uran und Kernenergie, Edelmetalle, Euro-Geldmarktanlagen sowie chinesische Technologieaktien. Ergänzt wird das Angebot durch aktive Optionsstrategien mit Fokus auf globale Aktien, Dividendentitel und ausgewählte US-Branchen.",
@@ -1206,7 +1325,7 @@
    "title": "GE Vernova to modernize Shin Oita power station with advanced gas turbine technology in Japan",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
    "date": "2026-12-09T09:52:19+00:00",
-   "text": "TOKYO, Japan — (December 9, 2026) — GE Vernova Inc. (NYSE: GEV) today announced an order for three GE Vernova 7F.04 gas turbines from its longstanding EPC collaborator, Toshiba Corporation to be installed at Kyushu Electric Power Co., Inc.’s Shin Oita thermal power station in Oita City,",
+   "text": "TOKYO, Japan — (December 9, 2026) — GE Vernova Inc. (NYSE: GEV) today announced an order for three GE Vernova 7F.04 gas turbines from its longstanding EPC collaborator, Toshiba Corporation to be installed at Kyushu Electric Power Co., Inc.’s Shin Oita thermal power station in Oita City, Japan.",
    "quelle": "RSS"
   },
   {
@@ -1455,15 +1574,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "22 neue ETFs und ETNs auf Deutsche Börse Xetra",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/22-neue-etfs-und-etns-auf-deutsche-boerse-xetra",
-   "date": "2026-12-08T08:13:39+00:00",
-   "text": "Diese Anlageschwerpunkte sind neu im Handel: Euro-Anleihen, Hochzinsanleihen, Schwellenländeranleihen sowie globale Aktienstrategien. Zudem ergänzen aktive, faktorbasierte, nachhaltige und strukturierte Anlagekonzepte das Angebot.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
@@ -1524,15 +1634,6 @@
    "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
    "date": "2026-12-07T23:05:46+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Amazon Australia announces 3,000 seasonal workers across the country ahead of the holiday season",
-   "link": "https://press.aboutamazon.com/workplace/2026/12/amazon-australia-announces-3-000-seasonal-workers-across-the-country-ahead-of-the-holiday-season",
-   "date": "2026-12-07T22:34:13+00:00",
-   "text": "31 August 2026 – Amazon Australia is set to onboard 3,000 seasonal workers across its Australian fulfilment centres and delivery stations to help manage increasing demand ahead of the festive season, which includes major shopping events, Prime Big Deal Days and Black Friday. Additionally, there will be thousands of Amazon Flex partner opportunities around Australia for people looking to earn extra money in their spare time by delivering packages to Amazon customers.",
    "quelle": "RSS"
   },
   {
@@ -1672,15 +1773,6 @@
    "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
    "date": "2026-12-07T08:00:00+00:00",
    "text": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Helping Build India’s Future with Inclusive Social Impact Investments",
-   "link": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
-   "date": "2026-12-07T05:15:00+00:00",
-   "text": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills that help drive inclusive growth at scale.",
    "quelle": "RSS"
   },
   {
@@ -2931,19 +3023,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
@@ -3034,24 +3126,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
-   "link": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
-   "date": "2026-11-17T16:59:36.179000+00:00",
-   "text": "Formula 1® returns to the U.S. this weekend for the FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026, streaming live on Apple TV.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T launches Flexible SIM with GSMA SGP.32",
-   "link": "https://about.att.com/story/2026/flexible-sim.html",
-   "date": "2026-11-17T15:00:00+00:00",
-   "text": "New remote SIM provisioning solution helps businesses scale deployments, manage connectivity remotely and adapt as needs change.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova CEO Scott Strazik to speak at Goldman Sachs Industrials and Materials Conference",
@@ -3110,15 +3184,6 @@
    "quelle": "SEC",
    "kat": "Führungswechsel, Mitteilung (Reg FD)",
    "form": "8-K"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
-   "date": "2026-11-17T10:59:28.025000+00:00",
-   "text": "Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.",
-   "quelle": "RSS"
   },
   {
    "sym": "8053.T",
@@ -3649,15 +3714,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BT-A.L",
-   "name": "BT Group",
-   "title": "BT Group announces triennial pension valuation",
-   "link": "https://newsroom.bt.com/bt-group-announces-triennial-pension-valuation-2026/",
-   "date": "2026-11-05T07:01:00+00:00",
-   "text": "BT Group (“BT”) and the BT Pension Scheme (“BTPS”) have agreed the 30 June 2026 triennial funding valuation (“2026 valuation\"):\nThe Scheme’s funding position has continued to improve, with the deficit reducing from £3.7bn at June 2023 to £2.7bn at June 2026, and the funding level increasing from 91.0% to 92.3%.\nPayments agreed at the 2023 valuation will address £2.1bn of the deficit and will be substantially replaced by zero-coupon bonds shortly after this announcement. Payments scheduled directly to the BTPS totalling £30m will be brought forward and paid in FY27; the remaining FY28-FY31 scheduled contributions will be replaced with zero-coupon bonds with the same payment profile, issued by BT. BT will continue to make annual payments of £180m under the asset-backed funding arrangement established in 2021.\nBT will need to provide £282m of additional funding to ensure the BTPS remains on track to reach full funding by 2030. The additional BT funding of £282m will be provided shortly through a zero-coupon bond maturing in 2033.\nThe above measures will substantially reduce the funding deficit, to around £0.3bn, which will be addressed by expected future investment returns to 2030. No further deficit contributions are expected to be required for BTPS to reach full funding.\nThe wider package of measures both improves the security of the Scheme and provides BT with greater corporate flexibility, reflecting the BTPS’s improved funding position, BT’s improved covenant, and additional security agreed as part of the valuation. The wider package:\nprovides £4bn of security, through a new charge over EE shares, giving the BTPS extra protection in the unlikely event of BT becoming insolvent;\nallows shareholder distributions of up to £1.5bn in FY27, increasing to £2.0bn by FY30, without triggering additional payments to BTPS;\nmoves to a more objective test to determine if a refund is paid to BT; and\nestablishes principles for addressing a deficit if one exists at a future triennial valuation.\nPatricia Cobian, BT Group Chief Financial Officer, said: “This agreement supports our capacity to continue to invest in next-generation networks and transform BT. It reflects our disciplined approach to capital allocation, balancing long-term investment, our pension commitments, sustainable dividend growth and a strong balance sheet.”\nJill Mackenzie, Trustee Chair of the BTPS, said: “We are pleased with the progress made since the last valuation despite high levels of macroeconomic volatility and uncertainty. The deficit has reduced, security strengthened and we remain on track to achieve full funding by 2030.”\nFurther information\n1. Funding position at 30 June 2026\n1.1 The funding deficit at 30 June 2026 is £2.7bn and is detailed in the table below.\nJune 2023June 2026\nAssets (£bn)37.232.1\nLiabilities (£bn)(40.9)(34.8)\nDeficit (£bn)(3.7)(2.7)\nFunding level91.0%92.3%\n1.2 The discount rate at 30 June 2026 has been derived from prudent investment return expectations with regard to the yield on gilts, swaps and corporate bonds, reflecting the current investment strategy and how it will evolve over time. The discount rate for the 2026 valuation is equivalent to 1.0% per year above the gilt yield curve averaged over the lifetime of the scheme.\n1.3 The principal financial assumptions and average life expectancies for members at age 60 are summarised in the table below.\nJune 2023June 2026\nAverage discount rate5.3%6.1%\nAverage RPI inflation3.6%3.3%\nAverage CPI inflation3.2%2.8%\nMale in lower pension bracket(s)125.525.9\nMale in higher pension bracket(s)127.227.8\nFemale28.028.7\nAverage additional life expectancy for a 60 year old in 10 years’ time0.80.9\n1 For the 2026 valuation, male pensioners were grouped into 4 categories by amount. The ‘lower’ pension bracket here represents a straight average of the two lowest brackets and the ‘higher’ represents a straight average of the highest two brackets.\n2. Long-term plan\n2.1 Since the 2023 valuation, the BTPS has continued to reduce its allocation to growth assets in line with the agreed long-term strategy. As at 30 June 2026, the BTPS held 74% of its assets in bond-like assets which aim to match benefit cashflows, and 26% in growth assets.\n2.2 The bond-like assets include £0.9bn for BTPS’s interest in the Asset Backed Funding (“ABF”) arrangement established by BT in 2021, secured on EE Limited. This reflects the potential for ABF payments to stop sooner and therefore does not recognise the full value of the remaining annual payments of £180m scheduled until June 2033, which had a present value of £1.0bn at 30 June 2026.\n2.3 The 2026 valuation maintains the long-term plan established in 2017, under which BTPS will gradually move towards a low-risk investment strategy, reducing the risk of the funding position falling behind plan. By 2034, the portfolio is intended to consist predominantly of bond and bond-like investments.\n3. Funding the deficit\n3.1 In 2017, BT and the BTPS established an objective to reach full funding by 2030. Each subsequent annual funding update indicated that the BTPS remained broadly on track to achieve this, while navigating regulatory headwinds and macroeconomic volatility.\n3.2 At 30 June 2026, the BTPS had a funding deficit of £2,677m. This was behind plan primarily due to longevity and other demographic headwinds over the previous three years, partly mitigated by the scheme’s longevity hedges.\n3.3 Payments under the 2023 plan will be reshaped. Payments totalling £30m will be brought forward and paid in FY27 to BTPS. Remaining FY28-FY31 scheduled contributions will be replaced with four zero-coupon bonds with the same payment profile, issued by BT Finance plc under its Euro Medium-Term Note Programme. BT will continue to make annual payments of £180m under the asset-backed funding arrangement established in 2021.\n3.4 BT will provide £282m of additional funding, met through an extra zero-coupon bond maturing in 2033 with a par value of £420m.\n3.5 The fiv",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "Announcement and Notices - [Dividend or Distribution] [PDF: 320KB]",
@@ -3918,15 +3974,6 @@
    "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
    "date": "2026-11-02T12:59:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BT-A.L",
-   "name": "BT Group",
-   "title": "BT transforms Scotland’s public sector connectivity – upgrading the nation’s digital infrastructure",
-   "link": "https://newsroom.bt.com/bt-transforms-scotlands-public-sector-connectivity--upgrading-the-nations-digital-infrastructure/",
-   "date": "2026-11-02T08:30:00+00:00",
-   "text": "From Dumfries to the Shetland Islands, BT has successfully upgraded connectivity at over 5,000 public sector sites across Scotland as part of the Scottish Wide Area Network (SWAN) programme.",
    "quelle": "RSS"
   },
   {
@@ -4377,15 +4424,6 @@
    "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group--the-third-quarter-2026.html",
    "date": "2026-10-23T05:23:36+00:00",
    "text": "“The positive development in the Volvo Group's performance continued in Q3. We delivered net sales of SEK 119.5 billion, with an organic sales growth of 7%. Vehicle sales increased by 8% and service sales grew by 5% organically. We maintained good profitability, with adjusted operating income of SEK 14.7 billion (11.7) and an adjusted operating margin of 12.3% (10.6), supported by dedicated work across the Group. Operating cash flow in the Industrial Operations improved to SEK 7.2 billion,” says Martin Lundstedt, President and CEO.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Second revision talk: Volkswagen AG and IG Metall agree to open negotiations",
-   "link": "https://www.volkswagen-group.com/en/press-releases/second-revision-talk-volkswagen-ag-and-ig-metall-agree-to-open-negotiations-20757",
-   "date": "2026-10-23T00:00:00+00:00",
-   "text": "At today’s second revision talk, Volkswagen AG and IG Metall agreed to open collective bargaining negotiations. These will start on November 24, 2026, at the Emden site. Negotiations will continue on December 15, 2026, in Zwickau. The company’s objective is to reduce labor costs as quickly as possible, thereby contributing to a sustained improvement in competitiveness as part of the Group’s Future Plan 2030. The overarching priority is to ensure the company’s long-term viability.\nRead on",
    "quelle": "RSS"
   },
   {
@@ -4854,7 +4892,7 @@
   },
   {
    "sym": "CAP.PA",
-   "fehler": "not well-formed (invalid token): line 8290, column 128"
+   "fehler": "not well-formed (invalid token): line 8458, column 128"
   },
   {
    "sym": "PRX.AS",
