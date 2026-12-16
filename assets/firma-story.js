@@ -157,7 +157,7 @@
     c.fillStyle = INK; c.font = "700 46px " + F; c.fillText(D.name || D.sym, lx + ls + 26, ly + 10);
     c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym, lx + ls + 26, ly + 66);
     /* Kurs der letzten 30 Tage: Linie mit Start, Ende, Hoch und Tief beschriftet, Veraenderung in Prozent */
-    var y = 650;
+    var y = 690;
     c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kursverlauf 1M", 60, y);
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
@@ -169,7 +169,7 @@
       c.fillStyle = GRAU; c.font = "400 26px " + F; c.fillText("Noch zu wenig eigene Kurse für ein Diagramm.", 60, y + 70);
     }
     /* Kennzahlen */
-    y = 1015;
+    y = 1055;
     var fw = kz.kgv_forward != null ? kz.kgv_forward : (kz.kgv_erw != null ? kz.kgv_erw : null);
     var zeilen = [
       ["KGV", kz.kgv != null ? de(kz.kgv, 1) + (fw != null ? "  (Forward " + de(fw, 1) + ")" : "") : "–"],
@@ -184,11 +184,11 @@
     });
     c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 70); c.lineTo(1020, y + 3 * 70); c.stroke();
     /* Vier Diagramme in zwei Reihen; darunter bleibt Platz (ab etwa y = 1800) für den eigenen Text */
-    var yA = 1255, yB = 1530;
-    saeulen(c, 40, yA, 500, 260, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
-    linie(c, 580, yA, 460, 260, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
-    saeulen(c, 40, yB, 500, 260, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
-    linie(c, 580, yB, 460, 260, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
+    var yA = 1295, yB = 1570;
+    saeulen(c, 40, yA, 500, 220, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
+    linie(c, 580, yA, 460, 220, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
+    saeulen(c, 40, yB, 500, 220, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
+    linie(c, 580, yB, 460, 220, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
     return new Promise(function (res) { cv.toBlob(res, "image/png"); });
   }
 
