@@ -51,10 +51,25 @@ def main():
              fontsize=15, color=GRAU)
     ax = fig.add_axes([0.04, 0.08, 0.84, 0.66])
     lo, hi = min(ys), max(ys); pad = (hi - lo) * 0.15 or hi * 0.02
-    ax.fill_between(xs, ys, lo - pad, color=farbe, alpha=0.12, linewidth=0)
-    ax.plot(xs, ys, color=farbe, linewidth=3.2)
-    ax.plot([xs[-1]], [ys[-1]], "o", color=farbe, markersize=12)
-    ax.axhline(ys[0], color=GRAU, linewidth=1.3, linestyle=(0, (5, 4)))
+    # Weiche Kurve (monoton, ohne Ueberschwinger) mit Farbverlauf unter der Linie
+    import numpy as np
+    from scipy.interpolate import PchipInterpolator
+    from matplotlib.patches import Polygon
+    xn = np.array([mdates.date2num(x) for x in xs]); yn = np.array(ys)
+    if len(xn) > 2 and len(set(xn)) == len(xn):
+        xf = np.linspace(xn[0], xn[-1], 400); yf = PchipInterpolator(xn, yn)(xf)
+    else:
+        xf, yf = xn, yn
+    ax.set_xlim(xf[0], xf[-1] + (xf[-1] - xf[0]) * 0.045)
+    ymin = lo - pad
+    grad = np.linspace(1, 0, 256).reshape(-1, 1)
+    im = ax.imshow(grad, extent=[xf[0], xf[-1], ymin, hi + pad], origin="upper", aspect="auto", cmap=matplotlib.colors.LinearSegmentedColormap.from_list("g", [(*matplotlib.colors.to_rgb(farbe), 0.0), (*matplotlib.colors.to_rgb(farbe), 0.30)]), zorder=1)
+    poly = Polygon(np.column_stack([np.r_[xf, xf[-1], xf[0]], np.r_[yf, ymin, ymin]]), transform=ax.transData)
+    im.set_clip_path(poly)
+    ax.plot(xf, yf, color=farbe, linewidth=4.2, solid_capstyle="round", solid_joinstyle="round", zorder=3)
+    ax.plot([xs[-1]], [ys[-1]], "o", color=farbe, markersize=30, alpha=0.18, zorder=3, clip_on=False)
+    ax.plot([xs[-1]], [ys[-1]], "o", color=farbe, markersize=15, markeredgecolor="white", markeredgewidth=3, zorder=4, clip_on=False)
+    ax.axhline(ys[0], color=GRAU, linewidth=1.2, linestyle=(0, (2, 5)), zorder=2)
     ax.set_ylim(lo - pad, hi + pad)
     ax.yaxis.tick_right()
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: de(v)))
@@ -64,7 +79,10 @@ def main():
         ax.spines[s].set_visible(False)
     ax.spines["bottom"].set_color(LINIE)
     ax.tick_params(colors=GRAU, length=0, labelsize=17)
-    ax.grid(axis="y", color=LINIE, linewidth=1.2)
+    ax.grid(axis="y", color=LINIE, linewidth=1.2, linestyle=(0, (2, 4)))
+    fig.canvas.draw()
+    tl = ax.get_xticklabels()
+    if tl: tl[0].set_horizontalalignment("left")
     fig.savefig(a.out, dpi=100, facecolor="white")
     print(a.out, f"{chg:+.2f} %")
 
