@@ -3,28 +3,29 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (3)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
+| 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
 | 16.12.2026 14:45 | Equinor: Wie sicher ist die Dividende bei fallenden Ölpreisen? | [20261216_1445/1445_1445-equinor-dividende-oel-gas-wind.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/20261216_1445/1445_1445-equinor-dividende-oel-gas-wind.md) |
 
-### Zur Freigabe: Entwürfe (1)
+### Zur Freigabe: Entwürfe (2)
 
 Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, dann geht der Artikel online.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 15:00 | Equinor: Europas Gasanker | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (827)
+### Online (826)
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 16.12.2026 14:55 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
 | 16.12.2026 14:44 | Sysco schließt Übernahme von Jetro Restaurant Depot ab | [79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8555_1444-sysco-uebernahme-jetro-restaurant-depot.md) |
 | 16.12.2026 14:29 | AppLovin unterbreitet Übernahmeangebot für Criteo über 1,5 Milliarden US-Dollar | [79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8570_1429-applovin-uebernahmeangebot-criteo.md) |
 | 16.12.2026 14:24 | Omnicom Group: Co-Präsident Philippe Krakowsky legt operative Ämter nieder | [79738783_2026-12-16/8575_1424-omnicom-ruecktritt-philippe-krakowsky.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8575_1424-omnicom-ruecktritt-philippe-krakowsky.md) |

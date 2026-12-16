@@ -8,8 +8,8 @@ quelle_name: "Equinor, EU-Kommission, norwegisches Finanzministerium und Steuerv
 logo_symbol: EQNR.OL
 logo_name: "Equinor"
 draft: true
+logo_file: assets/logos/eqnr-ol.png
 ---
-
 <!-- AUFMACHER: Bild wird nachgereicht und vor Veröffentlichung eingesetzt. Kein Platzhalterbild veröffentlichen. -->
 <!-- DATENSTAND: Aktien-Hub, Unternehmensdaten Geschäftsjahr 2025; Kurs- und Bewertungsdaten vom 8. Dezember 2026. Q3-Zahlen 2026 und Marktpreise vom Dezember 2026 ergänzend aus den jeweiligen Originalquellen. -->
 
