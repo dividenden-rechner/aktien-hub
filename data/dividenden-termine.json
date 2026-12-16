@@ -2062,12 +2062,12 @@
 }
 ]
 },
-"stand": "2026-12-15",
+"stand": "2026-12-16",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-15 19:57",
-"kandidaten": 9,
-"abgerufen": 9,
+"zeit": "2026-12-16 09:26",
+"kandidaten": 10,
+"abgerufen": 10,
 "mit_dividende": 0,
 "ki_aufrufe": 0,
 "fehler": []
