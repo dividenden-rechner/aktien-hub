@@ -7,8 +7,8 @@ category: Analyse
 logo_symbol: EQNR.OL
 logo_name: "Equinor"
 vorschau: ja
+logo_file: assets/logos/eqnr-ol.png
 ---
-
 !!! kurz "Kurz gesagt"
     **Equinor ist ein zentraler Energielieferant Europas – aber kein reiner Gasversorger und erst recht kein Windkraftunternehmen.** Der Konzern verdient weiterhin vor allem mit Öl und Gas. Die Dividende ist durch den Cashflow gedeckt, reagiert aber auf die Rohstoffpreise. Für deutsche Anleger kommt eine Besonderheit hinzu: Norwegen behält zunächst häufig 25 Prozent Quellensteuer ein, obwohl das Doppelbesteuerungsabkommen für Privatanleger grundsätzlich 15 Prozent vorsieht.
 
