@@ -12,6 +12,7 @@ quelle_name: "Micron Technology / Apple: Micron and Apple expand partnership wit
 logo_symbol: MU
 logo_name: "Micron Technology"
 logo_domain: micron.com
+logo_file: assets/logos/mu.png
 ---
 Micron Technology und Apple haben eine Reihe strategischer Vereinbarungen geschlossen, die ihre langjährige Partnerschaft ausbauen. Das gaben beide Unternehmen am Mittwoch, 16. Dezember 2026, in einer gemeinsamen Mitteilung bekannt. Im Mittelpunkt steht eine Speicherlösung für Apples eigene 5G-Mobilfunkmodems, die in Microns Fabrik in Manassas im US-Bundesstaat Virginia gefertigt werden soll. Die Partnerschaft umfasst direkte finanzielle Zusagen von rund 8,5 Milliarden US-Dollar für den Kauf von Speicherprodukten aus Manassas.
 
