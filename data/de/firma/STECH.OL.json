@@ -1,0 +1,594 @@
+{
+  "n": "Soiltech ASA",
+  "isin": "NO0010713571",
+  "land": "NO",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "NOK",
+  "std": "IFRS",
+  "quelle": "Muse Norwegen Soiltech Paket Norwegen-NO-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://soiltech.no",
+  "hinweis": "Währung NOK wie berichtet; GJ-Ende 31.12. Uplisting Oslo Børs 30.04.2026; Fusion mit Oceanteam 2024; neue Dividendenpolitik ab Q4 2026 (vierteljährlich 30 % des Nettogewinns).",
+  "k": {
+    "umsatz": [
+      [
+        "2022-12-31",
+        177073000
+      ],
+      [
+        "2023-12-31",
+        229112000
+      ],
+      [
+        "2024-12-31",
+        273892000
+      ],
+      [
+        "2025-12-31",
+        400844000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2022-12-31",
+        22678000
+      ],
+      [
+        "2023-12-31",
+        40170000
+      ],
+      [
+        "2024-12-31",
+        23803000
+      ],
+      [
+        "2025-12-31",
+        59689000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2022-12-31",
+        14648000
+      ],
+      [
+        "2023-12-31",
+        27411000
+      ],
+      [
+        "2024-12-31",
+        7494000
+      ],
+      [
+        "2025-12-31",
+        32044000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2022-12-31",
+        45716000
+      ],
+      [
+        "2023-12-31",
+        36748000
+      ],
+      [
+        "2024-12-31",
+        38943000
+      ],
+      [
+        "2025-12-31",
+        109948000
+      ]
+    ],
+    "capex": [
+      [
+        "2022-12-31",
+        49900000
+      ],
+      [
+        "2023-12-31",
+        64028000
+      ],
+      [
+        "2024-12-31",
+        40898000
+      ],
+      [
+        "2025-12-31",
+        97681000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2022-12-31",
+        142460000
+      ],
+      [
+        "2023-12-31",
+        170565000
+      ],
+      [
+        "2024-12-31",
+        204505000
+      ],
+      [
+        "2025-12-31",
+        246279000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2022-12-31",
+        38832000
+      ],
+      [
+        "2023-12-31",
+        26783000
+      ],
+      [
+        "2024-12-31",
+        34695000
+      ],
+      [
+        "2025-12-31",
+        57525000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2022-12-31",
+        52190000
+      ],
+      [
+        "2023-12-31",
+        85773000
+      ],
+      [
+        "2024-12-31",
+        106816000
+      ],
+      [
+        "2025-12-31",
+        140090000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2022-12-31",
+        7405000
+      ],
+      [
+        "2023-12-31",
+        7405000
+      ],
+      [
+        "2024-12-31",
+        7963000
+      ],
+      [
+        "2025-12-31",
+        8282000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2022-12-31",
+        1.98
+      ],
+      [
+        "2023-12-31",
+        3.7
+      ],
+      [
+        "2024-12-31",
+        1.0
+      ],
+      [
+        "2025-12-31",
+        3.95
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2022-12-31",
+        0.0
+      ],
+      [
+        "2023-12-31",
+        0.0
+      ],
+      [
+        "2024-12-31",
+        0.0
+      ],
+      [
+        "2025-12-31",
+        0.0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2022-12-31",
+        269818000
+      ],
+      [
+        "2023-12-31",
+        350681000
+      ],
+      [
+        "2024-12-31",
+        434234000
+      ],
+      [
+        "2025-12-31",
+        591202000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2022-12-31",
+        76362000
+      ],
+      [
+        "2023-12-31",
+        85447000
+      ],
+      [
+        "2024-12-31",
+        109979000
+      ],
+      [
+        "2025-12-31",
+        145161000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2022-12-31",
+        238000
+      ],
+      [
+        "2023-12-31",
+        159000
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2022-12-31",
+        52848000
+      ],
+      [
+        "2023-12-31",
+        68687000
+      ],
+      [
+        "2024-12-31",
+        69620000
+      ],
+      [
+        "2025-12-31",
+        95683000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2022-12-31",
+        127359000
+      ],
+      [
+        "2023-12-31",
+        180116000
+      ],
+      [
+        "2024-12-31",
+        229730000
+      ],
+      [
+        "2025-12-31",
+        344923000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2022-12-31",
+        16032000
+      ],
+      [
+        "2023-12-31",
+        22980000
+      ],
+      [
+        "2024-12-31",
+        22727000
+      ],
+      [
+        "2025-12-31",
+        32090000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2022-12-31",
+        4221000
+      ],
+      [
+        "2023-12-31",
+        7757000
+      ],
+      [
+        "2024-12-31",
+        13398000
+      ],
+      [
+        "2025-12-31",
+        17268000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2022-12-31",
+        539000
+      ],
+      [
+        "2023-12-31",
+        296000
+      ],
+      [
+        "2024-12-31",
+        225000
+      ],
+      [
+        "2025-12-31",
+        473000
+      ]
+    ],
+    "steuern": [
+      [
+        "2022-12-31",
+        4155000
+      ],
+      [
+        "2023-12-31",
+        4869000
+      ],
+      [
+        "2024-12-31",
+        3509000
+      ],
+      [
+        "2025-12-31",
+        9280000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2022-12-31",
+        79242000
+      ],
+      [
+        "2023-12-31",
+        94122000
+      ],
+      [
+        "2024-12-31",
+        116150000
+      ],
+      [
+        "2025-12-31",
+        159351000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2022-12-31",
+        38696000
+      ],
+      [
+        "2023-12-31",
+        48155000
+      ],
+      [
+        "2024-12-31",
+        64365000
+      ],
+      [
+        "2025-12-31",
+        91747000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2022-12-31",
+        45324000
+      ],
+      [
+        "2023-12-31",
+        51197000
+      ],
+      [
+        "2024-12-31",
+        63302000
+      ],
+      [
+        "2025-12-31",
+        95893000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "operatives_ergebnis": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "gewinn": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "operativer_cf": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "capex": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "eigenkapital": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "liquide_mittel": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "schulden_lang": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "aktien_verw": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "eps_verw": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "dividende_je_aktie": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "bilanzsumme": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "umlaufvermoegen": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "vorraete": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "verbindlichkeiten": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "abschreibungen": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "zinsaufwand": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "zinsertrag": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "steuern": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "bruttogewinn": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "ebitda": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    },
+    "ebitda_ber": {
+      "2022": "https://soiltech.no/wp-content/uploads/2024/02/Soiltech-Q4-and-Full-Year-2023-Results_.pdf",
+      "2023": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/02/20/639221_SOILTECH%20Q4%20and%20Full-year%202024%20Report.pdf",
+      "2024": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf",
+      "2025": "https://kommunikasjon.ntb.no/ir-files/17849399/18862573/7195/Soiltech%20Annual%20report%202025%20with%20Audit%20report.pdf"
+    }
+  },
+  "abgerufen": "2026-12-16",
+  "human_review": "pending"
+}
