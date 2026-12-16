@@ -3,5 +3,55 @@
  "name": "Allianz",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Allianz's Mohamed El-Erian weighs in on AI's risks to the market: 'We have no circuit breakers'",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhpdHlFRTBqU3M5akcwclRqRXhydGhndTQxYmhVMDd1VVhVQWptMkhERHJQNGpPT1pYcTI2UXNFNHUyRmFHZ0o0UFZtN0w3MVRWUVNjZ3ZlYmZOSXZpN3JRU2o5X3dMRy0ySElSYmYzc0s1NlBibmMxTzhvZnNsX3lVeDBYV1VjeHRCZm4zUnk0REFfR1A0U1dBR2ZaNGFrME5jRnNSa2J1V1dEWGYyZlVIbXpUMjAyUG15V21RTG5WRkdLSEwtaGJZTW5ldw?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "We don't have the fiscal room to bail out the tech industry, says Allianz's Mohamed El-Erian",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFZIZnk0anFKMnlERWJBdEpuaDhOS1laRFp0RFdmN3k4RW1xY2lka0tScE03MWNfUXBCd0laVXZOVzV0WG5rcVBxaVlXbXJLejNpbGtUSVlKY0FVaXRoM1J3QWUxamxCekJjeFdTWFdKV2JjVThPNFFDYmxkNF83dm1iUl9VSGJXbVJrUEJQMjQ1YUd2T0FyVnFTbXRSYzB2U1dmMzZoUzNvY0pPYUc5VkY4bWUwRW9MWXI5cXh4bWRfSlFEa3RmeWd1ZUI?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "(m+) Allianz beruft neuen Finanzvorstand, Umbau für Ära nach Oliver Bäte",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGg2aG9lZV9pT3pZMFowTzlkZlhNa0xzbDZneEhxRU5wTmtCR05JSmpMWFJHeVB6WUhMY2xsa0RQNTJ0Zy1TQTJLT0kzWlB6bFVta0lhbVB0QW1sT0QzTHJxbVA4SjhsNnZpd01CNFFzUThyV1N6djhkT2RleHBVa3hWQk4ySUVSZEx5YW5XTmZXSnMyMWo4akN2cGNheGFCc2QtWHJKVUJyRXdqRllvMl9JTkhQOXM4d2RJSDZ2RG9EU0lkZEtQT0NyelFSS3FFX1NTX2ZkLVA?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "de"
+  },
+  {
+   "titel": "Fed's rate path may be too hawkish given tech risks, says Allianz’ Mohamed El-Erian",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEFGVjVSUTBlY20zOWI0b3hRbVNDNm5qeGplSWhsLTlIT2tkWmtsQThWU1p1QWpCY1NXODZQNmRORnhIRkUwaUoxLVJodFd2UnNCbGpnbnpZY2ZGeDZ0WG5iU0Y5dDU5Tjg2aG43Z0gtdDB2NjE3b0wyQTFTQWF0UmRtcDJIZFA1dmtwU0xwSldlZENRV2ZlYUsxTFVRSG9xUUc3ZHBWczZ1cnVJd3VwZHdTYS1aYWNCUHowY3QtcmNHZw?oc=5",
+   "datum": "2026-12-08",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tech-Konzerne pumpen Milliarden in europäische KI-Allianz",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLWs4bC1SYTQ1dUtwQzdHNm5DZC1LQk45ekdjcDkzTzdTbEFTdnpyRGZXYllnaVRrdlEyU3BWS1o1UUdJaWxNZjRaMFUxQm5tQkhOWENPZ2lFR3F1VU1ZRWVWeWdiWndseDE5RkdsN01GMVlFX0J5SUxhM05sNHJUbzNVblRxUmFhU3g3dHBBSndZd1NSSlR3WV9oemJBOEwwNVVvSDhaWHhSN2U4OVZB?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  },
+  {
+   "titel": "Künstliche Intelligenz: Siemens, BMW und SAP beteiligen sich an KI-Allianz in Europa",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblp6dzhiX0QwZi1wcnZtbXRQMDRzbXgxbG8xYk10ckRlT0pndzhSOVB5bHhrdUY0cHkxUkRteG9zWFRPMzFZRjVzY3BEdEdmYVJibnoxOG1KaVdFMUp2N1BJRG9IOEYzWm0wSWk1a3N6bVVBbXJBZFNTNXFPdl9fYmp3VzV4NzR2akdndWRmUTF0RVEtaVlZOXA4NWtwS0dKanJldURiVmNPc3ZzRGpRcm9BLUREVDY2dzNuYUpiYUJyWVRKWmhjNEUteWotYWlKTkRkc1NGSXdmTlczdXhrTmQyaUtRNDVwUDVIb0d6cHBYWWJ4WDlnZ0ItUXgzbjA?oc=5",
+   "datum": "2026-12-03",
+   "sprache": "de"
+  }
+ ]
 }

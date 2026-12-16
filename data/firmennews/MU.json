@@ -3,5 +3,20 @@
  "name": "Micron Technology, Inc.",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeURkdlZjUkNwSURpMW1rMnk0V3ZKMFRmT000ZmNpT3BMTTFmTk9sdzFnVDIyU0VNcGUtajc4bm9DMGtvd3dmaG00dkhlODA5bEZRUG13TXNPRE9Ed1NvV3YxemxXV3hVMmsxSjJGMmlSQkg4eWptMWZMOUx5M0tvT0FOZUl4X2MxZjFMRnQxa2t0VXpnZHdyUVEtZVB5Q0dqUzRHVy1EeU9uR1pjWEE?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
+  {
+   "titel": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  }
+ ]
 }

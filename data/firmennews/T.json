@@ -5,8 +5,24 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "AT&T Achieves Open RAN Goal, Building a More Flexible Network",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "AI at Scale Starts with a High-Capacity, Flexible Network",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/ai-network-capacity.html",
+   "datum": "2026-12-15",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Elon Musk Is Coming for Your Cellphone",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
@@ -35,24 +51,8 @@
    "typ": "pm"
   },
   {
-   "titel": "Coverage Designed to Follow You: AT&T and AST SpaceMobile Complete Industry First",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/blogs/2026/ast-volte-call.html",
-   "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Führungswechsel",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "AT&T Shares Slip on Tepid Subscriber-Growth Forecasts",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjR0X3FmRzh1TjhDdTVkS2kwOG5CWVg0ME1WaUFzd1VOU3cyVWRVVlE2SXJDYXRFclVidWFEczJPRDUyRDFsaUw4RWprSWtaVmJMN2w0eXktZUR4dmVfQTAyZkJtdk9ZZ1FiVDZ1S015alkwejI2T2xnY0kyc0g5dDJGazloRmtValN2R2JlSlF6SVhieU1hSXZfUWZVdEk2TldYeEpjVQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"

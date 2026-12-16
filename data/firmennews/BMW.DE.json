@@ -3,5 +3,13 @@
  "name": "BMW",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "McIlroy to help design 2031 Ryder Cup course in Spain",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcUNodHlpNVBSWWJ4QmtfUENONW5YUG5ZSTJxTF9nMmNOS2ZfV1lrNjBOOWdnekdCTDdscUFzQ21Pb0Z6SWVOV0x6eDZRTHBDdHZYeDNsMlJ5TWQyWHJSRGZfOVR3RXFSd1BhM05PQXlUWmlWajlPaXRjMHBuN09RdVBERS1CQ1NqZWpGMzdnQ2d5T3EtV3JIR1BnWQ?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  }
+ ]
 }

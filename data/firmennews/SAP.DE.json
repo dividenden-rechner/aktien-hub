@@ -5,6 +5,22 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "The Most Expensive Holiday Gift Is the One Nobody Wants",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
+   "datum": "2026-12-15",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Meyer Turku Sets Course for SAP Cloud ERP",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
@@ -35,33 +51,17 @@
    "sprache": "de"
   },
   {
-   "titel": "SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
-   "datum": "2026-12-11",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0tZelhKQlU0TXJDNHdyaUdkRmZyUlRNSU1JOXJtT2dvdmphd19nSjk3SHpWNmt2eXdlal9VTmdxLXVhRk1TaXc5TC1EOUZ5SUV3Y3BGMllQNXg3T0N0QWYzRFJjNG9IOFZkMXNHMTFyUndZRXM1NzVxVHg5TkYyUzRvYnk1bWxkY19kQlpwTW8zbWNKTkJuVGxLQzl2dDg5SUxzUkc5OA?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "de"
-  },
-  {
-   "titel": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
-   "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Adobe-Zahlen brocken SAP Abschläge ein",
    "quelle": "Börsen-Zeitung",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEZxZFEtb2R4dHo5eEJtM25IRTdRQTg4cXBXTkdjZ192Zi1hZFdXOUpkbHVpQWxOWDNkRnpLRWFGakxjbGJiNF92OERtajQ5SkhOdkRCZndNRlpiZzZzdzN1ZTdTaHA4RHlaY25wOUVuVHBZN1NVSGVqQTlwTGxiSzgtOWM1dHE2T0c0LXF3?oc=5",
    "datum": "2026-12-10",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
+   "datum": "2026-12-04",
    "sprache": "de"
   }
  ]

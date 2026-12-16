@@ -1,36 +1,44 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Nvidia’s Huang Invited to Trump G20 Dinner But Won’t Attend",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXMtcy1Xc0lzM3FVdjlUOXRNODdZNGZGTzZPOUI1c0U1S2VJU1V1WW85blVZM2ZobmN4bjZUOEo0X3QxY2tJSk5kZ1l5cC1kbVN5NG9PdjRZb1NIUml0VTFlc1gxY09DakNQN3dnVXlzLUNHcUJJRnc4dzZpMG95UFg5czFKSWJyVDY1REJYMm9BcWs1Q2NDb3pDZTNPcmpPaEQzWG91dzR6V1hfOEtUbUh6OA?oc=5",
-   "datum": "2026-12-14",
+   "titel": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
   },
   {
-   "titel": "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjJjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
-   "datum": "2026-12-14",
+   "titel": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
   },
   {
-   "titel": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-   "datum": "2026-12-14",
+   "titel": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
   },
   {
-   "titel": "Nvidia Will Rent Some Chips",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1RxeFhhcERiWm1Fa1R4eTh1RFNTeGNBYzNMSHh0NFpxMk5Fb21sVF9NbGZqbmQwdmZFcTNKenpjTTZ2MFZsWW5vb0JRWDJwR0tNTjNHaTh5b1BMdTJxM2xWUTJZYnhkNzFqNG5tLUJ3djFOSGZfQ0o0VDRvUEpTZWZkbFNDdjF4TGxVRw?oc=5",
-   "datum": "2026-12-14",
+   "titel": "Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWxjSlhmMjNGeGdBN2htRmpBeWZpQ3V4MnNudk9RUk5GTmlLTXB0cHFVRENzWUpzS3ZwR3g5QUNKZ3hhV3I1Mzg2OHdhaE9LNDItUXBEN29EdEt5R3FOSjB3Z3JIVmRyVjlEQ0VrYkNJSUhsd3Y5Z0RCV1RUUWR1dnVNWDI2azlXeXJHdWpNc0t4aGRueE8wUmpjTU9USTNFWkdOQlpvNDJVR2pJODhWTHNTcw?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
+  },
+  {
+   "titel": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "datum": "2026-12-14",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Führungswechsel",
@@ -52,14 +60,6 @@
    "titel": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
    "quelle": "Unternehmen",
    "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
    "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"

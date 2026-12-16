@@ -5,6 +5,20 @@
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Nach Verlustjahr: Thyssenkrupp Nucera hofft auf Wende dank voller Auftragsbücher",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2tJUGpSdDRSa3NLZjRCSjd6Nno1emlua0dzRXcyRktSVktFUkNUZ2NNeWoxbEY0dzFHYVpmRWZCYnJVVF93d0hfa2hGd3QtVlcweG1fNHBLOHdsS05iS0FEVmZtS0dxTDVBZHh3SThHQmxWOFhXdm1XeXpZZTR2cE9JYVNxdWhiR2tYeENsT3d0NlpFNUZSSTdDTkNIS0V1R0hoNjE1SUxOYnV2MDE1TWJUZDUtajMtTURfNFctSkhqRXQ1V09pcnhDNThNZjlTZ3F3Q0JkNVpHQTFNM2haSXVfQU9rbUF2X05V?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "de"
+  },
+  {
+   "titel": "Thyssenkrupp Nucera hält weiteren Jahresverlust für möglich – Aktie steigt",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGc0T0xCX2J6QmtncllUZmdvVUVjVFBrR2I1R2VJUkNRZllVRVRHYWgtN1huaFBhWTg3aWdXS3FoTlRqMFlteDRUVTJKRC1WdEFyVGdwRTV2NEk3SDZtWHpIZXF6dmRkdUdxSktaNlFlU3g2aVhjd3BKYjhoYU4wTmRpTUV1YzRHSXdwOEVPYjdtYTc5RDVhNjV4ZUl1N3ppRUpJTDh5cWFmdkJ0Ylk0aU0wcGVLVXNvdkh1a3RGVlZ0MEhtSlVJMXlkRnA?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "de"
+  },
+  {
    "titel": "Thyssenkrupp Shares Slip After Guidance Disappoints",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXZYZGtfRXNtMkxpdmJ5M282amZfVjdrTjlka1R3STVXc3NIUGE1M2VHaDhsNGZlaHBYc2p4S1JPb21ETy1vVU9wdzJsNmpjTm9rc3RIXzVGQlE0X2hTOGZlYnVRTTJnaE16R2tqNHNiSWhyQ19ETldscFFubzZMejdaQWNJeUFlM0lFc1prQ2tFU1UxRHJDVEZjbVE?oc=5",
@@ -41,24 +55,10 @@
   },
   {
    "titel": "Thyssenkrupp Expects More Cash Burn Despite Signs of Upturn",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFhwWVMyWFN3MlIxQy0ydWJRa2k0VE5TZGROZGJFSG1YbXlKcjhJdVR2aXJzdGJzWE92c2ZvUm1WTlJ5a2FyZWhDTWk4TE9DV0hHMGhmQlQwZWZkR1hrYThCa1gxZWIzdFpfX0YzMzAyZlQ2UnIybHMzckpERTZ4WkgyMnhLcVNudUFBMUZoVm96UGpmSWFpVzhOT0luRlI5d1lidkpoSzgtZlg5bjZEQ1UzNnIxZw?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"
-  },
-  {
-   "titel": "Licensable picture: Thyssenkrupp - Earnings Press Conference",
-   "quelle": "Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZENqbzZrQ2psQll0MVVkeXZVZW1PcFVsUlY4SmNRZm1ZUEI1Y0NUV3FoSGc2TTZ4LVYxRVRZRVJ2bkYzczJGNTc1NmN6NVpaVHFRQmdhUWRKTXoxSUFRU2RDdjdTc0FJTmJwUGZERjRrQ2tGd3dYSTltREg2MmNPUnRXWE1WVXF5ejViaXZKQjVGYmNxWWxlOEtjcVdCeUMyNWRxQVg5WHBiQlloaERaWW1DR0xlejNBUVdnaDBLOU5Pdm8ydDdEcHhQb25nY0NvWWh3ekdab3pER2s?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "Thyssenkrupp-Töchter: TKMS und TK Accelis profitieren von Rüstung und Metallpreisen",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2JwN2t3N0xZSmF0V2FEZVlWZk1mWi1JZ2pYcm1jVFhHT05odlpwVHM2RTl0bWxrVVJRRTVLUVR0RzVWOEFhMHN1UFBWalc3MXBfTTRZQXh5ZUwyYjNCZU90YXVVX00wamFzelZxSTg1bTlPMUpjRXFSeHVYNWlHdTNpamRCdXNRLVBSck1DcURjM1p1M3o2cER3WnNFbEtoNGwtX2pDazZqVS1ITElYMmp0LXdtTTYyWnBCWjdtdmdvMDhHSGJNTzNRLWtmWVRDdDJXaVl3Q04?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "de"
   }
  ]
 }

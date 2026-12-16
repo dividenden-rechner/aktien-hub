@@ -3,5 +3,13 @@
  "name": "HORNBACH Holding AG & Co. KGaA",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVFJQUtyZkxkMXJGT2tha1FjVHBoWDYxWVcyMVZKRVBibm9ROXpQZHlkMEw5S2doaGpkY3g2MHJvR0dEX1NQZlVJNGR4UjhFWWJ0RnQzQmVrbVZvMUEzLUIxcVRLLWZwUkRiOXM2M19qZWpaUTNUeFFrN0RSaUQzYnBZUUF6UzlfM0lRNEMtd1lVWmQ4Qmw3Ukc2Q1RtQ19lRGc?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "de"
+  }
+ ]
 }

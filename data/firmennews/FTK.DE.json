@@ -3,5 +3,13 @@
  "name": "flatexDEGIRO AG",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "flatexDEGIRO AG Research & Ratings | FTK",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVBGNWI1ZW1ZeE1BaC13RGE2RmU5cXlXRDZKUEktR2drS3ZTVS03SWZMaVprZ2pqR3RaQXVyM2tBcHJ6N2szZ2d3VWxpaEpRY2FpZzI5TVRhaUp5alM5aklPUXA0ZjZQMGh0c2dHTXJ4Q0VzR21oUlBEZkJ3d1VQRWZXTk4?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
+  }
+ ]
 }

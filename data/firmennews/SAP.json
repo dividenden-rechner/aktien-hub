@@ -3,13 +3,5 @@
  "name": "SAP SE",
  "stand": "2026-12-16",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "SAP-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0tZelhKQlU0TXJDNHdyaUdkRmZyUlRNSU1JOXJtT2dvdmphd19nSjk3SHpWNmt2eXdlal9VTmdxLXVhRk1TaXc5TC1EOUZ5SUV3Y3BGMllQNXg3T0N0QWYzRFJjNG9IOFZkMXNHMTFyUndZRXM1NzVxVHg5TkYyUzRvYnk1bWxkY19kQlpwTW8zbWNKTkJuVGxLQzl2dDg5SUxzUkc5OA?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }
