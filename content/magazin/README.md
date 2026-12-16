@@ -22,10 +22,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 20:00 | Equinor: Europas Gaslieferant unter Druck | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (839)
+### Online (841)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 23:31 | Lennar meldet sinkenden Quartalsgewinn und 77.670 Auslieferungen im Gesamtjahr | [79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md) |
+| 16.12.2026 23:31 | AutoZone genehmigt weiteren Aktienrückkauf im Wert von 1,5 Milliarden US-Dollar | [79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md) |
 | 16.12.2026 22:35 | Truist Financial beruft PSEG-Chef Ralph A. LaRossa in den Verwaltungsrat | [79738783_2026-12-16/7764_2235-truist-financial-ralph-larossa-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7764_2235-truist-financial-ralph-larossa-verwaltungsrat.md) |
 | 16.12.2026 22:29 | Public Service Enterprise Group: New Jersey gibt PSE&G temporäre Bilanzierungserlaubnis | [79738783_2026-12-16/7770_2229-pseg-new-jersey-bilanzierungserlaubnis-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7770_2229-pseg-new-jersey-bilanzierungserlaubnis-dezember-2026.md) |
 | 16.12.2026 22:25 | Expand Energy beruft William Lin in den Verwaltungsrat | [79738783_2026-12-16/7774_2225-expand-energy-william-lin-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7774_2225-expand-energy-william-lin-verwaltungsrat.md) |
