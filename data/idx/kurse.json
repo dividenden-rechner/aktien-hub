@@ -1,271 +1,271 @@
 {
  "quelle": "IDX, TradingSummary/GetStockSummary (Tagesübersicht)",
  "waehrung": "IDR",
- "stand": "2026-12-16 04:17 UTC",
+ "stand": "2026-12-16 19:25 UTC",
  "kurse": {
   "BBCA": {
-   "datum": "2026-12-15",
-   "schluss": 5675.0,
-   "vorschluss": 5800.0,
-   "hoch": 5825.0,
-   "tief": 5600.0,
-   "volumen": 146379400.0
+   "datum": "2026-12-16",
+   "schluss": 5700.0,
+   "vorschluss": 5675.0,
+   "hoch": 5750.0,
+   "tief": 5625.0,
+   "volumen": 94328100.0
   },
   "BBRI": {
-   "datum": "2026-12-15",
-   "schluss": 2900.0,
-   "vorschluss": 2890.0,
-   "hoch": 2910.0,
-   "tief": 2790.0,
-   "volumen": 339660700.0
+   "datum": "2026-12-16",
+   "schluss": 2880.0,
+   "vorschluss": 2900.0,
+   "hoch": 2890.0,
+   "tief": 2840.0,
+   "volumen": 178171100.0
   },
   "BMRI": {
-   "datum": "2026-12-15",
-   "schluss": 3840.0,
-   "vorschluss": 3790.0,
-   "hoch": 3840.0,
-   "tief": 3700.0,
-   "volumen": 149420300.0
+   "datum": "2026-12-16",
+   "schluss": 3800.0,
+   "vorschluss": 3840.0,
+   "hoch": 3850.0,
+   "tief": 3760.0,
+   "volumen": 87994100.0
   },
   "ASII": {
-   "datum": "2026-12-15",
-   "schluss": 5575.0,
-   "vorschluss": 5550.0,
-   "hoch": 5650.0,
-   "tief": 5475.0,
-   "volumen": 23426500.0
+   "datum": "2026-12-16",
+   "schluss": 5525.0,
+   "vorschluss": 5575.0,
+   "hoch": 5575.0,
+   "tief": 5450.0,
+   "volumen": 27486600.0
   },
   "BBNI": {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "schluss": 3290.0,
-   "vorschluss": 3380.0,
-   "hoch": 3390.0,
+   "vorschluss": 3290.0,
+   "hoch": 3310.0,
    "tief": 3250.0,
-   "volumen": 74323800.0
+   "volumen": 48029700.0
   },
   "TLKM": {
-   "datum": "2026-12-15",
-   "schluss": 2180.0,
-   "vorschluss": 2150.0,
-   "hoch": 2210.0,
+   "datum": "2026-12-16",
+   "schluss": 2140.0,
+   "vorschluss": 2180.0,
+   "hoch": 2160.0,
    "tief": 2110.0,
-   "volumen": 195029800.0
+   "volumen": 115749000.0
   },
   "INDF": {
-   "datum": "2026-12-15",
-   "schluss": 7350.0,
-   "vorschluss": 7550.0,
-   "hoch": 7550.0,
-   "tief": 7275.0,
-   "volumen": 3830900.0
+   "datum": "2026-12-16",
+   "schluss": 7175.0,
+   "vorschluss": 7350.0,
+   "hoch": 7375.0,
+   "tief": 7150.0,
+   "volumen": 2966200.0
   },
   "ADRO": {
-   "datum": "2026-12-15",
-   "schluss": 2330.0,
-   "vorschluss": 2320.0,
-   "hoch": 2340.0,
-   "tief": 2280.0,
-   "volumen": 29891200.0
+   "datum": "2026-12-16",
+   "schluss": 2320.0,
+   "vorschluss": 2330.0,
+   "hoch": 2350.0,
+   "tief": 2300.0,
+   "volumen": 15937400.0
   },
   "PGAS": {
-   "datum": "2026-12-15",
-   "schluss": 1570.0,
-   "vorschluss": 1580.0,
-   "hoch": 1595.0,
-   "tief": 1535.0,
-   "volumen": 24582700.0
+   "datum": "2026-12-16",
+   "schluss": 1525.0,
+   "vorschluss": 1570.0,
+   "hoch": 1570.0,
+   "tief": 1520.0,
+   "volumen": 14424900.0
   },
   "AADI": {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "schluss": 8925.0,
-   "vorschluss": 9075.0,
-   "hoch": 9125.0,
-   "tief": 8800.0,
-   "volumen": 11376000.0
+   "vorschluss": 8925.0,
+   "hoch": 9075.0,
+   "tief": 8875.0,
+   "volumen": 5836300.0
   },
   "MDKA": {
-   "datum": "2026-12-15",
-   "schluss": 1860.0,
-   "vorschluss": 1885.0,
-   "hoch": 1895.0,
-   "tief": 1815.0,
-   "volumen": 22112900.0
+   "datum": "2026-12-16",
+   "schluss": 1810.0,
+   "vorschluss": 1860.0,
+   "hoch": 1885.0,
+   "tief": 1805.0,
+   "volumen": 11217100.0
   },
   "CPIN": {
-   "datum": "2026-12-15",
-   "schluss": 2200.0,
-   "vorschluss": 2250.0,
-   "hoch": 2250.0,
-   "tief": 2130.0,
-   "volumen": 26156000.0
+   "datum": "2026-12-16",
+   "schluss": 2130.0,
+   "vorschluss": 2200.0,
+   "hoch": 2200.0,
+   "tief": 2120.0,
+   "volumen": 10864200.0
   },
   "BRMS": {
-   "datum": "2026-12-15",
-   "schluss": 240.0,
-   "vorschluss": 252.0,
-   "hoch": 260.0,
+   "datum": "2026-12-16",
+   "schluss": 238.0,
+   "vorschluss": 240.0,
+   "hoch": 248.0,
    "tief": 236.0,
-   "volumen": 1213692900.0
+   "volumen": 613843500.0
   },
   "BRPT": {
-   "datum": "2026-12-15",
-   "schluss": 620.0,
-   "vorschluss": 630.0,
-   "hoch": 640.0,
+   "datum": "2026-12-16",
+   "schluss": 600.0,
+   "vorschluss": 620.0,
+   "hoch": 625.0,
    "tief": 590.0,
-   "volumen": 574509200.0
+   "volumen": 189915900.0
   },
   "PTBA": {
-   "datum": "2026-12-15",
-   "schluss": 2940.0,
-   "vorschluss": 2970.0,
-   "hoch": 2990.0,
-   "tief": 2900.0,
-   "volumen": 14003500.0
+   "datum": "2026-12-16",
+   "schluss": 2900.0,
+   "vorschluss": 2940.0,
+   "hoch": 2950.0,
+   "tief": 2890.0,
+   "volumen": 8693100.0
   },
   "KLBF": {
-   "datum": "2026-12-15",
-   "schluss": 765.0,
-   "vorschluss": 800.0,
-   "hoch": 800.0,
-   "tief": 755.0,
-   "volumen": 34441900.0
+   "datum": "2026-12-16",
+   "schluss": 740.0,
+   "vorschluss": 765.0,
+   "hoch": 765.0,
+   "tief": 735.0,
+   "volumen": 27063000.0
   },
   "ENRG": {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "schluss": 565.0,
-   "vorschluss": 595.0,
-   "hoch": 605.0,
-   "tief": 555.0,
-   "volumen": 94372100.0
+   "vorschluss": 565.0,
+   "hoch": 575.0,
+   "tief": 550.0,
+   "volumen": 107957800.0
   },
   "INKP": {
-   "datum": "2026-12-15",
+   "datum": "2026-12-16",
    "schluss": 5650.0,
-   "vorschluss": 5925.0,
-   "hoch": 5975.0,
+   "vorschluss": 5650.0,
+   "hoch": 5800.0,
    "tief": 5600.0,
-   "volumen": 4111300.0
+   "volumen": 1585500.0
   },
   "AMRT": {
-   "datum": "2026-12-15",
-   "schluss": 995.0,
-   "vorschluss": 1050.0,
-   "hoch": 1060.0,
-   "tief": 990.0,
-   "volumen": 55096500.0
+   "datum": "2026-12-16",
+   "schluss": 1000.0,
+   "vorschluss": 995.0,
+   "hoch": 1005.0,
+   "tief": 985.0,
+   "volumen": 45706300.0
   },
   "BUMI": {
-   "datum": "2026-12-15",
-   "schluss": 130.0,
-   "vorschluss": 135.0,
-   "hoch": 136.0,
+   "datum": "2026-12-16",
+   "schluss": 128.0,
+   "vorschluss": 130.0,
+   "hoch": 130.0,
    "tief": 126.0,
-   "volumen": 2348414900.0
+   "volumen": 1027657700.0
   },
   "AKRA": {
-   "datum": "2026-12-15",
-   "schluss": 1190.0,
-   "vorschluss": 1200.0,
-   "hoch": 1200.0,
+   "datum": "2026-12-16",
+   "schluss": 1180.0,
+   "vorschluss": 1190.0,
+   "hoch": 1190.0,
    "tief": 1160.0,
-   "volumen": 26284700.0
+   "volumen": 13129400.0
   },
   "ITMG": {
-   "datum": "2026-12-15",
-   "schluss": 25000.0,
-   "vorschluss": 24925.0,
-   "hoch": 25025.0,
-   "tief": 24900.0,
-   "volumen": 1470600.0
+   "datum": "2026-12-16",
+   "schluss": 24900.0,
+   "vorschluss": 25000.0,
+   "hoch": 25000.0,
+   "tief": 24850.0,
+   "volumen": 579300.0
   },
   "INCO": {
-   "datum": "2026-12-15",
-   "schluss": 3500.0,
-   "vorschluss": 3520.0,
-   "hoch": 3530.0,
-   "tief": 3360.0,
-   "volumen": 12251700.0
+   "datum": "2026-12-16",
+   "schluss": 3450.0,
+   "vorschluss": 3500.0,
+   "hoch": 3550.0,
+   "tief": 3430.0,
+   "volumen": 6167200.0
   },
   "GGRM": {
-   "datum": "2026-12-15",
-   "schluss": 16775.0,
-   "vorschluss": 17125.0,
-   "hoch": 17125.0,
-   "tief": 16375.0,
-   "volumen": 880800.0
+   "datum": "2026-12-16",
+   "schluss": 16425.0,
+   "vorschluss": 16775.0,
+   "hoch": 16800.0,
+   "tief": 16400.0,
+   "volumen": 549500.0
   },
   "CMRY": {
-   "datum": "2026-12-15",
-   "schluss": 4390.0,
-   "vorschluss": 4420.0,
-   "hoch": 4520.0,
-   "tief": 4350.0,
-   "volumen": 4531000.0
+   "datum": "2026-12-16",
+   "schluss": 4380.0,
+   "vorschluss": 4390.0,
+   "hoch": 4410.0,
+   "tief": 4310.0,
+   "volumen": 2510300.0
   },
   "MEDC": {
-   "datum": "2026-12-15",
-   "schluss": 1145.0,
-   "vorschluss": 1155.0,
-   "hoch": 1160.0,
-   "tief": 1105.0,
-   "volumen": 29477500.0
+   "datum": "2026-12-16",
+   "schluss": 1120.0,
+   "vorschluss": 1145.0,
+   "hoch": 1145.0,
+   "tief": 1115.0,
+   "volumen": 20484500.0
   },
   "INTP": {
-   "datum": "2026-12-15",
-   "schluss": 6275.0,
-   "vorschluss": 6375.0,
-   "hoch": 6425.0,
-   "tief": 6225.0,
-   "volumen": 718500.0
+   "datum": "2026-12-16",
+   "schluss": 6150.0,
+   "vorschluss": 6275.0,
+   "hoch": 6300.0,
+   "tief": 6000.0,
+   "volumen": 1045100.0
   },
   "EXCL": {
-   "datum": "2026-12-15",
-   "schluss": 1835.0,
-   "vorschluss": 1880.0,
-   "hoch": 1885.0,
-   "tief": 1795.0,
-   "volumen": 16952600.0
+   "datum": "2026-12-16",
+   "schluss": 1765.0,
+   "vorschluss": 1835.0,
+   "hoch": 1835.0,
+   "tief": 1765.0,
+   "volumen": 9463700.0
   },
   "MAPA": {
-   "datum": "2026-12-15",
-   "schluss": 610.0,
-   "vorschluss": 625.0,
-   "hoch": 630.0,
-   "tief": 605.0,
-   "volumen": 11521100.0
+   "datum": "2026-12-16",
+   "schluss": 600.0,
+   "vorschluss": 610.0,
+   "hoch": 610.0,
+   "tief": 585.0,
+   "volumen": 8964200.0
   },
   "JPFA": {
-   "datum": "2026-12-15",
-   "schluss": 1320.0,
-   "vorschluss": 1355.0,
-   "hoch": 1360.0,
-   "tief": 1295.0,
-   "volumen": 19327900.0
+   "datum": "2026-12-16",
+   "schluss": 1295.0,
+   "vorschluss": 1320.0,
+   "hoch": 1320.0,
+   "tief": 1290.0,
+   "volumen": 10079500.0
   },
   "TOWR": {
-   "datum": "2026-12-15",
-   "schluss": 352.0,
-   "vorschluss": 364.0,
-   "hoch": 364.0,
-   "tief": 350.0,
-   "volumen": 16128700.0
+   "datum": "2026-12-16",
+   "schluss": 344.0,
+   "vorschluss": 352.0,
+   "hoch": 356.0,
+   "tief": 344.0,
+   "volumen": 21771600.0
   },
   "BBTN": {
-   "datum": "2026-12-15",
-   "schluss": 925.0,
-   "vorschluss": 940.0,
-   "hoch": 950.0,
+   "datum": "2026-12-16",
+   "schluss": 910.0,
+   "vorschluss": 925.0,
+   "hoch": 930.0,
    "tief": 910.0,
-   "volumen": 8169100.0
+   "volumen": 4216100.0
   },
   "UNTR": {
-   "datum": "2026-12-15",
-   "schluss": 25025.0,
-   "vorschluss": 25150.0,
-   "hoch": 25300.0,
-   "tief": 24925.0,
-   "volumen": 2004200.0
+   "datum": "2026-12-16",
+   "schluss": 24825.0,
+   "vorschluss": 25025.0,
+   "hoch": 25500.0,
+   "tief": 24500.0,
+   "volumen": 1967300.0
   }
  },
  "fehlend": []
