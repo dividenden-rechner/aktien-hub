@@ -11,6 +11,11 @@ quelle_name: "Pressemitteilung UnitedHealth Group (SEC-Meldung)"
 logo_symbol: UNH
 logo_name: "UnitedHealth Group"
 logo_file: assets/logos/unh.png
+image: assets/magazin/unitedhealth-prognose-2027-foto.jpg
+image_alt: "Firmenzentrale von UnitedHealthcare in Minnetonka, Minnesota, mit Schriftzug am Eingang und Flaggen"
+image_credit: "Foto: Chad Davis / Wikimedia Commons, CC BY 2.0 (zugeschnitten)"
+image_source: https://commons.wikimedia.org/wiki/File:UnitedHealthcare_Corporate_Headquarters,_December_8_2024_(54191437643).jpg
+image_artist_url: 
 ---
 UnitedHealth Group hat anlässlich des Unternehmenstreffens aktualisierte Erwartungen für das laufende Geschäftsjahr 2026 vorgelegt und den Ausblick auf das Jahr 2027 vorgestellt. Für 2026 rechnet das Unternehmen nun mit einem Nettogewinn von rund 19,40 US-Dollar je Aktie und einem bereinigten Nettogewinn von rund 20,75 US-Dollar je Aktie.
 
