@@ -13,6 +13,12 @@ image_alt: "Firmenzentrale von UnitedHealthcare in Minnetonka, Minnesota, mit Sc
 image_credit: "Foto: Chad Davis / Wikimedia Commons, CC BY 2.0 (zugeschnitten)"
 image_source: https://commons.wikimedia.org/wiki/File:UnitedHealthcare_Corporate_Headquarters,_December_8_2024_(54191437643).jpg
 image_artist_url: 
+story_image: assets/magazin/unitedhealth-prognose-2027-story-folie.png
+story_chart: assets/magazin/unitedhealth-prognose-2027-story-kurs.png
+story_portrait: assets/magazin/stephen-hemsley-unitedhealth.png
+story_portrait_seite: links
+story_portrait_schnitt: unten
+story_text: "UnitedHealth hebt die Prognose für 2026 auf 20,75 Dollar je Aktie an und peilt für 2027 mehr als 23,50 Dollar an, ein Plus von gut 13 %.\nDas Plus kommt aus der Marge und aus Optum. Der Umsatz wächst mit 1,7 % kaum, die Zahl der Versicherten soll um bis zu 2,4 Millionen sinken.\nDie Dividende ist gedeckt: Rund 8,3 Mrd. Dollar Ausschüttung stehen über 25 Mrd. Dollar Cashflow gegenüber. Die Aktie liegt vorbörslich etwa 19 % unter dem Stand von Mitte November."
 
 ---
 <!-- PRÜFEN: Eigene Rechnungen markiert (Wachstumsraten, Ausschüttung 2027 auf FCF = OCF minus Capex). Vorbörsenkurs 16.12. 8:27 Uhr EST aus Divis Screenshot (325,16 Dollar, -3,7 %), Ursache der Vorbörsenbewegung nicht belegt. Kurs im Monatschart für 16.12. als Schätzung (Xetra-Schlusskurs 15.12. mal Vorbörsen-Veränderung). DOJ-Einstellung (15.12.) aus Meldungen, vor Veröffentlichung gegenprüfen. -->
