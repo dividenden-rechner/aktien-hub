@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "slug": "unitedhealth-prognose-2027",
+   "title": "UnitedHealth plant 2027 mit mehr Gewinn bei kaum wachsendem Umsatz: Die Sanierung trägt, die Aktie bleibt unter Druck",
+   "sym": "UNH",
+   "date": "2026-12-16T15:15:00+01:00"
+  },
+  {
    "slug": "sysco-uebernahme-jetro-restaurant-depot",
    "title": "Sysco schließt Übernahme von Jetro Restaurant Depot ab",
    "sym": "SYY",
@@ -119,12 +125,6 @@
    "title": "Huntington Bancshares beschließt Dividende auf Vorzugsaktien",
    "sym": "HBAN",
    "date": "2026-12-15T22:30:00+01:00"
-  },
-  {
-   "slug": "unitedhealth-prognose-2027",
-   "title": "UnitedHealth Group gibt Ausblick auf 2027 und aktualisiert Prognose für 2026",
-   "sym": "UNH",
-   "date": "2026-12-15T22:28:00+01:00"
   },
   {
    "slug": "ppl-lg-e-kreditvertrag-900-millionen",
