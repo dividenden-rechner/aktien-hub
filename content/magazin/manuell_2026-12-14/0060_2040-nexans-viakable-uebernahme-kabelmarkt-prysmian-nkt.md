@@ -1,12 +1,14 @@
 ---
 title: "Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt"
 description: "Der französische Kabelkonzern übernimmt Viakable aus Mexiko für 4,4 Milliarden Dollar und finanziert das mit einer Kapitalerhöhung. Wie groß ist der Kabelmarkt, wie stark wächst er, und was zahlt Nexans seinen Aktionären?"
-date: 2026-12-16 14:55
+date: 2026-12-20 01:00
 author: "Kilian Treß"
 category: Analyse
 logo_symbol: NEX.PA
 logo_domain: nexans.com
 logo_name: "Nexans"
+vorschau: ja
+freigabe: 2026-12-20 01:00
 image: https://images.unsplash.com/photo-1775714351784-51e93e4c12a7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8aGlnaCUyMHZvbHRhZ2UlMjBjYWJsZSUyMGRydW18ZW58MXwwfHx8MTc5NzI3Njk1Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema: Several large spools of black cable on a concrete surface"
 image_credit: "Foto: boris misevic auf Unsplash"
