@@ -13,6 +13,7 @@ image_alt: "Firmenzentrale von UnitedHealthcare in Minnetonka, Minnesota, mit Sc
 image_credit: "Foto: Chad Davis / Wikimedia Commons, CC BY 2.0 (zugeschnitten)"
 image_source: https://commons.wikimedia.org/wiki/File:UnitedHealthcare_Corporate_Headquarters,_December_8_2024_(54191437643).jpg
 image_artist_url: 
+story_kopf: "Prognose 2027\nGewinn je Aktie +13 %"
 story_image: assets/magazin/unitedhealth-prognose-2027-story-folie.png
 story_chart: assets/magazin/unitedhealth-prognose-2027-story-kurs.png
 story_portrait: assets/magazin/stephen-hemsley-unitedhealth.png
