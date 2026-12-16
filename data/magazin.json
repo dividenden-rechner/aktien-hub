@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "slug": "truist-financial-ralph-larossa-verwaltungsrat",
+   "title": "Truist Financial beruft PSEG-Chef Ralph A. LaRossa in den Verwaltungsrat",
+   "sym": "TFC",
+   "date": "2026-12-16T22:35:00+01:00"
+  },
+  {
    "slug": "pseg-new-jersey-bilanzierungserlaubnis-dezember-2026",
    "title": "Public Service Enterprise Group: New Jersey gibt PSE&G temporäre Bilanzierungserlaubnis",
    "sym": "PEG",
@@ -8,13 +14,13 @@
   },
   {
    "slug": "expand-energy-william-lin-verwaltungsrat",
-   "title": "Expand Energy ernennt William Lin zum Mitglied des Verwaltungsrats",
+   "title": "Expand Energy beruft William Lin in den Verwaltungsrat",
    "sym": "EXE",
-   "date": "2026-12-16T22:29:00+01:00"
+   "date": "2026-12-16T22:25:00+01:00"
   },
   {
-   "slug": "fox-uebernahme-roku-abgeschlossen",
-   "title": "Fox Corporation schließt Übernahme von Roku ab und passt Segmente an",
+   "slug": "fox-corporation-uebernahme-roku",
+   "title": "Fox Corporation schließt Übernahme von Roku ab und passt Segmentdaten an",
    "sym": "FOX",
    "date": "2026-12-16T22:23:00+01:00"
   },
