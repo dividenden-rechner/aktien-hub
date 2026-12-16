@@ -8315,6 +8315,102 @@
 "beleg": "Net earnings per share excluding any gains on disposition of real estate, impairment losses and retirement and severance costs $2.00 - $2.04"
 }
 ]
+},
+"UNH": {
+"datum": "2026-12-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+"prognosen": [
+{
+"kennzahl": "umsatz",
+"geschaeftsjahr": "2026",
+"von": 449500000000.0,
+"bis": 449500000000.0,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "UnitedHealth Group revenue ~$449,500 million (2026E)"
+},
+{
+"kennzahl": "umsatz",
+"geschaeftsjahr": "2027",
+"von": 457000000000.0,
+"bis": 457000000000.0,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "UnitedHealth Group revenue >$457,000 million (2027P), Untergrenze"
+},
+{
+"kennzahl": "eps_bereinigt",
+"geschaeftsjahr": "2026",
+"von": 20.75,
+"bis": 20.75,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "Adjusted earnings per share ~$20.75 (2026E)"
+},
+{
+"kennzahl": "eps_bereinigt",
+"geschaeftsjahr": "2027",
+"von": 23.5,
+"bis": 23.5,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "Adjusted earnings per share >$23.50 (2027P), Untergrenze"
+},
+{
+"kennzahl": "eps_gaap",
+"geschaeftsjahr": "2026",
+"von": 19.4,
+"bis": 19.4,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "Diluted net earnings per share ~$19.40 (2026E)"
+},
+{
+"kennzahl": "eps_gaap",
+"geschaeftsjahr": "2027",
+"von": 22.3,
+"bis": 22.3,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "Diluted net earnings per share >$22.30 (2027P), Untergrenze"
+},
+{
+"kennzahl": "operative_marge_proz",
+"geschaeftsjahr": "2026",
+"von": 6.0,
+"bis": 6.0,
+"einheit": "Prozent",
+"veraendert": "unklar",
+"beleg": "Operating margin ~6.0% (2026E)"
+},
+{
+"kennzahl": "operative_marge_proz",
+"geschaeftsjahr": "2027",
+"von": 6.5,
+"bis": 6.5,
+"einheit": "Prozent",
+"veraendert": "unklar",
+"beleg": "Operating margin ~6.5% (2027P)"
+},
+{
+"kennzahl": "fcf",
+"geschaeftsjahr": "2026",
+"von": 22600000000.0,
+"bis": 22600000000.0,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "berechnet: operativer Cashflow ~$26,0 Mrd. abzüglich Investitionen ~$3,4 Mrd. (2026E)"
+},
+{
+"kennzahl": "fcf",
+"geschaeftsjahr": "2027",
+"von": 21300000000.0,
+"bis": 21300000000.0,
+"einheit": "USD",
+"veraendert": "unklar",
+"beleg": "berechnet: operativer Cashflow >$25,0 Mrd. abzüglich Investitionen ~$3,7 Mrd. (2027P), Untergrenze"
+}
+]
 }
 },
 "stand": "2026-12-16",
