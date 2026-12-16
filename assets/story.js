@@ -167,7 +167,7 @@
       var kpx = onLeft ? (pCut === "links" ? 0 : 24) : (pCut === "rechts" ? 1080 : 1056) - kpw;
       /* Kursbild komplett zeigen (mit Preisachse rechts): Breite so, dass es neben dem Portrait endet */
       var kpx0 = kp ? (onLeft ? 1056 - (kpx + kpw) : kpx) : 1056, kcx = onLeft ? kpx + kpw - 30 : 24;
-      if (kc) { var kw2 = onLeft ? Math.min(880, 1056 - kcx) : (S.para ? Math.min(880, kpx0 - 24 + (kc.height / kc.width > 0.95 ? 190 : 130)) : Math.min(880, kpx0 - 24 + 50)), kh2 = Math.round(kw2 * kc.height / kc.width); c.drawImage(hq(kc, kw2, kh2, 0.45), kcx, bar - kh2, kw2, kh2); }
+      if (kc) { var kw2 = onLeft ? Math.min(880, 1056 - kcx) : (S.para ? Math.min(880, kpx0 - 24 + (kc.height / kc.width > 0.95 ? 190 : 75)) : Math.min(880, kpx0 - 24 - 20)), kh2 = Math.round(kw2 * kc.height / kc.width); c.drawImage(hq(kc, kw2, kh2, 0.45), kcx, bar - kh2, kw2, kh2); }
       if (kp) {
         c.drawImage(kp, kpx, bar - kph, kpw, kph);
         if (S.quote_by && !S.para) {
