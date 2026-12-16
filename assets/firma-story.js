@@ -158,7 +158,7 @@
     c.fillStyle = GRAU; c.font = "400 28px " + F; c.fillText(D.sym, lx + ls + 26, ly + 66);
     /* Kurs der letzten 30 Tage: Linie mit Start, Ende, Hoch und Tief beschriftet, Veraenderung in Prozent */
     var y = 370;
-    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kurs der letzten 30 Tage", 60, y);
+    c.fillStyle = INK; c.font = "700 32px " + F; c.fillText("Kursverlauf", 60, y);
     var werte = kurs.map(function (k) { return k[1]; });
     if (werte.length >= 2) {
       var ch = (werte[werte.length - 1] / werte[0] - 1) * 100;
