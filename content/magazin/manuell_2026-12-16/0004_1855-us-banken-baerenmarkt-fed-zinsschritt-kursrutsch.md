@@ -10,8 +10,8 @@ image_alt: "Häuserschlucht an der Wall Street mit US-Flaggen"
 image_credit: "Foto: Pietro Stanga auf Unsplash"
 image_source: "https://unsplash.com/photos/XlUINTvg3pI?utm_source=dividenden-rechner&utm_medium=referral"
 image_artist_url:
+logo_file: assets/logos/bankaktien.mono.png
 ---
-
 Die großen Banken der USA stecken in einem Bärenmarkt, und die Zinserhöhung der Notenbank Fed vom 9. Dezember erklärt nur einen Teil davon. Der KBW-Bankenindex mit den 24 wichtigsten Instituten schloss am 15. Dezember bei 146,16 Punkten und lag damit knapp 25 % unter seinem Rekord von Mitte August. Rund drei Viertel dieses Rückgangs waren schon am 8. Dezember eingetreten, einen Tag vor der Entscheidung der Fed. Der Markt hat die höheren Zinsen offenbar früh eingepreist und sorgt sich inzwischen mehr um die Folgen für Kredite und Konjunktur.
 
 !!! kurz "Kurz gesagt"
