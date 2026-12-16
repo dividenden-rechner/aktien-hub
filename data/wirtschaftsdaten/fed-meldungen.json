@@ -4,6 +4,13 @@
  "meldungen": [
   {
    "quelle": "Rede: Michelle W. Bowman",
+   "titel": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "datum": "2026-12-16",
+   "datum_zeit_berlin": "2026-12-16 15:00"
+  },
+  {
+   "quelle": "Rede: Michelle W. Bowman",
    "titel": "Bowman, Introductory Remarks",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "datum": "2026-12-15",
@@ -263,15 +270,15 @@
   },
   {
    "quelle": "Rede: Michelle W. Bowman",
-   "titel": "Bowman, Initial Findings from Independent Review of Silicon Valley Bank",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260918b.htm",
+   "titel": "Bowman, The Final Chapter on Modernizing Bank Regulatory Stress Testing",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260918a.htm",
    "datum": "2026-09-18",
    "datum_zeit_berlin": "2026-09-18 15:30"
   },
   {
    "quelle": "Rede: Michelle W. Bowman",
-   "titel": "Bowman, The Final Chapter on Modernizing Bank Regulatory Stress Testing",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260918a.htm",
+   "titel": "Bowman, Initial Findings from Independent Review of Silicon Valley Bank",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260918b.htm",
    "datum": "2026-09-18",
    "datum_zeit_berlin": "2026-09-18 15:30"
   },
@@ -414,13 +421,6 @@
    "link": "https://www.federalreserve.gov/newsevents/speech/waller20260706a.htm",
    "datum": "2026-07-06",
    "datum_zeit_berlin": "2026-07-06 17:00"
-  },
-  {
-   "quelle": "Rede: Lisa D. Cook",
-   "titel": "Cook, Welcome Remarks",
-   "link": "https://www.federalreserve.gov/newsevents/speech/cook20260624a.htm",
-   "datum": "2026-06-24",
-   "datum_zeit_berlin": "2026-06-24 20:00"
   }
  ]
 }
