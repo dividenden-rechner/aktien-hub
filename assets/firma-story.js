@@ -179,8 +179,8 @@
     zeilen.forEach(function (z, i) {
       var yy = y + i * 70;
       c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, yy); c.lineTo(1020, yy); c.stroke();
-      c.fillStyle = "#262626"; c.font = "400 28px " + F; c.fillText(z[0], 60, yy + 20);
-      c.fillStyle = INK; c.font = "700 32px " + F; c.textAlign = "right"; c.fillText(z[1], 1020, yy + 17); c.textAlign = "left";
+      c.fillStyle = "#262626"; c.font = "700 28px " + F; c.fillText(z[0], 60, yy + 32);
+      c.fillStyle = INK; c.font = "400 32px " + F; c.textAlign = "right"; c.fillText(z[1], 1020, yy + 29); c.textAlign = "left";
     });
     c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 70); c.lineTo(1020, y + 3 * 70); c.stroke();
     /* Vier Diagramme in zwei Reihen; darunter bleibt Platz (ab etwa y = 1520) für den eigenen Text */
