@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-15T12:00:19.896253+00:00",
+ "updated": "2026-12-16T05:57:01.660950+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+   "link": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+   "date": "2026-12-16T14:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Personnel Changes",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
+   "date": "2026-12-16T13:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+   "link": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
+   "date": "2026-12-16T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+   "link": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
+   "date": "2026-12-16T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9433.T",
+   "name": "KDDI",
+   "title": "KDDI to Deploy Virtualized Base Stations with Next-Generation CPU Enabling AI Radio Control Nationwide from 2027",
+   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1276_4873.html",
+   "date": "2026-12-16T05:00:00+00:00",
+   "text": "KDDI to Deploy Virtualized Base Stations with Next-Generation CPU Enabling AI Radio Control Nationwide from 2027",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Roche's Announcement Regarding Lunsumio (Detailed Results from the Global Phase III CELESTIMO Study in Relapsed or Refractory Follicular Lymphoma)",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261216113000_1318.html",
+   "date": "2026-12-16T02:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "GEV",
+   "name": "GE Vernova",
+   "title": "GE Vernova doubles dividend and appoints CEO Scott Strazik chair of the board",
+   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+   "date": "2026-12-15T23:15:09+00:00",
+   "text": "CAMBRIDGE, Mass. (December 15, 2026) – GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $1.00 per share quarterly dividend, doubling from a prior $0.50 per share quarterly dividend, payable on February 9, 2027, to shareholders of record as of January 12, 2027.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JPM",
+   "name": "JPMorgan Chase",
+   "title": "Sonstige Ereignisse",
+   "link": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm",
+   "date": "2026-12-15T21:15:31+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Sonstige Ereignisse",
+   "form": "8-K"
+  },
+  {
+   "sym": "O",
+   "name": "Realty Income",
+   "title": "Mitteilung (Reg FD)",
+   "link": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000070/o-20261215.htm",
+   "date": "2026-12-15T21:07:36+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Mitteilung (Reg FD)",
+   "form": "8-K"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
+   "link": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
+   "date": "2026-12-15T21:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "NextGen BioMed 2027 | Conferences | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/resources/conferences/nextgen-biomed-2027/",
+   "date": "2026-12-15T20:56:19+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Life 2027 | Conferences | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/resources/conferences/life-2027/",
+   "date": "2026-12-15T20:43:30+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Microsoft joins New Mexico’s push to become a quantum computing hub",
+   "link": "https://quantum.microsoft.com/en-us/insights/blogs/new-mexico-chooses-microsoft-as-quantum-software-provider",
+   "date": "2026-12-15T20:38:50+00:00",
+   "text": "The post Microsoft joins New Mexico’s push to become a quantum computing hub appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "ANZ Biologics Festival 2027 | Conferences | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/resources/conferences/anz-biologics-festival-2027/",
+   "date": "2026-12-15T20:35:03+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "BioSeed 2027 | Conferences | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/resources/conferences/bioseed-2027/",
+   "date": "2026-12-15T20:04:57+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "26th Annual PepTalk | Conferences | WuXi Biologics",
+   "link": "https://www.wuxibiologics.com/cro-services/resources/conferences/26th-annual-peptalk/",
+   "date": "2026-12-15T19:40:12+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAN.MC",
+   "name": "Santander",
+   "title": "2026 Santander Extraordinary General Meeting - Santander expects to exceed €15 billion in underlying profit for 2026, Botín to tell shareholders at EGM",
+   "link": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+   "date": "2026-12-15T17:23:00+00:00",
+   "text": "Ana Botín, Banco Santander's executive chair, will tell shareholders at today's extraordinary general meeting that the group expects to exceed €15 billion in underlying profit in 2026.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Trading Charity sammelt 112.000 Euro an Spenden",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/trading-charity-sammelt-112000-euro-an-spenden",
+   "date": "2026-12-15T16:13:00+00:00",
+   "text": "Bei der Trading Charity, die am 4. Dezember an der Deutschen Börse Frankfurt stattfand, sind 112.000 Euro an Entgelten zusammengekommen. Diese werden von der Deutschen Börse und den sieben Wertpapierhandelsbanken an vier gemeinnützige Organisationen übergeben.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "AI at Scale Starts with a High-Capacity, Flexible Network",
+   "link": "https://about.att.com/blogs/2026/ai-network-capacity.html",
+   "date": "2026-12-15T16:00:00+00:00",
+   "text": "The next phase of enterprise AI won't be defined only by who has the best models. It will be defined by who can actually operate AI at scale, and that starts with the network.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -8,6 +183,80 @@
    "link": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
    "date": "2026-12-15T15:25:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple Music introduces Selfie Sing",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+   "date": "2026-12-15T14:59:07.243000+00:00",
+   "text": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "ROG.SW",
+   "name": "Roche",
+   "title": "Roche’s two-drug Lunsumio-based regimen keeps nearly two-thirds of people with previously treated follicular lymphoma progression-free at three years",
+   "link": "https://www.roche.com/investors/updates/inv-update-2026-12-15",
+   "date": "2026-12-15T13:30:00+00:00",
+   "text": "Lunsumio plus lenalidomide reduced the risk of disease progression or death by 30% in people with follicular lymphoma who have received at least one prior line of treatment, with 64% of patients remaining progression-free at three years1\nWith the longest reported follow-up among recent phase III studies in this population, the CELESTIMO regimen meaningfully reduced the risk of starting a new lymphoma therapy by 59%1\nAs a fixed course of two medicines with a simple dosing schedule and minimal steroid premedication, this regimen is amenable for outpatient administration\nBasel, 15 December 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today results from the phase III CELESTIMO study, demonstrating that Lunsumio® (mosunetuzumab) in combination with lenalidomide reduced the risk of disease progression or death by 30% versus MabThera®/Rituxan® (rituximab) plus lenalidomide administered over 11 cycles (hazard ratio (HR)=0.70, 95% CI: 0.51–0.96, p=0.027), in people with relapsed or refractory follicular lymphoma (FL) who have received at least one prior line of treatment.1 Sixty-four percent of patients treated with Lunsumio plus lenalidomide remained progression-free at three years, compared with 54.7% of those treated with MabThera/Rituxan plus lenalidomide.1 With a median follow-up of 42.9 months, CELESTIMO has the longest reported follow-up among recent phase III studies in this patient population. Results were presented as a late-breaking oral presentation and featured in the congress press briefing at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition, New Orleans, Louisiana, US and simultaneously published in The Lancet. CELESTIMO data will be submitted to global health authorities.\n“The CELESTIMO data underscore the potential of Lunsumio as an important treatment option for people living with follicular lymphoma,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “These findings also exemplify the meaningful clinical outcomes potentially achievable by this Lunsumio-based two-drug regimen and our abiding commitment to exploring new treatment options for patients earlier in their disease journey.”\nLunsumio plus lenalidomide achieved significantly higher objective response (93.1% vs. 76.5%, p<0.0001) and complete response rates (88.2% vs. 64.0%, p<0.0001) compared with MabThera/Rituxan plus lenalidomide.1 The Lunsumio-based regimen also meaningfully reduced the risk of initiating a new anti-lymphoma therapy by 59% compared with MabThera/Rituxan plus lenalidomide (HR=0.41, 95% CI: 0.27–0.62). Overall survival data were immature, with favourable outcomes observed in both treatment arms (HR=0.94, 95% CI: 0.58–1.51, p=0.785).1 In a separate, non-randomised US extension cohort (n=54), the primary endpoint of objective response rate was 90.7%, with all responders achieving a complete response.1\nThe safety profile of the Lunsumio and lenalidomide combination was consistent with the known profiles of the individual study medicines, with no new safety signals identified. Cytokine release syndrome events were low-grade (Grade 1: 32.5%, Grade 2: 5.4%, Grade 3: 1.0%), with all events resolving.1\n\"People living with follicular lymphoma often face repeated relapses, with each recurrence bringing the prospect of further treatment, shorter remissions and the physical and logistical burdens that come with successive therapies,” said Franck Morschhauser, MD, PhD, Professor of Haematology, University Hospital Lille and CELESTIMO study investigator. “The data demonstrate the potential of this Lunsumio-based two-drug regimen to achieve high response rates and durable disease control earlier in the treatment journey, with a simple dosing regimen and minimal steroid pre-medication.”\nCELESTIMO is a confirmatory study required to support conversion of the accelerated approval of Lunsumio in the US and conditional marketing authorisation in the EU for third-line or later (3L+) FL to full approvals, as well as secure an indication in second-line or later (2L+) FL. Lunsumio is part of Roche’s industry-leading CD20xCD3 bispecific antibody programme. It is designed with the unique needs and preferences of patients in mind, offering the possibility of outpatient treatment and flexibility between intravenous and subcutaneous administration routes. Lunsumio is already approved for people with 3L+ FL in more than 60 countries worldwide.\nGiven the chronic nature of indolent diseases such as FL, longer-term data are essential to understand how durable treatment benefits are and whether outcomes can be sustained over time. With the longest follow-up data of any bispecific antibody in lymphoma and a broad clinical development programme spanning multiple disease settings, including both FL and diffuse large B-cell lymphoma (phase III SUNMO study evaluating Lunsumio in combination with Polivy® [polatuzumab vedotin]), Lunsumio is helping redefine care across B-cell malignancies. Results from CELESTIMO support the continued expansion of Lunsumio and lenalidomide into earlier FL treatment, with the phase III MorningLyte study ongoing in first-line FL.\nAbout the CELESTIMO study\nCELESTIMO [NCT04712097] is a phase III trial evaluating the efficacy and safety of Lunsumio® (mosunetuzumab) in combination with lenalidomide vs. MabThera®/Rituxan® (rituximab) plus lenalidomide in people with relapsed or refractory follicular lymphoma (FL) who have received at least one line of prior systemic therapy. Four hundred and four patients were randomised 1:1 to receive either Lunsumio plus lenalidomide (n=204) or rituximab plus lenalidomide (n=200). Lunsumio was administered for up to 12 cycles with Cycle 1 step-up dosing, while rituximab was administered in six cycles, with dosing during Cycle 1 and subsequently on Day 1 of Cycles 3, 5, 7, 9 and 11. Lenalidomide was administered in Cycles 2–12 in the Lunsumio arm and Cycles 1–12 in the rituximab arm. The study’s primary",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "ROG.SW",
+   "name": "Roche",
+   "title": "Roche’s two-drug Lunsumio-based regimen keeps nearly two-thirds of people with previously treated follicular lymphoma progression-free at three years",
+   "link": "https://www.roche.com/media/releases/med-cor-2026-12-15",
+   "date": "2026-12-15T13:30:00+00:00",
+   "text": "Lunsumio plus lenalidomide reduced the risk of disease progression or death by 30% in people with follicular lymphoma who have received at least one prior line of treatment, with 64% of patients remaining progression-free at three years1\nWith the longest reported follow-up among recent phase III studies in this population, the CELESTIMO regimen meaningfully reduced the risk of starting a new lymphoma therapy by 59%1\nAs a fixed course of two medicines with a simple dosing schedule and minimal steroid premedication, this regimen is amenable for outpatient administration\nBasel, 15 December 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today results from the phase III CELESTIMO study, demonstrating that Lunsumio® (mosunetuzumab) in combination with lenalidomide reduced the risk of disease progression or death by 30% versus MabThera®/Rituxan® (rituximab) plus lenalidomide administered over 11 cycles (hazard ratio (HR)=0.70, 95% CI: 0.51–0.96, p=0.027), in people with relapsed or refractory follicular lymphoma (FL) who have received at least one prior line of treatment.1 Sixty-four percent of patients treated with Lunsumio plus lenalidomide remained progression-free at three years, compared with 54.7% of those treated with MabThera/Rituxan plus lenalidomide.1 With a median follow-up of 42.9 months, CELESTIMO has the longest reported follow-up among recent phase III studies in this patient population. Results were presented as a late-breaking oral presentation and featured in the congress press briefing at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition, New Orleans, Louisiana, US and simultaneously published in The Lancet. CELESTIMO data will be submitted to global health authorities.\n“The CELESTIMO data underscore the potential of Lunsumio as an important treatment option for people living with follicular lymphoma,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “These findings also exemplify the meaningful clinical outcomes potentially achievable by this Lunsumio-based two-drug regimen and our abiding commitment to exploring new treatment options for patients earlier in their disease journey.”\nLunsumio plus lenalidomide achieved significantly higher objective response (93.1% vs. 76.5%, p<0.0001) and complete response rates (88.2% vs. 64.0%, p<0.0001) compared with MabThera/Rituxan plus lenalidomide.1 The Lunsumio-based regimen also meaningfully reduced the risk of initiating a new anti-lymphoma therapy by 59% compared with MabThera/Rituxan plus lenalidomide (HR=0.41, 95% CI: 0.27–0.62). Overall survival data were immature, with favourable outcomes observed in both treatment arms (HR=0.94, 95% CI: 0.58–1.51, p=0.785).1 In a separate, non-randomised US extension cohort (n=54), the primary endpoint of objective response rate was 90.7%, with all responders achieving a complete response.1\nThe safety profile of the Lunsumio and lenalidomide combination was consistent with the known profiles of the individual study medicines, with no new safety signals identified. Cytokine release syndrome events were low-grade (Grade 1: 32.5%, Grade 2: 5.4%, Grade 3: 1.0%), with all events resolving.1\n\"People living with follicular lymphoma often face repeated relapses, with each recurrence bringing the prospect of further treatment, shorter remissions and the physical and logistical burdens that come with successive therapies,” said Franck Morschhauser, MD, PhD, Professor of Haematology, University Hospital Lille and CELESTIMO study investigator. “The data demonstrate the potential of this Lunsumio-based two-drug regimen to achieve high response rates and durable disease control earlier in the treatment journey, with a simple dosing regimen and minimal steroid pre-medication.”\nCELESTIMO is a confirmatory study required to support conversion of the accelerated approval of Lunsumio in the US and conditional marketing authorisation in the EU for third-line or later (3L+) FL to full approvals, as well as secure an indication in second-line or later (2L+) FL. Lunsumio is part of Roche’s industry-leading CD20xCD3 bispecific antibody programme. It is designed with the unique needs and preferences of patients in mind, offering the possibility of outpatient treatment and flexibility between intravenous and subcutaneous administration routes. Lunsumio is already approved for people with 3L+ FL in more than 60 countries worldwide.\nGiven the chronic nature of indolent diseases such as FL, longer-term data are essential to understand how durable treatment benefits are and whether outcomes can be sustained over time. With the longest follow-up data of any bispecific antibody in lymphoma and a broad clinical development programme spanning multiple disease settings, including both FL and diffuse large B-cell lymphoma (phase III SUNMO study evaluating Lunsumio in combination with Polivy® [polatuzumab vedotin]), Lunsumio is helping redefine care across B-cell malignancies. Results from CELESTIMO support the continued expansion of Lunsumio and lenalidomide into earlier FL treatment, with the phase III MorningLyte study ongoing in first-line FL.\nAbout the CELESTIMO study\nCELESTIMO [NCT04712097] is a phase III trial evaluating the efficacy and safety of Lunsumio® (mosunetuzumab) in combination with lenalidomide vs. MabThera®/Rituxan® (rituximab) plus lenalidomide in people with relapsed or refractory follicular lymphoma (FL) who have received at least one line of prior systemic therapy. Four hundred and four patients were randomised 1:1 to receive either Lunsumio plus lenalidomide (n=204) or rituximab plus lenalidomide (n=200). Lunsumio was administered for up to 12 cycles with Cycle 1 step-up dosing, while rituximab was administered in six cycles, with dosing during Cycle 1 and subsequently on Day 1 of Cycles 3, 5, 7, 9 and 11. Lenalidomide was administered in Cycles 2–12 in the Lunsumio arm and Cycles 1–12 in the rituximab arm. The study’s primary",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "ETFs: Weltindizes sorgen für Kaufüberhang",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-weltindizes-sorgen-fuer-kaufueberhang",
+   "date": "2026-12-15T13:18:37+00:00",
+   "text": "Die jüngsten Kursverluste an den Aktienmärkten schrecken viele Anlegerinnen und Anleger nicht ab. Gefragt sind vor allem breit gestreute Investments. Technologiefonds werden hingegen überwiegend verkauft.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MMM",
+   "name": "3M",
+   "title": "3M tournament selected for PGA Tour Championship Series beginning in 2028",
+   "link": "https://news.3m.com/2026-12-15-3M-tournament-selected-for-PGA-Tour-Championship-Series-beginning-in-2028",
+   "date": "2026-12-15T13:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
+   "link": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
+   "date": "2026-12-15T13:00:00+00:00",
+   "text": "No matter how intelligent technology gets, customers will always find ways to surprise us.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "PFE",
+   "name": "Pfizer",
+   "title": "Mitteilung (Reg FD)",
+   "link": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-20261215.htm",
+   "date": "2026-12-15T12:05:38+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Mitteilung (Reg FD)",
+   "form": "8-K"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Apple begins Mac mini final assembly in Houston",
+   "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "date": "2026-12-15T12:00:05.709000+00:00",
+   "text": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
    "quelle": "RSS"
   },
   {
@@ -44,6 +293,15 @@
    "link": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
    "date": "2026-12-15T08:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "28 neue ETFs und ETNs",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/28-neue-etfs-und-etns",
+   "date": "2026-12-15T07:50:02+00:00",
+   "text": "Diese Anlageschwerpunkte sind neu im Handel: Uran und Kernenergie, Edelmetalle, Euro-Geldmarktanlagen sowie chinesische Technologieaktien. Ergänzt wird das Angebot durch aktive Optionsstrategien mit Fokus auf globale Aktien, Dividendentitel und ausgewählte US-Branchen.",
    "quelle": "RSS"
   },
   {
@@ -146,39 +404,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Tides US",
-   "link": "https://www.wuxibiologics.com/tides-us/",
-   "date": "2026-12-15T02:24:24+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Swiss Biotech Day",
-   "link": "https://www.wuxibiologics.com/swiss-biotech-day-2/",
-   "date": "2026-12-15T02:20:37+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "TCE Therapeutics Summit",
-   "link": "https://www.wuxibiologics.com/tce-therapeutics-summit/",
-   "date": "2026-12-15T02:17:43+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "ACTIP Meeting",
-   "link": "https://www.wuxibiologics.com/actip-meeting/",
-   "date": "2026-12-15T02:14:31+00:00",
-   "text": "",
+   "sym": "VOW3.DE",
+   "name": "Volkswagen",
+   "title": "Second round of collective bargaining talks: Volkswagen AG remains committed to swift, sustainable solutions on costs and working hours",
+   "link": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
+   "date": "2026-12-15T00:00:00+00:00",
+   "text": "The negotiating committees of Volkswagen AG and IG Metall met in Zwickau today for the second round of the 2026 collective bargaining talks. During the discussions, the company once again highlighted the urgent need for action and called for a swift agreement. The European automotive industry is currently undergoing the most profound transformation in its history. With its Future Plan 2030 (Group Target Picture), the Volkswagen Group is realigning all key areas of its business through twelve initiatives. Collective bargaining measures are one part of this comprehensive program to strengthen the company’s competitiveness.\nRead on",
    "quelle": "RSS"
   },
   {
@@ -366,66 +597,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "BioCentury Grand Rounds",
-   "link": "https://www.wuxibiologics.com/biocentury-grand-rounds/",
-   "date": "2026-12-14T09:44:24+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "American Biomanufacturing Summit",
-   "link": "https://www.wuxibiologics.com/american-biomanufacturing-summit/",
-   "date": "2026-12-14T09:37:19+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "BIO-Europe Spring",
-   "link": "https://www.wuxibiologics.com/bio-europe-spring-3/",
-   "date": "2026-12-14T09:24:37+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "American Association for Cancer Research",
-   "link": "https://www.wuxibiologics.com/american-association-for-cancer-research-2/",
-   "date": "2026-12-14T09:07:03+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "NextGen BioMed",
-   "link": "https://www.wuxibiologics.com/nextgen-biomed/",
-   "date": "2026-12-14T09:04:53+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BT-A.L",
    "name": "BT Group",
    "title": "BT strengthens cyber resilience by delivering the UK’s first intercity quantum-safe connectivity with Ciena",
    "link": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena/",
    "date": "2026-12-14T09:00:00+00:00",
    "text": "BT future-proofs critical infrastructure against cyber threats with the UK’s first intercity quantum-safe connection over a 510km fibre route between Manchester and Croydon\nThe trial connection protects data in transit against ‘harvest now, decrypt later’ attacks, supporting preparations for the transition to post-quantum cryptography\nThe trial deployment helps support the National Cyber Security Centre’s call for organisations to have a post-quantum cryptography discovery and migration plan in place by 2028\nLONDON – December 14, 2026 – BT today announced the UK’s first intercity quantum-safe connection on its fixed network across the 510 kilometre fibre route between Manchester and Croydon. Using Ciena’s Waveserver high-speed encryption, the technology strengthens BT’s cyber resilience and protection against the long-term threat posed by quantum computers.\nQuantum-safe encryption is designed to protect data against the future threat posed by quantum computers, which could one day crack classical public-key algorithms that are widely used to secure sensitive information today.\nCiena’s Waveserver combines high-speed Layer 1 encryption with the NIST-standardised ML-KEM (FIPS 203) post-quantum cryptography algorithm, strengthening protection for data in transit along the Manchester to Croydon route against future quantum threats.\nThis new deployment is part of BT’s protection options for the ‘harvest now, decrypt later’ threat posed by quantum computers and follows guidelines issued by the UK’s National Cyber Security Centre (NCSC).\nAs investment in AI, cloud services and data centres grows, deploying this technology will underpin stronger encryption across a range of services on BT’s UK fibre network. This includes linking cloud and AI facilities, providing secure low-latency connections for financial services and resilient UK connectivity for public services and critical infrastructure.\nThis work builds on over a decade of research and innovation leadership in quantum-secure communications at BT, including the world’s first commercial trial of a quantum-secured network in London. BT is embedding Post-Quantum Cryptography (PQC) across our products and services, ensuring secure modern connectivity for all our customers.\nBT Business also offers a number of solutions and services to support organisations in their transition to a quantum-safe future. These include assessment of current quantum-readiness, creating tailored PQC migration strategies, quantum-safe connectivity and platforms, and providing ongoing managed services to enable long-term quantum planning.\nPeter Bell, MD, Fixed Networks, BT Group said:\n\"BT is committed to protecting customers and enabling UK-wide cyber-resilience by keeping data-safe while it travels on the UK’s best network. To mitigate the threat of quantum computers in the future, it’s vital to protect data today against the risk of decryption by a bad actor in the future.\n“While cryptographically relevant quantum computers do not yet exist, data is already vulnerable to ‘harvest now, decrypt later’ attacks, where encrypted information is stolen today to be decrypted in the future. That’s why the NCSC is urging UK organisations to act now, with an initial discovery and migration plan to post-quantum cryptography (PQC) in place by 2028. Our demonstration of quantum-safe link layer encryption provides an important tool to help meet that commitment as we enter the quantum era.”\n-ENDS-\nAbout Ciena\nCiena is the global leader in high-speed connectivity. With a focus on optical networking, we deliver an AI advantage built on decades of expertise and innovation shaped by customer co-creation. Our portfolio addresses evolving requirements for AI-ready networks at scale with proven capabilities across systems, interconnects, automation software, and services. For updates on Ciena, follow us on LinkedIn or visit the Ciena website.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "DCAT Week",
-   "link": "https://www.wuxibiologics.com/dcat-week-4/",
-   "date": "2026-12-14T08:38:51+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -645,6 +822,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "WuXi Biologics Honored at UN Women 2026 China WEPs Awards, WiSTEM Initiative Recognized for Advancing Women’s Development",
+   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-honored-at-un-women-2026-china-weps-awards-wistem-initiative-recognized-for-advancing-womens-development/",
+   "date": "2026-12-11T08:40:00+00:00",
+   "text": "Beijing, China, December 11, 2026 — WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), announced that it received the “Tech & AI for Gender Equality” award at the recent released UN Women 2026 China WEPs Awards . The award recognizes the company’s efforts in using technology to advance gender equality, […]",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Expands Smart Home Savings to 42 US States",
@@ -797,6 +983,15 @@
    "link": "https://www.boerse-frankfurt.de/nachrichten/rohstoffe-oelpreis-viel-tiefer-gold-erholt",
    "date": "2026-12-10T08:30:41+00:00",
    "text": "Nach dem Ölpreisrückgang um rund 20 Prozent setzen viele auf steigende oder weiter fallende Notierungen. Gold-ETCs stehen auf den Verkaufslisten.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Beyond High Concentration White Paper",
+   "link": "https://www.wuxibiologics.com/service-overview/dpd/beyond-high-concentration-white-paper/",
+   "date": "2026-12-10T07:20:17+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1033,6 +1228,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Why Frost & Sullivan Named WuXi Biologics a Global Customer Value Leader Again",
+   "link": "https://www.wuxibiologics.com/why-frost-sullivan-named-wuxi-biologics-a-global-customer-value-leader-again/",
+   "date": "2026-12-09T08:36:48+00:00",
+   "text": "Introduction: Frost & Sullivan recently announced that WuXi Biologics has once again received its Global Customer Value Leadership Recognition. The recognition affirms that WuXi Biologics has set an industry benchmark in customer value creation, technological innovation, and strategic execution. The company’s integrated service model, sustained investment in technology innovation, and relentless pursuit of operational excellence […]",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
@@ -1096,6 +1300,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Monthly Biologics News & Articles | WuXi Biologics | December 2026",
+   "link": "https://www.wuxibiologics.com/cro-services/monthly-newsletter-biologics-december-2026/",
+   "date": "2026-12-08T21:51:26+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb Announces Dividend Increase",
@@ -1111,15 +1324,6 @@
    "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
    "date": "2026-12-08T19:51:38+00:00",
    "text": "The post What a Minecraft farm can teach kids about AI appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it [Read more]",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536073894462656512/",
-   "date": "2026-12-08T17:43:06+00:00",
-   "text": "The post AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it [Read more] appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1266,6 +1470,15 @@
    "link": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
    "date": "2026-12-08T08:00:00+00:00",
    "text": "MILAN — Pirelli needed a supply chain that is connected, transparent and responsive.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Building a Global Manufacturing Network: “Dual-Sourcing” Commercial Strategies",
+   "link": "https://www.wuxibiologics.com/webinars-podcasts/mfg/building-a-global-manufacturing-network/",
+   "date": "2026-12-08T06:38:06+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1453,15 +1666,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Wochenausblick: KI-Sorgen und die nächste Zinserhöhung",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/wochenausblick-ki-sorgen-und-die-naechste-zinserhoehung",
-   "date": "2026-12-07T08:00:35+00:00",
-   "text": "Während der DAX seine Erholung fortgesetzt hat, gerieten US-Technologieaktien vergangene Woche zum Schluss erneut unter Druck. In der laufenden Börsenwoche steht unter anderem der Zinsentscheid der US-amerikanischen Notenbank an.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
@@ -1528,33 +1732,6 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-12-04",
    "date": "2026-12-04T16:45:00+00:00",
    "text": "Approval based on phase III ALLEGORY data showing twice-yearly Gazyva/Gazyvaro provided superior, sustained disease control and reduced steroid use vs. placebo in people with systemic lupus erythematosus (SLE) on standard therapy\nGazyva/Gazyvaro is the first glycoengineered, Type II anti-CD20 therapy to directly target B cells in SLE, offering a potential new standard of care\nSLE is a potentially life-threatening autoimmune disease affecting more than 200,000 people in the United States\nThis approval further strengthens Gazyva/Gazyvaro’s role across multiple immune-mediated diseases and reinforces the therapeutic value of B cell-driven innovation in nephrology and rheumatology\nBasel, 4 December 2026 – Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva®/Gazyvaro® (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy. The most common form of lupus, SLE is a chronic, potentially life-threatening autoimmune disease in which recurrent flares and over-reliance on steroids contribute to progressive organ damage.1\n“Early diagnosis and effective disease control are critical to reducing the risk of irreversible complications in people with lupus,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “By directly targeting B cells, which drive inflammation and disease activity, Gazyva/Gazyvaro provides a new treatment option that pairs the potential for complete remission and reduced steroid reliance with twice-yearly dosing after the first year.”\nThe FDA approval is based on positive results from the phase III ALLEGORY study.2 At week 52, 76.7% of people treated with Gazyva/Gazyvaro plus standard therapy achieved at least a four-point improvement in SRI-4, a measure of disease severity, symptoms and physical condition, compared with 53.5% of those treated with placebo plus standard therapy (adjusted difference 23.1%; 95% confidence interval [CI]: 12.5 to 33.6; p<0.001).\nGazyva/Gazyvaro was also superior to placebo in all key secondary endpoints, including the British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) response at 52 weeks. Additionally, 80.0% of people treated with Gazyva/Gazyvaro plus standard therapy achieved a reduction in glucocorticoid dose to ≤7.5 mg/day, sustained from week 40 to 52, compared to 54.1% on placebo plus standard therapy (adjusted difference 26.1%, 95% CI: 12.7 to 39.5; p<0.001). People receiving Gazyva/Gazyvaro plus standard therapy were less likely to have a flare through to week 52, as defined by the British Isles Lupus Assessment Group (BILAG) index (hazard ratio [HR]: 0.58, 95% CI: 0.40 to 0.82, p=0.002). No new safety signals were identified, and safety was in line with the well-characterised profile of Gazyva/Gazyvaro.\n“For people living with systemic lupus, expanding available treatment options is essential to addressing the complex and often unpredictable nature of the disease,” said Louise Vetter, President and CEO of the Lupus Foundation of America. “This approval is an encouraging development for a community that continues to face significant unmet needs and the challenges of managing a disease that affects each person differently. People with lupus deserve greater hope for better disease management and improved quality of life, and we are encouraged by advances that bring us closer to that future.”\nSLE affects more than 200,000 people in the US, primarily women ages 15 to 44, with women of colour disproportionately impacted.3-5 Around half of SLE patients progress to lupus nephritis (LN), a potentially life-threatening kidney complication that underscores the critical need for earlier diagnosis and treatment.6-8 Achieving better disease control can reduce flares, limit further damage to the organs and lower the risk of developing LN.9,10\n“While no two experiences with lupus are the same, its impact is all too familiar – persistent symptoms that impact careers, aspirations and daily independence,” said Teresa Graham, Chief Executive Officer, Roche Pharmaceuticals. “Advancing Gazyva/Gazyvaro underscores our momentum in immunology and offers patients a chance at lasting stability, defined by their ambitions rather than their diagnosis.”\nThe FDA approval of Gazyva/Gazyvaro in SLE follows prior approvals in primary membranous nephropathy (pMN), idiopathic nephrotic syndrome (INS) and LN, thus contributing to a growing body of evidence that supports Gazyva/Gazyvaro’s potential to address disease activity across a spectrum of immune-mediated diseases. Additionally, the European Medicines Agency’s Committee for Medicinal Products for Human Use (CHMP) recently issued a positive opinion recommending the approval of Gazyva/Gazyvaro for adults with SLE, with a final decision from the European Commission expected in the near future. Gazyva/Gazyvaro is also being investigated in paediatric LN. Beyond Gazyva/Gazyvaro, as part of our ambition to bring breakthrough innovation to immunology, Roche has a broad pipeline in immune-mediated kidney and rheumatological diseases.\nAbout Gazyva/Gazyvaro\nGazyva®/Gazyvaro® (obinutuzumab) is a humanised monoclonal antibody designed with a Type II anti-CD20 region, for direct B cell death, and a glycoengineered Fc region, for higher binding affinity and increased antibody-dependent cellular cytotoxicity (ADCC). CD20 is a protein found on certain types of B cells. Gazyva/Gazyvaro is approved for adults with lupus nephritis in more than 65 countries, for idiopathic nephrotic syndrome in adults and paediatric patients in the US, and for adults with primary membranous nephropathy in the US. Gazyva/Gazyvaro is also approved in over 100 countries for various types of haematological cancers.\nAbout the ALLEGORY study\nALLEGORY [NCT04963296] is a phase III, randomised, double-blind, placebo-controlled, multicentre study, i",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
-   "link": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
-   "date": "2026-12-04T12:15:00+00:00",
-   "text": "The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Anleihen: Risikoaversion wegen Krypto-Krise",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/anleihen-risikoaversion-wegen-krypto-krise",
-   "date": "2026-12-04T12:00:33+00:00",
-   "text": "„Sichere Häfen“ sind gefragt. Die Renditen fallen. Dabei werden weitere Leitzinserhöhungen erwartet. Im Handel mit Unternehmensanleihen sind bekannte Namen gesucht.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Auswahlindizes: Befesa steigt in den MDAX auf",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/auswahlindizes-befesa-steigt-in-den-mdax-auf",
-   "date": "2026-12-04T07:10:22+00:00",
-   "text": "Zum 21. Dezember kommt Befesa in den MDAX, Suss MicroTec wechselt in den SDAX, Gerresheimer und Adesso steigen in den SDAX auf.",
    "quelle": "RSS"
   },
   {
@@ -2307,15 +2484,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App",
-   "link": "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app",
-   "date": "2026-11-26T21:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BT-A.L",
    "name": "BT Group",
    "title": "BT launches nationwide cyber resilience drive as AI helps fuel 500% surge in malicious activity",
@@ -2381,15 +2549,6 @@
    "form": "8-K"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Video] [Voices of Galaxy] Meet the Physician From Mexico Whose Galaxy Watch Helped Him Care for His Mother — and Himself",
-   "link": "https://news.samsung.com/global/video-voices-of-galaxy-meet-the-physician-from-mexico-whose-galaxy-watch-helped-him-care-for-his-mother-and-himself",
-   "date": "2026-11-25T19:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAND.ST",
    "name": "Sandvik",
    "title": "Sandvik to acquire Brazilian mining wear and spare parts manufacturer Del Rey Minerals",
@@ -2444,15 +2603,6 @@
    "title": "AXA creates a free, expert-led training program that helps organizations and employees build safer and more supportive workplaces for people affected by domestic and sexual violence.",
    "link": "https://www.axa.com/en/news/safe-spaces-supporting-victims-of-domestic-and-sexual-violence",
    "date": "2026-11-25T09:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "A Day in the Life of a Dog With Galaxy SmartTag3 and SmartThings",
-   "link": "https://news.samsung.com/global/a-day-in-the-life-of-a-dog-with-galaxy-smarttag3-and-smartthings",
-   "date": "2026-11-25T08:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -2519,15 +2669,6 @@
    "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-24-henkel-adhesive-technologies-recognizes-outstanding-supplier-partnerships-2279288",
    "date": "2026-11-23T23:00:00+00:00",
    "text": "Henkel Adhesive Technologies has recognized Sasol, Kolon Industries and Dow with its 2026 Supplier Relationship Management (SRM) Awards, honoring outstanding collaboration and contributions in three strategic areas: sustainability, supply resilience and innovation.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor",
-   "link": "https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor",
-   "date": "2026-11-23T22:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2790,19 +2931,19 @@
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
+   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
+   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
+   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
    "sym": "T",
    "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
+   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
+   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
+   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
    "quelle": "RSS"
   },
   {
@@ -2908,15 +3049,6 @@
    "link": "https://about.att.com/story/2026/flexible-sim.html",
    "date": "2026-11-17T15:00:00+00:00",
    "text": "New remote SIM provisioning solution helps businesses scale deployments, manage connectivity remotely and adapt as needs change.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T Business Survey: Holiday Shoppers Want Small Business Charm with Big Retailer Convenience",
-   "link": "https://about.att.com/story/2026/holiday-small-business.html",
-   "date": "2026-11-17T14:40:00+00:00",
-   "text": "The third annual survey shows how easy online discovery, quick responses, and reliable connectivity can help small businesses win the holiday season.",
    "quelle": "RSS"
   },
   {
@@ -3043,15 +3175,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "ROG.SW",
-   "name": "Roche",
-   "title": "Roche receives FDA De Novo authorization for cobas® pro i 601 platform with Ionify® Gabapentin assay, advancing automated mass spectrometry for routine clinical laboratories",
-   "link": "https://www.roche.com/investors/updates/inv-update-2026-11-16b",
-   "date": "2026-11-16T14:00:00+00:00",
-   "text": "FDA De Novo authorization for the cobas® pro i 601 platform with Ionify® Gabapentin assay expands Roche’s mass spectrometry menu into therapeutic drug monitoring.\nDesigned to simplify traditionally complex testing, the solution brings the analytical capabilities of mass spectrometry together with an automated, standardized laboratory workflow.\nRoche will utilize an FDA-authorized Predetermined Change Control Plan (PCCP) to accelerate future clinical mass spectrometry menu expansion while maintaining rigorous safety and quality standards.\nBasel, 16 November 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the U.S. Food and Drug Administration (FDA) has granted De Novo authorization for the cobas® pro i 601 platform with the Ionify® Gabapentin assay, components of its cobas® Mass Spec solution. Designed to bring advanced mass spectrometry testing into routine clinical laboratories, the solution combines the analytical capabilities of mass spectrometry with an automated, standardized workflow – expanding Roche's diagnostic menu into therapeutic drug monitoring.\nMass spectrometry is widely used for clinical applications requiring highly sensitive and specific measurement, but traditional methods often involve specialized personnel and complex manual workflows. Roche is pioneering the transition of mass spectrometry from specialized reference facilities to the core laboratory, redefining complex testing into an accessible, standardized solution for routine clinical practice.\nAuthorized through the De Novo pathway, the Ionify® Gabapentin assay adds a therapeutic drug monitoring application to a U.S. menu that includes 25-Hydroxy Vitamin D total and steroid hormone testing assays, such as estradiol and 17-Hydroxyprogesterone. Roche continues to develop additional clinical mass spectrometry assays to broaden the menu over time. Demonstrating an innovative, collaborative approach with the FDA, Roche will leverage a Predetermined Change Control Plan (PCCP), to drive and accelerate future clinical mass spectrometry menu expansion while still maintaining rigorous safety and quality standards. The authorized PCCP includes the expansion of up to 22 Ionify® assays on the cobas® pro i 601 platform as PCCP requirements are met. These additional assays are not yet available and will be introduced in the future as applicable requirements are met.\n“Some of the best diagnostic technologies are often very complex and, in the end, don't actually reach patients,\" said Dan Malarek, President and CEO of Roche Diagnostics North America. “Mass spectrometry has long been valued for its analytical performance, but the complexity of traditional workflows has limited its use in routine laboratories. By automating and standardizing this technology, we’re helping make sophisticated testing more accessible to laboratories, clinicians and patients who depend on reliable results.”\nAbout the cobas® Mass Spec solution\nMass spectrometry is widely regarded as a gold-standard analytical method for certain clinical applications, including steroid hormone measurement, vitamin D testing and therapeutic drug monitoring. The cobas® Mass Spec solution combines the high specificity, sensitivity and accuracy of mass spectrometry with an automated, standardized workflow designed to make this traditionally complex technology more accessible to routine clinical laboratories.\nIn July 2025, the cobas® Mass Spec solution received the Best New Clinical Diagnostics Instrumentation of 2024 award in the Scientists' Choice Awards® 2025, recognizing innovation in clinical laboratory technology.\nAbout Roche\nRoche (SIX: RO, ROP; OTCQX: RHHBY) is a healthcare company uniquely placed to prevent, stop and cure diseases by uniting leading science and technology across diagnostics, medicines and digital solutions.\nRoche was founded in Basel, Switzerland in 1896 and today is a leading provider of transformative medicines and diagnostics for millions of people in over 150 countries around the world. It is dedicated to tackling healthcare challenges that place the greatest strain on patients, families, communities and healthcare systems. Across its Diagnostics and Pharmaceutical divisions, Roche focuses on areas including oncology, neurology, cardiovascular and metabolic diseases, ophthalmology, infectious diseases and immunology with the aim of providing real and positive change for patients, the people they love and the professionals who care for them.\nGenentech in the United States is a fully owned subsidiary in the Roche Group. Roche is the majority shareholder in Chugai Pharmaceutical, a major innovator in the Japanese therapeutic antibody market.\nFor more information, please visit www.roche.com.\nAll trademarks used or mentioned in this release are protected by law.\nRoche Investor Relations\nDr. Bruno Eschli\nPhone: +41 61 68-75284\ne-mail: bruno.eschli@roche.com\nDr. Sabine Borngräber\nPhone: +41 61 68-88027\ne-mail: sabine.borngraeber@roche.com\nDr. Birgit Masjost\nPhone: +41 61 68-84814\ne-mail: birgit.masjost@roche.com\nInvestor Relations North America\nLoren Kalm\nPhone: +1 650 225 3217\ne-mail: kalm.loren@gene.com\nAttachment\n26116_IR_cobas i 601 De Novo_EN",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
@@ -3092,28 +3215,19 @@
   {
    "sym": "9432.T",
    "name": "NTT",
-   "title": "NTT and ispace Enter into Collaboration Agreement to Realize Cislunar and Lunar Infrastructure Using IOWN Optical Communication Technologies (PDF : 335KB)",
+   "title": "NTT and ispace Enter into Collaboration Agreement to Realize Cislunar and Lunar Infrastructure Using IOWN Optical Communication Technologies Toward the Realization of Ultra-Long-Distance Space Optical Communications and Laser Power Transmission",
    "link": "https://group.ntt/en/newsrelease/2026/11/16/261116c.html",
    "date": "2026-11-16T05:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
   {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple launches research study to explore the use of AI for health",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-   "date": "2026-11-16T01:18:33.934000+00:00",
-   "text": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Apple HomeView available today",
-   "link": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
-   "date": "2026-11-13T13:59:07.218000+00:00",
-   "text": "Customers can now purchase Apple HomeView and experience a new way to enjoy entertainment, stay connected, and manage their home.",
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT Advances Software R&D for Wider Adoption of Optical Quantum Computers",
+   "link": "https://group.ntt/en/newsrelease/2026/11/16/261116b.html",
+   "date": "2026-11-16T02:00:00+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -3351,15 +3465,6 @@
    "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-10-henkel-posts-very-strong-sales-growth-in-the-third-quarter-2274626",
    "date": "2026-11-10T06:30:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "ROG.SW",
-   "name": "Roche",
-   "title": "Roche presents new data across pharmaceuticals and diagnostics from its growing Alzheimer’s disease portfolio at CTAD 2026",
-   "link": "https://www.roche.com/media/releases/med-cor-2026-11-10",
-   "date": "2026-11-10T06:00:00+00:00",
-   "text": "Updated Phase Ib/IIa Brainshuttle™ AD study data for trontinemab demonstrating rapid amyloid removal dynamics and changes in key biomarkers\nPhase III PrevenTRON study design specifics for trontinemab in preclinical Alzheimer’s disease, which has commenced enrolment\nPhase II TARBELA-AD study design for the investigational oral NLRP3 inhibitor RG6434 in early symptomatic Alzheimer’s disease, representing a novel mechanism of action targeting neuroinflammation\nGlobal clinical and health economic data on the Elecsys® pTau217 and Elecsys pTau181 blood tests supporting accessible, timely diagnosis\nBasel, 10 November 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that it will present new data across its pharmaceuticals and diagnostics portfolios at the 19th Clinical Trials on Alzheimer’s Disease (CTAD) Congress, taking place in Boston, MA, from 16–19 November 2026. Across 16 accepted abstracts, including two scientific symposia and two oral presentations, Roche will highlight its differentiated approach to neurodegeneration: uniting high-accuracy diagnostic testing with targeted investigational therapeutics to address the disease across its continuum.\nExpanding its Alzheimer’s disease pipeline, Roche is initiating a new Phase II clinical trial, TARBELA-AD, evaluating an investigational oral NLRP3 inhibitor, RG6434, in early symptomatic Alzheimer’s disease. The study underscores Roche's multi-pronged strategy to target distinct biological mechanisms, investigating neuroinflammation as a critical driver of pathology alongside amyloid aggregation.\n“Amyloid clearance remains a vital foundation, but halting a disease as complex as Alzheimer’s demands multifaceted and complementary strategies,\" said Levi Garraway, M.D., Ph.D., Roche’s Chief Medical Officer and Head of Global Product Development. \"By advancing our Phase II TARBELA-AD trial evaluating an NLRP3 inhibitor, alongside ongoing trontinemab programmes, we will test additional therapeutic hypotheses to potentially stop or prevent disease progression.\"\nRoche’s diagnostics division continues to expand access to earlier and more accurate diagnosis of Alzheimer’s through its comprehensive blood-based biomarker portfolio, including the approved Elecsys® pTau217 and Elecsys pTau181 tests.\n“Transforming care for Alzheimer’s disease begins with bringing clarity to individuals and families as early as possible,\" said Matt Sause, CEO of Roche Diagnostics. \"Elecsys pTau217 is the first and only FDA-cleared, single biomarker blood test that both rules in and rules out amyloid pathology. By expanding assessment into primary care as well as specialist settings, it can deliver fast, accurate answers so people can evaluate treatment and plan for the future.\"\nPharmaceuticals\nScientific symposia will feature the latest research on investigational trontinemab and NLRP3 inhibition:\nMonday 16 November 16:50-17:30 ET: “Visualizing the Brainshuttle™: Pioneering neuroimaging and mechanistic insights of amyloid clearance with trontinemab” will provide the latest neuroimaging, pharmacokinetics/pharmacodynamics and safety data from the Phase Ib/IIa Brainshuttle™ AD study, which is evaluating the potential of trontinemab to provide rapid and robust amyloid clearance in Alzheimer’s disease.\nTuesday 17 November 14:35-15:15 ET: “Neuroinflammation in Alzheimer’s Disease: Targeting the NLRP3 Inflammasome and Neuroimmune Crosstalk” will explore neuroinflammation in Alzheimer’s disease and early data on targeting the NLRP3 inflammasome with RG6434.\nKeynote address by Geoff Kerchner, Global Head of Neurodegeneration Product Development at Roche:\nTuesday 17 November 9:10-9:35 ET: “A glimpse of the future: How diagnostics, therapies, trials, and concepts of prevention must evolve” will explore the interplay between these themes to crystallise a vision for what the future could look like, and what we need to do now to realise it.\nAn oral presentation will provide a deep dive into the Phase III PrevenTRON study of trontinemab in preclinical Alzheimer’s disease:\nWednesday 18 November 9:55-10:05 ET: “PrevenTRON: Evaluating the effect of trontinemab in cognitively unimpaired individuals with biomarkers of Alzheimer’s disease at high risk of clinical decline” will detail the study design and participant screening for the PrevenTRON study, which has recently started enrolling participants.\nDiagnostics\nAcross multiple posters, available to view from Monday 16 November at 9:00 ET, Roche will present new clinical, health economic and real-world data for its latest blood tests, including Elecsys pTau217 and Elecsys pTau181, across diverse global patient populations and care settings to support Alzheimer’s diagnosis. Key presentations will explore the impact of integrating blood-based pTau217 testing into routine clinical practice on healthcare economics and efficiency of diagnostic pathways.\nOverview of CTAD presentations featuring Roche pharmaceuticals and diagnostics:\nTopicAbstract titlePresentation number (type)\nPresentation date (session)\nTime (ET)\nLocation within Marriott Copley Place\nAbstracts will be available on the CTAD website.\nTrontinemabTrontinemab in Alzheimer’s disease – novel pharmacodynamic insights from the ongoing Phase Ib/IIa Brainshuttle™ AD studySymposium 1 (3 Orals)\nMonday 16 November (Visualizing the Brainshuttle™: Pioneering neuroimaging and mechanistic insights of amyloid\nclearance with trontinemab)\n16:50-17:30\nGrand Ballroom\nAdvanced imaging results from the Brainshuttle™ AD study with trontinemab in Alzheimer’s disease\nBrain delivery and distribution of the novel BrainshuttleTM Aβ-targeting antibody trontinemab in participants with Alzheimer’s disease measured with 89Zr positron emission tomography\nPrevenTRON: Evaluating the effect of trontinemab in cognitively unimpaired individuals with biomarkers of Alzheimer’s disease at high risk of clinical declineOC23 (Oral)\nWednesday 18 November (Oral Communications: Session on Study Design and Phase 1/Phase 2a S",
    "quelle": "RSS"
   },
   {
@@ -4121,15 +4226,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "GEV",
-   "name": "GE Vernova",
-   "title": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance, and increases share repurchase authorization",
-   "link": "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance",
-   "date": "2026-10-28T09:05:00+00:00",
-   "text": "CAMBRIDGE, Mass., (October 28, 2026) – GE Vernova Inc. (NYSE: GEV), a unique industry leader enabling the world to electrify to thrive and decarbonize, today reported financial results for the third quarter ending September 30, 2026.“We delivered strong financial results in the third quarter as",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise delivered strong volume-driven organic sales growth in Q3 2026 and reaffirms full-year outlook",
@@ -4402,15 +4498,6 @@
    "form": "8-K"
   },
   {
-   "sym": "MMM",
-   "name": "3M",
-   "title": "3M and AWS collaborate to advance optical connectivity innovation",
-   "link": "https://news.3m.com/2026-10-21-3M-and-AWS-collaborate-to-advance-optical-connectivity-innovation",
-   "date": "2026-10-21T14:28:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SY1.DE",
    "name": "Symrise",
    "title": "Symrise presents new clinical evidence for skin and digestive health at SupplySide Global 2026",
@@ -4534,68 +4621,6 @@
    "date": "2026-10-19T06:00:00+00:00",
    "text": "",
    "quelle": "RSS"
-  },
-  {
-   "sym": "PEP",
-   "name": "PepsiCo",
-   "title": "Sonstige Ereignisse",
-   "link": "https://www.sec.gov/Archives/edgar/data/77476/000110465926116626/tm2627433d2_8k.htm",
-   "date": "2026-10-16T20:30:20+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Sonstige Ereignisse",
-   "form": "8-K"
-  },
-  {
-   "sym": "PG",
-   "name": "Procter & Gamble",
-   "title": "Hauptversammlung",
-   "link": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000245/pg-20261016.htm",
-   "date": "2026-10-16T20:25:47+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Hauptversammlung",
-   "form": "8-K"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "Führungswechsel",
-   "link": "https://www.sec.gov/Archives/edgar/data/732717/000119312526424057/d905556d8k.htm",
-   "date": "2026-10-16T20:04:19+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Führungswechsel",
-   "form": "8-K"
-  },
-  {
-   "sym": "XOM",
-   "name": "Exxon Mobil",
-   "title": "ExxonMobil to Release Third Quarter 2026 Financial Results",
-   "link": "https://investor.exxonmobil.com/company-information/press-releases/detail/1212/exxonmobil-to-release-third-quarter-2026-financial-results",
-   "date": "2026-10-16T19:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8053.T",
-   "name": "Sumitomo Corp",
-   "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21770/21770_en.pdf",
-   "date": "2026-10-16T13:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "XOM",
-   "name": "Exxon Mobil",
-   "title": "Mitteilung (Reg FD)",
-   "link": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000013/xom-20261016.htm",
-   "date": "2026-10-16T12:02:58+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Mitteilung (Reg FD)",
-   "form": "8-K"
   }
  ],
  "errors": [
