@@ -153,6 +153,10 @@ const big=v=>{if(v==null||isNaN(v))return "–";const a=Math.abs(v);return a>=1e
 const short=v=>{const a=Math.abs(v);return a>=1e12?num(v/1e12,1)+" Bio":a>=1e9?num(v/1e9,1)+" Mrd":a>=1e6?num(v/1e6,0)+" Mio":num(v,a<10?2:0)};
 const first=(o,...ks)=>{for(const k of ks)if(o[k]!=null)return o[k]};
 
+/* Runde Diagramme: Balken mit abgerundeter Oberkante, weiche Kurven */
+const rt=(x,y,w,h,neg)=>{x=+x;y=+y;w=+w;h=+h;const r=Math.max(0,Math.min(w*.26,9,h)),f=n=>n.toFixed(2);return neg?`M${f(x)},${f(y)}H${f(x+w)}V${f(y+h-r)}Q${f(x+w)},${f(y+h)} ${f(x+w-r)},${f(y+h)}H${f(x+r)}Q${f(x)},${f(y+h)} ${f(x)},${f(y+h-r)}Z`:`M${f(x)},${f(y+h)}V${f(y+r)}Q${f(x)},${f(y)} ${f(x+r)},${f(y)}H${f(x+w-r)}Q${f(x+w)},${f(y)} ${f(x+w)},${f(y+r)}V${f(y+h)}Z`};
+const smoothP=pts=>{if(pts.length<3)return "M"+pts.map(q=>q.join(",")).join("L");let d=`M${pts[0][0]},${pts[0][1]}`;for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],m=(a[0]+b[0])/2;d+=`C${m.toFixed(1)},${a[1]} ${m.toFixed(1)},${b[1]} ${b[0]},${b[1]}`}return d};
+
 /* Diagramme (SVG) */
 function bars(title,note,data,color="var(--bar)",f=short,kopf=""){
   data=data.filter(d=>d.v!=null&&!isNaN(d.v));
@@ -163,7 +167,7 @@ function bars(title,note,data,color="var(--bar)",f=short,kopf=""){
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;
   data.forEach((d,i)=>{
     const x=gap+i*(bw+gap),yy=y(d.v),h=Math.max(1,Math.abs(yy-z)),top=d.v>=0?yy:z;
-    s+=`<rect x="${x}" y="${top}" width="${bw}" height="${h}" rx="2" fill="${d.v<0?"var(--neg)":d.plan?"#2563eb":color}"${d.part?' opacity=".45"':""}><title>${d.y}: ${f(d.v)}</title></rect>`;
+    s+=`<path d="${rt(x,top,bw,h,d.v<0)}" fill="${d.v<0?"var(--neg)":d.plan?"#2563eb":color}"${d.part?' opacity=".45"':""}><title>${d.y}: ${f(d.v)}</title></path>`;
     s+=`<text x="${x+bw/2}" y="${d.v>=0?top-4:top+h+11}" text-anchor="middle">${f(d.v)}</text>`;
     s+=`<text x="${x+bw/2}" y="${H-6}" text-anchor="middle">${String(d.y).slice(-n>8?-2:0)}</text>`;
   });
@@ -181,9 +185,9 @@ function combo(inc,cur){
   const W=370,H=190,top=24,bot=H-22,n=D.length,mx=Math.max(...D.map(x=>x.revenue),1),mn=Math.min(0,...D.map(x=>x.netIncome||0)),rg=(mx-mn)||1,Y=v=>top+(mx-v)/rg*(bot-top),z=Y(0),bw=Math.min(44,(W-12)/n*.78);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Umsatz und Nettogewinn"><line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;
   D.forEach((d,i)=>{const cx=6+(W-6)*(i+.5)/n,last=i===n-1,h=Math.max(1,z-Y(d.revenue));
-    s+=`<rect x="${cx-bw/2}" y="${z-h}" width="${bw}" height="${h}" rx="3" fill="${last?"var(--c-umsatz)":"var(--c-umsatz-l)"}"><title>${d.y} Umsatz: ${big(d.revenue)}</title></rect>`;
+    s+=`<path d="${rt(cx-bw/2,z-h,bw,h,false)}" fill="${last?"var(--c-umsatz)":"var(--c-umsatz-l)"}"><title>${d.y} Umsatz: ${big(d.revenue)}</title></path>`;
     const g=d.netIncome;if(g!=null){const gh=Math.max(1,Math.abs(Y(g)-z)),gy=g>=0?z-gh:z,gw=Math.min(18,bw*.42);
-      s+=`<rect x="${cx-gw/2}" y="${gy}" width="${gw}" height="${gh}" rx="2" fill="${g<0?"var(--neg)":last?"var(--c-gewinn)":"var(--c-gewinn-m)"}"><title>${d.y} Nettogewinn: ${big(g)}</title></rect>`;}
+      s+=`<path d="${rt(cx-gw/2,gy,gw,gh,g<0)}" fill="${g<0?"var(--neg)":last?"var(--c-gewinn)":"var(--c-gewinn-m)"}"><title>${d.y} Nettogewinn: ${big(g)}</title></path>`;}
     if(i===0||last)s+=`<text x="${cx}" y="${z-h-5}" text-anchor="middle" font-size="11" font-weight="700" fill="${last?"var(--c-umsatz)":"var(--mut)"}">${short(d.revenue)}</text>`;
     s+=`<text x="${cx}" y="${H-5}" text-anchor="middle" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${yl(d.y,n)}</text>`});
   const L=D[n-1],gu=growth(D,"revenue"),gg=growth(D.filter(x=>x.netIncome!=null),"netIncome");
@@ -199,7 +203,7 @@ function margins(inc,H0){
   [mn,(mn+mx)/2,mx].forEach(g=>{s+=`<line x1="0" x2="${W}" y1="${Y(g)}" y2="${Y(g)}" stroke="var(--line)"/><text x="2" y="${Y(g)-3}" font-size="10">${num(g,0)} %</text>`});
   const ends=[];
   S.forEach(a=>{const pts=a.v.map((v,i)=>v==null?null:[X(i),Y(v)]).filter(Boolean);if(!pts.length)return;
-    s+=`<polyline points="${pts.map(q=>q.join(",")).join(" ")}" fill="none" stroke="${a.c}" stroke-width="3" stroke-linejoin="round"/>`;
+    s+=`<path d="${smoothP(pts)}" fill="none" stroke="${a.c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
     pts.forEach((q,i)=>s+=`<circle cx="${q[0]}" cy="${q[1]}" r="${i===pts.length-1?5:3}" fill="${a.c}"/>`);
     const lv=a.v[a.v.length-1];if(lv!=null)ends.push({y:pts[pts.length-1][1],x:pts[pts.length-1][0],t:a.l+" "+num(lv,0)+" %",c:a.c})});
   ends.sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<13)ends[i].y=ends[i-1].y+13;
@@ -227,7 +231,7 @@ function fcfChart(cf,cur,zi){
   const W=370,H=205,top=22,bot=H-52,n=D.length,mx=Math.max(0,...D.map(x=>x.freeCashFlow)),mn=Math.min(0,...D.map(x=>x.freeCashFlow)),rg=(mx-mn)||1,Y=v=>top+(mx-v)/rg*(bot-top),z=Y(0),bw=Math.min(44,(W-12)/n*.78),mi=D.findIndex(x=>x.freeCashFlow===mx);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Free Cashflow"><line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;
   D.forEach((d,i)=>{const v=d.freeCashFlow,cx=6+(W-6)*(i+.5)/n,last=i===n-1,h=Math.max(3,Math.abs(Y(v)-z));
-    s+=`<rect x="${cx-bw/2}" y="${v>=0?z-h:z}" width="${bw}" height="${h}" rx="3" fill="${v<0?"var(--neg)":last?"var(--c-cash)":"var(--c-cash-l)"}"><title>${d.y}: ${big(v)}</title></rect>`;
+    s+=`<path d="${rt(cx-bw/2,v>=0?z-h:z,bw,h,v<0)}" fill="${v<0?"var(--neg)":last?"var(--c-cash)":"var(--c-cash-l)"}"><title>${d.y}: ${big(v)}</title></path>`;
     if(v<0)s+=`<text x="${cx}" y="${z+h+12}" text-anchor="middle" font-size="10" font-weight="700" style="fill:var(--neg)">−${short(Math.abs(v))}</text>`;
     else if(i===0||last||i===mi)s+=`<text x="${cx}" y="${z-h-5}" text-anchor="middle" font-size="11" font-weight="700" style="fill:${last?"var(--c-cash)":"var(--mut)"}">${short(v)}</text>`;
     s+=`<text x="${cx}" y="${H-6}" text-anchor="middle" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${yl(d.y,n)}</text>`});
@@ -240,7 +244,7 @@ function epsChart(inc,cur,H0){
   const pts=D.map((d,i)=>[X(i),Y(d.v)]);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gewinn je Aktie" style="overflow:visible">`;
   if(mn<0&&mx>0)s+=`<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>`;
-  s+=`<polygon points="${pts.map(q=>q.join(",")).join(" ")} ${pts[n-1][0]},${bot} ${pts[0][0]},${bot}" fill="var(--c-gewinn-l)" opacity=".55"/><polyline points="${pts.map(q=>q.join(",")).join(" ")}" fill="none" stroke="var(--c-gewinn)" stroke-width="3" stroke-linejoin="round"/>`;
+  s+=`<path d="${smoothP(pts)}L${pts[n-1][0]},${bot}L${pts[0][0]},${bot}Z" fill="var(--c-gewinn-l)" opacity=".55"/><path d="${smoothP(pts)}" fill="none" stroke="var(--c-gewinn)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
   pts.forEach((q,i)=>{const last=i===n-1;s+=`<circle cx="${q[0]}" cy="${q[1]}" r="${last?5.5:3.5}" fill="${D[i].v<0?"var(--neg)":"var(--c-gewinn)"}"><title>${D[i].y}: ${num(D[i].v)}</title></circle>`;
     if(i===0||last)s+=`<text x="${q[0]}" y="${q[1]-10}" text-anchor="${i===0&&n>1?"start":last&&n>1?"end":"middle"}" font-size="11" font-weight="700" style="fill:${last?"var(--c-gewinn)":"var(--mut)"}">${num(D[i].v)}</text>`;
     s+=`<text x="${i===0&&n>1?0:last&&n>1?W:q[0]}" y="${H-6}" text-anchor="${i===0&&n>1?"start":last&&n>1?"end":"middle"}" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${yl(D[i].y,n)}</text>`});
@@ -300,7 +304,7 @@ function paarBars(title,note,A,B,nameA,nameB,kopf=""){
     [[va[j],"var(--c-cash)",nameA,0],[vb[j],"var(--neg)",nameB,1]].forEach(([v,col,nm,k])=>{
       if(v==null)return;
       const bx=x0+2+k*bw,yy=y(v),h=Math.max(1,Math.abs(yy-z)),top=v>=0?yy:z;
-      s+=`<rect x="${bx}" y="${top}" width="${bw}" height="${h}" rx="2" fill="${v<0?"var(--neg)":col}"><title>${j} ${nm}: ${big(v)}</title></rect>`;
+      s+=`<path d="${rt(bx,top,bw,h,v<0)}" fill="${v<0?"var(--neg)":col}"><title>${j} ${nm}: ${big(v)}</title></path>`;
     });
     s+=`<text x="${x0+grp/2}" y="${H-6}" text-anchor="middle">${String(j).slice(-n>8?-2:0)}</text>`;
   });
@@ -350,13 +354,13 @@ function kursChart(sym,cur,pr,q,price){
     const vs=b.map(x=>x.v),mn0=Math.min(...vs),mx0=Math.max(...vs),pad=(mx0-mn0||mx0*.02||1)*.08,mn=mn0-pad,mx=mx0+pad;
     const X=i=>pl+i/(b.length-1)*(W-pl-pr),Y=v=>pt+(mx-v)/(mx-mn)*(H-pt-pb);
     const up=b[b.length-1].v>=b[0].v,col=up?"var(--pos)":"var(--neg)";
-    const path=b.map((x,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(x.v).toFixed(1)}`).join("");
+    const path=smoothP(b.map((x,i)=>[+X(i).toFixed(1),+Y(x.v).toFixed(1)]));
     let sv=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Kursverlauf ${esc(sym)}">`;
     for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4,y=Y(v);sv+=`<line x1="${pl}" x2="${W-pr}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/><text x="${W-pr+6}" y="${(y+4).toFixed(1)}" font-size="11">${num(v,v>=100?0:2)}</text>`}
     const dfmt=ds=>{const d=new Date(ds);return r==="MAX"||r==="5Y"?d.toLocaleDateString("de-DE",{month:"short",year:"2-digit"}):r==="1M"?d.toLocaleDateString("de-DE",{day:"numeric",month:"short"}):d.toLocaleDateString("de-DE",{month:"short",year:"2-digit"})};
     const nt=Math.min(5,b.length);for(let k=0;k<nt;k++){const i=Math.round(k*(b.length-1)/(nt-1||1));sv+=`<text x="${X(i).toFixed(1)}" y="${H-7}" font-size="11" text-anchor="${k===0?"start":k===nt-1?"end":"middle"}">${dfmt(b[i].d)}</text>`}
-    sv+=`<path d="${path}L${X(b.length-1)},${H-pb}L${X(0)},${H-pb}Z" fill="${col}" opacity=".12"/><path d="${path}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
-    sv+=`<g class="xh" style="display:none"><line y1="${pt}" y2="${H-pb}" stroke="var(--mut)" stroke-dasharray="3 3"/><circle r="4.5" fill="${col}" stroke="var(--bg)" stroke-width="2"/></g><circle class="ed" cx="${X(b.length-1).toFixed(1)}" cy="${Y(b[b.length-1].v).toFixed(1)}" r="4.5" fill="${col}"/></svg>`;
+    sv+=`<defs><linearGradient id="${id}g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".26"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs><path d="${path}L${X(b.length-1)},${H-pb}L${X(0)},${H-pb}Z" fill="url(#${id}g)"/><path d="${path}" fill="none" stroke="${col}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+    sv+=`<g class="xh" style="display:none"><line y1="${pt}" y2="${H-pb}" stroke="var(--mut)" stroke-dasharray="3 3"/><circle r="4.5" fill="${col}" stroke="var(--bg)" stroke-width="2"/></g><g class="ed"><circle cx="${X(b.length-1).toFixed(1)}" cy="${Y(b[b.length-1].v).toFixed(1)}" r="10" fill="${col}" opacity=".18"/><circle cx="${X(b.length-1).toFixed(1)}" cy="${Y(b[b.length-1].v).toFixed(1)}" r="5.5" fill="${col}" stroke="var(--bg)" stroke-width="2"/></g></svg>`;
     box.innerHTML=sv;
     const first0=b[0].v,fmtD=ds=>new Date(ds).toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit",year:"numeric"});
     const head=(i)=>{const v=b[i].v,dd=v-first0,pp=first0?dd/first0:0,c=dd>=0?"pos":"neg";
@@ -519,7 +523,7 @@ async function initFinance(sym,p,cur,inc,cf,SD){
     const W=370,H=190,top=24,bot=H-22,n=D.length,mx=Math.max(...D.map(d=>d.cash),1),Y=v=>top+(mx-v)/mx*(bot-top),bw=Math.min(44,(W-12)/n*.78);
     let sv=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cash"><line x1="0" x2="${W}" y1="${bot}" y2="${bot}" stroke="var(--line)"/>`;
     D.forEach((d,i)=>{const cx=6+(W-6)*(i+.5)/n,last=i===n-1,h=Math.max(1,bot-Y(d.cash));
-      sv+=`<rect x="${cx-bw/2}" y="${bot-h}" width="${bw}" height="${h}" rx="3" fill="${last?"var(--c-cash)":"#6cc4cc"}"><title>${d.y} Cash: ${big(d.cash)}</title></rect>`;
+      sv+=`<path d="${rt(cx-bw/2,bot-h,bw,h,false)}" fill="${last?"var(--c-cash)":"#6cc4cc"}"><title>${d.y} Cash: ${big(d.cash)}</title></path>`;
       if(i===0||last)sv+=`<text x="${cx}" y="${bot-h-5}" text-anchor="middle" font-size="11" font-weight="700" style="fill:${last?"var(--c-cash)":"var(--mut)"}">${short(d.cash)}</text>`;
       sv+=`<text x="${cx}" y="${H-5}" text-anchor="middle" font-size="11" ${last?'font-weight="700" style="fill:var(--ink)"':""}>${D.length>7?"’"+String(d.y).slice(-2):d.y}</text>`});
     const L=D[n-1];
