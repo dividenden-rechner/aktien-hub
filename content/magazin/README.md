@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (822)
+### Online (823)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 16.12.2026 13:41 | Jabil steigert Quartalsgewinn deutlich und hebt Jahresprognose an | [79738783_2026-12-16/8658_1341-jabil-quartalszahlen-q1-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8658_1341-jabil-quartalszahlen-q1-2027.md) |
 | 16.12.2026 12:37 | Flex: Tochtergesellschaft Axiom schließt Investition über 2,0 Milliarden US-Dollar ab | [79738783_2026-12-16/8762_1237-flex-axiom-investition-abspaltung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8762_1237-flex-axiom-investition-abspaltung.md) |
 | 16.12.2026 12:22 | Stanley Black & Decker beendet Handelssperre für Führungskräfte | [79738783_2026-12-16/8777_1222-stanley-black-decker-ende-handelssperre.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8777_1222-stanley-black-decker-ende-handelssperre.md) |
 | 16.12.2026 11:30 | TotalEnergies und Sembcorp gründen Joint Venture für LNG-Bunkering in Singapur | [manuell_2026-12-16/0002_1130-totalenergies-sembcorp-lng-bunkering-singapur.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0002_1130-totalenergies-sembcorp-lng-bunkering-singapur.md) |
