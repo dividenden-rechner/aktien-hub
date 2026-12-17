@@ -21,14 +21,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (855)
+### Online (854)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 17.12.2026 14:12 | FactSet meldet Hauptversammlungsergebnisse und Quartalszahlen | [79738782_2026-12-17/8587_1412-factset-hauptversammlung-quartalszahlen-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8587_1412-factset-hauptversammlung-quartalszahlen-2026.md) |
 | 17.12.2026 14:12 | Allstate verzeichnet Nettokatastrophengewinn für November | [79738782_2026-12-17/8587_1412-allstate-katastrophenschaden-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8587_1412-allstate-katastrophenschaden-november-2026.md) |
 | 17.12.2026 14:00 | Moderna-Aktie springt nach Krebsdaten – Merck ebenfalls im Plus | [manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md) |
-| 17.12.2026 13:57 | Accenture gibt Finanzergebnisse für das erste Quartal 2027 bekannt | [79738782_2026-12-17/8642_1357-accenture-ergebnisse-q1-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8642_1357-accenture-ergebnisse-q1-2027.md) |
 | 17.12.2026 13:20 | General Mills schlägt die Gewinnerwartung dank eines Steuereffekts, doch die Prognose rutscht ans untere Ende | [manuell_2026-12-17/0012_1320-general-mills-quartalszahlen-q2-2027-prognose-unteres-ende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0012_1320-general-mills-quartalszahlen-q2-2027-prognose-unteres-ende.md) |
 | 17.12.2026 12:54 | Accenture wächst weiter und erhöht die Dividende | [manuell_2026-12-17/0009_1254-accenture-q1-2027-umsatz-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0009_1254-accenture-q1-2027-umsatz-dividende.md) |
 | 17.12.2026 12:47 | Prudential Financial: Japan-Töchter erstatten Kunden Milliardensummen nach Fehlverhalten | [79738782_2026-12-17/8752_1247-prudential-financial-kundenentschaedigung-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8752_1247-prudential-financial-kundenentschaedigung-japan.md) |
