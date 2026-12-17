@@ -15,6 +15,7 @@ image_alt: "Ben Irby, ab Januar 2027 Marketingchef von General Mills"
 image_credit: "Foto: General Mills (Pressebild)"
 image_source: "https://www.generalmills.com"
 image_lizenz: Pressebild
+youtube: rUlKeAOT6T4
 ---
 <!-- PRÜFEN: Vorschau für die Wochenendnotizen, geht Sonntag 20.12. um 1:10 Uhr online. Am 17.12. legt General Mills die Zahlen zum zweiten Geschäftsquartal vor: organisches Umsatzwachstum, Werbeausgaben, Prognose und ggf. Dividendenbeschluss nachtragen, Kurs und Rendite aktualisieren. -->
 <!-- PRÜFEN: Foto von Divi geliefert (Business-Wire-Mitteilung vom 14.12.2026), liegt nur in 480 × 320 px vor und wurde auf 1200 × 675 hochgerechnet. Wirkt es zu weich, bitte die Originaldatei in voller Auflösung nachreichen. -->
