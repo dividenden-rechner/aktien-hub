@@ -24,6 +24,7 @@ story_portrait: medien/ceo/gis.png
 story_portrait_seite: links
 story_portrait_schnitt: unten
 story_text: "General Mills schlägt die Gewinnerwartung, doch ein einmaliger Steuervorteil macht den Unterschied. Operativ sinkt das Ergebnis um 14 Prozent, Rohstoffe und Fracht kosten Marge.\nFoodservice und das internationale Geschäft verdienen mehr, der große Einzelhandel in Nordamerika verliert 19 Prozent. Dort sinken die Mengen weiter.\nDie Jahresprognose gilt, soll aber am unteren Ende landen. Es war wohl der letzte Bericht von Jeff Harmening als Konzernchef, ab Januar führt Dana McNabb das Unternehmen."
+youtube: rUlKeAOT6T4
 ---
 <!-- PRÜFEN: Konsens Umsatz 4,71 Mrd. $ und Gewinn je Aktie 0,93 $ stammen aus dem Screenshot von Divi (Stand vor den Zahlen). -->
 <!-- PRÜFEN: Eigene Rechnungen: Steuereffekt je Aktie (ca. 0,16 bis 0,17 $), Rest-Gewinn für die zweite Jahreshälfte (1,19 bis 1,39 $), freier Cashflow Halbjahr (863 minus 209 Mio. $), Bruttoverschuldung (ca. 13,1 Mrd. $), Buchwert-Multiplikator (ca. 2,0). -->

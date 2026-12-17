@@ -67,6 +67,10 @@ def bewerte(t, k, reit=False):
         # Hohe Dividende (ab 4 % Rendite): niedrigere Schwellen beim Dividendenwachstum
         if key == "divwachstum" and (k.get("rendite") or 0) >= HOCH_RENDITE:
             schw = SCHW_DIV_HOCH
+        if key == "gewinn" and w is None and (k.get("eps") or 0) < 0:
+            # Gewinn zuletzt negativ: kein Wachstum berechenbar, also 0 Punkte
+            out[key] = {"wert": None, "punkte": 0, "feld": f, "text": "zuletzt Verlust"}
+            continue
         out[key] = {"wert": w, "punkte": punkte(w, schw, hoch, key), "feld": f}
     return out
 

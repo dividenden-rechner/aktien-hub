@@ -376,6 +376,54 @@
    },
    "kurs_eur": 18.974,
    "stand": "2026-12-16"
+  },
+  {
+   "ticker": "GIS",
+   "name": "General Mills",
+   "datum": "2026-12-17",
+   "seite": "aktien-hub/general-mills/",
+   "video": "https://www.youtube.com/watch?v=rUlKeAOT6T4",
+   "summe": 10,
+   "kriterien": {
+    "umsatz": {
+     "wert": 0.3,
+     "punkte": 1,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": null,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j",
+     "text": "zuletzt Verlust"
+    },
+    "rendite": {
+     "wert": 7.91,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 3.9,
+     "punkte": 2,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 85.0,
+     "punkte": 1,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 9.03,
+     "punkte": 0,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 9.33,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 28.8,
+   "stand": "2026-12-16"
   }
  ]
 }
