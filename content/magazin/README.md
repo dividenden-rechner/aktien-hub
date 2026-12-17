@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (848)
+### Online (849)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 11:42 | Analysten sehen 39,8 % Kurspotenzial: CK Hutchison treibt Börsengang von AS Watson für 2,0 Mrd. USD voran | [79738782_2026-12-17/8857_1142-ck-hutchison-as-watson-ipo-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8857_1142-ck-hutchison-as-watson-ipo-2026.md) |
 | 17.12.2026 10:10 | Niederlande besteuern Krypto-Papiergewinne ab 2029 – aber nur für ein Jahr | [manuell_2026-12-17/0008_1010-niederlande-krypto-besteuerung-box-3.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0008_1010-niederlande-krypto-besteuerung-box-3.md) |
 | 17.12.2026 10:00 | ANZ-Hauptversammlung: Satzungsänderung scheitert klar, Vergütungsbericht mit fast 20 Prozent Gegenstimmen | [manuell_2026-12-17/0003_1000-anz-hauptversammlung-satzungsaenderung-verguetungsbericht.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0003_1000-anz-hauptversammlung-satzungsaenderung-verguetungsbericht.md) |
 | 17.12.2026 07:50 | Suncorp legt März-Ausschüttung für Capital Notes 5 fest: 1,3353 Australische Dollar je Note | [manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md) |
