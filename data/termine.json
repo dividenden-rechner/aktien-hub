@@ -1,42 +1,6 @@
 {
  "termine": [
   {
-   "sym": "AES",
-   "name": "AES Corporation",
-   "art": "ergebnis",
-   "datum": "2026-12-02",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/874761/000114036126044548/ny20085743x1_ex99-1.htm"
-  },
-  {
-   "sym": "LRCX",
-   "name": "Lam Research",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-02",
-   "betrag": "0.33",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm"
-  },
-  {
-   "sym": "OXY",
-   "name": "Occidental Petroleum",
-   "art": "ergebnis",
-   "datum": "2026-12-02",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001273/ex99-1.htm"
-  },
-  {
-   "sym": "SMFG",
-   "name": "Sumitomo Mitsui Financial Group, Inc.",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-02",
-   "betrag": "100",
-   "waehrung": "JPY",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459171/d388220d6k.htm"
-  },
-  {
    "sym": "DEO",
    "name": "Diageo Plc",
    "art": "dividende_zahltag",
@@ -773,6 +737,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000393/pgr202611ex99earningsrelea.htm"
+  },
+  {
+   "sym": "STLD",
+   "name": "Steel Dynamics",
+   "art": "ergebnis",
+   "datum": "2027-01-27",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/tm2632135d1_ex99-1.htm"
   },
   {
    "sym": "NOK",
