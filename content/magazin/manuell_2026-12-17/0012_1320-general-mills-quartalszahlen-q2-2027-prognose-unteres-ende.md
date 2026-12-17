@@ -17,6 +17,13 @@ image_alt: "Der Hauptsitz von General Mills in der Abenddämmerung, im Vordergru
 image_credit: "Foto: General Mills (Pressematerial)"
 image_source: ""
 image_lizenz: Pressebild
+story_kopf: "Umsatz: 4,66 Mrd. $ (−4 %)\nOperatives Ergebnis: 726 Mio. $ (−14 %)"
+story_image: assets/magazin/general-mills-q2-folie-segmente.png
+story_chart: assets/magazin/general-mills-q2-monat.png
+story_portrait: medien/ceo/gis.png
+story_portrait_seite: links
+story_portrait_schnitt: unten
+story_text: "General Mills schlägt die Gewinnerwartung, doch ein einmaliger Steuervorteil macht den Unterschied. Operativ sinkt das Ergebnis um 14 Prozent, Rohstoffe und Fracht kosten Marge.\nFoodservice und das internationale Geschäft verdienen mehr, der große Einzelhandel in Nordamerika verliert 19 Prozent. Dort sinken die Mengen weiter.\nDie Jahresprognose gilt, soll aber am unteren Ende landen. Es war wohl der letzte Bericht von Jeff Harmening als Konzernchef, ab Januar führt Dana McNabb das Unternehmen."
 ---
 <!-- PRÜFEN: Konsens Umsatz 4,71 Mrd. $ und Gewinn je Aktie 0,93 $ stammen aus dem Screenshot von Divi (Stand vor den Zahlen). -->
 <!-- PRÜFEN: Eigene Rechnungen: Steuereffekt je Aktie (ca. 0,16 bis 0,17 $), Rest-Gewinn für die zweite Jahreshälfte (1,19 bis 1,39 $), freier Cashflow Halbjahr (863 minus 209 Mio. $), Bruttoverschuldung (ca. 13,1 Mrd. $), Buchwert-Multiplikator (ca. 2,0). -->
@@ -61,6 +68,10 @@ Die Folien zeigen allerdings einen Lichtblick bei den Verkäufen an die Kunden: 
 
 *Folie 9, General Mills, Präsentation zum zweiten Quartal des Geschäftsjahres 2027. Die Einzelhandelsumsätze in den USA fallen im ersten Halbjahr um 2,5 Prozent, nach 3,6 Prozent im Halbjahr davor.*
 
+![Folie mit dem operativen Ergebnis aller Sparten von General Mills im zweiten Quartal 2027](/assets/magazin/general-mills-q2-folie-segmente.png)
+
+*Folie 38, General Mills, Präsentation zum zweiten Quartal des Geschäftsjahres 2027. Das Sparten-Ergebnis insgesamt sinkt um 11 Prozent, währungsbereinigt um 12 Prozent.*
+
 Zusammen erwirtschafteten die Sparten ein operatives Ergebnis von 832,5 Mio. US-Dollar, 11 Prozent weniger als im Vorjahr. Dazu kommt ein deutlich höherer Posten für nicht zugeordnete Konzernkosten von 209 Mio. US-Dollar (Vorjahr 88 Mio. US-Dollar), vor allem wegen Bewertungseffekten bei Sicherungsgeschäften und einem Rechtsvergleich.
 
 ## Der Forecast: Prognose bestätigt, aber nach unten verschoben
@@ -94,6 +105,8 @@ Die Dividende beträgt 2,44 US-Dollar je Aktie im Jahr, rund 0,61 US-Dollar je Q
 ## Der CEO-Wechsel: Der letzte Bericht von Harmening
 
 Dieser Quartalsbericht war sehr wahrscheinlich der letzte, den Jeff Harmening als Konzernchef präsentiert hat. Zum 1. Januar 2027 übernimmt Dana McNabb den Chefposten, das hatte General Mills am 30. September angekündigt. McNabb arbeitet seit 27 Jahren im Konzern, sie war zuletzt Chief Operating Officer und leitete seit 2024 den Einzelhandel in Nordamerika und seit 2025 zusätzlich die Tiernahrung. Harmening, seit 2017 Konzernchef, wechselt auf den Posten des Executive Chairman. Der nächste Bericht im März 2027 ist damit der erste unter McNabb, und ausgerechnet ihre beiden bisherigen Sparten sind die schwächsten. Sie muss also genau dort liefern, wo sie bisher selbst verantwortlich war.
+
+Mit dem Wechsel stellt General Mills auch die Organisation um. Ab dem 1. Januar 2027 gibt es drei Geschäftsbereiche. Sie heißen „Cereal, Snacks & International“, „Meals & Baking Solutions“ und „Pet“. Marketing, Vertrieb, Preismanagement, E-Commerce und Konsumentenforschung laufen künftig in einer gemeinsamen Einheit zusammen. Das Unternehmen will damit schneller entscheiden und die Nachfrage gezielter erzeugen. Für die Berichterstattung bedeutet das, dass die vier heutigen Sparten ab dem nächsten Quartal anders zugeschnitten sein dürften und Vergleiche mit dem Vorjahr schwieriger werden.
 
 ## Der Vergleich mit Hormel, Tyson, Kraft Heinz und Campbell's
 
