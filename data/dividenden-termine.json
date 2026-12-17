@@ -1786,6 +1786,28 @@
 "ex_tag": "2026-11-02",
 "meldung": "2026-10-15",
 "quelle": "https://www.sec.gov/Archives/edgar/data/800457/000117184326006663/exh_991.htm"
+},
+{
+"betrag": 0.1925,
+"waehrung": "USD",
+"zahltag": "2027-02-16",
+"stichtag": "2027-02-02",
+"art": "regulaer",
+"beleg": "board of directors declared a regular quarterly cash dividend of $0.1925 per share of the Company’s Class A common stock",
+"ex_tag": "2027-02-02",
+"meldung": "2026-12-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/800457/000117184326008132/exh_991.htm"
+},
+{
+"betrag": 0.175,
+"waehrung": "USD",
+"zahltag": "2027-02-16",
+"stichtag": "2027-02-02",
+"art": "regulaer",
+"beleg": "and $0.175 per share of the Company’s Class B common stock.",
+"ex_tag": "2027-02-02",
+"meldung": "2026-12-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/800457/000117184326008132/exh_991.htm"
 }
 ],
 "CWT": [
@@ -2087,11 +2109,11 @@
 "stand": "2026-12-17",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-17 15:28",
-"kandidaten": 11,
-"abgerufen": 11,
+"zeit": "2026-12-17 20:54",
+"kandidaten": 1,
+"abgerufen": 1,
 "mit_dividende": 1,
-"ki_aufrufe": 0,
+"ki_aufrufe": 1,
 "fehler": []
 }
 }
