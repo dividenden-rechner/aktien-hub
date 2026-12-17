@@ -9,8 +9,12 @@ logo_symbol: EQNR.OL
 logo_name: "Equinor"
 draft: true
 logo_file: assets/logos/eqnr-ol.png
+image: assets/magazin/equinor-europas-gasanker-aufmacher.jpg
+image_alt: "Zwei Equinor-Mitarbeiter in Schutzkleidung blicken von einer Anlage an der norwegischen Küste über den Fjord"
+image_credit: "Foto: Dividenden-Rechner.de"
+image_lizenz: eigen
 ---
-<!-- AUFMACHER: Noch kein Bild eingesetzt. Vor Veröffentlichung ein geeignetes, rechtegeklärtes Foto der Equinor-Zentrale oder einer Anlage ergänzen. Ohne Bild bleibt der Beitrag unveröffentlicht. -->
+
 <!-- DATENSTAND: Unternehmensdaten Geschäftsjahr 2025 aus dem Aktien-Hub; Equinor Q3 2026; Marktangaben 15./16. Dezember 2026. -->
 
 !!! kurz "Kurz gesagt"
