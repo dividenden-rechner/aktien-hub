@@ -15,7 +15,11 @@ image_alt: "Hongkonger Skyline mit dem Riesenrad und dem hellen Jardine House im
 image_source: "https://unsplash.com/de/@sebastiengoldberg"
 image_artist_url: "https://unsplash.com/de/@sebastiengoldberg"
 story_quartal: {"gewinn":{"label":"Gewinn je Aktie","wert":"5,50–5,65 $","pct":"+3–6 %"},"umsatz":{"label":"Dividende","wert":"mind. 2,50 $","pct":"+6 %"}}
-story_text: "Jardine Matheson hat am 17. November die Zwischenmitteilung zum dritten Quartal 2026 veröffentlicht. Die Gewinnprognose für 2026 liegt bei 5,50 bis 5,65 $ je Aktie und ist damit gegenüber dem bereinigten Vorjahreswert um 3 bis 6 % höher.\n\nDie Mindestdividende für 2026 soll bei 2,50 $ liegen, rund 6 % mehr als im Vorjahr. Gleichzeitig kündigt der Finanzchef Graham Baker seinen Rückzug zum zweiten Quartal 2027 an. Sein externer Nachfolger kommt im ersten Halbjahr 2027.\n\nDer Konzern gibt sich selbstbewusst: Der Rückkauf über 500 Mio. $ ist zu 36 % erledigt, Gammon gehört inzwischen komplett zur Engineering-Sparte, und die Ziele bis 2030 bleiben stehen. Offen ist vor allem, wie schnell die neuen Geschäfte den Gewinn tragen."
+story_text: "Jardine Matheson hat am 17. November die Zwischenmitteilung zum dritten Quartal 2026 veröffentlicht. Die Gewinnprognose für 2026 liegt bei 5,50 bis 5,65 $ je Aktie und ist damit gegenüber dem bereinigten Vorjahreswert um 3 bis 6 % höher.
+
+Die Mindestdividende für 2026 soll bei 2,50 $ liegen, rund 6 % mehr als im Vorjahr. Gleichzeitig kündigt der Finanzchef Graham Baker seinen Rückzug zum zweiten Quartal 2027 an. Sein externer Nachfolger kommt im ersten Halbjahr 2027.
+
+Der Konzern gibt sich selbstbewusst: Der Rückkauf über 500 Mio. $ ist zu 36 % erledigt, Gammon gehört inzwischen komplett zur Engineering-Sparte, und die Ziele bis 2030 bleiben stehen. Offen ist vor allem, wie schnell die neuen Geschäfte den Gewinn tragen."
 image_credit: "Foto: Sebastien Goldberg auf Unsplash"
 image_lizenz: Unsplash
 ---

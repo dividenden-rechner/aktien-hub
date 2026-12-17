@@ -12,7 +12,9 @@ logo_symbol: SRE
 logo_name: "Sempra"
 logo_file: assets/logos/sre.png
 ---
-Diana L. Day hat am 10. Dezember 2026 ihren bevorstehenden Ruhestand als Chefjuristin und Unternehmenssekretärin von Sempra mitgeteilt. Der Verwaltungsrat des Unternehmens hat am 15. Dezember 2026 Robert J. Borthwick zu ihrem Nachfolger in beiden Positionen ernannt.\n\nDer Rücktritt von Diana L. Day und die Ernennung von Robert J. Borthwick werden zum 1. März 2027 wirksam.
+Diana L. Day hat am 10. Dezember 2026 ihren bevorstehenden Ruhestand als Chefjuristin und Unternehmenssekretärin von Sempra mitgeteilt. Der Verwaltungsrat des Unternehmens hat am 15. Dezember 2026 Robert J. Borthwick zu ihrem Nachfolger in beiden Positionen ernannt.
+
+Der Rücktritt von Diana L. Day und die Ernennung von Robert J. Borthwick werden zum 1. März 2027 wirksam.
 
 ## Führungswechsel in der Rechtsabteilung von Sempra
 
