@@ -1,6 +1,211 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 17 Dec 2026 12:09:20 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 17 Dec 2026 12:13:05 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>General Mills schlägt die Gewinnerwartung dank eines Steuereffekts, doch die Prognose rutscht ans untere Ende</title><link>https://dividenden-rechner.github.io/aktien-hub/news/general-mills-quartalszahlen-q2-2027-prognose-unteres-ende/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/general-mills-quartalszahlen-q2-2027-prognose-unteres-ende/</guid><pubDate>Thu, 17 Dec 2026 13:20:00 +0100</pubDate><category>Quartalszahlen</category><dc:creator>Kilian Treß</dc:creator><description>General Mills hat das zweite Quartal des Geschäftsjahres 2027 vorgelegt. Der bereinigte Gewinn je Aktie übertrifft die Erwartung, der Umsatz liegt leicht darunter. Die Analyse ordnet Sparten, Erwartungen bis 2029, Dividende und den Vergleich mit Hormel, Tyson, Kraft Heinz und Campbell&#x27;s ein.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/general-mills-hauptsitz-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<ul>
+<li>Der bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> liegt mit 1,06 US-Dollar klar über der Erwartung von 0,93 US-Dollar. Ein einmaliger Steuervorteil von 91 Mio. US-Dollar macht den Unterschied, ohne ihn läge der Gewinn bei rund 0,90 US-Dollar.</li>
+<li>Der Umsatz sank um 4 Prozent auf 4,7 Mrd. US-Dollar und verfehlte die Erwartung knapp. Das bereinigte operative Ergebnis fiel um 14 Prozent.</li>
+<li>Foodservice und das internationale Geschäft wachsen beim Ergebnis, der große Einzelhandel in Nordamerika verliert 19 Prozent und die Tiernahrung sieben Prozent.</li>
+<li>Die Jahresprognose gilt weiter, doch Gewinn und Ergebnis dürften am unteren Ende der Spanne landen. Die Dividende von 2,44 US-Dollar je Aktie entspricht rund 80 Prozent des erwarteten Gewinns.</li>
+</ul>
+</div>
+<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/general-mills/">General Mills</a> hat im zweiten Quartal des Geschäftsjahres 2027 den Gewinn je Aktie über die Erwartung gebracht und gleichzeitig die eigene Prognose gesenkt, ohne sie formal zu ändern. Der bereinigte Gewinn je Aktie lag bei 1,06 US-Dollar, die Erwartung hatte 0,93 US-Dollar betragen. Der Beat entsteht aber durch eine Steuerquote von nur 6,3 Prozent nach 23,3 Prozent im Vorjahr. Operativ ging es bergab, und der Konzern rechnet nun damit, dass Ergebnis und Gewinn am unteren Ende der Jahresspanne herauskommen, weil die Kosten für Rohstoffe höher ausfallen als gedacht.</p>
+<p>Der Umsatz sank um 4 Prozent auf 4,7 Mrd. US-Dollar, die Markterwartung lag bei 4,7 Mrd. US-Dollar. Zwei Prozentpunkte gehen auf den Verkauf des Brasilien-Geschäfts zurück. Organisch fiel der Umsatz um 2 Prozent. Dazu kommen schwächere Abverkäufe im Handel und die zeitliche Lage von Thanksgiving, die Händlerbestände verschoben hat.</p>
+<h2 id="das-quartal-im-uberblick">Das Quartal im Überblick</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kennzahl</th>
+<th>Q2 FY2027</th>
+<th>Veränderung zum Vorjahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Umsatz</td>
+<td>4,7 Mrd. $</td>
+<td>−4 % (organisch −2 %)</td>
+</tr>
+<tr>
+<td>Bereinigtes operatives Ergebnis</td>
+<td>726 Mio. $</td>
+<td>−14 %</td>
+</tr>
+<tr>
+<td>Bereinigte operative Marge</td>
+<td>15,6 %</td>
+<td>−180 Basispunkte</td>
+</tr>
+<tr>
+<td>Bereinigter Gewinn je Aktie</td>
+<td>1,06&nbsp;$</td>
+<td>−4 % (währungsbereinigt)</td>
+</tr>
+<tr>
+<td>Ausgewiesener Gewinn je Aktie</td>
+<td>1,57&nbsp;$</td>
+<td>+101 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Der ausgewiesene Gewinn je Aktie hat sich mehr als verdoppelt. Das liegt an einem Steuervorteil von 391 Mio. US-Dollar und einem Nettogewinn von 120 Mio. US-Dollar aus dem vorzeitigen Rückkauf von Anleihen. Als Maßstab für das laufende Geschäft taugt dieser Wert nicht. Die Bruttomarge fiel um 340 Basispunkte auf 31,4 Prozent, bereinigt um 150 Basispunkte auf 33,3 Prozent. Höhere Rohstoff- und Inputkosten fressen die Einsparungen auf, obwohl General Mills für das laufende Jahr Einsparungen von mindestens 750 Mio. US-Dollar plant.</p>
+<p>Für das erste Halbjahr ergibt sich ein Umsatz von 9,1 Mrd. US-Dollar (−4 Prozent), ein bereinigtes operatives Ergebnis von 1,4 Mrd. US-Dollar (währungsbereinigt −13 Prozent) und ein bereinigter Gewinn je Aktie von 1,81 US-Dollar (−8 Prozent).</p>
+<h2 id="wo-es-lauft-und-wo-nicht">Wo es läuft und wo nicht</h2>
+<p><img alt="Veränderung des operativen Ergebnisses der vier Sparten von General Mills im zweiten Quartal 2027" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/general-mills-q2-sparten.png" /></p>
+<p><em>Operatives Ergebnis der Sparten im Vergleich zum Vorjahresquartal. Eigene Darstellung.</em></p>
+<p><strong>Gut:</strong> Foodservice setzte 599 Mio. US-Dollar um (+3 Prozent), getragen von tiefgekühlten Biscuits und höheren Preisen über Indexverträge. Das operative Ergebnis stieg um 11 Prozent auf 116 Mio. US-Dollar, die Marge auf 19,4 Prozent. Das internationale Geschäft verlor beim Umsatz wegen Brasilien 12 Prozent, organisch wuchs es um 1 Prozent. Das Ergebnis sprang um 68 Prozent auf 47,8 Mio. US-Dollar. Im ersten Halbjahr liegt die Sparte beim Ergebnis 31 Prozent vorn, Foodservice 11 Prozent.</p>
+<p><strong>Schlecht:</strong> Der Einzelhandel in Nordamerika ist die zentrale Schwäche. Der Umsatz fiel um 4 Prozent auf 2,8 Mrd. US-Dollar, die Mengen sanken um 4 Prozentpunkte, Preis und Mix blieben flach. Das operative Ergebnis brach um 19 Prozent auf 554 Mio. US-Dollar ein, die Marge liegt bei 20,1 Prozent und damit 360 Basispunkte niedriger als vor einem Jahr. Diese Sparte macht rund zwei Drittel des Sparten-Ergebnisses aus und bestimmt deshalb das Gesamtbild. Die Tiernahrung (Pet) setzte 648 Mio. US-Dollar um (−2 Prozent), das Ergebnis sank um 7 Prozent auf 114 Mio. US-Dollar. Katzenfutter blieb flach, bei Hundefutter und Snacks für Hunde ging es um niedrige einstellige Prozentwerte zurück.</p>
+<p>Die Folien zeigen allerdings einen Lichtblick bei den Verkäufen an die Kunden: Die Abverkäufe von General Mills im US-Einzelhandel sanken im ersten Halbjahr nur noch um 2,5 Prozent. In den Halbjahren davor waren es 4,3, 4,1 und 3,6 Prozent. Verbessert haben sich nach Konzernangaben Müsli, Kühlteig, Snackriegel, Suppen und mexikanische Produkte, außerdem der Verkauf über Onlinehandel und Großmärkte. Der Umsatz der Sparte liegt trotzdem tiefer, weil Händler ihre Lager abbauen. Im Quartal blieb der organische Umsatz zudem rund einen Prozentpunkt hinter den weltweiten Abverkäufen im Handel zurück.</p>
+<p><img alt="Folie zu den Abverkäufen von General Mills im US-Einzelhandel, Halbjahre 2025 bis 2027" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/general-mills-q2-folie-einzelhandel.png" /></p>
+<p><em>Folie 9, General Mills, Präsentation zum zweiten Quartal des Geschäftsjahres 2027. Die Einzelhandelsumsätze in den USA fallen im ersten Halbjahr um 2,5 Prozent, nach 3,6 Prozent im Halbjahr davor.</em></p>
+<p>Zusammen erwirtschafteten die Sparten ein operatives Ergebnis von 832,5 Mio. US-Dollar, 11 Prozent weniger als im Vorjahr. Dazu kommt ein deutlich höherer Posten für nicht zugeordnete Konzernkosten von 209 Mio. US-Dollar (Vorjahr 88 Mio. US-Dollar), vor allem wegen Bewertungseffekten bei Sicherungsgeschäften und einem Rechtsvergleich.</p>
+<h2 id="der-forecast-prognose-bestatigt-aber-nach-unten-verschoben">Der Forecast: Prognose bestätigt, aber nach unten verschoben</h2>
+<p>General Mills bestätigt die Ziele für das Geschäftsjahr 2027: organischer Umsatz zwischen −1,5 und +0,5 Prozent, bereinigtes operatives Ergebnis währungsbereinigt zwischen −13 und −8 Prozent, bereinigter Gewinn je Aktie zwischen 3,00 und 3,20 US-Dollar, freier Cashflow von rund 95 Prozent des bereinigten Gewinns nach Steuern. Neu ist der Zusatz, dass Ergebnis und Gewinn voraussichtlich am unteren Ende der Spanne landen.</p>
+<p>Rechnerisch bleibt für die zweite Jahreshälfte ein bereinigter Gewinn je Aktie von 1,19 bis 1,39 US-Dollar, wenn man die 1,81 US-Dollar des ersten Halbjahres abzieht. Am unteren Ende wären das rund 0,60 US-Dollar je Quartal und damit klar weniger als die 1,06 US-Dollar dieses Quartals, in dem der Steuereffekt geholfen hat. Konzernchef Jeff Harmening sagte am 17. Dezember, der Umsatz liege bis zur Jahresmitte im Rahmen der Erwartungen, der Gewinn leide unter höheren Rohstoffkosten, obwohl die Einsparungen führend in der Branche seien. Er erwarte eine weitere Verbesserung beim Umsatz in der zweiten Jahreshälfte, die Inputkosten blieben aber in den nächsten zwei Quartalen hoch.</p>
+<h2 id="erwartungen-fur-2027-2028-und-2029">Erwartungen für 2027, 2028 und 2029</h2>
+<p>Vor den Zahlen gingen die Analysten für die kommenden Jahre von folgendem Verlauf aus (Stand 16. Dezember 2026):</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>2027</th>
+<th>2028</th>
+<th>2029</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Umsatz</td>
+<td>17,6 Mrd. $ (−4,2 %)</td>
+<td>17,7 Mrd. $ (+0,1 %)</td>
+<td>17,8 Mrd. $ (+1,0 %)</td>
+</tr>
+<tr>
+<td>Operatives Ergebnis (EBIT)</td>
+<td>2,5 Mrd. $ (−10,8 %)</td>
+<td>2,5 Mrd. $ (+1,3 %)</td>
+<td>2,6 Mrd. $ (+2,2 %)</td>
+</tr>
+<tr>
+<td>Gewinn je Aktie</td>
+<td>3,1&nbsp;$ (−13,7 %)</td>
+<td>3,1&nbsp;$ (+1,7 %)</td>
+<td>3,3&nbsp;$ (+4,3 %)</td>
+</tr>
+<tr>
+<td>Freier Cashflow</td>
+<td>1,7 Mrd. $ (+2,5 %)</td>
+<td>1,8 Mrd. $ (+5,9 %)</td>
+<td>1,9 Mrd. $ (+5,0 %)</td>
+</tr>
+<tr>
+<td>KGV</td>
+<td>10,2</td>
+<td>10,0</td>
+<td>9,7</td>
+</tr>
+</tbody>
+</table></div>
+<p>Das Bild ist eindeutig: Der Markt erwartet für 2027 den Tiefpunkt und danach eine Seitwärtsbewegung mit leichter Erholung. Das Wachstum von 2028 bis 2029 ist klein, es ruht auf dem Kostensparprogramm von 3 Mrd. US-Dollar bis 2030 und auf einem stabilen Umsatz. Dass der Konzern jetzt das untere Ende seiner Spanne anpeilt, spricht dafür, dass die Schätzung für 2027 von 3,1 US-Dollar eher in Richtung 3,0 US-Dollar sinkt. Das wäre für 2027 ein Abschlag von drei Prozent und würde auch die Folgejahre nach unten ziehen, solange die Rohstoffkosten hoch bleiben.</p>
+<h2 id="cashflow-schulden-und-dividende">Cashflow, Schulden und Dividende</h2>
+<p>Im ersten Halbjahr floss aus dem operativen Geschäft ein Cashflow von 863 Mio. US-Dollar (Vorjahr 1,2 Mrd. US-Dollar), vor allem wegen höherer Lagerbestände und Steuerzahlungen. Nach Investitionen von 209 Mio. US-Dollar bleiben rechnerisch rund 654 Mio. US-Dollar freier Cashflow. Die Dividenden von 660 Mio. US-Dollar waren damit nicht ganz gedeckt, <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkäufe</a> gab es keine (Vorjahr 500 Mio. US-Dollar).</p>
+<p>Die Bruttoverschuldung liegt Ende November bei rund 13,1 Mrd. US-Dollar, abzüglich 557 Mio. US-Dollar Kasse bleiben etwa 12,5 Mrd. US-Dollar. General Mills hat für 750 Mio. US-Dollar Anleihen im Nennwert von 929 Mio. US-Dollar zurückgekauft und dabei den Gewinn von 120 Mio. US-Dollar verbucht. Das senkt die Schulden, die Zinskosten ohne diesen Gewinn steigen aber auf rund 147 Mio. US-Dollar nach 126 Mio. US-Dollar. Der Verkauf des Brasilien-Geschäfts an 3corações ist abgeschlossen, die Läden der Marke Häagen-Dazs auf dem chinesischen Festland sollen ebenfalls verkauft werden.</p>
+<p>Die Dividende beträgt 2,44 US-Dollar je Aktie im Jahr, rund 0,61 US-Dollar je Quartal. Gemessen am Gewinn von etwa 3,0 bis 3,2 US-Dollar sind das rund 80 Prozent. Der freie Cashflow soll bei rund 95 Prozent des bereinigten Gewinns nach Steuern liegen, die Dividende von gut 1,3 Mrd. US-Dollar verschlingt davon grob vier Fünftel. Das trägt, lässt aber wenig Spielraum für Rückkäufe oder schnelle Schuldentilgung.</p>
+<h2 id="der-ceo-wechsel-der-letzte-bericht-von-harmening">Der CEO-Wechsel: Der letzte Bericht von Harmening</h2>
+<p>Dieser Quartalsbericht war sehr wahrscheinlich der letzte, den Jeff Harmening als Konzernchef präsentiert hat. Zum 1. Januar 2027 übernimmt Dana McNabb den Chefposten, das hatte General Mills am 30. September angekündigt. McNabb arbeitet seit 27 Jahren im Konzern, sie war zuletzt Chief Operating Officer und leitete seit 2024 den Einzelhandel in Nordamerika und seit 2025 zusätzlich die Tiernahrung. Harmening, seit 2017 Konzernchef, wechselt auf den Posten des Executive Chairman. Der nächste Bericht im März 2027 ist damit der erste unter McNabb, und ausgerechnet ihre beiden bisherigen Sparten sind die schwächsten. Sie muss also genau dort liefern, wo sie bisher selbst verantwortlich war.</p>
+<h2 id="der-vergleich-mit-hormel-tyson-kraft-heinz-und-campbells">Der Vergleich mit Hormel, Tyson, Kraft Heinz und Campbell's</h2>
+<p>Beim <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> (KGV) stößt der Vergleich an Grenzen. Bei General Mills fehlt es, weil der Gewinn im Geschäftsjahr 2026 nach der Bewertungsabschreibung auf das Brasilien-Geschäft von 1,0 Mrd. US-Dollar negativ war. Bei <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/kraft-heinz/">Kraft Heinz</a> fehlt es wegen hoher Abschreibungen, die operative Marge liegt bei −18,7 Prozent. In beiden Fällen hilft das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Buchwert-Verhältnis</a> (KBV) weiter. Es setzt den Börsenwert ins Verhältnis zum bilanziellen Eigenkapital und bleibt auch bei Verlustjahren berechenbar, solange das Eigenkapital positiv ist. So lassen sich alle fünf Konzerne mit einer Kennzahl vergleichen. Eine Einschränkung gilt: Bei Konzernen mit vielen Zukäufen steckt im Eigenkapital viel Firmenwert, ein niedriges KBV ist dann weniger beruhigend, als es aussieht.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>Kurs</th>
+<th>Dividendenrendite</th>
+<th>KGV</th>
+<th>KBV</th>
+<th>Dividende vom freien Cashflow</th>
+<th>Operative Marge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gis.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/general-mills/">General Mills</a></td>
+<td>28,48 €</td>
+<td>7,98 %</td>
+<td>−</td>
+<td>2,23</td>
+<td>85 %</td>
+<td>4,8 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/hrl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/hormel-foods/">Hormel Foods</a></td>
+<td>17,61 €</td>
+<td>6,20 %</td>
+<td>20,5</td>
+<td>1,32</td>
+<td>79 %</td>
+<td>6,2 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/tsn.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/tyson-foods/">Tyson Foods</a></td>
+<td>58,76 €</td>
+<td>3,15 %</td>
+<td>49,3</td>
+<td>1,27</td>
+<td>42 %</td>
+<td>1,9 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/khc.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kraft-heinz/">Kraft Heinz</a></td>
+<td>22,08 €</td>
+<td>6,75 %</td>
+<td>−</td>
+<td>0,68</td>
+<td>54 %</td>
+<td>−18,7 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cpb.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/campbells/">Campbell's</a></td>
+<td>19,80 €</td>
+<td>4,70 %</td>
+<td>22,1</td>
+<td>1,66</td>
+<td>47 %</td>
+<td>8,7 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kurse vom 15. Dezember 2026, Kennzahlen aus dem jeweils letzten Geschäftsjahr im Aktien-Hub. Ein Strich bedeutet, dass die Kennzahl wegen eines negativen Gewinns nicht berechnet wird.</em></p>
+<p>Was die Tabelle zeigt: General Mills bietet die höchste <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> der Gruppe, zahlt dafür aber auch mit 85 Prozent des freien Cashflows den größten Anteil aus. Hormel liegt mit 79 Prozent nah dran, Tyson, Kraft Heinz und <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/campbells/">Campbell's</a> haben deutlich mehr Luft. Beim KBV von 2,23 ist General Mills der teuerste Wert im Feld, auf der Bilanz von Ende November ergibt sich nach eigener Rechnung etwa 2,0. Kraft Heinz hat mit 0,68 den niedrigsten Wert, was die Abschreibungen des Konzerns widerspiegelt. Bei den Nachbarn kommt der operative Druck ebenfalls an: Campbell's meldete am 9. Dezember einen um 41,6 Prozent gesunkenen bereinigten Gewinn je Aktie, Hormel deckt die Dividende erst seit dem Geschäftsjahr 2026 wieder aus dem Cashflow. Tyson ist mit dem Fleischgeschäft ein eigener Fall.</p>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Das Quartal zeigt zwei Gesichter. Die Schlagzeile mit dem Gewinn-Beat hält der Prüfung nicht stand, denn der Vorteil kommt aus der Steuer. Operativ verliert General Mills in seinem größten Geschäft Mengen und Marge, und die Prognose geht ans untere Ende. Wir rechnen für das Geschäftsjahr 2027 mit einem bereinigten Gewinn je Aktie von rund 3,00 bis 3,05 US-Dollar und erwarten, dass die Analysten ihre Schätzungen entsprechend senken.</p>
+<p>Für Dividendenanleger zählt die Frage, ob die 2,44 US-Dollar halten. Bei einem Ausschüttungsanteil von rund 80 Prozent und einem freien Cashflow, der die Dividende im ersten Halbjahr knapp nicht deckte, ist der Spielraum klein, aber eine Kürzung steht nicht im Raum. Der Konzern hat die Prognose bestätigt, das Sparprogramm läuft und die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/verschuldung/" title="Verschuldung bewerten: Net Debt/EBITDA, Zinsdeckung und Eigenkapitalquote">Verschuldung</a> sinkt durch den Anleihenrückkauf. Die Aktie hat seit Mitte November 11 Prozent verloren, vorbörslich legte sie am 17. Dezember um 3,6 Prozent auf 31,39 US-Dollar zu, nach 30,29 US-Dollar am Vortag. Der Markt scheint also vieles schon eingepreist zu haben. Entscheidend wird sein, ob der Einzelhandel in Nordamerika unter der neuen Chefin ab dem Frühjahr wieder Mengen gewinnt.</p>
+<p><img alt="Kursverlauf der Aktie von General Mills in Euro, 16. November bis 15. Dezember 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/general-mills-q2-monat.png" /></p>
+<p><em>Schlusskurse in Euro, Kursdaten (aggregiert).</em></p>
+<h2 id="mehr-zu-general-mills">Mehr zu General Mills</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/kraft-heinz-investor-day-2026-ziele-2029-dividende/">Kraft Heinz verspricht Wachstum ab 2027 und zahlt dafür mit sinkenden Gewinnen</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/tyson-foods-q4-2026/">Tyson Foods: Rindfleisch drückt den Gewinn, der freie Cashflow steigt um 41 %</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/campbells-quartalszahlen-umsatz-gewinn-erwartung/">Campbell's übertrifft Erwartungen beim Umsatz, bereinigter Gewinn je Aktie sinkt um 41,6 Prozent</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hormel-cashflow-dividende-brakebush/">Hormel Foods: Der Cashflow deckt die Dividende wieder, doch Brakebush und höhere Zinsen kosten Spielraum</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/conagra-umbau-drei-bereiche-dividende-halbiert/">Conagra baut den Konzern um: Nach der halbierten Dividende folgt die neue Struktur</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>General Mills, Mitteilung zum zweiten Quartal des Geschäftsjahres 2027 (17. Dezember 2026) und Präsentation zum zweiten Quartal (17. Dezember 2026)</li>
+<li>Aktien-Hub: Kennzahlen und Kurse von General Mills, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/hormel-foods/">Hormel Foods</a>, Tyson Foods, Kraft Heinz und Campbell's</li>
+<li>Analystenschätzungen (Konsens), Stand 16. Dezember 2026</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Merck und Moderna sehen Fortschritt bei mRNA-Therapie gegen Blasenkrebs</title><link>https://dividenden-rechner.github.io/aktien-hub/news/merck-moderna-mrna-krebstherapie-blasenkrebs/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/merck-moderna-mrna-krebstherapie-blasenkrebs/</guid><pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate><category>Forschung</category><dc:creator>Kilian Treß</dc:creator><description>Eine Phase-2-Zwischenanalyse der INTerpath-005-Studie erreicht die vorgegebene Schwelle für krankheitsfreies Überleben. Merck und Moderna setzen die Prüfung ihrer personalisierten mRNA-Therapie fort.</description><enclosure url="https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDIyNzR8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Merck &amp; Co. und Moderna kommen bei der Entwicklung ihrer personalisierten mRNA-Krebstherapie einen Schritt weiter. In einer Zwischenanalyse der Phase-2-Studie INTerpath-005 hat die Kombination aus intismeran autogene und Mercks Krebsmedikament KEYTRUDA die vorab festgelegte Schwelle für das krankheitsfreie Überleben erreicht. Die Unternehmen wollen die Studie fortsetzen und die Wirksamkeit erst in der abschließenden Analyse statistisch auswerten.</p>
+<p>Untersucht wird die Behandlung bei Patienten mit muskelinvasivem Blasenkrebs, deren Tumor operativ entfernt wurde und bei denen ein hohes Rückfallrisiko besteht. In der randomisierten Studie erhielten 210 Patienten entweder intismeran zusammen mit KEYTRUDA oder ein Placebo plus KEYTRUDA. Der primäre Endpunkt ist das krankheitsfreie Überleben: Erfasst wird, wie lange die Patienten ohne Rückfall bleiben beziehungsweise bis zu einem Tod aus beliebiger Ursache.</p>
+<p>Die nun gemeldete Zwischenanalyse war ausdrücklich als Entscheidungshilfe für die Fortführung des Entwicklungsprogramms vorgesehen. Sie war nicht auf einen formalen statistischen Wirksamkeitsnachweis ausgelegt. Konkrete Effektgrößen oder eine prozentuale Verringerung des Rückfallrisikos veröffentlichten Merck und Moderna bislang nicht. Auch deshalb ist das Ergebnis noch kein Beleg dafür, dass die Kombination das Rückfallrisiko tatsächlich in einem bestimmten Umfang senkt. Das Sicherheitsprofil entsprach den bisherigen Beobachtungen; neue Sicherheitssignale wurden nicht festgestellt.</p>
+<h2 id="personalisierter-ansatz-statt-standardimpfung">Personalisierter Ansatz statt Standardimpfung</h2>
+<p>Intismeran ist keine klassische Krebsimpfung für eine breite Patientengruppe. Aus einer Probe des Tumors und dem Vergleich mit gesundem Erbgut werden individuelle Mutationen bestimmt. Daraus entsteht ein mRNA-Wirkstoff, der dem Immunsystem ausgewählte Neoantigene des jeweiligen Tumors präsentiert. Die Therapie soll T-Zellen darauf trainieren, Krebszellen mit diesen Merkmalen zu erkennen. KEYTRUDA blockiert seinerseits den PD-1-Signalweg und kann dadurch die Immunantwort gegen Tumorzellen verstärken.</p>
+<p>Für Merck und Moderna ist der Befund vor allem deshalb relevant, weil die Kombination bislang besonders mit Blick auf Melanom-Daten im Mittelpunkt stand. Die Unternehmen prüfen intismeran inzwischen in neun Phase-2- und Phase-3-Studien unter anderem bei Melanom, nicht-kleinzelligem Lungenkrebs, Blasen- und Nierenkrebs. Ob sich der Ansatz auf weitere Tumorarten übertragen lässt, muss sich in den jeweiligen Studien erst zeigen.</p>
+<h2 id="was-die-nachricht-fur-merck-und-moderna-bedeutet">Was die Nachricht für Merck und Moderna bedeutet</h2>
+<p>Für Merck ist KEYTRUDA bereits ein etabliertes Onkologieprodukt und ein zentraler Umsatzträger. Eine erfolgreiche Ergänzung durch eine individualisierte mRNA-Therapie könnte die Einsatzmöglichkeiten der Immunonkologie erweitern. Moderna wiederum versucht, seine mRNA-Plattform über Impfstoffe hinaus als Grundlage für neue Therapien zu etablieren. Die Kooperation verbindet damit Mercks Erfahrung in der Krebsmedizin mit Modernas mRNA-Technologie.</p>
+<p>Der nächste wichtige Prüfstein bleibt die abschließende Auswertung von INTerpath-005. Erst sie soll die Wirksamkeit anhand des Studienplans formal bewerten. Bis dahin bleibt die heutige Mitteilung ein positives Zwischensignal – keine Zulassung und noch kein klinischer Wirksamkeitsnachweis für Blasenkrebspatienten.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Accenture wächst weiter und erhöht die Dividende</title><link>https://dividenden-rechner.github.io/aktien-hub/news/accenture-q1-2027-umsatz-dividende/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/accenture-q1-2027-umsatz-dividende/</guid><pubDate>Thu, 17 Dec 2026 12:54:00 +0100</pubDate><category>Quartalszahlen</category><dc:creator>Kilian Treß</dc:creator><description>Accenture legt im ersten Quartal des Geschäftsjahres 2027 zu: Umsatz 19,4 Milliarden Dollar, Ergebnis je Aktie 4,06 Dollar, neue Aufträge 21,5 Milliarden Dollar. Die Quartalsdividende steigt um 5 Prozent auf 1,71 Dollar.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/accenture-gebaude-prag.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Accenture startet mit breitem Wachstum ins Geschäftsjahr 2027. Der Umsatz legte im ersten Quartal um 5 Prozent in lokaler Währung zu, die operative Marge stieg auf 17,2 Prozent. Die Quartalsdividende steigt um 5 Prozent auf 1,71 Dollar je Aktie.</p>
 <p>Der Umsatz erreichte 19,4 Milliarden Dollar, ein Plus von 4 Prozent in Dollar und 5 Prozent in lokaler Währung. Der Nettogewinn stieg um 11 Prozent auf 2,5 Milliarden Dollar, das Ergebnis je Aktie legte um 15 Prozent auf 4,06 Dollar zu. Bereinigt um die Optimierungskosten des Vorjahresquartals beträgt das Plus beim Ergebnis je Aktie 3 Prozent, bei der Marge 20 Basispunkte.</p>
 <p>Die neuen Aufträge erreichten 21,5 Milliarden Dollar, 4 Prozent mehr in lokaler Währung als vor einem Jahr. Das Book-to-Bill-Verhältnis liegt bei 1,1, die Aufträge wachsen also schneller als der Umsatz. 32 Kundenaufträge lagen bei mindestens 100 Millionen Dollar, darunter die neue KI-Engineering-Partnerschaft mit der Volkswagen Group, bei der Accenture 70 Prozent der IAV GmbH übernimmt.</p>
@@ -1122,69 +1327,4 @@
 <p>Die Aktie verzeichnete im vergangenen Monat Kursdaten (aggregiert) zufolge einen leichten Anstieg von 4,4 Prozent. November kletterte das Papier bis auf 87,58 Euro am 9. Dezember, bevor der Kurs zum 15. Dezember bei 84,12 Euro notierte.</p>
 <h2 id="unsere-einordnung">Unsere Einordnung</h2>
 <p>Für Anleger bedeutet dieser Schritt Kontinuität auf strategischer Ebene, da die Expertise im Verwaltungsrat verbleibt. Positiv ist zudem der Hinweis zu werten, dass die Entscheidung ohne geschäftliche Meinungsverschiedenheiten zustande kam. Offen bleibt vorerst, wie die Omnicom Group die frei gewordenen Aufgaben im Tagesgeschäft dauerhaft verteilt.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Jabil steigert Quartalsgewinn deutlich und hebt Jahresprognose an</title><link>https://dividenden-rechner.github.io/aktien-hub/news/jabil-quartalszahlen-q1-2027/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/jabil-quartalszahlen-q1-2027/</guid><pubDate>Wed, 16 Dec 2026 13:41:00 +0100</pubDate><category>Quartalszahlen</category><dc:creator>Kilian Treß</dc:creator><description>Jabil hat im ersten Quartal des Geschäftsjahres 2027 den Umsatz auf 12,5 Milliarden US-Dollar gesteigert und die Prognose für das Gesamtjahr angehoben.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/jabil-quartalszahlen-q1-2027.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Jabil hat im ersten Quartal des Geschäftsjahres 2027 einen Nettoumsatz von 12,5 Mrd. US-Dollar erzielt, verglichen mit 8,3 Mrd. US-Dollar im Vorjahreszeitraum. Das operative Ergebnis nach US-GAAP belief sich auf 598 Mio. US-Dollar nach 283 Mio. US-Dollar im Vorjahr, während der Nettogewinn auf 405 Mio. US-Dollar nach 146 Mio. US-Dollar stieg. Das verwässerte Ergebnis je Aktie nach US-GAAP lag bei 3,88 US-Dollar gegenüber 1,35 US-Dollar im Vorjahresquartal. Das bereinigte operative Ergebnis erreichte 735 Mio. US-Dollar nach 454 Mio. US-Dollar, und das bereinigte verwässerte Ergebnis je Aktie erhöhte sich auf 4,96 US-Dollar nach 2,85 US-Dollar.</p>
-<p>Chief Executive Officer Mike Dastoor sagt, das Geschäftsjahr 2027 sei außergewöhnlich gestartet und die Ergebnisse des ersten Quartals hätten die Erwartungen bei Umsatz, bereinigter operativer Marge und bereinigtem Ergebnis je Aktie deutlich übertroffen. Eine anziehende Kundennachfrage, eine starke Umsetzung in der Lieferkette, Marktanteilsgewinne und neue Produktionskapazitäten mit über Plan liegender Leistung hätten den Zuwachs getrieben. Die Stärke sei breit getragen gewesen, da sieben der acht Endmärkte im Jahresvergleich gewachsen seien.</p>
-<p>Angesichts dieser Dynamik hebt Jabil seinen Ausblick für das gesamte Geschäftsjahr 2027 an. Das Unternehmen erwartet nun einen Umsatz von 50,4 Mrd. US-Dollar, eine bereinigte operative Marge von 6,5 Prozent, ein bereinigtes Ergebnis je Aktie von 22,25 US-Dollar sowie einen bereinigten freien Cashflow von über 1,8 Mrd. US-Dollar. CEO Dastoor ergänzt, dass Jabil nun mit KI-bezogenen Erlösen von rund 27,6 Mrd. US-Dollar rechnet, was einem Plus von 92 Prozent über ein breiteres Spektrum von Kunden, Kompetenzen und Märkten entspreche. Der Fokus bleibe auf profitablem Wachstum, Kapitaleffizienz und langfristiger Wertschöpfung für die Aktionäre.</p>
-<p>Für das zweite Quartal des Geschäftsjahres 2027 stellt Jabil einen Nettoumsatz zwischen 11,5 Mrd. und 12,5 Mrd. US-Dollar in Aussicht. Das operative Ergebnis nach US-GAAP soll 660 Mio. bis 740 Mio. US-Dollar betragen und das verwässerte Ergebnis je Aktie 4,28 bis 4,88 US-Dollar. Auf bereinigter Basis wird ein operatives Ergebnis von 715 Mio. bis 795 Mio. US-Dollar sowie ein bereinigtes Ergebnis je Aktie von 4,79 bis 5,39 US-Dollar erwartet. Hierbei sind erwartete Anpassungen von 24 Mio. US-Dollar für Abschreibungen auf immaterielle Vermögenswerte und 31 Mio. US-Dollar für aktienbasierte Vergütungen ausgeklammert.</p>
-<p>Im abgelaufenen ersten Quartal erwirtschaftete Jabil einen operativen Cashflow von 609 Mio. US-Dollar nach 323 Mio. US-Dollar im Vergleichszeitraum des Vorjahres. Nach Abzug der Nettoausgaben für Sachanlagen in Höhe von 181 Mio. US-Dollar belief sich der bereinigte freie Cashflow auf 428 Mio. US-Dollar gegenüber 272 Mio. US-Dollar im ersten Quartal des vorherigen Geschäftsjahres.</p>
-<h2 id="hohe-nachfrage-nach-fertigungslosungen-fur-kunstliche-intelligenz">Hohe Nachfrage nach Fertigungslösungen für Künstliche Intelligenz</h2>
-<p>Als Auftragsfertiger übernimmt Jabil die Entwicklung und industrielle Produktion komplexer elektronischer Baugruppen und Systeme für Unternehmenskunden aus zahlreichen Branchen. Das Geschäft des Konzerns aus den USA hängt maßgeblich davon ab, wie effizient globale Lieferketten gesteuert und neu aufgebaute Produktionsstätten ausgelastet werden. Die deutliche Anhebung der Jahresziele und die starke Dynamik in den Endmärkten unterstreichen, dass die Nachfrage nach hochentwickelten Fertigungskapazitäten spürbar anzieht. Besonders die Ausweitung der Erlöse im Zusammenhang mit Künstlicher Intelligenz entwickelt sich zu einer tragenden Säule für das gesamte Geschäftsmodell.</p>
-<p>Gleichzeitig bewegt sich das Unternehmen in einem anspruchsvollen Marktumfeld, in dem die Sicherung kritischer elektronischer Komponenten und der Zugang zu verlässlichen Zulieferern über den operativen Erfolg entscheiden. Eine breite Aufstellung über verschiedene Endmärkte hinweg federt zyklische Schwankungen in einzelnen Industriesektoren ab, während die getätigten Investitionen in neue Fertigungsstätten eine reibungslose Auslastung verlangen. Für Jabil kommt es vor allem darauf an, das rasante Volumenwachstum im Bereich der Daten- und Rechentechnik in verlässliche Erträge zu übersetzen, um die operativen Margen im traditionell margensensiblen Fertigungssektor dauerhaft auf dem angestrebten Niveau zu halten.</p>
-<h2 id="jabil-in-zahlen">Jabil in Zahlen</h2>
-<p>Mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">Kurs-Gewinn-Verhältnis</a> von 23,7 spiegelt die Bewertung bereits eine solide Ertragskraft wider, während die Rendite des freien Cashflows von 5,6 Prozent auf eine gesunde Mittelausstattung hinweist. Nach einem Umsatzwachstum von 20,6 Prozent im vergangenen Jahr und einer Nettomarge von 2,9 Prozent zeigt sich, dass Jabil nach einem fünfjährigen Durchschnittswachstum von 4,2 Prozent pro Jahr in eine Phase mit höherer Wachstumsdynamik übergeht.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Umsatz</td>
-<td>36,0 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Umsatzwachstum (letztes Jahr)</td>
-<td>20,6 %</td>
-</tr>
-<tr>
-<td>Umsatzwachstum pro Jahr (5 Jahre)</td>
-<td>4,2 %</td>
-</tr>
-<tr>
-<td>Nettomarge</td>
-<td>2,9 %</td>
-</tr>
-<tr>
-<td>KGV</td>
-<td>23,7</td>
-</tr>
-<tr>
-<td>Rendite des freien Cashflows</td>
-<td>5,6 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale. <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/jabil/">Jabil im Aktien-Hub</a></em></p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Jabil: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/jabil-quartalszahlen-q1-2027-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Die Aktie zeigte sich im vergangenen Monat insgesamt leicht rückläufig und gab um 1,8 Prozent nach. Nach einem Tiefststand von 196,60 Euro Ende November erholte sich der Kurs bis Anfang Dezember auf ein Monatshoch von 239,80 Euro, bevor er wieder etwas nachgab.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für Anleger unterstreicht die Erhöhung der Jahresprognose das gegenwärtige Momentum, das vor allem von Aufträgen rund um Künstliche Intelligenz getragen wird. Positiv fällt ins Gewicht, dass das Wachstum auf breiter Basis über fast alle Endmärkte stattfindet und die Cashflow-Generierung robust bleibt. Allerdings bleibt abzuwarten, wie stabil die Auslastung der neu geschaffenen Fertigungskapazitäten bei einer möglichen Abkühlung der Nachfrage ausfällt. Zudem stellen die Abhängigkeit von einzelnen Kunden und eventuelle Engpässe bei Zulieferern anhaltende Risiken dar.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Flex: Tochtergesellschaft Axiom schließt Investition über 2,0 Milliarden US-Dollar ab</title><link>https://dividenden-rechner.github.io/aktien-hub/news/flex-axiom-investition-abspaltung/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/flex-axiom-investition-abspaltung/</guid><pubDate>Wed, 16 Dec 2026 12:37:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Axiom Solutions, die auszugliedernde Sparte von Flex Ltd., hat eine Investition über 2,0 Milliarden US-Dollar abgeschlossen. Der Erlös dient unter anderem der Rückzahlung von Verbindlichkeiten.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/flex-axiom-investition-abspaltung.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Flex Ltd. erwartet, die Abspaltung des Geschäftsbereichs Cloud and Power Infrastructure in ein unabhängiges, börsennotiertes Unternehmen namens Axiom Solutions International, Inc. am 4. Januar 2027 abzuschließen. Axiom ist derzeit eine hundertprozentige Tochtergesellschaft von Flex.</p>
-<p>Wie bereits zuvor mitgeteilt, hatten Flex, Axiom, GC Venture XIII (ASI), L.P. (General Catalyst) sowie weitere Investoren am 2. Oktober 2026 eine Vereinbarung über eine Investition in Umwandlungsvorzugsaktien der Serie A geschlossen. Die Investoren vereinbarten dabei den Erwerb von insgesamt 200.000 Umwandlungsvorzugsaktien zu einem Kaufpreis von 10.000 US-Dollar pro Aktie, was einem Gesamterlös von 2,0 Milliarden US-Dollar im Rahmen einer Privatplatzierung entspricht.</p>
-<p>Am 15. Dezember 2026 hat Axiom diese Transaktion vollzogen und 200.000 Umwandlungsvorzugsaktien an die Investoren ausgegeben. Axiom beabsichtigt, den Nettoerlös aus dieser Finanzierung unter anderem dafür zu verwenden, Verbindlichkeiten zurückzuzahlen, die Flex im Zusammenhang mit der zuvor abgeschlossenen Übernahme der EPC Power Corp. aufgenommen hatte.</p>
-<h2 id="schuldenabbau-und-kapitalstarkung-vor-dem-axiom-spin-off">Schuldenabbau und Kapitalstärkung vor dem Axiom Spin-off</h2>
-<p>Die Vollziehung der Eigenkapitalmaßnahme bei Axiom Solutions International markiert einen zentralen Schritt in der Vorbereitung auf die geplante Verselbstständigung. Nachdem bereits die grundlegenden Weichenstellungen bekannt wurden, wie der Beitrag <a href="https://dividenden-rechner.github.io/aktien-hub/news/flex-abspaltung-axiom/">Flex plant Abspaltung der Sparte Cloud and Power Infrastructure als Axiom</a> erläutert, fließt dem bisherigen Tochterunternehmen nun frisches Kapital in Höhe von 2,0 Milliarden US-Dollar zu. Durch die Tilgung von Verbindlichkeiten, die im Rahmen der Übernahme von EPC Power Corp. durch den Mutterkonzern entstanden sind, wird die Bilanz vor dem angestrebten Entflechtungstermin Anfang Januar 2027 gezielt entlastet.</p>
-<p>Für den Auftragsfertiger steht die Neuordnung im Einklang mit langfristigen operativen Zielen. Die Trennung vom Segment Cloud and Power Infrastructure soll beiden Einheiten eine schärfere strategische Ausrichtung ermöglichen und den Spielraum für gezielte Investitionen in Wachstumsfeldern wie der Rechenzentrumsinfrastruktur vergrößern.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Der Zufluss der Mittel stärkt die finanzielle Basis von Axiom bereits vor dem geplanten Börsengang maßgeblich. Privatanleger gewinnen dadurch Klarheit über die Entlastung bei den Übernahmeschulden im Zusammenhang mit EPC Power Corp. Allerdings verbleiben Risiken hinsichtlich des Zeitplans bis Anfang 2027 sowie der künftigen steuerlichen Einordnung der Abspaltung in den USA. Die weitere operative Entwicklung beider Konzerne hängt stark vom reibungslosen Vollzug des Spin-offs ab.</p>
-<h2 id="mehr-zu-flex-ltd">Mehr zu Flex Ltd.</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/flex-abspaltung-axiom/">Flex plant Abspaltung der Sparte Cloud and Power Infrastructure als Axiom</a> (14.12.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/flex-ltd-ausblick-2027-2029-axiom-spin-off/">Flex Ltd. peilt für 2029 operative Marge von über 7 Prozent an</a> (10.11.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/flex-ltd-q2-zahlen-fiskaljahr-2027/">Flex Ltd.: 8,5 Milliarden US-Dollar Nettoumsatz im zweiten Quartal 2027</a> (29.10.2026)</li>
-</ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

@@ -21,10 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (850)
+### Online (852)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 13:20 | General Mills schlägt die Gewinnerwartung dank eines Steuereffekts, doch die Prognose rutscht ans untere Ende | [manuell_2026-12-17/0012_1320-general-mills-quartalszahlen-q2-2027-prognose-unteres-ende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0012_1320-general-mills-quartalszahlen-q2-2027-prognose-unteres-ende.md) |
+| 17.12.2026 13:00 | Merck und Moderna sehen Fortschritt bei mRNA-Therapie gegen Blasenkrebs | [manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md) |
 | 17.12.2026 12:54 | Accenture wächst weiter und erhöht die Dividende | [manuell_2026-12-17/0009_1254-accenture-q1-2027-umsatz-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0009_1254-accenture-q1-2027-umsatz-dividende.md) |
 | 17.12.2026 12:47 | Prudential Financial: Japan-Töchter erstatten Kunden Milliardensummen nach Fehlverhalten | [79738782_2026-12-17/8752_1247-prudential-financial-kundenentschaedigung-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8752_1247-prudential-financial-kundenentschaedigung-japan.md) |
 | 17.12.2026 11:42 | Analysten sehen 39,8 % Kurspotenzial: CK Hutchison treibt Börsengang von AS Watson für 2,0 Mrd. USD voran | [79738782_2026-12-17/8857_1142-ck-hutchison-as-watson-ipo-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8857_1142-ck-hutchison-as-watson-ipo-2026.md) |
