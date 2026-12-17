@@ -8,6 +8,7 @@ category: Steuern
 typ: kurz
 quelle_url: https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor
 quelle_name: "Eerste Kamer der Staten-Generaal: Senaat kiest voor vermogenswinstbelasting, 15. Dezember 2026 (Original)"
+logo_file: assets/logos/niederlande.mono.png
 ---
 
 Der niederländische Senat (Eerste Kamer) hat am Dienstag, 15. Dezember 2026, die Reform der Vermögensbesteuerung in Box 3 beschlossen. Angenommen wurden die Wet werkelijk rendement box 3 (Dossier 36.748) und die Novelle uitbreiding vermogenswinstbelasting box 3 (Dossier 37.053). Ein Antrag, die Abstimmung zu verschieben, bis mehr Informationen vorliegen, scheiterte zuvor mit 23 zu 52 Stimmen. Das neue System startet am 1. Januar 2029.
