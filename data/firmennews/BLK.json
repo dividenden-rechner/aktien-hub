@@ -1,9 +1,23 @@
 {
  "hub": "BLK",
  "name": "BlackRock, Inc.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX3g0THJWYU9pMUhoWjBMS0dqWndRc1FRLW91SzZ0eXUwVkgzUDJJc0NNNnVwZjdoYVJvYjdfNXhlYXZFWFdHNWtidExZdkkyLUpsTncyam1Vel9RdnFkLVZkdUJKWUd4ZDlUd0ZqbkVoN2Z2RFBjSnRUYzlTWEs2ODFMLUYycXhldmVBZ3NfbFBxNF95eS15OTFoSi11Q0xHWGxDTG5R?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "BlackRock Asia Private Credit Fund Seals No Deals Amid Extension",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcl90ckhlc1U3OF9Ka3ROb1JiN3UxSzVVNWZjcjNRYk9CT0Y2WDRERXpMcmpWU0k5TlcyS2JtODJ0LVF3R0s2N3NIMV94TFpYQlFjV1lfd3BHWVdTZm9YMHFqb3d0WUlSSjUyVlRmVFBWczNKM0s5WE9xenMtMl9OZUg1SHhGQm5FTWdLYWhjNzR2MFpJQmExV2Y1cWVJOF9uY29rLWlRYXEtZ0c2SGRtZVlxeG8xZw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "BlackRock private credit fund sees fewer withdrawal requests as sentiment improves",
    "quelle": "Reuters",
@@ -19,25 +33,25 @@
    "sprache": "en"
   },
   {
-   "titel": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "BlackRock Warns Nigeria Election Poses Risk to Credit Profile",
+   "titel": "BlackRock Says Nigeria Election Poses Risk to Credit Profile",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2ZxMU96dGkzdzJUY1BsSGI4dzcyam1aWmFyUjRVeVFfYlVDaXl2eThJajNZMWgzWkZVWFpLVE9rallxMUI3OHBmczl5N0NZSHFaYjFORkhVZ1hQN253Q1BuMWxBdlNtcEVROW5TN0M2c2xMT0FrZ0JKR0lPeTB2ZS1tRllfUXZFVFRTZEtaeHM0SHBPMjV2YTdVaFNWQnNpYUZBTEhQbGY0SkdVdHlYT1ln?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
   {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkVFWmktZUs2aF9ZYmZSMGhTVGxpTnh0UUU2d3R6QVZLNzRTdmowSWpzcUhqRzlOVU5wRmNQM2ZpUFpBWXZwNjk0cjI5RTE0NXFVeDl3SF90QVFwdWFWMHB0MTlyVS1iVmVQY25KeHVWQl9KeDN3UlljMVhOUUxrcGx3WXhQLUphZGFQZGViRy1JcXZZc3ZsN0d1MA?oc=5",
-   "datum": "2026-12-11",
-   "sprache": "de"
+   "titel": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "MPs’ pension fund pulls BlackRock equity investments",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanhZZWtCUkU5M3ltRU01clpTc2ZNY1h1dEVmN0JocFZMcG5QQXNZUlYxdFBwYTJVdjFKTnNqeU1uZTdLN1RWWm1BWFBMb0lwSGFmN1c0NWh6ZHJpTE1JQnhqOXVRSE56cGxrNlRHc3pzcS1yQ09kSWp6cTFlZ0FTSTNrNEM?oc=5",
+   "datum": "2026-12-12",
+   "sprache": "en"
   }
  ]
 }

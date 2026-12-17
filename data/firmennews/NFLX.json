@@ -1,14 +1,28 @@
 {
  "hub": "NFLX",
  "name": "Netflix, Inc.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Buy Netflix Stock. Its Too Cheap—and Can Gain 80% Over the Next Year.",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVRTNUE0U2RMOUVkcnE5MjI0VkM3ZW94VnNmRjFvLUdSOW9GT2ZzN3BrdC15cV9QVElEUHU4bGNxQkFHZVMwc1pxMVRrOGR1cWphUUdyMkpSRXpYU3J4NWtzR0dvQ1FGWTk1S21XQ2xZQ0pZczBHWTNRN3EtbEdqTkdFeTBlZlBxZDNlVXVDRQ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
    "datum": "2026-12-11",
+   "sprache": "en"
+  },
+  {
+   "titel": "Netflix CEO Sees 2027 as ‘Important Year’ for Movie Strategy",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVcxbkl1dzduVWZPRnViRmV1ZlVpTUZ0R1BYcTd6NnFXcmlla1g0SmthNUR3c0FiM2x6cC1HV19OaHU4d3NiYmRpbE1pYWl1dWVha1Y4LTBhSkpiV2lyMkdZRGhWdzBka1JfTnE3UGU5dGxycGJRaVR4eUpHdVRidENqNFY3Z19EY1UzTDFzUW1oYTI3dThaMEU4a2dhbnY5bHRRVnNxaW9ZX2FHV1E?oc=5",
+   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]

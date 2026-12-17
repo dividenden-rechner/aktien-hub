@@ -1,9 +1,16 @@
 {
  "hub": "DHL.DE",
  "name": "DHL Group",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "DHL Group-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWRaNHpFQWJTYjJqYkcxUS1XWmhtWVo1Q2otVDJFVnpIVU9PWlVDSnR3bUFxQW03MG1YbTFWdFpfM2xvSDhkWEFtc01TY1VnOWJNVVhVdFlTZXh1SmN3cVZ2UmdKWnkyMmluYTd4NEdSNWdHWnRscG5pQ1dFR1NhSjZpWHBialNZN3ktLTU5andSbUxjOVpSYzFSajF0d1hWU1N2M0dWNm5KVlhyYW15aS13?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
   {
    "titel": "DHL Group-Aktie: Dritter Tag in Folge Verluste",
    "quelle": "WELT",

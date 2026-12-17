@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Commerzbank-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVG11TlJPSlo3WWowRUdpOThIdWhlZUlfWDZ0R3JzZ1ZRVFVpbVBqTWdKbmRja3FEQVBYUzE4YkhNTmZNNGs2aDhsUGlQNENKSEtqbUEzNjBiSThWNVB5bzl4QmhQeTJucFNyRGtPa0RuM1BuSllpN1FEcWlxQTBUZlVTTXJqYWFVbGZmQ1I5UkFVZW9lV08xTTg4ZzcwWFBvUmljdjVZcmRadkNIR0NPWTZKQTM?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
   {
    "titel": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
    "quelle": "Bloomberg.com",
@@ -34,14 +41,14 @@
   },
   {
    "titel": "Commerzbank Managers Brace for Cuts After UniCredit’s Victory",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObW5GczNFY3pEdWRSSWg1R0QydGNPVzhlYXVzTVI0bVFrc2hKc1Q1VTZEMFA5Ql9PUnczd1YwODVWTTVtVmplRUt1VnpVcjhjNDJBM3dCaXJBMlRnX2gyM0dGLUJNcWQyTUp4cENaaGlQSUFyOXBRcE9jQWFqa1hLMFNsUE5BQlJJSURlYk5GVlhPY0RSS1hyX25LakQxTWFLT3dyZ2pLSE1BakZiVVNQeUJR?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   },
   {
    "titel": "UniCredit Closes In on Commerzbank Control as Stake Nears 50%",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHhFVFZKOGVVQ0ZsUWpSRno0OWZnbmZTRmtIWHM0Xy1xMkRqY2d1ZUFGQkI0UjdMMGRiTklZNnVLMFF5NGVXV3MwTm5SNHdTMXhHYUZhcHdsaG9OWFdfVkdjc0huQU8tR2F0WVptdFFNSkRZQ1BlQkpieHY4UC0xY0NkRWswY1FFUUNOQWUtT21keG9EcHpsbUFiZUZDeUtPRWRTU3N0eVdQaUtiWGpQMA?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
@@ -52,13 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzQ5VGJzUGtwMHE3djdCd01ZbFBSbnlJNkZBZ296NFVIVEp5UTdKTTJGWXZuZTJiVjQ1SDVKUHN1TkFKVDlpa2o4dF83Z3RHREY2X25YeUZhUlgyUk10OEZpek9HVHdkTnVQUGJTcXVTejZVcjBFZzVpdkpaSFc2MEhTa3h3WGVDcTYxU0NxV1Q4aVpfb1d0M0RaQVo2VWMtMzhBX1pScDdXLWJoNmFtRGRiMzI0NXptWkpldjRlZWQ?oc=5",
    "datum": "2026-12-04",
    "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank-Übernahme: Unicredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSFZvSHRYeFBrRlpna3VPM3R3a0FISUZuY2Rkck1EN0EzbjlQSW9WbENweEpVTWhmWmxKX2ZUbUJJZDd2T1p2ZmVxSktac2lLRHBMbERfRTRtM256d3Z6dHdpUzh4UjRkY0JRQnk1M2JiN3RNd2NGOWZlQzhvVGRoN1BYLUVSNkNpT1FYZm1xaGhkbXZFeFVTRzJHaG51Y0pMOFNuUm1yMlZvRGthM1V1d2M3RmVTbFRMSG9HMUdYUHlaYmZKMjZ5dlR3TUV0TTdBWmxmNmRKLWFrUQ?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "de"
   }
  ]
 }

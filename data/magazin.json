@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "slug": "steel-dynamics-ausblick-q4-2026",
+   "title": "Steel Dynamics rechnet im vierten Quartal mit bis zu 5,55 US-Dollar Gewinn je Aktie",
+   "sym": "STLD",
+   "date": "2026-12-17T15:56:00+01:00"
+  },
+  {
+   "slug": "cintas-quartalszahlen-q2-2027",
+   "title": "Cintas steigert Quartalsumsatz und hebt Jahresprognose an",
+   "sym": "CTAS",
+   "date": "2026-12-17T15:54:00+01:00"
+  },
+  {
    "slug": "factset-hauptversammlung-quartalszahlen-2026",
    "title": "FactSet meldet Hauptversammlungsergebnisse und Quartalszahlen",
    "sym": "FDS",
@@ -17,12 +29,6 @@
    "title": "Moderna-Aktie springt nach Krebsdaten – Merck ebenfalls im Plus",
    "sym": "",
    "date": "2026-12-17T14:00:00+01:00"
-  },
-  {
-   "slug": "accenture-ergebnisse-q1-2027",
-   "title": "Accenture gibt Finanzergebnisse für das erste Quartal 2027 bekannt",
-   "sym": "ACN",
-   "date": "2026-12-17T13:57:00+01:00"
   },
   {
    "slug": "general-mills-quartalszahlen-q2-2027-prognose-unteres-ende",

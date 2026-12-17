@@ -1,14 +1,35 @@
 {
  "hub": "C",
  "name": "Citigroup Inc",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Citigroup boosts Asia leadership, Japan banking with hires from rivals",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDdYWlpEd0VaY0p3MWdLQXItNlJPb3V2NGFFTVRNZW9CalEzNGp4RFZNY1ViWGR5MVJ6ZUZFX2tEYWFtMGtEWUlyUGFtWHIwSGY2cEF5d014ZFZRNTRTdVcwRnZ5RVpNZE9KV3BZMS1hWTFwVnBwc1dTWmhqNi13YV9kd3BIVG9wdE5qbUFfM0d4OGtRSTBqaVdjcUZOamExU2pfTmZ6VVk0UzZibE9RdTFRN2tXMGJU?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "Citigroup appoints Kaustubh Kulkarni as Head of Asia South; to take charge on March 31, 2027",
+   "quelle": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUt1T210Q3NiR1BYMzV0MWVmbXl3WGtHZXAySGNMeGFLWG90Q1ZjdVNoeWdzaHFTRmx1V0Y2eXd3S0Y2eDBNanQycGY2aUwycGJyeTg5a0QtdmlrUm1QUVBCd3BzMGppaGs1QUZuUkQ3WjM2T0V1Q3NVMFU4TWhZQktFT0FIdWttLWNtMEtOY3Q0dnc5VXlZbXlSbFVuakREamlnZHI5QmJTdldWYk5FU1I2LVRtSWdydHJqTGdB0gHDAUFVX3lxTE45X21BR3dkbTI4NHAtRTctUDlYcDBGcDZxMGtrMHkyYm5GNmVOc0NwLUxvRU16TTdmQi1ERWZyRnhzRTVXTktXUUg0ZFRTYS1IUWRKYmNyZHNxSmdKbXdZSVFTcWJFNGpHZmVsSXdLYTFfdlcyU2FOQVBXSHIyQnJqeDFXYV9oNGJ4enNBc2lPOGtQeWhLM0Y3V1RKcjYtRDRqem81YzJPU1g5bV9DWWRmcVJxUlN4WUdjM2tMSFNqa3R3Zw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Citigroup Hires BofA’s Odani as Banker for Japan Financial Firms",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkRBTFhmdjNrcVZrc3NCaWV6ZHNtM0N5QzJvcEV0dm9IeG9xbDk1SGhVeENybkR5ZjF5cmhOVXVXWlpUbUxXVG9vYjVzR3ZQSVY4d1hUa1hya1BNd3NCcHpKMDBDUllGdDRDX2RhUHNQb0RaUVpTTTYwVUpUX2dVd2lsR0hCOS1VUUlvazVDNEZvX1pxbmVKRUFUUXptTXNEbjdNMm1ld1dpWGUyaTNqeVc2MXdvZw?oc=5",
    "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTNSd3FmYTdlck5NbHJ0aFJQcFhOVHMzSUdpdWZnWG1pSlFEaFBDUEllTnBERzViMzhVSzRyckhRRFhCendKQ05QNE5JUEJZSnY5THBoY0s2YUgxaTlRN1dDVUFITTJOai15MGFlV0llRjRNSXVLZkFacmVHUkxSY0pPYk5hSlQ1eldzLWc1X1dQLUZCdUg2ZFRSWDd4eEVNNEVmTWM4d1VLaTRuSEZoY3Q2UzQxZEJ6cFJuTTNR?oc=5",
+   "datum": "2026-12-14",
    "sprache": "en"
   },
   {
@@ -27,16 +48,9 @@
   },
   {
    "titel": "Citi Hires BofA’s Radtke for Communications Corporate Banking",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFdWZGdvVVMwV2FmRmhWR3dGTVdiSUdaZmV6dVJHaml0V0tKdDY5OERyQ3dsci1YNTNPX3o0a0VEWG5raEZVWV9zb0ZScjRhVks1VW5pZmFfcHBkdDdtTVA3UHZlRkFDQjVfRnZfUEtDZ1V0MnR6ZXdfREJfS0dSUjFGZHk1b0xCSC01dE1HMkJudHE3U3dSYnBWLVo4Y0h3cndqUWQwS3VYS1c0YUp4MU9B?oc=5",
    "datum": "2026-12-06",
-   "sprache": "en"
-  },
-  {
-   "titel": "Citigroup’s Bankers Beat Traders to Lead Its 277 MD Promotions",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmZLYk9rUE1DbmJSWWpFdFRPU3NBbEJPaThMZGJjYmgxX0IyQ3ZBUFRyWkVNM2EzZDd5TThyZjE0d0Z3enhUMFNmY3JYb2labWp3QWl4NlZ0ektUaVdyT0xHZFpyQmlDM1o1OWphNzNsOFFXSGRTekZKVW8wWUJtLUNzNzdxNjVJT3AtcUdmNDNZVDRjMTU2V1NTaE9oYUlON2xYVWNzcTVqSDNLWWlZRDJfWQ?oc=5",
-   "datum": "2026-12-03",
    "sprache": "en"
   }
  ]

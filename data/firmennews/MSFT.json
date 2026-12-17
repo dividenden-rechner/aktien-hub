@@ -1,15 +1,45 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OTRNYnBzLV9Db0dZejR6YlhJRzB5b0hHb2dsUlNFZlFSVjBfdHhFdU1kRlJuU2RUampHUmNtdllLV1Y1ZzBWdmlnWHppc3Nad2pVWTZNOHdlUkk?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "How to customize an XBOX controller, from colors to engraving‌",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
+  },
+  {
+   "titel": "OpenAI, Microsoft Sued Again by News Outlets Over AI Training",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2VpbjNHODJlZjA0Vk9XWEdrXzdYOU5jdXhXMzhJM1NTVlZMZVU5ZnhxRjliTUc4cXVJVTRlb3RqYjczeThjSTBrcWNRQWI2a0RmU2JoMmpPQmRWQ3pMSXdYNTcwOWx2bDhHVElLMXFDN0pQU01DcnlyQTZXblcxMUFEQjNCV01qbVYxQ1FwMjVIWVN4Y2RTcGRRbW5ldw?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
+  {
+   "titel": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+   "datum": "2026-12-15",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Microsoft joins New Mexico’s push to become a quantum computing hub",
@@ -31,36 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
    "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Microsoft President Calls on Congress to Move Faster on AI Rules",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5",
-   "datum": "2026-12-13",
-   "sprache": "en"
-  },
-  {
-   "titel": "Making AI smarter, more efficient and more reliable: New research from Microsoft",
-   "quelle": "Unternehmen",
-   "link": "https://www.microsoft.com/en-us/research/event/neurips-2026/",
-   "datum": "2026-12-12",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "How the workday changed in a year of AI",
-   "quelle": "Unternehmen",
-   "link": "https://microsoft.github.io/nfw-reader/infinite-workday",
-   "datum": "2026-12-11",
    "sprache": "en",
    "typ": "pm"
   }

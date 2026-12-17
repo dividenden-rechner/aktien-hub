@@ -1,9 +1,16 @@
 {
  "hub": "AXP",
  "name": "AMERICAN EXPRESS CO",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Amex’s Resy Platform Down During Busy Restaurant Reservation Season",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlE4STUySVo2VTlVcnduN2Nnd25PaXJ1V294clJhZ01UOWVJY0JWRWMtSGtjak9pVTAxR0RHR2pMSnlYelc1bWg5b3dneVB6U2o0QnpOV2FTajV3NkJmenpjVE5PeW9adXJGUEtTQVdGcG8wYUNWRTR3ZEczTW9LdUZHZERKUEl3d1RLZHlvS1pNTENNaVVCZmlscUl1bEdLTmZBWU1pa3hYaFNCOG5xbm0zNExuQQ?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
   {
    "titel": "Amex Plans Enhanced Perks Next Year for Its Exclusive Black Card",
    "quelle": "Bloomberg.com",
