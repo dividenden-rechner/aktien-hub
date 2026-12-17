@@ -7,7 +7,6 @@ category: Analyse
 quelle_name: "Aktien-Hub; Equinor; Rat der EU; Reuters; norwegisches Finanzministerium und Skatteetaten"
 logo_symbol: EQNR.OL
 logo_name: "Equinor"
-draft: true
 logo_file: assets/logos/eqnr-ol.png
 image: assets/magazin/equinor-europas-gasanker-aufmacher.jpg
 image_alt: "Zwei Equinor-Mitarbeiter in Schutzkleidung blicken von einer Anlage an der norwegischen Küste über den Fjord"
