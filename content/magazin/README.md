@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (861)
+### Online (862)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 22:20 | Nike verzeichnet im zweiten Quartal 2027 einen Umsatzrückgang von 11 Prozent | [79738782_2026-12-17/7779_2220-nike-quartalszahlen-q2-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7779_2220-nike-quartalszahlen-q2-2027.md) |
 | 17.12.2026 22:12 | Micron Technology meldet Rekordergebnisse für das erste Quartal 2027 | [79738782_2026-12-17/7787_2212-micron-technology-q1-2027-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7787_2212-micron-technology-q1-2027-zahlen.md) |
 | 17.12.2026 22:12 | Block schließt Vereinbarung mit US-Justizministerium ab | [79738782_2026-12-17/7787_2212-block-vereinbarung-justizministerium.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7787_2212-block-vereinbarung-justizministerium.md) |
 | 17.12.2026 19:06 | US-Dieselexporte im November 2026 um 22 % gegenüber Vorjahr gestiegen | [79738782_2026-12-17/8093_1906-diesel-exporte-us-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8093_1906-diesel-exporte-us-2026.md) |
