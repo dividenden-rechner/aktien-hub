@@ -8,7 +8,7 @@ category: Forschung
 typ: kurz
 quelle_url: https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/
 quelle_name: "Reuters, 17. Dezember 2026; Unternehmensmitteilung von Merck und Moderna"
-kein_logo: ja
+logo_file: assets/logos/mrna.png
 image: https://images.unsplash.com/photo-1630959305790-4c956ce6c0b6?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY3NDIyNzR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Wissenschaftlerin untersucht Zellproben durch ein Mikroskop in einem Forschungslabor"
 image_credit: "Foto: National Cancer Institute auf Unsplash"
