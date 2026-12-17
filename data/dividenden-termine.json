@@ -1929,6 +1929,17 @@
 "ex_tag": "2026-10-15",
 "meldung": "2026-09-16",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000020/nwfl-20260916xex99_1.htm"
+},
+{
+"betrag": 0.33,
+"zahltag": "2027-02-01",
+"stichtag": "2027-01-15",
+"art": "regulaer",
+"beleg": "htm EX-99.1 Exhibit 99.1 Exhibit 99.1 NORWOOD FINANCIAL CORP ANNOUNCES CASH DIVIDEND ﻿ ﻿ HONESDALE, PENNSYLVANIA- December 17, 2026 (GLOBE NEWSWIRE) -- Norwood Financial Corp (NASDAQ Global Market - NWFL) and its subsidiary Wayne Bank, announced that the Board of Directors has declared a $0.33 per s",
+"waehrung": "USD",
+"ex_tag": "2027-01-15",
+"meldung": "2026-12-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/nwfl-20261217xex99_1.htm"
 }
 ],
 "ABM": [
@@ -2076,10 +2087,10 @@
 "stand": "2026-12-17",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-17 06:45",
-"kandidaten": 3,
-"abgerufen": 3,
-"mit_dividende": 0,
+"zeit": "2026-12-17 15:28",
+"kandidaten": 11,
+"abgerufen": 11,
+"mit_dividende": 1,
 "ki_aufrufe": 0,
 "fehler": []
 }
