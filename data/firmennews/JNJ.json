@@ -1,9 +1,17 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results/default.aspx",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia",
    "quelle": "Unternehmen",
@@ -48,14 +56,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSW0wTmprRkZ0T0JQcHBvYVVXdFc0NFBQYXQ1aWJLbWJHSTNzc015aC1idnBJZVN2OEZnZEFsbzRyTmtEeVZTa2RFa2xMdVRwMllDRnBxQVd5REl1dFc2S0FncEtnbGhXQkl2WnVGS3cxUUMyQ3hGR1FuWEo3NmF5WFNDcEszNnYyOHplZjd1bmxfNjJTNThYVDUyOEpsSnkzanRxSEFPRm5fUWdYVXU3NjlpX3RKVUoyOUc1ZllGYmttY3BBWl91MEF4MGdTOVp1TmUwYVUzWHJuR1JjM3E4?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
-  },
-  {
-   "titel": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor/default.aspx",
-   "datum": "2026-12-13",
-   "sprache": "en",
-   "typ": "pm"
   },
   {
    "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",

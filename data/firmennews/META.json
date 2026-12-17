@@ -1,9 +1,16 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHhmUUl4a3oyMkJfRWF3WGFrTkI2SlRRZ3ppNlBOUXJYQnBibW1ZdW80OWpOMzVYQlhlNmFnNzNjZUk0RW5wRmZrdW5WZ1oyZmhwVUh0X2JOT25FdFotWGl4MjZxNWt3NHo5ZkktTFBONUNFSXljRDdWeGhNQ2VwZTRGZ1ZnTS1tVmZhRUdNNkNKajh4RHZsLWxlUThwblFUZjJhRGNUT0VwdmY2ZmwwZDZ3?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
   {
    "titel": "‘800-Pound Gorillas’ Drag Communication Services to S&P Bottom",
    "quelle": "Bloomberg.com",
@@ -12,16 +19,9 @@
    "sprache": "en"
   },
   {
-   "titel": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
+   "titel": "Meta says issues 'resolved' after problems reported with Instagram, Facebook and WhatsApp",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rLXA3X0NrcEx5VmY0TmN0S0JOd1FzS3M3cXhrT3lEWk9QV2pXLUJUSHhKZGMyRktiQ3laSW5zbHJ6Q0Ntc3Y1MnhJbHBINFFLaWZFN3RR?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   },
@@ -33,17 +33,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
+   "titel": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmV2ZlpZSjF2RTBOX3Ntdmc4blNMVndvQjNrNklTdy1uVWY2R19yRjFwQXptaThtb2o5dGhQZ3ZRZmN5WE9ndC16VG1jaS1RMU9IeVp0VHg1TWVzMUF4eGhtSXMtSHVWY3BxMWdkalVxWEUxMlBWMXUzOEE4bEhmamdYd0tVRVJVUldKaXdNRjZfZWFuLTZBTGJGZ3QzVHVJaDUzOHJOa0xubkU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   },
   {
-   "titel": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHN2XzVXa21HakxBTjFHd0R2MVJMWWgzYWVjcS1SNjNVNkRGd0ZQYkxBSlhTY1ZFRWVwSGtUMWNNSmpEYW84WDAwU3NFWE1sOV96UU5zRTN6VXBJbHZpbjduUFRibHV5ZnlaV0J0TkdsZHlMbGFhcGhwbDllWUNPal9xcjk2WkRKaHUtTHQ4a1lEeWJMTVZkNWZvZHA2MlU3SHQ0NkVWZEhEMU1BWkRYakNjc3NzNW9waGFtaldEbWQzc3N6UXc?oc=5",
-   "datum": "2026-12-03",
+   "titel": "Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmpnTk5HbHJSOXpzSEU2bHN2WVdGUDRtYnFUVjJQaWVWaG5NX0RhWUVsYTFJY0tBdk9HdHBEVC1fVF9yTkRqbU1IREhrRlBJNWJsUjU5NmtucXdGYUs2MEUzTERUaFFfc04xWi1WWlY0Znd1VkFobVZyRnl1M3F5MktEU1psRnd2dlFOZXdmM0NtSFVvSG1yV3FCbVFKcmpDT3E5aDk3QW45cHllclVvd0pR?oc=5",
+   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]

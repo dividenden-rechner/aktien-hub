@@ -1,9 +1,16 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Op-Ed: America Modernized Its Satellite Rules. It’s Time to Scale Reform Globally",
    "quelle": "Unternehmen",
@@ -11,13 +18,6 @@
    "datum": "2026-12-16",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
   },
   {
    "titel": "Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says",

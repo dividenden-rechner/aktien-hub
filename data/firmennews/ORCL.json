@@ -1,20 +1,13 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Oracle Sits on an AI Knife-Edge",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Billionaire Larry Ellison Back In Top 10 Richest As Oracle Rallies Post-Earnings",
-   "quelle": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWFRLTBTUkhnZVEyNDBOSWNzSWtDQklVbVh6Z1VkQ0QyZm5TR25hVUJ2bUFYWEJqZ1pPTEJEMUtBSzZOWVlpWXJDaTNEZGRUMEU2aTcwT0ZPVFRBX3BlYzBwR2N2SG02bjVXbWdnVGFENVltN1hoVjFIbzVDU0ZOSE1yUWVxSWJENVluR0htdTBnemR3Rzg2M0xhMXJmcjZsQ0EzRVJKeWlwN1VuaHlzNENjN3lldi1qTkZhQndMZTBiVjJKWEhFZWVjWXhyNGlUM3A0?oc=5",
+   "titel": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVcwbUp1RTVRVW9iZkdFRzAzSm00TnNMZzlva2hiTW02VDMta0UyZGs2Tlh3RGRxNHJnQkFSV24wSFZOY2Qxd2dTemliYmdVTzB1Z3FfMG5OZHg4VUxnZWNmNjBqT0JFell5WENMNU1sMFk3U0R4ejJ3WjRYS05ET0lwNTFvRl9sNVJKTlM5Zm5oMjZC?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
@@ -33,9 +26,9 @@
    "sprache": "en"
   },
   {
-   "titel": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVcwbUp1RTVRVW9iZkdFRzAzSm00TnNMZzlva2hiTW02VDMta0UyZGs2Tlh3RGRxNHJnQkFSV24wSFZOY2Qxd2dTemliYmdVTzB1Z3FfMG5OZHg4VUxnZWNmNjBqT0JFell5WENMNU1sMFk3U0R4ejJ3WjRYS05ET0lwNTFvRl9sNVJKTlM5Zm5oMjZC?oc=5",
+   "titel": "Oracle's contracted backlog falls despite $42 billion in new deals",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
@@ -48,7 +41,7 @@
   },
   {
    "titel": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWE4ZUphcU85Y2F2ZjlQOGdqTWlDdVpEaWZ3QTJkNzZ1OUtjUjlFMThGalJ1WGFqMzRpSlQ4OU1ZdTQ2T19fZDFCamhkQ2xFUHVBOV9mbnFUM1hzTlQ5QTZOX016RXB4THJIczVwc0VNU0dXY3d4bWFNTXA4VDhxbHZyX0oySDdiOFRrVGJwbjZHR2UyQS1WMWs2MEVzZkZ3VTJNQVNYckZyeGJDdHFFM2Z2R201UQ?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
@@ -57,6 +50,13 @@
    "titel": "Oracle says it completed OpenAI project early, boosting investor outlook",
    "quelle": "Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhrQXdkSmNEV0doQWxYc3V5V0x5bHRxYmF6YnJPRThWM3BCaUlIS0Z2aVJJWlJGanM0c05CeW5VSUdOalFEcGNCOENCQ2E2eWs1dTRmSEt5anA5VUM5S1Z1T3Zqb3hyMjQ4Z001M0gwZkVnZEhuNERkbnNRODE0QVVrNXJlSXU5Vkl6T3hSa3JlN1hkWVpmYVF6Yk5zaDI4RmtqY0YtU1NpenBTdzJZ?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   }

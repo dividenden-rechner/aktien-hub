@@ -1,7 +1,15 @@
 {
  "hub": "AMGN",
  "name": "Amgen Inc.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Amgen Discovery Bid Revived in Sandoz Biosimilar Drug Dispute",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGl0eE5zZUpJbkh4V0Fzd1pHRmVDYkdVMnNDZkpveC1CSlhsLVU0NkkzRWZTRkF5Q0xTd0R4Yk5NN2J5aDdIR3VhYVZfYU5QeDBRSVhFY2tUMHI1Rkh3Sm93dDhnTmFBTVR1bW42em1RalJPZXFtc1hiclJ1cVJFcXpvbnF1U0pYbzJhTGQ0MjIxME1BRzJuMWhiZHk2dE0?oc=5",
+   "datum": "2026-12-04",
+   "sprache": "en"
+  }
+ ]
 }

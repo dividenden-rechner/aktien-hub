@@ -1,9 +1,17 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Connected Wherever the Mission Goes",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/connected-wherever-the-mission-goes.html",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "AT&T Achieves Open RAN Goal, Building a More Flexible Network",
    "quelle": "Unternehmen",
@@ -38,21 +46,13 @@
   {
    "titel": "AT&T, State Street Pension Risk Transfer Suit Given Quick Appeal",
    "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2hBV1FGYTZyVFdhT3BoZFdKTjA4VlpVT19IY3Jna0t2TURfMnE2VFpHRmZxM1dhTzZQZXYyV2lvdVJHaU1KSDVDT1N0eU02WnRpR0xTQ0Yxa052dnhGZ01YYU5JTUpUUHYzX1FYSUl4eEdHelFXY1NfOHVSbkFLY2N6Mlh1YlBHQzl6eGs5QnNBeWM3U2NPdl9TbTBUZW5MMTlYVFk3TjRTNEoz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUhMaHZlOWJ4SFktWEFhb3pWdHBfakFXNHE3amdKajBKZm54eGIyQmVGSURyN3Z4elBEY0RBQ0xwTG05NXNDdG1Tc01mZE1ka28tYlVzUkJERmRiTnZONUgyR0t2YzB3WGx3NTVRNzcwUGMtZHMtR3lubExfWjQ0dGxnM3FqYmxWbTlVRFJoandPZS10SWlkUWdENFhvekRlSVdNT3RoZkF2a3JHejgzVw?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   },
   {
-   "titel": "Four Small Business Technology Trends Shaping 2027",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/blogs/2026/small-business-tech-trends.html",
-   "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "AT&T Shares Slip on Tepid Subscriber-Growth Forecasts",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjR0X3FmRzh1TjhDdTVkS2kwOG5CWVg0ME1WaUFzd1VOU3cyVWRVVlE2SXJDYXRFclVidWFEczJPRDUyRDFsaUw4RWprSWtaVmJMN2w0eXktZUR4dmVfQTAyZkJtdk9ZZ1FiVDZ1S015alkwejI2T2xnY0kyc0g5dDJGazloRmtValN2R2JlSlF6SVhieU1hSXZfUWZVdEk2TldYeEpjVQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"

@@ -1,9 +1,16 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fraser Perring heizt Fresenius Medical Care ein",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVItYzdkUTRPSU1RUXZ5RGFsbVg5SUZXNEpWck9ld21rMkYtdzVsbHhsbExhVERKdGNON1JZUmpmZlBUTGtKMi02eTBtYll3dllQQUgzTUs4c2l6WjQyU29ZdXR2RDJJOURUSkJMVmo4MzFLVjVMWjFhcFNiVC1CWlBnbGFVMXlpa1Q4dnJ0R0M?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "de"
+  },
   {
    "titel": "Fresenius Medical Care Rejects Short-Seller Allegations",
    "quelle": "Bloomberg",

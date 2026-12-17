@@ -1,7 +1,7 @@
 {
  "hub": "FPE3.DE",
  "name": "Fuchs SE",
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,6 +9,13 @@
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVJJQkt5WUlhZ0JwVTl1d3Baa29pRjVGSFc5Q0N6ZmtDNW1FZno5aWFocjhZVzBoVkI4alhkT0k0aWhDSVc4UEk2ZHNienpIbV9hcmMxNVBCNzFXMklZQ2NDMHlPZ1pFUVhyX3JPWDE4dWQ2MUJOUldueFpwVzdWZTkzNU9zS1Mt?oc=5",
    "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "UK Lubricants Market Size, Share & Industry Report [2034]",
+   "quelle": "Fortune Business Insights",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rTXIyS3loM25TUHU3VHllaWVUZXNQemZWNFlubVpWekt2dGJHb3NERWRaWjltcmg5eEJoTFJXVnVObm1lXzJhVFdvUDZ3dnU0ZG1LUmRmdHgzZVpzeE1ndnExRU0yWnNFRmRmRG9ialVDc0Y4Vnc?oc=5",
+   "datum": "2026-12-11",
    "sprache": "en"
   }
  ]
