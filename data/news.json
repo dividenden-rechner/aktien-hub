@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-16T17:14:27.056187+00:00",
+ "updated": "2026-12-17T00:05:04.469556+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+   "date": "2026-12-17T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Lilly's Announcement Regarding Oral GLP-1 Foundayo™ (Orforglipron) (European Commission Approval for Weight Management and Type 2 Diabetes)",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261217083000_1319.html",
+   "date": "2026-12-16T23:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results/default.aspx",
+   "date": "2026-12-16T21:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Connected Wherever the Mission Goes",
+   "link": "https://about.att.com/blogs/2026/connected-wherever-the-mission-goes.html",
+   "date": "2026-12-16T20:00:00+00:00",
+   "text": "AT&T marks the first native VoLTE call to seamlessly hand off between FirstNet and an AST satellite",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "How to customize an XBOX controller, from colors to engraving‌",
+   "link": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
+   "date": "2026-12-16T19:48:39+00:00",
+   "text": "The post How to customize an XBOX controller, from colors to engraving‌ appeared first on Source.",
+   "quelle": "RSS"
+  },
   {
    "sym": "SAND.ST",
    "name": "Sandvik",
@@ -181,6 +226,15 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
    "date": "2026-12-15T23:15:09+00:00",
    "text": "CAMBRIDGE, Mass. (December 15, 2026) – GE Vernova (NYSE: GEV) today announced that its Board of Directors has declared a $1.00 per share quarterly dividend, doubling from a prior $0.50 per share quarterly dividend, payable on February 9, 2027, to shareholders of record as of January 12, 2027.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
+   "link": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+   "date": "2026-12-15T21:45:00+00:00",
+   "text": "The post Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1410,15 +1464,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). [Read more]",
-   "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536133453965185026/",
-   "date": "2026-12-08T21:53:00+00:00",
-   "text": "The post Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). [Read more] appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
    "title": "Monthly Biologics News & Articles | WuXi Biologics | December 2026",
@@ -1434,15 +1479,6 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
    "date": "2026-12-08T21:16:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "What a Minecraft farm can teach kids about AI",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
-   "date": "2026-12-08T19:51:38+00:00",
-   "text": "The post What a Minecraft farm can teach kids about AI appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1535,15 +1571,6 @@
    "link": "https://www.verizon.com/about/parenting/texting-rules-for-tweens-group-chats",
    "date": "2026-12-08T11:41:01+00:00",
    "text": "Discover practical texting rules for tweens, including how to handle overwhelming group chats, set boundaries, mute notifications and respond to hurtful messages.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "JNJ",
-   "name": "Johnson & Johnson",
-   "title": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-outlines-strategy-for-accelerating-growth-and-innovation/default.aspx",
-   "date": "2026-12-08T11:20:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2297,15 +2324,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
-   "link": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
-   "date": "2026-12-01T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor Group Secures Double Win at 2027 TopGear.com Awards as Genesis and IONIQ 3 Take Top Honors",
@@ -3027,15 +3045,6 @@
    "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
    "date": "2026-11-18T15:00:00+00:00",
    "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "Business Productivity Boost: AT&T Business Expands Collaboration with Microsoft to Simplify the Safe and Secure Adoption of AI for Small Business Customers",
-   "link": "https://about.att.com/story/2026/att-business-microsoft365-bundle.html",
-   "date": "2026-11-18T15:00:00+00:00",
-   "text": "Businesses can get AT&T Business Fiber and Microsoft 365 Business Premium with Copilot in one place.",
    "quelle": "RSS"
   },
   {
