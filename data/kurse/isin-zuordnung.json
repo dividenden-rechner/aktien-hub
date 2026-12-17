@@ -3200,12 +3200,6 @@
 "kuerzel": "SYK",
 "quelle": "openfigi"
 },
-"SYY": {
-"isin": "US8718291078",
-"xetra": "SYSCO CORP.          DL 1",
-"kuerzel": "SYY",
-"quelle": "openfigi"
-},
 "T": {
 "isin": "US00206R1023",
 "xetra": "AT + T INC.          DL 1",
@@ -4037,5 +4031,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-16"
+"_stand": "2026-12-17"
 }
