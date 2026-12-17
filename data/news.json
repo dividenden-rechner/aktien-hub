@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:05:04.469556+00:00",
+ "updated": "2026-12-17T05:51:54.724833+00:00",
  "items": [
   {
    "sym": "005930.KS",
@@ -8,6 +8,24 @@
    "link": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
    "date": "2026-12-17T08:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
+   "date": "2026-12-17T05:00:12+00:00",
+   "text": "▪ SK hynix-led global industry-academia research presented at IEDM 2026, a premier semiconductor conference ▪ Integrated STCO platform connects device-level physical characteristics with 16-Hi HBM stack and LLM serving system ▪ AOS 3D DRAM for premium services and AOS 3D",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+   "link": "https://www.wuxibiologics.com/press-release/wuxi-biologics-ireland-wins-partnership-alliance-of-the-year-at-the-2026-pharma-industry-awards/",
+   "date": "2026-12-17T01:00:30+00:00",
+   "text": "DUNDALK, Ireland, December 17, 2026 – WuXi Biologics (2269.HK), a leading global Contract Research, Development and Manufacturing Organization (CRDMO), announced that its Ireland site has won the Partnership Alliance of the Year award at the 2026 Pharma Industry Awards in recognition of the partnership to accelerate development and commercial supply of a therapy for a […]",
    "quelle": "RSS"
   },
   {
@@ -44,6 +62,24 @@
    "link": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
    "date": "2026-12-16T19:48:39+00:00",
    "text": "The post How to customize an XBOX controller, from colors to engraving‌ appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "HSBA.L",
+   "name": "HSBC",
+   "title": "AI agents are coming. Safety must come first",
+   "link": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
+   "date": "2026-12-16T17:19:00+00:00",
+   "text": "At HSBC, we’re protecting our customers by preventing AI agents from taking action on our systems until we know the risks can be managed safely, says David Rice.\nEmbracing technology\nOur strategy",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "0005.HK",
+   "name": "HSBC Holdings Asia",
+   "title": "AI agents are coming. Safety must come first",
+   "link": "https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first",
+   "date": "2026-12-16T17:19:00+00:00",
+   "text": "At HSBC, we’re protecting our customers by preventing AI agents from taking action on our systems until we know the risks can be managed safely, says David Rice.\nEmbracing technology\nOur strategy",
    "quelle": "RSS"
   },
   {
@@ -199,6 +235,15 @@
    "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1276_4873.html",
    "date": "2026-12-16T05:00:00+00:00",
    "text": "KDDI to Deploy Virtualized Base Stations with Next-Generation CPU Enabling AI Radio Control Nationwide from 2027",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT DATA Named a Leader in the 2026 Gartner(R) Magic Quadrant(TM) for Custom Software Development Services",
+   "link": "https://www.nttdata.com/global/en/news/press-release/2026/december/121600",
+   "date": "2026-12-16T04:00:00+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1177,15 +1222,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-   "link": "https://news.skhynix.com/en/tech-note-series-ep4-7/",
-   "date": "2026-12-10T01:10:05+00:00",
-   "text": "▲ LPDDR5X, used as working memory in on-site devices with limited power and space",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "Führungswechsel",
@@ -1607,15 +1643,6 @@
    "link": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
    "date": "2026-12-08T08:00:00+00:00",
    "text": "MILAN — Pirelli needed a supply chain that is connected, transparent and responsive.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Building a Global Manufacturing Network: “Dual-Sourcing” Commercial Strategies",
-   "link": "https://www.wuxibiologics.com/webinars-podcasts/mfg/building-a-global-manufacturing-network/",
-   "date": "2026-12-08T06:38:06+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -3287,24 +3314,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "NTT and ispace Enter into Collaboration Agreement to Realize Cislunar and Lunar Infrastructure Using IOWN Optical Communication Technologies Toward the Realization of Ultra-Long-Distance Space Optical Communications and Laser Power Transmission",
-   "link": "https://group.ntt/en/newsrelease/2026/11/16/261116c.html",
-   "date": "2026-11-16T05:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "NTT Advances Software R&D for Wider Adoption of Optical Quantum Computers",
-   "link": "https://group.ntt/en/newsrelease/2026/11/16/261116b.html",
-   "date": "2026-11-16T02:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "ROG.SW",
    "name": "Roche",
    "title": "CHMP recommends EU approval of Roche’s Gazyva/Gazyvaro for systemic lupus erythematosus (SLE)",
@@ -4806,6 +4815,10 @@
   {
    "sym": "SAN.PA",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "AIR.PA",
+   "fehler": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "sym": "SU.PA",
