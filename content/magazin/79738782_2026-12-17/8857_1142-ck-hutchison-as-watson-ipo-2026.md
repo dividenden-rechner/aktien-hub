@@ -6,11 +6,12 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja
-image: https://images.unsplash.com/photo-1580281658223-9b93f18ae9ae?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8cGhhcm1hY3klMjByZXRhaWwlMjBwcm9kdWN0cyUyMGRpc3BsYXl8ZW58MXwwfHx8MTc5NzUwNTIyM3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema CK Hutchison: A male pharmacist is selecting a drug from a display case in a pharmacy."
-image_credit: "Foto: National Cancer Institute auf Unsplash"
-image_source: https://unsplash.com/photos/man-in-white-dress-shirt-holding-white-paper-cw2Zn2ZQ9YQ?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/as-watson-group-aufmacher-foto.jpg
+image_alt: "Drei junge Kunden verlassen mit Einkaufstüten eine Watsons-Filiale, darüber der beleuchtete Schriftzug"
+image_credit: "Foto: A.S. Watson Group (Pressematerial)"
+image_source: 
+image_artist_url: 
+image_lizenz: Pressebild
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Hongkong/China. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: The Business Times -->
 
