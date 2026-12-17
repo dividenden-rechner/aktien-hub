@@ -21,10 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (854)
+### Online (856)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 15:56 | Steel Dynamics rechnet im vierten Quartal mit bis zu 5,55 US-Dollar Gewinn je Aktie | [79738782_2026-12-17/8443_1556-steel-dynamics-ausblick-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8443_1556-steel-dynamics-ausblick-q4-2026.md) |
+| 17.12.2026 15:54 | Cintas steigert Quartalsumsatz und hebt Jahresprognose an | [79738782_2026-12-17/8445_1554-cintas-quartalszahlen-q2-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8445_1554-cintas-quartalszahlen-q2-2027.md) |
 | 17.12.2026 14:12 | FactSet meldet Hauptversammlungsergebnisse und Quartalszahlen | [79738782_2026-12-17/8587_1412-factset-hauptversammlung-quartalszahlen-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8587_1412-factset-hauptversammlung-quartalszahlen-2026.md) |
 | 17.12.2026 14:12 | Allstate verzeichnet Nettokatastrophengewinn für November | [79738782_2026-12-17/8587_1412-allstate-katastrophenschaden-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8587_1412-allstate-katastrophenschaden-november-2026.md) |
 | 17.12.2026 14:00 | Moderna-Aktie springt nach Krebsdaten – Merck ebenfalls im Plus | [manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0009_1300-merck-moderna-mrna-krebstherapie-blasenkrebs.md) |
