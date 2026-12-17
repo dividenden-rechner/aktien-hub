@@ -783,11 +783,22 @@
 "feed:https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027": "2026-12-17",
 "feed:https://news.skhynix.com/en/hbm-stco-in-iedm-2026/": "2026-12-17",
 "feed:https://www.hsbc.com/news-and-views/views/hsbc-views/ai-agents-are-coming-safety-must-come-first": "2026-12-17",
-"feed:https://www.nttdata.com/global/en/news/press-release/2026/december/121600": "2026-12-17"
+"feed:https://www.nttdata.com/global/en/news/press-release/2026/december/121600": "2026-12-17",
+"sec:0001046179-26-000878": "2026-12-17",
+"sec:0001564708-26-000284": "2026-12-17",
+"sec:0001193125-26-500266": "2026-12-17",
+"sec:0001467373-26-000056": "2026-12-17",
+"sec:0001193125-26-500401": "2026-12-17",
+"sec:0001628280-26-079908": "2026-12-17",
+"ir:0001628280-26-079908": "2026-12-17",
+"sec:0000723254-26-000052": "2026-12-17",
+"sec:0000899051-26-000168": "2026-12-17",
+"sec:0001628280-26-079909": "2026-12-17",
+"nsm:6f1986b8-3e40-4f79-9ff8-bb88931265fd": "2026-12-17"
 },
 "budget": {
-"day": "2026-12-16",
-"n": 23
+"day": "2026-12-17",
+"n": 4
 },
 "fails": {
 "ir:0000804328-26-000127": 1
