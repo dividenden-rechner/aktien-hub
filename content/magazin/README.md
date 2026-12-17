@@ -21,15 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (852)
+### Online (848)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 17.12.2026 10:10 | Niederlande besteuern Krypto-Papiergewinne ab 2029 – aber nur für ein Jahr | [manuell_2026-12-17/0008_1010-niederlande-krypto-besteuerung-box-3.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0008_1010-niederlande-krypto-besteuerung-box-3.md) |
-| 17.12.2026 10:00 | NAB legt März-Ausschüttung für Capital Notes 8 fest: 1,3008 Australische Dollar je Note | [manuell_2026-12-17/0006_1000-nab-capital-notes-8-nabpk-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0006_1000-nab-capital-notes-8-nabpk-ausschuettung-maerz-2027.md) |
-| 17.12.2026 10:00 | NAB legt März-Ausschüttung für Capital Notes 7 fest: 1,3353 Australische Dollar je Note | [manuell_2026-12-17/0005_1000-nab-capital-notes-7-nabpj-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0005_1000-nab-capital-notes-7-nabpj-ausschuettung-maerz-2027.md) |
-| 17.12.2026 10:00 | NAB legt März-Ausschüttung für Capital Notes 6 fest: 1,4561 Australische Dollar je Note | [manuell_2026-12-17/0004_1000-nab-capital-notes-6-nabph-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0004_1000-nab-capital-notes-6-nabph-ausschuettung-maerz-2027.md) |
-| 17.12.2026 10:00 | NAB legt März-Ausschüttung für Capital Notes 5 fest: 1,3957 Australische Dollar je Note | [manuell_2026-12-17/0007_1000-nab-capital-notes-5-nabpi-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0007_1000-nab-capital-notes-5-nabpi-ausschuettung-maerz-2027.md) |
 | 17.12.2026 10:00 | ANZ-Hauptversammlung: Satzungsänderung scheitert klar, Vergütungsbericht mit fast 20 Prozent Gegenstimmen | [manuell_2026-12-17/0003_1000-anz-hauptversammlung-satzungsaenderung-verguetungsbericht.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0003_1000-anz-hauptversammlung-satzungsaenderung-verguetungsbericht.md) |
 | 17.12.2026 07:50 | Suncorp legt März-Ausschüttung für Capital Notes 5 fest: 1,3353 Australische Dollar je Note | [manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md) |
 | 17.12.2026 07:50 | Suncorp legt März-Ausschüttung für Capital Notes 4 fest: 1,3525 Australische Dollar je Note | [manuell_2026-12-17/0001_0750-suncorp-capital-notes-4-sunpi-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0001_0750-suncorp-capital-notes-4-sunpi-ausschuettung-maerz-2027.md) |
