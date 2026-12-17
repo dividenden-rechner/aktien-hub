@@ -1,6 +1,6 @@
 ---
 title: "General Mills schlägt die Gewinnerwartung dank eines Steuereffekts, doch die Prognose rutscht ans untere Ende"
-description: "General Mills hat das zweite Quartal des Geschäftsjahres 2027 vorgelegt. Der bereinigte Gewinn je Aktie übertrifft die Erwartung, der Umsatz liegt leicht darunter. Die Analyse ordnet Sparten, Erwartungen bis 2029, Dividende und den Vergleich mit Hormel, Tyson, Kraft Heinz und Campbell's ein."
+description: "Der Gewinn je Aktie übertrifft die Erwartung, doch ein Steuereffekt macht den Unterschied. Im großen Nordamerika-Geschäft verliert General Mills Mengen und Marge, und wenige Wochen vor dem Chefwechsel rückt die Jahresprognose ans untere Ende."
 date: 2026-12-17 13:20
 aufmacher: ja
 author: "Kilian Treß"
