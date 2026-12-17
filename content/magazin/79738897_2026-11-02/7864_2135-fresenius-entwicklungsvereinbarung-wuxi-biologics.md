@@ -1,6 +1,6 @@
 ---
 title: "Fresenius vereinbart mit WuXi Biologics Ausbau der Biosimilars"
-description: "Fresenius schliesst die groesste Entwicklungsvereinbarung der Biosimilar-Industrie mit bis zu 37 neuen Kandidaten ab."
+description: "Fresenius schließt die größte Entwicklungsvereinbarung der Biosimilar-Industrie mit bis zu 37 neuen Kandidaten ab."
 date: 2026-11-02 21:35
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."

@@ -1,6 +1,6 @@
 ---
 title: "Norwegian Cruise Line Holdings: Q3-Umsatz von 2,9 Mrd. Dollar"
-description: "Norwegian Cruise Line Holdings hat die Finanzergebnisse fuer das dritte Quartal 2026 vorgelegt und die Jahresprognose angehoben."
+description: "Norwegian Cruise Line Holdings hat die Finanzergebnisse für das dritte Quartal 2026 vorgelegt und die Jahresprognose angehoben."
 date: 2026-10-29 23:50
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,4 +12,4 @@ logo_symbol: NCLH
 logo_name: "Norwegian Cruise Line Holdings"
 logo_file: assets/logos/nclh.png
 ---
-Norwegian Cruise Line Holdings hat im dritten Quartal 2026 einen Gesamtumsatz von 2,9 Milliarden US-Dollar und einen GAAP-Nettogewinn von 491 Millionen US-Dollar beziehungsweise 1,07 US-Dollar je Aktie gemeldet. Das bereinigte Ergebnis je Aktie lag im dritten Quartal 2026 bei 1,12 US-Dollar. Aufgrund der starkeren Nachfrage wurde die Prognose für das bereinigte EBITDA im Gesamtjahr 2026 auf etwa 2,55 Milliarden US-Dollar angehoben, waehrend das bereinigte Ergebnis je Aktie bei etwa 1,70 US-Dollar erwartet wird. Eine Telefonkonferenz fuer Investoren zur Besprechung der Ergebnisse findet am Donnerstag, den 29. Oktober 2026, statt.
+Norwegian Cruise Line Holdings hat im dritten Quartal 2026 einen Gesamtumsatz von 2,9 Milliarden US-Dollar und einen GAAP-Nettogewinn von 491 Millionen US-Dollar beziehungsweise 1,07 US-Dollar je Aktie gemeldet. Das bereinigte Ergebnis je Aktie lag im dritten Quartal 2026 bei 1,12 US-Dollar. Aufgrund der starkeren Nachfrage wurde die Prognose für das bereinigte EBITDA im Gesamtjahr 2026 auf etwa 2,55 Milliarden US-Dollar angehoben, während das bereinigte Ergebnis je Aktie bei etwa 1,70 US-Dollar erwartet wird. Eine Telefonkonferenz für Investoren zur Besprechung der Ergebnisse findet am Donnerstag, den 29. Oktober 2026, statt.

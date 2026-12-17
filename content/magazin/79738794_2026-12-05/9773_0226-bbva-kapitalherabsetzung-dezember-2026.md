@@ -16,6 +16,6 @@ Die Banco Bilbao Vizcaya Argentaria, S.A. hat die teilweise Umsetzung eines Besc
 
 ## BBVA setzt Aktienrückkauf durch Einziehung fort
 
-Die Banco Bilbao Vizcaya Argentaria hat die teilweise Umsetzung ihres im März 2026 beschlossenen Kapitalherabsetzungsbeschlusses vollzogen. Die Maßnahme erfolgt zulasten frei verwendbarer Rücklagen und beinhaltet laut den Angaben keine Kapitalrückzahlung an die Aktionäre, während Gläubiger kein Einspruchsrecht geltend machen koennen. Die betroffenen Aktien werden in den entsprechenden Registern gelöscht.
+Die Banco Bilbao Vizcaya Argentaria hat die teilweise Umsetzung ihres im März 2026 beschlossenen Kapitalherabsetzungsbeschlusses vollzogen. Die Maßnahme erfolgt zulasten frei verwendbarer Rücklagen und beinhaltet laut den Angaben keine Kapitalrückzahlung an die Aktionäre, während Gläubiger kein Einspruchsrecht geltend machen können. Die betroffenen Aktien werden in den entsprechenden Registern gelöscht.
 
 Weitere Quellen zum Hintergrund: [bluebay-funds-annual-report.pdf](https://www.rbcbluebay.com/globalassets/documents/bluebay-funds-annual-report.pdf) · [Perú suscribirá el TLC con Tailandia durante la cumbre APEC ](https://semanaeconomica.com/que-esta-pasando/articulos/peru-suscribira-el-tlc-con-tailandia-durante-la-cumbre-apec-2026-en-china)

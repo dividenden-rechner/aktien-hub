@@ -12,7 +12,7 @@ logo_symbol: INVH
 logo_name: "Invitation Homes"
 logo_file: assets/logos/invh.png
 ---
-Invitation Homes erweitert das Board of Directors um M. Colin Connolly. Der neue Verwaltungsrat tritt sein Amt mit Wirkung zum 13. November 2026 an und vergroessert das Gremium auf zehn Mitglieder. Connolly bringt langjährige Erfahrung aus seiner Tätigkeit als Präsident und Vorstandschef von Cousins Properties mit. Er wird künftig dem Ausschuss für Vergütung und Personalentwicklung sowie dem Investitions- und Finanzausschuss angehören.
+Invitation Homes erweitert das Board of Directors um M. Colin Connolly. Der neue Verwaltungsrat tritt sein Amt mit Wirkung zum 13. November 2026 an und vergrößert das Gremium auf zehn Mitglieder. Connolly bringt langjährige Erfahrung aus seiner Tätigkeit als Präsident und Vorstandschef von Cousins Properties mit. Er wird künftig dem Ausschuss für Vergütung und Personalentwicklung sowie dem Investitions- und Finanzausschuss angehören.
 
 ## Verstärkung für das Board durch REIT-Chef Connolly
 

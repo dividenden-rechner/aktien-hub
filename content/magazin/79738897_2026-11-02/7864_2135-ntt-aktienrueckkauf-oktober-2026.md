@@ -14,7 +14,7 @@ logo_file: assets/logos/9432-t.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 27,29, 27,29, Einordnung: 650, Einordnung: 105. Bitte pruefen, dann 'draft: true' loeschen. -->
 
-NTT hat im Oktober 2026 insgesamt 157.536.600 eigene Aktien im Wert von 27.287.079.070 Yen ueber die Tokioter Börse zurückgekauft. Der Rückkauf erfolgte im Rahmen des vom Verwaltungsrat am 8. Mai 2026 beschlossenen Programms. Bis zum 31. Oktober 2026 summieren sich die Käufe auf 649.107.600 Aktien mit einem Gesamtwert von 104.875.609.980 Yen. Das Gesamtprogramm sieht den Rückkauf von bis zu 1,4 Milliarden Aktien oder einem Volumen von bis zu 200 Milliarden Yen bis zum 31. März 2027 vor.
+NTT hat im Oktober 2026 insgesamt 157.536.600 eigene Aktien im Wert von 27.287.079.070 Yen über die Tokioter Börse zurückgekauft. Der Rückkauf erfolgte im Rahmen des vom Verwaltungsrat am 8. Mai 2026 beschlossenen Programms. Bis zum 31. Oktober 2026 summieren sich die Käufe auf 649.107.600 Aktien mit einem Gesamtwert von 104.875.609.980 Yen. Das Gesamtprogramm sieht den Rückkauf von bis zu 1,4 Milliarden Aktien oder einem Volumen von bis zu 200 Milliarden Yen bis zum 31. März 2027 vor.
 
 ## Konsequente Umsetzung des Aktienrückkaufprogramms von NTT
 

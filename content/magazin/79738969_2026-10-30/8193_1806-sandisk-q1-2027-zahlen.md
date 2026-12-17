@@ -1,6 +1,6 @@
 ---
 title: "Sandisk erzielt im Q1 2027 Nettogewinn von 8,101 Milliarden US-Dollar"
-description: "Sandisk uebertrifft im ersten Quartal 2027 die Erwartungen mit einem Umsatz von 11,0 Milliarden US-Dollar und einem Nettogewinn von 8,101 Milliarden US-Dollar."
+description: "Sandisk übertrifft im ersten Quartal 2027 die Erwartungen mit einem Umsatz von 11,0 Milliarden US-Dollar und einem Nettogewinn von 8,101 Milliarden US-Dollar."
 date: 2026-10-30 18:06
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: SNDK
 logo_name: "Sandisk"
 logo_file: assets/logos/sndk.png
 ---
-Sandisk hat im ersten Quartal des Fiskaljahres 2027 einen Umsatz von 11,0 Milliarden US-Dollar erzielt und damit den Vorjahreswert von 2,308 Milliarden US-Dollar deutlich uebertroffen. Der GAAP-Nettogewinn kletterte auf 8,101 Milliarden US-Dollar beziehungsweise 52,60 US-Dollar je verwässerter Aktie. Im selben Zeitraum kehrte das Unternehmen 5,0 Milliarden US-Dollar durch den Rueckkauf von rund 3,2 Millionen Aktien an die Aktionäre zurueck. Zudem kuendigte das Management einen Aktiensplit im Verhaeltnis acht zu eins an. Fuer das zweite Quartal 2027 prognostiziert Sandisk einen Umsatz zwischen 12,2 Milliarden und 12,6 Milliarden US-Dollar.
+Sandisk hat im ersten Quartal des Fiskaljahres 2027 einen Umsatz von 11,0 Milliarden US-Dollar erzielt und damit den Vorjahreswert von 2,308 Milliarden US-Dollar deutlich übertroffen. Der GAAP-Nettogewinn kletterte auf 8,101 Milliarden US-Dollar beziehungsweise 52,60 US-Dollar je verwässerter Aktie. Im selben Zeitraum kehrte das Unternehmen 5,0 Milliarden US-Dollar durch den Rückkauf von rund 3,2 Millionen Aktien an die Aktionäre zurück. Zudem kündigte das Management einen Aktiensplit im Verhältnis acht zu eins an. Für das zweite Quartal 2027 prognostiziert Sandisk einen Umsatz zwischen 12,2 Milliarden und 12,6 Milliarden US-Dollar.
 
 ## Rasanter Wachstumsschub im Datacenter-Geschäft treibt Rekordergebnis
 

@@ -1,6 +1,6 @@
 ---
 title: "Caterpillar: Gewinn je Aktie bei 7,13 US-Dollar im Q3 2026"
-description: "Caterpillar legt die Ergebnisse fuer das dritte Quartal 2026 vor und meldet einen Umsatz von 20,7 Milliarden US-Dollar."
+description: "Caterpillar legt die Ergebnisse für das dritte Quartal 2026 vor und meldet einen Umsatz von 20,7 Milliarden US-Dollar."
 date: 2026-10-29 23:49
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,4 +12,4 @@ logo_symbol: CAT
 logo_name: "Caterpillar Inc."
 logo_file: assets/logos/cat.png
 ---
-Caterpillar hat im dritten Quartal 2026 den Umsatz im Vergleich zum Vorjahreszeitraum um 17 Prozent auf 20,7 Milliarden US-Dollar gesteigert. Der Gewinn je Aktie lag bei 7,13 US-Dollar nach 4,88 US-Dollar im dritten Quartal 2025, waehrend der bereinigte Gewinn je Aktie 7,20 US-Dollar betrug. Im selben Quartal hat das Unternehmen insgesamt 2,0 Milliarden US-Dollar fuer Aktienrueckkaeufe und Dividenden eingesetzt.
+Caterpillar hat im dritten Quartal 2026 den Umsatz im Vergleich zum Vorjahreszeitraum um 17 Prozent auf 20,7 Milliarden US-Dollar gesteigert. Der Gewinn je Aktie lag bei 7,13 US-Dollar nach 4,88 US-Dollar im dritten Quartal 2025, während der bereinigte Gewinn je Aktie 7,20 US-Dollar betrug. Im selben Quartal hat das Unternehmen insgesamt 2,0 Milliarden US-Dollar für Aktienrückkäufe und Dividenden eingesetzt.

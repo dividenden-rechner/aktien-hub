@@ -1,6 +1,6 @@
 ---
 title: "Genuine Parts Company bestätigt Ausblick 2026 und treibt Motion-Abspaltung voran"
-description: "Genuine Parts Company treibt die Abspaltung von Motion voran, bestaetigt den Jahresausblick 2026 und kuendigt Dividendenrichtlinien an."
+description: "Genuine Parts Company treibt die Abspaltung von Motion voran, bestätigt den Jahresausblick 2026 und kündigt Dividendenrichtlinien an."
 date: 2026-12-04 08:04
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: GPC
 logo_name: "Genuine Parts Company"
 logo_file: assets/logos/gpc.png
 ---
-Genuine Parts Company treibt die geplante Abspaltung des Bereichs Motion voran und plant den Abschluss fuer Anfang Februar 2027. Im Zuge dieses Prozesses wurde eine Registrierungserklärung bei der US-Börsenaufsicht eingereicht. Zudem bestätigte das Management den Ausblick für das bereinigte verwässerte Ergebnis je Aktie im Gesamtjahr 2026 von 7,50 bis 7,75 US-Dollar. Nach dem Vollzug der Trennung sollen sowohl Genuine Parts Company als auch Motion regelmäßige Dividenden an die Aktionäre ausschütten. Konkrete Details zur strategischen Ausrichtung und Kapitalstruktur werden auf den Investorentagen am 8. und 9. Dezember 2026 präsentiert.
+Genuine Parts Company treibt die geplante Abspaltung des Bereichs Motion voran und plant den Abschluss für Anfang Februar 2027. Im Zuge dieses Prozesses wurde eine Registrierungserklärung bei der US-Börsenaufsicht eingereicht. Zudem bestätigte das Management den Ausblick für das bereinigte verwässerte Ergebnis je Aktie im Gesamtjahr 2026 von 7,50 bis 7,75 US-Dollar. Nach dem Vollzug der Trennung sollen sowohl Genuine Parts Company als auch Motion regelmäßige Dividenden an die Aktionäre ausschütten. Konkrete Details zur strategischen Ausrichtung und Kapitalstruktur werden auf den Investorentagen am 8. und 9. Dezember 2026 präsentiert.
 
 ## Motion-Abspaltung nimmt Form an
 

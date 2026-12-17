@@ -1,6 +1,6 @@
 ---
-title: "Bio-Techne: Merck KGaA vollzieht Uebernahme im Wert von 11,3 Milliarden US-Dollar"
-description: "Die Merck KGaA schliesst die Uebernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar ab."
+title: "Bio-Techne: Merck KGaA vollzieht Übernahme im Wert von 11,3 Milliarden US-Dollar"
+description: "Die Merck KGaA schließt die Übernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar ab."
 date: 2026-12-03 09:24
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: TECH
 logo_name: "Bio-Techne"
 logo_file: assets/logos/tech.png
 ---
-Die Merck KGaA hat die Uebernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar oder 9,9 Milliarden Euro abgeschlossen. Durch die Transaktion wird die Aktie von Bio-Techne von der Nasdaq genommen und nicht mehr gehandelt. Der Zukauf soll sofort zum Umsatzwachstum und zur operativen Marge beitragen und im dritten Jahr nach dem Abschluss jährliche Kostensynergien von rund 140 Millionen Euro einbringen. Zudem plant das Unternehmen, die verbleibenden Anteile an Wilson Wolf nach dem Kalenderjahr 2027 zu übernehmen.
+Die Merck KGaA hat die Übernahme von Bio-Techne mit einem Unternehmenswert von rund 11,3 Milliarden US-Dollar oder 9,9 Milliarden Euro abgeschlossen. Durch die Transaktion wird die Aktie von Bio-Techne von der Nasdaq genommen und nicht mehr gehandelt. Der Zukauf soll sofort zum Umsatzwachstum und zur operativen Marge beitragen und im dritten Jahr nach dem Abschluss jährliche Kostensynergien von rund 140 Millionen Euro einbringen. Zudem plant das Unternehmen, die verbleibenden Anteile an Wilson Wolf nach dem Kalenderjahr 2027 zu übernehmen.
 
 ## Bio-Techne verlässt nach Übernahme durch Merck KGaA die Börse
 

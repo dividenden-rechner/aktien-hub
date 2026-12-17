@@ -1,6 +1,6 @@
 ---
 title: "American Tower erstritten 525 Millionen US-Dollar in DISH-Vergleich"
-description: "American Tower erzielt einen vorgeschlagenen Vergleich ueber 525 Millionen US-Dollar im Rechtsstreit mit DISH und EchoStar."
+description: "American Tower erzielt einen vorgeschlagenen Vergleich über 525 Millionen US-Dollar im Rechtsstreit mit DISH und EchoStar."
 date: 2026-11-24 04:10
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: AMT
 logo_name: "American Tower"
 logo_file: assets/logos/amt.png
 ---
-American Tower hat eine vorgeschlagene Einigung zur Beilegung von Rechtsstreitigkeiten mit DISH Wireless und EchoStar erzielt. Im Rahmen des Vergleichs soll das Unternehmen am oder vor dem 31. Dezember 2026 eine Barzahlung in Hoehe von 525 Millionen US-Dollar aus einem Treuhandfond erhalten. Die Erloesse sollen zur Staerkung der Finanzflexibilitaet, zum Schuldenabbau, fuer Aktienrueckkaeufe oder Akquisitionen verwendet werden. Der Vergleich steht unter dem Vorbehalt des definitiven Vertragsabschlusses und der Genehmigung durch das zustaendige Konkursgericht.
+American Tower hat eine vorgeschlagene Einigung zur Beilegung von Rechtsstreitigkeiten mit DISH Wireless und EchoStar erzielt. Im Rahmen des Vergleichs soll das Unternehmen am oder vor dem 31. Dezember 2026 eine Barzahlung in Höhe von 525 Millionen US-Dollar aus einem Treuhandfond erhalten. Die Erlösse sollen zur Stärkung der Finanzflexibilität, zum Schuldenabbau, für Aktienrückkäufe oder Akquisitionen verwendet werden. Der Vergleich steht unter dem Vorbehalt des definitiven Vertragsabschlusses und der Genehmigung durch das zuständige Konkursgericht.
 
 ## Millionenzufluss aus DISH-Vergleich stärkt Bilanz
 

@@ -12,4 +12,4 @@ logo_symbol: AWK
 logo_name: "American Water Works"
 logo_file: assets/logos/awk.png
 ---
-American Water Works hat die Ergebnisse fuer das dritte Quartal 2026 vorgelegt und die Quartalsdividende beschlossen. Der Nettogewinn nach GAAP lag im dritten Quartal 2026 bei 1,94 US-Dollar je Aktie, unveraendert im Vergleich zum Vorjahreszeitraum. Bereinigt lag das Ergebnis im dritten Quartal 2026 bei 2,00 US-Dollar je Aktie nach 1,89 US-Dollar im Vorjahr. Zudem kündigte das Board of Directors eine Quartalsdividende von 0,8950 US-Dollar je Aktie an. Die Auszahlung erfolgt am 1. Dezember 2026 an Aktionäre mit Stichtag 12. November 2026.
+American Water Works hat die Ergebnisse für das dritte Quartal 2026 vorgelegt und die Quartalsdividende beschlossen. Der Nettogewinn nach GAAP lag im dritten Quartal 2026 bei 1,94 US-Dollar je Aktie, unverändert im Vergleich zum Vorjahreszeitraum. Bereinigt lag das Ergebnis im dritten Quartal 2026 bei 2,00 US-Dollar je Aktie nach 1,89 US-Dollar im Vorjahr. Zudem kündigte das Board of Directors eine Quartalsdividende von 0,8950 US-Dollar je Aktie an. Die Auszahlung erfolgt am 1. Dezember 2026 an Aktionäre mit Stichtag 12. November 2026.

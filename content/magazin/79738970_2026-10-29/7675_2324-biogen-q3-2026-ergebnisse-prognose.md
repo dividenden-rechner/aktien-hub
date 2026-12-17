@@ -12,4 +12,4 @@ logo_symbol: BIIB
 logo_name: "Biogen"
 logo_file: assets/logos/biib.png
 ---
-Biogen hat im dritten Quartal 2026 einen Gesamtumsatz von 2,8 Milliarden US-Dollar erzielt, was einem Anstieg von 11% im Jahresvergleich entspricht. Der GAAP-Verlust je Aktie lag bei $(0.14), waehrend das Non-GAAP-Ergebnis je Aktie 2,62 US-Dollar betrug. Fuer das Gesamtjahr 2026 hob das Unternehmen das untere Ende der Non-GAAP-Erwartungen je Aktie auf eine Spanne von 12,20 bis 13,00 US-Dollar an.
+Biogen hat im dritten Quartal 2026 einen Gesamtumsatz von 2,8 Milliarden US-Dollar erzielt, was einem Anstieg von 11% im Jahresvergleich entspricht. Der GAAP-Verlust je Aktie lag bei $(0.14), während das Non-GAAP-Ergebnis je Aktie 2,62 US-Dollar betrug. Für das Gesamtjahr 2026 hob das Unternehmen das untere Ende der Non-GAAP-Erwartungen je Aktie auf eine Spanne von 12,20 bis 13,00 US-Dollar an.

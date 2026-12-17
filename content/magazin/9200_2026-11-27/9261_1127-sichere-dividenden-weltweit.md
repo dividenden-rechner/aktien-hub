@@ -58,7 +58,7 @@ Banco Comercial Português ist die größte private Bank Portugals und tritt unt
 
 Sumitomo Mitsui Financial Group ist eine der drei großen japanischen Bankengruppen mit Firmen- und Privatkundengeschäft. Mit einer Cashflow-Deckung von 14 % bleibt viel Spielraum für Investitionen und Erhöhungen. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 19,0 % und die Dividende wuchs um 11,2 % pro Jahr.
 
-<div class="mehr"><a class="mk" href="/news/sumitomo-mitsui-financial-group-aktienrueckkauf-november-2026/" title="Sumitomo Mitsui Financial Group kauft im November Aktien für 59,3 Milliarden Yen zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
+<div class="mehr"><a class="mk" href="/news/sumitomo-mitsui-financial-group-aktienrückkauf-november-2026/" title="Sumitomo Mitsui Financial Group kauft im November Aktien für 59,3 Milliarden Yen zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 4. Vodafone Group Public LTD CO
 

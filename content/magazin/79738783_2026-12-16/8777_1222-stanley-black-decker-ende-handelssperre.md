@@ -18,15 +18,15 @@ Die Handelsbeschränkungen bestanden seit dem 3. Dezember 2026 infolge einer Spe
 
 Der Verwalter des Vorsorgeplans, Principal Financial Group, hat den Zugriff auf die Systeme für die Teilnehmer wiederhergestellt. Die Teilnehmer können nun wieder eigenständig Anlageentscheidungen treffen sowie Umschichtungen in ihren Konten vornehmen, was auch die Beteiligungen am unternehmenseigenen Aktienfonds umfasst. Zudem sind Anträge auf Darlehen sowie Auszahlungen aus dem Plan wieder möglich. Dementsprechend wurden die Restriktionen für den Wertpapierhandel der Unternehmensführung zum 15. Dezember 2026 aufgehoben.
 
-## Normalisierung interner Handelsablaeufe nach Vorsorgepause
+## Normalisierung interner Handelsabläufe nach Vorsorgepause
 
-Der Werkzeughersteller aus den USA hatte die voruebergehenden Restriktionen eingerichtet, nachdem administrative Arbeiten im betrieblichen Altersvorsorgeplan erforderlich wurden. Wenige Tage zuvor vermeldete das Unternehmen den Beginn dieser Phase, und [Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus](/news/stanley-black-decker-handelssperre-2026/) bestimmte kurzzeitig die Berichterstattung. Derartige Sperrfristen sind bei Systemwartungen oder Umstellungen von Vorsorgeplaenen regulatorisch vorgesehen, damit Fuehrungskraefte gegenueber den teilnehmenden Angestellten keinen Handelsvorteil besitzen. Nachdem der Verwalter Principal Financial Group den Zugriff auf die Konten und Darlehensfunktionen vollstaendig wiederhergestellt hat, kehrt nun auch fuer das Leitungspersonal wieder regulaere Handlungsfreiheit ein.
+Der Werkzeughersteller aus den USA hatte die voruebergehenden Restriktionen eingerichtet, nachdem administrative Arbeiten im betrieblichen Altersvorsorgeplan erforderlich wurden. Wenige Tage zuvor vermeldete das Unternehmen den Beginn dieser Phase, und [Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus](/news/stanley-black-decker-handelssperre-2026/) bestimmte kurzzeitig die Berichterstattung. Derartige Sperrfristen sind bei Systemwartungen oder Umstellungen von Vorsorgeplaenen regulatorisch vorgesehen, damit Führungskraefte gegenüber den teilnehmenden Angestellten keinen Handelsvorteil besitzen. Nachdem der Verwalter Principal Financial Group den Zugriff auf die Konten und Darlehensfunktionen vollständig wiederhergestellt hat, kehrt nun auch für das Leitungspersonal wieder reguläre Handlungsfreiheit ein.
 
-Gleichzeitig steht der Konzern vor operativen Aufgaben. Anfang Dezember gab es Bewegung im Beteiligungsportfolio: [Stanley Black & Decker schließt Verkauf von Excel Industries ab](/news/stanley-black-decker-verkauf-excel-industries/). Mit dem planmaessigen Auslaufen der internen Handelssperre endet somit ein rein technisches Intermezzo. Die Fuehrungsspitze kann sich damit wieder voll auf die Umsetzung der operativen Ziele, die Margenentwicklung sowie die Portfoliostrukturierung konzentrieren.
+Gleichzeitig steht der Konzern vor operativen Aufgaben. Anfang Dezember gab es Bewegung im Beteiligungsportfolio: [Stanley Black & Decker schließt Verkauf von Excel Industries ab](/news/stanley-black-decker-verkauf-excel-industries/). Mit dem planmäßigen Auslaufen der internen Handelssperre endet somit ein rein technisches Intermezzo. Die Führungsspitze kann sich damit wieder voll auf die Umsetzung der operativen Ziele, die Margenentwicklung sowie die Portfoliostrukturierung konzentrieren.
 
 ## Stanley Black & Decker in Zahlen
 
-Bei einem Boersenwert von 16,3 Milliarden Dollar erwirtschaftete Stanley Black & Decker zuletzt einen Jahresumsatz von 15,1 Milliarden Dollar bei einer Nettomarge von 2,7 Prozent. Fuer Dividendenanleger bietet der Titel eine Rendite von 3,1 Prozent, wobei die Ausschuettung 73,0 Prozent des freien Cashflows ausmacht. Das Kurs-Gewinn-Verhaeltnis belaeuft sich auf 19,1.
+Bei einem Boersenwert von 16,3 Milliarden Dollar erwirtschaftete Stanley Black & Decker zuletzt einen Jahresumsatz von 15,1 Milliarden Dollar bei einer Nettomarge von 2,7 Prozent. Für Dividendenanleger bietet der Titel eine Rendite von 3,1 Prozent, wobei die Ausschüttung 73,0 Prozent des freien Cashflows ausmacht. Das Kurs-Gewinn-Verhältnis beläuft sich auf 19,1.
 
 | Kennzahl | Wert |
 |---|---|
@@ -44,11 +44,11 @@ Bei einem Boersenwert von 16,3 Milliarden Dollar erwirtschaftete Stanley Black &
 ![Stanley Black & Decker: Kursverlauf der letzten vier Wochen](/assets/magazin/stanley-black-decker-ende-handelssperre-monat.png)
 *Kursdaten (aggregiert), Schlusskurse in Euro*
 
-Im vergangenen Monat ist die Aktie gemaess Kursdaten (aggregiert) um 14,5 Prozent gefallen, wobei sie von einem Hoch bei 104,00 Euro am 2. Dezember auf ein Monatstief von 88,24 Euro am 15. Dezember nachgab. Dezember mit 4,1 Prozent und am 15. Dezember mit 4,4 Prozent, als die Meldung [Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus](/news/stanley-black-decker-handelssperre-2026/) vorlag.
+Im vergangenen Monat ist die Aktie gemäß Kursdaten (aggregiert) um 14,5 Prozent gefallen, wobei sie von einem Hoch bei 104,00 Euro am 2. Dezember auf ein Monatstief von 88,24 Euro am 15. Dezember nachgab. Dezember mit 4,1 Prozent und am 15. Dezember mit 4,4 Prozent, als die Meldung [Stanley Black & Decker setzt Handel für Führungskräfte vorübergehend aus](/news/stanley-black-decker-handelssperre-2026/) vorlag.
 
 ## Unsere Einordnung
 
-Fuer Anleger ist das Ende der Handelssperre ein Signal fuer geordnete betriebliche Ablaeufe, da es sich um eine formale Vorsorgemassnahme handelte. Die Wiederaufnahme regulaerer Transaktionsmoeglichkeiten fuer das Management beseitigt kurzzeitige administrative Einschraenkungen. Dennoch bleibt die geschaeftliche Entwicklung des Werkzeugherstellers von der allgemeinen Nachfrage abhaengig. Zudem erfordert die Ausschuettungsquote von 73,0 Prozent des freien Cashflows weiterhin einen soliden operativen Mittelzufluss zur Absicherung der Dividende.
+Für Anleger ist das Ende der Handelssperre ein Signal für geordnete betriebliche Abläufe, da es sich um eine formale Vorsorgemaßnahme handelte. Die Wiederaufnahme regulärer Transaktionsmöglichkeiten für das Management beseitigt kurzzeitige administrative Einschränkungen. Dennoch bleibt die geschäftliche Entwicklung des Werkzeugherstellers von der allgemeinen Nachfrage abhängig. Zudem erfordert die Ausschüttungsquote von 73,0 Prozent des freien Cashflows weiterhin einen soliden operativen Mittelzufluss zur Absicherung der Dividende.
 
 ## Mehr zu Stanley Black & Decker
 

@@ -1,6 +1,6 @@
 ---
 title: "Shell plc: Zwischenfinanzbericht zum 30. September 2026"
-description: "Shell plc hat den ungeprueften Zwischenfinanzbericht fuer die Periode bis zum 30. September 2026 vorgelegt."
+description: "Shell plc hat den ungeprueften Zwischenfinanzbericht für die Periode bis zum 30. September 2026 vorgelegt."
 date: 2026-10-30 00:27
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: SHEL
 logo_name: "Shell plc"
 logo_file: assets/logos/shel.png
 ---
-Die Shell plc hat am 29. Oktober 2026 ihren ungeprueften Zwischnfinanzbericht fuer die Drei- und Neunmonatszeitraeume zum 30. September 2026 veroeffentlicht. Der Bericht enthaelt detaillierte Einblicke in die Geschaeftsentwicklung des Energiekonzerns im genannten Berichtszeitraum. Weitere Details koennen dem offiziellen Finanzbericht entnommen werden.
+Die Shell plc hat am 29. Oktober 2026 ihren ungeprueften Zwischnfinanzbericht für die Drei- und Neunmonatszeitraeume zum 30. September 2026 veröffentlicht. Der Bericht enthält detaillierte Einblicke in die Geschäftsentwicklung des Energiekonzerns im genannten Berichtszeitraum. Weitere Details können dem offiziellen Finanzbericht entnommen werden.
 
 ## Veröffentlichung des Q3-Finanzberichts ohne Detailangaben
 

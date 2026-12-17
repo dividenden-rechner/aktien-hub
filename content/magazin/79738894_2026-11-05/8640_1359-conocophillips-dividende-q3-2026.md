@@ -14,6 +14,6 @@ logo_file: assets/logos/cop.png
 ---
 ConocoPhillips hat im dritten Quartal 2026 einen bereinigten Gewinn von 3,27 US-Dollar je Aktie erzielt, nach 1,61 US-Dollar im Vorjahreszeitraum. Der operative Cashflow belief sich auf 7,2 Milliarden US-Dollar. Das Unternehmen kündigte zudem eine Erhöhung der regulären Quartalsdividende um 11 % auf 0,93 US-Dollar je Aktie an. Die angepasste Ausschüttung wird erstmals mit der Dividende für das vierte Quartal wirksam. Diese ist am 1. Dezember 2026 zahlbar.
 
-## Starke Cashflow-Dynamik trotz Produktionsrueckgang
+## Starke Cashflow-Dynamik trotz Produktionsrückgang
 
 ConocoPhillips demonstriert mit der deutlichen Dividendenanhebung um 11 Prozent seine finanzielle Widerstandsfähigkeit. Trotz eines leichten Produktionsrückgangs von 2 Prozent im Vergleich zum Vorjahr – bedingt durch geopolitische Einflüsse im Nahen Osten und höhere Lizenzgebühren – profitierte der Konzern massiv von einem um 32 Prozent gestiegenen realisierten Durchschnittspreis pro Barrel. Mit einem operativen Cashflow von 7,2 Milliarden US-Dollar unterstreicht das Unternehmen seine Fähigkeit, Aktionäre durch Dividenden und Aktienrückkäufe in Höhe von insgesamt 3,4 Milliarden US-Dollar direkt am Erfolg zu beteiligen. Strategisch setzt der Konzern weiterhin auf Effizienzsteigerungen im Permian-Becken und den Ausbau seines LNG-Portfolios, während das Willow-Projekt planmäßig auf die erste Ölförderung im Jahr 2029 zusteuert, um langfristiges Wachstum zu sichern.

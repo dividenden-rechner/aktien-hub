@@ -14,6 +14,6 @@ logo_file: assets/logos/zbh.mono.png
 ---
 Zimmer Biomet Holdings hat im dritten Quartal 2026 einen Nettoumsatz von 2,063 Mrd. US-Dollar erzielt, was einem Anstieg von 3,1 Prozent auf berichteter Basis entspricht. Der verwässerte Gewinn je Aktie lag bei 1,00 US-Dollar, während der bereinigte verwässerte Gewinn je Aktie 1,90 US-Dollar betrug. Das Unternehmen generierte im Berichtszeitraum einen operativen Cashflow von 560,0 Millionen US-Dollar sowie einen Free Cashflow von 372,4 Millionen US-Dollar. Gestützt auf die Geschäftsentwicklung hob das Management die Prognose für das Gesamtjahr 2026 an. Die Telefonkonferenz für Investoren fand am 4. November 2026 statt.
 
-## Zimmer Biomet waechst trotz Schwaeche im Segment Knees
+## Zimmer Biomet waechst trotz Schwäche im Segment Knees
 
 Zimmer Biomet hat im dritten Quartal 2026 einen Nettoumsatz von 2,063 Milliarden US-Dollar erzielt, was einem Anstieg von 3,1 Prozent auf berichteter Basis beziehungsweise 3,7 Prozent in konstanten Währungen entspricht. Während die Bereiche Hips, S.E.T. sowie Technology und Data ein starkes Wachstum verzeichneten, zeigte sich im wichtigen Segment Knees ein Rückgang von 3,1 Prozent. Das Unternehmen generierte einen operativen Cashflow von 560,0 Millionen US-Dollar und einen Free Cashflow von 372,4 Millionen US-Dollar. Gestützt auf diese solide operative Entwicklung hob das Management die Prognose für das Gesamtjahr an, obwohl der verwässerte Gewinn je Aktie im Berichtszeitraum auf 1,00 US-Dollar sank.

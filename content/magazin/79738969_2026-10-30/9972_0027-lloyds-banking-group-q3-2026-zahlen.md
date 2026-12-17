@@ -1,6 +1,6 @@
 ---
 title: "Lloyds Banking Group: Q3-Ergebnis 2026 und Ausblick"
-description: "Lloyds Banking Group legte die Zahlen zum dritten Quartal 2026 vor und bestaetigte den Ausblick."
+description: "Lloyds Banking Group legte die Zahlen zum dritten Quartal 2026 vor und bestätigte den Ausblick."
 date: 2026-10-30 00:27
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,8 +12,8 @@ logo_symbol: LYG
 logo_name: "Lloyds Banking Group plc"
 logo_file: assets/logos/lyg.png
 ---
-Die Lloyds Banking Group hat im dritten Quartal 2026 einen statutory profit before tax von 2,332 Milliarden britischen Pfund erzielt. Nach den ersten neun Monaten des Jahres 2026 lag der statutory profit before tax bei 6,625 Milliarden britischen Pfund, verglichen mit 4,7 Milliarden britischen Pfund im Vorjahreszeitraum. Der Gewinn je Aktie erreichte im dritten Quartal 2,8 Pence und lag in den ersten neun Monaten bei 7,6 Pence. Basierend auf der starken Finanzleistung sieht sich die Bank auf Kurs, ihre Jahresprognose fuer 2026 zu erfuellen.
+Die Lloyds Banking Group hat im dritten Quartal 2026 einen statutory profit before tax von 2,332 Milliarden britischen Pfund erzielt. Nach den ersten neun Monaten des Jahres 2026 lag der statutory profit before tax bei 6,625 Milliarden britischen Pfund, verglichen mit 4,7 Milliarden britischen Pfund im Vorjahreszeitraum. Der Gewinn je Aktie erreichte im dritten Quartal 2,8 Pence und lag in den ersten neun Monaten bei 7,6 Pence. Basierend auf der starken Finanzleistung sieht sich die Bank auf Kurs, ihre Jahresprognose für 2026 zu erfüllen.
 
-## Lloyds profitiert von hoeheren Zinsen und sinkenden Altlasten
+## Lloyds profitiert von höheren Zinsen und sinkenden Altlasten
 
-Die Lloyds Banking Group verzeichnet im neunzigtraechtigen Berichtszeitraum bis September 2026 einen deutlichen Ergebnissprung beim Vorsteuergewinn auf 6,625 Milliarden britische Pfund gegenueber 4,7 Milliarden im Vorjahr. Treiber dieser Entwicklung ist vor allem der um zehn Prozent gestiegene Zinsertrag aus dem operativen Geschaeft, gestuetzt durch eine hoehere Zinsmarge von 3,21 Prozent sowie Zuwächse bei den Kreditvolumina im Retail- und Firmenkundengeschaeft. Gleichzeitig entlasten drastisch zurueckgegangene Rueckstellungen fuer Altlasten und Schadensregulierungen die Bilanz massiv, nachdem diese im Vorjahr noch stark auf das Ergebnis gedrueckt hatten. Belastend wirken hingegen hoehere Risikovorsorgen fuer Kredite sowie gestiegene Kosten aus dem Flottengeschäft, während das Institut die Jahresprognose fuer 2026 untermauert und den Übergang zur neuen Strategie Accelerate 2030 vorbereitet.
+Die Lloyds Banking Group verzeichnet im neunzigtraechtigen Berichtszeitraum bis September 2026 einen deutlichen Ergebnissprung beim Vorsteuergewinn auf 6,625 Milliarden britische Pfund gegenüber 4,7 Milliarden im Vorjahr. Treiber dieser Entwicklung ist vor allem der um zehn Prozent gestiegene Zinsertrag aus dem operativen Geschäft, gestützt durch eine höhere Zinsmarge von 3,21 Prozent sowie Zuwächse bei den Kreditvolumina im Retail- und Firmenkundengeschäft. Gleichzeitig entlasten drastisch zurückgegangene Rückstellungen für Altlasten und Schadensregulierungen die Bilanz massiv, nachdem diese im Vorjahr noch stark auf das Ergebnis gedrückt hatten. Belastend wirken hingegen höhere Risikovorsorgen für Kredite sowie gestiegene Kosten aus dem Flottengeschäft, während das Institut die Jahresprognose für 2026 untermauert und den Übergang zur neuen Strategie Accelerate 2030 vorbereitet.
