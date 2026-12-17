@@ -153,7 +153,22 @@ def model_order(key):
     return ([GOOD_MODEL] if GOOD_MODEL else []) + [m for m in MODELS if m != GOOD_MODEL]
 
 
+def _norm_zeilen(x):
+    """Gemini/Mistral/Groq liefern gelegentlich woertliche \\n statt Zeilenumbruechen in Textfeldern; hier glattziehen."""
+    if isinstance(x, str):
+        return x.replace("\\r\\n", "\n").replace("\\n", "\n")
+    if isinstance(x, list):
+        return [_norm_zeilen(i) for i in x]
+    if isinstance(x, dict):
+        return {k: _norm_zeilen(v) for k, v in x.items()}
+    return x
+
+
 def _generate(parts, schema, key):
+    return _norm_zeilen(_generate_roh(parts, schema, key))
+
+
+def _generate_roh(parts, schema, key):
     """Ruft Gemini auf (mit Wiederholung bei Ueberlastung, Modellwechsel bei Fehlern)."""
     global GOOD_MODEL
     body = {"contents": [{"parts": parts}],
