@@ -1,6 +1,6 @@
 ---
 title: "HSBC Holdings: Aktienrückkauf schreitet mit Millionenbetrag voran"
-description: "HSBC Holdings kauft im Rahmen des laufenden Programms eigene Aktien im Wert von Millionen US-Dollar zur Einziehung zurueck."
+description: "HSBC Holdings kauft im Rahmen des laufenden Programms eigene Aktien im Wert von Millionen US-Dollar zur Einziehung zurück."
 date: 2026-12-02 07:21
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -14,7 +14,7 @@ logo_file: assets/logos/hsbc.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: Einordnung: 21. Bitte pruefen, dann 'draft: true' loeschen. -->
 
-Die HSBC Holdings plc hat im Rahmen ihres am 28. Oktober 2026 ankuendigten Rueckkaufprogramms eigene Aktien erworben und eingezogen. Am 1. Dezember 2026 kaufte das Unternehmen an britischen Handelsplätzen 1.500.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 12,7343 britischen Pfund je Aktie. Zusaetzlich wurden an der Stubboc-Börse in Hongkong 150.000 Aktien zu einem Durchschnittspreis von 129,7155 Hongkong-Dollar erworben. Seit Beginn des Programms hat das Kreditinstitut insgesamt 20.991.864 Aktien im Gegenwert von rund 361,5 Millionen US-Dollar zur Einziehung zurueckgekauft.
+Die HSBC Holdings plc hat im Rahmen ihres am 28. Oktober 2026 ankündigten Rückkaufprogramms eigene Aktien erworben und eingezogen. Am 1. Dezember 2026 kaufte das Unternehmen an britischen Handelsplätzen 1.500.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 12,7343 britischen Pfund je Aktie. Zusätzlich wurden an der Stubboc-Börse in Hongkong 150.000 Aktien zu einem Durchschnittspreis von 129,7155 Hongkong-Dollar erworben. Seit Beginn des Programms hat das Kreditinstitut insgesamt 20.991.864 Aktien im Gegenwert von rund 361,5 Millionen US-Dollar zur Einziehung zurückgekauft.
 
 ## HSBC treibt Aktienrückkaufprogramm kontinuierlich voran
 

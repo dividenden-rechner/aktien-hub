@@ -12,10 +12,10 @@ logo_symbol: DIS
 logo_name: "Walt Disney Company (The)"
 logo_file: assets/logos/dis.png
 ---
-Die Walt Disney Company hat Doug McMillon in den Verwaltungsrat berufen. Der ehemalige Chef von Walmart verstaerkt das Gremium ab dem 2. Februar 2027. Das Unternehmen erhofft sich durch seine jahrzehntelange Handelserfahrung wertvolle Impulse fuer die strategische Ausrichtung und das langfristige Wachstum.
+Die Walt Disney Company hat Doug McMillon in den Verwaltungsrat berufen. Der ehemalige Chef von Walmart verstärkt das Gremium ab dem 2. Februar 2027. Das Unternehmen erhofft sich durch seine jahrzehntelange Handelserfahrung wertvolle Impulse für die strategische Ausrichtung und das langfristige Wachstum.
 
-## Walmart-Ex-Chef McMillon verstaerkt Disneys Verwaltungsrat
+## Walmart-Ex-Chef McMillon verstärkt Disneys Verwaltungsrat
 
-Die Berufung von Doug McMillon in den Verwaltungsrat der Walt Disney Company bringt ab Februar 2027 geballte Handelserfahrung in das oberste Gremium des Unterhaltungsriesen. Der fruehere Walmart-Chef leitete den Einzelhandelskonzern jahrelang und soll Disney nun bei strategischen Wachstumsinitiativen unterstuetzen. Verwaltungsratschef James Gorman hob die fuehrungstechnische Expertise von McMillon hervor, die dem Unternehmen bei anstehenden Veraenderungen helfen soll. Fuer den Entertainment-Konzern, der sich in den Segmenten Entertainment, Sports und Experiences neu ausrichtet, ist die Integration von Handels- und Omnichannel-Kompetenz ein bemerkenswerter Schritt zur Stossrichtung im langfristigen Marktumfeld.
+Die Berufung von Doug McMillon in den Verwaltungsrat der Walt Disney Company bringt ab Februar 2027 geballte Handelserfahrung in das oberste Gremium des Unterhaltungsriesen. Der frühere Walmart-Chef leitete den Einzelhandelskonzern jahrelang und soll Disney nun bei strategischen Wachstumsinitiativen unterstützen. Verwaltungsratschef James Gorman hob die führungstechnische Expertise von McMillon hervor, die dem Unternehmen bei anstehenden Veränderungen helfen soll. Für den Entertainment-Konzern, der sich in den Segmenten Entertainment, Sports und Experiences neu ausrichtet, ist die Integration von Handels- und Omnichannel-Kompetenz ein bemerkenswerter Schritt zur Stossrichtung im langfristigen Marktumfeld.
 
 Weitere Quellen zum Hintergrund: [Doug McMillon](https://linkedin.com/in/doug-mcmillon-5889a3298)

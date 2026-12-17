@@ -16,6 +16,6 @@ Damit wird das bestehende Programm aufgestockt, welches zuvor den Rückkauf von 
 
 ## Millionige Aktienrückkäufe bei Comfort Systems USA
 
-Comfort Systems USA stockt sein bestehendes Aktienrückkaufprogramm auf, um bis zu eine Million zusätzliche Aktien zu erwerben. Januar und dem 16. Finanziert werden diese Massnahmen laut Angaben des Dienstleisters für Heizungs-, Lüftungs- und Elektrotechnik aus laufenden Cashflows und vorhandenen Barmitteln. Angesichts der im Raum stehenden Risiken wie Baukonjunktur und Kostensteigerungen zeigt dieser Schritt das fortlaufende Engagement des Managements für die Kapitalallokation, auch wenn das Programm das Unternehmen nicht zu festen Käufen verpflichtet.
+Comfort Systems USA stockt sein bestehendes Aktienrückkaufprogramm auf, um bis zu eine Million zusätzliche Aktien zu erwerben. Januar und dem 16. Finanziert werden diese Maßnahmen laut Angaben des Dienstleisters für Heizungs-, Lüftungs- und Elektrotechnik aus laufenden Cashflows und vorhandenen Barmitteln. Angesichts der im Raum stehenden Risiken wie Baukonjunktur und Kostensteigerungen zeigt dieser Schritt das fortlaufende Engagement des Managements für die Kapitalallokation, auch wenn das Programm das Unternehmen nicht zu festen Käufen verpflichtet.
 
 Weitere Quellen zum Hintergrund: [Julie Shaeff](https://linkedin.com/in/julie-shaeff-42a9219) · [Julie Shaeff](https://linkedin.com/in/julie-shaeff-ba164013)

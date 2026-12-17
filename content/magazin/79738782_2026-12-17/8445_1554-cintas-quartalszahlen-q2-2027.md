@@ -26,7 +26,7 @@ Für das gesamte Geschäftsjahr 2027 hebt Cintas seine Finanzprognose an. Das Un
 
 Die Cintas Corporation aus den USA betreibt ein spezialisiertes Geschäftsmodell, das auf der Bereitstellung von Arbeitskleidung, Schutzkleidung sowie professionellen Dienstleistungen für Betriebsstätten basiert. Durch eine kontinuierliche Neukundengewinnung, gezielte Investitionen in digitale Technologien und die Optimierung der logistischen Abläufe gelingt es dem Konzern seit vielen Jahren, die operative Produktivität zu verbessern. Die stetige Ausweitung der Standorte und die Verdichtung der Lieferrouten bilden dabei das Fundament für verlässliches organisches Wachstum in einem weitgehend stabilen Marktumfeld für Unternehmenskunden.
 
-Eine Schlüsselrolle für die langfristige Expansion spielt die geplante Übernahme des Wettbewerbers UniFirst Corporation. Das Vorhaben soll die geografische Präsenz in Nordamerika spürbar verdichten, stößt jedoch auf erhebliche kartellrechtliche Vorbehalte der Aufsichtsbehörden. Cintas hält ungeachtet der behördlichen Bedenken an den Plänen fest, wie bereits am Markt dokumentiert wurde, als [Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/). Neben den juristischen Herausforderungen wirken sich die begleitenden Transaktionskosten und Brückenfinanzierungen auf die Zwischenergebnisse aus, ohne dass die operative Dynamik im Stammgeschäft dadurch gebremst wird.
+Eine Schlüsselrolle für die langfristige Expansion spielt die geplante Übernahme des Wettbewerbers UniFirst Corporation. Das Vorhaben soll die geografische Präsenz in Nordamerika spürbar verdichten, stößt jedoch auf erhebliche kartellrechtliche Vorbehalte der Aufsichtsbehörden. Cintas hält ungeachtet der behördlichen Bedenken an den Plänen fest, wie bereits am Markt dokumentiert wurde, als [Cintas widerspricht Behörden und hält an UniFirst-Übernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/). Neben den juristischen Herausforderungen wirken sich die begleitenden Transaktionskosten und Brückenfinanzierungen auf die Zwischenergebnisse aus, ohne dass die operative Dynamik im Stammgeschäft dadurch gebremst wird.
 
 ## Cintas in Zahlen
 
@@ -48,7 +48,7 @@ Mit einem Jahresumsatz von zuletzt 11,3 Milliarden US-Dollar und einem fünfjäh
 ![Cintas: Kursverlauf der letzten vier Wochen](/assets/magazin/cintas-quartalszahlen-q2-2027-monat.png)
 *Kursdaten (aggregiert), Schlusskurse in Euro*
 
-Die Aktie tendierte im betrachteten Monatszeitraum leicht abwärts und verzeichnete nach Kursdaten (aggregiert) einen Rückgang um 1,2 Prozent von 205,00 Euro auf 202,45 Euro. November stieg der Kurs am 4. Dezember um 3,3 Prozent, als bekannt wurde, dass [Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/).
+Die Aktie tendierte im betrachteten Monatszeitraum leicht abwärts und verzeichnete nach Kursdaten (aggregiert) einen Rückgang um 1,2 Prozent von 205,00 Euro auf 202,45 Euro. November stieg der Kurs am 4. Dezember um 3,3 Prozent, als bekannt wurde, dass [Cintas widerspricht Behörden und hält an UniFirst-Übernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/).
 
 ## Unsere Einordnung
 
@@ -56,4 +56,4 @@ Das angehobene Umsatzziel und die verbesserte Ergebnisprognose verdeutlichen die
 
 ## Mehr zu Cintas
 
-- [Cintas widerspricht Behoerden und haelt an UniFirst-Uebernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/) (04.12.2026)
+- [Cintas widerspricht Behörden und hält an UniFirst-Übernahme fest](/news/cintas-wehrt-sich-gegen-blockade-der-unifirst-uebernahme/) (04.12.2026)

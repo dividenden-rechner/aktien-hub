@@ -1,5 +1,5 @@
 ---
-title: "M&T Bank veroeffentlicht Investor-Präsentation"
+title: "M&T Bank veröffentlicht Investor-Präsentation"
 description: "Die M&T Bank Corporation stellt eine aktualisierte Präsentation für Investoren und Analysten zur Verfügung."
 date: 2026-12-08 22:22
 author: "Kilian Treß"

@@ -14,8 +14,8 @@ logo_file: assets/logos/bbva.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 239,69, 239,69. Bitte pruefen, dann 'draft: true' loeschen. -->
 
-Die Banco Bilbao Vizcaya Argentaria, S.A. hat neue Details zum laufenden Aktienrueckkaufprogramm bekannt gegeben. Demnach beläuft sich der Geldbetrag der im Rahmen der zweiten Tranche bisher gekauften Aktien auf 239.686.338,51 Euro. Dies entspricht annähernd 23,97 Prozent des maximalen Geldbetrags für diese Tranche. Die Transaktionen wurden zwischen dem 26. Oktober und dem 2. November 2026 von J.P.Morgan SE als Manager durchgeführt.
+Die Banco Bilbao Vizcaya Argentaria, S.A. hat neue Details zum laufenden Aktienrückkaufprogramm bekannt gegeben. Demnach beläuft sich der Geldbetrag der im Rahmen der zweiten Tranche bisher gekauften Aktien auf 239.686.338,51 Euro. Dies entspricht annähernd 23,97 Prozent des maximalen Geldbetrags für diese Tranche. Die Transaktionen wurden zwischen dem 26. Oktober und dem 2. November 2026 von J.P.Morgan SE als Manager durchgeführt.
 
-## BBVA treibt zweite Tranche des Aktienrueckkaufprogramms voran
+## BBVA treibt zweite Tranche des Aktienrückkaufprogramms voran
 
-Die Banco Bilbao Vizcaya Argentaria, S.A. setzt die Umsetzung ihres laufenden Aktienrueckkaufprogramms planmaessig fort. Mit der Mitteilung ueber den Zwischenstand der zweiten Tranche dokumentiert das Kreditinstitut die kontinuierliche Abwicklung der Transaktionen durch den Manager J.P.Morgan SE. Das Volumen der bisher erworbenen Aktien verdeutlicht das fortlaufende Engagement der Bank bei der Kapitalrueckführung an ihre Aktionäre im Rahmen der geltenden regulatorischen Vorgaben.
+Die Banco Bilbao Vizcaya Argentaria, S.A. setzt die Umsetzung ihres laufenden Aktienrückkaufprogramms planmäßig fort. Mit der Mitteilung über den Zwischenstand der zweiten Tranche dokumentiert das Kreditinstitut die kontinuierliche Abwicklung der Transaktionen durch den Manager J.P.Morgan SE. Das Volumen der bisher erworbenen Aktien verdeutlicht das fortlaufende Engagement der Bank bei der Kapitalrückführung an ihre Aktionäre im Rahmen der geltenden regulatorischen Vorgaben.

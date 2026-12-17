@@ -29,6 +29,7 @@ AUSBAU_SCHEMA = {
 }
 
 AUSBAU_PROMPT = """Du baust eine Kurzmeldung fuer ein deutsches Finanzportal fuer Privatanleger (Schwerpunkt Dividenden) zu einem vollstaendigen Artikel aus.
+Schreibe korrektes Deutsch mit Umlauten und Eszett (ä, ö, ü, ß). Umschreibungen wie ae, oe, ue oder ss fuer ß sind verboten.
 Die eigentliche Nachricht (MELDUNG) ist schon geschrieben. Du schreibst die weiteren Teile. Schreibe wie ein ruhiger, analytischer Wirtschaftsredakteur.
 
 1. kontext_titel und kontext_markdown: Warum ist diese Nachricht fuer GENAU DIESES Unternehmen wichtig? Immer unternehmensspezifisch, nie allgemein.

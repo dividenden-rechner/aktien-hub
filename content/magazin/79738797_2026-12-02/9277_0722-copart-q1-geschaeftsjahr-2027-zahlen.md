@@ -16,6 +16,6 @@ logo_file: assets/logos/cprt.png
 
 Copart hat im ersten Quartal des Geschäftsjahres 2027 einen Umsatz von 1,2 Mrd. US-Dollar erzielt. Der Nettogewinn sank im Vergleich zum Vorjahreszeitraum von 403,7 Millionen US-Dollar auf 326,99 Millionen US-Dollar. Der Gewinn je Aktie ging von 0,41 US-Dollar auf 0,35 US-Dollar zurück. Bereinigt um akquisitionsbedingte Kosten lag der Gewinn je Aktie bei 0,37 US-Dollar. Eine Telefonkonferenz zu den Ergebnissen findet am 1. Dezember 2026 statt.
 
-## Copart: Hoehere Kosten und ACV-Akquisition belasten
+## Copart: Höhere Kosten und ACV-Akquisition belasten
 
 Copart hat im ersten Quartal des Geschäftsjahres 2027 zwar den Umsatz um 4,8 Prozent auf 1,2 Milliarden US-Dollar gesteigert, spürt jedoch spürbaren Margendruck. Der Nettogewinn sank im Vorjahresvergleich um 19 Prozent auf 327 Millionen US-Dollar, was vor allem auf deutlich gestiegene Betriebskosten wie Facility- und Verwaltungsausgaben zurückzuführen ist. Zudem hat das Unternehmen am 16. Oktober 2026 die Übernahme von ACV abgeschlossen, deren Integrationskosten und anfallende Transaktionsaufwendungen das operative Ergebnis im Quartal belasteten. Bereinigt um diese Sondereffekte lag der Gewinn je Aktie bei 0,37 US-Dollar statt der ausgewiesenen 0,35 US-Dollar. Analysten und Anleger werden in der kommenden Telefonkonferenz genauer hinsehen, wie sich die Integration auf die künftige Ertragslage auswirkt.

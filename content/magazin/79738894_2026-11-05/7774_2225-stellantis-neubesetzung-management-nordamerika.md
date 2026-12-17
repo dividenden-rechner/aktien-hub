@@ -12,7 +12,7 @@ logo_symbol: STLA
 logo_name: "Stellantis N.V."
 logo_file: assets/logos/stla.png
 ---
-Stellantis hat Pablo Di Si mit sofortiger Wirkung zum Chief Operating Officer fuer Nordamerika und die amerikanischen Marken ernannt. Er tritt damit die Nachfolge von CEO Antonio Filosa an, der die Region zuletzt in Personalunion geleitet hatte. Gleichzeitig gab der Automobilhersteller weitere personelle Veraenderungen im Finanz- und Leistungsmanagement bekannt. Jon Nelson übernimmt die Position des Chief Financial Officer fuer Nordamerika, waehrend Gustavo Soloaga zum neuen Chief Performance Officer berufen wurde. Alexandre Sorel wird zudem neuer CEO von Stellantis Financial Services.
+Stellantis hat Pablo Di Si mit sofortiger Wirkung zum Chief Operating Officer für Nordamerika und die amerikanischen Marken ernannt. Er tritt damit die Nachfolge von CEO Antonio Filosa an, der die Region zuletzt in Personalunion geleitet hatte. Gleichzeitig gab der Automobilhersteller weitere personelle Veränderungen im Finanz- und Leistungsmanagement bekannt. Jon Nelson übernimmt die Position des Chief Financial Officer für Nordamerika, während Gustavo Soloaga zum neuen Chief Performance Officer berufen wurde. Alexandre Sorel wird zudem neuer CEO von Stellantis Financial Services.
 
 ## Stellantis ordnet Führung in Nordamerika neu
 

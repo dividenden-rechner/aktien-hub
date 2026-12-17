@@ -20,22 +20,22 @@ Das Programm ermöglicht Rückkäufe nach eigenem Ermessen und besitzt kein fest
 
 Der Handelsplan soll die Anforderungen der Regel 10b5-1 des Securities Exchange Act von 1934 sowie die internen Insiderhandelsrichtlinien von Tyler Technologies erfüllen. Diese Regelung erlaubt es Personen und Emittenten, die nach Treu und Glauben über keine wesentlichen, nicht öffentlichen Informationen verfügen, vorab festgelegte schriftliche Wertpapierhandelspläne unter bestimmten Bedingungen und für definierte Zeiträume aufzusetzen. Ein nachträglicher Erhalt solcher Informationen verhindert die Ausführung der vorab festgelegten Transaktionen nicht.
 
-## Aktienrueckkaeufe als Instrument zur Steuerung der Kapitalstruktur
+## Aktienrückkäufe als Instrument zur Steuerung der Kapitalstruktur
 
-Tyler Technologies aus den USA bietet spezialisierte Software und IT-Dienstleistungen fuer Verwaltungsorgane sowie oeffentliche Einrichtungen an. Innerhalb dieses Marktumfelds zeichnet sich das Geschaeftsmodell des US-Konzerns durch wiederkehrende Einnahmen und langfristige Kundenbeziehungen aus. Die stetige Weiterentwicklung des Produktportfolios erfordert verlaessliche finanzielle Mittel, die durch den fortlaufenden operativen Erfolg erwirtschaftet werden. Wie die Geschaeftsentwicklung des laufenden Jahres zeigt, verfuegt der Konzern ueber eine stabile Ertragskraft.
+Tyler Technologies aus den USA bietet spezialisierte Software und IT-Dienstleistungen für Verwaltungsorgane sowie oeffentliche Einrichtungen an. Innerhalb dieses Marktumfelds zeichnet sich das Geschäftsmodell des US-Konzerns durch wiederkehrende Einnahmen und langfristige Kundenbeziehungen aus. Die stetige Weiterentwicklung des Produktportfolios erfordert verlaessliche finanzielle Mittel, die durch den fortlaufenden operativen Erfolg erwirtschaftet werden. Wie die Geschäftsentwicklung des laufenden Jahres zeigt, verfügt der Konzern über eine stabile Ertragskraft.
 
-Der Einsatz von automatisierten Handelsplaenen erlaubt es der Unternehmensfuehrung aus den USA, die beschlossenen Rueckkaufvolumina unabhängig von kurzfristigen Marktstroemungen oder vertraulichen Informationsstaenden abzuarbeiten. Solche Instrumente sichern die kontinuierliche Ausfuehrung und erhoehen die Transparenz gegenueber dem Markt. Durch die schrittweise Einziehung eigener Aktien steigert das Unternehmen den relativen Anteil der verbleibenden Anteilseigner am Gesamterfolg. Die Massnahme fuegt sich nahtlos in die bestehende Finanzstrategie ein, bei der bilanzielle Handlungsspielraeume genutzt werden, um Wert fuer die Investoren zu schaffen und die Eigenkapitalbasis effizient zu steuern.
+Der Einsatz von automatisierten Handelsplaenen erlaubt es der Unternehmensführung aus den USA, die beschlossenen Rückkaufvolumina unabhängig von kurzfristigen Marktstroemungen oder vertraulichen Informationsstaenden abzuarbeiten. Solche Instrumente sichern die kontinuierliche Ausführung und erhöhen die Transparenz gegenüber dem Markt. Durch die schrittweise Einziehung eigener Aktien steigert das Unternehmen den relativen Anteil der verbleibenden Anteilseigner am Gesamterfolg. Die Maßnahme fuegt sich nahtlos in die bestehende Finanzstrategie ein, bei der bilanzielle Handlungsspielraeume genutzt werden, um Wert für die Investoren zu schaffen und die Eigenkapitalbasis effizient zu steuern.
 
 ## Die Aktie im letzten Monat
 
 ![Tyler Technologies: Kursverlauf der letzten vier Wochen](/assets/magazin/tyler-technologies-aktienrueckkauf-10b5-1-monat.png)
 *Kursdaten (aggregiert), Schlusskurse in Euro*
 
-Der Aktienkurs von Tyler Technologies zeigte sich im betrachteten Monatszeitraum im Wesentlichen seitwaerts und verzeichnete einen leichten Rueckgang um 0,4 Prozent auf 386,00 Euro. Nach einem Monatstief von 368,40 Euro Mitte November stieg das Papier bis Anfang Dezember auf ein Hoch von 399,40 Euro an. November einen Tagesverlust von 3,3 Prozent sowie am 4. Dezember einen Kursanstieg von 4,3 Prozent.
+Der Aktienkurs von Tyler Technologies zeigte sich im betrachteten Monatszeitraum im Wesentlichen seitwaerts und verzeichnete einen leichten Rückgang um 0,4 Prozent auf 386,00 Euro. Nach einem Monatstief von 368,40 Euro Mitte November stieg das Papier bis Anfang Dezember auf ein Hoch von 399,40 Euro an. November einen Tagesverlust von 3,3 Prozent sowie am 4. Dezember einen Kursanstieg von 4,3 Prozent.
 
 ## Unsere Einordnung
 
-Fuer Anleger signalisiert der gezielte Einsatz des Handelsplans eine strukturierte Weiterfuehrung der angekuendigten Aktienrueckkaeufe. Die massvolle Reduzierung der ausstehenden Papiere kann den Gewinn je Aktie stuetzen und unterstreicht die Handlungsfaehigkeit der Finanzabteilung aus den USA. Allerdings bleibt die kuenftige Wertentwicklung massgeblich von der anhaltenden operativen Dynamik im Geschaeft mit oeffentlichen Kunden abhaengig. Zudem erfordert die Finanzierung ueber Kreditfazilitariten eine weiterhin umsichtige Mittelverwendung.
+Für Anleger signalisiert der gezielte Einsatz des Handelsplans eine strukturierte Weiterführung der angekündigten Aktienrückkäufe. Die massvolle Reduzierung der ausstehenden Papiere kann den Gewinn je Aktie stützen und unterstreicht die Handlungsfaehigkeit der Finanzabteilung aus den USA. Allerdings bleibt die künftige Wertentwicklung massgeblich von der anhaltenden operativen Dynamik im Geschäft mit oeffentlichen Kunden abhängig. Zudem erfordert die Finanzierung über Kreditfazilitariten eine weiterhin umsichtige Mittelverwendung.
 
 ## Mehr zu Tyler Technologies
 

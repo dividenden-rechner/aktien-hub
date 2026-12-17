@@ -14,6 +14,6 @@ logo_file: assets/logos/ptc.png
 ---
 Das Softwareunternehmen PTC hat im vierten Quartal 2026 einen Umsatz von 673 Millionen US-Dollar und einen Gewinn je Aktie von 1,44 US-Dollar erzielt. Im gesamten Geschäftsjahr 2026 lag der Umsatz bei 2,733 Milliarden US-Dollar, während der Gewinn je Aktie 8,93 US-Dollar erreichte. Das Unternehmen steht vor einer Übernahme durch Schneider Electric. Aufgrund der anstehenden Transaktion wurden die Quartalskonferenzen ausgesetzt und keine Prognosen mehr ausgegeben.
 
-## Uebernahme durch Schneider Electric stoppt Prognosen
+## Übernahme durch Schneider Electric stoppt Prognosen
 
 Das Softwareunternehmen PTC hat im vierten Quartal 2026 einen Umsatz von 673 Millionen US-Dollar und einen Gewinn je Aktie von 1,44 US-Dollar erzielt. Im gesamten Geschäftsjahr 2026 lag der Umsatz bei 2,733 Milliarden US-Dollar, während der Gewinn je Aktie 8,93 US-Dollar erreichte. Angesichts der am 5. Oktober 2026 bekannt gegebenen, bevorstehenden Übernahme durch Schneider Electric hat das Unternehmen seine Quartalskonferenzen ausgesetzt und stellt keine Prognosen mehr bereit. Diese Transaktion markiert einen bedeutenden Wendepunkt für den Konzern, der seinen strategischen Fokus auf die visionäre intelligente Produktlebenszyklus-Plattform gelegt hatte.

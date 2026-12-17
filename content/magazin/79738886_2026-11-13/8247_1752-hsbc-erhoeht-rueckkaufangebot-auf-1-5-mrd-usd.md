@@ -14,7 +14,7 @@ logo_file: assets/logos/hsba-l.png
 ---
 HSBC hat das Emissionsvolumen ihres Rückkaufangebots für bestimmte nachrangige Wertpapiere auf bis zu 1,5 Milliarden US-Dollar erhöht. Das Angebot zielt darauf ab, die harte Kernkapitalbasis des Kreditinstituts proaktiv zu steuern. Die maximal zurückzukaufende Summe bezieht sich auf ausstehende Titel im Volumen von 3,0 Milliarden US-Dollar mit einem Zinssatz von 6,000 Prozent. Das Rückkaufangebot läuft bis zum 19. November 2026, sofern es nicht vorzeitig beendet wird.
 
-## HSBC steuert Kernkapitalbasis mit optimiertem Rueckkaufangebot
+## HSBC steuert Kernkapitalbasis mit optimiertem Rückkaufangebot
 
 Die Erhöhung des Rückkaufvolumens auf bis zu 1,5 Milliarden US-Dollar für die nachrangigen Wertpapiere zeigt, wie aktiv die Großbank ihre harte Kernkapitalbasis steuert. Die Transaktion ist eng an die erfolgreiche Emission neuer nachrangiger Papiere gekoppelt und zielt darauf ab, bestehende Verbindlichkeiten mit einem Zinssatz von 6,000 Prozent proaktiv abzulösen. Mit einer Bilanzsumme von 3.445 Milliarden US-Dollar per Ende September 2026 verfügt das in London ansässige Kreditinstitut über eine massive finanzielle Basis. Durch den Rückkauf und die anschließende Einziehung der Titel optimiert das Management die Kapitalstruktur weiter im Vorfeld anstehender Kündigungsdaten.
 

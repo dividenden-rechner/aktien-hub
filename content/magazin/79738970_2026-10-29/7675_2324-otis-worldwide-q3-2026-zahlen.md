@@ -1,6 +1,6 @@
 ---
-title: "Otis Worldwide: 800 Millionen US-Dollar fuer Aktienrueckkaeufe im bisherigen Jahr"
-description: "Otis Worldwide meldet im dritten Quartal 2026 einen Nettoumsatz von 3,9 Milliarden US-Dollar und bestaetigt den Gesamtjahresausblick."
+title: "Otis Worldwide: 800 Millionen US-Dollar für Aktienrückkäufe im bisherigen Jahr"
+description: "Otis Worldwide meldet im dritten Quartal 2026 einen Nettoumsatz von 3,9 Milliarden US-Dollar und bestätigt den Gesamtjahresausblick."
 date: 2026-10-29 23:24
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,4 +12,4 @@ logo_symbol: OTIS
 logo_name: "Otis Worldwide"
 logo_file: assets/logos/otis.png
 ---
-Otis Worldwide hat seine Ergebnisse fuer das dritte Quartal 2026 vorgelegt und einen Nettoumsatz von 3,9 Milliarden US-Dollar gemeldet, was einem Anstieg von 6% entspricht. Der GAAP-Gewinn je Aktie stieg um 14% auf 1,08 US-Dollar, waehrend der bereinigte Gewinn je Aktie bei 1,05 US-Dollar lag. Im bisherigen Jahresverlauf 2026 wurden rund 800 Millionen US-Dollar fuer Aktienrueckkaeufe und etwa 500 Millionen US-Dollar fuer Dividenden verwendet. Fuer das Gesamtjahr 2026 bestaetigte das Unternehmen seinen Ausblick mit einem Nettoumsatz von 15,1 bis 15,3 Milliarden US-Dollar und einem bereinigten Gewinn je Aktie von 4,01 bis 4,05 US-Dollar.
+Otis Worldwide hat seine Ergebnisse für das dritte Quartal 2026 vorgelegt und einen Nettoumsatz von 3,9 Milliarden US-Dollar gemeldet, was einem Anstieg von 6% entspricht. Der GAAP-Gewinn je Aktie stieg um 14% auf 1,08 US-Dollar, während der bereinigte Gewinn je Aktie bei 1,05 US-Dollar lag. Im bisherigen Jahresverlauf 2026 wurden rund 800 Millionen US-Dollar für Aktienrückkäufe und etwa 500 Millionen US-Dollar für Dividenden verwendet. Für das Gesamtjahr 2026 bestätigte das Unternehmen seinen Ausblick mit einem Nettoumsatz von 15,1 bis 15,3 Milliarden US-Dollar und einem bereinigten Gewinn je Aktie von 4,01 bis 4,05 US-Dollar.

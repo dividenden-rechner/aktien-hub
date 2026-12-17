@@ -12,7 +12,7 @@ logo_symbol: ON
 logo_name: "ON Semiconductor"
 logo_file: assets/logos/on.png
 ---
-onsemi hat im dritten Quartal 2026 einen Umsatz von 1,72 Milliarden US-Dollar erwirtschaftet, was einem Anstieg von 11 Prozent im Vergleich zum Vorjahreszeitraum entspricht. Der bereinigte Gewinn je Aktie stieg auf 0,90 US-Dollar, verglichen mit 0,63 US-Dollar im Vorjahr. Getrieben wurde das Wachstum vor allem durch eine robuste Nachfrage in den Bereichen KI-Rechenzentren und Industrie. Fuer das vierte Quartal 2026 rechnet das Unternehmen mit einem bereinigten Gewinn je Aktie zwischen 0,95 und 1,07 US-Dollar sowie einem Umsatz von 1,71 bis 1,82 Milliarden US-Dollar.
+onsemi hat im dritten Quartal 2026 einen Umsatz von 1,72 Milliarden US-Dollar erwirtschaftet, was einem Anstieg von 11 Prozent im Vergleich zum Vorjahreszeitraum entspricht. Der bereinigte Gewinn je Aktie stieg auf 0,90 US-Dollar, verglichen mit 0,63 US-Dollar im Vorjahr. Getrieben wurde das Wachstum vor allem durch eine robuste Nachfrage in den Bereichen KI-Rechenzentren und Industrie. Für das vierte Quartal 2026 rechnet das Unternehmen mit einem bereinigten Gewinn je Aktie zwischen 0,95 und 1,07 US-Dollar sowie einem Umsatz von 1,71 bis 1,82 Milliarden US-Dollar.
 
 ## Margenausweitung und KI-Boom treiben onsemi an
 

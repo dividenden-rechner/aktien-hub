@@ -1,6 +1,6 @@
 ---
 title: "Eni investiert rund 124 Millionen Euro in eigene Aktien"
-description: "Eni hat im Rahmen des Aktienrueckkaufprogramms zwischen dem 8. und 11. Dezember 2026 ueber 5 Millionen Aktien erworben."
+description: "Eni hat im Rahmen des Aktienrückkaufprogramms zwischen dem 8. und 11. Dezember 2026 über 5 Millionen Aktien erworben."
 date: 2026-12-16 17:01
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: E
 logo_name: "Eni Spa"
 logo_file: assets/logos/e.png
 ---
-Das italienische Energieunternehmen Eni hat Details zum fortlaufenden Aktienrueckkaufprogramm veroeffentlicht. Im Zeitraum vom 8. bis zum 11. Dezember 2026 erwarb das Unternehmen an der Euronext Mailand insgesamt 5.074.874 Aktien. Dies entspricht einem Anteil von 0,17 Prozent am Grundkapital. Der gewogene Durchschnittspreis je Aktie lag bei 24,4341 Euro. Die Gesamtkosten fuer diesen Kaufzeitraum beliefen sich auf 123.999.925,38 Euro. Seit dem Start des Programms am 8. Mai 2026 erwarb Eni insgesamt 114.708.463 Aktien fuer rund 2,70 Mrd. Euro.
+Das italienische Energieunternehmen Eni hat Details zum fortlaufenden Aktienrückkaufprogramm veröffentlicht. Im Zeitraum vom 8. bis zum 11. Dezember 2026 erwarb das Unternehmen an der Euronext Mailand insgesamt 5.074.874 Aktien. Dies entspricht einem Anteil von 0,17 Prozent am Grundkapital. Der gewogene Durchschnittspreis je Aktie lag bei 24,4341 Euro. Die Gesamtkosten für diesen Kaufzeitraum beliefen sich auf 123.999.925,38 Euro. Seit dem Start des Programms am 8. Mai 2026 erwarb Eni insgesamt 114.708.463 Aktien für rund 2,70 Mrd. Euro.
 
 ## Eni setzt Aktienrückkaufprogramm konsequent fort
 

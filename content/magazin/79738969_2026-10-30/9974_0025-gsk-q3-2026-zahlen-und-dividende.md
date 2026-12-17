@@ -12,7 +12,7 @@ logo_symbol: GSK
 logo_name: "GSK plc"
 logo_file: assets/logos/gsk.png
 ---
-Das Pharmaunternehmen GSK hat im dritten Quartal 2026 einen Gesamtumsatz von 8,887 Milliarden britischen Pfund erzielt, was einem Anstieg von 4 Prozent nach währungsbereinigten Raten entspricht. Der bereinigte Kerngewinn je Aktie lag im Berichtszeitraum bei 54,6 Pence, was einem Plus von 1 Prozent bei konstanten Wechselkursen entspricht. Zusaetzlich wurde eine Quartalsdividende von 17 Pence je Aktie fuer das dritte Quartal 2026 deklariert. Fuer das gesamte Geschaeftsjahr 2026 wird eine erwartete Dividende von 70 Pence in Aussicht gestellt.
+Das Pharmaunternehmen GSK hat im dritten Quartal 2026 einen Gesamtumsatz von 8,887 Milliarden britischen Pfund erzielt, was einem Anstieg von 4 Prozent nach währungsbereinigten Raten entspricht. Der bereinigte Kerngewinn je Aktie lag im Berichtszeitraum bei 54,6 Pence, was einem Plus von 1 Prozent bei konstanten Wechselkursen entspricht. Zusätzlich wurde eine Quartalsdividende von 17 Pence je Aktie für das dritte Quartal 2026 deklariert. Für das gesamte Geschäftsjahr 2026 wird eine erwartete Dividende von 70 Pence in Aussicht gestellt.
 
 ## Restrukturierungskosten dämpfen den Nettogewinn von GSK trotz steigender Umsätze
 

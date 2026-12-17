@@ -1,6 +1,6 @@
 ---
 title: "NTT kauft im November eigene Aktien für 24,93 Milliarden Yen zurück"
-description: "NTT kauft im November 2026 eigene Aktien im Wert von rund 24,93 Milliarden Yen zurueck."
+description: "NTT kauft im November 2026 eigene Aktien im Wert von rund 24,93 Milliarden Yen zurück."
 date: 2026-12-02 07:20
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -14,7 +14,7 @@ logo_file: assets/logos/9432-t.png
 ---
 <!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: 24,93, 798.188.600, 129,81, 24,93, 24,93. Bitte pruefen, dann 'draft: true' loeschen. -->
 
-NTT hat im November 2026 eigene Aktien im Wert von rund 24,93 Milliarden Yen zurueckgekauft. Im Rahmen dieses Monats erwarb das Unternehmen insgesamt 149.080.600 Aktien an der Tokioter Boerse. Seit Beginn des Programms am 11. Mai 2026 summieren sich die Kaeufe auf 798.188.600 Stueck mit einem Gesamtvolumen von rund 129,81 Milliarden Yen. Das gesamte auf 200 Milliarden Yen limitierte Programm laeuft noch bis zum 31. Maerz 2027.
+NTT hat im November 2026 eigene Aktien im Wert von rund 24,93 Milliarden Yen zurückgekauft. Im Rahmen dieses Monats erwarb das Unternehmen insgesamt 149.080.600 Aktien an der Tokioter Boerse. Seit Beginn des Programms am 11. Mai 2026 summieren sich die Käufe auf 798.188.600 Stueck mit einem Gesamtvolumen von rund 129,81 Milliarden Yen. Das gesamte auf 200 Milliarden Yen limitierte Programm laeuft noch bis zum 31. Maerz 2027.
 
 ## Fortlaufendes Aktienrückkaufprogramm von NTT bis März 2027
 

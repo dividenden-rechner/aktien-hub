@@ -1,6 +1,6 @@
 ---
 title: "AES: Letzte regulatorische Genehmigung für Übernahme liegt vor"
-description: "Die AES Corporation erhaelt die finale Genehmigung für die Uebernahme durch ein Konsortium um Global Infrastructure Partners und EQT."
+description: "Die AES Corporation erhält die finale Genehmigung für die Übernahme durch ein Konsortium um Global Infrastructure Partners und EQT."
 date: 2026-11-17 23:51
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: AES
 logo_name: "AES Corporation"
 logo_file: assets/logos/aes.png
 ---
-Die AES Corporation hat die finale regulatorische Genehmigung der Federal Energy Regulatory Commission fuer die geplante Uebernahme erhalten. Kaeufer ist ein Konsortium angeführt von Global Infrastructure Partners und dem EQT Infrastructure VI Fund. Mit dem Vorliegen aller behoerdlichen Freigaben soll der Vollzug der Transaktion am 2. Dezember 2026 erfolgen. Infolge der Uebernahme werden die Aktien des Energieunternehmens von der New Yorker Boerse genommen.
+Die AES Corporation hat die finale regulatorische Genehmigung der Federal Energy Regulatory Commission für die geplante Übernahme erhalten. Käufer ist ein Konsortium angeführt von Global Infrastructure Partners und dem EQT Infrastructure VI Fund. Mit dem Vorliegen aller behördlichen Freigaben soll der Vollzug der Transaktion am 2. Dezember 2026 erfolgen. Infolge der Übernahme werden die Aktien des Energieunternehmens von der New Yorker Boerse genommen.
 
 ## Endgültige FERC-Freigabe macht Weg für AES-Übernahme frei
 

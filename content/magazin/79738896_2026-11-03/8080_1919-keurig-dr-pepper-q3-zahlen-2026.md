@@ -12,7 +12,7 @@ logo_symbol: KDP
 logo_name: "Keurig Dr Pepper"
 logo_file: assets/logos/kdp.mono.png
 ---
-Keurig Dr Pepper hat im dritten Quartal 2026 den Nettoumsatz um 70,6 Prozent auf 7,34 Milliarden US-Dollar gesteigert. Der bereinigte Gewinn je Aktie legte um 22,2 Prozent auf 0,66 US-Dollar zu. Im Vorjahreszeitraum lag der bereinigte Gewinn je Aktie bei 0,54 US-Dollar. Fuer das Gesamtjahr 2026 bestaetigte das Unternehmen die Prognose eines Nettoumsatzes von 25,9 bis 26,4 Milliarden US-Dollar.
+Keurig Dr Pepper hat im dritten Quartal 2026 den Nettoumsatz um 70,6 Prozent auf 7,34 Milliarden US-Dollar gesteigert. Der bereinigte Gewinn je Aktie legte um 22,2 Prozent auf 0,66 US-Dollar zu. Im Vorjahreszeitraum lag der bereinigte Gewinn je Aktie bei 0,54 US-Dollar. Für das Gesamtjahr 2026 bestätigte das Unternehmen die Prognose eines Nettoumsatzes von 25,9 bis 26,4 Milliarden US-Dollar.
 
 ## JDE Peet's-Übernahme treibt Umsatzsprung und Konzernaufteilung
 

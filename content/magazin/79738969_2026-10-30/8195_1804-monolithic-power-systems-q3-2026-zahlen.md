@@ -1,6 +1,6 @@
 ---
 title: "Monolithic Power Systems knackt im dritten Quartal erstmals Milliardenmarke beim Umsatz"
-description: "Monolithic Power Systems uebertrifft im dritten Quartal 2026 erstmals die Umsatzmarke von einer Milliarde US-Dollar und weitet den Aktienrueckkauf aus."
+description: "Monolithic Power Systems übertrifft im dritten Quartal 2026 erstmals die Umsatzmarke von einer Milliarde US-Dollar und weitet den Aktienrückkauf aus."
 date: 2026-10-30 18:04
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -12,7 +12,7 @@ logo_symbol: MPWR
 logo_name: "Monolithic Power Systems"
 logo_file: assets/logos/mpwr.mono.png
 ---
-Monolithic Power Systems hat im dritten Quartal 2026 einen Rekordumsatz von 1,20 Milliarden US-Dollar erzielt und damit erstmals die Marke von einer Milliarde US-Dollar in einem Quartal ueberschritten. Der Nettogewinn nach GAAP lag im Berichtszeitraum bei 271,1 Millionen US-Dollar beziehungsweise 5,51 US-Dollar je verwässerter Aktie, verglichen mit 179,8 Millionen US-Dollar im Vorjahreszeitraum. Auf Non-GAAP-Basis stieg der Nettogewinn auf 402,7 Millionen US-Dollar oder 8,19 US-Dollar je verwässerter Aktie. Zudem erweiterte der Verwaltungsrat das Aktienrückkaufprogramm im Oktober 2026 um weitere 500 Millionen US-Dollar auf insgesamt eine Milliarde US-Dollar. Im kommenden vierten Quartal 2026 rechnet das Unternehmen mit einem Umsatz zwischen 1,32 Milliarden und 1,39 Milliarden US-Dollar.
+Monolithic Power Systems hat im dritten Quartal 2026 einen Rekordumsatz von 1,20 Milliarden US-Dollar erzielt und damit erstmals die Marke von einer Milliarde US-Dollar in einem Quartal überschritten. Der Nettogewinn nach GAAP lag im Berichtszeitraum bei 271,1 Millionen US-Dollar beziehungsweise 5,51 US-Dollar je verwässerter Aktie, verglichen mit 179,8 Millionen US-Dollar im Vorjahreszeitraum. Auf Non-GAAP-Basis stieg der Nettogewinn auf 402,7 Millionen US-Dollar oder 8,19 US-Dollar je verwässerter Aktie. Zudem erweiterte der Verwaltungsrat das Aktienrückkaufprogramm im Oktober 2026 um weitere 500 Millionen US-Dollar auf insgesamt eine Milliarde US-Dollar. Im kommenden vierten Quartal 2026 rechnet das Unternehmen mit einem Umsatz zwischen 1,32 Milliarden und 1,39 Milliarden US-Dollar.
 
 ## Künstliche Intelligenz treibt Rekordumsatz bei Monolithic Power Systems
 

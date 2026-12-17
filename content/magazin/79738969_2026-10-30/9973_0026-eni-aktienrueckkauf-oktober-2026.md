@@ -14,7 +14,7 @@ logo_file: assets/logos/e.png
 ---
 Eni hat im Zeitraum vom 19. bis 23. Oktober 2026 insgesamt 3.772,376 eigene Aktien an der Euronext Milan erworben. Dies entspricht 0,12% des Grundkapitals des Energiekonzerns. Der gewichtete Durchschnittspreis lag bei 26.5085 Euro je Aktie, womit sich ein Gesamtbetrag von 99,999,920.28 Euro ergab. Der Rückkauf erfolgte im Rahmen der zweiten Tranche des von der Hauptversammlung am 6. Mai 2026 genehmigten Programms zur zusätzlichen Vergütung der Aktionäre. Seit dem Beginn des Programms am 8. Mai 2026 hat Eni bisher 89,030,488 Aktien im Wert von 2,054,915,300.42 Euro erworben.
 
-## Eni setzt Aktienrueckkauf im Rahmen der Aktionärsvergütung fort
+## Eni setzt Aktienrückkauf im Rahmen der Aktionärsvergütung fort
 
 Der italienische Energiekonzern Eni treibt sein im Mai 2026 beschlossenes Aktienrückkaufprogramm konsequent voran. Zwischen dem 19. und 23. Oktober 2026 erwarb das Unternehmen an der Euronext Milan rund 3,77 Millionen eigene Aktien zu einem gewichteten Durchschnittspreis von 26,51 Euro. Damit flossen in dieser Handelswoche exakt 100 Millionen Euro in die Maßnahme.
 

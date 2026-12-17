@@ -655,7 +655,8 @@ def write_post(c, out, url, bad, ctx=None, srcs=None, photo=None, slides=None, b
         body = f"<!-- PRÜFEN: {entwurf} -->\n\n" + body
     if bad:
         body = f"<!-- PRÜFEN: Diese Zahlen stehen nicht im Originaltext: {', '.join(bad)}. Bitte pruefen, dann 'draft: true' loeschen. -->\n\n" + body
-    open(path, "w", encoding="utf-8").write("\n".join(head) + "\n" + body + "\n")
+    from umlaut_fix import fix_artikel   # ASCII-Umschreibungen (Geschaeft, waehrend, Fuer) reparieren
+    open(path, "w", encoding="utf-8").write(fix_artikel("\n".join(head) + "\n" + body + "\n"))
     return path
 
 
