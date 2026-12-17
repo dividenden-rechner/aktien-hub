@@ -11,6 +11,7 @@ quelle_name: "Suncorp Group Limited: Dividend/Distribution - SUNPI, 17. Dezember
 logo_symbol: SUN.AX
 logo_name: "Suncorp Group"
 logo_domain: suncorpgroup.com.au
+logo_file: assets/logos/sun-ax.png
 ---
 Suncorp Group Limited hat die Ausschüttung für das nächste Quartal ihrer Capital Notes 4 festgelegt. Wie der Konzern am Donnerstag, 17. Dezember 2026, in einer Mitteilung an die australische Börse ASX (Appendix 3A.1) bekannt gab, erhalten die Inhaber der Notes (ASX-Kürzel SUNPI) für den Zeitraum vom 17. Dezember 2026 bis 16. März 2027 eine Ausschüttung von 1,3525 Australischen Dollar je Note. Die Ausschüttung ist vollständig frankiert.
 

@@ -22,10 +22,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 20:00 | Equinor: Europas Gaslieferant unter Druck | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (843)
+### Online (845)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 07:50 | Suncorp legt März-Ausschüttung für Capital Notes 5 fest: 1,3353 Australische Dollar je Note | [manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0002_0750-suncorp-capital-notes-5-sunpj-ausschuettung-maerz-2027.md) |
+| 17.12.2026 07:50 | Suncorp legt März-Ausschüttung für Capital Notes 4 fest: 1,3525 Australische Dollar je Note | [manuell_2026-12-17/0001_0750-suncorp-capital-notes-4-sunpi-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0001_0750-suncorp-capital-notes-4-sunpi-ausschuettung-maerz-2027.md) |
 | 17.12.2026 00:18 | BT Group erhält behördliche Genehmigung für TalkTalk-Übernahme | [79738782_2026-12-17/9981_0018-bt-group-erhaelt-genehmigung-fuer-talktalk-uebernahme.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/9981_0018-bt-group-erhaelt-genehmigung-fuer-talktalk-uebernahme.md) |
 | 16.12.2026 23:31 | Lennar meldet sinkenden Quartalsgewinn und 77.670 Auslieferungen im Gesamtjahr | [79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-lennar-q4-geschaeftsjahr-2026-zahlen.md) |
 | 16.12.2026 23:31 | AutoZone genehmigt weiteren Aktienrückkauf im Wert von 1,5 Milliarden US-Dollar | [79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7668_2331-autozone-aktienrueckkauf-dezember-2026.md) |
