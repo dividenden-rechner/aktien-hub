@@ -1,7 +1,7 @@
 ---
-title: "Merck und Moderna sehen Fortschritt bei mRNA-Therapie gegen Blasenkrebs"
-description: "Eine Phase-2-Zwischenanalyse der INTerpath-005-Studie erreicht die vorgegebene Schwelle für krankheitsfreies Überleben. Merck und Moderna setzen die Prüfung ihrer personalisierten mRNA-Therapie fort."
-date: 2026-12-17 13:00
+title: "Moderna-Aktie springt nach Krebsdaten – Merck ebenfalls im Plus"
+description: "Positive Zwischendaten einer gemeinsamen mRNA-Krebsstudie treiben Moderna deutlich nach oben. Auch Merck legt zu. Die Phase-2-Studie zu Blasenkrebs wird fortgesetzt."
+date: 2026-12-17 14:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Forschung
@@ -18,6 +18,8 @@ image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_me
 
 Merck & Co. und Moderna kommen bei der Entwicklung ihrer personalisierten mRNA-Krebstherapie einen Schritt weiter. In einer Zwischenanalyse der Phase-2-Studie INTerpath-005 hat die Kombination aus intismeran autogene und Mercks Krebsmedikament KEYTRUDA die vorab festgelegte Schwelle für das krankheitsfreie Überleben erreicht. Die Unternehmen wollen die Studie fortsetzen und die Wirksamkeit erst in der abschließenden Analyse statistisch auswerten.
 
+Die Börse reagierte prompt. Die Moderna-Aktie legte im vorbörslichen Handel zeitweise um mehr als 25 Prozent zu. Auch Merck rückte deutlich vor und gewann rund fünf Prozent. Die Kursbewegung zeigt, welche Bedeutung Anleger dem möglichen Potenzial der gemeinsamen Krebsforschung beimessen. Sie ist allerdings noch keine Bewertung eines zugelassenen Produkts: Die Studie läuft weiter, belastbare Angaben zur tatsächlichen Stärke des Behandlungseffekts stehen noch aus.
+
 Untersucht wird die Behandlung bei Patienten mit muskelinvasivem Blasenkrebs, deren Tumor operativ entfernt wurde und bei denen ein hohes Rückfallrisiko besteht. In der randomisierten Studie erhielten 210 Patienten entweder intismeran zusammen mit KEYTRUDA oder ein Placebo plus KEYTRUDA. Der primäre Endpunkt ist das krankheitsfreie Überleben: Erfasst wird, wie lange die Patienten ohne Rückfall bleiben beziehungsweise bis zu einem Tod aus beliebiger Ursache.
 
 Die nun gemeldete Zwischenanalyse war ausdrücklich als Entscheidungshilfe für die Fortführung des Entwicklungsprogramms vorgesehen. Sie war nicht auf einen formalen statistischen Wirksamkeitsnachweis ausgelegt. Konkrete Effektgrößen oder eine prozentuale Verringerung des Rückfallrisikos veröffentlichten Merck und Moderna bislang nicht. Auch deshalb ist das Ergebnis noch kein Beleg dafür, dass die Kombination das Rückfallrisiko tatsächlich in einem bestimmten Umfang senkt. Das Sicherheitsprofil entsprach den bisherigen Beobachtungen; neue Sicherheitssignale wurden nicht festgestellt.
@@ -33,3 +35,5 @@ Für Merck und Moderna ist der Befund vor allem deshalb relevant, weil die Kombi
 Für Merck ist KEYTRUDA bereits ein etabliertes Onkologieprodukt und ein zentraler Umsatzträger. Eine erfolgreiche Ergänzung durch eine individualisierte mRNA-Therapie könnte die Einsatzmöglichkeiten der Immunonkologie erweitern. Moderna wiederum versucht, seine mRNA-Plattform über Impfstoffe hinaus als Grundlage für neue Therapien zu etablieren. Die Kooperation verbindet damit Mercks Erfahrung in der Krebsmedizin mit Modernas mRNA-Technologie.
 
 Der nächste wichtige Prüfstein bleibt die abschließende Auswertung von INTerpath-005. Erst sie soll die Wirksamkeit anhand des Studienplans formal bewerten. Bis dahin bleibt die heutige Mitteilung ein positives Zwischensignal – keine Zulassung und noch kein klinischer Wirksamkeitsnachweis für Blasenkrebspatienten.
+
+Dieser Beitrag dient der Information und ist keine Anlageberatung.
