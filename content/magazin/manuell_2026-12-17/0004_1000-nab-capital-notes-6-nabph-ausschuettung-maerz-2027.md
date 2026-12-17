@@ -8,6 +8,7 @@ category: Dividende
 typ: kurz
 quelle_url: https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03176071-3A709285
 quelle_name: "National Australia Bank Limited: Dividend/Distribution - NABPH, 17. Dezember 2026, ASX (Original)"
+logo_file: assets/logos/nab.mono.png
 ---
 Die National Australia Bank (NAB) hat die Ausschüttung für das nächste Quartal ihrer Capital Notes 6 festgelegt. Wie die Bank am Donnerstag, 17. Dezember 2026, in einer Mitteilung an die australische Börse ASX (Appendix 3A.1) bekannt gab, erhalten die Inhaber der Notes (ASX-Kürzel NABPH) für den Zeitraum vom 18. Dezember 2026 bis zum 17. März 2027 (90 Tage) eine Ausschüttung von 1,4561 Australischen Dollar je Note. Die Ausschüttung ist vollständig frankiert.
 

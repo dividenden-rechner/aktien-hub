@@ -8,6 +8,7 @@ category: Ergebnisse
 typ: kurz
 quelle_url: https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03176090-3A709287
 quelle_name: "ANZ Group Holdings Limited: 2026 Annual General Meeting Results, 17. Dezember 2026, ASX (Original)"
+logo_file: assets/logos/anz-hauptversammlung.mono.png
 ---
 Die Aktionäre der ANZ Group Holdings haben auf der Hauptversammlung am Donnerstag, 17. Dezember 2026, alle ordentlichen Beschlüsse angenommen – mit einer deutlichen Ausnahme: Die vorgeschlagene Satzungsänderung (Beschluss 6) scheiterte. Wie ANZ am selben Tag in einer Mitteilung an die australische Börse ASX bekannt gab, stimmten nur 6,49 Prozent der abgegebenen Stimmen für die Änderung, 93,51 Prozent dagegen. Für eine Satzungsänderung wären als Sonderbeschluss 75 Prozent Zustimmung nötig gewesen. Enthaltungen zählen dabei nicht zur erforderlichen Mehrheit.
 
