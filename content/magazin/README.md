@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (860)
+### Online (861)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 17.12.2026 22:10 | Block schließt Vereinbarung mit US-Justizministerium über 964 Millionen US-Dollar ab | [79738782_2026-12-17/7789_2210-block-einigung-justizministerium-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7789_2210-block-einigung-justizministerium-dezember-2026.md) |
 | 17.12.2026 22:08 | Micron Technology meldet Rekordergebnisse für das erste Quartal 2027 | [79738782_2026-12-17/7791_2208-micron-technology-q1-2027-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7791_2208-micron-technology-q1-2027-zahlen.md) |
 | 17.12.2026 19:06 | US-Dieselexporte im November 2026 um 22 % gegenüber Vorjahr gestiegen | [79738782_2026-12-17/8093_1906-diesel-exporte-us-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8093_1906-diesel-exporte-us-2026.md) |
 | 17.12.2026 15:56 | Steel Dynamics rechnet im vierten Quartal mit bis zu 5,55 US-Dollar Gewinn je Aktie | [79738782_2026-12-17/8443_1556-steel-dynamics-ausblick-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/8443_1556-steel-dynamics-ausblick-q4-2026.md) |
