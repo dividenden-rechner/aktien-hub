@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T17:43:30.785931+00:00",
+ "updated": "2026-12-18T21:59:01.220341+00:00",
  "items": [
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "OneConnect Selects AWS to Deliver Core Banking and AI to Financial Institutions",
+   "link": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
+   "date": "2026-12-18T17:00:00+00:00",
+   "text": "[MEDIA ALERT]After moving a Philippine bank's entire core system to AWS, OneConnect will build AI agents on Amazon Bedrock and expand distribution through AWS Marketplace",
+   "quelle": "RSS"
+  },
   {
    "sym": "SAP.DE",
    "name": "SAP",
@@ -17,6 +26,15 @@
    "link": "https://www.boerse-frankfurt.de/nachrichten/anleihen-hingucker-ezb-inflationsausblick",
    "date": "2026-12-18T12:00:34+00:00",
    "text": "Die Flucht in „sichere Häfen“ scheint erst einmal vorbei. Anleihen verlieren, Renditen steigen. Keine Überraschung war die Zinsanhebung der EZB, aber der Ausblick. Im Handel mit Unternehmensanleihen sind Autowerte umsatzstark.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Why does a telecom company have a hazmat team? Inside the hot-zone missions",
+   "link": "https://www.verizon.com/about/news/why-telecom-company-has-hazmat-team-verizon-merit",
+   "date": "2026-12-18T10:09:34+00:00",
+   "text": "Inside Verizon’s Major Emergency Response Incident Team (MERIT), the telecom industry’s first hazmat unit keeping critical networks alive inside disaster hot zones since 1993.",
    "quelle": "RSS"
   },
   {
@@ -211,12 +229,30 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Verizon partners with nonprofits to support Southern California flood recovery",
+   "link": "https://www.verizon.com/about/news/verizon-supports-southern-california-flood-recovery",
+   "date": "2026-12-17T12:56:24+00:00",
+   "text": "Verizon donates $50,000 to the American Red Cross Los Angeles Region and Ventura County Community Foundation to support Southern California flood recovery.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Report-Results-for-Fourth-Quarter-2026-on-February-2-2027/default.aspx",
    "date": "2026-12-17T11:59:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "How to add a line to your Verizon plan for a first phone",
+   "link": "https://www.verizon.com/about/parenting/first-phone-kid-myplan",
+   "date": "2026-12-17T11:30:12+00:00",
+   "text": "Learn how to add a line with Verizon for your child’s first phone, activate it on the Verizon Simplicity plan and set up safety features in the Verizon Family app.",
    "quelle": "RSS"
   },
   {
@@ -253,6 +289,15 @@
    "link": "https://www.boerse-frankfurt.de/nachrichten/zertifikate-geschaeft-sehr-technologielastig",
    "date": "2026-12-17T10:23:26+00:00",
    "text": "Schwerpunkt im Zertifikategeschäft sind neben DAX und Co. die Tech-Aktien, allen voran Nvidia. Doch auch auf Gold und Silber wird viel gesetzt. Kein ganz so großes Thema mehr sind Kryptowährungen – trotz (oder wegen) der hohen Kursverluste.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "How to set up AI workflows for your small business",
+   "link": "https://www.verizon.com/about/news/small-business-ai-workflows",
+   "date": "2026-12-17T08:31:25+00:00",
+   "text": "Explore AI for small business and learn how to build repeatable AI workflows that can automate repetitive tasks and simplify everyday operations.",
    "quelle": "RSS"
   },
   {
@@ -307,6 +352,15 @@
    "link": "https://www.nttdata.com/global/en/news/press-release/2026/december/121700",
    "date": "2026-12-17T04:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "CCSD Partners with Verizon to enhance cellular connectivity and emergency communications districtwide",
+   "link": "https://www.verizon.com/about/news/ccsd-partners-with-verizon-cellular-connectivity-emergency-communications",
+   "date": "2026-12-17T01:54:25+00:00",
+   "text": "Charleston County School District has partnered with Verizon on a districtwide initiative to enhance cellular connectivity and emergency communications across schools.",
    "quelle": "RSS"
   },
   {
@@ -468,7 +522,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
    "date": "2026-12-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -530,6 +584,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Verizon Business secures multisite wireless infrastructure contract to modernize Navy Federal Credit Union campuses",
+   "link": "https://www.verizon.com/about/news/verizon-business-modernizes-navy-federal-credit-union-campuses",
+   "date": "2026-12-16T08:56:25+00:00",
+   "text": "Verizon Business will overhaul indoor cellular infrastructure for Navy Federal Credit Union, the world’s largest credit union. The comprehensive agreement involves 24 buildings across Navy Federal's three primary corporate campuses: its headquarters in Vienna, Virginia, and operational hubs in Winchester, Virginia, and Pensacola, Florida.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
@@ -563,6 +626,15 @@
    "link": "https://newsroom.bt.com/bt-becomes-the-uks-first-sovereign-partner-cloud-provider-of-servicenow/",
    "date": "2026-12-16T07:11:00+00:00",
    "text": "London, UK, 16 December 2026 - BT has today announced a partnership with ServiceNow (NYSE: NOW) to become the first sovereign provider of its service management platform in the UK.\nBy bringing together BT's sovereign capabilities with ServiceNow’s AI platform, the partnership enables customers to modernise essential services while retaining greater UK control over their data and operations.\nThe announcement expands BT’s longstanding partnership with ServiceNow and will see the telecoms firm add ServiceNow to the UK’s first full suite of dedicated sovereign services for UK businesses.\nServiceNow’s AI-powered technology is used by millions of users worldwide to manage and automate essential services, from IT support and customer service, to internal business processes.\nBT has been selected as ServiceNow's first UK Sovereign Partner Cloud provider because of its combination of British infrastructure, experience managing critical networks and services, and access to secure facilities and security-cleared personnel.\nThe new offering is designed to support organisations with changing UK sovereignty, security and resilience requirements, including those working in regulated sectors like government, financial services, healthcare and critical national infrastructure.\nBT currently uses ServiceNow to improve its own customer services, bringing first-hand experience of the technology to its work with other organisations.\nJon James, BT Business CEO, said: “For decades, BT has built and managed the networks and services that the UK depends on every day.\n“Our sovereign infrastructure, combined with our experience supporting the UK's most critical organisations, makes BT uniquely placed to deliver ServiceNow's technology with UK-based operational control and sovereignty.\n“This agreement builds on our longstanding partnership with ServiceNow, giving customers greater choice over how their technology is managed and the level of sovereignty they need.”\nCathy Mauzaize, President EMEA at ServiceNow, said: “Sovereignty is fast becoming a priority for our UK customers, who want to modernise while keeping greater control over their data and operations. As a long-standing ServiceNow customer and partner, BT is a natural choice as our first UK Sovereign Partner Cloud provider. Together, we can give British organisations across government, financial services, healthcare and critical national infrastructure the confidence to move faster to embrace AI transformation across their business when the offering becomes available to customers next year.”\nAs a Sovereign Partner Cloud provider, BT will be solely responsible for the full end-to-end delivery of ServiceNow to customers, including:\nAssessing customers' sovereignty requirements\nDesigning services around those requirements\nMigrating existing services\nManaging and optimising operations\nThe new sovereign ServiceNow offering will be available for UK business customers next year.\nThe agreement builds on BT's position as the first UK telecoms provider to launch a dedicated suite of sovereign services, including Sovereign Voice, Cloud and AI solutions.\nThe launch follows BT-commissioned research revealing that greater digital sovereignty could deliver an estimated £18 billion in productivity benefits to the economy.\nFor more information about BT’s sovereign services visit: business.bt.com/connectivity/sovereign/\nENDS\nAbout ServiceNow\nServiceNow (NYSE: NOW) is the Super Intelligence Control Tower for business reinvention. The ServiceNow platform integrates with any model, any cloud, and any data source to orchestrate, govern, and secure work across the agentic enterprise. ServiceNow gives customers the enterprise context and control to build and scale confidently. With more than 100 billion workflows running on the platform each year, ServiceNow helps organizations turn fragmented operations into coordinated, autonomous work for IT, CRM, Security, Employee Experience, and more. Learn how ServiceNow puts AI to work for people at www.servicenow.com.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "What to do before handing over your child's first phone",
+   "link": "https://www.verizon.com/about/parenting/verizon-insiders-guide-childs-first-phone",
+   "date": "2026-12-16T07:01:24+00:00",
+   "text": "Is your child ready for their first phone? Verizon tech expert Katherine Cruz shares a 3-step safety plan for moving from a Gizmo Watch to a smartphone. When 11-year-old Emma’s busy middle school and dance schedule outgrew her Gizmo Watch, Verizon tech expert Katherine \"Kat\" Cruz teamed up with her sister and her wife to build a stress-free transition to a first smartphone. Using Verizon’s Parenting in a Digital World resources, they share a simple three-step game plan, putting rules in writing, enabling smart parental controls, and keeping communication open—to help parents protect their kids without hovering.",
    "quelle": "RSS"
   },
   {
@@ -812,6 +884,15 @@
    "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
    "date": "2026-12-15T12:00:05.709000+00:00",
    "text": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "3 questions to help your kids spot holiday shopping scams",
+   "link": "https://www.verizon.com/about/parenting/how-to-spot-holiday-shopping-scams",
+   "date": "2026-12-15T11:31:24+00:00",
+   "text": "Learn how to spot holiday shopping scams with questions to review with your kids and online shopping safety tips to help your family recognize suspicious deals before clicking or buying.",
    "quelle": "RSS"
   },
   {
@@ -1188,6 +1269,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Verizon customers get double Verizon Dollars this holiday season",
+   "link": "https://www.verizon.com/about/news/verizon-customers-double-verizon-dollars-holiday",
+   "date": "2026-12-14T07:56:24+00:00",
+   "text": "Verizon customers get 2X value on gift cards, 5X on live events and 10X on hotel stays when redeeming Verizon Dollars through December 31.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
@@ -1494,6 +1584,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "How to use AI to streamline your job search and prepare for interviews",
+   "link": "https://www.verizon.com/about/news/ai-job-search-tips",
+   "date": "2026-12-10T11:31:26+00:00",
+   "text": "Learn how to use AI to help find a job, identify transferable skills, address gaps in your experience and prepare for job interviews.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "TSM",
    "name": "Taiwan Semiconductor",
    "title": "Meldung (6-K)",
@@ -1526,7 +1625,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21890",
+   "link": "http://localhost/en/jp/news/release/2026/group/21890",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1663,15 +1762,6 @@
    "link": "https://about.att.com/blogs/2026/physical-ai.html",
    "date": "2026-12-09T15:00:00+00:00",
    "text": "A new chapter is beginning to emerge as AI moves beyond screens and applications into the physical world through autonomous systems that can perceive, reason, and take action.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "12 Days of Cheese Returns to Whole Foods Market with a New Way to Build the Perfect Holiday Board",
-   "link": "https://press.aboutamazon.com/whole-foods-market/2026/12/12-days-of-cheese-returns-to-whole-foods-market-with-a-new-way-to-build-the-perfect-holiday-board",
-   "date": "2026-12-09T14:41:18+00:00",
-   "text": "Celebrate with 14 holiday cheeses at 30% off with Prime, plus pairings at 20% off with Prime from Dec. 13 through Dec. 24",
    "quelle": "RSS"
   },
   {
@@ -1902,15 +1992,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "The group chat keeps going. These texting rules for tweens can help.",
-   "link": "https://www.verizon.com/about/parenting/texting-rules-for-tweens-group-chats",
-   "date": "2026-12-08T11:41:01+00:00",
-   "text": "Discover practical texting rules for tweens, including how to handle overwhelming group chats, set boundaries, mute notifications and respond to hurtful messages.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
@@ -2032,57 +2113,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "How Huntsville City Schools and Verizon are rewriting the playbook on educational technology",
-   "link": "https://www.verizon.com/about/news/huntsville-city-schools-verizon-educational-technology",
-   "date": "2026-12-07T10:01:25+00:00",
-   "text": "Huntsville City Schools partnered with Verizon to enhance student connectivity and campus safety across 43 campuses, serving as a model for ed-tech collaboration.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "The empty chair at the Christmas table",
-   "link": "https://www.verizon.com/about/news/empty-chair-christmas-table-verizon-connection",
-   "date": "2026-12-07T10:01:25+00:00",
-   "text": "An empty chair at the Christmas table reminds us that love knows no borders. Discover how Verizon helps families stay connected across distances this holiday season.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "In Altadena, a family rebuilds the house the Eaton Fire took, frame by frame",
-   "link": "https://www.verizon.com/about/news/altadena-family-rebuilds-house-eaton-fire",
-   "date": "2026-12-07T09:31:25+00:00",
-   "text": "Nearly two years after the Eaton Fire, the Soltero family is close to moving back into their Los Angeles area home, rebuilt with help from Verizon’s Community Disaster Resilience initiative.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "CS.PA",
    "name": "AXA",
    "title": "\"Shareplan 2026: Sharing in AXA’s success and shaping its future\"",
    "link": "https://www.axa.com/en/news/leaders-voice-shareplan-2026-sharing-in-axas-success-and-shaping-its-future",
    "date": "2026-12-07T09:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum",
-   "link": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
-   "date": "2026-12-07T08:56:26+00:00",
-   "text": "Verizon (NYSE, Nasdaq: VZ) today announced two strategic acquisitions to accelerate its fiber and wireless convergence strategy, entering into definitive agreements to acquire Fidium and to acquire mid-band wireless spectrum licenses across 98 markets from Array Digital Infrastructure.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Digital abuelos: How to be a tech partner for your elders this holiday season",
-   "link": "https://www.verizon.com/about/news/digital-abuelos-tech-partner-elders-holiday-season",
-   "date": "2026-12-07T08:01:25+00:00",
-   "text": "If you are your family's go-to tech helper, a few simple smartphone tweaks, translation tools, and scam filters can keep older relatives safe and connected.",
    "quelle": "RSS"
   },
   {
@@ -2263,24 +2299,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Pocket-sized AI, full-sized 5G: Verizon connects Meta’s new Muse Charm",
-   "link": "https://www.verizon.com/about/news/verizon-connects-metas-new-muse-charm",
-   "date": "2026-12-03T09:01:25+00:00",
-   "text": "Meta partners with Verizon to connect the new Muse Charm, including 12 months of Verizon 5G service right out of the box.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon Prepaid offers lower prices and more benefits with new Unlimited Value plan and refreshed lineup",
-   "link": "https://www.verizon.com/about/news/verizon-prepaid-unlimited-value-plan-refreshed-lineup",
-   "date": "2026-12-03T09:01:25+00:00",
-   "text": "Verizon Prepaid launches the new Unlimited Value plan starting at $45/month with Autopay and lowers prices across its refreshed wireless lineup.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAN.MC",
    "name": "Santander",
    "title": "Santander named World’s Best Bank by The Banker",
@@ -2314,15 +2332,6 @@
    "link": "/eng/ir/news/2612031300.html",
    "date": "2026-12-03T04:00:00+00:00",
    "text": "FAST RETAILING CO., LTD.\nto Japanese page\nFast Retailing Co., Ltd. participated in the International ARC Awards 2026, the world's largest annual report competition, which attracted 1,206 entries from 31 countries. The company's Integrated Report 2025 won the Grand Award in the Best of Asia/Pacific category, and also received one Gold, one Silver, and one Honors Award.\nInternational ARC Awards 2026 Award-winning Categories and Classes (by Industry)\nAward CategoryClass (by Industry)Award Type\nBest of Asia/PacificIntegrated AR & ESG:\nAsia - Central, East & SouthGrand Award\nInterior Design″Gold\nChairman's/President's Letter″Silver\nPhotography″Honors\nFast Retailing's Integrated Report 2025 explores, through LifeWear, the concept behind its core UNIQLO business, the reasons why the company has gained support globally, and its potential for future growth. It also explains our approach to integrating sustainability into our business and highlights our sustainability initiatives. Through the effective use of visuals, diagrams, and illustrations, the report enables readers to quickly grasp its content and is intended to provide an opportunity to deepen dialogue with all Fast Retailing Group stakeholders, including our business partners and employees as well as our shareholders and investors.\nThe Fast Retailing Integrated Report 2025 is available on the company website.\nEnglish-language edition: https://www.fastretailing.com/eng/ir/library/annual.html\nJapanese-language edition: https://www.fastretailing.com/jp/ir/library/annual.html\nAbout the International ARC Awards 2026\nThe International ARC Awards 2026 is a global annual report competition held by MerComm, Inc., an independent awards organization located in the United States. Free from the influence of specific industries, advertisers, or sponsors, entries are fairly and independently evaluated by nearly 200 judges from a wide range of fields, including finance, corporate communications, and the creative and production industries. The judges select Gold, Silver, Bronze, and Honors Award winners for various annual report categories, including Overall Excellence, Cover Design, Chairman's Letter, Photography, and Interior Design. Winning a Gold Award is difficult, as entries must receive an average score of at least 90 out of 100 points across all the evaluation categories. Gold Awards are presented to only around 5% of all entries. The Grand Award recognizes the world's best entries selected from among all Gold Award winners. Many companies, non-governmental organizations, government agencies, and other groups from all over the world enter the competition each year.\nARC Awards | Grand Award Winners（https://www.mercommawards.com/arc/grand.htm）\nARC Awards | Category Winners（https://www.mercommawards.com/arc/awardWinners/categoryWinners.htm）\nTop of page\n<!--\n.img100 img {width:auto;height:200px;}\n.imgLOGO img {width:200px;margin-right:10px;}\n@media screen and (max-width: 600px) {\n.img100 img {width:100%;height:100%;}\n.imgLOGO {width:100%; text-align:center}\n.imgLOGO img {width:60%; margin: 0 0 40px 0}\n}\n.col2box { display: flex; flex-wrap: wrap; margin:0 auto 20;}\n.col1box {\nborder: 0px;\npadding:10px;\nmargin:2px;\nwidth:49%;\n}\n.col3box { display: flex; flex-wrap: wrap; width: 100%; margin: 0 auto;}\n.col1box3 {border: 0px; padding:10px; margin:2px; height:170px;}\n@media screen and (max-width: 600px) {\n.col1box { width:100%; margin:0 auto;}\n.col1box3 { width:100%; height:100%;margin:0 auto;}}\n.tbl {\nborder-collapse: collapse;\nmargin-top:0px;\nwidth:100%;\n/*min-width: 400px;*/\ntext-align: left;\n}\n.tbl th {\ntext-align:center;\n}\n.tbl th, .tbl td {\nborder: 1px solid #ccc;\n}\n.icon-square {\ncolor: #ff0000;\n}\n-->",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon declares quarterly dividend on December 3, 2026",
-   "link": "https://www.verizon.com/about/news/verizon-declares-quarterly-dividend-december-3-2026",
-   "date": "2026-12-03T02:39:56+00:00",
-   "text": "Verizon’s Board of Directors declared a quarterly dividend of 70.75 cents per share, payable on February 1, 2027 to shareholders of record.",
    "quelle": "RSS"
   },
   {
@@ -2565,18 +2574,9 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Change",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
    "date": "2026-12-01T13:30:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Your guide to screen free family time this holiday",
-   "link": "https://www.verizon.com/about/parenting/holiday-screen-time-balance",
-   "date": "2026-12-01T11:31:25+00:00",
-   "text": "Create screen time balance during the holidays with family tech agreements, screen-free traditions and flexible boundaries that respect your child’s needs.",
    "quelle": "RSS"
   },
   {
@@ -3409,7 +3409,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21810",
+   "link": "http://localhost/en/jp/news/release/2026/group/21810",
    "date": "2026-11-17T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3463,7 +3463,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
    "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4146,7 +4146,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://www.sumitomocorp.com/en/jp/ir/report",
+   "link": "http://localhost/en/jp/ir/report",
    "date": "2026-11-02T13:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4155,7 +4155,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
    "date": "2026-11-02T12:59:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4451,7 +4451,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Construction of “Battery Station Isahaya,” the Third Project of the Joint Venture between JR Kyushu and the Sumitomo Corporation Group, to commence in Isahaya City, Nagasaki Prefecture",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21760",
+   "link": "http://localhost/en/jp/news/release/2026/group/21760",
    "date": "2026-10-28T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4787,17 +4787,6 @@
    "date": "2026-10-19T22:08:00+00:00",
    "text": "",
    "quelle": "RSS"
-  },
-  {
-   "sym": "MMM",
-   "name": "3M",
-   "title": "Mitteilung (Reg FD)",
-   "link": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000303/mmm-20261019.htm",
-   "date": "2026-10-19T20:55:19+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Mitteilung (Reg FD)",
-   "form": "8-K"
   }
  ],
  "errors": [
@@ -4939,91 +4928,91 @@
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
@@ -5035,15 +5024,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AAL.L",
@@ -5051,7 +5040,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
