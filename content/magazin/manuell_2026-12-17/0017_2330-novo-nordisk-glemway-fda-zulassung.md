@@ -1,6 +1,6 @@
 ---
 title: "Novo Nordisk: FDA gibt grünes Licht für Glemway"
-description: "Die US-Arzneimittelbehörde FDA hat Novos Abnehm-Spritze Glemway (CagriSema) zugelassen: 22,7 Prozent Gewichtsverlust in der Studie REDEFINE 1, Start in den USA Anfang Januar 2027. Es ist die Entscheidung, auf die der Newsletter-Artikel vom 13. Dezember gewartet hat."
+description: "Die US-Arzneimittelbehörde FDA hat Novos Abnehm-Spritze Glemway (CagriSema) zugelassen: 22,7 Prozent Gewichtsverlust in der Studie REDEFINE 1, Start in den USA Anfang Januar 2027. Die Entscheidung war für das vierte Quartal 2026 erwartet worden."
 date: 2026-12-17 23:30
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -26,7 +26,7 @@ Glemway ist zudem die erste zugelassene Abnehm-Therapie, deren Beipackzettel ein
 
 Das Sicherheitsprofil entspricht der GLP-1-Klasse. Am häufigsten traten Übelkeit, Durchfall, Erbrechen, Kopfschmerzen, Müdigkeit, Haarausfall und Schwindel auf. Der Beipackzettel trägt einen Warnhinweis zu Schilddrüsen-Tumoren und einen neuen Warnhinweis zu einer seltenen Augenerkrankung.
 
-Für Novo ist die Entscheidung der Test, auf den der [Newsletter-Artikel](/news/novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day/) gewartet hat. Dort stand CagriSema in der Pipeline-Tabelle noch mit dem Vermerk, dass die FDA-Entscheidung im vierten Quartal 2026 erwartet wird.
+Frühere Analysen haben bereits auf diese Entscheidung verwiesen. Im [Newsletter-Artikel vom 13. Dezember](/news/novo-nordisk-eli-lilly-abnehm-tabletten-pipeline-vergleich-innovation-day/) stand CagriSema in der Pipeline-Tabelle noch mit dem Vermerk, dass die FDA-Entscheidung im vierten Quartal 2026 erwartet wird.
 
 Jetzt ist sie da, und sie fällt positiv aus. Novo-Chef Mike Doustdar sagt, Wegovy habe eine neue Ära in der Adipositas-Versorgung eröffnet, Glemway eröffne einen neuen Weg.
 
