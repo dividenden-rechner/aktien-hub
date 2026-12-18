@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (876)
+### Online (877)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 16:50 | MTU erwägt ein Gegengebot für Melrose, und Anleger schicken die Aktie um sieben Prozent nach unten | [manuell_2026-12-18/0004_1650-mtu-melrose-gegengebot-bain-advent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0004_1650-mtu-melrose-gegengebot-bain-advent.md) |
 | 18.12.2026 16:23 | Progressive Corporation schließt Vereinbarung zur Übernahme von Fetch Pet Insurance ab | [79738781_2026-12-18/8376_1623-progressive-corporation-uebernahme-fetch-pet-insurance.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8376_1623-progressive-corporation-uebernahme-fetch-pet-insurance.md) |
 | 18.12.2026 15:24 | Flex: Axiom Solutions rechnet 2027 mit 20 bis 21 Milliarden US-Dollar Umsatz | [79738781_2026-12-18/8475_1524-flex-axiom-solutions-finanzziele-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8475_1524-flex-axiom-solutions-finanzziele-2027.md) |
 | 18.12.2026 15:22 | Revvity: Verwaltungsratsmitglied Michel Vounatsos stellt sich nicht zur Wiederwahl | [79738781_2026-12-18/8477_1522-revvity-vounatsos-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8477_1522-revvity-vounatsos-verwaltungsrat.md) |
