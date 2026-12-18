@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (887)
+### Online (888)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 23:35 | Copart sichert sich neue Finanzierungen über 2,3 Milliarden US-Dollar | [79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md) |
 | 18.12.2026 22:22 | Alliant Energy ändert Kreditvereinbarung und erhöht Kreditrahmen | [79738781_2026-12-18/7777_2222-alliant-energy-kreditvereinbarung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7777_2222-alliant-energy-kreditvereinbarung.md) |
 | 18.12.2026 22:15 | Kimberly-Clark ernennt Ashish Agarwal zum Chef-Rechnungswesenprüfer | [79738781_2026-12-18/7784_2215-kimberly-clark-ashish-agarwal-chief-accounting-officer.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7784_2215-kimberly-clark-ashish-agarwal-chief-accounting-officer.md) |
 | 18.12.2026 22:13 | AppLovin verlegt Unternehmenssitz von Delaware nach Nevada | [79738781_2026-12-18/7786_2213-applovin-verlegung-unternehmenssitz-nevada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7786_2213-applovin-verlegung-unternehmenssitz-nevada.md) |
