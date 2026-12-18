@@ -77,9 +77,9 @@ Apple geht mit einer soliden Bilanz und margenstarken Dienstleistungen in die ko
 | Ausschüttungsquote (Ergebnis je Aktie) | 12 % | 1,08 USD ÷ 8,72 USD (4 Quartale) |
 | KGV | 38,8 | Kurs ÷ 8,72 USD |
 | Dividenden / Free Cashflow (12 Monate) | 11 % | 15.640 ÷ 136.683 Mio. USD |
-| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2021: 93,0; 2022: 111,4; 2023: 99,6; 2024: 108,8; 2025: 98,8 | Kapitalflussrechnung laut FMP |
-| Nettoverschuldung / EBITDA, Jahresende | 2021: 0,8; 2022: 0,8; 2023: 0,7; 2024: 0,7; 2025: 0,5 | Bilanz und Gewinn- und Verlustrechnung laut FMP |
+| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2021: 93,0; 2022: 111,4; 2023: 99,6; 2024: 108,8; 2025: 98,8 | Kapitalflussrechnung (Jahresdaten, aggregiert) |
+| Nettoverschuldung / EBITDA, Jahresende | 2021: 0,8; 2022: 0,8; 2023: 0,7; 2024: 0,7; 2025: 0,5 | Bilanz und Gewinn- und Verlustrechnung (Jahresdaten, aggregiert) |
 | Dividendenerhöhungen in Folge | 4 Jahre | Kalenderjahressummen bis 2025 |
 | Dividendenwachstum 2020–2025 | -17,0 % p. a. | Kalenderjahressummen |
 
-*Quelle: Apple Inc., Jahresbericht vom 2026-10-30; Kurs- und Dividendendaten: Financial Modeling Prep. Rechenwege eigene Berechnung. Keine Anlageberatung.*
+*Quelle: Apple Inc., Jahresbericht vom 2026-10-30; Kurs- und Dividendendaten: Kursdaten (aggregiert). Rechenwege eigene Berechnung. Keine Anlageberatung.*

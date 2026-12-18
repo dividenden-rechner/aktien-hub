@@ -283,7 +283,7 @@ def _fk_card(m, depth):
         elif key == "ni" and prev is not None: yoy = ""
         return f'<div class="fk-k"><small>{title}</small><b>{_fk_big(last)}</b>{yoy}{_fk_bars(v, lab, neg_red)}</div>'
     body = f'<div class="fk-grid">{kpi("rev", "Umsatz je Geschäftsjahr", False)}{kpi("ni", "Nettogewinn je Geschäftsjahr", True)}</div>'
-    foot = f'<span class="fk-src">Quelle: Financial Modeling Prep, Stand {d["stand"][8:]}.{d["stand"][5:7]}.{d["stand"][:4]}</span>'
+    foot = f'<span class="fk-src">Quelle: Kursdaten (aggregiert), Stand {d["stand"][8:]}.{d["stand"][5:7]}.{d["stand"][:4]}</span>'
     tag = "a" if href else "div"; ha = f' href="{href}"' if href else ""
     return f'\n<{tag} class="fkarte"{ha}><span class="fk-h">{head}{"<span class=go>Analyse lesen →</span>" if href else ""}</span><span class="fk-e" data-earn="{esc(sym)}" hidden></span>{body}{foot}</{tag}>\n'
 

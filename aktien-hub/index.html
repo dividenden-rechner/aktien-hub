@@ -439,7 +439,7 @@ function xcatShow(id){
   const cat=XC.find(c=>c.id===id);
   let o=`<option value="">– Datensatz wählen –</option>`;
   cat.g.forEach(([gl,items],gi)=>{o+=`<optgroup label="${esc(gl)}">`+items.map((it,ii)=>`<option value="${gi}.${ii}">${esc(it.l)}</option>`).join("")+`</optgroup>`});
-  bar.innerHTML=`<label>${esc(cat.l)} <span style="font-weight:400">(FMP: ${esc(cat.en)})</span><select id="xsel" aria-label="Datensatz wählen">${o}</select></label><span id="xin" style="display:contents"></span>`;
+  bar.innerHTML=`<label>${esc(cat.l)} <select id="xsel" aria-label="Datensatz wählen">${o}</select></label><span id="xin" style="display:contents"></span>`;
   out.innerHTML=`<p class="xnote">Wähle oben einen Datensatz. Jede Anzeige verbraucht einen API-Aufruf (im Gratis-Tarif sind es 250 pro Tag). Nicht jeder Datensatz ist in jedem Tarif enthalten, dann erscheint ein Hinweis.</p>`;
   $("xsel").onchange=e=>{
     const v=e.target.value;
@@ -459,7 +459,7 @@ function xcatShow(id){
 function xmount(ctx,host,beforeEl){
   XS.ctx=ctx;XS.item=null;
   const cats=XC.filter(c=>ctx.sym||c.free);
-  const tabs=(ctx.sym?`<button data-c="over" aria-pressed="true">Übersicht</button>`:"")+cats.map(c=>`<button data-c="${c.id}" aria-pressed="false" title="FMP: ${esc(c.en)}">${esc(c.l)}</button>`).join("");
+  const tabs=(ctx.sym?`<button data-c="over" aria-pressed="true">Übersicht</button>`:"")+cats.map(c=>`<button data-c="${c.id}" aria-pressed="false" title="${esc(c.en)}">${esc(c.l)}</button>`).join("");
   const xp=document.createElement("div");xp.id="xp";
   xp.innerHTML=`<div class="xtabs" id="xtabs" role="group" aria-label="Datenkategorien">${tabs}</div><div class="xbar" id="xbar" hidden></div><div id="xout" hidden></div>`;
   host.insertBefore(xp,beforeEl||null);

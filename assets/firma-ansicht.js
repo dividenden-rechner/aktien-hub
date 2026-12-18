@@ -511,7 +511,7 @@ async function initFinance(sym,p,cur,inc,cf,SD){
   const have=S.filter(s=>s.v.some(v=>v!=null));
   let on=new Set(["ni","fcf","cash","debt"].filter(k=>have.some(s=>s.k===k)));let mode="bar",sy=years[years.length-1];
   box.className="fin";
-  box.innerHTML=`<h3>Finanzen im Überblick</h3><p class="fsub">Jahreswerte in ${esc(cur||"Berichtswährung")}. Quelle: ${SD?quelleText(SD.q):"FMP"}.</p>
+  box.innerHTML=`<h3>Finanzen im Überblick</h3><p class="fsub">Jahreswerte in ${esc(cur||"Berichtswährung")}. Quelle: ${SD?quelleText(SD.q):"Kursdaten (aggregiert)"}.</p>
   <div class="fcard"><div class="fctl"><b id="fst">Gewinnfluss</b><span class="ftoggle"><button type="button" data-f="gw" aria-pressed="true">Gewinn</button><button type="button" data-f="cf" aria-pressed="false">Cashflow</button></span><select id="fsy" aria-label="Jahr">${years.slice().reverse().map(y=>`<option>${y}</option>`).join("")}</select></div><div class="fscroll" id="fsk"></div><p class="fnote" id="fsn">Vom Umsatz bis zum Nettogewinn. Die Breite der Bänder ist proportional zum Betrag.</p></div>
   <div class="fcard"><div class="fctl"><b>Kennzahlen übereinander legen</b><button type="button" data-m="bar" aria-pressed="true">Balken</button><button type="button" data-m="line" aria-pressed="false">Linien</button></div><div class="fchips" id="fch"></div><div class="fscroll fit" id="fcm"></div><p class="fnote" id="fmn"></p></div>
   <div class="fcard"><div class="fctl"><b>Investitionen (Capex) und Dividendendeckung</b></div><div class="fscroll" id="fcx"></div><p class="fnote">Capex-Quote = Investitionen / Umsatz. Capex / Abschreibungen über 100 % heißt: Das Unternehmen investiert mehr, als sich Anlagen abnutzen. Deckung = freier Cashflow / gezahlte Dividenden; unter 100 % wird die Dividende nicht aus dem freien Cashflow bezahlt.</p></div>`;
@@ -597,7 +597,7 @@ async function initFinance(sym,p,cur,inc,cf,SD){
     if(mode==="bar"){const bw=Math.min(22,iw/years.length/(act.length+.6));act.forEach((s,si)=>s.v.forEach((v,i)=>{if(v==null)return;const x0=Xc(i)-bw*act.length/2+si*bw,y0=Y(Math.max(v,0)),hh=Math.max(Math.abs(Y(v)-Y(0)),1);svg+=`<rect x="${x0}" y="${y0}" width="${bw-1}" height="${hh}" fill="${s.c}" rx="2"><title>${esc(s.l)} ${years[i]}: ${big(v)}</title></rect>`}))}
     else act.forEach(s=>{let d="";s.v.forEach((v,i)=>{if(v==null)return;d+=(d?"L":"M")+Xc(i)+","+Y(v)});svg+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="2.4" stroke-linejoin="round"/>`;s.v.forEach((v,i)=>{if(v!=null)svg+=`<circle cx="${Xc(i)}" cy="${Y(v)}" r="3.4" fill="${s.c}"><title>${esc(s.l)} ${years[i]}: ${big(v)}</title></circle>`})});
     el.innerHTML=svg+"</svg>";
-    const miss=S.filter(s=>!have.includes(s)).map(s=>s.l);$("fmn").textContent=miss.length?"Nicht verfügbar: "+miss.join(", ")+(SD?" (in den "+quelleText(SD.q,true)+"-Angaben nicht einheitlich ausgewiesen).":" (im FMP-Tarif oder in den Daten nicht enthalten)."):"";
+    const miss=S.filter(s=>!have.includes(s)).map(s=>s.l);$("fmn").textContent=miss.length?"Nicht verfügbar: "+miss.join(", ")+(SD?" (in den "+quelleText(SD.q,true)+"-Angaben nicht einheitlich ausgewiesen).":" (in den Daten nicht enthalten)."):"";
   }
   /* Capex-Tabelle */
   function capex(){

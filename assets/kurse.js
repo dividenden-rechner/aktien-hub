@@ -18,7 +18,7 @@
     var ch = typeof o.c === "number" ? o.c : null, cls = ch == null ? "" : ch > 0 ? "up" : ch < 0 ? "down" : "";
     var s = document.createElement("span"); s.className = "kchip-kurs";
     s.innerHTML = price + (ch == null ? "" : ' <span class="' + cls + '">' + (ch > 0 ? "+" : ch < 0 ? "−" : "") + num(Math.abs(ch), 2) + " %</span>");
-    el.appendChild(s); el.title = "Kurs zeitverzögert, ohne Gewähr (Quelle: FMP). Keine Anlageberatung.";
+    el.appendChild(s); el.title = "Kurs zeitverzögert, ohne Gewähr (Kursdaten aggregiert). Keine Anlageberatung.";
   }
   function run() { Array.prototype.forEach.call(document.querySelectorAll("[data-kurs]"), function (el) { get(el.getAttribute("data-kurs")).then(function (o) { if (o) show(el, o); }); }); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();

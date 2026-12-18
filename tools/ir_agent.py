@@ -1257,7 +1257,7 @@ def fmp_metrics(symbol, have_report_rows=False):
     last12 = [a for d, a in ds if (today - datetime.strptime(d[:10], "%Y-%m-%d").date()).days <= 365]
     n12 = len(last12)
     facts, rows = [], []
-    src = f"Financial Modeling Prep, Stand {today.strftime('%d.%m.%Y')}"
+    src = f"Kursdaten (aggregiert), Stand {today.strftime('%d.%m.%Y')}"
     if n12 and price > 0:
         run = ds[0][1] * n12
         facts.append(f"[{src}] Aktuelle Jahresdividende hochgerechnet: {de(run,2)} USD je Aktie ({n12} Zahlungen in 12 Monaten, letzte Zahlung {de(ds[0][1],2)} USD), Kurs {de(price,2)} USD, Dividendenrendite {de(run / price * 100, 1)} %.")
@@ -1284,7 +1284,7 @@ def fmp_metrics(symbol, have_report_rows=False):
         fcfs = "; ".join(f"{yearkey(x)}: {de(float(x.get('freeCashFlow') or 0) / 1e9, 1)}" for x in cs)
         cap = "; ".join(f"{yearkey(x)}: {de(abs(float(x.get('capitalExpenditure') or 0)) / 1e9, 1)}" for x in cs)
         facts.append(f"[{src}] Free Cashflow der letzten Geschäftsjahre in Mrd. USD: {fcfs}. Investitionen (Capex) in Mrd. USD: {cap}.")
-        rows.append(("Free Cashflow, Geschäftsjahre (Mrd. USD)", fcfs, "Kapitalflussrechnung laut FMP"))
+        rows.append(("Free Cashflow, Geschäftsjahre (Mrd. USD)", fcfs, "Kapitalflussrechnung (Jahresdaten, aggregiert)"))
     if isinstance(bsa, list) and bsa:
         bs = sorted(bsa, key=yearkey); eb = {yearkey(x): float(x.get("ebitda") or 0) for x in (ina if isinstance(ina, list) else [])}
         nd = []
@@ -1298,9 +1298,9 @@ def fmp_metrics(symbol, have_report_rows=False):
         if lev:
             ls = "; ".join(f"{y}: {de(v, 1)}" for y, v in lev)
             facts.append(f"[{src}] Nettoverschuldung im Verhältnis zum EBITDA (Faktor): {ls}.")
-            rows.append(("Nettoverschuldung / EBITDA, Jahresende", ls, "Bilanz und Gewinn- und Verlustrechnung laut FMP"))
+            rows.append(("Nettoverschuldung / EBITDA, Jahresende", ls, "Bilanz und Gewinn- und Verlustrechnung (Jahresdaten, aggregiert)"))
         else:
-            rows.append(("Nettoverschuldung, Jahresende (Mrd. USD)", nds, "Bilanz laut FMP"))
+            rows.append(("Nettoverschuldung, Jahresende (Mrd. USD)", nds, "Bilanz (Jahresdaten, aggregiert)"))
     # Wann wird die Dividende ueblicherweise erhoeht? (Ankuendigungsmonat der Erhoehungen)
     MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
     asc = sorted([x for x in dv if x.get("date") and float(x.get("dividend") or 0) > 0], key=lambda x: x["date"])
@@ -1637,7 +1637,7 @@ def build(out, text, src_note, force=False, calc_rows=None, fmp_used=False, figs
     if calc_rows:
         calc_md = (("## Dividendenkennzahlen im Überblick (eigene Berechnung)" if rtype in ("Quartalszahlen", "Halbjahreszahlen", "Jahresbericht", "Dividendenmeldung") else "## Kennzahlen im Überblick (eigene Berechnung)") + "\n\n| Kennzahl | Wert | Rechenweg |\n|---|---|---|\n"
                    + "\n".join(f"| {a} | {b} | {c} |" for a, b, c in calc_rows) + "\n\n")
-    quelle_txt = f"{out['company']}, {doc} vom {out['report_date']}" + (f"; Kurs- und Dividendendaten: Financial Modeling Prep" if fmp_used else "")
+    quelle_txt = f"{out['company']}, {doc} vom {out['report_date']}" + (f"; Kurs- und Dividendendaten: Kursdaten (aggregiert)" if fmp_used else "")
     kpi_md = ("## Die wichtigsten Zahlen im Überblick\n\n| Kennzahl | Wert | Veränderung zum Vorjahr | Quelle |\n|---|---|---|---|\n" + rows + "\n\n") if rows else ""
     body = (head + body_md + "\n\n" + kpi_md + compare_table(out) + calc_md +
             f"*Quelle: {quelle_txt}. Rechenwege eigene Berechnung. Keine Anlageberatung.*\n")
