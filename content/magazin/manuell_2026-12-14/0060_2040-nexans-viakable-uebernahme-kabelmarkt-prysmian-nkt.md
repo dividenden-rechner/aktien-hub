@@ -19,7 +19,7 @@ logo_file: assets/logos/nex-pa.png
 !!! kurz "Kurz gesagt"
 - Nexans übernimmt Viakable aus Mexiko für 4,4 Milliarden Dollar, die größte Übernahme der Firmengeschichte. Die Aktie verlor am Tag der Ankündigung gut ein Fünftel, der vermutlich größte Tagesverlust seiner Geschichte.
 - Die Anleger stören der Preis von rund dem 11-Fachen des operativen Gewinns (EBITDA) und eine Kapitalerhöhung von 2,1 Milliarden Euro. Das entspricht knapp der Hälfte des Börsenwerts nach dem Kursrutsch.
-- Der Kabelmarkt wächst auf Jahre, weil Stromnetze, Windparks und Rechenzentren Kapazität brauchen. Nexans kauft damit Zugang zum größten Wachstumsmarkt, die Dividende ist gedeckt, aber die Bilanz wird enger.
+- Der Konzern aus Frankreich kauft sich damit in die Stromversorgung der USA ein. Viakable liefert vor allem an Netzbetreiber, Händler und die Bauwirtschaft; Rechenzentren sind einer von vier Zielmärkten und der erhoffte Wachstumstreiber. Die Dividende ist gedeckt, aber die Bilanz wird enger.
 
 ## Ein Schiff für den Meeresboden
 
@@ -36,6 +36,14 @@ Am 9. Dezember hat Nexans angekündigt, Viakable vom Familienkonzern Xignux zu k
 Der Kaufpreis von 4,4 Milliarden Dollar, umgerechnet 4,1 Milliarden Euro, entspricht dem 11-Fachen dieses EBITDA und nach den geplanten Synergien dem 7,8-Fachen. Die Synergien beziffert der Konzern auf 150 Millionen Euro im Jahr bis 2030, vier Fünftel davon schon 2029.
 
 Mit dem Zukauf steigt der Konzernumsatz 2026 auf gut 12 Milliarden Euro, und Nordamerika wächst von 24 auf 43 Prozent des Geschäfts. Nexans wird damit in den USA zu einem Schwergewicht, nach den Zukäufen von Electro Cables und Republic Wire im vergangenen Jahr. Der Abschluss ist für das zweite Quartal 2027 geplant. Zuvor müssen die Aktionäre auf einer außerordentlichen Hauptversammlung am 28. Januar der Kapitalerhöhung zustimmen. Die Staatsbank Bpifrance, mit gut 5 Prozent beteiligt, hat ihre Unterstützung zugesagt.
+
+![Folie 6 der Nexans-Präsentation: Viakable bedient Netzbetreiber, Bau, Industrie und Rechenzentren](/assets/magazin/nexans-viakable-folie-zielmaerkte.png)
+
+*Folie 6 der Nexans-Präsentation vom 9. Dezember 2026: Kundenbasis und vier Zielmärkte von Viakable.*
+
+Die Idee dahinter: Ein europäischer Konzern kauft sich in die Strominfrastruktur der USA ein. Viakable liefert seit 1994 an große US-Händler und Versorger, die 20 größten Kunden bringen rund die Hälfte des Umsatzes, im Schnitt seit mehr als 15 Jahren. Die vier Zielmärkte sind Stromnetze und erneuerbare Energien, Bau, Industrie und Rechenzentren. Nexans will mit den zehn Werken von Viakable und den eigenen auf 17 Kabelwerke in Nordamerika kommen und die Kunden schneller und zuverlässiger beliefern. Rechenzentren und Hyperscaler stehen dabei als wachsender Markt im Vordergrund, wie groß ihr Anteil bei Viakable ist, nennt der Konzern nicht in Prozent. Bei Nexans insgesamt machen sie bisher rund 5 Prozent des Geschäfts aus. Der Kern des Geschäfts bleiben damit die Stromnetze.
+
+<!-- PRÜFEN: Folie 6/7 der Präsentation. Die Prozentwerte 59/21/17/3 auf Folie 6 sind Geschäftsbereiche (PWR-Connect, PWR-Grid, Magnet Wire, Sonstiges) und KEIN Anteil der Zielmärkte; Rechenzentren-Anteil bei Viakable nicht genannt. "Der Kern bleiben die Stromnetze" ist Einordnung (Utilities & Grid steht auf Folie als erster Zielmarkt, Verkauf an Versorger/Händler). "Seit 1994" = Folie "Loyal and top-tier customer base since 1994". -->
 
 Bezahlt wird mit einer Kapitalerhöhung mit Bezugsrecht über rund 2,1 Milliarden Euro und neuen Anleihen über etwa 2 Milliarden Euro. Bis dahin sichert ein Brückenkredit über 4,4 Milliarden Dollar die Zahlung. Die Nettoverschuldung steigt zunächst auf rund das 2,8-Fache des EBITDA und soll binnen drei Jahren nach dem Abschluss auf das 1,5-Fache sinken. <!-- PRÜFEN: Verschuldung: Die Quellen nennen 2,8x (30.6.2026, kombiniert) und Ziel 1,5x in drei Jahren; eine französische Meldung formuliert den Anstieg missverständlich. Börsenwert Nexans 4,6 Mrd. € (Hub, 11.12.); 2,1 Mrd. = rund 45 % ist eigene Rechnung. -->
 
