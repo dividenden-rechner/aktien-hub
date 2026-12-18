@@ -37,7 +37,7 @@ WAEHR = {"USD": "US-Dollar", "EUR": "Euro", "GBP": "Pfund", "GBp": "Pence", "JPY
          "KRW": "Won", "DKK": "Dänische Kronen", "NOK": "Norwegische Kronen", "AUD": "Australische Dollar", "HKD": "HK-Dollar", "TWD": "Taiwan-Dollar"}
 
 
-NAMEN = {"hp inc.": "HP Inc.", "bhp group limited": "BHP Group", "mol magyar olaj- és gáziparai nyilvánosan működő részvénytársaság": "MOL",
+NAMEN = {"lyondellbasell industries n.v.": "LyondellBasell", "hp inc.": "HP Inc.", "bhp group limited": "BHP Group", "mol magyar olaj- és gáziparai nyilvánosan működő részvénytársaság": "MOL",
          "mol magyar olaj- és gáziparai nyilvánosan müködö részvénytársaság": "MOL",
          "supermarket income reit plc": "Supermarket Income REIT", "tritax big box reit plc": "Tritax Big Box REIT",
          "londonmetric property plc": "LondonMetric Property", "british land company public limited company(the)": "British Land",
