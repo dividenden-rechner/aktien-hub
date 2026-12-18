@@ -20,10 +20,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (879)
+### Online (882)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 20:28 | HSBC Holdings setzt Aktienrückkauf mit weiteren Millioneninvestitionen fort | [79738781_2026-12-18/7971_2028-hsbc-holdings-plc-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7971_2028-hsbc-holdings-plc-aktienrueckkauf-dezember-2026.md) |
+| 18.12.2026 20:27 | Sandvik übernimmt den chilenischen Bergbaudienstleister Durex Chile | [79738781_2026-12-18/7972_2027-sandvik-uebernimmt-durex-chile.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7972_2027-sandvik-uebernimmt-durex-chile.md) |
+| 18.12.2026 20:27 | Samsung Galaxy Watch: Studie belegt Erkennungsrate von 94 Prozent bei Schlafapnoe | [79738781_2026-12-18/7972_2027-samsung-galaxy-watch-studie-schlafapnoe-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7972_2027-samsung-galaxy-watch-studie-schlafapnoe-dezember-2026.md) |
 | 18.12.2026 19:14 | Lloyds Banking Group: BlackRock meldet Stimmrechtsanteil von 10,01 Prozent | [79738781_2026-12-18/8085_1914-lloyds-banking-group-blackrock-stimmrechte-10-prozent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8085_1914-lloyds-banking-group-blackrock-stimmrechte-10-prozent.md) |
 | 18.12.2026 17:00 | Bowman: Bowman, Opening Remarks | [79741218_2026-12-18/9600_1700-fed-rede-michelle-w-bowman-2026-12-18.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741218_2026-12-18/9600_1700-fed-rede-michelle-w-bowman-2026-12-18.md) |
 | 18.12.2026 16:50 | MTU erwägt ein Gegengebot für Melrose, und Anleger schicken die Aktie um sieben Prozent nach unten | [manuell_2026-12-18/0004_1650-mtu-melrose-gegengebot-bain-advent.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0004_1650-mtu-melrose-gegengebot-bain-advent.md) |

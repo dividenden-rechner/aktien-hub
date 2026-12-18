@@ -1,60 +1,6 @@
 {
  "termine": [
   {
-   "sym": "DEO",
-   "name": "Diageo Plc",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-03",
-   "betrag": "22.75",
-   "waehrung": "GBp",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/835403/000165495426010240/a3627f.htm"
-  },
-  {
-   "sym": "HSY",
-   "name": "Hershey Company (The)",
-   "art": "ergebnis",
-   "datum": "2026-12-03",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm"
-  },
-  {
-   "sym": "OXY",
-   "name": "Occidental Petroleum",
-   "art": "ergebnis",
-   "datum": "2026-12-03",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001273/ex99-1.htm"
-  },
-  {
-   "sym": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-03",
-   "betrag": "0.94",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/exhibit991q32026.htm"
-  },
-  {
-   "sym": "ULTA",
-   "name": "Ulta Beauty",
-   "art": "ergebnis",
-   "datum": "2026-12-03",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm"
-  },
-  {
-   "sym": "VEEV",
-   "name": "Veeva Systems",
-   "art": "ergebnis",
-   "datum": "2026-12-03",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm"
-  },
-  {
    "sym": "CRH",
    "name": "CRH plc",
    "art": "ergebnis",
@@ -377,6 +323,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000384/pgr202610ex99earningsrelea.htm"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "art": "ergebnis",
+   "datum": "2026-12-17",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea"
   },
   {
    "sym": "OXY",
