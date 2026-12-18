@@ -14,6 +14,7 @@ image_credit: "Foto: Dividenden-Rechner.de"
 image_lizenz: eigen
 ---
 
+<!-- PRÜFEN: Abschnitt „Woher Europas Gas sonst kommt“: Liefermengen/Anteile und Russland-Fahrplan aus der Infografik des Rates der EU (Stand 13.04.2026); Spalte „Hauptsächlicher Weg“ aus allgemeinem Wissen; US-LNG-Exportdaten (68 % nach Europa, Sabine Pass 39 % der Ladungen) aus Auswertung der US-Energiebehörde EIA (Jan–Nov 2025); Cheniere Q1 2026 (187 Ladungen, 5,9 Mrd. $ Umsatz) aus der Quartalsmitteilung; Wilhelmshaven-Daten von der Uniper-Projektseite. Eigene Rechnungen: ~290 Mrd. m³ EU-Importe (89,3/0,309), Wilhelmshaven 5 Mrd. m³ = 6,6 % der US- bzw. 5,6 % der norwegischen Menge, 36 Mrd. m³ = 40 % der norwegischen Menge, 600-fache Volumenverdichtung und −162 °C aus allgemeinem Wissen. Cheniere-Lieferung nach Wilhelmshaven ist NICHT belegt und nicht behauptet. Foto: Pipeline fand kein Wilhelmshaven-Foto, Symbolbild Rotterdam. -->
 <!-- DATENSTAND: Unternehmensdaten Geschäftsjahr 2025 aus dem Aktien-Hub; Equinor Q3 2026; Marktangaben 15./16. Dezember 2026. -->
 
 !!! kurz "Kurz gesagt"
@@ -24,6 +25,8 @@ image_lizenz: eigen
     **Die Zahlen:** 2025 blieben nach allen Investitionen knapp 6,0 Milliarden Dollar freier Cashflow – genug für die Dividende, aber nicht für Dividende und Rückkäufe zusammen.
 
     **Der Kurs:** 34,35 Euro am 17. Dezember, seit dem 10. November rund 6 Prozent im Minus (Kursdaten aggregiert).
+
+    **Die Konkurrenz:** Die USA liefern als LNG mit 26,2 Prozent bereits mehr als jedes andere Land außer Norwegen, Russlands Anteil ist auf 12,5 Prozent gefallen. Wie das Gas über Verflüssiger wie Cheniere und Terminals wie Wilhelmshaven nach Deutschland kommt, steht im Abschnitt zu Europas Gasquellen.
 
     **Das Risiko:** Fällt der Ölpreis weiter, schrumpfen Gewinn und Dividende mit. Wer kauft, wettet auf einen Preisboden und auf Geduld – nicht auf eine sichere, stetig steigende Dividende.
 
@@ -44,6 +47,64 @@ Diese Rolle ist das Ergebnis des Rückgangs russischer Lieferungen. Norwegen ist
 Das Versorgungsproblem Europas ist strukturell: Selbst wenn die Preise fallen, braucht Europa das Gas – für Industrie, Strom und Wärme. Die Nachfrage nach norwegischem Pipelinegas verschwindet nicht, nur weil Brent gerade billiger wird. Genau darin liegt die Kaufidee: Equinor verkauft Menge, und die Menge bleibt. Was schwankt, ist der Preis – und damit die Marge.
 
 Ehrlichkeitshalber gehört dazu: Norwegens Gasversorgung ist nicht Equinor allein zuzuschreiben – weitere Unternehmen fördern auf dem Kontinentalschelf, und die staatliche Infrastruktur gehört dazu. Und die strategische Bedeutung schützt nicht vor Preisschwankungen: Wer hohe Mengen verkauft, kann trotzdem weniger erlösen, wenn die Preise fallen. Versorgung und Ertragskraft sind zwei verschiedene Dinge.
+
+## Woher Europas Gas sonst kommt
+
+Norwegen ist der größte Einzellieferant, aber längst nicht der einzige. Die EU bezog 2025 rund 290 Milliarden Kubikmeter Gas, und fast ein Drittel davon kam per Pipeline aus Norwegen. Dahinter folgen mit 26,2 Prozent bereits die USA, deren Gas als Flüssiggas (LNG) per Schiff kommt. Zusammen decken beide Länder mehr als die Hälfte der EU-Importe. Für Equinor heißt das: Das Unternehmen sitzt am wichtigsten Hahn, teilt den Markt aber mit einem Wettbewerber, der in nur vier Jahren von fast nichts auf Platz zwei vorgerückt ist.
+
+![Balkendiagramm: Anteile der Lieferländer an den Gasimporten der EU 2025](/assets/magazin/eu-gasimporte-lieferanten-2025.png)
+
+| Lieferant (EU-Importe 2025) | Anteil | Menge | Hauptsächlicher Weg |
+|---|---:|---:|---|
+| Norwegen | 30,9 % | 89,3 Mrd. m³ | Pipeline |
+| USA | 26,2 % | 75,6 Mrd. m³ | LNG per Schiff |
+| Nordafrika | 12,7 % | 36,7 Mrd. m³ | Pipeline und LNG |
+| Russland | 12,5 % | 36,0 Mrd. m³ | Pipeline und LNG |
+| Vereinigtes Königreich | 4,4 % | 12,8 Mrd. m³ | Pipeline |
+| Aserbaidschan | 3,9 % | 11,3 Mrd. m³ | Pipeline |
+| Katar | 3,7 % | 10,6 Mrd. m³ | LNG per Schiff |
+| Sonstige | 5,7 % | 16,4 Mrd. m³ | gemischt |
+
+Wie stark sich die Karte verschoben hat, zeigt der Vergleich mit 2021. Damals lieferte Russland mehr als 150 Milliarden Kubikmeter, heute sind es 36. Norwegen steigerte seine Menge von 79,5 auf 89,3 Milliarden Kubikmeter. Die USA liefern mit 75,6 Milliarden Kubikmetern das Vierfache von 2021 (18,9). Einen großen Teil der russischen Lücke hat damit LNG aus Übersee gefüllt.
+
+![Balkendiagramm: Gaslieferungen Russlands, Norwegens und der USA in die EU 2021 und 2025](/assets/magazin/eu-gasimporte-entwicklung-2021-2025.png)
+
+Der Weg ist noch nicht zu Ende. Die EU hat beschlossen, russisches Gas vollständig zu verbieten: Das Importverbot gilt ab dem 18. März 2026, für bestehende Verträge gibt es Übergangsfristen, und Ende 2027 soll kein russisches Gas mehr ankommen. Die verbleibenden 36 Milliarden Kubikmeter entsprechen rund 40 Prozent der norwegischen Liefermenge und müssen anderswo herkommen. Neue Pipelines lassen sich nicht über Nacht bauen, deshalb dürfte der größere Teil über LNG gedeckt werden.
+
+### Wie US-Gas nach Deutschland kommt
+
+LNG ist Erdgas, das auf minus 162 Grad gekühlt wird und dadurch rund 600-mal weniger Raum braucht. Nur so lässt es sich über den Atlantik verschiffen. Die Kette hat drei Stationen, und an jeder verdient ein anderes Unternehmen.
+
+| Station | Aufgabe | Beispiel |
+|---|---|---|
+| Verflüssigung | Gas aus dem Pipelinenetz kühlen und in Tanks laden | Cheniere Energy (Sabine Pass in Louisiana, Corpus Christi in Texas) |
+| Transport | Spezialtanker über den Atlantik | Reedereien mit LNG-Flotten |
+| Regasifizierung | Gas im Zielhafen erwärmen und ins Netz einspeisen | LNG-Terminal Wilhelmshaven (Betrieb durch eine Uniper-Tochter im Auftrag des Bundes) |
+
+Der bekannteste US-Verflüssiger ist Cheniere Energy. Seine Anlage Sabine Pass hat bis November 2025 mehr als 3.300 Ladungen verschifft, das sind 39 Prozent aller US-Exportladungen. Im ersten Quartal 2026 exportierte Cheniere 187 Ladungen, 11 Prozent mehr als ein Jahr zuvor, bei einem Quartalsumsatz von 5,9 Milliarden US-Dollar. Die USA schickten von Januar bis November 2025 rund 68 Prozent ihres LNG nach Europa, und fast 58 Prozent aller LNG-Einfuhren der EU stammten aus den USA. Cheniere ist nicht im Aktien-Hub erfasst; das Beispiel steht hier, weil es zeigt, wer auf der anderen Seite des Atlantiks mit Equinor um den europäischen Markt konkurriert.
+
+Am deutschen Ende der Kette steht unter anderem Wilhelmshaven. Das Terminal an der Nordsee ging am 17. Dezember 2022 in Betrieb. Es besteht aus einem schwimmenden Speicher- und Regasifizierungsschiff, der „Höegh Esperanza“, die am Liegeplatz Voslapper Groden festgemacht ist. Eine 26 Kilometer lange Leitung verbindet es mit dem deutschen Gasnetz.
+
+| LNG-Terminal Wilhelmshaven | |
+|---|---|
+| Inbetriebnahme | 17. Dezember 2022 |
+| Kapazität | bis zu 5 Mrd. m³ pro Jahr |
+| Anteil am deutschen Gasbedarf | rund 6 % |
+| Anlage | schwimmende Regasifizierung („Höegh Esperanza“) |
+| Anbindung | 26 km Pipeline zum Gasnetz |
+| Pläne | Import von Wasserstoff und Ammoniak ab der ersten Hälfte der 2030er-Jahre |
+
+Fünf Milliarden Kubikmeter klingen nach viel, sind aber nur ein Bruchteil der Mengen, um die es hier geht: Das entspricht rund 6 Prozent der gesamten US-Lieferung an die EU und 5,6 Prozent der norwegischen. Wilhelmshaven ist damit eher ein Symbol für den Kurswechsel als ein Gegengewicht zu Norwegen. Erst die Summe vieler Terminals in Europa macht aus LNG einen ernsthaften Konkurrenten für Pipelinegas.
+
+![LNG-Tanker im Hafen auf der Maasvlakte 2 bei Rotterdam, Symbolbild](https://images.unsplash.com/photo-1784914180330-6d6324323a5d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8bGlxdWVmaWVkJTIwbmF0dXJhbCUyMGdhcyUyMHRhbmtlciUyMHVubG9hZGluZyUyMGNhcmdvfGVufDF8MHx8fDE3OTc2MjAyNjl8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg)
+
+*Symbolbild: LNG-Tanker im Hafen von Rotterdam. Foto: Julia Taubitz auf [Unsplash](https://unsplash.com/photos/a-large-lng-carrier-ship-docked-in-a-harbor-Mbat1ZHAM9s?utm_source=dividenden-rechner&utm_medium=referral).*
+
+### Was das für Equinor bedeutet
+
+Der Konkurrenzdruck durch LNG erklärt, warum Equinors Gewinn so stark an den Preisen hängt. Pipelinegas aus Norwegen ist schnell und planbar, es braucht keine Verflüssigung und keine Schiffe. LNG ist teurer in der Lieferkette, aber beweglich: Ein Tanker fährt dorthin, wo der Preis am höchsten ist, und kann bei besseren Preisen in Asien den Kurs wechseln. Weil Europa so viel LNG einführt, setzt LNG am Rand des Marktes oft den Preis. Equinor verkauft sein Gas offenbar zu diesem Preis, trägt aber niedrigere Transportkosten. Das erklärt, warum die Marge im Gasgeschäft hoch bleibt, solange Europa auf LNG angewiesen ist, und warum sie sinkt, wenn weltweit mehr Verflüssigungskapazität an den Markt kommt.
+
+Für Anleger folgt daraus eine nüchterne Rechnung: Norwegens Menge ist 2025 gewachsen, aber gedeckelt, während die USA ihre Lieferungen vervielfacht haben. Der Ausstieg aus russischem Gas stützt die Nachfrage nach norwegischem Gas, doch der Marktanteil bleibt nur stabil, solange die Gesamtnachfrage hoch ist. Fällt die europäische Gasnachfrage weiter (sie lag 2024 bereits mehr als 19 Prozent unter dem Niveau von 2021), schrumpft der Kuchen für alle Lieferanten, Equinor eingeschlossen.
 
 ## Was die Preise gerade machen
 
@@ -129,6 +190,6 @@ Für wen ist die Aktie also etwas? Für Anleger, die eine Wette auf Europas Gasv
 
 ---
 
-**Quellen und Datenbasis:** Unternehmens- und Dividendenkennzahlen: Aktien-Hub von Dividenden-Rechner.de, Datensatz EQNR.OL (Geschäftsjahr 2025; Kursstand 17. Dezember 2026, Bewertungsdaten Stand 8. Dezember 2026) und Vergleichswerte TotalEnergies, Datensatz TTE.PA (Stand 9. Dezember 2026). Quartalszahlen, realisierte Preise, Dividende und Angaben zur erneuerbaren Stromerzeugung: [Equinor, Ergebnisse des dritten Quartals 2026](https://www.equinor.com/news/equinor-third-quarter-2026-results). Gasimporte der EU: [Rat der Europäischen Union, Gasimporte 2025](https://www.consilium.europa.eu/en/infographics/where-does-the-eu-s-gas-come-from/). Ölmarkt am 16. Dezember: Reuters. Norwegische Quellensteuer: [Norwegisches Finanzministerium, DBA-Quellensteuersätze](https://www.regjeringen.no/en/topics/the-economy/taxes-and-duties/skatteavtaler/treaty-withholding-tax-rates-on-dividend/id414630/) und [Skatteetaten, Erstattung zu viel einbehaltener Quellensteuer](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/reduced-withholding-tax-on-dividends/refunds/).
+**Quellen und Datenbasis:** Gasimporte nach Lieferländern 2021 bis 2025 und Russland-Fahrplan: [Rat der Europäischen Union](https://www.consilium.europa.eu/de/infographics/where-does-the-eu-s-gas-come-from/). US-LNG-Exporte: [US-Energieinformationsbehörde EIA, 24. Februar 2026](https://www.eia.gov/todayinenergy/detail.php?id=67224). Cheniere, erstes Quartal 2026: Quartalsmitteilung des Unternehmens. LNG-Terminal Wilhelmshaven: [Uniper](https://www.uniper.energy/de/projekte/lng-terminal-wilhelmshaven). Weitere Quellen: Unternehmens- und Dividendenkennzahlen: Aktien-Hub von Dividenden-Rechner.de, Datensatz EQNR.OL (Geschäftsjahr 2025; Kursstand 17. Dezember 2026, Bewertungsdaten Stand 8. Dezember 2026) und Vergleichswerte TotalEnergies, Datensatz TTE.PA (Stand 9. Dezember 2026). Quartalszahlen, realisierte Preise, Dividende und Angaben zur erneuerbaren Stromerzeugung: [Equinor, Ergebnisse des dritten Quartals 2026](https://www.equinor.com/news/equinor-third-quarter-2026-results). Gasimporte der EU: [Rat der Europäischen Union, Gasimporte 2025](https://www.consilium.europa.eu/en/infographics/where-does-the-eu-s-gas-come-from/). Ölmarkt am 16. Dezember: Reuters. Norwegische Quellensteuer: [Norwegisches Finanzministerium, DBA-Quellensteuersätze](https://www.regjeringen.no/en/topics/the-economy/taxes-and-duties/skatteavtaler/treaty-withholding-tax-rates-on-dividend/id414630/) und [Skatteetaten, Erstattung zu viel einbehaltener Quellensteuer](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/reduced-withholding-tax-on-dividends/refunds/).
 
 *Dieser Beitrag dient der allgemeinen Information und ist weder Anlage-, Steuer- noch Rechtsberatung. Kapitalanlagen sind mit Risiken verbunden, bis hin zum Totalverlust.*
