@@ -39,6 +39,12 @@ Mit dem Zukauf steigt der Konzernumsatz 2026 auf gut 12 Milliarden Euro, und Nor
 
 Bezahlt wird mit einer Kapitalerhöhung mit Bezugsrecht über rund 2,1 Milliarden Euro und neuen Anleihen über etwa 2 Milliarden Euro. Bis dahin sichert ein Brückenkredit über 4,4 Milliarden Dollar die Zahlung. Die Nettoverschuldung steigt zunächst auf rund das 2,8-Fache des EBITDA und soll binnen drei Jahren nach dem Abschluss auf das 1,5-Fache sinken. <!-- PRÜFEN: Verschuldung: Die Quellen nennen 2,8x (30.6.2026, kombiniert) und Ziel 1,5x in drei Jahren; eine französische Meldung formuliert den Anstieg missverständlich. Börsenwert Nexans 4,6 Mrd. € (Hub, 11.12.); 2,1 Mrd. = rund 45 % ist eigene Rechnung. -->
 
+![Grafik: Finanzierung der Viakable-Übernahme mit Kapitalerhöhung, Anleihen und Aktienzahl vor und nach der Kapitalerhöhung](/assets/magazin/nexans-viakable-finanzierung.png)
+
+*Die Kapitalerhöhung deckt gut die Hälfte des Kaufpreises und entspricht rund 45 Prozent des heutigen Börsenwerts. Ohne Zeichnung neuer Aktien hielte ein Altaktionär danach rund 69 Prozent seines bisherigen Anteils.*
+
+<!-- PRÜFEN: Grafik eigene Darstellung: Kaufpreis 4,1 Mrd. € (4,4 Mrd. $), Kapitalerhöhung ca. 2,1 Mrd. €, Anleihen ca. 2,0 Mrd. €, Börsenwert 4,63 Mrd. € (Hub, 17.12.); +45 % Aktien und 69 % sind grobe Näherung (2,1/4,63, 100/145), echter Wert hängt vom Bezugspreis (noch nicht festgelegt, Hauptversammlung 28.1.). Keine Nexans-Folie vorhanden; falls Divi die Präsentation liefert, Folie zur Finanzierung ergänzen. -->
+
 ## Warum die Anleger verkaufen
 
 Der Kurs fiel am 9. Dezember zeitweise um mehr als 23 Prozent und schloss rund 21 Prozent im Minus bei etwa 98 Euro. Es war voraussichtlich der größte Tagesverlust in der Geschichte des Konzerns. Die Kritik der Investoren fällt einheitlich aus. Der Preis gilt als hoch im Vergleich zu den Multiplikatoren, mit denen Nexans selbst an der Börse bewertet wird. Die Kapitalerhöhung verwässert stark, weil sie knapp die Hälfte des heutigen Börsenwerts ausmacht. Und die Bilanz, bisher kaum belastet, wird auf einen Schlag deutlich enger. Das Analysehaus AlphaValue hält den Zukauf für zu groß, um ihn ohne Reibung zu verdauen. Kepler Cheuvreux verweist darauf, dass Nexans bisher nur kleinere Zukäufe gestemmt hat. Hinzu kommt ein technischer Effekt: Vor einer Kapitalerhöhung verkaufen Fonds häufig Aktien und kaufen Bezugsrechte, das drückt zusätzlich.
