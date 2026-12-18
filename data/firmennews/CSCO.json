@@ -1,9 +1,17 @@
 {
  "hub": "CSCO",
  "name": "CISCO SYSTEMS, INC.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hauptversammlung",
+   "quelle": "SEC-Meldung",
+   "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
    "quelle": "Reuters",

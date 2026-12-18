@@ -1,9 +1,17 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Volkswagen Group: Erika Rasch to assume additional responsibility for Human Resources at the Volkswagen brand",
+   "quelle": "Unternehmen",
+   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erika-rasch-to-assume-additional-responsibility-for-human-resources-at-the-volkswagen-brand-20915",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Moving Forward Together: Supervisory Board Approves Audi Plant in the US State of Georgia",
    "quelle": "Unternehmen",
@@ -25,14 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
    "datum": "2026-12-11",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Volkswagen AG continues its workforce restructuring: voluntary termination agreements with an additional “sprint” bonus",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908",
-   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   }

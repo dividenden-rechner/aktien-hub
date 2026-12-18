@@ -1,9 +1,30 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-12-16",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Neue Klimaklage gegen RWE: Peruaner aus Huaraz ziehen vor Gericht",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2pPdHUwY0JOcUxUR0c2YzNYMlJPcUJRM3ozTDlJUjdFcGNiNnlBaTJlTlVCU3Q4Y3lobkFXaXZJMWUwTVVLQk9zY2tXb3BzY3NKTFpXdGxlMUZPdTY2RTVkakFBalFqYlV2eEFBMV95RllkUFBiQzJ3TTIxUjJTd1R4Um1JLXRfbFNRdTNxU2Y1QU5aek53aTA0aXV3XzlXYVNLclp2SHJjSDEtZnNtZDhWc1lwSDVvUWhyTV8wRDBrT2ZvSmZBbUhicmhtNnpH?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "Klimaklagen gegen RWE, Shell und Co.: Müssen Konzerne für Klimaschäden zahlen? - Politik - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDZ3WlNyQUxqV3pKWC1xcmVWR0o1WGxjckdhTE5fUUpNbzEwY2ZxNTFwTUE3VjB2WHdxU0VsNnZWeHhaY2VPM2pSXzRFQUxWc3RzWmk2cE9RUENiTm9aaTdmSFpGdFF5Ymx3UTFMT1o1OGRzdXowUFhVUXk3dG02Qm1mLVZiaDBWcDRaek9iU2NSTTZ0YktSUXJR?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+   "quelle": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamkzQ09rQXk3QkRxNEl3ZU9kcHhrMWprSHoxYzc0cXpCUkRkZmcwSWM3WWdtOGlWcnJZQXQ3WjdiYjl6RkxOR1JoeS1udG9vRlhoT2w0a0RmUUo4dFlFd1U3Z1RweFM0R05SVDdwZTQycE1PYW9TdW5FcHo3clhlc2E5cl9OQlFPMm9yME5KN1FhWTZiWHZ6VDJTV2JWYi1GUlNsc0JOQXN0TVpXdXB0NWk0RGMxYjZ6VV9kOWJR?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Eight states sue Trump administration over deal to cancel offshore wind lease",
    "quelle": "Reuters",
@@ -19,25 +40,11 @@
    "sprache": "en"
   },
   {
-   "titel": "COMMENTARY: Germany's surging gas burn reverses Europe's power emissions cuts",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2pXdXVXcHdPeUlTOUJsVGRQSjIxV0w4V3hEU21wV1BBOEd4U0h1VzZfRTZ1RTdoOUk5RENwU2tzOUdESi0wS2lCaU9weDRSMXlSS0luUmRCaUpRWE53Ukw0TnlMRG45VlZpNjhrSW5FU2lNU3FLdGtqbm92SDFtU2dYa0pLekp3TlZOMGZQdFhmSFJHV254bW1aTDl1MXBfamRNQWJITV96UWV0T05udnhOYTdBR0p4eGJOQ3pINU9DaUE4eXBGYXdqbTI?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
    "titel": "RWE-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0VmMVNCQWRvUzlPTE1xcWlWRVJFN1pMamtJLUFHR3JqUGlKWWR0cUg5aGMyRzhyREptUnd1eU1WOV8xdkRaa2ptU2FZd0YzMjloLUFaRTBRNXdoQi10RlJZZFRqZ2dhZE1nZ0JlWnJCem5ZcUNZMUk5b1ZCeUFWZTltQ2RqM1JnVDR2OGxQNmRWSEhQWDk2TjVDbUNUYmxSLVFPRnVmbw?oc=5",
    "datum": "2026-12-07",
    "sprache": "de"
-  },
-  {
-   "titel": "Germany's RWE says Weisweiler gas plant to start generating power around 2030",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3Y2a2I5SlM0VXVneGVXdFdrWUtNWjNCZ2hfSHNjVm54VmJ0VzZLYjhCMTFZZHRCdWdqUGpra2RBdFJVSFpKSHJhZkVGeFhWR3BpbzhvZTgtNDU1Y2RBUDVwYU9hZkEtSTdzYlBqanZfYjF4dE5wYmpoaWhSNlBSTEhFeHRrNjNzY0Y3VWFKZjFDRlJid3pKeGRYWFM2RTNPMUJkZlU3ZlBwQzVicGdHMHBQQlRwMGdGT2YwS3hESUFoMjg?oc=5",
-   "datum": "2026-12-03",
-   "sprache": "en"
   }
  ]
 }

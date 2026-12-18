@@ -1,9 +1,24 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-16",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "SAP-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGJJMEU0SkJBcjgwUjdBSmRjeGdBRXRoOFhQd1BzQWw5OGpDRWtTX3kxQ3lQNFNOSHljV1NjWUcwT2Y4cXhXYmNyaUpWcng4QUVrc1ZzbElDZVE4NzcwcktJalZGQ0dXNjRxbzhpdWdGR0kxbjZrcDYwRG1KNU9lUUNmbk9SeHU3eHdmSDUwbVVnaGJEa1F4M1UxN2R6dHRtZGNHNlgtVFVaQQ?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  },
+  {
+   "titel": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
    "quelle": "Unternehmen",
@@ -29,39 +44,10 @@
    "typ": "pm"
   },
   {
-   "titel": "CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "SAP-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnhQRmlSdWhWSUM0Mk43bWxPemdMZ19LRHdxMFdWZnBUakFaZVBNeDhpcXpyTVVTdTNqMkZqNHVscG9VMzZMZkYwSmxaS24wRWdyUDZ6a1JFSDdrVVhJOEhKV0toOHVpeHpwVDJfelNqNGV1aVlHblRHYVpOcDVqS0dKNzBFT1ZiZ3laV3VldERIeHV0eUlmTXBhc21qTWRUZmhOSHVYUUhvdw?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "de"
-  },
-  {
    "titel": "Christian Klein streicht erneut 10.000 Stellen: Macht KI SAP überflüssig?",
    "quelle": "FAZ",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmZBYUMyMUhwVUJSZ1dSUlVDcHhOOFpONk9UanJnNXFJUDd3aG0xZjYxc2NoUmQxcjFQdml3aFA2enZyQjN6SUhyVXlMTTMyRi05cF9jeUVadVhwMHJoUGhpSFVrRktCSl9Qc2ljc2RCOVJidzlBUm1JN2pRcVg2SHktY3RLdDlsa25NNWFKcUpsdVM1RkRZejRRUUk3RGhrX0h0UE9jc3hOenp2cGxSQkZFWHJwbGlVakxkc3RJVVhpOHUwczFIUUhZY0dwU2d1SzNHMnJrZlluUUxZ?oc=5",
    "datum": "2026-12-14",
-   "sprache": "de"
-  },
-  {
-   "titel": "Adobe-Zahlen brocken SAP Abschläge ein",
-   "quelle": "Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEZxZFEtb2R4dHo5eEJtM25IRTdRQTg4cXBXTkdjZ192Zi1hZFdXOUpkbHVpQWxOWDNkRnpLRWFGakxjbGJiNF92OERtajQ5SkhOdkRCZndNRlpiZzZzdzN1ZTdTaHA4RHlaY25wOUVuVHBZN1NVSGVqQTlwTGxiSzgtOWM1dHE2T0c0LXF3?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP KI: Was das Vorzeigeprojekt bei Siemens Healthineers zeigt",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOThfQWNuYlcyM2RlenBvbXpfSllCdU9ZRWl3end1RXRjSXlFaHk0aXBJRGpuTmNlOTFwcHlXTnpRbnNWNWNYdDc1eDZ0LXpXOXpobHB0RjFCQTZQV1hTc0FTaTJ4Z3UtRC1DVnloU3BhUmtPVVpmaTRkMTR0SnozUUljeVN0dExNd0FqSWl6VC1mekZlc0hMX3ZmWFV1TVlNWlJMRHlBV1BMcURwR0ZsOA?oc=5",
-   "datum": "2026-12-04",
    "sprache": "de"
   }
  ]

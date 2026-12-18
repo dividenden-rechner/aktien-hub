@@ -1,9 +1,16 @@
 {
  "hub": "UNH",
  "name": "UnitedHealth Group Incorporated",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "UnitedHealth’s Initial 2027 Profit View Tops Estimates by a Hair",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVBDV3MzbF9PY1NLeDVQZHdFQlBCZUxpSzFCSHdiajJ3MTJZV3pZeXNxbkRtQmNTUnVUeUJRRlhoNlJCVFVOUVNJRTZPOWlQOFpKMWVmQTFKRmViaTlJa3o0dm9kdlpNS2NDZHU2SXVQYnV5czNEVkdJaFdkNUhIaVhjMDJVOUpHMHJ0LWtzWWdZS1FHbGxVNEs5YTNBV2lvd2prTkI4SEVvbDVNQkYyemtwdlhNUQ?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
   {
    "titel": "UnitedHealth defeats US Justice Department's Medicare billing case",
    "quelle": "Reuters",

@@ -1,15 +1,7 @@
 {
  "hub": "KGX.DE",
  "name": "KION GROUP AG",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFYzZTdvSnZvLUptTUhTWXE3eDhuTGg0SGtRVnAtdVdHUk1LX0JtR2s3WjVCNk1UTlNqaTJQZ0xCVFhhUkdmb1VucDlRMUs2ci11OERtMmttZGhMX19DbGFCblp2ejhCRS0yb3lkdzgzS2FfRjRHLXAxMm14VzlMb0tUaw?oc=5",
-   "datum": "2026-12-04",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

@@ -1,16 +1,9 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlZhNXczUEhJMFdveGMtT2pxeHpmZVJEcmpFV2QzNFFPNS0tbVk0VHdHRHM4WldVeUdDUnVyOEVLTmVxbnlFRG43QjVBaU1mOUxfSmVYbGFmV09tNUtQeUppa25vZ2R1TWxmYmwyUlVBUFQtRmRGODNyOEpnaXJCT0pvWFlNcUdoMWRqYTJRYXl4MmhFdmc5ZzROT1lleFgwWl81bXNwMHlOemR2?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
   {
    "titel": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
    "quelle": "Bloomberg.com",
@@ -26,9 +19,16 @@
    "sprache": "en"
   },
   {
-   "titel": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
+   "titel": "A Former Tesla Executive Could Succeed Mary Barra at G.M.",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla gets EU approval for assisted driving system",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
@@ -40,9 +40,9 @@
    "sprache": "en"
   },
   {
-   "titel": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
+   "titel": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
@@ -54,9 +54,9 @@
    "sprache": "de"
   },
   {
-   "titel": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+   "titel": "Tesla’s Battery Production Chief Exits Amid Push to Boost Output",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV284dWZUNlo1dW1tNWhfcTBxRDc4czFyVzVHdnRFa19uMXRDa1ptWkFOOVl3dFhsQm5yZ092TkI1YXZRbnNfWjJLbWNVR3ZkZmtxS2JkVWxxalViTURfRnhFbTF6UXAyN19aSGNJX2dRTGZDWVJLeGZEM2tVUUU5S2FGa2EwV0NvUkxFR2x2a3JPd3M2NGdHd3pqMHB3RDQ2cmE5djFHM29JLUJtTUZZYXlkZUptQQ?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   }

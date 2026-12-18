@@ -1,9 +1,17 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
+   "quelle": "Unternehmen",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Report-Results-for-Fourth-Quarter-2026-on-February-2-2027/default.aspx",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Update on Phase 3 LIBREXIA Stroke Trial",
    "quelle": "Unternehmen",
@@ -21,34 +29,6 @@
    "typ": "pm"
   },
   {
-   "titel": "Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMENKdDdTbGIzUHU5b29sNDBLcEdEYmRyZEkwR2ZjLWk1V0gzSUVMUmVMZFpDajJ0bkJ2WUU3QlpMY0pvWUJtY1hLZVZWdmNKMVZOT3Q2ZXUyTmhSS0hwTDRhSm15aFpoVF9DbDhlN3VOMjlJdGZBRzVBNG5HRWJUR1BGWlhWT1JyNVdDNlV5VW5JZk4wRmllbkdUeUZZYk01YnRucUk3bk9OVjIxdlp0ZWZiQjVOczBScXBHYkFiM2h3ZFE?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbl9xN2ZwUVlJVnl3Z0FiMGtHYkMteTRXeVVaVnBYWmhQYkwxeDRWd1gyUllXZTNnYW4yTmVER2k5d01RVTBvd2hkSFNEOVhGSlJfbmxsMnE1U1pKdk5wckw3c3d3ZDB4QXRZaGNmVzhUb0VMM2t4QWttZFYzY01ZX0Y4QU9JZklZRFBiaHhhUmZ6T1BKNnB2VlRYVGsyMEpaX1ZuaTRCX3hBckhCaDVoTmJPcGhPMEFWSkRxWFNZTHpaT2lCMkNyNkQ2bFJ4dw?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bristol Myers and J&J’s Stroke Drug Fails in Key Study",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3dzLTB6cFFQNVd4RXRueDhEMDMxcDQycWwxWHUzV3M1VU04YVZuM2dUXy03YzNEbGhNRk1UcWwzcG1XWnQ3OWk1NjZjUndHRDlNc0Y3T0lLSGl5c1FXNkFXSUJEa0NQR04tNk9kNWk5UmVBZ1NBTndGUmZ4dkpqYU9ieUx2eHNmeUc3NWdtdERMb1lkY3k2YlBNcF9CRU1pREVvWGhlYlI0UUQ3UGlWVlJR?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bristol Myers Stock Has Worst Day in 7 Years After Stroke Pill Flops",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yN1lxR3BIVjhsaUdpOUdIb1Z2a0NMSFIzWEFEZTJKTWZ2UlZlSWdQMUpRRGJxRWFBZk1walU3VXhXR3FadlU4RUE1NUxtamNYS3JacGpRYXRqdGFGRERwTnhMY1hUa0NLNUZ3SmRpRmRzM1hRS0pETUxEbUJsUQ?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
    "titel": "ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial",
    "quelle": "Unternehmen",
    "link": "https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
@@ -57,12 +37,18 @@
    "typ": "pm"
   },
   {
-   "titel": "Bristol Myers Squibb to Acquire Halia Therapeutics",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
+   "titel": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazg2b1VLOFJZZ2RUcXN2NFhtaGpiSUJMaTQ5T1VpemlTT0hfMEgtTFJINGNNTDVCWENtYUVNN1pVSk9XSGtWcUozZlI0bzZaVmVfNWZUWkxsTEdhRUpvMXZLRzBMWVFsdTY2d3VWNjJLcUhxYmRWWTB6dzFJMTdQVG95Q1hJMkNTdGJ1RW82ZHJtQmtYdjA0eVZqVERBVm5MSHJnRk81cE01bnJIVjkwQTB5ODUtd0Rm?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
+   "sprache": "en"
+  },
+  {
+   "titel": "Bristol Myers Squibb agrees $1.8bn deal for blood cancer biotech",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFNHU1pFX01nQ00zQjJMc29yX0xMWGZUVU9WQUtzZXZOUTUyci1TNlBEMmd4R3dlS05WNGlCRmY4bnd4c00xX2dHNG9neVUzTzI1aHgtX2VGYWVJQTh4Nmk2VVpmT2hWcG1QakRlRVRJV1pkSENxZTlvUU94UW9YdU5QMXQ?oc=5",
+   "datum": "2026-12-09",
+   "sprache": "en"
   }
  ]
 }

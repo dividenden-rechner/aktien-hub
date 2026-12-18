@@ -1,9 +1,24 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Watch the 2026 MLS Cup live on Apple TV",
+   "quelle": "Unternehmen",
+   "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGlFOWI2dHBva25qdWNabjR6VHNkdlc3cGVwanJ3eTJCY2FMeGNpRmNfTllLT21wejdtaEdjWi1LSjBHREpiSVRlU3N5ZEdzRE5uNmFYOUtNRXk3MkdlRnZrT1NpQ3N4VEZFZ2xYMHFDQXNGTE0ycVJIbWlVWUZIc0NxTGtfUnladjY0V0hlVkIxakZQY29jU19PSFBJLWVhSnROd016ZnM?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Micron and Apple expand partnership with American-made memory",
    "quelle": "Unternehmen",
@@ -21,16 +36,16 @@
    "typ": "pm"
   },
   {
-   "titel": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
+   "titel": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
   },
   {
-   "titel": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5",
+   "titel": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
   },
@@ -43,24 +58,9 @@
    "typ": "pm"
   },
   {
-   "titel": "Apple begins Mac mini final assembly in Houston",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-   "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Cramer’s Stop Trading: Apple Inc.",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oanlnc1NIWHFPN0JHT05DMEpaSXRPaTBTQ2ZsMjNNZi1RNkdELUc5eVlwZl9vT2htQkgtMjRDQkZnRlJPLTdrNW5MZzl0TDBYQ3FKMlplaUUxSVI2OThKaVlFeGRTUWs5QWctWm04LU9lekg4c1BnWGdzZWstTEU?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzg1U1dHbm0xVDk1Vko5eTFvR0xNVlU3OVIzSmJqRjF0YXRvZ2NxUGNNTFVTaXpYY0M3Q2VjOHFyRWpuX1pnRFFFVzU5NmhWcUhqcXdEYTczdFFST3VLbHZhdV9KTktGQ3lRdEZTMUJtUmZ2U2I2OVdGdUpONEhyTEszVTNHZnpwdDZ1V09PendERWdXMWMwVzFHekQwbmZ5b0tpM0plNThSZlpwVnpqTkV2dG5ZeUxfT1E?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
   }

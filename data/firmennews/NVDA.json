@@ -1,35 +1,35 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2VTRThWemlTNVNSSmFqaldnR2lYSnRxTmNFemZLNm5kUVN5T1VoMXNXMk9faTZGYVBaMy1vcURIZWFIRXF4NHBPTHhCa1VqUEtBcjE0czdDUlFQdmY5bmxmcG1ZOFd2b0daUmlfWFU3YUx6NVlFX0ZrM0FZa0I5eDRCU2lqUzRKaE1UTWZpcWJYZVhDWGFQM1ZnbmRIaDJPcTA2ZmZ2U3hGMHNPa2dZTWVB?oc=5",
+   "titel": "The SEC wants to weaken shareholders’ ability to raise concerns about companies like Nvidia. That’s the wrong move",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0ZzelYwSjhwa1Fral90MVJlZXJ1dzFWT1pwWmlVdWJnamRBb1VmV3Iwa01KN3ZvYXFOYTZ0Y3JXVUNGTjQ5RlpHOU9GX3laeDloQWp2Vncyc3psamczWEprVWRuV2dWOXZiSWNiZGpOYWg2ZzA5X1FQWFg1NHR1YU1NODlneDdIRWIyY1o5dFBjdElJ?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVVjS0s5a3o5cVpSZzhTbjJxU1FCUmdDVGZHQU4tdkpXcGt4c0tIWUZ5UVo1OTB4N0RCMHc1VlRxUlJjb3g4TjByRzFYeVd1c1VkcGFwNk0tMFlCY0F4em1PN2c0VFNwanVBRjFTTlZqbjhxbThpek9VUkpOSE13NnA0VS1UUGhBNFFyN3lHeGFqV2pmNDdSaWJtVDR0V1BlOEN0LVBEbVg4bDR4RGxjNHJvOA?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia: Lutnick’s Finger-Pointing Will Rouse Beijing",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEJIaWhzWmlNWFVqOVBiVWU0YXBsVDlhVGpUMlIxRWVOYWtoOENrR2lIZHlSNmtOU2lzSkV3ZGpyOWhOQXZUWjVZTVZ1c3ZwUHQwWGc0TU9Tclk1NmlwcERFckwxT1hOUlBCNHFhZll5UTZ5RVN6Z05tTVV3NWY4X2RXMjNIVExKVXA0SkRVbE1TUURlSExfYVp6aDQ2ZElMM3ZUODJQNVM?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
    "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia Moves Part of Healthcare Role to New VP in Huang Fallout",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWxRT0FiNmI3YkN5MlcwRGE5WlE4NjZjOUUxZlFSMzZxZUp6bkNlVE9NMEh5S1V6ckNEMmMyWG9GaEdxMEx0LUM3TWZocElUd1l2MnNraFEwcjV2SHlkSWszX25FNG42dk9SaEFrWFptNkVNYXRzMzJaVHBQRXhkZUZEd3BSS3B4ZDEyXzVPb3czRmo3V1dEZE02SGxDX25nTWI2a2xhajE2ell3dXh0U28xbXQ?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5",
-   "datum": "2026-12-16",
    "sprache": "en"
   },
   {

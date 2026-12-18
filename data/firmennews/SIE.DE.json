@@ -1,14 +1,21 @@
 {
  "hub": "SIE.DE",
  "name": "Siemens",
- "stand": "2026-12-16",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Siemens Energy-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEE3WWZldThyMUJvNFkxY3Vad2NoQ0cwa0NoU1czeXdHUWREOUxnX0prd19IM1V1UnktRkhGS1hJMHdnamdPRVpHM2M5cFRlQ0dvUGRsSk9hbFFyQ2tBbUM4Y0wyRE1NM0Q5amJteDVoRl9hQWpTQnNoNnNTdmlTYWRQa01ycHpJblpnTGJXXzYtMmkxN0RILUhNcldIYXNfUDUwSW9LV2ZBOVJsYXNXaHhxdXNTRnBJ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
    "titel": "„Siemens wird in jedem Fall von dem Abkommen profitieren“",
    "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmxaQWJHcmNtdHpaUEw1VjVCU3JYVnJSeFFpTWtZaTJ1NXptbWhTOGRmU2otc05fRFRic0dxdE04Z24zSmJzWDhWN2R6bVZaRkFraDJoMWc3cndBd3U0SDVsYm5HV0hIcndtd1RUYUpjT0F0TUgtVlQ3T0N4WlozaTA1c0ZRaTAwd0ZxRF9tVWN6NVZxcDg4TE9VNnlOOG00WFpIVU1sazl1Vk1QSTlPM19HZk1WNVpFSjdOTEV1TWpGUlNk?oc=5",
-   "datum": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSUVuRzdYR0gzNWtwNlZEQUhvT0JrS3VPcU9OTlJWSV9YSnJNdkRFLXk4dEJJb3VNZ3dIZXZiNmRxazU3TnEwWmR0VlMtZElvMVBFb1NjX0twel9JQmRoc3pmc0VsT1UyTjJpX1VRczQyZjJ3Wi1SZ1p3RVNIVGkxTEVibHJ3UDRYQmFWQWZFcFptM3BjeXlZdll4RE5qWE9JOUdDckFPeThoemk4ckFULXlKRm80UXlCLXFYTmNha1NaZWdSeVRPTlItOE9JZ2tRUldrY1Y3MVdDZkp5U2kw?oc=5",
+   "datum": "2026-12-17",
    "sprache": "de"
   },
   {
@@ -26,9 +33,16 @@
    "sprache": "de"
   },
   {
-   "titel": "Vorstandsvergütung: Gehaltssprung für Siemens-Energy-Spitze",
+   "titel": "Siemens: Konzern hat Rekordjahr aber weniger Gewinn",
    "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTk1YY3ZqbkRvUUZEc2NKcjVLYk9XcXB4Q3pjcmo4VHZTXzdZMnlJUWJJYUlmM1V4eV96RVg0MHJ5b19pbUJCZ2hyZDE5OE9nUW5lbjkwOVNlR09Vb2JKVHplbTExVFBKU3VPSy12dWNSc2dLcjJaRG04SmhocWJnZ3lTdXEwaXpFZ0FhOWlHZ2JkRkxQdkdGZHQzcUEtUXhNQTZUNmlLSWU4REk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFQ2c3p4dkliWVM5RU1KUGpZdWRGRXJCUHpFZk1lZ3dyTE5CUXVIUWs4cXhqRWpTT2VNbmxCN0dUZmh5TEpOWUxrQnB0QnB0WUdEYnpzSUxvckF4VGYwZi1NV1BIRG1SdDd5aVN4MGQ4X1Fkeks0TkhNX05VTWVGUnVraVVNY3dOYWFQRVZtSGpiM1E0T09zX0E1TmxuSjROX0RNSi01UnNUR0w4VFdyTm1R?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  },
+  {
+   "titel": "Gehaltssprung für Siemens-Energy-Spitze",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0ExVU5JbG5tal94bENtNVlZUWo2TDFLYWR6a1JBXzdGMi16Y1lpVXBQRkU2VXZwcTVqSGNXcC1RcjhBS3ItUGJFTFQxVmdONDRGdXhGZzJJMWpGTDJfOUoxVXh0b3N6REFCVlQtSjlqNlo5ekFXSU1rX1dCUzktTExSV0xCdWNILXVCSXRVSFNDQ2JhLTNQTUpB?oc=5",
    "datum": "2026-12-10",
    "sprache": "de"
   },
@@ -45,20 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjV4NVZMenJZSHUzMHk5NEMya0J1cGZXdmQ2SHBjN2ZabEVVemRjNjRxZFJQME16Q284R0NtYjdab1dTSVc4U2wwMlVvcjdsMTFzT1RlcFBWRnF0OHdaN0stV3duT19Rc1RlYVlvSXdtemlGN3hmMG1NT0VpOFowOFV0RGt1WDB1bERwdjg0SVNrQUU1T0xabnkzT2ZHWEUyaTd3M09mdThveEN3dUJr?oc=5",
    "datum": "2026-12-09",
    "sprache": "de"
-  },
-  {
-   "titel": "Roland Busch und der schwierige Aufbruch von Siemens",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeS1XUTJhYVU5czhONE01ZUhLeGFXZ0FhdmtMSHR1SFFKYXpTWk9EY1BTYzNxUy15dzJOVU5BTWZnQnlyaFM1cXBlQ3EwakpETDVIQ3pncGRzcGtBcmpOMHFoM1pJSHlhdGc2VkxTNFZpT2pscGpkV2lLY2NGaFIwZDJmajlMZEtxcjFsOHh2dGZDLUU5LTh1bE5uTThZLTZjdlVaY1RMSDcyY3ZXcjBaRGtlUjR6SVM0b1E?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "de"
-  },
-  {
-   "titel": "Siemens Sees India Entering a ‘Very Strong’ Investment Cycle",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjlpWmRzZHpIdlp6UzIzRTdOa1lKWEd0V0R4bkEzS0pNMTJLYnNNMGQ3V0hiSWpCR3NwQ0x6anBISmxRT2FVR290UVFKX2gzcmJ3aElPaGRxSUlRVHVoTFRJN3JEdGtMa0dzZTgxT0NCUVZLdDNsSnV4eXZ5cGJ6THg5TTBTU2JoTFpXWVlESTU1c0J4dHdtd3dkQ0g?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
   }
  ]
 }

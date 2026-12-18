@@ -1,9 +1,25 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+   "quelle": "Unternehmen",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Five concerns about AI and work, and what the evidence shows so far",
+   "quelle": "Unternehmen",
+   "link": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "quelle": "BBC",
@@ -21,7 +37,7 @@
   },
   {
    "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
@@ -42,27 +58,11 @@
    "typ": "pm"
   },
   {
-   "titel": "Microsoft joins New Mexico’s push to become a quantum computing hub",
-   "quelle": "Unternehmen",
-   "link": "https://quantum.microsoft.com/en-us/insights/blogs/new-mexico-chooses-microsoft-as-quantum-software-provider",
-   "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
-  },
-  {
-   "titel": "A fresh take on a Windows classic: Meet the new wallpaper collections",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

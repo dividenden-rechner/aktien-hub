@@ -1,19 +1,33 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Meta Platforms Inc. Dep. Pfd. (Rep. 1/20th Share Conv. Pfd. Series A) Company & People | METAM",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QLTFkb1hTQXBPY3cwTU1nczFKWXlkY3FpZkpWdXNuY3FreFhoaUhqd09QVmpVUW9fSHJrN1hja2h6X2xJTEh0TThlVXVNbmw5TWExLU1HaEk0aVBtdjZDVDNGdFVUUmV2bmRQdTZCVm0?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "METAM | Meta Platforms Inc. Dep. Pfd. (Rep. 1/20th Share Conv. Pfd. Series A) Stock Overview (U.S.: OTC)",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWR2eWVMblIzN0RmaVd0aHJxZ1ljbzF1MHNFR3Q3VEFzSmQzaUE1amxTTkNBUXRaWVJycm9WWGxBeEt3NDdGN0YxemJjWlM1Vk1UZmtuNU9kZXpucTNMdTF4cE5taXR2b3IzSEtRT1RYYVEtYXVFdjItMFEtSEQtbg?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
    "titel": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHhmUUl4a3oyMkJfRWF3WGFrTkI2SlRRZ3ppNlBOUXJYQnBibW1ZdW80OWpOMzVYQlhlNmFnNzNjZUk0RW5wRmZrdW5WZ1oyZmhwVUh0X2JOT25FdFotWGl4MjZxNWt3NHo5ZkktTFBONUNFSXljRDdWeGhNQ2VwZTRGZ1ZnTS1tVmZhRUdNNkNKajh4RHZsLWxlUThwblFUZjJhRGNUT0VwdmY2ZmwwZDZ3?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
   },
   {
    "titel": "‘800-Pound Gorillas’ Drag Communication Services to S&P Bottom",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJLWlBQYUJrOXJmbkEwckxMRFp5X291cHVtUEF6YUdQaXlwaF9KQkVfV2g1cnE3ODlTZEFKVU9Qd0pDV21ZXzh0QjhZVzQ3X1EyRDdtdmtweDB6clQ1MEJfU1M3NGYxLWtZTWswa1VCRDJ5blV5VHkyRXhnSEhlOTh6cnlmdkEzX00wYmxiS2VvcEtIcjRvRGxGVFVIVlhDNGRPWjA1UkRMaGtYNy1fbk9IVWVEaWJX?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
@@ -26,15 +40,8 @@
    "sprache": "en"
   },
   {
-   "titel": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHZBRkhLQWdFYUdyZTB3OVBGSExfUWFnVU9ReWtKYkVuOEM3bDVjWHFLMV9RSjFiVnJFaDlaRl90Z0dyUEFiWV9BLWdnZS1qWjAtcUNQWmZXcWZFcHNURVF0Z04yb3QyaDR0aHhuclBtZzVNWVZscGF1OU5vUkk4WjdOdkFCVlh5bEtwZXFJLVBEQ2FldWh3VllVMFV3T1NZamlIMmQwcVpPOGhGMTV0Qm9XUFNUQXgxR094NE9kMFBrb1diNXpObA?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
    "titel": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"

@@ -1,9 +1,17 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3101",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
    "quelle": "Unternehmen",
@@ -25,14 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3092",
    "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai",
-   "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
   }

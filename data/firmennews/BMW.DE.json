@@ -1,9 +1,16 @@
 {
  "hub": "BMW.DE",
  "name": "BMW",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "BMW's Legendary M3 GTR Is Being Reborn With A 500-HP V8",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm5IWHlxaVlCZlluZFNuSUV6bUtyRF8xTElnQjdlY3V3OUhpNFpHSTlZNFg5cGVvM3I4WW4wdmxoRFliemJsMVBsSkc0c0g4c2h1WS1UVUxWcjdxcDRwZ2RrblVzNjlXWTJONWF3eDJ3NkV5R293OHptSGhRekw2UzdvMzlUWWxFRFFpRlhQNVpwTFByWkRWdFU0TG15b1hxMlVLV3JCYmRuVUQ0QVVBcTNXNA?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "BMW-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",

@@ -1,41 +1,48 @@
 {
  "hub": "JPM",
  "name": "JPMORGAN CHASE & CO",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "JPMorgan’s Pinto to Join Hedge Fund Millennium’s Trust",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3pEZ2k4RGhWWjVURjNrcUFRRTZ3ODl1bTNIYmIxTm9iMjJTUnR6VnhUS0lWVTBxM1l5T2hiS2owNlBtaWhFM1BvUEZQcVo1ekVjM0Y3LUMxRnhZMzVvN0ZZb2g0WHZVODNYazdnSExPOXR1bWhzX3dnd3JVSFd6Ui1kUDBIUGtEVFVOOW1BTHZjOUdJZGhlempsTWVGQVRLMTd6ZHlndHh4N1pOYnp2a2phMDY?oc=5",
-   "datum": "2026-12-17",
+   "titel": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajJZaDRDTjRhT2FrNU9iQVZsZzdhNEJFMzlnQVF6TGlPTGI5ZkJKaWE4TnhYckdJckk0NTNLNVJWOXFDZXdBZnJGT0VyWmhSZzRWb2JqQVVNWnR5MWNVSzJzSy1xSk91Y2FUR2MtZjBXc29mb1dZNy16bGt0SURlVFNTcGZNYmczYTJPdnpoVUpnLUh3TDBqbmFuRURKc2V5NTR1Tm5NSTRqUGVQVV80TWkwREpFZw?oc=5",
+   "datum": "2026-12-18",
    "sprache": "en"
   },
   {
    "titel": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVVsZ1AzMjF6YldhTXVlQTV4ZlAwUkszMEhuQmNRSlZZbUdsZ3NJSnNrX0ZyaEdjblJPSVdHcEpVakNWNXBMWEVVSFNhV29tY1ZpMlZ6cUN1TmthZDJMbnVic2IteWQzd2JnejRuWnBjUnBrNE4wbzd1SEpLejBLNmhtcVJvYmN1N085UUwzdHNjREkyNlJWZHdJY09oZmhrRFlIcFpXUDdzT3RVRS1iLWRMWkk?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },
   {
+   "titel": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTNUY3VVTVZuWjluTXJ2SG9OdEhPUkJrWHNlaUZveS1McWNkbDNEei1pNnJEMWFkV3hxcm4ySW9mTzVUUG9CdGxBTmNicG1rcVM2QjRReUx1ZnlLQWJCYXQtLWx0YURRLV9kMmNlaVpnalVuQXJueGlGNnlGZVFEQmV5bHpadzFKWmpSN2M0VFkwUlUtcXRybTNwb0lDc20zRnlFYmVMMmhiQWNkd0t0cUpMZElkNFJLZmpN?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
    "titel": "JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGtPMzVZQWdwSVRGXzNSNzdWM09VV29TNGlab0NPR2hBZ1R1dVJDdERLU3ZhZm1TYXA4dWlrejNuTG9HSVU2OGRCVVZFR0taUERTOE9HTHB2MzIydGdIQ1pyYndMUmxQTktKWUI4d2pvdDVMdlFmVWowRTAzWEhkNFdJaFBLcGNKYXgtRTh0ci1kNkFBQWNMbmRyU2VFSEdORThHM0N2NkRVUkVONWlPXw?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
   },
   {
    "titel": "JPMorgan Took In $18 Billion From Rich Latin Americans This Year",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMExZUUF1S2dPVGR0UWJUM2xlX0tSNHQ4a3VQMmZCMU9ZOUFNR3JnRTBYZV80c2FiZ3Mta3h6SHJDSTlhakhhTEptcUhnZUhfMmdwM3hfeU5BSXVkblgwaVZ1WWVPT2s0YnNEeUhNOW1CYnBpa1hhS08yNUxyeUZGenBLcGVMWFQxaU5lTGtVY21STXhQckxPdjF6NGxjcF9VRUZqenBRYU55eUk2MHZ3UDRqdnA?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "JPMorgan's London Office Pyramid Design Echoes a Long Tradition",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYURjWnRNY0duTURmOTZpWHZIU3dVY1lLWjV0VUtwU1hEYjM1dmwtWHA5b3c2cDV5ckt6b1pFOUhzWWluTnhicUJpRHBDQy16QmNPZlBwQXlpQ3RHUjZ4bEtFS3dCb2Z1UU5YVm9DQk5pN01NV1R6czJ0VW9yYmQxWXQ0dnAxeXZUaVctZU1KbnIyVTQ3QWxkUmMtZUlMQ0huc3o4UDEtRkN6dFVKRkVzUGNMZ2haSEFkNUN3?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
   },
@@ -46,13 +53,6 @@
    "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmRsUURFemhwbmJpMmRxQnFrVEQwUEdEZENRYy1QZ0FIS25yZllNbXBiakhWb0g1WVItOWg0S0d3VU93OWpFRVhPZVhFaUtaQ2t6SDExemdnX255aEU0ZnUyb3ZpbzJuMEdDWXIwTTZjVnlweVhkYmFNOTU1b0xLVENxOVZSNnQ1b1VQQjB3OFdLOUJsNll0dlZMUnVGTXRXZ1JtUDVGTFJRQVUzR1lCTA?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
   },
   {
    "titel": "Führungswechsel",

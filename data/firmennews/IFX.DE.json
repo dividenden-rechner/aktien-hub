@@ -1,7 +1,15 @@
 {
  "hub": "IFX.DE",
  "name": "Infineon",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Infineon-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUpBTFlBZk5aWTFqWGZGaWlYdnNuNVdEckhEMnhyemRHdUpYVlZoWDlTeU5qdjB4QUw1M1ZSTEdjOEVsMXRhcVZ0ckw2R3g1bmpSZklSeXZIemNhbFJ2MEh2V2xRTVJaQ1R3bG1XeDFBT2FxWWpXZDdrMjMtenRrTzl2NldTRmYtM2FUYlpuUnUySzVQUWRBRE5IVVllLTZlTHB2WnRiX3QzaVI1REdWRA?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  }
+ ]
 }

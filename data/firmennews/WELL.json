@@ -1,7 +1,15 @@
 {
  "hub": "WELL",
  "name": "WELLTOWER INC.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWdSTjdqeVJnc1doNUNZWUxmZEM2SmxYZy04M2w5NlZLNEpGTGNTQVlwYUZYOGtzdXMzc1FUUVRNUFNBLUtOVnRtUHZwNHU3dnFXelZTOGRTTXBJYkFkVnBZWGROanFzNDRRR01vS0RnWS1vVDVTamxDbDdxMHVScTdONXN0NW1aOG8tRm9VRmwycFdUT20wNnlCWGRaVnRiZWNPNjFhNm1pN3Rzc1Z3Z0FUYnJNWTg2R0FMbDVvOUJkZlZqZ2ZxU0diUQ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  }
+ ]
 }

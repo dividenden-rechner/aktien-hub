@@ -1,13 +1,36 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Keystone AI + Quantum Factory Announces Collaboration with AWS to Expand AI Computing Access for Pennsylvania Researchers",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/keystone-ai-quantum-factory-announces-collaboration-with-aws-to-expand-ai-computing-access-for-pennsylvania-researchers",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "What Amazon’s data center taxes mean for Loudoun County",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/2026/12/what-amazons-data-center-taxes-mean-for-loudoun-county",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "US appeals court overturns $525 million patent verdict against Amazon",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },
@@ -20,33 +43,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2xybFhsWmo2SEx0bHNBRUlMX3NkOVRNcHh1OHc2V1JOVG9kdjJEM0c0UmFnVEZSZUFyc1lDMUZlRzNhWllrbE50WkMtZ3p2ZnZBSzI1UmhqWDdMd056d2lVUm1VUFR4X1JpQW9HME5sZVVxb0V0SEdRcFpfU0ZoTVlSblVJSmQ3eXFZYjZkYlhCbDlsRjhxcmhSYVFnNU9KMlo2ZFNSSDBpOWxnU3MzdVBfYWk0T1JYZGY1UWI4QQ?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
    "titel": "AWS and EDB sign Memorandum of Understanding on proposed 100MW of new data centre capacity in Singapore",
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
    "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "How Amazon is protecting air quality in Shelby County, Ohio",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/how-amazon-is-protecting-air-quality-in-shelby-county-ohio",
-   "datum": "2026-12-11",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "CIMB Niaga Migrates Its OCTO App to AWS with Kiro, Bringing Faster Services to Its Customers",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/cimb-niaga-migrates-its-octo-app-to-aws-with-kiro-bringing-faster-services-to-its-customers",
-   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   }
