@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (866)
+### Online (867)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 07:10 | Macquarie legt die März-Ausschüttung der Kapitalnote MQGPE fest | [manuell_2026-12-18/0002_0710-macquarie-kapitalnote-mqgpe-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0002_0710-macquarie-kapitalnote-mqgpe-ausschuettung-maerz-2027.md) |
 | 18.12.2026 05:46 | HD Hyundai Heavy Industries liefert erste gemeinsam gebaute Marineschiffe in Peru | [manuell_2026-12-18/0001_0546-hd-hyundai-heavy-industries-peru-marineschiffe-u-boote.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0001_0546-hd-hyundai-heavy-industries-peru-marineschiffe-u-boote.md) |
 | 17.12.2026 23:30 | Novo Nordisk: FDA gibt grünes Licht für Glemway | [manuell_2026-12-17/0017_2330-novo-nordisk-glemway-fda-zulassung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0017_2330-novo-nordisk-glemway-fda-zulassung.md) |
 | 17.12.2026 22:50 | W. W. Grainger gewährt Interims-Finanzchefin Laurie R. Thomson Aktieneinheiten | [79738782_2026-12-17/7749_2250-ww-grainger-thomson-aktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738782_2026-12-17/7749_2250-ww-grainger-thomson-aktien.md) |
