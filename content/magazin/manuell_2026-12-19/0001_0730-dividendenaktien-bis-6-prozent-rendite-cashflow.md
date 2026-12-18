@@ -1,6 +1,6 @@
 ---
 title: "Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird"
-description: "Ein Versicherer, ein Tabakkonzern, ein Kabelriese und ein Zigarettenhersteller aus Großbritannien zahlen Dividenden von über 5 Prozent. Der freie Cashflow entscheidet, wie sicher diese Ausschüttungen sind."
+description: "Ein Versicherer, ein Mittelstandsfinanzierer, ein Kabelriese und ein Chemiekonzern zahlen zwischen 4,8 und 6,2 Prozent. Der Cashflow entscheidet, wie sicher diese Ausschüttungen sind."
 date: 2026-12-19 07:30
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -16,30 +16,30 @@ image_credit: "Foto: micheile henderson auf Unsplash"
 image_source: https://unsplash.com/photos/green-plant-on-brown-round-coins-lZ_4nPFKcV8?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@micheile?utm_source=dividenden-rechner&utm_medium=referral
 ---
-<!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl: Hub-Daten, Rendite 5-6,2 %, FCF-Quote unter 80 %, Dividendenwachstum, drei US-Werte und ein europäischer Wert (Imperial Brands). Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
-<!-- PRÜFEN: Progressive: Rendite 6,17 % (Hub, Dividende 13,90 USD je Aktie) enthält offenbar die jährliche variable Sonderdividende; Höhe schwankt stark, bitte vor Freigabe prüfen und ggf. Rendite ohne Sonderdividende ergänzen. -->
-<!-- PRÜFEN: Altria Q3 (bereinigter Gewinn je Aktie 1,52 USD, +4,8 %), Erhöhung August 2026 auf 1,11 USD je Quartal (61. Erhöhung in 57 Jahren) aus früheren Artikeln/Dividendenseite; Frist Imperial-Gebot 24.12. aus Artikel vom 26.11. -->
-<!-- PRÜFEN: Comcast Q3 2026 (Umsatz 29,3 Mrd. USD -6,1 %, bereinigter EPS 1,07 USD -4,0 %, FCF 4,2 Mrd. USD -14,8 %, 12,7 Mrd. USD seit Jahresbeginn, Dividenden 3,6 Mrd. USD seit Jahresbeginn, Breitbandverlust 144.000, Rückkaufpause) aus Quartalsmitteilung vom 22.10.; Abspaltung NBCUniversal/Sky bis Mitte 2027 und Transformationskosten über 1 Mrd. USD im vierten Quartal aus Presseberichten vom 8.12. (Finanzchef Armstrong). Dividende je Aktie 1,32 USD aus Hub. -->
-<!-- PRÜFEN: Imperial Brands: Zahlen (Dividende 166,72 Pence +4 %, FCF 2,64 Mrd. £, bereinigter EPS 341,0 Pence +8,3 %) aus unserem Artikel vom 3.12.; Kurssprung +15 % am 26.11. aus Artikel vom 26.11.; Kurs +22,9 % seit 10.11. eigene Auswertung (Euro). -->
-<!-- PRÜFEN: Eigene Rechnungen: Cashflow-Quoten aus Hub (Dividendensumme / freier Cashflow, Geschäftsjahr 2025), Comcast 12,7/3,6 = 3,5-fach. -->
+
+<!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl nach Wunsch von Divi: keine Tabakwerte; Progressive, Main Street Capital, Comcast aus den USA, LyondellBasell (niederländische N.V., Aktie in New York) als Europa-Wert. Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
+<!-- PRÜFEN: LyondellBasell ist NICHT im Aktien-Hub (keine Kennzahlen, kein Kursarchiv, keine Aktienseite). Alle LYB-Zahlen stammen aus Unternehmensmitteilungen und Presse: Dividende 0,69 USD je Quartal ab 2026 (zuvor 1,37 USD, Ankündigung 20.2.2026, Ziel 70 % des freien Cashflows über den Zyklus), Kurs 57,77 USD am 27.11.2026 (Rendite 4,78 % auf 2,76 USD, nicht tagesaktuell), 2025: Verlust 738 Mio. USD, Cashflow aus dem operativen Geschäft 2,3 Mrd. USD, Investitionen 1,9 Mrd. USD, Dividenden 1,76 Mrd. USD; Q3 2026 Nettogewinn 758 Mio. USD, Dividenden 224 Mio. USD (aus unserem Artikel vom 30.10.). "Über 200 %" ist eigene Rechnung (neue Dividendensumme rund 0,9 Mrd. USD gegen rund 0,4 Mrd. USD Cashflow nach Investitionen 2025) und bitte vor Freigabe prüfen; für 2026 liegt noch kein Jahresergebnis vor. -->
+<!-- PRÜFEN: Progressive: Rendite 6,17 % (Hub, Dividende 13,90 USD je Aktie) enthält offenbar die jährliche variable Sonderdividende; bitte prüfen und ggf. Rendite ohne Sonderdividende ergänzen. Zahlen November und Fetch-Übernahme aus unseren Artikeln vom 16./18.12. -->
+<!-- PRÜFEN: Main Street Capital: Zahlen aus unserem Artikel vom 9.11. (Q3: Erträge 142,5 Mio. USD +2 %, Nettoanlageergebnis 83,8 Mio. USD -3 %, ausschüttbares Ergebnis 0,96 USD je Aktie, Monatsdividende 0,265 USD + Sonderdividende 0,30 USD, Substanzwert 34,22 USD, Aufschlag rund 65 %). Der Hub-Wert "Ausschüttung 83 %" ist der Anteil am Gewinn, kein Cashflow (BDC, kein freier Cashflow). -->
+<!-- PRÜFEN: Comcast Q3 2026 (Umsatz 29,3 Mrd. USD -6,1 %, bereinigter EPS 1,07 USD -4,0 %, FCF 4,2 Mrd. USD -14,8 %, 12,7 Mrd. USD seit Jahresbeginn, Dividenden 3,6 Mrd. USD seit Jahresbeginn, Breitbandverlust 144.000, Rückkaufpause) aus Quartalsmitteilung vom 22.10.; Abspaltung NBCUniversal/Sky bis Mitte 2027 und Transformationskosten über 1 Mrd. USD im vierten Quartal aus Presseberichten vom 8.12. Dividende je Aktie 1,32 USD aus Hub. -->
 
 !!! kurz "Kurz gesagt"
-    **Die Auswahl:** Progressive, Altria und Comcast aus den USA sowie Imperial Brands aus Großbritannien bieten Dividendenrenditen zwischen 5,2 und 6,2 Prozent.
-    **Der Prüfstein:** Entscheidend ist der freie Cashflow. Bei Comcast fließt nur knapp ein Viertel in die Dividende, bei Altria fast vier Fünftel.
-    **Die Risiken:** Progressive hat im November deutlich weniger verdient, Altria wächst kaum noch, Comcast spaltet sich auf, und Imperial Brands steht im Fokus einer möglichen Übernahme.
+    **Die Auswahl:** Progressive, Main Street Capital und Comcast aus den USA sowie LyondellBasell, ein Konzern aus den Niederlanden mit Aktie in New York, bieten Renditen zwischen 4,8 und 6,2 Prozent.
+    **Der Prüfstein:** Entscheidend ist der Cashflow. Bei Comcast fließt knapp ein Viertel in die Dividende, bei Main Street gut vier Fünftel des ausschüttbaren Ergebnisses.
+    **Die Warnung:** LyondellBasell hat die Quartalsdividende im Februar von 1,37 auf 0,69 Dollar halbiert. Eine hohe Rendite hält nur, wenn der Cashflow sie trägt.
 
-Eine hohe Dividendenrendite ist leicht zu finden. Schwerer ist die Frage, ob sich das Unternehmen die Zahlung auch im nächsten Jahr leisten kann. Wir haben deshalb im Aktien-Hub nach Werten gesucht, die über 5 Prozent bieten und deren freier Cashflow die Ausschüttung klar abdeckt. Übrig blieben vier Namen aus vier Branchen. Drei sitzen in den USA, einer in Großbritannien. Der Abstand zwischen ihnen ist größer, als die ähnlichen Renditen vermuten lassen.
+Eine hohe Dividendenrendite ist leicht zu finden. Schwerer ist die Frage, ob sich das Unternehmen die Zahlung auch im nächsten Jahr leisten kann. Wir haben deshalb Werte gesucht, die rund 5 Prozent und mehr bieten, und jeweils geprüft, wie viel Luft der Cashflow lässt. Übrig blieben vier Namen aus vier Branchen. Drei sitzen in den USA, einer ist eine niederländische Gesellschaft mit Börsennotierung in New York. Der Abstand zwischen ihnen ist größer, als die ähnlichen Renditen vermuten lassen.
 
-![Grafik: Dividendenrendite und Anteil des freien Cashflows, der als Dividende fließt, für Progressive, Altria, Imperial Brands und Comcast](/assets/magazin/samstag-dividenden-rendite-cashflow.png)
+![Grafik: Dividendenrendite und Dividende in Prozent des Cashflows für Progressive, Main Street Capital, Comcast und LyondellBasell](/assets/magazin/samstag-dividenden-rendite-cashflow.png)
 
-| Aktie | Rendite | Dividende je Aktie | Dividende in % des freien Cashflows | KGV | Dividendenwachstum, 5 Jahre p. a. |
+| Aktie | Rendite | Dividende je Aktie | Dividende in % des Cashflows | KGV | Dividendenwachstum, 5 Jahre p. a. |
 |---|---:|---:|---:|---:|---:|
 | {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 6,17 % | 13,90 $ | 54 % | 11,4 | 23,2 % |
-| {{logo:mo}}[Altria](/aktien-hub/altria/) | 5,89 % | 4,44 $ | 78 % | 15,5 | 4,1 % |
-| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 5,20 % | 1,88 £ | 45 % | 14,5 | 10,6 % |
+| {{logo:main}}[Main Street Capital](/aktien-hub/main-street-capital/) | 5,62 % | 3,18 $ | 83 % (vom Gewinn) | 14,3 | 14,3 % |
 | {{logo:cmcsa}}[Comcast](/aktien-hub/comcast/) | 5,20 % | 1,32 $ | 24 % | 8,0 | 7,5 % |
+| {{logo:lyb}}LyondellBasell | 4,78 % | 2,76 $ | über 200 % | Verlust 2025 | −50 % (Kürzung 2026) |
 
-*Kennzahlen des Geschäftsjahres 2025 (Jahreszahlen), Kurse vom 17. Dezember 2026. Quelle: Aktien-Hub.*
+*Kennzahlen des Geschäftsjahres 2025 (Jahreszahlen), Kurse vom 17. Dezember 2026. LyondellBasell ist noch nicht im Aktien-Hub, dort Kurs vom 27. November und Dividende nach der Kürzung. Quelle: Aktien-Hub, Unternehmensmitteilungen.*
 
 ## Comcast: Viel Luft, aber ein Konzern im Umbau
 
@@ -53,36 +53,35 @@ Progressive führt mit 6,17 Prozent die Liste an, doch die Zahl braucht Einordnu
 
 Operativ ist das Bild gemischt. Im November wuchsen die gebuchten Prämien um 6 Prozent auf 6,56 Milliarden Dollar, der Bestand stieg um 6 Prozent auf 40,57 Millionen Policen. Der Nettogewinn fiel jedoch um 38 Prozent auf 595 Millionen Dollar, weil Wertpapierverluste anfielen und die Schaden-Kosten-Quote um 3,7 Punkte auf 90,8 Prozent stieg. Über die ersten elf Monate liegt der Gewinn mit 10,1 Milliarden Dollar kaum unter dem Vorjahr. Am 18. Dezember hat Progressive zudem den Kauf des Tierversicherers Fetch unterschrieben, ein Wachstumsschritt im Privatkundengeschäft.
 
-## Altria: Hohe Zahlung, kaum Spielraum
+## Main Street Capital: Monatsdividende mit Sonderzahlung
 
-Altria zahlt 4,44 Dollar im Jahr, seit August sind es 1,11 Dollar je Quartal. Es war die 61. Erhöhung in 57 Jahren. Die Dividende frisst 78 Prozent des freien Cashflows von 9,1 Milliarden Dollar und 91 Prozent des Gewinns. Das Wachstum hat sich auf gut 4 Prozent pro Jahr verlangsamt, der Puffer ist der kleinste in dieser Runde. Operativ läuft es stabil: Im dritten Quartal stieg der bereinigte Gewinn je Aktie um 4,8 Prozent auf 1,52 Dollar, getragen von Nikotinbeuteln.
+Main Street Capital finanziert kleine und mittlere US-Firmen und zahlt jeden Monat eine Dividende, derzeit 0,265 Dollar, dazu kommt regelmäßig eine Sonderdividende von zuletzt 0,30 Dollar je Quartal. Als Beteiligungsgesellschaft (BDC) muss das Unternehmen den größten Teil seines Gewinns ausschütten, einen freien Cashflow im üblichen Sinn gibt es nicht. Maßgeblich ist das ausschüttbare Ergebnis: Im dritten Quartal lag es bei 0,96 Dollar je Aktie und deckte die regulären Zahlungen das 1,2-Fache. Mit der Sonderdividende flossen 1,095 Dollar je Aktie und damit mehr, als verdient wurde.
 
-Die größte Frage für die kommenden Wochen ist ein anderes Thema. Altria prüft ein Barangebot für den britischen Konkurrenten Imperial Brands und muss bis zum 24. Dezember entscheiden, ob es ein festes Angebot vorlegt. Ein Barangebot dürfte die Bilanz belasten, und bei einem so knappen Puffer bleibt wenig Raum für zusätzliche Schulden.
+Das Geschäft wächst, der Gewinn je Aktie schrumpft dennoch: Die Erträge stiegen um 2 Prozent auf 142,5 Millionen Dollar, das laufende Ergebnis je Aktie fiel um 8 Prozent auf 0,89 Dollar, weil 4,6 Prozent mehr Aktien im Umlauf sind. Der Substanzwert je Aktie stieg zum 17. Mal in Folge auf 34,22 Dollar. Für Neueinsteiger gilt: Die Aktie kostet rund 65 Prozent mehr als dieser Substanzwert, die Rendite von 5,6 Prozent ist also teuer erkauft.
 
-## Imperial Brands: Solider Cashflow, Kurs mit Übernahmeprämie
+## LyondellBasell: Die Dividende wurde schon halbiert
 
-Imperial Brands zahlt 5,2 Prozent Rendite und verwendet dafür 45 Prozent des freien Cashflows. Der Konzern hob die Dividende für das Geschäftsjahr 2026 um 4 Prozent auf 166,72 Pence an, den freien Cashflow bezifferte er auf 2,64 Milliarden Pfund. Der bereinigte Gewinn je Aktie stieg um 8,3 Prozent auf 341 Pence. Parallel läuft ein Sparprogramm: 2.100 Stellen sind bereits abgebaut, bis 2030 sollen 2.100 bis 2.500 folgen.
+LyondellBasell zeigt, was passiert, wenn der Cashflow die Dividende nicht trägt. Der Chemiekonzern, eine niederländische N.V. mit Aktie in New York, schrieb 2025 einen Verlust von 738 Millionen Dollar. Der operative Cashflow von 2,3 Milliarden Dollar blieb nach Investitionen von 1,9 Milliarden Dollar bei rund 0,4 Milliarden Dollar, während die Dividenden 1,76 Milliarden Dollar kosteten. Im Februar 2026 halbierte der Konzern die Quartalsdividende von 1,37 auf 0,69 Dollar und bekräftigte das Ziel, über den Zyklus 70 Prozent des freien Cashflows an die Aktionäre zurückzugeben.
 
-Die Aktie hat sich seit dem 10. November um knapp 23 Prozent verteuert. Den Sprung gab es Ende November, als bekannt wurde, dass Altria ein Gebot prüft und offenbar auch Japan Tobacco interessiert ist. Wer jetzt einsteigt, kauft also eine Aktie mit Übernahmeprämie. Verzichtet Altria, kann der Kurs wieder nachgeben. Wer Imperial wegen der Dividende hält, verlässt sich auf das operative Geschäft, und das hat im abgelaufenen Jahr mehr verdient.
+Die Kürzung wirkt sich bereits aus: Im dritten Quartal flossen 224 Millionen Dollar an die Aktionäre, bei einem Nettogewinn von 758 Millionen Dollar. Die Marge profitierte von höherer Auslastung und guten Margen bei Kraftstoffzusätzen, die Preise für Kunststoffe stehen weiter unter Druck. Auf Basis des Kurses von Ende November bleiben 4,8 Prozent Rendite. Sie sind sicherer als vorher, aber an eine Erholung des Zyklus gebunden.
 
-![Grafik: Kursentwicklung von Progressive, Altria, Imperial Brands und Comcast seit dem 10. November 2026](/assets/magazin/samstag-dividenden-kurse.png)
+![Grafik: Kursentwicklung von Progressive, Main Street Capital und Comcast seit dem 10. November 2026 sowie die Quartalsdividende von LyondellBasell](/assets/magazin/samstag-dividenden-kurse.png)
 
 ## Unsere Einordnung
 
-Die Dividendenrendite allein sagt wenig. Comcast bietet den größten Puffer, aber das Geschäft schrumpft und der Konzern wird zerlegt. Progressive zahlt viel, doch die Rendite hängt an einer schwankenden Sonderzahlung. Altria hat den kleinsten Puffer und eine mögliche Übernahme im Kopf. Imperial Brands liegt dazwischen und profitiert zugleich von der Übernahmefantasie. Wer für 2027 auf Einkommen setzt, sollte beim Cashflow-Anteil beginnen und die Rendite danach prüfen.
+Die Dividendenrendite allein sagt wenig. Comcast bietet den größten Puffer, aber das Geschäft schrumpft, und der Konzern wird zerlegt. Progressive zahlt viel, doch die Rendite hängt an einer schwankenden Sonderzahlung. Main Street Capital schüttet mehr aus, als es verdient, und die Aktie ist teuer gegenüber dem Substanzwert. LyondellBasell zeigt, wie schnell eine Dividende fällt, wenn der Zyklus dreht. Wer für 2027 auf Einkommen setzt, sollte beim Cashflow beginnen und die Rendite danach prüfen.
 
 ## Mehr zu den Aktien
 
-- [Altria prüft Barangebot für Imperial Brands, die Aktie springt in London um 15 %](/news/altria-prueft-uebernahme-imperial-brands/)
-- [Altria steigert bereinigten Gewinn je Aktie im dritten Quartal](/news/altria-q3-2026-ergebnisse/)
-- [Imperial Brands legt Geschäftsbericht 2026 vor: 2.100 Stellen bereits abgebaut](/news/imperial-brands-geschaeftsbericht-2026-stellenabbau-cashflow/)
+- [LyondellBasell verdient im Quartal 758 Millionen US-Dollar](/news/lyondellbasell-q3-2026/)
+- [Main Street Capital: Gewinn je Aktie sinkt um 8 %, der Substanzwert wächst zum 17. Mal in Folge](/news/main-street-capital-q3-2026-substanzwert-dividende/)
 - [Progressive steigert Nettoprämien im November und erzielt 595 Millionen Dollar Gewinn](/news/progressive-geschaeftszahlen-november-2026/)
 - [Progressive Corporation schließt Vereinbarung zur Übernahme von Fetch Pet Insurance ab](/news/progressive-corporation-uebernahme-fetch-pet-insurance/)
 
 ## Quellen
 
 - Aktien-Hub: Kennzahlen Geschäftsjahr 2025 (Jahreszahlen), Kurse vom 17. Dezember 2026, Kursdaten (aggregiert)
-- Quartals- und Jahresberichte von Comcast, Altria, Progressive und Imperial Brands
+- Quartals- und Jahresberichte von Comcast, Progressive, Main Street Capital und LyondellBasell
 - Presseberichte vom 8. Dezember 2026 zur Aufspaltung von Comcast
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
