@@ -15,6 +15,7 @@ image_credit: "Foto: JiriMatejicek / Wikimedia Commons, CC BY-SA 3.0"
 image_lizenz: "CC BY-SA 3.0"
 image_source: https://commons.wikimedia.org/wiki/File:Praha_Chodov_V_Parku_12_Accenture.jpg
 story_chart: assets/magazin/accenture-q1-2027-monat.png
+youtube: qKpeYF-0lhE
 ---
 
 Accenture startet mit breitem Wachstum ins Geschäftsjahr 2027. Der Umsatz legte im ersten Quartal um 5 Prozent in lokaler Währung zu, die operative Marge stieg auf 17,2 Prozent. Die Quartalsdividende steigt um 5 Prozent auf 1,71 Dollar je Aktie.
