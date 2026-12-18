@@ -20,6 +20,7 @@ image_lizenz: Unsplash
 <!-- PRÜFEN: Meldungsinhalt (MTU prüft Gegenangebot, mögliche Zusammenarbeit mit Finanzinvestor, Angebot Bain/Advent bis 705,4 Pence, 8,8 Mrd. Pfund, Melrose-Verwaltungsrat grundsätzlich bereit) stammt aus den Presseberichten vom 18.12.2026; MTU und Melrose haben sich nicht geäußert. Text im Konjunktiv/mit "offenbar". -->
 <!-- PRÜFEN: Kurse: MTU 307,50 € (-7,2 %) und Melrose 8,40 € Stand Nachmittag 18.12.2026 (Börsenseite 16:41 Uhr); Melrose in London rund +3 % auf 705 Pence. Monatscharts mit diesen Stundenkursen als letztem Punkt, nicht Schlusskurs. -->
 <!-- PRÜFEN: Eigene Rechnungen: Kaufpreis rund 60 % des MTU-Börsenwerts (10,5 Mrd. € zu 17,8 Mrd. € im Aktien-Hub), rund das Siebenfache des MTU-EBITDA (1,6 Mrd. US-Dollar), Kurssprung Melrose am 9.12. (+21 %) als vermutliche Reaktion auf die Ankündigung des Verwaltungsrats. -->
+<!-- PRÜFEN: Melrose-Logo von Divi geliefert (assets/logos/27m.png). -->
 <!-- PRÜFEN: Beschreibung des Melrose-Geschäfts (reiner Luftfahrtzulieferer, Triebwerksteile und Strukturen) aus allgemeinem Wissen, nicht aus den Meldungen. -->
 
 !!! kurz "Kurz gesagt"
@@ -40,7 +41,7 @@ MTU hat sich nach der Meldung zu den Überlegungen nicht geäußert, und Melrose
 
 Melrose ist nach der Abspaltung der Autosparte ein reiner Luftfahrtzulieferer und fertigt vor allem Strukturen und Bauteile für Flugzeuge und Triebwerke. MTU baut Module für Getriebefan-Triebwerke und verdient zusätzlich an der Wartung der Flotten. Beide Konzerne profitieren vom selben Aufschwung: MTU steigerte den Umsatz 2025 um 18 Prozent auf 9,4 Milliarden US-Dollar, Melrose um 3,5 Prozent auf 4,6 Milliarden US-Dollar. Bei der operativen Marge liegt Melrose mit 16,7 Prozent vor MTU mit 13,9 Prozent.
 
-| Kennzahl (Aktien-Hub, Geschäftsjahr 2025) | MTU Aero Engines | Melrose Industries |
+| Kennzahl (Aktien-Hub, Geschäftsjahr 2025) | {{logo:mtx}}[MTU Aero Engines](/aktien-hub/mtu-aero-engines/) | {{logo:27m}}[Melrose Industries](/aktien-hub/melrose-industries/) |
 |---|---|---|
 | Börsenwert | 17,8 Mrd. € | 10,5 Mrd. € |
 | Umsatz | 9,4 Mrd. $ | 4,6 Mrd. $ |
