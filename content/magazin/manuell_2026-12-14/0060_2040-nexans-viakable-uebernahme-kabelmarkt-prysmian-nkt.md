@@ -9,23 +9,29 @@ logo_domain: nexans.com
 logo_name: "Nexans"
 vorschau: ja
 freigabe: 2026-12-20 01:00
-image: https://images.unsplash.com/photo-1775714351784-51e93e4c12a7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8aGlnaCUyMHZvbHRhZ2UlMjBjYWJsZSUyMGRydW18ZW58MXwwfHx8MTc5NzI3Njk1Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Several large spools of black cable on a concrete surface"
-image_credit: "Foto: boris misevic auf Unsplash"
-image_source: https://unsplash.com/photos/several-large-spools-of-black-cable-on-a-concrete-surface-_jVZcb-Aovs?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@borisview?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/nexans-aurora-jansz-io-aufmacher.jpg
+image_alt: "Das Kabelverlegeschiff Nexans Aurora vor der Küste Westaustraliens"
+image_credit: "Foto: Nexans"
 logo_file: assets/logos/nex-pa.png
 ---
-<!-- PRÜFEN: Fotoanfrage (Unsplash) wird nach dem Anlegen gestellt, Bild folgt per Workflow. Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
+<!-- PRÜFEN: Aufmacher und Werksfoto sind Nexans-Pressebilder (Ausnahme, von Divi geliefert). Vorschau, geht Sonntag 20.12. um 1 Uhr online. Vor Freigabe Kurse und Nachrichten (Kapitalerhöhung, Analysten) aktualisieren. -->
 
 !!! kurz "Kurz gesagt"
 - Nexans übernimmt Viakable aus Mexiko für 4,4 Milliarden Dollar, die größte Übernahme der Firmengeschichte. Die Aktie verlor am Tag der Ankündigung gut ein Fünftel, der vermutlich größte Tagesverlust seiner Geschichte.
 - Die Anleger stören der Preis von rund dem 11-Fachen des operativen Gewinns (EBITDA) und eine Kapitalerhöhung von 2,1 Milliarden Euro. Das entspricht knapp der Hälfte des Börsenwerts nach dem Kursrutsch.
 - Der Kabelmarkt wächst auf Jahre, weil Stromnetze, Windparks und Rechenzentren Kapazität brauchen. Nexans kauft damit Zugang zum größten Wachstumsmarkt, die Dividende ist gedeckt, aber die Bilanz wird enger.
 
+## Ein Schiff für den Meeresboden
+
+Die Nexans Aurora ist eines der Kabelverlegeschiffe des Konzerns, und ihr jüngster Einsatz zeigt, was Nexans tut. Im Auftrag von Chevron hat die Aurora vor Westaustralien das Hochspannungskabel für das Projekt Jansz-Io Compression verlegt. Das Kabel mit 145 Kilovolt führt in einem Stück rund 135 Kilometer von Barrow Island zu einer schwimmenden Station, die von dort die Verdichter auf dem Meeresgrund mit Strom versorgt. Die Verdichter sichern die Gasversorgung der LNG-Anlage Gorgon. Auf 30 Kilometern wurde das Kabel eingegraben, Ende Oktober verließ das Schiff Australien. Im Februar 2027 folgt der letzte Test durch den Kunden.
+
+Nexans übernimmt bei solchen Projekten den ganzen Weg: Entwurf, Fertigung und Verlegung. Dynamische Kabel müssen Hochspannung übertragen und dabei jahrzehntelang der Bewegung einer schwimmenden Struktur folgen. Dieselbe Technik braucht die Windkraft auf dem Meer, und genau dort will der Konzern wachsen. Das Verlegen auf hoher See ist ein enges Feld mit wenigen Schiffen, und das erklärt, warum Nexans in diesem Markt schwer zu ersetzen ist.
+
 ## Ein Rekorddeal mit schwerer Finanzierung
 
-Am 9. Dezember hat Nexans angekündigt, Viakable vom Familienkonzern Xignux zu kaufen. Der Kabelhersteller aus Mexiko wurde 1956 gegründet, hat rund 4.900 Beschäftigte und setzt etwa zwei Drittel seines Umsatzes in den USA um. Für 2026 erwartet Nexans bei Viakable rund 3,4 Milliarden Euro Umsatz und 370 Millionen Euro bereinigtes EBITDA. Der Kaufpreis von 4,4 Milliarden Dollar, umgerechnet 4,1 Milliarden Euro, entspricht dem 11-Fachen dieses EBITDA und nach den geplanten Synergien dem 7,8-Fachen. Die Synergien beziffert der Konzern auf 150 Millionen Euro im Jahr bis 2030, vier Fünftel davon schon 2029.
+Am 9. Dezember hat Nexans angekündigt, Viakable vom Familienkonzern Xignux zu kaufen. Der Kabelhersteller aus Mexiko wurde 1956 gegründet, hat rund 4.900 Beschäftigte und setzt etwa zwei Drittel seines Umsatzes in den USA um. Für 2026 erwartet Nexans bei Viakable rund 3,4 Milliarden Euro Umsatz und 370 Millionen Euro bereinigtes EBITDA. ![Arbeiter an einer Kabelspule im Nexans-Werk](/assets/magazin/nexans-kabelspule-werk-foto.jpg)
+
+Der Kaufpreis von 4,4 Milliarden Dollar, umgerechnet 4,1 Milliarden Euro, entspricht dem 11-Fachen dieses EBITDA und nach den geplanten Synergien dem 7,8-Fachen. Die Synergien beziffert der Konzern auf 150 Millionen Euro im Jahr bis 2030, vier Fünftel davon schon 2029.
 
 Mit dem Zukauf steigt der Konzernumsatz 2026 auf gut 12 Milliarden Euro, und Nordamerika wächst von 24 auf 43 Prozent des Geschäfts. Nexans wird damit in den USA zu einem Schwergewicht, nach den Zukäufen von Electro Cables und Republic Wire im vergangenen Jahr. Der Abschluss ist für das zweite Quartal 2027 geplant. Zuvor müssen die Aktionäre auf einer außerordentlichen Hauptversammlung am 28. Januar der Kapitalerhöhung zustimmen. Die Staatsbank Bpifrance, mit gut 5 Prozent beteiligt, hat ihre Unterstützung zugesagt.
 
@@ -81,6 +87,7 @@ Die Kapitalerhöhung ändert die Rechnung. Mit rund 45 Prozent mehr Aktien (grob
 - Nexans, Pressemitteilung zur Übernahme von Viakable (9.12.2026) und Zwischenbericht 9M 2026 (22.10.2026)
 - Prysmian, Pressemitteilung zum dritten Quartal 2026 (29.10.2026)
 - NKT, Zwischenbericht Q1–Q3 2026 (19.11.2026)
+- Nexans, Projektseite zur Nexans Aurora und zum Jansz-Io-Projekt (20.11.2026)
 - Meldungen zu Kursreaktion und Analystenkommentaren (Deutsche Bank, Jefferies, Kepler Cheuvreux, AlphaValue, Fitch), 9. bis 12.12.2026
 - Internationale Energieagentur: Berichte zu Netzinvestitionen und Lieferketten
 - Marktstudien zu Hochspannungs- und Seekabeln (2025/2026)
