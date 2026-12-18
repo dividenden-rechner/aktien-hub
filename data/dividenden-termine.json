@@ -1185,6 +1185,17 @@
 "ex_tag": "2026-10-09",
 "meldung": "2026-09-24",
 "quelle": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000032/exhibit991-q1fy27.htm"
+},
+{
+"betrag": 1.62,
+"zahltag": "2027-02-01",
+"stichtag": "2027-01-08",
+"art": "regulaer",
+"beleg": " | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | Q2 Sales | | Q2 Segment Profit | ($ in millions) | | 2027 | | 2026 | | 2027 | | 2026 | Consolidated Darden | | $3,287.3 | | $3,102.1 | | | | | Olive Garden | | $1,445.2 | | $1,362.7 | | $316.0 | | $297.3 | LongHorn Steakhouse | | $831.1 | ",
+"waehrung": "USD",
+"ex_tag": "2027-01-08",
+"meldung": "2026-12-18",
+"quelle": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm"
 }
 ],
 "KDP": [
@@ -2120,9 +2131,9 @@
 "stand": "2026-12-18",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-18 06:02",
-"kandidaten": 7,
-"abgerufen": 7,
+"zeit": "2026-12-18 15:27",
+"kandidaten": 8,
+"abgerufen": 8,
 "mit_dividende": 1,
 "ki_aufrufe": 0,
 "fehler": []
