@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (867)
+### Online (868)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 11:12 | Marubeni setzt auf synthetische Chemie: Methanausstoß bei Rindern soll um 90 % sinken | [79738781_2026-12-18/8887_1112-marubeni-setzt-auf-synthetische-chemie-methanausstoss-bei-rindern-soll.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8887_1112-marubeni-setzt-auf-synthetische-chemie-methanausstoss-bei-rindern-soll.md) |
 | 18.12.2026 07:10 | Macquarie legt die März-Ausschüttung der Kapitalnote MQGPE fest | [manuell_2026-12-18/0002_0710-macquarie-kapitalnote-mqgpe-ausschuettung-maerz-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0002_0710-macquarie-kapitalnote-mqgpe-ausschuettung-maerz-2027.md) |
 | 18.12.2026 05:46 | HD Hyundai Heavy Industries liefert erste gemeinsam gebaute Marineschiffe in Peru | [manuell_2026-12-18/0001_0546-hd-hyundai-heavy-industries-peru-marineschiffe-u-boote.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-18/0001_0546-hd-hyundai-heavy-industries-peru-marineschiffe-u-boote.md) |
 | 17.12.2026 23:30 | Novo Nordisk: FDA gibt grünes Licht für Glemway | [manuell_2026-12-17/0017_2330-novo-nordisk-glemway-fda-zulassung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-17/0017_2330-novo-nordisk-glemway-fda-zulassung.md) |
