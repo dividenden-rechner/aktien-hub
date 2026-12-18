@@ -429,6 +429,12 @@
         251655310
       ]
     ],
+    "aktien_ausstehend": [
+      [
+        "2026-12-18",
+        258403337
+      ]
+    ],
     "eps_verw": [
       [
         "2016-06-30",
@@ -987,6 +993,7 @@
     "schulden_lang": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
     "dividenden_gezahlt": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
     "aktien_verw": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
+    "aktien_ausstehend": "https://www.pernod-ricard.com/en/media/result-option-payment-balance-fy26-dividend-shares",
     "eps_verw": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
     "dividende_je_aktie": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
     "aktienrueckkauf": "Muse CAC 40 Paket C (Finanzdaten, Bilanz/GuV)",
