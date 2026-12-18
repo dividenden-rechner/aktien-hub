@@ -98,7 +98,7 @@ def main():
         out = {"title": f"Wer in der Börsenwoche vom {de(mon)} bis {de(fr)} meldet", "slug": f"wochenvorschau-{mon.isoformat()}",
                "description": f"Die Quartalszahlen der Woche vom {de(mon)} bis {de(fr)} {fr.year}: wer wann berichtet und was Analysten erwarten.",
                "intro_md": f"In der Woche vom {de(mon)} bis {de(fr)} melden {n} Unternehmen aus dem S&P 500 und unserer Beobachtungsliste. Die Tabellen zeigen je Tag die wichtigsten Termine mit den Erwartungen der Analysten.",
-               "makro_md": "", "zins_md": "", "quellen": ["Financial Modeling Prep (Earnings-Kalender)"]}
+               "makro_md": "", "zins_md": "", "quellen": ["Börsenkalender (aggregierte Marktdaten)"]}
         no_makro = True
     else:
         no_makro = False
@@ -124,7 +124,7 @@ def main():
             "Termine und Zinserwartungen bitte kurz gegenprüfen, dann 'draft: true' löschen. -->\n\n"
             + out["intro_md"].strip() + "\n\n## Wer meldet wann\n"
             + (tab if tab else "\nFür diese Woche liegen noch keine Termine großer Unternehmen vor.\n")
-            + "\n*Erwartungen laut Datenanbieter Financial Modeling Prep, Termine können sich verschieben.*\n\n"
+            + "\n*Erwartungen aus aggregierten Marktdaten, Termine können sich verschieben.*\n\n"
             + ("" if no_makro else "## Konjunktur und Zentralbanken\n\n" + out["makro_md"].strip() + "\n\n" + out["zins_md"].strip() + "\n\n")
             + "## Quellen\n\n" + "\n".join("- " + s for s in out["quellen"]) + "\n\n"
             + "*Dieser Beitrag fasst Informationen aus den genannten Quellen in eigenen Worten zusammen. Prognosen sind keine Gewissheiten. Keine Anlageberatung.*\n")

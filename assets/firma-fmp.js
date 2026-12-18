@@ -16,10 +16,10 @@
     if (q && typeof q.price === "number") rows.push(["Live-Kurs (zeitverzögert)", num(q.price, 2) + (typeof q.changePercentage === "number" ? " (" + (q.changePercentage > 0 ? "+" : "") + num(q.changePercentage, 2) + " %)" : "")]);
     if (t && t.targetConsensus) rows.push(["Kursziel-Konsens der Analysten", num(t.targetConsensus, 2) + " (Spanne " + num(t.targetLow, 2) + " bis " + num(t.targetHigh, 2) + ")"]);
     if (g && g.consensus) rows.push(["Analystenurteil", g.consensus + " (" + (g.strongBuy + g.buy) + " Kaufen, " + g.hold + " Halten, " + (g.sell + g.strongSell) + " Verkaufen)"]);
-    if (d && typeof d.dcf === "number") rows.push(["DCF-Modellwert (FMP)", num(d.dcf, 2)]);
+    if (d && typeof d.dcf === "number") rows.push(["DCF-Modellwert", num(d.dcf, 2)]);
     if (!rows.length) return;
     box.innerHTML = '<h2>Analysten und Bewertung (nur Testseite)</h2><div class="tablewrap"><table><tbody>' +
       rows.map(function (r) { return "<tr><th scope='row'>" + r[0] + "</th><td>" + r[1] + "</td></tr>"; }).join("") +
-      '</tbody></table></div><p class="meta">Quelle: Financial Modeling Prep, Kurs zeitverzögert, ohne Gewähr. Keine Anlageberatung.</p>';
+      '</tbody></table></div><p class="meta">Quelle: Kursdaten (aggregiert), Kurs zeitverzögert, ohne Gewähr. Keine Anlageberatung.</p>';
   });
 })();

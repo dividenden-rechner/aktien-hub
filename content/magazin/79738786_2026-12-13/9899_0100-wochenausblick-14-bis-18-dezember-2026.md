@@ -96,5 +96,5 @@ Das ist keine Anlageberatung.
 ## Quellen
 
 - Eigene Termindaten und Kennzahlen des Aktien-Hubs (Stand 9.12.2026)
-- Unternehmensmitteilungen und Börsenkalender zu den Berichtsterminen, Financial Modeling Prep (Erwartungen Nike und Carnival)
+- Unternehmensmitteilungen und Börsenkalender zu den Berichtsterminen (Erwartungen Nike und Carnival, aggregierte Marktdaten)
 - Berichte zu den Entscheidungen von Fed und EZB (Dezember 2026)

@@ -13,13 +13,13 @@
     if (!el) {
       el = document.createElement("div"); el.setAttribute("role", "status");
       el.style.cssText = "font:12px/1.4 system-ui,sans-serif;padding:10px 16px 18px;text-align:center;color:#8a97a3;cursor:pointer";
-      el.title = "Anzahl der neuen FMP-Datenabrufe heute durch diesen Browser (bereits gemerkte Daten zählen nicht). Klick blendet aus.";
+      el.title = "Anzahl der neuen Datenabrufe heute durch diesen Browser (bereits gemerkte Daten zählen nicht). Klick blendet aus.";
       el.onclick = function () { el.hidden = true; try { sessionStorage.setItem("fmphide", "1"); } catch (e) { } };
       document.body.appendChild(el);
     }
     try { if (sessionStorage.getItem("fmphide") && !full) { el.hidden = true; return; } } catch (e) { }
     el.hidden = false;
-    el.textContent = full ? "FMP-Tageslimit erreicht: neue Daten gibt es erst morgen" : "FMP-Abrufe heute: " + o.n + " von " + L;
+    el.textContent = full ? "Tageslimit der Datenabrufe erreicht: neue Daten gibt es erst morgen" : "Datenabrufe heute: " + o.n + " von " + L;
     el.style.background = full ? "#fde3e0" : "transparent";
     el.style.color = full ? "#b3372d" : o.n >= L * 0.8 ? "#b26a00" : "#8a97a3";
   }

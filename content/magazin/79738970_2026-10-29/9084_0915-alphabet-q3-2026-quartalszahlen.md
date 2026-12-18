@@ -73,8 +73,8 @@ Alphabet macht im aktuellen Bericht keine konkreten quantitativen Vorhersagen f�
 | Ausschüttungsquote (Ergebnis je Aktie) | 5 % | 0,88 USD ÷ 19,16 USD (4 Quartale) |
 | KGV | 17,0 | Kurs ÷ 19,16 USD |
 | Dividenden / Free Cashflow (12 Monate) | 54 % | 10.703 ÷ 19.747 Mio. USD |
-| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2021: 67,0; 2022: 60,0; 2023: 69,5; 2024: 72,8; 2025: 73,3 | Kapitalflussrechnung laut FMP |
-| Nettoverschuldung / EBITDA, Jahresende | 2021: 0,1; 2022: 0,1; 2023: 0,0; 2024: 0,0; 2025: 0,2 | Bilanz und Gewinn- und Verlustrechnung laut FMP |
+| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2021: 67,0; 2022: 60,0; 2023: 69,5; 2024: 72,8; 2025: 73,3 | Kapitalflussrechnung (Jahresdaten, aggregiert) |
+| Nettoverschuldung / EBITDA, Jahresende | 2021: 0,1; 2022: 0,1; 2023: 0,0; 2024: 0,0; 2025: 0,2 | Bilanz und Gewinn- und Verlustrechnung (Jahresdaten, aggregiert) |
 | Dividendenerhöhungen in Folge | 1 Jahre | Kalenderjahressummen bis 2025 |
 
-*Quelle: Alphabet, Quartalszahlen Q3 2026 vom 2026-10-28; Kurs- und Dividendendaten: Financial Modeling Prep. Rechenwege eigene Berechnung. Keine Anlageberatung.*
+*Quelle: Alphabet, Quartalszahlen Q3 2026 vom 2026-10-28; Kurs- und Dividendendaten: Kursdaten (aggregiert). Rechenwege eigene Berechnung. Keine Anlageberatung.*

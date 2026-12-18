@@ -62,9 +62,9 @@ Mit einem Aktienkurs von 531,01 USD ergibt sich ein [KGV](/grundlagen/kgv/) von 
 | Ausschüttungsquote (Ergebnis je Aktie) | 26 % | 4,90 USD ÷ 19,15 USD (4 Quartale) |
 | KGV | 27,7 | Kurs ÷ 19,15 USD |
 | Dividenden / Free Cashflow (12 Monate) | 45 % | 27.033 ÷ 59.957 Mio. USD |
-| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2022: 65,1; 2023: 59,5; 2024: 74,1; 2025: 71,6; 2026: 67,0 | Kapitalflussrechnung laut FMP |
-| Nettoverschuldung / EBITDA, Jahresende | 2022: 0,6; 2023: 0,4; 2024: 0,6; 2025: 0,5; 2026: 0,5 | Bilanz und Gewinn- und Verlustrechnung laut FMP |
+| Free Cashflow, Geschäftsjahre (Mrd. USD) | 2022: 65,1; 2023: 59,5; 2024: 74,1; 2025: 71,6; 2026: 67,0 | Kapitalflussrechnung (Jahresdaten, aggregiert) |
+| Nettoverschuldung / EBITDA, Jahresende | 2022: 0,6; 2023: 0,4; 2024: 0,6; 2025: 0,5; 2026: 0,5 | Bilanz und Gewinn- und Verlustrechnung (Jahresdaten, aggregiert) |
 | Dividendenerhöhungen in Folge | 20 Jahre | Kalenderjahressummen bis 2025 |
 | Dividendenwachstum 2020–2025 | 10,2 % p. a. | Kalenderjahressummen |
 
-*Quelle: Microsoft Corp., Quartalszahlen Q1 2027 vom 2026-10-28; Kurs- und Dividendendaten: Financial Modeling Prep. Rechenwege eigene Berechnung. Keine Anlageberatung.*
+*Quelle: Microsoft Corp., Quartalszahlen Q1 2027 vom 2026-10-28; Kurs- und Dividendendaten: Kursdaten (aggregiert). Rechenwege eigene Berechnung. Keine Anlageberatung.*
