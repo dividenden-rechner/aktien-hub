@@ -100,7 +100,7 @@ def main():
             continue
         kurse = [[t, round(reihe[t], 4)] for t in sorted(reihe)]
         quelle = []
-        if davor: quelle.append("Financial Modeling Prep, umgerechnet mit EZB-Referenzkurs")
+        if davor: quelle.append(fmp.get("quelle") or "Financial Modeling Prep, umgerechnet mit EZB-Referenzkurs")
         if liste: quelle.append("Kursdaten (aggregiert) in Landeswährung, umgerechnet mit EZB-Referenzkurs")
         if eigen: quelle.append("Deutsche Börse (Schlusskurse, Archiv seit " + min(eigen) + ")")
         json.dump({"sym": sym, "stand": date.today().isoformat(), "waehrung": "EUR", "quelle": "; ".join(quelle), "kurse": kurse},
