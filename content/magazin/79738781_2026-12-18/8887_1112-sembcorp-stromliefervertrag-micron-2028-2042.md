@@ -5,6 +5,7 @@ date: 2026-12-18 11:12
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
+typ: kurz
 kein_logo: ja
 image: https://images.unsplash.com/photo-1772376920691-3c454f7f80a0?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8Y29tYmluZWQlMjBjeWNsZSUyMGdhcyUyMHR1cmJpbmUlMjBwb3dlciUyMHBsYW50fGVufDF8MHx8fDE3OTc1OTAyMTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema Sembcorp Industries: Wide landscape photo of the Malženice combined cycle gas power plant in Slovakia, with a tall red-and-white smokestack, industrial buildings, and high-voltage power lines above a ploughed field under "

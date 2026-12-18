@@ -5,6 +5,7 @@ date: 2026-12-18 11:12
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
+typ: kurz
 kein_logo: ja
 image: https://images.unsplash.com/photo-1746364742672-c6383331b032?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8SG9uZyUyMEtvbmclMjByZXNpZGVudGlhbCUyMGNvbnN0cnVjdGlvbiUyMHNpdGUlMjB0b3dlciUyMGNyYW5lc3xlbnwxfDB8fHwxNzk3NTkwMjg0fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema Sun Hung Kai Properties: The skyline is punctuated by construction cranes at a major hospital site in Kai Tak, Hong Kong. In the distance, clusters of high-rise buildings across Victoria Harbour on Hong Kong Island East are p"
