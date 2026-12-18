@@ -1,0 +1,14 @@
+---
+title: "Bowman: Bowman, Opening Remarks"
+description: "Michelle W. Bowman hat am 18. Dezember 2026 eine Rede gehalten."
+date: 2026-12-18 17:00
+author: "Kilian Treß"
+category: Geldpolitik
+typ: kurz
+quelle_url: https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm
+quelle_name: "Federal Reserve"
+---
+Michelle W. Bowman hat am 18. Dezember 2026 eine Rede gehalten, mit dem Titel „Bowman, Opening Remarks“. Den vollständigen Text finden Sie bei der Fed: [Rede auf federalreserve.gov](https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm).
+
+**PRÜFEN:** Rede lesen, die wichtigsten Aussagen zitieren und einordnen. Nur wörtliche Zitate aus dem Redetext verwenden.
+

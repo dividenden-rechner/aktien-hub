@@ -4,6 +4,13 @@
  "meldungen": [
   {
    "quelle": "Rede: Michelle W. Bowman",
+   "titel": "Bowman, Opening Remarks",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "datum": "2026-12-18",
+   "datum_zeit_berlin": "2026-12-18 17:00"
+  },
+  {
+   "quelle": "Rede: Michelle W. Bowman",
    "titel": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
    "datum": "2026-12-16",
@@ -407,13 +414,6 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
    "datum": "2026-07-09",
    "datum_zeit_berlin": "2026-07-09 21:00"
-  },
-  {
-   "quelle": "Rede: Michelle W. Bowman",
-   "titel": "Bowman, Opening Remarks on Sound Practices for Artificial Intelligence",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20260707a.htm",
-   "datum": "2026-07-07",
-   "datum_zeit_berlin": "2026-07-07 13:00"
   },
   {
    "quelle": "Rede: Christopher J. Waller",
