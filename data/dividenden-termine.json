@@ -1161,6 +1161,17 @@
 "ex_tag": "2026-10-14",
 "meldung": "2026-09-30",
 "quelle": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+},
+{
+"betrag": 0.15,
+"zahltag": "2027-01-13",
+"stichtag": "2026-12-28",
+"art": "regulaer",
+"beleg": " On December 17, 2026, Micron’s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027, to shareholders of record as of the close of business on December 28, 2026. 1 On December 17, 2026, Micron’s Board of Directors authorized a $36.00 billion increa",
+"waehrung": "USD",
+"ex_tag": "2026-12-28",
+"meldung": "2026-12-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
 }
 ],
 "DRI": [
@@ -2106,14 +2117,14 @@
 }
 ]
 },
-"stand": "2026-12-17",
+"stand": "2026-12-18",
 "hinweis": "Beschlossene Dividenden aus Pressemitteilungen der Unternehmen (SEC 8-K, EX-99). Ex-Tag = Stichtag (USA, seit Mai 2024).",
 "letzter_lauf": {
-"zeit": "2026-12-17 20:54",
-"kandidaten": 1,
-"abgerufen": 1,
+"zeit": "2026-12-18 06:02",
+"kandidaten": 7,
+"abgerufen": 7,
 "mit_dividende": 1,
-"ki_aufrufe": 1,
+"ki_aufrufe": 0,
 "fehler": []
 }
 }
