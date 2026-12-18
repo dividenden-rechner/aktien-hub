@@ -21,11 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (872)
+### Online (873)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 18.12.2026 13:46 | Darden Restaurants steigert Quartalsumsatz um 6 Prozent und aktualisiert Ausblick | [79738781_2026-12-18/8653_1346-darden-restaurants-quartalszahlen-q2-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8653_1346-darden-restaurants-quartalszahlen-q2-2027.md) |
+| 18.12.2026 13:42 | Darden Restaurants steigert Umsatz auf 3,3 Mrd. US-Dollar und aktualisiert Ausblick | [79738781_2026-12-18/8657_1342-darden-restaurants-quartalszahlen-q2-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8657_1342-darden-restaurants-quartalszahlen-q2-2027.md) |
 | 18.12.2026 12:42 | Pinnacle West: Regulierungsbehörde genehmigt neue Stromtarife für APS | [79738781_2026-12-18/8757_1242-pinnacle-west-stromtarife-genehmigt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8757_1242-pinnacle-west-stromtarife-genehmigt.md) |
 | 18.12.2026 11:12 | Nach 2,3 % Kursrückgang in 60 Tagen: Sun Hung Kai Properties bietet auf Wohnbauland in Sha Tin | [79738781_2026-12-18/8887_1112-sun-hung-kai-properties-sha-tin-gebot-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8887_1112-sun-hung-kai-properties-sha-tin-gebot-dividende.md) |
 | 18.12.2026 11:12 | Ertragssteigerung von 2028 bis 2042: Sembcorp schließt Stromliefervertrag mit Micron ab | [79738781_2026-12-18/8887_1112-sembcorp-stromliefervertrag-micron-2028-2042.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/8887_1112-sembcorp-stromliefervertrag-micron-2028-2042.md) |
