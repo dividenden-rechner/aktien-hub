@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (3)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -11,6 +11,7 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 |---|---|---|
 | 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
 | 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
+| 19.12.2026 07:30 | Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird | [manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md) |
 
 ### Zur Freigabe: Entwürfe (2)
 

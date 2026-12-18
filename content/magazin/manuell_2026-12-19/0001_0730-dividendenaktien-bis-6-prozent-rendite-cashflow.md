@@ -15,6 +15,7 @@ image_alt: "Foto zum Thema: green plant on brown round coins"
 image_credit: "Foto: micheile henderson auf Unsplash"
 image_source: https://unsplash.com/photos/green-plant-on-brown-round-coins-lZ_4nPFKcV8?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@micheile?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/vier.mono.png
 ---
 
 <!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl nach Wunsch von Divi: keine Tabakwerte; Progressive, Main Street Capital, Comcast aus den USA, LyondellBasell (niederländische N.V., Aktie in New York) als Europa-Wert. Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
