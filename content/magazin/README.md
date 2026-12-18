@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (3)
+### Vorschau auf der Testseite (2)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -11,7 +11,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 |---|---|---|
 | 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
 | 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
-| 16.12.2026 14:45 | Equinor: Wie sicher ist die Dividende bei fallenden Ölpreisen? | [20261216_1445/1445_1445-equinor-dividende-oel-gas-wind.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/20261216_1445/1445_1445-equinor-dividende-oel-gas-wind.md) |
 
 ### Zur Freigabe: Entwürfe (1)
 
@@ -63,7 +62,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 16.12.2026 22:25 | Expand Energy beruft William Lin in den Verwaltungsrat | [79738783_2026-12-16/7774_2225-expand-energy-william-lin-verwaltungsrat.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7774_2225-expand-energy-william-lin-verwaltungsrat.md) |
 | 16.12.2026 22:23 | Fox Corporation schließt Übernahme von Roku ab und passt Segmentdaten an | [79738783_2026-12-16/7776_2223-fox-corporation-uebernahme-roku.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7776_2223-fox-corporation-uebernahme-roku.md) |
 | 16.12.2026 22:11 | Public Storage ernennt Karl Sanft zum neuen Chief Operating Officer | [79738783_2026-12-16/7788_2211-public-storage-karl-sanft-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/7788_2211-public-storage-karl-sanft-coo.md) |
-| 16.12.2026 20:00 | Equinor: Kaufen, während Öl und Gas fallen – Europa braucht den Konzern | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
+| 16.12.2026 20:00 | Equinor: Braucht Europa diesen Konzern? | [79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738968_2026-12-16/9650_1500-equinor-europas-gasanker.md) |
 | 16.12.2026 18:55 | Bankaktien aus den USA im Bärenmarkt: Drei Viertel des Rutsches kamen vor dem Zinsschritt der Fed | [manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1855-us-banken-baerenmarkt-fed-zinsschritt-kursrutsch.md) |
 | 16.12.2026 18:18 | Pernod Ricard: 63 Prozent der Aktionäre nehmen die Restdividende in Aktien | [manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-16/0004_1818-pernod-ricard-restdividende-aktien.md) |
 | 16.12.2026 17:01 | Eni investiert rund 124 Millionen Euro in eigene Aktien | [79738783_2026-12-16/8298_1701-eni-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738783_2026-12-16/8298_1701-eni-aktienrueckkauf-dezember-2026.md) |
