@@ -16,6 +16,7 @@ logo_file: assets/logos/eqnr-ol.png
     - **Cashflow:** Equinor erwirtschaftete 2025 nach unserer Berechnung rund 6,0 Milliarden US-Dollar freien Cashflow.
     - **Dividende:** Für das dritte Quartal 2026 beschloss der Konzern 0,39 US-Dollar je Aktie.
     - **Wind:** Große Projekte wie Dogger Bank bieten Wachstum, die Rendite- und Investitionsdisziplin wird aber wichtiger.
+    - **Aktie:** 34,35 Euro am 17. Dezember (Stand 17.12., Kursdaten aggregiert), seit dem 10. November rund 6 Prozent schwächer.
 
 Die Dividende ist bei Equinor kein Versprechen auf stetig steigende Ausschüttungen. Der norwegische Energiekonzern passt seine Kapitalverteilung an das Geschäft an – und das Geschäft hängt noch immer stark an den Preisen für Öl und Gas. Für Anleger ist das gerade jetzt entscheidend: Der Ölpreis ist unter Druck geraten, während Europas Abhängigkeit von verlässlichen Gaslieferungen aus Norwegen hoch bleibt. Gleichzeitig soll aus dem Öl- und Gasproduzenten ein breiterer Energiekonzern werden, der auch mit Offshore-Wind und Stromhandel Geld verdient.
 
