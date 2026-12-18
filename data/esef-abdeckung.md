@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-17)
+# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-18)
 
 453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
@@ -89,7 +89,7 @@
 | CARL-B.CO | Carlsberg | CARLSBERG A/S | 2021–2025 (DKK) | 7/7 | ja | – |
 | MAERSK-B.CO | A.P. Møller-Mærsk | A.P. MØLLER - MÆRSK A/S | 2019–2025 (USD) | 7/7 | ja | – |
 | DANSKE.CO | Danske Bank | DANSKE BANK A/S | 2021–2025 (DKK) | 6/7 | ja | umsatz |
-| COLO-B.CO | Coloplast | COLOPLAST A/S | 2020–2025 (DKK) | 7/7 | ja | – |
+| COLO-B.CO | Coloplast | COLOPLAST A/S | 2020–2026 (DKK) | 7/7 | ja | – |
 | EQNR.OL | Equinor | EQUINOR ASA | 2019–2025 (USD) | 7/7 | ja | – |
 | DNB.OL | DNB | DNB BANK ASA | 2020–2025 (NOK) | 5/7 | ja | umsatz, capex |
 | TEL.OL | Telenor | TELENOR ASA | 2020–2025 (NOK) | 7/7 | ja | – |
@@ -218,7 +218,7 @@
 | GRS829003003 | ΤΡΑΠΕΖΑ EUROBANK ΑΝΩΝΥΜΗ EΤΑΙΡΕΙΑ | ΤΡΑΠΕΖΑ EUROBANK ΑΝΩΝΥΜΗ EΤΑΙΡΕΙΑ | 2024–2025 (EUR) | 6/7 | ja | operativer_cf |
 | NK.PA | IMERYS | IMERYS | 2020–2025 (EUR) | 7/7 | ja | – |
 | NL0012650360 | RHI Magnesita N.V. | RHI Magnesita N.V. | 2020–2025 (EUR) | 7/7 | ja | – |
-| DBG.PA | DERICHEBOURG | DERICHEBOURG | 2021–2025 (EUR) | 7/7 | ja | – |
+| DBG.PA | DERICHEBOURG | DERICHEBOURG | 2021–2026 (EUR) | 7/7 | ja | – |
 | BEIJ-B.ST | Beijer Ref AB (publ) | – | nicht gefunden | | | |
 | HLUN-A.CO | H. LUNDBECK A/S | H. LUNDBECK A/S | 2019–2025 (DKK) | 7/7 | ja | – |
 | LSG.OL | LERØY SEAFOOD GROUP ASA | LERØY SEAFOOD GROUP ASA | 2020–2025 (NOK) | 7/7 | ja | – |
