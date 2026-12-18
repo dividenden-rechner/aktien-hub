@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-17T05:51:54.724833+00:00",
+ "updated": "2026-12-18T00:35:01.834239+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+   "link": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+   "date": "2026-12-18T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+   "link": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+   "date": "2026-12-18T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "CSCO",
+   "name": "Cisco",
+   "title": "Hauptversammlung",
+   "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm",
+   "date": "2026-12-17T21:14:14+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Hauptversammlung",
+   "form": "8-K"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
+   "link": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
+   "date": "2026-12-17T21:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "date": "2026-12-17T20:02:21+00:00",
+   "text": "The post When propaganda becomes entertainment: How AI is changing foreign influence operations appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Hot Dogs, Holidays, and Hoops: FirstNet Counts Down 2026 in NYC",
+   "link": "https://about.att.com/blogs/2026/firstnet-counts-down-2026-in-nyc.html",
+   "date": "2026-12-17T17:00:00+00:00",
+   "text": "In the city that never sleeps, FirstNet helps keep more than 50,000 first responders connected.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "Keystone AI + Quantum Factory Announces Collaboration with AWS to Expand AI Computing Access for Pennsylvania Researchers",
+   "link": "https://press.aboutamazon.com/aws/2026/12/keystone-ai-quantum-factory-announces-collaboration-with-aws-to-expand-ai-computing-access-for-pennsylvania-researchers",
+   "date": "2026-12-17T17:00:00+00:00",
+   "text": "With AWS, the commonwealth's seven R1 universities and the Pittsburgh Supercomputing Center (PSC) are coming together to show how a state can act as one research engine",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "The 2027 Tech Forecast: AT&T on What’s Next, and What’s Possible",
+   "link": "https://about.att.com/blogs/2026/network-and-tech-predictions.html",
+   "date": "2026-12-17T16:00:00+00:00",
+   "text": "In 2026, many companies talked about what AI could do. In 2027, the conversation turns to what AI actually delivers, and to the networks, security and governance needed to make it work at scale.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "T",
+   "name": "AT&T",
+   "title": "Five Tech Shifts Every Enterprise Leader Must Prepare For in 2027",
+   "link": "https://about.att.com/blogs/2026/five-tech-shifts-every-enterprise-leader-must-prepare-for-in-202.html",
+   "date": "2026-12-17T16:00:00+00:00",
+   "text": "Five trends shaping how businesses scale AI, strengthen security, and turn innovation into results.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AAPL",
+   "name": "Apple",
+   "title": "Watch the 2026 MLS Cup live on Apple TV",
+   "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+   "date": "2026-12-17T14:59:13.771000+00:00",
+   "text": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BMY",
+   "name": "Bristol-Myers Squibb",
+   "title": "Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
+   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Report-Results-for-Fourth-Quarter-2026-on-February-2-2027/default.aspx",
+   "date": "2026-12-17T11:59:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+   "date": "2026-12-17T11:15:00+00:00",
+   "text": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAND.ST",
+   "name": "Sandvik",
+   "title": "Sandvik to acquire Chilean mining services company Durex Chile",
+   "link": "https://www.home.sandvik/en/news-and-media/news/2026/12/sandvik-to-acquire-chilean-mining-services-company-durex-chile/",
+   "date": "2026-12-17T11:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "What Amazon’s data center taxes mean for Loudoun County",
+   "link": "https://press.aboutamazon.com/2026/12/what-amazons-data-center-taxes-mean-for-loudoun-county",
+   "date": "2026-12-17T10:50:02+00:00",
+   "text": "A new analysis translates our 2025 property tax and fee payments in Loudoun County, Virginia, into more teachers, firefighters and miles of repaved road.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Zertifikate: „Geschäft sehr technologielastig“",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/zertifikate-geschaeft-sehr-technologielastig",
+   "date": "2026-12-17T10:23:26+00:00",
+   "text": "Schwerpunkt im Zertifikategeschäft sind neben DAX und Co. die Tech-Aktien, allen voran Nvidia. Doch auch auf Gold und Silber wird viel gesetzt. Kein ganz so großes Thema mehr sind Kryptowährungen – trotz (oder wegen) der hohen Kursverluste.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "XOM",
+   "name": "Exxon Mobil",
+   "title": "ExxonMobil Reaches Final Investment Decision on Papua LNG",
+   "link": "https://investor.exxonmobil.com/company-information/press-releases/detail/1219/exxonmobil-reaches-final-investment-decision-on-papua-lng",
+   "date": "2026-12-17T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -20,6 +166,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT DATA Named a Leader in IDC MarketScape for Worldwide Cloud Professional Services in the AI Era 2026",
+   "link": "https://www.nttdata.com/global/en/news/press-release/2026/december/121700",
+   "date": "2026-12-17T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "2269.HK",
    "name": "WuXi Biologics",
    "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
@@ -29,12 +184,50 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Five concerns about AI and work, and what the evidence shows so far",
+   "link": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+   "date": "2026-12-17T00:15:00+00:00",
+   "text": "The post Five concerns about AI and work, and what the evidence shows so far appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VOW3.DE",
+   "name": "Volkswagen",
+   "title": "Volkswagen Group: Erika Rasch to assume additional responsibility for Human Resources at the Volkswagen brand",
+   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erika-rasch-to-assume-additional-responsibility-for-human-resources-at-the-volkswagen-brand-20915",
+   "date": "2026-12-17T00:00:00+00:00",
+   "text": "Erika Rasch, Member of the Board of Management of Volkswagen Group responsible for Human Resources, will also become a member of the Board of Management of the Volkswagen Passenger Cars brand effective January 1, 2027. She will take over responsibility for the Human Resources division at the Volkswagen brand, thereby bringing together responsibility for HR at Group and brand level in one role. She succeeds Arne Meiswinkel, who is leaving the company as part of a long-planned retirement program. With this decision, the Volkswagen Group is strengthening the link between strategic management at Group level and operational HR work at the brand. The aim is to accelerate the transformation, bring together expertise more effectively and sustainably improve competitiveness. Experience from day-to-day operations thus feeds directly into Group-wide decisions, and strategic HR priorities are implemented consistently in the brand.\nRead on",
+   "quelle": "RSS"
+  },
+  {
    "sym": "4519.T",
    "name": "Chugai Pharma",
    "title": "Lilly's Announcement Regarding Oral GLP-1 Foundayo™ (Orforglipron) (European Commission Approval for Weight Management and Type 2 Diabetes)",
    "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261217083000_1319.html",
    "date": "2026-12-16T23:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "TSM",
+   "name": "Taiwan Semiconductor",
+   "title": "Meldung (6-K)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+   "date": "2026-12-16T23:17:24+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Meldung (6-K)",
+   "form": "6-K"
+  },
+  {
+   "sym": "HEN3.DE",
+   "name": "Henkel",
+   "title": "First Flexible Packaging Experience Day at Henkel: Discussion on PPWR and recyclable packaging",
+   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-17-first-flexible-packaging-experience-day-at-henkel-discussion-on-ppwr-and-recyclable-packaging-2299694",
+   "date": "2026-12-16T23:00:00+00:00",
+   "text": "“The Impact of PPWR on Flexible Packaging: Market Insights and Technology Solutions”: Under this motto, Henkel Adhesive Technologies hosted its first Flexible Packaging Experience Day on November 30 and December 1, 2026. Around 90 customers, industry partners and experts from across the value chain discussed the future of flexible packaging at the Packaging Competence Center at the company’s Düsseldorf headquarters. The specialist lectures focused primarily on the European Packaging and Packaging Waste Regulation (PPWR) as well as approaches to designing future-oriented flexible packaging that is suitable for recycling and aligned with a circular economy. The program covered a wide range of topics, from regulatory requirements and materials to adhesive and coating solutions, processing technologies, and recycling.",
    "quelle": "RSS"
   },
   {
@@ -860,15 +1053,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor to Acquire Majority Stake in Hyundai Motor Argentina, Strengthening Central and South American Presence",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001319",
-   "date": "2026-12-13T23:00:00+00:00",
-   "text": "Acquisition to strengthen Hyundai Motor’s business foundation in Argentina and support long-term growth in Central and South America\nNew ownership structure to enhance market responsiveness, customer support and product offerings, including electrified vehicles\nExpanded presence in Argentina to complement Hyundai Motor’s established regional operations in Brazil",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
@@ -1130,15 +1314,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-   "link": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
-   "date": "2026-12-10T14:29:42+00:00",
-   "text": "The post AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software",
@@ -1311,15 +1486,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Faster launches, smoother play: How Windows improved PC gaming in 2026",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
-   "date": "2026-12-09T16:16:13+00:00",
-   "text": "The post Faster launches, smoother play: How Windows improved PC gaming in 2026 appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "T",
    "name": "AT&T",
    "title": "Why Physical AI Will Be Defined by Operational Readiness",
@@ -1356,15 +1522,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
-   "link": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
-   "date": "2026-12-09T13:00:00+00:00",
-   "text": "MEDIA ALERTDedicated forward-deployed engineers from IBM Consulting and AWS to help enterprises put AI to work on the core systems, data and processes that run their businessIBM-certified AI agents, built with AWS and IBM technologies, will be available in AWS Marketplace, and are designed so agent actions can be governed and auditedIBM Quantum Safe Transformation Services on AWS helps organizations protect sensitive data today against future quantum and AI risks",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
@@ -1380,15 +1537,6 @@
    "link": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
    "date": "2026-12-09T12:15:00+00:00",
    "text": "Promocean was named a 2026 SAP Innovation Awards winner in the Technology Pathfinder category.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Breaks Ground on New R&D Center in India to Advance Global Development Capabilities",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001317",
-   "date": "2026-12-09T10:30:00+00:00",
-   "text": "Hyundai Motor Group will enable vehicle development for global markets through a new R&D center in Zaheerabad, Telangana\nThe center will include the 678-acre India Proving Ground (IPG), with 14 test tracks and a pilot center\nThe IPG will be equipped with AI-based test-data analysis, positioning it as a data-driven proving ground\nThe center is targeted to begin operations by the end of 2028",
    "quelle": "RSS"
   },
   {
@@ -1479,15 +1627,6 @@
    "link": "https://space-compass.com/en/news/000092.html",
    "date": "2026-12-09T02:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor’s NEXO Sets Guinness World Record for Longest Distance by Hydrogen Fuel Cell Electric Vehicle",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001318",
-   "date": "2026-12-09T00:30:00+00:00",
-   "text": "NEXO breaks Guinness World Record for longest distance by a hydrogen fuel cell electric vehicle without refueling, driving 1,468.95 kilometers on public roads in Japan\nSurpasses previous record by more than 100 kilometers, more than twice the NEXO’s certified driving range in Korea of 720 kilometers\nRecord set by Hyundai Motor employees in a production-spec NEXO under everyday driving conditions, including heavy rain, steep climbs and traffic congestion\nGlobal campaign film follows the record-setting challenge, featuring interviews with the drivers and NEXO owners",
    "quelle": "RSS"
   },
   {
@@ -1616,24 +1755,6 @@
    "link": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
    "date": "2026-12-08T11:15:00+00:00",
    "text": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "Amazon Same-Day Fresh Grocery Delivery Now Reaches 3,000+ Cities and Towns, Adds New Shopping and Delivery Features",
-   "link": "https://press.aboutamazon.com/2026/12/amazon-same-day-fresh-grocery-delivery-now-reaches-3-000-cities-and-towns-adds-new-shopping-and-delivery-features",
-   "date": "2026-12-08T11:00:00+00:00",
-   "text": "Prime members can shop a wide selection of fresh groceries and household essentials at everyday low prices alongside everything else on Amazon and check out from a single cart, with fast, free Same-Day Delivery on orders over $25",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Gold etabliert sich als Baustein der Altersvorsorge",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/gold-etabliert-sich-als-baustein-der-altersvorsorge",
-   "date": "2026-12-08T10:20:20+00:00",
-   "text": "Die jährliche Erhebung der Deutsche Börse Commodities zeigt, dass Anlegerinnen und Anleger eine unsichere Entwicklung der Aktienmärkte erwarten und Gold als Ergänzung zu ihren Aktieninvestment sehen.",
    "quelle": "RSS"
   },
   {
@@ -1818,15 +1939,6 @@
    "link": "https://www.verizon.com/about/news/digital-abuelos-tech-partner-elders-holiday-season",
    "date": "2026-12-07T08:01:25+00:00",
    "text": "If you are your family's go-to tech helper, a few simple smartphone tweaks, translation tools, and scam filters can keep older relatives safe and connected.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
-   "link": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
-   "date": "2026-12-07T08:00:00+00:00",
-   "text": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
    "quelle": "RSS"
   },
   {
@@ -2025,24 +2137,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
-   "link": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
-   "date": "2026-12-03T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs",
-   "link": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs",
-   "date": "2026-12-03T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8001.T",
    "name": "Itochu",
    "title": "[TSE] Notice Regarding the Result of the Tender Offer for Shares in DENTSU SOKEN INC. (Code No. 4812) (PDF 211KB)[PDF]",
@@ -2076,15 +2170,6 @@
    "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261203113000_1307.html",
    "date": "2026-12-03T02:30:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316",
-   "date": "2026-12-03T02:20:00+00:00",
-   "text": "Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles\nThe KRW 2.6 trillion facility will serve as a core manufacturing base for future mobility, helping lead the next phase of electrification\nMass production began in October 2026 with the Genesis GV90\nAdvanced manufacturing AI, smart logistics technologies and extensive automation enable a flexible multi-model production system\nHuman-centered workplace designed for employees to work safely and efficiently in harmony with technology",
    "quelle": "RSS"
   },
   {
@@ -2142,15 +2227,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
-   "link": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
-   "date": "2026-12-02T17:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "HEN3.DE",
    "name": "Henkel",
    "title": "Henkel expands European hub for non-PSA hot melts",
@@ -2178,15 +2254,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001315",
-   "date": "2026-12-02T13:00:00+00:00",
-   "text": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles.\nUber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shopping, entertainment, and dining areas\nRiders enjoy control of cabin temperature, commercial-free music, and can view the route and road visualization information on interior touchscreens.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "UNIQLO Monthly Sales Information of Japan (November 2026)",
@@ -2211,15 +2278,6 @@
    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
    "date": "2026-12-02T01:19:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Honored with Inaugural U.S.-Korea Business Alliance Award for Advancing Economic Partnership",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001314",
-   "date": "2026-12-02T00:00:00+00:00",
-   "text": "Hyundai Motor Group received the inaugural U.S.-Korea Business Alliance Award from the American Chamber of Commerce in Korea\nThe award recognizes the Group’s contribution to U.S.-Korea economic partnership, including its expanded $26 billion U.S. investment for 2025–2028\nThe investment spans mobility, steel and robotics, supporting U.S. manufacturing, jobs and supply chain localization",
    "quelle": "RSS"
   },
   {
@@ -2297,15 +2355,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Founded in the Desert, Tested for Tarmac and Offroad Terrain: Inside Hyundai Motor Group’s California Proving Ground",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001309",
-   "date": "2026-12-01T17:00:00+00:00",
-   "text": "Opened in 2005 as Hyundai Motor Group’s core vehicle-development and engineering prove-out hub in North America\nApproximately 17 million square meters in California’s Mojave Desert\nMore than 5,000 Hyundai Motor, Kia and Genesis test vehicles driven over 35 million kilometers (22 million miles) in more than 20 years, equivalent to roughly 100 times the U.S. National Highway System\n14 key testing environments spanning EV and hybrid thermal management, safety and durability, ride and noise, off-road and high-performance driving, ADAS, SDV, hydrogen fuel cell vehicles and component weathering",
-   "quelle": "RSS"
-  },
-  {
    "sym": "T",
    "name": "AT&T",
    "title": "AT&T Celebrates its Customers With 12 Days of Surprises and Up to 10,000 Chances to Win",
@@ -2348,15 +2397,6 @@
    "link": "https://newsroom.bt.com/bt-launches-airbornerf-accelerating-the-path-to-safe-routine-drone-operations/",
    "date": "2026-12-01T09:22:22+00:00",
    "text": "AirborneRF combines BT’s mobile network data and population intelligence insights to enable flight planning and support safety and regulatory approval processes for UK commercial drone operations.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Secures Double Win at 2027 TopGear.com Awards as Genesis and IONIQ 3 Take Top Honors",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001313",
-   "date": "2026-12-01T07:00:00+00:00",
-   "text": "Hyundai Motor Group wins at TopGear.com Awards for sixth consecutive year, with Genesis and Hyundai IONIQ 3 taking top honors\nGenesis named Manufacturer of the Year, a title now won by all three Group brands, for its product innovation and debut of Genesis Magma Racing\nHyundai IONIQ 3 named Small Car of the Year for its distinctive design and interior space\nIONIQ 3 features an Aero Hatch design, performance tuned for European driving and next-generation Pleos Connect infotainment",
    "quelle": "RSS"
   },
   {
@@ -2531,15 +2571,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor and Kia’s Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001312",
-   "date": "2026-11-30T00:30:00+00:00",
-   "text": "Hyundai Motor and Kia’s Robotics LAB to deliver the first mass-produced MobED mobile robot to the Korea Radioactive Waste Agency (KORAD) for deployment at its Gyeongju facility\nEquipped with thermal imaging camera and air analysis sensors, MobED will patrol the facility and monitor for hazards, including wall cracks, harmful gases and fires.\nMobED’s DnL module and four in-wheel motors help it maintain a level body while navigating uneven surfaces, while its platform supports a variety of tasks.\nRobotics LAB plans to expand MobED’s industrial applications with customer-specific solutions developed through the MobED Alliance.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "VOW3.DE",
    "name": "Volkswagen",
    "title": "Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture",
@@ -2603,15 +2634,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Accelerates China Expansion with Showcase of IONIQ Brand and Flagship Vehicles at Auto Guangzhou 2026",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001311",
-   "date": "2026-11-27T02:20:00+00:00",
-   "text": "Hyundai Motor showcases IONIQ brand and diverse lineup at Auto Guangzhou 2026, highlighting progress in future mobility, localized R&D and innovation\nThe MERCURY Concept makes its global design debut, alongside the EARTH Concept and IONIQ V extended-range electric vehicle (EREV)\nIONIQ roadmap lines up MERCURY production model and IONIQ V EREV for 2027, EARTH production model for 2028 and two new energy models for 2029\nRefreshed next-generation PALISADE, IONIQ 5 N and ELANTRA N highlight advanced technology and high-performance driving",
-   "quelle": "RSS"
-  },
-  {
    "sym": "VOW3.DE",
    "name": "Volkswagen",
    "title": "Elli strengthens public charging network with new tariff “EnBW Boost” for all electric vehicles",
@@ -2654,15 +2676,6 @@
    "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1253_4840.html",
    "date": "2026-11-26T02:00:00+00:00",
    "text": "KDDI Signs Comprehensive Data Utilization Partnership Agreement with X",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Announces 2026 Executive Leadership Appointments",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001310",
-   "date": "2026-11-26T01:00:00+00:00",
-   "text": "Appointments of proven leaders with strong expertise and management capabilities to strengthen Group competitiveness and accelerate future growth\nLeadership appointments at key affiliates to drive business transformation and growth\nCheol Seung Baek promoted to President and appointed CEO of Hyundai Mobis to enhance profitability and future business competitiveness\nChan Young Park appointed CEO of Hyundai Transys to strengthen electrification competitiveness and expand global business\nTae Jun Na promoted to Executive Vice President and appointed CEO of Hyundai Engineering to expand advanced industrial construction\nTechnology leaders appointed to accelerate SDV transition and manufacturing innovation\nJihan Ryu appointed CEO of Hyundai Kefico to advance next-generation products and the Group’s SDV transition\nJoon Dong Oh appointed Head of Domestic Production and Chief Safety Officer at Hyundai Motor Company to advance manufacturing innovation and workplace safety",
    "quelle": "RSS"
   },
   {
@@ -2724,15 +2737,6 @@
    "quelle": "SEC",
    "kat": "Meldung (6-K)",
    "form": "6-K"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai IONIQ 3 Crowned Small Car of the Year at the TopGear.com Awards 2027",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001308",
-   "date": "2026-11-25T09:00:00+00:00",
-   "text": "IONIQ 3 receives recognition from one of the UK’s leading automotive publications shortly after its market launch\nTop Gear’s editorial team praises IONIQ 3 for its value for money, clever packaging, distinctive design, boot space and driving manners\nThe award follows INSTER’s Supermini of the Year title at the 2026 TopGear.com Awards and IONIQ 3’s recent selection as a finalist for European Car of the Year 2027",
-   "quelle": "RSS"
   },
   {
    "sym": "CS.PA",
@@ -2898,15 +2902,6 @@
    "form": "8-K"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Shares Inside Look at Luc Donckerwolke’s Design Archive Exhibition in Seoul",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001307",
-   "date": "2026-11-22T23:30:00+00:00",
-   "text": "Held in Seoul from Nov. 24, 2026, to Jan. 29, 2027, Dreams that Resonate exhibition presents the creative journey of the Group’s Chief Design Officer and Chief Creative Officer Luc Donckerwolke\nFeatures rare archive material, including sketches, scale models, personal collections, photographs and original comics\nSpread across four floors at Sinsa House in Gangnam, the exhibition will be open to the public with free admission",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MMM",
    "name": "3M",
    "title": "3M Announces Upcoming Investor Event",
@@ -2963,30 +2958,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Unveils The all-new ELANTRA, Bringing Dynamic Confidence to the Compact Sedan",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001306",
-   "date": "2026-11-19T17:05:00+00:00",
-   "text": "The all-new ELANTRA, Hyundai Motor's eighth-generation compact sedan, is unveiled at the LA Auto Show on November 19, 2026\nHyundai Motor redefines the compact sedan with the all-new ELANTRA, blending segment-leading style and space, hybrid performance enhanced by ‘intelligent efficiency’ and Pleos Connect's software experience\nThe all-new ELANTRA adopts Hyundai Motor's 'Art of Steel' design language with H-Edge lighting, bringing a sporty, dynamic character to the compact sedan\nLarger dimensions deliver midsize class interior space with ample rear legroom and furniture-inspired comfort, maintaining the agility and efficiency of a compact sedan\nHybrid performance is enhanced by the Intelligent Hybrid System, supported by predictive energy management and Smart Regeneration System 3.0\nPleos Connect, Hyundai Motor Group's next-generation infotainment system, drives everyday progress with a software-driven, conversational in-car experience",
-   "quelle": "RSS"
-  },
-  {
    "sym": "AAPL",
    "name": "Apple",
    "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
    "link": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
    "date": "2026-11-19T15:59:07.903000+00:00",
    "text": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T and U.S. Soccer Extend Longstanding Relationship",
-   "link": "https://about.att.com/story/2026/att-us-soccer-extend-relationship.html",
-   "date": "2026-11-19T15:00:00+00:00",
-   "text": "AT&T to continue supporting U.S. Soccer and its National Teams by investing in athletes, programs, and platforms",
    "quelle": "RSS"
   },
   {
@@ -3057,24 +3034,6 @@
    "form": "8-K"
   },
   {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T and Tackle Tomorrow Launch Early Literacy Resources for K–3 Learners Nationwide",
-   "link": "https://about.att.com/story/2026/early-literacy-resources.html",
-   "date": "2026-11-18T16:00:00+00:00",
-   "text": "Former Dallas Cowboy and Pro Football Hall of Famer Charles Haley launches a video-first Reading Lab for educators and families",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "T",
-   "name": "AT&T",
-   "title": "AT&T Business Awards $50,000 Grand Prize to Mission Valley Track & Field Club to Expand Opportunities for Bay Area Youth and Families",
-   "link": "https://about.att.com/story/2026/small-business-winner-2026.html",
-   "date": "2026-11-18T15:00:00+00:00",
-   "text": "The 45-year-old nonprofit promoting life skills through track and field will receive $50,000, connectivity resources, and a feature in a She’s Connected by AT&T episode with soccer legend Kelley O’Hara.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "8766.T",
    "name": "Tokio Marine",
    "title": "261119 Uploaded materials of \"FY2026 2Q Results\"",
@@ -3090,15 +3049,6 @@
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Presents-First-Clinical-Data-from-Two-Phase-3-Studies-in-the-ADEPT-Program-Evaluating-KarXT-for-Psychosis-Associated-with-Alzheimers-Disease/default.aspx",
    "date": "2026-11-18T14:10:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AAPL",
-   "name": "Apple",
-   "title": "Meet the 2026 App Store Award finalists",
-   "link": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
-   "date": "2026-11-18T13:59:20.769000+00:00",
-   "text": "Apple announced the finalists for the 2026 App Store Awards, recognizing 45 developers from around the world for exceptional apps and games.",
    "quelle": "RSS"
   },
   {
@@ -3542,15 +3492,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel posts very strong sales growth in the third quarter",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-10-henkel-posts-very-strong-sales-growth-in-the-third-quarter-2274626",
-   "date": "2026-11-10T06:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "FME.DE",
    "name": "Fresenius Medical Care",
    "title": "Fresenius Medical Care places bond with a volume of 500 million Euros",
@@ -3615,15 +3556,6 @@
    "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/ai-demand-rises-deutsche-telekom-expands-ai-factory-in-munich",
    "date": "2026-11-09T00:00:00+00:00",
    "text": "More computing power for artificial intelligence. Deutsche Telekom will further expand its AI factory in Munich's Tucherpark.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Invites Visitors to Chief Creative Officer Luc Donckerwolke’s Design Archive Exhibition",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001305",
-   "date": "2026-11-08T00:00:00+00:00",
-   "text": "Design archive exhibition explores the creative journey of Luc Donckerwolke, HMG’s Chief Design Officer and Chief Creative Officer, from childhood dreams to the present\nFeatures records and design works from the creative process, going beyond abstract concepts to show how ideas take shape\nOffers visitors a chance to explore a fresh perspective on automotive design through creative work shaped by experience and imagination\nOpen to the public at Sinsa House in Gangnam, Seoul from Nov. 24, 2026, to Jan. 29, 2027",
    "quelle": "RSS"
   },
   {
@@ -4389,24 +4321,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Volkswagen Group strengthens its strategic semiconductor ecosystem through partnership with NXP",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-its-strategic-semiconductor-ecosystem-through-partnership-with-nxp-20761",
-   "date": "2026-10-26T00:00:00+00:00",
-   "text": "Volkswagen Group and NXP Semiconductors today announced ahead of the International Suppliers Fair (IZB) in Wolfsburg that they had agreed on a strategic partnership. NXP’s S32K5 family of microcontrollers (MCUs) is intended to serve as an important building block of Volkswagen Group’s future software-defined vehicle (SDV) architecture, supporting zonal control across all brands and vehicle segments. The first vehicle featuring the new architecture is planned for 2027.\nRead on",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "BioNTech and Bristol Myers Squibb Report Encouraging Global Phase 2 data for Pumitamig in Advanced NSCLC After Progression on Immunotherapy Plus Chemotherapy",
-   "link": "https://news.bms.com/news/details/2026/BioNTech-and-Bristol-Myers-Squibb-Report-Encouraging-Global-Phase-2-data-for-Pumitamig-in-Advanced-NSCLC-After-Progression-on-Immunotherapy-Plus-Chemotherapy-2026-Efd6TrI0fv/default.aspx",
-   "date": "2026-10-25T07:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SUNPHARMA.NS",
    "name": "Sun Pharma",
    "title": "At ESMO 2026, Sun Pharma to Present Long-Term Follow-up Data on UNLOXCYT® (cosibelimab-ipdl) from One of the Largest Prospective Studies in Advanced Cutaneous Squamous Cell Carcinoma (aCSCC)",
@@ -4817,10 +4731,6 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
-   "sym": "AIR.PA",
-   "fehler": "not well-formed (invalid token): line 1, column 0"
-  },
-  {
    "sym": "SU.PA",
    "fehler": "HTTP Error 402: Payment Required"
   },
@@ -4891,6 +4801,10 @@
   {
    "sym": "BHP.AX",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "005380.KS",
+   "fehler": "The read operation timed out"
   },
   {
    "sym": "0027.HK",
