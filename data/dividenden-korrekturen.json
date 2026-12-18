@@ -90,6 +90,13 @@
    "rhythmus": 4,
    "text": "aktuell 2,32 USD je Quartal, zuletzt gezahlt am 15. Dezember 2026 (Stichtag 7. Dezember)",
    "stand": "2026-12-16"
+  },
+  "ACN": {
+   "regulaer": 1.71,
+   "rhythmus": 4,
+   "text": "im Dezember 2026 um 5 % auf 1,71 USD je Quartal erhöht, erstmals gezahlt am 12. Februar 2027",
+   "quelle": "https://www.businesswire.com/news/home/20261217903480/en/",
+   "stand": "2026-12-18"
   }
  }
 }

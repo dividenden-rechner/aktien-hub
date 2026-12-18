@@ -2,6 +2,53 @@
  "stand": "2026-12-17",
  "aktien": [
   {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "datum": "2026-12-18",
+   "seite": "aktien-hub/accenture/",
+   "video": null,
+   "summe": 19,
+   "kriterien": {
+    "umsatz": {
+     "wert": 8.0,
+     "punkte": 3,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 7.2,
+     "punkte": 2,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 3.18,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 13.1,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 36.0,
+     "punkte": 3,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": -0.23,
+     "punkte": 3,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 8.74,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 201.1,
+   "stand": "2026-12-17"
+  },
+  {
    "ticker": "ADP",
    "name": "ADP",
    "datum": "2026-11-21",
