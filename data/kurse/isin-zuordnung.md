@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2346
-Zugeordnet: **665** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 38.
+Zugeordnet: **664** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 39.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -65,6 +65,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - KSPI (Joint Stock Company Kaspi.kz): bester Kandidat OTTOBOCK SE+CO.KGAA  O.N. DE000BCK2223 (0.58)
 - KVUE (Kenvue Inc.): bester Kandidat ENEL S.P.A.          EO 1 IT0003128367 (0.63)
 - LARK (LANDMARK BANCORP, INC.): bester Kandidat SCAND.TOBACCO GROUP DK 1 DK0060696300 (0.58)
+- LINE (Lineage, Inc.): bester Kandidat LINDE PLC        EO -,001 IE000S9YS762 (0.70)
 - LYB (LYONDELLBASELL INDUSTRIES N.V.): bester Kandidat LYONDELLBAS.IND.A EO -,04 NL0009434992 (0.78)
 - MSEX (MIDDLESEX WATER COMPANY): bester Kandidat HEIDELBERG MATERIALS O.N. DE0006047004 (0.54)
 - NC (NACCO INDUSTRIES, INC.): bester Kandidat MS INDUSTRIE AG DE0005855183 (0.74)

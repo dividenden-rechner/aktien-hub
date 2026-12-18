@@ -2046,12 +2046,6 @@
 "quelle": "name",
 "treffer": 1.03
 },
-"LINE": {
-"isin": "US53566V1061",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "LITE": {
 "isin": "US55024U1097",
 "xetra": "LUMENTUM HLDGS IN.DL-,001",
@@ -4031,5 +4025,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-17"
+"_stand": "2026-12-18"
 }
