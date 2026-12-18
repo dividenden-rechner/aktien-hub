@@ -1,6 +1,6 @@
 ---
 title: "Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird"
-description: "Ein Versicherer, ein Mittelstandsfinanzierer, ein Kabelriese und ein Chemiekonzern zahlen zwischen 4,8 und 6,2 Prozent. Der Cashflow entscheidet, wie sicher diese Ausschüttungen sind."
+description: "Ein Versicherer, ein Mittelstandsfinanzierer, ein Kabelriese und ein Chemiekonzern zahlen zwischen 5,2 und 6,2 Prozent. Der Cashflow entscheidet, wie sicher diese Ausschüttungen sind."
 date: 2026-12-19 07:30
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
@@ -18,14 +18,14 @@ image_artist_url: https://unsplash.com/@micheile?utm_source=dividenden-rechner&u
 logo_file: assets/logos/vier.mono.png
 ---
 <!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl nach Wunsch von Divi: keine Tabakwerte; Progressive, Main Street Capital, Comcast aus den USA, LyondellBasell (niederländische N.V., Aktie in New York) als Europa-Wert. Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
-<!-- PRÜFEN: LyondellBasell ist NICHT im Aktien-Hub (keine Kennzahlen, kein Kursarchiv, keine Aktienseite). Alle LYB-Zahlen stammen aus Unternehmensmitteilungen und Presse: Dividende 0,69 USD je Quartal ab 2026 (zuvor 1,37 USD, Ankündigung 20.2.2026, Ziel 70 % des freien Cashflows über den Zyklus), Kurs 57,77 USD am 27.11.2026 (Rendite 4,78 % auf 2,76 USD, nicht tagesaktuell), 2025: Verlust 738 Mio. USD, Cashflow aus dem operativen Geschäft 2,3 Mrd. USD, Investitionen 1,9 Mrd. USD, Dividenden 1,76 Mrd. USD; Q3 2026 Nettogewinn 758 Mio. USD, Dividenden 224 Mio. USD (aus unserem Artikel vom 30.10.). "Über 200 %" ist eigene Rechnung (neue Dividendensumme rund 0,9 Mrd. USD gegen rund 0,4 Mrd. USD Cashflow nach Investitionen 2025) und bitte vor Freigabe prüfen; für 2026 liegt noch kein Jahresergebnis vor. -->
+<!-- PRÜFEN: LyondellBasell jetzt im Aktien-Hub (Kennzahlen vom 17.12.: Kurs 46,49 USD, Rendite 5,94 % auf 2,76 USD, KGV 11,7, Dividende 46 % des freien Cashflows der letzten zwölf Monate = Dividendenzahlungen 1,115 Mrd. USD gegen FCF 2,414 Mrd. USD; darin noch das vierte Quartal 2025 mit alter Dividende). Dividende 0,69 USD je Quartal ab 2026 (zuvor 1,37 USD, Ankündigung 20.2.2026). Die Hub-Rendite beruht auf der gekürzten Dividende (Korrektur hinterlegt). 2025: Verlust 738 Mio. USD, operativer Cashflow 2,3 Mrd. USD, Investitionen 1,9 Mrd. USD, Dividenden 1,76 Mrd. USD; Q3 2026 Nettogewinn 758 Mio. USD, Dividenden 224 Mio. USD (aus unserem Artikel vom 30.10.). Vierteljahresdividende hochgerechnet 0,9 Mrd. USD im Jahr ist eigene Rechnung. -->
 <!-- PRÜFEN: Progressive: Rendite 6,17 % (Hub, Dividende 13,90 USD je Aktie) enthält offenbar die jährliche variable Sonderdividende; bitte prüfen und ggf. Rendite ohne Sonderdividende ergänzen. Zahlen November und Fetch-Übernahme aus unseren Artikeln vom 16./18.12. -->
 <!-- PRÜFEN: Main Street Capital: Zahlen aus unserem Artikel vom 9.11. (Q3: Erträge 142,5 Mio. USD +2 %, Nettoanlageergebnis 83,8 Mio. USD -3 %, ausschüttbares Ergebnis 0,96 USD je Aktie, Monatsdividende 0,265 USD + Sonderdividende 0,30 USD, Substanzwert 34,22 USD, Aufschlag rund 65 %). Der Hub-Wert "Ausschüttung 83 %" ist der Anteil am Gewinn, kein Cashflow (BDC, kein freier Cashflow). -->
 <!-- PRÜFEN: Comcast Q3 2026 (Umsatz 29,3 Mrd. USD -6,1 %, bereinigter EPS 1,07 USD -4,0 %, FCF 4,2 Mrd. USD -14,8 %, 12,7 Mrd. USD seit Jahresbeginn, Dividenden 3,6 Mrd. USD seit Jahresbeginn, Breitbandverlust 144.000, Rückkaufpause) aus Quartalsmitteilung vom 22.10.; Abspaltung NBCUniversal/Sky bis Mitte 2027 und Transformationskosten über 1 Mrd. USD im vierten Quartal aus Presseberichten vom 8.12. Dividende je Aktie 1,32 USD aus Hub. -->
 
 !!! kurz "Kurz gesagt"
-    **Die Auswahl:** Progressive, Main Street Capital und Comcast aus den USA sowie LyondellBasell, ein Konzern aus den Niederlanden mit Aktie in New York, bieten Renditen zwischen 4,8 und 6,2 Prozent.
-    **Der Prüfstein:** Entscheidend ist der Cashflow. Bei Comcast fließt knapp ein Viertel in die Dividende, bei Main Street gut vier Fünftel des ausschüttbaren Ergebnisses.
+    **Die Auswahl:** Progressive, Main Street Capital und Comcast aus den USA sowie LyondellBasell, ein Konzern aus den Niederlanden mit Aktie in New York, bieten Renditen zwischen 5,2 und 6,2 Prozent.
+    **Der Prüfstein:** Entscheidend ist der Cashflow. Bei Comcast fließt knapp ein Viertel in die Dividende, bei LyondellBasell nach der Kürzung 46 Prozent, bei Main Street gut vier Fünftel des ausschüttbaren Ergebnisses.
     **Die Warnung:** LyondellBasell hat die Quartalsdividende im Februar von 1,37 auf 0,69 Dollar halbiert. Eine hohe Rendite hält nur, wenn der Cashflow sie trägt.
 
 Eine hohe Dividendenrendite ist leicht zu finden. Schwerer ist die Frage, ob sich das Unternehmen die Zahlung auch im nächsten Jahr leisten kann. Wir haben deshalb Werte gesucht, die rund 5 Prozent und mehr bieten, und jeweils geprüft, wie viel Luft der Cashflow lässt. Übrig blieben vier Namen aus vier Branchen. Drei sitzen in den USA, einer ist eine niederländische Gesellschaft mit Börsennotierung in New York. Der Abstand zwischen ihnen ist größer, als die ähnlichen Renditen vermuten lassen.
@@ -37,9 +37,9 @@ Eine hohe Dividendenrendite ist leicht zu finden. Schwerer ist die Frage, ob sic
 | {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 6,17 % | 13,90 $ | 54 % | 11,4 | 23,2 % |
 | {{logo:main}}[Main Street Capital](/aktien-hub/main-street-capital/) | 5,62 % | 3,18 $ | 83 % (vom Gewinn) | 14,3 | 14,3 % |
 | {{logo:cmcsa}}[Comcast](/aktien-hub/comcast/) | 5,20 % | 1,32 $ | 24 % | 8,0 | 7,5 % |
-| {{logo:lyb}}LyondellBasell | 4,78 % | 2,76 $ | über 200 % | Verlust 2025 | −50 % (Kürzung 2026) |
+| {{logo:lyb}}[LyondellBasell](/aktien-hub/lyondellbasell/) | 5,94 % | 2,76 $ | 46 % | 11,7 | 5,3 % (vor der Kürzung) |
 
-*Kennzahlen des Geschäftsjahres 2025 (Jahreszahlen), Kurse vom 17. Dezember 2026. LyondellBasell ist noch nicht im Aktien-Hub, dort Kurs vom 27. November und Dividende nach der Kürzung. Quelle: Aktien-Hub, Unternehmensmitteilungen.*
+*Cashflow der letzten zwölf Monate (Main Street: Gewinn 2025), Kurse vom 17. Dezember 2026. Bei LyondellBasell enthält der Zeitraum noch ein Quartal mit der alten Dividende. Quelle: Aktien-Hub.*
 
 ## Comcast: Viel Luft, aber ein Konzern im Umbau
 
@@ -63,7 +63,7 @@ Das Geschäft wächst, der Gewinn je Aktie schrumpft dennoch: Die Erträge stieg
 
 LyondellBasell zeigt, was passiert, wenn der Cashflow die Dividende nicht trägt. Der Chemiekonzern, eine niederländische N.V. mit Aktie in New York, schrieb 2025 einen Verlust von 738 Millionen Dollar. Der operative Cashflow von 2,3 Milliarden Dollar blieb nach Investitionen von 1,9 Milliarden Dollar bei rund 0,4 Milliarden Dollar, während die Dividenden 1,76 Milliarden Dollar kosteten. Im Februar 2026 halbierte der Konzern die Quartalsdividende von 1,37 auf 0,69 Dollar und bekräftigte das Ziel, über den Zyklus 70 Prozent des freien Cashflows an die Aktionäre zurückzugeben.
 
-Die Kürzung wirkt sich bereits aus: Im dritten Quartal flossen 224 Millionen Dollar an die Aktionäre, bei einem Nettogewinn von 758 Millionen Dollar. Die Marge profitierte von höherer Auslastung und guten Margen bei Kraftstoffzusätzen, die Preise für Kunststoffe stehen weiter unter Druck. Auf Basis des Kurses von Ende November bleiben 4,8 Prozent Rendite. Sie sind sicherer als vorher, aber an eine Erholung des Zyklus gebunden.
+Die Kürzung wirkt sich bereits aus: Im dritten Quartal flossen 224 Millionen Dollar an die Aktionäre, bei einem Nettogewinn von 758 Millionen Dollar. Die Marge profitierte von höherer Auslastung und guten Margen bei Kraftstoffzusätzen, die Preise für Kunststoffe stehen weiter unter Druck. Die Aktie kostet inzwischen rund 46 Dollar, die neue Dividende von 2,76 Dollar im Jahr bringt damit 5,9 Prozent Rendite. Gemessen am freien Cashflow der letzten zwölf Monate von 2,4 Milliarden Dollar fließen 46 Prozent in die Dividende, und darin steckt noch ein Quartal mit der alten Zahlung. Die Rendite ist sicherer als vorher, aber an eine Erholung des Zyklus gebunden.
 
 ![Grafik: Kursentwicklung von Progressive, Main Street Capital und Comcast seit dem 10. November 2026 sowie die Quartalsdividende von LyondellBasell](/assets/magazin/samstag-dividenden-kurse.png)
 
