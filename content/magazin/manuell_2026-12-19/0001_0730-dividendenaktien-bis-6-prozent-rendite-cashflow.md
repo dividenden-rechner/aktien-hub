@@ -10,6 +10,11 @@ freigabe: 2026-12-19 07:30
 foto_fokus: "passive income dividends coins growing plant savings"
 foto_branche: "Finanzen"
 quelle_name: "Aktien-Hub (Kennzahlen Geschäftsjahr 2025, Kurse vom 17. Dezember 2026), Unternehmensmitteilungen"
+image: https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8Z3Jvd2luZyUyMHBsYW50JTIwd2l0aCUyMG1vbmV5JTIwbGVhdmVzfGVufDF8MHx8fDE3OTc2Mjk5Njl8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: green plant on brown round coins"
+image_credit: "Foto: micheile henderson auf Unsplash"
+image_source: https://unsplash.com/photos/green-plant-on-brown-round-coins-lZ_4nPFKcV8?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@micheile?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl: Hub-Daten, Rendite 5-6,2 %, FCF-Quote unter 80 %, Dividendenwachstum, drei US-Werte und ein europäischer Wert (Imperial Brands). Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
 <!-- PRÜFEN: Progressive: Rendite 6,17 % (Hub, Dividende 13,90 USD je Aktie) enthält offenbar die jährliche variable Sonderdividende; Höhe schwankt stark, bitte vor Freigabe prüfen und ggf. Rendite ohne Sonderdividende ergänzen. -->
