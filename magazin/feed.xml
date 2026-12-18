@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 18 Dec 2026 16:19:43 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Fri, 18 Dec 2026 17:07:10 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>MTU erwägt ein Gegengebot für Melrose, und Anleger schicken die Aktie um sieben Prozent nach unten</title><link>https://dividenden-rechner.github.io/aktien-hub/news/mtu-melrose-gegengebot-bain-advent/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/mtu-melrose-gegengebot-bain-advent/</guid><pubDate>Fri, 18 Dec 2026 16:50:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Der Münchner Triebwerksbauer prüft offenbar, ob er den Finanzinvestoren Bain Capital und Advent die Übernahme des britischen Luftfahrtzulieferers streitig machen soll. Melrose-Aktionäre freuen sich, bei MTU wächst die Sorge um Dividende und Bilanz.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/mtu-melrose-aufmacher-turbine.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <p><strong>Die Nachricht:</strong> MTU prüft offenbar ein Übernahmeangebot für Melrose und würde damit Bain Capital und Advent überbieten, die bis zu 705,4 Pence je Aktie oder rund 8,8 Milliarden Pfund bieten. Ob MTU wirklich bietet, ist offen.</p>
@@ -18,8 +18,8 @@
 <thead>
 <tr>
 <th>Kennzahl (Aktien-Hub, Geschäftsjahr 2025)</th>
-<th>MTU Aero Engines</th>
-<th>Melrose Industries</th>
+<th><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mtx.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/mtu-aero-engines/">MTU Aero Engines</a></th>
+<th><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/27m.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/melrose-industries/">Melrose Industries</a></th>
 </tr>
 </thead>
 <tbody>
