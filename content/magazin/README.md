@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (886)
+### Online (887)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 22:17 | Alliant Energy ändert Kreditvereinbarung und erhöht Kreditrahmen | [79738781_2026-12-18/7782_2217-alliant-energy-kreditvereinbarung-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7782_2217-alliant-energy-kreditvereinbarung-dezember-2026.md) |
 | 18.12.2026 22:15 | Kimberly-Clark ernennt Ashish Agarwal zum Chef-Rechnungswesenprüfer | [79738781_2026-12-18/7784_2215-kimberly-clark-ashish-agarwal-chief-accounting-officer.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7784_2215-kimberly-clark-ashish-agarwal-chief-accounting-officer.md) |
 | 18.12.2026 22:13 | AppLovin verlegt Unternehmenssitz von Delaware nach Nevada | [79738781_2026-12-18/7786_2213-applovin-verlegung-unternehmenssitz-nevada.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7786_2213-applovin-verlegung-unternehmenssitz-nevada.md) |
 | 18.12.2026 22:02 | Quest Diagnostics informiert 2,5 Millionen Personen über Datenvorfall | [79738781_2026-12-18/7797_2202-quest-diagnostics-datenvorfall-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7797_2202-quest-diagnostics-datenvorfall-dezember-2026.md) |
