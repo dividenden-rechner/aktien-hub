@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 |---|---|---|
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (883)
+### Online (884)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 18.12.2026 22:02 | Quest Diagnostics informiert 2,5 Millionen Personen über Datenvorfall | [79738781_2026-12-18/7797_2202-quest-diagnostics-datenvorfall-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7797_2202-quest-diagnostics-datenvorfall-dezember-2026.md) |
 | 18.12.2026 21:00 | Kernkapazität in den USA bis 2034 um 1,0 GW erhöht | [79738781_2026-12-18/7899_2100-kernkapazitaet-usa-2034-1gw.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7899_2100-kernkapazitaet-usa-2034-1gw.md) |
 | 18.12.2026 20:28 | HSBC Holdings setzt Aktienrückkauf mit weiteren Millioneninvestitionen fort | [79738781_2026-12-18/7971_2028-hsbc-holdings-plc-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7971_2028-hsbc-holdings-plc-aktienrueckkauf-dezember-2026.md) |
 | 18.12.2026 20:27 | Sandvik übernimmt den chilenischen Bergbaudienstleister Durex Chile | [79738781_2026-12-18/7972_2027-sandvik-uebernimmt-durex-chile.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7972_2027-sandvik-uebernimmt-durex-chile.md) |
