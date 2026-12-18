@@ -5,6 +5,7 @@ date: 2026-12-18 11:12
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
+typ: kurz
 kein_logo: ja
 image: https://images.unsplash.com/photo-1648020928583-2b3f33152113?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8YXNwYXJhZ29wc2lzJTIwdGF4aWZvcm1pcyUyMHNlYXdlZWR8ZW58MXwwfHx8MTc5NzU4OTc4Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema Marubeni: Eucheuma seaweed growing on longlines"
