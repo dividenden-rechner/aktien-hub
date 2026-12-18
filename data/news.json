@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T09:35:49.986448+00:00",
+ "updated": "2026-12-18T17:43:30.785931+00:00",
  "items": [
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "The AI-Powered Future of Sales Performance Management",
+   "link": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
+   "date": "2026-12-18T12:15:00+00:00",
+   "text": "SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Anleihen: „Hingucker“ EZB-Inflationsausblick",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/anleihen-hingucker-ezb-inflationsausblick",
+   "date": "2026-12-18T12:00:34+00:00",
+   "text": "Die Flucht in „sichere Häfen“ scheint erst einmal vorbei. Anleihen verlieren, Renditen steigen. Keine Überraschung war die Zinsanhebung der EZB, aber der Ausblick. Im Handel mit Unternehmensanleihen sind Autowerte umsatzstark.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "CAP.PA",
+   "name": "Capgemini",
+   "title": "Tara Polar Station represents the cutting edge of scientific innovation in the Arctic",
+   "link": "https://www.capgemini.com/insights/expert-perspectives/tara-polar-station-represents-the-cutting-edge-of-scientific-innovation-in-the-arctic/",
+   "date": "2026-12-18T09:57:54+00:00",
+   "text": "Discover how Capgemini and the Tara Ocean Foundation are combining engineering expertise and scientific innovation to advance Arctic research aboard Tara Polar Station.\nThe post Tara Polar Station represents the cutting edge of scientific innovation in the Arctic appeared first on Capgemini.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Gold: \"Immer wieder ausgebremst\"",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/gold-immer-wieder-ausgebremst",
+   "date": "2026-12-18T09:56:04+00:00",
+   "text": "Nach einer kurzen Erholungsphase gerät der Goldpreis erneut unter Druck. Wie die Zinspolitik der Fed, ein starker US-Dollar und die anstehenden Notenbankentscheidungen die weitere Preisentwicklung beeinflussen, erläutert Michael Blumenroth.",
+   "quelle": "RSS"
+  },
   {
    "sym": "CAP.PA",
    "name": "Capgemini",
@@ -80,6 +116,15 @@
    "link": "https://newsroom.ibm.com/campaign?item=3101",
    "date": "2026-12-18T02:57:00+00:00",
    "text": "IBM has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools. This is the third consecutive year IBM has been recognized as a Leader. This year,...",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "From training to certification: How AWS helped produce Southeast Asia’s largest group of certified AI practitioners",
+   "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
+   "date": "2026-12-18T02:01:36+00:00",
+   "text": "More than 10,000 Indonesians have enrolled in IndonesiapandAI and MAIN, two free AWS skills programs. So far, more than 700 of them have earned a globally recognized AI credential, and together they set two GUINNESS WORLD RECORDS titles.",
    "quelle": "RSS"
   },
   {
@@ -1630,15 +1675,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "12 Days of Cheese Returns to Whole Foods Market with a New Way to Build the Perfect Holiday Board",
-   "link": "https://press.aboutamazon.com/2026/12/12-days-of-cheese-returns-to-whole-foods-market-with-a-new-way-to-build-the-perfect-holiday-board",
-   "date": "2026-12-09T14:15:00+00:00",
-   "text": "Celebrate with 14 holiday cheeses at 30% off with Prime, plus pairings at 20% off with Prime from Dec. 13 through Dec. 24",
-   "quelle": "RSS"
-  },
-  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
@@ -1681,15 +1717,6 @@
    "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
    "date": "2026-12-09T10:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Turbon AG neu im Börsensegment Scale der Frankfurter Wertpapierbörse",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/turbon-ag-neu-im-boersensegment-scale-der-frankfurter-wertpapierboerse",
-   "date": "2026-12-09T09:59:15+00:00",
-   "text": "Turbon, ein Spezialist aus der Druckbranche, ist jetzt Teil des Wachstumssegments Scale.",
    "quelle": "RSS"
   },
   {
@@ -1855,15 +1882,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "ETFs: Käufe von Aktien-ETFs, Abverkauf von Krypto-ETNs",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-kaeufe-von-aktien-etfs-abverkauf-von-krypto-etns",
-   "date": "2026-12-08T12:34:15+00:00",
-   "text": "Mit der Aufwärtsbewegung an den Börsen sind Aktien-ETFs wieder gefragt. Im großen Stil zurück in Tech-Werte geht es aber nicht. Bei Krypto-ETNs ziehen viele die Reißleine.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Mitteilung (Reg FD)",
@@ -2002,15 +2020,6 @@
    "link": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-exceeds-eur-1-billion-in-share-buybacks-in-2026/",
    "date": "2026-12-07T14:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "Keeping SAP’s Background Processes Running",
-   "link": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
-   "date": "2026-12-07T12:15:00+00:00",
-   "text": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
    "quelle": "RSS"
   },
   {
@@ -3218,15 +3227,6 @@
    "link": "https://www.capgemini.com/insights/expert-perspectives/how-pc-insurers-can-make-ai-supported-decisions-pay-off/",
    "date": "2026-11-19T10:13:07+00:00",
    "text": "How P&C insurers can make AI-supported decisions pay off\nThe post How P&C insurers can make AI-supported decisions pay off appeared first on Capgemini.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "CAP.PA",
-   "name": "Capgemini",
-   "title": "Intelligent money is reshaping cross-border payments",
-   "link": "https://www.capgemini.com/insights/expert-perspectives/intelligent-money-is-reshaping-cross-border-payments/",
-   "date": "2026-11-19T06:11:15+00:00",
-   "text": "Tokenized deposits, stablecoins, and CBDCs are transforming global payments by unlocking liquidity, reducing friction, and providing greater settlement certainty.\nThe post Intelligent money is reshaping cross-border payments appeared first on Capgemini.",
    "quelle": "RSS"
   },
   {
@@ -4798,15 +4798,6 @@
    "quelle": "SEC",
    "kat": "Mitteilung (Reg FD)",
    "form": "8-K"
-  },
-  {
-   "sym": "SY1.DE",
-   "name": "Symrise",
-   "title": "Room to grow: Symrise opens new training center in Holzminden",
-   "link": "/newsroom/article/room-to-grow-symrise-opens-new-training-center-in-holzminden/",
-   "date": "2026-10-19T13:13:40+00:00",
-   "text": "– Combines classroom learning and hands-on experience across five technical professions\n– Symrise invests €1.7 million in the skilled professionals of tomorrow\n– Modern learning environment supports talent development and long-term career opportunities",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4948,91 +4939,91 @@
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
@@ -5044,15 +5035,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "AAL.L",
@@ -5060,7 +5051,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 402: Payment Required"
+   "fehler": "HTTP Error 429: Too Many Requests"
   },
   {
    "sym": "FRE.DE",
