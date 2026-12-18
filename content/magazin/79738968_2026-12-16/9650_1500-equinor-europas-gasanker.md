@@ -1,5 +1,5 @@
 ---
-title: "Equinor: Kaufen, während Öl und Gas fallen – Europa braucht den Konzern"
+title: "Equinor: Braucht Europa diesen Konzern?"
 description: "Öl und Gas werden gerade billiger, und Equinor hat die Dividende 2025 fast halbiert. Trotzdem ist die Aktie jetzt ein Kauf: Norwegen deckt fast ein Drittel der EU-Gasimporte, Equinor ist einer der wichtigsten Produzenten des Landes, und der Cashflow trägt Dividende und Rückkäufe – solange die Preise nicht weiter einbrechen."
 date: 2026-12-16 20:00
 author: "Kilian Treß"
@@ -23,13 +23,17 @@ image_lizenz: eigen
 
     **Die Zahlen:** 2025 blieben nach allen Investitionen knapp 6,0 Milliarden Dollar freier Cashflow – genug für die Dividende, aber nicht für Dividende und Rückkäufe zusammen.
 
+    **Der Kurs:** 34,35 Euro am 17. Dezember, seit dem 10. November rund 6 Prozent im Minus (Kursdaten aggregiert).
+
     **Das Risiko:** Fällt der Ölpreis weiter, schrumpfen Gewinn und Dividende mit. Wer kauft, wettet auf einen Preisboden und auf Geduld – nicht auf eine sichere, stetig steigende Dividende.
 
-Die Preise fallen, und genau das ist der Grund, warum sich ein Blick auf [Equinor](/aktien-hub/equinor/) jetzt lohnt. Brent, die wichtigste Ölsorte Europas, war Mitte Dezember auf rund 83 US-Dollar je Barrel gefallen – der tiefste Stand seit vier Monaten. Auch der Gaspreis gab nach. Der Markt preist ein Überangebot ein, die Internationale Energieagentur rechnet für 2027 mit einem deutlichen Überschuss. Für einen Öl- und Gaskonzern klingt das schlecht – und für den Gewinn des laufenden Jahres ist es das auch.
+Die Preise fallen, und genau das ist der Grund, warum sich ein Blick auf [Equinor](/aktien-hub/equinor/) jetzt lohnt. Brent, die wichtigste Ölsorte Europas, schloss am 15. Dezember bei 83,33 US-Dollar je Barrel und damit auf dem tiefsten Stand seit vier Monaten. Auch der Gaspreis gab nach. Der Markt preist ein Überangebot ein, die Internationale Energieagentur rechnet für 2027 mit einem deutlichen Überschuss. Für einen Öl- und Gaskonzern klingt das schlecht – und für den Gewinn des laufenden Jahres ist es das auch.
 
 Trotzdem ist Equinor jetzt ein Kauf. Nicht, weil die Preise bald wieder steigen müssen. Sondern weil drei Dinge zusammenkommen: Europa kann ohne norwegisches Gas seine Versorgung nicht sichern, Equinor steht im Zentrum dieser Versorgung, und der Konzern verdient auch bei niedrigeren Preisen noch genug, um seine Aktionäre zu bezahlen. 2025 blieben nach allen Investitionen knapp 6 Milliarden Dollar übrig – die Dividende von 4,79 Milliarden Dollar war damit gedeckt. Das ist die Rechnung, auf die es ankommt, nicht die Schlagzeile des Tages.
 
 Der Haken: Die Dividende ist keine Konstante, sie folgt dem Ölpreis – 2023 lag sie noch bei 3,60 US-Dollar je Aktie, 2025 nur noch bei 1,48 Dollar. Wer Equinor kauft, kauft einen Zykliker. Der Einstieg ergibt gerade jetzt, in der Preisschwäche, Sinn – nicht erst dann, wenn die Preise schon wieder gestiegen sind.
+
+Für das dritte Quartal 2026 hat der Vorstand eine Bardividende von 0,39 US-Dollar je Aktie beschlossen, auf dem Niveau des Vorquartals. Die Auszahlung ist für den 26. Februar 2027 vorgesehen, der Ex-Tag an der Osloer Börse ist der 15. Februar 2027. Equinor stellt zudem in Aussicht, die reguläre Quartalsdividende jährlich um mehr als 5 Prozent wachsen zu lassen.
 
 ## Warum Europa Equinor braucht
 
@@ -125,6 +129,6 @@ Für wen ist die Aktie also etwas? Für Anleger, die eine Wette auf Europas Gasv
 
 ---
 
-**Quellen und Datenbasis:** Unternehmens- und Dividendenkennzahlen: Aktien-Hub von Dividenden-Rechner.de, Datensatz EQNR.OL (Geschäftsjahr 2025; Kurs- und Bewertungsstand 8. Dezember 2026) und Vergleichswerte TotalEnergies, Datensatz TTE.PA (Stand 9. Dezember 2026). Quartalszahlen, realisierte Preise, Dividende und Angaben zur erneuerbaren Stromerzeugung: [Equinor, Ergebnisse des dritten Quartals 2026](https://www.equinor.com/news/equinor-third-quarter-2026-results). Gasimporte der EU: [Rat der Europäischen Union, Gasimporte 2025](https://www.consilium.europa.eu/en/infographics/where-does-the-eu-s-gas-come-from/). Ölmarkt am 16. Dezember: Reuters. Norwegische Quellensteuer: [Norwegisches Finanzministerium, DBA-Quellensteuersätze](https://www.regjeringen.no/en/topics/the-economy/taxes-and-duties/skatteavtaler/treaty-withholding-tax-rates-on-dividend/id414630/) und [Skatteetaten, Erstattung zu viel einbehaltener Quellensteuer](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/reduced-withholding-tax-on-dividends/refunds/).
+**Quellen und Datenbasis:** Unternehmens- und Dividendenkennzahlen: Aktien-Hub von Dividenden-Rechner.de, Datensatz EQNR.OL (Geschäftsjahr 2025; Kursstand 17. Dezember 2026, Bewertungsdaten Stand 8. Dezember 2026) und Vergleichswerte TotalEnergies, Datensatz TTE.PA (Stand 9. Dezember 2026). Quartalszahlen, realisierte Preise, Dividende und Angaben zur erneuerbaren Stromerzeugung: [Equinor, Ergebnisse des dritten Quartals 2026](https://www.equinor.com/news/equinor-third-quarter-2026-results). Gasimporte der EU: [Rat der Europäischen Union, Gasimporte 2025](https://www.consilium.europa.eu/en/infographics/where-does-the-eu-s-gas-come-from/). Ölmarkt am 16. Dezember: Reuters. Norwegische Quellensteuer: [Norwegisches Finanzministerium, DBA-Quellensteuersätze](https://www.regjeringen.no/en/topics/the-economy/taxes-and-duties/skatteavtaler/treaty-withholding-tax-rates-on-dividend/id414630/) und [Skatteetaten, Erstattung zu viel einbehaltener Quellensteuer](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/reduced-withholding-tax-on-dividends/refunds/).
 
 *Dieser Beitrag dient der allgemeinen Information und ist weder Anlage-, Steuer- noch Rechtsberatung. Kapitalanlagen sind mit Risiken verbunden, bis hin zum Totalverlust.*
