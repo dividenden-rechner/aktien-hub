@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (889)
+### Online (890)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 19.12.2026 19:30 | Zoetis: Nutztiere und Diagnostik wachsen, doch das Haustiergeschäft in den USA schrumpft | [manuell_2026-12-19/0002_1930-zoetis-haustiergeschaeft-hautmittel-kauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-19/0002_1930-zoetis-haustiergeschaeft-hautmittel-kauf.md) |
 | 19.12.2026 07:30 | Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird | [manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md) |
 | 18.12.2026 23:35 | Copart sichert sich neue Finanzierungen über 2,3 Milliarden US-Dollar | [79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md) |
 | 18.12.2026 22:22 | Alliant Energy ändert Kreditvereinbarung und erhöht Kreditrahmen | [79738781_2026-12-18/7777_2222-alliant-energy-kreditvereinbarung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7777_2222-alliant-energy-kreditvereinbarung.md) |
