@@ -7,6 +7,7 @@ import datetime, json, math, os, re, html as _h
 import build_dividendenseiten as B
 import build_firma_ansicht
 import energie_block
+import fair_value
 
 ROOT, BASE = B.ROOT, B.BASE
 esc = B.esc if hasattr(B, "esc") else (lambda s: _h.escape(str(s), quote=True))
@@ -550,6 +551,12 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
         d_desc = f"Dividende der {name}-Aktie: Rendite, nächste Termine, Ausschüttungshistorie und Rechner."
         DIVSEITEN.append((f"aktien-hub/{f['slug']}/dividende/", d_titel, d_desc, f["name"], d_html, f["sym"]))
         div_html = f'<p><a class="btn alt" href="dividende/">Zum Dividendenprofil →</a></p>'
+    fv_link = ""
+    fvd = fair_value.daten(f, reihen_fuer(sym)[0])
+    if fvd:
+        FVSEITEN.append((f"aktien-hub/{f['slug']}/fair-value/", f"{name} Fair Value: Rechner mit Free Cashflow und KGV | Aktien-Hub",
+                         f"Fair Value der {name}-Aktie selbst berechnen: aus Free Cashflow und Zielrendite oder aus Gewinn und KGV, mit Reglern.", name, fair_value.seite(f, fvd), sym))
+        fv_link = '<p><a class="btn alt" href="fair-value/">Fair Value selbst berechnen →</a></p>'
     if v.get("ausschuettung") is not None:
         q = v["ausschuettung"]
         satz = (f"Die Dividende ist mit {B.de(q, 0)} % des Gewinns gedeckt." if q < 100
@@ -591,7 +598,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     view = build_firma_ansicht.ansicht_html(sym, stand, 2)
     div_link = ""   # Dividenden-Profil und "Aktie vergleichen" stehen als Buttons in der Firmenansicht (assets/firma-ansicht.js)
     body = (f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym)}{(" · " + esc(kennung)) if kennung else ""}</p><p class="lead">{lead}</p>'
-            f'{view}{div_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
+            f'{view}{div_link}{fv_link}{peer_html}{energie_block.block(sym, "../../")}{news_html}<h2>Häufige Fragen</h2>{faq_html}{teil_html}{weiter}'
             f'<p class="meta">Quellen: ' + ("Tagesübersicht der Börse Indonesien (IDX), Prüfberichte der Unternehmen (IDX-XBRL), Wechselkurse der EZB. Die Dividende je Aktie ist aus den gezahlten Dividenden und der Aktienzahl geschätzt." if f["sym"].endswith(".JK") else "Börsenkurse deutscher Handelsplätze, Geschäftsberichte der Unternehmen und Behörden (SEC, ESEF, Börsenaufsichten), Wechselkurse der EZB.") + " Alle Werte stehen so in den Daten; fehlende Werte sind weggelassen.</p>")
     h1 = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym, name, "../../")}<h1>{esc(name)} Aktie</h1></div>'
     crumbs = f'<a href="../../">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <span aria-current="page">{esc(name)}</span>'
@@ -599,6 +606,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
 
 
 SEKTOR_SLUG, LAND_MIT_SEITE = {}, set()
+FVSEITEN = []   # Fair-Value-Seiten (url, titel, beschreibung, name, html, sym)
 DIVSEITEN = []   # (url, titel, beschreibung, html) je Firma mit Dividendenteil
 
 
@@ -611,6 +619,7 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
     """Rueckgabe: Liste (url, titel, beschreibung) aller neuen Seiten."""
     global SEKTOR_SLUG, LAND_MIT_SEITE
     DIVSEITEN.clear()
+    FVSEITEN.clear()
     firmen = lade_firmen(vorhanden)
     vergeben(firmen, reserviert_slugs)
     firmen = [f for f in firmen if not f.get("skip")]
@@ -646,6 +655,16 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
         os.makedirs(os.path.join(ROOT, url_d), exist_ok=True)
         open(os.path.join(ROOT, url_d, "index.html"), "w", encoding="utf-8").write(seite_d)
         eintraege.append((url_d, t_d, d_d))
+    for url_f, t_f, d_f, nm_f, html_f, sym_f in FVSEITEN:
+        h1_f = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym_f, nm_f, "../../../")}<h1>{esc(nm_f)}: Fair Value berechnen</h1></div>'
+        firma_url = "/" + url_f.rsplit("fair-value/", 1)[0]
+        crumbs_f = f'<a href="/">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <a href="{firma_url}">{esc(nm_f)}</a> › <span aria-current="page">Fair Value</span>'
+        body_f = f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym_f)}</p>{html_f}'
+        kl_f, k_f, fu_f = B.rahmen(3)
+        seite_f = seitenrahmen(t_f, d_f, url_f, h1_f, crumbs_f, body_f, kl_f, k_f, fu_f, 3, "")
+        os.makedirs(os.path.join(ROOT, url_f), exist_ok=True)
+        open(os.path.join(ROOT, url_f, "index.html"), "w", encoding="utf-8").write(seite_f)
+        eintraege.append((url_f, t_f, d_f))
     # Zuordnung Börsenkürzel -> Firmenseite, damit der Aktien-Hub auf die Seite verlinken kann
     slugs = {f["sym"].upper(): f["slug"] for f in firmen}
     slugs.update({k.replace(".", "-"): v for k, v in list(slugs.items())})
