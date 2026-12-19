@@ -60,6 +60,9 @@ def daten(f, k):
                 d["eps3"] = sum(e[y] for y in ys) / 3
     if d["fcf_ttm"] is None and d["eps"] is None:
         return None
+    mm = v.get("modellwert_modelle") or []
+    d["modelle"] = [[m[0], round(m[1], 2), m[2]] for m in mm]
+    d["mitte"] = v.get("modellwert_usd")
     d["pts"], d["ab"] = _kurse_usd(f["sym"], kp, v.get("kurs_eur"))
     d["start"] = "fcf" if d["fcf_ttm"] is not None else "kgv"
     return d
