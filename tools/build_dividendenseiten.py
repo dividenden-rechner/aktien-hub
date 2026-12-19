@@ -399,7 +399,7 @@ def faq_dynamisch(r, name):
             bewertung = "Das ist eng, der Cashflow reicht für die Dividende kaum über."
         out.append((f"Ist die Dividende von {name} sicher?",
                     f"Gemessen am freien Cashflow flossen im letzten Geschäftsjahr rund {z(q, 0)} in die Dividende. {bewertung}"
-                    + (f" Der Gewinn je Aktie hat sich zuletzt um {z(r['gewinn_wachstum'])} verändert." if r.get("gewinn_wachstum") is not None else "")))
+                    + (f" Der Gewinn je Aktie hat sich zuletzt um {z(r['eps_wachstum'])} verändert." if r.get("eps_wachstum") is not None else "")))
     if r.get("umsatz_wachstum") is not None or r.get("gewinn_wachstum") is not None:
         teile = []
         if r.get("umsatz_wachstum") is not None:
