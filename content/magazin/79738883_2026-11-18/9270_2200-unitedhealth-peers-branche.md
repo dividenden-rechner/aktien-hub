@@ -26,7 +26,7 @@ Dass alle Werte gemeinsam fallen, hat einen einfachen Grund. Medicare Advantage 
 
 Die Tabelle zeigt Kennzahlen zum Stand 17. November 2026, also vor dem Kursrutsch am Mittwoch.
 
-| Unternehmen | KGV | Dividendenrendite | Nettomarge | Schulden/Eigenkapital | Kursveränderung 17.11. (Xetra) |
+| Unternehmen | KGV | Dividendenrendite | Nettomarge | Schulden/Eigenkapital | Kursveränderung 17.11. |
 |---|---|---|---|---|---|
 | UnitedHealth | 22,6 | 2,2 % | 2,7 % | 0,72 | -3,2 % |
 | Humana | 43,1 | 0,8 % | 0,9 % | 0,70 | -2,9 % |

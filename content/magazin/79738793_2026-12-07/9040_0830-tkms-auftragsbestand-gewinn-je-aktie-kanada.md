@@ -4,7 +4,7 @@ description: "Der Marinekonzern meldet Rekord bei Aufträgen und Umsatz, aber de
 date: 2026-12-07 08:19
 author: "Kilian Treß"
 category: Analyse
-quelle_name: "TKMS (Investorenpräsentation Dezember 2026, Geschäftsjahr 2025/26), Xetra-Schlusskurse, Berichte zur Kanada-Entscheidung vom Juli 2026"
+quelle_name: "TKMS (Investorenpräsentation Dezember 2026, Geschäftsjahr 2025/26), Schlusskurse, Berichte zur Kanada-Entscheidung vom Juli 2026"
 logo_name: "TKMS AG & Co. KGaA"
 logo_symbol: TKMS.DE
 logo_domain: tkms.com
@@ -20,7 +20,7 @@ logo_file: assets/logos/tkms-de.png
 ---
 <!-- PRÜFEN: Alle Zahlen aus der TKMS-Investorenpräsentation (Dezember 2026) und der darin abgedruckten Gewinn- und Verlustrechnung; Gewinn nach Anteilen 106 Mio. € (Vorjahr 105), Ergebnis je Aktie 1,67 € (1,65), Steuerquote 38 % (29 %) und Finanzergebnis 23 Mio. € (41) sind von uns aus der Rechnung berechnet. -->
 <!-- PRÜFEN: Kanada: Die Präsentation nennt Vertragsunterschrift "Early 2027", andere Berichte sprechen von Ende 2027. Im Text steht die Unternehmensangabe, bitte vor Freigabe gegenprüfen. Der Wert von mehr als 15 Mrd. € ist die Angabe von TKMS in der Präsentation. -->
-<!-- PRÜFEN: Kurs 84,10 € = Xetra-Schluss 4.12.2026 (Ausgabepreis 60 €). Kurs-Gewinn-Verhältnis rund 50 gerechnet auf 1,67 € Ergebnis je Aktie. Dividendensumme rund 44 Mio. € (0,70 € mal rund 63,5 Mio. Aktien, Aktienzahl aus Gewinn geteilt durch Ergebnis je Aktie) gegen 304 Mio. € freien Cashflow. -->
+<!-- PRÜFEN: Kurs 84,10 € = Schlusskurs 4.12.2026 (Ausgabepreis 60 €). Kurs-Gewinn-Verhältnis rund 50 gerechnet auf 1,67 € Ergebnis je Aktie. Dividendensumme rund 44 Mio. € (0,70 € mal rund 63,5 Mio. Aktien, Aktienzahl aus Gewinn geteilt durch Ergebnis je Aktie) gegen 304 Mio. € freien Cashflow. -->
 <!-- BILD: Aufmacherfoto per Unsplash-Anfrage (Fokus: U-Boot, Marine), noch nicht eingetragen. -->
 
 Wer in den vergangenen zwölf Monaten TKMS-Aktien besaß, hat gut verdient: Gekauft zum Ausgabepreis von 60 Euro im Oktober 2025, steht das Papier heute bei gut 84 Euro. Der Aufstieg beruht auf einer Zahl, die in der Rüstung zählt wie keine andere, dem Auftragsbestand. Er liegt bei 24,6 Milliarden Euro, vor sechs Jahren waren es noch 6 Milliarden. Was auf dem Weg dorthin kaum vorankam, ist der Gewinn, den Aktionäre am Ende sehen.
@@ -62,5 +62,5 @@ TKMS ist heute ein anderes Unternehmen als vor sechs Jahren: Der Bestand reicht 
 ## Quellen
 
 - TKMS: Investor Presentation, Dezember 2026 (Geschäftsjahr 2025/26, inklusive Gewinn- und Verlustrechnung)
-- Xetra-Schlusskurse der TKMS-Aktie, Stand 4. Dezember 2026
+- Schlusskurse der TKMS-Aktie, Stand 4. Dezember 2026
 - Euronews, esut.de und drweb.de zur Auswahl von TKMS in Kanada (Juli 2026)

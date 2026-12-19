@@ -119,7 +119,7 @@ Für BAT liegen die Folgen weniger in der Zahl der Konkurrenten als in ihrer St�
 
 ### Afrika als zweite Front
 
-Dazu kommt Afrika. Japan Tobacco baut dort bereits aus, mit Imperials Geschäft in Afrika und im Nahen Osten bekäme es mehr Vertrieb und Marken. BAT ist in diesen Märkten traditionell stark. Die BAT-Aktie gab am Donnerstag im Xetra-Handel 1,5 % nach, ein Zeichen für leichte Sorge, aber keine Panik. Auf der anderen Seite rückt der Sektor insgesamt in den Fokus: Wenn Imperial mit rund dem Achtfachen des erwarteten Gewinns bewertet wird und Anleger Angebote über dem fünfjährigen Höchststand von 9,6 erwarten, kann das auch für BAT mit einem Gewinn-Multiple von 13 die Bewertung stützen.
+Dazu kommt Afrika. Japan Tobacco baut dort bereits aus, mit Imperials Geschäft in Afrika und im Nahen Osten bekäme es mehr Vertrieb und Marken. BAT ist in diesen Märkten traditionell stark. Die BAT-Aktie gab am Donnerstag im deutschen Handel 1,5 % nach, ein Zeichen für leichte Sorge, aber keine Panik. Auf der anderen Seite rückt der Sektor insgesamt in den Fokus: Wenn Imperial mit rund dem Achtfachen des erwarteten Gewinns bewertet wird und Anleger Angebote über dem fünfjährigen Höchststand von 9,6 erwarten, kann das auch für BAT mit einem Gewinn-Multiple von 13 die Bewertung stützen.
 
 ## Die Kosten: Altrias Bilanz und die Dividende
 

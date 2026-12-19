@@ -15,7 +15,7 @@ image_credit: "Foto: Eka Rihandy auf Unsplash"
 image_source: "https://unsplash.com/photos/7BFCpEL8n6A?utm_source=dividenden-rechner&utm_medium=referral"
 image_lizenz: Unsplash
 ---
-<!-- PRÜFEN: Kursreaktion (zeitweise rund -1,9 % auf etwa 347 €) stammt aus dem Xetra-Handel am Vormittag des 30.11.2026, Schlusskurs steht noch aus. -->
+<!-- PRÜFEN: Kursreaktion (zeitweise rund -1,9 % auf etwa 347 €) stammt aus dem deutschen Handel am Vormittag des 30.11.2026, Schlusskurs steht noch aus. -->
 <!-- PRÜFEN: Dass das 40-Prozent-Ziel schon früher gesetzt und wegen des Triebwerksrückrufs zurückgestellt wurde, berichtet Reuters; MTU-Folien nennen es nur als Ziel. Im Text mit "offenbar". -->
 <!-- PRÜFEN: Rechenbeispiel (Gewinn 2026 hochgerechnet aus 751 Mio. € nach neun Monaten, rund 54 Mio. Aktien aus Börsenwert/Kurs im Aktien-Hub) und die Cashflow-Rendite 2030 auf den heutigen Börsenwert sind eigene Überlegungen, keine Unternehmensangaben. -->
 <!-- PRÜFEN: Rückruf-Zahlen (rund 1 Mrd. $ Rückstellungen, 250 Mio. $ Belastung 2026) aus der Reuters-Meldung vom 30.11.2026. -->
@@ -79,7 +79,7 @@ So ist der Umsatz zwischen 2019 und 2025 um 88 % auf 8,7 Milliarden Euro gewachs
 
 ## Was gegen mehr Begeisterung spricht
 
-Am Montagvormittag gab die Aktie im Xetra-Handel zeitweise um knapp 2 % auf rund 347 Euro nach. Offenbar fehlte vielen Anlegern ein Anlass zum Kauf: Die Ziele für 2030 waren bereits bekannt, und eine konkrete Dividende je Aktie nannte MTU nicht.
+Am Montagvormittag gab die Aktie im deutschen Handel zeitweise um knapp 2 % auf rund 347 Euro nach. Offenbar fehlte vielen Anlegern ein Anlass zum Kauf: Die Ziele für 2030 waren bereits bekannt, und eine konkrete Dividende je Aktie nannte MTU nicht.
 
 Hinzu kommt die Marge. Mit 15,5 % erreichte MTU 2025 den höchsten Wert seit 2019, damals waren es 16,4 %. Für 2026 erwartet der Konzern 14,5 bis 15,0 %, für 2030 bleibt die Spanne bei 14,5 bis 15,5 %. Im Klartext: Der Konzern will deutlich wachsen, ohne dass die Marge wieder steigt. Ein Grund ist das Gewicht der Instandhaltung, deren Marge deutlich unter der des Neugeschäfts liegt, wenn sie schneller wächst als das übrige Geschäft.
 

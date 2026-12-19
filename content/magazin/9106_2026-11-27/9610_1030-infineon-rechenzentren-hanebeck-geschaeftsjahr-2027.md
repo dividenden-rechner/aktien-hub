@@ -65,7 +65,7 @@ Die Aktie ist kein Schnäppchen mehr. Die Kennzahlen aus dem Hub zeigen, dass de
 | <img class="tlogo" src="/assets/logos/adi.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://analog.com&size=64'"> Analog Devices | 150 Mrd € | 39,9 | 1,2 % |
 | <img class="tlogo" src="https://images.financialmodelingprep.com/symbol/TXN.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ti.com&size=64'"> Texas Instruments | 224 Mrd € | 34,9 | 2,1 % |
 
-Die Vergleichswerte beruhen auf dem Xetra-Schlusskurs vom 26. November und auf dem jeweils letzten berichteten Geschäftsjahr. Bei Infineon sind bereits die Zahlen für 2026 eingerechnet: Gewinn je Aktie von 1,14 Euro (verwässert), Dividende von 0,38 Euro und der Kurs von 44,72 Euro. Auf Basis des Vorjahres läge das KGV bei rund 55.
+Die Vergleichswerte beruhen auf dem Schlusskurs vom 26. November und auf dem jeweils letzten berichteten Geschäftsjahr. Bei Infineon sind bereits die Zahlen für 2026 eingerechnet: Gewinn je Aktie von 1,14 Euro (verwässert), Dividende von 0,38 Euro und der Kurs von 44,72 Euro. Auf Basis des Vorjahres läge das KGV bei rund 55.
 
 ## Dividende
 

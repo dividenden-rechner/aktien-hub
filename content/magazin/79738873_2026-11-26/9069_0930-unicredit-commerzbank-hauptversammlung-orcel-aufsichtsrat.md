@@ -59,6 +59,6 @@ Weitere Zahlen und die Kursentwicklung finden Sie auf den Hub-Seiten zu [Commerz
 - [dpa über die Genehmigung durch die polnische Aufsicht und den Antrag, 26.11.2026](https://www.schwaebische.de/wirtschaft/unicredit-beantragt-hauptversammlung-bei-commerzbank-5039030)
 - [dpa über die Einigung von Bund und UniCredit, 19.11.2026](https://www.cio.de/article/4250641/commerzbank-uebernahme-unicredit-bricht-berlins-widerstand.html)
 - [ZDFheute: Commerzbank-Deal steht, 19.11.2026](https://www.zdfheute.de/wirtschaft/commerzbank-uebernahme-unicredit-bundesregierung-100.html)
-- Dividenden-Rechner Aktien-Hub: Kurse (Xetra, 25.11.2026), Dividende, KGV, Kurs-Buchwert-Verhältnis
+- Dividenden-Rechner Aktien-Hub: Kurse (25.11.2026), Dividende, KGV, Kurs-Buchwert-Verhältnis
 
 *Dieser Beitrag fasst Unternehmensangaben und Berichterstattung der genannten Quellen in eigenen Worten zusammen. Keine Anlageberatung, alle Angaben ohne Gewähr.*

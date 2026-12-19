@@ -13,7 +13,7 @@ logo_file: assets/logos/adp.png
 youtube: wR6y9UupS0E
 ---
 <!-- PRÜFEN: Dividende 1,70 → 1,90 $ je Quartal (+12 %), 52. Erhöhung in Folge, Stichtag 11.12.2026, Zahlung 01.01.2027, Zitat Maria Black: ADP-Mitteilung vom 11.11.2026 (finviz). Q1 FY27 und Prognose: 8-K Exhibit 99.1 vom 28.10.2026 (SEC). Folien 17, 19, 21, 23: ADP Investor Overview November 2026, von Divi geschickt. -->
-<!-- PRÜFEN: Hub-Daten (Screenshots von Divi, dividenden-rechner.de Aktien-Hub): Dividende je Aktie GJ 2017 bis 2026 2,24 → 6,64 $, Ausschüttungsquote 61 %, freier Cashflow 5,24 Mrd. $ (+10 %), vom freien Cashflow 50 % ausgeschüttet, Umsatz 21,95 Mrd. $ (+7 %), Nettogewinn 4,41 Mrd. $, Gewinn je Aktie 10,94 $ (+10 %), operative Marge 28 %, KGV 27,3, Nettoschulden 0,1× EBITDA, Rückkäufe 2,08 Mrd. $ (+63 %), Kurs Xetra 279,70 € am 20.11.2026 (+2,25 %). Selbst gerechnet: Dividendenwachstum 2017–2026 (9 Jahre) 12,8 % p. a.; Rendite mit neuer Jahresdividende 7,60 $ bei 279,70 € × 1,0968 (EZB 18.11.) = 306,77 $ → 2,5 %; Nasdaq −5 % am 20.11. aus unserem Nvidia-Artikel. -->
+<!-- PRÜFEN: Hub-Daten (Screenshots von Divi, dividenden-rechner.de Aktien-Hub): Dividende je Aktie GJ 2017 bis 2026 2,24 → 6,64 $, Ausschüttungsquote 61 %, freier Cashflow 5,24 Mrd. $ (+10 %), vom freien Cashflow 50 % ausgeschüttet, Umsatz 21,95 Mrd. $ (+7 %), Nettogewinn 4,41 Mrd. $, Gewinn je Aktie 10,94 $ (+10 %), operative Marge 28 %, KGV 27,3, Nettoschulden 0,1× EBITDA, Rückkäufe 2,08 Mrd. $ (+63 %), Kurs 279,70 € am 20.11.2026 (+2,25 %). Selbst gerechnet: Dividendenwachstum 2017–2026 (9 Jahre) 12,8 % p. a.; Rendite mit neuer Jahresdividende 7,60 $ bei 279,70 € × 1,0968 (EZB 18.11.) = 306,77 $ → 2,5 %; Nasdaq −5 % am 20.11. aus unserem Nvidia-Artikel. -->
 
 !!! kurz "Kurz gesagt"
     **Die Erhöhung:** ADP zahlt künftig 1,90 Dollar je Quartal, 12 % mehr als bisher. Es ist die 52. Anhebung in Folge.
@@ -23,7 +23,7 @@ youtube: wR6y9UupS0E
 
 ## Ein ruhiger Wert in unruhigen Wochen
 
-Am Freitag fiel die Nasdaq um 5 %, Software- und KI-Werte gaben reihenweise nach. Die ADP-Aktie legte auf Xetra 2,25 % zu. Das sagt viel über ein Unternehmen, das an der Börse oft unter Software einsortiert wird und doch nach anderen Regeln funktioniert.
+Am Freitag fiel die Nasdaq um 5 %, Software- und KI-Werte gaben reihenweise nach. Die ADP-Aktie legte im deutschen Handel 2,25 % zu. Das sagt viel über ein Unternehmen, das an der Börse oft unter Software einsortiert wird und doch nach anderen Regeln funktioniert.
 
 Automatic Data Processing rechnet für mehr als 1,1 Millionen Firmen die Löhne ab und zahlt weltweit über 42 Millionen Beschäftigten ihr Gehalt aus. Elf Tage vor dem Kursrutsch hatte der Konzern die Dividende kräftig erhöht: von 1,70 auf 1,90 Dollar je Quartal, ein Plus von 12 %. Es ist die 52. Anhebung in Folge. Vorstandschefin Maria Black sieht darin das „Vertrauen des Verwaltungsrats in die finanzielle Stärke von ADP“. Die neue Dividende wird am 1. Januar ausgezahlt, berechtigt ist, wer die Aktie am 11. Dezember im Depot hat.
 
