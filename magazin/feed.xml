@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 19 Dec 2026 21:38:11 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 19 Dec 2026 21:40:20 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>Zoetis: Nutztiere und Diagnostik wachsen, doch das Haustiergeschäft in den USA schrumpft</title><link>https://dividenden-rechner.github.io/aktien-hub/news/zoetis-haustiergeschaeft-hautmittel-kauf/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/zoetis-haustiergeschaeft-hautmittel-kauf/</guid><pubDate>Sat, 19 Dec 2026 19:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Der größte Tiergesundheitskonzern der Welt hat ein niedriges KGV. Warum die Hautmittel für Hunde das Quartal bremsen, was eine Umfrage unter Tierhaltern sagt und was die Bewertungsmodelle zeigen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/zoetis-tierarzt-chihuahua.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <ul>
 <li>Zoetis erzielt im dritten Quartal 2,4 Milliarden US-Dollar Umsatz, ein Prozent weniger als im Vorjahr. Der bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> steigt um 3 Prozent auf 1,75 US-Dollar.</li>
 <li>Die Hautmittel für Hunde, Apoquel und Cytopoint, verlieren 17 Prozent und erklären den gesamten Rückgang im Haustiergeschäft.</li>
 <li>Nutztiere (+7 %) und Diagnostik (+13 %) wachsen. Die Prognose für den Gewinn je Aktie wird angehoben.</li>
-<li>Am Gewinn gemessen ist die Aktie günstig, die Modelle des Aktien-Hubs liegen im Schnitt aber 27 Prozent unter dem Kurs. Ein klarer Kauf ist sie nicht, der Kurs hängt an den Hautmitteln.</li>
+<li>Am Gewinn gemessen ist die Aktie günstig, drei der vier Modelle des Aktien-Hubs liegen unter dem Kurs. Das Cashflow-Modell passt am besten und sieht bei 5 bis 6 Prozent Zielrendite 84 bis 101 Dollar. Ergebnis: fair bewertet, ein Schnäppchen ist die Aktie nicht.</li>
 </ul>
 </div>
 <p>Zoetis verdient sein Geld dort, wo Tierhalter am wenigsten sparen, und trotzdem schrumpft das wichtigste Geschäft. Der größte Tiergesundheitskonzern der Welt setzt rund zwei Drittel seines Umsatzes mit Medikamenten, Impfstoffen und Diagnostik für Hunde und Katzen um. Genau dieses Segment verliert im dritten Quartal 5 Prozent, in den USA sogar 8 Prozent. Dass der Gewinn je Aktie dennoch steigt und die Jahresprognose angehoben wird, liegt am Nutztiergeschäft, an der Diagnostik und an den <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkäufen</a>. Die Zahl der Aktien sank binnen eines Jahres von 443 auf 412 Millionen.</p>
@@ -69,47 +69,54 @@
 <p><em>Aktien-Hub, Cashflow der letzten vier Quartale, Kursdaten (aggregiert). KGV auf Basis der Prognose: Kurs geteilt durch die Mitte der Gewinnprognose nach US-Rechnungslegung (5,50 bis 5,60 Dollar).</em> Mehr Zahlen gibt es auf der <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/zoetis/">Aktienseite von Zoetis</a>.</p>
 <p><img alt="Grafik: Kursverlauf der Zoetis-Aktie in Euro seit dem 10. November 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/zoetis-kurs-monat.png" /></p>
 <h2 id="ist-zoetis-ein-kauf">Ist Zoetis ein Kauf?</h2>
-<p>Gemessen an Gewinn und Cashflow wirkt die Aktie günstig, die Rechenmodelle des Aktien-Hubs sehen sie dagegen eher hoch bewertet. Ein klarer Kauf ist sie deshalb nicht. Der Aktien-Hub rechnet für jede Aktie mehrere einfache Modelle und nimmt die Mitte als Modellwert. Bei Zoetis ergibt das:</p>
+<p>Der Aktien-Hub bewertet jede Aktie mit mehreren einfachen Modellen. Das wichtigste für Zoetis ist die Free-Cashflow-Rendite: Der Überschuss je Aktie geteilt durch die Rendite, die man auf den Kaufpreis haben will. Zoetis erwirtschaftet 5,04 Dollar <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflow</a> je Aktie. Bei 5 Prozent Zielrendite ergibt das 100,71 Dollar, bei 6 Prozent 83,93 Dollar, bei 7 Prozent 71,94 Dollar und bei 4 Prozent 125,89 Dollar. Der Kurs liegt bei 80,62 Dollar.</p>
 <p><img alt="Grafik: Fair Value von Zoetis je Aktie bei 7, 6, 5 und 4 Prozent Zielrendite auf den Free Cashflow" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/zoetis-fair-value.png" /></p>
+<p><em>Fair Value aus dem Free Cashflow, Stand 18. Dezember 2026. Zielrendite und Basis lassen sich auf der <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/zoetis/fair-value/">Fair-Value-Seite von Zoetis</a> selbst verstellen, auch mit dem Durchschnitt der letzten Jahre und mit dem KGV.</em></p>
+<p>Neben dem Cashflow-Modell rechnet der Aktien-Hub drei weitere Modelle:</p>
+<ul>
+<li><strong>Dividenden-Diskontierung:</strong> Sie zinst die künftigen Dividenden auf heute ab. Zoetis zahlt 2,20 Dollar je Aktie, die Rechnung unterstellt fünf Jahre Wachstum von 10 Prozent, danach 2,5 Prozent und einen Zins von 8 Prozent.</li>
+<li><strong>Graham-Zahl:</strong> Sie ist die Wurzel aus 22,5 mal Gewinn mal Buchwert je Aktie, hier 5,93 und 7,51 Dollar. Das Modell stammt aus der Zeit klassischer Industriefirmen und bewertet Unternehmen mit wenig Eigenkapital streng.</li>
+<li><strong>Gewinnwachstum:</strong> Der Gewinn je Aktie mal einem fairen <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a>, das dem Gewinnwachstum der letzten fünf Jahre entspricht. Für Zoetis ergibt das ein KGV von 10,3.</li>
+</ul>
 <div class="tablewrap"><table>
 <thead>
 <tr>
 <th>Modell (Stand 18. Dezember 2026)</th>
 <th style="text-align: right;">Wert je Aktie</th>
-<th>Annahmen</th>
+<th>zum Kurs von 80,62&nbsp;$</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Dividenden-Diskontierung</td>
-<td style="text-align: right;">56,59&nbsp;$</td>
-<td>Dividende 2,20&nbsp;$, 5 Jahre Wachstum von 10 % pro Jahr, danach 2,5 %, Zins 8 %</td>
-</tr>
-<tr>
-<td>Graham-Zahl</td>
-<td style="text-align: right;">31,64&nbsp;$</td>
-<td>Wurzel aus 22,5 mal Gewinn (5,93&nbsp;$) mal Buchwert (7,51&nbsp;$) je Aktie</td>
+<td>Free-Cashflow-Rendite, 5 % Ziel</td>
+<td style="text-align: right;">100,71&nbsp;$</td>
+<td>20 % günstig</td>
 </tr>
 <tr>
 <td>Gewinnwachstum</td>
 <td style="text-align: right;">61,06&nbsp;$</td>
-<td>Gewinn 5,93&nbsp;$ mal faires KGV von 10,3 (aus dem Gewinnwachstum der letzten fünf Jahre)</td>
+<td>32 % teuer</td>
 </tr>
 <tr>
-<td>Free-Cashflow-Rendite</td>
-<td style="text-align: right;">100,71&nbsp;$</td>
-<td>Freier Cashflow 5,04&nbsp;$ je Aktie bei einer Ziel-Rendite von 5 %</td>
+<td>Dividenden-Diskontierung</td>
+<td style="text-align: right;">56,59&nbsp;$</td>
+<td>42 % teuer</td>
 </tr>
 <tr>
-<td><strong>Modellwert (Mitte)</strong></td>
+<td>Graham-Zahl</td>
+<td style="text-align: right;">31,64&nbsp;$</td>
+<td>155 % teuer</td>
+</tr>
+<tr>
+<td><strong>Mitte der vier Modelle (Median)</strong></td>
 <td style="text-align: right;"><strong>58,82&nbsp;$</strong></td>
-<td>27 % unter dem Kurs von 80,62&nbsp;$</td>
+<td><strong>37 % teuer</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><em>Eigene Berechnung im Aktien-Hub, kein Kursziel. Die Modelle stehen auf der <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/zoetis/">Aktienseite von Zoetis</a> unter „Modellwert“.</em></p>
-<p>Drei der vier Modelle liegen unter dem Kurs. Nur das Cashflow-Modell kommt darüber, weil es das Wachstum ausblendet und allein den Cashflow bewertet. Genau dieses Modell zeigt auch der Instagram-Post mit dem Kurs vom 17. Dezember (78 Dollar): Je nach Ziel-Rendite ergibt es 72 Dollar bei 7 Prozent, 84 Dollar bei 6 Prozent, 101 Dollar bei 5 Prozent und 126 Dollar bei 4 Prozent. Die heutige Free-Cashflow-Rendite liegt bei 6,5 Prozent. Wer mit 6 bis 7 Prozent Cashflow-Rendite zufrieden ist, zahlt also ungefähr den Modellwert, wer nur 4 bis 5 Prozent verlangt, sieht Luft nach oben.</p>
-<p>Für Zoetis spricht, dass die Dividende nur 40 Prozent des freien Cashflows kostet und die Prognose steigt. Dagegen spricht, dass mit den Hautmitteln das wichtigste Produkt im größten Segment Boden verliert, die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenwachstum/" title="Dividendenwachstum: Warum steigende Dividenden zählen">Dividendenerhöhung</a> klein ausfällt und die Mehrheit der Modelle unter dem Kurs liegt. Wer die Aktie langfristig sammelt, kann sie bei Rücksetzern schrittweise kaufen. Wer ein klares Signal sucht, achtet auf die Hautmittel: Sobald Key Dermatology in den USA wieder wächst, ändert sich das Bild. Das ist keine Anlageberatung.</p>
+<p><em>Eigene Berechnung im Aktien-Hub, kein Kursziel. Wer die Modelle selbst durchrechnen will, findet sie auf der <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/zoetis/">Aktienseite von Zoetis</a> unter „Modellwert“ und im <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/zoetis/fair-value/">Fair-Value-Rechner</a>.</em></p>
+<p><strong>Ergebnis:</strong> Zoetis ist fair bewertet, ein Schnäppchen ist die Aktie nicht. Die Mitte der vier Modelle liegt mit 58,82 Dollar deutlich unter dem Kurs. Allerdings fallen die Graham-Zahl und die Dividenden-Diskontierung bei einem Unternehmen mit wenig Eigenkapital, hohen Rückkäufen und nur 40 Prozent Ausschüttung des Cashflows besonders streng aus. Das Cashflow-Modell passt zum Geschäft am besten. Es sieht bei 6 bis 5 Prozent Zielrendite einen Fair Value von 84 bis 101 Dollar, also fair bis günstig. Zusammen ergibt das ein Bild von fair bewertet, mit Luft nach oben nur für Anleger, die sich mit einer Cashflow-Rendite von 5 Prozent zufriedengeben.</p>
+<p>Für Zoetis spricht, dass die Dividende nur 40 Prozent des freien Cashflows kostet und die Prognose steigt. Dagegen spricht, dass mit den Hautmitteln das wichtigste Produkt im größten Segment Boden verliert, die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenwachstum/" title="Dividendenwachstum: Warum steigende Dividenden zählen">Dividendenerhöhung</a> klein ausfällt und drei der vier Modelle unter dem Kurs liegen. Wer die Aktie langfristig sammelt, kann sie bei Rücksetzern schrittweise kaufen. Wer ein klares Signal sucht, achtet auf die Hautmittel: Sobald Key Dermatology in den USA wieder wächst, ändert sich das Bild. Das ist keine Anlageberatung.</p>
 <h2 id="mehr-zu-zoetis">Mehr zu Zoetis</h2>
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/zoetis-quartalszahlen-q3-2026/">Zoetis steigert bereinigten Gewinn auf 1,75 US-Dollar und hebt Jahresausblick an</a></li>
