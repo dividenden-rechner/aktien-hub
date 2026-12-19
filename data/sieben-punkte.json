@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "aktien": [
   {
    "ticker": "ACN",
@@ -20,7 +20,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 3.18,
+     "wert": 3.01,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -40,13 +40,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 8.74,
+     "wert": 8.27,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 201.1,
-   "stand": "2026-12-17"
+   "kurs_eur": 212.5,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "ADP",
@@ -67,7 +67,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.2,
+     "wert": 2.15,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -87,13 +87,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 4.21,
+     "wert": 4.12,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 288.15,
-   "stand": "2026-12-17"
+   "kurs_eur": 294.9,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "TJX",
@@ -114,7 +114,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 1.36,
+     "wert": 1.31,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -134,13 +134,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.87,
+     "wert": 3.76,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 128.5,
-   "stand": "2026-12-17"
+   "kurs_eur": 132.5,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "HD",
@@ -161,7 +161,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.85,
+     "wert": 2.79,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -181,13 +181,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 4.64,
+     "wert": 4.54,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 305.6,
-   "stand": "2026-12-17"
+   "kurs_eur": 312.6,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "HSY",
@@ -208,7 +208,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 3.45,
+     "wert": 3.4,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -228,13 +228,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 6.21,
+     "wert": 6.12,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 157.3,
-   "stand": "2026-12-17"
+   "kurs_eur": 159.75,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "MO",
@@ -255,7 +255,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 5.89,
+     "wert": 5.84,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -275,60 +275,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.15,
+     "wert": 7.09,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 70.4,
-   "stand": "2026-12-17"
-  },
-  {
-   "ticker": "PG",
-   "name": "Procter & Gamble",
-   "datum": "2026-12-10",
-   "seite": "aktien-hub/procter-gamble/",
-   "video": "https://www.youtube.com/watch?v=bq2Rel4vVpk",
-   "summe": 12,
-   "kriterien": {
-    "umsatz": {
-     "wert": 2.7,
-     "punkte": 1,
-     "feld": "umsatz_wachstum_5j"
-    },
-    "gewinn": {
-     "wert": 2.3,
-     "punkte": 1,
-     "feld": "gewinn_wachstum_5j"
-    },
-    "rendite": {
-     "wert": 2.54,
-     "punkte": 2,
-     "feld": "rendite"
-    },
-    "divwachstum": {
-     "wert": 5.6,
-     "punkte": 2,
-     "feld": "div_wachstum_5j"
-    },
-    "deckung": {
-     "wert": 67.0,
-     "punkte": 2,
-     "feld": "fcf_ausschuettung"
-    },
-    "schulden": {
-     "wert": 0.84,
-     "punkte": 3,
-     "feld": "nettoschulden_ebitda"
-    },
-    "bewertung": {
-     "wert": 3.69,
-     "punkte": 1,
-     "feld": "fcf_rendite"
-    }
-   },
-   "kurs_eur": 160.1,
-   "stand": "2026-12-17"
+   "kurs_eur": 71,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "PFE",
@@ -349,7 +302,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 6.63,
+     "wert": 6.66,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -369,13 +322,60 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.95,
+     "wert": 7.99,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 24.215,
-   "stand": "2026-12-17"
+   "kurs_eur": 24.12,
+   "stand": "2026-12-18"
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "datum": "2026-12-10",
+   "seite": "aktien-hub/procter-gamble/",
+   "video": "https://www.youtube.com/watch?v=bq2Rel4vVpk",
+   "summe": 11,
+   "kriterien": {
+    "umsatz": {
+     "wert": 2.7,
+     "punkte": 1,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": 2.3,
+     "punkte": 1,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 2.49,
+     "punkte": 1,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 5.6,
+     "punkte": 2,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 67.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 0.84,
+     "punkte": 3,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 3.62,
+     "punkte": 1,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 163.5,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "CPB",
@@ -396,7 +396,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 4.98,
+     "wert": 4.92,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -416,13 +416,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 10.56,
+     "wert": 10.42,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 18.746,
-   "stand": "2026-12-17"
+   "kurs_eur": 19.004,
+   "stand": "2026-12-18"
   },
   {
    "ticker": "GIS",
@@ -444,7 +444,7 @@
      "text": "zuletzt Verlust"
     },
     "rendite": {
-     "wert": 7.96,
+     "wert": 7.91,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -464,13 +464,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 9.38,
+     "wert": 9.33,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 28.62,
-   "stand": "2026-12-17"
+   "kurs_eur": 28.8,
+   "stand": "2026-12-18"
   }
  ]
 }
