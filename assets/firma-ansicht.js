@@ -86,6 +86,12 @@ function kzTabelle(K){
     ["Quelle",D.quelle?`<a href="${esc(D.quelle)}" target="_blank" rel="noopener">Quartalsmeldung</a>`:"–","Kurs: Kursdaten (aggregiert), verzögert, mit EZB-Kurs in USD umgerechnet"]]])}
   if(reit)B.push(["REIT",[["FFO je Aktie",x(K.ffo_je_aktie,2)+" "+esc(K.waehrung),"Nettogewinn plus Abschreibungen je Aktie (Näherung)"],["Kurs/FFO",x(K.kurs_ffo),"Bei REITs aussagekräftiger als das KGV"],["FFO-Ausschüttungsquote",pc(K.ffo_ausschuettung,0),"Gezahlte Dividenden / FFO"]]]);
   /* Jede Kategorie als eigene Karte, abwechselnd hellgrün und weiß, mit Abstand (auf dem Desktop nebeneinander) */
+  if(K.modellwert_modelle&&K.modellwert_modelle.length){const mp=K.modellwert_potenzial,kp=K.kurs_usd;
+    B.splice(1,0,["Modellwert (eigene Berechnung)",[
+      ["Modellwert (Mitte)",x(K.modellwert_usd,2)+" USD",mp==null?"Mitte der Modelle":`Mitte aus ${K.modellwert_anzahl} Modellen, ${num(Math.abs(mp),0)} % ${mp>=0?"über":"unter"} dem Kurs${kp?" von "+x(kp,2)+" USD":""}`],
+      ["Spanne",x(K.modellwert_min_usd,2)+" bis "+x(K.modellwert_max_usd,2)+" USD","niedrigster bis höchster Wert der Modelle"],
+      ...K.modellwert_modelle.map(m=>[esc(m[0]),x(m[1],2)+" USD",esc(m[2])]),
+      ["Hinweis","","Einfache Rechenmodelle, kein Kursziel und keine Anlageempfehlung"]]])}
   const karten=B.map(([t,R],i)=>`<section class="kzk ${i%2?"kzk-weiss":"kzk-gruen"}"><h3>${t}</h3><table><tbody>${R.map(r=>`<tr><td class="k">${r[0]}</td><td class="v">${r[1]}</td><td class="d">${r[2]}</td></tr>`).join("")}</tbody></table></section>`).join("");
   let chart="";
   if(D&&D.verlauf&&D.verlauf.length>1){const V=D.verlauf.slice(-12),W=740,H=220,l=46,r=46,t=16,b=28,iw=W-l-r,ih=H-t-b,n=V.length;
