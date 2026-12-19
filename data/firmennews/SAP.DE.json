@@ -1,9 +1,17 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "The AI-Powered Future of Sales Performance Management",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "SAP-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -31,14 +39,6 @@
    "titel": "The Most Expensive Holiday Gift Is the One Nobody Wants",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
-   "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Meyer Turku Sets Course for SAP Cloud ERP",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
    "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"

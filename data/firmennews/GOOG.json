@@ -1,13 +1,20 @@
 {
  "hub": "GOOG",
  "name": "Alphabet Inc.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "AI Companies Shrink Buybacks as Capex Soars and Investors Sour",
+   "titel": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenktbnFab1MyZmRSQktFd0NoNjljTFhjRGFLNWl0ZGhxUTAxVk1zQ05lbmpRZmhDLW54U284bUJvVzNyRFVXYk4wUFRUOE5YNlhWQmtWd2Q5Qm1nOTQ1VjVjcjBEdDZoam9QQjh2cFkxQkpUam5QY1JiVFFpXzNnbEhQeDZSa2NQT3B5djBjdTB0YlNnV1pFeEIwVG44aFl2bl9zZDdWZjNvU0N4NTBuQndPYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHlSYmRDeHhYckVWeC1hYks0eUhEU0kzRzIzTjY0WWhUbXJvaEhzOHJac2ktTXdnSmpfVkxLV21Ld016Y3FzTm9VU2VpSFZLeEx2MTFOZ184YmRTYkU5NzVwTlZObzhabGZ0czRhaXlPVV82TUVwalRvc2RWRDZfeGlMODU5QmZSLW5iMjFSY2VMZ3dxcThHRTlUYnJyOU1IaUlEdjlfNG5iVUdnenk2OEdR?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Quebec Asks Banks to Prevent Bond Deal Clashes With US Hyperscalers",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUktFekZmZEl3YmdWMS1WNkhrekVSX3FKdWtXV09oRHBSSlFlbTdVTkd4by1RNjVfRnlBZHZMa2JnWGU4UTlFWkNocTJVSVBFM0JHZk1qTWZTNHRSdzdhWEFFQ29kc0V5ejJMbk9XY1I4Z2tLZFZONTY1NWp5TWw4YXhOSVB0d1JneERqczF3WWRDaFcwUHlmR1B1ZzFjZVNMVk1mRDBkUWRpX0drRjdpT3dZUmdlcnk5Q1RScTdB?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },
@@ -33,13 +40,6 @@
    "sprache": "en"
   },
   {
-   "titel": "‘800-Pound Gorillas’ Drag Communication Services to S&P Bottom",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJLWlBQYUJrOXJmbkEwckxMRFp5X291cHVtUEF6YUdQaXlwaF9KQkVfV2g1cnE3ODlTZEFKVU9Qd0pDV21ZXzh0QjhZVzQ3X1EyRDdtdmtweDB6clQ1MEJfU1M3NGYxLWtZTWswa1VCRDJ5blV5VHkyRXhnSEhlOTh6cnlmdkEzX00wYmxiS2VvcEtIcjRvRGxGVFVIVlhDNGRPWjA1UkRMaGtYNy1fbk9IVWVEaWJX?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
    "titel": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
    "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5",
@@ -47,10 +47,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDVkX0Q1bk1BQ2N2d19HM2pKWGVLaUxja2g0cm1IWDd5V1ZFM2dFZnlqd0FNYjhtQVV2ZzhMVmg2bl90QVJ3VWw3RlkxRE9pOUpUZllFVDQxT3Jmdy1LYzNGa0NsTGR1MHJjc1UwOWdtNjd4ekVuRWdXSHVpWnMyU0RLVnpqUQ?oc=5",
-   "datum": "2026-12-15",
+   "titel": "‘800-Pound Gorillas’ Drag Communication Services to S&P Bottom",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJLWlBQYUJrOXJmbkEwckxMRFp5X291cHVtUEF6YUdQaXlwaF9KQkVfV2g1cnE3ODlTZEFKVU9Qd0pDV21ZXzh0QjhZVzQ3X1EyRDdtdmtweDB6clQ1MEJfU1M3NGYxLWtZTWswa1VCRDJ5blV5VHkyRXhnSEhlOTh6cnlmdkEzX00wYmxiS2VvcEtIcjRvRGxGVFVIVlhDNGRPWjA1UkRMaGtYNy1fbk9IVWVEaWJX?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
   },
   {

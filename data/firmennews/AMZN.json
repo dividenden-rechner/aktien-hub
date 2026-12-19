@@ -1,9 +1,53 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
+   "datum": "2026-12-19",
+   "sprache": "en"
+  },
+  {
+   "titel": "OneConnect Selects AWS to Deliver Core Banking and AI to Financial Institutions",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "From training to certification: How AWS helped produce Southeast Asia’s largest group of certified AI practitioners",
+   "quelle": "Unternehmen",
+   "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Amazon’s Robot Built For Household Chores Is Clumsy But Charming",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3duU0V2aFlNVXVmWUhOV2t5ci1wRVBrSnhLcW9SX1ZGVE1UZVFRenBhZGxYMzVmQ2JBdE9tUENJa1lseWh1SzFNSXJBTEdNWkJKZVQwclJwYS1JdUlLRDlRUWJ6OG9ZQzZ4RGJIaWczTHhldllzaTI3alNQTWs0WkhrLW4yeXc4SFBmcjlKQ29YNjRyYW9kUzI3aEpoTmlEWVhiakNFSzAxR1NHa3kzM2pxSi0?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Quebec Asks Banks to Prevent Bond Deal Clashes With US Hyperscalers",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUktFekZmZEl3YmdWMS1WNkhrekVSX3FKdWtXV09oRHBSSlFlbTdVTkd4by1RNjVfRnlBZHZMa2JnWGU4UTlFWkNocTJVSVBFM0JHZk1qTWZTNHRSdzdhWEFFQ29kc0V5ejJMbk9XY1I4Z2tLZFZONTY1NWp5TWw4YXhOSVB0d1JneERqczF3WWRDaFcwUHlmR1B1ZzFjZVNMVk1mRDBkUWRpX0drRjdpT3dZUmdlcnk5Q1RScTdB?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "Keystone AI + Quantum Factory Announces Collaboration with AWS to Expand AI Computing Access for Pennsylvania Researchers",
    "quelle": "Unternehmen",
@@ -17,36 +61,6 @@
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/2026/12/what-amazons-data-center-taxes-mean-for-loudoun-county",
    "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "US appeals court overturns $525 million patent verdict against Amazon",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "Op-Ed: America Modernized Its Satellite Rules. It’s Time to Scale Reform Globally",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/amazon-leo/2026/12/op-ed-america-modernized-its-satellite-rules-its-time-to-scale-reform-globally",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AWS and EDB sign Memorandum of Understanding on proposed 100MW of new data centre capacity in Singapore",
-   "quelle": "Unternehmen",
-   "link": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
-   "datum": "2026-12-14",
    "sprache": "en",
    "typ": "pm"
   }

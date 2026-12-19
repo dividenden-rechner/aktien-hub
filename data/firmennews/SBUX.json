@@ -1,7 +1,15 @@
 {
  "hub": "SBUX",
  "name": "Starbucks Corporation",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Starbucks Corporation",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zcV9GZzljOG03NHdaektTWHNMR25UcVJHTFV3Z2RTMVBOWURFN2NBbDl5WUFIMV9hdjhtYlFqQ3lTWm45eWEtbWdPMlV4VWNYMVR1RDZZNDRYOHF5NmdvZVc3UUU?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  }
+ ]
 }

@@ -1,14 +1,14 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemhYZ1JzeWxkZjM1VzBGT3pxWlRhbEZwUE4yOXVxdkVzUktRejlsYlZhMWQ1bXNQNVNvTDdBLWR1a1JkSkVpMEY0NlNyT0MySGJ2QmsxMlhPSlBmMkJDQW9KaTZ5bk9ySTRJeTN1andhWEk5bVhxeE9rM2c5X1hwbDN5aUppQm1GbW1Ra1ZPb2RtREdGcjR0RGUzZjI2TlJNWXAtQkJBVjBQZW9CS3kwSllB?oc=5",
-   "datum": "2026-12-16",
+   "titel": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdTZG45NTZOb1hUZlNwZ19EaW9RVHpzYW1nUzBZM3JyazFmODZ5cjNIOFBnd0ExQWRYQ25xYkEzZTA2ekg2RFJnaWFpWWlRSERxR3JOeVc1RUxYMHcwbWlMdExGM2ZtZXJRM2h1eU5kaUJtejY2SFZFSVloVmlEdUlSZS1kekxtUDFlUXZweVE2cXZYU2lnbmw3OHhTS1FSN0o3ZlBhWHQyVkVmRURCSkpxVQ?oc=5",
+   "datum": "2026-12-19",
    "sprache": "en"
   },
   {
@@ -19,31 +19,10 @@
    "sprache": "en"
   },
   {
-   "titel": "A Former Tesla Executive Could Succeed Mary Barra at G.M.",
-   "quelle": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWdVT3k5YUNaMmhuVE1TVDMwOE5XcHc0M2tkcmUxdzJ1eFdoT0VoS3lPc3ZJQ2lqN1kyMm5FOGpxYVJfZnZHVnVKNEZGWWJOZWdMb3pqcWNBTkZQSElqQlZQbnkxeS11c3ZoQUVWYXc0a0FjZjdpQ2s5WDV2N1NydzNieXo2dUdSeHNObzhpaFpJVGZDRXhr?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla gets EU approval for assisted driving system",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla gets EU approval for ‘hands-off’ driving technology",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlUyeExxbTNXZEh2LXNfSDhEZTRkWE1sTGpNYThPS3BkOXE3dGNIeVk3NDQ2ak94LUlGLUhPNXFfUEQxLWMzajRiN1F5eWFmMGhLS3JUS3pUZjg0TV9nRmpWRF9nSFZPcFlLUU9lN1lPNFk4cWI0WVI2aGp3VWVjZm9vTGY?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
-   "datum": "2026-12-15",
+   "titel": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemhYZ1JzeWxkZjM1VzBGT3pxWlRhbEZwUE4yOXVxdkVzUktRejlsYlZhMWQ1bXNQNVNvTDdBLWR1a1JkSkVpMEY0NlNyT0MySGJ2QmsxMlhPSlBmMkJDQW9KaTZ5bk9ySTRJeTN1andhWEk5bVhxeE9rM2c5X1hwbDN5aUppQm1GbW1Ra1ZPb2RtREdGcjR0RGUzZjI2TlJNWXAtQkJBVjBQZW9CS3kwSllB?oc=5",
+   "datum": "2026-12-16",
    "sprache": "en"
   },
   {
@@ -54,9 +33,23 @@
    "sprache": "de"
   },
   {
-   "titel": "Tesla’s Battery Production Chief Exits Amid Push to Boost Output",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV284dWZUNlo1dW1tNWhfcTBxRDc4czFyVzVHdnRFa19uMXRDa1ptWkFOOVl3dFhsQm5yZ092TkI1YXZRbnNfWjJLbWNVR3ZkZmtxS2JkVWxxalViTURfRnhFbTF6UXAyN19aSGNJX2dRTGZDWVJLeGZEM2tVUUU5S2FGa2EwV0NvUkxFR2x2a3JPd3M2NGdHd3pqMHB3RDQ2cmE5djFHM29JLUJtTUZZYXlkZUptQQ?oc=5",
+   "titel": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
+   "datum": "2026-12-07",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
    "datum": "2026-12-07",
    "sprache": "en"
   }

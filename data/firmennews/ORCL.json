@@ -1,9 +1,16 @@
 {
  "hub": "ORCL",
  "name": "ORACLE CORP",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
    "quelle": "Bloomberg",
@@ -19,23 +26,9 @@
    "sprache": "en"
   },
   {
-   "titel": "Oracle earnings beat the Street. What analysts are saying",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSm42aldpYWpBX0RZcEdBdjlaS0ZQcW9qUW55M1ozajc2aGJvUXJaM0NmSVNRRE9nX2t0SGJsVWxFa1ZBcnNXUU83cEthT2toWXV1WkdCUEZfQjlvRnhjYXk5UlY0UUtjc3R6T2lJM1U2YjJHZjhwTkYwejhqSWsycDZiZGN6Q21hUXQ4Y1ppYU1aRU0?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVcwbUp1RTVRVW9iZkdFRzAzSm00TnNMZzlva2hiTW02VDMta0UyZGs2Tlh3RGRxNHJnQkFSV24wSFZOY2Qxd2dTemliYmdVTzB1Z3FfMG5OZHg4VUxnZWNmNjBqT0JFell5WENMNU1sMFk3U0R4ejJ3WjRYS05ET0lwNTFvRl9sNVJKTlM5Zm5oMjZC?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+   "titel": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
@@ -47,9 +40,16 @@
    "sprache": "en"
   },
   {
-   "titel": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+   "titel": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
    "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjZ1Y2l3T3Z3Vzdpdk10cE1HLXgwdDh5RUEwd3p0UTZ6UXBDejJqYmU5enlpSFhiMjk4d0d5R0FmaVFQd1NIbWhycWE0cVVFQzFhTnktM1R3bnZtbFhkMHZPdjhkdWZLUFpBMm9lT3cxbHZPMmxGTVFwYjJYR2lJaUlqWDZiSUlXV24zOW5sVDFERGpFTFJaNWFneE1ESVpNb2FscVBfSFM2N3c?oc=5",
+   "datum": "2026-12-15",
+   "sprache": "en"
+  },
+  {
+   "titel": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },

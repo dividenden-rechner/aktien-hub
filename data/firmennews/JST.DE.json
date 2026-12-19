@@ -1,15 +1,7 @@
 {
  "hub": "JST.DE",
  "name": "JOST Werke SE",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTzJZMFFoTnJEVWx5YnAzTGhncms1cDBFOUFwSFNLb0hLTzFVaUR4aUJjZE05TVlJLVJyc3p3ejctX1BiMmNNZThVWUNrN05xZ0lPTVdxczhGeFRHZGFRampjLV83c21Fb2hpODZveXM5WV9sTXQ2LS1iTG8zYy0ta3JuVFE1SkQzaXVfdnA1cw?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

@@ -1,7 +1,15 @@
 {
  "hub": "HYQ.DE",
  "name": "Hypoport SE",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenBPZUhMWFpBWWxDSlRNalNsSldlQ1ZUbVlFcmo2ZndMU3dpZWtGTERDTG1PWGpvV0pLeGN3NjRSOWppc3FkaXFKbzVyY084cGpwOW1ieU80bmtZMV9oRF9zdlFZM3JPbDVrNU9fOE9EajlnSldLaUkyWVFBSGdRU0pReUU2Vmw5M0RHZA?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  }
+ ]
 }

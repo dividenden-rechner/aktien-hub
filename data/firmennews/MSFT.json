@@ -1,9 +1,30 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Microsoft sued over technology used in AI processing chips",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSngwZ3F2QU5LNTMzZWotaGI0bElsQWsyTjZ3NmpncUdNVUxKd0dHT0IzVWhhY0JKSDQ1cFJ6SHg1S1Z5bzFtRDVmU0RybF9wMlg2TkxQOUxkaXBfaVBDTDhESmZMQUc2Ql9MSXZhanhZOUN6QUNicTd1OFdNTm55TTJwTkJVU3M2VHBIa3hXcUFVM1p0S29EV3I0TUZ4WVlTQ1lkcmR2YjkyQjdRc09fQQ?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Microsoft Infringing Patented Tech Central to AI, Suit Says",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWdScWtFMmlISzcxcnVYLXllU0QtNGFETXJOVTRpZDhYQ1Bra29KaWpDTHJfdEYwZmJKQmkwUWxBQWJaV18zQzFrTW4zOTVjV0ktNzQ0U2stWWZCczRmVGt0bFZMQllCZHRCYjJfVTdVR2ozdXc2dGR3ak5kVERZNkFtSU02WXFvLWpLUWowM2tOZUNFT0JTV1diOA?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
    "quelle": "Unternehmen",
@@ -36,33 +57,12 @@
    "typ": "pm"
   },
   {
-   "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "OpenAI, Microsoft Sued Again by News Outlets Over AI Training",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2VpbjNHODJlZjA0Vk9XWEdrXzdYOU5jdXhXMzhJM1NTVlZMZVU5ZnhxRjliTUc4cXVJVTRlb3RqYjczeThjSTBrcWNRQWI2a0RmU2JoMmpPQmRWQ3pMSXdYNTcwOWx2bDhHVElLMXFDN0pQU01DcnlyQTZXblcxMUFEQjNCV01qbVYxQ1FwMjVIWVN4Y2RTcGRRbW5ldw?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
    "titel": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
    "quelle": "Unternehmen",
    "link": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
    "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
   }
  ]
 }

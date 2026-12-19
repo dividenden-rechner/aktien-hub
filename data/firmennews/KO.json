@@ -1,9 +1,16 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Coca-Cola Co. Financials | COLA",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNTFmV0dvR2dHRTZfMmtwTWgxdlIxY2hwV0dwckstLW5vT3BRSDhqWGl2T2FBT1pITVpWMU80NnhmOUJCRlkwZnhiLWdEZTFLQzNOd3VxSU02Y1YyazBOcTQwa3ZRUDZqOVpmZTMxbnFQbUlRaFNVRzU4STFpX3BYVjBETFQ4ZFRRMFZvdw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
    "quelle": "SEC-Meldung",

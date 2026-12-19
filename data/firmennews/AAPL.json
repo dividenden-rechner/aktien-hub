@@ -1,9 +1,16 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjVMaDVPdFBKY001dUt5ZGR0WVhZQnpDME1fUGZuSEtZSDBQZVN3TklUM2ZtMzhwTTlTTGhkeVNxdV9xSVFuOFI4T0V4VHVfbExVLVdYbmQxT1VxRmNvNFdtQzd2cDZjWFZjV1kxQ0tQRGZiNnNhRV9NaDA0T1dwTDJtVGpBTnVTQ2tjRkhoeDhYcEFuRS03MWdnNmRrUUJvbXlNX2VFMFRJcDNPNHh5aU5IWlk?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "Watch the 2026 MLS Cup live on Apple TV",
    "quelle": "Unternehmen",
@@ -11,13 +18,6 @@
    "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGlFOWI2dHBva25qdWNabjR6VHNkdlc3cGVwanJ3eTJCY2FMeGNpRmNfTllLT21wejdtaEdjWi1LSjBHREpiSVRlU3N5ZEdzRE5uNmFYOUtNRXk3MkdlRnZrT1NpQ3N4VEZFZ2xYMHFDQXNGTE0ycVJIbWlVWUZIc0NxTGtfUnladjY0V0hlVkIxakZQY29jU19PSFBJLWVhSnROd016ZnM?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
   },
   {
    "titel": "Micron and Apple expand partnership with American-made memory",

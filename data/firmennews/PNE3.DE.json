@@ -1,7 +1,22 @@
 {
  "hub": "PNE3.DE",
  "name": "PNE AG",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "PNE AG Advanced Charts | PNE3",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWS13RVJZNkZjVFBCSDI2dWQ1QU45cDBuS0VCUVVuSWs4Y3JQX2Rhb0hDSFhud283M3d4MHFMbmxZOTQ3ZlBpaFhjbUlPd0xlTVdUTWo2akRXbXFDYThiYjg1RXR1ZnRNSXBIcWxtRGhDV1V6OFhXMXMyT2dUUENIQ09nY0xmWkE?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "PNE AG Research & Ratings | PNE3",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjl3R3RScGo4TWR1Y2RaM0x5b1BxNHZmY2V0c1VKOGNTVzB2MFVNOFZnXzFMdF9NamptT3BQUG05QjM5cVNSeDE1OFhzRjBTSW8xd2t2SUhuSUx0cy01RExYQ3hKZzJMQkp4X0toQ0lUT3hfV29BMTByN1dUVElrWFVwNWZ3VlJTQ0VZdnhVdVZhdlBN?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "en"
+  }
+ ]
 }

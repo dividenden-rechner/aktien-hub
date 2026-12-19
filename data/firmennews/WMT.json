@@ -1,9 +1,16 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "German Makeup Firm Bets on Walmart to Crack US Beauty Market",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXBHM2pQODlPQ3hLbGVtS19tRXFKNW80dndGdUhVY3JGSGUtOXQ2V0RHYlU4TlpncWVpcEJhWXU2M2NfTDhtYWJGbndYdHRsREZSdW11aWhtOTlOLU5hNDVvd0lqczcwQ0thR3JzSHR2ekF5UEl0UlJQajBNNHRkMmJXUlNLTzF4a0FMSDlaSndNaVhZeUtsaUx3ZzMzRTdIbDNOd01ybTk1aTQxdVRRVA?oc=5",
+   "datum": "2026-12-19",
+   "sprache": "en"
+  },
   {
    "titel": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning",
    "quelle": "Reuters",

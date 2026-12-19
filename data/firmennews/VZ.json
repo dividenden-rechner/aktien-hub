@@ -1,47 +1,47 @@
 {
  "hub": "VZ",
  "name": "Verizon Communications Inc.",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Why does a telecom company have a hazmat team? Inside the hot-zone missions",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/why-telecom-company-has-hazmat-team-verizon-merit",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Verizon partners with nonprofits to support Southern California flood recovery",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/verizon-supports-southern-california-flood-recovery",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "How to add a line to your Verizon plan for a first phone",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/parenting/first-phone-kid-myplan",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "How to set up AI workflows for your small business",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/small-business-ai-workflows",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
    "titel": "Elon Musk Is Coming for Your Cellphone",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
-  },
-  {
-   "titel": "The group chat keeps going. These texting rules for tweens can help.",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/parenting/texting-rules-for-tweens-group-chats",
-   "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "How Huntsville City Schools and Verizon are rewriting the playbook on educational technology",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/huntsville-city-schools-verizon-educational-technology",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "The empty chair at the Christmas table",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/empty-chair-christmas-table-verizon-connection",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "In Altadena, a family rebuilds the house the Eaton Fire took, frame by frame",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/altadena-family-rebuilds-house-eaton-fire",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
   },
   {
    "titel": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",

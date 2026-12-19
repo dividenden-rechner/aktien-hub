@@ -1,9 +1,16 @@
 {
  "hub": "HBH.DE",
  "name": "HORNBACH Holding AG & Co. KGaA",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hornbach Holding AG & Co. KGaA Company & People | HBH",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlhiSFlFYl9oVDJySUNpeTVvYnVkWlRPOHlrQXM3b1BZUGhNRnFkYmlwX0FSVHplaFFKLWZPV1I4V29nLTZZVjVGOGtSN1dIV0hpaTgyUkxzT2pkU0IyRXRuSlU3NFZiUVVwR3BoT0lBTDRWVjNqRWZGSlRlVDlzN0xn?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
   {
    "titel": "Börsennachrichten & Aktienanalysen",
    "quelle": "Börse Online",

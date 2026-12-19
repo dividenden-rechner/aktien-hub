@@ -1,9 +1,16 @@
 {
  "hub": "DTG.DE",
  "name": "Daimler Truck",
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Daimler Truck-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTjBsbURKQTBrU1JwMnh2MHdaNlUwLUd4enpDME5pNi12Z0ZkUWhXMEFwMkZSZTVxN0ZDOGY3d1hudm82TjhrcVB4clBFUFhMTXhxbUl1QkE0LTAyRndYbXNKclVNRzhYTWJYQi03bExLdm1wOVdpalp4ZzhTZ3Mwb1N0bjhYQ2xEQzFxazEyeTBzRWkzZExBQUZQcFRrVDF0by11dzV4YkNrMmwxVnZ4TW1sYzNiRXM?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  },
   {
    "titel": "(m+) Daimler Truck: Wie Chefin Karin Rådström den Lkw-Konzern zukunftsfähig macht",
    "quelle": "Manager Magazin",
@@ -31,6 +38,13 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjl0MVRTY2ZLS0xPbEFQdUl1RnF2aFR2cHJrVVFIME9DSGRPYnZ6X19QYWVvXzJ6NnJGenh2QjFkN0oya2dpcElyUGJsU0Zta2lUckdFdUJFUWRFenhldXl0QWJwbGhxU2syUWthVXRLSW53dUJuNnlUTjUzNTFNeFRjaEhxR3oySXdZMWpGZEpRUnl4dWxjc2NLRjdkZmlBQWhLcEw5YmVsVGhwSlVr?oc=5",
    "datum": "2026-12-10",
    "sprache": "de"
+  },
+  {
+   "titel": "Licensable picture: Daimler Truck's Five-Year Stock Market Debut",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWnhNRXYxZjJQMS0zbkxhaF9LV3B2YUFhY0FaTVNzanpMQ3lSRTQ2aDY1THhNTktzcDZ4NDhBUmJYNjFhSWJEY3VrU3NKZnl1NGNsWlo5RE55YURBeFFxNkdHMXUydTZ3WFlOZkxuM2dVQXNQN05fcEp2Y2JscDZJci1GSGpQYXFsZG53aVFNbHNWX3VBTEFhYjd0a3k4UzA3X0g4a1FEYTBXNmFKUDUtRDVPcE5JMjhnRWllaHZheEdpSDVUZTJVR2RHV1BrNTRlanZMNXVsU1JEeTJPWWI4M0JB?oc=5",
+   "datum": "2026-12-10",
+   "sprache": "en"
   }
  ]
 }

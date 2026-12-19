@@ -1,9 +1,40 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-17",
+ "stand": "2026-12-19",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hot Dogs, Holidays, and Hoops: FirstNet Counts Down 2026 in NYC",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/firstnet-counts-down-2026-in-nyc.html",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "The 2027 Tech Forecast: AT&T on What’s Next, and What’s Possible",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/network-and-tech-predictions.html",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Five Tech Shifts Every Enterprise Leader Must Prepare For in 2027",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/blogs/2026/five-tech-shifts-every-enterprise-leader-must-prepare-for-in-202.html",
+   "datum": "2026-12-17",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "AT&T pays $59 million to settle state lawsuits over data breaches",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDF3RDV0dldaR1ZrSUR0VFNzRVk2cWZwMk44Tmt5ZUFobnZOMlZXVUNnWDhYcmJuM1RzRnJ5N2s3cTdKb0NnQmtFQ1FDRW5TSXlvS29Mc2liVy1NcTMycElhekVLR3hBTmVWaGtXbEZ0MWZvSElRNjVzSGNmTEdBMGZBTC1UUDc2bFdvUmNCdi1fZlBfSlRIV001SkR5RVg5ZlNRSA?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "Connected Wherever the Mission Goes",
    "quelle": "Unternehmen",
@@ -13,41 +44,10 @@
    "typ": "pm"
   },
   {
-   "titel": "AT&T Achieves Open RAN Goal, Building a More Flexible Network",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AI at Scale Starts with a High-Capacity, Flexible Network",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/blogs/2026/ai-network-capacity.html",
-   "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Elon Musk Is Coming for Your Cellphone",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
    "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "AT&T Declares Dividends on Common and Preferred Shares",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/story/2026/february-stock-dividend-2027.html",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AT&T, State Street Pension Risk Transfer Suit Given Quick Appeal",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUhMaHZlOWJ4SFktWEFhb3pWdHBfakFXNHE3amdKajBKZm54eGIyQmVGSURyN3Z4elBEY0RBQ0xwTG05NXNDdG1Tc01mZE1ka28tYlVzUkJERmRiTnZONUgyR0t2YzB3WGx3NTVRNzcwUGMtZHMtR3lubExfWjQ0dGxnM3FqYmxWbTlVRFJoandPZS10SWlkUWdENFhvekRlSVdNT3RoZkF2a3JHejgzVw?oc=5",
-   "datum": "2026-12-14",
    "sprache": "en"
   },
   {
