@@ -1,6 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 19 Dec 2026 05:45:38 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Sat, 19 Dec 2026 09:35:59 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird</title><link>https://dividenden-rechner.github.io/aktien-hub/news/dividendenaktien-bis-6-prozent-rendite-cashflow/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/dividendenaktien-bis-6-prozent-rendite-cashflow/</guid><pubDate>Sat, 19 Dec 2026 07:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Ein Versicherer, ein Mittelstandsfinanzierer, ein Kabelriese und ein Chemiekonzern zahlen zwischen 5,2 und 6,2 Prozent. Der Cashflow entscheidet, wie sicher diese Ausschüttungen sind.</description><enclosure url="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8Z3Jvd2luZyUyMHBsYW50JTIwd2l0aCUyMG1vbmV5JTIwbGVhdmVzfGVufDF8MHx8fDE3OTc2Mjk5Njl8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Die Auswahl:</strong> Progressive, <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/main-street-capital/">Main Street Capital</a> und Comcast aus den USA sowie LyondellBasell, ein Konzern aus den Niederlanden mit Aktie in New York, bieten Renditen zwischen 5,2 und 6,2 Prozent.</p>
+<p><strong>Der Prüfstein:</strong> Entscheidend ist der Cashflow. Bei Comcast fließt knapp ein Viertel in die Dividende, bei LyondellBasell nach der Kürzung 46 Prozent, bei Main Street gut vier Fünftel des ausschüttbaren Ergebnisses.</p>
+<p><strong>Die Warnung:</strong> LyondellBasell hat die Quartalsdividende im Februar von 1,37 auf 0,69 Dollar halbiert. Eine hohe Rendite hält nur, wenn der Cashflow sie trägt.</p>
+</div>
+<p>Eine hohe <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> ist leicht zu finden. Schwerer ist die Frage, ob sich das Unternehmen die Zahlung auch im nächsten Jahr leisten kann. Wir haben deshalb Werte gesucht, die rund 5 Prozent und mehr bieten, und jeweils geprüft, wie viel Luft der Cashflow lässt. Übrig blieben vier Namen aus vier Branchen. Drei sitzen in den USA, einer ist eine niederländische Gesellschaft mit Börsennotierung in New York. Der Abstand zwischen ihnen ist größer, als die ähnlichen Renditen vermuten lassen.</p>
+<p><img alt="Grafik: Dividendenrendite und Dividende in Prozent des Cashflows für Progressive, Main Street Capital, Comcast und LyondellBasell" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/samstag-dividenden-rendite-cashflow.png" /></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th style="text-align: right;">Rendite</th>
+<th style="text-align: right;">Dividende je Aktie</th>
+<th style="text-align: right;">Dividende in % des Cashflows</th>
+<th style="text-align: right;">KGV</th>
+<th style="text-align: right;">Dividendenwachstum, 5 Jahre p. a.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pgr.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/progressive/">Progressive</a></td>
+<td style="text-align: right;">6,17 %</td>
+<td style="text-align: right;">13,90&nbsp;$</td>
+<td style="text-align: right;">54 %</td>
+<td style="text-align: right;">11,4</td>
+<td style="text-align: right;">23,2 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/main.png" alt="" width="24" height="24" loading="lazy" style="background:#005700;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/main-street-capital/">Main Street Capital</a></td>
+<td style="text-align: right;">5,62 %</td>
+<td style="text-align: right;">3,18&nbsp;$</td>
+<td style="text-align: right;">83 % (vom Gewinn)</td>
+<td style="text-align: right;">14,3</td>
+<td style="text-align: right;">14,3 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/cmcsa.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/comcast/">Comcast</a></td>
+<td style="text-align: right;">5,20 %</td>
+<td style="text-align: right;">1,32&nbsp;$</td>
+<td style="text-align: right;">24 %</td>
+<td style="text-align: right;">8,0</td>
+<td style="text-align: right;">7,5 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/lyb.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/lyondellbasell/">LyondellBasell</a></td>
+<td style="text-align: right;">5,94 %</td>
+<td style="text-align: right;">2,76&nbsp;$</td>
+<td style="text-align: right;">46 %</td>
+<td style="text-align: right;">11,7</td>
+<td style="text-align: right;">5,3 % (vor der Kürzung)</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Cashflow der letzten zwölf Monate (Main Street: Gewinn 2025), Kurse vom 17. Dezember 2026. Bei LyondellBasell enthält der Zeitraum noch ein Quartal mit der alten Dividende. Quelle: Aktien-Hub.</em></p>
+<h2 id="comcast-viel-luft-aber-ein-konzern-im-umbau">Comcast: Viel Luft, aber ein Konzern im Umbau</h2>
+<p>Bei Comcast ist der Puffer am größten. Der Kabel- und Medienkonzern erwirtschaftete 2025 einen freien Cashflow von 19,7 Milliarden Dollar, die Dividende kostete 4,8 Milliarden. In den ersten neun Monaten dieses Jahres standen 12,7 Milliarden Dollar freier Cashflow gegen 3,6 Milliarden an Dividenden, also gut das Dreieinhalbfache. Mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 8 ist die Aktie zudem so günstig bewertet wie keiner der vier Werte.</p>
+<p>Der Preis dafür ist ein schwächelndes Kerngeschäft. Im dritten Quartal sank der Umsatz um 6,1 Prozent auf 29,3 Milliarden Dollar, der bereinigte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> um 4 Prozent auf 1,07 Dollar, und im Breitbandgeschäft in den USA verlor Comcast 144.000 Kunden. <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkäufe</a> hat der Konzern vorerst ausgesetzt. Hinzu kommt die geplante Aufspaltung: NBCUniversal und Sky sollen bis Mitte 2027 als eigene börsennotierte Unternehmen vom Kabelgeschäft getrennt werden, im vierten Quartal fallen dafür Kosten von mehr als einer Milliarde Dollar an. Für Anleger zählt, wie die Dividende nach der Trennung auf die Teile verteilt wird. Das wird erst mit den Unterlagen zur Abspaltung greifbar.</p>
+<h2 id="progressive-die-hohe-rendite-hat-einen-haken">Progressive: Die hohe Rendite hat einen Haken</h2>
+<p>Progressive führt mit 6,17 Prozent die Liste an, doch die Zahl braucht Einordnung. Die Quartalsdividende des Versicherers ist klein, den Großteil macht offenbar eine jährliche variable <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenarten/" title="Dividendenarten: Quartals-, Jahres-, Sonder- und Stockdividende">Sonderdividende</a> aus, deren Höhe von Jahr zu Jahr stark schwankt. Das Wachstum von gut 23 Prozent pro Jahr über fünf Jahre spiegelt diese Sonderzahlung wider. Der freie Cashflow von 15,2 Milliarden Dollar deckte 2025 die Dividendensumme von 8,1 Milliarden Dollar komfortabel.</p>
+<p>Operativ ist das Bild gemischt. Im November wuchsen die gebuchten Prämien um 6 Prozent auf 6,6 Milliarden Dollar, der Bestand stieg um 6 Prozent auf 40,6 Millionen Policen. Der Nettogewinn fiel jedoch um 38 Prozent auf 595 Millionen Dollar, weil Wertpapierverluste anfielen und die Schaden-Kosten-Quote um 3,7 Punkte auf 90,8 Prozent stieg. Über die ersten elf Monate liegt der Gewinn mit 10,1 Milliarden Dollar kaum unter dem Vorjahr. Am 18. Dezember hat Progressive zudem den Kauf des Tierversicherers Fetch unterschrieben, ein Wachstumsschritt im Privatkundengeschäft.</p>
+<h2 id="main-street-capital-monatsdividende-mit-sonderzahlung">Main Street Capital: Monatsdividende mit Sonderzahlung</h2>
+<p>Main Street Capital finanziert kleine und mittlere US-Firmen und zahlt jeden Monat eine Dividende, derzeit 0,265 Dollar, dazu kommt regelmäßig eine Sonderdividende von zuletzt 0,30 Dollar je Quartal. Als Beteiligungsgesellschaft (BDC) muss das Unternehmen den größten Teil seines Gewinns ausschütten, einen freien Cashflow im üblichen Sinn gibt es nicht. Maßgeblich ist das ausschüttbare Ergebnis: Im dritten Quartal lag es bei 0,96 Dollar je Aktie und deckte die regulären Zahlungen das 1,2-Fache. Mit der Sonderdividende flossen 1,095 Dollar je Aktie und damit mehr, als verdient wurde.</p>
+<p>Das Geschäft wächst, der Gewinn je Aktie schrumpft dennoch: Die Erträge stiegen um 2 Prozent auf 142,5 Millionen Dollar, das laufende Ergebnis je Aktie fiel um 8 Prozent auf 0,89 Dollar, weil 4,6 Prozent mehr Aktien im Umlauf sind. Der Substanzwert je Aktie stieg zum 17. Mal in Folge auf 34,22 Dollar. Für Neueinsteiger gilt: Die Aktie kostet rund 65 Prozent mehr als dieser Substanzwert, die Rendite von 5,6 Prozent ist also teuer erkauft.</p>
+<h2 id="lyondellbasell-die-dividende-wurde-schon-halbiert">LyondellBasell: Die Dividende wurde schon halbiert</h2>
+<p>LyondellBasell zeigt, was passiert, wenn der Cashflow die Dividende nicht trägt. Der Chemiekonzern, eine niederländische N.V. mit Aktie in New York, schrieb 2025 einen Verlust von 738 Millionen Dollar. Der operative Cashflow von 2,3 Milliarden Dollar blieb nach Investitionen von 1,9 Milliarden Dollar bei rund 0,4 Milliarden Dollar, während die Dividenden 1,8 Milliarden Dollar kosteten. Im Februar 2026 halbierte der Konzern die Quartalsdividende von 1,37 auf 0,69 Dollar und bekräftigte das Ziel, über den Zyklus 70 Prozent des freien Cashflows an die Aktionäre zurückzugeben.</p>
+<p>Die Kürzung wirkt sich bereits aus: Im dritten Quartal flossen 224 Millionen Dollar an die Aktionäre, bei einem Nettogewinn von 758 Millionen Dollar. Die Marge profitierte von höherer Auslastung und guten Margen bei Kraftstoffzusätzen, die Preise für Kunststoffe stehen weiter unter Druck. Die Aktie kostet inzwischen rund 46 Dollar, die neue Dividende von 2,76 Dollar im Jahr bringt damit 5,9 Prozent Rendite. Gemessen am freien Cashflow der letzten zwölf Monate von 2,4 Milliarden Dollar fließen 46 Prozent in die Dividende, und darin steckt noch ein Quartal mit der alten Zahlung. Die Rendite ist sicherer als vorher, aber an eine Erholung des Zyklus gebunden.</p>
+<p><img alt="Grafik: Kursentwicklung von Progressive, Main Street Capital und Comcast seit dem 10. November 2026 sowie die Quartalsdividende von LyondellBasell" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/samstag-dividenden-kurse.png" /></p>
+<h2 id="unsere-einordnung">Unsere Einordnung</h2>
+<p>Die Dividendenrendite allein sagt wenig. Comcast bietet den größten Puffer, aber das Geschäft schrumpft, und der Konzern wird zerlegt. Progressive zahlt viel, doch die Rendite hängt an einer schwankenden Sonderzahlung. Main Street Capital schüttet mehr aus, als es verdient, und die Aktie ist teuer gegenüber dem Substanzwert. LyondellBasell zeigt, wie schnell eine Dividende fällt, wenn der Zyklus dreht. Wer für 2027 auf Einkommen setzt, sollte beim Cashflow beginnen und die Rendite danach prüfen.</p>
+<h2 id="mehr-zu-den-aktien">Mehr zu den Aktien</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/lyondellbasell-q3-2026/">LyondellBasell verdient im Quartal 758 Millionen US-Dollar</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/main-street-capital-q3-2026-substanzwert-dividende/">Main Street Capital: Gewinn je Aktie sinkt um 8 %, der Substanzwert wächst zum 17. Mal in Folge</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/progressive-geschaeftszahlen-november-2026/">Progressive steigert Nettoprämien im November und erzielt 595 Millionen Dollar Gewinn</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/progressive-corporation-uebernahme-fetch-pet-insurance/">Progressive Corporation schließt Vereinbarung zur Übernahme von Fetch Pet Insurance ab</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Aktien-Hub: Kennzahlen Geschäftsjahr 2025 (Jahreszahlen), Kurse vom 17. Dezember 2026, Kursdaten (aggregiert)</li>
+<li>Quartals- und Jahresberichte von Comcast, Progressive, Main Street Capital und LyondellBasell</li>
+<li>Presseberichte vom 8. Dezember 2026 zur Aufspaltung von Comcast</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Copart sichert sich neue Finanzierungen über 2,3 Milliarden US-Dollar</title><link>https://dividenden-rechner.github.io/aktien-hub/news/copart-kreditfazilitaet-finanzierung/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/copart-kreditfazilitaet-finanzierung/</guid><pubDate>Fri, 18 Dec 2026 23:35:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>Copart stockt die revolvierende Kreditlinie um 500 Millionen US-Dollar auf und vereinbart ein neues Darlehen über 1,8 Mrd. US-Dollar für allgemeine Unternehmenszwecke.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/copart-kreditfazilitaet-finanzierung.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Copart hat sich zusätzliche Kreditzusagen in Höhe von 500 Millionen US-Dollar im Rahmen der Erweiterungsoption seiner bestehenden vorrangigen, unbesicherten revolvierenden Kreditfazilität gesichert. Damit steigen die gesamten revolvierenden Zusagen von 1,3 Mrd. US-Dollar auf 1,8 Mrd. US-Dollar. Zudem hat das Unternehmen eine neue vorrangige, unbesicherte Laufzeitkreditfazilität A über 1,8 Mrd. US-Dollar abgeschlossen.</p>
 <p>Zusammen stellen die Transaktionen Copart neue zugesagte Finanzierungsmittel in Höhe von 2,3 Mrd. US-Dollar bereit. Das Unternehmen beabsichtigt, die Erlöse für allgemeine Unternehmenszwecke zu verwenden.</p>
 <p>Die revolvierende Kreditfazilität, die ursprünglich im Januar 2026 mit der Wells Fargo Bank als Verwaltungsstelle vereinbart wurde, läuft im Januar 2031 aus. Der Laufzeitkredit A wird im Dezember 2029 fällig und auf Basis des Referenzzinssatzes SOFR zuzüglich einer Marge verzinst, die sich nach dem konsolidierten Nettoverschuldungsgrad des Unternehmens richtet. Wells Fargo Securities fungierte bei der Transaktion als Konsortialführer und Bookrunner.</p>
@@ -1074,15 +1157,4 @@
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/micron-apple-amerikanischer-speicher/">Micron und Apple bauen Partnerschaft aus: 8,5 Milliarden Dollar für amerikanischen Speicher</a> (16.12.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Block schließt Vereinbarung mit US-Justizministerium ab</title><link>https://dividenden-rechner.github.io/aktien-hub/news/block-vereinbarung-justizministerium/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/block-vereinbarung-justizministerium/</guid><pubDate>Thu, 17 Dec 2026 22:12:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>Block hat eine Vereinbarung zur Aussetzung der Strafverfolgung mit dem US-Justizministerium getroffen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/block-vereinbarung-justizministerium.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Block hat am 14. Dezember 2026 eine Vereinbarung zur Aussetzung der Strafverfolgung mit dem US-Justizministerium getroffen. Das Justizministerium setzt damit für die Dauer von drei Jahren den Vorwurf aus, dass das Unternehmen gegen den Bankgeheimhaltungsgesetz verstoßen und kein wirksames Programm zur Bekämpfung von Geldwäsche unterhalten hat. Bei vollständiger Einhaltung der Verpflichtungen während dieser dreijährigen Frist wird das Justizministerium beantragen, die zurückgestellten Vorwürfe endgültig fallen zu lassen.</p>
-<p>Die Vereinbarung sieht eine Bruttofinanzkomponente von rund 964 Millionen US-Dollar und eine Nettogezahlung von rund 764 Millionen US-Dollar vor, wobei Anrechnungen für frühere behördliche Einigungen berücksichtigt wurden. Das Unternehmen hatte für diesen Sachverhalt zum Stand 30. September 2026 bereits 764 Millionen US-Dollar zurückgestellt.</p>
-<h2 id="rechtliche-unsicherheit-bei-zahlungsdienstleister-beendet">Rechtliche Unsicherheit bei Zahlungsdienstleister beendet</h2>
-<p>Das Unternehmen Block aus den USA betreibt bekannte Bezahldienste wie Square und Cash App und ist damit stark im digitalen Zahlungsverkehr und Finanzdienstleistungssektor verankert. Solartige Prüfungen durch Behörden und die Einhaltung strenger Auflagen zur Bekämpfung von Geldwäsche spielen in diesem Geschäftsmodell eine zentrale Rolle, da Verstöße das Vertrauen von Kunden und Partnern nachhaltig belasten können. Die nun getroffene Vereinbarung betrifft direkt die regulatorische Compliance und den Umgang mit gesetzlichen Vorgaben im US-amerikanischen Markt, der für die Erlöse des Zahlungsabwicklers von zentraler Bedeutung ist.</p>
-<p>Durch die Einigung mit den Justizbehörden entfällt ein wesentlicher Unsicherheitsfaktor, welcher die geschäftliche Entwicklung und die regulatorische Positionierung des Konzerns über längere Zeit belastet hat. Da die erforderlichen finanziellen Mittel bereits im dritten Quartal des Jahres 2026 vollständig verbucht wurden, lässt sich die Zahlung aus den bestehenden Rückstellungen begleichen. Damit schrumpfen zwar die Liquiditätsreserven, jedoch wird der operative Geschäftsbetrieb durch den abschließenden Charakter der Einigung vor unerwarteten Nachforderungen in diesem Komplex geschützt.</p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Block: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/block-vereinbarung-justizministerium-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Der Aktienkurs des Zahlungsdienstleisters zeigte im zurückliegenden Monat einen rückläufigen Verlauf mit einem Minus von 10,3 Prozent. Nach einem Monatshoch von 75,95 Euro Mitte November fiel der Kurs zwischenzeitlich bis auf ein Tief von 64,70 Euro ab und schloss den Berichtsmonat bei 68,10 Euro.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für Anleger bedeutet die Einigung vor allem Planungssicherheit, da das schwelende Verfahren gegen den Zahlungsdienstleister nun rechtlich eingehegt ist. Positiv fällt ins Gewicht, dass die finanziellen Belastungen im Vorfeld adäquat zurückgestellt wurden und daher nicht überraschend kommen. Offen bleibt indes, wie intensiv die dreijährige Bewährungsphase die internen Compliance-Kosten treiben wird und ob das Unternehmen dauerhaft strikte Kontrollvorgaben ohne operative Reibungsverluste umsetzen kann.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
