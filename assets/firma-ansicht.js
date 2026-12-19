@@ -51,7 +51,7 @@ function fvSvg(o,y,fps){
   g+=`<polyline fill="none" stroke="#14202b" stroke-width="2.6" stroke-linejoin="round" points="${P.map((p,i)=>X(i).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ")}"/>`;
   g+=tx(l,H-22,"start","fill:#6a7783;font-size:12px",esc(P[0][0]))+tx(X(n-1),H-22,"end","fill:#6a7783;font-size:12px",esc(P[n-1][0]));
   const x0=xs,y0=Y(kp);
-  fan.forEach(a=>{const yy=Y(a[2]);g+=`<line x1="${x0}" y1="${y0}" x2="${xe}" y2="${yy}" stroke="${a[1]}" stroke-width="2.2"/><circle cx="${xe}" cy="${yy}" r="5" fill="${a[1]}"/>`+tx(xe-8,yy-16,"end","font-weight:700;font-size:15px;fill:"+a[1],num(a[2]))+tx(xe-8,yy-3,"end","font-weight:700;font-size:11px;fill:"+a[1],a[0]+" % Ziel")});
+  fan.forEach(a=>{const yy=Y(a[2]);g+=`<line x1="${x0}" y1="${y0}" x2="${xe}" y2="${yy}" stroke="${a[1]}" stroke-width="2.2"/><circle cx="${xe}" cy="${yy}" r="5" fill="${a[1]}"/>`+tx(xe-8,yy-16,"end","font-weight:700;font-size:15px;fill:"+a[1],num(a[2]+1e-9))+tx(xe-8,yy-3,"end","font-weight:700;font-size:11px;fill:"+a[1],a[0]+" % Ziel")});
   const ym=Y(mine);g+=`<line x1="${x0}" y1="${y0}" x2="${xe}" y2="${ym}" stroke="#14202b" stroke-width="2.6" stroke-dasharray="7 5"/><circle cx="${xe}" cy="${ym}" r="6" fill="#fff" stroke="#14202b" stroke-width="2.6"/>`;
   g+=`<circle cx="${x0}" cy="${y0}" r="6" fill="#14202b"/>`+tx(x0,y0+26,"middle","font-weight:700;fill:#14202b","Heute "+num(kp)+" USD");
   return g+"</svg>";
