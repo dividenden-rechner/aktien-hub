@@ -1,7 +1,7 @@
 /* Fair-Value-Rechner (Seite /aktien-hub/<slug>/fair-value/): Daten kommen als window.FVDATA aus tools/fair_value.py */
 (function(){
 const D=window.FVDATA,root=document.getElementById("fvapp");if(!D||!root)return;
-const n=(v,d=2)=>(v+1e-9).toLocaleString("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d});
+const n=(v,d=2)=>(v+1e-6).toLocaleString("de-DE",{minimumFractionDigits:d,maximumFractionDigits:d});
 const dm=s=>{try{const x=new Date(s);return x.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"}).replace(/\.$/,"")+"."}catch(e){return ""}};
 const C=["#7c3aed","#d97706","#2563eb","#15803d"],GOLD="#b7791f",INK="#14202b";
 const kg=Math.round(D.kgv||15);
@@ -67,4 +67,20 @@ $("fv-sel").onchange=e=>{if(e.target.value==="own"){own=+$("fv-r2").value;$("fv-
 $("fv-r2").oninput=e=>{own=+e.target.value;draw()};
 $("fv-rs").onclick=setup;
 setup();
+/* Alle Modelle des Aktien-Hubs im Vergleich zum Kurs */
+if(D.modelle&&D.modelle.length>1&&D.mitte!=null){
+  const Mo=D.modelle,kp=D.kurs,mid=D.mitte,nn=Mo.length,W=740,rh=42,tp=40,bb=44,l=176,r=64,H=tp+nn*rh+bb,mx=Math.max(...Mo.map(m=>m[1]),kp,mid)*1.1,X=v=>l+(W-l-r)*v/mx;
+  const tx=(x,yy,a,s,tt)=>`<text x="${x}" y="${yy}" text-anchor="${a}" style="font-size:13px;${s}">${tt}</text>`;
+  let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Modellwerte je Aktie im Vergleich zum Kurs">`;
+  Mo.forEach((m,i)=>{const yy=tp+i*rh,w=Math.max(2,X(m[1])-l);g+=tx(l-10,yy+rh/2+5,"end","fill:"+INK,m[0])+`<rect x="${l}" y="${yy+7}" width="${w}" height="${rh-14}" rx="2" fill="${m[1]>=kp?"#15803d":"#c2552e"}" opacity=".9"/>`+tx(l+w-8,yy+rh/2+5,"end","font-weight:700;fill:#fff",n(m[1]))});
+  const xk=X(kp),xm=X(mid),ye=tp+nn*rh+6,kr=xk>xm;
+  g+=`<line x1="${l}" y1="${tp-6}" x2="${l}" y2="${ye-6}" stroke="#aab4bd"/><line x1="${xm}" y1="${tp-6}" x2="${xm}" y2="${ye}" stroke="#e0a21b" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="${xk}" y1="${tp-14}" x2="${xk}" y2="${ye-6}" stroke="${INK}" stroke-width="2.5"/>`
+   +tx(kr?xk+5:xk-5,tp-20,kr?"start":"end","font-weight:700;fill:"+INK,"Kurs "+n(kp))+tx(kr?xm-5:xm+5,ye+18,kr?"end":"start","font-weight:700;fill:"+GOLD,"Mitte "+n(mid))+"</svg>";
+  const ab=v=>{const a=(kp/v-1)*100;return a>10?n(a,0)+" % teuer":a<-10?n(-a,0)+" % günstig":"fair bewertet"};
+  const box=document.createElement("div");box.className="fv-box";
+  box.innerHTML=`<b>Alle Modelle im Vergleich</b><p class="fv-n" style="margin:6px 0 8px">Der Aktien-Hub rechnet mehrere einfache Modelle. Jedes Modell sieht das Unternehmen aus einem anderen Blickwinkel, zusammen ergeben sie ein Bild. Die Mitte (Median) liegt bei <b>${n(mid)} USD</b>, der Kurs steht ${(kp/mid-1)*100>=0?n((kp/mid-1)*100,0)+" % darüber":n(-(kp/mid-1)*100,0)+" % darunter"}.</p><div class="fv-sc">${g}</div>
+  <table><thead><tr><th>Modell</th><th>Wert je Aktie</th><th>Kurs zum Wert</th></tr></thead><tbody>${Mo.map(m=>`<tr><td>${m[0]}</td><td><b>${n(m[1])} USD</b></td><td>${ab(m[1])}</td></tr>`).join("")}<tr><td><b>Mitte der Modelle (Median)</b></td><td><b>${n(mid)} USD</b></td><td>${ab(mid)}</td></tr></tbody></table>
+  <p class="fv-n">Annahmen: ${Mo.map(m=>"<b>"+m[0]+"</b>: "+m[2]).join(". ")}.</p>
+  <p class="fv-n">Nicht jedes Modell passt zu jedem Geschäft. Die Graham-Zahl und die Dividenden-Diskontierung fallen zum Beispiel bei Firmen mit wenig Eigenkapital, hohen Aktienrückkäufen und niedriger Ausschüttung streng aus. Einfache Rechenmodelle, kein Kursziel und keine Anlageempfehlung.</p>`;
+  root.appendChild(box)}
 })();
