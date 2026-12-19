@@ -38,6 +38,54 @@ function faStoryMerken(sec,kz,sym){
   window.FA_LAST={sym:String(sym).toUpperCase(),name:(kz&&kz.name)||(sec&&sec.n)||String(sym),sec,kz,isin};
   return '<p class="dlink"><button type="button" class="dbtn" onclick="window.FirmaStory&&FirmaStory.open(window.FA_LAST)">Instagram-Story aus diesen Fakten</button></p>';
 }
+/* Fair-Value-Fächer: Kurs der letzten 4 Wochen, dazu Free-Cashflow je Aktie / Zielrendite; Regler für Zielrendite und Free Cashflow */
+const FV={};
+function fvSvg(o,y,fps){
+  const W=740,H=330,l=10,t=26,b=44,xe=W-96,xs=Math.round(W*.40),P=o.pts,kp=o.kp;
+  const fan=[[7,"#7c3aed"],[6,"#d97706"],[5,"#2563eb"],[4,"#15803d"]].map(a=>[a[0],a[1],fps/(a[0]/100)]),mine=fps/(y/100);
+  const vals=[...P.map(p=>p[1]),...fan.map(a=>a[2]),mine,kp],lo=Math.min(...vals),hi=Math.max(...vals),pad=(hi-lo)*.08||1;
+  const mn=Math.max(0,lo-pad),mx=hi+pad,Y=v=>t+(H-t-b)*(1-(v-mn)/(mx-mn)),n=P.length;
+  const X=i=>l+(xs-l-20)*i/Math.max(1,n-1),tx=(x,yy,a,st,s)=>`<text x="${x}" y="${yy}" text-anchor="${a}" style="font-size:13px;${st}">${s}</text>`;
+  let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fair Value je Aktie bei verschiedenen Zielrenditen">`;
+  const st=(mx-mn)/4;for(let i=0;i<=4;i++){const v=mn+st*i;g+=`<line x1="${l}" x2="${xe+20}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e8ecef"/>`+tx(W-6,Y(v)+4,"end","fill:#6a7783;font-size:12px",num(v,0))}
+  g+=`<polyline fill="none" stroke="#14202b" stroke-width="2.6" stroke-linejoin="round" points="${P.map((p,i)=>X(i).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ")}"/>`;
+  g+=tx(l,H-22,"start","fill:#6a7783;font-size:12px",esc(P[0][0]))+tx(X(n-1),H-22,"end","fill:#6a7783;font-size:12px",esc(P[n-1][0]));
+  const x0=xs,y0=Y(kp);
+  fan.forEach(a=>{const yy=Y(a[2]);g+=`<line x1="${x0}" y1="${y0}" x2="${xe}" y2="${yy}" stroke="${a[1]}" stroke-width="2.2"/><circle cx="${xe}" cy="${yy}" r="5" fill="${a[1]}"/>`+tx(xe-8,yy-16,"end","font-weight:700;font-size:15px;fill:"+a[1],num(a[2]))+tx(xe-8,yy-3,"end","font-weight:700;font-size:11px;fill:"+a[1],a[0]+" % Ziel")});
+  const ym=Y(mine);g+=`<line x1="${x0}" y1="${y0}" x2="${xe}" y2="${ym}" stroke="#14202b" stroke-width="2.6" stroke-dasharray="7 5"/><circle cx="${xe}" cy="${ym}" r="6" fill="#fff" stroke="#14202b" stroke-width="2.6"/>`;
+  g+=`<circle cx="${x0}" cy="${y0}" r="6" fill="#14202b"/>`+tx(x0,y0+26,"middle","font-weight:700;fill:#14202b","Heute "+num(kp)+" USD");
+  return g+"</svg>";
+}
+function fvChart(K,pr){
+  const M=K&&K.modellwert_modelle,kp=K&&K.kurs_usd,ke=K&&K.kurs_eur;
+  const m=M&&M.find(x=>x[0]==="Free-Cashflow-Rendite");
+  if(!m||!kp||!ke||!pr||pr.length<5)return "";
+  const fps=m[1]*.05,last=pr[pr.length-1].date,f=new Date(last);f.setDate(f.getDate()-28);const fd=f.toISOString().slice(0,10),fx=kp/ke;
+  let S=pr.filter(x=>x.date>=fd&&isFinite(+x.price)).map(x=>[x.date,+x.price*fx]);
+  if(S.length<5)return "";
+  S=S.map(p=>[new Date(p[0]).toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"}).replace(/\.$/,"")+".",p[1]]);S[S.length-1][1]=kp;if(K.datum){const dd=new Date(K.datum);if(!isNaN(dd))S[S.length-1][0]=dd.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"}).replace(/\.$/,"")+"."}
+  const id="fv"+Math.random().toString(36).slice(2,7);FV[id]={pts:S,kp,fps,y:5,f:fps};
+  return `<div class="fcard fv" id="${id}"><div class="fctl"><b>Fair Value nach Free Cashflow</b></div>
+  <p class="sn" style="margin:0 0 8px">Free Cashflow je Aktie geteilt durch die Rendite, die man verlangt. Regler verschieben, dann ändert sich der Fair Value.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;margin:0 0 10px">
+   <label style="font-size:13px">Zielrendite: <b class="fvy">5,00 %</b><input type="range" class="fry" min="2" max="10" step="0.25" value="5" style="width:100%;accent-color:#15803d"></label>
+   <label style="font-size:13px">Free Cashflow je Aktie: <b class="fvf">${num(fps)} USD</b><input type="range" class="frf" min="${(fps*.4).toFixed(2)}" max="${(fps*1.6).toFixed(2)}" step="any" value="${fps}" style="width:100%;accent-color:#15803d"></label></div>
+  <div class="kern" style="margin-bottom:6px"><span class="fvw"></span> <small class="fvp"></small> <button type="button" class="fvr" style="margin-left:10px;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 8px;cursor:pointer">Zurücksetzen</button></div>
+  <div class="fscroll"><div class="fvs"></div></div>
+  <p class="sn">USD je Aktie. Kurs der letzten vier Wochen, umgerechnet in US-Dollar. Eigene Berechnung, kein Kursziel und keine Anlageempfehlung.</p></div>`;
+}
+function fvInit(){
+  document.querySelectorAll(".fv").forEach(el=>{
+    const o=FV[el.id];if(!o||el.dataset.i)return;el.dataset.i="1";
+    const ry=el.querySelector(".fry"),rf=el.querySelector(".frf");
+    const draw=()=>{const y=+ry.value,f=+rf.value,w=f/(y/100),d=(w/o.kp-1)*100;
+      el.querySelector(".fvy").textContent=num(y,2)+" %";el.querySelector(".fvf").textContent=num(f)+" USD";
+      el.querySelector(".fvw").textContent="Fair Value "+num(w)+" USD";
+      const p=el.querySelector(".fvp");p.textContent=(d>=0?"+":"−")+num(Math.abs(d),0)+" % zum Kurs";p.style.color=d>=0?"#15803d":"#c2552e";
+      el.querySelector(".fvs").innerHTML=fvSvg(o,y,f)};
+    ry.oninput=rf.oninput=draw;el.querySelector(".fvr").onclick=()=>{ry.value=5;rf.value=o.fps;draw()};draw();
+  });
+}
 function modellChart(K){
   const M=K&&K.modellwert_modelle,kp=K&&K.kurs_usd;
   if(!M||!M.length||!kp||K.modellwert_usd==null)return "";
@@ -54,9 +102,9 @@ function modellChart(K){
      `<line x1="${xk}" y1="${t-14}" x2="${xk}" y2="${ye-6}" stroke="#14202b" stroke-width="2.5"/>`+
      tx(kr?xk+5:xk-5,t-20,kr?"start":"end","font-weight:700;fill:#14202b","Kurs "+f(kp))+
      tx(kr?xm-5:xm+5,ye+18,kr?"end":"start","font-weight:700;fill:#b7791f","Modellwert (Mitte) "+f(K.modellwert_usd))+"</svg>";
-  return `<div class="fcard"><div class="fctl"><b>Modellwert im Vergleich zum Kurs</b></div><div class="kleg"><span><i style="background:#15803d"></i>Modell über dem Kurs</span><span><i style="background:#c2552e"></i>Modell unter dem Kurs</span></div><div class="fscroll">${g}</div><p class="sn">USD je Aktie, eigene Berechnung, kein Kursziel und keine Anlageempfehlung.</p></div>`;
+  return `<div class="fcard"><div class="fctl"><b>Alle Modelle im Vergleich zum Kurs</b></div><div class="kleg"><span><i style="background:#15803d"></i>Modell über dem Kurs</span><span><i style="background:#c2552e"></i>Modell unter dem Kurs</span></div><div class="fscroll">${g}</div><p class="sn">USD je Aktie, eigene Berechnung, kein Kursziel und keine Anlageempfehlung.</p></div>`;
 }
-function kzTabelle(K){
+function kzTabelle(K,pr){
   if(!K)return "";
   const pc=(v,d=1)=>v==null?"–":num(v,d)+" %",x=(v,d=1)=>v==null?"–":num(v,d),xx=(v,d=1)=>v==null?"–":num(v,d)+"×";
   const verlust=K.eps!=null&&K.eps<=0;
@@ -122,7 +170,7 @@ function kzTabelle(K){
     g+=`<path d="${pth}" fill="none" stroke="#2563eb" stroke-width="2.5"/>`+V.map((v,i)=>v[1]?`<circle cx="${X(i)}" cy="${YN(v[1])}" r="3.5" fill="#2563eb"><title>${v[0]} NAV ${num(v[1],2)}</title></circle>`:"").join("");
     g+=`<text x="${l-6}" y="${t+10}" text-anchor="end" font-size="11" fill="#2563eb">${num(nmax,0)}</text><text x="${l-6}" y="${t+ih}" text-anchor="end" font-size="11" fill="#2563eb">${num(nmin,0)}</text><text x="${W-r+6}" y="${t+10}" font-size="11" fill="#5d6b78">${num(bmax,2)}</text></svg>`;
     chart=`<div class="fcard"><div class="fctl"><b>NAV, NII und Dividende je Quartal</b></div><div class="kleg"><span><i style="background:#2563eb"></i>NAV je Aktie (linke Achse)</span><span><i style="background:#15803d"></i>NII je Aktie</span><span><i style="background:#8cc63f"></i>Dividende je Aktie</span></div><div class="fscroll fit">${g}</div><p class="fnote">Liegen die dunkelgrünen Balken unter den lindgrünen, verdient die BDC ihre Dividende nicht vollständig. Ein fallender NAV kann auf Kreditausfälle hindeuten.</p></div>`}
-  return chart+modellChart(K)+`<div class="kzgrid">${karten}</div><div class="stk kz"><p class="sn">Kurs: Schluss des letzten Handelstags (${new Date(K.datum).toLocaleDateString("de-DE")}), Kursdaten (aggregiert), 15 Minuten verzögert. Kennzahlen aus dem Jahresbericht ${esc(K.gj)} ${K.bericht?"(Geschäftsbericht, maschinell übernommen, ungeprüft)":K.land&&K.land!=="US"?"(europäisches Einheitsformat ESEF)":"bei der US-Börsenaufsicht SEC"}, Kurs mit dem EZB-Referenzkurs umgerechnet.${K.hinweis?" "+esc(K.hinweis)+".":""} Keine Anlageberatung.</p></div>`;
+  return chart+fvChart(K,pr)+modellChart(K)+`<div class="kzgrid">${karten}</div><div class="stk kz"><p class="sn">Kurs: Schluss des letzten Handelstags (${new Date(K.datum).toLocaleDateString("de-DE")}), Kursdaten (aggregiert), 15 Minuten verzögert. Kennzahlen aus dem Jahresbericht ${esc(K.gj)} ${K.bericht?"(Geschäftsbericht, maschinell übernommen, ungeprüft)":K.land&&K.land!=="US"?"(europäisches Einheitsformat ESEF)":"bei der US-Börsenaufsicht SEC"}, Kurs mit dem EZB-Referenzkurs umgerechnet.${K.hinweis?" "+esc(K.hinweis)+".":""} Keine Anlageberatung.</p></div>`;
 }
 /* Herkunft der Jahreswerte für Beschriftungen */
 function quelleText(q,kurz){return q&&String(q).startsWith("SEC+vorab:")?(kurz?"SEC":"Jahresberichte bei der SEC")+"; "+String(q).slice(10).split("|")[0]+" vorläufig aus der Ergebnismeldung vom "+String(q).split("|")[1]+", Jahresbericht folgt":q==="CVM"?(kurz?"CVM":"Jahresabschlüsse bei der CVM (Brasilien), Open Data ODbL"):q==="EDINET"?(kurz?"EDINET":"Jahresberichte bei EDINET (Japan)"):q==="DART"?(kurz?"DART":"Jahresberichte bei DART (Korea)"):q==="boerse.de"?"boerse.de (Jahresabschlüsse)":q==="ESEF"?(kurz?"ESEF-Jahresberichte":"ESEF-Jahresberichte (europäisches Einheitsformat)"):q&&/Geschäftsbericht/.test(q)?(kurz?"Geschäftsbericht":"Geschäftsberichte (PDF), maschinell übernommen, ungeprüft"):(kurz?"SEC":"Jahresberichte bei der SEC")}
@@ -752,7 +800,7 @@ async function firmaAnsicht(sym,ceo){
    ${fcfChart(cf,cur,zinsInfo(SD,cur))}
   </div>
   ${faStoryMerken(SD,KZ,sym)}
-  ${kzTabelle(KZ)}
+  ${kzTabelle(KZ,pr)}
   ${secCharts(SD,cur,epsChart(inc,cur),KZ)}
   <div id="fin"></div>
   <div id="nr"></div>
@@ -760,7 +808,7 @@ async function firmaAnsicht(sym,ceo){
   ${img2}`;
   const st=$("start");if(st)st.hidden=true;
   hub.hidden=false;msg.textContent="";
-  alignCharts();
+  alignCharts();try{fvInit()}catch(e){console.error(e)}
   if(pr.length>1)try{KC.init()}catch(e){console.error(e)}
   try{initFinance(sym,p,cur,inc,cf,SD)}catch(e){console.error(e)}
   try{initReports(sym,p)}catch(e){console.error(e)}
