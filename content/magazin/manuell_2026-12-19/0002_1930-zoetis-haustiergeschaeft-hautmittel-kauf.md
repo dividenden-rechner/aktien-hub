@@ -15,7 +15,7 @@ image_credit: "Foto: Anya Prygunova auf Unsplash"
 image_source: "https://unsplash.com/photos/u2H8mUzoF2Q?utm_source=dividenden-rechner&utm_medium=referral"
 image_lizenz: Unsplash
 instagram: "https://www.instagram.com/p/DhIsdtlpKVM/"
-instagram_vor: "Was die Elanco-Umfrage"
+instagram_vor: "Amerikaner halten oder erhöhen"
 ---
 <!-- PRÜFEN: Gewinn je Aktie im Quartal +3 % berichtet (1,75 USD gegen 1,70 USD), organisch +1 %. Auf Folie 2 des Instagram-Posts steht "+1 %"; hier +3 % mit dem Zusatz organisch +1 %. Bitte Folie anpassen. -->
 <!-- PRÜFEN: Fotografin "Anya Prygunova" aus dem Dateinamen abgeleitet (Unsplash-ID u2H8mUzoF2Q); bitte Namen auf der Unsplash-Seite gegenprüfen. -->
@@ -40,12 +40,12 @@ Das Nutztiergeschäft wächst um 7 Prozent auf 797 Millionen Dollar, in den USA 
 
 Regional ist das Bild gemischt. Die USA liegen mit minus 6 Prozent hinten, ebenso Kanada (−8 %), Italien (−12 %), Deutschland (−18 %) und Japan (−24 %). China (+20 %), Mexiko (+17 %) und Australien (+13 %) wachsen zweistellig. Alle übrigen Märkte zusammen legen um 8 Prozent zu.
 
-## Was die Elanco-Umfrage über die Nachfrage sagt
+## Amerikaner halten oder erhöhen ihre Ausgaben für Tiere
 
-Ob die Haustiersparte nur unter Wettbewerb oder auch unter schwächerer Nachfrage leidet, beantwortet eine Umfrage des Wettbewerbers Elanco unter 2.018 Verbrauchern in den USA, darunter 1.495 Hunde- und Katzenhalter. Sie lief Mitte Oktober 2026. 93 Prozent der Tierhalter haben ihre Ausgaben für das Tier in den letzten drei Monaten gehalten oder erhöht. Nur 7 Prozent würden bei finanziellem Druck bei der Tiergesundheit sparen, bei Restaurantbesuchen sind es 54 Prozent.
+Ob die Haustiersparte nur unter Wettbewerb oder auch unter schwächerer Nachfrage leidet, beantwortet eine Umfrage des Wettbewerbers Elanco unter 2.018 Verbrauchern in den USA, darunter 1.495 Hunde- und Katzenhalter. Sie lief Mitte Oktober 2026. 93 Prozent der Tierhalter haben ihre Ausgaben für das Tier in den letzten drei Monaten gehalten oder erhöht. 32 Prozent haben sogar mehr ausgegeben, und 93 Prozent wollen im kommenden Jahr gleich viel oder mehr ausgeben. Nur 7 Prozent würden bei finanziellem Druck bei der Tiergesundheit sparen, bei Restaurantbesuchen sind es 54 Prozent.
 
-![Auszug aus der Elanco-Pressemitteilung zur Verbraucherumfrage vom Oktober 2026](/assets/magazin/elanco-umfrage-oktober-2026.png)
-*Elanco, Verbraucherumfrage Oktober 2026 (Auszug).*
+![Elanco-Pressemitteilung zur Verbraucherumfrage vom Oktober 2026, Seite 1](/assets/magazin/elanco-umfrage-oktober-2026.jpg)
+*Elanco, Verbraucherumfrage Oktober 2026, Seite 1 der Pressemitteilung.*
 
 Für Zoetis lassen sich daraus zwei Dinge ableiten. Erstens: Die Nachfrage nach Tiermedizin ist offenbar stabil, der Umsatzrückgang kommt vermutlich aus dem Wettbewerb bei einzelnen Produkten. Zweitens: 38 Prozent der Halter kaufen Medikamente inzwischen außerhalb der Tierarztpraxis, im Netz, im Handel oder per Lieferung. Wichtigster Grund für einen Wechsel bleibt die Empfehlung des Tierarztes, ein Rabatt zählt nur bei 3 Prozent. Das stützt Marken, die Tierärzte verschreiben, öffnet aber mehr Kanäle für Generika. Die Umfrage stammt vom Hersteller Elanco und gilt nur für die USA. Sie zeigt die Stimmung der Branche, keine Zoetis-Zahlen.
 
