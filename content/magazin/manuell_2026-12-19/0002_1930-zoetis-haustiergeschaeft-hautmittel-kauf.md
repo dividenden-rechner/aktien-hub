@@ -73,6 +73,8 @@ Zoetis hebt die Prognose für den bereinigten Gewinn je Aktie 2026 auf 6,25 bis 
 
 Gemessen an Gewinn und Cashflow wirkt die Aktie günstig, die Rechenmodelle des Aktien-Hubs sehen sie dagegen eher hoch bewertet. Ein klarer Kauf ist sie deshalb nicht. Der Aktien-Hub rechnet für jede Aktie mehrere einfache Modelle und nimmt die Mitte als Modellwert. Bei Zoetis ergibt das:
 
+![Grafik: Die vier Bewertungsmodelle des Aktien-Hubs für Zoetis im Vergleich zum Kurs](/assets/magazin/zoetis-modellwert.png)
+
 | Modell (Stand 18. Dezember 2026) | Wert je Aktie | Annahmen |
 |---|---:|---|
 | Dividenden-Diskontierung | 56,59 $ | Dividende 2,20 $, 5 Jahre Wachstum von 10 % pro Jahr, danach 2,5 %, Zins 8 % |
