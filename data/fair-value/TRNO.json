@@ -1,0 +1,116 @@
+{
+ "sym": "TRNO",
+ "name": "Terreno Realty Corp",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 62.66,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 54.78,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 55.36,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 40.59,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 84.22,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   64.27
+  ],
+  [
+   "2026-11-20",
+   62.66
+  ],
+  [
+   "2026-11-23",
+   62.12
+  ],
+  [
+   "2026-11-24",
+   64.8
+  ],
+  [
+   "2026-11-25",
+   65.34
+  ],
+  [
+   "2026-11-26",
+   64.8
+  ],
+  [
+   "2026-11-27",
+   65.87
+  ],
+  [
+   "2026-11-30",
+   64.8
+  ],
+  [
+   "2026-12-01",
+   64.27
+  ],
+  [
+   "2026-12-02",
+   64.27
+  ],
+  [
+   "2026-12-03",
+   63.73
+  ],
+  [
+   "2026-12-04",
+   64.27
+  ],
+  [
+   "2026-12-07",
+   64.27
+  ],
+  [
+   "2026-12-08",
+   62.66
+  ],
+  [
+   "2026-12-09",
+   62.66
+  ],
+  [
+   "2026-12-10",
+   62.12
+  ],
+  [
+   "2026-12-11",
+   61.59
+  ],
+  [
+   "2026-12-14",
+   62.66
+  ],
+  [
+   "2026-12-15",
+   63.2
+  ],
+  [
+   "2026-12-16",
+   62.66
+  ],
+  [
+   "2026-12-17",
+   62.66
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

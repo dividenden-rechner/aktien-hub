@@ -1,0 +1,116 @@
+{
+ "sym": "IXX.DE",
+ "name": "init innovation in traffic systems SE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 33.42,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 20.05,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 26.89,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 64.78,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 16.92,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   35.4
+  ],
+  [
+   "2026-11-20",
+   34.44
+  ],
+  [
+   "2026-11-23",
+   34.06
+  ],
+  [
+   "2026-11-24",
+   34.97
+  ],
+  [
+   "2026-11-25",
+   34.28
+  ],
+  [
+   "2026-11-26",
+   34.87
+  ],
+  [
+   "2026-11-27",
+   34.71
+  ],
+  [
+   "2026-11-30",
+   34.33
+  ],
+  [
+   "2026-12-01",
+   33.58
+  ],
+  [
+   "2026-12-02",
+   33.31
+  ],
+  [
+   "2026-12-03",
+   33.58
+  ],
+  [
+   "2026-12-04",
+   33.58
+  ],
+  [
+   "2026-12-07",
+   32.78
+  ],
+  [
+   "2026-12-08",
+   33.1
+  ],
+  [
+   "2026-12-09",
+   33.05
+  ],
+  [
+   "2026-12-10",
+   32.72
+  ],
+  [
+   "2026-12-11",
+   32.24
+  ],
+  [
+   "2026-12-14",
+   32.99
+  ],
+  [
+   "2026-12-15",
+   33.42
+  ],
+  [
+   "2026-12-16",
+   33.05
+  ],
+  [
+   "2026-12-17",
+   33.42
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

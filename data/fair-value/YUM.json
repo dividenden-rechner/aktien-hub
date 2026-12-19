@@ -1,0 +1,111 @@
+{
+ "sym": "YUM",
+ "name": "YUM! BRANDS, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 165.22,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 71.7,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 115.16,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 142.86,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   157.94
+  ],
+  [
+   "2026-11-20",
+   157.78
+  ],
+  [
+   "2026-11-23",
+   161.04
+  ],
+  [
+   "2026-11-24",
+   161.1
+  ],
+  [
+   "2026-11-25",
+   163.02
+  ],
+  [
+   "2026-11-26",
+   166.02
+  ],
+  [
+   "2026-11-27",
+   162.86
+  ],
+  [
+   "2026-11-30",
+   162.01
+  ],
+  [
+   "2026-12-01",
+   160.88
+  ],
+  [
+   "2026-12-02",
+   163.35
+  ],
+  [
+   "2026-12-03",
+   163.02
+  ],
+  [
+   "2026-12-04",
+   166.34
+  ],
+  [
+   "2026-12-07",
+   166.61
+  ],
+  [
+   "2026-12-08",
+   164.74
+  ],
+  [
+   "2026-12-09",
+   166.72
+  ],
+  [
+   "2026-12-10",
+   166.29
+  ],
+  [
+   "2026-12-11",
+   169.93
+  ],
+  [
+   "2026-12-14",
+   169.56
+  ],
+  [
+   "2026-12-15",
+   169.34
+  ],
+  [
+   "2026-12-16",
+   167.15
+  ],
+  [
+   "2026-12-17",
+   165.22
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

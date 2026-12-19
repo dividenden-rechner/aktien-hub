@@ -1,0 +1,111 @@
+{
+ "sym": "CBOE",
+ "name": "Cboe Global Markets, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 366.74,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 77.32,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 124.34,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 261.35,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   350.89
+  ],
+  [
+   "2026-11-20",
+   356.46
+  ],
+  [
+   "2026-11-23",
+   354.1
+  ],
+  [
+   "2026-11-24",
+   357.53
+  ],
+  [
+   "2026-11-25",
+   349.6
+  ],
+  [
+   "2026-11-26",
+   345.75
+  ],
+  [
+   "2026-11-27",
+   341.89
+  ],
+  [
+   "2026-11-30",
+   352.82
+  ],
+  [
+   "2026-12-01",
+   358.17
+  ],
+  [
+   "2026-12-02",
+   368.03
+  ],
+  [
+   "2026-12-03",
+   366.95
+  ],
+  [
+   "2026-12-04",
+   369.1
+  ],
+  [
+   "2026-12-07",
+   372.52
+  ],
+  [
+   "2026-12-08",
+   376.38
+  ],
+  [
+   "2026-12-09",
+   381.74
+  ],
+  [
+   "2026-12-10",
+   372.31
+  ],
+  [
+   "2026-12-11",
+   372.52
+  ],
+  [
+   "2026-12-14",
+   365.67
+  ],
+  [
+   "2026-12-15",
+   367.38
+  ],
+  [
+   "2026-12-16",
+   366.53
+  ],
+  [
+   "2026-12-17",
+   366.74
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

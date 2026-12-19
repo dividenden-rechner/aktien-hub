@@ -1,0 +1,111 @@
+{
+ "sym": "GS",
+ "name": "The Goldman Sachs Group, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 817.46,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 462.4,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 786.02,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 887.33,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   847.24
+  ],
+  [
+   "2026-11-20",
+   783.83
+  ],
+  [
+   "2026-11-23",
+   810.6
+  ],
+  [
+   "2026-11-24",
+   779.54
+  ],
+  [
+   "2026-11-25",
+   760.48
+  ],
+  [
+   "2026-11-26",
+   782.97
+  ],
+  [
+   "2026-11-27",
+   798.61
+  ],
+  [
+   "2026-11-30",
+   817.46
+  ],
+  [
+   "2026-12-01",
+   833.53
+  ],
+  [
+   "2026-12-02",
+   839.31
+  ],
+  [
+   "2026-12-03",
+   835.88
+  ],
+  [
+   "2026-12-04",
+   815.1
+  ],
+  [
+   "2026-12-07",
+   791.97
+  ],
+  [
+   "2026-12-08",
+   783.61
+  ],
+  [
+   "2026-12-09",
+   805.04
+  ],
+  [
+   "2026-12-10",
+   791.54
+  ],
+  [
+   "2026-12-11",
+   797.97
+  ],
+  [
+   "2026-12-14",
+   784.9
+  ],
+  [
+   "2026-12-15",
+   768.19
+  ],
+  [
+   "2026-12-16",
+   799.47
+  ],
+  [
+   "2026-12-17",
+   817.46
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

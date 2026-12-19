@@ -1,0 +1,111 @@
+{
+ "sym": "ED",
+ "name": "CONSOLIDATED EDISON INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 113.7,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 65.53,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 92.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 72.61,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   114.56
+  ],
+  [
+   "2026-11-20",
+   117.88
+  ],
+  [
+   "2026-11-23",
+   116.59
+  ],
+  [
+   "2026-11-24",
+   116.91
+  ],
+  [
+   "2026-11-25",
+   118.2
+  ],
+  [
+   "2026-11-26",
+   117.93
+  ],
+  [
+   "2026-11-27",
+   117.34
+  ],
+  [
+   "2026-11-30",
+   116.75
+  ],
+  [
+   "2026-12-01",
+   116.0
+  ],
+  [
+   "2026-12-02",
+   118.09
+  ],
+  [
+   "2026-12-03",
+   118.2
+  ],
+  [
+   "2026-12-04",
+   120.07
+  ],
+  [
+   "2026-12-07",
+   119.22
+  ],
+  [
+   "2026-12-08",
+   118.84
+  ],
+  [
+   "2026-12-09",
+   117.34
+  ],
+  [
+   "2026-12-10",
+   117.77
+  ],
+  [
+   "2026-12-11",
+   117.18
+  ],
+  [
+   "2026-12-14",
+   116.38
+  ],
+  [
+   "2026-12-15",
+   114.02
+  ],
+  [
+   "2026-12-16",
+   114.45
+  ],
+  [
+   "2026-12-17",
+   113.7
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "GB0008085614",
+ "name": "MORGAN SINDALL GROUP PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 54.63,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 43.82,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 44.36,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 88.79,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 112.87,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   56.24
+  ],
+  [
+   "2026-11-20",
+   55.17
+  ],
+  [
+   "2026-11-23",
+   54.09
+  ],
+  [
+   "2026-11-24",
+   55.7
+  ],
+  [
+   "2026-11-25",
+   54.09
+  ],
+  [
+   "2026-11-26",
+   53.13
+  ],
+  [
+   "2026-11-27",
+   54.09
+  ],
+  [
+   "2026-11-30",
+   55.7
+  ],
+  [
+   "2026-12-01",
+   55.17
+  ],
+  [
+   "2026-12-02",
+   55.17
+  ],
+  [
+   "2026-12-03",
+   54.63
+  ],
+  [
+   "2026-12-04",
+   55.17
+  ],
+  [
+   "2026-12-07",
+   55.17
+  ],
+  [
+   "2026-12-08",
+   55.7
+  ],
+  [
+   "2026-12-09",
+   56.77
+  ],
+  [
+   "2026-12-10",
+   56.24
+  ],
+  [
+   "2026-12-11",
+   55.17
+  ],
+  [
+   "2026-12-14",
+   55.7
+  ],
+  [
+   "2026-12-15",
+   55.7
+  ],
+  [
+   "2026-12-16",
+   54.63
+  ],
+  [
+   "2026-12-17",
+   54.63
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

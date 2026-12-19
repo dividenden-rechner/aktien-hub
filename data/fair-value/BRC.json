@@ -1,0 +1,111 @@
+{
+ "sym": "BRC",
+ "name": "BRADY CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 78.19,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 52.43,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 80.69,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 41.24,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   76.05
+  ],
+  [
+   "2026-11-20",
+   72.83
+  ],
+  [
+   "2026-11-23",
+   73.91
+  ],
+  [
+   "2026-11-24",
+   73.91
+  ],
+  [
+   "2026-11-25",
+   74.44
+  ],
+  [
+   "2026-11-26",
+   74.98
+  ],
+  [
+   "2026-11-27",
+   75.51
+  ],
+  [
+   "2026-11-30",
+   74.44
+  ],
+  [
+   "2026-12-01",
+   74.98
+  ],
+  [
+   "2026-12-02",
+   73.37
+  ],
+  [
+   "2026-12-03",
+   73.91
+  ],
+  [
+   "2026-12-04",
+   73.91
+  ],
+  [
+   "2026-12-07",
+   75.51
+  ],
+  [
+   "2026-12-08",
+   76.05
+  ],
+  [
+   "2026-12-09",
+   77.12
+  ],
+  [
+   "2026-12-10",
+   76.58
+  ],
+  [
+   "2026-12-11",
+   76.05
+  ],
+  [
+   "2026-12-14",
+   79.26
+  ],
+  [
+   "2026-12-15",
+   79.8
+  ],
+  [
+   "2026-12-16",
+   76.58
+  ],
+  [
+   "2026-12-17",
+   78.19
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

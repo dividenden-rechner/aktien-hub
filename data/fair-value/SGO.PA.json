@@ -1,0 +1,116 @@
+{
+ "sym": "SGO.PA",
+ "name": "Saint-Gobain",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 75.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 63.25,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 85.43,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 148.89,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 154.16,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   78.08
+  ],
+  [
+   "2026-11-20",
+   76.43
+  ],
+  [
+   "2026-11-23",
+   78.49
+  ],
+  [
+   "2026-11-24",
+   78.81
+  ],
+  [
+   "2026-11-25",
+   78.19
+  ],
+  [
+   "2026-11-26",
+   79.3
+  ],
+  [
+   "2026-11-27",
+   80.03
+  ],
+  [
+   "2026-11-30",
+   78.38
+  ],
+  [
+   "2026-12-01",
+   78.76
+  ],
+  [
+   "2026-12-02",
+   79.77
+  ],
+  [
+   "2026-12-03",
+   79.92
+  ],
+  [
+   "2026-12-04",
+   80.69
+  ],
+  [
+   "2026-12-07",
+   80.22
+  ],
+  [
+   "2026-12-08",
+   79.86
+  ],
+  [
+   "2026-12-09",
+   81.31
+  ],
+  [
+   "2026-12-10",
+   78.14
+  ],
+  [
+   "2026-12-11",
+   79.69
+  ],
+  [
+   "2026-12-14",
+   80.39
+  ],
+  [
+   "2026-12-15",
+   79.04
+  ],
+  [
+   "2026-12-16",
+   75.89
+  ],
+  [
+   "2026-12-17",
+   75.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "4151.T",
+ "name": "Kyowa Kirin Co.,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 15.64,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.75,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 13.96,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 6.35,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   15.64
+  ],
+  [
+   "2026-11-20",
+   15.43
+  ],
+  [
+   "2026-11-23",
+   15.0
+  ],
+  [
+   "2026-11-24",
+   15.75
+  ],
+  [
+   "2026-11-25",
+   16.39
+  ],
+  [
+   "2026-11-26",
+   16.28
+  ],
+  [
+   "2026-11-27",
+   16.28
+  ],
+  [
+   "2026-11-30",
+   16.28
+  ],
+  [
+   "2026-12-01",
+   16.28
+  ],
+  [
+   "2026-12-02",
+   16.39
+  ],
+  [
+   "2026-12-03",
+   16.5
+  ],
+  [
+   "2026-12-04",
+   16.5
+  ],
+  [
+   "2026-12-07",
+   16.39
+  ],
+  [
+   "2026-12-08",
+   15.96
+  ],
+  [
+   "2026-12-09",
+   15.96
+  ],
+  [
+   "2026-12-10",
+   16.5
+  ],
+  [
+   "2026-12-11",
+   16.07
+  ],
+  [
+   "2026-12-14",
+   16.28
+  ],
+  [
+   "2026-12-15",
+   15.96
+  ],
+  [
+   "2026-12-16",
+   15.75
+  ],
+  [
+   "2026-12-17",
+   15.64
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

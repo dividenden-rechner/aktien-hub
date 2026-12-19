@@ -1,0 +1,116 @@
+{
+ "sym": "SPA.BR",
+ "name": "SOCIÉTÉ DE SERVICES, DE PARTICIPATIONS, DE DIRECTION ET D'ELABORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 364.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 110.49,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 163.39,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 207.16,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 176.81,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   359.89
+  ],
+  [
+   "2026-11-20",
+   351.32
+  ],
+  [
+   "2026-11-23",
+   344.89
+  ],
+  [
+   "2026-11-24",
+   347.03
+  ],
+  [
+   "2026-11-25",
+   347.03
+  ],
+  [
+   "2026-11-26",
+   347.03
+  ],
+  [
+   "2026-11-27",
+   381.31
+  ],
+  [
+   "2026-11-30",
+   364.17
+  ],
+  [
+   "2026-12-01",
+   364.17
+  ],
+  [
+   "2026-12-02",
+   364.17
+  ],
+  [
+   "2026-12-03",
+   364.17
+  ],
+  [
+   "2026-12-04",
+   364.17
+  ],
+  [
+   "2026-12-07",
+   364.17
+  ],
+  [
+   "2026-12-08",
+   364.17
+  ],
+  [
+   "2026-12-09",
+   362.03
+  ],
+  [
+   "2026-12-10",
+   364.17
+  ],
+  [
+   "2026-12-11",
+   364.17
+  ],
+  [
+   "2026-12-14",
+   364.17
+  ],
+  [
+   "2026-12-15",
+   364.17
+  ],
+  [
+   "2026-12-16",
+   364.17
+  ],
+  [
+   "2026-12-17",
+   364.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

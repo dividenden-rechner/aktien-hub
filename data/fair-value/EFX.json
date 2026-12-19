@@ -1,0 +1,116 @@
+{
+ "sym": "EFX",
+ "name": "EQUIFAX INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 167.89,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 43.25,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 71.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 177.92,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 49.56,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   173.3
+  ],
+  [
+   "2026-11-20",
+   178.49
+  ],
+  [
+   "2026-11-23",
+   174.91
+  ],
+  [
+   "2026-11-24",
+   179.3
+  ],
+  [
+   "2026-11-25",
+   180.05
+  ],
+  [
+   "2026-11-26",
+   182.08
+  ],
+  [
+   "2026-11-27",
+   182.83
+  ],
+  [
+   "2026-11-30",
+   179.3
+  ],
+  [
+   "2026-12-01",
+   175.39
+  ],
+  [
+   "2026-12-02",
+   178.39
+  ],
+  [
+   "2026-12-03",
+   174.1
+  ],
+  [
+   "2026-12-04",
+   178.55
+  ],
+  [
+   "2026-12-07",
+   178.23
+  ],
+  [
+   "2026-12-08",
+   178.01
+  ],
+  [
+   "2026-12-09",
+   181.65
+  ],
+  [
+   "2026-12-10",
+   174.1
+  ],
+  [
+   "2026-12-11",
+   176.78
+  ],
+  [
+   "2026-12-14",
+   171.85
+  ],
+  [
+   "2026-12-15",
+   166.5
+  ],
+  [
+   "2026-12-16",
+   167.03
+  ],
+  [
+   "2026-12-17",
+   167.89
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

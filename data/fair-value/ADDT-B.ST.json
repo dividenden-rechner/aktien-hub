@@ -1,0 +1,116 @@
+{
+ "sym": "ADDT-B.ST",
+ "name": "Addtech AB",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 31.94,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.79,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.8,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 20.05,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 18.71,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   31.55
+  ],
+  [
+   "2026-11-20",
+   29.97
+  ],
+  [
+   "2026-11-23",
+   31.04
+  ],
+  [
+   "2026-11-24",
+   30.85
+  ],
+  [
+   "2026-11-25",
+   30.46
+  ],
+  [
+   "2026-11-26",
+   31.23
+  ],
+  [
+   "2026-11-27",
+   31.32
+  ],
+  [
+   "2026-11-30",
+   32.28
+  ],
+  [
+   "2026-12-01",
+   32.48
+  ],
+  [
+   "2026-12-02",
+   32.75
+  ],
+  [
+   "2026-12-03",
+   32.39
+  ],
+  [
+   "2026-12-04",
+   32.2
+  ],
+  [
+   "2026-12-07",
+   31.77
+  ],
+  [
+   "2026-12-08",
+   32.54
+  ],
+  [
+   "2026-12-09",
+   32.41
+  ],
+  [
+   "2026-12-10",
+   32.26
+  ],
+  [
+   "2026-12-11",
+   31.49
+  ],
+  [
+   "2026-12-14",
+   31.64
+  ],
+  [
+   "2026-12-15",
+   31.55
+  ],
+  [
+   "2026-12-16",
+   31.08
+  ],
+  [
+   "2026-12-17",
+   31.94
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

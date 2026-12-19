@@ -1,0 +1,111 @@
+{
+ "sym": "MMB.PA",
+ "name": "LAGARDERE SA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 20.33,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.77,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 14.44,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 31.57,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   19.32
+  ],
+  [
+   "2026-11-20",
+   19.39
+  ],
+  [
+   "2026-11-23",
+   19.28
+  ],
+  [
+   "2026-11-24",
+   20.14
+  ],
+  [
+   "2026-11-25",
+   19.86
+  ],
+  [
+   "2026-11-26",
+   20.37
+  ],
+  [
+   "2026-11-27",
+   20.24
+  ],
+  [
+   "2026-11-30",
+   20.29
+  ],
+  [
+   "2026-12-01",
+   19.84
+  ],
+  [
+   "2026-12-02",
+   20.24
+  ],
+  [
+   "2026-12-03",
+   20.31
+  ],
+  [
+   "2026-12-04",
+   20.78
+  ],
+  [
+   "2026-12-07",
+   20.8
+  ],
+  [
+   "2026-12-08",
+   20.69
+  ],
+  [
+   "2026-12-09",
+   20.65
+  ],
+  [
+   "2026-12-10",
+   20.69
+  ],
+  [
+   "2026-12-11",
+   20.03
+  ],
+  [
+   "2026-12-14",
+   20.5
+  ],
+  [
+   "2026-12-15",
+   20.31
+  ],
+  [
+   "2026-12-16",
+   20.42
+  ],
+  [
+   "2026-12-17",
+   20.33
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

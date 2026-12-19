@@ -1,0 +1,111 @@
+{
+ "sym": "ALV.DE",
+ "name": "Allianz",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 485.96,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 471.06,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 347.51,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 291.58,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   486.39
+  ],
+  [
+   "2026-11-20",
+   481.89
+  ],
+  [
+   "2026-11-23",
+   490.35
+  ],
+  [
+   "2026-11-24",
+   489.71
+  ],
+  [
+   "2026-11-25",
+   490.99
+  ],
+  [
+   "2026-11-26",
+   491.32
+  ],
+  [
+   "2026-11-27",
+   497.1
+  ],
+  [
+   "2026-11-30",
+   500.31
+  ],
+  [
+   "2026-12-01",
+   499.24
+  ],
+  [
+   "2026-12-02",
+   503.63
+  ],
+  [
+   "2026-12-03",
+   498.28
+  ],
+  [
+   "2026-12-04",
+   499.88
+  ],
+  [
+   "2026-12-07",
+   506.63
+  ],
+  [
+   "2026-12-08",
+   505.24
+  ],
+  [
+   "2026-12-09",
+   506.63
+  ],
+  [
+   "2026-12-10",
+   493.35
+  ],
+  [
+   "2026-12-11",
+   483.28
+  ],
+  [
+   "2026-12-14",
+   486.28
+  ],
+  [
+   "2026-12-15",
+   480.28
+  ],
+  [
+   "2026-12-16",
+   484.67
+  ],
+  [
+   "2026-12-17",
+   485.96
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

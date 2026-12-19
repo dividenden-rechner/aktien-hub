@@ -1,0 +1,116 @@
+{
+ "sym": "MDLZ",
+ "name": "Mondelez International, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 62.51,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 51.91,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 37.7,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 56.36,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 25.38,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   63.38
+  ],
+  [
+   "2026-11-20",
+   65.48
+  ],
+  [
+   "2026-11-23",
+   64.95
+  ],
+  [
+   "2026-11-24",
+   65.53
+  ],
+  [
+   "2026-11-25",
+   66.17
+  ],
+  [
+   "2026-11-26",
+   66.7
+  ],
+  [
+   "2026-11-27",
+   66.04
+  ],
+  [
+   "2026-11-30",
+   65.66
+  ],
+  [
+   "2026-12-01",
+   65.81
+  ],
+  [
+   "2026-12-02",
+   66.49
+  ],
+  [
+   "2026-12-03",
+   65.66
+  ],
+  [
+   "2026-12-04",
+   65.91
+  ],
+  [
+   "2026-12-07",
+   65.34
+  ],
+  [
+   "2026-12-08",
+   65.98
+  ],
+  [
+   "2026-12-09",
+   65.53
+  ],
+  [
+   "2026-12-10",
+   65.09
+  ],
+  [
+   "2026-12-11",
+   65.38
+  ],
+  [
+   "2026-12-14",
+   63.2
+  ],
+  [
+   "2026-12-15",
+   62.75
+  ],
+  [
+   "2026-12-16",
+   63.38
+  ],
+  [
+   "2026-12-17",
+   62.51
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

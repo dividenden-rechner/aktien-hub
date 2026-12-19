@@ -1,0 +1,111 @@
+{
+ "sym": "WTB.L",
+ "name": "WHITBREAD PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 35.32,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 31.88,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 28.49,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 14.26,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   37.7
+  ],
+  [
+   "2026-11-20",
+   36.2
+  ],
+  [
+   "2026-11-23",
+   36.54
+  ],
+  [
+   "2026-11-24",
+   36.03
+  ],
+  [
+   "2026-11-25",
+   36.01
+  ],
+  [
+   "2026-11-26",
+   35.88
+  ],
+  [
+   "2026-11-27",
+   36.33
+  ],
+  [
+   "2026-11-30",
+   36.16
+  ],
+  [
+   "2026-12-01",
+   35.9
+  ],
+  [
+   "2026-12-02",
+   35.71
+  ],
+  [
+   "2026-12-03",
+   35.81
+  ],
+  [
+   "2026-12-04",
+   35.75
+  ],
+  [
+   "2026-12-07",
+   35.81
+  ],
+  [
+   "2026-12-08",
+   35.86
+  ],
+  [
+   "2026-12-09",
+   35.36
+  ],
+  [
+   "2026-12-10",
+   35.23
+  ],
+  [
+   "2026-12-11",
+   36.48
+  ],
+  [
+   "2026-12-14",
+   36.43
+  ],
+  [
+   "2026-12-15",
+   35.13
+  ],
+  [
+   "2026-12-16",
+   34.87
+  ],
+  [
+   "2026-12-17",
+   35.32
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

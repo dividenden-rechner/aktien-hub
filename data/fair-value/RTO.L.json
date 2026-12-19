@@ -1,0 +1,111 @@
+{
+ "sym": "RTO.L",
+ "name": "RENTOKIL INITIAL PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 4.76,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.05,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.0,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 6.03,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   4.65
+  ],
+  [
+   "2026-11-20",
+   4.72
+  ],
+  [
+   "2026-11-23",
+   4.76
+  ],
+  [
+   "2026-11-24",
+   4.82
+  ],
+  [
+   "2026-11-25",
+   4.81
+  ],
+  [
+   "2026-11-26",
+   4.93
+  ],
+  [
+   "2026-11-27",
+   4.95
+  ],
+  [
+   "2026-11-30",
+   4.89
+  ],
+  [
+   "2026-12-01",
+   4.91
+  ],
+  [
+   "2026-12-02",
+   4.94
+  ],
+  [
+   "2026-12-03",
+   4.95
+  ],
+  [
+   "2026-12-04",
+   5.02
+  ],
+  [
+   "2026-12-07",
+   5.02
+  ],
+  [
+   "2026-12-08",
+   4.99
+  ],
+  [
+   "2026-12-09",
+   4.9
+  ],
+  [
+   "2026-12-10",
+   4.84
+  ],
+  [
+   "2026-12-11",
+   4.89
+  ],
+  [
+   "2026-12-14",
+   4.93
+  ],
+  [
+   "2026-12-15",
+   4.81
+  ],
+  [
+   "2026-12-16",
+   4.71
+  ],
+  [
+   "2026-12-17",
+   4.76
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

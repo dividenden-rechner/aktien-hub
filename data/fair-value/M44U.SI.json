@@ -1,0 +1,111 @@
+{
+ "sym": "M44U.SI",
+ "name": "Mapletree Logistics Trust",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 0.75,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 0.8,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.95,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 0.22,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   0.78
+  ],
+  [
+   "2026-11-20",
+   0.78
+  ],
+  [
+   "2026-11-23",
+   0.78
+  ],
+  [
+   "2026-11-24",
+   0.84
+  ],
+  [
+   "2026-11-25",
+   0.78
+  ],
+  [
+   "2026-11-26",
+   0.78
+  ],
+  [
+   "2026-11-27",
+   0.78
+  ],
+  [
+   "2026-11-30",
+   0.78
+  ],
+  [
+   "2026-12-01",
+   0.78
+  ],
+  [
+   "2026-12-02",
+   0.71
+  ],
+  [
+   "2026-12-03",
+   0.72
+  ],
+  [
+   "2026-12-04",
+   0.72
+  ],
+  [
+   "2026-12-07",
+   0.73
+  ],
+  [
+   "2026-12-08",
+   0.77
+  ],
+  [
+   "2026-12-09",
+   0.75
+  ],
+  [
+   "2026-12-10",
+   0.75
+  ],
+  [
+   "2026-12-11",
+   0.75
+  ],
+  [
+   "2026-12-14",
+   0.75
+  ],
+  [
+   "2026-12-15",
+   0.75
+  ],
+  [
+   "2026-12-16",
+   0.75
+  ],
+  [
+   "2026-12-17",
+   0.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

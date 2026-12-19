@@ -1,0 +1,111 @@
+{
+ "sym": "1803.T",
+ "name": "SHIMIZU CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 13.71,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 11.49,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 15.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 12.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   13.07
+  ],
+  [
+   "2026-11-20",
+   12.53
+  ],
+  [
+   "2026-11-23",
+   12.53
+  ],
+  [
+   "2026-11-24",
+   12.96
+  ],
+  [
+   "2026-11-25",
+   13.07
+  ],
+  [
+   "2026-11-26",
+   12.64
+  ],
+  [
+   "2026-11-27",
+   13.07
+  ],
+  [
+   "2026-11-30",
+   13.71
+  ],
+  [
+   "2026-12-01",
+   13.82
+  ],
+  [
+   "2026-12-02",
+   13.71
+  ],
+  [
+   "2026-12-03",
+   14.25
+  ],
+  [
+   "2026-12-04",
+   13.6
+  ],
+  [
+   "2026-12-07",
+   13.6
+  ],
+  [
+   "2026-12-08",
+   13.5
+  ],
+  [
+   "2026-12-09",
+   13.28
+  ],
+  [
+   "2026-12-10",
+   13.82
+  ],
+  [
+   "2026-12-11",
+   13.5
+  ],
+  [
+   "2026-12-14",
+   13.82
+  ],
+  [
+   "2026-12-15",
+   13.6
+  ],
+  [
+   "2026-12-16",
+   13.28
+  ],
+  [
+   "2026-12-17",
+   13.71
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

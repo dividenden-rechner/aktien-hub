@@ -1,0 +1,111 @@
+{
+ "sym": "TW.L",
+ "name": "Taylor Wimpey",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 0.9,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 1.1,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.92,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 0.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   0.96
+  ],
+  [
+   "2026-11-20",
+   0.95
+  ],
+  [
+   "2026-11-23",
+   0.96
+  ],
+  [
+   "2026-11-24",
+   0.96
+  ],
+  [
+   "2026-11-25",
+   0.99
+  ],
+  [
+   "2026-11-26",
+   1.0
+  ],
+  [
+   "2026-11-27",
+   1.01
+  ],
+  [
+   "2026-11-30",
+   0.95
+  ],
+  [
+   "2026-12-01",
+   0.93
+  ],
+  [
+   "2026-12-02",
+   0.92
+  ],
+  [
+   "2026-12-03",
+   0.94
+  ],
+  [
+   "2026-12-04",
+   0.94
+  ],
+  [
+   "2026-12-07",
+   0.94
+  ],
+  [
+   "2026-12-08",
+   0.92
+  ],
+  [
+   "2026-12-09",
+   0.92
+  ],
+  [
+   "2026-12-10",
+   0.89
+  ],
+  [
+   "2026-12-11",
+   0.91
+  ],
+  [
+   "2026-12-14",
+   0.89
+  ],
+  [
+   "2026-12-15",
+   0.88
+  ],
+  [
+   "2026-12-16",
+   0.9
+  ],
+  [
+   "2026-12-17",
+   0.9
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

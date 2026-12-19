@@ -1,0 +1,116 @@
+{
+ "sym": "ING.WA",
+ "name": "Ing Bank Śląski",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 102.45,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 165.16,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 87.0,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 35.04,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 213.44,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   113.32
+  ],
+  [
+   "2026-11-20",
+   109.14
+  ],
+  [
+   "2026-11-23",
+   107.54
+  ],
+  [
+   "2026-11-24",
+   111.5
+  ],
+  [
+   "2026-11-25",
+   107.86
+  ],
+  [
+   "2026-11-26",
+   106.73
+  ],
+  [
+   "2026-11-27",
+   106.73
+  ],
+  [
+   "2026-11-30",
+   107.43
+  ],
+  [
+   "2026-12-01",
+   106.95
+  ],
+  [
+   "2026-12-02",
+   109.47
+  ],
+  [
+   "2026-12-03",
+   109.47
+  ],
+  [
+   "2026-12-04",
+   108.61
+  ],
+  [
+   "2026-12-07",
+   107.32
+  ],
+  [
+   "2026-12-08",
+   109.36
+  ],
+  [
+   "2026-12-09",
+   107.22
+  ],
+  [
+   "2026-12-10",
+   107.64
+  ],
+  [
+   "2026-12-11",
+   105.45
+  ],
+  [
+   "2026-12-14",
+   108.18
+  ],
+  [
+   "2026-12-15",
+   104.86
+  ],
+  [
+   "2026-12-16",
+   104.54
+  ],
+  [
+   "2026-12-17",
+   102.45
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

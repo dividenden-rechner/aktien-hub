@@ -1,0 +1,111 @@
+{
+ "sym": "MYM.DE",
+ "name": "Mayr-Melnhof Karton Aktiengesellschaft",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 73.05,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 32.28,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 102.95,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 33.02,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   79.26
+  ],
+  [
+   "2026-11-20",
+   74.87
+  ],
+  [
+   "2026-11-23",
+   74.87
+  ],
+  [
+   "2026-11-24",
+   75.94
+  ],
+  [
+   "2026-11-25",
+   75.3
+  ],
+  [
+   "2026-11-26",
+   77.23
+  ],
+  [
+   "2026-11-27",
+   78.94
+  ],
+  [
+   "2026-11-30",
+   78.08
+  ],
+  [
+   "2026-12-01",
+   76.91
+  ],
+  [
+   "2026-12-02",
+   76.69
+  ],
+  [
+   "2026-12-03",
+   74.76
+  ],
+  [
+   "2026-12-04",
+   75.62
+  ],
+  [
+   "2026-12-07",
+   76.48
+  ],
+  [
+   "2026-12-08",
+   76.26
+  ],
+  [
+   "2026-12-09",
+   78.19
+  ],
+  [
+   "2026-12-10",
+   77.23
+  ],
+  [
+   "2026-12-11",
+   75.19
+  ],
+  [
+   "2026-12-14",
+   76.26
+  ],
+  [
+   "2026-12-15",
+   74.87
+  ],
+  [
+   "2026-12-16",
+   72.84
+  ],
+  [
+   "2026-12-17",
+   73.05
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

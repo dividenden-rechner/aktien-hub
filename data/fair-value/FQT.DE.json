@@ -1,0 +1,111 @@
+{
+ "sym": "FQT.DE",
+ "name": "FREQUENTIS AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 80.98,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 7.5,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 28.17,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 57.61,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   72.84
+  ],
+  [
+   "2026-11-20",
+   67.7
+  ],
+  [
+   "2026-11-23",
+   71.13
+  ],
+  [
+   "2026-11-24",
+   69.41
+  ],
+  [
+   "2026-11-25",
+   68.66
+  ],
+  [
+   "2026-11-26",
+   70.7
+  ],
+  [
+   "2026-11-27",
+   72.95
+  ],
+  [
+   "2026-11-30",
+   76.16
+  ],
+  [
+   "2026-12-01",
+   76.8
+  ],
+  [
+   "2026-12-02",
+   76.27
+  ],
+  [
+   "2026-12-03",
+   78.73
+  ],
+  [
+   "2026-12-04",
+   78.3
+  ],
+  [
+   "2026-12-07",
+   77.98
+  ],
+  [
+   "2026-12-08",
+   79.48
+  ],
+  [
+   "2026-12-09",
+   81.19
+  ],
+  [
+   "2026-12-10",
+   79.59
+  ],
+  [
+   "2026-12-11",
+   77.66
+  ],
+  [
+   "2026-12-14",
+   80.12
+  ],
+  [
+   "2026-12-15",
+   78.84
+  ],
+  [
+   "2026-12-16",
+   81.3
+  ],
+  [
+   "2026-12-17",
+   80.98
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

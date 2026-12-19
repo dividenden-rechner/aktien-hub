@@ -1,0 +1,111 @@
+{
+ "sym": "IP.MI",
+ "name": "\"INTERPUMP GROUP S.P.A.\"",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 42.52,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.26,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 31.42,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 48.61,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   39.54
+  ],
+  [
+   "2026-11-20",
+   38.62
+  ],
+  [
+   "2026-11-23",
+   38.28
+  ],
+  [
+   "2026-11-24",
+   40.51
+  ],
+  [
+   "2026-11-25",
+   39.22
+  ],
+  [
+   "2026-11-26",
+   41.02
+  ],
+  [
+   "2026-11-27",
+   40.55
+  ],
+  [
+   "2026-11-30",
+   41.15
+  ],
+  [
+   "2026-12-01",
+   41.45
+  ],
+  [
+   "2026-12-02",
+   41.0
+  ],
+  [
+   "2026-12-03",
+   42.2
+  ],
+  [
+   "2026-12-04",
+   42.13
+  ],
+  [
+   "2026-12-07",
+   42.31
+  ],
+  [
+   "2026-12-08",
+   41.11
+  ],
+  [
+   "2026-12-09",
+   41.13
+  ],
+  [
+   "2026-12-10",
+   42.63
+  ],
+  [
+   "2026-12-11",
+   42.93
+  ],
+  [
+   "2026-12-14",
+   43.14
+  ],
+  [
+   "2026-12-15",
+   42.09
+  ],
+  [
+   "2026-12-16",
+   41.88
+  ],
+  [
+   "2026-12-17",
+   42.52
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

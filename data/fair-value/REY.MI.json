@@ -1,0 +1,116 @@
+{
+ "sym": "REY.MI",
+ "name": "REPLY S.P.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 146.31,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 37.24,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 82.61,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 159.41,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 110.45,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   139.35
+  ],
+  [
+   "2026-11-20",
+   136.46
+  ],
+  [
+   "2026-11-23",
+   137.85
+  ],
+  [
+   "2026-11-24",
+   139.56
+  ],
+  [
+   "2026-11-25",
+   135.81
+  ],
+  [
+   "2026-11-26",
+   139.13
+  ],
+  [
+   "2026-11-27",
+   139.88
+  ],
+  [
+   "2026-11-30",
+   142.78
+  ],
+  [
+   "2026-12-01",
+   137.85
+  ],
+  [
+   "2026-12-02",
+   139.13
+  ],
+  [
+   "2026-12-03",
+   139.67
+  ],
+  [
+   "2026-12-04",
+   139.56
+  ],
+  [
+   "2026-12-07",
+   143.74
+  ],
+  [
+   "2026-12-08",
+   143.53
+  ],
+  [
+   "2026-12-09",
+   149.95
+  ],
+  [
+   "2026-12-10",
+   146.95
+  ],
+  [
+   "2026-12-11",
+   143.95
+  ],
+  [
+   "2026-12-14",
+   145.56
+  ],
+  [
+   "2026-12-15",
+   145.99
+  ],
+  [
+   "2026-12-16",
+   144.81
+  ],
+  [
+   "2026-12-17",
+   146.31
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

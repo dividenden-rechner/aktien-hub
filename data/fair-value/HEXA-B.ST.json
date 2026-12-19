@@ -1,0 +1,116 @@
+{
+ "sym": "HEXA-B.ST",
+ "name": "Hexagon Aktiebolag",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 10.07,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.68,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.72,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 10.79,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1.96,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.9
+  ],
+  [
+   "2026-11-20",
+   9.64
+  ],
+  [
+   "2026-11-23",
+   9.71
+  ],
+  [
+   "2026-11-24",
+   9.58
+  ],
+  [
+   "2026-11-25",
+   9.56
+  ],
+  [
+   "2026-11-26",
+   10.01
+  ],
+  [
+   "2026-11-27",
+   10.17
+  ],
+  [
+   "2026-11-30",
+   10.33
+  ],
+  [
+   "2026-12-01",
+   10.18
+  ],
+  [
+   "2026-12-02",
+   10.62
+  ],
+  [
+   "2026-12-03",
+   10.64
+  ],
+  [
+   "2026-12-04",
+   10.55
+  ],
+  [
+   "2026-12-07",
+   10.55
+  ],
+  [
+   "2026-12-08",
+   10.55
+  ],
+  [
+   "2026-12-09",
+   10.55
+  ],
+  [
+   "2026-12-10",
+   10.25
+  ],
+  [
+   "2026-12-11",
+   10.03
+  ],
+  [
+   "2026-12-14",
+   10.11
+  ],
+  [
+   "2026-12-15",
+   10.28
+  ],
+  [
+   "2026-12-16",
+   10.07
+  ],
+  [
+   "2026-12-17",
+   10.07
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

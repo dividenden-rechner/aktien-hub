@@ -1,0 +1,116 @@
+{
+ "sym": "CASS",
+ "name": "CASS INFORMATION SYSTEMS, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 46.49,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 25.95,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 34.32,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 49.45,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 23.25,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   52.92
+  ],
+  [
+   "2026-11-20",
+   51.42
+  ],
+  [
+   "2026-11-23",
+   51.2
+  ],
+  [
+   "2026-11-24",
+   51.63
+  ],
+  [
+   "2026-11-25",
+   52.27
+  ],
+  [
+   "2026-11-26",
+   52.06
+  ],
+  [
+   "2026-11-27",
+   52.49
+  ],
+  [
+   "2026-11-30",
+   52.49
+  ],
+  [
+   "2026-12-01",
+   51.85
+  ],
+  [
+   "2026-12-02",
+   51.63
+  ],
+  [
+   "2026-12-03",
+   51.63
+  ],
+  [
+   "2026-12-04",
+   50.35
+  ],
+  [
+   "2026-12-07",
+   50.77
+  ],
+  [
+   "2026-12-08",
+   49.06
+  ],
+  [
+   "2026-12-09",
+   49.28
+  ],
+  [
+   "2026-12-10",
+   49.06
+  ],
+  [
+   "2026-12-11",
+   47.78
+  ],
+  [
+   "2026-12-14",
+   48.2
+  ],
+  [
+   "2026-12-15",
+   47.35
+  ],
+  [
+   "2026-12-16",
+   45.85
+  ],
+  [
+   "2026-12-17",
+   46.49
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

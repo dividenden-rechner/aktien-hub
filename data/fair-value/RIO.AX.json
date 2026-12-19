@@ -1,0 +1,116 @@
+{
+ "sym": "RIO.AX",
+ "name": "Rio Tinto Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 94.36,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 67.03,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 152.41,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 242.27,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 49.02,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   87.61
+  ],
+  [
+   "2026-11-20",
+   86.01
+  ],
+  [
+   "2026-11-23",
+   90.29
+  ],
+  [
+   "2026-11-24",
+   86.76
+  ],
+  [
+   "2026-11-25",
+   87.83
+  ],
+  [
+   "2026-11-26",
+   89.75
+  ],
+  [
+   "2026-11-27",
+   92.97
+  ],
+  [
+   "2026-11-30",
+   94.79
+  ],
+  [
+   "2026-12-01",
+   96.07
+  ],
+  [
+   "2026-12-02",
+   96.82
+  ],
+  [
+   "2026-12-03",
+   98.86
+  ],
+  [
+   "2026-12-04",
+   98.32
+  ],
+  [
+   "2026-12-07",
+   97.89
+  ],
+  [
+   "2026-12-08",
+   98.22
+  ],
+  [
+   "2026-12-09",
+   98.97
+  ],
+  [
+   "2026-12-10",
+   96.93
+  ],
+  [
+   "2026-12-11",
+   97.89
+  ],
+  [
+   "2026-12-14",
+   94.04
+  ],
+  [
+   "2026-12-15",
+   93.4
+  ],
+  [
+   "2026-12-16",
+   93.93
+  ],
+  [
+   "2026-12-17",
+   94.36
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

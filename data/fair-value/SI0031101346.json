@@ -1,0 +1,116 @@
+{
+ "sym": "SI0031101346",
+ "name": "LUKA KOPER, pristaniški in logistični sistem, delniška družba",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 114.07,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 51.77,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 68.18,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 44.33,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 38.33,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   117.28
+  ],
+  [
+   "2026-11-20",
+   114.61
+  ],
+  [
+   "2026-11-23",
+   114.61
+  ],
+  [
+   "2026-11-24",
+   114.61
+  ],
+  [
+   "2026-11-25",
+   114.61
+  ],
+  [
+   "2026-11-26",
+   115.14
+  ],
+  [
+   "2026-11-27",
+   114.07
+  ],
+  [
+   "2026-11-30",
+   113.53
+  ],
+  [
+   "2026-12-01",
+   113.53
+  ],
+  [
+   "2026-12-02",
+   113.53
+  ],
+  [
+   "2026-12-03",
+   113.53
+  ],
+  [
+   "2026-12-04",
+   114.61
+  ],
+  [
+   "2026-12-07",
+   114.61
+  ],
+  [
+   "2026-12-08",
+   114.07
+  ],
+  [
+   "2026-12-09",
+   113.53
+  ],
+  [
+   "2026-12-10",
+   111.39
+  ],
+  [
+   "2026-12-11",
+   113.0
+  ],
+  [
+   "2026-12-14",
+   113.0
+  ],
+  [
+   "2026-12-15",
+   113.0
+  ],
+  [
+   "2026-12-16",
+   113.0
+  ],
+  [
+   "2026-12-17",
+   114.07
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

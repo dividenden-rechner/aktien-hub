@@ -1,0 +1,116 @@
+{
+ "sym": "POST.VI",
+ "name": "Österreichische Post Aktiengesellschaft",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 33.53,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 33.6,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 23.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 75.09,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 16.77,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   34.98
+  ],
+  [
+   "2026-11-20",
+   33.74
+  ],
+  [
+   "2026-11-23",
+   34.01
+  ],
+  [
+   "2026-11-24",
+   33.1
+  ],
+  [
+   "2026-11-25",
+   33.16
+  ],
+  [
+   "2026-11-26",
+   33.32
+  ],
+  [
+   "2026-11-27",
+   33.48
+  ],
+  [
+   "2026-11-30",
+   33.21
+  ],
+  [
+   "2026-12-01",
+   33.8
+  ],
+  [
+   "2026-12-02",
+   34.01
+  ],
+  [
+   "2026-12-03",
+   34.01
+  ],
+  [
+   "2026-12-04",
+   34.01
+  ],
+  [
+   "2026-12-07",
+   34.01
+  ],
+  [
+   "2026-12-08",
+   34.01
+  ],
+  [
+   "2026-12-09",
+   34.01
+  ],
+  [
+   "2026-12-10",
+   34.01
+  ],
+  [
+   "2026-12-11",
+   33.69
+  ],
+  [
+   "2026-12-14",
+   33.96
+  ],
+  [
+   "2026-12-15",
+   34.07
+  ],
+  [
+   "2026-12-16",
+   33.8
+  ],
+  [
+   "2026-12-17",
+   33.53
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

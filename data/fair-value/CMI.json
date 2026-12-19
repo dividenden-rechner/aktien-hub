@@ -1,0 +1,116 @@
+{
+ "sym": "CMI",
+ "name": "CUMMINS INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 435.62,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 191.13,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 219.03,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 499.21,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 232.17,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   417.84
+  ],
+  [
+   "2026-11-20",
+   399.63
+  ],
+  [
+   "2026-11-23",
+   423.84
+  ],
+  [
+   "2026-11-24",
+   400.59
+  ],
+  [
+   "2026-11-25",
+   395.56
+  ],
+  [
+   "2026-11-26",
+   413.34
+  ],
+  [
+   "2026-11-27",
+   422.12
+  ],
+  [
+   "2026-11-30",
+   428.02
+  ],
+  [
+   "2026-12-01",
+   440.01
+  ],
+  [
+   "2026-12-02",
+   449.76
+  ],
+  [
+   "2026-12-03",
+   454.47
+  ],
+  [
+   "2026-12-04",
+   440.23
+  ],
+  [
+   "2026-12-07",
+   425.12
+  ],
+  [
+   "2026-12-08",
+   419.87
+  ],
+  [
+   "2026-12-09",
+   435.3
+  ],
+  [
+   "2026-12-10",
+   423.09
+  ],
+  [
+   "2026-12-11",
+   425.02
+  ],
+  [
+   "2026-12-14",
+   426.84
+  ],
+  [
+   "2026-12-15",
+   424.05
+  ],
+  [
+   "2026-12-16",
+   424.16
+  ],
+  [
+   "2026-12-17",
+   435.62
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

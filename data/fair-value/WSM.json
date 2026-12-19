@@ -1,0 +1,116 @@
+{
+ "sym": "WSM",
+ "name": "WILLIAMS-SONOMA, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 181.39,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 75.55,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 62.26,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 212.98,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 99.87,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   222.79
+  ],
+  [
+   "2026-11-20",
+   212.08
+  ],
+  [
+   "2026-11-23",
+   209.99
+  ],
+  [
+   "2026-11-24",
+   204.63
+  ],
+  [
+   "2026-11-25",
+   203.35
+  ],
+  [
+   "2026-11-26",
+   208.06
+  ],
+  [
+   "2026-11-27",
+   207.69
+  ],
+  [
+   "2026-11-30",
+   206.08
+  ],
+  [
+   "2026-12-01",
+   203.72
+  ],
+  [
+   "2026-12-02",
+   195.15
+  ],
+  [
+   "2026-12-03",
+   189.53
+  ],
+  [
+   "2026-12-04",
+   190.65
+  ],
+  [
+   "2026-12-07",
+   187.33
+  ],
+  [
+   "2026-12-08",
+   185.57
+  ],
+  [
+   "2026-12-09",
+   186.16
+  ],
+  [
+   "2026-12-10",
+   181.71
+  ],
+  [
+   "2026-12-11",
+   185.35
+  ],
+  [
+   "2026-12-14",
+   180.21
+  ],
+  [
+   "2026-12-15",
+   177.96
+  ],
+  [
+   "2026-12-16",
+   183.37
+  ],
+  [
+   "2026-12-17",
+   181.39
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

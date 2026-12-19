@@ -1,0 +1,111 @@
+{
+ "sym": "HSIC",
+ "name": "HENRY SCHEIN, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 83.55,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 46.81,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 91.86,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 29.19,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   85.16
+  ],
+  [
+   "2026-11-20",
+   83.55
+  ],
+  [
+   "2026-11-23",
+   83.01
+  ],
+  [
+   "2026-11-24",
+   83.01
+  ],
+  [
+   "2026-11-25",
+   85.16
+  ],
+  [
+   "2026-11-26",
+   86.23
+  ],
+  [
+   "2026-11-27",
+   87.3
+  ],
+  [
+   "2026-11-30",
+   86.76
+  ],
+  [
+   "2026-12-01",
+   85.69
+  ],
+  [
+   "2026-12-02",
+   82.48
+  ],
+  [
+   "2026-12-03",
+   83.55
+  ],
+  [
+   "2026-12-04",
+   81.94
+  ],
+  [
+   "2026-12-07",
+   85.16
+  ],
+  [
+   "2026-12-08",
+   84.09
+  ],
+  [
+   "2026-12-09",
+   84.09
+  ],
+  [
+   "2026-12-10",
+   84.09
+  ],
+  [
+   "2026-12-11",
+   83.55
+  ],
+  [
+   "2026-12-14",
+   85.69
+  ],
+  [
+   "2026-12-15",
+   84.62
+  ],
+  [
+   "2026-12-16",
+   82.48
+  ],
+  [
+   "2026-12-17",
+   83.55
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

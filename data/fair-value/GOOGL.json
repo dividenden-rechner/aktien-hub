@@ -1,0 +1,111 @@
+{
+ "sym": "GOOGL",
+ "name": "Alphabet Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 279.02,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 120.81,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 32.29,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 477.77,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   266.17
+  ],
+  [
+   "2026-11-20",
+   259.79
+  ],
+  [
+   "2026-11-23",
+   278.22
+  ],
+  [
+   "2026-11-24",
+   272.06
+  ],
+  [
+   "2026-11-25",
+   265.79
+  ],
+  [
+   "2026-11-26",
+   269.38
+  ],
+  [
+   "2026-11-27",
+   270.29
+  ],
+  [
+   "2026-11-30",
+   290.48
+  ],
+  [
+   "2026-12-01",
+   295.51
+  ],
+  [
+   "2026-12-02",
+   288.87
+  ],
+  [
+   "2026-12-03",
+   288.66
+  ],
+  [
+   "2026-12-04",
+   280.79
+  ],
+  [
+   "2026-12-07",
+   283.84
+  ],
+  [
+   "2026-12-08",
+   282.61
+  ],
+  [
+   "2026-12-09",
+   275.0
+  ],
+  [
+   "2026-12-10",
+   270.99
+  ],
+  [
+   "2026-12-11",
+   266.65
+  ],
+  [
+   "2026-12-14",
+   266.7
+  ],
+  [
+   "2026-12-15",
+   261.83
+  ],
+  [
+   "2026-12-16",
+   267.02
+  ],
+  [
+   "2026-12-17",
+   279.02
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "FERG",
+ "name": "Ferguson Enterprises Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 236.61,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 82.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 78.34,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 160.95,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   241.43
+  ],
+  [
+   "2026-11-20",
+   238.43
+  ],
+  [
+   "2026-11-23",
+   247.86
+  ],
+  [
+   "2026-11-24",
+   244.0
+  ],
+  [
+   "2026-11-25",
+   244.21
+  ],
+  [
+   "2026-11-26",
+   251.71
+  ],
+  [
+   "2026-11-27",
+   255.35
+  ],
+  [
+   "2026-11-30",
+   254.82
+  ],
+  [
+   "2026-12-01",
+   255.35
+  ],
+  [
+   "2026-12-02",
+   255.68
+  ],
+  [
+   "2026-12-03",
+   257.18
+  ],
+  [
+   "2026-12-04",
+   256.1
+  ],
+  [
+   "2026-12-07",
+   250.43
+  ],
+  [
+   "2026-12-08",
+   248.82
+  ],
+  [
+   "2026-12-09",
+   255.46
+  ],
+  [
+   "2026-12-10",
+   250.64
+  ],
+  [
+   "2026-12-11",
+   248.82
+  ],
+  [
+   "2026-12-14",
+   243.79
+  ],
+  [
+   "2026-12-15",
+   239.61
+  ],
+  [
+   "2026-12-16",
+   236.61
+  ],
+  [
+   "2026-12-17",
+   236.61
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

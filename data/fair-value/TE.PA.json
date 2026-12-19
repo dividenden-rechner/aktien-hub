@@ -1,0 +1,116 @@
+{
+ "sym": "TE.PA",
+ "name": "Technip Energies N.V.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 37.12,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 27.58,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 25.66,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 68.64,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 26.2,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   36.01
+  ],
+  [
+   "2026-11-20",
+   34.27
+  ],
+  [
+   "2026-11-23",
+   35.21
+  ],
+  [
+   "2026-11-24",
+   34.59
+  ],
+  [
+   "2026-11-25",
+   34.87
+  ],
+  [
+   "2026-11-26",
+   35.45
+  ],
+  [
+   "2026-11-27",
+   35.68
+  ],
+  [
+   "2026-11-30",
+   35.81
+  ],
+  [
+   "2026-12-01",
+   36.99
+  ],
+  [
+   "2026-12-02",
+   37.7
+  ],
+  [
+   "2026-12-03",
+   37.21
+  ],
+  [
+   "2026-12-04",
+   37.25
+  ],
+  [
+   "2026-12-07",
+   37.08
+  ],
+  [
+   "2026-12-08",
+   36.84
+  ],
+  [
+   "2026-12-09",
+   37.23
+  ],
+  [
+   "2026-12-10",
+   37.91
+  ],
+  [
+   "2026-12-11",
+   36.91
+  ],
+  [
+   "2026-12-14",
+   36.56
+  ],
+  [
+   "2026-12-15",
+   35.94
+  ],
+  [
+   "2026-12-16",
+   36.18
+  ],
+  [
+   "2026-12-17",
+   37.12
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

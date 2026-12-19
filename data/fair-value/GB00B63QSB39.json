@@ -1,0 +1,111 @@
+{
+ "sym": "GB00B63QSB39",
+ "name": "GREGGS PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 28.73,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 22.53,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 16.38,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 18.38,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   30.4
+  ],
+  [
+   "2026-11-20",
+   30.25
+  ],
+  [
+   "2026-11-23",
+   30.53
+  ],
+  [
+   "2026-11-24",
+   30.23
+  ],
+  [
+   "2026-11-25",
+   29.87
+  ],
+  [
+   "2026-11-26",
+   29.72
+  ],
+  [
+   "2026-11-27",
+   28.75
+  ],
+  [
+   "2026-11-30",
+   27.21
+  ],
+  [
+   "2026-12-01",
+   28.0
+  ],
+  [
+   "2026-12-02",
+   28.64
+  ],
+  [
+   "2026-12-03",
+   27.79
+  ],
+  [
+   "2026-12-04",
+   29.37
+  ],
+  [
+   "2026-12-07",
+   28.52
+  ],
+  [
+   "2026-12-08",
+   28.45
+  ],
+  [
+   "2026-12-09",
+   29.42
+  ],
+  [
+   "2026-12-10",
+   28.62
+  ],
+  [
+   "2026-12-11",
+   29.03
+  ],
+  [
+   "2026-12-14",
+   28.56
+  ],
+  [
+   "2026-12-15",
+   29.31
+  ],
+  [
+   "2026-12-16",
+   28.82
+  ],
+  [
+   "2026-12-17",
+   28.73
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

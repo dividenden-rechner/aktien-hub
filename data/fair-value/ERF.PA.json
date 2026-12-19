@@ -1,0 +1,111 @@
+{
+ "sym": "ERF.PA",
+ "name": "EUROFINS SCIENTIFIC SE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 98.71,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 10.7,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 38.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 95.3,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   91.58
+  ],
+  [
+   "2026-11-20",
+   91.38
+  ],
+  [
+   "2026-11-23",
+   92.13
+  ],
+  [
+   "2026-11-24",
+   92.93
+  ],
+  [
+   "2026-11-25",
+   90.21
+  ],
+  [
+   "2026-11-26",
+   92.43
+  ],
+  [
+   "2026-11-27",
+   92.26
+  ],
+  [
+   "2026-11-30",
+   93.05
+  ],
+  [
+   "2026-12-01",
+   94.55
+  ],
+  [
+   "2026-12-02",
+   95.9
+  ],
+  [
+   "2026-12-03",
+   95.65
+  ],
+  [
+   "2026-12-04",
+   97.6
+  ],
+  [
+   "2026-12-07",
+   99.12
+  ],
+  [
+   "2026-12-08",
+   99.5
+  ],
+  [
+   "2026-12-09",
+   98.92
+  ],
+  [
+   "2026-12-10",
+   96.65
+  ],
+  [
+   "2026-12-11",
+   96.03
+  ],
+  [
+   "2026-12-14",
+   96.48
+  ],
+  [
+   "2026-12-15",
+   96.97
+  ],
+  [
+   "2026-12-16",
+   97.87
+  ],
+  [
+   "2026-12-17",
+   98.71
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

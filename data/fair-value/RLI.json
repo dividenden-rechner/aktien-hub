@@ -1,0 +1,116 @@
+{
+ "sym": "RLI",
+ "name": "RLI Corp",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 60.41,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 57.52,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 43.22,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 115.06,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 89.75,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   68.87
+  ],
+  [
+   "2026-11-20",
+   68.5
+  ],
+  [
+   "2026-11-23",
+   71.55
+  ],
+  [
+   "2026-11-24",
+   69.19
+  ],
+  [
+   "2026-11-25",
+   69.84
+  ],
+  [
+   "2026-11-26",
+   68.82
+  ],
+  [
+   "2026-11-27",
+   70.8
+  ],
+  [
+   "2026-11-30",
+   66.19
+  ],
+  [
+   "2026-12-01",
+   65.5
+  ],
+  [
+   "2026-12-02",
+   65.66
+  ],
+  [
+   "2026-12-03",
+   65.44
+  ],
+  [
+   "2026-12-04",
+   64.91
+  ],
+  [
+   "2026-12-07",
+   66.52
+  ],
+  [
+   "2026-12-08",
+   65.18
+  ],
+  [
+   "2026-12-09",
+   65.18
+  ],
+  [
+   "2026-12-10",
+   64.43
+  ],
+  [
+   "2026-12-11",
+   64.21
+  ],
+  [
+   "2026-12-14",
+   63.78
+  ],
+  [
+   "2026-12-15",
+   64.21
+  ],
+  [
+   "2026-12-16",
+   60.84
+  ],
+  [
+   "2026-12-17",
+   60.41
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

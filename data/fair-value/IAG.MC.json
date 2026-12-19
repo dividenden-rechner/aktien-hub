@@ -1,0 +1,111 @@
+{
+ "sym": "IAG.MC",
+ "name": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 5.81,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.7,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 5.33,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 14.03,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   5.74
+  ],
+  [
+   "2026-11-20",
+   5.63
+  ],
+  [
+   "2026-11-23",
+   5.84
+  ],
+  [
+   "2026-11-24",
+   5.74
+  ],
+  [
+   "2026-11-25",
+   5.57
+  ],
+  [
+   "2026-11-26",
+   5.65
+  ],
+  [
+   "2026-11-27",
+   5.72
+  ],
+  [
+   "2026-11-30",
+   5.71
+  ],
+  [
+   "2026-12-01",
+   5.79
+  ],
+  [
+   "2026-12-02",
+   5.84
+  ],
+  [
+   "2026-12-03",
+   5.84
+  ],
+  [
+   "2026-12-04",
+   5.82
+  ],
+  [
+   "2026-12-07",
+   5.82
+  ],
+  [
+   "2026-12-08",
+   5.81
+  ],
+  [
+   "2026-12-09",
+   5.88
+  ],
+  [
+   "2026-12-10",
+   5.86
+  ],
+  [
+   "2026-12-11",
+   6.05
+  ],
+  [
+   "2026-12-14",
+   6.02
+  ],
+  [
+   "2026-12-15",
+   5.9
+  ],
+  [
+   "2026-12-16",
+   5.8
+  ],
+  [
+   "2026-12-17",
+   5.81
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "TXN",
+ "name": "TEXAS INSTRUMENTS INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 288.07,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 134.71,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 55.66,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 160.31,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 61.78,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   284.91
+  ],
+  [
+   "2026-11-20",
+   266.17
+  ],
+  [
+   "2026-11-23",
+   286.57
+  ],
+  [
+   "2026-11-24",
+   258.72
+  ],
+  [
+   "2026-11-25",
+   248.23
+  ],
+  [
+   "2026-11-26",
+   262.9
+  ],
+  [
+   "2026-11-27",
+   273.45
+  ],
+  [
+   "2026-11-30",
+   282.29
+  ],
+  [
+   "2026-12-01",
+   289.09
+  ],
+  [
+   "2026-12-02",
+   283.09
+  ],
+  [
+   "2026-12-03",
+   290.37
+  ],
+  [
+   "2026-12-04",
+   284.54
+  ],
+  [
+   "2026-12-07",
+   269.06
+  ],
+  [
+   "2026-12-08",
+   271.68
+  ],
+  [
+   "2026-12-09",
+   278.91
+  ],
+  [
+   "2026-12-10",
+   271.63
+  ],
+  [
+   "2026-12-11",
+   275.97
+  ],
+  [
+   "2026-12-14",
+   269.27
+  ],
+  [
+   "2026-12-15",
+   261.02
+  ],
+  [
+   "2026-12-16",
+   268.52
+  ],
+  [
+   "2026-12-17",
+   288.07
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

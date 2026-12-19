@@ -1,0 +1,116 @@
+{
+ "sym": "GEN",
+ "name": "Gen Digital Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 31.19,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.32,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.69,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 56.99,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 23.49,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   29.74
+  ],
+  [
+   "2026-11-20",
+   29.14
+  ],
+  [
+   "2026-11-23",
+   29.06
+  ],
+  [
+   "2026-11-24",
+   29.62
+  ],
+  [
+   "2026-11-25",
+   29.2
+  ],
+  [
+   "2026-11-26",
+   29.25
+  ],
+  [
+   "2026-11-27",
+   29.81
+  ],
+  [
+   "2026-11-30",
+   30.13
+  ],
+  [
+   "2026-12-01",
+   30.08
+  ],
+  [
+   "2026-12-02",
+   31.18
+  ],
+  [
+   "2026-12-03",
+   31.06
+  ],
+  [
+   "2026-12-04",
+   31.49
+  ],
+  [
+   "2026-12-07",
+   31.41
+  ],
+  [
+   "2026-12-08",
+   32.21
+  ],
+  [
+   "2026-12-09",
+   31.83
+  ],
+  [
+   "2026-12-10",
+   32.14
+  ],
+  [
+   "2026-12-11",
+   32.18
+  ],
+  [
+   "2026-12-14",
+   31.45
+  ],
+  [
+   "2026-12-15",
+   30.44
+  ],
+  [
+   "2026-12-16",
+   30.39
+  ],
+  [
+   "2026-12-17",
+   31.19
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

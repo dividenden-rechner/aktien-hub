@@ -1,0 +1,111 @@
+{
+ "sym": "BOOZT.ST",
+ "name": "Boozt AB",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 16.08,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.1,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 27.65,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.51,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   16.68
+  ],
+  [
+   "2026-11-20",
+   16.12
+  ],
+  [
+   "2026-11-23",
+   16.14
+  ],
+  [
+   "2026-11-24",
+   16.26
+  ],
+  [
+   "2026-11-25",
+   15.8
+  ],
+  [
+   "2026-11-26",
+   15.83
+  ],
+  [
+   "2026-11-27",
+   16.02
+  ],
+  [
+   "2026-11-30",
+   17.25
+  ],
+  [
+   "2026-12-01",
+   16.96
+  ],
+  [
+   "2026-12-02",
+   17.12
+  ],
+  [
+   "2026-12-03",
+   16.93
+  ],
+  [
+   "2026-12-04",
+   16.89
+  ],
+  [
+   "2026-12-07",
+   17.13
+  ],
+  [
+   "2026-12-08",
+   16.96
+  ],
+  [
+   "2026-12-09",
+   16.89
+  ],
+  [
+   "2026-12-10",
+   16.96
+  ],
+  [
+   "2026-12-11",
+   16.56
+  ],
+  [
+   "2026-12-14",
+   16.72
+  ],
+  [
+   "2026-12-15",
+   16.57
+  ],
+  [
+   "2026-12-16",
+   15.95
+  ],
+  [
+   "2026-12-17",
+   16.08
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

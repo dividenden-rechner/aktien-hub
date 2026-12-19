@@ -1,0 +1,116 @@
+{
+ "sym": "UMG.AS",
+ "name": "Universal Music Group N.V.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 18.54,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 7.72,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 7.27,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 19.36,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.13,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   18.12
+  ],
+  [
+   "2026-11-20",
+   18.3
+  ],
+  [
+   "2026-11-23",
+   18.1
+  ],
+  [
+   "2026-11-24",
+   17.91
+  ],
+  [
+   "2026-11-25",
+   17.82
+  ],
+  [
+   "2026-11-26",
+   18.46
+  ],
+  [
+   "2026-11-27",
+   18.66
+  ],
+  [
+   "2026-11-30",
+   18.58
+  ],
+  [
+   "2026-12-01",
+   18.52
+  ],
+  [
+   "2026-12-02",
+   18.69
+  ],
+  [
+   "2026-12-03",
+   18.6
+  ],
+  [
+   "2026-12-04",
+   18.88
+  ],
+  [
+   "2026-12-07",
+   18.77
+  ],
+  [
+   "2026-12-08",
+   18.42
+  ],
+  [
+   "2026-12-09",
+   18.63
+  ],
+  [
+   "2026-12-10",
+   18.44
+  ],
+  [
+   "2026-12-11",
+   18.97
+  ],
+  [
+   "2026-12-14",
+   19.19
+  ],
+  [
+   "2026-12-15",
+   18.9
+  ],
+  [
+   "2026-12-16",
+   18.76
+  ],
+  [
+   "2026-12-17",
+   18.54
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

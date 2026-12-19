@@ -1,0 +1,116 @@
+{
+ "sym": "DGX",
+ "name": "Quest Diagnostics Inc",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 269.49,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 86.61,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 119.78,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 243.36,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 80.44,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   253.42
+  ],
+  [
+   "2026-11-20",
+   253.42
+  ],
+  [
+   "2026-11-23",
+   258.46
+  ],
+  [
+   "2026-11-24",
+   259.1
+  ],
+  [
+   "2026-11-25",
+   259.64
+  ],
+  [
+   "2026-11-26",
+   261.46
+  ],
+  [
+   "2026-11-27",
+   257.49
+  ],
+  [
+   "2026-11-30",
+   258.78
+  ],
+  [
+   "2026-12-01",
+   261.56
+  ],
+  [
+   "2026-12-02",
+   264.88
+  ],
+  [
+   "2026-12-03",
+   264.03
+  ],
+  [
+   "2026-12-04",
+   266.17
+  ],
+  [
+   "2026-12-07",
+   266.28
+  ],
+  [
+   "2026-12-08",
+   267.13
+  ],
+  [
+   "2026-12-09",
+   267.24
+  ],
+  [
+   "2026-12-10",
+   264.88
+  ],
+  [
+   "2026-12-11",
+   266.17
+  ],
+  [
+   "2026-12-14",
+   263.92
+  ],
+  [
+   "2026-12-15",
+   264.24
+  ],
+  [
+   "2026-12-16",
+   268.53
+  ],
+  [
+   "2026-12-17",
+   269.49
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

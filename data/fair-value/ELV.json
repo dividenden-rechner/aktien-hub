@@ -1,0 +1,116 @@
+{
+ "sym": "ELV",
+ "name": "Elevance Health, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 367.6,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 174.86,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 321.98,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 580.05,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 188.51,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   377.88
+  ],
+  [
+   "2026-11-20",
+   394.27
+  ],
+  [
+   "2026-11-23",
+   377.13
+  ],
+  [
+   "2026-11-24",
+   380.99
+  ],
+  [
+   "2026-11-25",
+   383.35
+  ],
+  [
+   "2026-11-26",
+   382.06
+  ],
+  [
+   "2026-11-27",
+   386.13
+  ],
+  [
+   "2026-11-30",
+   383.56
+  ],
+  [
+   "2026-12-01",
+   373.38
+  ],
+  [
+   "2026-12-02",
+   376.17
+  ],
+  [
+   "2026-12-03",
+   377.78
+  ],
+  [
+   "2026-12-04",
+   385.92
+  ],
+  [
+   "2026-12-07",
+   383.99
+  ],
+  [
+   "2026-12-08",
+   374.56
+  ],
+  [
+   "2026-12-09",
+   375.31
+  ],
+  [
+   "2026-12-10",
+   377.56
+  ],
+  [
+   "2026-12-11",
+   372.63
+  ],
+  [
+   "2026-12-14",
+   368.14
+  ],
+  [
+   "2026-12-15",
+   358.82
+  ],
+  [
+   "2026-12-16",
+   357.96
+  ],
+  [
+   "2026-12-17",
+   367.6
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

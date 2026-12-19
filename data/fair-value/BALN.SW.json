@@ -1,0 +1,111 @@
+{
+ "sym": "BALN.SW",
+ "name": "Helvetia Baloise Holding (bis 2024 Baloise Holding)",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 259.85,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 174.82,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 200.83,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 94.92,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   254.07
+  ],
+  [
+   "2026-11-20",
+   253.21
+  ],
+  [
+   "2026-11-23",
+   256.42
+  ],
+  [
+   "2026-11-24",
+   256.42
+  ],
+  [
+   "2026-11-25",
+   259.42
+  ],
+  [
+   "2026-11-26",
+   258.78
+  ],
+  [
+   "2026-11-27",
+   260.92
+  ],
+  [
+   "2026-11-30",
+   261.35
+  ],
+  [
+   "2026-12-01",
+   264.56
+  ],
+  [
+   "2026-12-02",
+   265.42
+  ],
+  [
+   "2026-12-03",
+   263.28
+  ],
+  [
+   "2026-12-04",
+   264.99
+  ],
+  [
+   "2026-12-07",
+   267.56
+  ],
+  [
+   "2026-12-08",
+   268.63
+  ],
+  [
+   "2026-12-09",
+   266.92
+  ],
+  [
+   "2026-12-10",
+   260.71
+  ],
+  [
+   "2026-12-11",
+   255.99
+  ],
+  [
+   "2026-12-14",
+   254.92
+  ],
+  [
+   "2026-12-15",
+   252.57
+  ],
+  [
+   "2026-12-16",
+   258.78
+  ],
+  [
+   "2026-12-17",
+   259.85
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

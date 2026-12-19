@@ -1,0 +1,116 @@
+{
+ "sym": "KARE.AT",
+ "name": "Karelia Tobacco",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 475.57,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 358.61,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 546.84,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 684.03,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 543.51,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   476.64
+  ],
+  [
+   "2026-11-20",
+   464.86
+  ],
+  [
+   "2026-11-23",
+   464.86
+  ],
+  [
+   "2026-11-24",
+   464.86
+  ],
+  [
+   "2026-11-25",
+   465.93
+  ],
+  [
+   "2026-11-26",
+   468.07
+  ],
+  [
+   "2026-11-27",
+   468.07
+  ],
+  [
+   "2026-11-30",
+   465.93
+  ],
+  [
+   "2026-12-01",
+   478.78
+  ],
+  [
+   "2026-12-02",
+   468.07
+  ],
+  [
+   "2026-12-03",
+   468.07
+  ],
+  [
+   "2026-12-04",
+   468.07
+  ],
+  [
+   "2026-12-07",
+   468.07
+  ],
+  [
+   "2026-12-08",
+   464.86
+  ],
+  [
+   "2026-12-09",
+   465.93
+  ],
+  [
+   "2026-12-10",
+   472.36
+  ],
+  [
+   "2026-12-11",
+   475.57
+  ],
+  [
+   "2026-12-14",
+   475.57
+  ],
+  [
+   "2026-12-15",
+   475.57
+  ],
+  [
+   "2026-12-16",
+   475.57
+  ],
+  [
+   "2026-12-17",
+   475.57
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

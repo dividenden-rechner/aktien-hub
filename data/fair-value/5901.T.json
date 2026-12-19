@@ -1,0 +1,116 @@
+{
+ "sym": "5901.T",
+ "name": "Toyo Seikan Group Holdings,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 26.56,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 21.03,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 38.03,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 34.52,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 56.27,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   26.77
+  ],
+  [
+   "2026-11-20",
+   26.35
+  ],
+  [
+   "2026-11-23",
+   25.7
+  ],
+  [
+   "2026-11-24",
+   26.99
+  ],
+  [
+   "2026-11-25",
+   27.2
+  ],
+  [
+   "2026-11-26",
+   27.63
+  ],
+  [
+   "2026-11-27",
+   26.99
+  ],
+  [
+   "2026-11-30",
+   27.42
+  ],
+  [
+   "2026-12-01",
+   27.63
+  ],
+  [
+   "2026-12-02",
+   27.2
+  ],
+  [
+   "2026-12-03",
+   28.49
+  ],
+  [
+   "2026-12-04",
+   27.63
+  ],
+  [
+   "2026-12-07",
+   27.85
+  ],
+  [
+   "2026-12-08",
+   27.63
+  ],
+  [
+   "2026-12-09",
+   27.2
+  ],
+  [
+   "2026-12-10",
+   27.2
+  ],
+  [
+   "2026-12-11",
+   26.99
+  ],
+  [
+   "2026-12-14",
+   26.77
+  ],
+  [
+   "2026-12-15",
+   26.99
+  ],
+  [
+   "2026-12-16",
+   26.77
+  ],
+  [
+   "2026-12-17",
+   26.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "4307.T",
+ "name": "Nomura Research Institute,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 44.77,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.18,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 30.7,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1.32,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   36.84
+  ],
+  [
+   "2026-11-20",
+   36.84
+  ],
+  [
+   "2026-11-23",
+   36.63
+  ],
+  [
+   "2026-11-24",
+   37.49
+  ],
+  [
+   "2026-11-25",
+   39.63
+  ],
+  [
+   "2026-11-26",
+   40.49
+  ],
+  [
+   "2026-11-27",
+   40.49
+  ],
+  [
+   "2026-11-30",
+   41.56
+  ],
+  [
+   "2026-12-01",
+   42.63
+  ],
+  [
+   "2026-12-02",
+   41.34
+  ],
+  [
+   "2026-12-03",
+   42.63
+  ],
+  [
+   "2026-12-04",
+   44.13
+  ],
+  [
+   "2026-12-07",
+   45.84
+  ],
+  [
+   "2026-12-08",
+   45.41
+  ],
+  [
+   "2026-12-09",
+   46.27
+  ],
+  [
+   "2026-12-10",
+   45.41
+  ],
+  [
+   "2026-12-11",
+   44.77
+  ],
+  [
+   "2026-12-14",
+   42.84
+  ],
+  [
+   "2026-12-15",
+   44.13
+  ],
+  [
+   "2026-12-16",
+   42.63
+  ],
+  [
+   "2026-12-17",
+   44.77
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

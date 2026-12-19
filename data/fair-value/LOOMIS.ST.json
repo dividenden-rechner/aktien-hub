@@ -1,0 +1,116 @@
+{
+ "sym": "LOOMIS.ST",
+ "name": "LOOMIS AB",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 52.48,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 36.43,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 28.64,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 88.75,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.77,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   51.94
+  ],
+  [
+   "2026-11-20",
+   50.19
+  ],
+  [
+   "2026-11-23",
+   51.49
+  ],
+  [
+   "2026-11-24",
+   51.11
+  ],
+  [
+   "2026-11-25",
+   50.87
+  ],
+  [
+   "2026-11-26",
+   51.39
+  ],
+  [
+   "2026-11-27",
+   51.75
+  ],
+  [
+   "2026-11-30",
+   52.39
+  ],
+  [
+   "2026-12-01",
+   53.47
+  ],
+  [
+   "2026-12-02",
+   53.32
+  ],
+  [
+   "2026-12-03",
+   52.69
+  ],
+  [
+   "2026-12-04",
+   54.41
+  ],
+  [
+   "2026-12-07",
+   54.73
+  ],
+  [
+   "2026-12-08",
+   55.05
+  ],
+  [
+   "2026-12-09",
+   54.41
+  ],
+  [
+   "2026-12-10",
+   53.14
+  ],
+  [
+   "2026-12-11",
+   53.55
+  ],
+  [
+   "2026-12-14",
+   54.41
+  ],
+  [
+   "2026-12-15",
+   53.6
+  ],
+  [
+   "2026-12-16",
+   52.29
+  ],
+  [
+   "2026-12-17",
+   52.48
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

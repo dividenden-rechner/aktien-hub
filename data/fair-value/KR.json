@@ -1,0 +1,116 @@
+{
+ "sym": "KR",
+ "name": "Kroger Co.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 66.82,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 35.22,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 17.71,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 105.53,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 12.32,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   65.19
+  ],
+  [
+   "2026-11-20",
+   67.74
+  ],
+  [
+   "2026-11-23",
+   66.05
+  ],
+  [
+   "2026-11-24",
+   68.43
+  ],
+  [
+   "2026-11-25",
+   69.03
+  ],
+  [
+   "2026-11-26",
+   68.3
+  ],
+  [
+   "2026-11-27",
+   67.91
+  ],
+  [
+   "2026-11-30",
+   66.2
+  ],
+  [
+   "2026-12-01",
+   65.47
+  ],
+  [
+   "2026-12-02",
+   65.81
+  ],
+  [
+   "2026-12-03",
+   67.44
+  ],
+  [
+   "2026-12-04",
+   70.33
+  ],
+  [
+   "2026-12-07",
+   69.37
+  ],
+  [
+   "2026-12-08",
+   68.9
+  ],
+  [
+   "2026-12-09",
+   67.38
+  ],
+  [
+   "2026-12-10",
+   66.97
+  ],
+  [
+   "2026-12-11",
+   67.08
+  ],
+  [
+   "2026-12-14",
+   67.76
+  ],
+  [
+   "2026-12-15",
+   65.62
+  ],
+  [
+   "2026-12-16",
+   66.82
+  ],
+  [
+   "2026-12-17",
+   66.82
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

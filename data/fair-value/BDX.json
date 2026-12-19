@@ -1,0 +1,111 @@
+{
+ "sym": "BDX",
+ "name": "BECTON DICKINSON & CO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 207.15,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 90.11,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 209.54,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 32.75,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   207.26
+  ],
+  [
+   "2026-11-20",
+   209.67
+  ],
+  [
+   "2026-11-23",
+   211.43
+  ],
+  [
+   "2026-11-24",
+   216.04
+  ],
+  [
+   "2026-11-25",
+   214.65
+  ],
+  [
+   "2026-11-26",
+   217.33
+  ],
+  [
+   "2026-11-27",
+   215.61
+  ],
+  [
+   "2026-11-30",
+   213.04
+  ],
+  [
+   "2026-12-01",
+   212.08
+  ],
+  [
+   "2026-12-02",
+   213.47
+  ],
+  [
+   "2026-12-03",
+   210.79
+  ],
+  [
+   "2026-12-04",
+   216.25
+  ],
+  [
+   "2026-12-07",
+   212.67
+  ],
+  [
+   "2026-12-08",
+   213.95
+  ],
+  [
+   "2026-12-09",
+   208.7
+  ],
+  [
+   "2026-12-10",
+   202.81
+  ],
+  [
+   "2026-12-11",
+   210.42
+  ],
+  [
+   "2026-12-14",
+   209.72
+  ],
+  [
+   "2026-12-15",
+   203.29
+  ],
+  [
+   "2026-12-16",
+   208.22
+  ],
+  [
+   "2026-12-17",
+   207.15
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

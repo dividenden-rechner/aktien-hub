@@ -1,0 +1,116 @@
+{
+ "sym": "HWDN.L",
+ "name": "Howden Joinery",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 10.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.62,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.3,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 16.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.91,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   10.82
+  ],
+  [
+   "2026-11-20",
+   10.5
+  ],
+  [
+   "2026-11-23",
+   10.5
+  ],
+  [
+   "2026-11-24",
+   10.55
+  ],
+  [
+   "2026-11-25",
+   10.34
+  ],
+  [
+   "2026-11-26",
+   10.6
+  ],
+  [
+   "2026-11-27",
+   10.71
+  ],
+  [
+   "2026-11-30",
+   10.71
+  ],
+  [
+   "2026-12-01",
+   10.44
+  ],
+  [
+   "2026-12-02",
+   10.28
+  ],
+  [
+   "2026-12-03",
+   10.02
+  ],
+  [
+   "2026-12-04",
+   10.12
+  ],
+  [
+   "2026-12-07",
+   10.12
+  ],
+  [
+   "2026-12-08",
+   10.18
+  ],
+  [
+   "2026-12-09",
+   10.28
+  ],
+  [
+   "2026-12-10",
+   10.23
+  ],
+  [
+   "2026-12-11",
+   9.96
+  ],
+  [
+   "2026-12-14",
+   10.44
+  ],
+  [
+   "2026-12-15",
+   10.18
+  ],
+  [
+   "2026-12-16",
+   10.18
+  ],
+  [
+   "2026-12-17",
+   10.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

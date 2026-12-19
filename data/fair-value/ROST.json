@@ -1,0 +1,116 @@
+{
+ "sym": "ROST",
+ "name": "Ross Stores, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 198.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 43.81,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 59.52,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 172.01,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 206.39,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   218.45
+  ],
+  [
+   "2026-11-20",
+   207.79
+  ],
+  [
+   "2026-11-23",
+   211.88
+  ],
+  [
+   "2026-11-24",
+   221.45
+  ],
+  [
+   "2026-11-25",
+   214.86
+  ],
+  [
+   "2026-11-26",
+   219.09
+  ],
+  [
+   "2026-11-27",
+   218.5
+  ],
+  [
+   "2026-11-30",
+   216.41
+  ],
+  [
+   "2026-12-01",
+   209.85
+  ],
+  [
+   "2026-12-02",
+   207.77
+  ],
+  [
+   "2026-12-03",
+   204.81
+  ],
+  [
+   "2026-12-04",
+   203.66
+  ],
+  [
+   "2026-12-07",
+   193.25
+  ],
+  [
+   "2026-12-08",
+   192.02
+  ],
+  [
+   "2026-12-09",
+   191.06
+  ],
+  [
+   "2026-12-10",
+   189.45
+  ],
+  [
+   "2026-12-11",
+   189.84
+  ],
+  [
+   "2026-12-14",
+   193.57
+  ],
+  [
+   "2026-12-15",
+   192.47
+  ],
+  [
+   "2026-12-16",
+   198.07
+  ],
+  [
+   "2026-12-17",
+   198.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

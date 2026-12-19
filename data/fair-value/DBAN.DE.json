@@ -1,0 +1,111 @@
+{
+ "sym": "DBAN.DE",
+ "name": "Deutsche Beteiligungs AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 21.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 21.9,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 36.24,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 41.73,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   21.04
+  ],
+  [
+   "2026-11-20",
+   20.37
+  ],
+  [
+   "2026-11-23",
+   20.46
+  ],
+  [
+   "2026-11-24",
+   20.78
+  ],
+  [
+   "2026-11-25",
+   20.61
+  ],
+  [
+   "2026-11-26",
+   21.38
+  ],
+  [
+   "2026-11-27",
+   21.53
+  ],
+  [
+   "2026-11-30",
+   21.19
+  ],
+  [
+   "2026-12-01",
+   21.14
+  ],
+  [
+   "2026-12-02",
+   21.53
+  ],
+  [
+   "2026-12-03",
+   21.53
+  ],
+  [
+   "2026-12-04",
+   21.85
+  ],
+  [
+   "2026-12-07",
+   21.8
+  ],
+  [
+   "2026-12-08",
+   21.58
+  ],
+  [
+   "2026-12-09",
+   21.69
+  ],
+  [
+   "2026-12-10",
+   21.74
+  ],
+  [
+   "2026-12-11",
+   21.64
+  ],
+  [
+   "2026-12-14",
+   21.9
+  ],
+  [
+   "2026-12-15",
+   21.69
+  ],
+  [
+   "2026-12-16",
+   21.04
+  ],
+  [
+   "2026-12-17",
+   21.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "GB00B45C9X44",
+ "name": "CHEMRING GROUP PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 7.6,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.56,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 2.98,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.08,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   6.69
+  ],
+  [
+   "2026-11-20",
+   6.87
+  ],
+  [
+   "2026-11-23",
+   6.91
+  ],
+  [
+   "2026-11-24",
+   6.86
+  ],
+  [
+   "2026-11-25",
+   6.81
+  ],
+  [
+   "2026-11-26",
+   7.17
+  ],
+  [
+   "2026-11-27",
+   7.23
+  ],
+  [
+   "2026-11-30",
+   7.27
+  ],
+  [
+   "2026-12-01",
+   7.43
+  ],
+  [
+   "2026-12-02",
+   7.5
+  ],
+  [
+   "2026-12-03",
+   7.71
+  ],
+  [
+   "2026-12-04",
+   7.61
+  ],
+  [
+   "2026-12-07",
+   7.55
+  ],
+  [
+   "2026-12-08",
+   7.35
+  ],
+  [
+   "2026-12-09",
+   7.67
+  ],
+  [
+   "2026-12-10",
+   8.04
+  ],
+  [
+   "2026-12-11",
+   7.91
+  ],
+  [
+   "2026-12-14",
+   8.01
+  ],
+  [
+   "2026-12-15",
+   8.02
+  ],
+  [
+   "2026-12-16",
+   7.7
+  ],
+  [
+   "2026-12-17",
+   7.6
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

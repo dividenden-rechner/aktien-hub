@@ -1,0 +1,111 @@
+{
+ "sym": "SGP.AX",
+ "name": "Stockland",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 2.72,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.82,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.71,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.1,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   2.86
+  ],
+  [
+   "2026-11-20",
+   2.85
+  ],
+  [
+   "2026-11-23",
+   2.85
+  ],
+  [
+   "2026-11-24",
+   2.75
+  ],
+  [
+   "2026-11-25",
+   2.77
+  ],
+  [
+   "2026-11-26",
+   2.85
+  ],
+  [
+   "2026-11-27",
+   2.73
+  ],
+  [
+   "2026-11-30",
+   2.89
+  ],
+  [
+   "2026-12-01",
+   2.96
+  ],
+  [
+   "2026-12-02",
+   2.89
+  ],
+  [
+   "2026-12-03",
+   2.93
+  ],
+  [
+   "2026-12-04",
+   2.91
+  ],
+  [
+   "2026-12-07",
+   2.93
+  ],
+  [
+   "2026-12-08",
+   2.76
+  ],
+  [
+   "2026-12-09",
+   2.71
+  ],
+  [
+   "2026-12-10",
+   2.73
+  ],
+  [
+   "2026-12-11",
+   2.62
+  ],
+  [
+   "2026-12-14",
+   2.69
+  ],
+  [
+   "2026-12-15",
+   2.87
+  ],
+  [
+   "2026-12-16",
+   2.69
+  ],
+  [
+   "2026-12-17",
+   2.72
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

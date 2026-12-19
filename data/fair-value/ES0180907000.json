@@ -1,0 +1,111 @@
+{
+ "sym": "ES0180907000",
+ "name": "UNICAJA BANCO SA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.81,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.13,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 6.51,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.52
+  ],
+  [
+   "2026-11-20",
+   3.44
+  ],
+  [
+   "2026-11-23",
+   3.55
+  ],
+  [
+   "2026-11-24",
+   3.49
+  ],
+  [
+   "2026-11-25",
+   3.49
+  ],
+  [
+   "2026-11-26",
+   3.43
+  ],
+  [
+   "2026-11-27",
+   3.52
+  ],
+  [
+   "2026-11-30",
+   3.56
+  ],
+  [
+   "2026-12-01",
+   3.58
+  ],
+  [
+   "2026-12-02",
+   3.55
+  ],
+  [
+   "2026-12-03",
+   3.52
+  ],
+  [
+   "2026-12-04",
+   3.47
+  ],
+  [
+   "2026-12-07",
+   3.46
+  ],
+  [
+   "2026-12-08",
+   3.49
+  ],
+  [
+   "2026-12-09",
+   3.53
+  ],
+  [
+   "2026-12-10",
+   3.49
+  ],
+  [
+   "2026-12-11",
+   3.41
+  ],
+  [
+   "2026-12-14",
+   3.42
+  ],
+  [
+   "2026-12-15",
+   3.26
+  ],
+  [
+   "2026-12-16",
+   3.21
+  ],
+  [
+   "2026-12-17",
+   3.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

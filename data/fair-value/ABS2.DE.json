@@ -1,0 +1,116 @@
+{
+ "sym": "ABS2.DE",
+ "name": "PORR AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 38.77,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 24.82,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 43.17,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 114.03,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 38.45,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   36.47
+  ],
+  [
+   "2026-11-20",
+   36.09
+  ],
+  [
+   "2026-11-23",
+   37.32
+  ],
+  [
+   "2026-11-24",
+   36.9
+  ],
+  [
+   "2026-11-25",
+   35.56
+  ],
+  [
+   "2026-11-26",
+   36.52
+  ],
+  [
+   "2026-11-27",
+   37.81
+  ],
+  [
+   "2026-11-30",
+   37.86
+  ],
+  [
+   "2026-12-01",
+   37.86
+  ],
+  [
+   "2026-12-02",
+   38.66
+  ],
+  [
+   "2026-12-03",
+   39.09
+  ],
+  [
+   "2026-12-04",
+   38.66
+  ],
+  [
+   "2026-12-07",
+   38.34
+  ],
+  [
+   "2026-12-08",
+   37.0
+  ],
+  [
+   "2026-12-09",
+   38.34
+  ],
+  [
+   "2026-12-10",
+   38.56
+  ],
+  [
+   "2026-12-11",
+   38.88
+  ],
+  [
+   "2026-12-14",
+   39.04
+  ],
+  [
+   "2026-12-15",
+   39.04
+  ],
+  [
+   "2026-12-16",
+   38.29
+  ],
+  [
+   "2026-12-17",
+   38.77
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

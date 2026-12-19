@@ -1,0 +1,111 @@
+{
+ "sym": "ZBRA",
+ "name": "Zebra Technologies Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 322.4,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 139.84,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 385.84,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 99.2,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   313.83
+  ],
+  [
+   "2026-11-20",
+   295.62
+  ],
+  [
+   "2026-11-23",
+   314.9
+  ],
+  [
+   "2026-11-24",
+   306.33
+  ],
+  [
+   "2026-11-25",
+   296.69
+  ],
+  [
+   "2026-11-26",
+   312.76
+  ],
+  [
+   "2026-11-27",
+   326.68
+  ],
+  [
+   "2026-11-30",
+   324.54
+  ],
+  [
+   "2026-12-01",
+   324.54
+  ],
+  [
+   "2026-12-02",
+   326.68
+  ],
+  [
+   "2026-12-03",
+   328.83
+  ],
+  [
+   "2026-12-04",
+   326.68
+  ],
+  [
+   "2026-12-07",
+   324.54
+  ],
+  [
+   "2026-12-08",
+   319.19
+  ],
+  [
+   "2026-12-09",
+   314.9
+  ],
+  [
+   "2026-12-10",
+   307.4
+  ],
+  [
+   "2026-12-11",
+   305.26
+  ],
+  [
+   "2026-12-14",
+   306.33
+  ],
+  [
+   "2026-12-15",
+   303.12
+  ],
+  [
+   "2026-12-16",
+   306.33
+  ],
+  [
+   "2026-12-17",
+   322.4
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

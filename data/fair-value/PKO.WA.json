@@ -1,0 +1,111 @@
+{
+ "sym": "PKO.WA",
+ "name": "Powszechna Kasa Oszczędności Bank Polski",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 24.38,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 37.92,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 22.76,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 40.36,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   29.14
+  ],
+  [
+   "2026-11-20",
+   26.69
+  ],
+  [
+   "2026-11-23",
+   26.9
+  ],
+  [
+   "2026-11-24",
+   27.26
+  ],
+  [
+   "2026-11-25",
+   25.94
+  ],
+  [
+   "2026-11-26",
+   26.14
+  ],
+  [
+   "2026-11-27",
+   26.88
+  ],
+  [
+   "2026-11-30",
+   27.0
+  ],
+  [
+   "2026-12-01",
+   27.59
+  ],
+  [
+   "2026-12-02",
+   27.34
+  ],
+  [
+   "2026-12-03",
+   27.67
+  ],
+  [
+   "2026-12-04",
+   26.74
+  ],
+  [
+   "2026-12-07",
+   26.25
+  ],
+  [
+   "2026-12-08",
+   26.88
+  ],
+  [
+   "2026-12-09",
+   26.45
+  ],
+  [
+   "2026-12-10",
+   26.32
+  ],
+  [
+   "2026-12-11",
+   25.25
+  ],
+  [
+   "2026-12-14",
+   25.42
+  ],
+  [
+   "2026-12-15",
+   25.1
+  ],
+  [
+   "2026-12-16",
+   23.89
+  ],
+  [
+   "2026-12-17",
+   24.38
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

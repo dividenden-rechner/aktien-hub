@@ -1,0 +1,116 @@
+{
+ "sym": "ACN",
+ "name": "Accenture plc",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 215.4,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 176.12,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 124.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 376.38,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 108.38,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   212.94
+  ],
+  [
+   "2026-11-20",
+   221.4
+  ],
+  [
+   "2026-11-23",
+   216.9
+  ],
+  [
+   "2026-11-24",
+   226.97
+  ],
+  [
+   "2026-11-25",
+   233.93
+  ],
+  [
+   "2026-11-26",
+   234.68
+  ],
+  [
+   "2026-11-27",
+   237.25
+  ],
+  [
+   "2026-11-30",
+   234.36
+  ],
+  [
+   "2026-12-01",
+   227.61
+  ],
+  [
+   "2026-12-02",
+   229.97
+  ],
+  [
+   "2026-12-03",
+   246.36
+  ],
+  [
+   "2026-12-04",
+   256.64
+  ],
+  [
+   "2026-12-07",
+   246.78
+  ],
+  [
+   "2026-12-08",
+   249.89
+  ],
+  [
+   "2026-12-09",
+   245.71
+  ],
+  [
+   "2026-12-10",
+   238.86
+  ],
+  [
+   "2026-12-11",
+   236.5
+  ],
+  [
+   "2026-12-14",
+   234.79
+  ],
+  [
+   "2026-12-15",
+   225.9
+  ],
+  [
+   "2026-12-16",
+   217.01
+  ],
+  [
+   "2026-12-17",
+   215.4
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "RI.PA",
+ "name": "Pernod Ricard",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 73.16,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 129.42,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 100.27,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 172.55,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   75.71
+  ],
+  [
+   "2026-11-20",
+   75.77
+  ],
+  [
+   "2026-11-23",
+   76.42
+  ],
+  [
+   "2026-11-24",
+   77.34
+  ],
+  [
+   "2026-11-25",
+   75.52
+  ],
+  [
+   "2026-11-26",
+   76.03
+  ],
+  [
+   "2026-11-27",
+   74.83
+  ],
+  [
+   "2026-11-30",
+   73.97
+  ],
+  [
+   "2026-12-01",
+   73.74
+  ],
+  [
+   "2026-12-02",
+   75.73
+  ],
+  [
+   "2026-12-03",
+   75.05
+  ],
+  [
+   "2026-12-04",
+   76.52
+  ],
+  [
+   "2026-12-07",
+   77.62
+  ],
+  [
+   "2026-12-08",
+   77.38
+  ],
+  [
+   "2026-12-09",
+   77.29
+  ],
+  [
+   "2026-12-10",
+   76.2
+  ],
+  [
+   "2026-12-11",
+   76.16
+  ],
+  [
+   "2026-12-14",
+   76.37
+  ],
+  [
+   "2026-12-15",
+   75.86
+  ],
+  [
+   "2026-12-16",
+   74.45
+  ],
+  [
+   "2026-12-17",
+   73.16
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

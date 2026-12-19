@@ -1,0 +1,111 @@
+{
+ "sym": "DNORD.CO",
+ "name": "DAMPSKIBSSELSKABET NORDEN A/S",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 50.43,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 20.18,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 63.33,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 33.62,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   50.04
+  ],
+  [
+   "2026-11-20",
+   49.34
+  ],
+  [
+   "2026-11-23",
+   50.41
+  ],
+  [
+   "2026-11-24",
+   50.15
+  ],
+  [
+   "2026-11-25",
+   49.1
+  ],
+  [
+   "2026-11-26",
+   49.23
+  ],
+  [
+   "2026-11-27",
+   49.87
+  ],
+  [
+   "2026-11-30",
+   50.11
+  ],
+  [
+   "2026-12-01",
+   51.76
+  ],
+  [
+   "2026-12-02",
+   51.61
+  ],
+  [
+   "2026-12-03",
+   51.78
+  ],
+  [
+   "2026-12-04",
+   52.08
+  ],
+  [
+   "2026-12-07",
+   52.25
+  ],
+  [
+   "2026-12-08",
+   53.41
+  ],
+  [
+   "2026-12-09",
+   53.88
+  ],
+  [
+   "2026-12-10",
+   53.19
+  ],
+  [
+   "2026-12-11",
+   52.7
+  ],
+  [
+   "2026-12-14",
+   49.55
+  ],
+  [
+   "2026-12-15",
+   48.78
+  ],
+  [
+   "2026-12-16",
+   48.01
+  ],
+  [
+   "2026-12-17",
+   50.43
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

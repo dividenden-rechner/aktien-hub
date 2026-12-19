@@ -1,0 +1,116 @@
+{
+ "sym": "VRSK",
+ "name": "Verisk Analytics, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 206.72,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 46.24,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 18.08,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 157.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 52.67,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   194.94
+  ],
+  [
+   "2026-11-20",
+   202.44
+  ],
+  [
+   "2026-11-23",
+   194.94
+  ],
+  [
+   "2026-11-24",
+   201.36
+  ],
+  [
+   "2026-11-25",
+   201.36
+  ],
+  [
+   "2026-11-26",
+   200.29
+  ],
+  [
+   "2026-11-27",
+   200.29
+  ],
+  [
+   "2026-11-30",
+   200.29
+  ],
+  [
+   "2026-12-01",
+   199.22
+  ],
+  [
+   "2026-12-02",
+   202.44
+  ],
+  [
+   "2026-12-03",
+   197.08
+  ],
+  [
+   "2026-12-04",
+   200.29
+  ],
+  [
+   "2026-12-07",
+   200.29
+  ],
+  [
+   "2026-12-08",
+   205.65
+  ],
+  [
+   "2026-12-09",
+   207.79
+  ],
+  [
+   "2026-12-10",
+   211.0
+  ],
+  [
+   "2026-12-11",
+   212.08
+  ],
+  [
+   "2026-12-14",
+   212.08
+  ],
+  [
+   "2026-12-15",
+   207.79
+  ],
+  [
+   "2026-12-16",
+   209.93
+  ],
+  [
+   "2026-12-17",
+   206.72
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

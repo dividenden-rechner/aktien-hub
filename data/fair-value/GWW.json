@@ -1,0 +1,116 @@
+{
+ "sym": "GWW",
+ "name": "W.W. GRAINGER, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1406.35,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 228.93,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 282.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 715.41,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 896.61,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1413.85
+  ],
+  [
+   "2026-11-20",
+   1391.35
+  ],
+  [
+   "2026-11-23",
+   1367.79
+  ],
+  [
+   "2026-11-24",
+   1350.65
+  ],
+  [
+   "2026-11-25",
+   1361.36
+  ],
+  [
+   "2026-11-26",
+   1435.27
+  ],
+  [
+   "2026-11-27",
+   1396.71
+  ],
+  [
+   "2026-11-30",
+   1402.07
+  ],
+  [
+   "2026-12-01",
+   1429.91
+  ],
+  [
+   "2026-12-02",
+   1433.13
+  ],
+  [
+   "2026-12-03",
+   1436.34
+  ],
+  [
+   "2026-12-04",
+   1462.05
+  ],
+  [
+   "2026-12-07",
+   1453.48
+  ],
+  [
+   "2026-12-08",
+   1435.27
+  ],
+  [
+   "2026-12-09",
+   1440.63
+  ],
+  [
+   "2026-12-10",
+   1420.27
+  ],
+  [
+   "2026-12-11",
+   1428.84
+  ],
+  [
+   "2026-12-14",
+   1415.99
+  ],
+  [
+   "2026-12-15",
+   1395.64
+  ],
+  [
+   "2026-12-16",
+   1391.35
+  ],
+  [
+   "2026-12-17",
+   1406.35
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

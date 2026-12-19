@@ -1,0 +1,111 @@
+{
+ "sym": "UMI.BR",
+ "name": "Umicore",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 18.73,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.93,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 19.54,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 34.29,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   17.82
+  ],
+  [
+   "2026-11-20",
+   16.9
+  ],
+  [
+   "2026-11-23",
+   18.03
+  ],
+  [
+   "2026-11-24",
+   17.21
+  ],
+  [
+   "2026-11-25",
+   16.6
+  ],
+  [
+   "2026-11-26",
+   17.05
+  ],
+  [
+   "2026-11-27",
+   17.7
+  ],
+  [
+   "2026-11-30",
+   17.82
+  ],
+  [
+   "2026-12-01",
+   17.87
+  ],
+  [
+   "2026-12-02",
+   18.47
+  ],
+  [
+   "2026-12-03",
+   19.98
+  ],
+  [
+   "2026-12-04",
+   19.63
+  ],
+  [
+   "2026-12-07",
+   19.39
+  ],
+  [
+   "2026-12-08",
+   19.19
+  ],
+  [
+   "2026-12-09",
+   19.34
+  ],
+  [
+   "2026-12-10",
+   18.54
+  ],
+  [
+   "2026-12-11",
+   18.85
+  ],
+  [
+   "2026-12-14",
+   18.52
+  ],
+  [
+   "2026-12-15",
+   18.38
+  ],
+  [
+   "2026-12-16",
+   17.87
+  ],
+  [
+   "2026-12-17",
+   18.73
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

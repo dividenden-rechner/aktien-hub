@@ -1,0 +1,116 @@
+{
+ "sym": "VCT.PA",
+ "name": "VICAT",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 67.8,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 42.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 101.75,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 149.67,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 78.99,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   68.98
+  ],
+  [
+   "2026-11-20",
+   67.69
+  ],
+  [
+   "2026-11-23",
+   68.23
+  ],
+  [
+   "2026-11-24",
+   69.09
+  ],
+  [
+   "2026-11-25",
+   68.98
+  ],
+  [
+   "2026-11-26",
+   69.62
+  ],
+  [
+   "2026-11-27",
+   70.16
+  ],
+  [
+   "2026-11-30",
+   66.62
+  ],
+  [
+   "2026-12-01",
+   67.91
+  ],
+  [
+   "2026-12-02",
+   68.76
+  ],
+  [
+   "2026-12-03",
+   69.41
+  ],
+  [
+   "2026-12-04",
+   69.3
+  ],
+  [
+   "2026-12-07",
+   70.69
+  ],
+  [
+   "2026-12-08",
+   71.33
+  ],
+  [
+   "2026-12-09",
+   71.44
+  ],
+  [
+   "2026-12-10",
+   71.44
+  ],
+  [
+   "2026-12-11",
+   69.62
+  ],
+  [
+   "2026-12-14",
+   70.16
+  ],
+  [
+   "2026-12-15",
+   67.16
+  ],
+  [
+   "2026-12-16",
+   67.26
+  ],
+  [
+   "2026-12-17",
+   67.8
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

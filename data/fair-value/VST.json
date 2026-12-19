@@ -1,0 +1,116 @@
+{
+ "sym": "VST",
+ "name": "Vistra Corp.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 136.2,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 23.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 49.55,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 150.84,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 60.7,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   123.13
+  ],
+  [
+   "2026-11-20",
+   112.46
+  ],
+  [
+   "2026-11-23",
+   123.03
+  ],
+  [
+   "2026-11-24",
+   116.86
+  ],
+  [
+   "2026-11-25",
+   118.25
+  ],
+  [
+   "2026-11-26",
+   119.45
+  ],
+  [
+   "2026-11-27",
+   120.28
+  ],
+  [
+   "2026-11-30",
+   123.95
+  ],
+  [
+   "2026-12-01",
+   128.49
+  ],
+  [
+   "2026-12-02",
+   132.64
+  ],
+  [
+   "2026-12-03",
+   134.34
+  ],
+  [
+   "2026-12-04",
+   127.31
+  ],
+  [
+   "2026-12-07",
+   122.68
+  ],
+  [
+   "2026-12-08",
+   125.6
+  ],
+  [
+   "2026-12-09",
+   130.39
+  ],
+  [
+   "2026-12-10",
+   133.03
+  ],
+  [
+   "2026-12-11",
+   129.69
+  ],
+  [
+   "2026-12-14",
+   129.0
+  ],
+  [
+   "2026-12-15",
+   130.29
+  ],
+  [
+   "2026-12-16",
+   128.92
+  ],
+  [
+   "2026-12-17",
+   136.2
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

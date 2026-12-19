@@ -1,0 +1,111 @@
+{
+ "sym": "MUV2.DE",
+ "name": "Munich Re",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 609.67,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 661.51,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 553.2,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1249.32,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   617.17
+  ],
+  [
+   "2026-11-20",
+   615.03
+  ],
+  [
+   "2026-11-23",
+   624.24
+  ],
+  [
+   "2026-11-24",
+   629.38
+  ],
+  [
+   "2026-11-25",
+   631.52
+  ],
+  [
+   "2026-11-26",
+   631.09
+  ],
+  [
+   "2026-11-27",
+   627.88
+  ],
+  [
+   "2026-11-30",
+   627.02
+  ],
+  [
+   "2026-12-01",
+   630.66
+  ],
+  [
+   "2026-12-02",
+   623.17
+  ],
+  [
+   "2026-12-03",
+   611.6
+  ],
+  [
+   "2026-12-04",
+   609.03
+  ],
+  [
+   "2026-12-07",
+   624.24
+  ],
+  [
+   "2026-12-08",
+   625.74
+  ],
+  [
+   "2026-12-09",
+   626.81
+  ],
+  [
+   "2026-12-10",
+   626.16
+  ],
+  [
+   "2026-12-11",
+   616.95
+  ],
+  [
+   "2026-12-14",
+   613.74
+  ],
+  [
+   "2026-12-15",
+   615.03
+  ],
+  [
+   "2026-12-16",
+   612.67
+  ],
+  [
+   "2026-12-17",
+   609.67
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

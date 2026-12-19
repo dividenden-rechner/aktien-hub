@@ -1,0 +1,111 @@
+{
+ "sym": "NOW",
+ "name": "SERVICENOW, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 78.66,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 19.68,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 90.76,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 34.74,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   86.48
+  ],
+  [
+   "2026-11-20",
+   85.56
+  ],
+  [
+   "2026-11-23",
+   89.84
+  ],
+  [
+   "2026-11-24",
+   90.12
+  ],
+  [
+   "2026-11-25",
+   90.16
+  ],
+  [
+   "2026-11-26",
+   91.21
+  ],
+  [
+   "2026-11-27",
+   90.78
+  ],
+  [
+   "2026-11-30",
+   89.37
+  ],
+  [
+   "2026-12-01",
+   89.2
+  ],
+  [
+   "2026-12-02",
+   88.77
+  ],
+  [
+   "2026-12-03",
+   86.76
+  ],
+  [
+   "2026-12-04",
+   83.93
+  ],
+  [
+   "2026-12-07",
+   82.19
+  ],
+  [
+   "2026-12-08",
+   84.62
+  ],
+  [
+   "2026-12-09",
+   82.94
+  ],
+  [
+   "2026-12-10",
+   79.65
+  ],
+  [
+   "2026-12-11",
+   75.79
+  ],
+  [
+   "2026-12-14",
+   77.46
+  ],
+  [
+   "2026-12-15",
+   77.76
+  ],
+  [
+   "2026-12-16",
+   75.92
+  ],
+  [
+   "2026-12-17",
+   78.66
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

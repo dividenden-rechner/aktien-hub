@@ -1,0 +1,111 @@
+{
+ "sym": "JUN3.DE",
+ "name": "Jungheinrich AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 20.92,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 4.81,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 25.1,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 8.67,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   22.62
+  ],
+  [
+   "2026-11-20",
+   21.59
+  ],
+  [
+   "2026-11-23",
+   22.24
+  ],
+  [
+   "2026-11-24",
+   22.0
+  ],
+  [
+   "2026-11-25",
+   21.39
+  ],
+  [
+   "2026-11-26",
+   21.59
+  ],
+  [
+   "2026-11-27",
+   21.87
+  ],
+  [
+   "2026-11-30",
+   21.77
+  ],
+  [
+   "2026-12-01",
+   21.85
+  ],
+  [
+   "2026-12-02",
+   21.83
+  ],
+  [
+   "2026-12-03",
+   22.17
+  ],
+  [
+   "2026-12-04",
+   22.11
+  ],
+  [
+   "2026-12-07",
+   21.94
+  ],
+  [
+   "2026-12-08",
+   22.07
+  ],
+  [
+   "2026-12-09",
+   21.96
+  ],
+  [
+   "2026-12-10",
+   21.72
+  ],
+  [
+   "2026-12-11",
+   21.42
+  ],
+  [
+   "2026-12-14",
+   21.33
+  ],
+  [
+   "2026-12-15",
+   21.22
+  ],
+  [
+   "2026-12-16",
+   20.78
+  ],
+  [
+   "2026-12-17",
+   20.92
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

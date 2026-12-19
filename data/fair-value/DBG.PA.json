@@ -1,0 +1,111 @@
+{
+ "sym": "DBG.PA",
+ "name": "DERICHEBOURG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 8.11,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.33,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.87,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 8.01,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   8.26
+  ],
+  [
+   "2026-11-20",
+   8.01
+  ],
+  [
+   "2026-11-23",
+   7.92
+  ],
+  [
+   "2026-11-24",
+   7.77
+  ],
+  [
+   "2026-11-25",
+   7.73
+  ],
+  [
+   "2026-11-26",
+   7.94
+  ],
+  [
+   "2026-11-27",
+   7.9
+  ],
+  [
+   "2026-11-30",
+   7.89
+  ],
+  [
+   "2026-12-01",
+   8.35
+  ],
+  [
+   "2026-12-02",
+   8.67
+  ],
+  [
+   "2026-12-03",
+   9.42
+  ],
+  [
+   "2026-12-04",
+   9.13
+  ],
+  [
+   "2026-12-07",
+   8.96
+  ],
+  [
+   "2026-12-08",
+   9.05
+  ],
+  [
+   "2026-12-09",
+   8.65
+  ],
+  [
+   "2026-12-10",
+   8.62
+  ],
+  [
+   "2026-12-11",
+   8.65
+  ],
+  [
+   "2026-12-14",
+   8.63
+  ],
+  [
+   "2026-12-15",
+   8.63
+  ],
+  [
+   "2026-12-16",
+   8.2
+  ],
+  [
+   "2026-12-17",
+   8.11
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

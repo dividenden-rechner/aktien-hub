@@ -1,0 +1,111 @@
+{
+ "sym": "PHG",
+ "name": "KONINKLIJKE PHILIPS NV",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 28.15,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 9.41,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 16.51,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.96,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   28.67
+  ],
+  [
+   "2026-11-20",
+   28.15
+  ],
+  [
+   "2026-11-23",
+   28.45
+  ],
+  [
+   "2026-11-24",
+   28.73
+  ],
+  [
+   "2026-11-25",
+   28.67
+  ],
+  [
+   "2026-11-26",
+   29.07
+  ],
+  [
+   "2026-11-27",
+   29.33
+  ],
+  [
+   "2026-11-30",
+   29.01
+  ],
+  [
+   "2026-12-01",
+   29.06
+  ],
+  [
+   "2026-12-02",
+   29.35
+  ],
+  [
+   "2026-12-03",
+   29.35
+  ],
+  [
+   "2026-12-04",
+   29.72
+  ],
+  [
+   "2026-12-07",
+   29.76
+  ],
+  [
+   "2026-12-08",
+   28.91
+  ],
+  [
+   "2026-12-09",
+   28.73
+  ],
+  [
+   "2026-12-10",
+   27.94
+  ],
+  [
+   "2026-12-11",
+   28.1
+  ],
+  [
+   "2026-12-14",
+   28.19
+  ],
+  [
+   "2026-12-15",
+   28.0
+  ],
+  [
+   "2026-12-16",
+   27.66
+  ],
+  [
+   "2026-12-17",
+   28.15
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

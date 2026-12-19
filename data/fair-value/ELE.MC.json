@@ -1,0 +1,116 @@
+{
+ "sym": "ELE.MC",
+ "name": "Endesa",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 46.43,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.9,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 21.04,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 45.17,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 21.41,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   45.76
+  ],
+  [
+   "2026-11-20",
+   46.39
+  ],
+  [
+   "2026-11-23",
+   46.33
+  ],
+  [
+   "2026-11-24",
+   45.82
+  ],
+  [
+   "2026-11-25",
+   46.06
+  ],
+  [
+   "2026-11-26",
+   46.15
+  ],
+  [
+   "2026-11-27",
+   46.78
+  ],
+  [
+   "2026-11-30",
+   46.7
+  ],
+  [
+   "2026-12-01",
+   47.0
+  ],
+  [
+   "2026-12-02",
+   47.19
+  ],
+  [
+   "2026-12-03",
+   47.52
+  ],
+  [
+   "2026-12-04",
+   47.9
+  ],
+  [
+   "2026-12-07",
+   48.39
+  ],
+  [
+   "2026-12-08",
+   47.96
+  ],
+  [
+   "2026-12-09",
+   47.63
+  ],
+  [
+   "2026-12-10",
+   46.77
+  ],
+  [
+   "2026-12-11",
+   46.53
+  ],
+  [
+   "2026-12-14",
+   46.95
+  ],
+  [
+   "2026-12-15",
+   46.1
+  ],
+  [
+   "2026-12-16",
+   45.81
+  ],
+  [
+   "2026-12-17",
+   46.43
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

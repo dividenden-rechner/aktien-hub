@@ -1,0 +1,111 @@
+{
+ "sym": "HIG",
+ "name": "The Hartford Insurance Group, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 122.43,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 61.7,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 156.96,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 284.57,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   131.27
+  ],
+  [
+   "2026-11-20",
+   132.5
+  ],
+  [
+   "2026-11-23",
+   134.53
+  ],
+  [
+   "2026-11-24",
+   133.57
+  ],
+  [
+   "2026-11-25",
+   137.64
+  ],
+  [
+   "2026-11-26",
+   135.39
+  ],
+  [
+   "2026-11-27",
+   137.59
+  ],
+  [
+   "2026-11-30",
+   136.68
+  ],
+  [
+   "2026-12-01",
+   133.57
+  ],
+  [
+   "2026-12-02",
+   133.62
+  ],
+  [
+   "2026-12-03",
+   133.57
+  ],
+  [
+   "2026-12-04",
+   134.96
+  ],
+  [
+   "2026-12-07",
+   132.98
+  ],
+  [
+   "2026-12-08",
+   132.71
+  ],
+  [
+   "2026-12-09",
+   132.66
+  ],
+  [
+   "2026-12-10",
+   129.61
+  ],
+  [
+   "2026-12-11",
+   128.27
+  ],
+  [
+   "2026-12-14",
+   125.91
+  ],
+  [
+   "2026-12-15",
+   126.93
+  ],
+  [
+   "2026-12-16",
+   123.66
+  ],
+  [
+   "2026-12-17",
+   122.43
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

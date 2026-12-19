@@ -1,0 +1,111 @@
+{
+ "sym": "STERV.HE",
+ "name": "Stora Enso Oyj",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 9.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 4.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 17.62,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.53,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.87
+  ],
+  [
+   "2026-11-20",
+   9.66
+  ],
+  [
+   "2026-11-23",
+   9.79
+  ],
+  [
+   "2026-11-24",
+   9.77
+  ],
+  [
+   "2026-11-25",
+   9.53
+  ],
+  [
+   "2026-11-26",
+   9.92
+  ],
+  [
+   "2026-11-27",
+   10.09
+  ],
+  [
+   "2026-11-30",
+   10.13
+  ],
+  [
+   "2026-12-01",
+   10.07
+  ],
+  [
+   "2026-12-02",
+   9.85
+  ],
+  [
+   "2026-12-03",
+   9.77
+  ],
+  [
+   "2026-12-04",
+   9.68
+  ],
+  [
+   "2026-12-07",
+   9.79
+  ],
+  [
+   "2026-12-08",
+   9.81
+  ],
+  [
+   "2026-12-09",
+   9.59
+  ],
+  [
+   "2026-12-10",
+   9.42
+  ],
+  [
+   "2026-12-11",
+   9.32
+  ],
+  [
+   "2026-12-14",
+   9.83
+  ],
+  [
+   "2026-12-15",
+   9.49
+  ],
+  [
+   "2026-12-16",
+   9.32
+  ],
+  [
+   "2026-12-17",
+   9.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

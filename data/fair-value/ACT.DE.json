@@ -1,0 +1,116 @@
+{
+ "sym": "ACT.DE",
+ "name": "Alzchem Group AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 159.38,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 57.78,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 64.04,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 83.0,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 168.12,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   150.81
+  ],
+  [
+   "2026-11-20",
+   146.74
+  ],
+  [
+   "2026-11-23",
+   154.67
+  ],
+  [
+   "2026-11-24",
+   152.52
+  ],
+  [
+   "2026-11-25",
+   150.81
+  ],
+  [
+   "2026-11-26",
+   153.81
+  ],
+  [
+   "2026-11-27",
+   156.17
+  ],
+  [
+   "2026-11-30",
+   158.31
+  ],
+  [
+   "2026-12-01",
+   161.95
+  ],
+  [
+   "2026-12-02",
+   164.31
+  ],
+  [
+   "2026-12-03",
+   164.95
+  ],
+  [
+   "2026-12-04",
+   167.95
+  ],
+  [
+   "2026-12-07",
+   155.31
+  ],
+  [
+   "2026-12-08",
+   157.45
+  ],
+  [
+   "2026-12-09",
+   160.45
+  ],
+  [
+   "2026-12-10",
+   158.52
+  ],
+  [
+   "2026-12-11",
+   154.45
+  ],
+  [
+   "2026-12-14",
+   154.24
+  ],
+  [
+   "2026-12-15",
+   158.31
+  ],
+  [
+   "2026-12-16",
+   156.81
+  ],
+  [
+   "2026-12-17",
+   159.38
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

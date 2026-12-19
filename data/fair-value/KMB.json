@@ -1,0 +1,116 @@
+{
+ "sym": "KMB",
+ "name": "KIMBERLY-CLARK CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 102.28,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 98.52,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 31.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 116.69,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 79.44,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   102.69
+  ],
+  [
+   "2026-11-20",
+   105.69
+  ],
+  [
+   "2026-11-23",
+   105.81
+  ],
+  [
+   "2026-11-24",
+   105.78
+  ],
+  [
+   "2026-11-25",
+   106.68
+  ],
+  [
+   "2026-11-26",
+   106.47
+  ],
+  [
+   "2026-11-27",
+   107.24
+  ],
+  [
+   "2026-11-30",
+   105.83
+  ],
+  [
+   "2026-12-01",
+   105.56
+  ],
+  [
+   "2026-12-02",
+   106.88
+  ],
+  [
+   "2026-12-03",
+   106.95
+  ],
+  [
+   "2026-12-04",
+   108.82
+  ],
+  [
+   "2026-12-07",
+   107.58
+  ],
+  [
+   "2026-12-08",
+   107.58
+  ],
+  [
+   "2026-12-09",
+   105.4
+  ],
+  [
+   "2026-12-10",
+   104.66
+  ],
+  [
+   "2026-12-11",
+   105.59
+  ],
+  [
+   "2026-12-14",
+   105.17
+  ],
+  [
+   "2026-12-15",
+   104.34
+  ],
+  [
+   "2026-12-16",
+   104.14
+  ],
+  [
+   "2026-12-17",
+   102.28
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

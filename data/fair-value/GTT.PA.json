@@ -1,0 +1,116 @@
+{
+ "sym": "GTT.PA",
+ "name": "GAZTRANSPORT ET TECHNIGAZ",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 214.01,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 214.6,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 67.25,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 220.14,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 187.85,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   201.69
+  ],
+  [
+   "2026-11-20",
+   195.69
+  ],
+  [
+   "2026-11-23",
+   197.94
+  ],
+  [
+   "2026-11-24",
+   195.05
+  ],
+  [
+   "2026-11-25",
+   194.19
+  ],
+  [
+   "2026-11-26",
+   196.23
+  ],
+  [
+   "2026-11-27",
+   199.23
+  ],
+  [
+   "2026-11-30",
+   204.05
+  ],
+  [
+   "2026-12-01",
+   209.08
+  ],
+  [
+   "2026-12-02",
+   212.3
+  ],
+  [
+   "2026-12-03",
+   220.44
+  ],
+  [
+   "2026-12-04",
+   218.08
+  ],
+  [
+   "2026-12-07",
+   216.58
+  ],
+  [
+   "2026-12-08",
+   213.05
+  ],
+  [
+   "2026-12-09",
+   217.65
+  ],
+  [
+   "2026-12-10",
+   216.37
+  ],
+  [
+   "2026-12-11",
+   208.44
+  ],
+  [
+   "2026-12-14",
+   211.55
+  ],
+  [
+   "2026-12-15",
+   210.69
+  ],
+  [
+   "2026-12-16",
+   209.4
+  ],
+  [
+   "2026-12-17",
+   214.01
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

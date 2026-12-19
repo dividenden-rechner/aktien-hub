@@ -1,0 +1,116 @@
+{
+ "sym": "FDX",
+ "name": "FedEx Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 301.51,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 148.85,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 234.6,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 428.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 147.98,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   307.4
+  ],
+  [
+   "2026-11-20",
+   303.12
+  ],
+  [
+   "2026-11-23",
+   305.58
+  ],
+  [
+   "2026-11-24",
+   300.44
+  ],
+  [
+   "2026-11-25",
+   296.69
+  ],
+  [
+   "2026-11-26",
+   297.76
+  ],
+  [
+   "2026-11-27",
+   303.76
+  ],
+  [
+   "2026-11-30",
+   308.47
+  ],
+  [
+   "2026-12-01",
+   313.4
+  ],
+  [
+   "2026-12-02",
+   321.54
+  ],
+  [
+   "2026-12-03",
+   319.4
+  ],
+  [
+   "2026-12-04",
+   320.9
+  ],
+  [
+   "2026-12-07",
+   308.47
+  ],
+  [
+   "2026-12-08",
+   301.4
+  ],
+  [
+   "2026-12-09",
+   300.65
+  ],
+  [
+   "2026-12-10",
+   297.98
+  ],
+  [
+   "2026-12-11",
+   299.47
+  ],
+  [
+   "2026-12-14",
+   294.23
+  ],
+  [
+   "2026-12-15",
+   290.16
+  ],
+  [
+   "2026-12-16",
+   294.12
+  ],
+  [
+   "2026-12-17",
+   301.51
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

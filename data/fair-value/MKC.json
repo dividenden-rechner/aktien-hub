@@ -1,0 +1,116 @@
+{
+ "sym": "MKC",
+ "name": "McCORMICK & COMPANY, INCORPORATED",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 46.75,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 42.48,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 51.28,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 54.96,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 44.0,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   44.73
+  ],
+  [
+   "2026-11-20",
+   47.02
+  ],
+  [
+   "2026-11-23",
+   46.81
+  ],
+  [
+   "2026-11-24",
+   48.35
+  ],
+  [
+   "2026-11-25",
+   48.92
+  ],
+  [
+   "2026-11-26",
+   49.58
+  ],
+  [
+   "2026-11-27",
+   48.72
+  ],
+  [
+   "2026-11-30",
+   46.9
+  ],
+  [
+   "2026-12-01",
+   47.76
+  ],
+  [
+   "2026-12-02",
+   47.6
+  ],
+  [
+   "2026-12-03",
+   47.76
+  ],
+  [
+   "2026-12-04",
+   48.54
+  ],
+  [
+   "2026-12-07",
+   49.26
+  ],
+  [
+   "2026-12-08",
+   48.0
+  ],
+  [
+   "2026-12-09",
+   46.86
+  ],
+  [
+   "2026-12-10",
+   47.92
+  ],
+  [
+   "2026-12-11",
+   48.36
+  ],
+  [
+   "2026-12-14",
+   48.52
+  ],
+  [
+   "2026-12-15",
+   47.59
+  ],
+  [
+   "2026-12-16",
+   46.93
+  ],
+  [
+   "2026-12-17",
+   46.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

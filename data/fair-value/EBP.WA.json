@@ -1,0 +1,116 @@
+{
+ "sym": "EBP.WA",
+ "name": "Erste Bank Polska",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 171.32,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 308.79,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 169.6,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 471.02,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 382.41,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   188.94
+  ],
+  [
+   "2026-11-20",
+   184.82
+  ],
+  [
+   "2026-11-23",
+   183.53
+  ],
+  [
+   "2026-11-24",
+   191.62
+  ],
+  [
+   "2026-11-25",
+   187.81
+  ],
+  [
+   "2026-11-26",
+   175.93
+  ],
+  [
+   "2026-11-27",
+   178.07
+  ],
+  [
+   "2026-11-30",
+   182.03
+  ],
+  [
+   "2026-12-01",
+   177.85
+  ],
+  [
+   "2026-12-02",
+   185.35
+  ],
+  [
+   "2026-12-03",
+   180.58
+  ],
+  [
+   "2026-12-04",
+   179.3
+  ],
+  [
+   "2026-12-07",
+   178.98
+  ],
+  [
+   "2026-12-08",
+   182.19
+  ],
+  [
+   "2026-12-09",
+   176.68
+  ],
+  [
+   "2026-12-10",
+   181.28
+  ],
+  [
+   "2026-12-11",
+   173.94
+  ],
+  [
+   "2026-12-14",
+   178.28
+  ],
+  [
+   "2026-12-15",
+   175.39
+  ],
+  [
+   "2026-12-16",
+   171.75
+  ],
+  [
+   "2026-12-17",
+   171.32
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

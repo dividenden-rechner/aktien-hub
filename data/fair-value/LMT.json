@@ -1,0 +1,116 @@
+{
+ "sym": "LMT",
+ "name": "LOCKHEED MARTIN CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 582.25,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 304.67,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 134.96,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 717.86,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 225.02,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   559.11
+  ],
+  [
+   "2026-11-20",
+   558.9
+  ],
+  [
+   "2026-11-23",
+   560.19
+  ],
+  [
+   "2026-11-24",
+   573.47
+  ],
+  [
+   "2026-11-25",
+   577.75
+  ],
+  [
+   "2026-11-26",
+   580.96
+  ],
+  [
+   "2026-11-27",
+   592.1
+  ],
+  [
+   "2026-11-30",
+   592.32
+  ],
+  [
+   "2026-12-01",
+   594.03
+  ],
+  [
+   "2026-12-02",
+   597.89
+  ],
+  [
+   "2026-12-03",
+   615.88
+  ],
+  [
+   "2026-12-04",
+   612.67
+  ],
+  [
+   "2026-12-07",
+   606.67
+  ],
+  [
+   "2026-12-08",
+   608.81
+  ],
+  [
+   "2026-12-09",
+   611.17
+  ],
+  [
+   "2026-12-10",
+   616.53
+  ],
+  [
+   "2026-12-11",
+   609.03
+  ],
+  [
+   "2026-12-14",
+   604.96
+  ],
+  [
+   "2026-12-15",
+   597.67
+  ],
+  [
+   "2026-12-16",
+   572.61
+  ],
+  [
+   "2026-12-17",
+   582.25
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

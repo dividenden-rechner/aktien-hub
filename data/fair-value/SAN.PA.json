@@ -1,0 +1,116 @@
+{
+ "sym": "SAN.PA",
+ "name": "SANOFI",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 103.28,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 85.5,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 97.85,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 126.06,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 54.72,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   89.58
+  ],
+  [
+   "2026-11-20",
+   90.84
+  ],
+  [
+   "2026-11-23",
+   91.98
+  ],
+  [
+   "2026-11-24",
+   100.47
+  ],
+  [
+   "2026-11-25",
+   106.02
+  ],
+  [
+   "2026-11-26",
+   104.55
+  ],
+  [
+   "2026-11-27",
+   104.27
+  ],
+  [
+   "2026-11-30",
+   105.27
+  ],
+  [
+   "2026-12-01",
+   106.44
+  ],
+  [
+   "2026-12-02",
+   107.86
+  ],
+  [
+   "2026-12-03",
+   107.11
+  ],
+  [
+   "2026-12-04",
+   106.33
+  ],
+  [
+   "2026-12-07",
+   106.25
+  ],
+  [
+   "2026-12-08",
+   105.85
+  ],
+  [
+   "2026-12-09",
+   106.04
+  ],
+  [
+   "2026-12-10",
+   104.21
+  ],
+  [
+   "2026-12-11",
+   105.29
+  ],
+  [
+   "2026-12-14",
+   105.2
+  ],
+  [
+   "2026-12-15",
+   105.75
+  ],
+  [
+   "2026-12-16",
+   104.6
+  ],
+  [
+   "2026-12-17",
+   103.28
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

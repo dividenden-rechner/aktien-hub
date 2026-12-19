@@ -1,0 +1,111 @@
+{
+ "sym": "XTB.WA",
+ "name": "Xtb",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 27.6,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 25.12,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 11.0,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 13.01,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   25.42
+  ],
+  [
+   "2026-11-20",
+   26.12
+  ],
+  [
+   "2026-11-23",
+   25.96
+  ],
+  [
+   "2026-11-24",
+   25.32
+  ],
+  [
+   "2026-11-25",
+   24.36
+  ],
+  [
+   "2026-11-26",
+   24.59
+  ],
+  [
+   "2026-11-27",
+   25.33
+  ],
+  [
+   "2026-11-30",
+   26.44
+  ],
+  [
+   "2026-12-01",
+   26.92
+  ],
+  [
+   "2026-12-02",
+   27.74
+  ],
+  [
+   "2026-12-03",
+   28.34
+  ],
+  [
+   "2026-12-04",
+   27.72
+  ],
+  [
+   "2026-12-07",
+   27.4
+  ],
+  [
+   "2026-12-08",
+   26.31
+  ],
+  [
+   "2026-12-09",
+   26.34
+  ],
+  [
+   "2026-12-10",
+   27.24
+  ],
+  [
+   "2026-12-11",
+   25.99
+  ],
+  [
+   "2026-12-14",
+   28.52
+  ],
+  [
+   "2026-12-15",
+   28.4
+  ],
+  [
+   "2026-12-16",
+   27.93
+  ],
+  [
+   "2026-12-17",
+   27.6
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

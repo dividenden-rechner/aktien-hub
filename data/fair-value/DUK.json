@@ -1,0 +1,111 @@
+{
+ "sym": "DUK",
+ "name": "Duke Energy CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 124.46,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 76.91,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 97.27,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 157.94,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   124.3
+  ],
+  [
+   "2026-11-20",
+   127.73
+  ],
+  [
+   "2026-11-23",
+   126.87
+  ],
+  [
+   "2026-11-24",
+   128.64
+  ],
+  [
+   "2026-11-25",
+   129.23
+  ],
+  [
+   "2026-11-26",
+   130.08
+  ],
+  [
+   "2026-11-27",
+   129.07
+  ],
+  [
+   "2026-11-30",
+   128.85
+  ],
+  [
+   "2026-12-01",
+   128.26
+  ],
+  [
+   "2026-12-02",
+   130.14
+  ],
+  [
+   "2026-12-03",
+   129.39
+  ],
+  [
+   "2026-12-04",
+   130.46
+  ],
+  [
+   "2026-12-07",
+   129.49
+  ],
+  [
+   "2026-12-08",
+   129.23
+  ],
+  [
+   "2026-12-09",
+   128.05
+  ],
+  [
+   "2026-12-10",
+   128.58
+  ],
+  [
+   "2026-12-11",
+   127.83
+  ],
+  [
+   "2026-12-14",
+   126.92
+  ],
+  [
+   "2026-12-15",
+   124.89
+  ],
+  [
+   "2026-12-16",
+   124.25
+  ],
+  [
+   "2026-12-17",
+   124.46
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

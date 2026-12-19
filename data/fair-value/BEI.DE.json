@@ -1,0 +1,116 @@
+{
+ "sym": "BEI.DE",
+ "name": "Beiersdorf",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 81.87,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 24.71,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 62.43,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 28.43,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 48.21,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   84.72
+  ],
+  [
+   "2026-11-20",
+   84.23
+  ],
+  [
+   "2026-11-23",
+   84.76
+  ],
+  [
+   "2026-11-24",
+   86.39
+  ],
+  [
+   "2026-11-25",
+   88.92
+  ],
+  [
+   "2026-11-26",
+   89.54
+  ],
+  [
+   "2026-11-27",
+   88.64
+  ],
+  [
+   "2026-11-30",
+   86.86
+  ],
+  [
+   "2026-12-01",
+   86.26
+  ],
+  [
+   "2026-12-02",
+   87.46
+  ],
+  [
+   "2026-12-03",
+   87.2
+  ],
+  [
+   "2026-12-04",
+   87.87
+  ],
+  [
+   "2026-12-07",
+   88.68
+  ],
+  [
+   "2026-12-08",
+   86.69
+  ],
+  [
+   "2026-12-09",
+   86.24
+  ],
+  [
+   "2026-12-10",
+   84.44
+  ],
+  [
+   "2026-12-11",
+   85.55
+  ],
+  [
+   "2026-12-14",
+   86.73
+  ],
+  [
+   "2026-12-15",
+   86.37
+  ],
+  [
+   "2026-12-16",
+   84.57
+  ],
+  [
+   "2026-12-17",
+   81.87
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

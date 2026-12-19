@@ -1,0 +1,116 @@
+{
+ "sym": "NEM.AX",
+ "name": "Newmont Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 105.61,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 16.91,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 66.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 134.05,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 129.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   99.61
+  ],
+  [
+   "2026-11-20",
+   90.83
+  ],
+  [
+   "2026-11-23",
+   100.47
+  ],
+  [
+   "2026-11-24",
+   97.9
+  ],
+  [
+   "2026-11-25",
+   96.18
+  ],
+  [
+   "2026-11-26",
+   100.9
+  ],
+  [
+   "2026-11-27",
+   104.75
+  ],
+  [
+   "2026-11-30",
+   105.4
+  ],
+  [
+   "2026-12-01",
+   104.97
+  ],
+  [
+   "2026-12-02",
+   105.61
+  ],
+  [
+   "2026-12-03",
+   109.25
+  ],
+  [
+   "2026-12-04",
+   113.54
+  ],
+  [
+   "2026-12-07",
+   109.79
+  ],
+  [
+   "2026-12-08",
+   109.79
+  ],
+  [
+   "2026-12-09",
+   110.86
+  ],
+  [
+   "2026-12-10",
+   107.65
+  ],
+  [
+   "2026-12-11",
+   106.25
+  ],
+  [
+   "2026-12-14",
+   102.61
+  ],
+  [
+   "2026-12-15",
+   105.61
+  ],
+  [
+   "2026-12-16",
+   100.68
+  ],
+  [
+   "2026-12-17",
+   105.61
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

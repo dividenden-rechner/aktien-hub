@@ -1,0 +1,111 @@
+{
+ "sym": "IG.MI",
+ "name": "ITALGAS S.P.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 9.57,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 10.72,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 8.73,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 9.11,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.38
+  ],
+  [
+   "2026-11-20",
+   9.45
+  ],
+  [
+   "2026-11-23",
+   9.56
+  ],
+  [
+   "2026-11-24",
+   9.65
+  ],
+  [
+   "2026-11-25",
+   9.73
+  ],
+  [
+   "2026-11-26",
+   9.66
+  ],
+  [
+   "2026-11-27",
+   9.82
+  ],
+  [
+   "2026-11-30",
+   9.79
+  ],
+  [
+   "2026-12-01",
+   9.82
+  ],
+  [
+   "2026-12-02",
+   9.93
+  ],
+  [
+   "2026-12-03",
+   9.97
+  ],
+  [
+   "2026-12-04",
+   10.01
+  ],
+  [
+   "2026-12-07",
+   10.0
+  ],
+  [
+   "2026-12-08",
+   9.91
+  ],
+  [
+   "2026-12-09",
+   9.94
+  ],
+  [
+   "2026-12-10",
+   9.97
+  ],
+  [
+   "2026-12-11",
+   9.84
+  ],
+  [
+   "2026-12-14",
+   9.76
+  ],
+  [
+   "2026-12-15",
+   9.78
+  ],
+  [
+   "2026-12-16",
+   9.57
+  ],
+  [
+   "2026-12-17",
+   9.57
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

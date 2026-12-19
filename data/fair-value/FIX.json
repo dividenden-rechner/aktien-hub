@@ -1,0 +1,116 @@
+{
+ "sym": "FIX",
+ "name": "COMFORT SYSTEMS USA, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1218.91,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 78.35,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 268.51,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 1378.81,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1158.66,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1115.01
+  ],
+  [
+   "2026-11-20",
+   1003.08
+  ],
+  [
+   "2026-11-23",
+   1147.15
+  ],
+  [
+   "2026-11-24",
+   1060.39
+  ],
+  [
+   "2026-11-25",
+   1004.15
+  ],
+  [
+   "2026-11-26",
+   1080.74
+  ],
+  [
+   "2026-11-27",
+   1102.16
+  ],
+  [
+   "2026-11-30",
+   1125.72
+  ],
+  [
+   "2026-12-01",
+   1182.49
+  ],
+  [
+   "2026-12-02",
+   1225.34
+  ],
+  [
+   "2026-12-03",
+   1252.11
+  ],
+  [
+   "2026-12-04",
+   1165.36
+  ],
+  [
+   "2026-12-07",
+   1113.94
+  ],
+  [
+   "2026-12-08",
+   1109.66
+  ],
+  [
+   "2026-12-09",
+   1136.44
+  ],
+  [
+   "2026-12-10",
+   1110.73
+  ],
+  [
+   "2026-12-11",
+   1089.31
+  ],
+  [
+   "2026-12-14",
+   1098.95
+  ],
+  [
+   "2026-12-15",
+   1106.44
+  ],
+  [
+   "2026-12-16",
+   1119.3
+  ],
+  [
+   "2026-12-17",
+   1218.91
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

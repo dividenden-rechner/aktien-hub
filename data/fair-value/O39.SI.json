@@ -1,0 +1,111 @@
+{
+ "sym": "O39.SI",
+ "name": "OCBC Bank",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 18.56,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 16.42,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 17.01,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 19.69,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   20.24
+  ],
+  [
+   "2026-11-20",
+   20.12
+  ],
+  [
+   "2026-11-23",
+   20.28
+  ],
+  [
+   "2026-11-24",
+   20.58
+  ],
+  [
+   "2026-11-25",
+   19.83
+  ],
+  [
+   "2026-11-26",
+   20.09
+  ],
+  [
+   "2026-11-27",
+   20.09
+  ],
+  [
+   "2026-11-30",
+   20.31
+  ],
+  [
+   "2026-12-01",
+   20.39
+  ],
+  [
+   "2026-12-02",
+   20.34
+  ],
+  [
+   "2026-12-03",
+   20.85
+  ],
+  [
+   "2026-12-04",
+   20.68
+  ],
+  [
+   "2026-12-07",
+   20.33
+  ],
+  [
+   "2026-12-08",
+   20.25
+  ],
+  [
+   "2026-12-09",
+   19.73
+  ],
+  [
+   "2026-12-10",
+   20.03
+  ],
+  [
+   "2026-12-11",
+   19.02
+  ],
+  [
+   "2026-12-14",
+   19.03
+  ],
+  [
+   "2026-12-15",
+   18.91
+  ],
+  [
+   "2026-12-16",
+   18.84
+  ],
+  [
+   "2026-12-17",
+   18.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

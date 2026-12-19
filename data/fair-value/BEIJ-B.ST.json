@@ -1,0 +1,116 @@
+{
+ "sym": "BEIJ-B.ST",
+ "name": "Beijer Ref AB (publ)",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 16.38,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.45,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.3,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 14.13,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 10.83,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   15.26
+  ],
+  [
+   "2026-11-20",
+   14.83
+  ],
+  [
+   "2026-11-23",
+   15.18
+  ],
+  [
+   "2026-11-24",
+   15.17
+  ],
+  [
+   "2026-11-25",
+   14.99
+  ],
+  [
+   "2026-11-26",
+   15.49
+  ],
+  [
+   "2026-11-27",
+   15.41
+  ],
+  [
+   "2026-11-30",
+   15.83
+  ],
+  [
+   "2026-12-01",
+   16.23
+  ],
+  [
+   "2026-12-02",
+   16.1
+  ],
+  [
+   "2026-12-03",
+   16.18
+  ],
+  [
+   "2026-12-04",
+   16.09
+  ],
+  [
+   "2026-12-07",
+   16.09
+  ],
+  [
+   "2026-12-08",
+   16.14
+  ],
+  [
+   "2026-12-09",
+   16.2
+  ],
+  [
+   "2026-12-10",
+   16.02
+  ],
+  [
+   "2026-12-11",
+   15.47
+  ],
+  [
+   "2026-12-14",
+   16.11
+  ],
+  [
+   "2026-12-15",
+   16.16
+  ],
+  [
+   "2026-12-16",
+   16.35
+  ],
+  [
+   "2026-12-17",
+   16.38
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

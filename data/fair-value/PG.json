@@ -1,0 +1,116 @@
+{
+ "sym": "PG",
+ "name": "PROCTER & GAMBLE Co",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 171.48,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 92.91,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 57.9,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 126.64,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 53.17,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   164.39
+  ],
+  [
+   "2026-11-20",
+   166.25
+  ],
+  [
+   "2026-11-23",
+   167.26
+  ],
+  [
+   "2026-11-24",
+   168.72
+  ],
+  [
+   "2026-11-25",
+   169.4
+  ],
+  [
+   "2026-11-26",
+   168.95
+  ],
+  [
+   "2026-11-27",
+   168.95
+  ],
+  [
+   "2026-11-30",
+   170.43
+  ],
+  [
+   "2026-12-01",
+   169.19
+  ],
+  [
+   "2026-12-02",
+   171.99
+  ],
+  [
+   "2026-12-03",
+   172.53
+  ],
+  [
+   "2026-12-04",
+   174.31
+  ],
+  [
+   "2026-12-07",
+   174.35
+  ],
+  [
+   "2026-12-08",
+   174.44
+  ],
+  [
+   "2026-12-09",
+   173.6
+  ],
+  [
+   "2026-12-10",
+   172.87
+  ],
+  [
+   "2026-12-11",
+   172.55
+  ],
+  [
+   "2026-12-14",
+   173.04
+  ],
+  [
+   "2026-12-15",
+   170.62
+  ],
+  [
+   "2026-12-16",
+   174.91
+  ],
+  [
+   "2026-12-17",
+   171.48
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

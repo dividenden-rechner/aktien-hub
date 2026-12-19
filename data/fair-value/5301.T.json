@@ -1,0 +1,116 @@
+{
+ "sym": "5301.T",
+ "name": "TOKAI CARBON CO.,LTD.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 9.48,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.1,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 11.06,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 8.59,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 14.63,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.11
+  ],
+  [
+   "2026-11-20",
+   8.52
+  ],
+  [
+   "2026-11-23",
+   8.73
+  ],
+  [
+   "2026-11-24",
+   9.11
+  ],
+  [
+   "2026-11-25",
+   8.62
+  ],
+  [
+   "2026-11-26",
+   8.94
+  ],
+  [
+   "2026-11-27",
+   9.05
+  ],
+  [
+   "2026-11-30",
+   9.43
+  ],
+  [
+   "2026-12-01",
+   9.64
+  ],
+  [
+   "2026-12-02",
+   9.27
+  ],
+  [
+   "2026-12-03",
+   9.8
+  ],
+  [
+   "2026-12-04",
+   9.43
+  ],
+  [
+   "2026-12-07",
+   9.32
+  ],
+  [
+   "2026-12-08",
+   9.59
+  ],
+  [
+   "2026-12-09",
+   9.32
+  ],
+  [
+   "2026-12-10",
+   9.48
+  ],
+  [
+   "2026-12-11",
+   9.16
+  ],
+  [
+   "2026-12-14",
+   9.21
+  ],
+  [
+   "2026-12-15",
+   9.43
+  ],
+  [
+   "2026-12-16",
+   9.27
+  ],
+  [
+   "2026-12-17",
+   9.48
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

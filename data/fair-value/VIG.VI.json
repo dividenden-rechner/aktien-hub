@@ -1,0 +1,111 @@
+{
+ "sym": "VIG.VI",
+ "name": "VIENNA INSURANCE GROUP AG Wiener Versicherung Gruppe",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 88.69,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 42.15,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 96.33,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 173.22,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   80.76
+  ],
+  [
+   "2026-11-20",
+   78.73
+  ],
+  [
+   "2026-11-23",
+   80.76
+  ],
+  [
+   "2026-11-24",
+   80.55
+  ],
+  [
+   "2026-11-25",
+   77.66
+  ],
+  [
+   "2026-11-26",
+   77.44
+  ],
+  [
+   "2026-11-27",
+   77.01
+  ],
+  [
+   "2026-11-30",
+   83.33
+  ],
+  [
+   "2026-12-01",
+   83.98
+  ],
+  [
+   "2026-12-02",
+   83.12
+  ],
+  [
+   "2026-12-03",
+   80.87
+  ],
+  [
+   "2026-12-04",
+   80.44
+  ],
+  [
+   "2026-12-07",
+   83.98
+  ],
+  [
+   "2026-12-08",
+   84.3
+  ],
+  [
+   "2026-12-09",
+   86.12
+  ],
+  [
+   "2026-12-10",
+   88.05
+  ],
+  [
+   "2026-12-11",
+   86.76
+  ],
+  [
+   "2026-12-14",
+   86.33
+  ],
+  [
+   "2026-12-15",
+   84.73
+  ],
+  [
+   "2026-12-16",
+   86.44
+  ],
+  [
+   "2026-12-17",
+   88.69
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "COFA.PA",
+ "name": "COFACE SA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 17.41,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 34.42,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 23.96,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 30.75,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 34.82,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   16.85
+  ],
+  [
+   "2026-11-20",
+   16.7
+  ],
+  [
+   "2026-11-23",
+   16.8
+  ],
+  [
+   "2026-11-24",
+   17.39
+  ],
+  [
+   "2026-11-25",
+   16.89
+  ],
+  [
+   "2026-11-26",
+   17.09
+  ],
+  [
+   "2026-11-27",
+   17.07
+  ],
+  [
+   "2026-11-30",
+   16.97
+  ],
+  [
+   "2026-12-01",
+   17.12
+  ],
+  [
+   "2026-12-02",
+   17.08
+  ],
+  [
+   "2026-12-03",
+   17.14
+  ],
+  [
+   "2026-12-04",
+   17.2
+  ],
+  [
+   "2026-12-07",
+   17.06
+  ],
+  [
+   "2026-12-08",
+   16.84
+  ],
+  [
+   "2026-12-09",
+   17.1
+  ],
+  [
+   "2026-12-10",
+   17.05
+  ],
+  [
+   "2026-12-11",
+   16.85
+  ],
+  [
+   "2026-12-14",
+   16.63
+  ],
+  [
+   "2026-12-15",
+   16.69
+  ],
+  [
+   "2026-12-16",
+   16.72
+  ],
+  [
+   "2026-12-17",
+   17.41
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

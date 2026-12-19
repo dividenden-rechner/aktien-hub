@@ -1,0 +1,116 @@
+{
+ "sym": "GB0006650450",
+ "name": "OXFORD INSTRUMENTS PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 34.7,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 7.76,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 20.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 8.54,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   32.77
+  ],
+  [
+   "2026-11-20",
+   30.63
+  ],
+  [
+   "2026-11-23",
+   30.63
+  ],
+  [
+   "2026-11-24",
+   31.92
+  ],
+  [
+   "2026-11-25",
+   30.42
+  ],
+  [
+   "2026-11-26",
+   31.06
+  ],
+  [
+   "2026-11-27",
+   32.56
+  ],
+  [
+   "2026-11-30",
+   33.2
+  ],
+  [
+   "2026-12-01",
+   33.2
+  ],
+  [
+   "2026-12-02",
+   33.84
+  ],
+  [
+   "2026-12-03",
+   33.63
+  ],
+  [
+   "2026-12-04",
+   33.63
+  ],
+  [
+   "2026-12-07",
+   33.41
+  ],
+  [
+   "2026-12-08",
+   33.63
+  ],
+  [
+   "2026-12-09",
+   34.91
+  ],
+  [
+   "2026-12-10",
+   34.27
+  ],
+  [
+   "2026-12-11",
+   33.2
+  ],
+  [
+   "2026-12-14",
+   33.2
+  ],
+  [
+   "2026-12-15",
+   33.2
+  ],
+  [
+   "2026-12-16",
+   34.27
+  ],
+  [
+   "2026-12-17",
+   34.7
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

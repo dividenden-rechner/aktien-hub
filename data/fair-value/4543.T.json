@@ -1,0 +1,116 @@
+{
+ "sym": "4543.T",
+ "name": "TERUMO CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 15.9,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.2,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 9.25,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 12.25,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 6.86,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   15.56
+  ],
+  [
+   "2026-11-20",
+   15.56
+  ],
+  [
+   "2026-11-23",
+   15.27
+  ],
+  [
+   "2026-11-24",
+   15.63
+  ],
+  [
+   "2026-11-25",
+   16.6
+  ],
+  [
+   "2026-11-26",
+   16.37
+  ],
+  [
+   "2026-11-27",
+   15.97
+  ],
+  [
+   "2026-11-30",
+   15.93
+  ],
+  [
+   "2026-12-01",
+   15.72
+  ],
+  [
+   "2026-12-02",
+   15.33
+  ],
+  [
+   "2026-12-03",
+   15.29
+  ],
+  [
+   "2026-12-04",
+   15.73
+  ],
+  [
+   "2026-12-07",
+   15.53
+  ],
+  [
+   "2026-12-08",
+   15.64
+  ],
+  [
+   "2026-12-09",
+   15.54
+  ],
+  [
+   "2026-12-10",
+   15.17
+  ],
+  [
+   "2026-12-11",
+   15.63
+  ],
+  [
+   "2026-12-14",
+   15.54
+  ],
+  [
+   "2026-12-15",
+   15.92
+  ],
+  [
+   "2026-12-16",
+   15.82
+  ],
+  [
+   "2026-12-17",
+   15.9
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

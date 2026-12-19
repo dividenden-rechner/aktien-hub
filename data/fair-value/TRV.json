@@ -1,0 +1,111 @@
+{
+ "sym": "TRV",
+ "name": "Travelers Companies, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 373.71,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 108.67,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 351.85,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 701.66,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   378.21
+  ],
+  [
+   "2026-11-20",
+   391.38
+  ],
+  [
+   "2026-11-23",
+   388.49
+  ],
+  [
+   "2026-11-24",
+   391.49
+  ],
+  [
+   "2026-11-25",
+   397.27
+  ],
+  [
+   "2026-11-26",
+   399.85
+  ],
+  [
+   "2026-11-27",
+   397.38
+  ],
+  [
+   "2026-11-30",
+   397.6
+  ],
+  [
+   "2026-12-01",
+   396.2
+  ],
+  [
+   "2026-12-02",
+   401.77
+  ],
+  [
+   "2026-12-03",
+   398.13
+  ],
+  [
+   "2026-12-04",
+   404.34
+  ],
+  [
+   "2026-12-07",
+   403.81
+  ],
+  [
+   "2026-12-08",
+   402.31
+  ],
+  [
+   "2026-12-09",
+   400.17
+  ],
+  [
+   "2026-12-10",
+   393.85
+  ],
+  [
+   "2026-12-11",
+   381.42
+  ],
+  [
+   "2026-12-14",
+   375.0
+  ],
+  [
+   "2026-12-15",
+   371.25
+  ],
+  [
+   "2026-12-16",
+   376.49
+  ],
+  [
+   "2026-12-17",
+   373.71
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "2802.T",
+ "name": "Ajinomoto Co.,Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 26.81,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 5.6,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 9.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 18.22,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 15.3,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   24.38
+  ],
+  [
+   "2026-11-20",
+   23.01
+  ],
+  [
+   "2026-11-23",
+   24.21
+  ],
+  [
+   "2026-11-24",
+   24.64
+  ],
+  [
+   "2026-11-25",
+   25.24
+  ],
+  [
+   "2026-11-26",
+   24.99
+  ],
+  [
+   "2026-11-27",
+   25.94
+  ],
+  [
+   "2026-11-30",
+   26.55
+  ],
+  [
+   "2026-12-01",
+   27.5
+  ],
+  [
+   "2026-12-02",
+   27.75
+  ],
+  [
+   "2026-12-03",
+   28.06
+  ],
+  [
+   "2026-12-04",
+   26.96
+  ],
+  [
+   "2026-12-07",
+   26.48
+  ],
+  [
+   "2026-12-08",
+   26.36
+  ],
+  [
+   "2026-12-09",
+   27.13
+  ],
+  [
+   "2026-12-10",
+   26.24
+  ],
+  [
+   "2026-12-11",
+   26.26
+  ],
+  [
+   "2026-12-14",
+   26.38
+  ],
+  [
+   "2026-12-15",
+   25.94
+  ],
+  [
+   "2026-12-16",
+   25.31
+  ],
+  [
+   "2026-12-17",
+   26.81
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

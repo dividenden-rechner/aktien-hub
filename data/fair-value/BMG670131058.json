@@ -1,0 +1,111 @@
+{
+ "sym": "BMG670131058",
+ "name": "OAKLEY CAPITAL INVESTMENTS LIMITED",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 6.27,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 0.49,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 9.44,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 3.48,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   6.65
+  ],
+  [
+   "2026-11-20",
+   6.65
+  ],
+  [
+   "2026-11-23",
+   6.54
+  ],
+  [
+   "2026-11-24",
+   6.54
+  ],
+  [
+   "2026-11-25",
+   6.48
+  ],
+  [
+   "2026-11-26",
+   6.59
+  ],
+  [
+   "2026-11-27",
+   6.59
+  ],
+  [
+   "2026-11-30",
+   6.59
+  ],
+  [
+   "2026-12-01",
+   6.59
+  ],
+  [
+   "2026-12-02",
+   6.59
+  ],
+  [
+   "2026-12-03",
+   6.59
+  ],
+  [
+   "2026-12-04",
+   6.65
+  ],
+  [
+   "2026-12-07",
+   6.7
+  ],
+  [
+   "2026-12-08",
+   6.59
+  ],
+  [
+   "2026-12-09",
+   6.65
+  ],
+  [
+   "2026-12-10",
+   6.65
+  ],
+  [
+   "2026-12-11",
+   6.65
+  ],
+  [
+   "2026-12-14",
+   6.59
+  ],
+  [
+   "2026-12-15",
+   6.59
+  ],
+  [
+   "2026-12-16",
+   6.48
+  ],
+  [
+   "2026-12-17",
+   6.27
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "EXPD",
+ "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 196.06,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 38.79,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 55.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 136.2,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 63.25,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   189.58
+  ],
+  [
+   "2026-11-20",
+   190.7
+  ],
+  [
+   "2026-11-23",
+   193.38
+  ],
+  [
+   "2026-11-24",
+   188.51
+  ],
+  [
+   "2026-11-25",
+   193.22
+  ],
+  [
+   "2026-11-26",
+   195.47
+  ],
+  [
+   "2026-11-27",
+   193.49
+  ],
+  [
+   "2026-11-30",
+   197.83
+  ],
+  [
+   "2026-12-01",
+   196.06
+  ],
+  [
+   "2026-12-02",
+   202.91
+  ],
+  [
+   "2026-12-03",
+   206.72
+  ],
+  [
+   "2026-12-04",
+   205.75
+  ],
+  [
+   "2026-12-07",
+   202.43
+  ],
+  [
+   "2026-12-08",
+   205.97
+  ],
+  [
+   "2026-12-09",
+   199.81
+  ],
+  [
+   "2026-12-10",
+   201.15
+  ],
+  [
+   "2026-12-11",
+   198.31
+  ],
+  [
+   "2026-12-14",
+   202.7
+  ],
+  [
+   "2026-12-15",
+   196.97
+  ],
+  [
+   "2026-12-16",
+   191.62
+  ],
+  [
+   "2026-12-17",
+   196.06
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

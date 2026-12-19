@@ -1,0 +1,111 @@
+{
+ "sym": "6770.T",
+ "name": "ALPS ALPINE CO.,LTD.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 12.21,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 9.89,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 16.16,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 32.55,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   11.67
+  ],
+  [
+   "2026-11-20",
+   11.46
+  ],
+  [
+   "2026-11-23",
+   11.14
+  ],
+  [
+   "2026-11-24",
+   11.78
+  ],
+  [
+   "2026-11-25",
+   11.78
+  ],
+  [
+   "2026-11-26",
+   11.67
+  ],
+  [
+   "2026-11-27",
+   11.89
+  ],
+  [
+   "2026-11-30",
+   12.0
+  ],
+  [
+   "2026-12-01",
+   12.1
+  ],
+  [
+   "2026-12-02",
+   11.67
+  ],
+  [
+   "2026-12-03",
+   11.78
+  ],
+  [
+   "2026-12-04",
+   11.57
+  ],
+  [
+   "2026-12-07",
+   11.78
+  ],
+  [
+   "2026-12-08",
+   11.35
+  ],
+  [
+   "2026-12-09",
+   11.57
+  ],
+  [
+   "2026-12-10",
+   12.1
+  ],
+  [
+   "2026-12-11",
+   11.57
+  ],
+  [
+   "2026-12-14",
+   11.89
+  ],
+  [
+   "2026-12-15",
+   11.78
+  ],
+  [
+   "2026-12-16",
+   11.46
+  ],
+  [
+   "2026-12-17",
+   12.21
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

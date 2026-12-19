@@ -1,0 +1,111 @@
+{
+ "sym": "5406.T",
+ "name": "Kobe Steel,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 11.62,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.76,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 25.53,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 24.32,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   11.3
+  ],
+  [
+   "2026-11-20",
+   11.4
+  ],
+  [
+   "2026-11-23",
+   11.51
+  ],
+  [
+   "2026-11-24",
+   11.34
+  ],
+  [
+   "2026-11-25",
+   11.28
+  ],
+  [
+   "2026-11-26",
+   11.48
+  ],
+  [
+   "2026-11-27",
+   12.01
+  ],
+  [
+   "2026-11-30",
+   12.28
+  ],
+  [
+   "2026-12-01",
+   12.43
+  ],
+  [
+   "2026-12-02",
+   12.25
+  ],
+  [
+   "2026-12-03",
+   12.24
+  ],
+  [
+   "2026-12-04",
+   12.22
+  ],
+  [
+   "2026-12-07",
+   12.19
+  ],
+  [
+   "2026-12-08",
+   12.13
+  ],
+  [
+   "2026-12-09",
+   11.71
+  ],
+  [
+   "2026-12-10",
+   11.78
+  ],
+  [
+   "2026-12-11",
+   11.92
+  ],
+  [
+   "2026-12-14",
+   12.02
+  ],
+  [
+   "2026-12-15",
+   11.64
+  ],
+  [
+   "2026-12-16",
+   11.55
+  ],
+  [
+   "2026-12-17",
+   11.62
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

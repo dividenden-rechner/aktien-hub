@@ -1,0 +1,116 @@
+{
+ "sym": "FRES.L",
+ "name": "Fresnillo",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 29.5,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 33.15,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 16.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 51.3,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 46.97,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   28.75
+  ],
+  [
+   "2026-11-20",
+   28.04
+  ],
+  [
+   "2026-11-23",
+   29.67
+  ],
+  [
+   "2026-11-24",
+   27.74
+  ],
+  [
+   "2026-11-25",
+   28.49
+  ],
+  [
+   "2026-11-26",
+   28.69
+  ],
+  [
+   "2026-11-27",
+   30.27
+  ],
+  [
+   "2026-11-30",
+   28.99
+  ],
+  [
+   "2026-12-01",
+   30.12
+  ],
+  [
+   "2026-12-02",
+   29.84
+  ],
+  [
+   "2026-12-03",
+   31.71
+  ],
+  [
+   "2026-12-04",
+   32.09
+  ],
+  [
+   "2026-12-07",
+   31.04
+  ],
+  [
+   "2026-12-08",
+   31.56
+  ],
+  [
+   "2026-12-09",
+   31.41
+  ],
+  [
+   "2026-12-10",
+   30.96
+  ],
+  [
+   "2026-12-11",
+   31.15
+  ],
+  [
+   "2026-12-14",
+   29.54
+  ],
+  [
+   "2026-12-15",
+   30.01
+  ],
+  [
+   "2026-12-16",
+   28.45
+  ],
+  [
+   "2026-12-17",
+   29.5
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "PCZ.DE",
+ "name": "ProCredit Holding AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 11.01,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 10.97,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 26.01,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 23.09,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   10.35
+  ],
+  [
+   "2026-11-20",
+   9.98
+  ],
+  [
+   "2026-11-23",
+   10.4
+  ],
+  [
+   "2026-11-24",
+   10.51
+  ],
+  [
+   "2026-11-25",
+   10.11
+  ],
+  [
+   "2026-11-26",
+   10.29
+  ],
+  [
+   "2026-11-27",
+   10.39
+  ],
+  [
+   "2026-11-30",
+   10.54
+  ],
+  [
+   "2026-12-01",
+   10.58
+  ],
+  [
+   "2026-12-02",
+   10.9
+  ],
+  [
+   "2026-12-03",
+   10.95
+  ],
+  [
+   "2026-12-04",
+   11.31
+  ],
+  [
+   "2026-12-07",
+   11.48
+  ],
+  [
+   "2026-12-08",
+   11.27
+  ],
+  [
+   "2026-12-09",
+   11.18
+  ],
+  [
+   "2026-12-10",
+   11.14
+  ],
+  [
+   "2026-12-11",
+   11.07
+  ],
+  [
+   "2026-12-14",
+   11.07
+  ],
+  [
+   "2026-12-15",
+   10.68
+  ],
+  [
+   "2026-12-16",
+   10.52
+  ],
+  [
+   "2026-12-17",
+   11.01
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

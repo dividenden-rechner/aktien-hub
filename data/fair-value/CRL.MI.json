@@ -1,0 +1,91 @@
+{
+ "sym": "CRL.MI",
+ "name": "CAREL INDUSTRIES S.P.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 31.01,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 8.41,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 20.15,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 11.15,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   28.39
+  ],
+  [
+   "2026-11-20",
+   27.48
+  ],
+  [
+   "2026-11-23",
+   28.22
+  ],
+  [
+   "2026-11-25",
+   27.1
+  ],
+  [
+   "2026-11-26",
+   26.94
+  ],
+  [
+   "2026-12-03",
+   28.92
+  ],
+  [
+   "2026-12-04",
+   28.33
+  ],
+  [
+   "2026-12-07",
+   28.6
+  ],
+  [
+   "2026-12-08",
+   28.65
+  ],
+  [
+   "2026-12-09",
+   28.71
+  ],
+  [
+   "2026-12-10",
+   28.87
+  ],
+  [
+   "2026-12-11",
+   27.74
+  ],
+  [
+   "2026-12-14",
+   29.46
+  ],
+  [
+   "2026-12-15",
+   28.87
+  ],
+  [
+   "2026-12-16",
+   29.67
+  ],
+  [
+   "2026-12-17",
+   31.01
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "NDSN",
+ "name": "NORDSON CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 324.65,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 84.31,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 108.97,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 254.41,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 140.12,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   314.15
+  ],
+  [
+   "2026-11-20",
+   305.48
+  ],
+  [
+   "2026-11-23",
+   314.47
+  ],
+  [
+   "2026-11-24",
+   315.22
+  ],
+  [
+   "2026-11-25",
+   312.65
+  ],
+  [
+   "2026-11-26",
+   317.05
+  ],
+  [
+   "2026-11-27",
+   313.72
+  ],
+  [
+   "2026-11-30",
+   316.4
+  ],
+  [
+   "2026-12-01",
+   329.04
+  ],
+  [
+   "2026-12-02",
+   330.97
+  ],
+  [
+   "2026-12-03",
+   332.04
+  ],
+  [
+   "2026-12-04",
+   335.25
+  ],
+  [
+   "2026-12-07",
+   329.04
+  ],
+  [
+   "2026-12-08",
+   321.76
+  ],
+  [
+   "2026-12-09",
+   324.11
+  ],
+  [
+   "2026-12-10",
+   322.19
+  ],
+  [
+   "2026-12-11",
+   324.76
+  ],
+  [
+   "2026-12-14",
+   325.94
+  ],
+  [
+   "2026-12-15",
+   321.44
+  ],
+  [
+   "2026-12-16",
+   324.44
+  ],
+  [
+   "2026-12-17",
+   324.65
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "NL0000008977",
+ "name": "Heineken Holding N.V.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 84.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 52.32,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 51.87,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 219.4,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   84.57
+  ],
+  [
+   "2026-11-20",
+   84.78
+  ],
+  [
+   "2026-11-23",
+   84.89
+  ],
+  [
+   "2026-11-24",
+   86.39
+  ],
+  [
+   "2026-11-25",
+   87.78
+  ],
+  [
+   "2026-11-26",
+   87.51
+  ],
+  [
+   "2026-11-27",
+   87.24
+  ],
+  [
+   "2026-11-30",
+   86.82
+  ],
+  [
+   "2026-12-01",
+   86.87
+  ],
+  [
+   "2026-12-02",
+   88.48
+  ],
+  [
+   "2026-12-03",
+   88.9
+  ],
+  [
+   "2026-12-04",
+   90.14
+  ],
+  [
+   "2026-12-07",
+   90.62
+  ],
+  [
+   "2026-12-08",
+   89.39
+  ],
+  [
+   "2026-12-09",
+   88.21
+  ],
+  [
+   "2026-12-10",
+   87.46
+  ],
+  [
+   "2026-12-11",
+   88.05
+  ],
+  [
+   "2026-12-14",
+   87.3
+  ],
+  [
+   "2026-12-15",
+   87.4
+  ],
+  [
+   "2026-12-16",
+   87.14
+  ],
+  [
+   "2026-12-17",
+   84.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

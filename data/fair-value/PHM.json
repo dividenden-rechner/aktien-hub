@@ -1,0 +1,116 @@
+{
+ "sym": "PHM",
+ "name": "PULTEGROUP, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 114.77,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 26.85,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 117.01,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 130.16,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 88.64,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   119.75
+  ],
+  [
+   "2026-11-20",
+   123.82
+  ],
+  [
+   "2026-11-23",
+   123.61
+  ],
+  [
+   "2026-11-24",
+   126.66
+  ],
+  [
+   "2026-11-25",
+   128.91
+  ],
+  [
+   "2026-11-26",
+   132.07
+  ],
+  [
+   "2026-11-27",
+   131.53
+  ],
+  [
+   "2026-11-30",
+   129.5
+  ],
+  [
+   "2026-12-01",
+   126.71
+  ],
+  [
+   "2026-12-02",
+   125.91
+  ],
+  [
+   "2026-12-03",
+   124.04
+  ],
+  [
+   "2026-12-04",
+   127.41
+  ],
+  [
+   "2026-12-07",
+   125.86
+  ],
+  [
+   "2026-12-08",
+   122.16
+  ],
+  [
+   "2026-12-09",
+   123.45
+  ],
+  [
+   "2026-12-10",
+   122.43
+  ],
+  [
+   "2026-12-11",
+   126.93
+  ],
+  [
+   "2026-12-14",
+   122.8
+  ],
+  [
+   "2026-12-15",
+   117.45
+  ],
+  [
+   "2026-12-16",
+   114.45
+  ],
+  [
+   "2026-12-17",
+   114.77
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

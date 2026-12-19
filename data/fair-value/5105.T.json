@@ -1,0 +1,116 @@
+{
+ "sym": "5105.T",
+ "name": "Toyo Tire Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 25.92,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 20.73,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 34.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 55.91,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 64.16,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   23.99
+  ],
+  [
+   "2026-11-20",
+   23.14
+  ],
+  [
+   "2026-11-23",
+   22.71
+  ],
+  [
+   "2026-11-24",
+   23.56
+  ],
+  [
+   "2026-11-25",
+   23.56
+  ],
+  [
+   "2026-11-26",
+   23.14
+  ],
+  [
+   "2026-11-27",
+   23.56
+  ],
+  [
+   "2026-11-30",
+   23.99
+  ],
+  [
+   "2026-12-01",
+   24.85
+  ],
+  [
+   "2026-12-02",
+   23.99
+  ],
+  [
+   "2026-12-03",
+   24.63
+  ],
+  [
+   "2026-12-04",
+   24.21
+  ],
+  [
+   "2026-12-07",
+   25.28
+  ],
+  [
+   "2026-12-08",
+   24.85
+  ],
+  [
+   "2026-12-09",
+   24.63
+  ],
+  [
+   "2026-12-10",
+   25.06
+  ],
+  [
+   "2026-12-11",
+   25.06
+  ],
+  [
+   "2026-12-14",
+   25.71
+  ],
+  [
+   "2026-12-15",
+   25.28
+  ],
+  [
+   "2026-12-16",
+   25.06
+  ],
+  [
+   "2026-12-17",
+   25.92
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

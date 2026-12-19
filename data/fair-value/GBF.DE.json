@@ -1,0 +1,111 @@
+{
+ "sym": "GBF.DE",
+ "name": "Bilfinger SE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 57.41,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 71.74,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 65.93,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 61.47,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   63.35
+  ],
+  [
+   "2026-11-20",
+   61.05
+  ],
+  [
+   "2026-11-23",
+   62.82
+  ],
+  [
+   "2026-11-24",
+   60.94
+  ],
+  [
+   "2026-11-25",
+   61.16
+  ],
+  [
+   "2026-11-26",
+   61.75
+  ],
+  [
+   "2026-11-27",
+   62.93
+  ],
+  [
+   "2026-11-30",
+   61.53
+  ],
+  [
+   "2026-12-01",
+   62.34
+  ],
+  [
+   "2026-12-02",
+   62.12
+  ],
+  [
+   "2026-12-03",
+   62.12
+  ],
+  [
+   "2026-12-04",
+   61.91
+  ],
+  [
+   "2026-12-07",
+   61.05
+  ],
+  [
+   "2026-12-08",
+   59.71
+  ],
+  [
+   "2026-12-09",
+   61.11
+  ],
+  [
+   "2026-12-10",
+   60.14
+  ],
+  [
+   "2026-12-11",
+   60.03
+  ],
+  [
+   "2026-12-14",
+   58.0
+  ],
+  [
+   "2026-12-15",
+   57.41
+  ],
+  [
+   "2026-12-16",
+   56.98
+  ],
+  [
+   "2026-12-17",
+   57.41
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "8015.T",
+ "name": "TOYOTA TSUSHO CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 38.3,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 13.19,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 30.17,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 34.93,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 48.75,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   36.99
+  ],
+  [
+   "2026-11-20",
+   35.9
+  ],
+  [
+   "2026-11-23",
+   35.59
+  ],
+  [
+   "2026-11-24",
+   35.22
+  ],
+  [
+   "2026-11-25",
+   36.31
+  ],
+  [
+   "2026-11-26",
+   34.87
+  ],
+  [
+   "2026-11-27",
+   37.5
+  ],
+  [
+   "2026-11-30",
+   37.45
+  ],
+  [
+   "2026-12-01",
+   39.21
+  ],
+  [
+   "2026-12-02",
+   39.53
+  ],
+  [
+   "2026-12-03",
+   39.31
+  ],
+  [
+   "2026-12-04",
+   39.54
+  ],
+  [
+   "2026-12-07",
+   38.55
+  ],
+  [
+   "2026-12-08",
+   38.77
+  ],
+  [
+   "2026-12-09",
+   38.86
+  ],
+  [
+   "2026-12-10",
+   38.27
+  ],
+  [
+   "2026-12-11",
+   38.7
+  ],
+  [
+   "2026-12-14",
+   37.97
+  ],
+  [
+   "2026-12-15",
+   38.3
+  ],
+  [
+   "2026-12-16",
+   36.66
+  ],
+  [
+   "2026-12-17",
+   38.3
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

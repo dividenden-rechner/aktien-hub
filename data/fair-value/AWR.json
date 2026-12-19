@@ -1,0 +1,116 @@
+{
+ "sym": "AWR",
+ "name": "AMERICAN STATES WATER CO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 87.99,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 47.13,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 47.16,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 10.73,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 31.4,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   84.13
+  ],
+  [
+   "2026-11-20",
+   84.67
+  ],
+  [
+   "2026-11-23",
+   85.37
+  ],
+  [
+   "2026-11-24",
+   86.06
+  ],
+  [
+   "2026-11-25",
+   86.7
+  ],
+  [
+   "2026-11-26",
+   86.76
+  ],
+  [
+   "2026-11-27",
+   87.29
+  ],
+  [
+   "2026-11-30",
+   87.24
+  ],
+  [
+   "2026-12-01",
+   87.24
+  ],
+  [
+   "2026-12-02",
+   88.53
+  ],
+  [
+   "2026-12-03",
+   87.99
+  ],
+  [
+   "2026-12-04",
+   88.2
+  ],
+  [
+   "2026-12-07",
+   90.08
+  ],
+  [
+   "2026-12-08",
+   87.94
+  ],
+  [
+   "2026-12-09",
+   88.74
+  ],
+  [
+   "2026-12-10",
+   89.92
+  ],
+  [
+   "2026-12-11",
+   91.69
+  ],
+  [
+   "2026-12-14",
+   94.2
+  ],
+  [
+   "2026-12-15",
+   93.02
+  ],
+  [
+   "2026-12-16",
+   89.86
+  ],
+  [
+   "2026-12-17",
+   87.99
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

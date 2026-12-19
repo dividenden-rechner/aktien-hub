@@ -1,0 +1,111 @@
+{
+ "sym": "IDXX",
+ "name": "IDEXX LABORATORIES INC /DE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 700.5,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 81.35,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 321.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 188.48,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   675.01
+  ],
+  [
+   "2026-11-20",
+   670.29
+  ],
+  [
+   "2026-11-23",
+   674.37
+  ],
+  [
+   "2026-11-24",
+   686.58
+  ],
+  [
+   "2026-11-25",
+   684.22
+  ],
+  [
+   "2026-11-26",
+   698.14
+  ],
+  [
+   "2026-11-27",
+   700.93
+  ],
+  [
+   "2026-11-30",
+   696.86
+  ],
+  [
+   "2026-12-01",
+   704.36
+  ],
+  [
+   "2026-12-02",
+   710.14
+  ],
+  [
+   "2026-12-03",
+   699.86
+  ],
+  [
+   "2026-12-04",
+   714.85
+  ],
+  [
+   "2026-12-07",
+   709.5
+  ],
+  [
+   "2026-12-08",
+   708.43
+  ],
+  [
+   "2026-12-09",
+   711.85
+  ],
+  [
+   "2026-12-10",
+   697.5
+  ],
+  [
+   "2026-12-11",
+   713.35
+  ],
+  [
+   "2026-12-14",
+   694.72
+  ],
+  [
+   "2026-12-15",
+   691.07
+  ],
+  [
+   "2026-12-16",
+   695.79
+  ],
+  [
+   "2026-12-17",
+   700.5
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

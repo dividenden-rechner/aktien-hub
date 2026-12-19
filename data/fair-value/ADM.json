@@ -1,0 +1,116 @@
+{
+ "sym": "ADM",
+ "name": "Archer-Daniels-Midland Co",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 61.52,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 47.08,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 73.6,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 14.3,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 41.01,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   65.72
+  ],
+  [
+   "2026-11-20",
+   65.44
+  ],
+  [
+   "2026-11-23",
+   65.33
+  ],
+  [
+   "2026-11-24",
+   67.37
+  ],
+  [
+   "2026-11-25",
+   66.08
+  ],
+  [
+   "2026-11-26",
+   65.23
+  ],
+  [
+   "2026-11-27",
+   65.61
+  ],
+  [
+   "2026-11-30",
+   66.92
+  ],
+  [
+   "2026-12-01",
+   65.8
+  ],
+  [
+   "2026-12-02",
+   67.56
+  ],
+  [
+   "2026-12-03",
+   66.47
+  ],
+  [
+   "2026-12-04",
+   66.94
+  ],
+  [
+   "2026-12-07",
+   64.8
+  ],
+  [
+   "2026-12-08",
+   64.03
+  ],
+  [
+   "2026-12-09",
+   62.72
+  ],
+  [
+   "2026-12-10",
+   61.99
+  ],
+  [
+   "2026-12-11",
+   62.66
+  ],
+  [
+   "2026-12-14",
+   62.66
+  ],
+  [
+   "2026-12-15",
+   62.66
+  ],
+  [
+   "2026-12-16",
+   62.66
+  ],
+  [
+   "2026-12-17",
+   61.52
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

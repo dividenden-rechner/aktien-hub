@@ -1,0 +1,111 @@
+{
+ "sym": "GB00B62G9D36",
+ "name": "SHAFTESBURY CAPITAL PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1.91,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.19,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.83,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 1.62,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1.88
+  ],
+  [
+   "2026-11-20",
+   1.91
+  ],
+  [
+   "2026-11-23",
+   1.83
+  ],
+  [
+   "2026-11-24",
+   1.86
+  ],
+  [
+   "2026-11-25",
+   1.87
+  ],
+  [
+   "2026-11-26",
+   1.87
+  ],
+  [
+   "2026-11-27",
+   1.89
+  ],
+  [
+   "2026-11-30",
+   1.9
+  ],
+  [
+   "2026-12-01",
+   1.88
+  ],
+  [
+   "2026-12-02",
+   1.89
+  ],
+  [
+   "2026-12-03",
+   1.89
+  ],
+  [
+   "2026-12-04",
+   1.9
+  ],
+  [
+   "2026-12-07",
+   1.9
+  ],
+  [
+   "2026-12-08",
+   1.9
+  ],
+  [
+   "2026-12-09",
+   1.89
+  ],
+  [
+   "2026-12-10",
+   1.89
+  ],
+  [
+   "2026-12-11",
+   1.96
+  ],
+  [
+   "2026-12-14",
+   1.9
+  ],
+  [
+   "2026-12-15",
+   1.92
+  ],
+  [
+   "2026-12-16",
+   1.89
+  ],
+  [
+   "2026-12-17",
+   1.91
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

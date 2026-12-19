@@ -1,0 +1,111 @@
+{
+ "sym": "LR.PA",
+ "name": "Legrand",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 150.76,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 60.08,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 57.91,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 64.54,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   143.42
+  ],
+  [
+   "2026-11-20",
+   136.84
+  ],
+  [
+   "2026-11-23",
+   142.94
+  ],
+  [
+   "2026-11-24",
+   135.34
+  ],
+  [
+   "2026-11-25",
+   130.41
+  ],
+  [
+   "2026-11-26",
+   133.35
+  ],
+  [
+   "2026-11-27",
+   133.09
+  ],
+  [
+   "2026-11-30",
+   135.66
+  ],
+  [
+   "2026-12-01",
+   135.28
+  ],
+  [
+   "2026-12-02",
+   136.25
+  ],
+  [
+   "2026-12-03",
+   144.6
+  ],
+  [
+   "2026-12-04",
+   145.4
+  ],
+  [
+   "2026-12-07",
+   140.8
+  ],
+  [
+   "2026-12-08",
+   141.07
+  ],
+  [
+   "2026-12-09",
+   137.75
+  ],
+  [
+   "2026-12-10",
+   145.67
+  ],
+  [
+   "2026-12-11",
+   138.23
+  ],
+  [
+   "2026-12-14",
+   140.32
+  ],
+  [
+   "2026-12-15",
+   144.12
+  ],
+  [
+   "2026-12-16",
+   134.69
+  ],
+  [
+   "2026-12-17",
+   150.76
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

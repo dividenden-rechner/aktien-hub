@@ -323,6 +323,35 @@ function line(title,pts){
 
 
 /* Kurschart mit Zeitraum-Auswahl (Tageskurse, letzter Punkt = aktueller Kurs) */
+/* Fair Value nach Free-Cashflow-Rendite: Fächer aus data/fair-value/<SYM>.json (erzeugt von tools/fair_value.py) */
+async function fvLaden(sym){if(!sym)return null;const u=FA_ROOT+"data/fair-value/"+encodeURIComponent(String(sym).toUpperCase())+".json";return fetch(u).then(r=>r.ok?r.json():null).catch(()=>null)}
+/* Modelle des Fächers: Farbe je Modell, gleiche Farben in Grafik und Erklärung (Modellwerte aus kennzahlen.py) */
+const FV_FARBEN={"Dividenden-Diskontierung":"#7c3aed","Graham-Zahl":"#d97706","Free-Cashflow-Rendite":"#2563eb","Gewinnwachstum":"#1a7a45","FFO-Multiplikator":"#0891b2","Substanzwert":"#6b7280"};
+function fvChart(d){
+  if(!d||!d.modelle||!d.modelle.length)return "";
+  const VW=1080,VH=600,top=60,bot=500,xl0=40,xl1=400,x0=480,x1=800;
+  const nf=(v,n=2)=>v==null?"–":Number(v).toLocaleString("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n});
+  const hist=(d.verlauf||[]).map(x=>x[1]),vals=d.modelle.map(m=>m.wert);
+  const all=[...vals,...hist,d.kurs].filter(v=>v!=null&&isFinite(v));
+  const lo=Math.min(...all)*0.9,hi=Math.max(...all)*1.05,span=(hi-lo)||1;
+  const Y=v=>bot-(v-lo)/span*(bot-top);
+  let g=`<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="Fair Value ${esc(d.sym)}" style="overflow:visible">`;
+  for(let i=0;i<=3;i++){const v=lo+span*i/3,y=Y(v);g+=`<line x1="${xl0}" x2="${x1+60}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--line)"/>`}
+  if(hist.length>1){
+    const X=i=>xl0+i*(xl1-xl0)/(hist.length-1);
+    const pts=hist.map((v,i)=>`${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
+    g+=`<polyline points="${pts}" fill="none" stroke="var(--fg)" stroke-width="4" stroke-linejoin="round"/>`;
+    const k0=d.verlauf[0][0],k1=d.verlauf[d.verlauf.length-1][0];
+    g+=`<text x="${xl0}" y="${bot+34}" font-size="16" fill="var(--mut)">${esc(k0.slice(8,10)+"."+k0.slice(5,7)+".")}</text><text x="${xl1}" y="${bot+34}" text-anchor="end" font-size="16" fill="var(--mut)">${esc(k1.slice(8,10)+"."+k1.slice(5,7)+".")}</text>`;
+  }
+  const yk=Y(d.kurs);
+  g+=`<circle cx="${x0}" cy="${yk.toFixed(1)}" r="9" fill="var(--fg)"/>`;
+  g+=`<text x="${x0-14}" y="${(yk+34).toFixed(1)}" text-anchor="end" font-size="20" font-weight="700" fill="var(--fg)">Heute ${nf(d.kurs,2)}</text>`;
+  d.modelle.forEach(m=>{const c=FV_FARBEN[m.name]||"#888",y=Y(m.wert);g+=`<path d="M${x0},${yk.toFixed(1)} L${x1},${y.toFixed(1)}" stroke="${c}" stroke-width="3" fill="none"/><circle cx="${x1}" cy="${y.toFixed(1)}" r="7" fill="${c}"/><text x="${x1+14}" y="${(y+7).toFixed(1)}" font-size="20" font-weight="700" fill="${c}">${nf(m.wert,2)}</text>`});
+  g+=`<text x="${xl0}" y="${top-20}" font-size="18" font-weight="700" fill="var(--fg)">Kurs letzte 4 Wochen</text></svg>`;
+  const leg=d.modelle.map(m=>{const c=FV_FARBEN[m.name]||"#888";return `<li style="display:flex;gap:10px;align-items:flex-start;margin:8px 0"><i style="flex:0 0 14px;height:14px;margin-top:4px;border-radius:3px;background:${c}"></i><span><b style="color:${c}">${esc(m.name)}: ${nf(m.wert,2)} ${esc(d.waehrung||"")}</b><br>${esc(m.erklaerung||"")}</span></li>`}).join("");
+  return `<div class="card"><h3>Fair Value nach Modellen</h3><p>Jede Linie zeigt, was ein Modell aus den Firmendaten als Wert errechnet. Die Modelle rechnen ohne Wachstumsprognose und ersetzen keine Kursprognose.</p>${g}<ul style="list-style:none;padding:0;margin:10px 0 0;font-size:13px;color:var(--fg)">${leg}</ul><p class="fnote">${esc(d.hinweis||"")} Keine Anlageberatung.</p></div>`;
+}
 function kursChart(sym,cur,pr,q,price){
   const S=pr.map(x=>({d:x.date,v:+x.price})).filter(x=>isFinite(x.v));
   const nowD=new Date().toISOString().slice(0,10);
@@ -713,6 +742,7 @@ async function firmaAnsicht(sym,ceo){
   const pr=await faHistorie(sym);
   const sg=v=>v==null?"":v>=0?"pos":"neg";
   const KC=kursChart(sym,p.currency||cur,pr,{},price);
+  const FVH=fvChart(await fvLaden(sym));
   const img2=ceo?`<figure class="fa-ceo"><img src="${esc(FA_ROOT+ceo.datei)}" alt="${esc(ceo.name)}" loading="lazy"><figcaption><b>${esc(ceo.name)}</b><br>${esc(ceo.rolle||"")}</figcaption></figure>`:"";
   hub.innerHTML=`
   <div class="head"><div><small class="sub">${esc(["Stand: "+new Date().toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"}),"Kürzel "+sym.replace(/\.T$/,""),p.sector].filter(Boolean).join(" · "))}</small></div>
@@ -721,6 +751,7 @@ async function firmaAnsicht(sym,ceo){
   ${steckbrief(sym,p,r,m,inc,cf,KZ,SD)}
   <p class="dlink dbtns"><a class="dbtn" href="dividende/">Dividenden-Profil: Termine, Historie und Rechner <span aria-hidden="true">→</span></a>${SF?`<a class="dbtn dbtn-alt" href="${esc(FA_ROOT+"aktien-hub/vergleich/?s="+encodeURIComponent(sym))}">Aktie vergleichen <span aria-hidden="true">→</span></a>`:""}</p>
   ${pr.length>1?KC.html:""}
+  ${FVH}
   <div class="grid">
    ${bars("Dividende je Aktie",divNote,divs,"var(--c-gold)",v=>v===0?"keine":num(v))}
    ${combo(inc,cur)}

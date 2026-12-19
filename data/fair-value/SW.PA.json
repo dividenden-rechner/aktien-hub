@@ -1,0 +1,116 @@
+{
+ "sym": "SW.PA",
+ "name": "SODEXO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 67.32,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 31.1,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 37.0,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 79.21,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.42,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   63.73
+  ],
+  [
+   "2026-11-20",
+   63.09
+  ],
+  [
+   "2026-11-23",
+   63.3
+  ],
+  [
+   "2026-11-24",
+   64.48
+  ],
+  [
+   "2026-11-25",
+   65.34
+  ],
+  [
+   "2026-11-26",
+   64.7
+  ],
+  [
+   "2026-11-27",
+   65.98
+  ],
+  [
+   "2026-11-30",
+   66.68
+  ],
+  [
+   "2026-12-01",
+   66.14
+  ],
+  [
+   "2026-12-02",
+   66.14
+  ],
+  [
+   "2026-12-03",
+   67.86
+  ],
+  [
+   "2026-12-04",
+   68.61
+  ],
+  [
+   "2026-12-07",
+   69.19
+  ],
+  [
+   "2026-12-08",
+   68.93
+  ],
+  [
+   "2026-12-09",
+   69.03
+  ],
+  [
+   "2026-12-10",
+   69.19
+  ],
+  [
+   "2026-12-11",
+   68.93
+  ],
+  [
+   "2026-12-14",
+   69.52
+  ],
+  [
+   "2026-12-15",
+   69.41
+  ],
+  [
+   "2026-12-16",
+   67.59
+  ],
+  [
+   "2026-12-17",
+   67.32
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

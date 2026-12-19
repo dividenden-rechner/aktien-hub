@@ -1,0 +1,116 @@
+{
+ "sym": "SWEC-A.ST",
+ "name": "SWECO AB (publ)",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 13.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.97,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.52,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 18.91,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 6.7,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   13.06
+  ],
+  [
+   "2026-11-20",
+   12.58
+  ],
+  [
+   "2026-11-23",
+   12.58
+  ],
+  [
+   "2026-11-24",
+   12.8
+  ],
+  [
+   "2026-11-25",
+   12.21
+  ],
+  [
+   "2026-11-26",
+   12.69
+  ],
+  [
+   "2026-11-27",
+   13.28
+  ],
+  [
+   "2026-11-30",
+   13.38
+  ],
+  [
+   "2026-12-01",
+   13.44
+  ],
+  [
+   "2026-12-02",
+   13.17
+  ],
+  [
+   "2026-12-03",
+   13.38
+  ],
+  [
+   "2026-12-04",
+   13.49
+  ],
+  [
+   "2026-12-07",
+   13.49
+  ],
+  [
+   "2026-12-08",
+   13.44
+  ],
+  [
+   "2026-12-09",
+   13.54
+  ],
+  [
+   "2026-12-10",
+   13.6
+  ],
+  [
+   "2026-12-11",
+   13.12
+  ],
+  [
+   "2026-12-14",
+   13.17
+  ],
+  [
+   "2026-12-15",
+   13.17
+  ],
+  [
+   "2026-12-16",
+   13.17
+  ],
+  [
+   "2026-12-17",
+   13.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "WABC",
+ "name": "WESTAMERICA BANCORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 50.98,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 35.19,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 61.62,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 87.94,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   55.16
+  ],
+  [
+   "2026-11-20",
+   55.16
+  ],
+  [
+   "2026-11-23",
+   55.16
+  ],
+  [
+   "2026-11-24",
+   56.76
+  ],
+  [
+   "2026-11-25",
+   56.76
+  ],
+  [
+   "2026-11-26",
+   55.69
+  ],
+  [
+   "2026-11-27",
+   55.69
+  ],
+  [
+   "2026-11-30",
+   56.23
+  ],
+  [
+   "2026-12-01",
+   55.69
+  ],
+  [
+   "2026-12-02",
+   55.69
+  ],
+  [
+   "2026-12-03",
+   56.23
+  ],
+  [
+   "2026-12-04",
+   55.16
+  ],
+  [
+   "2026-12-07",
+   54.62
+  ],
+  [
+   "2026-12-08",
+   52.69
+  ],
+  [
+   "2026-12-09",
+   53.12
+  ],
+  [
+   "2026-12-10",
+   53.12
+  ],
+  [
+   "2026-12-11",
+   53.12
+  ],
+  [
+   "2026-12-14",
+   52.48
+  ],
+  [
+   "2026-12-15",
+   52.05
+  ],
+  [
+   "2026-12-16",
+   50.55
+  ],
+  [
+   "2026-12-17",
+   50.98
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

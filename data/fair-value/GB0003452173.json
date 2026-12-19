@@ -1,0 +1,111 @@
+{
+ "sym": "GB0003452173",
+ "name": "FIRSTGROUP PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.04,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.22,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.05,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 2.25,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   2.93
+  ],
+  [
+   "2026-11-20",
+   2.98
+  ],
+  [
+   "2026-11-23",
+   3.06
+  ],
+  [
+   "2026-11-24",
+   3.08
+  ],
+  [
+   "2026-11-25",
+   3.04
+  ],
+  [
+   "2026-11-26",
+   3.0
+  ],
+  [
+   "2026-11-27",
+   3.0
+  ],
+  [
+   "2026-11-30",
+   2.95
+  ],
+  [
+   "2026-12-01",
+   3.04
+  ],
+  [
+   "2026-12-02",
+   2.98
+  ],
+  [
+   "2026-12-03",
+   3.02
+  ],
+  [
+   "2026-12-04",
+   2.95
+  ],
+  [
+   "2026-12-07",
+   2.98
+  ],
+  [
+   "2026-12-08",
+   2.98
+  ],
+  [
+   "2026-12-09",
+   2.95
+  ],
+  [
+   "2026-12-10",
+   2.98
+  ],
+  [
+   "2026-12-11",
+   3.04
+  ],
+  [
+   "2026-12-14",
+   3.06
+  ],
+  [
+   "2026-12-15",
+   3.08
+  ],
+  [
+   "2026-12-16",
+   3.04
+  ],
+  [
+   "2026-12-17",
+   3.04
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

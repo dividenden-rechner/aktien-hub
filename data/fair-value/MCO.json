@@ -1,0 +1,111 @@
+{
+ "sym": "MCO",
+ "name": "MOODYS CORP /DE/",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 469.14,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 103.74,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 91.19,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 131.23,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   464.86
+  ],
+  [
+   "2026-11-20",
+   462.71
+  ],
+  [
+   "2026-11-23",
+   474.5
+  ],
+  [
+   "2026-11-24",
+   476.64
+  ],
+  [
+   "2026-11-25",
+   469.14
+  ],
+  [
+   "2026-11-26",
+   476.64
+  ],
+  [
+   "2026-11-27",
+   477.71
+  ],
+  [
+   "2026-11-30",
+   474.5
+  ],
+  [
+   "2026-12-01",
+   476.64
+  ],
+  [
+   "2026-12-02",
+   481.99
+  ],
+  [
+   "2026-12-03",
+   475.57
+  ],
+  [
+   "2026-12-04",
+   487.35
+  ],
+  [
+   "2026-12-07",
+   489.49
+  ],
+  [
+   "2026-12-08",
+   490.56
+  ],
+  [
+   "2026-12-09",
+   495.92
+  ],
+  [
+   "2026-12-10",
+   481.99
+  ],
+  [
+   "2026-12-11",
+   478.78
+  ],
+  [
+   "2026-12-14",
+   469.14
+  ],
+  [
+   "2026-12-15",
+   458.43
+  ],
+  [
+   "2026-12-16",
+   464.86
+  ],
+  [
+   "2026-12-17",
+   469.14
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

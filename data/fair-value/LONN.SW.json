@@ -1,0 +1,111 @@
+{
+ "sym": "LONN.SW",
+ "name": "Lonza Group AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 814.89,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 148.76,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 226.08,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 124.89,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   778.04
+  ],
+  [
+   "2026-11-20",
+   762.19
+  ],
+  [
+   "2026-11-23",
+   764.12
+  ],
+  [
+   "2026-11-24",
+   772.05
+  ],
+  [
+   "2026-11-25",
+   775.05
+  ],
+  [
+   "2026-11-26",
+   779.12
+  ],
+  [
+   "2026-11-27",
+   783.61
+  ],
+  [
+   "2026-11-30",
+   786.4
+  ],
+  [
+   "2026-12-01",
+   781.47
+  ],
+  [
+   "2026-12-02",
+   787.47
+  ],
+  [
+   "2026-12-03",
+   794.97
+  ],
+  [
+   "2026-12-04",
+   809.11
+  ],
+  [
+   "2026-12-07",
+   815.96
+  ],
+  [
+   "2026-12-08",
+   816.39
+  ],
+  [
+   "2026-12-09",
+   819.17
+  ],
+  [
+   "2026-12-10",
+   796.9
+  ],
+  [
+   "2026-12-11",
+   792.61
+  ],
+  [
+   "2026-12-14",
+   803.96
+  ],
+  [
+   "2026-12-15",
+   811.25
+  ],
+  [
+   "2026-12-16",
+   809.32
+  ],
+  [
+   "2026-12-17",
+   814.89
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

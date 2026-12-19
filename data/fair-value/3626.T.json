@@ -1,0 +1,116 @@
+{
+ "sym": "3626.T",
+ "name": "TISI Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 26.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.77,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 15.9,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 33.43,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 13.95,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   25.49
+  ],
+  [
+   "2026-11-20",
+   25.7
+  ],
+  [
+   "2026-11-23",
+   25.7
+  ],
+  [
+   "2026-11-24",
+   25.06
+  ],
+  [
+   "2026-11-25",
+   26.77
+  ],
+  [
+   "2026-11-26",
+   26.77
+  ],
+  [
+   "2026-11-27",
+   26.13
+  ],
+  [
+   "2026-11-30",
+   26.34
+  ],
+  [
+   "2026-12-01",
+   26.77
+  ],
+  [
+   "2026-12-02",
+   26.99
+  ],
+  [
+   "2026-12-03",
+   26.99
+  ],
+  [
+   "2026-12-04",
+   27.84
+  ],
+  [
+   "2026-12-07",
+   28.49
+  ],
+  [
+   "2026-12-08",
+   28.06
+  ],
+  [
+   "2026-12-09",
+   28.91
+  ],
+  [
+   "2026-12-10",
+   28.49
+  ],
+  [
+   "2026-12-11",
+   28.7
+  ],
+  [
+   "2026-12-14",
+   27.63
+  ],
+  [
+   "2026-12-15",
+   28.06
+  ],
+  [
+   "2026-12-16",
+   25.7
+  ],
+  [
+   "2026-12-17",
+   26.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

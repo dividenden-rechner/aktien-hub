@@ -1,0 +1,116 @@
+{
+ "sym": "9531.T",
+ "name": "TOKYO GAS CO.,LTD.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 42.63,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.54,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 52.93,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 104.19,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 101.5,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   40.7
+  ],
+  [
+   "2026-11-20",
+   39.63
+  ],
+  [
+   "2026-11-23",
+   38.99
+  ],
+  [
+   "2026-11-24",
+   39.63
+  ],
+  [
+   "2026-11-25",
+   40.7
+  ],
+  [
+   "2026-11-26",
+   40.27
+  ],
+  [
+   "2026-11-27",
+   41.56
+  ],
+  [
+   "2026-11-30",
+   42.2
+  ],
+  [
+   "2026-12-01",
+   43.06
+  ],
+  [
+   "2026-12-02",
+   44.77
+  ],
+  [
+   "2026-12-03",
+   44.77
+  ],
+  [
+   "2026-12-04",
+   43.7
+  ],
+  [
+   "2026-12-07",
+   43.49
+  ],
+  [
+   "2026-12-08",
+   44.13
+  ],
+  [
+   "2026-12-09",
+   43.27
+  ],
+  [
+   "2026-12-10",
+   43.06
+  ],
+  [
+   "2026-12-11",
+   42.84
+  ],
+  [
+   "2026-12-14",
+   42.42
+  ],
+  [
+   "2026-12-15",
+   42.42
+  ],
+  [
+   "2026-12-16",
+   42.84
+  ],
+  [
+   "2026-12-17",
+   42.63
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

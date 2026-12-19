@@ -1,0 +1,116 @@
+{
+ "sym": "GRMN",
+ "name": "GARMIN LTD",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 277.52,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 107.75,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 104.09,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 151.64,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 113.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   270.77
+  ],
+  [
+   "2026-11-20",
+   263.38
+  ],
+  [
+   "2026-11-23",
+   274.95
+  ],
+  [
+   "2026-11-24",
+   272.27
+  ],
+  [
+   "2026-11-25",
+   270.34
+  ],
+  [
+   "2026-11-26",
+   273.56
+  ],
+  [
+   "2026-11-27",
+   281.16
+  ],
+  [
+   "2026-11-30",
+   282.98
+  ],
+  [
+   "2026-12-01",
+   285.34
+  ],
+  [
+   "2026-12-02",
+   288.87
+  ],
+  [
+   "2026-12-03",
+   287.27
+  ],
+  [
+   "2026-12-04",
+   290.8
+  ],
+  [
+   "2026-12-07",
+   284.37
+  ],
+  [
+   "2026-12-08",
+   280.73
+  ],
+  [
+   "2026-12-09",
+   284.16
+  ],
+  [
+   "2026-12-10",
+   292.41
+  ],
+  [
+   "2026-12-11",
+   277.41
+  ],
+  [
+   "2026-12-14",
+   273.34
+  ],
+  [
+   "2026-12-15",
+   277.31
+  ],
+  [
+   "2026-12-16",
+   271.31
+  ],
+  [
+   "2026-12-17",
+   277.52
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

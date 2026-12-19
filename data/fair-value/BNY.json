@@ -1,0 +1,111 @@
+{
+ "sym": "BNY",
+ "name": "THE BANK OF NEW YORK MELLON CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 139.24,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 56.92,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 112.2,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 80.47,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   141.38
+  ],
+  [
+   "2026-11-20",
+   140.31
+  ],
+  [
+   "2026-11-23",
+   143.52
+  ],
+  [
+   "2026-11-24",
+   141.38
+  ],
+  [
+   "2026-11-25",
+   140.31
+  ],
+  [
+   "2026-11-26",
+   144.6
+  ],
+  [
+   "2026-11-27",
+   146.74
+  ],
+  [
+   "2026-11-30",
+   146.74
+  ],
+  [
+   "2026-12-01",
+   148.88
+  ],
+  [
+   "2026-12-02",
+   149.95
+  ],
+  [
+   "2026-12-03",
+   147.81
+  ],
+  [
+   "2026-12-04",
+   144.6
+  ],
+  [
+   "2026-12-07",
+   142.45
+  ],
+  [
+   "2026-12-08",
+   142.45
+  ],
+  [
+   "2026-12-09",
+   143.52
+  ],
+  [
+   "2026-12-10",
+   140.31
+  ],
+  [
+   "2026-12-11",
+   139.24
+  ],
+  [
+   "2026-12-14",
+   136.03
+  ],
+  [
+   "2026-12-15",
+   132.81
+  ],
+  [
+   "2026-12-16",
+   136.03
+  ],
+  [
+   "2026-12-17",
+   139.24
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

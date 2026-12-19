@@ -1,0 +1,116 @@
+{
+ "sym": "JMT.LS",
+ "name": "Jerónimo Martins",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 19.61,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 16.1,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 11.8,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 46.66,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 17.3,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   20.46
+  ],
+  [
+   "2026-11-20",
+   20.75
+  ],
+  [
+   "2026-11-23",
+   20.66
+  ],
+  [
+   "2026-11-24",
+   21.06
+  ],
+  [
+   "2026-11-25",
+   21.2
+  ],
+  [
+   "2026-11-26",
+   21.44
+  ],
+  [
+   "2026-11-27",
+   21.59
+  ],
+  [
+   "2026-11-30",
+   21.29
+  ],
+  [
+   "2026-12-01",
+   21.07
+  ],
+  [
+   "2026-12-02",
+   21.28
+  ],
+  [
+   "2026-12-03",
+   20.08
+  ],
+  [
+   "2026-12-04",
+   20.28
+  ],
+  [
+   "2026-12-07",
+   20.5
+  ],
+  [
+   "2026-12-08",
+   20.46
+  ],
+  [
+   "2026-12-09",
+   20.05
+  ],
+  [
+   "2026-12-10",
+   19.83
+  ],
+  [
+   "2026-12-11",
+   20.08
+  ],
+  [
+   "2026-12-14",
+   20.47
+  ],
+  [
+   "2026-12-15",
+   20.13
+  ],
+  [
+   "2026-12-16",
+   20.21
+  ],
+  [
+   "2026-12-17",
+   19.61
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

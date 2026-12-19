@@ -1,0 +1,111 @@
+{
+ "sym": "8252.T",
+ "name": "MARUI GROUP CO.,LTD.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 17.46,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 20.88,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.64,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 24.52,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   17.67
+  ],
+  [
+   "2026-11-20",
+   17.35
+  ],
+  [
+   "2026-11-23",
+   16.92
+  ],
+  [
+   "2026-11-24",
+   17.35
+  ],
+  [
+   "2026-11-25",
+   17.89
+  ],
+  [
+   "2026-11-26",
+   17.78
+  ],
+  [
+   "2026-11-27",
+   17.89
+  ],
+  [
+   "2026-11-30",
+   17.57
+  ],
+  [
+   "2026-12-01",
+   17.57
+  ],
+  [
+   "2026-12-02",
+   17.25
+  ],
+  [
+   "2026-12-03",
+   17.25
+  ],
+  [
+   "2026-12-04",
+   17.14
+  ],
+  [
+   "2026-12-07",
+   17.03
+  ],
+  [
+   "2026-12-08",
+   17.35
+  ],
+  [
+   "2026-12-09",
+   17.03
+  ],
+  [
+   "2026-12-10",
+   17.14
+  ],
+  [
+   "2026-12-11",
+   17.57
+  ],
+  [
+   "2026-12-14",
+   17.57
+  ],
+  [
+   "2026-12-15",
+   17.57
+  ],
+  [
+   "2026-12-16",
+   17.46
+  ],
+  [
+   "2026-12-17",
+   17.46
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

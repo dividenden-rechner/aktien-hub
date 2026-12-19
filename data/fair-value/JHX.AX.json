@@ -1,0 +1,111 @@
+{
+ "sym": "JHX.AX",
+ "name": "James Hardie Industries plc",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 23.56,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 10.53,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 17.71,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 11.68,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   26.34
+  ],
+  [
+   "2026-11-20",
+   25.49
+  ],
+  [
+   "2026-11-23",
+   25.49
+  ],
+  [
+   "2026-11-24",
+   26.77
+  ],
+  [
+   "2026-11-25",
+   27.42
+  ],
+  [
+   "2026-11-26",
+   26.99
+  ],
+  [
+   "2026-11-27",
+   27.42
+  ],
+  [
+   "2026-11-30",
+   28.27
+  ],
+  [
+   "2026-12-01",
+   27.84
+  ],
+  [
+   "2026-12-02",
+   28.06
+  ],
+  [
+   "2026-12-03",
+   27.42
+  ],
+  [
+   "2026-12-04",
+   28.06
+  ],
+  [
+   "2026-12-07",
+   27.42
+  ],
+  [
+   "2026-12-08",
+   26.13
+  ],
+  [
+   "2026-12-09",
+   26.34
+  ],
+  [
+   "2026-12-10",
+   25.49
+  ],
+  [
+   "2026-12-11",
+   25.27
+  ],
+  [
+   "2026-12-14",
+   25.06
+  ],
+  [
+   "2026-12-15",
+   24.63
+  ],
+  [
+   "2026-12-16",
+   23.99
+  ],
+  [
+   "2026-12-17",
+   23.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

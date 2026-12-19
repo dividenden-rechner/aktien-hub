@@ -1,0 +1,116 @@
+{
+ "sym": "CEG",
+ "name": "CONSTELLATION ENERGY CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 264.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.22,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 103.42,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 19.68,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 256.94,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   252.67
+  ],
+  [
+   "2026-11-20",
+   236.5
+  ],
+  [
+   "2026-11-23",
+   247.15
+  ],
+  [
+   "2026-11-24",
+   240.03
+  ],
+  [
+   "2026-11-25",
+   226.86
+  ],
+  [
+   "2026-11-26",
+   234.68
+  ],
+  [
+   "2026-11-27",
+   232.37
+  ],
+  [
+   "2026-11-30",
+   235.32
+  ],
+  [
+   "2026-12-01",
+   245.87
+  ],
+  [
+   "2026-12-02",
+   256.74
+  ],
+  [
+   "2026-12-03",
+   263.65
+  ],
+  [
+   "2026-12-04",
+   248.22
+  ],
+  [
+   "2026-12-07",
+   238.91
+  ],
+  [
+   "2026-12-08",
+   233.76
+  ],
+  [
+   "2026-12-09",
+   235.85
+  ],
+  [
+   "2026-12-10",
+   236.34
+  ],
+  [
+   "2026-12-11",
+   230.23
+  ],
+  [
+   "2026-12-14",
+   235.85
+  ],
+  [
+   "2026-12-15",
+   242.87
+  ],
+  [
+   "2026-12-16",
+   246.3
+  ],
+  [
+   "2026-12-17",
+   264.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

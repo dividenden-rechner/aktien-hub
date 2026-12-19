@@ -1,0 +1,111 @@
+{
+ "sym": "DTG.DE",
+ "name": "Daimler Truck",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 46.68,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 52.33,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 43.14,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 90.07,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   43.97
+  ],
+  [
+   "2026-11-20",
+   43.06
+  ],
+  [
+   "2026-11-23",
+   44.1
+  ],
+  [
+   "2026-11-24",
+   43.37
+  ],
+  [
+   "2026-11-25",
+   44.27
+  ],
+  [
+   "2026-11-26",
+   44.96
+  ],
+  [
+   "2026-11-27",
+   45.77
+  ],
+  [
+   "2026-11-30",
+   45.03
+  ],
+  [
+   "2026-12-01",
+   45.86
+  ],
+  [
+   "2026-12-02",
+   47.37
+  ],
+  [
+   "2026-12-03",
+   49.19
+  ],
+  [
+   "2026-12-04",
+   48.92
+  ],
+  [
+   "2026-12-07",
+   48.61
+  ],
+  [
+   "2026-12-08",
+   48.62
+  ],
+  [
+   "2026-12-09",
+   49.28
+  ],
+  [
+   "2026-12-10",
+   47.86
+  ],
+  [
+   "2026-12-11",
+   48.17
+  ],
+  [
+   "2026-12-14",
+   48.37
+  ],
+  [
+   "2026-12-15",
+   47.61
+  ],
+  [
+   "2026-12-16",
+   46.95
+  ],
+  [
+   "2026-12-17",
+   46.68
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

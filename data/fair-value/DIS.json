@@ -1,0 +1,116 @@
+{
+ "sym": "DIS",
+ "name": "WALT DISNEY CO/",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 126.22,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 33.26,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 89.67,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 120.21,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 140.87,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   117.93
+  ],
+  [
+   "2026-11-20",
+   115.27
+  ],
+  [
+   "2026-11-23",
+   117.76
+  ],
+  [
+   "2026-11-24",
+   118.85
+  ],
+  [
+   "2026-11-25",
+   121.53
+  ],
+  [
+   "2026-11-26",
+   123.11
+  ],
+  [
+   "2026-11-27",
+   124.68
+  ],
+  [
+   "2026-11-30",
+   126.03
+  ],
+  [
+   "2026-12-01",
+   129.07
+  ],
+  [
+   "2026-12-02",
+   129.6
+  ],
+  [
+   "2026-12-03",
+   128.92
+  ],
+  [
+   "2026-12-04",
+   128.45
+  ],
+  [
+   "2026-12-07",
+   130.48
+  ],
+  [
+   "2026-12-08",
+   131.43
+  ],
+  [
+   "2026-12-09",
+   130.4
+  ],
+  [
+   "2026-12-10",
+   132.3
+  ],
+  [
+   "2026-12-11",
+   132.26
+  ],
+  [
+   "2026-12-14",
+   131.83
+  ],
+  [
+   "2026-12-15",
+   130.16
+  ],
+  [
+   "2026-12-16",
+   126.48
+  ],
+  [
+   "2026-12-17",
+   126.22
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

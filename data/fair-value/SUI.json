@@ -1,0 +1,116 @@
+{
+ "sym": "SUI",
+ "name": "SUN COMMUNITIES, INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 117.82,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 204.78,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 116.26,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 65.2,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 270.23,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   111.39
+  ],
+  [
+   "2026-11-20",
+   111.39
+  ],
+  [
+   "2026-11-23",
+   113.54
+  ],
+  [
+   "2026-11-24",
+   113.54
+  ],
+  [
+   "2026-11-25",
+   116.75
+  ],
+  [
+   "2026-11-26",
+   114.61
+  ],
+  [
+   "2026-11-27",
+   116.75
+  ],
+  [
+   "2026-11-30",
+   116.75
+  ],
+  [
+   "2026-12-01",
+   117.82
+  ],
+  [
+   "2026-12-02",
+   116.75
+  ],
+  [
+   "2026-12-03",
+   119.96
+  ],
+  [
+   "2026-12-04",
+   119.96
+  ],
+  [
+   "2026-12-07",
+   121.03
+  ],
+  [
+   "2026-12-08",
+   118.89
+  ],
+  [
+   "2026-12-09",
+   117.82
+  ],
+  [
+   "2026-12-10",
+   116.75
+  ],
+  [
+   "2026-12-11",
+   117.82
+  ],
+  [
+   "2026-12-14",
+   118.89
+  ],
+  [
+   "2026-12-15",
+   117.82
+  ],
+  [
+   "2026-12-16",
+   118.89
+  ],
+  [
+   "2026-12-17",
+   117.82
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

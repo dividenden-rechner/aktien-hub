@@ -1,0 +1,111 @@
+{
+ "sym": "VRSN",
+ "name": "VERISIGN INC/CA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 326.69,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 53.39,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 218.3,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 70.45,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   299.59
+  ],
+  [
+   "2026-11-20",
+   304.95
+  ],
+  [
+   "2026-11-23",
+   308.48
+  ],
+  [
+   "2026-11-24",
+   311.27
+  ],
+  [
+   "2026-11-25",
+   309.02
+  ],
+  [
+   "2026-11-26",
+   317.05
+  ],
+  [
+   "2026-11-27",
+   313.52
+  ],
+  [
+   "2026-11-30",
+   315.01
+  ],
+  [
+   "2026-12-01",
+   321.33
+  ],
+  [
+   "2026-12-02",
+   331.3
+  ],
+  [
+   "2026-12-03",
+   326.9
+  ],
+  [
+   "2026-12-04",
+   338.58
+  ],
+  [
+   "2026-12-07",
+   331.51
+  ],
+  [
+   "2026-12-08",
+   323.69
+  ],
+  [
+   "2026-12-09",
+   323.69
+  ],
+  [
+   "2026-12-10",
+   321.98
+  ],
+  [
+   "2026-12-11",
+   321.12
+  ],
+  [
+   "2026-12-14",
+   324.76
+  ],
+  [
+   "2026-12-15",
+   325.51
+  ],
+  [
+   "2026-12-16",
+   326.37
+  ],
+  [
+   "2026-12-17",
+   326.69
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

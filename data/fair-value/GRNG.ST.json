@@ -1,0 +1,111 @@
+{
+ "sym": "GRNG.ST",
+ "name": "Gränges AB",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 15.34,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.24,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.23,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 10.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   16.12
+  ],
+  [
+   "2026-11-20",
+   16.14
+  ],
+  [
+   "2026-11-23",
+   15.58
+  ],
+  [
+   "2026-11-24",
+   15.75
+  ],
+  [
+   "2026-11-25",
+   14.78
+  ],
+  [
+   "2026-11-26",
+   14.53
+  ],
+  [
+   "2026-11-27",
+   15.23
+  ],
+  [
+   "2026-11-30",
+   15.61
+  ],
+  [
+   "2026-12-01",
+   15.69
+  ],
+  [
+   "2026-12-02",
+   15.89
+  ],
+  [
+   "2026-12-03",
+   16.0
+  ],
+  [
+   "2026-12-04",
+   16.13
+  ],
+  [
+   "2026-12-07",
+   16.06
+  ],
+  [
+   "2026-12-08",
+   16.22
+  ],
+  [
+   "2026-12-09",
+   16.29
+  ],
+  [
+   "2026-12-10",
+   16.12
+  ],
+  [
+   "2026-12-11",
+   15.6
+  ],
+  [
+   "2026-12-14",
+   15.64
+  ],
+  [
+   "2026-12-15",
+   15.52
+  ],
+  [
+   "2026-12-16",
+   15.15
+  ],
+  [
+   "2026-12-17",
+   15.34
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

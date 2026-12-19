@@ -1,0 +1,116 @@
+{
+ "sym": "AVGO",
+ "name": "Broadcom Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 385.44,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 74.33,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 54.34,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 162.39,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 195.85,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   337.83
+  ],
+  [
+   "2026-11-20",
+   294.02
+  ],
+  [
+   "2026-11-23",
+   308.32
+  ],
+  [
+   "2026-11-24",
+   294.4
+  ],
+  [
+   "2026-11-25",
+   281.17
+  ],
+  [
+   "2026-11-26",
+   295.57
+  ],
+  [
+   "2026-11-27",
+   305.27
+  ],
+  [
+   "2026-11-30",
+   323.1
+  ],
+  [
+   "2026-12-01",
+   339.17
+  ],
+  [
+   "2026-12-02",
+   338.47
+  ],
+  [
+   "2026-12-03",
+   338.69
+  ],
+  [
+   "2026-12-04",
+   314.26
+  ],
+  [
+   "2026-12-07",
+   303.93
+  ],
+  [
+   "2026-12-08",
+   303.61
+  ],
+  [
+   "2026-12-09",
+   306.61
+  ],
+  [
+   "2026-12-10",
+   321.33
+  ],
+  [
+   "2026-12-11",
+   344.74
+  ],
+  [
+   "2026-12-14",
+   349.93
+  ],
+  [
+   "2026-12-15",
+   354.11
+  ],
+  [
+   "2026-12-16",
+   368.84
+  ],
+  [
+   "2026-12-17",
+   385.44
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

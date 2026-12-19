@@ -1,0 +1,116 @@
+{
+ "sym": "PCAR",
+ "name": "PACCAR Inc",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 103.83,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 46.06,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 65.68,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 115.61,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 67.12,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   100.08
+  ],
+  [
+   "2026-11-20",
+   101.69
+  ],
+  [
+   "2026-11-23",
+   102.93
+  ],
+  [
+   "2026-11-24",
+   101.76
+  ],
+  [
+   "2026-11-25",
+   103.03
+  ],
+  [
+   "2026-11-26",
+   105.81
+  ],
+  [
+   "2026-11-27",
+   107.58
+  ],
+  [
+   "2026-11-30",
+   105.82
+  ],
+  [
+   "2026-12-01",
+   107.92
+  ],
+  [
+   "2026-12-02",
+   110.06
+  ],
+  [
+   "2026-12-03",
+   112.38
+  ],
+  [
+   "2026-12-04",
+   113.21
+  ],
+  [
+   "2026-12-07",
+   110.53
+  ],
+  [
+   "2026-12-08",
+   108.46
+  ],
+  [
+   "2026-12-09",
+   109.27
+  ],
+  [
+   "2026-12-10",
+   107.41
+  ],
+  [
+   "2026-12-11",
+   108.07
+  ],
+  [
+   "2026-12-14",
+   106.86
+  ],
+  [
+   "2026-12-15",
+   104.41
+  ],
+  [
+   "2026-12-16",
+   103.86
+  ],
+  [
+   "2026-12-17",
+   103.83
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

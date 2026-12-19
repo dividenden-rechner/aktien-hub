@@ -1,0 +1,116 @@
+{
+ "sym": "KO",
+ "name": "COCA COLA CO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 92.75,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 41.5,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 23.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 66.23,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.71,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   93.81
+  ],
+  [
+   "2026-11-20",
+   94.9
+  ],
+  [
+   "2026-11-23",
+   94.4
+  ],
+  [
+   "2026-11-24",
+   95.53
+  ],
+  [
+   "2026-11-25",
+   95.83
+  ],
+  [
+   "2026-11-26",
+   95.91
+  ],
+  [
+   "2026-11-27",
+   95.66
+  ],
+  [
+   "2026-11-30",
+   94.75
+  ],
+  [
+   "2026-12-01",
+   92.78
+  ],
+  [
+   "2026-12-02",
+   93.31
+  ],
+  [
+   "2026-12-03",
+   94.06
+  ],
+  [
+   "2026-12-04",
+   94.34
+  ],
+  [
+   "2026-12-07",
+   94.73
+  ],
+  [
+   "2026-12-08",
+   95.55
+  ],
+  [
+   "2026-12-09",
+   94.14
+  ],
+  [
+   "2026-12-10",
+   94.51
+  ],
+  [
+   "2026-12-11",
+   93.99
+  ],
+  [
+   "2026-12-14",
+   92.96
+  ],
+  [
+   "2026-12-15",
+   93.11
+  ],
+  [
+   "2026-12-16",
+   93.57
+  ],
+  [
+   "2026-12-17",
+   92.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

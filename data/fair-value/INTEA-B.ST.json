@@ -1,0 +1,111 @@
+{
+ "sym": "INTEA-B.ST",
+ "name": "Intea Fastigheter AB (publ)",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 7.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.48,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 7.77,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 9.27,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   6.16
+  ],
+  [
+   "2026-11-20",
+   6.06
+  ],
+  [
+   "2026-11-23",
+   6.09
+  ],
+  [
+   "2026-11-24",
+   6.03
+  ],
+  [
+   "2026-11-25",
+   6.16
+  ],
+  [
+   "2026-11-26",
+   6.49
+  ],
+  [
+   "2026-11-27",
+   6.18
+  ],
+  [
+   "2026-11-30",
+   6.24
+  ],
+  [
+   "2026-12-01",
+   6.69
+  ],
+  [
+   "2026-12-02",
+   6.81
+  ],
+  [
+   "2026-12-03",
+   6.77
+  ],
+  [
+   "2026-12-04",
+   6.82
+  ],
+  [
+   "2026-12-07",
+   6.85
+  ],
+  [
+   "2026-12-08",
+   6.88
+  ],
+  [
+   "2026-12-09",
+   6.84
+  ],
+  [
+   "2026-12-10",
+   6.81
+  ],
+  [
+   "2026-12-11",
+   7.13
+  ],
+  [
+   "2026-12-14",
+   7.38
+  ],
+  [
+   "2026-12-15",
+   7.14
+  ],
+  [
+   "2026-12-16",
+   7.11
+  ],
+  [
+   "2026-12-17",
+   7.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

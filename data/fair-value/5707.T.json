@@ -1,0 +1,111 @@
+{
+ "sym": "5707.T",
+ "name": "Toho Zinc Co.,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.11,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.38,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 2.46,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 5.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.45
+  ],
+  [
+   "2026-11-20",
+   3.3
+  ],
+  [
+   "2026-11-23",
+   2.98
+  ],
+  [
+   "2026-11-24",
+   3.22
+  ],
+  [
+   "2026-11-25",
+   2.9
+  ],
+  [
+   "2026-11-26",
+   3.24
+  ],
+  [
+   "2026-11-27",
+   3.24
+  ],
+  [
+   "2026-11-30",
+   3.17
+  ],
+  [
+   "2026-12-01",
+   3.2
+  ],
+  [
+   "2026-12-02",
+   3.15
+  ],
+  [
+   "2026-12-03",
+   3.65
+  ],
+  [
+   "2026-12-04",
+   3.28
+  ],
+  [
+   "2026-12-07",
+   3.22
+  ],
+  [
+   "2026-12-08",
+   3.22
+  ],
+  [
+   "2026-12-09",
+   3.07
+  ],
+  [
+   "2026-12-10",
+   3.17
+  ],
+  [
+   "2026-12-11",
+   3.02
+  ],
+  [
+   "2026-12-14",
+   3.02
+  ],
+  [
+   "2026-12-15",
+   3.17
+  ],
+  [
+   "2026-12-16",
+   3.02
+  ],
+  [
+   "2026-12-17",
+   3.11
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

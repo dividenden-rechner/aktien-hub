@@ -1,0 +1,111 @@
+{
+ "sym": "HPE",
+ "name": "HEWLETT PACKARD ENTERPRISE COMPANY",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 47.63,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 15.83,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 28.53,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 62.78,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   46.22
+  ],
+  [
+   "2026-11-20",
+   40.39
+  ],
+  [
+   "2026-11-23",
+   47.15
+  ],
+  [
+   "2026-11-24",
+   38.53
+  ],
+  [
+   "2026-11-25",
+   39.56
+  ],
+  [
+   "2026-11-26",
+   40.43
+  ],
+  [
+   "2026-11-27",
+   41.41
+  ],
+  [
+   "2026-11-30",
+   44.25
+  ],
+  [
+   "2026-12-01",
+   45.82
+  ],
+  [
+   "2026-12-02",
+   45.35
+  ],
+  [
+   "2026-12-03",
+   47.79
+  ],
+  [
+   "2026-12-04",
+   46.01
+  ],
+  [
+   "2026-12-07",
+   43.63
+  ],
+  [
+   "2026-12-08",
+   46.27
+  ],
+  [
+   "2026-12-09",
+   47.08
+  ],
+  [
+   "2026-12-10",
+   45.35
+  ],
+  [
+   "2026-12-11",
+   42.72
+  ],
+  [
+   "2026-12-14",
+   42.05
+  ],
+  [
+   "2026-12-15",
+   42.52
+  ],
+  [
+   "2026-12-16",
+   43.38
+  ],
+  [
+   "2026-12-17",
+   47.63
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

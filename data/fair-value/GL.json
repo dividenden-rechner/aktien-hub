@@ -1,0 +1,111 @@
+{
+ "sym": "GL",
+ "name": "GLOBE LIFE INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 140.64,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 29.41,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 156.22,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 145.13,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   149.21
+  ],
+  [
+   "2026-11-20",
+   150.92
+  ],
+  [
+   "2026-11-23",
+   151.99
+  ],
+  [
+   "2026-11-24",
+   152.32
+  ],
+  [
+   "2026-11-25",
+   151.14
+  ],
+  [
+   "2026-11-26",
+   152.85
+  ],
+  [
+   "2026-11-27",
+   154.03
+  ],
+  [
+   "2026-11-30",
+   154.56
+  ],
+  [
+   "2026-12-01",
+   151.67
+  ],
+  [
+   "2026-12-02",
+   151.35
+  ],
+  [
+   "2026-12-03",
+   150.49
+  ],
+  [
+   "2026-12-04",
+   152.53
+  ],
+  [
+   "2026-12-07",
+   151.99
+  ],
+  [
+   "2026-12-08",
+   152.42
+  ],
+  [
+   "2026-12-09",
+   151.57
+  ],
+  [
+   "2026-12-10",
+   149.96
+  ],
+  [
+   "2026-12-11",
+   148.57
+  ],
+  [
+   "2026-12-14",
+   143.42
+  ],
+  [
+   "2026-12-15",
+   142.57
+  ],
+  [
+   "2026-12-16",
+   143.1
+  ],
+  [
+   "2026-12-17",
+   140.64
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

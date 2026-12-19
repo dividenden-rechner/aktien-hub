@@ -1,0 +1,111 @@
+{
+ "sym": "5631.T",
+ "name": "The Japan Steel Works,Ltd.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 33.06,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 14.71,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 25.53,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 36.95,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   29.46
+  ],
+  [
+   "2026-11-20",
+   27.76
+  ],
+  [
+   "2026-11-23",
+   28.06
+  ],
+  [
+   "2026-11-24",
+   28.67
+  ],
+  [
+   "2026-11-25",
+   26.29
+  ],
+  [
+   "2026-11-26",
+   27.84
+  ],
+  [
+   "2026-11-27",
+   30.18
+  ],
+  [
+   "2026-11-30",
+   30.59
+  ],
+  [
+   "2026-12-01",
+   31.48
+  ],
+  [
+   "2026-12-02",
+   30.99
+  ],
+  [
+   "2026-12-03",
+   32.44
+  ],
+  [
+   "2026-12-04",
+   31.71
+  ],
+  [
+   "2026-12-07",
+   30.62
+  ],
+  [
+   "2026-12-08",
+   31.15
+  ],
+  [
+   "2026-12-09",
+   32.13
+  ],
+  [
+   "2026-12-10",
+   32.87
+  ],
+  [
+   "2026-12-11",
+   32.87
+  ],
+  [
+   "2026-12-14",
+   31.23
+  ],
+  [
+   "2026-12-15",
+   31.2
+  ],
+  [
+   "2026-12-16",
+   31.45
+  ],
+  [
+   "2026-12-17",
+   33.06
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

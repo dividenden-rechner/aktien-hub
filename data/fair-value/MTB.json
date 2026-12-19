@@ -1,0 +1,111 @@
+{
+ "sym": "MTB",
+ "name": "M&T BANK CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 188.57,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 154.18,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 280.11,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 306.66,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   207.26
+  ],
+  [
+   "2026-11-20",
+   206.24
+  ],
+  [
+   "2026-11-23",
+   209.35
+  ],
+  [
+   "2026-11-24",
+   207.26
+  ],
+  [
+   "2026-11-25",
+   207.37
+  ],
+  [
+   "2026-11-26",
+   210.31
+  ],
+  [
+   "2026-11-27",
+   212.56
+  ],
+  [
+   "2026-11-30",
+   213.26
+  ],
+  [
+   "2026-12-01",
+   208.17
+  ],
+  [
+   "2026-12-02",
+   210.58
+  ],
+  [
+   "2026-12-03",
+   205.76
+  ],
+  [
+   "2026-12-04",
+   204.96
+  ],
+  [
+   "2026-12-07",
+   202.71
+  ],
+  [
+   "2026-12-08",
+   198.75
+  ],
+  [
+   "2026-12-09",
+   201.16
+  ],
+  [
+   "2026-12-10",
+   196.76
+  ],
+  [
+   "2026-12-11",
+   193.44
+  ],
+  [
+   "2026-12-14",
+   189.53
+  ],
+  [
+   "2026-12-15",
+   184.55
+  ],
+  [
+   "2026-12-16",
+   185.73
+  ],
+  [
+   "2026-12-17",
+   188.57
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "CAR.AX",
+ "name": "CAR Group Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 17.46,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 7.33,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 13.68,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 9.04,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   16.6
+  ],
+  [
+   "2026-11-20",
+   16.39
+  ],
+  [
+   "2026-11-23",
+   16.07
+  ],
+  [
+   "2026-11-24",
+   16.5
+  ],
+  [
+   "2026-11-25",
+   16.17
+  ],
+  [
+   "2026-11-26",
+   16.28
+  ],
+  [
+   "2026-11-27",
+   16.92
+  ],
+  [
+   "2026-11-30",
+   16.82
+  ],
+  [
+   "2026-12-01",
+   16.92
+  ],
+  [
+   "2026-12-02",
+   16.82
+  ],
+  [
+   "2026-12-03",
+   16.82
+  ],
+  [
+   "2026-12-04",
+   16.71
+  ],
+  [
+   "2026-12-07",
+   16.82
+  ],
+  [
+   "2026-12-08",
+   16.71
+  ],
+  [
+   "2026-12-09",
+   17.35
+  ],
+  [
+   "2026-12-10",
+   17.78
+  ],
+  [
+   "2026-12-11",
+   17.03
+  ],
+  [
+   "2026-12-14",
+   17.57
+  ],
+  [
+   "2026-12-15",
+   17.57
+  ],
+  [
+   "2026-12-16",
+   17.46
+  ],
+  [
+   "2026-12-17",
+   17.46
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

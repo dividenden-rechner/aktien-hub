@@ -1,0 +1,116 @@
+{
+ "sym": "BE0974338700",
+ "name": "Titan",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 42.42,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 30.32,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 45.98,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 73.63,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 84.17,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   46.94
+  ],
+  [
+   "2026-11-20",
+   46.92
+  ],
+  [
+   "2026-11-23",
+   45.87
+  ],
+  [
+   "2026-11-24",
+   47.07
+  ],
+  [
+   "2026-11-25",
+   46.17
+  ],
+  [
+   "2026-11-26",
+   46.04
+  ],
+  [
+   "2026-11-27",
+   46.88
+  ],
+  [
+   "2026-11-30",
+   47.71
+  ],
+  [
+   "2026-12-01",
+   47.28
+  ],
+  [
+   "2026-12-02",
+   48.18
+  ],
+  [
+   "2026-12-03",
+   48.85
+  ],
+  [
+   "2026-12-04",
+   48.78
+  ],
+  [
+   "2026-12-07",
+   49.06
+  ],
+  [
+   "2026-12-08",
+   48.87
+  ],
+  [
+   "2026-12-09",
+   47.11
+  ],
+  [
+   "2026-12-10",
+   46.96
+  ],
+  [
+   "2026-12-11",
+   46.45
+  ],
+  [
+   "2026-12-14",
+   46.45
+  ],
+  [
+   "2026-12-15",
+   43.9
+  ],
+  [
+   "2026-12-16",
+   42.01
+  ],
+  [
+   "2026-12-17",
+   42.42
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

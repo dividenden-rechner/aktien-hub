@@ -1,0 +1,111 @@
+{
+ "sym": "MO",
+ "name": "Altria Group, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 75.41,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 88.79,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 107.8,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 44.76,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   71.79
+  ],
+  [
+   "2026-11-20",
+   73.35
+  ],
+  [
+   "2026-11-23",
+   72.75
+  ],
+  [
+   "2026-11-24",
+   72.75
+  ],
+  [
+   "2026-11-25",
+   74.83
+  ],
+  [
+   "2026-11-26",
+   73.27
+  ],
+  [
+   "2026-11-27",
+   75.32
+  ],
+  [
+   "2026-11-30",
+   75.07
+  ],
+  [
+   "2026-12-01",
+   74.53
+  ],
+  [
+   "2026-12-02",
+   76.1
+  ],
+  [
+   "2026-12-03",
+   76.14
+  ],
+  [
+   "2026-12-04",
+   77.55
+  ],
+  [
+   "2026-12-07",
+   78.11
+  ],
+  [
+   "2026-12-08",
+   77.77
+  ],
+  [
+   "2026-12-09",
+   76.82
+  ],
+  [
+   "2026-12-10",
+   77.21
+  ],
+  [
+   "2026-12-11",
+   75.71
+  ],
+  [
+   "2026-12-14",
+   75.24
+  ],
+  [
+   "2026-12-15",
+   73.78
+  ],
+  [
+   "2026-12-16",
+   75.09
+  ],
+  [
+   "2026-12-17",
+   75.41
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

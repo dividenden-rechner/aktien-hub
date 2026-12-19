@@ -1,0 +1,111 @@
+{
+ "sym": "CME",
+ "name": "CME GROUP INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 307.41,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 188.65,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 147.85,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 172.0,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   300.88
+  ],
+  [
+   "2026-11-20",
+   304.84
+  ],
+  [
+   "2026-11-23",
+   300.23
+  ],
+  [
+   "2026-11-24",
+   305.16
+  ],
+  [
+   "2026-11-25",
+   303.88
+  ],
+  [
+   "2026-11-26",
+   314.53
+  ],
+  [
+   "2026-11-27",
+   305.8
+  ],
+  [
+   "2026-11-30",
+   310.3
+  ],
+  [
+   "2026-12-01",
+   312.66
+  ],
+  [
+   "2026-12-02",
+   319.62
+  ],
+  [
+   "2026-12-03",
+   316.84
+  ],
+  [
+   "2026-12-04",
+   317.05
+  ],
+  [
+   "2026-12-07",
+   316.62
+  ],
+  [
+   "2026-12-08",
+   317.91
+  ],
+  [
+   "2026-12-09",
+   318.76
+  ],
+  [
+   "2026-12-10",
+   319.14
+  ],
+  [
+   "2026-12-11",
+   312.87
+  ],
+  [
+   "2026-12-14",
+   313.41
+  ],
+  [
+   "2026-12-15",
+   310.09
+  ],
+  [
+   "2026-12-16",
+   311.8
+  ],
+  [
+   "2026-12-17",
+   307.41
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "LLY",
+ "name": "ELI LILLY AND COMPANY",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1320.45,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 159.57,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 162.5,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 199.53,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 994.31,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1322.81
+  ],
+  [
+   "2026-11-20",
+   1318.74
+  ],
+  [
+   "2026-11-23",
+   1342.51
+  ],
+  [
+   "2026-11-24",
+   1380.86
+  ],
+  [
+   "2026-11-25",
+   1365.01
+  ],
+  [
+   "2026-11-26",
+   1375.08
+  ],
+  [
+   "2026-11-27",
+   1362.44
+  ],
+  [
+   "2026-11-30",
+   1375.29
+  ],
+  [
+   "2026-12-01",
+   1383.0
+  ],
+  [
+   "2026-12-02",
+   1392.43
+  ],
+  [
+   "2026-12-03",
+   1369.72
+  ],
+  [
+   "2026-12-04",
+   1406.99
+  ],
+  [
+   "2026-12-07",
+   1403.35
+  ],
+  [
+   "2026-12-08",
+   1414.28
+  ],
+  [
+   "2026-12-09",
+   1394.78
+  ],
+  [
+   "2026-12-10",
+   1363.72
+  ],
+  [
+   "2026-12-11",
+   1375.72
+  ],
+  [
+   "2026-12-14",
+   1372.29
+  ],
+  [
+   "2026-12-15",
+   1337.8
+  ],
+  [
+   "2026-12-16",
+   1335.66
+  ],
+  [
+   "2026-12-17",
+   1320.45
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

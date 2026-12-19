@@ -1,0 +1,111 @@
+{
+ "sym": "HEIA.AS",
+ "name": "Heineken",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 88.47,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 44.54,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 53.1,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 110.72,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   88.79
+  ],
+  [
+   "2026-11-20",
+   88.56
+  ],
+  [
+   "2026-11-23",
+   88.23
+  ],
+  [
+   "2026-11-24",
+   90.7
+  ],
+  [
+   "2026-11-25",
+   91.7
+  ],
+  [
+   "2026-11-26",
+   91.53
+  ],
+  [
+   "2026-11-27",
+   91.02
+  ],
+  [
+   "2026-11-30",
+   90.7
+  ],
+  [
+   "2026-12-01",
+   90.68
+  ],
+  [
+   "2026-12-02",
+   92.88
+  ],
+  [
+   "2026-12-03",
+   92.99
+  ],
+  [
+   "2026-12-04",
+   94.47
+  ],
+  [
+   "2026-12-07",
+   94.62
+  ],
+  [
+   "2026-12-08",
+   94.13
+  ],
+  [
+   "2026-12-09",
+   92.28
+  ],
+  [
+   "2026-12-10",
+   92.0
+  ],
+  [
+   "2026-12-11",
+   90.76
+  ],
+  [
+   "2026-12-14",
+   92.28
+  ],
+  [
+   "2026-12-15",
+   91.7
+  ],
+  [
+   "2026-12-16",
+   91.68
+  ],
+  [
+   "2026-12-17",
+   88.47
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

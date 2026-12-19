@@ -1,0 +1,111 @@
+{
+ "sym": "AMS.MC",
+ "name": "AMADEUS IT GROUP SOCIEDAD ANONIMA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 65.94,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 29.92,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 29.11,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 103.34,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   64.98
+  ],
+  [
+   "2026-11-20",
+   64.01
+  ],
+  [
+   "2026-11-23",
+   64.12
+  ],
+  [
+   "2026-11-24",
+   65.28
+  ],
+  [
+   "2026-11-25",
+   65.53
+  ],
+  [
+   "2026-11-26",
+   66.56
+  ],
+  [
+   "2026-11-27",
+   67.2
+  ],
+  [
+   "2026-11-30",
+   67.63
+  ],
+  [
+   "2026-12-01",
+   67.16
+  ],
+  [
+   "2026-12-02",
+   67.18
+  ],
+  [
+   "2026-12-03",
+   67.44
+  ],
+  [
+   "2026-12-04",
+   67.7
+  ],
+  [
+   "2026-12-07",
+   67.8
+  ],
+  [
+   "2026-12-08",
+   68.53
+  ],
+  [
+   "2026-12-09",
+   68.79
+  ],
+  [
+   "2026-12-10",
+   66.56
+  ],
+  [
+   "2026-12-11",
+   66.45
+  ],
+  [
+   "2026-12-14",
+   65.6
+  ],
+  [
+   "2026-12-15",
+   65.38
+  ],
+  [
+   "2026-12-16",
+   64.7
+  ],
+  [
+   "2026-12-17",
+   65.94
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "ROP.SW",
+ "name": "Roche Holding AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 452.75,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 201.01,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 143.17,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 437.17,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 149.05,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   458.89
+  ],
+  [
+   "2026-11-20",
+   459.33
+  ],
+  [
+   "2026-11-23",
+   465.94
+  ],
+  [
+   "2026-11-24",
+   476.37
+  ],
+  [
+   "2026-11-25",
+   476.37
+  ],
+  [
+   "2026-11-26",
+   470.66
+  ],
+  [
+   "2026-11-27",
+   473.15
+  ],
+  [
+   "2026-11-30",
+   475.1
+  ],
+  [
+   "2026-12-01",
+   466.89
+  ],
+  [
+   "2026-12-02",
+   478.46
+  ],
+  [
+   "2026-12-03",
+   474.84
+  ],
+  [
+   "2026-12-04",
+   471.84
+  ],
+  [
+   "2026-12-07",
+   473.55
+  ],
+  [
+   "2026-12-08",
+   469.07
+  ],
+  [
+   "2026-12-09",
+   458.21
+  ],
+  [
+   "2026-12-10",
+   451.46
+  ],
+  [
+   "2026-12-11",
+   449.77
+  ],
+  [
+   "2026-12-14",
+   444.4
+  ],
+  [
+   "2026-12-15",
+   443.25
+  ],
+  [
+   "2026-12-16",
+   449.25
+  ],
+  [
+   "2026-12-17",
+   452.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

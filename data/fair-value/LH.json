@@ -1,0 +1,116 @@
+{
+ "sym": "LH",
+ "name": "LABCORP HOLDINGS INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 381.31,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 74.51,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 167.85,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 307.13,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 97.46,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   362.03
+  ],
+  [
+   "2026-11-20",
+   359.89
+  ],
+  [
+   "2026-11-23",
+   357.75
+  ],
+  [
+   "2026-11-24",
+   366.31
+  ],
+  [
+   "2026-11-25",
+   362.03
+  ],
+  [
+   "2026-11-26",
+   362.03
+  ],
+  [
+   "2026-11-27",
+   362.03
+  ],
+  [
+   "2026-11-30",
+   364.17
+  ],
+  [
+   "2026-12-01",
+   368.46
+  ],
+  [
+   "2026-12-02",
+   372.74
+  ],
+  [
+   "2026-12-03",
+   374.88
+  ],
+  [
+   "2026-12-04",
+   379.17
+  ],
+  [
+   "2026-12-07",
+   377.03
+  ],
+  [
+   "2026-12-08",
+   377.03
+  ],
+  [
+   "2026-12-09",
+   381.31
+  ],
+  [
+   "2026-12-10",
+   374.88
+  ],
+  [
+   "2026-12-11",
+   379.17
+  ],
+  [
+   "2026-12-14",
+   379.17
+  ],
+  [
+   "2026-12-15",
+   374.88
+  ],
+  [
+   "2026-12-16",
+   379.17
+  ],
+  [
+   "2026-12-17",
+   381.31
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

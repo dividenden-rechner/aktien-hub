@@ -1,0 +1,111 @@
+{
+ "sym": "BRO",
+ "name": "BROWN & BROWN, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 71.19,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 15.92,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 53.16,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 53.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   70.18
+  ],
+  [
+   "2026-11-20",
+   73.1
+  ],
+  [
+   "2026-11-23",
+   71.3
+  ],
+  [
+   "2026-11-24",
+   73.44
+  ],
+  [
+   "2026-11-25",
+   76.29
+  ],
+  [
+   "2026-11-26",
+   76.8
+  ],
+  [
+   "2026-11-27",
+   76.59
+  ],
+  [
+   "2026-11-30",
+   75.84
+  ],
+  [
+   "2026-12-01",
+   74.47
+  ],
+  [
+   "2026-12-02",
+   74.66
+  ],
+  [
+   "2026-12-03",
+   74.27
+  ],
+  [
+   "2026-12-04",
+   76.07
+  ],
+  [
+   "2026-12-07",
+   74.72
+  ],
+  [
+   "2026-12-08",
+   74.47
+  ],
+  [
+   "2026-12-09",
+   74.6
+  ],
+  [
+   "2026-12-10",
+   72.86
+  ],
+  [
+   "2026-12-11",
+   73.78
+  ],
+  [
+   "2026-12-14",
+   73.44
+  ],
+  [
+   "2026-12-15",
+   71.58
+  ],
+  [
+   "2026-12-16",
+   72.15
+  ],
+  [
+   "2026-12-17",
+   71.19
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

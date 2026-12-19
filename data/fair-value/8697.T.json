@@ -1,0 +1,116 @@
+{
+ "sym": "8697.T",
+ "name": "Japan Exchange Group,Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 13.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.3,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.72,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 12.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 4.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   12.53
+  ],
+  [
+   "2026-11-20",
+   12.31
+  ],
+  [
+   "2026-11-23",
+   12.21
+  ],
+  [
+   "2026-11-24",
+   12.96
+  ],
+  [
+   "2026-11-25",
+   13.38
+  ],
+  [
+   "2026-11-26",
+   12.96
+  ],
+  [
+   "2026-11-27",
+   13.49
+  ],
+  [
+   "2026-11-30",
+   13.6
+  ],
+  [
+   "2026-12-01",
+   13.49
+  ],
+  [
+   "2026-12-02",
+   13.38
+  ],
+  [
+   "2026-12-03",
+   14.45
+  ],
+  [
+   "2026-12-04",
+   13.81
+  ],
+  [
+   "2026-12-07",
+   13.92
+  ],
+  [
+   "2026-12-08",
+   13.28
+  ],
+  [
+   "2026-12-09",
+   13.71
+  ],
+  [
+   "2026-12-10",
+   14.03
+  ],
+  [
+   "2026-12-11",
+   13.28
+  ],
+  [
+   "2026-12-14",
+   13.28
+  ],
+  [
+   "2026-12-15",
+   13.06
+  ],
+  [
+   "2026-12-16",
+   12.96
+  ],
+  [
+   "2026-12-17",
+   13.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

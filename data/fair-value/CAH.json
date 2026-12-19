@@ -1,0 +1,111 @@
+{
+ "sym": "CAH",
+ "name": "Cardinal Health, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 264.56,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 35.99,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 381.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 165.53,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   266.92
+  ],
+  [
+   "2026-11-20",
+   268.84
+  ],
+  [
+   "2026-11-23",
+   269.27
+  ],
+  [
+   "2026-11-24",
+   270.99
+  ],
+  [
+   "2026-11-25",
+   276.88
+  ],
+  [
+   "2026-11-26",
+   285.34
+  ],
+  [
+   "2026-11-27",
+   277.63
+  ],
+  [
+   "2026-11-30",
+   276.77
+  ],
+  [
+   "2026-12-01",
+   267.34
+  ],
+  [
+   "2026-12-02",
+   260.81
+  ],
+  [
+   "2026-12-03",
+   265.52
+  ],
+  [
+   "2026-12-04",
+   267.02
+  ],
+  [
+   "2026-12-07",
+   264.24
+  ],
+  [
+   "2026-12-08",
+   263.38
+  ],
+  [
+   "2026-12-09",
+   265.1
+  ],
+  [
+   "2026-12-10",
+   264.45
+  ],
+  [
+   "2026-12-11",
+   268.42
+  ],
+  [
+   "2026-12-14",
+   266.38
+  ],
+  [
+   "2026-12-15",
+   262.52
+  ],
+  [
+   "2026-12-16",
+   265.1
+  ],
+  [
+   "2026-12-17",
+   264.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

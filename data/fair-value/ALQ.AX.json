@@ -1,0 +1,116 @@
+{
+ "sym": "ALQ.AX",
+ "name": "ALS Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 11.14,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.39,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.61,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 6.5,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 5.06,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   13.07
+  ],
+  [
+   "2026-11-20",
+   12.21
+  ],
+  [
+   "2026-11-23",
+   11.25
+  ],
+  [
+   "2026-11-24",
+   10.82
+  ],
+  [
+   "2026-11-25",
+   10.71
+  ],
+  [
+   "2026-11-26",
+   10.93
+  ],
+  [
+   "2026-11-27",
+   11.03
+  ],
+  [
+   "2026-11-30",
+   11.25
+  ],
+  [
+   "2026-12-01",
+   11.35
+  ],
+  [
+   "2026-12-02",
+   11.14
+  ],
+  [
+   "2026-12-03",
+   11.68
+  ],
+  [
+   "2026-12-04",
+   11.03
+  ],
+  [
+   "2026-12-07",
+   11.35
+  ],
+  [
+   "2026-12-08",
+   11.03
+  ],
+  [
+   "2026-12-09",
+   10.93
+  ],
+  [
+   "2026-12-10",
+   11.14
+  ],
+  [
+   "2026-12-11",
+   10.55
+  ],
+  [
+   "2026-12-14",
+   10.82
+  ],
+  [
+   "2026-12-15",
+   10.82
+  ],
+  [
+   "2026-12-16",
+   10.71
+  ],
+  [
+   "2026-12-17",
+   11.14
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

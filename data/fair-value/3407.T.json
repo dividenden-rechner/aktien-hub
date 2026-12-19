@@ -1,0 +1,116 @@
+{
+ "sym": "3407.T",
+ "name": "ASAHI KASEI CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 9.63,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 5.26,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 12.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 10.0,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 10.72,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.61
+  ],
+  [
+   "2026-11-20",
+   9.09
+  ],
+  [
+   "2026-11-23",
+   8.84
+  ],
+  [
+   "2026-11-24",
+   8.89
+  ],
+  [
+   "2026-11-25",
+   9.21
+  ],
+  [
+   "2026-11-26",
+   9.54
+  ],
+  [
+   "2026-11-27",
+   9.53
+  ],
+  [
+   "2026-11-30",
+   9.66
+  ],
+  [
+   "2026-12-01",
+   10.49
+  ],
+  [
+   "2026-12-02",
+   10.2
+  ],
+  [
+   "2026-12-03",
+   10.5
+  ],
+  [
+   "2026-12-04",
+   10.09
+  ],
+  [
+   "2026-12-07",
+   10.14
+  ],
+  [
+   "2026-12-08",
+   9.62
+  ],
+  [
+   "2026-12-09",
+   9.7
+  ],
+  [
+   "2026-12-10",
+   10.07
+  ],
+  [
+   "2026-12-11",
+   9.3
+  ],
+  [
+   "2026-12-14",
+   9.45
+  ],
+  [
+   "2026-12-15",
+   9.49
+  ],
+  [
+   "2026-12-16",
+   9.45
+  ],
+  [
+   "2026-12-17",
+   9.63
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

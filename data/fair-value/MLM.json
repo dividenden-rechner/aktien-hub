@@ -1,0 +1,116 @@
+{
+ "sym": "MLM",
+ "name": "MARTIN MARIETTA MATERIALS, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 540.91,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 78.27,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 375.21,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 288.78,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 359.35,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   498.28
+  ],
+  [
+   "2026-11-20",
+   502.14
+  ],
+  [
+   "2026-11-23",
+   509.42
+  ],
+  [
+   "2026-11-24",
+   507.71
+  ],
+  [
+   "2026-11-25",
+   516.06
+  ],
+  [
+   "2026-11-26",
+   527.2
+  ],
+  [
+   "2026-11-27",
+   529.56
+  ],
+  [
+   "2026-11-30",
+   537.16
+  ],
+  [
+   "2026-12-01",
+   535.13
+  ],
+  [
+   "2026-12-02",
+   533.2
+  ],
+  [
+   "2026-12-03",
+   545.73
+  ],
+  [
+   "2026-12-04",
+   554.83
+  ],
+  [
+   "2026-12-07",
+   539.3
+  ],
+  [
+   "2026-12-08",
+   524.84
+  ],
+  [
+   "2026-12-09",
+   541.45
+  ],
+  [
+   "2026-12-10",
+   544.12
+  ],
+  [
+   "2026-12-11",
+   558.58
+  ],
+  [
+   "2026-12-14",
+   558.05
+  ],
+  [
+   "2026-12-15",
+   549.48
+  ],
+  [
+   "2026-12-16",
+   546.27
+  ],
+  [
+   "2026-12-17",
+   540.91
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

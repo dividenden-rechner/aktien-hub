@@ -1,0 +1,116 @@
+{
+ "sym": "AROW",
+ "name": "ARROW FINANCIAL CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 32.56,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 23.4,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 39.55,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 59.52,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 21.18,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   35.77
+  ],
+  [
+   "2026-11-20",
+   35.34
+  ],
+  [
+   "2026-11-23",
+   35.13
+  ],
+  [
+   "2026-11-24",
+   35.56
+  ],
+  [
+   "2026-11-25",
+   35.56
+  ],
+  [
+   "2026-11-26",
+   35.34
+  ],
+  [
+   "2026-11-27",
+   35.34
+  ],
+  [
+   "2026-11-30",
+   35.99
+  ],
+  [
+   "2026-12-01",
+   35.56
+  ],
+  [
+   "2026-12-02",
+   35.56
+  ],
+  [
+   "2026-12-03",
+   35.34
+  ],
+  [
+   "2026-12-04",
+   35.13
+  ],
+  [
+   "2026-12-07",
+   34.92
+  ],
+  [
+   "2026-12-08",
+   34.7
+  ],
+  [
+   "2026-12-09",
+   34.49
+  ],
+  [
+   "2026-12-10",
+   34.7
+  ],
+  [
+   "2026-12-11",
+   34.06
+  ],
+  [
+   "2026-12-14",
+   33.42
+  ],
+  [
+   "2026-12-15",
+   33.63
+  ],
+  [
+   "2026-12-16",
+   32.35
+  ],
+  [
+   "2026-12-17",
+   32.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

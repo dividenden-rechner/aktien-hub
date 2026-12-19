@@ -1,0 +1,111 @@
+{
+ "sym": "TRGP",
+ "name": "TARGA RESOURCES CORP.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 298.84,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 128.32,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 60.02,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 86.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   279.67
+  ],
+  [
+   "2026-11-20",
+   273.56
+  ],
+  [
+   "2026-11-23",
+   277.2
+  ],
+  [
+   "2026-11-24",
+   271.63
+  ],
+  [
+   "2026-11-25",
+   276.13
+  ],
+  [
+   "2026-11-26",
+   271.31
+  ],
+  [
+   "2026-11-27",
+   276.13
+  ],
+  [
+   "2026-11-30",
+   286.2
+  ],
+  [
+   "2026-12-01",
+   298.73
+  ],
+  [
+   "2026-12-02",
+   304.62
+  ],
+  [
+   "2026-12-03",
+   303.98
+  ],
+  [
+   "2026-12-04",
+   304.09
+  ],
+  [
+   "2026-12-07",
+   307.84
+  ],
+  [
+   "2026-12-08",
+   307.19
+  ],
+  [
+   "2026-12-09",
+   309.77
+  ],
+  [
+   "2026-12-10",
+   307.09
+  ],
+  [
+   "2026-12-11",
+   294.34
+  ],
+  [
+   "2026-12-14",
+   289.84
+  ],
+  [
+   "2026-12-15",
+   291.45
+  ],
+  [
+   "2026-12-16",
+   289.84
+  ],
+  [
+   "2026-12-17",
+   298.84
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

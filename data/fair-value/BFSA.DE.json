@@ -1,0 +1,116 @@
+{
+ "sym": "BFSA.DE",
+ "name": "Befesa S.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 42.84,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.86,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 32.29,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 72.71,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 23.9,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   40.7
+  ],
+  [
+   "2026-11-20",
+   39.04
+  ],
+  [
+   "2026-11-23",
+   40.11
+  ],
+  [
+   "2026-11-24",
+   40.22
+  ],
+  [
+   "2026-11-25",
+   38.13
+  ],
+  [
+   "2026-11-26",
+   38.77
+  ],
+  [
+   "2026-11-27",
+   39.63
+  ],
+  [
+   "2026-11-30",
+   39.68
+  ],
+  [
+   "2026-12-01",
+   41.18
+  ],
+  [
+   "2026-12-02",
+   41.82
+  ],
+  [
+   "2026-12-03",
+   42.73
+  ],
+  [
+   "2026-12-04",
+   42.14
+  ],
+  [
+   "2026-12-07",
+   42.95
+  ],
+  [
+   "2026-12-08",
+   42.47
+  ],
+  [
+   "2026-12-09",
+   43.16
+  ],
+  [
+   "2026-12-10",
+   42.52
+  ],
+  [
+   "2026-12-11",
+   42.04
+  ],
+  [
+   "2026-12-14",
+   41.55
+  ],
+  [
+   "2026-12-15",
+   41.82
+  ],
+  [
+   "2026-12-16",
+   41.72
+  ],
+  [
+   "2026-12-17",
+   42.84
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

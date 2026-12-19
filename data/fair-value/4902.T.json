@@ -1,0 +1,111 @@
+{
+ "sym": "4902.T",
+ "name": "KONICA MINOLTA,INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.51,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.24,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 7.57,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 9.63,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.21
+  ],
+  [
+   "2026-11-20",
+   3.13
+  ],
+  [
+   "2026-11-23",
+   3.12
+  ],
+  [
+   "2026-11-24",
+   3.13
+  ],
+  [
+   "2026-11-25",
+   3.17
+  ],
+  [
+   "2026-11-26",
+   3.16
+  ],
+  [
+   "2026-11-27",
+   3.2
+  ],
+  [
+   "2026-11-30",
+   3.28
+  ],
+  [
+   "2026-12-01",
+   3.44
+  ],
+  [
+   "2026-12-02",
+   3.41
+  ],
+  [
+   "2026-12-03",
+   3.48
+  ],
+  [
+   "2026-12-04",
+   3.44
+  ],
+  [
+   "2026-12-07",
+   3.52
+  ],
+  [
+   "2026-12-08",
+   3.48
+  ],
+  [
+   "2026-12-09",
+   3.44
+  ],
+  [
+   "2026-12-10",
+   3.52
+  ],
+  [
+   "2026-12-11",
+   3.42
+  ],
+  [
+   "2026-12-14",
+   3.51
+  ],
+  [
+   "2026-12-15",
+   3.45
+  ],
+  [
+   "2026-12-16",
+   3.47
+  ],
+  [
+   "2026-12-17",
+   3.51
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

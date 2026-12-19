@@ -1,0 +1,111 @@
+{
+ "sym": "BIO.WA",
+ "name": "Bioton",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 0.79,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 0.6,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.54,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 0.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   0.8
+  ],
+  [
+   "2026-11-20",
+   0.78
+  ],
+  [
+   "2026-11-23",
+   0.77
+  ],
+  [
+   "2026-11-24",
+   0.77
+  ],
+  [
+   "2026-11-25",
+   0.77
+  ],
+  [
+   "2026-11-26",
+   0.77
+  ],
+  [
+   "2026-11-27",
+   0.86
+  ],
+  [
+   "2026-11-30",
+   0.79
+  ],
+  [
+   "2026-12-01",
+   0.81
+  ],
+  [
+   "2026-12-02",
+   0.81
+  ],
+  [
+   "2026-12-03",
+   0.81
+  ],
+  [
+   "2026-12-04",
+   0.81
+  ],
+  [
+   "2026-12-07",
+   0.81
+  ],
+  [
+   "2026-12-08",
+   0.81
+  ],
+  [
+   "2026-12-09",
+   0.81
+  ],
+  [
+   "2026-12-10",
+   0.81
+  ],
+  [
+   "2026-12-11",
+   0.81
+  ],
+  [
+   "2026-12-14",
+   0.81
+  ],
+  [
+   "2026-12-15",
+   0.78
+  ],
+  [
+   "2026-12-16",
+   0.79
+  ],
+  [
+   "2026-12-17",
+   0.79
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

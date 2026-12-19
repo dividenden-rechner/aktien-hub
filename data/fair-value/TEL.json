@@ -1,0 +1,116 @@
+{
+ "sym": "TEL",
+ "name": "TE CONNECTIVITY PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 209.94,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 75.69,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 107.1,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 231.5,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 88.4,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   211.01
+  ],
+  [
+   "2026-11-20",
+   199.23
+  ],
+  [
+   "2026-11-23",
+   211.01
+  ],
+  [
+   "2026-11-24",
+   201.37
+  ],
+  [
+   "2026-11-25",
+   199.23
+  ],
+  [
+   "2026-11-26",
+   207.8
+  ],
+  [
+   "2026-11-27",
+   213.15
+  ],
+  [
+   "2026-11-30",
+   216.37
+  ],
+  [
+   "2026-12-01",
+   216.37
+  ],
+  [
+   "2026-12-02",
+   218.51
+  ],
+  [
+   "2026-12-03",
+   216.37
+  ],
+  [
+   "2026-12-04",
+   214.22
+  ],
+  [
+   "2026-12-07",
+   208.87
+  ],
+  [
+   "2026-12-08",
+   207.8
+  ],
+  [
+   "2026-12-09",
+   208.87
+  ],
+  [
+   "2026-12-10",
+   203.51
+  ],
+  [
+   "2026-12-11",
+   201.37
+  ],
+  [
+   "2026-12-14",
+   204.58
+  ],
+  [
+   "2026-12-15",
+   201.37
+  ],
+  [
+   "2026-12-16",
+   202.44
+  ],
+  [
+   "2026-12-17",
+   209.94
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

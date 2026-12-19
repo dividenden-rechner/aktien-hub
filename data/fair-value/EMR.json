@@ -1,0 +1,116 @@
+{
+ "sym": "EMR",
+ "name": "EMERSON ELECTRIC CO.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 159.22,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 43.06,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 63.14,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 125.8,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 38.37,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   157.35
+  ],
+  [
+   "2026-11-20",
+   150.06
+  ],
+  [
+   "2026-11-23",
+   156.65
+  ],
+  [
+   "2026-11-24",
+   150.7
+  ],
+  [
+   "2026-11-25",
+   148.51
+  ],
+  [
+   "2026-11-26",
+   154.13
+  ],
+  [
+   "2026-11-27",
+   159.27
+  ],
+  [
+   "2026-11-30",
+   159.49
+  ],
+  [
+   "2026-12-01",
+   164.25
+  ],
+  [
+   "2026-12-02",
+   167.68
+  ],
+  [
+   "2026-12-03",
+   169.34
+  ],
+  [
+   "2026-12-04",
+   166.18
+  ],
+  [
+   "2026-12-07",
+   160.83
+  ],
+  [
+   "2026-12-08",
+   157.29
+  ],
+  [
+   "2026-12-09",
+   158.58
+  ],
+  [
+   "2026-12-10",
+   154.08
+  ],
+  [
+   "2026-12-11",
+   153.7
+  ],
+  [
+   "2026-12-14",
+   154.56
+  ],
+  [
+   "2026-12-15",
+   152.1
+  ],
+  [
+   "2026-12-16",
+   154.61
+  ],
+  [
+   "2026-12-17",
+   159.22
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

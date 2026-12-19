@@ -1,0 +1,116 @@
+{
+ "sym": "INTU",
+ "name": "INTUIT INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 276.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 127.8,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 164.14,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 653.5,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 300.6,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   304.19
+  ],
+  [
+   "2026-11-20",
+   273.13
+  ],
+  [
+   "2026-11-23",
+   275.06
+  ],
+  [
+   "2026-11-24",
+   277.36
+  ],
+  [
+   "2026-11-25",
+   268.85
+  ],
+  [
+   "2026-11-26",
+   268.9
+  ],
+  [
+   "2026-11-27",
+   270.67
+  ],
+  [
+   "2026-11-30",
+   264.67
+  ],
+  [
+   "2026-12-01",
+   269.65
+  ],
+  [
+   "2026-12-02",
+   269.65
+  ],
+  [
+   "2026-12-03",
+   270.61
+  ],
+  [
+   "2026-12-04",
+   286.36
+  ],
+  [
+   "2026-12-07",
+   273.88
+  ],
+  [
+   "2026-12-08",
+   273.56
+  ],
+  [
+   "2026-12-09",
+   282.56
+  ],
+  [
+   "2026-12-10",
+   272.81
+  ],
+  [
+   "2026-12-11",
+   276.93
+  ],
+  [
+   "2026-12-14",
+   278.7
+  ],
+  [
+   "2026-12-15",
+   271.47
+  ],
+  [
+   "2026-12-16",
+   271.85
+  ],
+  [
+   "2026-12-17",
+   276.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

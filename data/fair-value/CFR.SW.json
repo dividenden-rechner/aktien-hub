@@ -1,0 +1,116 @@
+{
+ "sym": "CFR.SW",
+ "name": "Compagnie Financière Richemont AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 193.28,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 82.49,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 67.51,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 119.65,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 120.99,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   207.69
+  ],
+  [
+   "2026-11-20",
+   200.83
+  ],
+  [
+   "2026-11-23",
+   200.24
+  ],
+  [
+   "2026-11-24",
+   203.03
+  ],
+  [
+   "2026-11-25",
+   206.99
+  ],
+  [
+   "2026-11-26",
+   206.99
+  ],
+  [
+   "2026-11-27",
+   206.99
+  ],
+  [
+   "2026-11-30",
+   206.99
+  ],
+  [
+   "2026-12-01",
+   206.99
+  ],
+  [
+   "2026-12-02",
+   206.99
+  ],
+  [
+   "2026-12-03",
+   206.99
+  ],
+  [
+   "2026-12-04",
+   206.99
+  ],
+  [
+   "2026-12-07",
+   206.99
+  ],
+  [
+   "2026-12-08",
+   200.56
+  ],
+  [
+   "2026-12-09",
+   199.55
+  ],
+  [
+   "2026-12-10",
+   198.15
+  ],
+  [
+   "2026-12-11",
+   194.78
+  ],
+  [
+   "2026-12-14",
+   194.67
+  ],
+  [
+   "2026-12-15",
+   196.33
+  ],
+  [
+   "2026-12-16",
+   193.28
+  ],
+  [
+   "2026-12-17",
+   193.28
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "ATE.PA",
+ "name": "ALTEN",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 101.75,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 41.34,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 70.55,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 145.49,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 26.09,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   86.92
+  ],
+  [
+   "2026-11-20",
+   87.99
+  ],
+  [
+   "2026-11-23",
+   88.04
+  ],
+  [
+   "2026-11-24",
+   88.04
+  ],
+  [
+   "2026-11-25",
+   90.77
+  ],
+  [
+   "2026-11-26",
+   90.56
+  ],
+  [
+   "2026-11-27",
+   89.75
+  ],
+  [
+   "2026-11-30",
+   90.18
+  ],
+  [
+   "2026-12-01",
+   92.11
+  ],
+  [
+   "2026-12-02",
+   92.81
+  ],
+  [
+   "2026-12-03",
+   94.52
+  ],
+  [
+   "2026-12-04",
+   96.82
+  ],
+  [
+   "2026-12-07",
+   97.04
+  ],
+  [
+   "2026-12-08",
+   96.98
+  ],
+  [
+   "2026-12-09",
+   96.93
+  ],
+  [
+   "2026-12-10",
+   96.72
+  ],
+  [
+   "2026-12-11",
+   96.34
+  ],
+  [
+   "2026-12-14",
+   95.75
+  ],
+  [
+   "2026-12-15",
+   97.41
+  ],
+  [
+   "2026-12-16",
+   98.86
+  ],
+  [
+   "2026-12-17",
+   101.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

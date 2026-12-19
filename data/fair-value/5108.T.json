@@ -1,0 +1,111 @@
+{
+ "sym": "5108.T",
+ "name": "BRIDGESTONE CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 26.6,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 36.73,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 24.22,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 38.19,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   26.61
+  ],
+  [
+   "2026-11-20",
+   25.09
+  ],
+  [
+   "2026-11-23",
+   26.56
+  ],
+  [
+   "2026-11-24",
+   26.11
+  ],
+  [
+   "2026-11-25",
+   27.31
+  ],
+  [
+   "2026-11-26",
+   26.85
+  ],
+  [
+   "2026-11-27",
+   26.27
+  ],
+  [
+   "2026-11-30",
+   26.31
+  ],
+  [
+   "2026-12-01",
+   26.79
+  ],
+  [
+   "2026-12-02",
+   27.12
+  ],
+  [
+   "2026-12-03",
+   26.82
+  ],
+  [
+   "2026-12-04",
+   27.16
+  ],
+  [
+   "2026-12-07",
+   26.79
+  ],
+  [
+   "2026-12-08",
+   26.88
+  ],
+  [
+   "2026-12-09",
+   27.14
+  ],
+  [
+   "2026-12-10",
+   26.79
+  ],
+  [
+   "2026-12-11",
+   26.69
+  ],
+  [
+   "2026-12-14",
+   26.9
+  ],
+  [
+   "2026-12-15",
+   26.86
+  ],
+  [
+   "2026-12-16",
+   27.52
+  ],
+  [
+   "2026-12-17",
+   26.6
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

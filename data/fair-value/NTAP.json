@@ -1,0 +1,116 @@
+{
+ "sym": "NTAP",
+ "name": "NetApp, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 191.79,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 37.1,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 34.41,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 190.94,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 92.37,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   172.4
+  ],
+  [
+   "2026-11-20",
+   157.19
+  ],
+  [
+   "2026-11-23",
+   168.2
+  ],
+  [
+   "2026-11-24",
+   157.62
+  ],
+  [
+   "2026-11-25",
+   153.59
+  ],
+  [
+   "2026-11-26",
+   162.12
+  ],
+  [
+   "2026-11-27",
+   168.55
+  ],
+  [
+   "2026-11-30",
+   169.73
+  ],
+  [
+   "2026-12-01",
+   170.09
+  ],
+  [
+   "2026-12-02",
+   166.08
+  ],
+  [
+   "2026-12-03",
+   174.55
+  ],
+  [
+   "2026-12-04",
+   172.23
+  ],
+  [
+   "2026-12-07",
+   169.08
+  ],
+  [
+   "2026-12-08",
+   171.97
+  ],
+  [
+   "2026-12-09",
+   177.16
+  ],
+  [
+   "2026-12-10",
+   178.12
+  ],
+  [
+   "2026-12-11",
+   167.09
+  ],
+  [
+   "2026-12-14",
+   165.81
+  ],
+  [
+   "2026-12-15",
+   168.05
+  ],
+  [
+   "2026-12-16",
+   174.65
+  ],
+  [
+   "2026-12-17",
+   191.79
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "8035.T",
+ "name": "Tokyo Electron Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 55.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 64.95,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 69.62,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 89.62,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 146.08,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   53.02
+  ],
+  [
+   "2026-11-20",
+   48.2
+  ],
+  [
+   "2026-11-23",
+   56.22
+  ],
+  [
+   "2026-11-24",
+   51.2
+  ],
+  [
+   "2026-11-25",
+   49.27
+  ],
+  [
+   "2026-11-26",
+   48.92
+  ],
+  [
+   "2026-11-27",
+   50.24
+  ],
+  [
+   "2026-11-30",
+   53.28
+  ],
+  [
+   "2026-12-01",
+   55.05
+  ],
+  [
+   "2026-12-02",
+   54.67
+  ],
+  [
+   "2026-12-03",
+   57.44
+  ],
+  [
+   "2026-12-04",
+   53.0
+  ],
+  [
+   "2026-12-07",
+   50.5
+  ],
+  [
+   "2026-12-08",
+   52.37
+  ],
+  [
+   "2026-12-09",
+   50.0
+  ],
+  [
+   "2026-12-10",
+   48.4
+  ],
+  [
+   "2026-12-11",
+   48.3
+  ],
+  [
+   "2026-12-14",
+   47.88
+  ],
+  [
+   "2026-12-15",
+   48.11
+  ],
+  [
+   "2026-12-16",
+   52.27
+  ],
+  [
+   "2026-12-17",
+   55.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

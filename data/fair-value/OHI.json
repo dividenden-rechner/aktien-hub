@@ -1,0 +1,111 @@
+{
+ "sym": "OHI",
+ "name": "OMEGA HEALTHCARE INVESTORS, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 47.99,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 30.86,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 52.32,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 62.16,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   44.93
+  ],
+  [
+   "2026-11-20",
+   44.8
+  ],
+  [
+   "2026-11-23",
+   44.85
+  ],
+  [
+   "2026-11-24",
+   45.69
+  ],
+  [
+   "2026-11-25",
+   46.2
+  ],
+  [
+   "2026-11-26",
+   45.46
+  ],
+  [
+   "2026-11-27",
+   46.45
+  ],
+  [
+   "2026-11-30",
+   46.31
+  ],
+  [
+   "2026-12-01",
+   45.48
+  ],
+  [
+   "2026-12-02",
+   46.25
+  ],
+  [
+   "2026-12-03",
+   47.04
+  ],
+  [
+   "2026-12-04",
+   48.12
+  ],
+  [
+   "2026-12-07",
+   47.9
+  ],
+  [
+   "2026-12-08",
+   47.96
+  ],
+  [
+   "2026-12-09",
+   47.34
+  ],
+  [
+   "2026-12-10",
+   47.69
+  ],
+  [
+   "2026-12-11",
+   47.66
+  ],
+  [
+   "2026-12-14",
+   48.23
+  ],
+  [
+   "2026-12-15",
+   48.43
+  ],
+  [
+   "2026-12-16",
+   48.25
+  ],
+  [
+   "2026-12-17",
+   47.99
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

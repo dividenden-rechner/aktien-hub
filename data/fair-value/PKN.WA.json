@@ -1,0 +1,111 @@
+{
+ "sym": "PKN.WA",
+ "name": "Orlen",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 28.99,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 18.78,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 85.02,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 4.19,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   30.17
+  ],
+  [
+   "2026-11-20",
+   28.77
+  ],
+  [
+   "2026-11-23",
+   30.17
+  ],
+  [
+   "2026-11-24",
+   30.37
+  ],
+  [
+   "2026-11-25",
+   27.89
+  ],
+  [
+   "2026-11-26",
+   28.81
+  ],
+  [
+   "2026-11-27",
+   29.16
+  ],
+  [
+   "2026-11-30",
+   29.65
+  ],
+  [
+   "2026-12-01",
+   29.66
+  ],
+  [
+   "2026-12-02",
+   30.25
+  ],
+  [
+   "2026-12-03",
+   30.38
+  ],
+  [
+   "2026-12-04",
+   30.41
+  ],
+  [
+   "2026-12-07",
+   30.25
+  ],
+  [
+   "2026-12-08",
+   30.41
+  ],
+  [
+   "2026-12-09",
+   28.87
+  ],
+  [
+   "2026-12-10",
+   28.36
+  ],
+  [
+   "2026-12-11",
+   26.9
+  ],
+  [
+   "2026-12-14",
+   27.74
+  ],
+  [
+   "2026-12-15",
+   27.63
+  ],
+  [
+   "2026-12-16",
+   28.09
+  ],
+  [
+   "2026-12-17",
+   28.99
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

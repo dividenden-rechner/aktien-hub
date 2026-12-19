@@ -1,0 +1,111 @@
+{
+ "sym": "KSB.DE",
+ "name": "KSB SE & Co. KGaA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 893.3,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 730.39,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 1170.54,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 516.19,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   901.87
+  ],
+  [
+   "2026-11-20",
+   878.3
+  ],
+  [
+   "2026-11-23",
+   904.01
+  ],
+  [
+   "2026-11-24",
+   895.44
+  ],
+  [
+   "2026-11-25",
+   865.45
+  ],
+  [
+   "2026-11-26",
+   878.3
+  ],
+  [
+   "2026-11-27",
+   897.58
+  ],
+  [
+   "2026-11-30",
+   891.16
+  ],
+  [
+   "2026-12-01",
+   899.73
+  ],
+  [
+   "2026-12-02",
+   919.01
+  ],
+  [
+   "2026-12-03",
+   934.0
+  ],
+  [
+   "2026-12-04",
+   931.86
+  ],
+  [
+   "2026-12-07",
+   923.29
+  ],
+  [
+   "2026-12-08",
+   942.57
+  ],
+  [
+   "2026-12-09",
+   961.85
+  ],
+  [
+   "2026-12-10",
+   959.71
+  ],
+  [
+   "2026-12-11",
+   921.15
+  ],
+  [
+   "2026-12-14",
+   919.01
+  ],
+  [
+   "2026-12-15",
+   906.15
+  ],
+  [
+   "2026-12-16",
+   886.87
+  ],
+  [
+   "2026-12-17",
+   893.3
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

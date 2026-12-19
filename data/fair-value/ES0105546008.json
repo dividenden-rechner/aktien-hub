@@ -1,0 +1,111 @@
+{
+ "sym": "ES0105546008",
+ "name": "LINEA DIRECTA ASEGURADORA SOCIEDAD ANONIMA COMPAÑIA DE SEGUROS Y REASEGUROS",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1.35,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.16,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 0.89,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 0.69,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1.34
+  ],
+  [
+   "2026-11-20",
+   1.33
+  ],
+  [
+   "2026-11-23",
+   1.33
+  ],
+  [
+   "2026-11-24",
+   1.33
+  ],
+  [
+   "2026-11-25",
+   1.35
+  ],
+  [
+   "2026-11-26",
+   1.33
+  ],
+  [
+   "2026-11-27",
+   1.37
+  ],
+  [
+   "2026-11-30",
+   1.35
+  ],
+  [
+   "2026-12-01",
+   1.41
+  ],
+  [
+   "2026-12-02",
+   1.4
+  ],
+  [
+   "2026-12-03",
+   1.38
+  ],
+  [
+   "2026-12-04",
+   1.39
+  ],
+  [
+   "2026-12-07",
+   1.39
+  ],
+  [
+   "2026-12-08",
+   1.39
+  ],
+  [
+   "2026-12-09",
+   1.38
+  ],
+  [
+   "2026-12-10",
+   1.37
+  ],
+  [
+   "2026-12-11",
+   1.34
+  ],
+  [
+   "2026-12-14",
+   1.34
+  ],
+  [
+   "2026-12-15",
+   1.32
+  ],
+  [
+   "2026-12-16",
+   1.35
+  ],
+  [
+   "2026-12-17",
+   1.35
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

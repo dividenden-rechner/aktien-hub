@@ -1,0 +1,111 @@
+{
+ "sym": "CINF",
+ "name": "CINCINNATI FINANCIAL CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 173.57,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 87.9,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 196.56,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 246.74,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   183.1
+  ],
+  [
+   "2026-11-20",
+   186.05
+  ],
+  [
+   "2026-11-23",
+   183.42
+  ],
+  [
+   "2026-11-24",
+   185.57
+  ],
+  [
+   "2026-11-25",
+   187.28
+  ],
+  [
+   "2026-11-26",
+   188.62
+  ],
+  [
+   "2026-11-27",
+   188.62
+  ],
+  [
+   "2026-11-30",
+   187.76
+  ],
+  [
+   "2026-12-01",
+   186.8
+  ],
+  [
+   "2026-12-02",
+   187.82
+  ],
+  [
+   "2026-12-03",
+   183.91
+  ],
+  [
+   "2026-12-04",
+   185.89
+  ],
+  [
+   "2026-12-07",
+   185.41
+  ],
+  [
+   "2026-12-08",
+   184.07
+  ],
+  [
+   "2026-12-09",
+   184.6
+  ],
+  [
+   "2026-12-10",
+   180.37
+  ],
+  [
+   "2026-12-11",
+   178.76
+  ],
+  [
+   "2026-12-14",
+   176.3
+  ],
+  [
+   "2026-12-15",
+   173.25
+  ],
+  [
+   "2026-12-16",
+   173.89
+  ],
+  [
+   "2026-12-17",
+   173.57
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

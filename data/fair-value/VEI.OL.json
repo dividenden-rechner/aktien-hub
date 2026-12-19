@@ -1,0 +1,116 @@
+{
+ "sym": "VEI.OL",
+ "name": "Veidekke ASA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 23.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 28.8,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 8.45,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 39.6,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 9.15,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   23.03
+  ],
+  [
+   "2026-11-20",
+   23.14
+  ],
+  [
+   "2026-11-23",
+   23.3
+  ],
+  [
+   "2026-11-24",
+   23.03
+  ],
+  [
+   "2026-11-25",
+   22.98
+  ],
+  [
+   "2026-11-26",
+   23.03
+  ],
+  [
+   "2026-11-27",
+   23.14
+  ],
+  [
+   "2026-11-30",
+   23.3
+  ],
+  [
+   "2026-12-01",
+   23.73
+  ],
+  [
+   "2026-12-02",
+   24.05
+  ],
+  [
+   "2026-12-03",
+   23.78
+  ],
+  [
+   "2026-12-04",
+   24.21
+  ],
+  [
+   "2026-12-07",
+   23.99
+  ],
+  [
+   "2026-12-08",
+   24.21
+  ],
+  [
+   "2026-12-09",
+   24.15
+  ],
+  [
+   "2026-12-10",
+   24.26
+  ],
+  [
+   "2026-12-11",
+   23.78
+  ],
+  [
+   "2026-12-14",
+   23.78
+  ],
+  [
+   "2026-12-15",
+   23.62
+  ],
+  [
+   "2026-12-16",
+   23.51
+  ],
+  [
+   "2026-12-17",
+   23.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

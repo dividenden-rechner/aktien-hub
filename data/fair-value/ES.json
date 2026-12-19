@@ -1,0 +1,116 @@
+{
+ "sym": "ES",
+ "name": "EVERSOURCE ENERGY",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 67.48,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 64.76,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 61.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 16.04,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 30.85,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   69.62
+  ],
+  [
+   "2026-11-20",
+   69.62
+  ],
+  [
+   "2026-11-23",
+   69.62
+  ],
+  [
+   "2026-11-24",
+   70.69
+  ],
+  [
+   "2026-11-25",
+   71.76
+  ],
+  [
+   "2026-11-26",
+   70.69
+  ],
+  [
+   "2026-11-27",
+   71.76
+  ],
+  [
+   "2026-11-30",
+   70.69
+  ],
+  [
+   "2026-12-01",
+   70.16
+  ],
+  [
+   "2026-12-02",
+   71.23
+  ],
+  [
+   "2026-12-03",
+   70.16
+  ],
+  [
+   "2026-12-04",
+   71.76
+  ],
+  [
+   "2026-12-07",
+   70.69
+  ],
+  [
+   "2026-12-08",
+   70.69
+  ],
+  [
+   "2026-12-09",
+   70.16
+  ],
+  [
+   "2026-12-10",
+   70.69
+  ],
+  [
+   "2026-12-11",
+   71.76
+  ],
+  [
+   "2026-12-14",
+   69.09
+  ],
+  [
+   "2026-12-15",
+   68.02
+  ],
+  [
+   "2026-12-16",
+   68.02
+  ],
+  [
+   "2026-12-17",
+   67.48
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

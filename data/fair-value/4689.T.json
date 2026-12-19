@@ -1,0 +1,111 @@
+{
+ "sym": "4689.T",
+ "name": "LY Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.23,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 0.96,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.23,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 3.89,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.08
+  ],
+  [
+   "2026-11-20",
+   3.02
+  ],
+  [
+   "2026-11-23",
+   2.93
+  ],
+  [
+   "2026-11-24",
+   3.04
+  ],
+  [
+   "2026-11-25",
+   3.14
+  ],
+  [
+   "2026-11-26",
+   3.21
+  ],
+  [
+   "2026-11-27",
+   3.21
+  ],
+  [
+   "2026-11-30",
+   3.21
+  ],
+  [
+   "2026-12-01",
+   3.25
+  ],
+  [
+   "2026-12-02",
+   3.21
+  ],
+  [
+   "2026-12-03",
+   3.19
+  ],
+  [
+   "2026-12-04",
+   3.14
+  ],
+  [
+   "2026-12-07",
+   3.19
+  ],
+  [
+   "2026-12-08",
+   3.06
+  ],
+  [
+   "2026-12-09",
+   3.12
+  ],
+  [
+   "2026-12-10",
+   3.14
+  ],
+  [
+   "2026-12-11",
+   3.12
+  ],
+  [
+   "2026-12-14",
+   3.14
+  ],
+  [
+   "2026-12-15",
+   3.21
+  ],
+  [
+   "2026-12-16",
+   3.1
+  ],
+  [
+   "2026-12-17",
+   3.23
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

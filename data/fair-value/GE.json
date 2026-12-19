@@ -1,0 +1,116 @@
+{
+ "sym": "GE",
+ "name": "GENERAL ELECTRIC COMPANY",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 326.74,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 45.37,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 58.4,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 150.15,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 76.27,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   316.14
+  ],
+  [
+   "2026-11-20",
+   305.75
+  ],
+  [
+   "2026-11-23",
+   316.67
+  ],
+  [
+   "2026-11-24",
+   306.87
+  ],
+  [
+   "2026-11-25",
+   308.64
+  ],
+  [
+   "2026-11-26",
+   313.14
+  ],
+  [
+   "2026-11-27",
+   315.98
+  ],
+  [
+   "2026-11-30",
+   323.47
+  ],
+  [
+   "2026-12-01",
+   329.69
+  ],
+  [
+   "2026-12-02",
+   333.11
+  ],
+  [
+   "2026-12-03",
+   335.47
+  ],
+  [
+   "2026-12-04",
+   332.58
+  ],
+  [
+   "2026-12-07",
+   327.49
+  ],
+  [
+   "2026-12-08",
+   323.04
+  ],
+  [
+   "2026-12-09",
+   339.38
+  ],
+  [
+   "2026-12-10",
+   334.4
+  ],
+  [
+   "2026-12-11",
+   345.54
+  ],
+  [
+   "2026-12-14",
+   336.54
+  ],
+  [
+   "2026-12-15",
+   328.19
+  ],
+  [
+   "2026-12-16",
+   324.44
+  ],
+  [
+   "2026-12-17",
+   326.74
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

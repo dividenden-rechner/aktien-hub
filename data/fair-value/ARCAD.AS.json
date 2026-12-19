@@ -1,0 +1,116 @@
+{
+ "sym": "ARCAD.AS",
+ "name": "ARCADIS N.V.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 52.87,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 27.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 26.42,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 86.63,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 62.35,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   48.16
+  ],
+  [
+   "2026-11-20",
+   47.6
+  ],
+  [
+   "2026-11-23",
+   48.16
+  ],
+  [
+   "2026-11-24",
+   48.82
+  ],
+  [
+   "2026-11-25",
+   48.16
+  ],
+  [
+   "2026-11-26",
+   48.16
+  ],
+  [
+   "2026-11-27",
+   49.4
+  ],
+  [
+   "2026-11-30",
+   49.74
+  ],
+  [
+   "2026-12-01",
+   50.3
+  ],
+  [
+   "2026-12-02",
+   50.62
+  ],
+  [
+   "2026-12-03",
+   51.37
+  ],
+  [
+   "2026-12-04",
+   52.14
+  ],
+  [
+   "2026-12-07",
+   52.48
+  ],
+  [
+   "2026-12-08",
+   52.21
+  ],
+  [
+   "2026-12-09",
+   52.74
+  ],
+  [
+   "2026-12-10",
+   52.61
+  ],
+  [
+   "2026-12-11",
+   52.4
+  ],
+  [
+   "2026-12-14",
+   52.55
+  ],
+  [
+   "2026-12-15",
+   52.57
+  ],
+  [
+   "2026-12-16",
+   52.59
+  ],
+  [
+   "2026-12-17",
+   52.87
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

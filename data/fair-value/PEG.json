@@ -1,0 +1,116 @@
+{
+ "sym": "PEG",
+ "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 72.02,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 54.51,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 55.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 11.02,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 32.19,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   72.32
+  ],
+  [
+   "2026-11-20",
+   72.62
+  ],
+  [
+   "2026-11-23",
+   72.11
+  ],
+  [
+   "2026-11-24",
+   72.66
+  ],
+  [
+   "2026-11-25",
+   73.41
+  ],
+  [
+   "2026-11-26",
+   73.78
+  ],
+  [
+   "2026-11-27",
+   73.37
+  ],
+  [
+   "2026-11-30",
+   74.21
+  ],
+  [
+   "2026-12-01",
+   73.82
+  ],
+  [
+   "2026-12-02",
+   74.46
+  ],
+  [
+   "2026-12-03",
+   75.25
+  ],
+  [
+   "2026-12-04",
+   76.05
+  ],
+  [
+   "2026-12-07",
+   75.64
+  ],
+  [
+   "2026-12-08",
+   74.93
+  ],
+  [
+   "2026-12-09",
+   74.4
+  ],
+  [
+   "2026-12-10",
+   73.48
+  ],
+  [
+   "2026-12-11",
+   72.47
+  ],
+  [
+   "2026-12-14",
+   71.7
+  ],
+  [
+   "2026-12-15",
+   72.38
+  ],
+  [
+   "2026-12-16",
+   71.66
+  ],
+  [
+   "2026-12-17",
+   72.02
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "VOS.DE",
+ "name": "Vossloh AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 53.49,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 23.23,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 57.37,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 103.44,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 86.83,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   48.22
+  ],
+  [
+   "2026-11-20",
+   46.64
+  ],
+  [
+   "2026-11-23",
+   48.01
+  ],
+  [
+   "2026-11-24",
+   47.66
+  ],
+  [
+   "2026-11-25",
+   46.76
+  ],
+  [
+   "2026-11-26",
+   49.21
+  ],
+  [
+   "2026-11-27",
+   49.85
+  ],
+  [
+   "2026-11-30",
+   49.68
+  ],
+  [
+   "2026-12-01",
+   50.75
+  ],
+  [
+   "2026-12-02",
+   51.39
+  ],
+  [
+   "2026-12-03",
+   51.54
+  ],
+  [
+   "2026-12-04",
+   51.6
+  ],
+  [
+   "2026-12-07",
+   51.37
+  ],
+  [
+   "2026-12-08",
+   51.48
+  ],
+  [
+   "2026-12-09",
+   53.38
+  ],
+  [
+   "2026-12-10",
+   52.01
+  ],
+  [
+   "2026-12-11",
+   51.86
+  ],
+  [
+   "2026-12-14",
+   53.82
+  ],
+  [
+   "2026-12-15",
+   53.88
+  ],
+  [
+   "2026-12-16",
+   53.28
+  ],
+  [
+   "2026-12-17",
+   53.49
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

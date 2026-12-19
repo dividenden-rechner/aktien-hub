@@ -1,0 +1,111 @@
+{
+ "sym": "AMH",
+ "name": "AMERICAN HOMES 4 RENT",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 32.78,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 22.79,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 44.42,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 30.46,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   31.28
+  ],
+  [
+   "2026-11-20",
+   31.71
+  ],
+  [
+   "2026-11-23",
+   32.14
+  ],
+  [
+   "2026-11-24",
+   31.28
+  ],
+  [
+   "2026-11-25",
+   31.49
+  ],
+  [
+   "2026-11-26",
+   32.35
+  ],
+  [
+   "2026-11-27",
+   31.92
+  ],
+  [
+   "2026-11-30",
+   32.14
+  ],
+  [
+   "2026-12-01",
+   32.57
+  ],
+  [
+   "2026-12-02",
+   32.57
+  ],
+  [
+   "2026-12-03",
+   32.57
+  ],
+  [
+   "2026-12-04",
+   32.99
+  ],
+  [
+   "2026-12-07",
+   33.42
+  ],
+  [
+   "2026-12-08",
+   32.57
+  ],
+  [
+   "2026-12-09",
+   32.78
+  ],
+  [
+   "2026-12-10",
+   31.92
+  ],
+  [
+   "2026-12-11",
+   32.99
+  ],
+  [
+   "2026-12-14",
+   33.42
+  ],
+  [
+   "2026-12-15",
+   32.78
+  ],
+  [
+   "2026-12-16",
+   32.78
+  ],
+  [
+   "2026-12-17",
+   32.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

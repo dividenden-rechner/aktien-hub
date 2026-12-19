@@ -1,0 +1,111 @@
+{
+ "sym": "ICE",
+ "name": "INTERCONTINENTAL EXCHANGE, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 173.52,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 52.43,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 91.02,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 71.02,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   168.38
+  ],
+  [
+   "2026-11-20",
+   168.91
+  ],
+  [
+   "2026-11-23",
+   169.82
+  ],
+  [
+   "2026-11-24",
+   171.43
+  ],
+  [
+   "2026-11-25",
+   171.43
+  ],
+  [
+   "2026-11-26",
+   174.7
+  ],
+  [
+   "2026-11-27",
+   174.54
+  ],
+  [
+   "2026-11-30",
+   175.23
+  ],
+  [
+   "2026-12-01",
+   175.66
+  ],
+  [
+   "2026-12-02",
+   178.77
+  ],
+  [
+   "2026-12-03",
+   175.5
+  ],
+  [
+   "2026-12-04",
+   175.23
+  ],
+  [
+   "2026-12-07",
+   175.77
+  ],
+  [
+   "2026-12-08",
+   177.86
+  ],
+  [
+   "2026-12-09",
+   180.96
+  ],
+  [
+   "2026-12-10",
+   180.11
+  ],
+  [
+   "2026-12-11",
+   179.63
+  ],
+  [
+   "2026-12-14",
+   178.61
+  ],
+  [
+   "2026-12-15",
+   178.29
+  ],
+  [
+   "2026-12-16",
+   175.77
+  ],
+  [
+   "2026-12-17",
+   173.52
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

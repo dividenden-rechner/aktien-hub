@@ -1,0 +1,111 @@
+{
+ "sym": "DPZ",
+ "name": "Domino’s Pizza, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 357.75,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 198.69,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 392.26,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 145.28,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   342.75
+  ],
+  [
+   "2026-11-20",
+   347.04
+  ],
+  [
+   "2026-11-23",
+   342.75
+  ],
+  [
+   "2026-11-24",
+   345.97
+  ],
+  [
+   "2026-11-25",
+   354.54
+  ],
+  [
+   "2026-11-26",
+   355.61
+  ],
+  [
+   "2026-11-27",
+   353.47
+  ],
+  [
+   "2026-11-30",
+   343.83
+  ],
+  [
+   "2026-12-01",
+   349.18
+  ],
+  [
+   "2026-12-02",
+   347.04
+  ],
+  [
+   "2026-12-03",
+   345.97
+  ],
+  [
+   "2026-12-04",
+   354.54
+  ],
+  [
+   "2026-12-07",
+   363.11
+  ],
+  [
+   "2026-12-08",
+   355.61
+  ],
+  [
+   "2026-12-09",
+   362.03
+  ],
+  [
+   "2026-12-10",
+   363.11
+  ],
+  [
+   "2026-12-11",
+   367.39
+  ],
+  [
+   "2026-12-14",
+   367.39
+  ],
+  [
+   "2026-12-15",
+   362.03
+  ],
+  [
+   "2026-12-16",
+   360.96
+  ],
+  [
+   "2026-12-17",
+   357.75
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

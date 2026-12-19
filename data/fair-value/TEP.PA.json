@@ -1,0 +1,111 @@
+{
+ "sym": "TEP.PA",
+ "name": "TELEPERFORMANCE SE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 63.49,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 123.9,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 121.88,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 79.59,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   70.97
+  ],
+  [
+   "2026-11-20",
+   71.39
+  ],
+  [
+   "2026-11-23",
+   70.88
+  ],
+  [
+   "2026-11-24",
+   72.17
+  ],
+  [
+   "2026-11-25",
+   72.23
+  ],
+  [
+   "2026-11-26",
+   73.15
+  ],
+  [
+   "2026-11-27",
+   74.29
+  ],
+  [
+   "2026-11-30",
+   68.85
+  ],
+  [
+   "2026-12-01",
+   69.02
+  ],
+  [
+   "2026-12-02",
+   69.64
+  ],
+  [
+   "2026-12-03",
+   68.33
+  ],
+  [
+   "2026-12-04",
+   71.03
+  ],
+  [
+   "2026-12-07",
+   71.95
+  ],
+  [
+   "2026-12-08",
+   73.39
+  ],
+  [
+   "2026-12-09",
+   71.52
+  ],
+  [
+   "2026-12-10",
+   67.5
+  ],
+  [
+   "2026-12-11",
+   66.12
+  ],
+  [
+   "2026-12-14",
+   67.35
+  ],
+  [
+   "2026-12-15",
+   66.68
+  ],
+  [
+   "2026-12-16",
+   62.31
+  ],
+  [
+   "2026-12-17",
+   63.49
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "MRVL",
+ "name": "MARVELL TECHNOLOGY, INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 176.09,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 4.11,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 24.11,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 41.75,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   135.77
+  ],
+  [
+   "2026-11-20",
+   119.41
+  ],
+  [
+   "2026-11-23",
+   142.76
+  ],
+  [
+   "2026-11-24",
+   129.05
+  ],
+  [
+   "2026-11-25",
+   115.72
+  ],
+  [
+   "2026-11-26",
+   129.07
+  ],
+  [
+   "2026-11-27",
+   134.17
+  ],
+  [
+   "2026-11-30",
+   144.17
+  ],
+  [
+   "2026-12-01",
+   151.95
+  ],
+  [
+   "2026-12-02",
+   152.31
+  ],
+  [
+   "2026-12-03",
+   159.68
+  ],
+  [
+   "2026-12-04",
+   150.88
+  ],
+  [
+   "2026-12-07",
+   144.45
+  ],
+  [
+   "2026-12-08",
+   144.58
+  ],
+  [
+   "2026-12-09",
+   148.69
+  ],
+  [
+   "2026-12-10",
+   147.49
+  ],
+  [
+   "2026-12-11",
+   149.08
+  ],
+  [
+   "2026-12-14",
+   154.26
+  ],
+  [
+   "2026-12-15",
+   151.18
+  ],
+  [
+   "2026-12-16",
+   160.77
+  ],
+  [
+   "2026-12-17",
+   176.09
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

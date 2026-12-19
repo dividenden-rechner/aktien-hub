@@ -1,0 +1,116 @@
+{
+ "sym": "NHY.OL",
+ "name": "Norsk Hydro",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 6.47,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 4.97,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.21,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 11.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 8.47,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   6.58
+  ],
+  [
+   "2026-11-20",
+   6.37
+  ],
+  [
+   "2026-11-23",
+   6.56
+  ],
+  [
+   "2026-11-24",
+   6.5
+  ],
+  [
+   "2026-11-25",
+   6.43
+  ],
+  [
+   "2026-11-26",
+   6.54
+  ],
+  [
+   "2026-11-27",
+   6.69
+  ],
+  [
+   "2026-11-30",
+   6.74
+  ],
+  [
+   "2026-12-01",
+   6.79
+  ],
+  [
+   "2026-12-02",
+   6.81
+  ],
+  [
+   "2026-12-03",
+   6.68
+  ],
+  [
+   "2026-12-04",
+   6.58
+  ],
+  [
+   "2026-12-07",
+   6.63
+  ],
+  [
+   "2026-12-08",
+   6.57
+  ],
+  [
+   "2026-12-09",
+   6.57
+  ],
+  [
+   "2026-12-10",
+   6.48
+  ],
+  [
+   "2026-12-11",
+   6.36
+  ],
+  [
+   "2026-12-14",
+   6.25
+  ],
+  [
+   "2026-12-15",
+   6.24
+  ],
+  [
+   "2026-12-16",
+   6.49
+  ],
+  [
+   "2026-12-17",
+   6.47
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

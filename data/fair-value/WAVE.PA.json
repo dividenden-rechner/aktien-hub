@@ -1,0 +1,111 @@
+{
+ "sym": "WAVE.PA",
+ "name": "WAVESTONE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 47.66,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.62,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 49.63,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 112.98,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   35.83
+  ],
+  [
+   "2026-11-20",
+   35.29
+  ],
+  [
+   "2026-11-23",
+   35.45
+  ],
+  [
+   "2026-11-24",
+   36.04
+  ],
+  [
+   "2026-11-25",
+   36.58
+  ],
+  [
+   "2026-11-26",
+   37.16
+  ],
+  [
+   "2026-11-27",
+   37.27
+  ],
+  [
+   "2026-11-30",
+   36.79
+  ],
+  [
+   "2026-12-01",
+   36.58
+  ],
+  [
+   "2026-12-02",
+   37.91
+  ],
+  [
+   "2026-12-03",
+   38.88
+  ],
+  [
+   "2026-12-04",
+   39.84
+  ],
+  [
+   "2026-12-07",
+   40.75
+  ],
+  [
+   "2026-12-08",
+   39.63
+  ],
+  [
+   "2026-12-09",
+   40.86
+  ],
+  [
+   "2026-12-10",
+   40.48
+  ],
+  [
+   "2026-12-11",
+   40.27
+  ],
+  [
+   "2026-12-14",
+   42.41
+  ],
+  [
+   "2026-12-15",
+   43.91
+  ],
+  [
+   "2026-12-16",
+   44.98
+  ],
+  [
+   "2026-12-17",
+   47.66
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

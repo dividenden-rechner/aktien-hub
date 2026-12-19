@@ -1,0 +1,116 @@
+{
+ "sym": "NVDA",
+ "name": "NVIDIA CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 137.74,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 25.85,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 36.65,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 121.33,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 232.67,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   142.6
+  ],
+  [
+   "2026-11-20",
+   123.75
+  ],
+  [
+   "2026-11-23",
+   162.12
+  ],
+  [
+   "2026-11-24",
+   151.43
+  ],
+  [
+   "2026-11-25",
+   145.67
+  ],
+  [
+   "2026-11-26",
+   147.87
+  ],
+  [
+   "2026-11-27",
+   146.95
+  ],
+  [
+   "2026-11-30",
+   150.14
+  ],
+  [
+   "2026-12-01",
+   154.38
+  ],
+  [
+   "2026-12-02",
+   149.95
+  ],
+  [
+   "2026-12-03",
+   148.79
+  ],
+  [
+   "2026-12-04",
+   137.68
+  ],
+  [
+   "2026-12-07",
+   129.02
+  ],
+  [
+   "2026-12-08",
+   128.16
+  ],
+  [
+   "2026-12-09",
+   130.22
+  ],
+  [
+   "2026-12-10",
+   124.78
+  ],
+  [
+   "2026-12-11",
+   126.79
+  ],
+  [
+   "2026-12-14",
+   123.47
+  ],
+  [
+   "2026-12-15",
+   118.52
+  ],
+  [
+   "2026-12-16",
+   124.18
+  ],
+  [
+   "2026-12-17",
+   137.74
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

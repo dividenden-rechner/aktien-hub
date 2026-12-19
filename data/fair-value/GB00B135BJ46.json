@@ -1,0 +1,116 @@
+{
+ "sym": "GB00B135BJ46",
+ "name": "SAVILLS PLC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 13.71,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 7.84,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 9.82,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 25.67,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 5.03,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   14.03
+  ],
+  [
+   "2026-11-20",
+   13.71
+  ],
+  [
+   "2026-11-23",
+   13.5
+  ],
+  [
+   "2026-11-24",
+   13.71
+  ],
+  [
+   "2026-11-25",
+   13.39
+  ],
+  [
+   "2026-11-26",
+   13.5
+  ],
+  [
+   "2026-11-27",
+   13.6
+  ],
+  [
+   "2026-11-30",
+   13.71
+  ],
+  [
+   "2026-12-01",
+   13.6
+  ],
+  [
+   "2026-12-02",
+   13.39
+  ],
+  [
+   "2026-12-03",
+   13.5
+  ],
+  [
+   "2026-12-04",
+   13.5
+  ],
+  [
+   "2026-12-07",
+   13.71
+  ],
+  [
+   "2026-12-08",
+   13.92
+  ],
+  [
+   "2026-12-09",
+   14.03
+  ],
+  [
+   "2026-12-10",
+   14.25
+  ],
+  [
+   "2026-12-11",
+   13.82
+  ],
+  [
+   "2026-12-14",
+   14.03
+  ],
+  [
+   "2026-12-15",
+   13.92
+  ],
+  [
+   "2026-12-16",
+   13.71
+  ],
+  [
+   "2026-12-17",
+   13.71
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

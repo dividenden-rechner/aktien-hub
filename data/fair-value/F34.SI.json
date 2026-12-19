@@ -1,0 +1,116 @@
+{
+ "sym": "F34.SI",
+ "name": "Wilmar International",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 2.2,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.92,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.22,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 4.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1.81,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   2.25
+  ],
+  [
+   "2026-11-20",
+   2.22
+  ],
+  [
+   "2026-11-23",
+   2.21
+  ],
+  [
+   "2026-11-24",
+   2.23
+  ],
+  [
+   "2026-11-25",
+   2.15
+  ],
+  [
+   "2026-11-26",
+   2.19
+  ],
+  [
+   "2026-11-27",
+   2.12
+  ],
+  [
+   "2026-11-30",
+   2.16
+  ],
+  [
+   "2026-12-01",
+   2.15
+  ],
+  [
+   "2026-12-02",
+   2.1
+  ],
+  [
+   "2026-12-03",
+   2.18
+  ],
+  [
+   "2026-12-04",
+   2.09
+  ],
+  [
+   "2026-12-07",
+   2.16
+  ],
+  [
+   "2026-12-08",
+   2.09
+  ],
+  [
+   "2026-12-09",
+   2.17
+  ],
+  [
+   "2026-12-10",
+   2.1
+  ],
+  [
+   "2026-12-11",
+   2.1
+  ],
+  [
+   "2026-12-14",
+   2.22
+  ],
+  [
+   "2026-12-15",
+   2.22
+  ],
+  [
+   "2026-12-16",
+   2.21
+  ],
+  [
+   "2026-12-17",
+   2.2
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

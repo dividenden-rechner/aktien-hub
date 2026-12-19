@@ -1,0 +1,116 @@
+{
+ "sym": "MOWI.OL",
+ "name": "Mowi",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 21.76,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 15.72,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 17.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 20.37,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.01,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   22.38
+  ],
+  [
+   "2026-11-20",
+   22.25
+  ],
+  [
+   "2026-11-23",
+   22.77
+  ],
+  [
+   "2026-11-24",
+   22.34
+  ],
+  [
+   "2026-11-25",
+   22.79
+  ],
+  [
+   "2026-11-26",
+   22.85
+  ],
+  [
+   "2026-11-27",
+   22.75
+  ],
+  [
+   "2026-11-30",
+   22.6
+  ],
+  [
+   "2026-12-01",
+   22.4
+  ],
+  [
+   "2026-12-02",
+   22.85
+  ],
+  [
+   "2026-12-03",
+   22.9
+  ],
+  [
+   "2026-12-04",
+   22.83
+  ],
+  [
+   "2026-12-07",
+   23.11
+  ],
+  [
+   "2026-12-08",
+   23.56
+  ],
+  [
+   "2026-12-09",
+   23.67
+  ],
+  [
+   "2026-12-10",
+   23.17
+  ],
+  [
+   "2026-12-11",
+   22.87
+  ],
+  [
+   "2026-12-14",
+   22.32
+  ],
+  [
+   "2026-12-15",
+   21.61
+  ],
+  [
+   "2026-12-16",
+   21.52
+  ],
+  [
+   "2026-12-17",
+   21.76
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

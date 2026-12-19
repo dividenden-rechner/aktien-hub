@@ -1,0 +1,116 @@
+{
+ "sym": "CWC.DE",
+ "name": "Cewe Stiftung & Co. KGaA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 120.39,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 68.27,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 120.45,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 136.6,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 72.42,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   117.39
+  ],
+  [
+   "2026-11-20",
+   116.11
+  ],
+  [
+   "2026-11-23",
+   114.61
+  ],
+  [
+   "2026-11-24",
+   116.32
+  ],
+  [
+   "2026-11-25",
+   116.53
+  ],
+  [
+   "2026-11-26",
+   119.96
+  ],
+  [
+   "2026-11-27",
+   121.68
+  ],
+  [
+   "2026-11-30",
+   118.68
+  ],
+  [
+   "2026-12-01",
+   117.39
+  ],
+  [
+   "2026-12-02",
+   118.03
+  ],
+  [
+   "2026-12-03",
+   119.96
+  ],
+  [
+   "2026-12-04",
+   119.96
+  ],
+  [
+   "2026-12-07",
+   118.03
+  ],
+  [
+   "2026-12-08",
+   118.46
+  ],
+  [
+   "2026-12-09",
+   118.68
+  ],
+  [
+   "2026-12-10",
+   116.96
+  ],
+  [
+   "2026-12-11",
+   115.46
+  ],
+  [
+   "2026-12-14",
+   116.96
+  ],
+  [
+   "2026-12-15",
+   118.25
+  ],
+  [
+   "2026-12-16",
+   118.68
+  ],
+  [
+   "2026-12-17",
+   120.39
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

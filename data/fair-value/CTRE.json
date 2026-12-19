@@ -1,0 +1,111 @@
+{
+ "sym": "CTRE",
+ "name": "CareTrust REIT, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 38.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 32.69,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 26.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 40.22,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   36.2
+  ],
+  [
+   "2026-11-20",
+   35.99
+  ],
+  [
+   "2026-11-23",
+   36.63
+  ],
+  [
+   "2026-11-24",
+   37.27
+  ],
+  [
+   "2026-11-25",
+   37.49
+  ],
+  [
+   "2026-11-26",
+   37.49
+  ],
+  [
+   "2026-11-27",
+   37.27
+  ],
+  [
+   "2026-11-30",
+   37.06
+  ],
+  [
+   "2026-12-01",
+   36.84
+  ],
+  [
+   "2026-12-02",
+   37.06
+  ],
+  [
+   "2026-12-03",
+   37.49
+  ],
+  [
+   "2026-12-04",
+   37.92
+  ],
+  [
+   "2026-12-07",
+   38.77
+  ],
+  [
+   "2026-12-08",
+   38.13
+  ],
+  [
+   "2026-12-09",
+   37.7
+  ],
+  [
+   "2026-12-10",
+   37.27
+  ],
+  [
+   "2026-12-11",
+   38.77
+  ],
+  [
+   "2026-12-14",
+   39.2
+  ],
+  [
+   "2026-12-15",
+   39.84
+  ],
+  [
+   "2026-12-16",
+   38.56
+  ],
+  [
+   "2026-12-17",
+   38.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "EIN3.DE",
+ "name": "Einhell Germany AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 75.62,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 52.3,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 84.56,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 4.95,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 95.98,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   68.34
+  ],
+  [
+   "2026-11-20",
+   67.05
+  ],
+  [
+   "2026-11-23",
+   67.48
+  ],
+  [
+   "2026-11-24",
+   68.55
+  ],
+  [
+   "2026-11-25",
+   71.44
+  ],
+  [
+   "2026-11-26",
+   72.09
+  ],
+  [
+   "2026-11-27",
+   72.09
+  ],
+  [
+   "2026-11-30",
+   72.19
+  ],
+  [
+   "2026-12-01",
+   73.05
+  ],
+  [
+   "2026-12-02",
+   74.66
+  ],
+  [
+   "2026-12-03",
+   75.73
+  ],
+  [
+   "2026-12-04",
+   75.62
+  ],
+  [
+   "2026-12-07",
+   75.51
+  ],
+  [
+   "2026-12-08",
+   74.23
+  ],
+  [
+   "2026-12-09",
+   74.55
+  ],
+  [
+   "2026-12-10",
+   74.66
+  ],
+  [
+   "2026-12-11",
+   74.55
+  ],
+  [
+   "2026-12-14",
+   75.94
+  ],
+  [
+   "2026-12-15",
+   75.3
+  ],
+  [
+   "2026-12-16",
+   75.41
+  ],
+  [
+   "2026-12-17",
+   75.62
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

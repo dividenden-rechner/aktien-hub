@@ -1,0 +1,116 @@
+{
+ "sym": "LYG",
+ "name": "Lloyds Banking Group plc",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1.16,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 0.72,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 1.42,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.27,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 2.21,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1.24
+  ],
+  [
+   "2026-11-20",
+   1.21
+  ],
+  [
+   "2026-11-23",
+   1.23
+  ],
+  [
+   "2026-11-24",
+   1.21
+  ],
+  [
+   "2026-11-25",
+   1.2
+  ],
+  [
+   "2026-11-26",
+   1.21
+  ],
+  [
+   "2026-11-27",
+   1.25
+  ],
+  [
+   "2026-11-30",
+   1.24
+  ],
+  [
+   "2026-12-01",
+   1.23
+  ],
+  [
+   "2026-12-02",
+   1.23
+  ],
+  [
+   "2026-12-03",
+   1.22
+  ],
+  [
+   "2026-12-04",
+   1.22
+  ],
+  [
+   "2026-12-07",
+   1.21
+  ],
+  [
+   "2026-12-08",
+   1.21
+  ],
+  [
+   "2026-12-09",
+   1.22
+  ],
+  [
+   "2026-12-10",
+   1.2
+  ],
+  [
+   "2026-12-11",
+   1.18
+  ],
+  [
+   "2026-12-14",
+   1.18
+  ],
+  [
+   "2026-12-15",
+   1.14
+  ],
+  [
+   "2026-12-16",
+   1.13
+  ],
+  [
+   "2026-12-17",
+   1.16
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

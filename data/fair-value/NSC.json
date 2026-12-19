@@ -1,0 +1,116 @@
+{
+ "sym": "NSC",
+ "name": "NORFOLK SOUTHERN CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 311.15,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 125.28,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 136.04,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 146.2,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 95.37,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   308.47
+  ],
+  [
+   "2026-11-20",
+   309.97
+  ],
+  [
+   "2026-11-23",
+   310.19
+  ],
+  [
+   "2026-11-24",
+   319.18
+  ],
+  [
+   "2026-11-25",
+   314.9
+  ],
+  [
+   "2026-11-26",
+   320.15
+  ],
+  [
+   "2026-11-27",
+   320.58
+  ],
+  [
+   "2026-11-30",
+   314.9
+  ],
+  [
+   "2026-12-01",
+   320.9
+  ],
+  [
+   "2026-12-02",
+   327.0
+  ],
+  [
+   "2026-12-03",
+   330.54
+  ],
+  [
+   "2026-12-04",
+   336.11
+  ],
+  [
+   "2026-12-07",
+   325.18
+  ],
+  [
+   "2026-12-08",
+   325.18
+  ],
+  [
+   "2026-12-09",
+   325.18
+  ],
+  [
+   "2026-12-10",
+   323.04
+  ],
+  [
+   "2026-12-11",
+   319.93
+  ],
+  [
+   "2026-12-14",
+   319.93
+  ],
+  [
+   "2026-12-15",
+   317.79
+  ],
+  [
+   "2026-12-16",
+   314.68
+  ],
+  [
+   "2026-12-17",
+   311.15
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

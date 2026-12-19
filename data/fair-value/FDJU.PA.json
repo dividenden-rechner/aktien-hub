@@ -1,0 +1,111 @@
+{
+ "sym": "FDJU.PA",
+ "name": "LA FRANCAISE DES JEUX",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 24.82,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 11.36,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 65.69,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 8.14,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   22.84
+  ],
+  [
+   "2026-11-20",
+   22.14
+  ],
+  [
+   "2026-11-23",
+   22.81
+  ],
+  [
+   "2026-11-24",
+   23.48
+  ],
+  [
+   "2026-11-25",
+   23.4
+  ],
+  [
+   "2026-11-26",
+   23.62
+  ],
+  [
+   "2026-11-27",
+   23.59
+  ],
+  [
+   "2026-11-30",
+   23.01
+  ],
+  [
+   "2026-12-01",
+   23.44
+  ],
+  [
+   "2026-12-02",
+   23.3
+  ],
+  [
+   "2026-12-03",
+   23.22
+  ],
+  [
+   "2026-12-04",
+   23.92
+  ],
+  [
+   "2026-12-07",
+   24.62
+  ],
+  [
+   "2026-12-08",
+   24.52
+  ],
+  [
+   "2026-12-09",
+   24.54
+  ],
+  [
+   "2026-12-10",
+   24.63
+  ],
+  [
+   "2026-12-11",
+   24.48
+  ],
+  [
+   "2026-12-14",
+   24.52
+  ],
+  [
+   "2026-12-15",
+   24.39
+  ],
+  [
+   "2026-12-16",
+   24.65
+  ],
+  [
+   "2026-12-17",
+   24.82
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

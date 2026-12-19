@@ -1,0 +1,111 @@
+{
+ "sym": "PGR",
+ "name": "PROGRESSIVE CORP/OH/",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 225.36,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 357.52,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 151.45,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 290.6,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   221.61
+  ],
+  [
+   "2026-11-20",
+   230.72
+  ],
+  [
+   "2026-11-23",
+   226.22
+  ],
+  [
+   "2026-11-24",
+   229.97
+  ],
+  [
+   "2026-11-25",
+   232.54
+  ],
+  [
+   "2026-11-26",
+   233.82
+  ],
+  [
+   "2026-11-27",
+   234.57
+  ],
+  [
+   "2026-11-30",
+   229.43
+  ],
+  [
+   "2026-12-01",
+   225.9
+  ],
+  [
+   "2026-12-02",
+   227.4
+  ],
+  [
+   "2026-12-03",
+   224.61
+  ],
+  [
+   "2026-12-04",
+   227.29
+  ],
+  [
+   "2026-12-07",
+   227.4
+  ],
+  [
+   "2026-12-08",
+   225.68
+  ],
+  [
+   "2026-12-09",
+   228.14
+  ],
+  [
+   "2026-12-10",
+   227.4
+  ],
+  [
+   "2026-12-11",
+   225.25
+  ],
+  [
+   "2026-12-14",
+   221.83
+  ],
+  [
+   "2026-12-15",
+   218.18
+  ],
+  [
+   "2026-12-16",
+   225.9
+  ],
+  [
+   "2026-12-17",
+   225.36
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

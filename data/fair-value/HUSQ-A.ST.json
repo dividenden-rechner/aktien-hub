@@ -1,0 +1,111 @@
+{
+ "sym": "HUSQ-A.ST",
+ "name": "Husqvarna AB",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.0,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.97,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 5.05,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 2.33,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.0
+  ],
+  [
+   "2026-11-20",
+   2.96
+  ],
+  [
+   "2026-11-23",
+   2.99
+  ],
+  [
+   "2026-11-24",
+   3.01
+  ],
+  [
+   "2026-11-25",
+   3.03
+  ],
+  [
+   "2026-11-26",
+   3.09
+  ],
+  [
+   "2026-11-27",
+   3.11
+  ],
+  [
+   "2026-11-30",
+   3.07
+  ],
+  [
+   "2026-12-01",
+   3.09
+  ],
+  [
+   "2026-12-02",
+   3.08
+  ],
+  [
+   "2026-12-03",
+   3.11
+  ],
+  [
+   "2026-12-04",
+   3.11
+  ],
+  [
+   "2026-12-07",
+   3.16
+  ],
+  [
+   "2026-12-08",
+   3.14
+  ],
+  [
+   "2026-12-09",
+   3.14
+  ],
+  [
+   "2026-12-10",
+   3.14
+  ],
+  [
+   "2026-12-11",
+   3.08
+  ],
+  [
+   "2026-12-14",
+   3.07
+  ],
+  [
+   "2026-12-15",
+   3.04
+  ],
+  [
+   "2026-12-16",
+   2.97
+  ],
+  [
+   "2026-12-17",
+   3.0
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

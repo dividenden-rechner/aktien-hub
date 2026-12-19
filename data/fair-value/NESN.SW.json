@@ -1,0 +1,116 @@
+{
+ "sym": "NESN.SW",
+ "name": "Nestlé SA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 97.26,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 66.23,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 36.52,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 101.87,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 32.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   97.55
+  ],
+  [
+   "2026-11-20",
+   100.01
+  ],
+  [
+   "2026-11-23",
+   98.77
+  ],
+  [
+   "2026-11-24",
+   101.01
+  ],
+  [
+   "2026-11-25",
+   102.56
+  ],
+  [
+   "2026-11-26",
+   102.29
+  ],
+  [
+   "2026-11-27",
+   102.32
+  ],
+  [
+   "2026-11-30",
+   101.54
+  ],
+  [
+   "2026-12-01",
+   100.73
+  ],
+  [
+   "2026-12-02",
+   101.78
+  ],
+  [
+   "2026-12-03",
+   101.44
+  ],
+  [
+   "2026-12-04",
+   102.78
+  ],
+  [
+   "2026-12-07",
+   101.96
+  ],
+  [
+   "2026-12-08",
+   100.93
+  ],
+  [
+   "2026-12-09",
+   99.75
+  ],
+  [
+   "2026-12-10",
+   99.48
+  ],
+  [
+   "2026-12-11",
+   100.69
+  ],
+  [
+   "2026-12-14",
+   99.92
+  ],
+  [
+   "2026-12-15",
+   100.67
+  ],
+  [
+   "2026-12-16",
+   98.81
+  ],
+  [
+   "2026-12-17",
+   97.26
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

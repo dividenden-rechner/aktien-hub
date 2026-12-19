@@ -1,0 +1,111 @@
+{
+ "sym": "EQT",
+ "name": "EQT CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 45.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 16.95,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 60.57,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 123.53,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   49.06
+  ],
+  [
+   "2026-11-20",
+   48.39
+  ],
+  [
+   "2026-11-23",
+   48.74
+  ],
+  [
+   "2026-11-24",
+   47.59
+  ],
+  [
+   "2026-11-25",
+   49.16
+  ],
+  [
+   "2026-11-26",
+   50.72
+  ],
+  [
+   "2026-11-27",
+   50.93
+  ],
+  [
+   "2026-11-30",
+   51.41
+  ],
+  [
+   "2026-12-01",
+   52.01
+  ],
+  [
+   "2026-12-02",
+   52.09
+  ],
+  [
+   "2026-12-03",
+   50.92
+  ],
+  [
+   "2026-12-04",
+   50.39
+  ],
+  [
+   "2026-12-07",
+   49.65
+  ],
+  [
+   "2026-12-08",
+   49.48
+  ],
+  [
+   "2026-12-09",
+   50.51
+  ],
+  [
+   "2026-12-10",
+   49.94
+  ],
+  [
+   "2026-12-11",
+   50.13
+  ],
+  [
+   "2026-12-14",
+   49.09
+  ],
+  [
+   "2026-12-15",
+   47.1
+  ],
+  [
+   "2026-12-16",
+   46.27
+  ],
+  [
+   "2026-12-17",
+   45.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

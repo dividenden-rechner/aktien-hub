@@ -1,0 +1,116 @@
+{
+ "sym": "NWS",
+ "name": "NEWS CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 28.71,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.08,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 19.63,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 25.72,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 13.12,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   28.07
+  ],
+  [
+   "2026-11-20",
+   26.78
+  ],
+  [
+   "2026-11-23",
+   27.64
+  ],
+  [
+   "2026-11-24",
+   27.42
+  ],
+  [
+   "2026-11-25",
+   27.85
+  ],
+  [
+   "2026-11-26",
+   27.85
+  ],
+  [
+   "2026-11-27",
+   28.07
+  ],
+  [
+   "2026-11-30",
+   28.28
+  ],
+  [
+   "2026-12-01",
+   27.42
+  ],
+  [
+   "2026-12-02",
+   28.71
+  ],
+  [
+   "2026-12-03",
+   27.85
+  ],
+  [
+   "2026-12-04",
+   29.14
+  ],
+  [
+   "2026-12-07",
+   28.5
+  ],
+  [
+   "2026-12-08",
+   28.92
+  ],
+  [
+   "2026-12-09",
+   29.35
+  ],
+  [
+   "2026-12-10",
+   29.35
+  ],
+  [
+   "2026-12-11",
+   28.71
+  ],
+  [
+   "2026-12-14",
+   28.71
+  ],
+  [
+   "2026-12-15",
+   28.71
+  ],
+  [
+   "2026-12-16",
+   28.5
+  ],
+  [
+   "2026-12-17",
+   28.71
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

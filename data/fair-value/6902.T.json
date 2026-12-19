@@ -1,0 +1,116 @@
+{
+ "sym": "6902.T",
+ "name": "DENSO CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 12.13,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.94,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 16.86,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 6.42,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 25.27,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   11.73
+  ],
+  [
+   "2026-11-20",
+   11.58
+  ],
+  [
+   "2026-11-23",
+   11.29
+  ],
+  [
+   "2026-11-24",
+   11.8
+  ],
+  [
+   "2026-11-25",
+   12.3
+  ],
+  [
+   "2026-11-26",
+   11.96
+  ],
+  [
+   "2026-11-27",
+   11.94
+  ],
+  [
+   "2026-11-30",
+   11.93
+  ],
+  [
+   "2026-12-01",
+   12.03
+  ],
+  [
+   "2026-12-02",
+   12.15
+  ],
+  [
+   "2026-12-03",
+   12.16
+  ],
+  [
+   "2026-12-04",
+   12.3
+  ],
+  [
+   "2026-12-07",
+   12.02
+  ],
+  [
+   "2026-12-08",
+   11.93
+  ],
+  [
+   "2026-12-09",
+   11.92
+  ],
+  [
+   "2026-12-10",
+   12.09
+  ],
+  [
+   "2026-12-11",
+   12.22
+  ],
+  [
+   "2026-12-14",
+   12.4
+  ],
+  [
+   "2026-12-15",
+   12.14
+  ],
+  [
+   "2026-12-16",
+   12.11
+  ],
+  [
+   "2026-12-17",
+   12.13
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

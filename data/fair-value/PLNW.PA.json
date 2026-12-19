@@ -1,0 +1,111 @@
+{
+ "sym": "PLNW.PA",
+ "name": "PLANISWARE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 27.26,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.55,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 7.47,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 19.19,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   25.65
+  ],
+  [
+   "2026-11-20",
+   25.71
+  ],
+  [
+   "2026-11-23",
+   25.71
+  ],
+  [
+   "2026-11-24",
+   26.89
+  ],
+  [
+   "2026-11-25",
+   26.14
+  ],
+  [
+   "2026-11-26",
+   25.81
+  ],
+  [
+   "2026-11-27",
+   26.51
+  ],
+  [
+   "2026-11-30",
+   26.78
+  ],
+  [
+   "2026-12-01",
+   25.97
+  ],
+  [
+   "2026-12-02",
+   26.3
+  ],
+  [
+   "2026-12-03",
+   26.56
+  ],
+  [
+   "2026-12-04",
+   26.99
+  ],
+  [
+   "2026-12-07",
+   26.67
+  ],
+  [
+   "2026-12-08",
+   26.83
+  ],
+  [
+   "2026-12-09",
+   26.94
+  ],
+  [
+   "2026-12-10",
+   26.08
+  ],
+  [
+   "2026-12-11",
+   25.55
+  ],
+  [
+   "2026-12-14",
+   26.19
+  ],
+  [
+   "2026-12-15",
+   27.15
+  ],
+  [
+   "2026-12-16",
+   26.19
+  ],
+  [
+   "2026-12-17",
+   27.26
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

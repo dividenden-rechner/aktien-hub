@@ -1,0 +1,116 @@
+{
+ "sym": "HWM",
+ "name": "HOWMET AEROSPACE INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 239.93,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 9.87,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 38.91,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 95.08,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 127.62,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   216.26
+  ],
+  [
+   "2026-11-20",
+   206.73
+  ],
+  [
+   "2026-11-23",
+   215.83
+  ],
+  [
+   "2026-11-24",
+   203.08
+  ],
+  [
+   "2026-11-25",
+   202.28
+  ],
+  [
+   "2026-11-26",
+   206.62
+  ],
+  [
+   "2026-11-27",
+   210.8
+  ],
+  [
+   "2026-11-30",
+   215.51
+  ],
+  [
+   "2026-12-01",
+   221.29
+  ],
+  [
+   "2026-12-02",
+   225.47
+  ],
+  [
+   "2026-12-03",
+   229.75
+  ],
+  [
+   "2026-12-04",
+   225.9
+  ],
+  [
+   "2026-12-07",
+   222.36
+  ],
+  [
+   "2026-12-08",
+   222.15
+  ],
+  [
+   "2026-12-09",
+   228.15
+  ],
+  [
+   "2026-12-10",
+   226.22
+  ],
+  [
+   "2026-12-11",
+   231.79
+  ],
+  [
+   "2026-12-14",
+   238.0
+  ],
+  [
+   "2026-12-15",
+   237.25
+  ],
+  [
+   "2026-12-16",
+   236.4
+  ],
+  [
+   "2026-12-17",
+   239.93
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "IQV",
+ "name": "IQVIA HOLDINGS INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 266.81,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 83.2,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 239.65,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 205.24,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   249.89
+  ],
+  [
+   "2026-11-20",
+   242.82
+  ],
+  [
+   "2026-11-23",
+   247.96
+  ],
+  [
+   "2026-11-24",
+   250.21
+  ],
+  [
+   "2026-11-25",
+   242.28
+  ],
+  [
+   "2026-11-26",
+   246.78
+  ],
+  [
+   "2026-11-27",
+   246.35
+  ],
+  [
+   "2026-11-30",
+   249.46
+  ],
+  [
+   "2026-12-01",
+   247.53
+  ],
+  [
+   "2026-12-02",
+   261.35
+  ],
+  [
+   "2026-12-03",
+   259.85
+  ],
+  [
+   "2026-12-04",
+   260.92
+  ],
+  [
+   "2026-12-07",
+   258.35
+  ],
+  [
+   "2026-12-08",
+   262.53
+  ],
+  [
+   "2026-12-09",
+   258.24
+  ],
+  [
+   "2026-12-10",
+   254.6
+  ],
+  [
+   "2026-12-11",
+   258.24
+  ],
+  [
+   "2026-12-14",
+   256.42
+  ],
+  [
+   "2026-12-15",
+   257.28
+  ],
+  [
+   "2026-12-16",
+   260.49
+  ],
+  [
+   "2026-12-17",
+   266.81
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

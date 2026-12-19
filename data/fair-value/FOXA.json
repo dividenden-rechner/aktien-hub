@@ -1,0 +1,116 @@
+{
+ "sym": "FOXA",
+ "name": "Fox Corp",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 69.26,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.57,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 53.04,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 100.46,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.69,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   63.55
+  ],
+  [
+   "2026-11-20",
+   61.53
+  ],
+  [
+   "2026-11-23",
+   62.13
+  ],
+  [
+   "2026-11-24",
+   63.2
+  ],
+  [
+   "2026-11-25",
+   63.13
+  ],
+  [
+   "2026-11-26",
+   63.53
+  ],
+  [
+   "2026-11-27",
+   64.29
+  ],
+  [
+   "2026-11-30",
+   64.72
+  ],
+  [
+   "2026-12-01",
+   66.71
+  ],
+  [
+   "2026-12-02",
+   67.61
+  ],
+  [
+   "2026-12-03",
+   66.84
+  ],
+  [
+   "2026-12-04",
+   68.32
+  ],
+  [
+   "2026-12-07",
+   68.6
+  ],
+  [
+   "2026-12-08",
+   70.1
+  ],
+  [
+   "2026-12-09",
+   70.16
+  ],
+  [
+   "2026-12-10",
+   69.86
+  ],
+  [
+   "2026-12-11",
+   70.82
+  ],
+  [
+   "2026-12-14",
+   69.32
+  ],
+  [
+   "2026-12-15",
+   69.97
+  ],
+  [
+   "2026-12-16",
+   69.3
+  ],
+  [
+   "2026-12-17",
+   69.26
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

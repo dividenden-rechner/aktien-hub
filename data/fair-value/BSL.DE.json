@@ -1,0 +1,116 @@
+{
+ "sym": "BSL.DE",
+ "name": "Basler AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 25.87,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.98,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.51,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 13.84,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 3.25,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   25.87
+  ],
+  [
+   "2026-11-20",
+   23.25
+  ],
+  [
+   "2026-11-23",
+   25.55
+  ],
+  [
+   "2026-11-24",
+   24.05
+  ],
+  [
+   "2026-11-25",
+   23.03
+  ],
+  [
+   "2026-11-26",
+   23.35
+  ],
+  [
+   "2026-11-27",
+   24.0
+  ],
+  [
+   "2026-11-30",
+   25.39
+  ],
+  [
+   "2026-12-01",
+   25.92
+  ],
+  [
+   "2026-12-02",
+   25.17
+  ],
+  [
+   "2026-12-03",
+   25.87
+  ],
+  [
+   "2026-12-04",
+   25.17
+  ],
+  [
+   "2026-12-07",
+   24.48
+  ],
+  [
+   "2026-12-08",
+   24.64
+  ],
+  [
+   "2026-12-09",
+   24.8
+  ],
+  [
+   "2026-12-10",
+   24.0
+  ],
+  [
+   "2026-12-11",
+   23.89
+  ],
+  [
+   "2026-12-14",
+   24.58
+  ],
+  [
+   "2026-12-15",
+   24.69
+  ],
+  [
+   "2026-12-16",
+   25.17
+  ],
+  [
+   "2026-12-17",
+   25.87
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

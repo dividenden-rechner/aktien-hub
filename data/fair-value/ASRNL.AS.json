@@ -1,0 +1,111 @@
+{
+ "sym": "ASRNL.AS",
+ "name": "ASR Nederland",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 83.59,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 45.98,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 46.66,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 18.52,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   83.76
+  ],
+  [
+   "2026-11-20",
+   82.71
+  ],
+  [
+   "2026-11-23",
+   83.42
+  ],
+  [
+   "2026-11-24",
+   83.65
+  ],
+  [
+   "2026-11-25",
+   83.63
+  ],
+  [
+   "2026-11-26",
+   83.12
+  ],
+  [
+   "2026-11-27",
+   84.77
+  ],
+  [
+   "2026-11-30",
+   82.69
+  ],
+  [
+   "2026-12-01",
+   88.9
+  ],
+  [
+   "2026-12-02",
+   89.63
+  ],
+  [
+   "2026-12-03",
+   86.91
+  ],
+  [
+   "2026-12-04",
+   87.47
+  ],
+  [
+   "2026-12-07",
+   88.52
+  ],
+  [
+   "2026-12-08",
+   88.35
+  ],
+  [
+   "2026-12-09",
+   87.68
+  ],
+  [
+   "2026-12-10",
+   87.21
+  ],
+  [
+   "2026-12-11",
+   84.17
+  ],
+  [
+   "2026-12-14",
+   83.85
+  ],
+  [
+   "2026-12-15",
+   82.69
+  ],
+  [
+   "2026-12-16",
+   82.97
+  ],
+  [
+   "2026-12-17",
+   83.59
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

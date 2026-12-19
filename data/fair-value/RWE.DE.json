@@ -1,0 +1,111 @@
+{
+ "sym": "RWE.DE",
+ "name": "RWE",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 63.02,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 29.25,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 71.67,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 115.0,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   61.07
+  ],
+  [
+   "2026-11-20",
+   58.74
+  ],
+  [
+   "2026-11-23",
+   61.46
+  ],
+  [
+   "2026-11-24",
+   61.22
+  ],
+  [
+   "2026-11-25",
+   60.24
+  ],
+  [
+   "2026-11-26",
+   60.81
+  ],
+  [
+   "2026-11-27",
+   61.43
+  ],
+  [
+   "2026-11-30",
+   62.29
+  ],
+  [
+   "2026-12-01",
+   63.21
+  ],
+  [
+   "2026-12-02",
+   64.78
+  ],
+  [
+   "2026-12-03",
+   65.38
+  ],
+  [
+   "2026-12-04",
+   65.14
+  ],
+  [
+   "2026-12-07",
+   64.63
+  ],
+  [
+   "2026-12-08",
+   64.41
+  ],
+  [
+   "2026-12-09",
+   63.56
+  ],
+  [
+   "2026-12-10",
+   64.03
+  ],
+  [
+   "2026-12-11",
+   62.46
+  ],
+  [
+   "2026-12-14",
+   63.02
+  ],
+  [
+   "2026-12-15",
+   62.03
+  ],
+  [
+   "2026-12-16",
+   62.27
+  ],
+  [
+   "2026-12-17",
+   63.02
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

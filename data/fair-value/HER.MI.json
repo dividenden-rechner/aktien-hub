@@ -1,0 +1,111 @@
+{
+ "sym": "HER.MI",
+ "name": "Hera",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 3.99,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 3.96,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 4.76,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 2.85,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   3.79
+  ],
+  [
+   "2026-11-20",
+   3.8
+  ],
+  [
+   "2026-11-23",
+   3.86
+  ],
+  [
+   "2026-11-24",
+   3.87
+  ],
+  [
+   "2026-11-25",
+   3.97
+  ],
+  [
+   "2026-11-26",
+   3.91
+  ],
+  [
+   "2026-11-27",
+   3.96
+  ],
+  [
+   "2026-11-30",
+   4.02
+  ],
+  [
+   "2026-12-01",
+   4.04
+  ],
+  [
+   "2026-12-02",
+   4.05
+  ],
+  [
+   "2026-12-03",
+   4.02
+  ],
+  [
+   "2026-12-04",
+   4.01
+  ],
+  [
+   "2026-12-07",
+   3.98
+  ],
+  [
+   "2026-12-08",
+   4.01
+  ],
+  [
+   "2026-12-09",
+   3.98
+  ],
+  [
+   "2026-12-10",
+   3.9
+  ],
+  [
+   "2026-12-11",
+   3.96
+  ],
+  [
+   "2026-12-14",
+   3.98
+  ],
+  [
+   "2026-12-15",
+   4.03
+  ],
+  [
+   "2026-12-16",
+   4.0
+  ],
+  [
+   "2026-12-17",
+   3.99
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "TNC",
+ "name": "TENNANT CO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 70.69,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 26.04,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 31.49,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 10.88,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   75.35
+  ],
+  [
+   "2026-11-20",
+   73.37
+  ],
+  [
+   "2026-11-23",
+   72.99
+  ],
+  [
+   "2026-11-24",
+   74.22
+  ],
+  [
+   "2026-11-25",
+   73.15
+  ],
+  [
+   "2026-11-26",
+   74.55
+  ],
+  [
+   "2026-11-27",
+   76.53
+  ],
+  [
+   "2026-11-30",
+   77.22
+  ],
+  [
+   "2026-12-01",
+   75.35
+  ],
+  [
+   "2026-12-02",
+   75.46
+  ],
+  [
+   "2026-12-03",
+   74.55
+  ],
+  [
+   "2026-12-04",
+   74.92
+  ],
+  [
+   "2026-12-07",
+   76.47
+  ],
+  [
+   "2026-12-08",
+   72.94
+  ],
+  [
+   "2026-12-09",
+   73.58
+  ],
+  [
+   "2026-12-10",
+   71.44
+  ],
+  [
+   "2026-12-11",
+   69.83
+  ],
+  [
+   "2026-12-14",
+   69.57
+  ],
+  [
+   "2026-12-15",
+   68.92
+  ],
+  [
+   "2026-12-16",
+   70.32
+  ],
+  [
+   "2026-12-17",
+   70.69
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

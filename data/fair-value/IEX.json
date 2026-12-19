@@ -1,0 +1,116 @@
+{
+ "sym": "IEX",
+ "name": "IDEX CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 227.29,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 65.19,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 93.03,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 177.19,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 57.54,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   224.08
+  ],
+  [
+   "2026-11-20",
+   218.29
+  ],
+  [
+   "2026-11-23",
+   223.01
+  ],
+  [
+   "2026-11-24",
+   218.29
+  ],
+  [
+   "2026-11-25",
+   214.87
+  ],
+  [
+   "2026-11-26",
+   221.08
+  ],
+  [
+   "2026-11-27",
+   222.36
+  ],
+  [
+   "2026-11-30",
+   226.65
+  ],
+  [
+   "2026-12-01",
+   233.07
+  ],
+  [
+   "2026-12-02",
+   237.14
+  ],
+  [
+   "2026-12-03",
+   237.14
+  ],
+  [
+   "2026-12-04",
+   234.15
+  ],
+  [
+   "2026-12-07",
+   230.72
+  ],
+  [
+   "2026-12-08",
+   229.65
+  ],
+  [
+   "2026-12-09",
+   231.15
+  ],
+  [
+   "2026-12-10",
+   227.5
+  ],
+  [
+   "2026-12-11",
+   224.93
+  ],
+  [
+   "2026-12-14",
+   226.86
+  ],
+  [
+   "2026-12-15",
+   223.43
+  ],
+  [
+   "2026-12-16",
+   224.29
+  ],
+  [
+   "2026-12-17",
+   227.29
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

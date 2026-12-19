@@ -1,0 +1,111 @@
+{
+ "sym": "FANG",
+ "name": "Diamondback Energy, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 166.83,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 102.95,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 146.32,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 195.1,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   172.66
+  ],
+  [
+   "2026-11-20",
+   174.65
+  ],
+  [
+   "2026-11-23",
+   172.12
+  ],
+  [
+   "2026-11-24",
+   172.29
+  ],
+  [
+   "2026-11-25",
+   173.79
+  ],
+  [
+   "2026-11-26",
+   171.37
+  ],
+  [
+   "2026-11-27",
+   179.4
+  ],
+  [
+   "2026-11-30",
+   181.68
+  ],
+  [
+   "2026-12-01",
+   185.98
+  ],
+  [
+   "2026-12-02",
+   186.37
+  ],
+  [
+   "2026-12-03",
+   183.15
+  ],
+  [
+   "2026-12-04",
+   179.3
+  ],
+  [
+   "2026-12-07",
+   179.3
+  ],
+  [
+   "2026-12-08",
+   177.33
+  ],
+  [
+   "2026-12-09",
+   178.76
+  ],
+  [
+   "2026-12-10",
+   179.36
+  ],
+  [
+   "2026-12-11",
+   171.59
+  ],
+  [
+   "2026-12-14",
+   168.27
+  ],
+  [
+   "2026-12-15",
+   164.41
+  ],
+  [
+   "2026-12-16",
+   162.16
+  ],
+  [
+   "2026-12-17",
+   166.83
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

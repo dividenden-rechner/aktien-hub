@@ -1,0 +1,116 @@
+{
+ "sym": "DCI",
+ "name": "DONALDSON COMPANY, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 85.69,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 28.87,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 36.45,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 75.29,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.91,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   80.87
+  ],
+  [
+   "2026-11-20",
+   79.8
+  ],
+  [
+   "2026-11-23",
+   82.48
+  ],
+  [
+   "2026-11-24",
+   80.87
+  ],
+  [
+   "2026-11-25",
+   80.87
+  ],
+  [
+   "2026-11-26",
+   82.48
+  ],
+  [
+   "2026-11-27",
+   78.73
+  ],
+  [
+   "2026-11-30",
+   83.01
+  ],
+  [
+   "2026-12-01",
+   84.08
+  ],
+  [
+   "2026-12-02",
+   91.05
+  ],
+  [
+   "2026-12-03",
+   92.12
+  ],
+  [
+   "2026-12-04",
+   89.44
+  ],
+  [
+   "2026-12-07",
+   86.76
+  ],
+  [
+   "2026-12-08",
+   87.83
+  ],
+  [
+   "2026-12-09",
+   88.9
+  ],
+  [
+   "2026-12-10",
+   85.69
+  ],
+  [
+   "2026-12-11",
+   86.76
+  ],
+  [
+   "2026-12-14",
+   87.3
+  ],
+  [
+   "2026-12-15",
+   84.08
+  ],
+  [
+   "2026-12-16",
+   85.69
+  ],
+  [
+   "2026-12-17",
+   85.69
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

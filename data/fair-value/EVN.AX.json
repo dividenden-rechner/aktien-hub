@@ -1,0 +1,116 @@
+{
+ "sym": "EVN.AX",
+ "name": "Evolution Mining Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 8.06,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 2.63,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 3.28,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 5.09,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.49,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   6.85
+  ],
+  [
+   "2026-11-20",
+   6.59
+  ],
+  [
+   "2026-11-23",
+   7.05
+  ],
+  [
+   "2026-11-24",
+   6.96
+  ],
+  [
+   "2026-11-25",
+   7.0
+  ],
+  [
+   "2026-11-26",
+   7.31
+  ],
+  [
+   "2026-11-27",
+   7.69
+  ],
+  [
+   "2026-11-30",
+   7.83
+  ],
+  [
+   "2026-12-01",
+   7.98
+  ],
+  [
+   "2026-12-02",
+   7.95
+  ],
+  [
+   "2026-12-03",
+   8.36
+  ],
+  [
+   "2026-12-04",
+   8.55
+  ],
+  [
+   "2026-12-07",
+   8.65
+  ],
+  [
+   "2026-12-08",
+   8.64
+  ],
+  [
+   "2026-12-09",
+   8.5
+  ],
+  [
+   "2026-12-10",
+   8.45
+  ],
+  [
+   "2026-12-11",
+   8.14
+  ],
+  [
+   "2026-12-14",
+   8.06
+  ],
+  [
+   "2026-12-15",
+   8.04
+  ],
+  [
+   "2026-12-16",
+   7.98
+  ],
+  [
+   "2026-12-17",
+   8.06
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

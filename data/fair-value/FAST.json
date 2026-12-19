@@ -1,0 +1,116 @@
+{
+ "sym": "FAST",
+ "name": "FASTENAL CO",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 51.73,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.86,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 9.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 20.46,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 9.83,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   51.89
+  ],
+  [
+   "2026-11-20",
+   50.89
+  ],
+  [
+   "2026-11-23",
+   51.26
+  ],
+  [
+   "2026-11-24",
+   50.3
+  ],
+  [
+   "2026-11-25",
+   50.54
+  ],
+  [
+   "2026-11-26",
+   51.7
+  ],
+  [
+   "2026-11-27",
+   51.99
+  ],
+  [
+   "2026-11-30",
+   52.26
+  ],
+  [
+   "2026-12-01",
+   52.63
+  ],
+  [
+   "2026-12-02",
+   52.77
+  ],
+  [
+   "2026-12-03",
+   53.3
+  ],
+  [
+   "2026-12-04",
+   53.59
+  ],
+  [
+   "2026-12-07",
+   52.93
+  ],
+  [
+   "2026-12-08",
+   51.83
+  ],
+  [
+   "2026-12-09",
+   52.34
+  ],
+  [
+   "2026-12-10",
+   51.9
+  ],
+  [
+   "2026-12-11",
+   52.07
+  ],
+  [
+   "2026-12-14",
+   52.17
+  ],
+  [
+   "2026-12-15",
+   51.23
+  ],
+  [
+   "2026-12-16",
+   51.02
+  ],
+  [
+   "2026-12-17",
+   51.73
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

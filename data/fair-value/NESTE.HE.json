@@ -1,0 +1,111 @@
+{
+ "sym": "NESTE.HE",
+ "name": "Neste",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 22.49,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 6.87,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 23.65,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1.63,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   28.5
+  ],
+  [
+   "2026-11-20",
+   26.77
+  ],
+  [
+   "2026-11-23",
+   26.21
+  ],
+  [
+   "2026-11-24",
+   25.18
+  ],
+  [
+   "2026-11-25",
+   24.63
+  ],
+  [
+   "2026-11-26",
+   25.41
+  ],
+  [
+   "2026-11-27",
+   26.16
+  ],
+  [
+   "2026-11-30",
+   26.27
+  ],
+  [
+   "2026-12-01",
+   26.74
+  ],
+  [
+   "2026-12-02",
+   26.9
+  ],
+  [
+   "2026-12-03",
+   26.9
+  ],
+  [
+   "2026-12-04",
+   25.99
+  ],
+  [
+   "2026-12-07",
+   25.76
+  ],
+  [
+   "2026-12-08",
+   25.76
+  ],
+  [
+   "2026-12-09",
+   24.67
+  ],
+  [
+   "2026-12-10",
+   24.27
+  ],
+  [
+   "2026-12-11",
+   22.55
+  ],
+  [
+   "2026-12-14",
+   23.04
+  ],
+  [
+   "2026-12-15",
+   22.96
+  ],
+  [
+   "2026-12-16",
+   22.49
+  ],
+  [
+   "2026-12-17",
+   22.49
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

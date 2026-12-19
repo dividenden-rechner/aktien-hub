@@ -1,0 +1,116 @@
+{
+ "sym": "CARR",
+ "name": "CARRIER GLOBAL Corp",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 48.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.31,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 25.15,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 55.15,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 13.74,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   50.54
+  ],
+  [
+   "2026-11-20",
+   50.1
+  ],
+  [
+   "2026-11-23",
+   51.22
+  ],
+  [
+   "2026-11-24",
+   50.86
+  ],
+  [
+   "2026-11-25",
+   50.99
+  ],
+  [
+   "2026-11-26",
+   52.16
+  ],
+  [
+   "2026-11-27",
+   53.41
+  ],
+  [
+   "2026-11-30",
+   53.99
+  ],
+  [
+   "2026-12-01",
+   53.09
+  ],
+  [
+   "2026-12-02",
+   53.96
+  ],
+  [
+   "2026-12-03",
+   55.79
+  ],
+  [
+   "2026-12-04",
+   55.66
+  ],
+  [
+   "2026-12-07",
+   53.41
+  ],
+  [
+   "2026-12-08",
+   52.57
+  ],
+  [
+   "2026-12-09",
+   53.21
+  ],
+  [
+   "2026-12-10",
+   51.98
+  ],
+  [
+   "2026-12-11",
+   50.61
+  ],
+  [
+   "2026-12-14",
+   50.55
+  ],
+  [
+   "2026-12-15",
+   49.2
+  ],
+  [
+   "2026-12-16",
+   49.06
+  ],
+  [
+   "2026-12-17",
+   48.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

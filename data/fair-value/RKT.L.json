@@ -1,0 +1,116 @@
+{
+ "sym": "RKT.L",
+ "name": "Reckitt",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 68.83,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 50.98,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 44.22,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 66.06,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 130.48,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   71.38
+  ],
+  [
+   "2026-11-20",
+   72.06
+  ],
+  [
+   "2026-11-23",
+   71.96
+  ],
+  [
+   "2026-11-24",
+   72.34
+  ],
+  [
+   "2026-11-25",
+   74.06
+  ],
+  [
+   "2026-11-26",
+   74.55
+  ],
+  [
+   "2026-11-27",
+   74.31
+  ],
+  [
+   "2026-11-30",
+   74.25
+  ],
+  [
+   "2026-12-01",
+   74.31
+  ],
+  [
+   "2026-12-02",
+   74.4
+  ],
+  [
+   "2026-12-03",
+   73.26
+  ],
+  [
+   "2026-12-04",
+   73.54
+  ],
+  [
+   "2026-12-07",
+   73.26
+  ],
+  [
+   "2026-12-08",
+   74.87
+  ],
+  [
+   "2026-12-09",
+   71.81
+  ],
+  [
+   "2026-12-10",
+   71.44
+  ],
+  [
+   "2026-12-11",
+   70.65
+  ],
+  [
+   "2026-12-14",
+   70.65
+  ],
+  [
+   "2026-12-15",
+   71.04
+  ],
+  [
+   "2026-12-16",
+   69.39
+  ],
+  [
+   "2026-12-17",
+   68.83
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

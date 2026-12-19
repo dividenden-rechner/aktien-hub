@@ -1,0 +1,116 @@
+{
+ "sym": "ADI",
+ "name": "Analog Devices, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 356.03,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 108.94,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 126.09,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 222.89,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 255.04,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   375.42
+  ],
+  [
+   "2026-11-20",
+   348.53
+  ],
+  [
+   "2026-11-23",
+   374.02
+  ],
+  [
+   "2026-11-24",
+   306.12
+  ],
+  [
+   "2026-11-25",
+   316.88
+  ],
+  [
+   "2026-11-26",
+   328.13
+  ],
+  [
+   "2026-11-27",
+   336.0
+  ],
+  [
+   "2026-11-30",
+   349.39
+  ],
+  [
+   "2026-12-01",
+   360.21
+  ],
+  [
+   "2026-12-02",
+   354.8
+  ],
+  [
+   "2026-12-03",
+   357.96
+  ],
+  [
+   "2026-12-04",
+   351.21
+  ],
+  [
+   "2026-12-07",
+   334.18
+  ],
+  [
+   "2026-12-08",
+   334.07
+  ],
+  [
+   "2026-12-09",
+   336.54
+  ],
+  [
+   "2026-12-10",
+   331.5
+  ],
+  [
+   "2026-12-11",
+   335.04
+  ],
+  [
+   "2026-12-14",
+   334.61
+  ],
+  [
+   "2026-12-15",
+   326.68
+  ],
+  [
+   "2026-12-16",
+   337.82
+  ],
+  [
+   "2026-12-17",
+   356.03
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

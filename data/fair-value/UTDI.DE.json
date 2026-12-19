@@ -1,0 +1,116 @@
+{
+ "sym": "UTDI.DE",
+ "name": "United Internet AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 28.68,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 8.94,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 33.97,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 62.71,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 14.16,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   25.98
+  ],
+  [
+   "2026-11-20",
+   25.87
+  ],
+  [
+   "2026-11-23",
+   25.79
+  ],
+  [
+   "2026-11-24",
+   26.84
+  ],
+  [
+   "2026-11-25",
+   26.17
+  ],
+  [
+   "2026-11-26",
+   27.18
+  ],
+  [
+   "2026-11-27",
+   27.16
+  ],
+  [
+   "2026-11-30",
+   27.16
+  ],
+  [
+   "2026-12-01",
+   27.35
+  ],
+  [
+   "2026-12-02",
+   27.82
+  ],
+  [
+   "2026-12-03",
+   27.14
+  ],
+  [
+   "2026-12-04",
+   27.42
+  ],
+  [
+   "2026-12-07",
+   28.1
+  ],
+  [
+   "2026-12-08",
+   28.32
+  ],
+  [
+   "2026-12-09",
+   28.36
+  ],
+  [
+   "2026-12-10",
+   27.8
+  ],
+  [
+   "2026-12-11",
+   28.08
+  ],
+  [
+   "2026-12-14",
+   28.49
+  ],
+  [
+   "2026-12-15",
+   28.62
+  ],
+  [
+   "2026-12-16",
+   28.83
+  ],
+  [
+   "2026-12-17",
+   28.68
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

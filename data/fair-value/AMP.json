@@ -1,0 +1,111 @@
+{
+ "sym": "AMP",
+ "name": "AMERIPRISE FINANCIAL, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 465.18,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 155.49,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 257.74,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 815.17,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   523.77
+  ],
+  [
+   "2026-11-20",
+   478.57
+  ],
+  [
+   "2026-11-23",
+   482.64
+  ],
+  [
+   "2026-11-24",
+   486.49
+  ],
+  [
+   "2026-11-25",
+   481.14
+  ],
+  [
+   "2026-11-26",
+   493.89
+  ],
+  [
+   "2026-11-27",
+   497.85
+  ],
+  [
+   "2026-11-30",
+   497.96
+  ],
+  [
+   "2026-12-01",
+   497.96
+  ],
+  [
+   "2026-12-02",
+   504.49
+  ],
+  [
+   "2026-12-03",
+   489.6
+  ],
+  [
+   "2026-12-04",
+   497.85
+  ],
+  [
+   "2026-12-07",
+   488.85
+  ],
+  [
+   "2026-12-08",
+   483.28
+  ],
+  [
+   "2026-12-09",
+   489.28
+  ],
+  [
+   "2026-12-10",
+   476.75
+  ],
+  [
+   "2026-12-11",
+   469.79
+  ],
+  [
+   "2026-12-14",
+   468.5
+  ],
+  [
+   "2026-12-15",
+   454.79
+  ],
+  [
+   "2026-12-16",
+   455.43
+  ],
+  [
+   "2026-12-17",
+   465.18
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

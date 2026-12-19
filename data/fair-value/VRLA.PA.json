@@ -1,0 +1,111 @@
+{
+ "sym": "VRLA.PA",
+ "name": "VERALLIA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 20.85,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 20.94,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 48.01,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 17.2,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   18.1
+  ],
+  [
+   "2026-11-20",
+   17.98
+  ],
+  [
+   "2026-11-23",
+   18.01
+  ],
+  [
+   "2026-11-24",
+   17.81
+  ],
+  [
+   "2026-11-25",
+   19.18
+  ],
+  [
+   "2026-11-26",
+   19.25
+  ],
+  [
+   "2026-11-27",
+   20.14
+  ],
+  [
+   "2026-11-30",
+   19.89
+  ],
+  [
+   "2026-12-01",
+   20.12
+  ],
+  [
+   "2026-12-02",
+   20.3
+  ],
+  [
+   "2026-12-03",
+   20.26
+  ],
+  [
+   "2026-12-04",
+   20.79
+  ],
+  [
+   "2026-12-07",
+   20.57
+  ],
+  [
+   "2026-12-08",
+   20.28
+  ],
+  [
+   "2026-12-09",
+   20.31
+  ],
+  [
+   "2026-12-10",
+   20.13
+  ],
+  [
+   "2026-12-11",
+   20.13
+  ],
+  [
+   "2026-12-14",
+   20.15
+  ],
+  [
+   "2026-12-15",
+   20.18
+  ],
+  [
+   "2026-12-16",
+   20.73
+  ],
+  [
+   "2026-12-17",
+   20.85
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

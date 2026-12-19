@@ -1,0 +1,116 @@
+{
+ "sym": "LAGR-B.ST",
+ "name": "Lagercrantz Group Aktiebolag",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 22.45,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.06,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 5.01,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 12.27,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 13.72,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   21.96
+  ],
+  [
+   "2026-11-20",
+   20.74
+  ],
+  [
+   "2026-11-23",
+   21.85
+  ],
+  [
+   "2026-11-24",
+   21.46
+  ],
+  [
+   "2026-11-25",
+   21.01
+  ],
+  [
+   "2026-11-26",
+   21.46
+  ],
+  [
+   "2026-11-27",
+   22.0
+  ],
+  [
+   "2026-11-30",
+   22.56
+  ],
+  [
+   "2026-12-01",
+   22.81
+  ],
+  [
+   "2026-12-02",
+   22.71
+  ],
+  [
+   "2026-12-03",
+   22.88
+  ],
+  [
+   "2026-12-04",
+   22.49
+  ],
+  [
+   "2026-12-07",
+   22.34
+  ],
+  [
+   "2026-12-08",
+   22.36
+  ],
+  [
+   "2026-12-09",
+   22.28
+  ],
+  [
+   "2026-12-10",
+   21.91
+  ],
+  [
+   "2026-12-11",
+   21.29
+  ],
+  [
+   "2026-12-14",
+   21.76
+  ],
+  [
+   "2026-12-15",
+   21.61
+  ],
+  [
+   "2026-12-16",
+   21.79
+  ],
+  [
+   "2026-12-17",
+   22.45
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

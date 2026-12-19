@@ -1,0 +1,116 @@
+{
+ "sym": "KTY.WA",
+ "name": "Grupa Kęty",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 261.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 213.8,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 122.82,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 348.6,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 110.22,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   293.48
+  ],
+  [
+   "2026-11-20",
+   298.84
+  ],
+  [
+   "2026-11-23",
+   294.56
+  ],
+  [
+   "2026-11-24",
+   286.63
+  ],
+  [
+   "2026-11-25",
+   274.2
+  ],
+  [
+   "2026-11-26",
+   278.49
+  ],
+  [
+   "2026-11-27",
+   309.12
+  ],
+  [
+   "2026-11-30",
+   308.91
+  ],
+  [
+   "2026-12-01",
+   313.19
+  ],
+  [
+   "2026-12-02",
+   303.98
+  ],
+  [
+   "2026-12-03",
+   288.56
+  ],
+  [
+   "2026-12-04",
+   300.13
+  ],
+  [
+   "2026-12-07",
+   307.41
+  ],
+  [
+   "2026-12-08",
+   298.84
+  ],
+  [
+   "2026-12-09",
+   293.27
+  ],
+  [
+   "2026-12-10",
+   297.56
+  ],
+  [
+   "2026-12-11",
+   285.99
+  ],
+  [
+   "2026-12-14",
+   293.06
+  ],
+  [
+   "2026-12-15",
+   300.13
+  ],
+  [
+   "2026-12-16",
+   264.35
+  ],
+  [
+   "2026-12-17",
+   261.78
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

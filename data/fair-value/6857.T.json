@@ -1,0 +1,116 @@
+{
+ "sym": "6857.T",
+ "name": "ADVANTEST CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 180.67,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.03,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 22.04,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 51.46,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 79.66,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   157.45
+  ],
+  [
+   "2026-11-20",
+   139.24
+  ],
+  [
+   "2026-11-23",
+   163.3
+  ],
+  [
+   "2026-11-24",
+   156.38
+  ],
+  [
+   "2026-11-25",
+   147.79
+  ],
+  [
+   "2026-11-26",
+   155.84
+  ],
+  [
+   "2026-11-27",
+   164.75
+  ],
+  [
+   "2026-11-30",
+   173.9
+  ],
+  [
+   "2026-12-01",
+   177.8
+  ],
+  [
+   "2026-12-02",
+   173.37
+  ],
+  [
+   "2026-12-03",
+   184.87
+  ],
+  [
+   "2026-12-04",
+   169.23
+  ],
+  [
+   "2026-12-07",
+   166.6
+  ],
+  [
+   "2026-12-08",
+   166.02
+  ],
+  [
+   "2026-12-09",
+   165.48
+  ],
+  [
+   "2026-12-10",
+   158.69
+  ],
+  [
+   "2026-12-11",
+   163.68
+  ],
+  [
+   "2026-12-14",
+   158.71
+  ],
+  [
+   "2026-12-15",
+   155.31
+  ],
+  [
+   "2026-12-16",
+   164.09
+  ],
+  [
+   "2026-12-17",
+   180.67
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

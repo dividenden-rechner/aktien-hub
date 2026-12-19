@@ -1,0 +1,116 @@
+{
+ "sym": "ES0169501022",
+ "name": "PHARMA MAR, S.A.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 56.61,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 21.98,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 40.02,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 57.33,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 36.82,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   62.77
+  ],
+  [
+   "2026-11-20",
+   61.64
+  ],
+  [
+   "2026-11-23",
+   63.79
+  ],
+  [
+   "2026-11-24",
+   62.72
+  ],
+  [
+   "2026-11-25",
+   62.82
+  ],
+  [
+   "2026-11-26",
+   63.73
+  ],
+  [
+   "2026-11-27",
+   64.54
+  ],
+  [
+   "2026-11-30",
+   63.2
+  ],
+  [
+   "2026-12-01",
+   63.84
+  ],
+  [
+   "2026-12-02",
+   64.54
+  ],
+  [
+   "2026-12-03",
+   64.11
+  ],
+  [
+   "2026-12-04",
+   64.59
+  ],
+  [
+   "2026-12-07",
+   63.84
+  ],
+  [
+   "2026-12-08",
+   63.57
+  ],
+  [
+   "2026-12-09",
+   63.2
+  ],
+  [
+   "2026-12-10",
+   60.63
+  ],
+  [
+   "2026-12-11",
+   58.43
+  ],
+  [
+   "2026-12-14",
+   54.84
+  ],
+  [
+   "2026-12-15",
+   57.2
+  ],
+  [
+   "2026-12-16",
+   56.56
+  ],
+  [
+   "2026-12-17",
+   56.61
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

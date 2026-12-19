@@ -1,0 +1,111 @@
+{
+ "sym": "7752.T",
+ "name": "RICOH COMPANY,LTD.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 9.8,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.37,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.08,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 23.81,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.64
+  ],
+  [
+   "2026-11-20",
+   9.59
+  ],
+  [
+   "2026-11-23",
+   9.48
+  ],
+  [
+   "2026-11-24",
+   9.75
+  ],
+  [
+   "2026-11-25",
+   9.8
+  ],
+  [
+   "2026-11-26",
+   10.17
+  ],
+  [
+   "2026-11-27",
+   10.39
+  ],
+  [
+   "2026-11-30",
+   10.34
+  ],
+  [
+   "2026-12-01",
+   10.28
+  ],
+  [
+   "2026-12-02",
+   10.01
+  ],
+  [
+   "2026-12-03",
+   10.23
+  ],
+  [
+   "2026-12-04",
+   10.01
+  ],
+  [
+   "2026-12-07",
+   9.91
+  ],
+  [
+   "2026-12-08",
+   9.75
+  ],
+  [
+   "2026-12-09",
+   9.8
+  ],
+  [
+   "2026-12-10",
+   10.01
+  ],
+  [
+   "2026-12-11",
+   9.53
+  ],
+  [
+   "2026-12-14",
+   9.8
+  ],
+  [
+   "2026-12-15",
+   9.59
+  ],
+  [
+   "2026-12-16",
+   9.59
+  ],
+  [
+   "2026-12-17",
+   9.8
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,111 @@
+{
+ "sym": "SLHN.SW",
+ "name": "Swiss Life Holding AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1093.06,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1082.02,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 566.68,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 401.12,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1095.74
+  ],
+  [
+   "2026-11-20",
+   1103.77
+  ],
+  [
+   "2026-11-23",
+   1109.13
+  ],
+  [
+   "2026-11-24",
+   1118.77
+  ],
+  [
+   "2026-11-25",
+   1130.55
+  ],
+  [
+   "2026-11-26",
+   1135.37
+  ],
+  [
+   "2026-11-27",
+   1138.05
+  ],
+  [
+   "2026-11-30",
+   1143.94
+  ],
+  [
+   "2026-12-01",
+   1143.94
+  ],
+  [
+   "2026-12-02",
+   1144.47
+  ],
+  [
+   "2026-12-03",
+   1145.54
+  ],
+  [
+   "2026-12-04",
+   1149.29
+  ],
+  [
+   "2026-12-07",
+   1150.36
+  ],
+  [
+   "2026-12-08",
+   1154.65
+  ],
+  [
+   "2026-12-09",
+   1158.93
+  ],
+  [
+   "2026-12-10",
+   1143.4
+  ],
+  [
+   "2026-12-11",
+   1093.06
+  ],
+  [
+   "2026-12-14",
+   1090.38
+  ],
+  [
+   "2026-12-15",
+   1081.28
+  ],
+  [
+   "2026-12-16",
+   1068.96
+  ],
+  [
+   "2026-12-17",
+   1093.06
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

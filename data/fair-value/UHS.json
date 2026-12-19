@@ -1,0 +1,116 @@
+{
+ "sym": "UHS",
+ "name": "UNIVERSAL HEALTH SERVICES, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 183.16,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 17.42,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 245.99,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 346.01,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 225.98,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   172.45
+  ],
+  [
+   "2026-11-20",
+   175.66
+  ],
+  [
+   "2026-11-23",
+   177.8
+  ],
+  [
+   "2026-11-24",
+   179.95
+  ],
+  [
+   "2026-11-25",
+   184.23
+  ],
+  [
+   "2026-11-26",
+   186.37
+  ],
+  [
+   "2026-11-27",
+   188.52
+  ],
+  [
+   "2026-11-30",
+   190.66
+  ],
+  [
+   "2026-12-01",
+   175.66
+  ],
+  [
+   "2026-12-02",
+   173.52
+  ],
+  [
+   "2026-12-03",
+   169.24
+  ],
+  [
+   "2026-12-04",
+   176.73
+  ],
+  [
+   "2026-12-07",
+   176.73
+  ],
+  [
+   "2026-12-08",
+   171.38
+  ],
+  [
+   "2026-12-09",
+   170.31
+  ],
+  [
+   "2026-12-10",
+   173.52
+  ],
+  [
+   "2026-12-11",
+   177.8
+  ],
+  [
+   "2026-12-14",
+   178.88
+  ],
+  [
+   "2026-12-15",
+   179.95
+  ],
+  [
+   "2026-12-16",
+   183.16
+  ],
+  [
+   "2026-12-17",
+   183.16
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

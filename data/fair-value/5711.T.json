@@ -1,0 +1,111 @@
+{
+ "sym": "5711.T",
+ "name": "Mitsubishi Materials Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 23.35,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 15.97,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 38.9,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 20.65,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   23.14
+  ],
+  [
+   "2026-11-20",
+   21.64
+  ],
+  [
+   "2026-11-23",
+   21.64
+  ],
+  [
+   "2026-11-24",
+   21.85
+  ],
+  [
+   "2026-11-25",
+   21.64
+  ],
+  [
+   "2026-11-26",
+   22.49
+  ],
+  [
+   "2026-11-27",
+   23.35
+  ],
+  [
+   "2026-11-30",
+   24.64
+  ],
+  [
+   "2026-12-01",
+   24.64
+  ],
+  [
+   "2026-12-02",
+   23.99
+  ],
+  [
+   "2026-12-03",
+   25.06
+  ],
+  [
+   "2026-12-04",
+   23.78
+  ],
+  [
+   "2026-12-07",
+   23.35
+  ],
+  [
+   "2026-12-08",
+   23.78
+  ],
+  [
+   "2026-12-09",
+   23.35
+  ],
+  [
+   "2026-12-10",
+   23.14
+  ],
+  [
+   "2026-12-11",
+   22.49
+  ],
+  [
+   "2026-12-14",
+   22.28
+  ],
+  [
+   "2026-12-15",
+   22.49
+  ],
+  [
+   "2026-12-16",
+   22.28
+  ],
+  [
+   "2026-12-17",
+   23.35
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

@@ -1,0 +1,116 @@
+{
+ "sym": "LATO-B.ST",
+ "name": "Investmentaktiebolaget Latour",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 19.94,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 12.41,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 10.13,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 8.95,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 5.8,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   21.1
+  ],
+  [
+   "2026-11-20",
+   20.75
+  ],
+  [
+   "2026-11-23",
+   20.88
+  ],
+  [
+   "2026-11-24",
+   21.09
+  ],
+  [
+   "2026-11-25",
+   21.03
+  ],
+  [
+   "2026-11-26",
+   21.37
+  ],
+  [
+   "2026-11-27",
+   21.32
+  ],
+  [
+   "2026-11-30",
+   20.57
+  ],
+  [
+   "2026-12-01",
+   20.76
+  ],
+  [
+   "2026-12-02",
+   20.94
+  ],
+  [
+   "2026-12-03",
+   21.0
+  ],
+  [
+   "2026-12-04",
+   21.2
+  ],
+  [
+   "2026-12-07",
+   21.2
+  ],
+  [
+   "2026-12-08",
+   20.97
+  ],
+  [
+   "2026-12-09",
+   20.86
+  ],
+  [
+   "2026-12-10",
+   20.45
+  ],
+  [
+   "2026-12-11",
+   20.38
+  ],
+  [
+   "2026-12-14",
+   20.45
+  ],
+  [
+   "2026-12-15",
+   20.12
+  ],
+  [
+   "2026-12-16",
+   19.93
+  ],
+  [
+   "2026-12-17",
+   19.94
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

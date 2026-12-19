@@ -1,0 +1,111 @@
+{
+ "sym": "NCAB.ST",
+ "name": "NCAB Group AB (publ)",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 7.32,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 1.3,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 2.86,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 1.05,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   7.57
+  ],
+  [
+   "2026-11-20",
+   6.85
+  ],
+  [
+   "2026-11-23",
+   7.29
+  ],
+  [
+   "2026-11-24",
+   6.96
+  ],
+  [
+   "2026-11-25",
+   6.52
+  ],
+  [
+   "2026-11-26",
+   6.67
+  ],
+  [
+   "2026-11-27",
+   6.87
+  ],
+  [
+   "2026-11-30",
+   6.99
+  ],
+  [
+   "2026-12-01",
+   7.28
+  ],
+  [
+   "2026-12-02",
+   7.02
+  ],
+  [
+   "2026-12-03",
+   7.22
+  ],
+  [
+   "2026-12-04",
+   6.86
+  ],
+  [
+   "2026-12-07",
+   6.85
+  ],
+  [
+   "2026-12-08",
+   6.86
+  ],
+  [
+   "2026-12-09",
+   6.77
+  ],
+  [
+   "2026-12-10",
+   6.76
+  ],
+  [
+   "2026-12-11",
+   6.68
+  ],
+  [
+   "2026-12-14",
+   6.87
+  ],
+  [
+   "2026-12-15",
+   6.67
+  ],
+  [
+   "2026-12-16",
+   6.84
+  ],
+  [
+   "2026-12-17",
+   7.32
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

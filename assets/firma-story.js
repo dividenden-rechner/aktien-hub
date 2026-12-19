@@ -144,7 +144,41 @@
     };
   }
 
-  function zeichnen(D, kurs, logo, bg) {
+  /* Fair Value: Modelle aus den Hub-Modellwerten, je Modell eine Farbe wie auf der Firmenseite */
+  var METHODEN = {
+    "Dividenden-Diskontierung": { farbe: "#7c3aed", kurz: "Dividende mit Wachstum, abgezinst" },
+    "Graham-Zahl": { farbe: "#d97706", kurz: "Wurzel aus 22,5 × Gewinn × Buchwert" },
+    "Free-Cashflow-Rendite": { farbe: "#2563eb", kurz: "Free Cashflow bei 5 % Zielrendite" },
+    "Gewinnwachstum": { farbe: "#1a7a45", kurz: "Gewinn × faires KGV aus dem Wachstum" },
+    "FFO-Multiplikator": { farbe: "#0891b2", kurz: "FFO je Aktie × 16 (REIT)" },
+    "Substanzwert": { farbe: "#6b7280", kurz: "Buchwert je Aktie (Bank oder Versicherer)" }
+  };
+  function fan(c, x, y, w, h, fv) {
+    c.fillStyle = INK; c.font = "700 28px " + F; c.textAlign = "left"; c.textBaseline = "top";
+    c.fillText("Fair Value nach Free-Cashflow-Rendite", x, y);
+    var top = y + 56, bot = y + h - 16, xl1 = x + w * 0.40, x0 = x + w * 0.52, x1 = x + w - 170;
+    var hist = (fv.verlauf || []).map(function (v) { return v[1]; });
+    var all = (fv.modelle || []).map(function (m) { return m.wert; }).concat(hist, [fv.kurs]);
+    var lo = Math.min.apply(null, all) * 0.92, hi = Math.max.apply(null, all) * 1.04, span = (hi - lo) || 1;
+    function Y(v) { return bot - (v - lo) / span * (bot - top); }
+    if (hist.length > 1) {
+      c.strokeStyle = INK; c.lineWidth = 4; c.lineJoin = "round"; c.beginPath();
+      hist.forEach(function (v, i) { var px = x + i * (xl1 - x) / (hist.length - 1); if (i) c.lineTo(px, Y(v)); else c.moveTo(px, Y(v)); });
+      c.stroke();
+    }
+    var yk = Y(fv.kurs);
+    fv.modelle.forEach(function (m0) {
+      var m = METHODEN[m0.name] || { farbe: VERDE }, yy = Y(m0.wert);
+      c.strokeStyle = m.farbe; c.lineWidth = 4; c.beginPath(); c.moveTo(x0, yk); c.lineTo(x1, yy); c.stroke();
+      c.fillStyle = m.farbe; c.beginPath(); c.arc(x1, yy, 8, 0, Math.PI * 2); c.fill();
+      c.textAlign = "left"; c.font = "700 26px " + F; c.fillText(de(m0.wert, 2), x1 + 16, yy - 14);
+    });
+    c.fillStyle = INK; c.beginPath(); c.arc(x0, yk, 9, 0, Math.PI * 2); c.fill();
+    c.font = "600 22px " + F; c.textAlign = "center"; c.fillText("Heute " + de(fv.kurs, 2) + " " + (fv.waehrung || ""), x0, yk + 18);
+    c.textAlign = "left";
+  }
+
+  function zeichnen(D, kurs, logo, bg, fv) {
     var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     var c = cv.getContext("2d"), kz = D.kz || {}, r = reihenAus(D.sec);
     c.fillStyle = "#ffffff"; c.fillRect(0, 0, W, H);
@@ -183,12 +217,20 @@
       c.fillStyle = INK; c.font = "400 32px " + F; c.textAlign = "right"; c.fillText(z[1], 1020, yy + 29); c.textAlign = "left";
     });
     c.strokeStyle = INK; c.lineWidth = 2; c.beginPath(); c.moveTo(60, y + 3 * 70); c.lineTo(1020, y + 3 * 70); c.stroke();
-    /* Vier Diagramme in zwei Reihen; darunter bleibt Platz (ab etwa y = 1800) für den eigenen Text */
-    var yA = 1295, yB = 1570;
-    saeulen(c, 40, yA, 500, 220, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
-    linie(c, 580, yA, 460, 220, "Gewinnmarge (%)", r.labels, r.marge, function (v) { return de(v, 1) + " %"; }, VERDE);
-    saeulen(c, 40, yB, 500, 220, "Dividende je Aktie (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
-    linie(c, 580, yB, 460, 220, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
+    /* Fair Value oben in voller Breite, darunter Legende mit den vier Methoden, unten drei Diagramme */
+    if (fv && fv.modelle && fv.modelle.length) {
+      fan(c, 60, 1280, 960, 290, fv);
+      fv.modelle.forEach(function (m0, i) {
+        var m = METHODEN[m0.name] || { farbe: VERDE, kurz: "" }, yy = 1590 + i * 34;
+        c.fillStyle = m.farbe; c.fillRect(60, yy + 8, 18, 18);
+        c.fillStyle = INK; c.font = "600 24px " + F; c.textAlign = "left"; c.textBaseline = "top";
+        c.fillText(m0.name + ": " + de(m0.wert, 2) + " " + (fv.waehrung || "") + ", " + m.kurz, 92, yy + 4);
+      });
+    }
+    var yB = 1745;
+    saeulen(c, 40, yB, 320, 165, "Umsatz (Mrd. €)", r.labels, r.umsatz, function (v) { return de(v, 1); }, "#1e40af");
+    saeulen(c, 380, yB, 320, 165, "Dividende (€)", r.labels, r.dividende, function (v) { return de(v, 2); }, "#8cc63f");
+    linie(c, 720, yB, 320, 165, "Free Cashflow (Mrd. €)", r.labels, r.fcf, function (v) { return de(v, 2); }, "#2563eb");
     return new Promise(function (res) { cv.toBlob(res, "image/png"); });
   }
 
@@ -213,8 +255,8 @@
     }
     var img = document.getElementById("fa-story-bild"); img.removeAttribute("src");
     var dateiname = "story-" + (D.sym || "firma").replace(/[^A-Za-z0-9.-]/g, "_") + ".png";
-    Promise.all([kurse30(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png"), loadImg(ROOT + "assets/story-vorlagen/daten-fakten.png")]).then(function (v) {
-      return zeichnen(D, v[0], v[1], v[2]);
+    Promise.all([kurse30(D.isin), loadImg(ROOT + "assets/logos/hub/" + String(D.sym || "").toUpperCase() + ".png"), loadImg(ROOT + "assets/story-vorlagen/daten-fakten.png"), fetchJson(ROOT + "data/fair-value/" + encodeURIComponent(String(D.sym || "").toUpperCase()) + ".json")]).then(function (v) {
+      return zeichnen(D, v[0], v[1], v[2], v[3]);
     }).then(function (blob) {
       if (!blob) return;
       img.src = URL.createObjectURL(blob);

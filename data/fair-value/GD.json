@@ -1,0 +1,116 @@
+{
+ "sym": "GD",
+ "name": "GENERAL DYNAMICS CORPORATION",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 358.5,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 128.46,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 180.87,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 290.65,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 123.62,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   339.11
+  ],
+  [
+   "2026-11-20",
+   339.65
+  ],
+  [
+   "2026-11-23",
+   337.93
+  ],
+  [
+   "2026-11-24",
+   343.29
+  ],
+  [
+   "2026-11-25",
+   349.18
+  ],
+  [
+   "2026-11-26",
+   349.07
+  ],
+  [
+   "2026-11-27",
+   352.61
+  ],
+  [
+   "2026-11-30",
+   357.75
+  ],
+  [
+   "2026-12-01",
+   356.46
+  ],
+  [
+   "2026-12-02",
+   363.21
+  ],
+  [
+   "2026-12-03",
+   367.93
+  ],
+  [
+   "2026-12-04",
+   376.49
+  ],
+  [
+   "2026-12-07",
+   372.42
+  ],
+  [
+   "2026-12-08",
+   372.42
+  ],
+  [
+   "2026-12-09",
+   375.53
+  ],
+  [
+   "2026-12-10",
+   371.03
+  ],
+  [
+   "2026-12-11",
+   373.17
+  ],
+  [
+   "2026-12-14",
+   372.0
+  ],
+  [
+   "2026-12-15",
+   374.35
+  ],
+  [
+   "2026-12-16",
+   361.5
+  ],
+  [
+   "2026-12-17",
+   358.5
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

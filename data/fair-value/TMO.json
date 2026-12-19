@@ -1,0 +1,116 @@
+{
+ "sym": "TMO",
+ "name": "THERMO FISHER SCIENTIFIC INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 701.57,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 46.9,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 245.4,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 401.9,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 151.69,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   681.86
+  ],
+  [
+   "2026-11-20",
+   656.58
+  ],
+  [
+   "2026-11-23",
+   677.58
+  ],
+  [
+   "2026-11-24",
+   673.94
+  ],
+  [
+   "2026-11-25",
+   656.37
+  ],
+  [
+   "2026-11-26",
+   655.51
+  ],
+  [
+   "2026-11-27",
+   666.65
+  ],
+  [
+   "2026-11-30",
+   673.72
+  ],
+  [
+   "2026-12-01",
+   676.08
+  ],
+  [
+   "2026-12-02",
+   697.93
+  ],
+  [
+   "2026-12-03",
+   694.71
+  ],
+  [
+   "2026-12-04",
+   694.29
+  ],
+  [
+   "2026-12-07",
+   697.93
+  ],
+  [
+   "2026-12-08",
+   698.36
+  ],
+  [
+   "2026-12-09",
+   686.57
+  ],
+  [
+   "2026-12-10",
+   676.08
+  ],
+  [
+   "2026-12-11",
+   670.51
+  ],
+  [
+   "2026-12-14",
+   673.72
+  ],
+  [
+   "2026-12-15",
+   663.65
+  ],
+  [
+   "2026-12-16",
+   682.72
+  ],
+  [
+   "2026-12-17",
+   701.57
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

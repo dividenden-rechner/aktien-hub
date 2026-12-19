@@ -1,0 +1,116 @@
+{
+ "sym": "NOC",
+ "name": "NORTHROP GRUMMAN CORP /DE/",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 543.9,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 243.06,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 287.25,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 532.54,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 252.98,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   529.65
+  ],
+  [
+   "2026-11-20",
+   531.48
+  ],
+  [
+   "2026-11-23",
+   531.37
+  ],
+  [
+   "2026-11-24",
+   542.4
+  ],
+  [
+   "2026-11-25",
+   538.33
+  ],
+  [
+   "2026-11-26",
+   543.47
+  ],
+  [
+   "2026-11-27",
+   543.9
+  ],
+  [
+   "2026-11-30",
+   547.76
+  ],
+  [
+   "2026-12-01",
+   550.11
+  ],
+  [
+   "2026-12-02",
+   555.04
+  ],
+  [
+   "2026-12-03",
+   578.82
+  ],
+  [
+   "2026-12-04",
+   586.1
+  ],
+  [
+   "2026-12-07",
+   573.25
+  ],
+  [
+   "2026-12-08",
+   565.75
+  ],
+  [
+   "2026-12-09",
+   565.96
+  ],
+  [
+   "2026-12-10",
+   568.32
+  ],
+  [
+   "2026-12-11",
+   562.32
+  ],
+  [
+   "2026-12-14",
+   570.89
+  ],
+  [
+   "2026-12-15",
+   565.75
+  ],
+  [
+   "2026-12-16",
+   545.61
+  ],
+  [
+   "2026-12-17",
+   543.9
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

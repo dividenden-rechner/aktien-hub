@@ -1,0 +1,116 @@
+{
+ "sym": "2587.T",
+ "name": "Suntory Beverage & Food Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 32.54,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 18.37,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 32.53,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 26.22,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 19.92,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   31.28
+  ],
+  [
+   "2026-11-20",
+   31.0
+  ],
+  [
+   "2026-11-23",
+   30.65
+  ],
+  [
+   "2026-11-24",
+   32.18
+  ],
+  [
+   "2026-11-25",
+   33.46
+  ],
+  [
+   "2026-11-26",
+   32.9
+  ],
+  [
+   "2026-11-27",
+   31.34
+  ],
+  [
+   "2026-11-30",
+   31.38
+  ],
+  [
+   "2026-12-01",
+   32.18
+  ],
+  [
+   "2026-12-02",
+   32.2
+  ],
+  [
+   "2026-12-03",
+   32.09
+  ],
+  [
+   "2026-12-04",
+   33.2
+  ],
+  [
+   "2026-12-07",
+   33.01
+  ],
+  [
+   "2026-12-08",
+   31.75
+  ],
+  [
+   "2026-12-09",
+   32.71
+  ],
+  [
+   "2026-12-10",
+   32.05
+  ],
+  [
+   "2026-12-11",
+   32.33
+  ],
+  [
+   "2026-12-14",
+   32.5
+  ],
+  [
+   "2026-12-15",
+   32.73
+  ],
+  [
+   "2026-12-16",
+   32.97
+  ],
+  [
+   "2026-12-17",
+   32.54
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

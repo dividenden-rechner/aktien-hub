@@ -1,0 +1,111 @@
+{
+ "sym": "COF",
+ "name": "CAPITAL ONE FINANCIAL CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 168.59,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 71.96,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 291.62,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 143.48,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   180.91
+  ],
+  [
+   "2026-11-20",
+   178.07
+  ],
+  [
+   "2026-11-23",
+   177.32
+  ],
+  [
+   "2026-11-24",
+   176.03
+  ],
+  [
+   "2026-11-25",
+   174.53
+  ],
+  [
+   "2026-11-26",
+   179.3
+  ],
+  [
+   "2026-11-27",
+   182.19
+  ],
+  [
+   "2026-11-30",
+   182.41
+  ],
+  [
+   "2026-12-01",
+   181.71
+  ],
+  [
+   "2026-12-02",
+   183.1
+  ],
+  [
+   "2026-12-03",
+   177.0
+  ],
+  [
+   "2026-12-04",
+   176.46
+  ],
+  [
+   "2026-12-07",
+   175.02
+  ],
+  [
+   "2026-12-08",
+   171.16
+  ],
+  [
+   "2026-12-09",
+   174.43
+  ],
+  [
+   "2026-12-10",
+   169.13
+  ],
+  [
+   "2026-12-11",
+   170.84
+  ],
+  [
+   "2026-12-14",
+   169.23
+  ],
+  [
+   "2026-12-15",
+   164.04
+  ],
+  [
+   "2026-12-16",
+   164.04
+  ],
+  [
+   "2026-12-17",
+   168.59
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

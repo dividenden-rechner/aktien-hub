@@ -1,0 +1,111 @@
+{
+ "sym": "TDY",
+ "name": "TELEDYNE TECHNOLOGIES INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 655.51,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 329.96,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 484.26,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 380.2,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   615.88
+  ],
+  [
+   "2026-11-20",
+   594.99
+  ],
+  [
+   "2026-11-23",
+   618.02
+  ],
+  [
+   "2026-11-24",
+   600.88
+  ],
+  [
+   "2026-11-25",
+   600.35
+  ],
+  [
+   "2026-11-26",
+   620.16
+  ],
+  [
+   "2026-11-27",
+   627.66
+  ],
+  [
+   "2026-11-30",
+   635.69
+  ],
+  [
+   "2026-12-01",
+   651.76
+  ],
+  [
+   "2026-12-02",
+   661.4
+  ],
+  [
+   "2026-12-03",
+   679.61
+  ],
+  [
+   "2026-12-04",
+   668.9
+  ],
+  [
+   "2026-12-07",
+   649.08
+  ],
+  [
+   "2026-12-08",
+   648.01
+  ],
+  [
+   "2026-12-09",
+   640.51
+  ],
+  [
+   "2026-12-10",
+   647.48
+  ],
+  [
+   "2026-12-11",
+   652.83
+  ],
+  [
+   "2026-12-14",
+   646.94
+  ],
+  [
+   "2026-12-15",
+   651.23
+  ],
+  [
+   "2026-12-16",
+   646.94
+  ],
+  [
+   "2026-12-17",
+   655.51
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

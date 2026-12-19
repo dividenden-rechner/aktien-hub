@@ -1,0 +1,111 @@
+{
+ "sym": "ENTRA.OL",
+ "name": "ENTRA ASA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 10.24,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 1.83,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 13.8,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 5.03,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   9.64
+  ],
+  [
+   "2026-11-20",
+   9.6
+  ],
+  [
+   "2026-11-23",
+   9.62
+  ],
+  [
+   "2026-11-24",
+   9.58
+  ],
+  [
+   "2026-11-25",
+   9.75
+  ],
+  [
+   "2026-11-26",
+   10.11
+  ],
+  [
+   "2026-11-27",
+   10.34
+  ],
+  [
+   "2026-11-30",
+   10.19
+  ],
+  [
+   "2026-12-01",
+   10.33
+  ],
+  [
+   "2026-12-02",
+   10.4
+  ],
+  [
+   "2026-12-03",
+   10.4
+  ],
+  [
+   "2026-12-04",
+   10.53
+  ],
+  [
+   "2026-12-07",
+   10.49
+  ],
+  [
+   "2026-12-08",
+   10.49
+  ],
+  [
+   "2026-12-09",
+   10.45
+  ],
+  [
+   "2026-12-10",
+   10.42
+  ],
+  [
+   "2026-12-11",
+   10.35
+  ],
+  [
+   "2026-12-14",
+   10.39
+  ],
+  [
+   "2026-12-15",
+   10.28
+  ],
+  [
+   "2026-12-16",
+   10.25
+  ],
+  [
+   "2026-12-17",
+   10.24
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

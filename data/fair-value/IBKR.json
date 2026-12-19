@@ -1,0 +1,111 @@
+{
+ "sym": "IBKR",
+ "name": "INTERACTIVE BROKERS GROUP, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 80.17,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 5.08,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 26.63,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 65.29,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   74.76
+  ],
+  [
+   "2026-11-20",
+   70.72
+  ],
+  [
+   "2026-11-23",
+   76.17
+  ],
+  [
+   "2026-11-24",
+   72.19
+  ],
+  [
+   "2026-11-25",
+   70.35
+  ],
+  [
+   "2026-11-26",
+   73.48
+  ],
+  [
+   "2026-11-27",
+   76.15
+  ],
+  [
+   "2026-11-30",
+   79.69
+  ],
+  [
+   "2026-12-01",
+   79.72
+  ],
+  [
+   "2026-12-02",
+   76.31
+  ],
+  [
+   "2026-12-03",
+   76.69
+  ],
+  [
+   "2026-12-04",
+   74.85
+  ],
+  [
+   "2026-12-07",
+   74.17
+  ],
+  [
+   "2026-12-08",
+   75.14
+  ],
+  [
+   "2026-12-09",
+   78.94
+  ],
+  [
+   "2026-12-10",
+   77.44
+  ],
+  [
+   "2026-12-11",
+   77.01
+  ],
+  [
+   "2026-12-14",
+   78.6
+  ],
+  [
+   "2026-12-15",
+   76.24
+  ],
+  [
+   "2026-12-16",
+   75.99
+  ],
+  [
+   "2026-12-17",
+   80.17
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

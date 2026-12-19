@@ -1,0 +1,111 @@
+{
+ "sym": "ATO",
+ "name": "ATMOS ENERGY CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 159.97,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 102.4,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 132.67,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 140.4,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   164.47
+  ],
+  [
+   "2026-11-20",
+   166.13
+  ],
+  [
+   "2026-11-23",
+   165.91
+  ],
+  [
+   "2026-11-24",
+   167.2
+  ],
+  [
+   "2026-11-25",
+   169.13
+  ],
+  [
+   "2026-11-26",
+   170.57
+  ],
+  [
+   "2026-11-27",
+   171.43
+  ],
+  [
+   "2026-11-30",
+   167.57
+  ],
+  [
+   "2026-12-01",
+   168.91
+  ],
+  [
+   "2026-12-02",
+   171.38
+  ],
+  [
+   "2026-12-03",
+   170.41
+  ],
+  [
+   "2026-12-04",
+   169.77
+  ],
+  [
+   "2026-12-07",
+   171.11
+  ],
+  [
+   "2026-12-08",
+   170.95
+  ],
+  [
+   "2026-12-09",
+   168.32
+  ],
+  [
+   "2026-12-10",
+   165.27
+  ],
+  [
+   "2026-12-11",
+   165.38
+  ],
+  [
+   "2026-12-14",
+   165.91
+  ],
+  [
+   "2026-12-15",
+   162.22
+  ],
+  [
+   "2026-12-16",
+   162.06
+  ],
+  [
+   "2026-12-17",
+   159.97
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

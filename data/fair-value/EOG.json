@@ -1,0 +1,111 @@
+{
+ "sym": "EOG",
+ "name": "EOG RESOURCES, INC.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 137.26,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 104.82,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 137.75,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 143.92,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   146.42
+  ],
+  [
+   "2026-11-20",
+   147.7
+  ],
+  [
+   "2026-11-23",
+   145.19
+  ],
+  [
+   "2026-11-24",
+   143.53
+  ],
+  [
+   "2026-11-25",
+   144.17
+  ],
+  [
+   "2026-11-26",
+   146.36
+  ],
+  [
+   "2026-11-27",
+   147.11
+  ],
+  [
+   "2026-11-30",
+   149.9
+  ],
+  [
+   "2026-12-01",
+   152.63
+  ],
+  [
+   "2026-12-02",
+   153.11
+  ],
+  [
+   "2026-12-03",
+   149.95
+  ],
+  [
+   "2026-12-04",
+   147.97
+  ],
+  [
+   "2026-12-07",
+   147.92
+  ],
+  [
+   "2026-12-08",
+   146.31
+  ],
+  [
+   "2026-12-09",
+   147.27
+  ],
+  [
+   "2026-12-10",
+   147.65
+  ],
+  [
+   "2026-12-11",
+   139.46
+  ],
+  [
+   "2026-12-14",
+   139.08
+  ],
+  [
+   "2026-12-15",
+   136.56
+  ],
+  [
+   "2026-12-16",
+   135.55
+  ],
+  [
+   "2026-12-17",
+   137.26
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

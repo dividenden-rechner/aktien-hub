@@ -1,0 +1,116 @@
+{
+ "sym": "IBM",
+ "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 269.86,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 116.03,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 95.33,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 308.97,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 159.57,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   218.5
+  ],
+  [
+   "2026-11-20",
+   225.09
+  ],
+  [
+   "2026-11-23",
+   230.28
+  ],
+  [
+   "2026-11-24",
+   227.55
+  ],
+  [
+   "2026-11-25",
+   238.58
+  ],
+  [
+   "2026-11-26",
+   238.21
+  ],
+  [
+   "2026-11-27",
+   243.14
+  ],
+  [
+   "2026-11-30",
+   241.85
+  ],
+  [
+   "2026-12-01",
+   241.53
+  ],
+  [
+   "2026-12-02",
+   246.3
+  ],
+  [
+   "2026-12-03",
+   271.47
+  ],
+  [
+   "2026-12-04",
+   276.29
+  ],
+  [
+   "2026-12-07",
+   263.7
+  ],
+  [
+   "2026-12-08",
+   278.0
+  ],
+  [
+   "2026-12-09",
+   280.62
+  ],
+  [
+   "2026-12-10",
+   274.41
+  ],
+  [
+   "2026-12-11",
+   274.52
+  ],
+  [
+   "2026-12-14",
+   270.56
+  ],
+  [
+   "2026-12-15",
+   262.84
+  ],
+  [
+   "2026-12-16",
+   270.77
+  ],
+  [
+   "2026-12-17",
+   269.86
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

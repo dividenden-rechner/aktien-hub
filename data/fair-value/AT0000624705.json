@@ -1,0 +1,26 @@
+{
+ "sym": "AT0000624705",
+ "name": "BKS Bank AG",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 26.78,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 13.77,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 59.86,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 49.15,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

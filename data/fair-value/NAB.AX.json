@@ -1,0 +1,111 @@
+{
+ "sym": "NAB.AX",
+ "name": "National Australia Bank Limited",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 22.25,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 28.15,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 20.62,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 30.52,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   23.59
+  ],
+  [
+   "2026-11-20",
+   23.37
+  ],
+  [
+   "2026-11-23",
+   23.93
+  ],
+  [
+   "2026-11-24",
+   23.97
+  ],
+  [
+   "2026-11-25",
+   23.09
+  ],
+  [
+   "2026-11-26",
+   23.64
+  ],
+  [
+   "2026-11-27",
+   23.47
+  ],
+  [
+   "2026-11-30",
+   24.03
+  ],
+  [
+   "2026-12-01",
+   24.42
+  ],
+  [
+   "2026-12-02",
+   24.87
+  ],
+  [
+   "2026-12-03",
+   25.5
+  ],
+  [
+   "2026-12-04",
+   25.33
+  ],
+  [
+   "2026-12-07",
+   24.81
+  ],
+  [
+   "2026-12-08",
+   25.28
+  ],
+  [
+   "2026-12-09",
+   25.04
+  ],
+  [
+   "2026-12-10",
+   24.47
+  ],
+  [
+   "2026-12-11",
+   23.86
+  ],
+  [
+   "2026-12-14",
+   23.74
+  ],
+  [
+   "2026-12-15",
+   22.89
+  ],
+  [
+   "2026-12-16",
+   22.45
+  ],
+  [
+   "2026-12-17",
+   22.25
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

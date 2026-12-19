@@ -1,0 +1,111 @@
+{
+ "sym": "UPS",
+ "name": "United Parcel Service, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 109.89,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 47.28,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 149.43,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 130.2,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   106.21
+  ],
+  [
+   "2026-11-20",
+   104.96
+  ],
+  [
+   "2026-11-23",
+   106.48
+  ],
+  [
+   "2026-11-24",
+   106.14
+  ],
+  [
+   "2026-11-25",
+   108.6
+  ],
+  [
+   "2026-11-26",
+   108.66
+  ],
+  [
+   "2026-11-27",
+   110.0
+  ],
+  [
+   "2026-11-30",
+   111.39
+  ],
+  [
+   "2026-12-01",
+   113.21
+  ],
+  [
+   "2026-12-02",
+   115.62
+  ],
+  [
+   "2026-12-03",
+   117.07
+  ],
+  [
+   "2026-12-04",
+   118.67
+  ],
+  [
+   "2026-12-07",
+   114.39
+  ],
+  [
+   "2026-12-08",
+   112.73
+  ],
+  [
+   "2026-12-09",
+   111.71
+  ],
+  [
+   "2026-12-10",
+   108.77
+  ],
+  [
+   "2026-12-11",
+   110.75
+  ],
+  [
+   "2026-12-14",
+   108.5
+  ],
+  [
+   "2026-12-15",
+   107.53
+  ],
+  [
+   "2026-12-16",
+   106.93
+  ],
+  [
+   "2026-12-17",
+   109.89
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

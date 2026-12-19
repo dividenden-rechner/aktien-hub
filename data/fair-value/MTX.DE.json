@@ -1,0 +1,116 @@
+{
+ "sym": "MTX.DE",
+ "name": "MTU Aero Engines",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 355.07,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 99.51,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 197.31,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 166.77,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 504.36,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   369.53
+  ],
+  [
+   "2026-11-20",
+   354.11
+  ],
+  [
+   "2026-11-23",
+   368.03
+  ],
+  [
+   "2026-11-24",
+   366.96
+  ],
+  [
+   "2026-11-25",
+   368.89
+  ],
+  [
+   "2026-11-26",
+   368.35
+  ],
+  [
+   "2026-11-27",
+   379.71
+  ],
+  [
+   "2026-11-30",
+   363.0
+  ],
+  [
+   "2026-12-01",
+   367.39
+  ],
+  [
+   "2026-12-02",
+   365.89
+  ],
+  [
+   "2026-12-03",
+   368.89
+  ],
+  [
+   "2026-12-04",
+   369.32
+  ],
+  [
+   "2026-12-07",
+   369.42
+  ],
+  [
+   "2026-12-08",
+   364.5
+  ],
+  [
+   "2026-12-09",
+   377.13
+  ],
+  [
+   "2026-12-10",
+   373.81
+  ],
+  [
+   "2026-12-11",
+   386.02
+  ],
+  [
+   "2026-12-14",
+   369.21
+  ],
+  [
+   "2026-12-15",
+   363.1
+  ],
+  [
+   "2026-12-16",
+   357.32
+  ],
+  [
+   "2026-12-17",
+   355.07
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

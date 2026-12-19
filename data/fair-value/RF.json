@@ -1,0 +1,111 @@
+{
+ "sym": "RF",
+ "name": "Regions Financial Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 23.67,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 28.18,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 35.13,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 37.31,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   27.45
+  ],
+  [
+   "2026-11-20",
+   26.89
+  ],
+  [
+   "2026-11-23",
+   26.64
+  ],
+  [
+   "2026-11-24",
+   26.78
+  ],
+  [
+   "2026-11-25",
+   26.68
+  ],
+  [
+   "2026-11-26",
+   27.13
+  ],
+  [
+   "2026-11-27",
+   27.29
+  ],
+  [
+   "2026-11-30",
+   27.47
+  ],
+  [
+   "2026-12-01",
+   26.79
+  ],
+  [
+   "2026-12-02",
+   26.99
+  ],
+  [
+   "2026-12-03",
+   26.32
+  ],
+  [
+   "2026-12-04",
+   26.55
+  ],
+  [
+   "2026-12-07",
+   26.25
+  ],
+  [
+   "2026-12-08",
+   26.18
+  ],
+  [
+   "2026-12-09",
+   25.56
+  ],
+  [
+   "2026-12-10",
+   25.85
+  ],
+  [
+   "2026-12-11",
+   24.31
+  ],
+  [
+   "2026-12-14",
+   24.52
+  ],
+  [
+   "2026-12-15",
+   24.18
+  ],
+  [
+   "2026-12-16",
+   23.62
+  ],
+  [
+   "2026-12-17",
+   23.67
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

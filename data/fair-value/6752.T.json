@@ -1,0 +1,116 @@
+{
+ "sym": "6752.T",
+ "name": "Panasonic Holdings Corporation",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 18.56,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 6.39,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 12.52,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.07,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 4.02,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   17.92
+  ],
+  [
+   "2026-11-20",
+   16.07
+  ],
+  [
+   "2026-11-23",
+   17.89
+  ],
+  [
+   "2026-11-24",
+   17.25
+  ],
+  [
+   "2026-11-25",
+   16.92
+  ],
+  [
+   "2026-11-26",
+   17.25
+  ],
+  [
+   "2026-11-27",
+   17.93
+  ],
+  [
+   "2026-11-30",
+   18.75
+  ],
+  [
+   "2026-12-01",
+   19.21
+  ],
+  [
+   "2026-12-02",
+   19.65
+  ],
+  [
+   "2026-12-03",
+   20.62
+  ],
+  [
+   "2026-12-04",
+   19.62
+  ],
+  [
+   "2026-12-07",
+   18.63
+  ],
+  [
+   "2026-12-08",
+   18.39
+  ],
+  [
+   "2026-12-09",
+   18.42
+  ],
+  [
+   "2026-12-10",
+   17.89
+  ],
+  [
+   "2026-12-11",
+   18.2
+  ],
+  [
+   "2026-12-14",
+   18.21
+  ],
+  [
+   "2026-12-15",
+   17.46
+  ],
+  [
+   "2026-12-16",
+   17.8
+  ],
+  [
+   "2026-12-17",
+   18.56
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

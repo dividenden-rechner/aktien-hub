@@ -1,0 +1,111 @@
+{
+ "sym": "BONHR.OL",
+ "name": "Bonheur ASA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 27.74,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 18.69,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 39.46,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 0.11,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   29.29
+  ],
+  [
+   "2026-11-20",
+   28.65
+  ],
+  [
+   "2026-11-23",
+   28.28
+  ],
+  [
+   "2026-11-24",
+   27.79
+  ],
+  [
+   "2026-11-25",
+   27.79
+  ],
+  [
+   "2026-11-26",
+   27.15
+  ],
+  [
+   "2026-11-27",
+   28.44
+  ],
+  [
+   "2026-11-30",
+   28.06
+  ],
+  [
+   "2026-12-01",
+   28.49
+  ],
+  [
+   "2026-12-02",
+   28.81
+  ],
+  [
+   "2026-12-03",
+   29.56
+  ],
+  [
+   "2026-12-04",
+   28.92
+  ],
+  [
+   "2026-12-07",
+   28.81
+  ],
+  [
+   "2026-12-08",
+   29.19
+  ],
+  [
+   "2026-12-09",
+   28.7
+  ],
+  [
+   "2026-12-10",
+   29.19
+  ],
+  [
+   "2026-12-11",
+   28.65
+  ],
+  [
+   "2026-12-14",
+   28.22
+  ],
+  [
+   "2026-12-15",
+   28.17
+  ],
+  [
+   "2026-12-16",
+   28.11
+  ],
+  [
+   "2026-12-17",
+   27.74
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

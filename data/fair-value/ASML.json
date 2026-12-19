@@ -1,0 +1,116 @@
+{
+ "sym": "ASML",
+ "name": "ASML HOLDING NV",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 1392.43,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 179.01,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 179.36,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 610.6,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 582.39,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   1339.09
+  ],
+  [
+   "2026-11-20",
+   1236.69
+  ],
+  [
+   "2026-11-23",
+   1358.8
+  ],
+  [
+   "2026-11-24",
+   1307.81
+  ],
+  [
+   "2026-11-25",
+   1266.25
+  ],
+  [
+   "2026-11-26",
+   1258.54
+  ],
+  [
+   "2026-11-27",
+   1294.53
+  ],
+  [
+   "2026-11-30",
+   1303.31
+  ],
+  [
+   "2026-12-01",
+   1315.31
+  ],
+  [
+   "2026-12-02",
+   1306.1
+  ],
+  [
+   "2026-12-03",
+   1349.16
+  ],
+  [
+   "2026-12-04",
+   1311.24
+  ],
+  [
+   "2026-12-07",
+   1313.6
+  ],
+  [
+   "2026-12-08",
+   1317.02
+  ],
+  [
+   "2026-12-09",
+   1263.9
+  ],
+  [
+   "2026-12-10",
+   1247.83
+  ],
+  [
+   "2026-12-11",
+   1299.67
+  ],
+  [
+   "2026-12-14",
+   1269.25
+  ],
+  [
+   "2026-12-15",
+   1274.61
+  ],
+  [
+   "2026-12-16",
+   1335.88
+  ],
+  [
+   "2026-12-17",
+   1392.43
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

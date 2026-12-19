@@ -1,0 +1,111 @@
+{
+ "sym": "META",
+ "name": "Meta Platforms, Inc.",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 704.25,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 236.12,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 222.6,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 460.7,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   602.17
+  ],
+  [
+   "2026-11-20",
+   559.87
+  ],
+  [
+   "2026-11-23",
+   589.64
+  ],
+  [
+   "2026-11-24",
+   575.18
+  ],
+  [
+   "2026-11-25",
+   589.11
+  ],
+  [
+   "2026-11-26",
+   594.57
+  ],
+  [
+   "2026-11-27",
+   616.96
+  ],
+  [
+   "2026-11-30",
+   621.24
+  ],
+  [
+   "2026-12-01",
+   639.98
+  ],
+  [
+   "2026-12-02",
+   634.31
+  ],
+  [
+   "2026-12-03",
+   623.06
+  ],
+  [
+   "2026-12-04",
+   628.31
+  ],
+  [
+   "2026-12-07",
+   643.84
+  ],
+  [
+   "2026-12-08",
+   649.73
+  ],
+  [
+   "2026-12-09",
+   639.45
+  ],
+  [
+   "2026-12-10",
+   643.3
+  ],
+  [
+   "2026-12-11",
+   679.94
+  ],
+  [
+   "2026-12-14",
+   658.73
+  ],
+  [
+   "2026-12-15",
+   668.58
+  ],
+  [
+   "2026-12-16",
+   670.4
+  ],
+  [
+   "2026-12-17",
+   704.25
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

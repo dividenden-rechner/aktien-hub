@@ -1,0 +1,116 @@
+{
+ "sym": "PKG",
+ "name": "PACKAGING CORP OF AMERICA",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 232.96,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 131.05,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 96.81,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 162.63,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 88.48,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   232.64
+  ],
+  [
+   "2026-11-20",
+   232.21
+  ],
+  [
+   "2026-11-23",
+   234.25
+  ],
+  [
+   "2026-11-24",
+   231.78
+  ],
+  [
+   "2026-11-25",
+   235.74
+  ],
+  [
+   "2026-11-26",
+   241.85
+  ],
+  [
+   "2026-11-27",
+   244.42
+  ],
+  [
+   "2026-11-30",
+   248.06
+  ],
+  [
+   "2026-12-01",
+   247.21
+  ],
+  [
+   "2026-12-02",
+   243.35
+  ],
+  [
+   "2026-12-03",
+   242.39
+  ],
+  [
+   "2026-12-04",
+   246.13
+  ],
+  [
+   "2026-12-07",
+   242.92
+  ],
+  [
+   "2026-12-08",
+   239.28
+  ],
+  [
+   "2026-12-09",
+   240.78
+  ],
+  [
+   "2026-12-10",
+   239.17
+  ],
+  [
+   "2026-12-11",
+   243.35
+  ],
+  [
+   "2026-12-14",
+   239.07
+  ],
+  [
+   "2026-12-15",
+   234.57
+  ],
+  [
+   "2026-12-16",
+   234.35
+  ],
+  [
+   "2026-12-17",
+   232.96
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

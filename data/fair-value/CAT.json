@@ -1,0 +1,116 @@
+{
+ "sym": "CAT",
+ "name": "CATERPILLAR INC",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 567.47,
+ "modelle": [
+  {
+   "name": "Dividenden-Diskontierung",
+   "wert": 138.47,
+   "erklaerung": "Dividende mit Wachstum und Abzinsung"
+  },
+  {
+   "name": "Graham-Zahl",
+   "wert": 160.77,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 477.41,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 618.36,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   527.73
+  ],
+  [
+   "2026-11-20",
+   502.24
+  ],
+  [
+   "2026-11-23",
+   538.55
+  ],
+  [
+   "2026-11-24",
+   527.73
+  ],
+  [
+   "2026-11-25",
+   525.91
+  ],
+  [
+   "2026-11-26",
+   528.7
+  ],
+  [
+   "2026-11-27",
+   549.26
+  ],
+  [
+   "2026-11-30",
+   567.68
+  ],
+  [
+   "2026-12-01",
+   583.75
+  ],
+  [
+   "2026-12-02",
+   588.25
+  ],
+  [
+   "2026-12-03",
+   590.82
+  ],
+  [
+   "2026-12-04",
+   587.18
+  ],
+  [
+   "2026-12-07",
+   555.47
+  ],
+  [
+   "2026-12-08",
+   546.9
+  ],
+  [
+   "2026-12-09",
+   558.04
+  ],
+  [
+   "2026-12-10",
+   529.77
+  ],
+  [
+   "2026-12-11",
+   531.27
+  ],
+  [
+   "2026-12-14",
+   536.41
+  ],
+  [
+   "2026-12-15",
+   528.7
+  ],
+  [
+   "2026-12-16",
+   539.62
+  ],
+  [
+   "2026-12-17",
+   567.47
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}

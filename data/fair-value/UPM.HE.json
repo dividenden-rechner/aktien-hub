@@ -1,0 +1,111 @@
+{
+ "sym": "UPM.HE",
+ "name": "UPM-Kymmene",
+ "stand": "2026-12-17",
+ "waehrung": "USD",
+ "kurs": 22.43,
+ "modelle": [
+  {
+   "name": "Graham-Zahl",
+   "wert": 21.15,
+   "erklaerung": "Wurzel aus 22,5 × Gewinn × Buchwert je Aktie"
+  },
+  {
+   "name": "Free-Cashflow-Rendite",
+   "wert": 42.28,
+   "erklaerung": "Free Cashflow je Aktie bei 5 % Zielrendite"
+  },
+  {
+   "name": "Gewinnwachstum",
+   "wert": 7.8,
+   "erklaerung": "Gewinn je Aktie × faires KGV aus dem Gewinnwachstum"
+  }
+ ],
+ "verlauf": [
+  [
+   "2026-11-19",
+   23.1
+  ],
+  [
+   "2026-11-20",
+   22.91
+  ],
+  [
+   "2026-11-23",
+   23.19
+  ],
+  [
+   "2026-11-24",
+   22.87
+  ],
+  [
+   "2026-11-25",
+   23.35
+  ],
+  [
+   "2026-11-26",
+   23.73
+  ],
+  [
+   "2026-11-27",
+   23.35
+  ],
+  [
+   "2026-11-30",
+   23.35
+  ],
+  [
+   "2026-12-01",
+   23.0
+  ],
+  [
+   "2026-12-02",
+   22.91
+  ],
+  [
+   "2026-12-03",
+   22.91
+  ],
+  [
+   "2026-12-04",
+   23.02
+  ],
+  [
+   "2026-12-07",
+   22.91
+  ],
+  [
+   "2026-12-08",
+   22.47
+  ],
+  [
+   "2026-12-09",
+   22.86
+  ],
+  [
+   "2026-12-10",
+   21.88
+  ],
+  [
+   "2026-12-11",
+   22.15
+  ],
+  [
+   "2026-12-14",
+   22.38
+  ],
+  [
+   "2026-12-15",
+   22.38
+  ],
+  [
+   "2026-12-16",
+   22.43
+  ],
+  [
+   "2026-12-17",
+   22.43
+  ]
+ ],
+ "hinweis": "Modelle ohne Gewähr, keine Kursprognose. Kursdaten (aggregiert)."
+}
