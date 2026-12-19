@@ -20,7 +20,7 @@ logo_file: assets/logos/vier.mono.png
 <!-- PRÜFEN: Samstagsartikel Nr. 1 (Reihe "Dividendenaktien mit bis zu 6 %"). Auswahl nach Wunsch von Divi: keine Tabakwerte; Progressive, Main Street Capital, Comcast aus den USA, LyondellBasell (niederländische N.V., Aktie in New York) als Europa-Wert. Pfizer/Verizon/Edison/HSBC bewusst nicht verwendet. -->
 <!-- PRÜFEN: LyondellBasell jetzt im Aktien-Hub (Kennzahlen vom 17.12.: Kurs 46,49 USD, Rendite 5,94 % auf 2,76 USD, KGV 11,7, Dividende 46 % des freien Cashflows der letzten zwölf Monate = Dividendenzahlungen 1,115 Mrd. USD gegen FCF 2,414 Mrd. USD; darin noch das vierte Quartal 2025 mit alter Dividende). Dividende 0,69 USD je Quartal ab 2026 (zuvor 1,37 USD, Ankündigung 20.2.2026). Die Hub-Rendite beruht auf der gekürzten Dividende (Korrektur hinterlegt). 2025: Verlust 738 Mio. USD, operativer Cashflow 2,3 Mrd. USD, Investitionen 1,9 Mrd. USD, Dividenden 1,76 Mrd. USD; Q3 2026 Nettogewinn 758 Mio. USD, Dividenden 224 Mio. USD (aus unserem Artikel vom 30.10.). Vierteljahresdividende hochgerechnet 0,9 Mrd. USD im Jahr ist eigene Rechnung. -->
 <!-- PRÜFEN: Progressive: Rendite 6,17 % (Hub, Dividende 13,90 USD je Aktie) enthält offenbar die jährliche variable Sonderdividende; bitte prüfen und ggf. Rendite ohne Sonderdividende ergänzen. Zahlen November und Fetch-Übernahme aus unseren Artikeln vom 16./18.12. -->
-<!-- PRÜFEN: Main Street Capital: Zahlen aus unserem Artikel vom 9.11. (Q3: Erträge 142,5 Mio. USD +2 %, Nettoanlageergebnis 83,8 Mio. USD -3 %, ausschüttbares Ergebnis 0,96 USD je Aktie, Monatsdividende 0,265 USD + Sonderdividende 0,30 USD, Substanzwert 34,22 USD, Aufschlag rund 65 %). Der Hub-Wert "Ausschüttung 83 %" ist der Anteil am Gewinn, kein Cashflow (BDC, kein freier Cashflow). -->
+<!-- PRÜFEN: Main Street Capital: Zahlen aus unserem Artikel vom 9.11. (Q3: Erträge 142,5 Mio. USD +2 %, Nettoanlageergebnis 83,8 Mio. USD -3 %, ausschüttbares Ergebnis 0,96 USD je Aktie, Monatsdividende 0,265 USD + Sonderdividende 0,30 USD, Substanzwert 34,22 USD, Aufschlag rund 65 %). Korrektur 19.12. (Hinweis Divi): Main Street ist BDC, kein KGV in der Tabelle; "83 %" = reguläre Dividende 0,795 USD / ausschüttbares Ergebnis 0,96 USD je Aktie (Q3 2026); Q3 inkl. Sonderdividende 1,095 USD = 0,135 USD über dem ausschüttbaren Ergebnis; Anstieg Nettovermögen 1,25 USD je Aktie (Q3), 3,39 USD in neun Monaten; ausschüttbares Ergebnis neun Monate 3,00 USD (Quelle: 8-K vom 5.11.2026). Die Meldung sagt nicht, wie die Sonderdividende finanziert wird; Spillover-Einkommen je Aktie steht nicht darin. -->
 <!-- PRÜFEN: Comcast Q3 2026 (Umsatz 29,3 Mrd. USD -6,1 %, bereinigter EPS 1,07 USD -4,0 %, FCF 4,2 Mrd. USD -14,8 %, 12,7 Mrd. USD seit Jahresbeginn, Dividenden 3,6 Mrd. USD seit Jahresbeginn, Breitbandverlust 144.000, Rückkaufpause) aus Quartalsmitteilung vom 22.10.; Abspaltung NBCUniversal/Sky bis Mitte 2027 und Transformationskosten über 1 Mrd. USD im vierten Quartal aus Presseberichten vom 8.12. Dividende je Aktie 1,32 USD aus Hub. -->
 
 !!! kurz "Kurz gesagt"
@@ -35,11 +35,11 @@ Eine hohe Dividendenrendite ist leicht zu finden. Schwerer ist die Frage, ob sic
 | Aktie | Rendite | Dividende je Aktie | Dividende in % des Cashflows | KGV | Dividendenwachstum, 5 Jahre p. a. |
 |---|---:|---:|---:|---:|---:|
 | {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 6,17 % | 13,90 $ | 54 % | 11,4 | 23,2 % |
-| {{logo:main}}[Main Street Capital](/aktien-hub/main-street-capital/) | 5,62 % | 3,18 $ | 83 % (vom Gewinn) | 14,3 | 14,3 % |
+| {{logo:main}}[Main Street Capital](/aktien-hub/main-street-capital/) | 5,62 % | 3,18 $ | 83 % (vom ausschüttbaren Ergebnis) | – | 14,3 % |
 | {{logo:cmcsa}}[Comcast](/aktien-hub/comcast/) | 5,20 % | 1,32 $ | 24 % | 8,0 | 7,5 % |
 | {{logo:lyb}}[LyondellBasell](/aktien-hub/lyondellbasell/) | 5,94 % | 2,76 $ | 46 % | 11,7 | 5,3 % (vor der Kürzung) |
 
-*Cashflow der letzten zwölf Monate (Main Street: Gewinn 2025), Kurse vom 17. Dezember 2026. Bei LyondellBasell enthält der Zeitraum noch ein Quartal mit der alten Dividende. Quelle: Aktien-Hub.*
+*Cashflow der letzten zwölf Monate. Main Street Capital ist eine Beteiligungsgesellschaft (BDC) ohne freien Cashflow und KGV, dort steht die reguläre Dividende im Verhältnis zum ausschüttbaren Ergebnis des dritten Quartals. Kurse vom 17. Dezember 2026. Bei LyondellBasell enthält der Zeitraum noch ein Quartal mit der alten Dividende. Quelle: Aktien-Hub.*
 
 ## Comcast: Viel Luft, aber ein Konzern im Umbau
 
@@ -55,7 +55,7 @@ Operativ ist das Bild gemischt. Im November wuchsen die gebuchten Prämien um 6 
 
 ## Main Street Capital: Monatsdividende mit Sonderzahlung
 
-Main Street Capital finanziert kleine und mittlere US-Firmen und zahlt jeden Monat eine Dividende, derzeit 0,265 Dollar, dazu kommt regelmäßig eine Sonderdividende von zuletzt 0,30 Dollar je Quartal. Als Beteiligungsgesellschaft (BDC) muss das Unternehmen den größten Teil seines Gewinns ausschütten, einen freien Cashflow im üblichen Sinn gibt es nicht. Maßgeblich ist das ausschüttbare Ergebnis: Im dritten Quartal lag es bei 0,96 Dollar je Aktie und deckte die regulären Zahlungen das 1,2-Fache. Mit der Sonderdividende flossen 1,095 Dollar je Aktie und damit mehr, als verdient wurde.
+Main Street Capital finanziert kleine und mittlere US-Firmen und zahlt jeden Monat eine Dividende, derzeit 0,265 Dollar, dazu kommt regelmäßig eine Sonderdividende von zuletzt 0,30 Dollar je Quartal. Als Beteiligungsgesellschaft (BDC) muss das Unternehmen den größten Teil seines Gewinns ausschütten, einen freien Cashflow im üblichen Sinn gibt es nicht. Maßgeblich ist das ausschüttbare Ergebnis: Im dritten Quartal lag es bei 0,96 Dollar je Aktie und deckte die regulären Zahlungen das 1,2-Fache. Mit der Sonderdividende flossen im dritten Quartal 1,095 Dollar je Aktie, 0,135 Dollar mehr als das ausschüttbare Ergebnis des Quartals. Der Anstieg des Nettovermögens je Aktie, in dem auch Wertzuwächse der Beteiligungen stehen, lag mit 1,25 Dollar darüber, der Substanzwert stieg trotz der Sonderdividende auf 34,22 Dollar.
 
 Das Geschäft wächst, der Gewinn je Aktie schrumpft dennoch: Die Erträge stiegen um 2 Prozent auf 142,5 Millionen Dollar, das laufende Ergebnis je Aktie fiel um 8 Prozent auf 0,89 Dollar, weil 4,6 Prozent mehr Aktien im Umlauf sind. Der Substanzwert je Aktie stieg zum 17. Mal in Folge auf 34,22 Dollar. Für Neueinsteiger gilt: Die Aktie kostet rund 65 Prozent mehr als dieser Substanzwert, die Rendite von 5,6 Prozent ist also teuer erkauft.
 
@@ -69,7 +69,7 @@ Die Kürzung wirkt sich bereits aus: Im dritten Quartal flossen 224 Millionen Do
 
 ## Unsere Einordnung
 
-Die Dividendenrendite allein sagt wenig. Comcast bietet den größten Puffer, aber das Geschäft schrumpft, und der Konzern wird zerlegt. Progressive zahlt viel, doch die Rendite hängt an einer schwankenden Sonderzahlung. Main Street Capital schüttet mehr aus, als es verdient, und die Aktie ist teuer gegenüber dem Substanzwert. LyondellBasell zeigt, wie schnell eine Dividende fällt, wenn der Zyklus dreht. Wer für 2027 auf Einkommen setzt, sollte beim Cashflow beginnen und die Rendite danach prüfen.
+Die Dividendenrendite allein sagt wenig. Comcast bietet den größten Puffer, aber das Geschäft schrumpft, und der Konzern wird zerlegt. Progressive zahlt viel, doch die Rendite hängt an einer schwankenden Sonderzahlung. Main Street Capital deckt die regulären Monatsdividenden mit dem ausschüttbaren Ergebnis 1,2-fach und zahlt oben drauf eine Sonderdividende, die Aktie kostet aber rund 65 Prozent mehr als der Substanzwert. LyondellBasell zeigt, wie schnell eine Dividende fällt, wenn der Zyklus dreht. Wer für 2027 auf Einkommen setzt, sollte beim Cashflow beginnen und die Rendite danach prüfen.
 
 ## Mehr zu den Aktien
 
