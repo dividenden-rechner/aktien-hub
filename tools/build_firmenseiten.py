@@ -506,7 +506,7 @@ def firmenseite(f, peers, art, news, kl, k, fu, stand):
     heim = aus_land(land) if land else ""
     hat_kurs = v.get("kurs_eur") is not None
     lead = (f"{esc(name)} ist ein börsennotiertes Unternehmen {esc(heim)}" + (f" im Bereich {esc(f['sektor'])}" if f["sektor"] else "") + ". "
-            + (f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} € ({esc(v.get('boerse') or 'Börse')}). "
+            + (f"Die Aktie schloss am {B.datum(v['datum'])} bei {B.de(v['kurs_eur'])} €. "
                + (f"Die Dividendenrendite liegt bei {B.de(rend, 2)} %" if rend is not None else "Das Unternehmen zahlt keine Dividende")
                if hat_kurs else "Für die Aktie liegt derzeit kein Börsenkurs vor, deshalb fehlen Kurs und Dividendenrendite."))
     if rend is not None and v.get("dividende"): lead += f", die Dividende je Aktie bei {B.betrag(v['dividende'])} {esc(WAEHR.get(wae, wae))}"

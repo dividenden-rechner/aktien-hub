@@ -266,7 +266,7 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
 <div id="imp-msg" class="dmsg" role="status"></div>
 <div id="imports-list"></div>
 <h3>Kurse und Dividenden aktualisieren</h3>
-<p class="dnote">Lädt die Schlusskurse des letzten Handelstags (Xetra, Tradegate, Börse Frankfurt) für alle Positionen mit ISIN sowie Dividende je Aktie, Dividendenwachstum und Sektor aus den Jahresberichten bei der US-Börsenaufsicht SEC. Es wird nichts übertragen, die Daten werden nur heruntergeladen. Deine Depotdaten bleiben in deinem Browser.</p>
+<p class="dnote">Lädt die Schlusskurse des letzten Handelstags (Kursdaten, aggregiert) für alle Positionen mit ISIN sowie Dividende je Aktie, Dividendenwachstum und Sektor aus den Jahresberichten bei der US-Börsenaufsicht SEC. Es wird nichts übertragen, die Daten werden nur heruntergeladen. Deine Depotdaten bleiben in deinem Browser.</p>
 <div class="btnrow"><button type="button" id="btn-refresh" disabled>Kurse aktualisieren</button><button type="button" id="btn-stop" class="ghost" hidden>Stoppen</button></div>
 <div id="d-status" class="dmsg" role="status"></div>
 <h3>Deine Daten</h3>
@@ -1062,7 +1062,7 @@ table.dt{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
   }
 
   /* ---------- Aktualisieren mit eigenen Daten (ab 11.11.2026) ----------
-     Kurs: Schlusskurs des letzten Handelstags je ISIN (Xetra, Tradegate, Börse Frankfurt; Deutsche Börse, verzögert).
+     Kurs: Schlusskurs des letzten Handelstags je ISIN (Kursdaten, aggregiert, verzögert).
      Dividende je Aktie, Wachstum, Serie und Sektor: data/kennzahlen.json (SEC-Jahresberichte, EZB-Kurse). Ohne Abrufe bei FMP. */
   /* Deutsche ISIN aus der WKN: DE + "000" + WKN + Prüfziffer (Luhn über Buchstaben-Ziffern) */
   function deIsinAusWkn(w) {

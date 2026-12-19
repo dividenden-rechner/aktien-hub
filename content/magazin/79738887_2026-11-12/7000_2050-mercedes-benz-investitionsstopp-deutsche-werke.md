@@ -19,7 +19,7 @@ logo_file: assets/logos/mbg-de.png
 ---
 <!-- PRÜFEN: Der Investitionsstopp stammt aus einem Intranet-Interview mit Produktionsvorstand Michael Schiebe, das SPIEGEL und Handelsblatt vorliegt. Eine offizielle Mitteilung von Mercedes liegt nicht vor, eine Stellungnahme von Betriebsrat und IG Metall war bis 20:50 Uhr nicht zu finden. -->
 <!-- PRÜFEN: Die Angabe, Produktionsarbeit in Deutschland koste pro Stunde bis zu fünfmal so viel wie in Osteuropa, steht in einem Börsenportal (kapitalmarktexperten.de), nicht in den SPIEGEL-Screenshots. Bitte gegen das Handelsblatt prüfen. -->
-<!-- PRÜFEN: Kurs 40,77 Euro (zeitweise -1,6 % im Xetra-Handel) aus einem Börsenportal, bitte gegen die Xetra-Daten prüfen. -->
+<!-- PRÜFEN: Kurs 40,77 Euro (zeitweise -1,6 % im deutschen Handel) aus einem Börsenportal, bitte gegen die Xetra-Daten prüfen. -->
 <!-- PRÜFEN: Aufmacherfoto ist das Untertürkheim-Foto vom Artikel zur Prognosesenkung (Wikimedia Commons, CC BY 4.0). Untertürkheim ist ein Antriebswerk, welche Werke betroffen sind, ist offen. Gern über die Foto-Anfrage ein anderes suchen lassen. -->
 
 ## Produktionschef stoppt Investitionen in Deutschland
@@ -40,7 +40,7 @@ Die Zahlen zeigen die Folgen. Der operative Gewinn halbierte sich 2025 auf 5,82 
 
 ## Was der Schritt für Anleger bedeutet
 
-Die Aktie gab am Donnerstag im Xetra-Handel zeitweise um 1,6 % auf 40,77 Euro nach. Für Aktionäre hat der Konflikt zwei Seiten. Niedrigere Kosten in Deutschland würden die schwache Marge im Pkw-Geschäft stützen, und der Vorstand zeigt, dass er bereit ist, Härte zu zeigen. Gleichzeitig steigt das Risiko eines langen Arbeitskampfs, von Produktionsverlagerungen mit hohen Einmalkosten und von Streit mit Politik und Gewerkschaften, während der Konzern ohnehin mit China und den Zöllen kämpft. Offen ist, ob der Investitionsstopp ein Verhandlungsdruckmittel bleibt oder zu konkreten Schließungsbeschlüssen führt.
+Die Aktie gab am Donnerstag im deutschen Handel zeitweise um 1,6 % auf 40,77 Euro nach. Für Aktionäre hat der Konflikt zwei Seiten. Niedrigere Kosten in Deutschland würden die schwache Marge im Pkw-Geschäft stützen, und der Vorstand zeigt, dass er bereit ist, Härte zu zeigen. Gleichzeitig steigt das Risiko eines langen Arbeitskampfs, von Produktionsverlagerungen mit hohen Einmalkosten und von Streit mit Politik und Gewerkschaften, während der Konzern ohnehin mit China und den Zöllen kämpft. Offen ist, ob der Investitionsstopp ein Verhandlungsdruckmittel bleibt oder zu konkreten Schließungsbeschlüssen führt.
 
 | Kennzahl | Mercedes-Benz |
 |---|---|

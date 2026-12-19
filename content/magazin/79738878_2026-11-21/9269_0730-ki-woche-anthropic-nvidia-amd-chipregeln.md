@@ -15,14 +15,14 @@ image_artist_url: https://unsplash.com/@imgix?utm_source=dividenden-rechner&utm_
 <!-- PRÜFEN: Anthropic: Ausgabepreis 83 $, 980 Mio. Aktien, rund 81 Mrd. $ Erlös, größter Börsengang der Geschichte, Eröffnung 111,50 $, am Nachmittag 95,69 $, Nvidia-Beteiligungen von zusammen 20 Mrd. $: Al Jazeera/Reuters vom 19.11.2026. Bewertung zum Ausgabepreis rund 1,5 Bio. $: Fortune vom 18.11.2026. Schlusskurs des ersten Handelstags vor Veröffentlichung nachtragen. Umsatz neun Monate 33,2 Mrd. $ aus dem Prospekt laut docs/newsletter-notizen.md. -->
 <!-- PRÜFEN: Nvidia: Rücktritt Huang am 12.11., Begründung Verhaltenskodex, Interimschefin Colette Kress, Zitat Harvey Jones, Huangs Beitrag auf X: TechCrunch vom 17.11.2026. Lieferstopp Hopper/H200 nach China und neuer Ausschuss für nationale Sicherheit: SCMP. Quartalszahlen aus unserem Nvidia-Artikel vom 17.11. Vorwürfe gegen Alice Huang nur als Berichte, umstritten (Fortune). -->
 <!-- PRÜFEN: Exportregel: Interim Final Rule des Handelsministeriums vom 16.11., gültig mit Veröffentlichung im Federal Register am 19.11.; Lizenzpflicht für Indonesien, Malaysia, Singapur, Thailand, Brasilien; Fernzugriff für Firmen mit Sitz in China; 90 Tage Übergang; Ausnahme für US-Firmen bei der Exportlizenz: Fortune vom 16.11. und techi.com vom 17.11. (höchstens 1,3 % des Nvidia-Umsatzes nach Kundensitz, Quartal bis 26.07.2026). Ausweitung auf Fertigungstechnik ab 14/16 Nanometer, TSMC hält Lieferungen zurück, Xiaomi betroffen: Nikkei Asia vom 20.11.2026 (Cheng Ting-Fang), von Divi als Archivkopie geschickt; FT berichtete zuerst über TSMC und Samsung. -->
-<!-- PRÜFEN: Kursveränderungen aus den Xetra-Schlusskursen 13.11. und 19.11.2026 (data/kurse/xetra), Freitag 20.11. noch nicht enthalten, vor Versand eventuell auf den Wochenschluss aktualisieren. Nasdaq −2 % am 18.11.: CNBC-Schlagzeile vom 18.11.2026. -->
+<!-- PRÜFEN: Kursveränderungen aus den Schlusskursen 13.11. und 19.11.2026, Freitag 20.11. noch nicht enthalten, vor Versand eventuell auf den Wochenschluss aktualisieren. Nasdaq −2 % am 18.11.: CNBC-Schlagzeile vom 18.11.2026. -->
 <!-- PRÜFEN: AMD-Zahlen aus unserem Artikel vom 19.11. (−8,8 % auf 483,59 $, Stand 18:10 Uhr MEZ). -->
 
 !!! kurz "Kurz gesagt"
     **Anthropic:** Der Claude-Entwickler sammelt beim Börsengang rund 81 Mrd. Dollar ein, so viel wie kein Unternehmen zuvor. Die Aktie startet mit einem Plus von 34 %.
     **Nvidia:** Der Verwaltungsrat schließt eine Rückkehr von Jensen Huang aus. Das Geschäft wächst trotzdem: Der Umsatz hat sich im Quartal mehr als verdoppelt.
     **Chipregeln:** Washington verlangt Lizenzen für KI-Chips in fünf Ländern und sperrt den Fernzugriff chinesischer Firmen. Die Folgen reichen bis zu Smartphone- und Autochips.
-    **Börse:** Fast alle KI- und Chipwerte geben deutlich nach. Nvidia verliert auf Xetra binnen einer Woche gut 10 %, AMD, Alphabet und ASML jeweils rund 7 %.
+    **Börse:** Fast alle KI- und Chipwerte geben deutlich nach. Nvidia verliert im deutschen Handel binnen einer Woche gut 10 %, AMD, Alphabet und ASML jeweils rund 7 %.
 
 ## Eine Woche, drei Signale
 
@@ -32,9 +32,9 @@ Zusammen ergibt das ein klares Bild: Die Nachfrage nach KI ist ungebrochen, das 
 
 ## Die Woche an der Börse: Rot für fast alle KI-Werte
 
-An der Börse hat die Woche Spuren hinterlassen. Von Freitag bis Donnerstag verlor Nvidia auf Xetra gut 10 %, AMD, Alphabet und ASML büßten jeweils rund 7 % ein, Super Micro 6,6 %. Selbst Microsoft und Infineon gaben knapp 4 % nach. Einzig Broadcom, das eigene KI-Chips für die großen Cloudkonzerne entwickelt, legte leicht zu. Am Mittwoch fiel der Nasdaq-Index um 2 %, obwohl der Börsengang von Anthropic eigentlich für Rückenwind sorgen sollte.
+An der Börse hat die Woche Spuren hinterlassen. Von Freitag bis Donnerstag verlor Nvidia im deutschen Handel gut 10 %, AMD, Alphabet und ASML büßten jeweils rund 7 % ein, Super Micro 6,6 %. Selbst Microsoft und Infineon gaben knapp 4 % nach. Einzig Broadcom, das eigene KI-Chips für die großen Cloudkonzerne entwickelt, legte leicht zu. Am Mittwoch fiel der Nasdaq-Index um 2 %, obwohl der Börsengang von Anthropic eigentlich für Rückenwind sorgen sollte.
 
-![Kursveränderung von KI- und Chipwerten zwischen dem 13. und 19. November 2026 auf Xetra](/assets/magazin/ki-woche-kursverluste-xetra.png)
+![Kursveränderung von KI- und Chipwerten zwischen dem 13. und 19. November 2026 im deutschen Handel](/assets/magazin/ki-woche-kursverluste-xetra.png)
 
 Die Auslöser überlagern sich: die Führungskrise bei Nvidia, die neuen Exportregeln, der Leerverkäuferbericht zu AMD und Gewinnmitnahmen nach einem starken Jahr. Dazu kommt die Frage, ob die Bewertungen der Branche die vielen Unsicherheiten noch abbilden.
 
