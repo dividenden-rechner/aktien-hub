@@ -38,6 +38,24 @@ function faStoryMerken(sec,kz,sym){
   window.FA_LAST={sym:String(sym).toUpperCase(),name:(kz&&kz.name)||(sec&&sec.n)||String(sym),sec,kz,isin};
   return '<p class="dlink"><button type="button" class="dbtn" onclick="window.FirmaStory&&FirmaStory.open(window.FA_LAST)">Instagram-Story aus diesen Fakten</button></p>';
 }
+function modellChart(K){
+  const M=K&&K.modellwert_modelle,kp=K&&K.kurs_usd;
+  if(!M||!M.length||!kp||K.modellwert_usd==null)return "";
+  const n=M.length,W=740,rh=42,t=40,b=44,l=176,r=64,H=t+n*rh+b,mx=Math.max(...M.map(m=>m[1]),kp,K.modellwert_usd)*1.1,X=v=>l+(W-l-r)*v/mx;
+  const f=v=>num(v,2),tx=(x,y,anchor,st,txt)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" style="font-size:13px;${st}">${txt}</text>`;
+  let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Modellwerte je Aktie im Vergleich zum Kurs">`;
+  M.forEach((m,i)=>{const y=t+i*rh,w=Math.max(2,X(m[1])-l),ueber=m[1]>=kp;
+    g+=tx(l-10,y+rh/2+5,"end","fill:#14202b",esc(m[0]))+
+       `<rect x="${l}" y="${y+7}" width="${w}" height="${rh-14}" rx="2" fill="${ueber?"#15803d":"#c2552e"}" opacity=".9"><title>${esc(m[0])}: ${f(m[1])} USD. ${esc(m[2])}</title></rect>`+
+       tx(l+w-8,y+rh/2+5,"end","font-weight:700;fill:#fff",f(m[1]))});
+  const xk=X(kp),xm=X(K.modellwert_usd),ye=t+n*rh+6,kr=xk>xm;
+  g+=`<line x1="${l}" y1="${t-6}" x2="${l}" y2="${ye-6}" stroke="#aab4bd"/>`+
+     `<line x1="${xm}" y1="${t-6}" x2="${xm}" y2="${ye}" stroke="#e0a21b" stroke-width="2.5" stroke-dasharray="6 4"/>`+
+     `<line x1="${xk}" y1="${t-14}" x2="${xk}" y2="${ye-6}" stroke="#14202b" stroke-width="2.5"/>`+
+     tx(kr?xk+5:xk-5,t-20,kr?"start":"end","font-weight:700;fill:#14202b","Kurs "+f(kp))+
+     tx(kr?xm-5:xm+5,ye+18,kr?"end":"start","font-weight:700;fill:#b7791f","Modellwert (Mitte) "+f(K.modellwert_usd))+"</svg>";
+  return `<div class="fcard"><div class="fctl"><b>Modellwert im Vergleich zum Kurs</b></div><div class="kleg"><span><i style="background:#15803d"></i>Modell über dem Kurs</span><span><i style="background:#c2552e"></i>Modell unter dem Kurs</span></div><div class="fscroll">${g}</div><p class="sn">USD je Aktie, eigene Berechnung, kein Kursziel und keine Anlageempfehlung.</p></div>`;
+}
 function kzTabelle(K){
   if(!K)return "";
   const pc=(v,d=1)=>v==null?"–":num(v,d)+" %",x=(v,d=1)=>v==null?"–":num(v,d),xx=(v,d=1)=>v==null?"–":num(v,d)+"×";
@@ -104,7 +122,7 @@ function kzTabelle(K){
     g+=`<path d="${pth}" fill="none" stroke="#2563eb" stroke-width="2.5"/>`+V.map((v,i)=>v[1]?`<circle cx="${X(i)}" cy="${YN(v[1])}" r="3.5" fill="#2563eb"><title>${v[0]} NAV ${num(v[1],2)}</title></circle>`:"").join("");
     g+=`<text x="${l-6}" y="${t+10}" text-anchor="end" font-size="11" fill="#2563eb">${num(nmax,0)}</text><text x="${l-6}" y="${t+ih}" text-anchor="end" font-size="11" fill="#2563eb">${num(nmin,0)}</text><text x="${W-r+6}" y="${t+10}" font-size="11" fill="#5d6b78">${num(bmax,2)}</text></svg>`;
     chart=`<div class="fcard"><div class="fctl"><b>NAV, NII und Dividende je Quartal</b></div><div class="kleg"><span><i style="background:#2563eb"></i>NAV je Aktie (linke Achse)</span><span><i style="background:#15803d"></i>NII je Aktie</span><span><i style="background:#8cc63f"></i>Dividende je Aktie</span></div><div class="fscroll fit">${g}</div><p class="fnote">Liegen die dunkelgrünen Balken unter den lindgrünen, verdient die BDC ihre Dividende nicht vollständig. Ein fallender NAV kann auf Kreditausfälle hindeuten.</p></div>`}
-  return chart+`<div class="kzgrid">${karten}</div><div class="stk kz"><p class="sn">Kurs: Schluss des letzten Handelstags (${new Date(K.datum).toLocaleDateString("de-DE")}), Kursdaten (aggregiert), 15 Minuten verzögert. Kennzahlen aus dem Jahresbericht ${esc(K.gj)} ${K.bericht?"(Geschäftsbericht, maschinell übernommen, ungeprüft)":K.land&&K.land!=="US"?"(europäisches Einheitsformat ESEF)":"bei der US-Börsenaufsicht SEC"}, Kurs mit dem EZB-Referenzkurs umgerechnet.${K.hinweis?" "+esc(K.hinweis)+".":""} Keine Anlageberatung.</p></div>`;
+  return chart+modellChart(K)+`<div class="kzgrid">${karten}</div><div class="stk kz"><p class="sn">Kurs: Schluss des letzten Handelstags (${new Date(K.datum).toLocaleDateString("de-DE")}), Kursdaten (aggregiert), 15 Minuten verzögert. Kennzahlen aus dem Jahresbericht ${esc(K.gj)} ${K.bericht?"(Geschäftsbericht, maschinell übernommen, ungeprüft)":K.land&&K.land!=="US"?"(europäisches Einheitsformat ESEF)":"bei der US-Börsenaufsicht SEC"}, Kurs mit dem EZB-Referenzkurs umgerechnet.${K.hinweis?" "+esc(K.hinweis)+".":""} Keine Anlageberatung.</p></div>`;
 }
 /* Herkunft der Jahreswerte für Beschriftungen */
 function quelleText(q,kurz){return q&&String(q).startsWith("SEC+vorab:")?(kurz?"SEC":"Jahresberichte bei der SEC")+"; "+String(q).slice(10).split("|")[0]+" vorläufig aus der Ergebnismeldung vom "+String(q).split("|")[1]+", Jahresbericht folgt":q==="CVM"?(kurz?"CVM":"Jahresabschlüsse bei der CVM (Brasilien), Open Data ODbL"):q==="EDINET"?(kurz?"EDINET":"Jahresberichte bei EDINET (Japan)"):q==="DART"?(kurz?"DART":"Jahresberichte bei DART (Korea)"):q==="boerse.de"?"boerse.de (Jahresabschlüsse)":q==="ESEF"?(kurz?"ESEF-Jahresberichte":"ESEF-Jahresberichte (europäisches Einheitsformat)"):q&&/Geschäftsbericht/.test(q)?(kurz?"Geschäftsbericht":"Geschäftsberichte (PDF), maschinell übernommen, ungeprüft"):(kurz?"SEC":"Jahresberichte bei der SEC")}
