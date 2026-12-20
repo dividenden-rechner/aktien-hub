@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20 05:21 UTC",
+ "stand": "2026-12-20 12:39 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -295,9 +295,9 @@
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-19",
-   "letzter": 159.63,
-   "vorher": 176.28
+   "stand": "2026-12-20",
+   "letzter": 168.22,
+   "vorher": 159.63
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
