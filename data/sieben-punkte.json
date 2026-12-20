@@ -30,7 +30,7 @@
      "feld": "div_wachstum_5j"
     },
     "deckung": {
-     "wert": 36.0,
+     "wert": 39.0,
      "punkte": 3,
      "feld": "fcf_ausschuettung"
     },
@@ -40,7 +40,7 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 8.27,
+     "wert": 7.76,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
@@ -430,7 +430,7 @@
    "datum": "2026-12-17",
    "seite": "aktien-hub/general-mills/",
    "video": "https://www.youtube.com/watch?v=rUlKeAOT6T4",
-   "summe": 10,
+   "summe": 9,
    "kriterien": {
     "umsatz": {
      "wert": 0.3,
@@ -454,8 +454,8 @@
      "feld": "div_wachstum_5j"
     },
     "deckung": {
-     "wert": 85.0,
-     "punkte": 1,
+     "wert": 100.0,
+     "punkte": 0,
      "feld": "fcf_ausschuettung"
     },
     "schulden": {
@@ -464,7 +464,7 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 9.33,
+     "wert": 7.94,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
