@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:17:47.889707+00:00",
+ "updated": "2026-12-20T04:59:38.931899+00:00",
  "items": [
   {
    "sym": "AMZN",
@@ -4720,15 +4720,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "9433.T",
-   "name": "KDDI",
-   "title": "Commercial Launch of 'Number Verification v2,' Integrated with Google Firebase to Enable One-Step Identity Verification",
-   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1204_4771.html",
-   "date": "2026-10-21T04:00:00+00:00",
-   "text": "Commercial Launch of 'Number Verification v2,' Integrated with Google Firebase to Enable One-Step Identity Verification",
-   "quelle": "RSS"
   }
  ],
  "errors": [
