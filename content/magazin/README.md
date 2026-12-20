@@ -3,14 +3,11 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (0)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
-| Datum | Titel | Datei |
-|---|---|---|
-| 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
-| 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
+_Keine Vorschau-Artikel._
 
 ### Zur Freigabe: Entwürfe (2)
 
@@ -21,10 +18,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (890)
+### Online (892)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 20.12.2026 01:10 | General Mills holt einen neuen Marketingchef: Was Kraft Heinz mit 700 Millionen Dollar vorgemacht hat | [manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0061_2250-general-mills-ben-irby-marketingchef-kraft-heinz.md) |
+| 20.12.2026 01:00 | Nexans kauft den Kabelhersteller Viakable: Warum die Aktie ein Fünftel verliert, obwohl der Markt boomt | [manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-14/0060_2040-nexans-viakable-uebernahme-kabelmarkt-prysmian-nkt.md) |
 | 19.12.2026 19:30 | Zoetis: Nutztiere und Diagnostik wachsen, doch das Haustiergeschäft in den USA schrumpft | [manuell_2026-12-19/0002_1930-zoetis-haustiergeschaeft-hautmittel-kauf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-19/0002_1930-zoetis-haustiergeschaeft-hautmittel-kauf.md) |
 | 19.12.2026 07:30 | Vier Dividendenaktien mit bis zu 6 Prozent Rendite: Wo der Cashflow die Zahlung trägt und wo es eng wird | [manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-19/0001_0730-dividendenaktien-bis-6-prozent-rendite-cashflow.md) |
 | 18.12.2026 23:35 | Copart sichert sich neue Finanzierungen über 2,3 Milliarden US-Dollar | [79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7664_2335-copart-kreditfazilitaet-finanzierung.md) |
