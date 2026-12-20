@@ -1056,6 +1056,7 @@ def main():
         crumbs = f'<a href="../../">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <span aria-current="page">{esc(name)}</span>'
         body = (view
                 + PEER_BLOCKS.get(sym, "") + '<p class="note"><strong>Hinweis:</strong> Diese Seite dient der allgemeinen Information und ist keine Anlageberatung.</p>')
+        body += build_firmenseiten.fv_eintrag(f, u, sym, name)   # Fair-Value-Rechner auch für handgepflegte Firmen
         seite_f = build_firmenseiten.seitenrahmen(titel, beschr, u, h1, crumbs, body, kl1, k1, f1, 2, "")
         open(os.path.join(ROOT, u, "index.html"), "w", encoding="utf-8").write(seite_f)
         eintraege.append((u, titel, beschr))

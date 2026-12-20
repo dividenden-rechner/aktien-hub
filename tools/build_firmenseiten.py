@@ -615,6 +615,31 @@ def listenseite(titel, desc, url, h1, intro, firmen_, kl, k, fu, tiefe):
     return body, titel, desc, url
 
 
+def fv_seite_schreiben(url_f, t_f, d_f, nm_f, html_f, sym_f, stand):
+    """Schreibt eine Fair-Value-Seite (Rechner) unter der Firmenseite; gilt für erzeugte und handgepflegte Firmen."""
+    h1_f = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym_f, nm_f, "../../../")}<h1>{esc(nm_f)}: Fair Value berechnen</h1></div>'
+    firma_url = "/" + url_f.rsplit("fair-value/", 1)[0]
+    crumbs_f = f'<a href="/">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <a href="{firma_url}">{esc(nm_f)}</a> › <span aria-current="page">Fair Value</span>'
+    body_f = f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym_f)}</p>{html_f}'
+    kl_f, k_f, fu_f = B.rahmen(3)
+    seite_f = seitenrahmen(t_f, d_f, url_f, h1_f, crumbs_f, body_f, kl_f, k_f, fu_f, 3, "")
+    os.makedirs(os.path.join(ROOT, url_f), exist_ok=True)
+    open(os.path.join(ROOT, url_f, "index.html"), "w", encoding="utf-8").write(seite_f)
+
+
+def fv_eintrag(f, u, sym, name):
+    """Fair-Value-Eintrag für eine Firma (erzeugt oder handgepflegt); gibt (Link-HTML oder '') zurück."""
+    if not f.get("v"):   # handgepflegte Firmen führen die Kennzahlen nicht im Datensatz, daher aus kennzahlen.json
+        f = {"sym": sym, "name": name, "v": B.lade("data/kennzahlen.json")["werte"].get(sym) or {}}
+    fvd = fair_value.daten(f, reihen_fuer(sym)[0])
+    if not fvd:
+        return ""
+    fv_seite_schreiben(f"{u}fair-value/", f"{name} Fair Value: Rechner mit Free Cashflow und KGV | Aktien-Hub",
+                       f"Fair Value der {name}-Aktie selbst berechnen: aus Free Cashflow und Zielrendite oder aus Gewinn und KGV, mit Reglern.",
+                       name, fair_value.seite(f, fvd), sym, datetime.date.today().isoformat())
+    return '<p><a class="btn alt" href="fair-value/">Fair Value selbst berechnen →</a></p>'
+
+
 def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
     """Rueckgabe: Liste (url, titel, beschreibung) aller neuen Seiten."""
     global SEKTOR_SLUG, LAND_MIT_SEITE
@@ -656,14 +681,7 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
         open(os.path.join(ROOT, url_d, "index.html"), "w", encoding="utf-8").write(seite_d)
         eintraege.append((url_d, t_d, d_d))
     for url_f, t_f, d_f, nm_f, html_f, sym_f in FVSEITEN:
-        h1_f = f'<div class="titlerow" style="gap:12px">{B.logo_span(sym_f, nm_f, "../../../")}<h1>{esc(nm_f)}: Fair Value berechnen</h1></div>'
-        firma_url = "/" + url_f.rsplit("fair-value/", 1)[0]
-        crumbs_f = f'<a href="/">Start</a> › <a href="/aktien-hub/">Aktien-Hub</a> › <a href="{firma_url}">{esc(nm_f)}</a> › <span aria-current="page">Fair Value</span>'
-        body_f = f'<p class="meta">Stand: {B.datum(stand)} · Kürzel {esc(sym_f)}</p>{html_f}'
-        kl_f, k_f, fu_f = B.rahmen(3)
-        seite_f = seitenrahmen(t_f, d_f, url_f, h1_f, crumbs_f, body_f, kl_f, k_f, fu_f, 3, "")
-        os.makedirs(os.path.join(ROOT, url_f), exist_ok=True)
-        open(os.path.join(ROOT, url_f, "index.html"), "w", encoding="utf-8").write(seite_f)
+        fv_seite_schreiben(url_f, t_f, d_f, nm_f, html_f, sym_f, stand)
         eintraege.append((url_f, t_f, d_f))
     # Zuordnung Börsenkürzel -> Firmenseite, damit der Aktien-Hub auf die Seite verlinken kann
     slugs = {f["sym"].upper(): f["slug"] for f in firmen}
