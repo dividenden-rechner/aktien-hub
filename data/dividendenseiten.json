@@ -2178,6 +2178,108 @@
     "satz": "",
     "alt": [],
     "zahlmonate": ""
+  },
+  {
+    "sym": "UDR",
+    "name": "UDR",
+    "slug": "udr",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "UDR ist ein US-Immobilienunternehmen (REIT) mit Wohnanlagen, das seine Dividende seit Juli 2026 monatlich auszahlt.",
+    "alt": [],
+    "serie": {
+      "jahre": 14,
+      "zuletzt_erhoeht": 2026,
+      "betrag": 0.145,
+      "quelle_text": "eigene Auswertung der Dividendenhistorie, jährliche Erhöhungen 2013 bis 2026",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "ADC",
+    "name": "Agree Realty",
+    "slug": "agree-realty",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Agree Realty ist ein US-Immobilienunternehmen (REIT), das Supermärkte und Handelsimmobilien langfristig vermietet und seit 2021 monatlich ausschüttet.",
+    "alt": [],
+    "serie": {
+      "jahre": 14,
+      "zuletzt_erhoeht": 2026,
+      "betrag": null,
+      "quelle_text": "eigene Auswertung der Dividendenhistorie, jährliche Erhöhungen 2013 bis 2026",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LTC",
+    "name": "LTC Properties",
+    "slug": "ltc-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "LTC Properties ist ein US-REIT für Pflege- und Gesundheitsimmobilien, der monatlich zahlt.",
+    "alt": [],
+    "serie": {
+      "jahre": null,
+      "zuletzt_erhoeht": 2016,
+      "betrag": 0.19,
+      "quelle_text": "eigene Auswertung: monatliche Dividende von 0,19 US-Dollar seit 2016 unverändert",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "GOOD",
+    "name": "Gladstone Commercial",
+    "slug": "gladstone-commercial",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Commercial ist ein US-REIT mit Gewerbeimmobilien, der seine Dividende monatlich auszahlt.",
+    "alt": [],
+    "serie": {
+      "jahre": null,
+      "zuletzt_erhoeht": null,
+      "betrag": 0.1,
+      "quelle_text": "eigene Auswertung: monatliche Dividende 2023 von 0,125 auf 0,10 US-Dollar gesenkt, seitdem unverändert",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LAND",
+    "name": "Gladstone Land",
+    "slug": "gladstone-land",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Land ist ein US-REIT mit Ackerland und Farmflächen, der monatlich zahlt.",
+    "alt": [],
+    "serie": {
+      "jahre": null,
+      "zuletzt_erhoeht": 2024,
+      "betrag": 0.0467,
+      "quelle_text": "eigene Auswertung: Erhöhungen bis 2024, 2025 und 2026 unverändert",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "EPR",
+    "name": "EPR Properties",
+    "slug": "epr-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "EPR Properties ist ein US-REIT mit Freizeit- und Bildungsimmobilien, der seine Dividende monatlich auszahlt.",
+    "alt": [],
+    "serie": {
+      "jahre": null,
+      "zuletzt_erhoeht": null,
+      "betrag": null,
+      "quelle_text": "eigene Auswertung: 2021 gesenkt, seitdem nicht wieder erhöht",
+      "stand": "2026-12-20"
+    },
+    "zahlmonate": "jeden Monat"
   }
  ]
 }
