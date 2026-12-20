@@ -2178,6 +2178,1092 @@
     "satz": "",
     "alt": [],
     "zahlmonate": ""
+  },
+  {
+    "sym": "UDR",
+    "name": "UDR, Inc.",
+    "slug": "udr",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "UDR ist ein Wohnimmobilien-REIT mit Mehrfamilienhäusern in den USA und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.145,
+      "jahre": 14,
+      "quelle": "https://ir.udr.com/news/news-details/2026/UDR-Inc--Announces-220th-Consecutive-Common-Stock-Dividend/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 24. September 2026: monatliche Dividende von 0,145 USD für das vierte Quartal 2026; die Dividende wurde im Juli 2026 von vierteljährlich auf monatlich umgestellt; seit 2013 jedes Jahr erhöht (annualisiert 1,74 USD 2026 gegenüber 1,72 USD 2025).",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "ADC",
+    "name": "Agree Realty Corporation",
+    "slug": "agree-realty",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Agree Realty ist ein Net-Lease-REIT mit rund 2.800 Einzelhandelsimmobilien in den USA und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.271,
+      "jahre": 14,
+      "quelle": "https://investors.agreerealty.com/stock-info/dividend-history/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Investor-Relations-Dividendenhistorie: monatliche Dividende von 0,271 USD, erhöht im April und Oktober 2025 sowie im April und Oktober 2026; seit 2013 jedes Jahr erhöht (Jahressumme 3,201 USD 2026 gegenüber 3,081 USD 2025).",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LTC",
+    "name": "LTC Properties, Inc.",
+    "slug": "ltc-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "LTC Properties ist ein REIT für Seniorenwohn- und Gesundheitsimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.19,
+      "jahre": 0,
+      "quelle": "https://ir.ltcreit.com/_assets/_446b096644fa09d4386dba8142b24aa4/ltcreit/news/2026-10-01_LTC_Declares_Its_Monthly_Common_Stock_Cash_473.pdf",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 1. Oktober 2026: monatliche Dividende von 0,19 USD für das vierte Quartal 2026, seit der Erhöhung im Oktober 2016 von 0,18 USD auf 0,19 USD unverändert.",
+      "zuletzt_erhoeht": 2016
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "GOOD",
+    "name": "Gladstone Commercial Corporation",
+    "slug": "gladstone-commercial",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Commercial ist ein Net-Lease-REIT für Industrie- und Büroimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.1,
+      "jahre": 0,
+      "quelle": "https://www.gladstonecommercial.com/newsroom/press-releases/detail/565/gladstone-commercial-corporation-announces-monthly-cash",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 13. Oktober 2026: monatliche Dividende von 0,10 USD für das vierte Quartal 2026; die Dividende wurde 2023 von 0,1254 USD auf 0,10 USD gesenkt und ist seitdem unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LAND",
+    "name": "Gladstone Land Corporation",
+    "slug": "gladstone-land",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Land ist ein Farmland-REIT, der Ackerland an Landwirte verpachtet, und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.0467,
+      "jahre": 0,
+      "quelle": "https://www.gladstonefarms.com/investors/news-events/press-releases/detail/373/gladstone-land-announces-monthly-cash-distributions-for",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 13. Oktober 2026: monatliche Ausschüttung von 0,0467 USD für das vierte Quartal 2026, zuletzt erhöht 2024.",
+      "zuletzt_erhoeht": 2024
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "EPR",
+    "name": "EPR Properties",
+    "slug": "epr-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "EPR Properties ist ein REIT für Erlebnisimmobilien wie Kinos, Freizeit- und Unterhaltungsimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.31,
+      "jahre": 3,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/0001045450/000104545026000003/ex991-eprx12312025earnings.htm",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 25. Februar 2026: monatliche Dividende um 5,1 Prozent auf 0,31 USD erhöht.",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Apple Hospitality REIT, Inc.",
+    "rhythmus": 12,
+    "satz": "Apple Hospitality REIT betreibt gehobene Select-Service-Hotels in den USA und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.08,
+      "jahre": 0,
+      "quelle": "https://ir.applehospitalityreit.com/News/news-details/2025/Apple-Hospitality-REIT-Announces-Monthly-Distribution-and-Date-for-2025-Annual-Meeting-of-Shareholders/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 20. März 2025: monatliche Ausschüttung von 0,08 USD, seit Jahren unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "apple-hospitality-reit",
+    "sym": "APLE",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "AGNC Investment Corp.",
+    "rhythmus": 12,
+    "satz": "AGNC Investment ist ein Agency-Mortgage-REIT, der in US-Wohnbauhypothekenpapiere investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.12,
+      "jahre": 0,
+      "quelle": "https://agnc.com/the-earnings-extract-q2-2026/",
+      "stand": "2026-12-20",
+      "text": "Unternehmensseite zum zweiten Quartal 2026: 75. aufeinanderfolgende Monatsdividende von 0,12 USD Anfang Juli 2026; die Dividende wurde 2020 von 0,16 USD auf 0,12 USD gesenkt und ist seitdem unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "agnc-investment",
+    "sym": "AGNC",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "ARMOUR Residential REIT, Inc.",
+    "rhythmus": 12,
+    "satz": "ARMOUR Residential REIT ist ein Agency-Mortgage-REIT, der in Wohnbauhypothekenpapiere investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.24,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1428205/000142820526000134/arr-20261125.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 25. November 2026: monatliche Dividende von 0,24 USD für Dezember 2026, unverändert seit Januar 2024.",
+      "zuletzt_erhoeht": 2024
+    },
+    "slug": "armour-residential-reit",
+    "sym": "ARR",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Orchid Island Capital, Inc.",
+    "rhythmus": 12,
+    "satz": "Orchid Island Capital ist ein Agency-Mortgage-REIT, der in Wohnbauhypothekenpapiere investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.1,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926012457/orc20260414_8k.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 15. April 2026: monatliche Dividende von 0,10 USD für April 2026, gesenkt von 0,12 USD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "orchid-island-capital",
+    "sym": "ORC",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Ellington Financial Inc.",
+    "rhythmus": 12,
+    "satz": "Ellington Financial ist ein Mortgage- und Credit-REIT, der in Wohn- und Gewerbehypotheken, Kredite und Servicing-Rechte investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.13,
+      "jahre": 0,
+      "quelle": "https://www.businesswire.com/news/home/20261207323731/en/Ellington-Financial-Declares-Common-and-Preferred-Dividends?feedref=JjAwJuNHiystnCoBq_hl-YChnX-dlxR7bnql9VXy9e7wHralWaqS8yoGMIgb51qbrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3kYc5fWtlJTvZn0G7i6CIy9RzAC4_rGwOLNoA4bcgbFNw%3D%3D",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 7. Dezember 2026: monatliche Dividende von 0,13 USD; die Dividende wurde im April 2024 von 0,15 USD auf 0,13 USD gesenkt und ist seitdem unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "ellington-financial",
+    "sym": "EFC",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Dynex Capital, Inc.",
+    "rhythmus": 12,
+    "satz": "Dynex Capital ist ein Mortgage-REIT, der in hypothekenbesicherte Wertpapiere investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.17,
+      "jahre": 0,
+      "quelle": "https://www.businesswire.com/news/home/20261211675819/en/Dynex-Capital-Inc.-Declares-December-Common-Dividend-and-Fourth-Quarter-Preferred-Stock-Dividends",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 11. Dezember 2026: monatliche Dividende von 0,17 USD für Dezember 2026, erhöht im November 2024 und März 2025.",
+      "zuletzt_erhoeht": 2025
+    },
+    "slug": "dynex-capital",
+    "sym": "DX",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Invesco Mortgage Capital Inc.",
+    "rhythmus": 12,
+    "satz": "Invesco Mortgage Capital ist ein Agency-Mortgage-REIT, der in Wohnbauhypothekenpapiere investiert, und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.12,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1437071/000143707126000096/ivr12142026-8kxex991.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 14. Dezember 2026: monatliche Dividende von 0,12 USD für Dezember 2026; die Dividende wurde im Februar 2026 von vierteljährlich 0,36 USD auf monatlich 0,12 USD umgestellt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "invesco-mortgage-capital",
+    "sym": "IVR",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Healthpeak Properties, Inc.",
+    "rhythmus": 12,
+    "satz": "Healthpeak Properties ist ein Healthcare-REIT mit Immobilien für Gesundheitsforschung und -versorgung und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.10167,
+      "jahre": 0,
+      "quelle": "http://www.businesswire.com/news/home/20261001414165/en/Healthpeak-Properties-Declares-Monthly-Common-Stock-Cash-Dividends-for-the-Fourth-Quarter-of-2026/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 1. Oktober 2026: monatliche Dividende von 0,10167 USD für das vierte Quartal 2026.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "healthpeak-properties",
+    "sym": "DOC",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Phillips Edison & Company, Inc.",
+    "rhythmus": 12,
+    "satz": "Phillips Edison ist ein REIT für lebensmittelverankerte Nachbarschafts-Einkaufszentren und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.115,
+      "jahre": 1,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000056/cik0001476204-20261110.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 10. November 2026: monatliche Ausschüttung von 0,115 USD für Dezember 2026 bis Februar 2027, erhöht am 1. September 2026 von 0,1083 USD.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "phillips-edison",
+    "sym": "PECO",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "SmartStop Self Storage REIT, Inc.",
+    "rhythmus": 12,
+    "satz": "SmartStop Self Storage REIT betreibt Self-Storage-Anlagen in den USA und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.13589041,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1585389/000119312526483800/ck0001585389-20261201.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 1. Dezember 2026: Dividende für Dezember 2026 von 0,13589041 USD; die Höhe hängt von der Tageszahl des Monats ab, Ziel-Jahresdividende 1,60 USD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "smartstop-self-storage-reit",
+    "sym": "SMA",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "BCP Investment Corporation",
+    "rhythmus": 12,
+    "satz": "BCP Investment finanziert als US-Beteiligungsgesellschaft mittelständische US-Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.09,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526461047/d520705dex991.htm",
+      "stand": "2026-12-20",
+      "text": "Monatliche Basisdividende 0,09 USD, seit der Umstellung auf monatliche Zahlung im April 2026 unverändert; für Januar bis März 2027 erklärt; hervorgegangen aus Portman Ridge nach der Fusion mit Logan Ridge im Juli 2025.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "bcp-investment",
+    "sym": "BCIC",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "CION Investment Corporation",
+    "rhythmus": 12,
+    "satz": "CION Investment finanziert als US-Beteiligungsgesellschaft mittelständische Unternehmen in Privatbesitz und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.1,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1534254/000110465926123088/tm2629026d1_ex99-1.htm",
+      "stand": "2026-12-20",
+      "text": "Basisdividende 0,08 USD für Januar und Februar 2027 und 0,09 USD für März 2027; bis Dezember 2026 lag sie bei 0,10 USD je Monat, im Januar 2026 wurde von vierteljährlich 0,36 USD auf monatlich 0,10 USD umgestellt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "cion-investment",
+    "sym": "CION",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Capital Southwest Corporation",
+    "rhythmus": 12,
+    "satz": "Capital Southwest finanziert als intern geführte US-Beteiligungsgesellschaft mittelständische Unternehmen und zahlt ihre Quartalsdividende in drei monatlichen Raten aus.",
+    "serie": {
+      "betrag": 0.1934,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/17313/000001731326000173/cswc-pressreleasex33127div.htm",
+      "stand": "2026-12-20",
+      "text": "Quartalsdividende 0,58 USD, seit Juli 2025 in drei monatlichen Raten von je 0,1934 USD gezahlt; zuletzt 2024 von 0,57 USD auf 0,58 USD je Quartal erhöht; zusätzlich eine Zusatzdividende von 0,06 USD je Quartal; für Januar bis März 2027 erklärt.",
+      "zuletzt_erhoeht": 2024
+    },
+    "slug": "capital-southwest",
+    "sym": "CSWC",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat",
+    "sonder": {
+      "betrag_jahr": 0.24,
+      "text": "Zusatzdividende von 0,06 USD je Quartal (Dezember 2025 bis September 2026)",
+      "quelle": "https://www.sec.gov/Archives/edgar/data/17313/000001731326000173/cswc-pressreleasex33127div.htm",
+      "stand": "2026-12-20"
+    }
+  },
+  {
+    "alt": [],
+    "name": "Fortitude Gold Corp.",
+    "rhythmus": 12,
+    "satz": "Fortitude Gold fördert als US-Goldproduzent Gold in Nevada und zahlt seinen Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.01,
+      "jahre": 0,
+      "quelle": "https://www.fortitudegold.com/news/fortitude-gold-declares-december-2026-monthly-dividend",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,01 USD für Dezember 2026, im gesamten Jahr 2026 unverändert; die Jahresdividende wurde in den Vorjahren gesenkt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "fortitude-gold",
+    "sym": "FTCO",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Gladstone Investment Corporation",
+    "rhythmus": 12,
+    "satz": "Gladstone Investment beteiligt sich als US-Beteiligungsgesellschaft an mittelständischen Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.08,
+      "jahre": 0,
+      "quelle": "https://www.gladstoneinvestment.com/newsroom/press-releases/detail/449/gladstone-investment-announces-monthly-cash-distributions",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,08 USD für Oktober bis Dezember 2026, seit der Erhöhung von 0,075 USD im Oktober 2022 unverändert; zusätzlich Sonderdividenden.",
+      "zuletzt_erhoeht": 2022
+    },
+    "slug": "gladstone-investment",
+    "sym": "GAIN",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Gladstone Capital Corporation",
+    "rhythmus": 12,
+    "satz": "Gladstone Capital finanziert als US-Beteiligungsgesellschaft kleinere und mittelständische Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.15,
+      "jahre": 0,
+      "quelle": "https://www.gladstonecapital.com/newsroom/detail/398/gladstone-capital-announces-monthly-cash-distributions-for",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,15 USD für Oktober bis Dezember 2026; im Geschäftsjahr 2025 lag sie noch bei 0,165 USD je Monat und wurde zum Januar 2026 gesenkt; zusätzlich eine Sonderdividende von 0,18 USD im September 2026.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "gladstone-capital",
+    "sym": "GLAD",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Horizon Technology Finance Corporation",
+    "rhythmus": 12,
+    "satz": "Horizon Technology Finance vergibt als US-Beteiligungsgesellschaft besicherte Kredite an Technologie- und Life-Science-Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.06,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926035299/ex_1039172.htm",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,06 USD für Januar bis März 2027; die reguläre Dividende wurde im März 2026 von 0,11 USD auf 0,06 USD gesenkt, zusätzlich wurde bis Dezember 2026 eine Sonderdividende von 0,03 USD je Monat gezahlt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "horizon-technology-finance",
+    "sym": "HRZN",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "MSC Income Fund, Inc.",
+    "rhythmus": 12,
+    "satz": "Der MSC Income Fund finanziert als US-Beteiligungsgesellschaft mittelständische Unternehmen und zahlt seinen Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.11,
+      "jahre": 0,
+      "quelle": "https://www.mscincomefund.com/investors/news/press-releases/detail/172/msc-income-fund-announces-first-quarter-2027-regular",
+      "stand": "2026-12-20",
+      "text": "Reguläre Monatsdividende 0,11 USD für Januar bis März 2027; seit der Umstellung von vierteljährlich auf monatlich im Juli 2026 unverändert; zusätzlich eine Zusatzdividende von 0,03 USD je Quartal.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "msc-income-fund",
+    "sym": "MSIF",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Oxford Square Capital Corp.",
+    "rhythmus": 12,
+    "satz": "Oxford Square Capital ist eine US-Beteiligungsgesellschaft, die in Unternehmensanleihen und Kredite investiert und ihren Aktionären jeden Monat eine Dividende zahlt.",
+    "serie": {
+      "betrag": 0.035,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026114080/ea031027601_ex99-1.htm",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,015 USD für Januar bis März 2027; im Dezember 2026 lag sie noch bei 0,035 USD und wurde zum Januar 2027 deutlich gesenkt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "oxford-square-capital",
+    "sym": "OXSQ",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "PennantPark Floating Rate Capital Ltd.",
+    "rhythmus": 12,
+    "satz": "PennantPark Floating Rate Capital vergibt als US-Beteiligungsgesellschaft variabel verzinste, vorrangig besicherte Kredite an mittelständische US-Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.0817,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184326007854/exh_991.htm",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,0817 USD für Dezember 2026, bestehend aus 0,08 USD Basisdividende und 0,0017 USD Zusatzdividende; die Basisdividende wurde im November 2026 von 0,1025 USD auf 0,08 USD gesenkt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "pennantpark-floating-rate",
+    "sym": "PFLT",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "PennantPark Investment Corporation",
+    "rhythmus": 12,
+    "satz": "PennantPark Investment vergibt als US-Beteiligungsgesellschaft vorrangig besicherte Kredite an mittelständische US-Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.08,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1383414/000117184326007853/exh_991.htm",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,08 USD für Dezember 2026, bestehend aus 0,04 USD Basisdividende und 0,04 USD Zusatzdividende.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "pennantpark-investment",
+    "sym": "PNNT",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Prospect Capital Corporation",
+    "rhythmus": 12,
+    "satz": "Prospect Capital finanziert als US-Beteiligungsgesellschaft mittelständische Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.035,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000312/a2027-9x30xpsecearningsrel.htm",
+      "stand": "2026-12-20",
+      "text": "Monatliche Stammaktien-Dividende 0,035 USD für November 2026 bis Januar 2027; im Mai 2026 von 0,045 USD gesenkt, zuvor bereits im November 2024 von 0,06 USD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "prospect-capital",
+    "sym": "PSEC",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Saratoga Investment Corp.",
+    "rhythmus": 12,
+    "satz": "Saratoga Investment finanziert als US-Beteiligungsgesellschaft mittelständische Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.25,
+      "jahre": 0,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1377936/000121390026107199/ea030779301ex99-1.htm",
+      "stand": "2026-12-20",
+      "text": "Basisdividende 0,25 USD je Monat für September bis November 2026; Anfang 2026 von 0,27 USD gesenkt, die Jahressumme fiel von 3,24 USD (2025) auf 3,00 USD (2026).",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "saratoga-investment",
+    "sym": "SAR",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Stellus Capital Investment Corporation",
+    "rhythmus": 12,
+    "satz": "Stellus Capital Investment vergibt als US-Beteiligungsgesellschaft Kredite an mittelständische US-Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.0833,
+      "jahre": 0,
+      "quelle": "https://tools.prnewswire.com/en-us/live/4955/release/20261014DA72436",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,0833 USD für Oktober bis Dezember 2026; im Juli 2026 von 0,1133 USD gesenkt, im Dezember 2025 lag sie noch bei 0,1333 USD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "stellus-capital",
+    "sym": "SCM",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Trinity Capital Inc.",
+    "rhythmus": 12,
+    "satz": "Trinity Capital vergibt als US-Beteiligungsgesellschaft Kredite an wachstumsstarke, von Wagniskapitalgebern finanzierte Unternehmen und zahlt ihren Aktionären jeden Monat eine Dividende.",
+    "serie": {
+      "betrag": 0.17,
+      "jahre": 0,
+      "quelle": "https://www.prnewswire.com/news-releases/trinity-capital-declares-monthly-cash-distribution-of-0-17-per-share-for-the-fourth-quarter-of-2026--302880941.html",
+      "stand": "2026-12-20",
+      "text": "Monatsdividende 0,17 USD für Oktober bis Dezember 2026, seit Anfang 2026 unverändert; das 28. Quartal in Folge mit unveränderter regulärer Dividende; im Dezember 2026 auch für Januar bis März 2027 erklärt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "trinity-capital",
+    "sym": "TRIN",
+    "typ": "bdc",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "RioCan Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "RioCan besitzt und verwaltet Einzelhandelsimmobilien in kanadischen Städten und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.0965,
+      "jahre": 0,
+      "quelle": "https://www.businesswire.com/news/home/20261215992171/en/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 9,65 Cent an der TSX; letzte Erhöhung im Februar 2025, seitdem unverändert.",
+      "zuletzt_erhoeht": 2025
+    },
+    "slug": "riocan",
+    "sym": "REI.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "SmartCentres Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "SmartCentres besitzt und entwickelt Einzelhandelsimmobilien in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.15417,
+      "jahre": 0,
+      "quelle": "https://smartcentres.com/2026/12/16/smartcentres-declares-distribution-for-december-2026/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 16. Dezember 2026: Monatsdividende 0,15417 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "smartcentres",
+    "sym": "SRU.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "CT Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "CT REIT besitzt Gewerbeimmobilien in Kanada, vor allem für Canadian Tire, und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.0818,
+      "jahre": 0,
+      "quelle": "https://www.ctreit.com/English/news-and-events/press-releases/press-release-details/2026/CT-REIT-Declares-Distribution-for-the-Period-of-December-1-2026-to-December-31-2026/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,0818 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "ct-reit",
+    "sym": "CRT.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Crombie Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Crombie besitzt und entwickelt vor allem lebensmittelverankerte Einzelhandelsimmobilien in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.07583,
+      "jahre": 0,
+      "quelle": "https://www.newsfilecorp.com/release/327370",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,07583 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "crombie-reit",
+    "sym": "CRR.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "H&R Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "H&R besitzt Wohn-, Industrie- und Büroimmobilien in Kanada und den USA und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.05,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/h-amp-r-announces-tsx-acceptance-of-its-normal-course-issuer-bid-declares-december-2026-distribution-and-2026-special-distribution-821342501.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 9. Dezember 2026: Monatsdividende 0,05 CAD an der TSX, nach Aussetzung von August bis Oktober 2026 im November 2026 wiedereingesetzt, dazu eine Sonderausschüttung von 2,75 CAD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "hr-reit",
+    "sym": "HR.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Allied Properties Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Allied Properties besitzt und betreibt Büroimmobilien in kanadischen Großstädten und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.006,
+      "jahre": 0,
+      "quelle": "https://www.globenewswire.com/news-release/2026/12/15/3421786/0/en/allied-announces-december-2026-distribution.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,006 CAD an der TSX, 2026 zweimal gesenkt, zuletzt im November 2026 von 0,06 CAD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "allied-properties-reit",
+    "sym": "AP.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Canadian Apartment Properties Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "CAPREIT ist Kanadas größter börsennotierter Anbieter von Mietwohnungen und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.12917,
+      "jahre": 0,
+      "quelle": "https://ir.capreit.ca/news/news-details/2026/CAPREIT-Announces-December-2026-Distribution/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,12917 CAD an der TSX; letzte Erhöhung im Februar 2025, seitdem unverändert.",
+      "zuletzt_erhoeht": 2025
+    },
+    "slug": "capreit",
+    "sym": "CAR.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Killam Apartment Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Killam besitzt und betreibt Wohnungen und Wohnmobilparks in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.06,
+      "jahre": 0,
+      "quelle": "https://tools.prnewswire.com/en-us/live/79/release/20261218C7827?filter=79",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 18. Dezember 2026: Monatsdividende 0,06 CAD an der TSX, dazu eine bargeldlose Sonderausschüttung von 0,15 CAD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "killam-apartment-reit",
+    "sym": "KMP.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Dream Industrial Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Dream Industrial besitzt und betreibt Industrieimmobilien in Kanada, Europa und den USA und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.05979,
+      "jahre": 0,
+      "quelle": "https://www.businesswire.com/news/home/20261215909539/en/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026: Monatsdividende 0,05979 CAD an der TSX, dazu eine bargeldlose Sonderausschüttung von 0,97 CAD und die Wiedereinsetzung des Wiederanlageplans.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "dream-industrial-reit",
+    "sym": "DIR.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Granite Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Granite besitzt und verwaltet Logistik- und Industrieimmobilien in Nordamerika und Europa und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.1028,
+      "jahre": 0,
+      "quelle": "https://granitereit.com/news/granite-reit-declares-distribution-for-december-2026",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026: Monatsdividende 0,1028 CAD an der TSX nach dem Unit-Split 3:1; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "granite-reit",
+    "sym": "GRT.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "True North Commercial Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "True North Commercial besitzt und betreibt Büroimmobilien in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.0575,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/true-north-commercial-reit-announces-december-2026-distribution-888857329.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,0575 CAD an der TSX, seit mehr als einem Jahr unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "true-north-commercial-reit",
+    "sym": "TNT.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Peyto Exploration & Development Corp.",
+    "rhythmus": 12,
+    "satz": "Peyto fördert Erdgas und Erdöl im Deep Basin in Alberta und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.13,
+      "jahre": 0,
+      "quelle": "https://www.globenewswire.com/news-release/2026/12/15/3422200/0/en/peyto-exploration-development-corp-confirms-monthly-dividend-for-january-15-2027.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,13 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "peyto-exploration",
+    "sym": "PEY",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Freehold Royalties Ltd.",
+    "rhythmus": 12,
+    "satz": "Freehold Royalties hält Förderlizenzen für Öl und Gas in Kanada und den USA und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.09,
+      "jahre": 0,
+      "quelle": "https://www.globenewswire.com/news-release/2026/12/15/3422133/0/en/freehold-royalties-declares-dividend-for-december-2026.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,09 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "freehold-royalties",
+    "sym": "FRU",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Exchange Income Corporation",
+    "rhythmus": 12,
+    "satz": "Exchange Income kauft und betreibt Nischenunternehmen in Luftfahrt und Fertigung und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.24,
+      "jahre": 1,
+      "quelle": "https://www.businesswire.com/news/home/20261217903064/en/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026 und Halbjahresbericht: Monatsdividende 0,24 CAD an der TSX, im August 2026 von 0,23 CAD erhöht.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "exchange-income",
+    "sym": "EIF",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Boston Pizza Royalties Income Fund",
+    "rhythmus": 12,
+    "satz": "Der Boston Pizza Royalties Income Fund erhält Lizenzgebühren aus den Umsätzen der Boston-Pizza-Restaurants in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.126,
+      "jahre": 1,
+      "quelle": "https://www.newswire.ca/news-releases/boston-pizza-royalties-income-fund-announces-december-2026-distribution-868223913.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026 und Quartalsmeldung vom 9. November 2026: Monatsdividende 0,126 CAD an der TSX, im November 2026 um 1,6 Prozent auf ein Allzeithoch erhöht, die zweite Erhöhung 2026.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "boston-pizza-royalties",
+    "sym": "BPF.UN",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Pizza Pizza Royalty Corp.",
+    "rhythmus": 12,
+    "satz": "Pizza Pizza Royalty erhält Lizenzgebühren aus den Pizza-Pizza- und Pizza-73-Restaurants in Kanada und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.0675,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/pizza-pizza-royalty-corp-announces-december-dividend-877307913.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026: Monatsdividende 0,0675 CAD an der TSX, im Mai 2026 von 0,0775 CAD gesenkt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "pizza-pizza-royalty",
+    "sym": "PZA",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Choice Properties Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Choice Properties besitzt Handels- und Wohnimmobilien in ganz Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.065,
+      "jahre": 1,
+      "quelle": "https://www.businesswire.com/news/home/20261216885362/en/Choice-Properties-Real-Estate-Investment-Trust-Declares-Cash-Distribution-for-the-Month-of-December-2026",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 16. Dezember 2026 und Jahresergebnisse vom 12. Februar 2026: Monatsdividende 0,065 CAD an der TSX, im Februar 2026 von 0,77 auf 0,78 CAD im Jahr erhöht.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "choice-properties-reit",
+    "sym": "CHP.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "SIR Royalty Income Fund",
+    "rhythmus": 12,
+    "satz": "Der SIR Royalty Income Fund erhält Lizenzgebühren aus den Restaurants der SIR Corp. in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.105,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/sir-royalty-income-fund-announces-december-2026-distribution-892386323.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 9. Dezember 2026: Monatsdividende 0,105 CAD an der TSX für den Zeitraum November 2026; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "sir-royalty",
+    "sym": "SRV.UN",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Cardinal Energy Ltd.",
+    "rhythmus": 12,
+    "satz": "Cardinal Energy fördert Öl und Gas in Alberta und Saskatchewan und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.06,
+      "jahre": 0,
+      "quelle": "https://cardinalenergy.ca/wp-content/uploads/2026/12/December-8-2026-Expanded-2026-Budget-Final.pdf",
+      "stand": "2026-12-20",
+      "text": "Budgetmeldung des Unternehmens vom 8. Dezember 2026: Monatsdividende 0,06 CAD an der TSX, 2026 durchgehend unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "cardinal-energy",
+    "sym": "CJ",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Mullen Group Ltd.",
+    "rhythmus": 12,
+    "satz": "Mullen Group ist ein kanadisches Transport- und Logistikunternehmen und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.07,
+      "jahre": 0,
+      "quelle": "https://mullen-group.com/news/20261119-mullen-group-ltd-announces-declaration-of-monthly-dividend-156/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 19. November 2026: Monatsdividende 0,07 CAD an der TSX; der Vorstand genehmigte am 3. Dezember 2026 eine Erhöhung auf 0,08 CAD ab 2027.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "mullen-group",
+    "sym": "MTL",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Bird Construction Inc.",
+    "rhythmus": 12,
+    "satz": "Bird Construction baut Gewerbe-, Industrie- und Infrastrukturprojekte in Kanada und zahlt monatlich eine Dividende.",
+    "serie": {
+      "betrag": 0.07,
+      "jahre": 0,
+      "quelle": "https://cdn.bird.ca/2026/08/12203226/Bird-Q2-2026-News-Release.pdf",
+      "stand": "2026-12-20",
+      "text": "Quartalsmeldung des Unternehmens vom 12. August 2026: Monatsdividende 0,07 CAD an der TSX; ein Erhöhungsjahr ist aus Unternehmensquellen nicht belegt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "bird-construction",
+    "sym": "BDT",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "BTB Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "BTB besitzt und verwaltet vor allem Industrieimmobilien in kanadischen Großstädten und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.025,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/btb-announces-its-distribution-for-the-month-of-december-2026-886458041.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 10. Dezember 2026: Monatsdividende 0,025 CAD an der TSX, unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "btb-reit",
+    "sym": "BTB.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "PRO Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "PROREIT besitzt und betreibt Industrieimmobilien in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.0375,
+      "jahre": 0,
+      "quelle": "https://proreit.com/en/news/122825/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 16. Dezember 2026: Monatsdividende 0,0375 CAD an der TSX, seit zwölf Monaten unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "proreit",
+    "sym": "PRV.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "First Capital Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "First Capital besitzt und betreibt lebensmittelverankerte Einkaufszentren in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.076,
+      "jahre": 2,
+      "quelle": "https://www.newswire.ca/news-releases/first-capital-reit-announces-december-2026-distribution-833165496.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026 und Ausschüttungsübersicht des Unternehmens: Monatsdividende 0,076 CAD an der TSX, 2025 und 2026 erhöht; im April 2026 wurde ein Verkauf an KingSett Capital und Choice Properties mit anschließendem Delisting vereinbart.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "first-capital-reit",
+    "sym": "FCR.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Dream Office Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Dream Office besitzt und verwaltet Büroimmobilien vor allem in der Innenstadt von Toronto und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.08333,
+      "jahre": 0,
+      "quelle": "https://www.businesswire.com/news/home/20261215500840/en/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 17. Dezember 2026: Monatsdividende 0,08333 CAD an der TSX, dazu eine bargeldlose Sonderausschüttung von 0,25 CAD.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "dream-office-reit",
+    "sym": "D.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Morguard Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Morguard REIT besitzt Einzelhandels-, Büro- und Industrieimmobilien in Kanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.02,
+      "jahre": 0,
+      "quelle": "https://morguard.mediaroom.com/2026-12-11-MORGUARD-REIT-ANNOUNCES-DISTRIBUTION-REDUCTION-AND-INTENT-TO-REPAY-CONVERTIBLE-DEBENTURES-MORGUARD-REIT-AND-MORGUARD-CORPORATION-ANNOUNCE-NEW-INTER-AFFILIATE-LOAN-FACILITY",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 11. Dezember 2026: Monatsdividende 0,02 CAD an der TSX für Dezember 2026, ab Januar 2027 auf 0,01 CAD gekürzt.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "morguard-reit",
+    "sym": "MRT.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Morguard North American Residential Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Morguard North American Residential besitzt Wohnanlagen in Kanada und den USA und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.0675,
+      "jahre": 1,
+      "quelle": "https://morguard.mediaroom.com/2026-12-15-Morguard-North-American-Residential-REIT-Declares-December-2026-Distribution-of-0-06750-per-Unit",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026 und Dividendenhistorie der Börse Toronto: Monatsdividende 0,0675 CAD an der TSX, im November 2026 von 0,06583 CAD erhöht.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "morguard-north-american-residential-reit",
+    "sym": "MRG.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "Plaza Retail Real Estate Investment Trust",
+    "rhythmus": 12,
+    "satz": "Plaza Retail besitzt und entwickelt Einzelhandelsimmobilien vor allem in Ost- und Zentralkanada und zahlt monatlich eine Ausschüttung.",
+    "serie": {
+      "betrag": 0.02333,
+      "jahre": 0,
+      "quelle": "https://www.newswire.ca/news-releases/plaza-retail-reit-announces-december-2026-distribution-888157996.html",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 15. Dezember 2026: Monatsdividende 0,02333 CAD an der TSX, unverändert; am 30. November 2026 wurde ein Verkauf an Axia Real Assets für 5,42 CAD je Unit vereinbart.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "plaza-retail-reit",
+    "sym": "PLZ.UN",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "alt": [],
+    "name": "M. Dias Branco S.A. Indústria e Comércio de Alimentos",
+    "rhythmus": 12,
+    "satz": "M. Dias Branco ist einer der größten Nudel- und Kekshersteller Brasiliens und zahlt seit April 2025 jeden Monat eine Dividende von R$ 0,03 je Aktie.",
+    "serie": {
+      "betrag": 0.03,
+      "jahre": 0,
+      "quelle": "https://ri.mdiasbranco.com.br/en/noticia/change-in-the-shareholder-remuneration-policy/",
+      "stand": "2026-12-20",
+      "text": "Monatliche Dividende von R$ 0,03 je Aktie laut Mitteilung zur geänderten Aktionärsvergütungspolitik auf der Investor-Relations-Seite; der Verwaltungsrat genehmigte am 18.12.2026 den Kalender mit zwölf Monatsraten von je R$ 0,03 für 2027; B3.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "m-dias-branco",
+    "sym": "MDIA3",
+    "typ": "normal",
+    "zahlmonate": "jeden Monat"
   }
  ]
 }
