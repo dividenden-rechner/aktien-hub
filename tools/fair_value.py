@@ -64,7 +64,11 @@ def daten(f, k):
     d["modelle"] = [[m[0], round(m[1], 2), m[2]] for m in mm]
     d["mitte"] = v.get("modellwert_usd")
     d["pts"], d["ab"] = _kurse_usd(f["sym"], kp, v.get("kurs_eur"))
-    d["start"] = "fcf" if d["fcf_ttm"] is not None else "kgv"
+    # Startmodell: Wachstumswerte starten im KGV-Modell, reifere Cashflow-Werte im FCF-Modell.
+    # Schwelle: Gewinnwachstum der letzten fünf Jahre von 15 % oder mehr. Ohne FCF immer KGV.
+    wachstum = v.get("gewinn_wachstum_5j")
+    waechst = wachstum is not None and wachstum >= 15
+    d["start"] = "kgv" if (d["fcf_ttm"] is None or waechst) else "fcf"
     return d
 
 
