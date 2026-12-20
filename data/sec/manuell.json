@@ -1,6 +1,13 @@
 {
  "hinweis": "Handgepflegte Werte fuer Firmen, bei denen die SEC-Abfrage (XBRL companyfacts) Gewinn und Dividende je Aktie nicht liefert, z.B. weil zwei Aktiengattungen getrennt ausgewiesen werden. k = Reihen wie in fundamentals.json (ersetzen die automatischen), entfernen = Reihen, die verworfen werden, ttm = Werte der letzten vier Quartale. Jeder Eintrag braucht eine Quelle.",
  "firmen": {
+  "MCD": {
+   "k": {
+    "aktien_verw": [["2016-12-31", 861200000], ["2017-12-31", 815500000], ["2018-12-31", 785600000], ["2019-12-31", 764900000], ["2020-12-31", 750100000], ["2021-12-31", 751800000], ["2022-12-31", 741300000], ["2023-12-31", 732300000], ["2024-12-31", 721900000], ["2025-12-31", 716400000]]
+   },
+   "stand": "2026-12-20",
+   "hinweis": "Aktienzahl 2021 bis 2025 war in Mio. angegeben, hier in Stueck umgerechnet (Marktwert war dadurch falsch)"
+  },
   "HSY": {
    "name": "The Hershey Company",
    "k": {
