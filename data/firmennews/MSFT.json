@@ -1,7 +1,7 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-19",
+ "stand": "2026-12-20",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -13,15 +13,8 @@
   },
   {
    "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Microsoft Infringing Patented Tech Central to AI, Suit Says",
-   "quelle": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWdScWtFMmlISzcxcnVYLXllU0QtNGFETXJOVTRpZDhYQ1Bra29KaWpDTHJfdEYwZmJKQmkwUWxBQWJaV18zQzFrTW4zOTVjV0ktNzQ0U2stWWZCczRmVGt0bFZMQllCZHRCYjJfVTdVR2ozdXc2dGR3ak5kVERZNkFtSU02WXFvLWpLUWowM2tOZUNFT0JTV1diOA?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },
@@ -55,6 +48,13 @@
    "datum": "2026-12-16",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "OpenAI, Microsoft Sued Again by News Outlets Over AI Training",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2VpbjNHODJlZjA0Vk9XWEdrXzdYOU5jdXhXMzhJM1NTVlZMZVU5ZnhxRjliTUc4cXVJVTRlb3RqYjczeThjSTBrcWNRQWI2a0RmU2JoMmpPQmRWQ3pMSXdYNTcwOWx2bDhHVElLMXFDN0pQU01DcnlyQTZXblcxMUFEQjNCV01qbVYxQ1FwMjVIWVN4Y2RTcGRRbW5ldw?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
   },
   {
    "titel": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",

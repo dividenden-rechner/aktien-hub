@@ -1,9 +1,16 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-18",
+ "stand": "2026-12-20",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Telekom-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXpOVHFQcFVKd3ZhaUxUeGNBR1dpZTJ4Y2lfQ0FqOHVxWDRLc3hjOEZNUmtYSjRYN0wzTUZFLXcxZDJtbWJwakxPWm9LOVdXNHd2Vkc2V3pScEdFckxocGRPU0xKbjdYQTFRUlZoUkZFZXcxVVgyT1hiaU9OT1B2aGVfV1lSM2YwSFNIQUFsTC1OUUtJY0NUOGJ3LWQtNFlmRi0wczk2WmJWMXZRcjg5b2xYLXUyNTFCM2I4?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  },
   {
    "titel": "Deutsche Telekom-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",

@@ -1,9 +1,16 @@
 {
  "hub": "MTX.DE",
  "name": "MTU Aero Engines",
- "stand": "2026-12-19",
+ "stand": "2026-12-20",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "MTU erwägt Angebot für Melrose - Wirtschaft - SZ.de",
+   "quelle": "SZ.de",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0l2NXVMVlE3WDhSb1BrRW9IUFVBbC1mSkwzeVR2b196RDZZbDZjZUZKMlZJMHV4SDBYejNydlZTT1VxTUlmUVhTVVZQNkQxS1JLOFRPc3VxX3pMS2hzSmF4MWtMQl9VWHdPUWFNV2hOY2YzVDRKY1NMdExHVW9jUWV1akxVVTZCTWM2QU1ENXJieDhtTklJb3l1aEg?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "de"
+  },
   {
    "titel": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
    "quelle": "WSJ",
@@ -19,16 +26,16 @@
    "sprache": "en"
   },
   {
-   "titel": "MTU Weighs Rival Offer for UK Aerospace Group Melrose",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGZLQ2NfMDZyYkRGdVZLNVgyU2xwYjYtd1ZJWlhoeURlT1Y0RnFfZWdXaDFGZGZPWGtDMDV4S0pKRFZ4ZWRNeU93M0dEb1BZR1lWVERrMExfRW4yRHhGU2Z2aHdlcmNFMm82bnJoMlIyRWZIdDNTcXRWT0wxY0VpbWd3UmZveVhuY3VYYVhELWJFbnB1T01RUDRya1locU1Ya2JaOWNhdw?oc=5",
+   "titel": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDl2MmZBWm81WW9YUUYxN1pSY3VzSHczSFhmeS0zT3libkZSMWV6Z0FjYmwySlZsUm1LdmdpdEFaUnFRTHZSMndRTTJGai1GR1pkQWx0Nzk1M1hMdEF4QTNKc2FCb25uMWVGMzlpYVJPZk1NVXMwZkR1eWx4SmR6NGVWeXg?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },
   {
-   "titel": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDl2MmZBWm81WW9YUUYxN1pSY3VzSHczSFhmeS0zT3libkZSMWV6Z0FjYmwySlZsUm1LdmdpdEFaUnFRTHZSMndRTTJGai1GR1pkQWx0Nzk1M1hMdEF4QTNKc2FCb25uMWVGMzlpYVJPZk1NVXMwZkR1eWx4SmR6NGVWeXg?oc=5",
+   "titel": "MTU Weighs Rival Offer for UK Aerospace Group Melrose",
+   "quelle": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGZLQ2NfMDZyYkRGdVZLNVgyU2xwYjYtd1ZJWlhoeURlT1Y0RnFfZWdXaDFGZGZPWGtDMDV4S0pKRFZ4ZWRNeU93M0dEb1BZR1lWVERrMExfRW4yRHhGU2Z2aHdlcmNFMm82bnJoMlIyRWZIdDNTcXRWT0wxY0VpbWd3UmZveVhuY3VYYVhELWJFbnB1T01RUDRya1locU1Ya2JaOWNhdw?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },

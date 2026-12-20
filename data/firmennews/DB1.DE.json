@@ -1,7 +1,7 @@
 {
  "hub": "DB1.DE",
  "name": "Deutsche Börse",
- "stand": "2026-12-19",
+ "stand": "2026-12-20",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -24,13 +24,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGR6VmZGOERiU0p1QzdWaV9WaktJS19haFBvX003ZE5oLWhDTEFUODU0UEhOdTYtajRhMzc1QkltczF2VV9UdEk4a21pRWR6ZlB3aENGMGdGRmlMY2VDNU9FazlmMUhtanhZOVJxT0hSZXVpcThZdmkwSWlRSWdOSkdON0pvbGQ1MUh4amtrdENuTGljQmN2dGtuTmY0Zmt2OGZLbHNDeTEtZmoyb01kNlVDUUhNOGlHZGc?oc=5",
    "datum": "2026-12-17",
    "sprache": "de"
-  },
-  {
-   "titel": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPei1vRzJOSHRqcV9LZ1htWE82MkZkOXZOeU5SMDBIeGxoLVZZVHByaFZmVDdMUHhXVGNCWUx4alEtajRDMlllT2cxOFdHMWtRZzVEeUdrU25VOE9PQk5DR09DVks0eldTSGQzamQzX0UtT2tVRlFlZUdKRkZzVGNtU2pMa2h5RURpVnlfajBvemY4TS1SUEZLWlpYZ0p3bXIxUnZnaGdyMXdRUkJVY0xfZEpoeTJueDlI?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
   }
  ]
 }
