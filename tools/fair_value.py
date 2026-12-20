@@ -90,5 +90,7 @@ def seite(f, d):
             f'Wachstum rechnet er nicht ein. Der Fair Value gilt für heute, auf Basis der letzten Zahlen, und ändert sich mit jedem Quartalsbericht und jedem Kurs. '
             f'Liegt der Kurs mehr als 10 % über dem Fair Value, steht „teuer“, mehr als 10 % darunter „günstig“, dazwischen „fair bewertet“. '
             f'Das ist eine eigene Berechnung, kein Kursziel und keine Anlageempfehlung.</p>'
+            f'<p>Mehr zur Rechnung: <a href="../../../fortgeschrittene/fair-value-free-cashflow/">Fair Value mit dem Free-Cashflow-Modell</a> '
+            f'und <a href="../../../fortgeschrittene/fair-value-kgv/">Fair Value mit dem KGV-Modell</a>.</p>'
             f'<p><a href="../">Zurück zur Aktienseite von {name}</a></p>'
             f'<script>window.FVDATA={daten_json};</script><script src="../../../assets/fair-value.js"></script>')
