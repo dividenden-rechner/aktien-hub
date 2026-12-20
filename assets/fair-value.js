@@ -28,6 +28,7 @@ const tabs=root.querySelector(".fv-tabs");
 Object.keys(M).forEach(k=>{const b=document.createElement("button");b.type="button";b.textContent=M[k].t;b.dataset.k=k;b.onclick=()=>{mode=k;setup()};tabs.appendChild(b)});
 if(Object.keys(M).length<2)tabs.hidden=true;
 function urteil(kp,fv){const a=(kp/fv-1)*100;
+  if(a>100)return ["Dieses Modell passt hier nicht: Es rechnet ohne Wachstum. Der Abstand zeigt vor allem diese Grenze, nicht allein den Preis. Maßgeblich ist das KGV-Modell.","mid"];
   if(a>10)return [n(a,0)+" % teuer","neg"];if(a<-10)return [n(-a,0)+" % günstig","pos"];return ["fair bewertet","mid"]}
 function svg(m,b,y){
   const W=740,H=330,l=10,t=26,bt=44,xs=D.pts.length>1?Math.round(W*.4):120,xe=W-100,P=D.pts,kp=D.kurs,N=P.length;
@@ -76,7 +77,7 @@ if(D.modelle&&D.modelle.length>1&&D.mitte!=null){
   const xk=X(kp),xm=X(mid),ye=tp+nn*rh+6,kr=xk>xm;
   g+=`<line x1="${l}" y1="${tp-6}" x2="${l}" y2="${ye-6}" stroke="#aab4bd"/><line x1="${xm}" y1="${tp-6}" x2="${xm}" y2="${ye}" stroke="#e0a21b" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="${xk}" y1="${tp-14}" x2="${xk}" y2="${ye-6}" stroke="${INK}" stroke-width="2.5"/>`
    +tx(kr?xk+5:xk-5,tp-20,kr?"start":"end","font-weight:700;fill:"+INK,"Kurs "+n(kp))+tx(kr?xm-5:xm+5,ye+18,kr?"end":"start","font-weight:700;fill:"+GOLD,"Mitte "+n(mid))+"</svg>";
-  const ab=v=>{const a=(kp/v-1)*100;return a>10?n(a,0)+" % teuer":a<-10?n(-a,0)+" % günstig":"fair bewertet"};
+  const ab=v=>{const a=(kp/v-1)*100;return a>100?"Modell passt hier nicht (ohne Wachstum), siehe KGV-Modell":a>10?n(a,0)+" % teuer":a<-10?n(-a,0)+" % günstig":"fair bewertet"};
   const box=document.createElement("div");box.className="fv-box";
   box.innerHTML=`<b>Alle Modelle im Vergleich</b><p class="fv-n" style="margin:6px 0 8px">Der Aktien-Hub rechnet mehrere einfache Modelle. Jedes Modell sieht das Unternehmen aus einem anderen Blickwinkel, zusammen ergeben sie ein Bild. Die Mitte (Median) liegt bei <b>${n(mid)} USD</b>, der Kurs steht ${(kp/mid-1)*100>=0?n((kp/mid-1)*100,0)+" % darüber":n(-(kp/mid-1)*100,0)+" % darunter"}.</p><div class="fv-sc">${g}</div>
   <table><thead><tr><th>Modell</th><th>Wert je Aktie</th><th>Kurs zum Wert</th></tr></thead><tbody>${Mo.map(m=>`<tr><td>${m[0]}</td><td><b>${n(m[1])} USD</b></td><td>${ab(m[1])}</td></tr>`).join("")}<tr><td><b>Mitte der Modelle (Median)</b></td><td><b>${n(mid)} USD</b></td><td>${ab(mid)}</td></tr></tbody></table>
