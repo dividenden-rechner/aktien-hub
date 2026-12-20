@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-13)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-20)
 
 Firmen mit Daten: **665** von 679. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **609**.
 
@@ -32,7 +32,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 | verbindlichkeiten | 506 (76%) | 493 (74%) |
 | vorraete | 371 (56%) | 346 (52%) |
 | gewinnruecklagen | 629 (95%) | 619 (93%) |
-| schulden_kurz | 490 (74%) | 400 (60%) |
+| schulden_kurz | 490 (74%) | 401 (60%) |
 
 ## Lücken bei Kernkennzahlen (56)
 
@@ -64,7 +64,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 30. Dividende je Aktie
 - FITB (Fifth Third Bancorp, GJ 2025): umsatz
 - HMC (HONDA MOTOR CO., LTD., GJ 2014): eps_verw
 - HSBC (HSBC HOLDINGS PLC, GJ 2025): umsatz
-- KKR (KKR & CO. INC., GJ 2025): eps_verw
+- KKR (KKR & Co. Inc., GJ 2025): eps_verw
 - LADR (Ladder Capital Corp, GJ 2025): umsatz, dividende_je_aktie
 - LARK (LANDMARK BANCORP, INC., GJ 2025): umsatz
 - LEN (LENNAR CORP /NEW/, GJ 2025): eps_verw, dividende_je_aktie
