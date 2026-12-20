@@ -2038,12 +2038,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1771755",
-  "name": "Sekur Private Data Ltd.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1771885",
   "name": "Quantum Biopharma Ltd.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -2445,12 +2439,6 @@
   "kandidaten": null
  },
  {
-  "issuer_id": "SEC:CIK:1851535",
-  "name": "Lannister Mining Corp.",
-  "grund": "ISIN offen (kein_lei)",
-  "kandidaten": null
- },
- {
   "issuer_id": "SEC:CIK:1852354",
   "name": "ARGO GRAPHENE SOLUTIONS CORP.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
@@ -2638,6 +2626,12 @@
   "issuer_id": "SEC:CIK:1877778",
   "name": "Thiogenesis Therapeutics, Corp.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:1882236",
+  "name": "NVRO Metals Ltd",
+  "grund": "ISIN offen (kein_lei)",
   "kandidaten": null
  },
  {
@@ -2973,12 +2967,6 @@
   "issuer_id": "SEC:CIK:1978165",
   "name": "LITHOS GROUP LTD.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
-  "kandidaten": null
- },
- {
-  "issuer_id": "SEC:CIK:1979408",
-  "name": "STLLR Gold Inc.",
-  "grund": "ISIN offen (kein_lei)",
   "kandidaten": null
  },
  {
@@ -3626,6 +3614,12 @@
   "issuer_id": "SEC:CIK:2144401",
   "name": "Alex Metals Corp.",
   "grund": "ISIN offen (keine_aktien_isin_bei_gleif)",
+  "kandidaten": null
+ },
+ {
+  "issuer_id": "SEC:CIK:2144445",
+  "name": "UC Automotive Holdings Inc.",
+  "grund": "ISIN offen (kein_lei)",
   "kandidaten": null
  },
  {

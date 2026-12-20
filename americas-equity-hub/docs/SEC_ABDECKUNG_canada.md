@@ -1,6 +1,6 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-13)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-20)
 
-Firmen mit Daten: **262** von 601. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **160**.
+Firmen mit Daten: **262** von 600. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **160**.
 
 „Aktuell“ heißt: Wert für das letzte Geschäftsjahr der Firma vorhanden. Firmen ohne Dividende zählen bei der Dividende nicht als Lücke.
 
@@ -83,7 +83,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - DFTX (Definium Therapeutics, Inc., GJ 2025): umsatz
 - DMAC (DIAMEDICA THERAPEUTICS INC., GJ 2025): umsatz, eps_verw
 - DRUG (BRIGHT MINDS BIOSCIENCES INC., GJ 2024): umsatz
-- EDSA (EDESA BIOTECH, INC., GJ 2025): umsatz, eps_verw
+- EDSA (EDESA BIOTECH, INC., GJ 2026): umsatz, eps_verw
 - EGO (ELDORADO GOLD CORP /FI, GJ 2025): operativer_cf
 - ELBM (Electra Battery Materials Corp, GJ 2025): umsatz
 - ENGN (enGene Therapeutics Inc., GJ 2025): umsatz
@@ -337,7 +337,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - CIK1743235: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1754180: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1771039: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1771755: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1778940: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1783432: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1785476: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -368,7 +367,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - CIK1839586: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1847706: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1850269: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1851535: keine Finanzdaten (CIK 1851535)
 - CIK1852354: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1852753: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1853599: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -386,6 +384,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - CIK1868866: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1869137: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1877778: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- CIK1882236: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1884122: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1889352: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1889791: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -418,7 +417,6 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - CIK1977971: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1978151: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1978165: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
-- CIK1979408: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1979484: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1981775: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK1989815: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
@@ -498,6 +496,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - CIK2139627: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2141493: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK2144401: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- CIK2144445: keine Finanzdaten (CIK 2144445)
 - CIK2145424: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK800523: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - CIK842622: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

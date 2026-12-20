@@ -48335,6 +48335,102 @@
    "ARE Holdings, Inc./ADR",
    "",
    ""
+  ],
+  "90391": [
+   "NV",
+   "SILVER SCOTT MINES INC",
+   "",
+   "SC"
+  ],
+  "1880995": [
+   "",
+   "Alopexx, Inc.",
+   "2836",
+   "MA"
+  ],
+  "1882236": [
+   "A1",
+   "NVRO Metals Ltd",
+   "",
+   ""
+  ],
+  "1885301": [
+   "V7",
+   "NIBE Industrier AB/ADR",
+   "",
+   "V7"
+  ],
+  "2049977": [
+   "DE",
+   "Starton Holdings, Inc.",
+   "2834",
+   "NJ"
+  ],
+  "2108275": [
+   "E9",
+   "Energia Acquisition Corp",
+   "6770",
+   ""
+  ],
+  "2127714": [
+   "DE",
+   "ZA Acquisition Corp. I",
+   "6770",
+   "NJ"
+  ],
+  "2134688": [
+   "DE",
+   "Sysco Holdings Corp",
+   "5140",
+   "TX"
+  ],
+  "2135148": [
+   "TX",
+   "Kalohexis, Inc.",
+   "2834",
+   "IL"
+  ],
+  "2138427": [
+   "E9",
+   "Robseek Inc",
+   "6770",
+   "NY"
+  ],
+  "2144445": [
+   "A1",
+   "UC Automotive Holdings Inc.",
+   "5500",
+   ""
+  ],
+  "2163649": [
+   "E9",
+   "Judys Acquisition",
+   "",
+   ""
+  ],
+  "2163655": [
+   "E9",
+   "Rainier Acquisition Corp II",
+   "",
+   "NY"
+  ],
+  "2166020": [
+   "F4",
+   "Suzhou Dongshan Precision Manufacturing Co., Ltd./ADR",
+   "",
+   "NY"
+  ],
+  "2168002": [
+   "M0",
+   "Socionext Inc./ADR",
+   "",
+   "NY"
+  ],
+  "2168710": [
+   "D0",
+   "AUTOSTORE HOLDINGS LIMITED/ADR",
+   "",
+   ""
   ]
  },
  "gleif": {
@@ -60755,6 +60851,14 @@
    "isins": []
   },
   "MX:2155175": {
+   "lei": null,
+   "isins": []
+  },
+  "CA:1882236": {
+   "lei": null,
+   "isins": []
+  },
+  "CA:2144445": {
    "lei": null,
    "isins": []
   }

@@ -5605,22 +5605,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1771755",
-  "cik": 1771755,
-  "name": "Sekur Private Data Ltd.",
-  "lei": null,
-  "sitz_sec_code": "A1",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": "4822",
-  "quellen": [
-   "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1771885",
   "cik": 1771885,
   "name": "Quantum Biopharma Ltd.",
@@ -6724,22 +6708,6 @@
   "human_review": "pending"
  },
  {
-  "issuer_id": "SEC:CIK:1851535",
-  "cik": 1851535,
-  "name": "Lannister Mining Corp.",
-  "lei": null,
-  "sitz_sec_code": "A1",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A1",
-  "land": "CA",
-  "sic": "1000",
-  "quellen": [
-   "sec_edgar"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
   "issuer_id": "SEC:CIK:1852354",
   "cik": 1852354,
   "name": "ARGO GRAPHENE SOLUTIONS CORP.",
@@ -7238,6 +7206,22 @@
   "quellen": [
    "sec_edgar",
    "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:1882236",
+  "cik": 1882236,
+  "name": "NVRO Metals Ltd",
+  "lei": null,
+  "sitz_sec_code": "A1",
+  "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
+  "sic": null,
+  "quellen": [
+   "sec_edgar"
   ],
   "verified": false,
   "human_review": "pending"
@@ -8150,22 +8134,6 @@
   "quellen": [
    "sec_edgar",
    "gleif"
-  ],
-  "verified": false,
-  "human_review": "pending"
- },
- {
-  "issuer_id": "SEC:CIK:1979408",
-  "cik": 1979408,
-  "name": "STLLR Gold Inc.",
-  "lei": null,
-  "sitz_sec_code": "A6",
-  "sitzland": "CA",
-  "geschaeftsadresse_sec": "A6",
-  "land": "CA",
-  "sic": null,
-  "quellen": [
-   "sec_edgar"
   ],
   "verified": false,
   "human_review": "pending"
@@ -9930,6 +9898,22 @@
   "quellen": [
    "sec_edgar",
    "gleif"
+  ],
+  "verified": false,
+  "human_review": "pending"
+ },
+ {
+  "issuer_id": "SEC:CIK:2144445",
+  "cik": 2144445,
+  "name": "UC Automotive Holdings Inc.",
+  "lei": null,
+  "sitz_sec_code": "A1",
+  "sitzland": "CA",
+  "geschaeftsadresse_sec": "",
+  "land": "CA",
+  "sic": "5500",
+  "quellen": [
+   "sec_edgar"
   ],
   "verified": false,
   "human_review": "pending"
