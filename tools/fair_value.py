@@ -58,6 +58,11 @@ def daten(f, k):
             ys = sorted(e)[-3:]
             if len(ys) == 3 and all(e[y] and e[y] > 0 for y in ys):
                 d["eps3"] = sum(e[y] for y in ys) / 3
+    # Plausibilitaet: Liegt der Free Cashflow je Aktie mehr als 5-mal ueber dem Kurs, stimmt die Aktienzahl
+    # (Einheitenfehler), dann wird der FCF-Weg weggelassen statt eines Phantomwerts gezeigt.
+    if d["fcf_ttm"] is not None and d["fcf_ttm"] > 5 * kp:
+        d["fcf_ttm"] = d["fcf_3"] = d["fcf_5"] = None
+        d["jahre"] = {}
     if d["fcf_ttm"] is None and d["eps"] is None:
         return None
     mm = v.get("modellwert_modelle") or []
