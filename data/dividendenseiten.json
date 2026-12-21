@@ -2286,6 +2286,60 @@
       "zuletzt_erhoeht": 2026
     },
     "zahlmonate": "jeden Monat"
+  },
+{
+    "alt": [],
+    "name": "Apple Hospitality REIT, Inc.",
+    "rhythmus": 12,
+    "satz": "Apple Hospitality REIT betreibt gehobene Select-Service-Hotels in den USA und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.08,
+      "jahre": 0,
+      "quelle": "https://ir.applehospitalityreit.com/News/news-details/2025/Apple-Hospitality-REIT-Announces-Monthly-Distribution-and-Date-for-2025-Annual-Meeting-of-Shareholders/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 20. März 2025: monatliche Ausschüttung von 0,08 USD, seit Jahren unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "apple-hospitality-reit",
+    "sym": "APLE",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+{
+    "alt": [],
+    "name": "Healthpeak Properties, Inc.",
+    "rhythmus": 12,
+    "satz": "Healthpeak Properties ist ein Healthcare-REIT mit Immobilien für Gesundheitsforschung und -versorgung und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.10167,
+      "jahre": 0,
+      "quelle": "http://www.businesswire.com/news/home/20261001414165/en/Healthpeak-Properties-Declares-Monthly-Common-Stock-Cash-Dividends-for-the-Fourth-Quarter-of-2026/",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 1. Oktober 2026: monatliche Dividende von 0,10167 USD für das vierte Quartal 2026.",
+      "zuletzt_erhoeht": null
+    },
+    "slug": "healthpeak-properties",
+    "sym": "DOC",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
+  },
+{
+    "alt": [],
+    "name": "Phillips Edison & Company, Inc.",
+    "rhythmus": 12,
+    "satz": "Phillips Edison ist ein REIT für lebensmittelverankerte Nachbarschafts-Einkaufszentren und zahlt seine Dividende monatlich.",
+    "serie": {
+      "betrag": 0.115,
+      "jahre": 1,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000056/cik0001476204-20261110.htm",
+      "stand": "2026-12-20",
+      "text": "8-K-Meldung des Unternehmens vom 10. November 2026: monatliche Ausschüttung von 0,115 USD für Dezember 2026 bis Februar 2027, erhöht am 1. September 2026 von 0,1083 USD.",
+      "zuletzt_erhoeht": 2026
+    },
+    "slug": "phillips-edison",
+    "sym": "PECO",
+    "typ": "reit",
+    "zahlmonate": "jeden Monat"
   }
- ]
+]
 }
