@@ -8,8 +8,8 @@ category: Dividende
 typ: kurz
 quelle_url: https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03177499-2A1718304
 quelle_name: "Stockland: Dividend/Distribution - SGP, 21. Dezember 2026, ASX (Original)"
+logo_file: assets/logos/stockland.mono.png
 ---
-
 Stockland hat die Ausschüttung für das erste Halbjahr des Geschäftsjahres 2026/27 angekündigt. Die Mitteilung an die australische Börse ASX vom 21. Dezember 2026 nennt für die sechs Monate bis zum 31. Dezember 2026 einen Betrag von voraussichtlich 0,092 australischen Dollar je Wertpapier. Die Zahlung ist für den 26. Februar 2027 vorgesehen.
 
 Der Ex-Tag liegt am 30. Dezember 2026, Stichtag für den Bezug ist der 31. Dezember 2026. Wer die Ausschüttung erhalten will, muss die Wertpapiere also vor dem 30. Dezember halten. Die Ausschüttung ist vollständig unfranked, einen australischen Steuerguthaben-Anteil gibt es nicht.

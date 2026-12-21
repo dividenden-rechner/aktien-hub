@@ -21,11 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (912)
+### Online (913)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 21.12.2026 22:55 | Commerzbank: Orlopp und drei Vorstände bieten ihren Abschied an, UniCredit zieht das Misstrauensvotum zurück | [manuell_2026-12-21/0008_2255-commerzbank-vorstand-aufhebungsvereinbarungen-unicredit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0008_2255-commerzbank-vorstand-aufhebungsvereinbarungen-unicredit.md) |
+| 21.12.2026 22:50 | Stockland kündigt die Halbjahres-Ausschüttung an | [manuell_2026-12-21/0007_2250-stockland-halbjahres-ausschuettung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0007_2250-stockland-halbjahres-ausschuettung.md) |
 | 21.12.2026 22:25 | Fidelity National Information Services ernennt Peter Walker zum Finanzvorstand | [79738778_2026-12-21/7774_2225-fidelity-national-information-services-peter-walker-cfo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7774_2225-fidelity-national-information-services-peter-walker-cfo.md) |
 | 21.12.2026 22:19 | Erie Indemnity informiert über unbefugten Zugriff auf Computernetzwerk | [79738778_2026-12-21/7780_2219-erie-indemnity-information-security-event.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7780_2219-erie-indemnity-information-security-event.md) |
 | 21.12.2026 20:45 | Imperial Brands lehnt auch das vierte Angebot von Altria ab | [manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md) |
