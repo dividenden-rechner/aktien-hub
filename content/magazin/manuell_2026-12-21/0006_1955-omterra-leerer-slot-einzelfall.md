@@ -6,16 +6,15 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
-foto_fokus: "gas turbine"
 quelle_name: "Unternehmensangaben von Omterra (vormals Siemens Energy); Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_file: assets/logos/enr-de-omterra.png
-image: https://images.unsplash.com/photo-1772376920691-3c454f7f80a0?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8aW5kdXN0cmlhbCUyMGdhcyUyMHR1cmJpbmUlMjBpbiUyMHBvd2VyJTIwcGxhbnR8ZW58MXwwfHx8MTc5Nzg3OTAzOHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Gas-und-Dampf-Kraftwerk mit hohem rot-weißem Schornstein, Industriegebäuden und Hochspannungsleitungen über einem Feld"
-image_credit: "Foto: Energie-portal.sk auf Unsplash"
-image_source: https://unsplash.com/photos/industrial-power-plant-with-tall-smokestack-in-distance-sasWu7mZ4ZA?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@energie_portal_sk?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/omterra-leerer-slot-aufmacher.jpg
+image_alt: "Mitarbeiter mit weißem Schutzhelm von hinten, auf der weißen Jacke der Omterra-Schriftzug mit dem Zusatz energy for society"
+image_lizenz: "Pressebild, von Omterra bereitgestellt"
+image_credit: "Foto: Omterra"
+image_source: https://www.omterra.com/
 ---
 Omterra (vormals Siemens Energy) sieht in der gekündigten Slot-Reservierung bei Gasturbinen einen Einzelfall und verdient im ersten Quartal sogar daran. In der Telefonkonferenz vor dem Quartalsende stand am Montag diese eine Vereinbarung im Mittelpunkt der Analystenfragen. Die Antwort fiel eindeutig aus: Die frei gewordenen Plätze in der Fertigung sollen schnell an andere Kunden gehen, weitere Kündigungen zeichnen sich nicht ab, und die Prognose bleibt bestehen.
 
