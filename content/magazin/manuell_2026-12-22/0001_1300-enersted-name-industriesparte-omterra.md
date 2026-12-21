@@ -1,13 +1,13 @@
 ---
 title: "Enersted: Dieser Name könnte die Industriesparte von Omterra tragen"
 description: "Fünf Tage vor dem Beschluss zur Abspaltung hat der Konzern den Namen Enersted für Kompressoren, Elektrolyseure und Schiffsantriebe als Marke angemeldet. Neu ist der Name allerdings nicht, er steht seit 2019 im Register."
-date: 2026-12-21 18:30
+date: 2026-12-22 13:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
 vorschau: ja
-freigabe: 2026-12-21 18:30
+freigabe: 2026-12-22 13:00
 quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensangaben von Omterra (vormals Siemens Energy); Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
