@@ -54,7 +54,7 @@ Die Mitteilung ist keine feste Absichtserklärung nach der Regel 2.7 des britisc
 
 ## Imperial und Altria in den Zahlen des Aktien-Hubs
 
-Imperial Brands kommt im Aktien-Hub auf ein KGV von 14,4, eine Dividendenrendite von 5,2 Prozent und eine Ausschüttung von 45 Prozent des Free Cashflows. Altria, der Käufer, liegt bei einem KGV von 15,7 und einer Rendite von 5,8 Prozent, vom Free Cashflow gehen 78 Prozent in die Dividende. Imperial hat seit dem 10. November um knapp 24 Prozent zugelegt, Altria um gut 3 Prozent. Zur Reaktion auf die heutige Mitteilung liegen uns noch keine Daten vor.
+Imperial Brands kommt im Aktien-Hub auf ein KGV von 14,4, eine Dividendenrendite von 5,2 Prozent und eine Ausschüttung von 45 Prozent des Free Cashflows. Altria, der Käufer, liegt bei einem KGV von 15,7 und einer Rendite von 5,8 Prozent, vom Free Cashflow gehen 78 Prozent in die Dividende. Japan Tobacco, der zweite Bieter, kommt auf ein KGV von 20,8 und eine Rendite von 3,9 Prozent, vom Free Cashflow gehen 96 Prozent in die Dividende. Imperial hat seit dem 10. November um knapp 24 Prozent zugelegt, Altria um gut 3 Prozent. Zur Reaktion auf die heutige Mitteilung liegen uns noch keine Daten vor.
 
 ## Ist Imperial Brands ein Kauf?
 
@@ -70,6 +70,7 @@ Nach den einfachen Modellen ist Imperial damit günstig bis fair bewertet. Das p
 |---|---|---|---|---|
 | {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 14,4 | 5,23 % | 45 % | 106 $ (57 % günstig) |
 | {{logo:mo}}[Altria](/aktien-hub/altria/) | 15,7 | 5,84 % | 78 % | 108 $ (29 % günstig) |
+| {{logo:2914}}[Japan Tobacco](/aktien-hub/japan-tobacco/) | 20,8 | 3,92 % | 96 % | 26 $ (43 % teuer) |
 | {{logo:bti}}[BAT](/aktien-hub/british-american-tobacco-p-l-c/) | 12,8 | 5,34 % | 90 % | 67 $ (15 % günstig) |
 | {{logo:pm}}[Philip Morris](/aktien-hub/philip-morris-international/) | 26,7 | 3,29 % | 68 % | 175 $ (fair bewertet) |
 

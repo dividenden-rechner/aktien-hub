@@ -70,6 +70,8 @@ def tabelle(syms):
     for s in syms:
         w = werte(s); v = w["v"]
         logo = s.lower().replace(".", "-")
+        if not os.path.exists(os.path.join(ROOT, "assets", "logos", logo + ".png")):
+            logo = s.split(".")[0].lower()
         fvt = f"{de(w['fv5'],0)} $ ({urteil(w['kurs'], w['fv5'])})" if w["fv5"] else "–"
         zeilen.append(f"| {{{{logo:{logo}}}}}[{v['name']}](/aktien-hub/{sl[s]}/) | {de(v['kgv'],1) if v.get('kgv') else '–'} | {de(v['rendite'])} % | {de(v['fcf_ausschuettung'],0) if v.get('fcf_ausschuettung') is not None else '–'} % | {fvt} |")
     return "\n".join(zeilen)
