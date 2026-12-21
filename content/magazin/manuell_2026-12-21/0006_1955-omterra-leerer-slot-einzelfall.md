@@ -69,20 +69,16 @@ Zum Namen: Die Umbenennung des börsennotierten Unternehmens in Omterra AG muss 
 
 Die Aktie legte in den vier Wochen bis Mitte Dezember gut 5 Prozent zu und hielt damit mit GE Vernova (gut 6 Prozent) mit. Mitsubishi Heavy gewann knapp 12 Prozent, Atlas Copco verlor 4,5 Prozent. Am 18. Dezember kostete die Omterra-Aktie 131,40 Euro. Die Dividende soll auf 2,30 Euro je Aktie steigen, die Hauptversammlung entscheidet darüber. Das entspricht einer Rendite von 1,75 Prozent.
 
-Das KGV liegt auf Basis des Nettogewinns 2025/26 von 4,1 Milliarden Euro bei 27,6, auf den erwarteten Gewinn von rund fünf Milliarden Euro im Geschäftsjahr 2026/27 gerechnet bei rund 23. Bei einem KGV von 15 ergäben sich 76 Dollar je Aktie, der Kurs liegt bei 141 Dollar. Diese Rechnung ist für einen Konzern, dessen Gewinn bis 2030 weiter wachsen soll und der eine Marge von 20 bis 22 Prozent anpeilt, streng. Sie zeigt aber, wie viel Erwartung schon im Kurs steckt.
+Das KGV liegt auf Basis des Gewinns je Aktie 2025/26 von 4,44 Euro bei 29,6. Auf den erwarteten Konzerngewinn von rund fünf Milliarden Euro im Geschäftsjahr 2026/27 gerechnet (2025/26: 4,1 Milliarden) fällt es auf rund 24. Für einen Konzern, dessen Gewinn bis 2030 weiter wachsen soll und der eine Marge von 20 bis 22 Prozent anpeilt, ist das ein Preis, der viel Erwartung enthält. Zum Vergleich stehen die Werte der Wettbewerber im Aktien-Hub:
 
-![Grafik: Fair Value von Omterra je Aktie bei einem KGV von 12, 15, 18 und 21](/assets/magazin/omterra-fair-value-kgv.png)
+| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
+|---|---|---|---|
+| {{logo:enr-de-omterra}}[Omterra](/aktien-hub/omterra/) | 29,6 | 1,75 % | 24 % |
+| {{logo:atco-a}}[Atlas Copco](/aktien-hub/atlas-copco/) | 34,7 | 2,66 % | 52 % |
+| {{logo:7011-t}}[Mitsubishi Heavy Industries](/aktien-hub/mitsubishi-heavy-industries/) | 32,8 | 0,77 % | 11 % |
+| {{logo:gev}}[GE Vernova](/aktien-hub/ge-vernova/) | 21,6 | 0,15 % | 3 % |
 
-*Fair Value aus dem Gewinn je Aktie 2025/26 mal KGV, Stand 18. Dezember 2026.*
-
-| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |
-|---|---|---|---|---|
-| {{logo:enr-de-omterra}}[Omterra](/aktien-hub/omterra/) | 27,6 | 1,75 % | 48 % | 76 $ (84 % teuer) |
-| {{logo:atco-a}}[Atlas Copco](/aktien-hub/atlas-copco/) | 34,7 | 2,66 % | 52 % | 8 $ (131 % teuer) |
-| {{logo:7011-t}}[Mitsubishi Heavy Industries](/aktien-hub/mitsubishi-heavy-industries/) | 32,8 | 0,77 % | 11 % | 9 $ (119 % teuer) |
-| {{logo:gev}}[GE Vernova](/aktien-hub/ge-vernova/) | 21,6 | 0,15 % | 3 % | 570 $ (44 % teuer) |
-
-*Omterra: KGV auf Basis des Nettogewinns 2025/26, Dividende als Vorschlag für 2025/26 bezogen auf den Free Cashflow der letzten vier Quartale. Für die übrigen Unternehmen stammen die Werte aus dem Aktien-Hub auf Basis der letzten vier Quartale.*
+*Omterra: Kennzahlen auf Basis des Geschäftsjahres 2025/26, Dividende als Vorschlag für 2025/26 bezogen auf den Free Cashflow. Für die übrigen Unternehmen stammen die Werte aus dem Aktien-Hub auf Basis der letzten vier Quartale.*
 
 ## Mehr zu Omterra
 
