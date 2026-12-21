@@ -8,6 +8,11 @@ category: Analyse
 kein_logo: ja
 foto_fokus: "DBS Bank Singapore"
 foto_branche: "Bank"
+image: https://images.unsplash.com/photo-1681826291722-70bd7e9e6fc3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8bW9iaWxlJTIwYmFua2luZyUyMHNtYXJ0cGhvbmUlMjBhcHAlMjBoYW5kc3xlbnwxfDB8fHwxNzk3ODU4NzEwfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Hands holding a smartphone using a banking app to transfer money."
+image_credit: "Foto: Atlantic Money auf Unsplash"
+image_source: https://unsplash.com/photos/a-woman-holding-a-cell-phone-in-her-hand-9XrefmwkHCs?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@atlanticmoney?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Singapur. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: The Business Times -->
 
