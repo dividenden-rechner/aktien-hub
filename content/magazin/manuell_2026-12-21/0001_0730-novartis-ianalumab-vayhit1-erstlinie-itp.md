@@ -48,6 +48,28 @@ Für Novartis ist die Meldung ein Dämpfer, aber kein Einschnitt. Der Aktien-Hub
 
 Der Kurs hat seit dem 10. November knapp fünf Prozent nachgegeben. Zur Reaktion auf die heutige Meldung liegen uns noch keine Daten vor.
 
+## Ist Novartis ein Kauf?
+
+Der Aktien-Hub rechnet für Novartis zwei einfache Wege. Der erste teilt den Free Cashflow je Aktie durch die Rendite, die man auf den Kaufpreis haben will. Novartis erwirtschaftet 9,00 Dollar Free Cashflow je Aktie. Bei 5 Prozent Zielrendite ergibt das 180,01 Dollar, bei 6 Prozent 150,01 Dollar, bei 7 Prozent 128,58 Dollar. Der Kurs von 150,03 Dollar entspricht fast genau einer Zielrendite von 6 Prozent.
+
+![Grafik: Fair Value von Novartis je Aktie bei 7, 6, 5 und 4 Prozent Zielrendite auf den Free Cashflow](/assets/magazin/novartis-fair-value.png)
+
+*Fair Value aus dem Free Cashflow der letzten vier Quartale. Zielrendite und Basis lassen sich auf der [Fair-Value-Seite von Novartis](/aktien-hub/novartis/fair-value/) selbst verstellen, auch mit dem Durchschnitt der letzten Jahre und mit dem KGV.*
+
+Der zweite Weg multipliziert den Gewinn je Aktie von 7,14 Dollar mit einem KGV von 15 und kommt auf 107,16 Dollar. Danach wäre die Aktie 40 Prozent zu teuer. Die beiden Ergebnisse liegen weit auseinander, weil Novartis aus dem Gewinn viel Bargeld macht und der Free Cashflow über dem Gewinn liegt. Die Mitte beider Wege liegt bei 143,59 Dollar, der Kurs ist damit rund 4 Prozent höher. Das Ergebnis lautet: fair bewertet.
+
+Im Vergleich mit anderen großen Pharmakonzernen steht Novartis solide da. Roche ist auf beiden Wegen deutlich teurer, Sanofi günstiger, aber mit höherer Ausschüttung vom Free Cashflow.
+
+| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |
+|---|---|---|---|---|
+| {{logo:nvs}}[Novartis](/aktien-hub/novartis/) | 21,0 | 2,67 % | 44 % | 180 $ (17 % günstig) |
+| {{logo:rog-sw}}[Roche](/aktien-hub/roche/) | 25,8 | 2,37 % | 59 % | 372 $ (28 % teuer) |
+| {{logo:sny}}[Sanofi](/aktien-hub/sanofi/) | 15,3 | 4,00 % | 66 % | 126 $ (17 % günstig) |
+| {{logo:azn}}[AstraZeneca](/aktien-hub/astrazeneca/) | 26,6 | 1,83 % | 42 % | 151 $ (16 % teuer) |
+| {{logo:mrk}}[Merck & Co., Inc.](/aktien-hub/merck-und/) | 21,1 | 2,49 % | 57 % | 118 $ (16 % teuer) |
+
+*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit 5 Prozent Zielrendite auf den Free Cashflow je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
+
 ## Unsere Einordnung
 
 Die Zulassung von Khondaya zeigt, dass Ianalumab marktreif sein kann. VAYHIT1 zeigt, dass nicht jede Indikation gelingt. Für Anleger zählt die Breite: Novartis hat eine breite Pipeline mit über 20 Vorhaben, ein einzelner Rückschlag verschiebt das Gesamtbild wenig. Die Dividende bleibt davon unberührt. Spannender werden die Lupus-Daten im ersten Halbjahr 2027, denn sie entscheiden, ob Ianalumab ein Milliardenprodukt wird.
