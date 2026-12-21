@@ -12,7 +12,7 @@ logo_name: "AbbVie"
 logo_file: assets/logos/abbv.png
 foto_fokus: "pharmaceutical laboratory research peptide medicine"
 image: https://images.unsplash.com/photo-1576156649776-43b96e2668e0?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8bWljcm9wbGF0ZSUyMHdlbGwlMjBwaXBldHRlJTIwbGFib3JhdG9yeSUyMGFzc2F5fGVufDF8MHx8fDE3OTc4NTczODZ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: In this 2019 photo, a Centers for Disease Control and Prevention (CDC) scientist uses a multichannel pipette to perform a hemagglutinin inhibition (HI) test. Scientists use the HI test to antigenicall"
+image_alt: "Eine Laborwissenschaftlerin pipettiert Proben in eine Mikrotiterplatte"
 image_credit: "Foto: CDC auf Unsplash"
 image_source: https://unsplash.com/photos/white-container-filled-with-orange-liquid-fwIr4ozQKRQ?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@cdc?utm_source=dividenden-rechner&utm_medium=referral
