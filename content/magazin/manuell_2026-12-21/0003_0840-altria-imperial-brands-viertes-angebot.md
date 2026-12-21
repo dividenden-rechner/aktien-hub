@@ -64,6 +64,12 @@ Der Aktien-Hub teilt den Free Cashflow je Aktie von Imperial (5,28 Dollar) durch
 
 *Fair Value aus dem Free Cashflow der letzten vier Quartale. Zielrendite und Basis lassen sich auf der [Fair-Value-Seite von Imperial Brands](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
 
+Das KGV-Modell zeigt dasselbe Bild aus anderer Richtung. Imperial verdient 3,19 Dollar je Aktie. Bei einem KGV von 15 sind das 47,78 Dollar, bei 12 sind es 38,22 Dollar, bei 18 sind es 57,34 Dollar. Der Kurs von 45,87 Dollar liegt knapp unter der 15er-Linie. Der Markt bewertet Imperial mit einem KGV von 14,4 und damit nicht höher als einen durchschnittlichen Konsumwert, obwohl der Konzern einen großen Teil seines Gewinns als Bargeld ausweist.
+
+![Grafik: Fair Value von Imperial Brands je Aktie bei einem KGV von 12, 15, 18 und 21](/assets/magazin/imperial-brands-fair-value-kgv.png)
+
+*Fair Value aus dem Gewinn je Aktie der letzten vier Quartale mal dem fairen KGV. Auch das KGV lässt sich auf der [Fair-Value-Seite](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
+
 Nach den einfachen Modellen ist Imperial damit günstig bis fair bewertet. Das passt zur Haltung des Verwaltungsrats, der die bisherigen Gebote für zu niedrig hält. Für Altria ergibt sich über denselben Weg eine Mitte von 90,20 Dollar, der Kurs von 76,00 Dollar liegt 16 Prozent darunter.
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |
