@@ -1,6 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 21 Dec 2026 21:26:44 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 21 Dec 2026 21:49:42 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Commerzbank: Orlopp und drei Vorstände bieten ihren Abschied an, UniCredit zieht das Misstrauensvotum zurück</title><link>https://dividenden-rechner.github.io/aktien-hub/news/commerzbank-vorstand-aufhebungsvereinbarungen-unicredit/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/commerzbank-vorstand-aufhebungsvereinbarungen-unicredit/</guid><pubDate>Mon, 21 Dec 2026 22:55:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>Die Konzernspitze macht den Weg für UniCredit frei: Vier Vorstandsmitglieder bieten dem Aufsichtsrat Aufhebungsvereinbarungen an, die Abstimmung über das Vertrauen in den Vorstand entfällt. Was die Mitteilung sagt und was bis zur Hauptversammlung am 4. Februar noch offen ist.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/commerzbank-vorstand-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Bei der <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/commerzbank/">Commerzbank</a> steht der Wechsel an der Spitze, noch bevor die Aktionäre darüber abgestimmt haben. Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzchef Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat verbindlich Aufhebungsvereinbarungen angeboten. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/unicredit/">UniCredit</a> hält daraufhin eine Abstimmung über das Vertrauen in den Vorstand für überflüssig und hat ihr Ergänzungsverlangen zurückgenommen. Die Commerzbank hat das am Montagabend per Ad-hoc-Mitteilung veröffentlicht.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Angebot:</strong> Orlopp, Kotzbauer, Schmitt und Mlnarsky bieten Aufhebungsvereinbarungen an, nach den vertraglichen Ansprüchen und dem Corporate Governance Kodex</p>
+<p><strong>UniCredit:</strong> Das Ergänzungsverlangen auf Vertrauensentzug entfällt für alle Vorstandsmitglieder</p>
+<p><strong>Termin:</strong> Gegenzeichnen kann der neu besetzte Aufsichtsrat nach der außerordentlichen Hauptversammlung am 4. Februar 2027</p>
+</div>
+<h2 id="was-die-mitteilung-sagt">Was die Mitteilung sagt</h2>
+<p>Die vier Vorstände bleiben im Amt, bis ihre Nachfolger antreten. Die Aufhebungsvereinbarungen kann der Aufsichtsrat erst unterschreiben, wenn die Hauptversammlung ihn neu gewählt hat. UniCredit will dort neun der zehn Vertreter der Kapitalseite abberufen und Andrea Orcel zum Vorsitzenden machen. Wer auf die Vorstände folgt, nennt die Mitteilung nicht.</p>
+<p>Aufsichtsratschef Jens Weidmann spricht von einer Lösung, die aus einem konstruktiven Austausch mit UniCredit hervorgegangen ist und angesichts der veränderten Aktionärsstruktur den Weg für eine neue Führung freimacht. Orlopp betont, dass die Vorstände ihre Bereiche bis zur Übergabe unverändert weiterführen. Orcel begrüßt die Entscheidung und spricht davon, jetzt die Kräfte zu bündeln. Auch die Arbeitnehmervertreter im Aufsichtsrat tragen die Lösung mit.</p>
+<h2 id="der-weg-bis-hierher">Der Weg bis hierher</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Ereignis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26.11.2026</td>
+<td>UniCredit verlangt eine außerordentliche Hauptversammlung: neun von zehn Kapitalvertretern abberufen, Orcel soll den Vorsitz übernehmen</td>
+</tr>
+<tr>
+<td>03.12.2026</td>
+<td>Ergänzungsverlangen: Die Aktionäre sollen über das Vertrauen in jedes der sieben Vorstandsmitglieder einzeln abstimmen</td>
+</tr>
+<tr>
+<td>07.12.2026</td>
+<td>Vollzug des Übernahmeangebots, UniCredit hält rund 46,3 % des Kapitals und 47,6 % der Stimmrechte</td>
+</tr>
+<tr>
+<td>11.12.2026</td>
+<td>Stimmrechtsmitteilung: 50,05 % der Stimmrechte inklusive Finanzinstrumente, davon 46,69 % über Aktien</td>
+</tr>
+<tr>
+<td>21.12.2026</td>
+<td>Vier Vorstände bieten Aufhebungsvereinbarungen an, das Ergänzungsverlangen wird zurückgenommen</td>
+</tr>
+<tr>
+<td>04.02.2027</td>
+<td>Außerordentliche Hauptversammlung, virtuell</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mehr zu den ersten Schritten lesen Sie in unseren Berichten zur <a href="https://dividenden-rechner.github.io/aktien-hub/news/unicredit-commerzbank-hauptversammlung-orcel-aufsichtsrat/">Hauptversammlung und zu Orcels Plänen</a> und zur <a href="https://dividenden-rechner.github.io/aktien-hub/news/unicredit-commerzbank-eu-freigabe/">Freigabe der EU-Kommission</a>.</p>
+<h2 id="commerzbank-in-zahlen">Commerzbank in Zahlen</h2>
+<p><img alt="Grafik: Kurs der Commerzbank in den letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/commerzbank-kurs-vier-wochen.png" /></p>
+<p>Die Aktie verlor in den vier Wochen bis zum 17. Dezember 13 Prozent auf 31,74 Euro. Der Kurs fiel vor allem bis Anfang Dezember und erreichte am Tag des Vollzugs, dem 7. Dezember, mit 30,90 Euro seinen Tiefpunkt. Seither pendelt er um die 31 bis 32 Euro, am 18. Dezember schloss er bei 31,88 Euro. Die Mitteilung kam nach Börsenschluss, wie der Markt darauf reagiert, zeigt sich erst am Dienstag.</p>
+<p>Im Aktien-Hub kommt die Commerzbank auf ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 13,7, eine Dividende von 1,10 Euro je Aktie und eine Rendite von 3,45 Prozent. Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Buchwert-Verhältnis</a> liegt bei 1,06, der Börsenwert bei rund 36 Milliarden Euro. Die Kennzahlen beruhen auf dem Geschäftsjahr 2025. Weitere Daten finden Sie auf den Hub-Seiten zu <a href="https://dividenden-rechner.github.io/aktien-hub/dividende/commerzbank/">Commerzbank</a> und <a href="https://dividenden-rechner.github.io/aktien-hub/dividende/unicredit/">UniCredit</a>.</p>
+<h2 id="einordnung">Einordnung</h2>
+<p>Mit der Mitteilung verschwindet der härteste Konflikt zwischen den beiden Banken, bevor er auf einer Hauptversammlung ausgetragen wird. UniCredit braucht die Vertrauensabstimmung nicht mehr, weil die Vorstände ihren Rückzug selbst angeboten haben. Für die Aktionäre rücken damit die Fragen in den Vordergrund, die nach dem Machtwechsel zählen: wer die Bank künftig führt, wie die geplante Verschmelzung der Hypovereinsbank aussieht und was das für die Dividende bedeutet. UniCredit hatte bei den <a href="https://dividenden-rechner.github.io/aktien-hub/news/unicredit-commerzbank-hvb-fusion-dividende/">Quartalszahlen am 9. November</a> Sparpotenzial von 1,3 Milliarden Euro bis 2028 genannt. Die Antworten liegen beim neuen Aufsichtsrat, der nach der Hauptversammlung am 4. Februar antritt.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Commerzbank, Ad-hoc-Mitteilung vom 21. Dezember 2026</li>
+<li>Commerzbank, Ad-hoc-Mitteilungen vom 26. November und 3. Dezember 2026</li>
+<li>Commerzbank, Stimmrechtsmitteilung (veröffentlicht am 14. Dezember 2026)</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Fidelity National Information Services ernennt Peter Walker zum Finanzvorstand</title><link>https://dividenden-rechner.github.io/aktien-hub/news/fidelity-national-information-services-peter-walker-cfo/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/fidelity-national-information-services-peter-walker-cfo/</guid><pubDate>Mon, 21 Dec 2026 22:25:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>Fidelity National Information Services hat Peter Walker zum neuen Finanzvorstand ernannt. Er tritt sein Amt im Januar 2027 an.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/fidelity-national-information-services-peter-walker-cfo.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Der Verwaltungsrat von Fidelity National Information Services hat Peter Walker mit Wirkung zum 18. Januar 2027 zum Executive Vice President, Finanzvorstand und leitenden Finanzbeamten ernannt. Der 53-jährige Walker war zuvor seit Juli 2025 Finanzvorstand von Corpay sowie in früheren Stationen bei Instructure Holdings, Sterling Check und Assurant tätig. Seine berufliche Laufbahn begann er bei Ernst &amp; Young. Walker erhält ein jährliches Grundgehalt von 875.000 US-Dollar und ist berechtigt, am Leistungsbonusplan des Unternehmens mit einer Zielprämie von 140 Prozent des Grundgehalts teilzunehmen. Zudem erhält er einen einmaligen Antrittsbonus in Höhe von 3,4 Millionen US-Dollar sowie ab 2027 eine jährliche Aktienzuteilung im Wert von etwa 7,5 Millionen US-Dollar. Zum Ausgleich verfallener Ansprüche bei seinem bisherigen Arbeitgeber erhält er eine einmalige Aktienvergütung im Wert von rund 12 Millionen US-Dollar. Bei einer qualifizierten Beendigung des Arbeitsverhältnisses ohne wichtigen Grund steht ihm eine Abfindung zu. Es bestehen keine familiären Beziehungen zwischen Walker und anderen Führungskräften oder Mitgliedern des Verwaltungsrats. Gleichzeitig mit dem Wirksamwerden von Walkers Ernennung beendet Alexandra Brooks ihre Tätigkeit als Interims-Finanzvorstand und führt ihre Aufgaben als Executive Vice President und Chief Accounting Officer fort.</p>
 <h2 id="neuer-finanzvorstand-bei-fidelity-national-information-services">Neuer Finanzvorstand bei Fidelity National Information Services</h2>
 <p>Die Personalie faellt in eine Phase, in der das US-amerikanische Unternehmen für Finanzdienstleistungstechnologie seine Führungsstruktur neu ausrichtet und Kontinuitaet im Finanzbereich anstrebt. Nachdem im späten Herbst der vorherige Finanzvorstand das Haus verlassen hatte und Alexandra Brooks die Aufgaben interimistisch übernahm, sorgt die Verpflichtung von Peter Walker nun für eine dauerhafte Besetzung dieses zentralen Postens. Walker bringt umfassende Branchenerfahrung aus früheren Stationen bei anderen Technologie- und Zahlungsdienstleistern mit, wo er unter anderem Boeriengänge und Unternehmenskäufe begleitet hat.</p>
@@ -68,6 +127,70 @@
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/erie-indemnity-verguetung-interim-ceo/">Erie Indemnity legt Vergütung für Interim-Chef Brian W. Bolash fest</a> (14.12.2026)</li>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/erie-indemnity-dividende-2027/">Erie Indemnity erhöht die Quartalsdividende um 7,2 Prozent</a> (10.12.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Imperial Brands lehnt auch das vierte Angebot von Altria ab</title><link>https://dividenden-rechner.github.io/aktien-hub/news/imperial-brands-lehnt-viertes-angebot-ab/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/imperial-brands-lehnt-viertes-angebot-ab/</guid><pubDate>Mon, 21 Dec 2026 20:45:00 +0100</pubDate><category>Unternehmensmeldung</category><dc:creator>Kilian Treß</dc:creator><description>Der Verwaltungsrat weist den Vorschlag über 38,50 Pfund je Aktie einstimmig zurück. Die Dividenden, die Altria in den Preis einrechnet, sind aus seiner Sicht kein Mehrwert. Verhandeln will er bis Donnerstag nur über einen höheren Preis.</description><enclosure url="https://images.unsplash.com/photo-1708955029891-98738cd0361f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8dG9iYWNjbyUyMGxlYXZlcyUyMGhhcnZlc3QlMjBhZ3JpY3VsdHVyZXxlbnwxfDB8fHwxNzk3ODgyMjc4fDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/imperial-brands/">Imperial Brands</a> lässt <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/altria/">Altria</a> und Japan Tobacco auch beim vierten Anlauf abblitzen und zieht dabei eine klare Linie: Dividenden, die den Aktionären ohnehin zustehen, sind kein Aufpreis. Der Verwaltungsrat hat den Vorschlag über 38,50 Pfund je Aktie einstimmig abgelehnt, weil er das Unternehmen weiterhin deutlich unterbewertet. Verhandeln will er weiter, aber nur über einen höheren Preis, und die Zeit dafür läuft am Donnerstag ab.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Antwort:</strong> Der Verwaltungsrat lehnt den Vorschlag über 38,50 Pfund einstimmig ab und sieht Imperial weiterhin deutlich unterbewertet.</p>
+<p><strong>Streitpunkt:</strong> Die Dividenden im Angebot erhalten die Aktionäre auch ohne Übernahme. Einen zusätzlichen Wert sieht der Verwaltungsrat darin nicht.</p>
+<p><strong>Frist:</strong> Bis Donnerstag, 24. Dezember, 17 Uhr Londoner Zeit, müssen die Bieter ein festes Angebot vorlegen oder verzichten.</p>
+</div>
+<h2 id="die-antwort-auf-das-angebot-vom-morgen">Die Antwort auf das Angebot vom Morgen</h2>
+<p>Altria und Japan Tobacco hatten am Montagmorgen 38,50 Pfund je Aktie in bar geboten, 1,3 Prozent mehr als im dritten Vorschlag vom 16. Dezember. Das bewertet Imperial mit rund 29,1 Milliarden Pfund und liegt 27,1 Prozent über dem Schlusskurs von 30,30 Pfund am 25. November, dem Tag vor Beginn der Angebotsphase. <a href="https://dividenden-rechner.github.io/aktien-hub/news/altria-imperial-brands-viertes-angebot/">Alle Einzelheiten des Angebots stehen in unserem Bericht vom Morgen.</a></p>
+<p>Die Antwort kam am Abend. Der Verwaltungsrat hat mit seinen Beratern den Vorschlag geprüft und einstimmig abgelehnt. Er sei von den Zukunftsaussichten fest überzeugt und von dem Wert, der den Aktionären durch die weitere Umsetzung der Strategie zur Verfügung stehe. Der Vorsitzende John Rishton sagte: „Der Vorstand ist sich seiner Verantwortung bewusst und ist weiterhin bereit, vor Ablauf der Frist am Donnerstag über jeden weiteren Vorschlag zu verhandeln, der diesen Wert anerkennt."</p>
+<h2 id="der-streit-um-die-dividende">Der Streit um die Dividende</h2>
+<p>Neu am vierten Vorschlag war, dass die Bieter die Dividende in den Preis einrechnen: die dritte Zwischendividende 2026 von 41,68 Pence, die Schlussdividende von bis zu 41,68 Pence und eine erste Zwischendividende 2027 von bis zu 43,35 Pence. Mit ihnen kommen die Bieter auf einen Wert von bis zu 39,77 Pfund je Aktie.</p>
+<p>Imperial widerspricht. Die genannten Dividenden gehörten zur progressiven Dividendenpolitik, die der Konzern unabhängig vom Angebot weiterzahlt, und stellten keinen zusätzlichen Wert der Bieter dar. Hinzu kommt ein Detail der Konstruktion. Die dritte Zwischendividende von 41,68 Pence zahlt Imperial am 31. Dezember an alle, die am 27. November im Aktienregister standen. Die Schlussdividende soll am 31. März 2027 folgen, wenn die Aktionäre zustimmen. Die erste Zwischendividende 2027 bekommen die Aktionäre nur, wenn die Übernahme bis zum Zahltag nicht vollzogen ist. Weitere Dividenden sieht der Vorschlag nicht vor, auch wenn sich der Abschluss verzögert. Die Kosten einer Verzögerung würden damit die Aktionäre tragen.</p>
+<h2 id="die-schritte-werden-kleiner">Die Schritte werden kleiner</h2>
+<p>Der Verlauf der vier Vorschläge zeigt, wie die Bieter auf die Ablehnungen reagieren:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Datum</th>
+<th>Vorschlag je Aktie</th>
+<th>Erhöhung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12.12.2026</td>
+<td>36,40&nbsp;£</td>
+<td></td>
+</tr>
+<tr>
+<td>15.12.2026</td>
+<td>37,40&nbsp;£</td>
+<td>1,00&nbsp;£</td>
+</tr>
+<tr>
+<td>16.12.2026</td>
+<td>38,00&nbsp;£</td>
+<td>0,60&nbsp;£</td>
+</tr>
+<tr>
+<td>21.12.2026</td>
+<td>38,50&nbsp;£</td>
+<td>0,50&nbsp;£</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Erhöhungen: eigene Rechnung.</em></p>
+<p>Bis Heiligabend müssen Altria und Japan Tobacco entweder eine feste Absichtserklärung nach Regel 2.7 des britischen Übernahmekodex abgeben oder mitteilen, dass sie kein Angebot machen. Die Frist lässt sich nur mit Zustimmung des Übernahmegremiums verlängern. Den Aktionären rät Imperial, zunächst nichts zu unternehmen.</p>
+<h2 id="imperial-in-zahlen">Imperial in Zahlen</h2>
+<p><img alt="Grafik: Kurs von Imperial Brands in den letzten vier Wochen mit den Nachrichten" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/imperial-brands-kurs-vier-wochen.png" /></p>
+<p>Die Aktie legte in den vier Wochen bis zum 17. Dezember um 29 Prozent auf 42,99 Euro zu, der größte Teil der Bewegung geschah bis zum 26. November, als bekannt wurde, dass Altria ein Gebot prüft. Im Aktien-Hub kommt Imperial auf ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 14,4, eine <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von 5,2 Prozent und eine Ausschüttung von 45 Prozent des <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflows</a>. Die Dividende ist in den letzten fünf Jahren im Schnitt um 10,6 Prozent im Jahr gewachsen.</p>
+<h2 id="einordnung">Einordnung</h2>
+<p>Der Verwaltungsrat hält die Tür offen und beschreibt zugleich, was er für nötig hält: einen höheren Preis. Dass er die Dividenden ausdrücklich aus der Rechnung nimmt, ist die direkte Antwort auf die Bieter, die genau damit ihren Gesamtwert auf fast 40 Pfund heben wollten. Die Bieter erhöhen von Mal zu Mal weniger, der Abstand zum Verwaltungsrat ist aber offenbar noch nicht überbrückt. Bis Donnerstag sind eine fünfte Erhöhung, eine Verlängerung der Frist oder der Verzicht der Bieter möglich.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/altria-imperial-brands-viertes-angebot/">Neues Angebot von Altria für Imperial Brands</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/altria-prueft-uebernahme-imperial-brands/">Altria prüft Übernahme von Imperial Brands</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/imperial-brands-jahreszahlen-2026/">Imperial Brands: Jahreszahlen 2026</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Imperial Brands: Weitere Stellungnahme zur Erklärung von Altria, 21. Dezember 2026</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Stellantis dementiert Gerüchte über Kapitalerhöhung</title><link>https://dividenden-rechner.github.io/aktien-hub/news/stellantis-dementiert-kapitalerhoehung/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/stellantis-dementiert-kapitalerhoehung/</guid><pubDate>Mon, 21 Dec 2026 20:36:00 +0100</pubDate><category>Sonstige Meldung</category><dc:creator>Kilian Treß</dc:creator><description>Stellantis weist Berichte über eine mögliche Kapitalerhöhung entschieden zurück.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/stellantis-dementiert-kapitalerhoehung.png" type="image/png" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/stellantis/">Stellantis</a> nimmt Stellung zu aktuellen Presseberichten und Marktspekulationen über eine mögliche Kapitalerhöhung des Unternehmens sowie über Zahlungsaufschübe an seine Lieferanten. Stellantis dementiert die Gerüchte über eine Kapitalerhöhung entschieden. Das Unternehmen erwägt keine Kapitalerhöhung. Es entspricht dem normalen Geschäftsverlauf, dass das Unternehmen Zahlungsbedingungen mit einzelnen Lieferantenpartnern bespricht. Stellantis setzt sich weiterhin für eine offene und transparente Kommunikation sowie starke Beziehungen zu seinen Lieferantenpartnern ein. Stellantis kommentiert normalerweise keine Marktspekulationen und gibt diese Erklärung angesichts der jüngsten Spekulationen ab.</p>
 <h2 id="geruchte-uber-liquiditat-und-kapital-bei-stellantis">Gerüchte über Liquidität und Kapital bei Stellantis</h2>
 <p>Als international aufgestellter Automobilkonzern mit Marken wie Opel, Peugeot, Fiat und Chrysler agiert Stellantis in einem zyklischen und derzeit stark umkämpften Marktumfeld. Der Konzern treibt die Transformation hin zur Elektromobilität voran und muss dabei seine Rentabilität im weltweiten Wettbewerb sichern. Spekulationen über finanzielle Engpässe oder angebliche Einschränkungen bei der Liquidität treffen den Autobauer in einer Phase, in der strategische Anpassungen und Vereinbarungen mit Zulieferern und Gewerkschaften im Fokus stehen. </p>
@@ -1401,103 +1524,4 @@
 <p>Für Anleger zeigt der Vorfall, dass auch etablierte Akteure im Gesundheitswesen permanent Bedenken hinsichtlich der IT-Sicherheit ausraeumen müssen. Positiv zu werten ist, dass das Unternehmen frühzeitig transparent agiert, Regulierungsbehörden einbindet und Betroffenen Unterstützung anbietet. Vorhandene Versicherungen können finanzielle Belastungen abfedern. Unklar bleibt vorerst, ob drohende Rechtsstreitigkeiten oder behördliche Untersuchungen später nennenswerte Kosten verursachen.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Kernkapazität in den USA bis 2034 um 1,0 GW erhöht</title><link>https://dividenden-rechner.github.io/aktien-hub/news/kernkapazitaet-usa-2034-1gw/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/kernkapazitaet-usa-2034-1gw/</guid><pubDate>Fri, 18 Dec 2026 21:00:00 +0100</pubDate><category>Energiemarkt</category><dc:creator>Kilian Treß</dc:creator><description>US-Operatoren planen bis 2034 rund 1.049 MW zusätzliche Kernkapazität, vor allem im Mid-Atlantic, mit größten Uprates in Ohio und New Jersey.</description><enclosure url="https://images.unsplash.com/photo-1772376920820-4fb715c21e79?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bnVjbGVhciUyMHBvd2VyJTIwcGxhbnQlMjByZWFjdG9yJTIwY29vbGluZyUyMHRvd2VyfGVufDF8MHx8fDE3OTc2MjQwNDN8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die US-Energiebehörde EIA berichtet, dass Betreiber bis 2034 rund 1.049 MW neue Kernkapazität durch geplante Uprates hinzufügen wollen. Etwa 60 % der geplanten Uprates liegen im Mid-Atlantic-Gebiet (PJM), das 13 Bundesstaaten und den District of Columbia versorgt.</p>
 <p>Der größte Uprate im PJM-Raum ist die Perry Nuclear Station in Ohio, für Juli 2031 geplant, mit einer Steigerung von 213 MW (16 % der Sommerkapazität). Weitere bedeutende Erweiterungen umfassen 110 MW bei der Salem Generating Station Unit 2 in New Jersey (10 %) und 162 MW bei der Columbia Generating Station im Nordwesten für 2031 (14 %).</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>HSBC Holdings setzt Aktienrückkauf mit weiteren Millioneninvestitionen fort</title><link>https://dividenden-rechner.github.io/aktien-hub/news/hsbc-holdings-plc-aktienrueckkauf-dezember-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/hsbc-holdings-plc-aktienrueckkauf-dezember-2026/</guid><pubDate>Fri, 18 Dec 2026 20:28:00 +0100</pubDate><category>Aktienrückkauf</category><dc:creator>Kilian Treß</dc:creator><description>HSBC Holdings Plc setzt Aktienrückkauf fort und erwirbt am 18. Dezember 2026 Aktien in London und Hongkong zur Einziehung.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/hsbc-holdings-plc-aktienrueckkauf-dezember-2026.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Die HSBC Holdings Plc hat im Rahmen ihres am 28. Oktober 2026 angekündigten <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkaufprogramms</a> weitere eigene Aktien erworben und eingezogen. An den britischen Handelsplätzen kaufte das Unternehmen am 18. Dezember 2026 insgesamt 1.150.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 11,8693 britischen Pfund je Aktie zurück. Zusätzlich wurden an der Börse in Hongkong 180.000 Stammaktien zu einem volumengewichteten Durchschnittspreis von 118,9851 Hongkong-Dollar erworben. Seit Beginn des Rückkaufprogramms hat die Gesellschaft nach eigenen Angaben insgesamt 35.523.064 Aktien für rund 593,6 Millionen US-Dollar zurückgekauft. Das ausgegebene Stammkapital verringert sich dadurch auf 17.102.475,780 Stimmrechte.</p>
-<h2 id="fortlaufender-aktienruckkauf-stutzt-die-kapitalstruktur">Fortlaufender Aktienrückkauf stützt die Kapitalstruktur</h2>
-<p>Die HSBC Holdings Plc setzt mit dem jüngsten Erwerb an den britischen Handelsplätzen und in Hongkong die Umsetzung ihres am 28. Oktober 2026 angekündigten Aktienrückkaufprogramms fort. Durch die kontinuierliche Einziehung der erworbenen Papiere verringert sich das ausgegebene Stammkapital, was den verbleibenden Aktionären einen größeren prozentualen Anteil am Unternehmen sichert und den <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/eps-gewinn-je-aktie/" title="Gewinn je Aktie (EPS): Bedeutung, Berechnung und Grenzen">Gewinn je Aktie</a> rechnerisch unterstützt. Die britische Großbank, die stark im internationalen Firmen- und Privatkundengeschäft sowie im asiatischen Raum verankert ist, nutzt solche Maßnahmen regelmäßig zur aktiven Kapitalsteuerung. Solche Transaktionen spiegeln das Bestreben des Managements wider, überschüssige flüssige Mittel direkt an die Anteilseigner zurückzugeben und gleichzeitig die Bilanzstruktur im Rahmen der regulatorischen Vorgaben zu optimieren.</p>
-<p>Folgemaßnahmen dieser Art unterstreichen den kontinuierlichen Charakter des Rückkaufvorhabens, wie es auch bei früheren Meldungen wie <a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-holdings-aktienrueckkauf-dezember-2026/">HSBC Holdings kauft weitere eigene Aktien für das Rückkaufprogramm zurück</a> dokumentiert wurde. Die schrittweise Reduzierung der ausstehenden Stimmrechte verdeutlicht dabei, dass die britische Bank das Programm planmäßig abwickelt. Für ein global agierendes Geldinstitut von dieser Größe ist die steuernde Eingabe über eigene Aktien ein etabliertes Mittel, um auf Marktbewegungen zu reagieren und das Vertrauen der Investoren in die finanzielle Solidität zu stärken. Dabei bleibt die Bank abhängig von stabilen Erträgen aus ihren Hauptmärkten in Europa und Asien, um diese Kapitalmaßnahmen dauerhaft zu tragen.</p>
-<h2 id="hsbc-holdings-plc-in-zahlen">Hsbc Holdings Plc in Zahlen</h2>
-<p>Die finanziellen Spielräume für solche Kapitalmaßnahmen unterstreicht der freie Cashflow, der bei 28,3 Milliarden Dollar liegt. Angesichts einer <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/ausschuettungsquote/" title="Ausschüttungsquote (Payout Ratio): Wie sicher ist die Dividende?">Ausschüttungsquote</a> von 48,0 Prozent des freien Cashflows und einer <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von 4,7 Prozent verfügt das Kreditinstitut über ausreichende Mittel, um sowohl die regulären Ausschüttungen zu bedienen als auch Aktienrückprogramme in diesem Umfang zu finanzieren.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Freier Cashflow</td>
-<td>28,3 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Börsenwert</td>
-<td>285,7 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Rendite des freien Cashflows</td>
-<td>9,9 %</td>
-</tr>
-<tr>
-<td>Ausschüttung / freier Cashflow</td>
-<td>48,0 %</td>
-</tr>
-<tr>
-<td>Dividendenrendite</td>
-<td>4,7 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale</em></p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Hsbc Holdings Plc: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/hsbc-holdings-plc-aktienrueckkauf-dezember-2026-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Die Kursdaten (aggregiert) verzeichneten im letzten Monat einen rückläufigen Verlauf und fielen von 16,17 Euro am 16. November auf 13,90 Euro am 16. Dezember, was einer Veränderung von minus 14,0 Prozent entspricht. Tagesausschläge traten unter anderem am 20. November mit minus 4,3 Prozent sowie am 23. November mit plus 4,2 Prozent im Zusammenhang mit dem Rückkaufangebot über 1,5 Milliarden US-Dollar auf, wie die Mitteilung <a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-ergebnisse-wertpapier-rueckkauf-november-2026/">HSBC schließt Rückkaufangebot über 1,5 Mrd. US-Dollar ab</a> zeigt.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für dividendenorientierte Anleger sind fortlaufende Aktienrückkäufe ein positives Signal, da sie die Ausschüttungsbasis je Aktie entlasten und als Ergänzung zur klassischen Bardividende wirken. Positiv zu bewerten ist die planmäßige Umsetzung des angekündigten Programms ohne nennenswerte Unterbrechungen. Offen bleibt jedoch, wie sich das makroökonomische Umfeld in den Kernmärkten auf die künftige Ertragskraft auswirken wird. Anleger sollten zudem beachten, dass solche Kapitalrückführungen von der generellen Ergebnisentwicklung der Großbank abhängen und keine Garantie für künftige Kursgewinne darstellen.</p>
-<h2 id="mehr-zu-hsbc-holdings-plc">Mehr zu Hsbc Holdings Plc</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-holdings-aktienrueckkauf-dezember-2026/">HSBC Holdings kauft weitere eigene Aktien für das Rückkaufprogramm zurück</a> (05.12.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-aktienrueckkauf-dezember-2026/">HSBC Holdings: Aktienrückkauf schreitet mit Millionenbetrag voran</a> (02.12.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-ergebnisse-wertpapier-rueckkauf-november-2026/">HSBC schließt Rückkaufangebot über 1,5 Mrd. US-Dollar ab</a> (20.11.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/hsbc-aktienrueckkauf-november-2026/">HSBC setzt Aktienrückkauf fort und zieht weitere Titel ein</a> (12.11.2026)</li>
-</ul>
-<p>Weitere Quellen zum Hintergrund: <a href="https://www.sec.gov/Archives/edgar/data/1089113/000165495426010460/a6417g.htm" rel="noopener">a6417g</a> · <a href="https://www.quantisnow.com/insight/sec-form-6-k-filed-by-hsbc-holdings-plc-6803626" rel="noopener">HSBC: SEC Form 6-K filed by HSBC Holdings plc.</a> · <a href="https://www.quantisnow.com/insight/sec-form-6-k-filed-by-hsbc-holdings-plc-6822359" rel="noopener">HSBC: SEC Form 6-K filed by HSBC Holdings plc.</a> · <a href="https://www.quantisnow.com/insight/sec-form-6-k-filed-by-hsbc-holdings-plc-6801509" rel="noopener">HSBC: HSBC buys back $1.5B of 6.000% perpetual securities at</a> · <a href="https://ganngazette.com/newsdesk/98be49a4-ef16-4fbb-9239-8f907ec6970e" rel="noopener">HSBC Holdings PLC files 6-K report - The Gann Gazette</a></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Sandvik übernimmt den chilenischen Bergbaudienstleister Durex Chile</title><link>https://dividenden-rechner.github.io/aktien-hub/news/sandvik-uebernimmt-durex-chile/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/sandvik-uebernimmt-durex-chile/</guid><pubDate>Fri, 18 Dec 2026 20:27:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>Sandvik übernimmt den chilenischen Bergbaudienstleister Durex Chile mit rund 100 Beschaeftigten und einem Umsatz von etwa 91 Millionen schwedischen Kronen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/sandvik-uebernimmt-durex-chile.png" type="image/png" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/sandvik/">Sandvik</a> hat eine Vereinbarung zur Übernahme des chilenischen Bergbaudienstleisters Durex Chile unterzeichnet. Das zielgesellschafte Unternehmen bietet Siebmedien, Verschleissschutzlösungen und Wartungsdienste an und beliefert vor allem Kupferminen im Norden Chiles. Im Geschäftsjahr 2025 erwirtschaftete das Unternehmen einen Umsatz von rund 91 Millionen schwedischen Kronen mit einer operativen Marge, die über dem Durchschnitt des Geschäftsbereichs liegt. Die Akquisition soll die Präsenz von Sandvik in der Region verstärken und das Aftermarket-Geschäft unterstützen. Rund 100 beschaeftigte Mitarbeiter wechseln im Zuge der Transaktion zu Sandvik. Der Abschluss der Transaktion wird im ersten Quartal 2027 erwartet.</p>
-<h2 id="ausbau-im-chilenischen-bergbaugeschaft">Ausbau im chilenischen Bergbaugeschäft</h2>
-<p>Die Übernahme von Durex Chile fügt sich nahtlos in die strategische Ausrichtung des schwedischen Industrie- und Bergbaukonzerns ein, das margenstarke Aftermarket-Geschäft gezielt zu stärken. Durch die Integration des Dienstleisters für Verschleissschutz und Siebmedien baut Sandvik seine Präsenz in der rohstoffreichen Antofagasta-Region aus und rückt noch näher an die grossen Kupferminen vor. Das Akquisitionsobjekt bringt etablierte Kundenbeziehungen in einem Kernmarkt mit, was dem Geschäftsbericht zufolge die Division Screening Solutions innerhalb des Geschäftsbereichs Rock Processing ergänzt. Für den Konzern, der auf Bergbau-, Ausrüstungs- und Werkzeuglösungen spezialisiert ist, zählen solche Zukäufe zu den klassischen Hebeln, um auch in zyklischen Phasen stabile Ertragsströme zu sichern.</p>
-<p>Das Zielunternehmen agiert in einem Sektor, in dem die kontinuierliche Wartung und der Ersatz von Verschleissteilen für die Betreiber von Minen unverzichtbar sind. Mit rund hundert übernommenen Mitarbeitern und einer operativen Marge, die über dem Durchschnitt des eigenen Segments liegt, trägt die Transaktion unmittelbar zur Ergebnisqualität bei. Da das Unternehmen in Calama beheimatet ist, profitiert Sandvik von einer direkten Präsenz vor Ort in einem der wichtigsten Bergbauzentren weltweit. Die Einbindung in die bestehenden Strukturen des schwedischen Konzerns soll dabei helfen, das Serviceangebot im südamerikanischen Raum weiter auszurollen und von der anhaltend hohen Nachfrage nach Rohstoffen für die globale Infrastruktur und Energiewende zu profitieren.</p>
-<h2 id="sandvik-in-zahlen">Sandvik in Zahlen</h2>
-<p>Mit einem freien Cashflow von 1,6 Milliarden Dollar und überschaubaren Nettoschulden von 2,6 Milliarden Dollar verfügt das Unternehmen über einen soliden finanziellen Spielraum. Das Verhältnis von Schulden zum Eigenkapital liegt bei moderaten 0,3 und ermöglicht es dem Konzern, derartige Zukäufe problemlos aus eigener Kraft zu finanzieren.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Börsenwert</td>
-<td>42,1 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Nettoschulden</td>
-<td>2,6 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Freier Cashflow</td>
-<td>1,6 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Schulden / Eigenkapital</td>
-<td>0,3×</td>
-</tr>
-<tr>
-<td>KGV</td>
-<td>29,7</td>
-</tr>
-<tr>
-<td>Dividendenrendite</td>
-<td>1,7 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale. <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/sandvik/">Sandvik im Aktien-Hub</a></em></p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Sandvik: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/sandvik-uebernimmt-durex-chile-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Der Kursverlauf zeigte im vergangenen Monat einen negativen Trend und verzeichnete einen Rückgang von 10,0 Prozent. Dabei bewegte sich die Aktie zwischen einem Monatshoch von 32,35 Euro und einem Tiefststand von 28,66 Euro.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Die Akquisition unterstreicht den Kurs des Managements, durch kleinere, zielgerichtete Zukäufe das Servicegeschäft zu verbreitern, ohne grosse finanzielle Risiken einzugehen. Für Anleger bietet der Schritt die Aussicht auf zusätzliche margenstarke Erträge im Bergbausektor. Offen bleibt, wie schnell die Integration der rund hundert Beschäftigten gelingt und ob die regionalen Kupferproduzenten ihre Investitionsbudgets in dem Masse stabil halten.</p>
-<p>Weitere Quellen zum Hintergrund: <a href="https://www.marketscreener.com/news/sandvik-ab-om-sand-signed-an-agreement-to-acquire-durex-chile-spa-from-a-family-ce7850dddc89fe26" rel="noopener">Sandvik AB (OM:SAND) signed an agreement to acquire Durex Ch</a> · <a href="https://www.marketscreener.com/news/sandvik-to-acquire-company-in-chile-ce7850dcd08efe20" rel="noopener">Sandvik to acquire company in Chile | MarketScreener</a> · <a href="https://dealroom.co/news/182822-sandvik-buys-chilean-miner-supplier-durex-adding-9m-in-sales" rel="noopener">Sandvik buys Chilean miner supplier Durex, adding $9M in sal</a> · <a href="https://www.marketscreener.com/quote/stock/SANDVIK-AB-6491091/news/Sandvik-acquires-Chilean-Durex-Chile-which-has-sales-of-SEK-91m-54969724" rel="noopener">Sandvik acquires Chilean Durex Chile, which has sales of SEK</a> · <a href="https://x.com/im_mining/status/2133545319145369926" rel="noopener">International Mining on X: "Sandvik has signed an agreement </a></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

@@ -15,6 +15,7 @@ image_alt: "Frankfurter Bankenviertel unter bewölktem Himmel mit dem Commerzban
 image_credit: "Foto: Paul Fiedler auf Unsplash (Ausschnitt)"
 image_source: https://unsplash.com/photos/1bPtwZoPync?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@paulfiedler?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/cbk-de.png
 ---
 Bei der Commerzbank steht der Wechsel an der Spitze, noch bevor die Aktionäre darüber abgestimmt haben. Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzchef Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat verbindlich Aufhebungsvereinbarungen angeboten. UniCredit hält daraufhin eine Abstimmung über das Vertrauen in den Vorstand für überflüssig und hat ihr Ergänzungsverlangen zurückgenommen. Die Commerzbank hat das am Montagabend per Ad-hoc-Mitteilung veröffentlicht.
 
