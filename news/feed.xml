@@ -1,6 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 21 Dec 2026 22:16:39 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Mon, 21 Dec 2026 22:23:56 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Der Kongress nimmt Nvidia und dem Weißen Haus die Exportpolitik für KI-Chips aus der Hand</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-chip-exportkontrolle-kongress/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-chip-exportkontrolle-kongress/</guid><pubDate>Mon, 21 Dec 2026 23:30:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>Das Repräsentantenhaus beschließt mit 331 zu 0 Stimmen strengere Exportkontrollen für KI-Chips und Chipfabrik-Ausrüstung, der Senat hatte einstimmig zugestimmt. Was das Paket regelt, warum der Nvidia-Skandal es möglich gemacht hat und welche Konzerne betroffen sind.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-huang-exportkontrolle-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der US-Kongress hat die Exportpolitik für KI-Chips an sich gezogen. Das Repräsentantenhaus stimmte am Montag mit 331 zu 0 Stimmen einem Gesetzespaket zu, das Ausfuhren fortschrittlicher Chips nach China an eine Lizenz bindet, den Handel mit Chipfabrik-Ausrüstung beschränkt und dem Parlament ein Mitspracherecht bei Genehmigungen gibt. Der Senat hatte schon am Sonntagmorgen einstimmig zugestimmt. Jetzt liegt das Paket bei Präsident Donald Trump. Ob er unterschreibt, ist offen, und gegen eine solche Mehrheit wäre ein Veto kaum durchzuhalten.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Abstimmung:</strong> Repräsentantenhaus 331 zu 0, Senat einstimmig, die Unterschrift von Trump fehlt noch</p>
+<p><strong>Inhalt:</strong> Lizenzpflicht für KI-Chips nach China, Nachverfolgbarkeit der Chips, Beschränkungen für Chipfabrik-Ausrüstung</p>
+<p><strong>Auslöser:</strong> Der Skandal um <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> und das Singapurer Unternehmen Megaspeed, das Chips nach China umgeleitet haben soll</p>
+</div>
+<h2 id="was-das-paket-regelt">Was das Paket regelt</h2>
+<p>Das Paket heißt Export Controls Modernization Act und vereint drei Gesetze. Ursprünglich sollten sie Teil des jährlichen Verteidigungshaushalts werden, der aber scheiterte. Der Senat brachte sie deshalb in einer Nachtsitzung einzeln ein.</p>
+<p>Der Chip Security Act verpflichtet Unternehmen, bestimmte Chips nachverfolgbar zu machen. Können sie nicht belegen, dass ein Chip nicht illegal umgeleitet wurde, müssen sie die Behörden informieren. Der AI Overwatch Act schreibt für den Verkauf fortschrittlicher KI-Chips nach China und in weitere Länder, die die USA als Risiko einstufen, darunter Iran, Nordkorea und Russland, eine Lizenz vor. Das Handelsministerium muss den Kongress mindestens 15 Tage vor einer genehmigten Lizenz informieren. Der MATCH Act blockiert Verkauf und Wartung von Chipfertigungsanlagen an Unternehmen in diesen Ländern. Washington soll außerdem Abkommen mit Verbündeten anstreben, die ähnliche Beschränkungen vorsehen.</p>
+<h2 id="warum-der-nvidia-skandal-den-ausschlag-gab">Warum der Nvidia-Skandal den Ausschlag gab</h2>
+<p>Die Zustimmung ohne Gegenstimme ist die Folge der Megaspeed-Affäre. Der Kongress hat in den vergangenen Wochen miterlebt, wie Nvidia-Chips im Wert von Milliarden Dollar trotz der Exportbeschränkungen nach China gelangt sein sollen. Unsere Berichte zeichnen den Weg nach: den <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-huang-ruecktritt-wochenend-analyse/">Rücktritt von Jensen Huang im November</a>, die <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-untersuchung-huang-geheimdienst/">Untersuchung durch den Geheimdienstausschuss</a> und die <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-10q-huang-gehalt-ermittlungen/">Kürzung seines Gehalts auf einen Dollar</a>. Trump, der Huang stützt und ihn nach elf Tagen wieder ins Amt zurückkehren ließ, hat sich bisher gegen strengere Kontrollen ausgesprochen.</p>
+<p>Huang sagte schriftlich aus, er habe nicht geglaubt, dass Megaspeed Chips nach China umleite. Computer mit Nvidia-Chips seien seiner Einschätzung nach dennoch dorthin geschmuggelt worden, Nvidia und seine direkten Kunden hätten sie aber nicht weitergegeben. Nvidia will künftig das Eigentum an KI-Systemen für Betreiber im Ausland behalten und deren Nutzung überwachen. Der Republikaner Michael McCaul sagte zur Abstimmung, wenn die Regierung ihre Arbeit nicht erledige, müsse der Kongress eingreifen. Handelsminister Howard Lutnick hatte in der Anhörung eingeräumt, dass Schmuggel vorkommt, aber betont, er habe Schlupflöcher geschlossen. China kündigte „entschlossene Maßnahmen" an und wirft den USA vor, den Begriff der nationalen Sicherheit zu überdehnen.</p>
+<h2 id="wen-das-trifft">Wen das trifft</h2>
+<p>Das Paket richtet sich in erster Linie gegen Chipentwickler wie Nvidia, deren Produkte für das Training von KI-Modellen gefragt sind. Auch AMD und Broadcom liefern solche Chips. Die Lizenzpflicht und die Nachverfolgbarkeit bedeuten für sie mehr Aufwand und weniger Planbarkeit im China-Geschäft. Wie viel Umsatz konkret betroffen ist, hängt von der Umsetzung ab, die erst das Handelsministerium festlegt.</p>
+<p>Der MATCH Act trifft eine zweite Gruppe: die Anlagenbauer, die Chipfabriken ausrüsten. ASML, Applied Materials, Lam Research und KLA verkaufen und warten Maschinen auch in China. Sollen die Verbündeten ähnliche Regeln übernehmen, kann das den Niederlanden und anderen Ländern Beschränkungen auferlegen, die über die der USA hinausgehen. Wie streng das am Ende ausfällt und ab wann, ist offenbar noch nicht entschieden.</p>
+<h2 id="die-chipwerte-in-zahlen">Die Chipwerte in Zahlen</h2>
+<p><img alt="Grafik: Kurs von Nvidia in den letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-kurs-vier-wochen.png" /></p>
+<p>Die Nvidia-Aktie verlor in den vier Wochen bis zum 17. Dezember gut 3 Prozent auf 128,60 Euro. Bei den Anlagenbauern ging es in beide Richtungen: Applied Materials und Lam Research gaben je rund 4 bis 5 Prozent nach, KLA und ASML legten je rund 4 bis 5 Prozent zu. Die Abstimmung fand nach US-Börsenschluss statt, die Reaktion der Märkte zeigt sich daher erst am Dienstag. Nvidia zahlt eine Quartalsdividende von 0,25 Dollar je Aktie, die Rendite liegt bei 0,71 Prozent.</p>
+<p><strong>Chipentwickler</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttung vom Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/nvda.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nvidia/">Nvidia</a></td>
+<td>15,2</td>
+<td>0,71 %</td>
+<td>8 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/broadcom/">Broadcom</a></td>
+<td>49,9</td>
+<td>0,74 %</td>
+<td>27 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amd.png" alt="" width="24" height="24" loading="lazy">Advanced Micro Devices</td>
+<td>112,0</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Anlagenbauer für Chipfabriken</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttung vom Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tl tl-0"></span><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/asml-holding/">ASML</a></td>
+<td>54,2</td>
+<td>0,49 %</td>
+<td>23 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amat.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/applied-materials/">Applied Materials</a></td>
+<td>25,7</td>
+<td>0,63 %</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/lrcx.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/lam-research/">Lam Research</a></td>
+<td>29,2</td>
+<td>0,57 %</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td><span class="tl tl-0"></span><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kla/">KLA</a></td>
+<td>38,5</td>
+<td>0,60 %</td>
+<td>27 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Kursdaten (aggregiert), Stand 18. Dezember 2026.</em></p>
+<h2 id="einordnung">Einordnung</h2>
+<p>Das Gesetz verschiebt die Macht über die Exportpolitik vom Weißen Haus und dem Handelsministerium zum Kongress, und das mit einer Mehrheit, die in Washington selten ist. Für die Konzerne wird die China-Frage damit politischer und besser einsehbar: Lizenzen müssen vorab gemeldet werden, Lieferketten lückenloser belegt. Dem steht gegenüber, dass die Nachfrage nach KI-Chips weltweit hoch bleibt. Nvidia hat im dritten Quartal den Umsatz auf 115,8 Milliarden Dollar verdoppelt, und das Geschäft lief auch während der Affäre weiter. Offen bleibt, ob Trump unterschreibt und wie das Handelsministerium die Vorgaben umsetzt. Davon hängt ab, wie stark das Paket die Umsätze tatsächlich trifft.</p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Abstimmung im US-Repräsentantenhaus und im Senat, 20. und 21. Dezember 2026, Medienberichte</li>
+<li>Nvidia: Quartalsbericht für das dritte Quartal des Geschäftsjahres 2027</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Diamondback Energy reicht Nachtrag zum Prospekt für Wertpapierangebot ein</title><link>https://dividenden-rechner.github.io/aktien-hub/news/diamondback-energy-prospektnachtrag-dezember-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/diamondback-energy-prospektnachtrag-dezember-2026/</guid><pubDate>Mon, 21 Dec 2026 23:15:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>Diamondback Energy hat einen Prospektnachtrag bei der US-Börsenaufsicht eingereicht und eine Rechtsgutachten-Erklärung veröffentlicht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/diamondback-energy-prospektnachtrag-dezember-2026.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Diamondback Energy hat am 21. Dezember 2026 einen Prospektnachtrag zu seiner automatischen Regalregistrierung auf Formular S-3 bei der US-Börsenaufsicht eingereicht. Der Bericht dient ausschließlich der Einreichung des Rechtsgutachtens der Kanzlei Latham &amp; Watkins zur Rechtmäßigkeit der Ausgabe und des Verkaufs der in dem Prospektnachtrag genannten Wertpapiere.</p>
 <h2 id="finanzierungspolitischer-schritt-bei-diamondback-energy">Finanzierungspolitischer Schritt bei Diamondback Energy</h2>
 <p>Diamondback Energy nutzt als in der Erdöl- und Erdgasförderung tätiges Unternehmen regelmäßig die Instrumente des US-Kapitalmarkts, um seine finanzielle Flexibilität zu wahren. Die Einreichung von Nachträgen zur Regalregistrierung bildet hierbei einen formalen Rahmen, der es dem Management erlaubt, bei günstigen Marktbedingungen zeitnah neue Wertpapiere zu platzieren. Solche administrativen Maßnahmen stehen häufig im direkten Zusammenhang mit der langfristigen Kapitalstruktur und den strategischen Plänen des Unternehmens. Für die auf kontinuierliche Ausschüttungen fokussierten Anleger ist die sorgfältige Begleitung dieser Prozesse durch renommierte Anwaltskanzleien ein wichtiges Indiz für die rechtliche Verlässlichkeit und Transparenz der Gesellschaft.</p>
@@ -1507,22 +1603,5 @@
 <ul>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/kimberly-clark-q3-2026-zahlen-kenvue-china/">Kimberly-Clark: Bereinigtes EPS +17 %, aber organischer Umsatz −1,3 % – China-Schwäche belastet, Kenvue-Übernahme abgeschlossen</a> (05.11.2026)</li>
 <li><a href="https://dividenden-rechner.github.io/aktien-hub/news/kimberly-clark-schliesst-kenvue-uebernahme-ab/">Kimberly-Clark schließt Kenvue-Übernahme für 3,50 US-Dollar je Aktie ab</a> (02.11.2026)</li>
-</ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>AppLovin verlegt Unternehmenssitz von Delaware nach Nevada</title><link>https://dividenden-rechner.github.io/aktien-hub/news/applovin-verlegung-unternehmenssitz-nevada/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/applovin-verlegung-unternehmenssitz-nevada/</guid><pubDate>Fri, 18 Dec 2026 22:13:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>AppLovin hat seine rechtliche Verlegung von Delaware nach Nevada vollzogen. Die Aktien werden im Verhältnis eins zu eins umgewandelt und unverändert an der Nasdaq gehandelt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/applovin-verlegung-unternehmenssitz-nevada.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Die AppLovin Corporation hat am 17. Dezember 2026 eine Umwandlungsbescheinigung beim Staatssekretär des US-Bundesstaates Delaware sowie eine Umwandlungssatzung beim Staatssekretär von Nevada eingereicht. Damit ist die rechtliche Neuansiedlung des Unternehmens von Delaware nach Nevada am 18. Dezember 2026 um 11:11 Uhr pazifischer Zeit wirksam geworden. Der Gründungsstaat wechselte somit von Delaware nach Nevada. Die Angelegenheiten des Unternehmens unterliegen fortan dem Recht des Bundesstaates Nevada sowie den dort eingereichten Satzungen anstelle des bisherigen Rechts von Delaware.</p>
-<p>Die Verlegung führte zu keinen Änderungen im Geschäftsbetrieb, bei Arbeitsplätzen, dem Management, Immobilien, Standorten, der Mitarbeiteranzahl, Verpflichtungen, Vermögenswerten, Verbindlichkeiten oder dem Reinvermögen des Unternehmens, abgesehen von den mit der Transaktion verbundenen Kosten. Die wesentlichen Verträge mit Dritten sowie die daraus resultierenden Rechte und Pflichten bleiben nach der Neuansiedlung unverändert bestehen.</p>
-<p>Mit dem Wirksamwerden wandelte sich jede ausstehende Stammaktie der Klasse A und Klasse B der Delaware-Gesellschaft mit einem Nennwert von 0,00003 US-Dollar je Aktie automatisch in je eine Stammaktie der Klasse A beziehungsweise Klasse B der Nevada-Gesellschaft mit demselben Nennwert um. Aktionäre müssen ihre bestehenden Aktienzertifikate oder Buchungsbestände nicht umtauschen. Auch ausstehende Optionsscheine, Optionen, Zuteilungen von gesperrten Aktien und vergleichbare Rechte wandelten sich zu identischen Bedingungen in entsprechende Rechte auf Aktien der Nevada-Gesellschaft um. Die Stammaktien der Klasse A werden weiterhin unter dem Tickersymbol APP am Nasdaq Global Select Market gehandelt.</p>
-<p>Bestimmte Rechte der Aktionäre wurden durch die Verlegung nach Nevada geändert. Nähere Einzelheiten zum Umwandlungsplan, der Satzung und den Auswirkungen der Verlegung sind in den entsprechenden Unterlagen dargelegt, die das Unternehmen bei der US-Börsenaufsichtsbehörde SEC eingereicht hat.</p>
-<h2 id="juristischer-sitzwechsel-von-applovin-nach-nevada">Juristischer Sitzwechsel von AppLovin nach Nevada</h2>
-<p>Die Entscheidung von AppLovin, den rechtlichen Gründungsstaat von Delaware nach Nevada zu verlegen, markiert einen formalen Schritt in der gesellschaftsrechtlichen Struktur des Technologieunternehmens aus den USA. Zwar bleiben das laufende Geschäft, das Management und bestehende Verträge von dieser Verlegung unberührt, jedoch unterliegt das Unternehmen fortan dem Recht von Nevada. Dieser Schritt steht im Kontext der strategischen Aufstellung von AppLovin, das sich in einem dynamischen Marktumfeld bewegt.</p>
-<p>Mit der Neuansiedlung passen sich auch die juristischen Rahmenbedingungen für die Anteilseigner an. Nevada gilt für US-Unternehmen als Standort mit spezifischen aktienrechtlichen Regelungen, die dem Vorstand und der Führungsebene im Vergleich zu Delaware mitunter veränderte Gestaltungsmöglichkeiten bieten. Für AppLovin bedeutet die Verlegung die Übernahme der entsprechenden Satzungsbestimmungen des neuen Bundesstaates. Während der operative Betrieb unverändert an den bisherigen Standorten weiterläuft, ändert sich für die Eigner der Klasse-A- und Klasse-B-Aktien vor allem das rechtliche Regelwerk, dem ihre Unternehmensbeteiligung in den USA künftig unterworfen ist.</p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="AppLovin: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/applovin-verlegung-unternehmenssitz-nevada-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Dezember stieg. Dabei markierte das Papier am 20. November bei 323,30 Euro seinen Tiefststand und erreichte am 11. Dezember mit 419,20 Euro das Monatshoch.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für Anleger bringt die Verlegung des rechtlichen Unternehmenssitzes nach Nevada primär administrative Veränderungen im Hintergrund mit sich. Da sich der laufende Geschäftsbetrieb, die Finanzen und die Führungsstruktur durch die Umwandlung nicht verändern, bleibt der operative Fokus des Konzerns bestehen. Zu beachten ist für Aktionäre jedoch die Anpassung der Aktionärsrechte gemäß dem Recht des Bundesstaates Nevada. Das grundlegende Risikoprofil und die geschäftlichen Aussichten des Unternehmens verbleiben somit weitgehend unverändert.</p>
-<h2 id="mehr-zu-applovin">Mehr zu AppLovin</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/applovin-uebernahmeangebot-criteo/">AppLovin unterbreitet Übernahmeangebot für Criteo über 1,5 Milliarden US-Dollar</a> (16.12.2026)</li>
 </ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

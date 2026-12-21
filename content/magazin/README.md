@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (914)
+### Online (915)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 21.12.2026 23:30 | Der Kongress nimmt Nvidia und dem Weißen Haus die Exportpolitik für KI-Chips aus der Hand | [manuell_2026-12-21/0009_2330-nvidia-chip-exportkontrolle-kongress.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0009_2330-nvidia-chip-exportkontrolle-kongress.md) |
 | 21.12.2026 23:15 | Diamondback Energy reicht Nachtrag zum Prospekt für Wertpapierangebot ein | [79738778_2026-12-21/7684_2315-diamondback-energy-prospektnachtrag-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7684_2315-diamondback-energy-prospektnachtrag-dezember-2026.md) |
 | 21.12.2026 22:55 | Commerzbank: Orlopp und drei Vorstände bieten ihren Abschied an, UniCredit zieht das Misstrauensvotum zurück | [manuell_2026-12-21/0008_2255-commerzbank-vorstand-aufhebungsvereinbarungen-unicredit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0008_2255-commerzbank-vorstand-aufhebungsvereinbarungen-unicredit.md) |
 | 21.12.2026 22:50 | Stockland kündigt die Halbjahres-Ausschüttung an | [manuell_2026-12-21/0007_2250-stockland-halbjahres-ausschuettung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0007_2250-stockland-halbjahres-ausschuettung.md) |
