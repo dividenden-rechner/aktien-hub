@@ -12,7 +12,7 @@ logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_file: assets/logos/enr-de-omterra.png
 image: https://images.unsplash.com/photo-1772376920691-3c454f7f80a0?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8aW5kdXN0cmlhbCUyMGdhcyUyMHR1cmJpbmUlMjBpbiUyMHBvd2VyJTIwcGxhbnR8ZW58MXwwfHx8MTc5Nzg3OTAzOHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Wide landscape photo of the Malženice combined cycle gas power plant in Slovakia, with a tall red-and-white smokestack, industrial buildings, and high-voltage power lines above a ploughed field under "
+image_alt: "Gas-und-Dampf-Kraftwerk mit hohem rot-weißem Schornstein, Industriegebäuden und Hochspannungsleitungen über einem Feld"
 image_credit: "Foto: Energie-portal.sk auf Unsplash"
 image_source: https://unsplash.com/photos/industrial-power-plant-with-tall-smokestack-in-distance-sasWu7mZ4ZA?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@energie_portal_sk?utm_source=dividenden-rechner&utm_medium=referral
