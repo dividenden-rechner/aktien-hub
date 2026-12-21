@@ -12,6 +12,11 @@ logo_name: "Imperial Brands"
 logo_symbol: IMB.L
 logo_domain: imperialbrandsplc.com
 logo_file: assets/logos/imb-l.png
+image: https://images.unsplash.com/photo-1708955029891-98738cd0361f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8dG9iYWNjbyUyMGxlYXZlcyUyMGhhcnZlc3QlMjBhZ3JpY3VsdHVyZXxlbnwxfDB8fHwxNzk3ODgyMjc4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Tobacco Crops, Lancaster, Pennsylvania"
+image_credit: "Foto: Lumin Osity auf Unsplash"
+image_source: https://unsplash.com/photos/a-field-of-corn-with-a-farm-in-the-background-fj_oCi-jur4?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@lumin_osity?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Imperial Brands lässt Altria und Japan Tobacco auch beim vierten Anlauf abblitzen und zieht dabei eine klare Linie: Dividenden, die den Aktionären ohnehin zustehen, sind kein Aufpreis. Der Verwaltungsrat hat den Vorschlag über 38,50 Pfund je Aktie einstimmig abgelehnt, weil er das Unternehmen weiterhin deutlich unterbewertet. Verhandeln will er weiter, aber nur über einen höheren Preis, und die Zeit dafür läuft am Donnerstag ab.
 
