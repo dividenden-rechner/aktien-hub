@@ -2178,6 +2178,114 @@
     "satz": "",
     "alt": [],
     "zahlmonate": ""
+  },
+  {
+    "sym": "UDR",
+    "name": "UDR, Inc.",
+    "slug": "udr",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "UDR ist ein Wohnimmobilien-REIT mit Mehrfamilienhäusern in den USA und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.145,
+      "jahre": 14,
+      "quelle": "https://ir.udr.com/news/news-details/2026/UDR-Inc--Announces-220th-Consecutive-Common-Stock-Dividend/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 24. September 2026: monatliche Dividende von 0,145 USD für das vierte Quartal 2026; die Dividende wurde im Juli 2026 von vierteljährlich auf monatlich umgestellt; seit 2013 jedes Jahr erhöht (annualisiert 1,74 USD 2026 gegenüber 1,72 USD 2025).",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "ADC",
+    "name": "Agree Realty Corporation",
+    "slug": "agree-realty",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Agree Realty ist ein Net-Lease-REIT mit rund 2.800 Einzelhandelsimmobilien in den USA und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.271,
+      "jahre": 14,
+      "quelle": "https://investors.agreerealty.com/stock-info/dividend-history/default.aspx",
+      "stand": "2026-12-20",
+      "text": "Investor-Relations-Dividendenhistorie: monatliche Dividende von 0,271 USD, erhöht im April und Oktober 2025 sowie im April und Oktober 2026; seit 2013 jedes Jahr erhöht (Jahressumme 3,201 USD 2026 gegenüber 3,081 USD 2025).",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LTC",
+    "name": "LTC Properties, Inc.",
+    "slug": "ltc-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "LTC Properties ist ein REIT für Seniorenwohn- und Gesundheitsimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.19,
+      "jahre": 0,
+      "quelle": "https://ir.ltcreit.com/_assets/_446b096644fa09d4386dba8142b24aa4/ltcreit/news/2026-10-01_LTC_Declares_Its_Monthly_Common_Stock_Cash_473.pdf",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 1. Oktober 2026: monatliche Dividende von 0,19 USD für das vierte Quartal 2026, seit der Erhöhung im Oktober 2016 von 0,18 USD auf 0,19 USD unverändert.",
+      "zuletzt_erhoeht": 2016
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "GOOD",
+    "name": "Gladstone Commercial Corporation",
+    "slug": "gladstone-commercial",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Commercial ist ein Net-Lease-REIT für Industrie- und Büroimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.1,
+      "jahre": 0,
+      "quelle": "https://www.gladstonecommercial.com/newsroom/press-releases/detail/565/gladstone-commercial-corporation-announces-monthly-cash",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 13. Oktober 2026: monatliche Dividende von 0,10 USD für das vierte Quartal 2026; die Dividende wurde 2023 von 0,1254 USD auf 0,10 USD gesenkt und ist seitdem unverändert.",
+      "zuletzt_erhoeht": null
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "LAND",
+    "name": "Gladstone Land Corporation",
+    "slug": "gladstone-land",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "Gladstone Land ist ein Farmland-REIT, der Ackerland an Landwirte verpachtet, und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.0467,
+      "jahre": 0,
+      "quelle": "https://www.gladstonefarms.com/investors/news-events/press-releases/detail/373/gladstone-land-announces-monthly-cash-distributions-for",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 13. Oktober 2026: monatliche Ausschüttung von 0,0467 USD für das vierte Quartal 2026, zuletzt erhöht 2024.",
+      "zuletzt_erhoeht": 2024
+    },
+    "zahlmonate": "jeden Monat"
+  },
+  {
+    "sym": "EPR",
+    "name": "EPR Properties",
+    "slug": "epr-properties",
+    "typ": "reit",
+    "rhythmus": 12,
+    "satz": "EPR Properties ist ein REIT für Erlebnisimmobilien wie Kinos, Freizeit- und Unterhaltungsimmobilien und zahlt seine Dividende monatlich.",
+    "alt": [],
+    "serie": {
+      "betrag": 0.31,
+      "jahre": 3,
+      "quelle": "https://www.sec.gov/Archives/edgar/data/0001045450/000104545026000003/ex991-eprx12312025earnings.htm",
+      "stand": "2026-12-20",
+      "text": "Pressemitteilung des Unternehmens vom 25. Februar 2026: monatliche Dividende um 5,1 Prozent auf 0,31 USD erhöht.",
+      "zuletzt_erhoeht": 2026
+    },
+    "zahlmonate": "jeden Monat"
   }
  ]
 }
