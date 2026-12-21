@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (897)
+### Online (898)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 21.12.2026 12:32 | MetLife beziffert Erträge aus variablen Anlagen vorab | [79738778_2026-12-21/8767_1232-metlife-variable-anlagen-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8767_1232-metlife-variable-anlagen-q4-2026.md) |
 | 21.12.2026 12:14 | Vistra, Amazon und X-energy planen Nuklearprojekt mit 1 Gigawatt | [79738778_2026-12-21/8785_1214-vistra-amazon-x-energy-kernkraftprojekt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8785_1214-vistra-amazon-x-energy-kernkraftprojekt.md) |
 | 21.12.2026 10:46 | Newmont zahlt heute die Quartalsdividende aus | [manuell_2026-12-21/0004_1046-newmont-quartalsdividende-zahltag.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0004_1046-newmont-quartalsdividende-zahltag.md) |
 | 21.12.2026 08:40 | Neues Angebot von Altria für Imperial Brands | [manuell_2026-12-21/0003_0840-altria-imperial-brands-viertes-angebot.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0003_0840-altria-imperial-brands-viertes-angebot.md) |
