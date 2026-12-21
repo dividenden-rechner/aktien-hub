@@ -1,9 +1,16 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Bank Plans to Move Some Wealth Staff to Asset Manager",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDdmeVd0QkE3d3dzNWQ3Ui11eFdCSENtdnNvemNSMTR0dFJvYXN3akl4TzFjT3ZFU1Z5ME5mcEJjXzY1TUxzQ3R1aVFRRElFRllhcjVSdHN1VVJ4d21RWFZtbWVSMzdRNTBmamdRb3l6YUd5U0tQMnlFQU1CeWRiUlFKRU1TNEdrdnF0QURyWWZaQUtIV0h0U1pSTF91amlZTXpwM3loUjdQUldYQ0NjWFlEbw?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
   {
    "titel": "Deutsche Bank Datenleck: Wie gelangten die Daten nach außen?",
    "quelle": "WirtschaftsWoche",
@@ -17,13 +24,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORE9XY2s5bDBCZ1YwR1dURlAydXpIT2pRdUJONzd3ZVJpZ1djRmdiaUFYWVg4TVktS084Mk94N2RLR0FnTnNiWlFtOS04TDFWSWg2NTZfcDhGekVIelh5T1ZYTzhNbTJNWjNONWJKQUVoOER4NXJfSzlEcEdKOXJJS0ZlU2gxU2tnS1NGeURNMEtuLWswZklobEJ5eUxmY25oUEI5bHJIbS12SmtrU3NfLTRXRUhPbkk?oc=5",
    "datum": "2026-12-17",
    "sprache": "de"
-  },
-  {
-   "titel": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkpWQTV5dkFkaXFhMkdNYkZ5VlNmYXVwbktwLWVxdWF1SFRzWDFkbW5FTnVfaTN2UDlpb2p6YlJya0RCMGY0OHVONzJ3VkhzaVBZeWFGQ2wyYmtSX2RLNTN6bDYxamJ6YlhEZWJ1WGg0dk1mamdnby1KOHhiMlBRZmwwVnRMN3JQcDNsWExRQS1oMzBySDVtMkhCVnVmbXJBcGw3bUk2OTZkRHhzZkdPVWx0bTk?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
   },
   {
    "titel": "Deutsche Bank: Alexander Wynaendt ist bestbezahlter Dax-Aufsichtsrat",
@@ -44,13 +44,6 @@
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlhjQ1dlcDNkYk1hcXpxUDVxUDVydHdRcnUzU2NqTHk3aFJZRTJYMm4ycEJTajU0VDFLWGVyRUxVYUVReFhINzQxNHp1clhtZ0pXQ0dJMjFuY0IzUHhrLWgwaTZhS3MyV3hNTVloUjJTb0l1NmN2amI1UjN1ZHZVNEMyRG9DanMzNWx4cFhaTXo1bUFqYjB2WXJ6VG9xc2t2ZERN?oc=5",
    "datum": "2026-12-09",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank Sued in UK by Three Former Euribor Traders",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHpMRW9wQkNRTnUzRUYyY19KRWNOSWw0cTlRdHFxV3BVTk44TjF1dldZZkdDNExHc3QxSEV1dHFxbmYwaGVqODZrc0RwNG5TWU4xT3VnSktvUDJ6T19kalRnaHJsT1ZOdVhCdHpLbTZjR1o3cUY0TFg3QnAzTHl1T3RxdWFlcWM1RnNENHZHaEk2Z2FKeU1XMHFYcnlwdmxfZ3JlYy1PQWJ0NmM?oc=5",
-   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]

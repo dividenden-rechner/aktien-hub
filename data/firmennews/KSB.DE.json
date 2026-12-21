@@ -1,7 +1,15 @@
 {
  "hub": "KSB.DE",
  "name": "KSB SE & Co. KGaA",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmFlWUotbUtwY3E0aldkUW82QXhHZUV5VnFZZ1NQUnI1TUxsaTlYaEU5TGs5ZGFVZTJPUzdZSXFnNTNqc1VPWllDQkFrSUZ2M2tiYkZZUVJNWVloU3MwNDNaTzNYbXNKX2ZaUnhzdm1yd0F2ZjZaR2VfNXgzMjkxMVJTNG52Q1V1a0dHcGdEVV9uUEptc09PYmdJYXN1TkdQMXZaZFRXOEN1QQ?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "de"
+  }
+ ]
 }

@@ -1,9 +1,17 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner to Help End Dead Zones",
+   "quelle": "Unternehmen",
+   "link": "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+   "datum": "2026-12-21",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Hot Dogs, Holidays, and Hoops: FirstNet Counts Down 2026 in NYC",
    "quelle": "Unternehmen",
@@ -36,23 +44,15 @@
    "sprache": "en"
   },
   {
-   "titel": "Connected Wherever the Mission Goes",
-   "quelle": "Unternehmen",
-   "link": "https://about.att.com/blogs/2026/connected-wherever-the-mission-goes.html",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Elon Musk Is Coming for Your Cellphone",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
    "datum": "2026-12-15",
    "sprache": "en"
   },
   {
    "titel": "AT&T Shares Slip on Tepid Subscriber-Growth Forecasts",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSjR0X3FmRzh1TjhDdTVkS2kwOG5CWVg0ME1WaUFzd1VOU3cyVWRVVlE2SXJDYXRFclVidWFEczJPRDUyRDFsaUw4RWprSWtaVmJMN2w0eXktZUR4dmVfQTAyZkJtdk9ZZ1FiVDZ1S015alkwejI2T2xnY0kyc0g5dDJGazloRmtValN2R2JlSlF6SVhieU1hSXZfUWZVdEk2TldYeEpjVQ?oc=5",
    "datum": "2026-12-08",
    "sprache": "en"

@@ -1,9 +1,17 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived/",
+   "datum": "2026-12-21",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "The AI-Powered Future of Sales Performance Management",
    "quelle": "Unternehmen",
@@ -32,14 +40,6 @@
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
    "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "The Most Expensive Holiday Gift Is the One Nobody Wants",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
-   "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"
   },

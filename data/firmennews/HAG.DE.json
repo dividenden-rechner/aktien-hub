@@ -1,7 +1,15 @@
 {
  "hub": "HAG.DE",
  "name": "Hensoldt AG",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Hensoldt AG Company & People | HAG",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3JKSEN6bUZ4b2F6NlVzdEF3LU1ld1JIVGlLdFdWLU5jZWdFQlZDR2hHUFhsejdPWEQwalZ0Ym8tSlNzelFhTnNOX29hVGtHTUxDWnhtTWVPZXFsaDhiQlVtaklaUUhLcE04WXMyZ3d6NE9XZGcwWXQwSjF1cmV3SG5QU3pvR0Q2c0JNVkNPc2JlQTZUZDYwR2RFU3dJU1FPRjdlejNXc3oyUQ?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "en"
+  }
+ ]
 }

@@ -1,9 +1,16 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Morgan Stanley's Sean Diffley on the 2027 media landscape",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNoQm9QMW1MaGRqLXpHZHVmbHNHaWZhOVI5TkZGWC01b2NWbWh6Wlg3dFRZMS1ncTFnTDhuYWpCc29mcnZITktneEV5SUpKQ1lCRnhQckE2WWtnOWVJc29MdmtkVUpscGZ1UDE4eFNCYUJFT0U0b2Frc1dCWlFVb1NWMFg3NXlTZVFSVm83b1gtOEduSkdRR0lwNkVMSE5N?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
   {
    "titel": "»Die rasant steigenden Gehälter sind wie goldene Handschellen.«",
    "quelle": "Spiegel",
@@ -19,20 +26,6 @@
    "sprache": "en"
   },
   {
-   "titel": "We're at peak pessimism with the markets, says Morgan Stanley's Toomey",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzdtS3ozZDBZQVVMREpmYlNVNmtOZ3RIcUxLblFYMzFHVVpzanVGOTM3eWtNaXJoVTlWRVBoZ3liaWgxOEpWWmkxMkhtVVZERFFNR3Z6VGF6VEhXbGp2ZTJVUXhqWEdLdncyd2xjbzJrUFB4em5mOW1pX0VhYW9YdmJPRTlnckMzX0h2VDlLS2gzU28xZHJrLUZHYkVOUmRRYzlidktTTkJ6NjJ4SFBz?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
    "titel": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjlablhRelFvMkRuWjVzN2Q1akllNjMtazZyM1VvZ29FUDNsdTZ5X0tEa1lkMW9OUS1kcmoxOTlELUZyQnlhSkxUOFZfQnFTdXhPeTJpS2N6UFc5d01YdXJtbkpORklyZHpoMDZ5U2hjNFQyOTFIT0ZpZVBMY0lxdzR5c1FuNDVUTkpjMmc5aURhYjNwQ3lMemhSQm9wSnhjM3VKUEx3?oc=5",
@@ -40,9 +33,16 @@
    "sprache": "en"
   },
   {
-   "titel": "Watch Markets: Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFBZSHRVX2tiLWYzNXhfLWZvOTZpVkFmVkVxdXUxdEdfZmRqZDd1Y3BfWmJWOWZyMXRVVS13LUtHRVRub3pMQUtDRVczaG82dTdXdlFmdTV2Vnc2TV9za2o0Q3JVTXZxNVo4NExyTEpONVl2WVpSQjBZY0ZIa3RHcmdCQUFualB4cEJpS3pfb08wSUFKZ1h1MUx3eHJXM08wT1hBV2JtMk50TUU?oc=5",
+   "titel": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1aVVc4YnI5ak1GMmhZQW80T1poeG9DSjQzVE9pZ0FCX0dJVllmV0gzVE5GT28zdkloTnBOaHAxYnYwV1lxTm5LUTZLMGQxRmpVUUpoRnQ4UVRFLXJHZmxENTFqbE02UHMwX3owZHRVVFRRWDE2dTU2anQtdTdvSlFSX0tlQUd2dVYwTFl1Y3NlZ2xBUEYzM3VsWm1pQVRTV1hycjAxZ2p0Zw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "We're at peak pessimism with the markets, says Morgan Stanley's Toomey",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzdtS3ozZDBZQVVMREpmYlNVNmtOZ3RIcUxLblFYMzFHVVpzanVGOTM3eWtNaXJoVTlWRVBoZ3liaWgxOEpWWmkxMkhtVVZERFFNR3Z6VGF6VEhXbGp2ZTJVUXhqWEdLdncyd2xjbzJrUFB4em5mOW1pX0VhYW9YdmJPRTlnckMzX0h2VDlLS2gzU28xZHJrLUZHYkVOUmRRYzlidktTTkJ6NjJ4SFBz?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },
@@ -54,10 +54,10 @@
    "sprache": "en"
   },
   {
-   "titel": "India Salary Review May Stall Fiscal Repair, Morgan Stanley Says",
+   "titel": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVE8xUi12TGlGMTZiNHU3TTl6dGxZM083YnFKMkhXQjdTVXdnRGd0bkIyMTg5MkVVM0gwanFwamFuWV91NTVSWUVoSm0zQTZrR0FpbWUxV2V5S2FmRFlpaE5tNjU3X0d6TjVCQWVKRG5NazIwZWcxMXljanhIbWlZanNfU3hVVEhUemxXajNveFFwWWo5TUhMNTdoUi1zUXNJZjVVLWRDbkhWNGNKYjAzZHMtcjA?oc=5",
-   "datum": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
+   "datum": "2026-12-13",
    "sprache": "en"
   }
  ]

@@ -1,42 +1,14 @@
 {
  "hub": "GOOG",
  "name": "Alphabet Inc.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHlSYmRDeHhYckVWeC1hYks0eUhEU0kzRzIzTjY0WWhUbXJvaEhzOHJac2ktTXdnSmpfVkxLV21Ld016Y3FzTm9VU2VpSFZLeEx2MTFOZ184YmRTYkU5NzVwTlZObzhabGZ0czRhaXlPVV82TUVwalRvc2RWRDZfeGlMODU5QmZSLW5iMjFSY2VMZ3dxcThHRTlUYnJyOU1IaUlEdjlfNG5iVUdnenk2OEdR?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
   {
    "titel": "Alphabet Inc. Cl A Company & People | GOGL",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFJoSnA5eWo2VEtZZmdKakVQam5uTXhLR2huckN1OFNudXZqUUJITTZBajBPeXNiYV8zbWp6cU10c2Q0a2RSVklCT1ZXMnJEaXlGWlIyRmQ0RVJ0T3RhME42VEQ5SFU0MUNYR09ycFMtMldkUVRqazBzSW5hU3d4bmxlTU4wVWtjLTE2elZuaDJFQQ?oc=5",
    "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Quebec Asks Banks to Prevent Bond Deal Clashes With US Hyperscalers",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUktFekZmZEl3YmdWMS1WNkhrekVSX3FKdWtXV09oRHBSSlFlbTdVTkd4by1RNjVfRnlBZHZMa2JnWGU4UTlFWkNocTJVSVBFM0JHZk1qTWZTNHRSdzdhWEFFQ29kc0V5ejJMbk9XY1I4Z2tLZFZONTY1NWp5TWw4YXhOSVB0d1JneERqczF3WWRDaFcwUHlmR1B1ZzFjZVNMVk1mRDBkUWRpX0drRjdpT3dZUmdlcnk5Q1RScTdB?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Sergey Brin’s remaking of Google",
-   "quelle": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
-   "datum": "2026-12-17",
    "sprache": "en"
   },
   {
@@ -47,18 +19,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "‘800-Pound Gorillas’ Drag Communication Services to S&P Bottom",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJLWlBQYUJrOXJmbkEwckxMRFp5X291cHVtUEF6YUdQaXlwaF9KQkVfV2g1cnE3ODlTZEFKVU9Qd0pDV21ZXzh0QjhZVzQ3X1EyRDdtdmtweDB6clQ1MEJfU1M3NGYxLWtZTWswa1VCRDJ5blV5VHkyRXhnSEhlOTh6cnlmdkEzX00wYmxiS2VvcEtIcjRvRGxGVFVIVlhDNGRPWjA1UkRMaGtYNy1fbk9IVWVEaWJX?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
+   "titel": "Amazon oder Alphabet: Welche Aktie ist der bessere Kauf für 2027?",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDVTWi1fQWlHbU15amh4M0F6aW9udmlIaEhJS2dpWWxuYzA4WktjalprRk10d0I0Rm5jWUdkdGE4c1JLZjJ4Q3c2elM0QV9RREdwTzVKbnFtRUpCZHByYUlrem5fVUtWNWRmVVR4emttM3dSa2FtQTNHNlFQQWdnX09ub3RWbEE4RE92VjJoYnltSGJTT19YZUwxTlNzcGlBQWkxX0R5R3lzSGM3RHhUSHduUnN4RVl4WnhlNEhIeDF1TVdD?oc=5",
+   "datum": "2026-12-14",
+   "sprache": "de"
   }
  ]
 }

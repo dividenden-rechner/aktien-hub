@@ -1,28 +1,21 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Walmart Heiress Speaks Out About Her Fears for Humanity",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTVaMlpDT2x5ZGpIXzUzOV8yN0drUzA0VFZUcXRESWZaNjJuVjJxbU4zYVk0aXZuQ09EZERKSjVPUjdVZEpiMmVTNWtzenFJRE5GckJBdFJTOVJWUUNheTJvSDgtdjVtV0tyMWR2cEVGdnNKdHlTMWJPVEpRal91ODBwSUF5Rlp0c29nZGJNb3RYM2ppc3RqeEZKdDZ5bS1VTHhhNDRoSUlyQQ?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "en"
+  },
+  {
    "titel": "German Makeup Firm Bets on Walmart to Crack US Beauty Market",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXBHM2pQODlPQ3hLbGVtS19tRXFKNW80dndGdUhVY3JGSGUtOXQ2V0RHYlU4TlpncWVpcEJhWXU2M2NfTDhtYWJGbndYdHRsREZSdW11aWhtOTlOLU5hNDVvd0lqczcwQ0thR3JzSHR2ekF5UEl0UlJQajBNNHRkMmJXUlNLTzF4a0FMSDlaSndNaVhZeUtsaUx3ZzMzRTdIbDNOd01ybTk1aTQxdVRRVA?oc=5",
    "datum": "2026-12-19",
-   "sprache": "en"
-  },
-  {
-   "titel": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGp5MTJyZjIta3dKWFB4cHpnNWRFazB5M0xSZU4teEJFYUxQa2VOaDJDdEc4NW5vSndoejAxcGtKODZVbTBnMXQzVDNMb0lhRk5xQ1ZKTGpMcU5GV3FYbjQwOUhsOGlXRnZZMnVObWxPMmRydFdSM2lNSXZpd0VucC0zRWZJaWFHeU0taDFfMUVCWktrSGtiTg?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
-  },
-  {
-   "titel": "Walmart’s PhonePe Said to Plan Update to IPO Filing This Month",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2hLSlp0OW1HSnVmZmJZNzY5SzRlYmFDQnM1MG90OWQ4dFJTX0xlZXpvZlc4V09BTWctNVFCRVVrU1NXRU5fTUhzcS1rdDE1RUNHM1RDaGVlSDBsZGcyX2dXM2FGYXJyQ2NnM3ZucGZJaDJZR0IwNWRTMGh4UnQ5eWY4c1lncU9Pb2tDN0tBOV9PT2Q5YW5COERlbzI3UW5IZ1c3NEs3NFJfNEZSa1ZpdTBCUQ?oc=5",
-   "datum": "2026-12-07",
    "sprache": "en"
   }
  ]

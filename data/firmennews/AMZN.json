@@ -1,14 +1,35 @@
 {
  "hub": "AMZN",
  "name": "AMAZON.COM, INC.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
-   "datum": "2026-12-19",
+   "titel": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
+   "titel": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2JKQTZLek1aN0JpVmpyRUQ1WDFPbVNORTNDU2dBS1lJRTByRkc5a1phdmp2X3Z6eDBxMnN5NWp2U19nZEkyN2tCWjlBOG9USExYdGhVYjlnSUpXTjVHZGg2NE1iYzVMdENmVVZaT2FxYmszZGJJMGJTM2NreTZlcnVPekJVV09oRkZzM1h4Wm40ZGlaRE8wMXdrUzNmX0thRERLZnYwNGtGTjBtay1J?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
+   "titel": "X-Energy Surges on Deal to Power Amazon’s AI With 12 Reactors",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRTZtMHJYVENkUjNyNlNYYUxoQUJfdUt0dUZsMGlfUUR1MXktcmM0Y1Rsel9wNHNNLW85R01tSDZvMklsNHZXazFlUTJUbGUxRC13X25VMzhFSG9rX21PN0ptczhWaURhVHRnR1gtSEdUYk81azNjTG5sU3NHdXNRV2RCSDktV3U3empEVEdSYlRBTE9ySmJYaVpRS0UtY0g0ejAydzNtTEluSnNCVTF2X3hB?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
+   "titel": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lWVldzcHo0bHIxSThFX0NnTnFGdVE0R2FQYlRuaU1LQzYtdUdsejQzYllQR0tyNlAwTmxWS3ZuNlFkQVZidUFIUkxFckJ5X01ITFRMTnFnN0ZzMC1aTEtuV3J4RUZHbnAxWEFtWTc3dEpmOHRpOWIzVjJFblV4b3BtM2N0R2h5SDlITk1RQ3pEeHV3LWFTRkxhNjBwdTM5VnNENGs3TGZpU3RIa2JaWVllRXJHVjRhUE9aRDR2VGpHOGs?oc=5",
+   "datum": "2026-12-21",
    "sprache": "en"
   },
   {
@@ -20,26 +41,12 @@
    "typ": "pm"
   },
   {
-   "titel": "From training to certification: How AWS helped produce Southeast Asia’s largest group of certified AI practitioners",
+   "titel": "From training to certification: How AWS helped produce the world's largest group of certified AI practitioners",
    "quelle": "Unternehmen",
    "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
    "datum": "2026-12-18",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3duU0V2aFlNVXVmWUhOV2t5ci1wRVBrSnhLcW9SX1ZGVE1UZVFRenBhZGxYMzVmQ2JBdE9tUENJa1lseWh1SzFNSXJBTEdNWkJKZVQwclJwYS1JdUlLRDlRUWJ6OG9ZQzZ4RGJIaWczTHhldllzaTI3alNQTWs0WkhrLW4yeXc4SFBmcjlKQ29YNjRyYW9kUzI3aEpoTmlEWVhiakNFSzAxR1NHa3kzM2pxSi0?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Amazon’s Robot Built For Household Chores Is Clumsy But Charming",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1F5ZDVTbG9IaDVkaEdndU82M2ZKX0o0eXEyMHFfVzlvMWNZMzhIbC1HaVo5Q1ZYaHdrNEhPRTF0VjUzQUlKZE1pZVNiNHVmUjBqVkpuVnRLbmJLeGhxTnNtSkpjMFVqWGpYeXN2eU1MUlNER2JfS0FxanM0VjlhLUpWc0FCaGs0R1VsN3N3cWpfVjM0N1ZTTEVvd2F1eFlOdklLbXhIMldjS2U0TE5WQzJsQW9jQW5y?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
   },
   {
    "titel": "Keystone AI + Quantum Factory Announces Collaboration with AWS to Expand AI Computing Access for Pennsylvania Researchers",
@@ -56,13 +63,6 @@
    "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-   "quelle": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVFYbE0tVHM1Y0lhZUgzMUlUcER0eW9nMF9fWHhEUjdRWDgydlQ2ci1KZEl3Y0YwX1cwWkRyZ1JGRldsUlc3LTdhbEVETlVQX2cyUE9lT1Bxa0NVZHBCQk8wekZwclZOaDRCRE91Z2xBT2ZKS0ZtV0kwSUxFTGRoSmFqN1NIRS1hWGFsYkNGZ2VBUHRGLUlwdTJEUQ?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
   }
  ]
 }

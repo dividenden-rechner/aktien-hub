@@ -1,22 +1,22 @@
 {
  "hub": "CON.DE",
  "name": "Continental",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Continental-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1lMb0lsRjNJNld2czFXNW1HYVc5ZFg1WjBJb01KaHl3aGFfNU9TWlM4RVZQSlptWUVwcGlYQWJjWnNtc0VHTmpQT0FWQ3FFdzJiY2pxWGxsM3FqV3JPa0NseE9Wc21IVXJNY0pnb0MyZ205X1plVlk2NXU3a0xMSXR3UEdqZHBheEVuRUFyLVJKN253alVTZW1LOWpyYk9iTzlscnFQOEVWRV9oYmFtbV93bmo?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "de"
+  },
   {
    "titel": "European banks lack continental scale. Can they bulk up?",
    "quelle": "The Economist",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlU0dDZJTVZzWDRibXBwZmcyYVhIVjdjdlFrNnN2NFl4VlJmdFN4WXk2aWpfcWxkN1JXX0sxUUlDc2RmNXRROThiX0FmM1UwY2NSTlluMDA5LTQ4dUdOd05GbmdoNE95cFFseUlsNUVZdUZjYXpMNk9nR3FiX0FGRDk5U3Ryd0NFNzhjYmsxQ1M2YW5DR1lmeGVPZlo4OEZLUGZHTnc2RGNadzlQVFZXQ0FVSQ?oc=5",
    "datum": "2026-12-13",
    "sprache": "en"
-  },
-  {
-   "titel": "Continental-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGxDd0J6Qi1TZFhHTXhSNmxYWHpBUG1WZC1uN1g4UHByUkFiSy1WV1Q4aGhwTDFrUy00RDVTbU9TN01Gcm5vLU5fNEtOMEx1cVFoOTVWQkpDUlNmd1BmRGVRazRGQndWaVFVMjFYNVcyY1hLN3R5dElmSk53NDlNQlZaZEZwNGhxUTRlWkJVMUJPbzRON1N4MU5wV2RVSS1Jek9mNF9fODRRWVM1UGRBMmY4UEY?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "de"
   }
  ]
 }

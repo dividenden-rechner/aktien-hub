@@ -1,13 +1,27 @@
 {
  "hub": "GS",
  "name": "The Goldman Sachs Group, Inc.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "Goldman Sachs Steps Up Structured Financing in Latin America",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdmFxQUl4QmkwSTQ2RzA4eFFUZjMzVEk0V21ET2xPR2FrZFJ1ODdqM3pxRmtDQ05UQmRMdjA3cUphRVlpQ1FaY3FPOVV5SnpPdnVsSV9CaFIxQ1NYV3E1LTFDaUwtQW5mYXhSdE5aUzgzN2FYcFB4VjVrcXk0VzJBSkR3ZzNkWTNlZEwzR01UY2R0Q1A5VGNNR1RrMlhNZWxmclI4MnV3X3V0NTVNdXBVdkVrQlJpZmlTRzg5dUNvZlB6bEJyWUVN?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
    "titel": "Goldman Banker Rakes in Pentagon Deals Creating Trouble for His Firm",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObzZFSmNSNmZLVC1zMTlfQnJGNWE5Z2hELXh4WU5iVlZQOWJkMUh6ampxalR1aXRFaVUwMjhoLUkzclZrd0dWN1VCSzQ5VEM2ZF9vQWN6YVc3Vm1zVlY1aVF0U0dQakcwbnZsN0sta3cxRFJVRVBCUmRkNlhtM2JXOGE1UV8ySUxkZTdlZ2tvaC1HYUNhbWdaLTRzTnRTTnJyRXBKTnJZZzVLOWNpTkZTYUJ3MXRwa2xiY1ZPM3VRMlZRclN0cV9TMXNZZw?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },
@@ -19,23 +33,9 @@
    "sprache": "en"
   },
   {
-   "titel": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
    "titel": "SpaceX says Musk can gift shares to children after lock-up waiver",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },

@@ -1,27 +1,13 @@
 {
  "hub": "LLY",
  "name": "ELI LILLY AND COMPANY",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
   {
    "titel": "Lilly Will Flood Europe With New Obesity Pill Starting This Year",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW9qakc0SWwxQU9HUWFNdFdnTGw1SXc2MGhfTkZqeDFLU2NNSDhhX2I5VGZtV0NrM0xBSmtsaS1nd2ZOQ3hjOHQtSEtJQjg1bWFUbDZHRDhUQ2o5T3pWZEYxRTZZVkNRRUFxWC1laHNrQjlDbkVKc2ZjbWhuVkVHWjVxMlRITmxkUXdxT0E0WG01RGRWdjlOY3F2SnBzQW1OdS1zV2dwNU9XRGxCc2JZNnpUcE9EQQ?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Germany plans annual $750 million support for drugmakers",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjVvLWxDakdtQkFoenJsd19obk1iNV8zazJzd1dIZVFJUTI2NGphbHBQRlR4eE1mb3lEYzMtZ2VucmZXNjljZHlMX0VtbDBfcDRwMmZId3BMZ3BSNzBPSlNCQ1hOQzRaTi1WVDlrdm1kTmxqQmNsbkctN3Q1Q1NpT0tQWUw1UVBsRUJmVUV4aXdqVGNvczdxQ3Jld3pjNU41aHFEbzFaUmZ4Zy1CZVBvVjR2Q1ZsZ3A3ZlIyYlY2RFhkZDU0SjZR?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   },
@@ -32,34 +18,6 @@
    "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYjJVNzlFYWFuRmt5RGdObTlLQTNWZ0V5N09rMlVxcFhLb1lTZHl5QThpRTBYWHFYWWI4N1FCb0pJZ0ZveEdOMFR0Q3Q5djlmcjU3cHJTbnJsMF93c0JDQXViRjlrTzlUZ1huWG5ERGNFdUpONm5ieXBRclFZLTQ4V0tDVDVlQdIBiwFBVV95cUxQc0l0Z1B4V0VQYkRqSjYxMkJJWEtubUlrYzQ3THp6RndvalRFSTJmZFVGQmJ1enJqQkdZbFBQT1JVSnF4R3VIbDRTTUdkTzRfQzVoZVZNYVg4QVlxZ25JZDlPdWNRc0U3SEdPZ3hHNEhtcTFKbzBBc2NyZDJ0OVFrclItdjlSVVg2RkVj?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says",
-   "quelle": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU81NGg2bXdsb2pmOGJSVEdjbHZNWlVvNzV0a0JJMnRRMDhlRWtZbndFdDNuZkJ1MkJpNDBCQzJ5LWM2TGlUaUFEbG9wa0UwclphdHdBZVYwV19BS003a1p0dEpUV29DQV90bjQwSlliaGJ0QkxUbkQyTFZBS2VZY2VtbzhrSXNiUnM0c0tnYmFUNGgwQ0VVWkdiemMwRFZxTWVUN3JkSWZWY093YktxZTZVVlVTd3pzMi1B?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Lilly Sets $30 Billion Buyback as Obesity Drug Sales Soar",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPck8zbW9YbFJZLXdJMWhzLTNlRWxCdEJHeFFxV2x3T25xbUJoOTk1Mk9pOHRWUFRNQjhENmJYc1BjLU1ZeVV6NHYtZU5XMk5vLWxfX3FKUE5QY2ZrQl9wWU1pZzBabU5ac1lmbTlhUjNSNGU1UUo3S3ZldDRKQkN2a205b0NsZ1k3UjBOZ2g0WGVxZVdka3NDNzRyNEloR0d6TzQ1VTVCSjM0bHFOZ1YxZm5pTQ?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
-  },
-  {
-   "titel": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQXBMSmpQaDg2c055YUdRTW9CUHpZSXp6XzQyNmdFbmlKcEFKR0VXaW9WQkplQXNFcGdwSC1HUl85RktHOE5KaHRWdklQM2tXNDZqbGg2M3FKYm1KTXZYcGhUTjQ3V3laRVpuX21abDVlRWNVNmlKTVRnMkM5UdIBgwFBVV95cUxQQTlwR095RFEyTWJUR2c0TkpGMm5haHo1a3B5ZTl5UWhTTmNWVnY1UGJwcmJfQjFhQWJOSmFUNHJvaXdab3JwZkRXX0FscTNuSEJSSkNWeURISFRvdWdMNGNaaGtVQUZZcmxiX3NBdUYzeWhFOUlhYWxBYUUzZlRUZFotaw?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "en"
   }
  ]
 }

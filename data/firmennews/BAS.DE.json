@@ -1,7 +1,7 @@
 {
  "hub": "BAS.DE",
  "name": "BASF",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,6 +9,13 @@
    "quelle": "Spiegel",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQlNtREZUdjVfRVh4eEZBMXJyOTZDTEpyZjEzR2F6SjdYRkJXRWYwYVdwdHlEaUxZMF9BRm01V1JDYmlOczdqTmFDOW5WWHpzekxfcnI1Q0JGNUtBVlJvdWhodTlUYnA3WGdsVGszOVFjV3YzdHd0LVJnX2FTSnV2RVFQN0JtM3RnODdjMmRGM0RIUEgwZHEyRGxzcUlDTGs1TzgxajRLRHFkSTJMU2Q5dk9QSTU0MnlqMDZRaGl0S3VSTHBYN2tTdEtGaFRPNzFXMFdrcDZMdkhQMTFVdjFOZnJYYlRjSlAzVGlTUng5OHZhZHVveWszVQ?oc=5",
    "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "Power-to-Heat-Anlage: Aus Ökostrom wird Wärme: Neue Anlage bei BASF in Betrieb",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDRGMnpiYk8ydTlzb21ycDVxcDZ0YTR0cGNYOUFHZjNsSUNBcGRCcVZnX3c3YXRfOFpKZ0F3YkdzbTJsdnM1c1ZpYkpIaFIxZE43ODM0ZjVMRnBfYnNYcXlfVHhaUF9DNDVKRVJZQ0pGNDVlRkRrQWVtNHhEb0FzQ1dNVkFTREZXQjRkWmlJMzJsV3UwWHhXWQ?oc=5",
+   "datum": "2026-12-14",
    "sprache": "de"
   }
  ]

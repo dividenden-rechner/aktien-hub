@@ -1,28 +1,35 @@
 {
  "hub": "DB1.DE",
  "name": "Deutsche Börse",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Deutsche Börse-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX2lvcXg3YzIxUFRpZ0NIbVhWcl81RTVVRE4zaDJxQksxNkplMUl5N1ZFdWtMdkk3dnZ0MjV4MnQ0Slp4bEF5cm8zZjVrYlZ6Mmg3UE9tTWt4MXNQR0p3dngzVVdpc0IyV0FOS2RueFJLYUxxa2V2T25zbWFtbk96N25qdDR2Qlp0dWpDVEJUVjNIbmV2SFJjMHFQZGZka1hzZnQzSzlGVGdaUmNaLVlzcV9hNlJmMWE0WFE?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
-  },
-  {
-   "titel": "Rechtsstreit in den USA: Deutsche Börse wehrt sich gegen Zugriff auf Iran-Gelder",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX0ZnTElIUXhVMWRsdnA5WW40Q2NuYnZUNkhTQlRkVFlJNzByQVVMODhnNnh5UXVuVGtiR0dxdXQ2RGhPRjRyVmVUckhzazRUVEJINGVMV1RFU0lmMUZ3TEVfU01pNzRqUzQ3UXFtUkxZNGhneTNmdTV3SXV3MFdKVVA0djJZY1dfaTBFUzZ6V19vN250NDF0NjBJeUVsTzU1UTUyWWdNLWk4SmhKbkJjR1ZnRzVrUGxVOERjcHFXNmZpdko3THc?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "de"
-  },
   {
    "titel": "Deutsche Börse-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGR6VmZGOERiU0p1QzdWaV9WaktJS19haFBvX003ZE5oLWhDTEFUODU0UEhOdTYtajRhMzc1QkltczF2VV9UdEk4a21pRWR6ZlB3aENGMGdGRmlMY2VDNU9FazlmMUhtanhZOVJxT0hSZXVpcThZdmkwSWlRSWdOSkdON0pvbGQ1MUh4amtrdENuTGljQmN2dGtuTmY0Zmt2OGZLbHNDeTEtZmoyb01kNlVDUUhNOGlHZGc?oc=5",
    "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "Rechtsstreit in den USA: Deutsche Börse wehrt sich gegen Zugriff auf Iran-Gelder",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFBEM1ZzNHpLUFJQVjlkcTRRMl9NWERZNHo0ZHRVTEFmbUlqcUxRQl9rM1FJdTZEczdPX0N2d1RUMGtHQnlPUnBhbGh3djVtb1dIbElnVVlPdjhTMWhDQ2loSm5DZmc2YWNZclh3Q3owMEh0SmhvdVdpWW43M1g5UjV0TWEzTVZHeUtlVTVSeEFaaUhhelZR?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "de"
+  },
+  {
+   "titel": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPei1vRzJOSHRqcV9LZ1htWE82MkZkOXZOeU5SMDBIeGxoLVZZVHByaFZmVDdMUHhXVGNCWUx4alEtajRDMlllT2cxOFdHMWtRZzVEeUdrU25VOE9PQk5DR09DVks0eldTSGQzamQzX0UtT2tVRlFlZUdKRkZzVGNtU2pMa2h5RURpVnlfajBvemY4TS1SUEZLWlpYZ0p3bXIxUnZnaGdyMXdRUkJVY0xfZEpoeTJueDlI?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "Deutsche Börse-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGJaUVdZcEdlMGgyWTBTY2FReEhMX25DMjY1TUNhbmF6NFE4a01WTUJhTkUwNndEWlRxU0tXMU1PNTRmM3ZuQXExZ0FHaTBDcjE5c0ZWLURHdHhoRm5JZUJDT3RYMldwY2NWUG4xQzRSbnhFSkVmWWdrYzlVWlVRbk5jMm5VeU9XRjlJbTR0cnRMcHF3UWJIZTB2T1lsRVFNSl9tNzdrQ2JHWl9yaWZpV2ZUODNRUnVjY2c?oc=5",
+   "datum": "2026-12-14",
    "sprache": "de"
   }
  ]

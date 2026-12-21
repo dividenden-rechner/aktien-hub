@@ -1,13 +1,20 @@
 {
  "hub": "ABNB",
  "name": "Airbnb, Inc.",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "Airbnb Inc. Cl A Research & Ratings | ABNB1.USD",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmo0QVMwQnc0T1pKejhhR3dVazRTUS1MZHJEQXlnWERLTU5oWFZfNjR0Rms2c1NBTFhPX09KRmJsOEdhU052N2Z4SzRaTEtybnIwNjlSZEp0OWg0NHI1YzNuZU9wRGR6dXNkczdSY1dCc0ZueGZRcU5aSExnWEJ0dTNfUVlvbV9VcVM0TEtlVUg5djJ5cF9LVTJoaw?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Airbnb Inc. Cl A Advanced Charts | ABNB1.USD",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFdsODEwWERualJ2di1XUVc1NkNtSXpfSjlHZGllWHVpZ3AyX3FKOVpkTk9zS1dQSEI3bGpQZlhCSE50WW03WVk5MFNQTTM4SXdXZjlraHpBMHVTWDBnbk5Ed3Rzd2lnSmZTLWZmZkRlLThfWjhaSDB5RGtKUE5zY1pIaURVM2Nmajl4STN3?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   }

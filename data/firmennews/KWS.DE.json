@@ -1,7 +1,15 @@
 {
  "hub": "KWS.DE",
  "name": "KWS SAAT SE & Co. KGaA",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPSEFzSUd0TW5WcHJHT0NHNHZvSmRlUnFiWVJvVlpVMkNzdFYweXhDdXNzQV9MX3Y5cnZvcHJwcWFvdzFGMFR0ME9tUUwtMllNZWZOR3Z1UmNrYmpUVHVBaHgwSnVITHlqMHIzenRUT3pPVUt4V2dMMVFqZkNJNWpQakU0TDUtM3NtS2VkYldLS0Q0Rnp1dVFjdF96R01NNXZ3TkxQYkVfb0lYaEhZa25UelBZankyU3BTeHB4NDZfaDN3a1g2ZUczM2w5MVhyV0JhVzNEemxmMUQtajZ6VTc3QWJTeWZYbjdwc1l0UFhvZjJXOGdPT2lwV3gxUmtrSlVxQzJhVzRsTlQzbGdETThPdGtqbm8wMXM4d1p3cUpsS0tjUjBfRmhEa1d4Y2hxNFFDaldxdWowQU9SeF9TSmgzS3VxRTFIVlFPNGtmaHJHOUZPdURz?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "de"
+  }
+ ]
 }

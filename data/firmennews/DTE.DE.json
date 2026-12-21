@@ -1,9 +1,16 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Telekom to Bid for EU Support for Bavarian Data Center",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUdvMnZWb2VvZnM1ekFOR3BSTTNZdWM4cl9ubjRqdUZndEVsVVY4XzBGaDI1dEEweU5hdE9Kc0Fwc1Z4Xzl0QktXX3NyakM2R2ttTnhPcG0xOTNWSE9URTlYYzgweWFLeVNVWkFaS2Z4bS1meTVMcWQ5VjlFWFdMdm9GbkFuTnFiRnV0MnM2N1NqdlBrSzgtTlJKdWhIMFVPaWNTUWJndEJCUkk2Zm5iV0ZYbFc?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
   {
    "titel": "Deutsche Telekom-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
