@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (901)
+### Online (902)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 21.12.2026 13:45 | AbbVie holt sich ein zweites Abnehmmittel aus China | [manuell_2026-12-21/0005_1345-abbvie-raynovent-lizenz-abnehmmittel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0005_1345-abbvie-raynovent-lizenz-abnehmmittel.md) |
 | 21.12.2026 13:08 | Corpay ernennt Steve Greene zum neuen Finanzvorstand | [79738778_2026-12-21/8691_1308-corpay-steve-greene-finanzvorstand.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8691_1308-corpay-steve-greene-finanzvorstand.md) |
 | 21.12.2026 12:32 | MetLife beziffert Erträge aus variablen Anlagen vorab | [79738778_2026-12-21/8767_1232-metlife-variable-anlagen-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8767_1232-metlife-variable-anlagen-q4-2026.md) |
 | 21.12.2026 12:24 | Milliarden-Zukauf für 2,3 Mrd. USD: Renesas Electronics übernimmt US-Softwarefirma Aras | [79738778_2026-12-21/8775_1224-renesas-electronics-uebernahme-aras-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8775_1224-renesas-electronics-uebernahme-aras-2026.md) |
