@@ -14,7 +14,7 @@ logo_name: "Omterra (vormals Siemens Energy)"
 logo_file: assets/logos/enr-de-omterra.png
 foto_fokus: "steam turbine"
 image: https://images.unsplash.com/photo-1783937570118-6da1ff1c1e59?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c3RlYW0lMjB0dXJiaW5lJTIwdHVyYmluZSUyMGJsYWRlcyUyMG1hbnVmYWN0dXJpbmd8ZW58MXwwfHx8MTc5Nzg2NjQ4M3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Rows of metallic turbine blades with high contrast"
+image_alt: "Reihen von Turbinenschaufeln aus Metall in Nahaufnahme"
 image_credit: "Foto: Arjun Raj auf Unsplash"
 image_source: https://unsplash.com/photos/rows-of-metallic-turbine-blades-with-high-contrast-PVIjJWWLJ-4?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@mr_hell?utm_source=dividenden-rechner&utm_medium=referral
