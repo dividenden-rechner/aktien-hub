@@ -6,6 +6,8 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 kein_logo: ja
+foto_fokus: "DBS Bank Singapore"
+foto_branche: "Bank"
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Singapur. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: The Business Times -->
 
