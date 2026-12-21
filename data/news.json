@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T21:36:41.482456+00:00",
+ "updated": "2026-12-21T05:40:10.037773+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+   "link": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+   "date": "2026-12-21T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "CAP.PA",
+   "name": "Capgemini",
+   "title": "What agentic AI could change about employee and customer support",
+   "link": "https://www.capgemini.com/insights/expert-perspectives/what-agentic-ai-could-change-about-employee-and-customer-support/",
+   "date": "2026-12-21T05:39:10+00:00",
+   "text": "Organizations planning their next steps need to consider the technology, but the main focus should be the experiences they want to create for employees and customers.\nThe post What agentic AI could change about employee and customer support appeared first on Capgemini.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT Announces Cryptography Recommendations for the AI Era and Supporting PQC Migration Solutions (PDF : 200KB)",
+   "link": "https://group.ntt/en/newsrelease/2026/12/21/261221a.html",
+   "date": "2026-12-21T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT Announces Cryptography Recommendations for the AI Era and Supporting PQC Migration Solutions",
+   "link": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1221.html",
+   "date": "2026-12-21T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "AMZN",
    "name": "Amazon",
@@ -128,6 +164,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT DATA named a Leader and Star Performer in Everest Group's Life and Annuity (L&A) Insurance IT Services PEAK Matrix(R) Assessment 2026",
+   "link": "https://www.nttdata.com/global/en/news/press-release/2026/december/121800",
+   "date": "2026-12-18T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "IBM",
    "name": "IBM",
    "title": "IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools",
@@ -139,10 +184,10 @@
   {
    "sym": "AMZN",
    "name": "Amazon",
-   "title": "From training to certification: How AWS helped produce Southeast Asia’s largest group of certified AI practitioners",
+   "title": "From training to certification: How AWS helped produce the world's largest group of certified AI practitioners",
    "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
    "date": "2026-12-18T02:01:36+00:00",
-   "text": "More than 10,000 Indonesians have enrolled in IndonesiapandAI and MAIN, two free AWS skills programs. So far, more than 700 of them have earned a globally recognized AI credential, and together they set two GUINNESS WORLD RECORDS titles.",
+   "text": "More than 10,000 Indonesians have enrolled in IndonesiapandAI and MAIN, two free AWS skills programs. So far, more than 700 of them have earned a globally recognized AI credential, and together they set two GUINNESS WORLD RECORDS™ titles.",
    "quelle": "RSS"
   },
   {
@@ -361,6 +406,15 @@
    "link": "https://www.verizon.com/about/news/ccsd-partners-with-verizon-cellular-connectivity-emergency-communications",
    "date": "2026-12-17T01:54:25+00:00",
    "text": "Charleston County School District has partnered with Verizon on a districtwide initiative to enhance cellular connectivity and emergency communications across schools.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/",
+   "date": "2026-12-17T01:23:28+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -635,6 +689,24 @@
    "link": "https://www.verizon.com/about/parenting/verizon-insiders-guide-childs-first-phone",
    "date": "2026-12-16T07:01:24+00:00",
    "text": "Is your child ready for their first phone? Verizon tech expert Katherine Cruz shares a 3-step safety plan for moving from a Gizmo Watch to a smartphone. When 11-year-old Emma’s busy middle school and dance schedule outgrew her Gizmo Watch, Verizon tech expert Katherine \"Kat\" Cruz teamed up with her sister and her wife to build a stress-free transition to a first smartphone. Using Verizon’s Parenting in a Digital World resources, they share a simple three-step game plan, putting rules in writing, enabling smart parental controls, and keeping communication open—to help parents protect their kids without hovering.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9433.T",
+   "name": "KDDI",
+   "title": "au Ranks First for Consistent Quality and Reliability in Opensignal's Analysis of 5G SA Network Experience in Asia Pacific",
+   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1290_4880.html",
+   "date": "2026-12-16T05:00:04+00:00",
+   "text": "au Ranks First for Consistent Quality and Reliability in Opensignal's Analysis of 5G SA Network Experience in Asia Pacific",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9433.T",
+   "name": "KDDI",
+   "title": "KDDI to Commercially Deploy Wideband Radio Units Supporting Three Carrier Frequencies, Including 5G Sub-6 GHz, Starting in 2027",
+   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1291_4879.html",
+   "date": "2026-12-16T05:00:03+00:00",
+   "text": "KDDI to Commercially Deploy Wideband Radio Units Supporting Three Carrier Frequencies, Including 5G Sub-6 GHz, Starting in 2027",
    "quelle": "RSS"
   },
   {
@@ -1049,6 +1121,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+   "link": "https://news.skhynix.com/en/sk-hynix-presents-vision-for-integrated-ai-memory-platform-in-iedm-2026-plenary-keynote/",
+   "date": "2026-12-15T01:22:03+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "VOW3.DE",
    "name": "Volkswagen",
    "title": "Second round of collective bargaining talks: Volkswagen AG remains committed to swift, sustainable solutions on costs and working hours",
@@ -1320,15 +1401,6 @@
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-IMAAVY-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia/default.aspx",
    "date": "2026-12-13T14:03:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
-   "link": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
-   "date": "2026-12-12T23:30:00+00:00",
-   "text": "▪ Recognized for product competitiveness, vision, leadership, and market performance ▪ Expands HBM technology leadership across AI memory portfolio and achieves record-high earnings ▪ Prepares for future growth through next-generation memory R&D, global partnerships, and domestic and overseas fab expansion",
    "quelle": "RSS"
   },
   {
@@ -1658,15 +1730,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
-   "link": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
-   "date": "2026-12-10T01:11:54+00:00",
-   "text": "▲ 321-layer QLC NAND, used to store model files, training data, and operational records",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "Führungswechsel",
@@ -1843,15 +1906,6 @@
    "link": "https://www.wuxibiologics.com/why-frost-sullivan-named-wuxi-biologics-a-global-customer-value-leader-again/",
    "date": "2026-12-09T08:36:48+00:00",
    "text": "Introduction: Frost & Sullivan recently announced that WuXi Biologics has once again received its Global Customer Value Leadership Recognition. The recognition affirms that WuXi Biologics has set an industry benchmark in customer value creation, technological innovation, and strategic execution. The company’s integrated service model, sustained investment in technology innovation, and relentless pursuit of operational excellence […]",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
-   "link": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-   "date": "2026-12-09T08:10:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -3136,24 +3190,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "SPARK Launches AI-era Knowledge Management as Its Second OfferingConnecting Institutional Knowledge to Enhance Business Operations with AI Agents",
-   "link": "https://www.nttdata-strategy.com/en/newsrelease/261120-en/",
-   "date": "2026-11-20T06:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "NTT and SSC Space Sign MoU to Advance a Global Optical Ground Station Network for Reliable Space Optical Communications Collaboration to connect and leverage optical ground stations around the world (PDF : 300KB)",
-   "link": "https://group.ntt/en/newsrelease/2026/11/20/261120a.html",
-   "date": "2026-11-20T04:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "ROG.SW",
    "name": "Roche",
    "title": "U.S. Food and Drug Administration Approves FoundationOne®Liquid CDx as the First Companion Diagnostic in the U.S. for WILSERDLY (giredestrant) in Combination with Everolimus for ER-Positive, HER2- Negative, ESR1-Mutated Advanced Breast Cancer",
@@ -3218,15 +3254,6 @@
    "link": "https://newsroom.bt.com/gta-vi-download-frenzy-triggers-biggest-broadband-traffic-peak-ever-on-bt-and-ee-networks/",
    "date": "2026-11-19T10:35:00+00:00",
    "text": "Gamers rushing to pre-download Grand Theft Auto VI drove the biggest broadband traffic peak ever recorded across BT and EE’s home broadband networks",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "CAP.PA",
-   "name": "Capgemini",
-   "title": "How P&C insurers can make AI-supported decisions pay off",
-   "link": "https://www.capgemini.com/insights/expert-perspectives/how-pc-insurers-can-make-ai-supported-decisions-pay-off/",
-   "date": "2026-11-19T10:13:07+00:00",
-   "text": "How P&C insurers can make AI-supported decisions pay off\nThe post How P&C insurers can make AI-supported decisions pay off appeared first on Capgemini.",
    "quelle": "RSS"
   },
   {
@@ -4659,15 +4686,6 @@
    "link": "https://www.home.sandvik/en/news-and-media/news/2026/10/interim-report-third-quarter-2026/",
    "date": "2026-10-22T06:00:00+00:00",
    "text": "Strong revenue growth and profit margin",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9433.T",
-   "name": "KDDI",
-   "title": "KDDI Collaborates with Broadcom on Network Infrastructure Technology for the Social Implementation of AI",
-   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1208_4775.html",
-   "date": "2026-10-22T02:00:00+00:00",
-   "text": "KDDI Collaborates with Broadcom on Network Infrastructure Technology for the Social Implementation of AI",
    "quelle": "RSS"
   }
  ],
