@@ -63,9 +63,9 @@ Die Anleger haben die Aktie bereits abgestraft. Der Partizipationsschein von Lin
 
 Bei einem KGV von 15 wären es nur 4.685 Franken, der Schein läge dann 77 Prozent über dem fairen Wert. Bei einem KGV von 20 sind es 6.247 Franken, auch dann bleibt die Aktie 33 Prozent zu teuer. Erst bei einem KGV von rund 26 passt der Kurs. Das ist ein Preis für Qualität: Lindt hat über Jahre hohe Margen erzielt und liegt mit 16,4 Prozent EBIT-Marge im Jahr 2025 vor den meisten Wettbewerbern. Der Spielraum für Enttäuschungen ist dafür klein.
 
-Seit dem 10. November hat sich der Abstand zwischen Lindt und den großen Konzernen vergrößert. Die Namenaktie von Lindt verlor bis Mitte Dezember 6,7 Prozent, Nestlé gab 3,4 Prozent nach, Mondelēz 1,5 Prozent. Nur Hershey legte um gut 2 Prozent zu. Die Anleger bestrafen den Premiumanbieter also stärker als die Massenhersteller, obwohl dessen Bewertung weit über der der Wettbewerber liegt.
+Im letzten Monat blieb der Abstand zwischen Lindt und den großen Konzernen klein. Die Namenaktie von Lindt verlor bis Mitte Dezember 1,1 Prozent, Mondelēz gab 1,4 Prozent nach, Nestlé 0,3 Prozent. Hershey legte um 0,3 Prozent zu. Auffällig ist weniger die Richtung als die Schwankung: Alle vier Aktien haben im Monatsverlauf erst zugelegt und dann wieder abgegeben, bei Hershey ging es zwischenzeitlich um mehr als 7 Prozent nach oben.
 
-![Grafik: Kurse von Hershey, Mondelēz und Nestlé seit dem 10. November](/assets/magazin/schokoladenwerte-kurs-monat.png)
+![Grafik: Kurse von Lindt, Hershey, Mondelēz und Nestlé im letzten Monat](/assets/magazin/schokoladenwerte-kurs-monat.png)
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |
 |---|---|---|---|---|
