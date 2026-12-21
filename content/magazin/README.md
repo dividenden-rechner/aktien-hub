@@ -3,11 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (0)
+### Vorschau auf der Testseite (1)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
-_Keine Vorschau-Artikel._
+| Datum | Titel | Datei |
+|---|---|---|
+| 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
 
 ### Zur Freigabe: Entwürfe (2)
 

@@ -13,6 +13,7 @@ image_alt: "Lindt-Pralinen in goldener Folie, Lindor-Kugeln und ein goldener Rie
 image_credit: "Foto: Yves Scheuber auf Unsplash"
 image_source: "https://unsplash.com/de/fotos/-v9ceD2puuY?utm_source=dividenden-rechner&utm_medium=referral"
 image_lizenz: Unsplash
+logo_file: assets/logos/aus.mono.png
 ---
 Wer in diesen Tagen eine goldene Folie aufwickelt, hält das Ergebnis einer Verwandlung in der Hand: Aus Kakao, Zucker und Milch wird bei Lindt & Sprüngli ein Produkt, für das Kunden gern mehr bezahlen. Aus Schokolade Gold machen, das ist das Geschäftsmodell der Schweizer seit dem 19. Jahrhundert. Zu Weihnachten und zu Ostern steht dieses Gold in jedem Supermarktregal, als Weihnachtsmann unter dem Baum, als Osterhase im Nest, als Lindor-Kugel auf dem Gabentisch. Jetzt zeigt sich, dass auch Gold einen Preis hat, den Kunden nicht beliebig oft mitgehen. Lindt hat die Preise in den vergangenen Jahren kräftig erhöht, und die Kunden greifen seltener zu. Für die Aktie, die zu den teuersten Konsumwerten in Europa zählt, ist das eine unbequeme Lage.
 
