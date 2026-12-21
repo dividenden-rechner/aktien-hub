@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (908)
+### Online (909)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 21.12.2026 20:45 | Imperial Brands lehnt auch das vierte Angebot von Altria ab | [manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md) |
 | 21.12.2026 20:36 | Stellantis dementiert Gerüchte über Kapitalerhöhung | [79738778_2026-12-21/7963_2036-stellantis-dementiert-kapitalerhoehung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7963_2036-stellantis-dementiert-kapitalerhoehung.md) |
 | 21.12.2026 19:55 | Omterra: Der leere Slot ist ein Einzelfall | [manuell_2026-12-21/0006_1955-omterra-leerer-slot-einzelfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0006_1955-omterra-leerer-slot-einzelfall.md) |
 | 21.12.2026 17:16 | Roche erhält EU-Zulassung für Gazyva bei systemischem Lupus erythematodes | [79738778_2026-12-21/8283_1716-roche-eu-zulassung-gazyva-lupus-erythematodes.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8283_1716-roche-eu-zulassung-gazyva-lupus-erythematodes.md) |
