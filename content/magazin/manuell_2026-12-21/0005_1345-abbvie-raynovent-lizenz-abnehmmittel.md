@@ -17,7 +17,7 @@ image_credit: "Foto: CDC auf Unsplash"
 image_source: https://unsplash.com/photos/white-container-filled-with-orange-liquid-fwIr4ozQKRQ?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@cdc?utm_source=dividenden-rechner&utm_medium=referral
 ---
-AbbVie steigt im Abnehmgeschäft jetzt per Lizenz ein. Der Konzern aus den USA hat sich die weltweiten Rechte außerhalb Chinas an RAY1225 gesichert, einem Wirkstoff des chinesischen Biotech-Unternehmens Guangdong Raynovent. Mitte Dezember hatten wir über den Firmenjet von AbbVie berichtet, der offenbar dreimal in San Diego gelandet war, dem Sitz von Viking Therapeutics. Der erste Zukauf im Abnehmmarkt kommt nun aus einer anderen Richtung.
+AbbVie steigt im Abnehmgeschäft jetzt per Lizenz ein. Der Konzern aus den USA hat sich die weltweiten Rechte außerhalb Chinas an RAY1225 gesichert, einem Wirkstoff des chinesischen Biotech-Unternehmens Guangdong Raynovent. Mitte Dezember brodelte die Gerüchteküche: Der Firmenjet von AbbVie war offenbar dreimal in San Diego gelandet, dem Sitz von Viking Therapeutics, und am Markt hieß es, AbbVie wolle sich dort einkaufen. Wir hatten [die Spur des Flugzeugs und die Hintergründe](/news/viking-therapeutics-abbvie-uebernahme-geruechte/) aufgeschrieben. Bestätigt wurde nichts. Der erste echte Zukauf im Abnehmmarkt kommt nun aus einer anderen Richtung.
 
 !!! kurz "Kurz gesagt"
     **Deal:** 150 Mio. Dollar sofort, bis zu 2,05 Mrd. Dollar bei Erfolg, dazu Umsatzbeteiligung im zweistelligen Prozentbereich. AbbVie bekommt die Rechte außerhalb Chinas.
@@ -38,7 +38,7 @@ Die Studie lief ausschließlich mit Erwachsenen aus China, im Schnitt 33,7 Jahre
 
 ## Der Deal im Verhältnis zu AbbVie
 
-150 Millionen Dollar sofort sind für AbbVie wenig. Der Konzern hat in den vergangenen vier Quartalen 18,9 Mrd. Dollar freien Cashflow erwirtschaftet. Selbst die 2,05 Mrd. Dollar an Meilensteinen, die über viele Jahre und nur bei Erfolg fließen, entsprechen gut einem Zehntel dieses Jahresüberschusses. Das Risiko ist begrenzt, und genau das ist der Reiz einer Lizenz: Ein Kauf von Viking würde AbbVie etwa fünf Milliarden Dollar kosten, plus Aufschlag, und das volle Studienrisiko tragen. Mit RAY1225 setzt AbbVie auf eine zweite, deutlich günstigere Wette. Ob sie den Plan mit Viking ergänzt oder ersetzt, bleibt offen.
+150 Millionen Dollar sofort sind für AbbVie wenig. Der Konzern hat in den vergangenen vier Quartalen 18,9 Mrd. Dollar freien Cashflow erwirtschaftet. Selbst die 2,05 Mrd. Dollar an Meilensteinen, die über viele Jahre und nur bei Erfolg fließen, entsprechen gut einem Zehntel dieses Jahresüberschusses. Das Risiko ist begrenzt, und genau das ist der Reiz einer Lizenz: Ein Kauf von Viking würde AbbVie etwa fünf Milliarden Dollar kosten, plus Aufschlag, und das volle Studienrisiko tragen. Mit RAY1225 setzt AbbVie auf eine zweite, deutlich günstigere Wette. Die Viking-Gerüchte bleiben davon unberührt, bestätigt ist dort bis heute nichts. Ob sie den Plan mit Viking ergänzt oder ersetzt, bleibt offen.
 
 Bei der eigenen Entwicklung hat AbbVie bisher einen Amylin-Wirkstoff, ABBV-295, der inzwischen in der Phase 2 steckt. Der Konzern will beide Mittel offenbar zu Kombinationen zusammenführen, auch als gemeinsame Formulierung. Das passt zu dem, was Vorstandschef Roopal Thakkar im Januar angekündigt hatte: Entscheidend sei, dass Patienten das Gewicht dauerhaft halten.
 
