@@ -25,7 +25,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 21.12.2026 20:45 | Imperial Brands lehnt auch das vierte Angebot von Altria ab | [manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0007_2045-imperial-brands-lehnt-viertes-angebot-ab.md) |
+| 21.12.2026 22:19 | Erie Indemnity informiert über unbefugten Zugriff auf Computernetzwerk | [79738778_2026-12-21/7780_2219-erie-indemnity-information-security-event.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7780_2219-erie-indemnity-information-security-event.md) |
 | 21.12.2026 20:36 | Stellantis dementiert Gerüchte über Kapitalerhöhung | [79738778_2026-12-21/7963_2036-stellantis-dementiert-kapitalerhoehung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/7963_2036-stellantis-dementiert-kapitalerhoehung.md) |
 | 21.12.2026 19:55 | Omterra: Der leere Slot ist ein Einzelfall | [manuell_2026-12-21/0006_1955-omterra-leerer-slot-einzelfall.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-21/0006_1955-omterra-leerer-slot-einzelfall.md) |
 | 21.12.2026 17:16 | Roche erhält EU-Zulassung für Gazyva bei systemischem Lupus erythematodes | [79738778_2026-12-21/8283_1716-roche-eu-zulassung-gazyva-lupus-erythematodes.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738778_2026-12-21/8283_1716-roche-eu-zulassung-gazyva-lupus-erythematodes.md) |
