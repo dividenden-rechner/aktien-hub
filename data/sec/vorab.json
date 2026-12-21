@@ -28,6 +28,21 @@
     "operativer_cf": 4137000000,
     "eps_verw": 1.14
    }
+  },
+  "ENR.DE": {
+   "w": "EUR",
+   "gj": "2026-09-30",
+   "meldung": "2026-12-10",
+   "k": {
+    "umsatz": 44243000000,
+    "gewinn": 3783000000,
+    "eps_verw": 4.44,
+    "operativer_cf": 9958000000,
+    "capex": 1970000000,
+    "dividende_je_aktie": 2.3,
+    "dividenden_gezahlt": 1900000000,
+    "aktienrueckkauf": 3043000000
+   }
   }
  }
 }

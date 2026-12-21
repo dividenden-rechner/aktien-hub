@@ -1,0 +1,105 @@
+{
+ "n": "Omterra",
+ "isin": "DE000ENER6Y0",
+ "land": "DE",
+ "sektor": "Industrials",
+ "gj": "2026-09-30",
+ "w": "EUR",
+ "std": "IFRS",
+ "quelle": "Geschäftsbericht 2026 (Konzernabschluss, Geschäftsjahr bis 30.09.2026)",
+ "url": "https://www.omterra.com/",
+ "k": {
+  "umsatz": [
+   [
+    "2026-09-30",
+    44243000000.0
+   ]
+  ],
+  "gewinn": [
+   [
+    "2026-09-30",
+    3783000000.0
+   ]
+  ],
+  "eps_verw": [
+   [
+    "2026-09-30",
+    4.44
+   ]
+  ],
+  "aktien_verw": [
+   [
+    "2026-09-30",
+    851325000.0
+   ]
+  ],
+  "operativer_cf": [
+   [
+    "2026-09-30",
+    9958000000.0
+   ]
+  ],
+  "capex": [
+   [
+    "2026-09-30",
+    1970000000.0
+   ]
+  ],
+  "dividende_je_aktie": [
+   [
+    "2026-09-30",
+    2.3
+   ]
+  ],
+  "dividenden_gezahlt": [
+   [
+    "2026-09-30",
+    1900000000.0
+   ]
+  ],
+  "aktienrueckkauf": [
+   [
+    "2026-09-30",
+    3043000000.0
+   ]
+  ],
+  "eigenkapital": [
+   [
+    "2026-09-30",
+    11206000000.0
+   ]
+  ],
+  "ergebnis_vor_steuer": [
+   [
+    "2026-09-30",
+    5447000000.0
+   ]
+  ],
+  "abschreibungen": [
+   [
+    "2026-09-30",
+    1377000000.0
+   ]
+  ],
+  "liquide_mittel": [
+   [
+    "2026-09-30",
+    11156000000.0
+   ]
+  ]
+ },
+ "belege": {
+  "umsatz": "Revenue",
+  "gewinn": "Net income attributable to shareholders (3,783)",
+  "eps_verw": "Basic earnings per share",
+  "operativer_cf": "Cash flows from operating activities",
+  "capex": "Purchase of intangible assets and property, plant and equipment",
+  "dividende_je_aktie": "Dividendenvorschlag",
+  "dividenden_gezahlt": "Dividendenvorschlag 2,30 EUR je Aktie, Gesamtausschüttung rund 1,9 Mrd EUR (Geschäftsbericht, Gewinnverwendung)",
+  "aktienrueckkauf": "Purchase of treasury shares",
+  "eigenkapital": "Total equity attributable to shareholders",
+  "aktien_verw": "Weighted average shares outstanding - Basic"
+ },
+ "abgerufen": "2026-12-21",
+ "human_review": "pending"
+}
