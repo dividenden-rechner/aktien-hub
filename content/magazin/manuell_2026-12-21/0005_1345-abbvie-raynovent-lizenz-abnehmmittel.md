@@ -44,9 +44,9 @@ Warum ein zweites Mittel? Bisher hat AbbVie nur eines in der Entwicklung: ABBV-2
 
 ## AbbVie in Zahlen
 
-![Grafik: Kurse von AbbVie, Eli Lilly, Novo Nordisk und Pfizer seit dem 10. November](/assets/magazin/abbvie-abnehm-kurs-monat.png)
+![Grafik: Kurse von AbbVie, Eli Lilly, Novo Nordisk und Pfizer im letzten Monat](/assets/magazin/abbvie-abnehm-kurs-monat.png)
 
-Die AbbVie-Aktie schloss Mitte Dezember gut ein halbes Prozent über dem Stand vom 10. November, Novo Nordisk legte gut 3 Prozent zu, Eli Lilly gab gut 3 Prozent nach und Pfizer 7 Prozent. AbbVie zahlt 6,92 Dollar Dividende je Aktie, die Rendite liegt bei 2,4 Prozent. 64 Prozent des freien Cashflows gehen an die Aktionäre, die Ausschüttung ist also gedeckt.
+Die AbbVie-Aktie legte im letzten Monat bis Mitte Dezember gut 3 Prozent zu, Novo Nordisk gewann gut 6 Prozent, Eli Lilly gab leicht nach und Pfizer verlor knapp 4 Prozent. AbbVie zahlt 6,92 Dollar Dividende je Aktie, die Rendite liegt bei 2,4 Prozent. 64 Prozent des freien Cashflows gehen an die Aktionäre, die Ausschüttung ist also gedeckt.
 
 Das KGV von 39,8 ist hoch. Es beruht auf dem Gewinn je Aktie nach US-Rechnungslegung von 7,24 Dollar, den Abschreibungen auf Zukäufe und Einmalposten für eingekaufte Forschung drücken. Bei einem KGV von 15 ergäben sich nur 109 Dollar, die Aktie wäre rechnerisch deutlich zu teuer. Für einen Konzern, der laufend Wirkstoffe zukauft, ist diese Rechnung zu streng. Zuverlässiger ist der Blick auf den Cashflow, und der trägt die Dividende.
 
