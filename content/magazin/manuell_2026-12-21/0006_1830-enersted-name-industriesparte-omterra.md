@@ -18,7 +18,7 @@ image_lizenz: "Pressebild, von Omterra bereitgestellt"
 image_credit: "Foto: Omterra"
 image_source: https://www.omterra.com/
 ---
-Die Industriesparte von Omterra soll bald eigene Wege gehen, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie dann heißt. Dass Siemens Energy die Sparte Transformation of Industry, kurz TI, abspaltet, ist längst offiziell. Offen ist der Name, unter dem sie später auftritt. Eine Spur führt zu Enersted, einer Marke, die der Konzern fünf Tage vor der Ankündigung angemeldet hat. Bewiesen ist nichts, aber im Haus wird offenbar bereits über den Namen gesprochen.
+Die Industriesparte von Omterra soll bald eigene Wege gehen, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie dann heißt. Dass Siemens Energy die Sparte Transformation of Industry, kurz TI, abspaltet, ist längst offiziell. Offen ist der Name, unter dem sie später auftritt. Eine Spur führt zu Enersted, einer Marke, die der Konzern fünf Tage vor der Ankündigung angemeldet hat. Bewiesen ist nichts.
 
 !!! kurz "Kurz gesagt"
     **Spur:** Am 20. August 2026 wurde beim Deutschen Patent- und Markenamt die Wortmarke Enersted angemeldet, fünf Tage vor der Ankündigung der Abspaltung. Inhaber ist die Omterra Global GmbH & Co. KG.
@@ -71,7 +71,7 @@ Das Warenverzeichnis von 2019 war breiter: Kraftwerke, Turbinen, Schaltanlagen, 
 
 ## Wie wahrscheinlich ist das?
 
-Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor der Ankündigung der Abspaltung, und dass der Name im Haus offenbar gepflegt wird: Mehrere Mitarbeiter halten ihn für den möglichen Namen der Sparte. Dagegen spricht, dass es den Namen schon seit 2019 gibt und er seitdem im Besitz des Konzerns ist, eine Neuanmeldung also auch reine Rechtspflege sein kann. Hinzu kommt, dass ein Investor, der bei der Sparte einsteigt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
+Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor der Ankündigung der Abspaltung, und dass der Konzern den Namen offenbar pflegt. Dagegen spricht, dass es den Namen schon seit 2019 gibt und er seitdem im Besitz des Konzerns ist, eine Neuanmeldung also auch reine Rechtspflege sein kann. Hinzu kommt, dass ein Investor, der bei der Sparte einsteigt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
 
 Am Ende steht deshalb kein Ergebnis. Dass die Sparte Enersted heißen wird, ist durch den Fund weder wahrscheinlicher noch unwahrscheinlicher geworden als vorher. Neu ist nur, dass der Name im Raum steht und nachweislich auf den Schreibtischen des Konzerns lag.
 
