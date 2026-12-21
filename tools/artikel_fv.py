@@ -1,4 +1,5 @@
-"""Bausteine für Artikel: Fair-Value-Fächer (PNG) und Vergleichstabelle mit Logos.
+"""Regel (Divi, 21.12.): in Artikeln immer das KGV-Modell (fan_kgv) und die Tabelle (KGV 15). Kein FCF-Fächer, zu kompliziert.
+Bausteine für Artikel: Fair-Value-Fächer (PNG) und Vergleichstabelle mit Logos.
 Aufruf: python3 tools/artikel_fv.py <SYM> <ausgabe.png> <Anzeigename>   (Fächer)
         python3 tools/artikel_fv.py tabelle <SYM1> <SYM2> ...           (Markdown-Tabelle)
 Zahlen kommen aus data/kennzahlen.json und data/firma-kurse/<SYM>.json (Kursdaten, aggregiert)."""
@@ -96,13 +97,13 @@ def fan_kgv(sym, out, name, kgvs=(12, 15, 18, 21), basis=15):
 
 def tabelle(syms):
     sl = json.load(open(os.path.join(ROOT, "data", "firmen-slugs.json")))
-    zeilen = ["| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |", "|---|---|---|---|---|"]
+    zeilen = ["| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |", "|---|---|---|---|---|"]
     for s in syms:
         w = werte(s); v = w["v"]
         logo = s.lower().replace(".", "-")
         if not os.path.exists(os.path.join(ROOT, "assets", "logos", logo + ".png")):
             logo = s.split(".")[0].lower()
-        fvt = f"{de(w['fv5'],0)} $ ({urteil(w['kurs'], w['fv5'])})" if w["fv5"] else "–"
+        fvt = f"{de(w['fvk'],0)} $ ({urteil(w['kurs'], w['fvk'])})" if w["fvk"] else "–"
         zeilen.append(f"| {{{{logo:{logo}}}}}[{v['name']}](/aktien-hub/{sl[s]}/) | {de(v['kgv'],1) if v.get('kgv') else '–'} | {de(v['rendite'])} % | {de(v['fcf_ausschuettung'],0) if v.get('fcf_ausschuettung') is not None else '–'} % | {fvt} |")
     return "\n".join(zeilen)
 
