@@ -467,7 +467,7 @@ ORT = {"welt": "weltweit", "usa": "USA", "europa": "Europa", "de": "Deutschland"
        "nl": "Niederlande", "se": "Schweden", "es": "Spanien", "it": "Italien", "nord": "Skandinavien", "jp": "Japan"}
 
 
-def titel_und_slug(metrik, reg):
+def titel_und_slug(metrik, reg, n=10):
     ort = ORT[reg]
     basis = M[metrik][1]
     if metrik == "banken":
@@ -497,6 +497,8 @@ def titel_und_slug(metrik, reg):
     }[metrik]
     slug = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", (t.split(":")[0].lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")))).strip("-")
     slug = slug[:80].strip("-")
+    if t:
+        t = t.replace("Top 10", f"Top {n}")
     return t, slug
 
 
@@ -777,7 +779,7 @@ def erzeuge(metrik, reg, W, nr):
     top = sorted(ok, key=lambda s: -score[s])[:10]
     if len(top) < (3 if metrik == "monat" else 5 if metrik == "ueber10" else 6):
         return None
-    t, slug = titel_und_slug(metrik, reg)
+    t, slug = titel_und_slug(metrik, reg, len(top))
     kopf_tab = ["Firma", c2[0], c3[0], "30 Tage*"]
     zeilen = []
     if metrik == "beste":
