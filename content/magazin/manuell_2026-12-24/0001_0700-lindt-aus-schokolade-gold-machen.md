@@ -61,10 +61,6 @@ Ein Blick in die Bilanz zeigt, was auf dem Spiel steht. Die Vorräte stiegen sei
 
 Die Anleger haben die Aktie bereits abgestraft. Der Partizipationsschein von Lindt kostet mit rund 8.300 Franken etwa 39 Prozent weniger als zum Rekordhoch Anfang des Jahres. Den Gewinn je Schein von 312,36 Franken im Jahr 2025 gibt der Markt mit dem 26,6-Fachen aus, die Dividendenrendite liegt bei 2,2 Prozent. Damit ist Lindt immer noch deutlich teurer als Hershey (KGV 19,3) und Mondelēz (19,9) und liegt auch über Nestlé (24,3). Nur der Kakaoverarbeiter Barry Callebaut kommt auf einen höheren Wert.
 
-![Grafik: Fair Value von Lindt je Partizipationsschein bei einem KGV von 12, 15, 20 und 25](/assets/magazin/lindt-fair-value-kgv.png)
-
-*Fair Value aus dem Gewinn je Schein 2025 mal dem fairen KGV.*
-
 Bei einem KGV von 15 wären es nur 4.685 Franken, der Schein läge dann 77 Prozent über dem fairen Wert. Bei einem KGV von 20 sind es 6.247 Franken, auch dann bleibt die Aktie 33 Prozent zu teuer. Erst bei einem KGV von rund 26 passt der Kurs. Das ist ein Preis für Qualität: Lindt hat über Jahre hohe Margen erzielt und liegt mit 16,4 Prozent EBIT-Marge im Jahr 2025 vor den meisten Wettbewerbern. Der Spielraum für Enttäuschungen ist dafür klein.
 
 Seit dem 10. November hat sich der Abstand zwischen Lindt und den großen Konzernen vergrößert. Die Namenaktie von Lindt verlor bis Mitte Dezember 6,7 Prozent, Nestlé gab 3,4 Prozent nach, Mondelēz 1,5 Prozent. Nur Hershey legte um gut 2 Prozent zu. Die Anleger bestrafen den Premiumanbieter also stärker als die Massenhersteller, obwohl dessen Bewertung weit über der der Wettbewerber liegt.
