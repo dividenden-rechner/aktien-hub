@@ -49,6 +49,14 @@ Besonders empfindlich reagieren die Deutschen. Sie sind einer der wichtigsten Sc
 
 *Der Schokoladenbrunnen im Lindt Home of Chocolate am Firmensitz in Kilchberg am Zürichsee. Foto: [Fidel Fernando auf Unsplash](https://unsplash.com/de/fotos/CkxNI3-iujA?utm_source=dividenden-rechner&utm_medium=referral)*
 
+## Was der Halbjahresbericht zeigt
+
+Der Blick in die Zahlen des ersten Halbjahres 2026 erklärt, warum die Führung nervös wurde. Der Umsatz lag mit 2.332 Millionen Franken unter den 2.353 Millionen des Vorjahres, der Betriebsgewinn (EBIT) stieg minimal auf 260,2 Millionen Franken, die Marge auf 11,2 Prozent. Der Gewinn je Namenaktie lag bei 840,60 Franken nach 812,70 Franken im Vorjahr. Dass der Gewinn trotz sinkender Mengen hält, liegt offenbar an den höheren Preisen und an einer einmaligen Rückerstattung von US-Zöllen über 11,7 Millionen Franken, die im sonstigen Ertrag steht.
+
+Die Regionen laufen auseinander. In Europa sank der Umsatz in Franken von 1.250 auf 1.188 Millionen, die EBIT-Marge fiel von 16,1 auf 15,7 Prozent. In Nordamerika stieg der Umsatz von 799 auf 819 Millionen Franken, die Marge von 3,2 auf 7,7 Prozent. Die übrigen Märkte erreichten 326 Millionen Franken Umsatz, die Marge rutschte dort aber von 10,7 auf 3,5 Prozent. Das Unternehmen weist selbst darauf hin, dass es weniger als 40 Prozent des Jahresumsatzes im ersten Halbjahr macht, aber etwa die Hälfte der Fixkosten trägt. Das Weihnachtsgeschäft entscheidet also über das Jahr.
+
+Ein Blick in die Bilanz zeigt, was auf dem Spiel steht. Die Vorräte stiegen seit Jahresbeginn von 1.190 auf 1.480 Millionen Franken, vor allem für die Saison. Der operative Cashflow drehte von minus 150 auf plus 368 Millionen Franken. Für Dividende (414 Millionen) und Aktienrückkäufe (100 Millionen) reichte das im Halbjahr nicht, die liquiden Mittel sanken von 668 auf 407 Millionen Franken. Die Eigenkapitalquote liegt mit 53,7 Prozent weiterhin hoch, für die Ausschüttung bleibt genug Puffer. Die Dividende hängt aber stärker als früher am Weihnachtsgeschäft.
+
 ## Was die Aktie über das Gold sagt
 
 Die Anleger haben die Aktie bereits abgestraft. Der Partizipationsschein von Lindt kostet mit rund 8.300 Franken etwa 39 Prozent weniger als zum Rekordhoch Anfang des Jahres. Den Gewinn je Schein von 312,36 Franken im Jahr 2025 gibt der Markt mit dem 26,6-Fachen aus, die Dividendenrendite liegt bei 2,2 Prozent. Damit ist Lindt immer noch deutlich teurer als Hershey (KGV 19,3) und Mondelēz (19,9) und liegt auch über Nestlé (24,3). Nur der Kakaoverarbeiter Barry Callebaut kommt auf einen höheren Wert.
@@ -59,7 +67,7 @@ Die Anleger haben die Aktie bereits abgestraft. Der Partizipationsschein von Lin
 
 Bei einem KGV von 15 wären es nur 4.685 Franken, der Schein läge dann 77 Prozent über dem fairen Wert. Bei einem KGV von 20 sind es 6.247 Franken, auch dann bleibt die Aktie 33 Prozent zu teuer. Erst bei einem KGV von rund 26 passt der Kurs. Das ist ein Preis für Qualität: Lindt hat über Jahre hohe Margen erzielt und liegt mit 16,4 Prozent EBIT-Marge im Jahr 2025 vor den meisten Wettbewerbern. Der Spielraum für Enttäuschungen ist dafür klein.
 
-Die Schokoladenwerte haben sich in den vergangenen Wochen unterschiedlich entwickelt. Hershey legte seit dem 10. November um gut 2 Prozent zu, Mondelēz gab um 1,5 Prozent nach, Nestlé um 3,4 Prozent. Lindt & Sprüngli ist im Aktien-Hub noch nicht enthalten, deshalb zeigt die Grafik die drei Wettbewerber.
+Seit dem 10. November hat sich der Abstand zwischen Lindt und den großen Konzernen vergrößert. Die Namenaktie von Lindt verlor bis Mitte Dezember 6,7 Prozent, Nestlé gab 3,4 Prozent nach, Mondelēz 1,5 Prozent. Nur Hershey legte um gut 2 Prozent zu. Die Anleger bestrafen den Premiumanbieter also stärker als die Massenhersteller, obwohl dessen Bewertung weit über der der Wettbewerber liegt.
 
 ![Grafik: Kurse von Hershey, Mondelēz und Nestlé seit dem 10. November](/assets/magazin/schokoladenwerte-kurs-monat.png)
 
