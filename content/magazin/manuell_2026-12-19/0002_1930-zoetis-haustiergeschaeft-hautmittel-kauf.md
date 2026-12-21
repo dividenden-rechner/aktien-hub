@@ -25,7 +25,7 @@ instagram_vor: "Amerikaner halten oder erhöhen"
     - Zoetis erzielt im dritten Quartal 2,39 Milliarden US-Dollar Umsatz, ein Prozent weniger als im Vorjahr. Der bereinigte Gewinn je Aktie steigt um 3 Prozent auf 1,75 US-Dollar.
     - Die Hautmittel für Hunde, Apoquel und Cytopoint, verlieren 17 Prozent und erklären den gesamten Rückgang im Haustiergeschäft.
     - Nutztiere (+7 %) und Diagnostik (+13 %) wachsen. Die Prognose für den Gewinn je Aktie wird angehoben.
-    - Am Gewinn gemessen ist die Aktie günstig, drei der vier Modelle des Aktien-Hubs liegen unter dem Kurs. Das Cashflow-Modell passt am besten und sieht bei 5 bis 6 Prozent Zielrendite 84 bis 101 Dollar. Ergebnis: fair bewertet, ein Schnäppchen ist die Aktie nicht.
+    - Mit einem KGV von 13,6 ist die Aktie fair bewertet. Bei einem KGV von 15 liegt der Fair Value bei 88,92 Dollar, der Kurs bei 80,62 Dollar. Ein Schnäppchen ist die Aktie nicht.
 
 Zoetis verdient sein Geld dort, wo Tierhalter am wenigsten sparen, und trotzdem schrumpft das wichtigste Geschäft. Der größte Tiergesundheitskonzern der Welt setzt rund zwei Drittel seines Umsatzes mit Medikamenten, Impfstoffen und Diagnostik für Hunde und Katzen um. Genau dieses Segment verliert im dritten Quartal 5 Prozent, in den USA sogar 8 Prozent. Dass der Gewinn je Aktie dennoch steigt und die Jahresprognose angehoben wird, liegt am Nutztiergeschäft, an der Diagnostik und an den Aktienrückkäufen. Die Zahl der Aktien sank binnen eines Jahres von 443 auf 412 Millionen.
 
@@ -71,31 +71,15 @@ Zoetis hebt die Prognose für den bereinigten Gewinn je Aktie 2026 auf 6,25 bis 
 
 ## Ist Zoetis ein Kauf?
 
-Der Aktien-Hub bewertet jede Aktie mit mehreren einfachen Modellen. Das wichtigste für Zoetis ist die Free-Cashflow-Rendite: Der Überschuss je Aktie geteilt durch die Rendite, die man auf den Kaufpreis haben will. Zoetis erwirtschaftet 5,04 Dollar Free Cashflow je Aktie. Bei 5 Prozent Zielrendite ergibt das 100,71 Dollar, bei 6 Prozent 83,93 Dollar, bei 7 Prozent 71,94 Dollar und bei 4 Prozent 125,89 Dollar. Der Kurs liegt bei 80,62 Dollar.
+Der Aktien-Hub bewertet Zoetis über den Gewinn: Gewinn je Aktie mal einem fairen KGV. Der Gewinn je Aktie liegt bei 5,93 Dollar. Bei einem KGV von 15 ergibt das einen Fair Value von 88,92 Dollar, bei einem KGV von 12 sind es 71,13 Dollar, bei 18 sind es 106,70 Dollar und bei 21 sind es 124,48 Dollar. Der Kurs liegt bei 80,62 Dollar, das KGV bei 13,6. Gemessen am KGV 15 ist die Aktie fair bewertet.
 
-![Grafik: Fair Value von Zoetis je Aktie bei 7, 6, 5 und 4 Prozent Zielrendite auf den Free Cashflow](/assets/magazin/zoetis-fair-value.png)
+![Grafik: Fair Value von Zoetis je Aktie bei einem KGV von 12, 15, 18 und 21](/assets/magazin/zoetis-fair-value-kgv.png)
 
-*Fair Value aus dem Free Cashflow, Stand 18. Dezember 2026. Zielrendite und Basis lassen sich auf der [Fair-Value-Seite von Zoetis](/aktien-hub/zoetis/fair-value/) selbst verstellen, auch mit dem Durchschnitt der letzten Jahre und mit dem KGV.*
+*Fair Value aus dem Gewinn je Aktie mal KGV, Stand 18. Dezember 2026. Weitere Rechenwege lassen sich auf der [Fair-Value-Seite von Zoetis](/aktien-hub/zoetis/fair-value/) selbst verstellen.*
 
-Neben dem Cashflow-Modell rechnet der Aktien-Hub drei weitere Modelle:
+**Ergebnis:** Zoetis ist fair bewertet, ein Schnäppchen ist die Aktie nicht. Der Kurs liegt knapp 10 Prozent unter dem Fair Value bei KGV 15, für ein klares Kaufsignal ist der Abstand zu klein. Bei einem KGV von 18 läge der Wert gut 30 Prozent über dem Kurs.
 
-- **Dividenden-Diskontierung:** Sie zinst die künftigen Dividenden auf heute ab. Zoetis zahlt 2,20 Dollar je Aktie, die Rechnung unterstellt fünf Jahre Wachstum von 10 Prozent, danach 2,5 Prozent und einen Zins von 8 Prozent.
-- **Graham-Zahl:** Sie ist die Wurzel aus 22,5 mal Gewinn mal Buchwert je Aktie, hier 5,93 und 7,51 Dollar. Das Modell stammt aus der Zeit klassischer Industriefirmen und bewertet Unternehmen mit wenig Eigenkapital streng.
-- **Gewinnwachstum:** Der Gewinn je Aktie mal einem fairen KGV, das dem Gewinnwachstum der letzten fünf Jahre entspricht. Für Zoetis ergibt das ein KGV von 10,3.
-
-| Modell (Stand 18. Dezember 2026) | Wert je Aktie | zum Kurs von 80,62 $ |
-|---|---:|---|
-| Free-Cashflow-Rendite, 5 % Ziel | 100,71 $ | 20 % günstig |
-| Gewinnwachstum | 61,06 $ | 32 % teuer |
-| Dividenden-Diskontierung | 56,59 $ | 42 % teuer |
-| Graham-Zahl | 31,64 $ | 155 % teuer |
-| **Mitte der vier Modelle (Median)** | **58,82 $** | **37 % teuer** |
-
-*Eigene Berechnung im Aktien-Hub, kein Kursziel. Wer die Modelle selbst durchrechnen will, findet sie auf der [Aktienseite von Zoetis](/aktien-hub/zoetis/) unter „Modellwert“ und im [Fair-Value-Rechner](/aktien-hub/zoetis/fair-value/).*
-
-**Ergebnis:** Zoetis ist fair bewertet, ein Schnäppchen ist die Aktie nicht. Die Mitte der vier Modelle liegt mit 58,82 Dollar deutlich unter dem Kurs. Allerdings fallen die Graham-Zahl und die Dividenden-Diskontierung bei einem Unternehmen mit wenig Eigenkapital, hohen Rückkäufen und nur 40 Prozent Ausschüttung des Cashflows besonders streng aus. Das Cashflow-Modell passt zum Geschäft am besten. Es sieht bei 6 bis 5 Prozent Zielrendite einen Fair Value von 84 bis 101 Dollar, also fair bis günstig. Zusammen ergibt das ein Bild von fair bewertet, mit Luft nach oben nur für Anleger, die sich mit einer Cashflow-Rendite von 5 Prozent zufriedengeben.
-
-Für Zoetis spricht, dass die Dividende nur 40 Prozent des freien Cashflows kostet und die Prognose steigt. Dagegen spricht, dass mit den Hautmitteln das wichtigste Produkt im größten Segment Boden verliert, die Dividendenerhöhung klein ausfällt und drei der vier Modelle unter dem Kurs liegen. Wer die Aktie langfristig sammelt, kann sie bei Rücksetzern schrittweise kaufen. Wer ein klares Signal sucht, achtet auf die Hautmittel: Sobald Key Dermatology in den USA wieder wächst, ändert sich das Bild. Das ist keine Anlageberatung.
+Für Zoetis spricht, dass die Dividende nur 40 Prozent des freien Cashflows kostet und die Prognose steigt. Dagegen spricht, dass mit den Hautmitteln das wichtigste Produkt im größten Segment Boden verliert und die Dividendenerhöhung klein ausfällt. Wer die Aktie langfristig sammelt, kann sie bei Rücksetzern schrittweise kaufen. Wer ein klares Signal sucht, achtet auf die Hautmittel: Sobald Key Dermatology in den USA wieder wächst, ändert sich das Bild. Das ist keine Anlageberatung.
 
 ## Mehr zu Zoetis
 
