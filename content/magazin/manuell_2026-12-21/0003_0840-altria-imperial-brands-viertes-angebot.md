@@ -33,7 +33,7 @@ Die Aktionäre von Imperial sollen 38,50 Pfund je Aktie in bar bekommen. Das ent
 
 Dazu kommen die Dividenden, die Imperial bereits angekündigt hat: die dritte Zwischendividende des Geschäftsjahres 2026 von 41,68 Pence und die Schlussdividende von bis zu 41,68 Pence je Aktie. Außerdem sollen Aktionäre eine erste Zwischendividende für 2027 von bis zu 43,35 Pence je Aktie bekommen, wenn Imperial sie ausschüttet. Sie darf frühestens am 14. Mai 2027 beschlossen werden und müsste bis zum 30. Juni 2027 gezahlt sein. Mit diesen Dividenden liegt der Wert bei bis zu 39,77 Pfund je Aktie, 46,6 Prozent über dem Dreimonatsdurchschnitt. Der Gesamtaufschlag beträgt bis zu 9,5 Milliarden Pfund, bis zu 1,9 Milliarden Pfund mehr als im ersten Vorschlag. Bei rund 755 Millionen voll verwässerten Aktien ergibt der Barpreis allein einen Wert von etwa 29 Milliarden Pfund, eigene Rechnung.
 
-![Grafik: Imperial-Kurs seit dem 10. November mit den Nachrichten der Wochen](/assets/magazin/imperial-brands-kurs-monat.png)
+![Grafik: Imperial-Kurs in den letzten vier Wochen mit den Nachrichten](/assets/magazin/imperial-brands-kurs-vier-wochen.png)
 
 ## Die Dividende rückt in den Mittelpunkt
 
@@ -57,27 +57,19 @@ Die Mitteilung ist keine feste Absichtserklärung nach der Regel 2.7 des britisc
 
 ## Imperial und Altria in den Zahlen des Aktien-Hubs
 
-Imperial Brands kommt im Aktien-Hub auf ein KGV von 14,4, eine Dividendenrendite von 5,2 Prozent und eine Ausschüttung von 45 Prozent des Free Cashflows. Altria, der Käufer, liegt bei einem KGV von 15,7 und einer Rendite von 5,8 Prozent, vom Free Cashflow gehen 78 Prozent in die Dividende. Japan Tobacco, der zweite Bieter, kommt auf ein KGV von 20,8 und eine Rendite von 3,9 Prozent, vom Free Cashflow gehen 96 Prozent in die Dividende. Imperial hat seit dem 10. November um knapp 24 Prozent zugelegt, Altria um gut 3 Prozent. Zur Reaktion auf die heutige Mitteilung liegen uns noch keine Daten vor.
+Imperial Brands kommt im Aktien-Hub auf ein KGV von 14,4, eine Dividendenrendite von 5,2 Prozent und eine Ausschüttung von 45 Prozent des Free Cashflows. Altria, der Käufer, liegt bei einem KGV von 15,7 und einer Rendite von 5,8 Prozent, vom Free Cashflow gehen 78 Prozent in die Dividende. Japan Tobacco, der zweite Bieter, kommt auf ein KGV von 20,8 und eine Rendite von 3,9 Prozent, vom Free Cashflow gehen 96 Prozent in die Dividende. In den vier Wochen bis zum 17. Dezember hat Imperial um 29 Prozent zugelegt, Altria um 5 Prozent. Zur Reaktion auf die heutige Mitteilung liegen uns noch keine Daten vor.
 
-## Ist Imperial Brands ein Kauf?
+Wie Imperial im Vergleich mit Altria und den übrigen großen Tabakkonzernen dasteht, zeigt die Tabelle:
 
-Imperial verdient 3,19 Dollar je Aktie. Bei einem KGV von 15 sind das 47,78 Dollar, bei 12 sind es 38,22 Dollar, bei 18 sind es 57,34 Dollar. Der Kurs von 45,87 Dollar liegt knapp unter der 15er-Linie, der Markt zahlt aktuell ein KGV von 14,4. Imperial ist damit fair bewertet.
+| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
+|---|---|---|---|
+| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 14,4 | 5,23 % | 45 % |
+| {{logo:mo}}[Altria Group, Inc.](/aktien-hub/altria/) | 15,7 | 5,84 % | 78 % |
+| {{logo:2914}}[JAPAN TOBACCO INC.](/aktien-hub/japan-tobacco/) | 20,8 | 3,92 % | 96 % |
+| {{logo:bti}}[British American Tobacco p.l.c.](/aktien-hub/british-american-tobacco-p-l-c/) | 12,8 | 5,34 % | 90 % |
+| {{logo:pm}}[Philip Morris International Inc.](/aktien-hub/philip-morris-international/) | 26,7 | 3,29 % | 68 % |
 
-![Grafik: Fair Value von Imperial Brands je Aktie bei einem KGV von 12, 15, 18 und 21](/assets/magazin/imperial-brands-fair-value-kgv.png)
-
-*Fair Value aus dem Gewinn je Aktie der letzten vier Quartale mal dem fairen KGV. Das KGV lässt sich auf der [Fair-Value-Seite von Imperial Brands](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
-
-Für Altria, den Käufer, ergibt dasselbe Modell 72,61 Dollar bei 4,84 Dollar Gewinn je Aktie. Der Kurs von 76,00 Dollar liegt knapp darüber, auch Altria ist damit fair bewertet. Japan Tobacco ist mit einem KGV von 20,8 deutlich teurer, Philip Morris mit 26,7 ebenfalls.
-
-| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |
-|---|---|---|---|---|
-| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 14,4 | 5,23 % | 45 % | 48 $ (fair bewertet) |
-| {{logo:mo}}[Altria Group, Inc.](/aktien-hub/altria/) | 15,7 | 5,84 % | 78 % | 73 $ (fair bewertet) |
-| {{logo:2914}}[JAPAN TOBACCO INC.](/aktien-hub/japan-tobacco/) | 20,8 | 3,92 % | 96 % | 27 $ (39 % teuer) |
-| {{logo:bti}}[British American Tobacco p.l.c.](/aktien-hub/british-american-tobacco-p-l-c/) | 12,8 | 5,34 % | 90 % | 67 $ (15 % günstig) |
-| {{logo:pm}}[Philip Morris International Inc.](/aktien-hub/philip-morris-international/) | 26,7 | 3,29 % | 68 % | 103 $ (78 % teuer) |
-
-*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit einem KGV von 15 auf den Gewinn je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
+*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
 
 ## Unsere Einordnung
 
