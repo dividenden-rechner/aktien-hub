@@ -8,6 +8,11 @@ category: Analyse
 kein_logo: ja
 foto_fokus: "Singapore skyline"
 foto_branche: "DBS Bank Singapur"
+image: https://images.unsplash.com/photo-1724211670622-5892e81a3670?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8U2luZ2Fwb3JlJTIwZmluYW5jaWFsJTIwaHViJTIwd2F0ZXJmcm9udHxlbnwxfDB8fHwxNzk3ODU5MzY5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Dusk aerial view from the Marina Bay Sands observation deck over Singapore's Central Business District, illuminated skyscrapers reflecting on Marina Bay as boats trail light across the water below."
+image_credit: "Foto: Zion C auf Unsplash"
+image_source: https://unsplash.com/photos/a-large-body-of-water-with-a-city-in-the-background-skUCHJJNX38?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jcs_chen?utm_source=dividenden-rechner&utm_medium=referral
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Singapur. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: The Business Times -->
 
