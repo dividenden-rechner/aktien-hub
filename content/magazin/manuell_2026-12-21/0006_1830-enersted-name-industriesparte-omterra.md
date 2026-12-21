@@ -18,12 +18,28 @@ image_lizenz: "Pressebild, von Omterra bereitgestellt"
 image_credit: "Foto: Omterra"
 image_source: https://www.omterra.com/
 ---
-Siemens Energy will seine Industriesparte abgeben, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie künftig heißen könnte. Wie das Handelsblatt berichtet, hat der Aufsichtsrat Ende August die Ausgliederung der Sparte Transformation of Industry gebilligt, kurz TI. Der Konzern will eine Minderheitsbeteiligung behalten und einen Partner an Bord holen. Seitdem brodelt die Gerüchteküche um mögliche Käufer und um die Frage, unter welchem Namen die Sparte später auftritt.
+Die Industriesparte von Omterra soll bald eigene Wege gehen, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie dann heißt. Dass Siemens Energy die Sparte Transformation of Industry, kurz TI, abspaltet, ist längst offiziell. Offen ist der Name, unter dem sie später auftritt. Eine Spur führt zu Enersted, einer Marke, die der Konzern fünf Tage vor der Ankündigung angemeldet hat. Bewiesen ist nichts, aber im Haus wird offenbar bereits über den Namen gesprochen.
 
 !!! kurz "Kurz gesagt"
-    **Spur:** Am 20. August 2026 wurde beim Deutschen Patent- und Markenamt die Wortmarke Enersted angemeldet, fünf Tage vor dem Beschluss des Aufsichtsrats. Inhaber ist die Omterra Global GmbH & Co. KG.
+    **Spur:** Am 20. August 2026 wurde beim Deutschen Patent- und Markenamt die Wortmarke Enersted angemeldet, fünf Tage vor der Ankündigung der Abspaltung. Inhaber ist die Omterra Global GmbH & Co. KG.
     **Passung:** Das Warenverzeichnis nennt Kompressoren, Elektrolyseure, Schiffsantriebe und Dekarbonisierung, also das Geschäft der Industriesparte.
     **Einordnung:** Der Name ist älter als die Gerüchte, er steht seit 2019 im Register. Ob die Sparte ihn tragen wird, ist offen.
+
+## Die Abfolge im Überblick
+
+Die Einträge in den Registern lassen sich zeitlich genau einordnen, und gerade die Abfolge macht die Spur interessant:
+
+| Datum | Was passierte |
+|---|---|
+| 11.10.2019 | Erste Anmeldung des Namens Enersted durch die Siemens AG (Prioritätsdatum) |
+| 20.08.2026 | Anmeldung der Wortmarke Enersted in Deutschland durch die Omterra Global GmbH & Co. KG |
+| 25.08.2026 | Siemens Energy kündigt die Verselbstständigung von TI an, der Aufsichtsrat billigt sie |
+| 02.11.2026 | Die Marke Enersted wird eingetragen |
+| 11.11.2026 | Bei den Jahreszahlen nennt der Konzern die Schritte Ausgliederung, Trennung und Co-Investor |
+| 01.12.2026 | Der Konzern tritt unter dem Namen Omterra auf |
+| 04.12.2026 | Die Eintragung von Enersted wird veröffentlicht |
+| 10.12.2026 | Der Geschäftsbericht rechnet mit hohen Sonderlasten durch die rechtliche Trennung von TI und die Umbenennung in Omterra |
+| 17.12.2026 | Im Markenregister wird ein Rechtsübergang vermerkt |
 
 ## Was im Markenregister steht
 
@@ -31,11 +47,21 @@ Der Konzern selbst heißt seit dem 1. Dezember [Omterra](/news/siemens-energy-he
 
 Die Omterra Global GmbH & Co. KG, eine Konzerngesellschaft mit Sitz in München, meldete die Wortmarke am 20. August 2026 an. Eingetragen wurde sie am 2. November, veröffentlicht am 4. Dezember, die Widerspruchsfrist läuft noch. Geschützt ist der Name in 15 Klassen für Waren und Dienstleistungen, und das Verzeichnis liest sich wie eine Produktliste der Industriesparte: Kompressoren und Turbokompressoren, Elektrolyseanlagen für Wasserstoff, elektrische Schiffsantriebe, Wärmerückgewinnung, CO₂-Abscheidung und synthetische Kraftstoffe. Dazu kommen Software zur Überwachung von Industrieanlagen und Beratung zur industriellen Transformation, was an den Namen der Sparte erinnert. Zuletzt hat sich im Register noch etwas getan: Am 17. Dezember ist ein Rechtsübergang vermerkt.
 
+## Wie schnell TI wachsen soll
+
+Der Konzern wächst, die Sparte kaum. Im Geschäftsjahr 2025/26 stieg der Konzernumsatz um 13,2 Prozent auf 44,2 Milliarden Euro, vergleichbar, also ohne Währungs- und Portfolioeffekte, sogar um 15,5 Prozent. TI kam auf 5,8 Milliarden Euro und wuchs vergleichbar um 3,4 Prozent, nominal um 2,2 Prozent. Die Sparte steuert damit gut 13 Prozent zum Umsatz und rund 13 Prozent zum Ergebnis vor Sondereffekten bei, 707 von 5.486 Millionen Euro. Der Auftragseingang erreichte 6,3 Milliarden Euro, 5,8 Prozent mehr als im Vorjahr.
+
+Für 2026/27 erwartet der Konzern ein Wachstum von 14 bis 16 Prozent, TI soll nur um 0 bis 2 Prozent zulegen. Der Geschäftsbericht nennt als Bremsen Verzögerungen im Wasserstoffmarkt und die Lage im Nahen Osten. Bis 2030 soll der Konzernumsatz im Schnitt um 12 bis 14 Prozent pro Jahr steigen, bei TI sind es 3 bis 5 Prozent. Die Marge soll im Konzern auf 20 bis 22 Prozent klettern, bei TI auf 14 bis 16 Prozent.
+
+![Folie: Ausblick 2026/27 und Ziele für 2030 nach Sparten, bei Transformation of Industry 0 bis 2 Prozent Wachstum und 3 bis 5 Prozent bis 2030](/assets/magazin/siemens-energy-q4-2026-ausblick.jpg)
+
+*Ausblick 2026/27 und Ziele für 2030 nach Sparten, Folie aus der Analystenpräsentation zum vierten Quartal.*
+
 ## Was hinter TI steckt
 
-Die Sparte bündelt Dampfturbinen, Verdichter, Unterseetechnik, Elektrolyseure und Schiffsantriebe. Im Geschäftsjahr 2025/26 erzielte sie 5,8 Milliarden Euro Umsatz, 3,4 Prozent mehr als im Vorjahr, und ein Ergebnis vor Sondereffekten von 0,7 Milliarden Euro. Die Marge lag bei 12,1 Prozent, im Haus arbeiten rund 17.000 Menschen. Der Konzern sieht TI bei Dampfturbinenpaketen, Unterseetechnik und Elektrolyseuren als Marktführer, bei Verdichtern als Nummer zwei.
+Die Sparte bündelt Dampfturbinen, Verdichter, Unterseetechnik, Elektrolyseure und Schiffsantriebe. Die Marge lag im Geschäftsjahr 2025/26 bei 12,1 Prozent, im Haus arbeiten rund 17.000 Menschen. Der Konzern sieht TI bei Dampfturbinenpaketen, Unterseetechnik und Elektrolyseuren als Marktführer, bei Verdichtern als Nummer zwei.
 
-Das Geschäft ist solide, aber langsam. Für 2026/27 rechnet der Konzern mit null bis zwei Prozent Wachstum, bis 2030 mit drei bis fünf Prozent im Jahr, und die Marge soll von 12 auf 14 bis 16 Prozent steigen. Genau darin liegt der Grund für die Trennung: Die Stromnetze und Gasturbinen wachsen im zweistelligen Bereich und verdienen mehr, dort fließt das Geld hin. Als mögliche Interessenten für die Industriesparte werden Finanzinvestoren wie CVC, EQT, Bain Capital, Brookfield und KKR genannt. Die Sparte könnte demnach mehr als zehn Milliarden Euro wert sein. Das wäre rechnerisch gut das Vierzehnfache des Ergebnisses vor Sondereffekten, für ein Geschäft mit drei bis fünf Prozent Wachstum ein stolzer Preis, der aber zur Lage am Markt passt: Die frühere Konzerntochter Trench wechselte im Herbst für 8,4 Milliarden Euro den Besitzer.
+Das Geschäft ist solide, aber langsam, und genau darin liegt der Grund für die Trennung: Gasturbinen und Stromnetze sollen 2026/27 um 24 bis 26 und 22 bis 24 Prozent wachsen und verdienen mehr, dort fließt das Geld hin. Für die Industriesparte soll ein Partner Wachstumskapital mitbringen. Das Handelsblatt berichtet über reges Interesse von Finanzinvestoren, auch strategische Bieter sollen sich gemeldet haben. In weiteren Berichten fallen die Namen CVC, EQT, Bain Capital, Brookfield und KKR. Die Sparte könnte demnach mehr als zehn Milliarden Euro wert sein. Das wäre rechnerisch gut das Vierzehnfache des Ergebnisses vor Sondereffekten, für ein Geschäft mit drei bis fünf Prozent Wachstum ein stolzer Preis, der aber zur Lage am Markt passt: Die frühere Konzerntochter Trench wechselte im Herbst für 8,4 Milliarden Euro den Besitzer.
 
 ## Der Name ist älter als die Gerüchte
 
@@ -45,7 +71,7 @@ Das Warenverzeichnis von 2019 war breiter: Kraftwerke, Turbinen, Schaltanlagen, 
 
 ## Wie wahrscheinlich ist das?
 
-Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor dem Aufsichtsratsbeschluss, und dass der Name im Haus offenbar gepflegt wird. Dagegen spricht, dass der Name seit 2019 im Besitz des Konzerns ist, eine Neuanmeldung daher auch reine Rechtspflege sein kann. Hinzu kommt, dass ein Investor, der die Mehrheit übernimmt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
+Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor der Ankündigung der Abspaltung, und dass der Name im Haus offenbar gepflegt wird: Mehrere Mitarbeiter halten ihn für den möglichen Namen der Sparte. Dagegen spricht, dass es den Namen schon seit 2019 gibt und er seitdem im Besitz des Konzerns ist, eine Neuanmeldung also auch reine Rechtspflege sein kann. Hinzu kommt, dass ein Investor, der bei der Sparte einsteigt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
 
 Am Ende steht deshalb kein Ergebnis. Dass die Sparte Enersted heißen wird, ist durch den Fund weder wahrscheinlicher noch unwahrscheinlicher geworden als vorher. Neu ist nur, dass der Name im Raum steht und nachweislich auf den Schreibtischen des Konzerns lag.
 
@@ -79,8 +105,8 @@ Das KGV liegt auf Basis des Nettogewinns 2025/26 von 4,1 Milliarden Euro bei 27,
 ## Quellen
 
 - Markenregister des Deutschen Patent- und Markenamts: Wortmarke Enersted, Aktenzeichen 3020261164206 und 3020190233324, internationale Registrierung 1546800
-- Unternehmensangaben von Omterra (vormals Siemens Energy): Mitteilung zur Industriesparte vom 25. August 2026, Zahlen zum Geschäftsjahr 2025/26 vom 11. November 2026
-- Handelsblatt: Bericht zum Aufsichtsratsbeschluss vom 25. August 2026
+- Unternehmensangaben von Omterra (vormals Siemens Energy): Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026
+- Handelsblatt: Berichte zur Abspaltung von TI vom 25. August und 11. November 2026
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
