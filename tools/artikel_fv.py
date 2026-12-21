@@ -64,6 +64,36 @@ def fan(sym, out, name):
     return w
 
 
+def fan_kgv(sym, out, name, kgvs=(12, 15, 18, 21), basis=15):
+    """Fächer für das Modell Gewinn je Aktie mal KGV."""
+    import matplotlib; matplotlib.use("Agg")
+    import matplotlib.pyplot as plt, matplotlib.dates as md
+    w = werte(sym); v = w["v"]
+    j = json.load(open(os.path.join(ROOT, "data", "firma-kurse", sym + ".json"), encoding="utf-8"))["kurse"]
+    letzt = dt.date.fromisoformat(j[-1][0]); ab = (letzt - dt.timedelta(days=28)).isoformat()
+    fx = v["kurs_usd"] / v["kurs_eur"]
+    pts = [(dt.date.fromisoformat(d), c * fx) for d, c in j if d >= ab]
+    pts[-1] = (pts[-1][0], v["kurs_usd"])
+    fig, ax = plt.subplots(figsize=(12, 6.2), dpi=100)
+    ax.plot([a for a, _ in pts], [b for _, b in pts], color=T, lw=3, zorder=5)
+    ys = []
+    for k in kgvs:
+        fv = w["eps"] * k; ys.append(fv)
+        ax.axhline(fv, color=G, lw=2 if k == basis else 1.2, ls="-" if k == basis else "--", zorder=2)
+        ax.text(pts[0][0], fv, f" KGV {k}: {de(fv)} $", va="bottom", fontsize=12, color=G, fontweight="bold" if k == basis else "normal")
+    ax.text(pts[-1][0] + dt.timedelta(days=1), pts[-1][1], f"Kurs {de(v['kurs_usd'])} $", va="center", fontsize=13, color=T, fontweight="bold")
+    allv = ys + [p for _, p in pts]
+    ax.set_ylim(min(allv) * 0.9, max(allv) * 1.08); ax.set_xlim(pts[0][0], pts[-1][0] + dt.timedelta(days=3))
+    ax.grid(axis="y", color="#e8ecef"); ax.set_axisbelow(True)
+    for s_ in ax.spines.values(): s_.set_visible(False)
+    ax.tick_params(length=0, labelsize=12, colors=GR); ax.xaxis.set_major_formatter(md.DateFormatter("%d.%m."))
+    fig.text(0.04, 0.93, f"{name}: Fair Value aus Gewinn mal KGV", fontsize=22, fontweight="bold", color=T)
+    fig.text(0.04, 0.875, f"Kurs der letzten vier Wochen in US-Dollar, Gewinn je Aktie {de(w['eps'])} $ mal faires KGV (aktuell {de(v['kgv'],1)})", fontsize=13, color=GR)
+    fig.text(0.04, 0.02, "Eigene Berechnung auf Basis der letzten vier Quartale, Kursdaten (aggregiert). Keine Anlageempfehlung.", fontsize=11, color=GR)
+    fig.subplots_adjust(left=.06, right=.93, top=.82, bottom=.1); fig.savefig(out, facecolor="white"); plt.close()
+    return w
+
+
 def tabelle(syms):
     sl = json.load(open(os.path.join(ROOT, "data", "firmen-slugs.json")))
     zeilen = ["| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |", "|---|---|---|---|---|"]
