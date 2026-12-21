@@ -12,12 +12,7 @@ quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensanga
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_file: assets/logos/enr-de-omterra.png
-foto_fokus: "industrial turbine"
-image: https://images.unsplash.com/photo-1694882432581-841a33d4ccce?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8amV0JTIwZW5naW5lJTIwdHVyYmluZSUyMGJsYWRlJTIwbWFudWZhY3R1cmluZ3xlbnwxfDB8fHwxNzk3ODY2MzM4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Trent XWB-84 engine fan close-up."
-image_credit: "Foto: Ansel Huang auf Unsplash"
-image_source: https://unsplash.com/photos/a-close-up-of-a-jet-engine-on-a-table-Qqr8dwAjqzw?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@battleoil?utm_source=dividenden-rechner&utm_medium=referral
+foto_fokus: "steam turbine"
 ---
 Siemens Energy will seine Industriesparte abgeben, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie künftig heißen könnte. Wie das Handelsblatt berichtet, hat der Aufsichtsrat Ende August die Ausgliederung der Sparte Transformation of Industry gebilligt, kurz TI. Der Konzern will eine Minderheitsbeteiligung behalten und einen Partner an Bord holen. Seitdem brodelt die Gerüchteküche um mögliche Käufer und um die Frage, unter welchem Namen die Sparte später auftritt.
 
