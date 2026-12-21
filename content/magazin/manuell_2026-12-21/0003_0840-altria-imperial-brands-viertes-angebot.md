@@ -14,6 +14,9 @@ image: assets/magazin/altria-q3-2026-ergebnisse-foto.jpg
 image_alt: "Das Altria Center for Research and Technology in Richmond, Virginia"
 image_credit: "Foto: Casseb / Wikimedia Commons, CC BY-SA 4.0"
 image_source: https://commons.wikimedia.org/wiki/File:Altria_Center_For_Research_and_Technology.jpg
+youtube: P7Wt-gEfZJQ
+youtube_vor: "Imperial und Altria in den Zahlen"
+youtube_hinweis: "Unser Video zur Bewertung der Altria-Aktie, aufgenommen vor Bekanntwerden des Angebots am 26. November 2026"
 ---
 !!! kurz "Kurz gesagt"
     **Angebot:** 38,50 Pfund je Imperial-Aktie in bar, dazu die bereits angekündigten Dividenden, in der Summe bis zu 39,77 Pfund
