@@ -40,6 +40,7 @@ Die Einträge in den Registern lassen sich zeitlich genau einordnen, und gerade 
 | 04.12.2026 | Die Eintragung von Enersted wird veröffentlicht |
 | 10.12.2026 | Der Geschäftsbericht rechnet mit hohen Sonderlasten durch die rechtliche Trennung von TI und die Umbenennung in Omterra |
 | 17.12.2026 | Im Markenregister wird ein Rechtsübergang vermerkt |
+| 21.12.2026 | In einer Telefonkonferenz nennt der Konzern den Zeitplan: Gespräche mit Co-Investoren ab Anfang 2027, Entscheidung nicht vor etwa Mitte 2027 |
 
 ## Was im Markenregister steht
 
@@ -62,6 +63,8 @@ Für 2026/27 erwartet der Konzern ein Wachstum von 14 bis 16 Prozent, TI soll nu
 Die Sparte bündelt Dampfturbinen, Verdichter, Unterseetechnik, Elektrolyseure und Schiffsantriebe. Die Marge lag im Geschäftsjahr 2025/26 bei 12,1 Prozent, im Haus arbeiten rund 17.000 Menschen. Der Konzern sieht TI bei Dampfturbinenpaketen, Unterseetechnik und Elektrolyseuren als Marktführer, bei Verdichtern als Nummer zwei.
 
 Das Geschäft ist solide, aber langsam, und genau darin liegt der Grund für die Trennung: Gasturbinen und Stromnetze sollen 2026/27 um 24 bis 26 und 22 bis 24 Prozent wachsen und verdienen mehr, dort fließt das Geld hin. Für die Industriesparte soll ein Partner Wachstumskapital mitbringen. Das Handelsblatt berichtet über reges Interesse von Finanzinvestoren, auch strategische Bieter sollen sich gemeldet haben. In weiteren Berichten fallen die Namen CVC, EQT, Bain Capital, Brookfield und KKR. Die Sparte könnte demnach mehr als zehn Milliarden Euro wert sein. Das wäre rechnerisch gut das Vierzehnfache des Ergebnisses vor Sondereffekten, für ein Geschäft mit drei bis fünf Prozent Wachstum ein stolzer Preis, der aber zur Lage am Markt passt: Die frühere Konzerntochter Trench wechselte im Herbst für 8,4 Milliarden Euro den Besitzer.
+
+Eilig hat es der Konzern damit offenbar nicht. In der Telefonkonferenz vom 21. Dezember nannte er den Zeitplan: Die Gespräche mit möglichen Co-Investoren beginnen Anfang 2027, eine endgültige Entscheidung soll nicht vor etwa Mitte 2027 fallen. Der Konzern stehe nicht unter Zeitdruck und wolle bei Bewertung und Struktur der Transaktion diszipliniert bleiben. Er will einen Co-Investor an Bord holen, die Sparte aus dem Konzernabschluss herausnehmen und eine nennenswerte Minderheitsbeteiligung behalten. Zu Zeitpunkt, Erlös und Bietern äußert er sich nicht.
 
 ## Der Name ist älter als die Gerüchte
 
@@ -105,7 +108,7 @@ Das KGV liegt auf Basis des Nettogewinns 2025/26 von 4,1 Milliarden Euro bei 27,
 ## Quellen
 
 - Markenregister des Deutschen Patent- und Markenamts: Wortmarke Enersted, Aktenzeichen 3020261164206 und 3020190233324, internationale Registrierung 1546800
-- Unternehmensangaben von Omterra (vormals Siemens Energy): Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026
+- Unternehmensangaben von Omterra (vormals Siemens Energy): Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026, Telefonkonferenz vor dem Quartalsende vom 21. Dezember 2026
 - Handelsblatt: Berichte zur Abspaltung von TI vom 25. August und 11. November 2026
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
