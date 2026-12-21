@@ -44,23 +44,21 @@ Roche kommt im Aktien-Hub auf einen Börsenwert von rund 386 Milliarden US-Dolla
 
 ## Ist Roche ein Kauf?
 
-Der Aktien-Hub teilt für Roche den Free Cashflow je Aktie von 18,61 Dollar durch die Zielrendite. Bei 5 Prozent ergibt das 372,20 Dollar, bei 4 Prozent 465,25 Dollar, bei 6 Prozent 310,17 Dollar und bei 7 Prozent 265,86 Dollar. Der Kurs von 476,54 Dollar liegt knapp über dem Wert bei 4 Prozent Zielrendite.
+Roche verdient 18,47 Dollar je Aktie. Bei einem KGV von 15 sind das 277,06 Dollar, bei 18 sind es 332,47 Dollar, bei 21 sind es 387,88 Dollar. Der Kurs von 476,54 Dollar entspricht einem KGV von 25,8 und liegt damit über allen Linien. Roche ist nach diesem Modell 72 Prozent zu teuer bewertet. Der Kurs setzt voraus, dass die Pipeline und Neuzulassungen wie Gazyva bei Lupus den Gewinn in den kommenden Jahren deutlich steigen lassen.
 
-![Grafik: Fair Value von Roche je Aktie bei 7, 6, 5 und 4 Prozent Zielrendite auf den Free Cashflow](/assets/magazin/roche-fair-value.png)
+![Grafik: Fair Value von Roche je Aktie bei einem KGV von 15, 18, 21 und 25](/assets/magazin/roche-fair-value-kgv.png)
 
-*Fair Value aus dem Free Cashflow der letzten vier Quartale. Zielrendite und Basis lassen sich auf der [Fair-Value-Seite von Roche](/aktien-hub/roche/fair-value/) selbst verstellen, auch mit dem Durchschnitt der letzten Jahre und mit dem KGV.*
+*Fair Value aus dem Gewinn je Aktie der letzten vier Quartale mal dem fairen KGV. Das KGV lässt sich auf der [Fair-Value-Seite von Roche](/aktien-hub/roche/fair-value/) selbst verstellen.*
 
-Der Gewinn je Aktie von 18,47 Dollar ergibt bei einem KGV von 15 einen Wert von 277,06 Dollar. Die Mitte beider Wege liegt bei 324,63 Dollar, der Kurs ist 47 Prozent höher. Nach diesen einfachen Modellen ist Roche teuer bewertet. Der Kurs setzt voraus, dass Wachstum aus der Pipeline und aus Neuzulassungen wie Gazyva bei Lupus in den kommenden Jahren die heutigen Zahlen deutlich übertrifft.
-
-| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |
+| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |
 |---|---|---|---|---|
-| {{logo:rog-sw}}[Roche](/aktien-hub/roche/) | 25,8 | 2,37 % | 59 % | 372 $ (28 % teuer) |
-| {{logo:nvs}}[Novartis](/aktien-hub/novartis/) | 21,0 | 2,67 % | 44 % | 180 $ (17 % günstig) |
-| {{logo:sny}}[Sanofi](/aktien-hub/sanofi/) | 15,3 | 4,00 % | 66 % | 126 $ (17 % günstig) |
-| {{logo:azn}}[AstraZeneca](/aktien-hub/astrazeneca/) | 26,6 | 1,83 % | 42 % | 151 $ (16 % teuer) |
-| {{logo:mrk}}[Merck & Co., Inc.](/aktien-hub/merck-und/) | 21,1 | 2,49 % | 57 % | 118 $ (16 % teuer) |
+| {{logo:rog-sw}}[Roche](/aktien-hub/roche/) | 25,8 | 2,37 % | 59 % | 277 $ (72 % teuer) |
+| {{logo:nvs}}[Novartis AG](/aktien-hub/novartis/) | 21,0 | 2,67 % | 44 % | 107 $ (40 % teuer) |
+| {{logo:sny}}[Sanofi](/aktien-hub/sanofi/) | 15,3 | 4,00 % | 66 % | 102 $ (fair bewertet) |
+| {{logo:azn}}[ASTRAZENECA PLC](/aktien-hub/astrazeneca/) | 26,6 | 1,83 % | 42 % | 98 $ (77 % teuer) |
+| {{logo:mrk}}[Merck & Co., Inc.](/aktien-hub/merck-und/) | 21,1 | 2,49 % | 57 % | 97 $ (41 % teuer) |
 
-*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit 5 Prozent Zielrendite auf den Free Cashflow je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
+*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit einem KGV von 15 auf den Gewinn je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
 
 ## Unsere Einordnung
 

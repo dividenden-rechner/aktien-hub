@@ -58,29 +58,23 @@ Imperial Brands kommt im Aktien-Hub auf ein KGV von 14,4, eine Dividendenrendite
 
 ## Ist Imperial Brands ein Kauf?
 
-Der Aktien-Hub teilt den Free Cashflow je Aktie von Imperial (5,28 Dollar) durch die Zielrendite. Bei 5 Prozent ergibt das 105,65 Dollar, bei 7 Prozent 75,43 Dollar. Der Kurs von 45,87 Dollar liegt weit darunter. Der zweite Weg, der Gewinn je Aktie von 3,19 Dollar mal einem KGV von 15, ergibt 47,78 Dollar und damit einen fairen Kurs. Die Mitte beider Wege liegt bei 76,71 Dollar, der Kurs ist 40 Prozent niedriger.
-
-![Grafik: Fair Value von Imperial Brands je Aktie bei 7, 6, 5 und 4 Prozent Zielrendite auf den Free Cashflow](/assets/magazin/imperial-brands-fair-value.png)
-
-*Fair Value aus dem Free Cashflow der letzten vier Quartale. Zielrendite und Basis lassen sich auf der [Fair-Value-Seite von Imperial Brands](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
-
-Das KGV-Modell zeigt dasselbe Bild aus anderer Richtung. Imperial verdient 3,19 Dollar je Aktie. Bei einem KGV von 15 sind das 47,78 Dollar, bei 12 sind es 38,22 Dollar, bei 18 sind es 57,34 Dollar. Der Kurs von 45,87 Dollar liegt knapp unter der 15er-Linie. Der Markt bewertet Imperial mit einem KGV von 14,4 und damit nicht höher als einen durchschnittlichen Konsumwert, obwohl der Konzern einen großen Teil seines Gewinns als Bargeld ausweist.
+Imperial verdient 3,19 Dollar je Aktie. Bei einem KGV von 15 sind das 47,78 Dollar, bei 12 sind es 38,22 Dollar, bei 18 sind es 57,34 Dollar. Der Kurs von 45,87 Dollar liegt knapp unter der 15er-Linie, der Markt zahlt aktuell ein KGV von 14,4. Imperial ist damit fair bewertet.
 
 ![Grafik: Fair Value von Imperial Brands je Aktie bei einem KGV von 12, 15, 18 und 21](/assets/magazin/imperial-brands-fair-value-kgv.png)
 
-*Fair Value aus dem Gewinn je Aktie der letzten vier Quartale mal dem fairen KGV. Auch das KGV lässt sich auf der [Fair-Value-Seite](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
+*Fair Value aus dem Gewinn je Aktie der letzten vier Quartale mal dem fairen KGV. Das KGV lässt sich auf der [Fair-Value-Seite von Imperial Brands](/aktien-hub/imperial-brands/fair-value/) selbst verstellen.*
 
-Nach den einfachen Modellen ist Imperial damit günstig bis fair bewertet. Das passt zur Haltung des Verwaltungsrats, der die bisherigen Gebote für zu niedrig hält. Für Altria ergibt sich über denselben Weg eine Mitte von 90,20 Dollar, der Kurs von 76,00 Dollar liegt 16 Prozent darunter.
+Für Altria, den Käufer, ergibt dasselbe Modell 72,61 Dollar bei 4,84 Dollar Gewinn je Aktie. Der Kurs von 76,00 Dollar liegt knapp darüber, auch Altria ist damit fair bewertet. Japan Tobacco ist mit einem KGV von 20,8 deutlich teurer, Philip Morris mit 26,7 ebenfalls.
 
-| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (5 % FCF) |
+| Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow | Fair Value (KGV 15) |
 |---|---|---|---|---|
-| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 14,4 | 5,23 % | 45 % | 106 $ (57 % günstig) |
-| {{logo:mo}}[Altria](/aktien-hub/altria/) | 15,7 | 5,84 % | 78 % | 108 $ (29 % günstig) |
-| {{logo:2914}}[Japan Tobacco](/aktien-hub/japan-tobacco/) | 20,8 | 3,92 % | 96 % | 26 $ (43 % teuer) |
-| {{logo:bti}}[BAT](/aktien-hub/british-american-tobacco-p-l-c/) | 12,8 | 5,34 % | 90 % | 67 $ (15 % günstig) |
-| {{logo:pm}}[Philip Morris](/aktien-hub/philip-morris-international/) | 26,7 | 3,29 % | 68 % | 175 $ (fair bewertet) |
+| {{logo:imb-l}}[Imperial Brands](/aktien-hub/imperial-brands/) | 14,4 | 5,23 % | 45 % | 48 $ (fair bewertet) |
+| {{logo:mo}}[Altria Group, Inc.](/aktien-hub/altria/) | 15,7 | 5,84 % | 78 % | 73 $ (fair bewertet) |
+| {{logo:2914}}[JAPAN TOBACCO INC.](/aktien-hub/japan-tobacco/) | 20,8 | 3,92 % | 96 % | 27 $ (39 % teuer) |
+| {{logo:bti}}[British American Tobacco p.l.c.](/aktien-hub/british-american-tobacco-p-l-c/) | 12,8 | 5,34 % | 90 % | 67 $ (15 % günstig) |
+| {{logo:pm}}[Philip Morris International Inc.](/aktien-hub/philip-morris-international/) | 26,7 | 3,29 % | 68 % | 103 $ (78 % teuer) |
 
-*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit 5 Prozent Zielrendite auf den Free Cashflow je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
+*Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Fair Value mit einem KGV von 15 auf den Gewinn je Aktie. Kursdaten (aggregiert), Stand 17. Dezember 2026.*
 
 ## Unsere Einordnung
 
