@@ -10084,6 +10084,23 @@
    "boerse": "Tradegate",
    "slug": "wavestone",
    "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+  },
+  {
+   "sym": "LISN.SW",
+   "name": "Lindt & Sprüngli",
+   "land": "CH",
+   "waehrung": "CHF",
+   "isin": "CH0010570759",
+   "sektor": "",
+   "kurs": false,
+   "div": 1800.0,
+   "rend": null,
+   "umsatz": 5916000000,
+   "gewinn": 727000000,
+   "kgv": null,
+   "boerse": null,
+   "slug": "lindt-spruengli",
+   "quelle": "Muse Lindt Paket (Finanzdaten, Bilanz/GuV), manuell"
   }
  ]
 }
