@@ -8,8 +8,8 @@ category: Dividende
 typ: kurz
 quelle_url: https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03177342-3A709529
 quelle_name: "Newmont Corporation: Update - Dividend/Distribution - NEM, 21. Dezember 2026, ASX (Original)"
+logo_file: assets/logos/newmont.mono.png
 ---
-
 Newmont Corporation zahlt heute, am 21. Dezember 2026, die Dividende für das dritte Quartal aus. Die australische Börse ASX veröffentlichte am Morgen eine aktualisierte Mitteilung (Appendix 3A.1), die den Wechselkurs für die Zahlung festlegt: 0,26 US-Dollar je Wertpapier, für Inhaber von CDIs umgerechnet 0,3997 australische Dollar.
 
 Die Dividende selbst war bereits am 23. Oktober erklärt worden. Der Ex-Tag lag am 24. November, Stichtag für den Bezug war der 25. November 2026. Die heutige Mitteilung ändert an Betrag und Terminen nichts, sie legt nur den Umrechnungskurs fest: Ein australischer Dollar entspricht 0,6504 US-Dollar, ein US-Dollar damit 1,5375 australische Dollar. In neuseeländischen Dollar beträgt die Dividende 0,4850 Dollar je Wertpapier.
