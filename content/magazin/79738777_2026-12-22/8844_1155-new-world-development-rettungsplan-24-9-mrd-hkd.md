@@ -5,7 +5,9 @@ date: 2026-12-22 11:55
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
+logo_name: "New World Development"
+logo_symbol: 0017.HK
+logo_domain: nwd.com.hk
 image: https://images.unsplash.com/photo-1786457070849-9adc7d91c682?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8dXJiYW4lMjByZXNpZGVudGlhbCUyMGVzdGF0ZSUyMGhpZ2glMjByaXNlJTIwdG93ZXJzfGVufDF8MHx8fDE3OTc5Mzg1Mjh8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema New World Development: The modern high-rise residential architecture of Ap Lei Chau, Hong Kong."
 image_credit: "Foto: Zoshua Colah auf Unsplash"
