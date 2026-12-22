@@ -720,11 +720,18 @@
 "feed:https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory": "2026-12-22",
 "feed:https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion": "2026-12-22",
 "feed:https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j": "2026-12-22",
-"feed:https://group.ntt/en/newsrelease/2026/12/22/261222a.html": "2026-12-22"
+"feed:https://group.ntt/en/newsrelease/2026/12/22/261222a.html": "2026-12-22",
+"sec:0001654954-26-010761": "2026-12-22",
+"sec:0001628280-26-080871": "2026-12-22",
+"sec:0001193125-26-506878": "2026-12-22",
+"sec:0000720005-26-000094": "2026-12-22",
+"sec:0001104659-26-140095": "2026-12-22",
+"feed:https://www.roche.com/investors/updates/inv-update-2026-12-22": "2026-12-22",
+"sec:0001410636-26-000179": "2026-12-22"
 },
 "budget": {
 "day": "2026-12-22",
-"n": 8
+"n": 10
 },
 "fails": {
 "ir:0000804328-26-000127": 1

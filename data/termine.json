@@ -1,60 +1,6 @@
 {
  "termine": [
   {
-   "sym": "ADI",
-   "name": "Analog Devices",
-   "art": "dividende_exdatum",
-   "datum": "2026-12-07",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm"
-  },
-  {
-   "sym": "AES",
-   "name": "AES Corporation",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-07",
-   "betrag": "0.06369",
-   "waehrung": "USD",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/874761/000114036126044617/ny20085743x2_ex99-1.htm"
-  },
-  {
-   "sym": "GLEN.L",
-   "name": "Glencore",
-   "art": "ergebnis",
-   "datum": "2026-12-07",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://data.fca.org.uk/artefacts/NSM/RNS/48aa0308-1df7-41ca-bc4b-36d29cc7e68a.html"
-  },
-  {
-   "sym": "IP",
-   "name": "International Paper",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-07",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/51434/000162828026075360/exhibit991-8xk.htm"
-  },
-  {
-   "sym": "MUFG",
-   "name": "Mitsubishi Ufj Financial Group Inc",
-   "art": "dividende_zahltag",
-   "datum": "2026-12-07",
-   "betrag": "48.00",
-   "waehrung": "JPY",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/67088/000119312526459151/d138419d6k.htm"
-  },
-  {
-   "sym": "VTR",
-   "name": "Ventas",
-   "art": "ergebnis",
-   "datum": "2026-12-07",
-   "betrag": "",
-   "waehrung": "",
-   "quelle": "https://www.sec.gov/Archives/edgar/data/740260/000110465926133884/tm2631117d1_ex99-1.htm"
-  },
-  {
    "sym": "GPC",
    "name": "Genuine Parts Company",
    "art": "ergebnis",
@@ -701,6 +647,15 @@
    "betrag": "",
    "waehrung": "",
    "quelle": "https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm"
+  },
+  {
+   "sym": "ROG.SW",
+   "name": "Roche",
+   "art": "ergebnis",
+   "datum": "2027-01-28",
+   "betrag": "",
+   "waehrung": "",
+   "quelle": "https://www.roche.com/investors/updates/inv-update-2026-12-22"
   },
   {
    "sym": "VOD",
