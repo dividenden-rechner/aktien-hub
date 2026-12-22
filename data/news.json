@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-22T00:35:31.210591+00:00",
+ "updated": "2026-12-22T10:12:55.925116+00:00",
  "items": [
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001326",
+   "date": "2026-12-22T23:30:00+00:00",
+   "text": "Hyundai Motor Group’s developer conference will take place on February 4, 2027, at COEX in Seoul\nInnovations in SDV and autonomous driving technologies will demonstrate tangible progress in realizing the software-centric mobility vision unveiled at Pleos 25\nThe Group will present its Data Flywheel-based technology strategy spanning software-defined vehicles (SDVs), AI, autonomous driving and robotics\nThe program will feature keynotes, technology exhibitions, technical sessions and hands-on vehicle app development workshops\nPleos 27 official website (https://pleos.ai/pleos27) launches December 22, providing event details",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "date": "2026-12-22T17:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+   "link": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+   "date": "2026-12-22T11:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+   "link": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
+   "date": "2026-12-22T10:48:29+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[Editorial] Trust: The Foundation of a True AI Companion",
+   "link": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
+   "date": "2026-12-22T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+   "link": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+   "date": "2026-12-22T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "SAP.DE",
+   "name": "SAP",
+   "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "link": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+   "date": "2026-12-22T07:30:00+00:00",
+   "text": "WALLDORF and PARIS — The planned acquisition represents a significant step toward SAP's vision of the Autonomous Enterprise.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Chugai Files for Approval of Inavolisib in Japan for PIK3CA-Mutated HR-Positive, HER2-Negative Unresectable or Recurrent Breast Cancer",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261222153000_1320.html",
+   "date": "2026-12-22T06:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT Holds \"Pitch Day\" in Indonesia as Part of Its Overseas Startup Collaboration Program \"NTT Startup Challenge 2026\" - A Record 1,733 Startup Applications Received, Alongside the Launch of a New Local Talent Development Initiative -",
+   "link": "https://group.ntt/en/newsrelease/2026/12/22/261222a.html",
+   "date": "2026-12-22T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "In Indiana, data centers are lowering power bills – and becoming a national model",
+   "link": "https://press.aboutamazon.com/2026/12/in-indiana-data-centers-are-lowering-power-bills-and-becoming-a-national-model",
+   "date": "2026-12-21T17:00:00+00:00",
+   "text": "Amazon Web Services's VP of Public Policy outlines how Indiana becoming a national model for how data centers are investing in clean energy, water use, ratepayer protection, and community investment.",
+   "quelle": "RSS"
+  },
   {
    "sym": "GEV",
    "name": "GE Vernova",
@@ -645,15 +735,6 @@
    "form": "6-K"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "First Flexible Packaging Experience Day at Henkel: Discussion on PPWR and recyclable packaging",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-17-first-flexible-packaging-experience-day-at-henkel-discussion-on-ppwr-and-recyclable-packaging-2299694",
-   "date": "2026-12-16T23:00:00+00:00",
-   "text": "“The Impact of PPWR on Flexible Packaging: Market Insights and Technology Solutions”: Under this motto, Henkel Adhesive Technologies hosted its first Flexible Packaging Experience Day on November 30 and December 1, 2026. Around 90 customers, industry partners and experts from across the value chain discussed the future of flexible packaging at the Packaging Competence Center at the company’s Düsseldorf headquarters. The specialist lectures focused primarily on the European Packaging and Packaging Waste Regulation (PPWR) as well as approaches to designing future-oriented flexible packaging that is suitable for recycling and aligned with a circular economy. The program covered a wide range of topics, from regulatory requirements and materials to adhesive and coating solutions, processing technologies, and recycling.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
@@ -756,7 +837,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
+   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
    "date": "2026-12-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1139,15 +1220,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
-   "link": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
-   "date": "2026-12-15T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BFSE",
    "name": "Börse Frankfurt",
    "title": "36 neue ETFs und ETNs",
@@ -1271,15 +1343,6 @@
    "link": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
    "date": "2026-12-15T00:00:00+00:00",
    "text": "The negotiating committees of Volkswagen AG and IG Metall met in Zwickau today for the second round of the 2026 collective bargaining talks. During the discussions, the company once again highlighted the urgent need for action and called for a swift agreement. The European automotive industry is currently undergoing the most profound transformation in its history. With its Future Plan 2030 (Group Target Picture), the Volkswagen Group is realigning all key areas of its business through twelve initiatives. Collective bargaining measures are one part of this comprehensive program to strengthen the company’s competitiveness.\nRead on",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel receives FINAT Sustainability Award 2026 for bio-based pressure-sensitive adhesives",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-15-henkel-receives-finat-sustainability-award-2026-for-bio-based-pressure-sensitive-adhesives-2299234",
-   "date": "2026-12-14T23:00:00+00:00",
-   "text": "Emissions for packaging labels can be reduced without requiring any changes to production processes. As demonstrated by Henkel Adhesive Technologies, this is achieved using pressure-sensitive adhesives that contain bio-based ethyl acetate instead of the fossil-based version. At the 2026 FINAT Sustainability Award Competition, the drop-in solution earned recognition in the “Renewable Materials” category. In addition to lowering CO2 emissions, the award-winning product portfolio offers another advantage: label manufacturers can use it without adapting their equipment or processes. Adhesive performance remains unchanged.",
    "quelle": "RSS"
   },
   {
@@ -1476,15 +1539,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
-   "link": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
-   "date": "2026-12-14T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
@@ -1611,15 +1665,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "How Amazon is protecting air quality in Shelby County, Ohio",
-   "link": "https://press.aboutamazon.com/aws/2026/12/how-amazon-is-protecting-air-quality-in-shelby-county-ohio",
-   "date": "2026-12-11T14:34:11+00:00",
-   "text": "We've applied for an air quality permit from the Ohio Environmental Protection Agency for backup generators. Here's what that means and how we protect local air quality.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SUNPHARMA.NS",
    "name": "Sun Pharma",
    "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
@@ -1665,15 +1710,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Expands Smart Home Savings to 42 US States",
-   "link": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
-   "date": "2026-12-11T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9433.T",
    "name": "KDDI",
    "title": "Notice Regarding Submission of \"Improvement Status Report\" to the Tokyo Stock Exchange",
@@ -1707,15 +1743,6 @@
    "link": "https://www.hsbc.com/news-and-views/views/hsbc-views/stablecoins-signal-the-financial-centre-hong-kong-wants-to-become",
    "date": "2026-12-11T00:00:00+00:00",
    "text": "Stablecoins are more than a new payment method – they will enable Hong Kong to lead the development of the next generation of financial products, says Maggie Ng.\nEmbracing technology",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-   "link": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
-   "date": "2026-12-10T23:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1796,7 +1823,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
-   "link": "http://localhost/en/jp/news/release/2026/group/21890",
+   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21890",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1882,15 +1909,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AMZN",
-   "name": "Amazon",
-   "title": "CIMB Niaga Migrates Its OCTO App to AWS with Kiro, Bringing Faster Services to Its Customers",
-   "link": "https://press.aboutamazon.com/aws/2026/12/cimb-niaga-migrates-its-octo-app-to-aws-with-kiro-bringing-faster-services-to-its-customers",
-   "date": "2026-12-09T19:53:05+00:00",
-   "text": "MEDIA ALERTOCTO Pay handled nearly 49 million requests, responding 84% faster with zero errors in its first week on AWS",
-   "quelle": "RSS"
-  },
-  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
@@ -1942,15 +1960,6 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001317",
    "date": "2026-12-09T10:30:00+00:00",
    "text": "Hyundai Motor Group will enable vehicle development for global markets through a new R&D center in Zaheerabad, Telangana\nThe center will include the 678-acre India Proving Ground (IPG), with 14 test tracks and a pilot center\nThe IPG will be equipped with AI-based test-data analysis, positioning it as a data-driven proving ground\nThe center is targeted to begin operations by the end of 2028",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
-   "link": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
-   "date": "2026-12-09T10:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -2106,15 +2115,6 @@
    "link": "https://www.home.sandvik/en/news-and-media/news/2026/12/sandvik-wins-two-major-underground-equipment-orders-in-the-us/",
    "date": "2026-12-08T12:00:00+00:00",
    "text": "Sandvik has received two major orders from the Canadian mining company First Majestic Silver Corp. for an underground mining equipment fleet, to support the planned restart of the Jerritt Canyon Gold Mine in Nevada, US.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SAP.DE",
-   "name": "SAP",
-   "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
-   "link": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
-   "date": "2026-12-08T11:15:00+00:00",
-   "text": "The UN Youth Office is hosting its inaugural Youth Townhall in Heidelberg, Germany.",
    "quelle": "RSS"
   },
   {
@@ -2515,15 +2515,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel expands European hub for non-PSA hot melts",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-expands-european-hub-for-non-psa-hot-melts-2283008",
-   "date": "2026-12-02T15:00:00+00:00",
-   "text": "Henkel is making a strong commitment to the future of the packaging industry by investing in the expansion and modernization of its Bopfingen site in Baden-Württemberg. This move will boost the company’s production capacity for non-pressure-sensitive (non-PSA) hot melt adhesives by more than 50 percent. These adhesives are essential for sealing cartons in both food and non-food packaging. The investment responds to growing demand for safe and sustainable packaging solutions.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "6981.T",
    "name": "Murata",
    "title": "Connecting Everything Intelligent: Murata to Showcase Intelligent System Technologies for People, Machines and Environments at CES 2027",
@@ -2605,15 +2596,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel advances cost-efficient printed electronics with silver-plated copper ink technology",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-02-henkel-advances-cost-efficient-printed-electronics-with-silver-plated-copper-ink-technology-2282344",
-   "date": "2026-12-01T23:00:00+00:00",
-   "text": "Henkel Adhesive Technologies is advancing cost-efficient solutions for printed electronics with the launch of Loctite ECI 4010 silver-plated copper (SPC) ink. Developed as an alternative to traditional silver-based conductive inks, the technology combines reduced material cost sensitivity with reliable electrical performance for established screen-printing processes. The solution addresses the growing industry demand for economically competitive conductive materials without compromising the performance requirements of everyday electronic applications.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -2682,7 +2664,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Change",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
+   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
    "date": "2026-12-01T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -2766,15 +2748,6 @@
    "link": "https://www.itochu.co.jp/en/ir/news/2026/__icsFiles/afieldfile/2026/12/01/ITC20261201_E.pdf",
    "date": "2026-11-30T23:50:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Ceresit presents its broad portfolio for professional users and building materials retailers at BAU 2027",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-12-01-ceresit-presents-its-broad-portfolio-for-professional-users-and-building-materials-retailers-at-bau-2027-2281864",
-   "date": "2026-11-30T23:00:00+00:00",
-   "text": "Under the motto “Together, We Build – Your Partner in Construction,” Henkel will present the extensive portfolio of its global Ceresit brand at BAU 2027 in Munich, highlighting its comprehensive expertise in professional construction chemicals. From January 11 to 15, 2027, professional users and building materials retailers can discover in Hall B6, Booth 124, how coordinated system solutions can make day-to-day work on construction sites easier.",
    "quelle": "RSS"
   },
   {
@@ -2868,15 +2841,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "Personnel Changes",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261130153000_1305.html",
-   "date": "2026-11-30T06:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "ROG.SW",
    "name": "Roche",
    "title": "Roche receives FDA Emergency Use Authorization for novel four-pathogen lesion panel, including the first molecular test to support the diagnosis of syphilis",
@@ -2892,15 +2856,6 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-11-30",
    "date": "2026-11-30T06:00:00+00:00",
    "text": "The cobas liat Lesion panel includes the first EUA molecular test at the point-of-care for syphilis, enabling rapid, early detection of active infection to help prevent progression and interrupt transmission.\nThe four-pathogen panel detects T. pallidum, HSV-1, HSV-2, and mpox virus (MPXV) simultaneously from a single swab sample in approximately 15 minutes at the point-of-care.\nThe test differentiates between infections that often present with similar lesions and symptoms, enabling clinicians to initiate pathogen-specific treatment immediately.\nBasel, 30 November 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that it has received U.S. Food and Drug Administration (FDA) Emergency Use Authorization (EUA) for its cobas® liat Lesion panel – a novel four-pathogen test to detect and differentiate DNA in lesion swabs. The panel includes the first EUA-authorised molecular assay for syphilis. Roche has collaborated with the National Institutes of Health (NIH), Rapid Acceleration of Diagnostics (RADx), and Independent Test Assessment Program (ITAP) on the regulatory pathway towards the authorization.\nUnder EUA specifically for the mpox virus (MPXV), the 4-target lesion panel also detects Treponema pallidum (syphilis), Herpes Simplex Virus 1 (HSV 1), and Herpes Simplex Virus 2 (HSV 2), to address urgent public health needs, including the resurgence of syphilis.1 Available for use at the point-of-care, for example in primary care offices, emergency departments, urgent care clinics, and public health facilities, the test simultaneously detects and differentiates the four pathogens using a single swab sample with results in approximately 15 minutes, enabling clinicians to initiate pathogen-specific treatment immediately.\n\"Lesion-causing infections represent a substantial global health burden, placing vulnerable populations including pregnant women, infants and immunocompromised individuals at an elevated risk for severe complications,\" said Matt Sause, CEO of Roche Diagnostics. \"Until now, clinicians have lacked rapid, highly accurate diagnostics to differentiate between these pathogens, frequently resulting in missed diagnoses or incorrect treatment. This new molecular panel delivers the reliable results that provide clinicians the certainty they need to treat with confidence.\"\nAccurate diagnosis of lesion-causing pathogens is critical for preventing transmission and mitigating the serious health consequences of these infections. Untreated syphilis, for example, can progress to the brain, causing severe complications including dementia, stroke, and paralysis, 2 while HSV can cause life-threatening neonatal infections3. Clinical assessment of symptoms and lesion presentation alone can be challenging for distinguishing between these pathogens, making molecular confirmation essential for more precise detection.\nThe availability of a molecular test for syphilis represents a major step forward in addressing a longstanding diagnostic gap in clinical testing. Until now, no FDA-authorized molecular assay for Treponema pallidum has been available in clinical practice. Current syphilis diagnosis relies on serological testing, which detects antibodies, and requires two separate tests to reliably distinguish active infection from past exposure. Serological tests can lack sensitivity during primary syphilis, when lesions are present and rapid diagnosis is most critical for preventing transmission and progression.4 The cobas liat Lesion panel uses nucleic acid amplification technology to directly detect the pathogen in lesion swabs, providing confirmation of active infection in primary and secondary syphilis, when immediate treatment is essential if detected.\nThis is particularly important at a time when syphilis has re-emerged as a significant public health threat after decades of decline. According to the U.S. Centers for Disease Control, syphilis cases have reached 190,000 annually, and congenital syphilis has increased for the 12th consecutive year.1, 5\nAlongside syphilis, other lesion-causing pathogens such as MPXV and HSV continue to impose substantial global disease burden.² The World Health Organisation has twice designated mpox a public health emergency of international concern in the past five years, making accurate diagnostic tools essential for timely identification and outbreak containment.6\nThe cobas liat Lesion panel addresses these urgent public health priorities by delivering rapid molecular test results at the point-of-care, providing clinicians with vital information to help guide appropriate treatment, whilst supplying health systems with critical data to inform outbreak response and transmission prevention strategies.\nThese tests are expected to be available in the U.S. market in the coming months, with commercialisation under the CE mark expected in the future.\nAbout the cobas liat Lesion panel10\nThe cobas liat Lesion panel is a multiplex real-time PCR assay intended for the qualitative detection and differentiation of DNA from Treponema pallidum, Herpes Simplex Virus-1 and -2, and MPXV in human lesion swabs from individuals suspected of viral or bacterial infection consistent with mpox by their healthcare provider.\nTesting is authorised for laboratories certified under the Clinical Laboratory Improvement Amendments of 1988 (CLIA), 42 U.S.C. §263a, to perform high, moderate, or waived complexity tests. The cobas liat Lesion panel is also authorised for use at the point of care, i.e., in patient care settings operating under a CLIA Certificate of Waiver, Certificate of Compliance, or Certificate of Accreditation.\nFor HSV-1 and HSV-2, PCR-based testing has become the most widely used diagnostic method for rapid identification of HSV genomes from lesion swabs, with sensitivities and specificities exceeding 90%.7 For MPXV nucleic acid amplification tests are similarly recognised as the standard of care8 due to their high sensitivity, specificity, and short turnaround times. While serol",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor and Kia’s Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001312",
-   "date": "2026-11-30T00:30:00+00:00",
-   "text": "Hyundai Motor and Kia’s Robotics LAB to deliver the first mass-produced MobED mobile robot to the Korea Radioactive Waste Agency (KORAD) for deployment at its Gyeongju facility\nEquipped with thermal imaging camera and air analysis sensors, MobED will patrol the facility and monitor for hazards, including wall cracks, harmful gases and fires.\nMobED’s DnL module and four in-wheel motors help it maintain a level body while navigating uneven surfaces, while its platform supports a variety of tasks.\nRobotics LAB plans to expand MobED’s industrial applications with customer-specific solutions developed through the MobED Alliance.",
    "quelle": "RSS"
   },
   {
@@ -3012,15 +2967,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel and WWF Germany enter into partnership to advance packaging circularity",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-26-henkel-and-wwf-germany-enter-into-partnership-to-advance-packaging-circularity-2280772",
-   "date": "2026-11-25T23:00:00+00:00",
-   "text": "Henkel, through its Henkel Consumer Brands business unit, and WWF Germany (World Wide Fund for Nature) have entered into a long-term partnership to jointly advance the circular economy for packaging. As part of the partnership, Henkel is supporting WWF’s global Extended Producer Responsibility (EPR) program. Alongside efforts to advance EPR at the global level, the partnership will place particular focus on Mexico and Türkiye, where WWF will further expand its national EPR activities with Henkel’s support.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MDLZ",
    "name": "Mondelez",
    "title": "Führungswechsel",
@@ -3125,15 +3071,6 @@
    "link": "https://www.volkswagen-group.com/en/press-releases/launch-of-the-first-vehicle-to-grid-charging-solution-for-the-mass-market-20883",
    "date": "2026-11-24T00:00:00+00:00",
    "text": "The Volkswagen Group and Elli will launch Germany’s first Vehicle-to-Grid offering in December. Elli will offer the Elli BiDi Charger, a key component of the offering, to customers of Volkswagen, CUPRA, and Škoda at a uniform price of €1,995, including VAT and shipping costs. Volkswagen Commercial Vehicles is also part of the cross-brand offering, but separate ordering procedures apply to the brand. For the technical implementation, Elli is collaborating with The Mobility House Energy as its technology partner. Elli brings together charging hardware, electricity tariffs, digital services, and installation into a single, integrated offering and serves as the central point of contact for customers. Interested customers can already register for Vehicle-to-Grid on the Elli website. From market launch, they can check their eligibility and complete a technical pre-check to assess installation requirements. Based on the results, an individual installation quote will be provided. With its bidirectional charging offerings, Elli is advancing the integration of electric vehicles into the energy system, laying out the foundation for scalable energy solutions in the European mass market.\nRead on\nConsumption data:\nID. Tiguan Life: Combined energy consumption: 16.1–14.6 kWh/100 km; Combined CO₂ emissions: 0 g/km; CO₂ class(es): A. /// Separate ordering procedures apply to Volkswagen Commercial Vehicles, including the combination of the offering with the purchase of a new ID. Buzz.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel Adhesive Technologies recognizes outstanding supplier partnerships",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-24-henkel-adhesive-technologies-recognizes-outstanding-supplier-partnerships-2279288",
-   "date": "2026-11-23T23:00:00+00:00",
-   "text": "Henkel Adhesive Technologies has recognized Sasol, Kolon Industries and Dow with its 2026 Supplier Relationship Management (SRM) Awards, honoring outstanding collaboration and contributions in three strategic areas: sustainability, supply resilience and innovation.",
    "quelle": "RSS"
   },
   {
@@ -3472,7 +3409,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://localhost/en/jp/news/release/2026/group/21810",
+   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21810",
    "date": "2026-11-17T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3526,7 +3463,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
+   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
    "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3590,15 +3527,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel receives “Building Public Trust Award”",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-13-henkel-receives-building-public-trust-award-2275216",
-   "date": "2026-11-12T23:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil Advances Next Phase of Guyana Development with Longtail",
@@ -3650,15 +3578,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "Henkel at BAU 2027: adhesive and sealant technologies for timber construction and building components",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-12-henkel-at-bau-2027-adhesive-and-sealant-technologies-for-timber-construction-and-building-components-2275034",
-   "date": "2026-11-11T23:00:00+00:00",
-   "text": "The construction industry is facing a variety of challenges: using resources and energy more efficiently, increasing productivity and ensuring safety and durability. Under the guiding theme “Future? Ready! Shaping Sustainable Buildings”, Henkel will show at BAU 2027 how adhesive and sealant technologies can help address these issues. The company will focus on three key areas: structural timber construction, industrial prefabrication and the manufacture of high-performance building components.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "The Coca-Cola Company Announces Participation in Morgan Stanley Global Consumer & Retail Conference",
@@ -3674,15 +3593,6 @@
    "link": "https://www.volkswagen-group.com/en/press-releases/successful-product-offensive-volkswagen-group-wins-six-das-goldene-lenkrad-awards-and-numerous-other-accolades-20852",
    "date": "2026-11-11T00:00:00+00:00",
    "text": "The Volkswagen Group was once again the most successful manufacturer at the 50th edition of “The Golden Steering Wheel”, receiving a total of six awards. AUTO BILD and BILD am SONNTAG honor outstanding new models with the award each year. Group vehicles took first place in four categories. In addition, two of the three special awards for historic winners, presented to mark the competition's anniversary, went to Volkswagen Group models. The Škoda and Audi brands each received two awards, while VW and Porsche each received one. In recent months, Volkswagen Group models have also won numerous other prestigious German product awards.\nRead on",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "HEN3.DE",
-   "name": "Henkel",
-   "title": "ATP opens new manufacturing facility in South Carolina",
-   "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2026-11-11-atp-opens-new-manufacturing-facility-in-south-carolina-2275014",
-   "date": "2026-11-10T23:00:00+00:00",
-   "text": "ATP Adhesive Systems, a Henkel company, today officially opened its new manufacturing facility in West Columbia, South Carolina, marking a significant milestone in the company's continued expansion in North America. The new facility measures 127,000 square feet and will create a total of 130 new jobs. It combines solvent-free coating, converting capabilities, and local product development for high-performance tape solutions under one roof. The site is designed to strengthen supply chain resilience, enhance customer collaboration, and bring manufacturing and innovation closer to customers across North America.",
    "quelle": "RSS"
   },
   {
@@ -4191,7 +4101,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://localhost/en/jp/ir/report",
+   "link": "http://www.sumitomocorp.com/en/jp/ir/report",
    "date": "2026-11-02T13:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4200,7 +4110,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
+   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
    "date": "2026-11-02T12:59:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4496,7 +4406,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Construction of “Battery Station Isahaya,” the Third Project of the Joint Venture between JR Kyushu and the Sumitomo Corporation Group, to commence in Isahaya City, Nagasaki Prefecture",
-   "link": "http://localhost/en/jp/news/release/2026/group/21760",
+   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21760",
    "date": "2026-10-28T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4618,24 +4528,6 @@
    "quelle": "SEC",
    "kat": "Sonstige Ereignisse",
    "form": "8-K"
-  },
-  {
-   "sym": "9433.T",
-   "name": "KDDI",
-   "title": "Apology Regarding the Grassland Fire of 8 October 2026 in Mongolia's Nömrög Nature Reserve",
-   "link": "https://newsroom.kddi.com/english/news/detail/kddi_nr-1229_4801.html",
-   "date": "2026-10-23T07:00:00+00:00",
-   "text": "Apology Regarding the Grassland Fire of 8 October 2026 in Mongolia's Nömrög Nature Reserve",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOLV-B.ST",
-   "name": "Volvo",
-   "title": "Volvo Group – the third quarter 2026",
-   "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group--the-third-quarter-2026.html",
-   "date": "2026-10-23T05:23:36+00:00",
-   "text": "“The positive development in the Volvo Group's performance continued in Q3. We delivered net sales of SEK 119.5 billion, with an organic sales growth of 7%. Vehicle sales increased by 8% and service sales grew by 5% organically. We maintained good profitability, with adjusted operating income of SEK 14.7 billion (11.7) and an adjusted operating margin of 12.3% (10.6), supported by dedicated work across the Group. Operating cash flow in the Industrial Operations improved to SEK 7.2 billion,” says Martin Lundstedt, President and CEO.",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4862,6 +4754,10 @@
   {
    "sym": "HEI.DE",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "HEN3.DE",
+   "fehler": "HTTP Error 400: Bad Request"
   },
   {
    "sym": "FRE.DE",
