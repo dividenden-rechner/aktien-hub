@@ -5,7 +5,10 @@ date: 2026-12-22 11:55
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
+logo_name: "Toyota"
+logo_symbol: 7203.T
+logo_domain: toyota.com
+logo_file: assets/logos/7203-t.png
 image: https://images.unsplash.com/photo-1707869342337-a40c547deb8b?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8VG95b3RhJTIwU1VWJTIwZHJpdmluZyUyMG9uJTIwc2NlbmljJTIwaGlnaHdheXxlbnwxfDB8fHwxNzk3OTM3NzY5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema Toyota Motor Corporation: Pictured here is a white Toyota driving on California 1. This photo was taken from a scenic vista point just off the northern start of California State Route 1, the most scenic coastal highway in the "
 image_credit: "Foto: Zoshua Colah auf Unsplash"

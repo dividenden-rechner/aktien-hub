@@ -5,7 +5,9 @@ date: 2026-12-22 11:55
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
+logo_name: "Geo Energy Resources"
+logo_symbol: RE4.SI
+logo_domain: geocoal.com
 image: https://images.unsplash.com/photo-1523660778745-247ed0bcce31?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8Y29hbCUyMGhhdWwlMjB0cnVja3xlbnwxfDB8fHwxNzk3OTM3ODE4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema Geo Energy Resources: photographed in a Coal Mine in South Kalimantan - Indonesia"
 image_credit: "Foto: Dominik Vanyi auf Unsplash"
