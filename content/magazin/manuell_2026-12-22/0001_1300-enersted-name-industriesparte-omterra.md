@@ -7,7 +7,6 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Geschäft
 typ: artikel
 vorschau: ja
-freigabe: 2026-12-22 13:00
 quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensangaben von Omterra (vormals Siemens Energy); Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
