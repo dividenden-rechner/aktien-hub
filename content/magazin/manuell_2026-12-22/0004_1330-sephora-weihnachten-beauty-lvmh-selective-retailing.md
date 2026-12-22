@@ -7,6 +7,11 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Geschäft
 typ: artikel
 vorschau: ja
+image: assets/magazin/sephora-weihnachten-aufmacher.jpg
+image_alt: "Weihnachtlich dekorierter Sephora-Stand in einem Einkaufszentrum, von oben fotografiert, mit Christbaumkugeln und Geschenkboxen"
+image_credit: "Foto: Adeel Ahmed auf Unsplash"
+image_source: "https://unsplash.com/de/@manucmg?utm_source=dividenden-rechner&utm_medium=referral"
+image_lizenz: Unsplash
 quelle_name: "LVMH, Umsatz im dritten Quartal 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "LVMH"
 logo_symbol: MC.PA
@@ -28,11 +33,17 @@ Sephora verkauft nicht nur eigene Produkte, sondern Marken aus aller Welt unter 
 
 Das Herzstück sind die Adventskalender. Die Kette bietet drei Varianten mit je 24 Türchen an. Die Edition Collection kostet 59,99 Euro, die Premium-Variante 99,99 Euro, und die Edition Favorites mit überwiegend Reisegrößen bekannter Marken 168,95 Euro. Für Favorites nennt Sephora einen Warenwert von 589 Euro. Dieser Wert beruht auf Ladenpreisen, ein Teil davon wurde offenbar aus dem Preis großer Flaschen abgeleitet. Der teuerste Kalender war zunächst nur in der App erhältlich, ein Trick, der den Reiz des Knappen nutzt und die Kundinnen an die eigene Plattform bindet.
 
+![Reihen goldener Lippenstifte in einem Kosmetikregal](/assets/magazin/sephora-lippenstifte.jpg)
+*Beauty als Einstiegsluxus: Lippenstifte im Regal. Foto: [Philippe Murray-Pietsch auf Unsplash](https://unsplash.com/de/@pmpietsch?utm_source=dividenden-rechner&utm_medium=referral)*
+
 ## München bekommt seinen ersten Sephora-Laden
 
 In Deutschland war Sephora lange nur mit Verkaufsflächen in Kaufhäusern vertreten, in München im Galeria Kaufhof am Marienplatz. Am 10. April 2026 hat die Kette in der Sendlinger Straße 18 ihren ersten eigenständigen Laden der Stadt eröffnet, mitten in der Fußgängerzone. Das Sortiment reicht von Make-up über Hautpflege bis zu Düften und Beauty-Werkzeugen, Kundinnen können testen und sich beraten lassen. Angesprochen wird vor allem die Generation Z und die Millennials, aber auch kaufkräftige Kundschaft, die gezielt nach Luxus- und Exklusivmarken sucht.
 
 Hinzu kommt die Eigenmarke Sephora Collection, die hochwertige Produkte zu Preisen verkauft, die sich an Drogerien orientieren. Sie ist die Brücke zwischen Luxus und Alltag: Wer das 600-Euro-Parfum nicht kauft, nimmt den Lippenstift der Hausmarke mit.
+
+![Sephora-Filiale bei Nacht mit großem Werbebild](/assets/magazin/sephora-fassade-nacht.jpg)
+*Sephora gehört zum Luxuskonzern LVMH. Foto: [Deva Darshan auf Unsplash](https://unsplash.com/de/@darshan394?utm_source=dividenden-rechner&utm_medium=referral)*
 
 ## Was das für LVMH bedeutet
 
