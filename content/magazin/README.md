@@ -24,10 +24,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (933)
+### Online (934)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 22.12.2026 22:22 | Texas Pacific Land Corporation trauert um Board-Mitglied General Donald G. Cook | [79738777_2026-12-22/7777_2222-texas-pacific-land-verstorbenes-board-mitglied-donald-cook.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7777_2222-texas-pacific-land-verstorbenes-board-mitglied-donald-cook.md) |
 | 22.12.2026 22:20 | Raymond James Financial meldet Betriebsdaten für November | [79738777_2026-12-22/7779_2220-raymond-james-financial-betriebsdaten-november-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7779_2220-raymond-james-financial-betriebsdaten-november-2026.md) |
 | 22.12.2026 22:19 | Blackstone beziffert Erträge aus Verkäufen für das vierte Quartal vorab | [79738777_2026-12-22/7780_2219-blackstone-quartalszahlen-q4-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7780_2219-blackstone-quartalszahlen-q4-2026.md) |
 | 22.12.2026 22:14 | Aflac realisiert Segmentstruktur und veröffentlicht Finanzzahlen zum dritten Quartal 2026 | [79738777_2026-12-22/7785_2214-aflac-finanzzahlen-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7785_2214-aflac-finanzzahlen-q3-2026.md) |
