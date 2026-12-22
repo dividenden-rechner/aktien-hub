@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "slug": "international-paper-delisting-londoner-boerse",
+   "title": "International Paper schließt Delisting an der Londoner Börse ab",
+   "sym": "IP",
+   "date": "2026-12-22T12:29:00+01:00"
+  },
+  {
+   "slug": "diamondback-energy-aktienrueckkauf-sgf",
+   "title": "Diamondback Energy ändert Vereinbarung mit SGF und erweitert Aktienrückkauf",
+   "sym": "FANG",
+   "date": "2026-12-22T12:28:00+01:00"
+  },
+  {
    "slug": "ing-groep-fortschritte-aktienrueckkauf-dezember-2026",
    "title": "ING Groep meldet Fortschritte beim Aktienrückkaufprogramm",
    "sym": "ING",
@@ -11,12 +23,6 @@
    "title": "A. O. Smith veröffentlicht ergänzende Finanzinformationen",
    "sym": "AOS",
    "date": "2026-12-22T12:19:00+01:00"
-  },
-  {
-   "slug": "diamondback-energy-aktienrueckkauf-vereinbarung",
-   "title": "Diamondback Energy ändert Vereinbarung und weitet Aktienrückkauf aus",
-   "sym": "FANG",
-   "date": "2026-12-22T12:17:00+01:00"
   },
   {
    "slug": "reckitt-senkt-umsatzprognose-china",
