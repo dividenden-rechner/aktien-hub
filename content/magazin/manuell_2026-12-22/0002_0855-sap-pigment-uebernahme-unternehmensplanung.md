@@ -15,6 +15,7 @@ image: assets/magazin/sap-pigment-aufmacher.jpg
 image_alt: "Firmenzentrale von SAP in Walldorf mit dem SAP-Logo am weißen Gebäude, davor Spaziergänger und junge Laubbäume unter blauem Himmel"
 image_credit: "Foto: SAP"
 image_lizenz: "Pressebild, von SAP bereitgestellt"
+logo_file: assets/logos/sap-de.png
 ---
 SAP will sein Planungsgeschäft mit einem Zukauf aus Frankreich verstärken. Der Softwarekonzern aus Walldorf hat am Dienstagmorgen bekannt gegeben, dass er mit den Anteilseignern von Pigment exklusiv über eine Übernahme verhandelt. Pigment sitzt in Paris und bietet eine KI-Plattform, mit der Unternehmen Finanzen, Lieferketten, Personal, Einkauf und Vertrieb planen und ihre Zahlen konsolidieren. Einen Kaufpreis nennt SAP nicht.
 
