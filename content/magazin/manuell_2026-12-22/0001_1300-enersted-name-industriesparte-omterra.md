@@ -1,5 +1,5 @@
 ---
-title: "Enersted: Ein alter Markenname geistert durch Omterra, und die Industriesparte braucht bald einen neuen"
+title: "Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick"
 description: "Im Umfeld von Omterra, vormals Siemens Energy, kursiert der Name Enersted für die künftig eigenständige Industriesparte. Die Marke gibt es seit 2019, der Konzern bestätigt sie, über den künftigen Marktauftritt schweigt er. Was dahinter steckt und was die Abspaltung bedeutet."
 date: 2026-12-22 13:00
 author: "Kilian Treß"
@@ -21,7 +21,7 @@ Bei Omterra, dem früheren Siemens Energy, macht ein Name die Runde: Enersted. E
 
 !!! kurz "Kurz gesagt"
     **Name:** Enersted ist eine Marke des Konzerns, sie wurde erstmals 2019 angemeldet. Im August 2026 folgte eine neue deutsche Anmeldung, fünf Tage vor der Ankündigung der Abspaltung.
-    **Konzern:** Der Name gehöre zu den Marken, die der Konzern seit mehreren Jahren gesichert habe. Über den künftigen Marktauftritt werde er zu gegebener Zeit informieren.
+    **Konzern:** Der Name gehöre zu den Marken, die der Konzern seit mehreren Jahren gesichert habe. Über den künftigen Marktauftritt werde er zu gegebener Zeit informieren. Das ist kein Ja, aber auch kein ausdrückliches Nein.
     **Einordnung:** Das Warenverzeichnis passt zur Industriesparte, beweist aber keinen Plan. Eine Entscheidung zur Sparte fällt nicht vor etwa Mitte 2027.
 
 ## Was im Markenregister steht
@@ -34,7 +34,7 @@ Die Omterra Global GmbH & Co. KG, eine Konzerngesellschaft mit Sitz in München,
 
 Auf Anfrage antwortete die Pressestelle von Omterra: „Wir bereiten derzeit die rechtliche Verselbstständigung unseres Geschäftsbereichs Transformation of Industry vor. Dazu gehören auch die notwendigen organisatorischen und rechtlichen Vorbereitungen. Der Name Enersted gehört zu den Marken, die wir bereits seit mehreren Jahren gesichert haben. Über weitere Schritte, einschließlich des künftigen Marktauftritts, werden wir zu gegebener Zeit informieren."
 
-Das bestätigt den Besitz der Marke und die Vorbereitungen für die Trennung. Ob Enersted der Name der Sparte wird, sagt die Antwort nicht. Der Satz zum künftigen Marktauftritt lässt die Frage ausdrücklich offen.
+Das bestätigt den Besitz der Marke und die Vorbereitungen für die Trennung. Ob Enersted der Name der Sparte wird, sagt die Antwort nicht. Ein Ja ist das natürlich nicht, ein ausdrückliches Nein aber auch nicht. Der Konzern widerspricht dem Namen nicht, er bestätigt ihn aber ebenso wenig. Der Satz zum künftigen Marktauftritt lässt die Frage ausdrücklich offen.
 
 ## Der Name ist älter als die Abspaltung
 
