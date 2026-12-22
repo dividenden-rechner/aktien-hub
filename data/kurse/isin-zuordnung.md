@@ -2,7 +2,7 @@
 
 Spalten der Liste: 153
 Instrumente nach Filter: 2346
-Zugeordnet: **665** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 38.
+Zugeordnet: **662** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 41.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -45,7 +45,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
 ## Ohne Treffer
 
-- AAT (AMERICAN ASSETS TRUST, INC.): bester Kandidat SAMARA ASSET GRP. EO 0,05 MT0001770107 (0.77)
+- AAT (American Assets Trust, Inc.): bester Kandidat SAMARA ASSET GRP. EO 0,05 MT0001770107 (0.77)
 - ACGL (ARCH CAPITAL GROUP LTD.): bester Kandidat READCREST CAPITAL AG O.N. DE000A0LE3J1 (0.72)
 - AES (THE AES CORPORATION): bester Kandidat AGEAS SA/NV BE0974264930 (0.78)
 - AMCR (Amcor plc): bester Kandidat FAMICORD AG DE000A0BL849 (0.80)
@@ -65,7 +65,6 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - KSPI (Joint Stock Company Kaspi.kz): bester Kandidat OTTOBOCK SE+CO.KGAA  O.N. DE000BCK2223 (0.58)
 - KVUE (Kenvue Inc.): bester Kandidat ENEL S.P.A.          EO 1 IT0003128367 (0.63)
 - LARK (LANDMARK BANCORP, INC.): bester Kandidat SCAND.TOBACCO GROUP DK 1 DK0060696300 (0.58)
-- LINE (Lineage, Inc.): bester Kandidat LINDE PLC        EO -,001 IE000S9YS762 (0.70)
 - MSEX (MIDDLESEX WATER COMPANY): bester Kandidat HEIDELBERG MATERIALS O.N. DE0006047004 (0.54)
 - NC (NACCO INDUSTRIES, INC.): bester Kandidat MS INDUSTRIE AG DE0005855183 (0.74)
 - NCLH (NORWEGIAN CRUISE LINE HOLDINGS LTD.): bester Kandidat ORANGE INH.          EO 4 FR0000133308 (0.55)
@@ -83,3 +82,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)
 - TT (TRANE TECHNOLOGIES PLC): bester Kandidat BERTRANDT AG O.N. DE0005232805 (0.60)
+- ULTA (ULTA BEAUTY, INC.): bester Kandidat SECUNET SECURITY AG O.N. DE0007276503 (0.55)
+- UNP (UNION PACIFIC CORP): bester Kandidat KONINKL. PHILIPS EO -,20 NL0000009538 (0.53)
+- UPS (United Parcel Service, Inc.): bester Kandidat UNITED LABELS O.N. DE0005489561 (0.68)
+- URI (United Rentals, Inc.): bester Kandidat UNITED LABELS O.N. DE0005489561 (0.77)
