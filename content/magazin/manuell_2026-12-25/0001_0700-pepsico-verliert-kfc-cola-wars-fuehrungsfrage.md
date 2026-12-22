@@ -15,7 +15,7 @@ logo_name: "PepsiCo"
 logo_file: assets/logos/pep.png
 story_chart: assets/magazin/pepsico-kurs-vier-wochen.png
 image: https://images.unsplash.com/photo-1646524358939-13188fa8467c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8Zm91bnRhaW4lMjBkcmluayUyMGRpc3BlbnNlciUyMGljZXxlbnwxfDB8fHwxNzk3OTUxODcxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: orange soda from the fountain"
+image_alt: "Becher mit orangefarbenem Erfrischungsgetränk aus dem Zapfhahn"
 image_credit: "Foto: Josephina Kolpachnikof auf Unsplash"
 image_source: https://unsplash.com/photos/a-close-up-of-a-cup-of-liquid-on-a-table-qCTi6Mv9ZuE?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@jokostudios?utm_source=dividenden-rechner&utm_medium=referral
