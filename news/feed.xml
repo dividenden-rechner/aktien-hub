@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 22 Dec 2026 07:54:05 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 22 Dec 2026 07:58:45 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
 <item><title>SAP will den Planungsspezialisten Pigment kaufen und setzt für die Unternehmensplanung auf KI-Agenten</title><link>https://dividenden-rechner.github.io/aktien-hub/news/sap-pigment-uebernahme-unternehmensplanung/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/sap-pigment-uebernahme-unternehmensplanung/</guid><pubDate>Tue, 22 Dec 2026 08:55:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>SAP verhandelt exklusiv über die Übernahme von Pigment, einer KI-Plattform für Unternehmensplanung aus Paris. Was die Mitteilung sagt, was offen bleibt und wie SAP im Aktien-Hub im Vergleich zu Oracle, Salesforce und Workday dasteht.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/sap-pigment-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>SAP will sein Planungsgeschäft mit einem Zukauf aus Frankreich verstärken. Der Softwarekonzern aus Walldorf hat am Dienstagmorgen bekannt gegeben, dass er mit den Anteilseignern von Pigment exklusiv über eine Übernahme verhandelt. Pigment sitzt in Paris und bietet eine KI-Plattform, mit der Unternehmen Finanzen, Lieferketten, Personal, Einkauf und Vertrieb planen und ihre Zahlen konsolidieren. Einen Kaufpreis nennt SAP nicht.</p>
 <div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -51,7 +51,7 @@
 <td>–</td>
 </tr>
 <tr>
-<td><span class="tl tl-0"></span>ServiceNow</td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/now.png" alt="" width="24" height="24" loading="lazy">ServiceNow</td>
 <td>57,2</td>
 <td>–</td>
 <td>–</td>
@@ -132,7 +132,7 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="tl tl-0"></span><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/asml-holding/">ASML</a></td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/asml.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/asml-holding/">ASML</a></td>
 <td>54,2</td>
 <td>0,49 %</td>
 <td>23 %</td>
@@ -150,7 +150,7 @@
 <td>20 %</td>
 </tr>
 <tr>
-<td><span class="tl tl-0"></span><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kla/">KLA</a></td>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/klac.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kla/">KLA</a></td>
 <td>38,5</td>
 <td>0,60 %</td>
 <td>27 %</td>
