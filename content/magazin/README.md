@@ -21,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (922)
+### Online (923)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -29,6 +29,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 22.12.2026 12:28 | Diamondback Energy ändert Vereinbarung mit SGF und erweitert Aktienrückkauf | [79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md) |
 | 22.12.2026 12:20 | ING Groep meldet Fortschritte beim Aktienrückkaufprogramm | [79738777_2026-12-22/8779_1220-ing-groep-fortschritte-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8779_1220-ing-groep-fortschritte-aktienrueckkauf-dezember-2026.md) |
 | 22.12.2026 12:19 | A. O. Smith veröffentlicht ergänzende Finanzinformationen | [79738777_2026-12-22/8780_1219-a-o-smith-finanzinformationen-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8780_1219-a-o-smith-finanzinformationen-q3-2026.md) |
+| 22.12.2026 11:55 | Geo Energy verkauft 6,7 % der Infrastruktur-Tochter: Bewertung erreicht 1,5 Mrd. USD | [79738777_2026-12-22/8844_1155-geo-energy-resources-infrastruktur-deal-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8844_1155-geo-energy-resources-infrastruktur-deal-2026.md) |
 | 22.12.2026 10:25 | Reckitt senkt zum zweiten Mal die Umsatzprognose, China bremst im Schlussquartal | [manuell_2026-12-22/0003_1025-reckitt-senkt-umsatzprognose-china.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0003_1025-reckitt-senkt-umsatzprognose-china.md) |
 | 22.12.2026 08:55 | SAP will den Planungsspezialisten Pigment kaufen und setzt für die Unternehmensplanung auf KI-Agenten | [manuell_2026-12-22/0002_0855-sap-pigment-uebernahme-unternehmensplanung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0002_0855-sap-pigment-uebernahme-unternehmensplanung.md) |
 | 22.12.2026 03:52 | EU-Gasspeicher 75 % voll – niedrigster Stand seit 2012 | [79738777_2026-12-22/9647_0352-eu-gas-speicher-niedrigster-stand-2012.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/9647_0352-eu-gas-speicher-niedrigster-stand-2012.md) |
