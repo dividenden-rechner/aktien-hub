@@ -18,7 +18,7 @@ logo_symbol: MC.PA
 logo_file: assets/logos/mc-pa.png
 logo_domain: lvmh.com
 story_chart: assets/magazin/lvmh-kurs-vier-wochen.png
-story_text: "Sephora ist in diesen Wochen der Beauty-Hype zu Weihnachten: Adventskalender zwischen 60 und 169 Euro, ein neuer Laden in der Münchner Sendlinger Straße und eine Eigenmarke, die Glanz zum Drogeriepreis verspricht.\nFür den Mutterkonzern LVMH zählt das. Das Geschäft mit Parfümerien wächst im dritten Quartal um 8 Prozent, die Mode schrumpft um 5 Prozent.\nDie Aktie hat im Dezember Luft verloren, steht aber mit einem KGV von 14,6 und einer Dividendenrendite von gut 3,5 Prozent günstiger da als die meisten Beauty-Konkurrenten."
+story_text: "Sephora ist in diesen Wochen der Beauty-Hype zu Weihnachten: Adventskalender zwischen 60 und 169 Euro, ein neuer Laden in der Münchner Sendlinger Straße und eine Eigenmarke, die Glanz zum Drogeriepreis verspricht.\nFür den Mutterkonzern LVMH zählt das. Das Geschäft mit Parfümerien wächst im dritten Quartal um 8 Prozent, die Mode schrumpft um 5 Prozent.\nDie Aktie hat im Dezember Luft verloren, steht aber mit einem KGV von 16,9 und einer Dividendenrendite von gut 3,5 Prozent günstiger da als die meisten Beauty-Konkurrenten."
 ---
 Leonard Lauder, lange Jahre Chef des Kosmetikkonzerns Estée Lauder, beobachtete nach den Anschlägen vom 11. September 2001 etwas Auffälliges: Obwohl die Wirtschaft schwächelte, kauften die Kundinnen mehr Lippenstifte. Aus der Beobachtung wurde der „Lipstick-Effekt“, die Faustregel, dass sich Menschen in schwierigen Zeiten kleine Luxusgüter gönnen, wenn große Anschaffungen zu teuer werden. Ein Lippenstift ersetzt keine Handtasche, aber er schenkt ein Stück Glanz für wenig Geld.
 
@@ -29,7 +29,7 @@ In den Läden von Sephora drängen sich in diesen Tagen vor allem junge Kundinne
 !!! kurz "Kurz gesagt"
     **Hype:** Sephora bringt zu Weihnachten drei Adventskalender zwischen 59,99 und 168,95 Euro heraus und hat im April in München den ersten eigenen Laden eröffnet.
     **Zahlen:** Im dritten Quartal wuchs die Sparte Selective Retailing, zu der Sephora gehört, organisch um 8 Prozent. Mode und Lederwaren schrumpften um 5 Prozent.
-    **Aktie:** LVMH kostet 367,30 Euro, das KGV liegt im Aktien-Hub bei 14,6. L'Oréal wird mit 39,5 gehandelt.
+    **Aktie:** LVMH kostet 369,50 Euro, das KGV liegt im Aktien-Hub bei 16,9. L'Oréal wird mit 39,3 gehandelt.
 
 ## Warum Sephora gerade jetzt zieht
 
@@ -61,16 +61,16 @@ Sephora ist damit das, was der Konzern in einem schwachen Luxusjahr braucht: ein
 
 Die Aktie verlor in den vier Wochen bis zum 18. Dezember gut 3 Prozent und schloss bei 367,30 Euro. L'Oréal legte im selben Zeitraum 5 Prozent zu, Estée Lauder gut 10 Prozent, Beiersdorf verlor knapp 2 Prozent. Die Anleger belohnen also gerade die reinen Beauty-Werte, während der Luxuskonzern mit seiner schwachen Mode zurückfällt.
 
-Das KGV von LVMH liegt im Aktien-Hub bei 14,6, die Dividende bei 13,00 Euro je Aktie, das entspricht einer Rendite von 3,54 Prozent. Der Börsenwert beträgt rund 184 Milliarden Euro. Beide Konzerne geben gut die Hälfte ihres freien Cashflows an die Aktionäre weiter: LVMH rund 57 Prozent, L'Oréal 55 Prozent. Die Dividende ist bei beiden gedeckt, und es bleibt Geld für Läden und Marken. Wer Sephora als Wachstumsgeschichte sieht, bekommt sie bei LVMH zu einem deutlich niedrigeren Preis als bei den reinen Kosmetikkonzernen, trägt aber die Schwäche im Modegeschäft mit.
+Das KGV von LVMH liegt im Aktien-Hub bei 16,9, die Dividende bei 13,00 Euro je Aktie, das entspricht einer Rendite von 3,52 Prozent. Der Börsenwert beträgt rund 184 Milliarden Euro. Beide Konzerne geben nur einen Teil ihres freien Cashflows an die Aktionäre weiter: LVMH 45 Prozent, L'Oréal 54 Prozent. Die Dividende ist bei beiden gedeckt, und es bleibt Geld für Läden und Marken. Wer Sephora als Wachstumsgeschichte sieht, bekommt sie bei LVMH zu einem deutlich niedrigeren Preis als bei den reinen Kosmetikkonzernen, trägt aber die Schwäche im Modegeschäft mit.
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
 |---|---|---|---|
-| {{logo:mc-pa}}[LVMH](/aktien-hub/lvmh/) | 14,6 | 3,54 % | 57 % |
-| {{logo:or-pa}}[L'Oréal](/aktien-hub/l-oral/) | 39,5 | 1,59 % | 55 % |
+| {{logo:mc-pa}}[LVMH](/aktien-hub/lvmh/) | 16,9 | 3,52 % | 45 % |
+| {{logo:or-pa}}[L'Oréal](/aktien-hub/l-oral/) | 39,3 | 1,60 % | 54 % |
 | {{logo:el}}[Estée Lauder](/aktien-hub/estee-lauder-companies/) | 107,7 | 1,29 % | 33 % |
 | {{logo:bei-de}}[Beiersdorf](/aktien-hub/beiersdorf/) | 18,2 | 1,30 % | 74 % |
 
-*Werte aus dem Aktien-Hub, Stand 18. Dezember 2026, Ausschüttung vom Free Cashflow auf Basis der Geschäftsjahre 2025. Bei LVMH und L'Oréal aus den Jahreszahlen 2025 berechnet: LVMH 11,3 Milliarden Euro operativer Free Cashflow gegen rund 6,5 Milliarden Euro Dividendensumme (13,00 Euro je Aktie), L'Oréal 7,2 Milliarden Euro Free Cashflow gegen 3,9 Milliarden Euro ausgezahlte Dividende.*
+*Werte aus dem Aktien-Hub, Stand 21. Dezember 2026, Kennzahlen auf Basis der Geschäftsjahre 2025, Ausschüttung vom Free Cashflow (operativer Cashflow abzüglich Investitionen). LVMH weist selbst einen operativen Free Cashflow von 11,3 Milliarden Euro aus, der nach weiteren Abzügen niedriger liegt als der Wert im Aktien-Hub.*
 
 ## Einordnung
 
