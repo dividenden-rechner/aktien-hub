@@ -3,13 +3,14 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (3)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
+| 22.12.2026 13:30 | Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts | [manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md) |
 | 22.12.2026 13:00 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 
 ### Zur Freigabe: Entwürfe (2)
