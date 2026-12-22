@@ -5,7 +5,7 @@ date: 2026-12-21 22:55
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Management
-typ: kurz
+typ: artikel
 quelle_name: "Commerzbank, Ad-hoc-Mitteilung vom 21. Dezember 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Commerzbank"
 logo_symbol: CBK.DE
