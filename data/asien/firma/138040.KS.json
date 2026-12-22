@@ -1,0 +1,528 @@
+{
+  "n": "Meritz Financial Group Inc.",
+  "isin": "KR7138040001",
+  "land": "KR",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "KRW",
+  "std": "IFRS",
+  "quelle": "Muse Südkorea Top 50 Paket KR-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.meritzgroup.com",
+  "hinweis": "Währung KRW wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "gewinn": [
+      [
+        "2020-12-31",
+        489716000000
+      ],
+      [
+        "2021-12-31",
+        789222000000
+      ],
+      [
+        "2022-12-31",
+        1391722000000
+      ],
+      [
+        "2023-12-31",
+        2041749000000
+      ],
+      [
+        "2024-12-31",
+        2306096000000
+      ],
+      [
+        "2025-12-31",
+        2300360000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        -4342105000000
+      ],
+      [
+        "2021-12-31",
+        -1923739000000
+      ],
+      [
+        "2022-12-31",
+        7926594000000
+      ],
+      [
+        "2023-12-31",
+        -1271036000000
+      ],
+      [
+        "2024-12-31",
+        -3918171000000
+      ],
+      [
+        "2025-12-31",
+        -6472007000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        3349221000000
+      ],
+      [
+        "2021-12-31",
+        3720934000000
+      ],
+      [
+        "2022-12-31",
+        4943971000000
+      ],
+      [
+        "2023-12-31",
+        9581907000000
+      ],
+      [
+        "2024-12-31",
+        10094443000000
+      ],
+      [
+        "2025-12-31",
+        10322630000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        2580482000000
+      ],
+      [
+        "2021-12-31",
+        4550225000000
+      ],
+      [
+        "2022-12-31",
+        5922682000000
+      ],
+      [
+        "2023-12-31",
+        4928102000000
+      ],
+      [
+        "2024-12-31",
+        4999589000000
+      ],
+      [
+        "2025-12-31",
+        9292380000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        27834188000000
+      ],
+      [
+        "2021-12-31",
+        33873798000000
+      ],
+      [
+        "2022-12-31",
+        32356368000000
+      ],
+      [
+        "2023-12-31",
+        32968126000000
+      ],
+      [
+        "2024-12-31",
+        39593697000000
+      ],
+      [
+        "2025-12-31",
+        51613068000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        118463000000
+      ],
+      [
+        "2021-12-31",
+        26406000000
+      ],
+      [
+        "2022-12-31",
+        12711000000
+      ],
+      [
+        "2023-12-31",
+        448171000000
+      ],
+      [
+        "2024-12-31",
+        242686000000
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        131626000
+      ],
+      [
+        "2021-12-31",
+        125744000
+      ],
+      [
+        "2022-12-31",
+        121057000
+      ],
+      [
+        "2023-12-31",
+        189903000
+      ],
+      [
+        "2024-12-31",
+        179767000
+      ],
+      [
+        "2025-12-31",
+        168299000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        3596.0
+      ],
+      [
+        "2021-12-31",
+        5932.0
+      ],
+      [
+        "2022-12-31",
+        11097.0
+      ],
+      [
+        "2023-12-31",
+        11020.0
+      ],
+      [
+        "2024-12-31",
+        12259.0
+      ],
+      [
+        "2025-12-31",
+        12903.0
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        900.0
+      ],
+      [
+        "2021-12-31",
+        210.0
+      ],
+      [
+        "2022-12-31",
+        105.0
+      ],
+      [
+        "2023-12-31",
+        2360.0
+      ],
+      [
+        "2024-12-31",
+        1350.0
+      ],
+      [
+        "2025-12-31",
+        0.0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        69564426000000
+      ],
+      [
+        "2021-12-31",
+        82030937000000
+      ],
+      [
+        "2022-12-31",
+        88977399000000
+      ],
+      [
+        "2023-12-31",
+        102235843000000
+      ],
+      [
+        "2024-12-31",
+        115578247000000
+      ],
+      [
+        "2025-12-31",
+        135457984000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        62687116000000
+      ],
+      [
+        "2021-12-31",
+        75147648000000
+      ],
+      [
+        "2022-12-31",
+        80435429000000
+      ],
+      [
+        "2023-12-31",
+        92138658000000
+      ],
+      [
+        "2024-12-31",
+        104648211000000
+      ],
+      [
+        "2025-12-31",
+        124196776000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        153792000000
+      ],
+      [
+        "2021-12-31",
+        147355000000
+      ],
+      [
+        "2022-12-31",
+        88689000000
+      ],
+      [
+        "2023-12-31",
+        86785000000
+      ],
+      [
+        "2024-12-31",
+        83915000000
+      ],
+      [
+        "2025-12-31",
+        89255000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        509654000000
+      ],
+      [
+        "2021-12-31",
+        473954000000
+      ],
+      [
+        "2022-12-31",
+        983837000000
+      ],
+      [
+        "2023-12-31",
+        1853421000000
+      ],
+      [
+        "2024-12-31",
+        1977306000000
+      ],
+      [
+        "2025-12-31",
+        2036240000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        1824465000000
+      ],
+      [
+        "2021-12-31",
+        1912498000000
+      ],
+      [
+        "2022-12-31",
+        2941245000000
+      ],
+      [
+        "2023-12-31",
+        3903884000000
+      ],
+      [
+        "2024-12-31",
+        4021707000000
+      ],
+      [
+        "2025-12-31",
+        4145908000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        363813000000
+      ],
+      [
+        "2021-12-31",
+        519017000000
+      ],
+      [
+        "2022-12-31",
+        778541000000
+      ],
+      [
+        "2023-12-31",
+        719189000000
+      ],
+      [
+        "2024-12-31",
+        807712000000
+      ],
+      [
+        "2025-12-31",
+        811417000000
+      ]
+    ]
+  },
+  "belege": {
+    "gewinn": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "operativer_cf": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "eigenkapital": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "liquide_mittel": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "schulden_lang": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "aktien_verw": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "eps_verw": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "bilanzsumme": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "abschreibungen": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "zinsaufwand": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "zinsertrag": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    },
+    "steuern": {
+      "2020": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2020.pdf",
+      "2021": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2022.pdf",
+      "2022": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2023": "https://companiesmarketcap.com/financial-statements/102393.fs.en.2023.pdf",
+      "2024": "https://www.meritzgroup.com",
+      "2025": "https://www.meritzgroup.com"
+    }
+  },
+  "abgerufen": "2026-12-13",
+  "human_review": "pending"
+}
