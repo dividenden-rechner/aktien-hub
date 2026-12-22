@@ -9,6 +9,7 @@ typ: kurz
 quelle_name: "SAP, Pressemitteilung vom 22. Dezember 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "SAP"
 logo_symbol: SAP.DE
+logo_file: assets/logos/sap-de.png
 logo_domain: sap.com
 image: assets/magazin/sap-pigment-aufmacher.jpg
 image_alt: "Firmenzentrale von SAP in Walldorf mit dem SAP-Logo am weißen Gebäude, davor Spaziergänger und junge Laubbäume unter blauem Himmel"
