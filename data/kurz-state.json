@@ -703,12 +703,28 @@
 "sec:0001136893-26-000066": "2026-12-21",
 "sec:0001104659-26-139714": "2026-12-21",
 "nsm:438fb531-397c-4a34-897f-153331b290f0": "2026-12-21",
-"sec:0001171843-26-008203": "2026-12-21",
-"sec:0001140361-26-049057": "2026-12-21"
+"sec:0001171843-26-008203": "2026-12-22",
+"sec:0001140361-26-049057": "2026-12-22",
+"sec:0001104659-26-139738": "2026-12-22",
+"sec:0000091142-26-000111": "2026-12-22",
+"sec:0001564708-26-000287": "2026-12-22",
+"sec:0001171843-26-008210": "2026-12-22",
+"sec:0001628280-26-080768": "2026-12-22",
+"sec:0001654954-26-010712": "2026-12-22",
+"sec:0001654954-26-010717": "2026-12-22",
+"sec:0001654954-26-010720": "2026-12-22",
+"sec:0001654954-26-010737": "2026-12-22",
+"sec:0000723531-26-000011": "2026-12-22",
+"feed:https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027": "2026-12-22",
+"feed:https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027": "2026-12-22",
+"feed:https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory": "2026-12-22",
+"feed:https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion": "2026-12-22",
+"feed:https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j": "2026-12-22",
+"feed:https://group.ntt/en/newsrelease/2026/12/22/261222a.html": "2026-12-22"
 },
 "budget": {
-"day": "2026-12-21",
-"n": 9
+"day": "2026-12-22",
+"n": 8
 },
 "fails": {
 "ir:0000804328-26-000127": 1
