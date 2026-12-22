@@ -23,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (928)
+### Online (929)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 22.12.2026 15:55 | Paychex will mehr sein als ein Lohnabrechner: Was die neue Investorenpräsentation zeigt | [manuell_2026-12-22/0008_1555-paychex-investorenpraesentation-vom-lohnabrechner-zum-hr-konzern.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0008_1555-paychex-investorenpraesentation-vom-lohnabrechner-zum-hr-konzern.md) |
 | 22.12.2026 14:46 | Paychex steigert Umsatz im zweiten Quartal und hebt Prognose an | [79738777_2026-12-22/8553_1446-paychex-q2-2027-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8553_1446-paychex-q2-2027-zahlen.md) |
 | 22.12.2026 13:25 | Gilead bekommt die Zulassung für seine neue Zelltherapie gegen Knochenmarkkrebs | [manuell_2026-12-22/0007_1325-gilead-zenddmya-anito-cel-fda-zulassung-multiples-myelom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0007_1325-gilead-zenddmya-anito-cel-fda-zulassung-multiples-myelom.md) |
 | 22.12.2026 13:20 | Merck und Moderna: Die FDA prüft die erste mRNA-Krebstherapie im Schnellverfahren | [manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md) |
