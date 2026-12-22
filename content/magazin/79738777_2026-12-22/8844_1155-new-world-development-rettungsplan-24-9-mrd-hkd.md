@@ -14,6 +14,7 @@ image_credit: "Foto: Zoshua Colah auf Unsplash"
 image_source: https://unsplash.com/photos/modern-high-rise-apartment-buildings-jujtr95R5Ts?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@zoshuacolah?utm_source=dividenden-rechner&utm_medium=referral
 typ: kurz
+logo_file: assets/logos/0017-hk.png
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Hongkong/China. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: South China Morning Post -->
 

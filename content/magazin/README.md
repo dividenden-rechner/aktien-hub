@@ -23,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (926)
+### Online (927)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 22.12.2026 13:25 | Gilead bekommt die Zulassung für seine neue Zelltherapie gegen Knochenmarkkrebs | [manuell_2026-12-22/0007_1325-gilead-zenddmya-anito-cel-fda-zulassung-multiples-myelom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0007_1325-gilead-zenddmya-anito-cel-fda-zulassung-multiples-myelom.md) |
 | 22.12.2026 13:20 | Merck und Moderna: Die FDA prüft die erste mRNA-Krebstherapie im Schnellverfahren | [manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md) |
 | 22.12.2026 12:29 | International Paper schließt Delisting an der Londoner Börse ab | [79738777_2026-12-22/8770_1229-international-paper-delisting-londoner-boerse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8770_1229-international-paper-delisting-londoner-boerse.md) |
 | 22.12.2026 12:28 | Diamondback Energy ändert Vereinbarung mit SGF und erweitert Aktienrückkauf | [79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md) |

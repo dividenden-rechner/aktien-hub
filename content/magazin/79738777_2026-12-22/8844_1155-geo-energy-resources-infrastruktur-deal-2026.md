@@ -14,6 +14,7 @@ image_credit: "Foto: Dominik Vanyi auf Unsplash"
 image_source: https://unsplash.com/photos/yellow-truck-on-gray-road-during-daytime-1HEDPbH6HIE?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@dominik_photography?utm_source=dividenden-rechner&utm_medium=referral
 typ: kurz
+logo_file: assets/logos/re4-si.png
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Suedostasien. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: The Business Times -->
 
