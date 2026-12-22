@@ -1,6 +1,7 @@
 ---
 title: "Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick"
-description: "Im Umfeld von Omterra, vormals Siemens Energy, kursiert der Name Enersted für die künftig eigenständige Industriesparte. Die Marke gibt es seit 2019, der Konzern bestätigt sie, über den künftigen Marktauftritt schweigt er. Was dahinter steckt und was die Abspaltung bedeutet."
+seo_title: "Enersted: Neuer Name der Omterra-Industriesparte? Marke gehört dem Konzern"
+description: "Wird Enersted der neue Name der abgespaltenen Industriesparte von Omterra, vormals Siemens Energy? Die Marke gibt es seit 2019 und gehört dem Konzern. Er sagt weder Ja noch Nein. Was hinter Enersted steckt und was die Abspaltung bedeutet."
 date: 2026-12-22 13:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."

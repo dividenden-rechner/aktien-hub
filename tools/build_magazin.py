@@ -913,7 +913,7 @@ def build_post(p, posts, ordner="news"):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     extra = '<meta property="article:published_time" content="%s">\n<meta property="article:modified_time" content="%s">\n<meta property="article:section" content="%s">\n' % (iso(p["pub"]), iso(p["upd"]), esc(p["category"]))
     extra += "".join('<script type="application/ld+json">%s</script>\n' % json.dumps(x, ensure_ascii=False) for x in ld)
-    o = head(depth, p["title"], p["description"], url, "article", absu(make_share_card(p, slug, (p.get("share_image") or "").lstrip("/") or img)).replace("&", "&amp;"), extra) + nav_html(depth, "news") + "</nav></div></header>\n"
+    o = head(depth, (p.get("seo_title") or p["title"]), p["description"], url, "article", absu(make_share_card(p, slug, (p.get("share_image") or "").lstrip("/") or img)).replace("&", "&amp;"), extra) + nav_html(depth, "news") + "</nav></div></header>\n"
     o += f'<script src="{pre}assets/navigation.js"></script>\n<script src="{pre}assets/logos.js"></script>\n<script src="{pre}assets/fkearn.js"></script>\n<main class="wrap"><article class="post">\n'
     o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <a href="{pre}{'ranglisten' if p.get('typ') == 'evergreen' else 'news'}/">{'Ranglisten' if p.get('typ') == 'evergreen' else 'News'}</a> › <span aria-current="page">{esc(p["title"])}</span></nav>\n'
     o += f'<p class="kicker">{esc(p["category"])}</p>\n{logo_html(p)}{kurs_chip(p)}<p class="lead">{esc(p["description"])}</p>\n'
