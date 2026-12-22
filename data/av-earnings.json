@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 10:58 UTC",
+ "updated": "2026-12-22 03:31 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1841,15 +1841,15 @@
   {
    "sym": "PAYX",
    "datum": "2026-12-22",
-   "eps_est": 1.275,
+   "eps_est": 1.2757,
    "name": "PAYCHEX INCORPORATED",
    "fiscal": "2026-11-30",
    "cur": "USD",
    "zeit": "vor",
    "eps_n": 19,
-   "rev_est": 1621436830.0,
+   "rev_est": 1621230950.0,
    "rev_n": 17,
-   "est_stand": "2026-12-19"
+   "est_stand": "2026-12-22"
   }
  ]
 }
