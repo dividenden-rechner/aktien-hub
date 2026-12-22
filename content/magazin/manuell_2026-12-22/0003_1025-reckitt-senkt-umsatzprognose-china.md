@@ -11,6 +11,8 @@ logo_name: "Reckitt"
 logo_symbol: RKT.L
 logo_file: assets/logos/rkt-l.png
 logo_domain: reckitt.com
+story_chart: assets/magazin/reckitt-prognose-2026-story-kurs.png
+story_text: "Reckitt senkt zum zweiten Mal in zwei Monaten die Umsatzprognose für 2026. Das organische Wachstum soll nur noch 3,0 bis 3,5 Prozent betragen, zuvor waren es 3,5 bis 4,5 Prozent.\nGrund ist China: Im vierten Quartal fällt der Umsatz dort im mittleren zweistelligen Prozentbereich, weil die Verkaufsplattformen in sozialen Netzwerken strenger eingreifen. Marge und Gewinn je Aktie bleiben unverändert.\nDie Aktie verliert am Vormittag rund 7 Prozent auf 60,44 Euro. Zahlen für das Gesamtjahr folgen am 25. Februar 2027."
 image: assets/magazin/reckitt-china-aufmacher.jpg
 image_alt: "Rosafarbene und weiße Fahnen mit dem Reckitt-Logo wehen vor einem modernen Bürogebäude unter bedecktem Himmel"
 image_credit: "Foto: Reckitt"
