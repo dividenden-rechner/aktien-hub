@@ -61,16 +61,16 @@ Sephora ist damit das, was der Konzern in einem schwachen Luxusjahr braucht: ein
 
 Die Aktie verlor in den vier Wochen bis zum 18. Dezember gut 3 Prozent und schloss bei 367,30 Euro. L'Oréal legte im selben Zeitraum 5 Prozent zu, Estée Lauder gut 10 Prozent, Beiersdorf verlor knapp 2 Prozent. Die Anleger belohnen also gerade die reinen Beauty-Werte, während der Luxuskonzern mit seiner schwachen Mode zurückfällt.
 
-Das KGV von LVMH liegt im Aktien-Hub bei 14,6, die Dividende bei 13,00 Euro je Aktie, das entspricht einer Rendite von 3,54 Prozent. Der Börsenwert beträgt rund 184 Milliarden Euro. Wer Sephora als Wachstumsgeschichte sieht, bekommt sie bei LVMH zu einem deutlich niedrigeren Preis als bei den reinen Kosmetikkonzernen, trägt aber die Schwäche im Modegeschäft mit.
+Das KGV von LVMH liegt im Aktien-Hub bei 14,6, die Dividende bei 13,00 Euro je Aktie, das entspricht einer Rendite von 3,54 Prozent. Der Börsenwert beträgt rund 184 Milliarden Euro. Beide Konzerne geben gut die Hälfte ihres freien Cashflows an die Aktionäre weiter: LVMH rund 57 Prozent, L'Oréal 55 Prozent. Die Dividende ist bei beiden gedeckt, und es bleibt Geld für Läden und Marken. Wer Sephora als Wachstumsgeschichte sieht, bekommt sie bei LVMH zu einem deutlich niedrigeren Preis als bei den reinen Kosmetikkonzernen, trägt aber die Schwäche im Modegeschäft mit.
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
 |---|---|---|---|
-| {{logo:mc-pa}}[LVMH](/aktien-hub/lvmh/) | 14,6 | 3,54 % | – |
-| {{logo:or-pa}}[L'Oréal](/aktien-hub/l-oral/) | 39,5 | 1,59 % | – |
+| {{logo:mc-pa}}[LVMH](/aktien-hub/lvmh/) | 14,6 | 3,54 % | 57 % |
+| {{logo:or-pa}}[L'Oréal](/aktien-hub/l-oral/) | 39,5 | 1,59 % | 55 % |
 | {{logo:el}}[Estée Lauder](/aktien-hub/estee-lauder-companies/) | 107,7 | 1,29 % | 33 % |
 | {{logo:bei-de}}[Beiersdorf](/aktien-hub/beiersdorf/) | 18,2 | 1,30 % | 74 % |
 
-*Werte aus dem Aktien-Hub, Stand 18. Dezember 2026. Für LVMH und L'Oréal liegt die Ausschüttung vom Free Cashflow im Aktien-Hub derzeit nicht vor.*
+*Werte aus dem Aktien-Hub, Stand 18. Dezember 2026, Ausschüttung vom Free Cashflow auf Basis der Geschäftsjahre 2025. Bei LVMH und L'Oréal aus den Jahreszahlen 2025 berechnet: LVMH 11,3 Milliarden Euro operativer Free Cashflow gegen rund 6,5 Milliarden Euro Dividendensumme (13,00 Euro je Aktie), L'Oréal 7,2 Milliarden Euro Free Cashflow gegen 3,9 Milliarden Euro ausgezahlte Dividende.*
 
 ## Einordnung
 
