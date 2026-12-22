@@ -24,10 +24,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (930)
+### Online (931)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 22.12.2026 22:14 | Aflac realisiert Segmentstruktur und veröffentlicht Finanzzahlen zum dritten Quartal 2026 | [79738777_2026-12-22/7785_2214-aflac-finanzzahlen-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7785_2214-aflac-finanzzahlen-q3-2026.md) |
 | 22.12.2026 17:13 | Samsung Electronics erhält CES-Award für energieeffizientes KI-Server-Modul | [79738777_2026-12-22/8286_1713-samsung-electronics-lpddr5x-socamm2-ces-award-2027.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8286_1713-samsung-electronics-lpddr5x-socamm2-ces-award-2027.md) |
 | 22.12.2026 15:55 | Paychex will mehr sein als ein Lohnabrechner: Was die neue Investorenpräsentation zeigt | [manuell_2026-12-22/0008_1555-paychex-investorenpraesentation-vom-lohnabrechner-zum-hr-konzern.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0008_1555-paychex-investorenpraesentation-vom-lohnabrechner-zum-hr-konzern.md) |
 | 22.12.2026 14:46 | Paychex steigert Umsatz im zweiten Quartal und hebt Prognose an | [79738777_2026-12-22/8553_1446-paychex-q2-2027-zahlen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8553_1446-paychex-q2-2027-zahlen.md) |
