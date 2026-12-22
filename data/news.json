@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:20:26.036170+00:00",
+ "updated": "2026-12-22T00:35:31.210591+00:00",
  "items": [
   {
    "sym": "GEV",
@@ -17,6 +17,15 @@
    "link": "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
    "date": "2026-12-21T14:00:00+00:00",
    "text": "Satellite service delivered by the JV members and powered by AST SpaceMobile will\ncomplement terrestrial networks, use carrier spectrum, and work with existing devices.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Give your future self the gift of AI skills this holiday season",
+   "link": "https://www.verizon.com/about/news/ai-skills-career-development",
+   "date": "2026-12-21T11:31:25+00:00",
+   "text": "Learn how to use free AI courses to build on your existing expertise, develop AI skills that align with your career goals and take the next step in your career development.",
    "quelle": "RSS"
   },
   {
@@ -1473,15 +1482,6 @@
    "link": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
    "date": "2026-12-14T08:00:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon customers get double Verizon Dollars this holiday season",
-   "link": "https://www.verizon.com/about/news/verizon-customers-double-verizon-dollars-holiday",
-   "date": "2026-12-14T07:56:24+00:00",
-   "text": "Verizon customers get 2X value on gift cards, 5X on live events and 10X on hotel stays when redeeming Verizon Dollars through December 31.",
    "quelle": "RSS"
   },
   {
@@ -4635,15 +4635,6 @@
    "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group--the-third-quarter-2026.html",
    "date": "2026-10-23T05:23:36+00:00",
    "text": "“The positive development in the Volvo Group's performance continued in Q3. We delivered net sales of SEK 119.5 billion, with an organic sales growth of 7%. Vehicle sales increased by 8% and service sales grew by 5% organically. We maintained good profitability, with adjusted operating income of SEK 14.7 billion (11.7) and an adjusted operating margin of 12.3% (10.6), supported by dedicated work across the Group. Operating cash flow in the Industrial Operations improved to SEK 7.2 billion,” says Martin Lundstedt, President and CEO.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "KO",
-   "name": "Coca-Cola",
-   "title": "The Coca-Cola Company Selects Agency Partners to Accelerate the Future of Marketing",
-   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1175/the-coca-cola-company-selects-agency-partners-to-accelerate-the-future-of-marketing",
-   "date": "2026-10-22T20:45:00+00:00",
-   "text": "",
    "quelle": "RSS"
   }
  ],
