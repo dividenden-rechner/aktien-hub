@@ -14,6 +14,11 @@ logo_file: assets/logos/gild.png
 logo_domain: gilead.com
 story_chart: assets/magazin/gilead-kurs-vier-wochen.png
 story_text: "Gilead hat die Zulassung für seine neue CAR-T-Zelltherapie Zenddmya gegen fortgeschrittenes Multiples Myelom bekommen. Die FDA hat sie beschleunigt zugelassen, verlangt aber eine Bestätigungsstudie.\nDer Konzern setzt auf eine einzige Infusion und auf wenige schwere Nebenwirkungen. Schwere Zytokinfreisetzung trat in der Zulassungsstudie bei nur 1 Prozent der Patienten auf.\nFür Gilead ist es der Durchbruch in der Krebsmedizin, für die Aktie bleibt es abzuwarten: Sie hat in vier Wochen gut 5 Prozent verloren und kostet nur das 9-Fache des Gewinns."
+image: https://images.unsplash.com/photo-1581056771107-24ca5f033842?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8b25jb2xvZ3klMjBudXJzZSUyMGFkbWluaXN0ZXJpbmclMjBtZWRpY2F0aW9ufGVufDF8MHx8fDE3OTc5NDMyMjB8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A Caucasian male doctor from the Oncology Branch consults with a Caucasian female adult patient, who is sitting up in a hospital bed."
+image_credit: "Foto: National Cancer Institute auf Unsplash"
+image_source: https://unsplash.com/photos/doctor-talking-to-hospital-patient-DK--4VWK1tw?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@nci?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Gilead Sciences hat die Zulassung für seine neue Zelltherapie gegen Knochenmarkkrebs bekommen. Die US-Arzneimittelbehörde FDA hat Zenddmya, den Wirkstoff Anitocabtagene autoleucel, kurz Anito-cel, am Dienstag beschleunigt zugelassen. Die Therapie richtet sich an erwachsene Patienten mit Multiplem Myelom, die auf mindestens drei Vorbehandlungen nicht mehr ansprechen oder deren Krebs zurückgekommen ist. Für den Konzern, der bisher vor allem mit HIV-Medikamenten verdient, ist es ein wichtiger Schritt in der Krebsmedizin.
 
