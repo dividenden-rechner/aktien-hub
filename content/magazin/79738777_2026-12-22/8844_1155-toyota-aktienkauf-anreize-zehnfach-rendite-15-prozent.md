@@ -11,6 +11,7 @@ image_alt: "Foto zum Thema Toyota Motor Corporation: Pictured here is a white To
 image_credit: "Foto: Zoshua Colah auf Unsplash"
 image_source: https://unsplash.com/photos/a-white-car-driving-down-a-curvy-road-next-to-a-mountain-JBFCpM5sYWo?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@zoshuacolah?utm_source=dividenden-rechner&utm_medium=referral
+typ: kurz
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Japan. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: Nikkei Asia -->
 

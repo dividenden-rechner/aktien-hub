@@ -11,6 +11,7 @@ image_alt: "Foto zum Thema New World Development: The modern high-rise residenti
 image_credit: "Foto: Zoshua Colah auf Unsplash"
 image_source: https://unsplash.com/photos/modern-high-rise-apartment-buildings-jujtr95R5Ts?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@zoshuacolah?utm_source=dividenden-rechner&utm_medium=referral
+typ: kurz
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Hongkong/China. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: South China Morning Post -->
 

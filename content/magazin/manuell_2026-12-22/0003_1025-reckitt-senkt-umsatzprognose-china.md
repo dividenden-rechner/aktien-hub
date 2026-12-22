@@ -5,7 +5,7 @@ date: 2026-12-22 10:25
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Prognose
-typ: kurz
+typ: artikel
 quelle_name: "Reckitt, Pre-Close Trading Statement vom 22. Dezember 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Reckitt"
 logo_symbol: RKT.L
