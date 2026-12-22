@@ -20,6 +20,10 @@ logo_domain: lvmh.com
 story_chart: assets/magazin/lvmh-kurs-vier-wochen.png
 story_text: "Sephora ist in diesen Wochen der Beauty-Hype zu Weihnachten: Adventskalender zwischen 60 und 169 Euro, ein neuer Laden in der Münchner Sendlinger Straße und eine Eigenmarke, die Glanz zum Drogeriepreis verspricht.\nFür den Mutterkonzern LVMH zählt das. Das Geschäft mit Parfümerien wächst im dritten Quartal um 8 Prozent, die Mode schrumpft um 5 Prozent.\nDie Aktie hat im Dezember Luft verloren, steht aber mit einem KGV von 14,6 und einer Dividendenrendite von gut 3,5 Prozent günstiger da als die meisten Beauty-Konkurrenten."
 ---
+Leonard Lauder, lange Jahre Chef des Kosmetikkonzerns Estée Lauder, beobachtete nach den Anschlägen vom 11. September 2001 etwas Auffälliges: Obwohl die Wirtschaft schwächelte, kauften die Kundinnen mehr Lippenstifte. Aus der Beobachtung wurde der „Lipstick-Effekt“, die Faustregel, dass sich Menschen in schwierigen Zeiten kleine Luxusgüter gönnen, wenn große Anschaffungen zu teuer werden. Ein Lippenstift ersetzt keine Handtasche, aber er schenkt ein Stück Glanz für wenig Geld.
+
+Ein Vierteljahrhundert später lässt sich der Effekt wieder beobachten, in den Zahlen ebenso wie an der Börse. L'Oréal und Estée Lauder legten in den vergangenen vier Wochen zu, und bei LVMH wächst ausgerechnet der Teil, der vom Lipstick-Effekt lebt, während Taschen und Mode schwächeln. Das Zentrum dieser Geschichte heißt Sephora.
+
 In den Läden von Sephora drängen sich in diesen Tagen vor allem junge Kundinnen, die für Weihnachten einkaufen: Adventskalender, Geschenksets, Düfte. Die Parfümerie-Kette gehört zu LVMH und hat sich in den vergangenen Jahren vom Anhängsel des Luxuskonzerns zum Wachstumstreiber entwickelt. Dass ausgerechnet ein Geschäft mit erschwinglichen Produkten den Konzern stützt, während Taschen und Mode an Schwung verlieren, ist die eigentliche Geschichte hinter dem Weihnachtshype.
 
 !!! kurz "Kurz gesagt"
@@ -70,7 +74,7 @@ Das KGV von LVMH liegt im Aktien-Hub bei 14,6, die Dividende bei 13,00 Euro je A
 
 ## Einordnung
 
-Sephora zeigt, dass Luxus auch in schwachen Zeiten Kunden findet, wenn er erschwinglich verpackt ist. Das stützt LVMH, löst aber das Problem der Mode nicht. Wer in die Aktie investiert, wettet auf beides: auf die Beauty-Käuferinnen von heute und auf die Rückkehr der Luxuskundschaft von morgen.
+Sephora zeigt, dass Luxus auch in schwachen Zeiten Kunden findet, wenn er erschwinglich verpackt ist. Der Lipstick-Effekt, den Leonard Lauder vor mehr als zwei Jahrzehnten beschrieb, taugt dabei als Erklärung für die Nachfrage, aber nicht als Kursgarantie: Die reinen Beauty-Werte haben zuletzt profitiert, die LVMH-Aktie verlor wegen der Mode trotzdem. Das stützt LVMH, löst aber das Problem der Mode nicht. Wer in die Aktie investiert, wettet auf beides: auf die Beauty-Käuferinnen von heute und auf die Rückkehr der Luxuskundschaft von morgen.
 
 ## Mehr zum Thema
 
