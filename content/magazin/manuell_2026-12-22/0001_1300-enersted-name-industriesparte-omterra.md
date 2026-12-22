@@ -1,13 +1,13 @@
 ---
-title: "Enersted: Dieser Name könnte die Industriesparte von Omterra tragen"
-description: "Fünf Tage vor dem Beschluss zur Abspaltung hat der Konzern den Namen Enersted für Kompressoren, Elektrolyseure und Schiffsantriebe als Marke angemeldet. Neu ist der Name allerdings nicht, er steht seit 2019 im Register."
+title: "Enersted: Ein alter Markenname geistert durch Omterra, und die Industriesparte braucht bald einen neuen"
+description: "Im Umfeld von Omterra, vormals Siemens Energy, kursiert der Name Enersted für die künftig eigenständige Industriesparte. Die Marke gibt es seit 2019, der Konzern bestätigt sie, über den künftigen Marktauftritt schweigt er. Was dahinter steckt und was die Abspaltung bedeutet."
 date: 2026-12-22 13:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
 vorschau: ja
-quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensangaben von Omterra (vormals Siemens Energy); Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
+quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensangaben von Omterra (vormals Siemens Energy), Antwort der Pressestelle; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
 logo_file: assets/logos/enr-de-omterra.png
@@ -17,16 +17,34 @@ image_lizenz: "Pressebild, von Omterra bereitgestellt"
 image_credit: "Foto: Omterra"
 image_source: https://www.omterra.com/
 ---
-Die Industriesparte von Omterra soll bald eigene Wege gehen, und im Markenregister liegt vielleicht der erste Hinweis darauf, wie sie dann heißt. Dass Siemens Energy die Sparte Transformation of Industry, kurz TI, abspaltet, ist längst offiziell. Offen ist der Name, unter dem sie später auftritt. Eine Spur führt zu Enersted, einer Marke, die der Konzern fünf Tage vor der Ankündigung angemeldet hat. Bewiesen ist nichts.
+Bei Omterra, dem früheren Siemens Energy, macht ein Name die Runde: Enersted. Er könnte künftig für die Industriesparte Transformation of Industry stehen, kurz TI, die der Konzern abspalten will. Belegt ist das nicht. Sicher ist, dass der Konzern die Marke besitzt, dass sie seit 2019 im Register steht und dass die Sparte nach der Trennung einen eigenen Namen brauchen wird. Ob es dieser ist, bleibt offen.
 
 !!! kurz "Kurz gesagt"
-    **Spur:** Am 20. August 2026 wurde beim Deutschen Patent- und Markenamt die Wortmarke Enersted angemeldet, fünf Tage vor der Ankündigung der Abspaltung. Inhaber ist die Omterra Global GmbH & Co. KG.
-    **Passung:** Das Warenverzeichnis nennt Kompressoren, Elektrolyseure, Schiffsantriebe und Dekarbonisierung, also das Geschäft der Industriesparte.
-    **Einordnung:** Der Name ist älter als die Gerüchte, er steht seit 2019 im Register. Ob die Sparte ihn tragen wird, ist offen.
+    **Name:** Enersted ist eine Marke des Konzerns, sie wurde erstmals 2019 angemeldet. Im August 2026 folgte eine neue deutsche Anmeldung, fünf Tage vor der Ankündigung der Abspaltung.
+    **Konzern:** Der Name gehöre zu den Marken, die der Konzern seit mehreren Jahren gesichert habe. Über den künftigen Marktauftritt werde er zu gegebener Zeit informieren.
+    **Einordnung:** Das Warenverzeichnis passt zur Industriesparte, beweist aber keinen Plan. Eine Entscheidung zur Sparte fällt nicht vor etwa Mitte 2027.
 
-## Die Abfolge im Überblick
+## Was im Markenregister steht
 
-Die Einträge in den Registern lassen sich zeitlich genau einordnen, und gerade die Abfolge macht die Spur interessant:
+Der Konzern selbst heißt seit dem 1. Dezember [Omterra](/news/siemens-energy-heisst-jetzt-omterra/). Eine Sparte, die sich löst und Investoren ins Boot holt, dürfte kaum denselben Namen weiterführen. Sie braucht also eine eigene Marke, und genau dafür kommt Enersted in Frage. Der Name klingt skandinavisch und lässt sich international aussprechen.
+
+Die Omterra Global GmbH & Co. KG, eine Konzerngesellschaft mit Sitz in München, meldete die Wortmarke am 20. August 2026 an. Eingetragen wurde sie am 2. November, veröffentlicht am 4. Dezember, die Widerspruchsfrist läuft noch. Geschützt ist der Name in 15 Klassen für Waren und Dienstleistungen, und das Verzeichnis liest sich wie eine Produktliste der Industriesparte: Kompressoren und Turbokompressoren, Elektrolyseanlagen für Wasserstoff, elektrische Schiffsantriebe, Wärmerückgewinnung, CO₂-Abscheidung und synthetische Kraftstoffe. Dazu kommen Software zur Überwachung von Industrieanlagen und Beratung zur industriellen Transformation, was an den Namen der Sparte erinnert. Zuletzt hat sich im Register noch etwas getan: Am 17. Dezember ist ein Rechtsübergang vermerkt.
+
+## Was der Konzern dazu sagt
+
+Auf Anfrage antwortete die Pressestelle von Omterra: „Wir bereiten derzeit die rechtliche Verselbstständigung unseres Geschäftsbereichs Transformation of Industry vor. Dazu gehören auch die notwendigen organisatorischen und rechtlichen Vorbereitungen. Der Name Enersted gehört zu den Marken, die wir bereits seit mehreren Jahren gesichert haben. Über weitere Schritte, einschließlich des künftigen Marktauftritts, werden wir zu gegebener Zeit informieren."
+
+Das bestätigt den Besitz der Marke und die Vorbereitungen für die Trennung. Ob Enersted der Name der Sparte wird, sagt die Antwort nicht. Der Satz zum künftigen Marktauftritt lässt die Frage ausdrücklich offen.
+
+## Der Name ist älter als die Abspaltung
+
+Wer die Spur zurückverfolgt, findet Enersted schon sieben Jahre früher. Die erste Anmeldung trägt das Prioritätsdatum 11. Oktober 2019, also knapp ein Jahr vor der Abspaltung von Siemens Energy aus dem Siemens-Konzern. Als ursprüngliche Anmelderin führt das US-Register die Siemens AG. Der Name wurde zunächst in Deutschland geschützt und anschließend als internationale Marke unter anderem in der EU, den USA, Großbritannien, Japan, Südkorea und Indien. In den USA ist er seit Januar 2022 eingetragen. Im Februar 2021 ging die internationale Marke an die Siemens Energy Global GmbH & Co. KG über, offenbar die Gesellschaft, die heute Omterra Global heißt. Der Schutz der internationalen Marke gilt bis 2030.
+
+Das Warenverzeichnis von 2019 war breiter: Kraftwerke, Turbinen, Schaltanlagen, Gleichstromübertragung, Schiffsantriebe. Der Name kam damals vermutlich für das gesamte Unternehmen in Frage, als eine von mehreren Möglichkeiten in der Gründungsphase. Der Konzern entschied sich für Siemens Energy mit Lizenz des alten Mutterkonzerns und hat jetzt mit Omterra seine eigene Marke. Enersted blieb in der Schublade, bis im August 2026 ein neuer Antrag mit dem engeren Warenkatalog einging.
+
+## Was Omterra mit der Sparte vorhat
+
+Die Abspaltung ist offiziell. Die Einträge im Register und die Schritte des Konzerns lassen sich zeitlich genau einordnen, und gerade die Abfolge macht die Spur interessant:
 
 | Datum | Was passierte |
 |---|---|
@@ -40,12 +58,6 @@ Die Einträge in den Registern lassen sich zeitlich genau einordnen, und gerade 
 | 10.12.2026 | Der Geschäftsbericht rechnet mit hohen Sonderlasten durch die rechtliche Trennung von TI und die Umbenennung in Omterra |
 | 17.12.2026 | Im Markenregister wird ein Rechtsübergang vermerkt |
 | 21.12.2026 | In einer Telefonkonferenz nennt der Konzern den Zeitplan: Gespräche mit Co-Investoren ab Anfang 2027, Entscheidung nicht vor etwa Mitte 2027 |
-
-## Was im Markenregister steht
-
-Der Konzern selbst heißt seit dem 1. Dezember [Omterra](/news/siemens-energy-heisst-jetzt-omterra/). Eine Sparte, die sich löst und Investoren ins Boot holt, dürfte kaum denselben Namen weiterführen. Sie braucht also eine eigene Marke, und genau dafür kommt Enersted in Frage. Der Name klingt skandinavisch und lässt sich international aussprechen.
-
-Die Omterra Global GmbH & Co. KG, eine Konzerngesellschaft mit Sitz in München, meldete die Wortmarke am 20. August 2026 an. Eingetragen wurde sie am 2. November, veröffentlicht am 4. Dezember, die Widerspruchsfrist läuft noch. Geschützt ist der Name in 15 Klassen für Waren und Dienstleistungen, und das Verzeichnis liest sich wie eine Produktliste der Industriesparte: Kompressoren und Turbokompressoren, Elektrolyseanlagen für Wasserstoff, elektrische Schiffsantriebe, Wärmerückgewinnung, CO₂-Abscheidung und synthetische Kraftstoffe. Dazu kommen Software zur Überwachung von Industrieanlagen und Beratung zur industriellen Transformation, was an den Namen der Sparte erinnert. Zuletzt hat sich im Register noch etwas getan: Am 17. Dezember ist ein Rechtsübergang vermerkt.
 
 ## Wie schnell TI wachsen soll
 
@@ -65,15 +77,9 @@ Das Geschäft ist solide, aber langsam, und genau darin liegt der Grund für die
 
 Eilig hat es der Konzern damit offenbar nicht. In der Telefonkonferenz vom 21. Dezember nannte er den Zeitplan: Die Gespräche mit möglichen Co-Investoren beginnen Anfang 2027, eine endgültige Entscheidung soll nicht vor etwa Mitte 2027 fallen. Der Konzern stehe nicht unter Zeitdruck und wolle bei Bewertung und Struktur der Transaktion diszipliniert bleiben. Er will einen Co-Investor an Bord holen, die Sparte aus dem Konzernabschluss herausnehmen und eine nennenswerte Minderheitsbeteiligung behalten. Zu Zeitpunkt, Erlös und Bietern äußert er sich nicht.
 
-## Der Name ist älter als die Gerüchte
-
-Wer die Spur zurückverfolgt, findet Enersted schon sieben Jahre früher. Die erste Anmeldung trägt das Prioritätsdatum 11. Oktober 2019, also knapp ein Jahr vor der Abspaltung von Siemens Energy aus dem Siemens-Konzern. Als ursprüngliche Anmelderin führt das US-Register die Siemens AG. Der Name wurde zunächst in Deutschland geschützt und anschließend als internationale Marke unter anderem in der EU, den USA, Großbritannien, Japan, Südkorea und Indien. In den USA ist er seit Januar 2022 eingetragen. Im Februar 2021 ging die internationale Marke an die Siemens Energy Global GmbH & Co. KG über, offenbar die Gesellschaft, die heute Omterra Global heißt. Der Schutz der internationalen Marke gilt bis 2030.
-
-Das Warenverzeichnis von 2019 war breiter: Kraftwerke, Turbinen, Schaltanlagen, Gleichstromübertragung, Schiffsantriebe. Der Name kam damals vermutlich für das gesamte Unternehmen in Frage, als eine von mehreren Möglichkeiten in der Gründungsphase. Der Konzern entschied sich für Siemens Energy mit Lizenz des alten Mutterkonzerns und hat jetzt mit Omterra seine eigene Marke. Enersted blieb in der Schublade, bis im August 2026 ein neuer Antrag mit dem engeren Warenkatalog einging.
-
 ## Wie wahrscheinlich ist das?
 
-Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor der Ankündigung der Abspaltung, und dass der Konzern den Namen offenbar pflegt. Dagegen spricht, dass es den Namen schon seit 2019 gibt und er seitdem im Besitz des Konzerns ist, eine Neuanmeldung also auch reine Rechtspflege sein kann. Hinzu kommt, dass ein Investor, der bei der Sparte einsteigt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
+Beide Seiten haben Argumente. Für Enersted spricht, dass der Konzern im August genau die Waren der Industriesparte erneut schützen ließ, wenige Tage vor der Ankündigung der Abspaltung, und dass der Konzern den Namen offenbar pflegt. Dagegen spricht, dass es den Namen schon seit 2019 gibt und er seitdem im Besitz des Konzerns ist, eine Neuanmeldung also auch reine Rechtspflege sein kann. Hinzu kommt, dass der Konzern selbst nur den Besitz der Marke bestätigt und den Marktauftritt offenlässt, und dass ein Investor, der bei der Sparte einsteigt, bei der Namensgebung mitreden dürfte, und dass ein Name nur ein Vorschlag ist, solange der Konzern ihn nicht selbst nennt.
 
 Am Ende steht deshalb kein Ergebnis. Dass die Sparte Enersted heißen wird, ist durch den Fund weder wahrscheinlicher noch unwahrscheinlicher geworden als vorher. Neu ist nur, dass der Name im Raum steht und nachweislich auf den Schreibtischen des Konzerns lag.
 
@@ -103,7 +109,7 @@ Das KGV liegt auf Basis des Gewinns je Aktie 2025/26 von 4,44 Euro bei 29,6. Auf
 ## Quellen
 
 - Markenregister des Deutschen Patent- und Markenamts: Wortmarke Enersted, Aktenzeichen 3020261164206 und 3020190233324, internationale Registrierung 1546800
-- Unternehmensangaben von Omterra (vormals Siemens Energy): Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026, Telefonkonferenz vor dem Quartalsende vom 21. Dezember 2026
+- Unternehmensangaben von Omterra (vormals Siemens Energy): Antwort der Pressestelle vom 22. Dezember 2026, Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026, Telefonkonferenz vor dem Quartalsende vom 21. Dezember 2026
 - Handelsblatt: Berichte zur Abspaltung von TI vom 25. August und 11. November 2026
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
