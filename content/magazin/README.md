@@ -3,13 +3,14 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (3)
+### Vorschau auf der Testseite (4)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
+| 22.12.2026 13:45 | Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt | [manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md) |
 | 22.12.2026 13:30 | Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts | [manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md) |
 | 22.12.2026 13:00 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 
@@ -22,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (925)
+### Online (926)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 22.12.2026 13:20 | Merck und Moderna: Die FDA prüft die erste mRNA-Krebstherapie im Schnellverfahren | [manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0006_1320-merck-moderna-intismeran-fda-priority-review-melanom.md) |
 | 22.12.2026 12:29 | International Paper schließt Delisting an der Londoner Börse ab | [79738777_2026-12-22/8770_1229-international-paper-delisting-londoner-boerse.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8770_1229-international-paper-delisting-londoner-boerse.md) |
 | 22.12.2026 12:28 | Diamondback Energy ändert Vereinbarung mit SGF und erweitert Aktienrückkauf | [79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8771_1228-diamondback-energy-aktienrueckkauf-sgf.md) |
 | 22.12.2026 12:20 | ING Groep meldet Fortschritte beim Aktienrückkaufprogramm | [79738777_2026-12-22/8779_1220-ing-groep-fortschritte-aktienrueckkauf-dezember-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/8779_1220-ing-groep-fortschritte-aktienrueckkauf-dezember-2026.md) |
