@@ -3,12 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 25.12.2026 07:00 | Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
 | 22.12.2026 13:45 | Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt | [manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md) |
 | 22.12.2026 13:30 | Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts | [manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md) |
