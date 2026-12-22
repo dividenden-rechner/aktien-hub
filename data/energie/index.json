@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22 10:31 UTC",
+ "stand": "2026-12-22 19:29 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [],
  "reihen": {
@@ -79,25 +79,25 @@
    "name": "Kernkraftwerke USA: Anteil der Leistung außer Betrieb",
    "einheit": "Prozent",
    "frequenz": "daily",
-   "stand": "2026-12-21",
-   "letzter": 4.2,
-   "vorher": 4.8
+   "stand": "2026-12-22",
+   "letzter": 4.1,
+   "vorher": 4.2
   },
   "benzin": {
    "name": "Benzinpreis USA (Normalbenzin, Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-14",
-   "letzter": 3.393,
-   "vorher": 3.464
+   "stand": "2026-12-21",
+   "letzter": 3.324,
+   "vorher": 3.393
   },
   "diesel": {
    "name": "Dieselpreis USA (Durchschnitt)",
    "einheit": "US-Dollar je Gallone",
    "frequenz": "weekly",
-   "stand": "2026-12-14",
-   "letzter": 5.015,
-   "vorher": 5.286
+   "stand": "2026-12-21",
+   "letzter": 4.786,
+   "vorher": 5.015
   },
   "prognose-brent": {
    "name": "Prognose Ölpreis Brent (EIA-Monatsprognose STEO)",
@@ -119,80 +119,80 @@
    "name": "Gasspeicher EU: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 55.5,
-   "vorher": 55.7
+   "stand": "2026-12-21",
+   "letzter": 55.2,
+   "vorher": 55.5
   },
   "gasspeicher-fr": {
    "name": "Gasspeicher Frankreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 52.1,
-   "vorher": 52.4
+   "stand": "2026-12-21",
+   "letzter": 51.6,
+   "vorher": 52.1
   },
   "gasspeicher-it": {
    "name": "Gasspeicher Italien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 72.2,
-   "vorher": 72.5
+   "stand": "2026-12-21",
+   "letzter": 71.7,
+   "vorher": 72.2
   },
   "gasspeicher-es": {
    "name": "Gasspeicher Spanien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 69.7,
-   "vorher": 70.0
+   "stand": "2026-12-21",
+   "letzter": 69.4,
+   "vorher": 69.7
   },
   "gasspeicher-nl": {
    "name": "Gasspeicher Niederlande: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 47.1,
-   "vorher": 47.4
+   "stand": "2026-12-21",
+   "letzter": 46.7,
+   "vorher": 47.1
   },
   "gasspeicher-at": {
    "name": "Gasspeicher Österreich: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 51.9,
-   "vorher": 51.7
+   "stand": "2026-12-21",
+   "letzter": 51.8,
+   "vorher": 51.9
   },
   "gasspeicher-pl": {
    "name": "Gasspeicher Polen: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 81.6,
-   "vorher": 81.5
+   "stand": "2026-12-21",
+   "letzter": 81.4,
+   "vorher": 81.6
   },
   "gasspeicher-be": {
    "name": "Gasspeicher Belgien: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 58.7,
-   "vorher": 58.8
+   "stand": "2026-12-21",
+   "letzter": 58.6,
+   "vorher": 58.7
   },
   "gasspeicher-dk": {
    "name": "Gasspeicher Dänemark: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 73.4,
-   "vorher": 73.3
+   "stand": "2026-12-21",
+   "letzter": 73.7,
+   "vorher": 73.4
   },
   "gasspeicher-de": {
    "name": "Gasspeicher Deutschland: Füllstand",
    "einheit": "Prozent gefüllt",
    "frequenz": "daily",
-   "stand": "2026-12-20",
-   "letzter": 44.6,
+   "stand": "2026-12-21",
+   "letzter": 44.4,
    "vorher": 44.6
   },
   "strom-de": {
@@ -296,7 +296,7 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-22",
-   "letzter": 180.17,
+   "letzter": 187.85,
    "vorher": 169.98
   },
   "wind-de": {
