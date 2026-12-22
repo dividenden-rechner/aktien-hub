@@ -1,15 +1,7 @@
 {
  "hub": "ORCL",
  "name": "Oracle Corporation",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

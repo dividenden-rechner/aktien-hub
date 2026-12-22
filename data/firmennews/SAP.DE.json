@@ -1,9 +1,38 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+   "quelle": "Unternehmen",
+   "link": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+   "datum": "2026-12-22",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "SAP: Softwareriese plant Milliardenübernahme der KI-Plattform Pigment",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBDTzJabU9zam96RVFqTjlVa2s3LTRPYkxKTzZKa3dOY1QzTnJlVkNMOFhZbzYtYzJRLXFIVTJUZzJMdkJOY0pISmN2ZlRHbkJZcmxHaXFsOUhEc2FkQTFRaENSd1hWdmxDdkt6MnducUl3cVJtTEI1MmVsQU5vR2JtWHloM1dNUEVraGkzcG9iSWNMVHJWdXBuWmhNdjhyTGVwZTJsX2JIRzhSeDZwYklXUURQSmRJMl8yTkI2Wkh1WG1XMjFYRkFsbHQ2WmJ1aHN4R0pZSWpHTU9hcE1LalFZeVM2OXZHd0FpbQ?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP nimmt mit Pigment einen KI-Rivalen von Microsoft Excel ins Visier",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDRGZ2EyVXJJOUlTTk9hSXNIWjdtS1lMMXZzc1FGQjlvbTdiN09VX21TSi14dlhEbXZ4d0M4TWNLcUxmR05BaUhiNU1mcXBVbk5NWXpqcEZiX2FCVFNmcGMwbm1kNGwyTzhqZUNhZm0wbEpId0xaZGFTSkpUbFJCU1FSUThVR1Nkdk9OTE1lZ2wyOFJjeXcwSFVIRTZFRWdTX1ZSNXZhNmZSS0wwYm02cDNIMjhtZU82Q0RxWQ?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
    "quelle": "Unternehmen",
@@ -11,6 +40,13 @@
    "datum": "2026-12-21",
    "sprache": "en",
    "typ": "pm"
+  },
+  {
+   "titel": "SAP plant Übernahme von KI-Plattform Pigment",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3lJNGE2VFJ5NGZQSF9hdVRTOEdlOG1WM0FYcUtOczBnYUFXZFE1bE9MRTZlQ0dCalVkTXFzUEFyRUpuOVhKWTc5cDI4bDlHTnpMVExvYW1PcjY3aUZzLTdzM0JKYk1ZMGJ6UzJyVWxDV29PRDJNLU9PR09ZbTRONzNXc25CcTZnMFZVajd3SzhwVklKSDZhX2hsM19adw?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "de"
   },
   {
    "titel": "The AI-Powered Future of Sales Performance Management",
@@ -21,34 +57,12 @@
    "typ": "pm"
   },
   {
-   "titel": "SAP-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGJJMEU0SkJBcjgwUjdBSmRjeGdBRXRoOFhQd1BzQWw5OGpDRWtTX3kxQ3lQNFNOSHljV1NjWUcwT2Y4cXhXYmNyaUpWcng4QUVrc1ZzbElDZVE4NzcwcktJalZGQ0dXNjRxbzhpdWdGR0kxbjZrcDYwRG1KNU9lUUNmbk9SeHU3eHdmSDUwbVVnaGJEa1F4M1UxN2R6dHRtZGNHNlgtVFVaQQ?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
-  },
-  {
    "titel": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
    "quelle": "Unternehmen",
    "link": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
    "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
-   "quelle": "Unternehmen",
-   "link": "https://news.sap.com/2026/12/hr-service-delivery-enercon-enterprise-service-management-journey/",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Christian Klein streicht erneut 10.000 Stellen: Macht KI SAP überflüssig?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmZBYUMyMUhwVUJSZ1dSUlVDcHhOOFpONk9UanJnNXFJUDd3aG0xZjYxc2NoUmQxcjFQdml3aFA2enZyQjN6SUhyVXlMTTMyRi05cF9jeUVadVhwMHJoUGhpSFVrRktCSl9Qc2ljc2RCOVJidzlBUm1JN2pRcVg2SHktY3RLdDlsa25NNWFKcUpsdVM1RkRZejRRUUk3RGhrX0h0UE9jc3hOenp2cGxSQkZFWHJwbGlVakxkc3RJVVhpOHUwczFIUUhZY0dwU2d1SzNHMnJrZlluUUxZ?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "de"
   }
  ]
 }

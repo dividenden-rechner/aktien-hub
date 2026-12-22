@@ -1,35 +1,42 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Anthropic Accused of Undercutting Rivals With Claude Limits",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3Y2bndueGxycm5aRW1OYng0ZEVNZDRrbzU0QlJSWW8wdkNIVTJmMUlfSjBndi1kdnVRNEZZZVBka09MUUJmSGRITWs0TVhIMEFuZWlVbjd4NmVYR0kwbWtuLURQZWlsS1phNXpNNFNkYTEyQm05U3J2TGduU29lVDNTa1g3ZTd6RWlvY01yWFFKeU5id2FfRlZFc21HZU0xdHlUSm94ZjlpSmlRYk5kdzhvX0czemk4RGdr?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2hPbGNoWVJFRXpmUjJabzlhYjZ2dlFqNncxdGtId0tJTmpZY0JOeDM5eGVJb0pMYlFZUVM5aVFNWEh4akRlSS1pazdRSTR1Qm4xNWF3VElQRG5kaGF1QVNuOGpUSW45Wm93bGNPZW8zWnAzQ1JtcHd5SzEtMHRpTS1ydlRFQy1sdDZ6b3ExMExGcS01LW1zYzhnRUExakpodk1QRF9BakZTdjcxajdBVjA0cG1rLXZQZ0N4a1Z2ejUwUVQ1?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "Singapore Tightens Pressure on Megaspeed With New Investigation",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2J4Ql9VeE1mVGRQV05Rb1pmcjJfUWV1anZobjhBN01rZ2RNbVBnTGlWYmRhQ2o2YW9rLU43NDU5NFpmd3lnWkR4aHRSbXZRRjdHQzJ4akVZanA3cDNwckFmS0d2TmhES3QzRHdXVy1jeHZhZEwyZm5iazJUYUEtdDVFSG9BZ25FejNLcmU0Ui15Um1CSjhNQ3BQMl9aSUNibEpPLXpWZDN4SWcwaXZrWDd1bk8?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "Nvidia to help develop research centre with Israel's Sheba medical center",
+   "titel": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
    "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
-   "datum": "2026-12-20",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
+  {
+   "titel": "Ibiden Says US Chip Demand Leaves No Room for Chinese Customers",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX041SU5NRU8wcUtIWnRBU0xBVjVzVDJXbTQ1ZDBybXVWZUxyeHpFaDJGaEQwWGwyTE5HR1JKQktEM2dfZGE4ZjRVdmt1dzdvWVdLOHNsSXJQTDlheExfTmU3Qk0zNFFTN21JTnNqamd2akJkbnZKX0JCdFhwdWgtZFplMkxpcUdGbDJqYy1lX3hiRllvTkFnMFZpd08xMFl2QU0xWWRUeENvcUFVUmlBaEREaEM?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
+  {
+   "titel": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
+  {
+   "titel": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
+   "titel": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
+   "datum": "2026-12-21",
    "sprache": "en"
   },
   {
@@ -53,14 +60,6 @@
    "quelle": "Unternehmen",
    "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "datum": "2026-12-08",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-   "datum": "2026-12-07",
    "sprache": "en",
    "typ": "pm"
   }

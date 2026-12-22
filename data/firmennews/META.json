@@ -1,9 +1,16 @@
 {
  "hub": "META",
  "name": "Meta Platforms, Inc.",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meta Platforms Sued After Muse AI Agent Accessed Signal App (1)",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
   {
    "titel": "Meta Platforms Inc. Dep. Pfd. (Rep. 1/20th Share Conv. Pfd. Series A) Company & People | METAM",
    "quelle": "Barron's",
@@ -14,7 +21,7 @@
   {
    "titel": "METAM | Meta Platforms Inc. Dep. Pfd. (Rep. 1/20th Share Conv. Pfd. Series A) Stock Overview (U.S.: OTC)",
    "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWR2eWVMblIzN0RmaVd0aHJxZ1ljbzF1MHNFR3Q3VEFzSmQzaUE1amxTTkNBUXRaWVJycm9WWGxBeEt3NDdGN0YxemJjWlM1Vk1UZmtuNU9kZXpucTNMdTF4cE5taXR2b3IzSEtRT1RYYVEtYXVFdjItMFEtSEQtbg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15SHQ1OXhIR3J2Qm94Z3dRZl9IVHpRbFMxQ2M4UmdrMnRPVk5kT05lZE1EV25jZExHZk9xZDFncUpsUjJZakFpeEQxeWhvR3h1YjlsQkI5NDBiVkhf?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },
@@ -23,6 +30,13 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
    "datum": "2026-12-14",
+   "sprache": "en"
+  },
+  {
+   "titel": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
+   "datum": "2026-12-10",
    "sprache": "en"
   }
  ]

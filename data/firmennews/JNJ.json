@@ -1,9 +1,16 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "FDA approves Hikma's generic of J&J's nasal spray for depression",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  },
   {
    "titel": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
    "quelle": "Unternehmen",
@@ -37,17 +44,10 @@
    "typ": "pm"
   },
   {
-   "titel": "Johnson & Johnson Raises Long-Term Sales Growth View",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
-   "datum": "2026-12-08",
-   "sprache": "en"
-  },
-  {
-   "titel": "J&J Sees Newer Medicines Driving Revenue Growth Through 2032",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5",
-   "datum": "2026-12-08",
+   "titel": "J&J blood cancer drug combo shrank cancer in all patients in small study",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
+   "datum": "2026-12-12",
    "sprache": "en"
   }
  ]

@@ -1,23 +1,7 @@
 {
  "hub": "LLY",
  "name": "ELI LILLY AND COMPANY",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Lilly Will Flood Europe With New Obesity Pill Starting This Year",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW9qakc0SWwxQU9HUWFNdFdnTGw1SXc2MGhfTkZqeDFLU2NNSDhhX2I5VGZtV0NrM0xBSmtsaS1nd2ZOQ3hjOHQtSEtJQjg1bWFUbDZHRDhUQ2o5T3pWZEYxRTZZVkNRRUFxWC1laHNrQjlDbkVKc2ZjbWhuVkVHWjVxMlRITmxkUXdxT0E0WG01RGRWdjlOY3F2SnBzQW1OdS1zV2dwNU9XRGxCc2JZNnpUcE9EQQ?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
-  {
-   "titel": "Sonstige Ereignisse",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
-   "datum": "2026-12-07",
-   "sprache": "en",
-   "typ": "pm"
-  }
- ]
+ "meldungen": []
 }

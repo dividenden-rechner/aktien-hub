@@ -1,9 +1,17 @@
 {
  "hub": "VZ",
  "name": "Verizon Communications Inc.",
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Give your future self the gift of AI skills this holiday season",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/ai-skills-career-development",
+   "datum": "2026-12-21",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "AT&T, T-Mobile and Verizon JV selects AST SpaceMobile as its first direct-to-device satellite partner to help end dead zones",
    "quelle": "Unternehmen",
@@ -27,21 +35,6 @@
    "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "How to add a line to your Verizon plan for a first phone",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/parenting/first-phone-kid-myplan",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Elon Musk Is Coming for Your Cellphone",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTVNVWxiM01wQ0c1dU5DbVYyNHdDTTRZbnBNblNZbl9MbU5CUl9ZSHIwZk1HbWNZa2JvZjFHUmtKbl9XMVdhSmZUMk1kcTVZR0JPOVNaQlJuTURUVW94ZmtoUVV2Ml9qU0pGbW9wTWxtOFk1WnBibHB6aUllbHpsZWRhTTFVNXNTckRGQzlpVEFxVXB6QWJ0S3NkekIzRGNQT2ZqbXVDaVUxZll3M1JqSWV2VFM3ZjJIcThlY1U2OA?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "en"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "hub": "RWE.DE",
  "name": "RWE",
- "stand": "2026-12-20",
+ "stand": "2026-12-22",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
    "titel": "RWE Reins In UK Investment as Burnham’s Reforms Raise Alarm",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHR4TzVvWGs0YUpiaHhMRkhPc0U0Y2VrZmJnVmFIc2MxRU5tTzdnU2VObkhYdzRVTWVlbDhsWlpLRmhXbUtWc21sRFFZSWxnZW9HNzdGMHgyWFlweDlSZ2xlM2tscDJjaGl4OUx5aVdsZUxMSFd6UENtNFNVRDNLNGVvRUNfUmR4aC1pVklRYlhMaG9WMmhScTFMX19sYWVXd0JrVmkyNEVoR1RLdTl3?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
@@ -38,20 +38,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5",
    "datum": "2026-12-14",
    "sprache": "en"
-  },
-  {
-   "titel": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
-   "quelle": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1JORzRMczRXa2dtNGZYOGsxMFpEdjVzWDZHUWEwTUVac1p5MUNYMWFROWVJY1ZVazAtdnRRczFHVmROT0cxVzBNV0l0UThETXQwcjctNGg4aHo1Sk1WVXJGdWZIUEdqSmd2S041blpsTERVdGpXU25YMVdBeHpVT21PbTFZcnhmdkh6M01hVUV5cmlOeG14QVJqRTNwNTEyMi03THFn?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
-  },
-  {
-   "titel": "RWE-Aktie: Unternehmen gibt nach",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0VmMVNCQWRvUzlPTE1xcWlWRVJFN1pMamtJLUFHR3JqUGlKWWR0cUg5aGMyRzhyREptUnd1eU1WOV8xdkRaa2ptU2FZd0YzMjloLUFaRTBRNXdoQi10RlJZZFRqZ2dhZE1nZ0JlWnJCem5ZcUNZMUk5b1ZCeUFWZTltQ2RqM1JnVDR2OGxQNmRWSEhQWDk2TjVDbUNUYmxSLVFPRnVmbw?oc=5",
-   "datum": "2026-12-07",
-   "sprache": "de"
   }
  ]
 }
