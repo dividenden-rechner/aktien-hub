@@ -7,13 +7,17 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Geschäft
 typ: artikel
 vorschau: ja
+image: assets/magazin/adidas-dfb-trikot-schwarz-aufmacher.jpg
+image_alt: "Junger Mann im schwarzen DFB-Auswärtstrikot von Adidas mit goldenen Nadelstreifen vor grauem Hintergrund"
+image_credit: "Foto: adidas (Pressebild)"
+image_lizenz: Pressebild
 quelle_name: "Adidas, vorläufige Zahlen zum dritten Quartal 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Adidas"
 logo_symbol: ADS.DE
 logo_file: assets/logos/ads-de.png
 logo_domain: adidas.com
 story_chart: assets/magazin/adidas-kurs-vier-wochen.png
-story_text: "Nach mehr als 70 Jahren ist Schluss: Ab 1. Januar 2027 spielt die Nationalmannschaft in Nike. Adidas räumt die letzten DFB-Trikots ab, das WM-Heimtrikot ist um bis zu 70 Prozent reduziert.\nDas schwarze Auswärtstrikot mit goldenen Nadelstreifen, getragen beim 5:0 gegen die Niederlande, kostet je nach Händler zwischen 65 und 80 Euro. Für Fans ein Weihnachtstipp, für Sammler das letzte Adidas-Trikot der Nationalelf.\nFür Adidas selbst ist der Abschied verkraftbar: Der Konzern hat im dritten Quartal Rekordumsatz und Rekordgewinn gemeldet und die Prognose angehoben."
+story_text: "Nach mehr als 70 Jahren ist Schluss: Ab 1. Januar 2027 spielt die Nationalmannschaft in Nike. Adidas räumt die letzten DFB-Trikots ab, das WM-Heimtrikot ist um bis zu 70 Prozent reduziert.\nDas schwarze Auswärtstrikot mit goldenen Nadelstreifen, das als letztes Adidas-Trikot der Nationalelf entstand, kostet je nach Händler zwischen 65 und 80 Euro. Für Fans ein Weihnachtstipp, für Sammler das letzte Adidas-Trikot der Nationalelf.\nFür Adidas selbst ist der Abschied verkraftbar: Der Konzern hat im dritten Quartal Rekordumsatz und Rekordgewinn gemeldet und die Prognose angehoben."
 ---
 Wer sich ein Trikot der deutschen Nationalmannschaft sichern will, sollte nicht mehr lange zögern. Adidas verkauft seine letzten DFB-Trikots zu Preisen, die man selten sieht, denn ab dem 1. Januar 2027 gehört der Ausrüstervertrag Nike. Das schwarze Auswärtstrikot mit den goldenen Nadelstreifen, in dem die Mannschaft ihr letztes Spiel unter den drei Streifen bestritt, ist für viele Fans der schönste Abschied, den Adidas sich ausdenken konnte. Für den Konzern ist der Ausverkauf mehr als eine Weihnachtsaktion: Er markiert das Ende einer Partnerschaft, die 77 Jahre dauerte.
 
@@ -24,9 +28,19 @@ Wer sich ein Trikot der deutschen Nationalmannschaft sichern will, sollte nicht 
 
 ## Das schwarze Trikot und der Ausverkauf
 
-Im Weihnachtsgeschäft zeigt sich, wie sehr Fußballtrikots Sammlerstücke sind. Das schwarze Auswärtstrikot trägt das Trefoil-Logo und goldene Nadelstreifen, die Nationalmannschaft spielte darin beim 5:0 gegen die Niederlande ihr letztes Spiel mit Adidas. Beim Black Friday reduzierte Adidas das WM-Heimtrikot um bis zu 70 Prozent: Die Spielerversion fiel von 150 auf 45 Euro, die Fanversion von 100 auf 30 Euro, das Kindertrikot von 75 auf 22,50 Euro. Das schwarze Auswärtstrikot war zunächst nur 20 Prozent günstiger und kostet im eigenen Shop 80 Euro. Im DFB-Fanshop liegt es bei etwa 70 Euro, bei einzelnen Händlern wurde es zuletzt für rund 65 Euro angeboten, vor allem bei den kleineren Größen wird der Vorrat knapp.
+Im Weihnachtsgeschäft zeigt sich, wie sehr Fußballtrikots Sammlerstücke sind. Das schwarze Auswärtstrikot trägt das Trefoil-Logo und goldene Nadelstreifen, die aus kleinen Rauten bestehen. Adidas beschreibt sie als Sinnbild für die mehr als 24.000 Fußballvereine in Deutschland, die das Fundament des deutschen Fußballs bilden. Die Nationalmannschaft debütierte darin bei einem Spiel gegen die Niederlande in Amsterdam, komplett in Schwarz mit gelben Torwarttrikots. Es ist das letzte Trikot, das im Rahmen der Partnerschaft entstand. Beim Black Friday reduzierte Adidas das WM-Heimtrikot um bis zu 70 Prozent: Die Spielerversion fiel von 150 auf 45 Euro, die Fanversion von 100 auf 30 Euro, das Kindertrikot von 75 auf 22,50 Euro. Das schwarze Auswärtstrikot war zunächst nur 20 Prozent günstiger und kostet im eigenen Shop 80 Euro. Im DFB-Fanshop liegt es bei etwa 70 Euro, bei einzelnen Händlern wurde es zuletzt für rund 65 Euro angeboten, vor allem bei den kleineren Größen wird der Vorrat knapp.
 
 Adidas darf DFB-Produkte noch bis Juni 2027 über die eigenen Läden und den Onlineshop verkaufen, neue Trikots stellt der Konzern aber schon Ende 2026 nicht mehr her. Händler dürfen ihren Restbestand auch danach abverkaufen. Wer das schwarze Trikot haben will, sollte es also in den kommenden Wochen kaufen. Ob es später zum begehrten Sammlerstück wird, lässt sich nicht vorhersagen, die Chancen stehen für ein letztes Trikot mit dieser Geschichte aber gut.
+
+## Von Bern bis Amsterdam
+
+Die Verbindung zwischen Adidas und dem DFB ist älter als jedes Trikot. Schon bei der Weltmeisterschaft 1954 in Bern liefen einige westdeutsche Spieler in Schuhen von Adi Dassler auf, dem Gründer von Adidas. Der Fußballschuh von 1953 auf dem Foto stammt aus dieser Zeit. Dass der Konzern nach mehr als 70 Jahren die Nationalmannschaft verliert, trifft deshalb auch seine Geschichte.
+
+![Fußballschuh von 1953, den einige westdeutsche Spieler bei der WM 1954 in Bern trugen](/assets/magazin/adidas-fussballschuh-1954.jpg)
+*Fußballschuh von 1953, den einige westdeutsche Spieler bei der Weltmeisterschaft 1954 in Bern trugen. Foto: adidas (Pressebild)*
+
+![Adi Dassler, Gründer von Adidas, 1975](/assets/magazin/adidas-adi-dassler-1975.jpg)
+*Adi Dassler, Gründer von Adidas, 1975. Foto: adidas (Pressebild)*
 
 ## Nike setzt auf Deutschland
 
