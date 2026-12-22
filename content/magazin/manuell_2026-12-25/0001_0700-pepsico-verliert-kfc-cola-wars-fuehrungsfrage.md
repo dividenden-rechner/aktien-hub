@@ -14,6 +14,11 @@ logo_symbol: PEP
 logo_name: "PepsiCo"
 logo_file: assets/logos/pep.png
 story_chart: assets/magazin/pepsico-kurs-vier-wochen.png
+image: https://images.unsplash.com/photo-1646524358939-13188fa8467c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NXx8Zm91bnRhaW4lMjBkcmluayUyMGRpc3BlbnNlciUyMGljZXxlbnwxfDB8fHwxNzk3OTUxODcxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: orange soda from the fountain"
+image_credit: "Foto: Josephina Kolpachnikof auf Unsplash"
+image_source: https://unsplash.com/photos/a-close-up-of-a-cup-of-liquid-on-a-table-qCTi6Mv9ZuE?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jokostudios?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Wer in den USA zum Hähnchen bei KFC ein Getränk bestellt, bekommt vom kommenden Jahr an Coca-Cola. Fast vier Jahrzehnte lang kam die Cola aus dem Hause PepsiCo, jetzt wechselt die Kette in rund 3.700 Restaurants den Lieferanten. Mit dem Wechsel verschwindet auch Sweet Lightning, ein Pfirsich-Honig-Getränk der Marke Mountain Dew, das PepsiCo 2019 eigens für KFC entwickelt hat und das es nur dort gab. Für Fans ist das ein Verlust, für PepsiCo ein weiterer Rückschlag in einem Jahr, in dem der Konzern ohnehin unter Druck steht.
 
