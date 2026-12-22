@@ -320,6 +320,24 @@ def main():
                 alle[t] = f
     except Exception:
         pass
+    try:   # Vorrangliste (data/de/firma/_vorrang.json, wie auf den Firmenseiten): eigene Firmendatei gewinnt, ESEF fuellt nur fehlende Reihen
+        for t in [str(x).upper() for x in json.load(open("data/de/firma/_vorrang.json", encoding="utf-8"))]:
+            pf = f"data/de/firma/{t}.json"
+            if not os.path.exists(pf):
+                continue
+            f = json.load(open(pf, encoding="utf-8"))
+            if not f.get("isin") or not f.get("k"):
+                continue
+            alt = alle.get(t)
+            if alt and alt.get("isin") == f["isin"]:
+                k = dict(f["k"])
+                for kz, r in (alt.get("k") or {}).items():
+                    if kz not in k:
+                        k[kz] = r
+                f = dict(f, k=k)
+            alle[t] = f
+    except Exception:
+        pass
     try:   # ganzes Europa-Universum (tools/esef_universum.py), Japan/Korea (tools/asien_jpkr.py), Kanada (americas-equity-hub): eine Datei je Firma;
         # SEC, feste ESEF-Liste und Asien-Geschäftsberichte gehen vor
         for pf in sorted(glob.glob("data/esef/firma/*.json")) + sorted(glob.glob("data/asien/firma/*.json")) + sorted(glob.glob("data/americas/firma/*.json")):
