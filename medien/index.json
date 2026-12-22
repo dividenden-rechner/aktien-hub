@@ -263,6 +263,19 @@
   "logo": "medien/logo/acgl.png",
   "name": "Arch Capital Group"
  },
+ "ADBE": {
+  "aufmacher": [
+   "medien/aufmacher/adbe/adobe-summit-aufmacher.jpg"
+  ],
+  "ceo": {
+   "ab": "2026-12-01",
+   "datei": "medien/ceo/adbe.png",
+   "name": "Anil Chakravarthy",
+   "rolle": "President und CEO"
+  },
+  "logo": "medien/logo/adbe.png",
+  "name": "Adobe"
+ },
  "ADC": {
   "ceo": {
    "datei": "medien/ceo/adc.png",
@@ -442,18 +455,18 @@
   "name": "Atmos Energy"
  },
  "AVGO": {
+  "aufmacher": [
+   "medien/aufmacher/avgo/broadcom-zentrale-schild-aufmacher.jpg"
+  ],
   "ceo": {
-   "name": "Hock Tan",
    "datei": "medien/ceo/avgo.png",
+   "name": "Hock Tan",
    "rolle": "President und CEO",
    "stand": "Foto von Divi, 09.12.2026",
    "zeile": "Hock Tan | CEO Broadcom"
   },
-  "name": "Broadcom",
-  "aufmacher": [
-   "medien/aufmacher/avgo/broadcom-zentrale-schild-aufmacher.jpg"
-  ],
-  "logo": "medien/logo/avgo.png"
+  "logo": "medien/logo/avgo.png",
+  "name": "Broadcom"
  },
  "AVY": {
   "logo": "medien/logo/avy.png",
@@ -521,6 +534,9 @@
   "name": "Baxter International"
  },
  "BAYN.DE": {
+  "aufmacher": [
+   "medien/aufmacher/bayn-de/bayer-kreuz-leverkusen-nacht.jpg"
+  ],
   "ceo": {
    "datei": "medien/ceo/bayn-de.png",
    "name": "Bill Anderson",
@@ -529,10 +545,7 @@
    "zeile": "Bill Anderson | CEO Bayer"
   },
   "logo": "medien/logo/bayn-de.png",
-  "name": "Bayer AG",
-  "aufmacher": [
-   "medien/aufmacher/bayn-de/bayer-kreuz-leverkusen-nacht.jpg"
-  ]
+  "name": "Bayer AG"
  },
  "BBVA": {
   "logo": "medien/logo/bbva.png",
@@ -2565,6 +2578,16 @@
   ],
   "name": "Rio Tinto"
  },
+ "RKT.L": {
+  "aufmacher": [
+   "medien/aufmacher/rkt-l/reckitt-flaggen.jpg",
+   "medien/aufmacher/rkt-l/reckitt-zentrale-stockley-park.jpg",
+   "medien/aufmacher/rkt-l/reckitt-finish-produktion.jpg",
+   "medien/aufmacher/rkt-l/reckitt-veet-produktion.jpg"
+  ],
+  "logo": "medien/logo/rkt-l.png",
+  "name": "Reckitt"
+ },
  "RL": {
   "logo": "medien/logo/rl.png",
   "name": "Ralph Lauren Corporation"
@@ -2572,6 +2595,23 @@
  "RMD": {
   "logo": "medien/logo/rmd.png",
   "name": "ResMed"
+ },
+ "ROG.SW": {
+  "aufmacher": [
+   "medien/aufmacher/rog-sw/roche-gebaeude-spiegelnde-skulptur.jpg",
+   "medien/aufmacher/rog-sw/roche-diagnostics-rotkreuz-hochhaus-hochformat.jpg",
+   "medien/aufmacher/rog-sw/roche-turm-blauer-himmel-hochformat.jpg"
+  ],
+  "aufmacher_hinweis": "Pressefotos Roche, Bildnachweis „Foto: Roche“; Hochformat-Fotos vor Verwendung auf 16:9 zuschneiden",
+  "ceo": {
+   "datei": "medien/ceo/rog-sw.png",
+   "name": "Thomas Schinecker",
+   "rolle": "CEO Roche",
+   "stand": "Foto von Divi, 14.12.2026",
+   "zeile": "Dr. Thomas Schinecker | CEO Roche"
+  },
+  "logo": "medien/logo/rog-sw.png",
+  "name": "Roche"
  },
  "ROK": {
   "logo": "medien/logo/rok.png",
@@ -3252,35 +3292,5 @@
  "ZTS": {
   "logo": "medien/logo/zts.png",
   "name": "Zoetis"
- },
- "ADBE": {
-  "name": "Adobe",
-  "logo": "medien/logo/adbe.png",
-  "ceo": {
-   "name": "Anil Chakravarthy",
-   "datei": "medien/ceo/adbe.png",
-   "rolle": "President und CEO",
-   "ab": "2026-12-01"
-  },
-  "aufmacher": [
-   "medien/aufmacher/adbe/adobe-summit-aufmacher.jpg"
-  ]
- },
- "ROG.SW": {
-  "aufmacher": [
-   "medien/aufmacher/rog-sw/roche-gebaeude-spiegelnde-skulptur.jpg",
-   "medien/aufmacher/rog-sw/roche-diagnostics-rotkreuz-hochhaus-hochformat.jpg",
-   "medien/aufmacher/rog-sw/roche-turm-blauer-himmel-hochformat.jpg"
-  ],
-  "aufmacher_hinweis": "Pressefotos Roche, Bildnachweis „Foto: Roche“; Hochformat-Fotos vor Verwendung auf 16:9 zuschneiden",
-  "ceo": {
-   "datei": "medien/ceo/rog-sw.png",
-   "name": "Thomas Schinecker",
-   "rolle": "CEO Roche",
-   "stand": "Foto von Divi, 14.12.2026",
-   "zeile": "Dr. Thomas Schinecker | CEO Roche"
-  },
-  "logo": "medien/logo/rog-sw.png",
-  "name": "Roche"
  }
 }
