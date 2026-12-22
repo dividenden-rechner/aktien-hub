@@ -1,0 +1,766 @@
+{
+  "n": "LS ELECTRIC Co., Ltd.",
+  "isin": "KR7010120004",
+  "land": "KR",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "KRW",
+  "std": "IFRS",
+  "quelle": "Muse Südkorea Top 50 Paket KR-03 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.ls-electric.com",
+  "hinweis": "Währung KRW wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        2402673000000
+      ],
+      [
+        "2021-12-31",
+        2668265000000
+      ],
+      [
+        "2022-12-31",
+        3377070000000
+      ],
+      [
+        "2023-12-31",
+        4230483000000
+      ],
+      [
+        "2024-12-31",
+        4551837000000
+      ],
+      [
+        "2025-12-31",
+        4965799000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        133714000000
+      ],
+      [
+        "2021-12-31",
+        155132000000
+      ],
+      [
+        "2022-12-31",
+        187524000000
+      ],
+      [
+        "2023-12-31",
+        324878000000
+      ],
+      [
+        "2024-12-31",
+        389717000000
+      ],
+      [
+        "2025-12-31",
+        426407000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        85177000000
+      ],
+      [
+        "2021-12-31",
+        84736000000
+      ],
+      [
+        "2022-12-31",
+        90303000000
+      ],
+      [
+        "2023-12-31",
+        205962000000
+      ],
+      [
+        "2024-12-31",
+        238716000000
+      ],
+      [
+        "2025-12-31",
+        286623000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        288901000000
+      ],
+      [
+        "2021-12-31",
+        101544000000
+      ],
+      [
+        "2022-12-31",
+        -145446000000
+      ],
+      [
+        "2023-12-31",
+        214646000000
+      ],
+      [
+        "2024-12-31",
+        230147000000
+      ],
+      [
+        "2025-12-31",
+        299948000000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        80381000000
+      ],
+      [
+        "2021-12-31",
+        63748000000
+      ],
+      [
+        "2022-12-31",
+        120112000000
+      ],
+      [
+        "2023-12-31",
+        124179000000
+      ],
+      [
+        "2024-12-31",
+        151604000000
+      ],
+      [
+        "2025-12-31",
+        209567000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        1411499000000
+      ],
+      [
+        "2021-12-31",
+        1481633000000
+      ],
+      [
+        "2022-12-31",
+        1553494000000
+      ],
+      [
+        "2023-12-31",
+        1712770000000
+      ],
+      [
+        "2024-12-31",
+        1838756000000
+      ],
+      [
+        "2025-12-31",
+        2069766000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        683235000000
+      ],
+      [
+        "2021-12-31",
+        701597000000
+      ],
+      [
+        "2022-12-31",
+        556086000000
+      ],
+      [
+        "2023-12-31",
+        583925000000
+      ],
+      [
+        "2024-12-31",
+        660104000000
+      ],
+      [
+        "2025-12-31",
+        762717000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        595089000000
+      ],
+      [
+        "2021-12-31",
+        687779000000
+      ],
+      [
+        "2022-12-31",
+        876490000000
+      ],
+      [
+        "2023-12-31",
+        931559000000
+      ],
+      [
+        "2024-12-31",
+        1174026000000
+      ],
+      [
+        "2025-12-31",
+        1342392000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        35190000000
+      ],
+      [
+        "2021-12-31",
+        29325000000
+      ],
+      [
+        "2022-12-31",
+        32292000000
+      ],
+      [
+        "2023-12-31",
+        82197000000
+      ],
+      [
+        "2024-12-31",
+        86134000000
+      ],
+      [
+        "2025-12-31",
+        89215000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        29325000
+      ],
+      [
+        "2021-12-31",
+        29325000
+      ],
+      [
+        "2022-12-31",
+        29356000
+      ],
+      [
+        "2023-12-31",
+        29356000
+      ],
+      [
+        "2024-12-31",
+        29701000
+      ],
+      [
+        "2025-12-31",
+        29738000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        2905.0
+      ],
+      [
+        "2021-12-31",
+        2890.0
+      ],
+      [
+        "2022-12-31",
+        3077.0
+      ],
+      [
+        "2023-12-31",
+        7012.0
+      ],
+      [
+        "2024-12-31",
+        8078.0
+      ],
+      [
+        "2025-12-31",
+        9647.0
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        1200.0
+      ],
+      [
+        "2021-12-31",
+        1000.0
+      ],
+      [
+        "2022-12-31",
+        1100.0
+      ],
+      [
+        "2023-12-31",
+        2800.0
+      ],
+      [
+        "2024-12-31",
+        2900.0
+      ],
+      [
+        "2025-12-31",
+        3000.0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        2540396000000
+      ],
+      [
+        "2021-12-31",
+        2796732000000
+      ],
+      [
+        "2022-12-31",
+        3322805000000
+      ],
+      [
+        "2023-12-31",
+        3732892000000
+      ],
+      [
+        "2024-12-31",
+        4485197000000
+      ],
+      [
+        "2025-12-31",
+        4956680000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2020-12-31",
+        1649805000000
+      ],
+      [
+        "2021-12-31",
+        1887748000000
+      ],
+      [
+        "2022-12-31",
+        2341252000000
+      ],
+      [
+        "2023-12-31",
+        2605193000000
+      ],
+      [
+        "2024-12-31",
+        3052192000000
+      ],
+      [
+        "2025-12-31",
+        3356846000000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2020-12-31",
+        176861000000
+      ],
+      [
+        "2021-12-31",
+        261477000000
+      ],
+      [
+        "2022-12-31",
+        460347000000
+      ],
+      [
+        "2023-12-31",
+        527985000000
+      ],
+      [
+        "2024-12-31",
+        510013000000
+      ],
+      [
+        "2025-12-31",
+        552890000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2020-12-31",
+        644246000000
+      ],
+      [
+        "2021-12-31",
+        845301000000
+      ],
+      [
+        "2022-12-31",
+        1390210000000
+      ],
+      [
+        "2023-12-31",
+        1448677000000
+      ],
+      [
+        "2024-12-31",
+        1846350000000
+      ],
+      [
+        "2025-12-31",
+        1864660000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        1126926000000
+      ],
+      [
+        "2021-12-31",
+        1323312000000
+      ],
+      [
+        "2022-12-31",
+        1773514000000
+      ],
+      [
+        "2023-12-31",
+        2008850000000
+      ],
+      [
+        "2024-12-31",
+        2595105000000
+      ],
+      [
+        "2025-12-31",
+        2815381000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2020-12-31",
+        96732000000
+      ],
+      [
+        "2021-12-31",
+        101456000000
+      ],
+      [
+        "2022-12-31",
+        102180000000
+      ],
+      [
+        "2023-12-31",
+        102087000000
+      ],
+      [
+        "2024-12-31",
+        113769000000
+      ],
+      [
+        "2025-12-31",
+        132317000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2020-12-31",
+        14742000000
+      ],
+      [
+        "2021-12-31",
+        14881000000
+      ],
+      [
+        "2022-12-31",
+        20415000000
+      ],
+      [
+        "2023-12-31",
+        42096000000
+      ],
+      [
+        "2024-12-31",
+        43766000000
+      ],
+      [
+        "2025-12-31",
+        52196000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2020-12-31",
+        9226000000
+      ],
+      [
+        "2021-12-31",
+        9790000000
+      ],
+      [
+        "2022-12-31",
+        14853000000
+      ],
+      [
+        "2023-12-31",
+        23548000000
+      ],
+      [
+        "2024-12-31",
+        21980000000
+      ],
+      [
+        "2025-12-31",
+        22060000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        42704000000
+      ],
+      [
+        "2021-12-31",
+        25898000000
+      ],
+      [
+        "2022-12-31",
+        34990000000
+      ],
+      [
+        "2023-12-31",
+        56120000000
+      ],
+      [
+        "2024-12-31",
+        91150000000
+      ],
+      [
+        "2025-12-31",
+        125814000000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        434140000000
+      ],
+      [
+        "2021-12-31",
+        487087000000
+      ],
+      [
+        "2022-12-31",
+        596856000000
+      ],
+      [
+        "2023-12-31",
+        773434000000
+      ],
+      [
+        "2024-12-31",
+        907591000000
+      ],
+      [
+        "2025-12-31",
+        1051373000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "operatives_ergebnis": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "gewinn": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "operativer_cf": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "capex": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "eigenkapital": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "liquide_mittel": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "schulden_lang": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "dividenden_gezahlt": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "aktien_verw": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "eps_verw": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "dividende_je_aktie": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "bilanzsumme": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "umlaufvermoegen": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "vorraete": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "kurzfr_verbindl": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "abschreibungen": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "zinsaufwand": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "zinsertrag": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "steuern": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    },
+    "bruttogewinn": {
+      "2020": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2020_Consolidated_Final.pdf",
+      "2021": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2022": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2022_Consolidated_Final.pdf",
+      "2023": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2024": "https://www.ls-electric.com/upload/ir/LSELECTRIC_2024_Consolidated_Final.pdf",
+      "2025": "https://www.ls-electric.com/upload/ir/2025%20LS%20ELECTRIC%20Audit%20Report_Consolidated.pdf"
+    }
+  },
+  "abgerufen": "2026-12-13",
+  "human_review": "pending"
+}

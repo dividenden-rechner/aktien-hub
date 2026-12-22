@@ -1,1 +1,579 @@
-{"n":"MIRAE ASSET SECURITIES CO.,LTD.","n_lokal":"미래에셋증권","isin":"KR7006800007","land":"KR","gj":"2025-12-31","w":"KRW","quelle":"DART","std":"K-IFRS","human_review":"pending","abgeleitet":["aktien_verw = Gewinn / Gewinn je Aktie (unverwässert)"],"k":{"umsatz":[["2023-12-31",20359464000000.0],["2024-12-31",22242327000000.0],["2025-12-31",29283028000000.0]],"gewinn":[["2023-12-31",322416000000.0],["2024-12-31",921609000000.0],["2025-12-31",1569530000000.0]],"steuern":[["2023-12-31",40927000000.0],["2024-12-31",298988000000.0],["2025-12-31",496436000000.0]],"operativer_cf":[["2023-12-31",-4077642000000.0],["2024-12-31",-10250279000000.0],["2025-12-31",-6860961000000.0]],"dividenden_gezahlt":[["2023-12-31",123434000000.0],["2024-12-31",89881000000.0],["2025-12-31",148669000000.0]],"liquide_mittel":[["2023-12-31",1750886000000.0],["2024-12-31",1932473000000.0],["2025-12-31",1698057000000.0]],"bilanzsumme":[["2023-12-31",128206948000000.0],["2024-12-31",137176998000000.0],["2025-12-31",150283930000000.0]],"verbindlichkeiten":[["2023-12-31",116938446000000.0],["2024-12-31",124913290000000.0],["2025-12-31",136805727000000.0]],"eigenkapital":[["2023-12-31",11110592000000.0],["2024-12-31",12100353000000.0],["2025-12-31",13303614000000.0]],"gewinnruecklagen":[["2023-12-31",4850032000000.0],["2024-12-31",5471507000000.0],["2025-12-31",6718718000000.0]],"dividende_je_aktie":[["2023-12-31",150.0],["2024-12-31",250.0],["2025-12-31",300.0]],"eps_verw":[["2023-12-31",524.0],["2024-12-31",1545.0],["2025-12-31",2680.0]],"aktien_verw":[["2023-12-31",615297710],["2024-12-31",596510680],["2025-12-31",585645522]]}}
+{
+  "n": "Mirae Asset Securities Co., Ltd.",
+  "isin": "KR7006800007",
+  "land": "KR",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "KRW",
+  "std": "IFRS",
+  "quelle": "Muse Südkorea Top 50 Paket KR-05 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.miraeasset.com",
+  "hinweis": "Währung KRW wie berichtet; GJ-Ende 31.12.",
+  "k": {
+    "umsatz": [
+      [
+        "2023-12-31",
+        20359464000000
+      ],
+      [
+        "2024-12-31",
+        22242327000000
+      ],
+      [
+        "2025-12-31",
+        29283028000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2023-12-31",
+        521037000000
+      ],
+      [
+        "2024-12-31",
+        1188076000000
+      ],
+      [
+        "2025-12-31",
+        1915104000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        821830000000
+      ],
+      [
+        "2021-12-31",
+        1152716000000
+      ],
+      [
+        "2022-12-31",
+        685925000000
+      ],
+      [
+        "2023-12-31",
+        322416000000
+      ],
+      [
+        "2024-12-31",
+        921609000000
+      ],
+      [
+        "2025-12-31",
+        1569530000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2021-12-31",
+        -1238994000000
+      ],
+      [
+        "2022-12-31",
+        2595095000000
+      ],
+      [
+        "2023-12-31",
+        -4077642000000
+      ],
+      [
+        "2024-12-31",
+        -10250279000000
+      ],
+      [
+        "2025-12-31",
+        -6860961000000
+      ]
+    ],
+    "capex": [
+      [
+        "2021-12-31",
+        31218000000
+      ],
+      [
+        "2022-12-31",
+        27333000000
+      ],
+      [
+        "2023-12-31",
+        31864000000
+      ],
+      [
+        "2024-12-31",
+        32374000000
+      ],
+      [
+        "2025-12-31",
+        53549000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        9270000000000
+      ],
+      [
+        "2023-12-31",
+        11110592000000
+      ],
+      [
+        "2024-12-31",
+        12100353000000
+      ],
+      [
+        "2025-12-31",
+        13303614000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        1690000000000
+      ],
+      [
+        "2021-12-31",
+        3800000000000
+      ],
+      [
+        "2022-12-31",
+        2850000000000
+      ],
+      [
+        "2023-12-31",
+        1750886000000
+      ],
+      [
+        "2024-12-31",
+        1932473000000
+      ],
+      [
+        "2025-12-31",
+        1698057000000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        77020000000000
+      ],
+      [
+        "2021-12-31",
+        58240000000000
+      ],
+      [
+        "2022-12-31",
+        60750000000000
+      ],
+      [
+        "2023-12-31",
+        74870000000000
+      ],
+      [
+        "2024-12-31",
+        84860000000000
+      ],
+      [
+        "2025-12-31",
+        86860000000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2021-12-31",
+        188400000000
+      ],
+      [
+        "2022-12-31",
+        121600000000
+      ],
+      [
+        "2023-12-31",
+        90915000000
+      ],
+      [
+        "2024-12-31",
+        146400000000
+      ],
+      [
+        "2025-12-31",
+        174480000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        667000000
+      ],
+      [
+        "2021-12-31",
+        628000000
+      ],
+      [
+        "2022-12-31",
+        608000000
+      ],
+      [
+        "2023-12-31",
+        606100000
+      ],
+      [
+        "2024-12-31",
+        585600000
+      ],
+      [
+        "2025-12-31",
+        581600000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        1232.0
+      ],
+      [
+        "2021-12-31",
+        1834.0
+      ],
+      [
+        "2022-12-31",
+        1108.0
+      ],
+      [
+        "2023-12-31",
+        524.0
+      ],
+      [
+        "2024-12-31",
+        1545.0
+      ],
+      [
+        "2025-12-31",
+        2680.0
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2021-12-31",
+        300.0
+      ],
+      [
+        "2022-12-31",
+        200.0
+      ],
+      [
+        "2023-12-31",
+        150.0
+      ],
+      [
+        "2024-12-31",
+        250.0
+      ],
+      [
+        "2025-12-31",
+        300.0
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2021-12-31",
+        209997000000
+      ],
+      [
+        "2022-12-31",
+        85679000000
+      ],
+      [
+        "2023-12-31",
+        75311000000
+      ],
+      [
+        "2024-12-31",
+        172219000000
+      ],
+      [
+        "2025-12-31",
+        80100000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        130950000000000
+      ],
+      [
+        "2021-12-31",
+        108641790000000
+      ],
+      [
+        "2022-12-31",
+        106213250000000
+      ],
+      [
+        "2023-12-31",
+        128206948000000
+      ],
+      [
+        "2024-12-31",
+        137176998000000
+      ],
+      [
+        "2025-12-31",
+        150283930000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2020-12-31",
+        121680000000000
+      ],
+      [
+        "2021-12-31",
+        98031830000000
+      ],
+      [
+        "2022-12-31",
+        95852880000000
+      ],
+      [
+        "2023-12-31",
+        116938446000000
+      ],
+      [
+        "2024-12-31",
+        124913290000000
+      ],
+      [
+        "2025-12-31",
+        136805727000000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2021-12-31",
+        165385000000
+      ],
+      [
+        "2022-12-31",
+        182498000000
+      ],
+      [
+        "2023-12-31",
+        162832000000
+      ],
+      [
+        "2024-12-31",
+        166011000000
+      ],
+      [
+        "2025-12-31",
+        188437000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2021-12-31",
+        552720000000
+      ],
+      [
+        "2022-12-31",
+        1672214000000
+      ],
+      [
+        "2023-12-31",
+        3949032000000
+      ],
+      [
+        "2024-12-31",
+        5420668000000
+      ],
+      [
+        "2025-12-31",
+        5704046000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2021-12-31",
+        1640085000000
+      ],
+      [
+        "2022-12-31",
+        2438136000000
+      ],
+      [
+        "2023-12-31",
+        4566220000000
+      ],
+      [
+        "2024-12-31",
+        6162698000000
+      ],
+      [
+        "2025-12-31",
+        6653499000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2021-12-31",
+        458745000000
+      ],
+      [
+        "2022-12-31",
+        143113000000
+      ],
+      [
+        "2023-12-31",
+        40927000000
+      ],
+      [
+        "2024-12-31",
+        298988000000
+      ],
+      [
+        "2025-12-31",
+        496436000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": {
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "operatives_ergebnis": {
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "gewinn": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "operativer_cf": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "capex": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "eigenkapital": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "liquide_mittel": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "schulden_lang": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "dividenden_gezahlt": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "aktien_verw": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "eps_verw": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "dividende_je_aktie": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "aktienrueckkauf": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "bilanzsumme": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "verbindlichkeiten": {
+      "2020": "https://globalbankingandfinance.com/markets/006800-ks/financials/",
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "abschreibungen": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "zinsaufwand": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "zinsertrag": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    },
+    "steuern": {
+      "2021": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2022": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2023": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2024": "https://stockanalysis.com/quote/krx/006800/financials/",
+      "2025": "https://mavefund.com/company/006800.KS"
+    }
+  },
+  "abgerufen": "2026-12-13",
+  "human_review": "pending"
+}
