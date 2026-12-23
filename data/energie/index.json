@@ -1,7 +1,9 @@
 {
- "stand": "2026-12-23 01:30 UTC",
+ "stand": "2026-12-23 10:29 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
- "fehler": [],
+ "fehler": [
+  "strom-fr"
+ ],
  "reihen": {
   "rohoel-lager": {
    "name": "Rohöllager USA (ohne strategische Reserve)",
@@ -295,9 +297,9 @@
    "name": "Strompreis Großhandel Großbritannien",
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 186.59,
-   "vorher": 169.98
+   "stand": "2026-12-23",
+   "letzter": 167.83,
+   "vorher": 186.59
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
