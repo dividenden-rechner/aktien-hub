@@ -12,7 +12,7 @@ logo_symbol: PANW
 logo_file: assets/logos/panw.png
 story_chart: assets/magazin/palo-alto-kurs-terra.png
 image: https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y3liZXJzZWN1cml0eSUyMHNvdXJjZSUyMGNvZGUlMjBtb25pdG9yJTIwY2xvc2UlMjB1cHxlbnwxfDB8fHwxNzk4MDM3NzA0fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Hacker binary attack code. Made with Canon 5d Mark III and analog vintage lens, Leica APO Macro Elmarit-R 2.8 100mm (Year: 1993)"
+image_alt: "Computerbildschirm mit Binärcode und dem Wort Hacker"
 image_credit: "Foto: Markus Spiske auf Unsplash"
 image_source: https://unsplash.com/photos/matrix-movie-still-iar-afB0QQw?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@markusspiske?utm_source=dividenden-rechner&utm_medium=referral
