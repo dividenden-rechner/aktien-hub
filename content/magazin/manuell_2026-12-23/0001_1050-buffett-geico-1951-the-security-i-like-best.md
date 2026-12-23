@@ -12,6 +12,11 @@ logo_symbol: BRK-B
 logo_name: "Berkshire Hathaway"
 logo_file: assets/logos/brk-b.png
 story_chart: assets/magazin/berkshire-kurs-vier-wochen.png
+image: https://images.unsplash.com/photo-1795353301630-b369d633df5f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8Y2FycyUyMGRyaXZpbmclMjBvbiUyMGhpZ2h3YXklMjBhdCUyMHN1bnNldHxlbnwxfDB8fHwxNzk4MDE5ODU4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A white car driving on a highway during the golden hour with other vehicles"
+image_credit: "Foto: Arlind Photography auf Unsplash"
+image_source: https://unsplash.com/photos/white-car-on-highway-at-golden-hour-40tNl1lg1ZI?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@arlindphotography?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Am 1. Dezember ist Warren Buffett im Alter von 96 Jahren gestorben. Wer verstehen will, wie er dachte, muss nicht fünf Jahrzehnte Aktionärsbriefe lesen. Ein einziger Zeitungsartikel genügt, den er 1951 mit 21 Jahren schrieb, damals ein unbekannter Börsenmakler aus Omaha. Unter dem Titel „The Security I Like Best“ stellte er in der Fachzeitung The Commercial and Financial Chronicle die Aktie vor, die er am liebsten hielt: den Autoversicherer Geico. Das Unternehmen gehört seit 1996 vollständig zu Berkshire Hathaway und wurde zu einem der wichtigsten Ertragsbringer des Konzerns.
 
