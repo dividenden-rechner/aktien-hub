@@ -2,12 +2,11 @@
 title: "Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick"
 seo_title: "Enersted: Neuer Name der Omterra-Industriesparte? Marke gehört dem Konzern"
 description: "Wird Enersted der neue Name der abgespaltenen Industriesparte von Omterra, vormals Siemens Energy? Die Marke gibt es seit 2019 und gehört dem Konzern. Er sagt weder Ja noch Nein. Was hinter Enersted steckt und was die Abspaltung bedeutet."
-date: 2026-12-22 13:00
+date: 2026-12-23 06:50
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
-vorschau: ja
 quelle_name: "Markenregister (Deutsches Patent- und Markenamt); Unternehmensangaben von Omterra (vormals Siemens Energy), Antwort der Pressestelle; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: ENR.DE
 logo_name: "Omterra (vormals Siemens Energy)"
@@ -18,7 +17,7 @@ image_lizenz: "Pressebild, von Omterra bereitgestellt"
 image_credit: "Foto: Omterra"
 image_source: https://www.omterra.com/
 ---
-Bei Omterra, dem früheren Siemens Energy, macht ein Name die Runde: Enersted. Er könnte künftig für die Industriesparte Transformation of Industry stehen, kurz TI, die der Konzern abspalten will. Belegt ist das nicht. Sicher ist, dass der Konzern die Marke besitzt, dass sie seit 2019 im Register steht und dass die Sparte nach der Trennung einen eigenen Namen brauchen wird. Ob es dieser ist, bleibt offen.
+Bei Omterra, dem früheren Siemens Energy, macht ein Name die Runde: Enersted. Er könnte künftig für die Industriesparte Transformation of Industry stehen, kurz ToI, die der Konzern abspalten will. Belegt ist das nicht. Sicher ist, dass der Konzern die Marke besitzt, dass sie seit 2019 im Register steht und dass die Sparte nach der Trennung einen eigenen Namen brauchen wird. Ob es dieser ist, bleibt offen.
 
 !!! kurz "Kurz gesagt"
     **Name:** Enersted ist eine Marke des Konzerns, sie wurde erstmals 2019 angemeldet. Im August 2026 folgte eine neue deutsche Anmeldung, fünf Tage vor der Ankündigung der Abspaltung.
@@ -51,28 +50,28 @@ Die Abspaltung ist offiziell. Die Einträge im Register und die Schritte des Kon
 |---|---|
 | 11.10.2019 | Erste Anmeldung des Namens Enersted durch die Siemens AG (Prioritätsdatum) |
 | 20.08.2026 | Anmeldung der Wortmarke Enersted in Deutschland durch die Omterra Global GmbH & Co. KG |
-| 25.08.2026 | Siemens Energy kündigt die Verselbstständigung von TI an, der Aufsichtsrat billigt sie |
+| 25.08.2026 | Siemens Energy kündigt die Verselbstständigung von ToI an, der Aufsichtsrat billigt sie |
 | 02.11.2026 | Die Marke Enersted wird eingetragen |
 | 11.11.2026 | Bei den Jahreszahlen nennt der Konzern die Schritte Ausgliederung, Trennung und Co-Investor |
 | 01.12.2026 | Der Konzern tritt unter dem Namen Omterra auf |
 | 04.12.2026 | Die Eintragung von Enersted wird veröffentlicht |
-| 10.12.2026 | Der Geschäftsbericht rechnet mit hohen Sonderlasten durch die rechtliche Trennung von TI und die Umbenennung in Omterra |
+| 10.12.2026 | Der Geschäftsbericht rechnet mit hohen Sonderlasten durch die rechtliche Trennung von Transformation of Industry (ToI) und die Umbenennung in Omterra |
 | 17.12.2026 | Im Markenregister wird ein Rechtsübergang vermerkt |
 | 21.12.2026 | In einer Telefonkonferenz nennt der Konzern den Zeitplan: Gespräche mit Co-Investoren ab Anfang 2027, Entscheidung nicht vor etwa Mitte 2027 |
 
-## Wie schnell TI wachsen soll
+## Wie schnell ToI wachsen soll
 
-Der Konzern wächst, die Sparte kaum. Im Geschäftsjahr 2025/26 stieg der Konzernumsatz um 13,2 Prozent auf 44,2 Milliarden Euro, vergleichbar, also ohne Währungs- und Portfolioeffekte, sogar um 15,5 Prozent. TI kam auf 5,8 Milliarden Euro und wuchs vergleichbar um 3,4 Prozent, nominal um 2,2 Prozent. Die Sparte steuert damit gut 13 Prozent zum Umsatz und rund 13 Prozent zum Ergebnis vor Sondereffekten bei, 707 von 5.486 Millionen Euro. Der Auftragseingang erreichte 6,3 Milliarden Euro, 5,8 Prozent mehr als im Vorjahr.
+Der Konzern wächst, die Sparte kaum. Im Geschäftsjahr 2025/26 stieg der Konzernumsatz um 13,2 Prozent auf 44,2 Milliarden Euro, vergleichbar, also ohne Währungs- und Portfolioeffekte, sogar um 15,5 Prozent. Transformation of Industry (ToI) kam auf 5,8 Milliarden Euro und wuchs vergleichbar um 3,4 Prozent, nominal um 2,2 Prozent. Die Sparte steuert damit gut 13 Prozent zum Umsatz und rund 13 Prozent zum Ergebnis vor Sondereffekten bei, 707 von 5.486 Millionen Euro. Der Auftragseingang erreichte 6,3 Milliarden Euro, 5,8 Prozent mehr als im Vorjahr.
 
-Für 2026/27 erwartet der Konzern ein Wachstum von 14 bis 16 Prozent, TI soll nur um 0 bis 2 Prozent zulegen. Der Geschäftsbericht nennt als Bremsen Verzögerungen im Wasserstoffmarkt und die Lage im Nahen Osten. Bis 2030 soll der Konzernumsatz im Schnitt um 12 bis 14 Prozent pro Jahr steigen, bei TI sind es 3 bis 5 Prozent. Die Marge soll im Konzern auf 20 bis 22 Prozent klettern, bei TI auf 14 bis 16 Prozent.
+Für 2026/27 erwartet der Konzern ein Wachstum von 14 bis 16 Prozent, ToI soll nur um 0 bis 2 Prozent zulegen. Der Geschäftsbericht nennt als Bremsen Verzögerungen im Wasserstoffmarkt und die Lage im Nahen Osten. Bis 2030 soll der Konzernumsatz im Schnitt um 12 bis 14 Prozent pro Jahr steigen, bei Transformation of Industry (ToI) sind es 3 bis 5 Prozent. Die Marge soll im Konzern auf 20 bis 22 Prozent klettern, bei ToI auf 14 bis 16 Prozent.
 
 ![Folie: Ausblick 2026/27 und Ziele für 2030 nach Sparten, bei Transformation of Industry 0 bis 2 Prozent Wachstum und 3 bis 5 Prozent bis 2030](/assets/magazin/siemens-energy-q4-2026-ausblick.jpg)
 
 *Ausblick 2026/27 und Ziele für 2030 nach Sparten, Folie aus der Analystenpräsentation zum vierten Quartal.*
 
-## Was hinter TI steckt
+## Was hinter ToI steckt
 
-Die Sparte bündelt Dampfturbinen, Verdichter, Unterseetechnik, Elektrolyseure und Schiffsantriebe. Die Marge lag im Geschäftsjahr 2025/26 bei 12,1 Prozent, im Haus arbeiten rund 17.000 Menschen. Der Konzern sieht TI bei Dampfturbinenpaketen, Unterseetechnik und Elektrolyseuren als Marktführer, bei Verdichtern als Nummer zwei.
+Die Sparte bündelt Dampfturbinen, Verdichter, Unterseetechnik, Elektrolyseure und Schiffsantriebe. Die Marge lag im Geschäftsjahr 2025/26 bei 12,1 Prozent, im Haus arbeiten rund 17.000 Menschen. Der Konzern sieht ToI bei Dampfturbinenpaketen, Unterseetechnik und Elektrolyseuren als Marktführer, bei Verdichtern als Nummer zwei.
 
 Das Geschäft ist solide, aber langsam, und genau darin liegt der Grund für die Trennung: Gasturbinen und Stromnetze sollen 2026/27 um 24 bis 26 und 22 bis 24 Prozent wachsen und verdienen mehr, dort fließt das Geld hin. Für die Industriesparte soll ein Partner Wachstumskapital mitbringen. Das Handelsblatt berichtet über reges Interesse von Finanzinvestoren, auch strategische Bieter sollen sich gemeldet haben. In weiteren Berichten fallen die Namen CVC, EQT, Bain Capital, Brookfield und KKR. Die Sparte könnte demnach mehr als zehn Milliarden Euro wert sein. Das wäre rechnerisch gut das Vierzehnfache des Ergebnisses vor Sondereffekten, für ein Geschäft mit drei bis fünf Prozent Wachstum ein stolzer Preis, der aber zur Lage am Markt passt: Die frühere Konzerntochter Trench wechselte im Herbst für 8,4 Milliarden Euro den Besitzer.
 
@@ -111,7 +110,7 @@ Das KGV liegt auf Basis des Gewinns je Aktie 2025/26 von 4,44 Euro bei 29,6. Auf
 
 - Markenregister des Deutschen Patent- und Markenamts: Wortmarke Enersted, Aktenzeichen 3020261164206 und 3020190233324, internationale Registrierung 1546800
 - Unternehmensangaben von Omterra (vormals Siemens Energy): Antwort der Pressestelle vom 22. Dezember 2026, Mitteilung zur Industriesparte vom 25. August 2026, Analystenpräsentation zum vierten Quartal vom 11. November 2026, Geschäftsbericht 2026 vom 10. Dezember 2026, Telefonkonferenz vor dem Quartalsende vom 21. Dezember 2026
-- Handelsblatt: Berichte zur Abspaltung von TI vom 25. August und 11. November 2026
+- Handelsblatt: Berichte zur Abspaltung von ToI vom 25. August und 11. November 2026
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
