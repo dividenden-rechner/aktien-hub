@@ -76,7 +76,13 @@
    "name": "LVMH",
    "datum": "2026-12-23",
    "seite": "aktien-hub/lvmh/",
-   "video": null
+   "video": null,
+   "punkte_korrektur": {
+    "divwachstum": {
+     "punkte": 2,
+     "text": "seit drei Jahren unverändert bei 13 EUR"
+    }
+   }
   }
  ]
 }
