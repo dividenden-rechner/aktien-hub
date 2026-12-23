@@ -3434,6 +3434,12 @@
 "quelle": "name",
 "treffer": 1.03
 },
+"ULTA": {
+"isin": "US90384S3031",
+"xetra": "ULTA BEAUTY DL-,01",
+"kuerzel": "34U",
+"quelle": "openfigi"
+},
 "UMBF": {
 "isin": "US9027881088",
 "xetra": "UMB FINL CORP.       DL 1",
@@ -3450,6 +3456,24 @@
 "isin": "US9129321009",
 "xetra": "",
 "kuerzel": "",
+"quelle": "openfigi"
+},
+"UNP": {
+"isin": "US9078181081",
+"xetra": "UNION PAC.        DL 2,50",
+"kuerzel": "UNP",
+"quelle": "openfigi"
+},
+"UPS": {
+"isin": "US9113121068",
+"xetra": "UNITED PARCEL SE.B DL-01",
+"kuerzel": "UPAB",
+"quelle": "openfigi"
+},
+"URI": {
+"isin": "US9113631090",
+"xetra": "UNITED RENTALS INC.DL-,01",
+"kuerzel": "UR3",
 "quelle": "openfigi"
 },
 "USB": {
@@ -4011,5 +4035,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-22"
+"_stand": "2026-12-23"
 }

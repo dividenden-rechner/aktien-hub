@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2346
-Zugeordnet: **662** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 41.
+Instrumente nach Filter: 2344
+Zugeordnet: **666** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -82,7 +82,3 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)
 - TT (TRANE TECHNOLOGIES PLC): bester Kandidat BERTRANDT AG O.N. DE0005232805 (0.60)
-- ULTA (ULTA BEAUTY, INC.): bester Kandidat SECUNET SECURITY AG O.N. DE0007276503 (0.55)
-- UNP (UNION PACIFIC CORP): bester Kandidat KONINKL. PHILIPS EO -,20 NL0000009538 (0.53)
-- UPS (United Parcel Service, Inc.): bester Kandidat UNITED LABELS O.N. DE0005489561 (0.68)
-- URI (United Rentals, Inc.): bester Kandidat UNITED LABELS O.N. DE0005489561 (0.77)
