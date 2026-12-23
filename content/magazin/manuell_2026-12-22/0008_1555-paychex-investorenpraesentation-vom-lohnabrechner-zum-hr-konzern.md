@@ -6,6 +6,11 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 quelle_name: "Paychex, Investorenpräsentation Dezember 2026 (Geschäftsjahr 2026)"
+image: assets/magazin/paychex-zentrale-aufmacher.jpg
+image_alt: "Paychex-Firmengebäude aus rotem Backstein mit Firmenschriftzug auf einer Rasenfläche vor blauem Himmel"
+image_credit: "Foto: Paychex"
+image_lizenz: "Pressebild, von Paychex bereitgestellt"
+image_source: https://www.paychex.com/
 logo_symbol: PAYX
 logo_name: "Paychex"
 logo_file: assets/logos/payx.png
