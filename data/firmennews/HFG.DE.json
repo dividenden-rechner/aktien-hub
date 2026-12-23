@@ -1,15 +1,7 @@
 {
  "hub": "HFG.DE",
  "name": "HelloFresh SE",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Umbau bei S-Dax-Konzern: Der US-Chef von HelloFresh muss nach sieben Monaten schon wieder gehen",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd0R4RUtIVkRVV1lOSW4tMWEwSnVfbGlqQk5NMVJQTXRhbFBnQkVoX21BLXQyaVlVWFRRbDJWSDR4OXItakxhQUg5SWFTMXMwT3kzNlNzclk0S0IzbTJzbDVoRUVMY2ZYY1pheXpwZTRYcXR0MjJ4eDFKOU03MEN6dHkxQ2JjQjQzTFFteUxkWjFycXI4cWwybEJnQkJORUZacXY5VV92Q014cjZUVGQ4Nl9xUTNjNW1KQ2gzUU1fS09wNHJlZjlVdW1ESXUwTTRvUmpXYWoyU1VMNzFuTDJhcmR3?oc=5",
-   "datum": "2026-12-09",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

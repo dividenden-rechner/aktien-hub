@@ -1,6 +1,60 @@
 {
  "items": [
   {
+   "slug": "banco-santander-befreiungsdokument-uebernahme-brasil-2026",
+   "title": "Banco Santander veröffentlicht Dokument für Umtauschangebot in Brasilien",
+   "sym": "SAN",
+   "date": "2026-12-23T20:26:00+01:00"
+  },
+  {
+   "slug": "palo-alto-networks-kauft-terra-security",
+   "title": "Palo Alto Networks kauft Terra Security: KI-Hacker sollen Kunden testen, bevor Angreifer es tun",
+   "sym": "PANW",
+   "date": "2026-12-23T16:00:00+01:00"
+  },
+  {
+   "slug": "transdigm-uebernahme-woodward-produktlinien",
+   "title": "TransDigm-Tochter Extant Aerospace schließt Übernahme von Woodward-Produktlinien ab",
+   "sym": "TDG",
+   "date": "2026-12-23T15:11:00+01:00"
+  },
+  {
+   "slug": "altria-japan-tobacco-letztes-angebot-imperial-brands",
+   "title": "Altria und Japan Tobacco legen für Imperial Brands ihr letztes Angebot vor: mehr Bargeld und mehr Dividende",
+   "sym": "IMB.L",
+   "date": "2026-12-23T15:10:00+01:00"
+  },
+  {
+   "slug": "labcorp-teilnahme-jpmorgan-konferenz-2026",
+   "title": "Labcorp nimmt an J.P. Morgan Healthcare Conference teil",
+   "sym": "LH",
+   "date": "2026-12-23T14:16:00+01:00"
+  },
+  {
+   "slug": "nrg-energy-pjm-kapazitaetsauktion",
+   "title": "NRG Energy gibt Ergebnisse der PJM-Kapazitätsauktion bekannt",
+   "sym": "NRG",
+   "date": "2026-12-23T14:14:00+01:00"
+  },
+  {
+   "slug": "toyota-chip-plattform-nissan-kooperation-2026",
+   "title": "Neuausrichtung der Elektronik-Architektur: Toyota stoppt integrierte Chip-Plattform und verhandelt mit Nissan",
+   "sym": "",
+   "date": "2026-12-23T12:04:00+01:00"
+  },
+  {
+   "slug": "sembcorp-gasvertrag-aster-power-660-mio-sgd",
+   "title": "Neuer Fünfjahresvertrag über 660 Mio. SGD: Sembcorp baut Gasgeschäft mit Aster Power aus",
+   "sym": "",
+   "date": "2026-12-23T12:04:00+01:00"
+  },
+  {
+   "slug": "new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro",
+   "title": "New World Development: Aktie sinkt um 46 % seit Ankündigung der Kapitalerhöhung um 24,9 Mrd. HKD",
+   "sym": "",
+   "date": "2026-12-23T12:04:00+01:00"
+  },
+  {
    "slug": "enersted-name-industriesparte-omterra",
    "title": "Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick",
    "sym": "ENR.DE",

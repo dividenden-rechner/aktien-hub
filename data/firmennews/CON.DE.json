@@ -1,9 +1,16 @@
 {
  "hub": "CON.DE",
  "name": "Continental",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "quelle": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFR2dzBzQUtQek9MLVN1RFE5OUVZajJnY3FuNmdsWnhVbWxVcjhqTFdXSmhKSnlHVGVuQTNvMDZ5bmhGN3BsNDlZRHFOb3Znc0ZCUlpKSzN4cWdQS1lQR0U5UmZEN3Job2NiOXlaMG8yQU9GTHU1OGp6WHduTDI0Rk41VmZYZEdaaEpiTXlDZ2U5SW9ybldEdjEzU1MyczNjM3E1UXhuZ1c3RmxCUUljUjY3Q2dnTUVUQ1g1M193?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "Continental-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

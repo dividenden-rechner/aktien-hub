@@ -1,9 +1,16 @@
 {
  "hub": "DIS",
  "name": "WALT DISNEY CO/",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+   "quelle": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZnB1UG4wdGExTUR1d0tGQUhoSnd3d0RHMDh4cDVMMEcwYnREeXJaMDFHWEY0YkpOeldqTVhvTDcwVVFiLTNoUjB2VDRzUUVmSmU5d2owSGtBRS1WUHI3NklpcVI1dGh6amxHVDdfekFCaEl0TnBCWnp5cnl4MHp4bkdFU1E?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "en"
+  },
   {
    "titel": "Vail backs counting disputed votes that would put Disney’s former CEO on its board",
    "quelle": "TownLift Park City",

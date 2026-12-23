@@ -1,9 +1,16 @@
 {
  "hub": "ENR.DE",
  "name": "Omterra",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Energietechnik: Omterra will Zerschlagung der Industriesparte TI vermeiden",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3A0WThfd3VzWVV6V1pBZ0ZUNFFHalJvYWZPUUFmb29fUEljX1pYTkZQY3RWNWF6Tmh1STVyZDRNUnBBblRaWHVyWTU2V010b1h4a2RtWW54bEdVMTRuUUwxaFlHbXRselJHRWFFT1owS3VIWUtpLUx0LXVPaWxkREFVQkNIZnBNRzJJdGJINjZnWFBKemVPNmdmTW5MdzJpOUROQmZLb1VDazVPSVA2ZnBsQzFqUm1nSUxxcWZ0clRfZWI4RzliM19aNmpBMGI2MHhDQ3VzNA?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
   {
    "titel": "Vorstandsgehälter: Omterra-Chef Christian Bruch steigt zu Dax-Topverdienern auf",
    "quelle": "Manager Magazin",

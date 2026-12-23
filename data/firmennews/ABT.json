@@ -1,9 +1,16 @@
 {
  "hub": "ABT",
  "name": "ABBOTT LABORATORIES",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Abbott Labs Patient Sues Over Shinyhunters-Claimed Data Breach",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlyV0FyOG5YeGhoUXVWS3Jwejh5VjhkMURvbDZKQnNCWHA4S00xTDNydEdqUnJsTUNORzZOSUFwZmlhVjFIY0EwczFqRjRZX0JjaERsNDloZzAtZTJuSFZTYXdfWFUwY0d4d2FTQ0lIV0Q3U2N5bnY3cnJPbEtFRHV0eTRRbm1RcjFxS1QwQWtXMkt4bVprWkZvWlpGNmZk?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "Mike Khouw reviews a 'buy write' strategy on Abbott Laboratories",
    "quelle": "CNBC",

@@ -2,19 +2,19 @@
 
 Quelle: filings.xbrl.org (eingereichte ESEF-Jahresfinanzberichte). Maschinell ausgelesen, ungeprüft (human_review: pending).
 
-- Emittenten in der Auswahl (LEI, Sitz EU/EWR/GB, aktive Notierung, deutscher Kurs, nicht schon über SEC/feste Liste): **2899**
-- davon geprüft: **2899**, offen: **0**
-- mit ESEF-Berichten: **1609**
-- im Hub (Börsenwert ab 1 Mrd. EUR): **442**; darunter: **1050**, ohne Aktienzahl: **115** (nicht angezeigt, Nachprüfung alle 90 Tage)
-- in diesem Lauf: 62 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
+- Emittenten in der Auswahl (LEI, Sitz EU/EWR/GB, aktive Notierung, deutscher Kurs, nicht schon über SEC/feste Liste): **2874**
+- davon geprüft: **2874**, offen: **0**
+- mit ESEF-Berichten: **1604**
+- im Hub (Börsenwert ab 1 Mrd. EUR): **445**; darunter: **1043**, ohne Aktienzahl: **114** (nicht angezeigt, Nachprüfung alle 90 Tage)
+- in diesem Lauf: 0 Emittenten abgerufen, 0 neue Berichte, 0 Fehler
 
 ESEF gibt es erst ab Geschäftsjahr 2020 (teils 2021); ältere Jahre stehen nur in PDF-Berichten.
 
 | Zeitraum | Firmen |
 |---|---|
-| 2020–2025 | 151 |
+| 2020–2025 | 153 |
 | 2021–2026 | 60 |
-| 2019–2025 | 44 |
+| 2019–2025 | 45 |
 | 2021–2025 | 33 |
 | 2020–2024 | 20 |
 | 2019–2022 | 20 |

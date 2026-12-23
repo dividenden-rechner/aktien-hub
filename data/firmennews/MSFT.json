@@ -1,15 +1,39 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Meet GPT-Ada, an AI model designed to keep working on tough problems",
+   "quelle": "Unternehmen",
+   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "datum": "2026-12-21",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
    "datum": "2026-12-20",
    "sprache": "en"
+  },
+  {
+   "titel": "Strengthening security through modernization",
+   "quelle": "Unternehmen",
+   "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "3.5 ounces of fun: The making of the XBOX Nano Controller",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+   "datum": "2026-12-18",
+   "sprache": "en",
+   "typ": "pm"
   },
   {
    "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
@@ -27,14 +51,6 @@
    "typ": "pm"
   },
   {
-   "titel": "Five concerns about AI and work, and what the evidence shows so far",
-   "quelle": "Unternehmen",
-   "link": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "quelle": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03OTRNYnBzLV9Db0dZejR6YlhJRzB5b0hHb2dsUlNFZlFSVjBfdHhFdU1kRlJuU2RUampHUmNtdllLV1Y1ZzBWdmlnWHppc3Nad2pVWTZNOHdlUkk?oc=5",
@@ -42,27 +58,11 @@
    "sprache": "en"
   },
   {
-   "titel": "How to customize an XBOX controller, from colors to engraving‌",
-   "quelle": "Unternehmen",
-   "link": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
    "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
    "datum": "2026-12-16",
    "sprache": "en"
-  },
-  {
-   "titel": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
-   "quelle": "Unternehmen",
-   "link": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
-   "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

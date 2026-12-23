@@ -1,7 +1,7 @@
 {
  "hub": "TXN",
  "name": "TEXAS INSTRUMENTS INC",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -22,6 +22,13 @@
    "titel": "Texas Instruments Inc. Advanced Charts | TXN.STR",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFJaRFJzWld3ekNFTXRhNE1zdTJtdm5CSWZ6UWNnYURQaURwbEhyajNuamZNRlN4VnR1cG9SQ0V6bjN5UlMxbWw0OXhiSXlFeTN5a1pNSGJQSU9WYzRNV1FBTlBwY3hXVU5ySno3cWtpVVdoOFdiallLb2JhOUxBR3N1VXYwVTFqRVdz?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "en"
+  },
+  {
+   "titel": "Texas Instruments Inc. Financials | TXN.STR",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR090dWNhNW9BTF9rT1dZT04zQkNKaUJLVmt6YkVwYW1GeUt1bWFVYndmczdjSDFDVUxhV09pTFNqTDhzVDNIQU1fT1dtNXZaZ0l4elBibDNwUTJjM2wwRnFKTXdpQWFyWThKSVMwQUFnNHdENWpGS2xSY01ZRktoY1ZR?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
   }

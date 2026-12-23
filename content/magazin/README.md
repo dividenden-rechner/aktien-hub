@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (4)
+### Vorschau auf der Testseite (5)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -11,6 +11,7 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 |---|---|---|
 | 25.12.2026 07:00 | Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
+| 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 | 22.12.2026 13:45 | Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt | [manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md) |
 | 22.12.2026 13:30 | Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts | [manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md) |
 
@@ -23,10 +24,19 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (937)
+### Online (946)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 20:26 | Banco Santander veröffentlicht Dokument für Umtauschangebot in Brasilien | [79738776_2026-12-23/7973_2026-banco-santander-befreiungsdokument-uebernahme-brasil-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/7973_2026-banco-santander-befreiungsdokument-uebernahme-brasil-2026.md) |
+| 23.12.2026 16:00 | Palo Alto Networks kauft Terra Security: KI-Hacker sollen Kunden testen, bevor Angreifer es tun | [manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md) |
+| 23.12.2026 15:11 | TransDigm-Tochter Extant Aerospace schließt Übernahme von Woodward-Produktlinien ab | [79738776_2026-12-23/8488_1511-transdigm-uebernahme-woodward-produktlinien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8488_1511-transdigm-uebernahme-woodward-produktlinien.md) |
+| 23.12.2026 15:10 | Altria und Japan Tobacco legen für Imperial Brands ihr letztes Angebot vor: mehr Bargeld und mehr Dividende | [manuell_2026-12-23/0002_1510-altria-japan-tobacco-letztes-angebot-imperial-brands.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0002_1510-altria-japan-tobacco-letztes-angebot-imperial-brands.md) |
+| 23.12.2026 14:16 | Labcorp nimmt an J.P. Morgan Healthcare Conference teil | [79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md) |
+| 23.12.2026 14:14 | NRG Energy gibt Ergebnisse der PJM-Kapazitätsauktion bekannt | [79738776_2026-12-23/8585_1414-nrg-energy-pjm-kapazitaetsauktion.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8585_1414-nrg-energy-pjm-kapazitaetsauktion.md) |
+| 23.12.2026 12:04 | Neuausrichtung der Elektronik-Architektur: Toyota stoppt integrierte Chip-Plattform und verhandelt mit Nissan | [79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md) |
+| 23.12.2026 12:04 | Neuer Fünfjahresvertrag über 660 Mio. SGD: Sembcorp baut Gasgeschäft mit Aster Power aus | [79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md) |
+| 23.12.2026 12:04 | New World Development: Aktie sinkt um 46 % seit Ankündigung der Kapitalerhöhung um 24,9 Mrd. HKD | [79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md) |
 | 23.12.2026 06:50 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 | 23.12.2026 00:00 | Constellation Energy gibt Ergebnisse der PJM-Leistungsauktion bekannt | [79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md) |
 | 23.12.2026 00:00 | American Water Works informiert über neue Tarife und Hilfsprogramme | [79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md) |

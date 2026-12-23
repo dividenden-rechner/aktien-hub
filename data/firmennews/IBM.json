@@ -1,7 +1,7 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -25,14 +25,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3095",
    "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3092",
-   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   }

@@ -1,7 +1,15 @@
 {
  "hub": "PCZ.DE",
  "name": "ProCredit Holding AG",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMVBRRzZSWUNndUhEd3JhSV92amtlLXRxZWxtdnpoVzhUR2o4VnE3SjVyMnJVMTlsNmpVOXBTZTRTbGVzWkt5Xzk2VUp2N2dhcEtxcHFRRHBuRjhwYkh6dm1Ebzd6RWQzSk55QXVwYlZGYU1Qd1BtTDNPWW1RWXprUHE1TVlMV21IODItaA?oc=5",
+   "datum": "2026-12-11",
+   "sprache": "de"
+  }
+ ]
 }

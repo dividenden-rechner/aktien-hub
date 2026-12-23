@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Commerzbank-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlN3S2N4SzllTlQ2Q0RpaEpqSkZiVjl3YThSeGs0RzM2cktBdE1uTHJxQmJ2dXVNSkM3S2p2ajZKdXRyUzZLRm1Bbl9xdXo3Y2RiNUk3M0Uxb1pST0JodFcweUN6eldRV2pMX1h0SDdpeFdaWks3em9zV0lha3hxQi1uY0xxN0JXNUdxU3F5WGtqZGR4eGRHWEwzSXo1NzlEWGxiTTF5c2ZpWkRwU3hsM09WNTg?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
   {
    "titel": "Übernahme der Commerzbank: Commerzbank-Vorstände bieten UniCredit ihren Rücktritt an",
    "quelle": "DIE ZEIT",
@@ -20,7 +27,7 @@
   },
   {
    "titel": "Commerzbank CEO Orlopp to Quit After Losing to UniCredit’s Orcel",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWtYZG5CUFJmS3dLVl84TE04REd4ZmxnSExkZGFKSVBENFVqLW1TZkd0cklPUWJXbEpnbE13QUI0bm8wUFJ6MnN2RFBfQWNrR1pvbVl3VGVLeDFZX0YtUlFfZm5HQnQ2NjNSYmNNT3BLZ3JhT1NWM0Z0REZySVZtN0JOUUpXY2tNMzJqTEhJcDFqYWxBek1wU2pSZTRWSG1PVFdpR2pNUDR0OC14ZnB1QUt0UkRWdw?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
@@ -40,13 +47,6 @@
    "sprache": "en"
   },
   {
-   "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
    "titel": "Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote",
    "quelle": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGJsaHdqaFZNLW5mZGVDWG5MNVY3Nzlpb1FIcU52WFdmSG5BTVBIV3EwZkdTeThTQzI3X2s1LUZOdEtaRFlZOVlEM0l6SGpySFRhalM5UHBZeGNvX0JNcFhGdmRvbnJUdVV3UUxuZ3M3QlJkRnRqWHpHMWVKOW9HWjhFZ1J3MjRFMkxUcEFzVUt3aV9SNk5NNS1IX2VOR2NMLWU3d3NjV3ZndkdhR2NDRFBVVE1HY1NCQ0FVMXlmQ2UyZw?oc=5",
@@ -54,11 +54,11 @@
    "sprache": "en"
   },
   {
-   "titel": "Commerzbank-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVG11TlJPSlo3WWowRUdpOThIdWhlZUlfWDZ0R3JzZ1ZRVFVpbVBqTWdKbmRja3FEQVBYUzE4YkhNTmZNNGs2aDhsUGlQNENKSEtqbUEzNjBiSThWNVB5bzl4QmhQeTJucFNyRGtPa0RuM1BuSllpN1FEcWlxQTBUZlVTTXJqYWFVbGZmQ1I5UkFVZW9lV08xTTg4ZzcwWFBvUmljdjVZcmRadkNIR0NPWTZKQTM?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "de"
+   "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
   }
  ]
 }

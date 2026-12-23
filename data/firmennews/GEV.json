@@ -1,7 +1,7 @@
 {
  "hub": "GEV",
  "name": "GE Vernova Inc.",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -24,14 +24,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
    "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "GE Vernova to modernize Shin Oita power station with advanced gas turbine technology in Japan",
-   "quelle": "Unternehmen",
-   "link": "https://www.gevernova.com/news/press-releases/ge-vernova-modernize-shin-oita-power-station-advanced-gas-turbine-technology-japan",
-   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   }

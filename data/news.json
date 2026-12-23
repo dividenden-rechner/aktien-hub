@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-23T01:24:19.456517+00:00",
+ "updated": "2026-12-23T18:59:37.508697+00:00",
  "items": [
+  {
+   "sym": "SAN.MC",
+   "name": "Santander",
+   "title": "Santander launches the exchange offer for the outstanding shares of Santander Brasil",
+   "link": "https://www.santander.com/en/press-room/press-releases/2026/12/santander-launches-the-exchange-offer-for-the-outstanding-shares-of-santander-brasil",
+   "date": "2026-12-23T14:15:00+00:00",
+   "text": "Banco Santander has today launched its offer to acquire all of Santander Brasil's outstanding securities representing approximately 10% of its share capital.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "TSM",
+   "name": "Taiwan Semiconductor",
+   "title": "Meldung (6-K)",
+   "link": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+   "date": "2026-12-23T11:00:42+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Meldung (6-K)",
+   "form": "6-K"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Kryptowährungen 2026: „Zurück im tiefen Kryptowinter“",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/kryptowaehrungen-2026-zurueck-im-tiefen-kryptowinter",
+   "date": "2026-12-23T09:29:43+00:00",
+   "text": "Aus dem Comeback des Bitcoin ist nichts geworden – im Gegenteil. Dem schwachen Jahr 2025 folgte mehr als eine Kurshalbierung 2026. Die hohen Zinsen machen dem Bitcoin zu schaffen. Dazu kommen massive Sicherheitsbedenken.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -11,12 +40,39 @@
    "quelle": "RSS"
   },
   {
+   "sym": "9432.T",
+   "name": "NTT",
+   "title": "NTT, Shimadzu, AISIN, and SIGMAKOKI Launch R&D on \"Quantum Benchmark Infrastructure\" for Continuous, Wide-Area Monitoring of Height Changes at the 1 cm Level (PDF : 250 KB)",
+   "link": "https://group.ntt/en/newsrelease/2026/12/23/261223a.html",
+   "date": "2026-12-23T06:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "How Five PONYs Set Hyundai Motor’s 50-Year South American Journey in Motion",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001328",
+   "date": "2026-12-23T04:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference",
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001326",
    "date": "2026-12-22T23:30:00+00:00",
    "text": "Hyundai Motor Group’s developer conference will take place on February 4, 2027, at COEX in Seoul\nInnovations in SDV and autonomous driving technologies will demonstrate tangible progress in realizing the software-centric mobility vision unveiled at Pleos 25\nThe Group will present its Data Flywheel-based technology strategy spanning software-defined vehicles (SDVs), AI, autonomous driving and robotics\nThe program will feature keynotes, technology exhibitions, technical sessions and hands-on vehicle app development workshops\nPleos 27 official website (https://pleos.ai/pleos27) launches December 23, providing event details",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005380.KS",
+   "name": "Hyundai Motor",
+   "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327",
+   "date": "2026-12-22T23:30:00+00:00",
+   "text": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation\nAtlas discovers an unusual character in the robotaxi’s driver’s seat and waves off the vehicle\nThe encounter showcases the Group’s physical AI ecosystem, spanning robotics and autonomous driving, including the recent launch of Motional driverless robotaxi service in Las Vegas\nMotional aims to build consumer interest and excitement around its driverless robotaxi service",
    "quelle": "RSS"
   },
   {
@@ -547,7 +603,7 @@
    "title": "From training to certification: How AWS helped produce the world's largest group of certified AI practitioners",
    "link": "https://press.aboutamazon.com/aws/2026/12/from-training-to-certification-how-aws-helped-produce-southeast-asias-largest-group-of-certified-ai-practitioners",
    "date": "2026-12-18T02:01:36+00:00",
-   "text": "More than 10,000 Indonesians have enrolled in IndonesiapandAI and MAIN, two free AWS skills programs. So far, more than 700 of them have earned a globally recognized AI credential, and together they set two GUINNESS WORLD RECORDS™ titles.",
+   "text": "More than 10,000 Indonesians have enrolled in IndonesiapandAI and MAIN, two free AWS skills programs. So far, more 725 of them have earned a globally recognized AI credential, and together they set two GUINNESS WORLD RECORDS™ titles.",
    "quelle": "RSS"
   },
   {
@@ -897,15 +953,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data",
-   "date": "2026-12-16T14:00:38+00:00",
-   "text": "New capabilities in TrueSource Data Services help teams find, prioritize, and patch vulnerabilities across their open source data engines, starting from hardened, Broadcom-supported distributions PALO ALTO, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
@@ -921,15 +968,6 @@
    "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
    "date": "2026-12-16T13:59:05.309000+00:00",
    "text": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
-   "date": "2026-12-16T13:55:00+00:00",
-   "text": "Adults taking Foundayo lost an average of 12.4 kg (27.3 lbs) on the highest dose among those who stayed on treatment, and 11.3 kg (24.9 lbs) regardless of trial completion in the ATTAIN-1 clinical trial at 72 weeks 1-3 In the ACHIEVE head-to-head trials, Foundayo 9 mg and 17.2 mg demonstrated",
    "quelle": "RSS"
   },
   {
@@ -1215,15 +1253,6 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-12-15",
    "date": "2026-12-15T13:30:00+00:00",
    "text": "Lunsumio plus lenalidomide reduced the risk of disease progression or death by 30% in people with follicular lymphoma who have received at least one prior line of treatment, with 64% of patients remaining progression-free at three years1\nWith the longest reported follow-up among recent phase III studies in this population, the CELESTIMO regimen meaningfully reduced the risk of starting a new lymphoma therapy by 59%1\nAs a fixed course of two medicines with a simple dosing schedule and minimal steroid premedication, this regimen is amenable for outpatient administration\nBasel, 15 December 2026 - Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today results from the phase III CELESTIMO study, demonstrating that Lunsumio® (mosunetuzumab) in combination with lenalidomide reduced the risk of disease progression or death by 30% versus MabThera®/Rituxan® (rituximab) plus lenalidomide administered over 11 cycles (hazard ratio (HR)=0.70, 95% CI: 0.51–0.96, p=0.027), in people with relapsed or refractory follicular lymphoma (FL) who have received at least one prior line of treatment.1 Sixty-four percent of patients treated with Lunsumio plus lenalidomide remained progression-free at three years, compared with 54.7% of those treated with MabThera/Rituxan plus lenalidomide.1 With a median follow-up of 42.9 months, CELESTIMO has the longest reported follow-up among recent phase III studies in this patient population. Results were presented as a late-breaking oral presentation and featured in the congress press briefing at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition, New Orleans, Louisiana, US and simultaneously published in The Lancet. CELESTIMO data will be submitted to global health authorities.\n“The CELESTIMO data underscore the potential of Lunsumio as an important treatment option for people living with follicular lymphoma,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “These findings also exemplify the meaningful clinical outcomes potentially achievable by this Lunsumio-based two-drug regimen and our abiding commitment to exploring new treatment options for patients earlier in their disease journey.”\nLunsumio plus lenalidomide achieved significantly higher objective response (93.1% vs. 76.5%, p<0.0001) and complete response rates (88.2% vs. 64.0%, p<0.0001) compared with MabThera/Rituxan plus lenalidomide.1 The Lunsumio-based regimen also meaningfully reduced the risk of initiating a new anti-lymphoma therapy by 59% compared with MabThera/Rituxan plus lenalidomide (HR=0.41, 95% CI: 0.27–0.62). Overall survival data were immature, with favourable outcomes observed in both treatment arms (HR=0.94, 95% CI: 0.58–1.51, p=0.785).1 In a separate, non-randomised US extension cohort (n=54), the primary endpoint of objective response rate was 90.7%, with all responders achieving a complete response.1\nThe safety profile of the Lunsumio and lenalidomide combination was consistent with the known profiles of the individual study medicines, with no new safety signals identified. Cytokine release syndrome events were low-grade (Grade 1: 32.5%, Grade 2: 5.4%, Grade 3: 1.0%), with all events resolving.1\n\"People living with follicular lymphoma often face repeated relapses, with each recurrence bringing the prospect of further treatment, shorter remissions and the physical and logistical burdens that come with successive therapies,” said Franck Morschhauser, MD, PhD, Professor of Haematology, University Hospital Lille and CELESTIMO study investigator. “The data demonstrate the potential of this Lunsumio-based two-drug regimen to achieve high response rates and durable disease control earlier in the treatment journey, with a simple dosing regimen and minimal steroid pre-medication.”\nCELESTIMO is a confirmatory study required to support conversion of the accelerated approval of Lunsumio in the US and conditional marketing authorisation in the EU for third-line or later (3L+) FL to full approvals, as well as secure an indication in second-line or later (2L+) FL. Lunsumio is part of Roche’s industry-leading CD20xCD3 bispecific antibody programme. It is designed with the unique needs and preferences of patients in mind, offering the possibility of outpatient treatment and flexibility between intravenous and subcutaneous administration routes. Lunsumio is already approved for people with 3L+ FL in more than 60 countries worldwide.\nGiven the chronic nature of indolent diseases such as FL, longer-term data are essential to understand how durable treatment benefits are and whether outcomes can be sustained over time. With the longest follow-up data of any bispecific antibody in lymphoma and a broad clinical development programme spanning multiple disease settings, including both FL and diffuse large B-cell lymphoma (phase III SUNMO study evaluating Lunsumio in combination with Polivy® [polatuzumab vedotin]), Lunsumio is helping redefine care across B-cell malignancies. Results from CELESTIMO support the continued expansion of Lunsumio and lenalidomide into earlier FL treatment, with the phase III MorningLyte study ongoing in first-line FL.\nAbout the CELESTIMO study\nCELESTIMO [NCT04712097] is a phase III trial evaluating the efficacy and safety of Lunsumio® (mosunetuzumab) in combination with lenalidomide vs. MabThera®/Rituxan® (rituximab) plus lenalidomide in people with relapsed or refractory follicular lymphoma (FL) who have received at least one line of prior systemic therapy. Four hundred and four patients were randomised 1:1 to receive either Lunsumio plus lenalidomide (n=204) or rituximab plus lenalidomide (n=200). Lunsumio was administered for up to 12 cycles with Cycle 1 step-up dosing, while rituximab was administered in six cycles, with dosing during Cycle 1 and subsequently on Day 1 of Cycles 3, 5, 7, 9 and 11. Lenalidomide was administered in Cycles 2–12 in the Lunsumio arm and Cycles 1–12 in the rituximab arm. The study’s primary",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "ETFs: Weltindizes sorgen für Kaufüberhang",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/etfs-weltindizes-sorgen-fuer-kaufueberhang",
-   "date": "2026-12-15T13:18:37+00:00",
-   "text": "Die jüngsten Kursverluste an den Aktienmärkten schrecken viele Anlegerinnen und Anleger nicht ab. Gefragt sind vor allem breit gestreute Investments. Technologiefonds werden hingegen überwiegend verkauft.",
    "quelle": "RSS"
   },
   {
@@ -1647,15 +1676,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class",
-   "date": "2026-12-12T20:00:00+00:00",
-   "text": "New and longer follow-up data in expanded patient population show continued spleen volume reductions and consistent safety profile in previously treated myelofibrosis Current type I JAK2 inhibitors offer tolerability challenges and limited disease control for many patients with myelofibrosis,",
-   "quelle": "RSS"
-  },
-  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
@@ -1707,24 +1727,6 @@
    "link": "https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
    "date": "2026-12-12T13:30:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill",
-   "date": "2026-12-11T20:44:00+00:00",
-   "text": "In two head-to-head Phase 3 trials in adults with type 2 diabetes, Foundayo 9 mg and 17.2 mg delivered superior A1C reduction and greater weight loss than Rybelsus ® (oral semaglutide 7 mg and 14 mg), available as the Ozempic ® pill, and Farxiga ® ( dapagliflozin 10 mg) Foundayo is now available",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International Declares Regular Quarterly Dividend of $0.52 per share",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-declares-regular-quarterly-dividend-052-0",
-   "date": "2026-12-11T17:48:55+00:00",
-   "text": "CHICAGO, Dec. 11, 2026 (GLOBE NEWSWIRE) -- The Board of Directors of Mondelēz International, Inc. (Nasdaq: MDLZ) today declared a regular quarterly dividend of $0.52 per share of Class A common stock.",
    "quelle": "RSS"
   },
   {
@@ -1934,15 +1936,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
-   "date": "2026-12-09T21:15:00+00:00",
-   "text": "Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter GAAP diluted EPS of $3.22 for the fourth quarter; Non-GAAP diluted EPS of $3.91",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MSFT",
    "name": "Microsoft",
    "title": "Hauptversammlung",
@@ -2116,15 +2109,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International Deepens Partnership with Circulate Capital Through Third Sustainable Futures Investment, Advancing Circular Packaging Ambitions",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-deepens-partnership-circulate-capital",
-   "date": "2026-12-08T21:05:29+00:00",
-   "text": "Aims to scale local circular economy and strengthen plastic waste collection and recycling infrastructure across Asia.Reinforces the company's continued ambition to advance more circularity for plastic packaging.Reflects the role that Sustainable Futures, the company’s impact investing platform, has in catalyzing scalable, high-impact solutions.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "ROG.SW",
    "name": "Roche",
    "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer",
@@ -2293,30 +2277,12 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline",
-   "date": "2026-12-07T12:00:00+00:00",
-   "text": "Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with large unmet",
-   "quelle": "RSS"
-  },
-  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
    "date": "2026-12-07T11:53:55+00:00",
    "text": "ATLANTA, GA – (December 7, 2026) – GE Vernova (NYSE: GEV) today announced it has secured a contract with Newfoundland and Labrador Hydro (NLH), the electric public utility and Crown corporation of the Province of Newfoundland and Labrador, to supply three LM6000VELOX aeroderivative package",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
-   "date": "2026-12-07T11:30:00+00:00",
-   "text": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks Participants with obesity and type 2 diabetes lost an average of 59.1 lbs (22.8%) with retatrutide vs.",
    "quelle": "RSS"
   },
   {
@@ -2641,15 +2607,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results",
-   "date": "2026-12-02T11:45:00+00:00",
-   "text": "Results from Phase 3 BRUIN CLL-322 study of pirtobrutinib as part of a venetoclax time-limited regimen in relapsed or refractory CLL/SLL, to be shared in two presentations Additional pirtobrutinib data in CLL, spanning earlier lines of therapy and time-limited treatment strategies, to be featured",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "UNIQLO Monthly Sales Information of Japan (November 2026)",
@@ -2751,15 +2708,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Founded in the Desert, Tested for Tarmac and Offroad Terrain: Inside Hyundai Motor Group’s California Proving Ground",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001309",
-   "date": "2026-12-01T17:00:00+00:00",
-   "text": "Opened in 2005 as Hyundai Motor Group’s core vehicle-development and engineering prove-out hub in North America\nApproximately 17 million square meters in California’s Mojave Desert\nMore than 5,000 Hyundai Motor, Kia and Genesis test vehicles driven over 35 million kilometers (22 million miles) in more than 20 years, equivalent to roughly 100 times the U.S. National Highway System\n14 key testing environments spanning EV and hybrid thermal management, safety and durability, ride and noise, off-road and high-performance driving, ADAS, SDV, hydrogen fuel cell vehicles and component weathering",
-   "quelle": "RSS"
-  },
-  {
    "sym": "T",
    "name": "AT&T",
    "title": "AT&T Celebrates its Customers With 12 Days of Surprises and Up to 10,000 Chances to Win",
@@ -2796,15 +2744,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Secures Double Win at 2027 TopGear.com Awards as Genesis and IONIQ 3 Take Top Honors",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001313",
-   "date": "2026-12-01T07:00:00+00:00",
-   "text": "Hyundai Motor Group wins at TopGear.com Awards for sixth consecutive year, with Genesis and Hyundai IONIQ 3 taking top honors\nGenesis named Manufacturer of the Year, a title now won by all three Group brands, for its product innovation and debut of Genesis Magma Racing\nHyundai IONIQ 3 named Small Car of the Year for its distinctive design and interior space\nIONIQ 3 features an Aero Hatch design, performance tuned for European driving and next-generation Pleos Connect infotainment",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "Notice regarding the Status of Stock Repurchases (Under the Provisions of NTT's Articles of Incorporation pursuant to Paragraph 2, Article 165 of the Companies Act of Japan)",
@@ -2837,15 +2776,6 @@
    "title": "NTT DOCOMO BUSINESS Named a Leader in the IDC MarketScape: Japan Enterprise Private 5G Solutions 2026 Vendor Assessment",
    "link": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1201.html",
    "date": "2026-12-01T02:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9432.T",
-   "name": "NTT",
-   "title": "NTT, 1FINITY and NEC Develop and Demonstrate Optical Network Controller Technology for Open APN Large-scale trial validates recovery from major failures across one million optical paths and reduces operational workload by 50%",
-   "link": "https://group.ntt/en/newsrelease/2026/12/01/261201a.html",
-   "date": "2026-12-01T01:00:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -3202,15 +3132,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-highlights-strength-breast-cancer-portfolio-new-data",
-   "date": "2026-11-23T21:30:00+00:00",
-   "text": "Phase 3 EMBER-3 data with longer follow-up, including final overall survival for Inluriyo versus standard endocrine therapy, to be featured in a late-breaking oral presentation New biomarker analysis from Phase 3 monarchE trial exploring the role of tumor subtypes in HR+, HER2 – high-risk early",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Führungswechsel",
@@ -3251,15 +3172,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to host Innovation Day 2026",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026",
-   "date": "2026-11-23T15:00:00+00:00",
-   "text": "INDIANAPOLIS, Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time. At the event, executive and scientific leaders will share",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil: Announces Pricing Terms, Expiration and Results of Cash Tender Offers for Outstanding 2030 1.900% Senior Notes, 2031 2.150% Senior Notes, 2030 3.482% Notes and 2040 4.227% Notes",
@@ -3286,15 +3198,6 @@
    "link": "https://news.3m.com/2026-11-20-3M-Announces-Upcoming-Investor-Event",
    "date": "2026-11-20T15:15:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "title": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
-   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-38th-annual-healthcare-conference",
-   "date": "2026-11-20T13:00:00+00:00",
-   "text": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time. A live audio webcast of the presentation will be",
    "quelle": "RSS"
   },
   {
@@ -3624,15 +3527,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly to present new data across Zepbound, Foundayo, EloraTZP and retatrutide at ObesityWeek 2026, moving obesity care beyond the scale",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-new-data-across-zepbound-foundayo-eloratzp-and",
-   "date": "2026-11-14T17:01:00+00:00",
-   "text": "Phase 2 results showed EloraTZP, an investigational combination of eloralintide and tirzepatide, delivered substantial weight loss and A1C improvements in participants with obesity and type 2 diabetes Results from TRIUMPH-1, TRIUMPH-2 and TRIUMPH-4 demonstrated retatrutide, an investigational",
-   "quelle": "RSS"
-  },
-  {
    "sym": "TSM",
    "name": "Taiwan Semiconductor",
    "title": "Meldung (6-K)",
@@ -3680,15 +3574,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines, the latest of 10 new U.S. sites since 2020",
-   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site",
-   "date": "2026-11-12T20:30:00+00:00",
-   "text": "Facility will manufacture injectable medicines, including retatrutide Site will create 850 high-wage jobs and 2,000 construction jobs INDIANAPOLIS, Nov. 12, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today broke ground on a $3.5 billion manufacturing facility in Pennsylvania's Lehigh",
-   "quelle": "RSS"
   },
   {
    "sym": "NVDA",
@@ -3871,24 +3756,6 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-spotlight-electrification-energy-security-local-collaboration-climate",
    "date": "2026-11-09T14:54:01+00:00",
    "text": "Antalya, Türkiye (November 9, 2026) – GE Vernova will participate in the 31st United Nations Climate Change Conference (COP31), taking place in Antalya, Türkiye, from 9–20 November 2026, as an official Climate Supporter. At COP31, the company will highlight the role of electrification,",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
-   "date": "2026-11-09T14:00:08+00:00",
-   "text": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-   "date": "2026-11-09T13:00:00+00:00",
-   "text": "PALO ALTO, Calif., Nov. 9, 2026 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today announced it will report its fourth quarter and fiscal year 2026 financial results and business",
    "quelle": "RSS"
   },
   {
@@ -4327,15 +4194,6 @@
    "form": "8-K"
   },
   {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
-   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
-   "date": "2026-10-30T11:46:00+00:00",
-   "text": "Reports Third-Quarter Diluted EPS of $2.37 on a GAAP Basis, an Increase of Over 100.0 Percent; Adjusted Diluted EPS of $3.82, an Increase of Over 100.0 Percent; These Results Include an Unfavorable Impact of $0.11 Per Share Related to Acquired IPR&D and Milestones Expense Delivers Third-Quarter",
-   "quelle": "RSS"
-  },
-  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "Quartalszahlen, Mitteilung (Reg FD)",
@@ -4412,15 +4270,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "MDLZ",
-   "name": "Mondelez",
-   "title": "Mondelēz International Reports Q3 2026 Results",
-   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q3-2026-results",
-   "date": "2026-10-29T20:05:44+00:00",
-   "text": "Third Quarter Highlights1Net Revenues +2.3%, Organic Net Revenues +2.1%, Volume/Mix +1.8%Diluted EPS increased +78.9% to $1.02\nAdjusted EPS was $0.78 which increased +5.5% on a constant currency basisYear-to-date cash provided by operating activities was $2.6 billion\nand Free Cash Flow was $1.7 billionReturn of capital to shareholders was $2.8 billion through the third quarter of the year",
-   "quelle": "RSS"
   },
   {
    "sym": "AMZN",
@@ -4641,15 +4490,6 @@
    "form": "8-K"
   },
   {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
-   "date": "2026-10-27T13:00:57+00:00",
-   "text": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
-   "quelle": "RSS"
-  },
-  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Quartalszahlen",
@@ -4667,15 +4507,6 @@
    "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance",
    "date": "2026-10-27T10:55:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "AVGO",
-   "name": "Broadcom",
-   "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
-   "link": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
-   "date": "2026-10-26T20:15:00+00:00",
-   "text": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
    "quelle": "RSS"
   },
   {
@@ -4727,6 +4558,14 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "LLY",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
+   "sym": "ABBV",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
    "sym": "PFE",
    "fehler": "HTTP Error 402: Payment Required"
   },
@@ -4763,8 +4602,16 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "AVGO",
+   "fehler": "HTTP Error 403: Forbidden"
+  },
+  {
    "sym": "CSCO",
    "fehler": "HTTP Error 402: Payment Required"
+  },
+  {
+   "sym": "MDLZ",
+   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "WMT",

@@ -1,9 +1,16 @@
 {
  "hub": "NFLX",
  "name": "Netflix, Inc.",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Netflix Taps ‘KPop Demon Hunters’ to Chase Licensing Riches",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1ZEOFRlOXM0Mk0wa0NDOUZZd3ZhZnZZSVQ0cDF2eU9sTDVwT2NhVHBqbnpXWEhoZkRnTG5pY1h3b3VDZnlUUjNES3NnU055VWFvUHI0b0xvdUtuMUVPcUdUd0dvV0d4bG1na21GYS1jUmN1ZHVLUUJwc1IyWmY0SXpHVnQ3SmR3UU00cmFubUREVXVFbWczWWdMdkFaZFhxU2MwN3E0S25qSjE0?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "Inside Netflix’s Struggle to Create Its Next Big Streaming Hit",
    "quelle": "Bloomberg.com",
