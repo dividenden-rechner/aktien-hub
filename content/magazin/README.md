@@ -24,10 +24,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (947)
+### Online (949)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 22:49 | ResMed sichert sich neue Kreditlinie über zwei Milliarden Dollar | [manuell_2026-12-23/0005_2249-resmed-neue-kreditlinie-zwei-milliarden-dollar.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0005_2249-resmed-neue-kreditlinie-zwei-milliarden-dollar.md) |
+| 23.12.2026 22:49 | CSL sichert sich neuen Plasma-Vertrag mit Australien bis 2031 | [manuell_2026-12-23/0004_2249-csl-neuer-plasma-fraktionierungsvertrag.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0004_2249-csl-neuer-plasma-fraktionierungsvertrag.md) |
 | 23.12.2026 22:08 | CrowdStrike ändert Entschädigungsplan für Führungskräfte | [79738776_2026-12-23/7791_2208-crowdstrike-aendert-entschaedigungsplan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/7791_2208-crowdstrike-aendert-entschaedigungsplan.md) |
 | 23.12.2026 20:26 | Banco Santander veröffentlicht Dokument für Umtauschangebot in Brasilien | [79738776_2026-12-23/7973_2026-banco-santander-befreiungsdokument-uebernahme-brasil-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/7973_2026-banco-santander-befreiungsdokument-uebernahme-brasil-2026.md) |
 | 23.12.2026 16:00 | Palo Alto Networks kauft Terra Security: KI-Hacker sollen Kunden testen, bevor Angreifer es tun | [manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md) |
