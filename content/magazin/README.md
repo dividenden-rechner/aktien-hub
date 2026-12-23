@@ -24,10 +24,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (940)
+### Online (942)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 14:16 | Labcorp nimmt an J.P. Morgan Healthcare Conference teil | [79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md) |
+| 23.12.2026 14:14 | NRG Energy gibt Ergebnisse der PJM-Kapazitätsauktion bekannt | [79738776_2026-12-23/8585_1414-nrg-energy-pjm-kapazitaetsauktion.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8585_1414-nrg-energy-pjm-kapazitaetsauktion.md) |
 | 23.12.2026 12:04 | Neuausrichtung der Elektronik-Architektur: Toyota stoppt integrierte Chip-Plattform und verhandelt mit Nissan | [79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md) |
 | 23.12.2026 12:04 | Neuer Fünfjahresvertrag über 660 Mio. SGD: Sembcorp baut Gasgeschäft mit Aster Power aus | [79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md) |
 | 23.12.2026 12:04 | New World Development: Aktie sinkt um 46 % seit Ankündigung der Kapitalerhöhung um 24,9 Mrd. HKD | [79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md) |
