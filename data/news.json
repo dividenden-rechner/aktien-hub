@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-22T19:19:36.807245+00:00",
+ "updated": "2026-12-23T01:24:19.456517+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+   "link": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+   "date": "2026-12-23T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference",
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001326",
    "date": "2026-12-22T23:30:00+00:00",
-   "text": "Hyundai Motor Group’s developer conference will take place on February 4, 2027, at COEX in Seoul\nInnovations in SDV and autonomous driving technologies will demonstrate tangible progress in realizing the software-centric mobility vision unveiled at Pleos 25\nThe Group will present its Data Flywheel-based technology strategy spanning software-defined vehicles (SDVs), AI, autonomous driving and robotics\nThe program will feature keynotes, technology exhibitions, technical sessions and hands-on vehicle app development workshops\nPleos 27 official website (https://pleos.ai/pleos27) launches December 22, providing event details",
+   "text": "Hyundai Motor Group’s developer conference will take place on February 4, 2027, at COEX in Seoul\nInnovations in SDV and autonomous driving technologies will demonstrate tangible progress in realizing the software-centric mobility vision unveiled at Pleos 25\nThe Group will present its Data Flywheel-based technology strategy spanning software-defined vehicles (SDVs), AI, autonomous driving and robotics\nThe program will feature keynotes, technology exhibitions, technical sessions and hands-on vehicle app development workshops\nPleos 27 official website (https://pleos.ai/pleos27) launches December 23, providing event details",
    "quelle": "RSS"
   },
   {
@@ -888,6 +897,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data",
+   "date": "2026-12-16T14:00:38+00:00",
+   "text": "New capabilities in TrueSource Data Services help teams find, prioritize, and patch vulnerabilities across their open source data engines, starting from hardened, Broadcom-supported distributions PALO ALTO, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
    "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
@@ -906,10 +924,19 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+   "date": "2026-12-16T13:55:00+00:00",
+   "text": "Adults taking Foundayo lost an average of 12.4 kg (27.3 lbs) on the highest dose among those who stayed on treatment, and 11.3 kg (24.9 lbs) regardless of trial completion in the ATTAIN-1 clinical trial at 72 weeks 1-3 In the ACHIEVE head-to-head trials, Foundayo 9 mg and 17.2 mg demonstrated",
+   "quelle": "RSS"
+  },
+  {
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
    "date": "2026-12-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1161,15 +1188,6 @@
    "link": "https://about.att.com/blogs/2026/ai-network-capacity.html",
    "date": "2026-12-15T16:00:00+00:00",
    "text": "The next phase of enterprise AI won't be defined only by who has the best models. It will be defined by who can actually operate AI at scale, and that starts with the network.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-   "link": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
-   "date": "2026-12-15T15:25:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1629,6 +1647,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class",
+   "date": "2026-12-12T20:00:00+00:00",
+   "text": "New and longer follow-up data in expanded patient population show continued spleen volume reductions and consistent safety profile in previously treated myelofibrosis Current type I JAK2 inhibitors offer tolerability challenges and limited disease control for many patients with myelofibrosis,",
+   "quelle": "RSS"
+  },
+  {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
    "title": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
@@ -1680,6 +1707,24 @@
    "link": "https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
    "date": "2026-12-12T13:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill",
+   "date": "2026-12-11T20:44:00+00:00",
+   "text": "In two head-to-head Phase 3 trials in adults with type 2 diabetes, Foundayo 9 mg and 17.2 mg delivered superior A1C reduction and greater weight loss than Rybelsus ® (oral semaglutide 7 mg and 14 mg), available as the Ozempic ® pill, and Farxiga ® ( dapagliflozin 10 mg) Foundayo is now available",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Declares Regular Quarterly Dividend of $0.52 per share",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-declares-regular-quarterly-dividend-052-0",
+   "date": "2026-12-11T17:48:55+00:00",
+   "text": "CHICAGO, Dec. 11, 2026 (GLOBE NEWSWIRE) -- The Board of Directors of Mondelēz International, Inc. (Nasdaq: MDLZ) today declared a regular quarterly dividend of $0.52 per share of Class A common stock.",
    "quelle": "RSS"
   },
   {
@@ -1841,7 +1886,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21890",
+   "link": "http://localhost/en/jp/news/release/2026/group/21890",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -1887,6 +1932,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen, Sonstige Ereignisse",
    "form": "8-K"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+   "date": "2026-12-09T21:15:00+00:00",
+   "text": "Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter GAAP diluted EPS of $3.22 for the fourth quarter; Non-GAAP diluted EPS of $3.91",
+   "quelle": "RSS"
   },
   {
    "sym": "MSFT",
@@ -2062,6 +2116,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Deepens Partnership with Circulate Capital Through Third Sustainable Futures Investment, Advancing Circular Packaging Ambitions",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-deepens-partnership-circulate-capital",
+   "date": "2026-12-08T21:05:29+00:00",
+   "text": "Aims to scale local circular economy and strengthen plastic waste collection and recycling infrastructure across Asia.Reinforces the company's continued ambition to advance more circularity for plastic packaging.Reflects the role that Sustainable Futures, the company’s impact investing platform, has in catalyzing scalable, high-impact solutions.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "ROG.SW",
    "name": "Roche",
    "title": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer",
@@ -2230,12 +2293,30 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline",
+   "date": "2026-12-07T12:00:00+00:00",
+   "text": "Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with large unmet",
+   "quelle": "RSS"
+  },
+  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova secures contract to support reliable electricity supply for Newfoundland and Labrador",
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-contract-support-reliable-electricity-supply-newfoundland",
    "date": "2026-12-07T11:53:55+00:00",
    "text": "ATLANTA, GA – (December 7, 2026) – GE Vernova (NYSE: GEV) today announced it has secured a contract with Newfoundland and Labrador Hydro (NLH), the electric public utility and Crown corporation of the Province of Newfoundland and Labrador, to supply three LM6000VELOX aeroderivative package",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+   "date": "2026-12-07T11:30:00+00:00",
+   "text": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks Participants with obesity and type 2 diabetes lost an average of 59.1 lbs (22.8%) with retatrutide vs.",
    "quelle": "RSS"
   },
   {
@@ -2560,6 +2641,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results",
+   "date": "2026-12-02T11:45:00+00:00",
+   "text": "Results from Phase 3 BRUIN CLL-322 study of pirtobrutinib as part of a venetoclax time-limited regimen in relapsed or refractory CLL/SLL, to be shared in two presentations Additional pirtobrutinib data in CLL, spanning earlier lines of therapy and time-limited treatment strategies, to be featured",
+   "quelle": "RSS"
+  },
+  {
    "sym": "9983.T",
    "name": "Fast Retailing",
    "title": "UNIQLO Monthly Sales Information of Japan (November 2026)",
@@ -2682,7 +2772,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Change",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
    "date": "2026-12-01T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3112,6 +3202,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly highlights strength of breast cancer portfolio with new data across validated drivers of hormone receptor-positive disease at the 2026 San Antonio Breast Cancer Symposium",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-highlights-strength-breast-cancer-portfolio-new-data",
+   "date": "2026-11-23T21:30:00+00:00",
+   "text": "Phase 3 EMBER-3 data with longer follow-up, including final overall survival for Inluriyo versus standard endocrine therapy, to be featured in a late-breaking oral presentation New biomarker analysis from Phase 3 monarchE trial exploring the role of tumor subtypes in HR+, HER2 – high-risk early",
+   "quelle": "RSS"
+  },
+  {
    "sym": "BMY",
    "name": "Bristol-Myers Squibb",
    "title": "Führungswechsel",
@@ -3152,6 +3251,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to host Innovation Day 2026",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026",
+   "date": "2026-11-23T15:00:00+00:00",
+   "text": "INDIANAPOLIS, Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time. At the event, executive and scientific leaders will share",
+   "quelle": "RSS"
+  },
+  {
    "sym": "XOM",
    "name": "Exxon Mobil",
    "title": "ExxonMobil: Announces Pricing Terms, Expiration and Results of Cash Tender Offers for Outstanding 2030 1.900% Senior Notes, 2031 2.150% Senior Notes, 2030 3.482% Notes and 2040 4.227% Notes",
@@ -3178,6 +3286,15 @@
    "link": "https://news.3m.com/2026-11-20-3M-Announces-Upcoming-Investor-Event",
    "date": "2026-11-20T15:15:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-present-piper-sandler-38th-annual-healthcare-conference",
+   "date": "2026-11-20T13:00:00+00:00",
+   "text": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time. A live audio webcast of the presentation will be",
    "quelle": "RSS"
   },
   {
@@ -3418,7 +3535,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21810",
+   "link": "http://localhost/en/jp/news/release/2026/group/21810",
    "date": "2026-11-17T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3472,7 +3589,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Personnel Changes",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
    "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -3504,6 +3621,15 @@
    "link": "https://www.roche.com/media/releases/med-cor-2026-11-16",
    "date": "2026-11-16T06:00:00+00:00",
    "text": "Approval based on phase III MAJESTY results demonstrating Gazyva/Gazyvaro superiority over tacrolimus in achieving complete remission of proteinuria at two years (36.1% vs. 5.7%; p<0.001)\nPrimary membranous nephropathy (pMN) is a rare, chronic autoimmune disease; when left untreated, up to 30% of patients progress to kidney failure within 10 years\nThis approval further strengthens Gazyva/Gazyvaro’s role across multiple immune-mediated kidney diseases and reinforces the potential of B cell-driven innovation in nephrology and rheumatology\nBasel, 16 November 2026 – Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva®/Gazyvaro® (obinutuzumab) for the treatment of adult patients with primary membranous nephropathy (pMN) at risk of disease progression, to induce remission of proteinuria. Gazyva/Gazyvaro becomes the first and only therapy to receive FDA approval for this disease, having previously been granted Breakthrough Therapy Designation. A chronic autoimmune disease that can lead to kidney failure, pMN carries a substantial human and economic burden for patients, caregivers and health systems alike.1,2 Proteinuria is a key indicator of kidney damage characterised by high urine protein levels.\n“The FDA approval of Gazyva/Gazyvaro represents an important step forward for people living with primary membranous nephropathy, where targeting B cells addresses a critical underlying driver of disease,” said Levi Garraway, MD, PhD, Roche’s Chief Medical Officer and Head of Global Product Development. “With Gazyva/Gazyvaro, we are turning decades of specialised antibody engineering into tangible outcomes for patients with immune-mediated kidney diseases. By achieving significantly higher complete remission rates compared to tacrolimus, Gazyva/Gazyvaro offers a more effective approach to help achieve durable disease control.”\nThe approval is based on positive results from the phase III MAJESTY study.3 The trial met its primary endpoint, with 36.1% of adults achieving complete remission (CR) of proteinuria at two years (104 weeks) with Gazyva/Gazyvaro versus 5.7% with tacrolimus (adjusted difference 31.1%; 95% confidence interval [CI]: 18.2 to 44.0; p<0.001). Key secondary endpoints showed that Gazyva/Gazyvaro was superior to tacrolimus in achieving overall remission (complete or partial remission) at week 104 (50% vs. 12.9%; adjusted difference 37.8%; 95% CI: 23.9 to 51.8; p<0.001) and complete remission at week 76 (36.1% vs. 8.6%; adjusted difference 27.4%; 95% CI: 13.4 to 39.8; p<0.001). Safety was in line with the well-characterised profile of Gazyva/Gazyvaro and no new safety signals were identified. MAJESTY data were featured at the 63rd European Renal Association (ERA) Congress in June 2026 as a late-breaking oral presentation and published in the New England Journal of Medicine (NEJM). Data are also being submitted to other global health authorities, including the European Medicines Agency.\n“People living with primary membranous nephropathy face the risk of progressive kidney damage and significant uncertainty about their health,” said Marc Hurlbert, PhD, Chief Executive Officer of the National Kidney Foundation. “The first FDA approval of a treatment specifically for this condition is a milestone, finally giving patients and clinicians more treatment options. Our hope is that the approval of Gazyva/Gazyvaro provides a turning point for people navigating pMN.”\npMN is a rare, chronic autoimmune condition that causes potentially irreversible kidney damage and can lead to kidney failure. People living with pMN often experience fatigue, edema (swelling) and significant emotional and social challenges that deeply affect both patients and their families.1,4 Beyond the individual impact, pMN places a substantial burden on healthcare systems.2,5 Achieving complete remission is important to help maintain kidney function and delay or prevent the onset of serious and potentially fatal complications.2\n“pMN can lead to debilitating physical and psychological symptoms that place a heavy burden on patients, families and healthcare systems alike,” said Teresa Graham, Chief Executive Officer, Roche Pharmaceuticals. “This first-ever FDA approval delivers an important targeted treatment option for the pMN community and expands how many people may benefit from Gazyva/Gazyvaro across multiple severe immune-mediated kidney diseases.”\nThis is the third FDA approval of Gazyva/Gazyvaro in immune-mediated kidney diseases, following approvals in idiopathic nephrotic syndrome (INS) and lupus nephritis (LN). The FDA is currently evaluating Gazyva/Gazyvaro for adults with systemic lupus erythematosus (SLE) and is expected to make a decision by December 2026. Additionally, the European Medicines Agency’s Committee for Medicinal Products for Human Use (CHMP) recently issued a positive opinion recommending the approval of Gazyva/Gazyvaro for adults with SLE, with a final decision from the European Commission expected in the near future. Beyond Gazyva/Gazyvaro, Roche has a broad pipeline to bring breakthrough innovation across immunology, including immune-mediated kidney diseases.\nAbout Gazyva/Gazyvaro\nGazyva®/Gazyvaro® (obinutuzumab) is a humanised monoclonal antibody designed with a Type II anti-CD20 region for direct B cell death, and a glycoengineered Fc region for higher binding affinity and increased antibody-dependent cellular cytotoxicity (ADCC).6 CD20 is a protein found on certain types of B cells. Gazyva/Gazyvaro is approved for adults with lupus nephritis in more than 65 countries, and for idiopathic nephrotic syndrome in adults and paediatric patients in the US. Gazyva/Gazyvaro is also approved in 100 countries for various types of haematological cancers.\nAbout the MAJESTY study\nMAJESTY [NCT04629248] is a phase III, randomised, open-label, multicentre study designed to evaluate the efficacy and safety of Gazyva®/Gazyvaro® (obinutuzumab) in adults wit",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly to present new data across Zepbound, Foundayo, EloraTZP and retatrutide at ObesityWeek 2026, moving obesity care beyond the scale",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-new-data-across-zepbound-foundayo-eloratzp-and",
+   "date": "2026-11-14T17:01:00+00:00",
+   "text": "Phase 2 results showed EloraTZP, an investigational combination of eloralintide and tirzepatide, delivered substantial weight loss and A1C improvements in participants with obesity and type 2 diabetes Results from TRIUMPH-1, TRIUMPH-2 and TRIUMPH-4 demonstrated retatrutide, an investigational",
    "quelle": "RSS"
   },
   {
@@ -3554,6 +3680,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "LLY",
+   "name": "Eli Lilly",
+   "title": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines, the latest of 10 new U.S. sites since 2020",
+   "link": "https://investor.lilly.com/news-releases/news-release-details/lilly-breaks-ground-pennsylvanias-lehigh-valley-35-billion-site",
+   "date": "2026-11-12T20:30:00+00:00",
+   "text": "Facility will manufacture injectable medicines, including retatrutide Site will create 850 high-wage jobs and 2,000 construction jobs INDIANAPOLIS, Nov. 12, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today broke ground on a $3.5 billion manufacturing facility in Pennsylvania's Lehigh",
+   "quelle": "RSS"
   },
   {
    "sym": "NVDA",
@@ -3736,6 +3871,24 @@
    "link": "https://www.gevernova.com/news/press-releases/ge-vernova-spotlight-electrification-energy-security-local-collaboration-climate",
    "date": "2026-11-09T14:54:01+00:00",
    "text": "Antalya, Türkiye (November 9, 2026) – GE Vernova will participate in the 31st United Nations Climate Change Conference (COP31), taking place in Antalya, Türkiye, from 9–20 November 2026, as an official Climate Supporter. At COP31, the company will highlight the role of electrification,",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
+   "date": "2026-11-09T14:00:08+00:00",
+   "text": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+   "date": "2026-11-09T13:00:00+00:00",
+   "text": "PALO ALTO, Calif., Nov. 9, 2026 /PRNewswire/ -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today announced it will report its fourth quarter and fiscal year 2026 financial results and business",
    "quelle": "RSS"
   },
   {
@@ -4110,7 +4263,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Financial Results for the Six-month Period ended September 30, 2026",
-   "link": "http://www.sumitomocorp.com/en/jp/ir/report",
+   "link": "http://localhost/en/jp/ir/report",
    "date": "2026-11-02T13:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4119,7 +4272,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
-   "link": "http://www.sumitomocorp.com/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
    "date": "2026-11-02T12:59:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4172,6 +4325,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "ABBV",
+   "name": "AbbVie",
+   "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
+   "link": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results",
+   "date": "2026-10-30T11:46:00+00:00",
+   "text": "Reports Third-Quarter Diluted EPS of $2.37 on a GAAP Basis, an Increase of Over 100.0 Percent; Adjusted Diluted EPS of $3.82, an Increase of Over 100.0 Percent; These Results Include an Unfavorable Impact of $0.11 Per Share Related to Acquired IPR&D and Milestones Expense Delivers Third-Quarter",
+   "quelle": "RSS"
   },
   {
    "sym": "XOM",
@@ -4250,6 +4412,15 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
+  },
+  {
+   "sym": "MDLZ",
+   "name": "Mondelez",
+   "title": "Mondelēz International Reports Q3 2026 Results",
+   "link": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-reports-q3-2026-results",
+   "date": "2026-10-29T20:05:44+00:00",
+   "text": "Third Quarter Highlights1Net Revenues +2.3%, Organic Net Revenues +2.1%, Volume/Mix +1.8%Diluted EPS increased +78.9% to $1.02\nAdjusted EPS was $0.78 which increased +5.5% on a constant currency basisYear-to-date cash provided by operating activities was $2.6 billion\nand Free Cash Flow was $1.7 billionReturn of capital to shareholders was $2.8 billion through the third quarter of the year",
+   "quelle": "RSS"
   },
   {
    "sym": "AMZN",
@@ -4415,7 +4586,7 @@
    "sym": "8053.T",
    "name": "Sumitomo Corp",
    "title": "Construction of “Battery Station Isahaya,” the Third Project of the Joint Venture between JR Kyushu and the Sumitomo Corporation Group, to commence in Isahaya City, Nagasaki Prefecture",
-   "link": "http://www.sumitomocorp.com/en/jp/news/release/2026/group/21760",
+   "link": "http://localhost/en/jp/news/release/2026/group/21760",
    "date": "2026-10-28T10:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -4470,6 +4641,15 @@
    "form": "8-K"
   },
   {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
+   "date": "2026-10-27T13:00:57+00:00",
+   "text": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
+   "quelle": "RSS"
+  },
+  {
    "sym": "KO",
    "name": "Coca-Cola",
    "title": "Quartalszahlen",
@@ -4487,6 +4667,15 @@
    "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance",
    "date": "2026-10-27T10:55:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AVGO",
+   "name": "Broadcom",
+   "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
+   "date": "2026-10-26T20:15:00+00:00",
+   "text": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
    "quelle": "RSS"
   },
   {
@@ -4538,14 +4727,6 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
-   "sym": "LLY",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
-   "sym": "ABBV",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
    "sym": "PFE",
    "fehler": "HTTP Error 402: Payment Required"
   },
@@ -4582,16 +4763,8 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
-   "sym": "AVGO",
-   "fehler": "HTTP Error 403: Forbidden"
-  },
-  {
    "sym": "CSCO",
    "fehler": "HTTP Error 402: Payment Required"
-  },
-  {
-   "sym": "MDLZ",
-   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "WMT",
@@ -4666,92 +4839,96 @@
    "fehler": "HTTP Error 402: Payment Required"
   },
   {
+   "sym": "AIR.PA",
+   "fehler": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEN3.DE",
@@ -4767,15 +4944,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AAL.L",
@@ -4783,7 +4960,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
