@@ -1,13 +1,36 @@
 {
  "hub": "AVGO",
  "name": "Broadcom Inc.",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVlqVDJ2Ull5V2FNM2MtaEhBc0VoRDhEOGJ4TjR5OWR3TTc3NTBkMWR5ZXZmWVI0TVpwdUdvUUpweFM5cVJSa1RHZXMtTVlCdjhzM2Z2M3pKN3RYSzhOOEVmWXVhYnEwTUdtMW5PTVJlWFRVRWhmTE4tUTUyVTRlN3lsM2xVSVJpNDJERzk3MHdqSUU5ZVBOVWpna0NXOHVTbFg4ZktFTWNfdkY3cGk1V1FMM2hfYjJwYU5XYjEzcjI?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
+  {
+   "titel": "Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production",
+   "quelle": "Unternehmen",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data",
+   "datum": "2026-12-16",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "avgo-11012026x8kxex99.htm",
    "quelle": "SEC-Meldung",
    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "datum": "2026-12-09",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+   "quelle": "Unternehmen",
+   "link": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
    "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"

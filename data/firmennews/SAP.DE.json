@@ -1,9 +1,23 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "SAP-Aktie: Kursrally, KI-Strategie und 10.000 Stellen weniger?",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG1UaldlUUwyRE1MdWtIYjJqT1RxN0htT2JZYVlyUW83VWlVbGdqcC1mNUtzQjZLNnduSklJNG5iNUM3T0JPaUd6eElxYzlYa190QWhtQjRyOXNuZWJQU084YWgzZ25VWWozWjRKVGZlcEhlQ2JhQ3N5aEU0UkpKVncwTmhlWkNydXdXeVNETG51UGFVU2dvTjdzNzhsUVZmMUpCby1FX1JfamE0VWc?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
+  {
+   "titel": "SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion",
+   "quelle": "Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX01ZNTFGeEl2NktQcUMtVU5ZaWc1dU90UFlqQUZmQTJrNTZ4UVhZNFkzdU1oSFNrTkRxM0dHRkZvYnE0M3lhSGt0QU1QTlBvOUx6X2xXWXRUMjFQUVNmR2Foc1hRRlc4VmhsWG5tWkRPYzZXcmVMbnlRVjBqNUlIM0xpRUhXa3VoRV94UDllWF80eGZkci1hX0ltWGhiN2xIX2ZV?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
    "quelle": "Unternehmen",
@@ -13,25 +27,18 @@
    "typ": "pm"
   },
   {
-   "titel": "SAP: Softwareriese plant Milliardenübernahme der KI-Plattform Pigment",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBDTzJabU9zam96RVFqTjlVa2s3LTRPYkxKTzZKa3dOY1QzTnJlVkNMOFhZbzYtYzJRLXFIVTJUZzJMdkJOY0pISmN2ZlRHbkJZcmxHaXFsOUhEc2FkQTFRaENSd1hWdmxDdkt6MnducUl3cVJtTEI1MmVsQU5vR2JtWHloM1dNUEVraGkzcG9iSWNMVHJWdXBuWmhNdjhyTGVwZTJsX2JIRzhSeDZwYklXUURQSmRJMl8yTkI2Wkh1WG1XMjFYRkFsbHQ2WmJ1aHN4R0pZSWpHTU9hcE1LalFZeVM2OXZHd0FpbQ?oc=5",
+   "titel": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2s4Nmd5ZWVlR3hVdVJVRFBicGRTUUhoSjVfVmRSM19aT0d3MkduRV9vU2I2RUdHNEdWdWtGMzJ6d2pRRWNQMmZNc3ZuY1JTVHBqeXdVSHl6dG5FYVhEeU1WZkEwMnl6cDdsZ08taGV5aUpIb2g3SVlZWkhjVlNHQW41SW5MZG4yeE9reA?oc=5",
    "datum": "2026-12-22",
    "sprache": "de"
   },
   {
-   "titel": "SAP nimmt mit Pigment einen KI-Rivalen von Microsoft Excel ins Visier",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDRGZ2EyVXJJOUlTTk9hSXNIWjdtS1lMMXZzc1FGQjlvbTdiN09VX21TSi14dlhEbXZ4d0M4TWNLcUxmR05BaUhiNU1mcXBVbk5NWXpqcEZiX2FCVFNmcGMwbm1kNGwyTzhqZUNhZm0wbEpId0xaZGFTSkpUbFJCU1FSUThVR1Nkdk9OTE1lZ2wyOFJjeXcwSFVIRTZFRWdTX1ZSNXZhNmZSS0wwYm02cDNIMjhtZU82Q0RxWQ?oc=5",
+   "titel": "SAP will Pigment kaufen: Was steckt hinter dem Milliarden-Deal?",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzhJbDk1NnVTUjI2cXBfMEdrTk1CSVh1eW1NRUFqX2dPYUFkZHlPQUlrTTRKN1BTUUNoSGlXMmdHZDloU1RtaU5nNTNGWnZKRl94QjJITzRyU05MREZNSk1GSXZOOTlYX3N5YkFjNlRaUk92LWxJYTF2UWREOFlpUUJId0dUUFViZUN6b0FxSmE4a1RLN3FzWkN5SnpEWHFqWmtDa2FDbDF0TERsblRLVQ?oc=5",
    "datum": "2026-12-22",
    "sprache": "de"
-  },
-  {
-   "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
   },
   {
    "titel": "SAP Customer Experience 2026: The Year Autonomous CX Arrived",
@@ -40,13 +47,6 @@
    "datum": "2026-12-21",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "SAP plant Übernahme von KI-Plattform Pigment",
-   "quelle": "Börsen-Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3lJNGE2VFJ5NGZQSF9hdVRTOEdlOG1WM0FYcUtOczBnYUFXZFE1bE9MRTZlQ0dCalVkTXFzUEFyRUpuOVhKWTc5cDI4bDlHTnpMVExvYW1PcjY3aUZzLTdzM0JKYk1ZMGJ6UzJyVWxDV29PRDJNLU9PR09ZbTRONzNXc25CcTZnMFZVajd3SzhwVklKSDZhX2hsM19adw?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "de"
   },
   {
    "titel": "The AI-Powered Future of Sales Performance Management",

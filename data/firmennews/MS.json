@@ -1,9 +1,16 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Morgan Stanley's Jim Lacamp: Rates will start falling late next year",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFUxd0VyQWZRRlJmcVJaNUpNbnd5RVFmbGg3WTc1TVVMZHhQUE9UVHliX2RoTmlFLTg4b1ItZm1RSFk2bGxPYnBWY0ZTVTBqSElPWTd4U24xNWRzSDdWa29QY1cxVkRQTC1UZzlFaXhPc0N4VjVKczllUXBkVTNTNlZiN0lpZmF3UFlDUjhPUzFJUkRMUC1ldFVqM0Jqby01YmJmQjRmWDM5UVdZUWc?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "2027 is the 'show me the money' year for AI: Morgan Stanley",
    "quelle": "CNBC",
@@ -45,13 +52,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTREbDFMM0RsMnltNzRWaG9ILUdXMDBLdzBFWWRIUml6Zy1udzY1VFlNb2lxNXc1X3BJR2tFUW1zS2FiRGVUMmZVd0xHU0ktaTVDeDVRZTB4SDF0ZXpfcWZIWjZHcXpxMWY1czNaN3hIeTk2ZVQ3RWdlalZKaEVfVDZRUFhJS2xhSGtqZHF1a3psWEp6dnBWalB5cnN6d3pRNzYwNkJJdzlPRHp3bDJQRXNTZzFhV3YwV3VXSXoxTFN4SVZVMUJ0LUF6UEJBM2V4cEY2cml3V3BlaDYzaTBUTldyRjhXQWV1?oc=5",
    "datum": "2026-12-18",
    "sprache": "de"
-  },
-  {
-   "titel": "Morgan Stanley's David Roman: Medtech is beaten down but there's still buying opportunities",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmRaQmtrUXJmeWw5WE9rNHRLbVhiU0laSHdwNjRZZEZ3YzhKMTU2dm1FS25YWTFUVm5zZHdtdkJlSnlBRmxWOEhKeS1vNzVYYnVpY2owdjYtdFFjWVFzRnRZUkNfak9RTkkwRUFiM1lqUk5vS2dZWXBJVEROcXRPcW1ndXVVa2diNW9FZVhIOUVSWDhtVW5vZFpBa2szWThSSmZ2UV9GWWlrT1V1eThzM29Uc2Z6X1dlQmx0eGk4dDhoV1pqV1d5TVNsRQ?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
   },
   {
    "titel": "Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice",

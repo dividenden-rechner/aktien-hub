@@ -1,12 +1,19 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
+   "titel": "(m+) Deutsche Bank: Was wirklich hinter dem Vorstandsumbau steckt",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUw5Ri0xb0tEdjE1bkJKMDFrdXh3UWRBMVZoTlR0VC1NWm5ReXZseXJRRDhSc19VUE1sMy1nUFlCd2lHdG5YRm1IMkt4YlJfcGVkQmdxbmJQb3VzWWlwSUlLNTFFUTltSWwxTWhkZHZTTWc5U2g1MENQcXlJSHp1aHZKQmstdHZhdmZraHQtaDE0eTEzbDI5SXR2SDZpZWFaN19LOHhGWGtNN0ZGRjctNEg2WUM3RTRLeGQ2Q3ktVGxYV2ZiLThlWGxpSzRoVHpGVmRUMVNfazd6bm5kMGc?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
+  {
    "titel": "Deutsche Bank Plans to Move Some Wealth Staff to Asset Manager",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDdmeVd0QkE3d3dzNWQ3Ui11eFdCSENtdnNvemNSMTR0dFJvYXN3akl4TzFjT3ZFU1Z5ME5mcEJjXzY1TUxzQ3R1aVFRRElFRllhcjVSdHN1VVJ4d21RWFZtbWVSMzdRNTBmamdRb3l6YUd5U0tQMnlFQU1CeWRiUlFKRU1TNEdrdnF0QURyWWZaQUtIV0h0U1pSTF91amlZTXpwM3loUjdQUldYQ0NjWFlEbw?oc=5",
    "datum": "2026-12-21",
    "sprache": "en"
@@ -51,13 +58,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW9MaW1BRnNHRGFhdDRqeTZDckZUYnRDT2trQmZldTZ5R19ZZFNKWW43VTdUWldybGprcmxxYjBxYWtQYmcwMzdQdDJPSGhWZGo4WGJWc08tTzBMeEVhcG5hMXhITWo1T0czMTUxd3BXYk1CSmxkYUFYdVduU2REX2hiR3V1VmF1bE5SUTZ1QXF6NEN0eWd3UEQxSFJCNDh4VXpNbEE4STdNSTlCS3kyNmYxNA?oc=5",
    "datum": "2026-12-10",
-   "sprache": "en"
-  },
-  {
-   "titel": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlhjQ1dlcDNkYk1hcXpxUDVxUDVydHdRcnUzU2NqTHk3aFJZRTJYMm4ycEJTajU0VDFLWGVyRUxVYUVReFhINzQxNHp1clhtZ0pXQ0dJMjFuY0IzUHhrLWgwaTZhS3MyV3hNTVloUjJTb0l1NmN2amI1UjN1ZHZVNEMyRG9DanMzNWx4cFhaTXo1bUFqYjB2WXJ6VG9xc2t2ZERN?oc=5",
-   "datum": "2026-12-09",
    "sprache": "en"
   }
  ]

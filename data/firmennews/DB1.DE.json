@@ -1,14 +1,14 @@
 {
  "hub": "DB1.DE",
  "name": "Deutsche Börse",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Deutsche Börse-Aktie: Unternehmen schwächelt",
+   "titel": "Deutsche Börse-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGR6VmZGOERiU0p1QzdWaV9WaktJS19haFBvX003ZE5oLWhDTEFUODU0UEhOdTYtajRhMzc1QkltczF2VV9UdEk4a21pRWR6ZlB3aENGMGdGRmlMY2VDNU9FazlmMUhtanhZOVJxT0hSZXVpcThZdmkwSWlRSWdOSkdON0pvbGQ1MUh4amtrdENuTGljQmN2dGtuTmY0Zmt2OGZLbHNDeTEtZmoyb01kNlVDUUhNOGlHZGc?oc=5",
-   "datum": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVBzR1h4X3ZQQnpTZWtnM1JjLWNtQk81Ym1JaVp1cWJTOHUzbmYwVTNRWGNrX1ppNEhCM2dPbDVKTTFNNGhDdmEyLU0taHQtcGdMTFA5bDR6anowX3RhemFIa1pqaG0yM1ZFYXBLdndHRlBmd2lydTRIS0g0S1hhb0JiQUNfSzFuZk9JQ09wQXlFUEh5MktZektkYldzTmItcGJuN0UtRkxzQkYzRHZNRE5tNWJHU01VR0E?oc=5",
+   "datum": "2026-12-23",
    "sprache": "de"
   },
   {
@@ -19,11 +19,18 @@
    "sprache": "de"
   },
   {
-   "titel": "Deutsche Börse-Aktie: Unternehmen erholt sich",
+   "titel": "Deutsche Börse-Aktie: Unternehmen schwächelt",
    "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeGJaUVdZcEdlMGgyWTBTY2FReEhMX25DMjY1TUNhbmF6NFE4a01WTUJhTkUwNndEWlRxU0tXMU1PNTRmM3ZuQXExZ0FHaTBDcjE5c0ZWLURHdHhoRm5JZUJDT3RYMldwY2NWUG4xQzRSbnhFSkVmWWdrYzlVWlVRbk5jMm5VeU9XRjlJbTR0cnRMcHF3UWJIZTB2T1lsRVFNSl9tNzdrQ2JHWl9yaWZpV2ZUODNRUnVjY2c?oc=5",
-   "datum": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGR6VmZGOERiU0p1QzdWaV9WaktJS19haFBvX003ZE5oLWhDTEFUODU0UEhOdTYtajRhMzc1QkltczF2VV9UdEk4a21pRWR6ZlB3aENGMGdGRmlMY2VDNU9FazlmMUhtanhZOVJxT0hSZXVpcThZdmkwSWlRSWdOSkdON0pvbGQ1MUh4amtrdENuTGljQmN2dGtuTmY0Zmt2OGZLbHNDeTEtZmoyb01kNlVDUUhNOGlHZGc?oc=5",
+   "datum": "2026-12-17",
    "sprache": "de"
+  },
+  {
+   "titel": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPei1vRzJOSHRqcV9LZ1htWE82MkZkOXZOeU5SMDBIeGxoLVZZVHByaFZmVDdMUHhXVGNCWUx4alEtajRDMlllT2cxOFdHMWtRZzVEeUdrU25VOE9PQk5DR09DVks0eldTSGQzamQzX0UtT2tVRlFlZUdKRkZzVGNtU2pMa2h5RURpVnlfajBvemY4TS1SUEZLWlpYZ0p3bXIxUnZnaGdyMXdRUkJVY0xfZEpoeTJueDlI?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
   }
  ]
 }

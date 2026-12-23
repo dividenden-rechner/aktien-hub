@@ -1,9 +1,16 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Energy firms are the villains of this chilling festive drama",
+   "quelle": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xR2RyWlFxbEFPSVd4eEFpaU9oM2I1ay1iUklPRGJ1cXVGZkV6eEYwVnFGQ3Joc19qT2FaUk95UnNkRjlZYmloaFVrMV9VZGd2bHRuZEtDNllQZEdIQWJ6SnNtWmI3RTN6VWNXNl92NEJaejFkNnRBbVpKbHpMUjQ?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "E.ON-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

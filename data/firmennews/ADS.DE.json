@@ -1,7 +1,15 @@
 {
  "hub": "ADS.DE",
  "name": "Adidas",
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "LeBron’s Nike? Ant’s Adidas? Which shoe company has the best roster of stars?",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ04zSzFPdDJ2M3M4SEJZdU1DVFZ4NXhIMWNlMFl0a1lCcmt0cnl2TzFmWHhpeXdnZTZteEZPZVVIY1hnT1dGbl9XazJHTjV3ZFhZcE1iREtFblFwMUQzWHdjVDlmVTZkWW5iTGxzRlVVNU1LeU1zVVZlV0lwdzUxYTNLcmZ4Q3BwZFZlNjM5T1Q4dkVGeU8yTg?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  }
+ ]
 }
