@@ -3,7 +3,7 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (5)
+### Vorschau auf der Testseite (4)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
@@ -13,7 +13,6 @@ Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicke
 | 24.12.2026 07:00 | Aus Schokolade Gold machen | [manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0001_0700-lindt-aus-schokolade-gold-machen.md) |
 | 22.12.2026 13:45 | Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt | [manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md) |
 | 22.12.2026 13:30 | Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts | [manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0004_1330-sephora-weihnachten-beauty-lvmh-selective-retailing.md) |
-| 22.12.2026 13:00 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 
 ### Zur Freigabe: Entwürfe (2)
 
@@ -24,10 +23,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (936)
+### Online (937)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 06:50 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 | 23.12.2026 00:00 | Constellation Energy gibt Ergebnisse der PJM-Leistungsauktion bekannt | [79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md) |
 | 23.12.2026 00:00 | American Water Works informiert über neue Tarife und Hilfsprogramme | [79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md) |
 | 22.12.2026 22:22 | Texas Pacific Land Corporation trauert um Board-Mitglied General Donald G. Cook | [79738777_2026-12-22/7777_2222-texas-pacific-land-verstorbenes-board-mitglied-donald-cook.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738777_2026-12-22/7777_2222-texas-pacific-land-verstorbenes-board-mitglied-donald-cook.md) |
