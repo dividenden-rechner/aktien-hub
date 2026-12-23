@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 23 Dec 2026 14:12:44 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Wed, 23 Dec 2026 14:57:42 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Palo Alto Networks kauft Terra Security: KI-Hacker sollen Kunden testen, bevor Angreifer es tun</title><link>https://dividenden-rechner.github.io/aktien-hub/news/palo-alto-networks-kauft-terra-security/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/palo-alto-networks-kauft-terra-security/</guid><pubDate>Wed, 23 Dec 2026 16:00:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>Palo Alto Networks übernimmt das israelische Start-up Terra Security, das Unternehmen mit autonomen KI-Agenten angreift, um Schwachstellen zu finden. Der Abschluss ist für das dritte Geschäftsquartal 2027 geplant, den Preis nennt der Konzern nicht.</description><enclosure url="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y3liZXJzZWN1cml0eSUyMHNvdXJjZSUyMGNvZGUlMjBtb25pdG9yJTIwY2xvc2UlMjB1cHxlbnwxfDB8fHwxNzk4MDM3NzA0fDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Palo Alto Networks kauft das Start-up Terra Security und baut damit sein Angebot um eine Angriffsseite aus. Terra setzt Schwärme aus KI-Agenten ein, die ein Unternehmen wie echte Angreifer attackieren: Sie verketten Schwachstellen, nutzen das Geschäftsumfeld aus und arbeiten dabei im laufenden Betrieb. Der Konzern will damit die Frage beantworten, was Angreifer heute tatsächlich ausnutzen könnten. Den Kaufpreis nennt Palo Alto nicht. Der Abschluss ist für das dritte Geschäftsquartal 2027 vorgesehen, also für die Monate Februar bis April.</p>
+<h2 id="was-terra-kann">Was Terra kann</h2>
+<p>Die meisten Firmen prüfen ihre Systeme bisher mit Scannern, die viele Meldungen erzeugen, oder mit einem Penetrationstest einmal im Jahr. Terra bündelt Prüfung auf ausnutzbare Schwachstellen, laufende Penetrationstests und Red-Team-Übungen in einem Produkt. Die Agenten testen Web, Schnittstellen, KI-Systeme, Cloud, Identitäten und Netzwerk, setzen virtuelle Patches ein, die Angriffe bis zur Behebung blockieren, und prüfen danach, ob die Lücke geschlossen ist. Für den Einsatz in der Produktion gibt es mehrere Sicherungen, einen Notausschalter für den gesamten Kunden und eine lückenlose Protokollierung. Menschen können die Agenten an einer eigenen Arbeitsstation steuern und riskante Schritte vorher freigeben.</p>
+<p>Palo Alto verweist auf Angriffswerkzeuge wie ARTEX, die Schwachstellen in Minuten finden und verknüpfen. Konzernchef Nikesh Arora sagte, KI und agentische Angriffe hätten das Schlachtfeld dauerhaft verändert. Statische Tests könnten ein modernes Unternehmen nicht mehr schützen. Terra-Chef Shahar Peled sieht die beste Verteidigung in einem unermüdlichen Angriff.</p>
+<h2 id="einbau-in-die-cortex-plattform">Einbau in die Cortex-Plattform</h2>
+<p>Nach dem Abschluss soll Terra Teil der Plattform Cortex für autonome Sicherheitsabläufe werden. Kunden können es einzeln nutzen, zusammen mit Cortex für Erkennung und Abwehr in einer Schleife oder als Dienst von den Angriffsexperten von Unit 42 betreiben lassen. Schon heute ist Terra in „Unit 42 Continuous Frontier AI Defense“ verfügbar.</p>
+<h2 id="einordnung">Einordnung</h2>
+<p>Für Palo Alto ist es ein weiterer Zukauf in einem Jahr mit vielen Übernahmen: Im Februar kam der Identitätsspezialist CyberArk hinzu, dazu Chronosphere, Koi und Portkey, und vor kurzem kündigte der Konzern den Kauf von Clutch Security an. Zum Preis von Terra haben israelische Medien bereits berichtet, es könnte um mehr als 500 Millionen US-Dollar gehen. Bestätigt ist das nicht. Strategisch zeigt der Schritt, dass der Konzern Angriff und Verteidigung in einer Plattform zusammenführen will. Ob Kunden die Kombination annehmen, wird sich an den Abschlusszahlen der kommenden Quartale zeigen.</p>
+<p>An der Börse läuft es für Palo Alto. Die Aktie kostet im Aktien-Hub 460 Euro und hat in den vergangenen vier Wochen um 42 Prozent zugelegt, nachdem der Konzern am 18. November für das erste Quartal ein Umsatzplus von 39 Prozent auf 3,4 Milliarden Dollar gemeldet hatte. Eine Dividende zahlt Palo Alto nicht.</p>
+<p><img alt="Palo Alto Networks: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/palo-alto-kurs-terra.png" />
+<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/palo-alto-networks-q1-2027-zahlen/">Palo Alto Networks übertrifft Erwartungen im Q1 mit 3,4 Mrd. USD Umsatz</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Palo Alto Networks, Mitteilung vom 23.12.2026</li>
+<li>Aktien-Hub: Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>TransDigm-Tochter Extant Aerospace schließt Übernahme von Woodward-Produktlinien ab</title><link>https://dividenden-rechner.github.io/aktien-hub/news/transdigm-uebernahme-woodward-produktlinien/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/transdigm-uebernahme-woodward-produktlinien/</guid><pubDate>Wed, 23 Dec 2026 15:11:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>TransDigm Group gibt bekannt, dass Extant Aerospace die Übernahme bestimmter Produktlinien von Woodward für rund 240 Millionen US-Dollar abgeschlossen hat.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/transdigm-uebernahme-woodward-produktlinien.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>TransDigm Group gibt bekannt, dass die hundertprozentige Betriebseinheit Extant Aerospace die Übernahme bestimmter Produktlinien für hydraulische Betätigung und Bewegungssteuerung sowie zugehöriger Vermögenswerte von Woodward HRT, einer Tochtergesellschaft von Woodward, für rund 240 Millionen US-Dollar in bar erfolgreich abgeschlossen hat. Die Transaktion war zuvor am 21. September 2026 angekündigt worden.</p>
 <p>Die erworbenen Produktlinien bedienen Anforderungen von Erstausrüstern und des Ersatzteilmarktes für verschiedene Militär- und Zivilflugzeuge sowie militärische Bodenfahrzeuge. Das Portfolio umfasst hochkomjennierte Produkte zur hydraulischen Betätigung und Bewegungssteuerung, darunter Haupt- und Heckrotoraktuatoren, hydraulische Leistungssteuerungsmodule sowie Trimm- und Spoileraktuatoren.</p>
 <p>Die übernommenen Produkte unterstützen eine breite Palette von Militärplattformen, darunter die C-17 Globemaster III, Varianten des Hubschraubers Bell H-1 und den Kampfpanzer M1 Abrams, sowie zivile Plattformen wie verschiedene Hubschrauber von Bell sowie Flugzeuge von Cessna und Embraer.</p>
@@ -1435,100 +1455,4 @@
 <p><img alt="EU‑Gasspeicherfüllstand 2022‑2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/eia-eu-gas-speicher-niedrigster-stand-2012-grafik.png" />
 <em>Grafik: Aktien-Hub, Daten: U.S. Energy Information Administration (EIA)</em></p>
 <p>Im ersten Quartal 2026 waren die Speicher um 16 % unter dem Fünf-Jahres-Durchschnitt, weil die LNG-Importe aus den USA erst im November wieder anstiegen. Die restriktierte LNG-Lieferung aus Katar und das Verbot russischer Gase verschärfen die Lage.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Der Kongress nimmt Nvidia und dem Weißen Haus die Exportpolitik für KI-Chips aus der Hand</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-chip-exportkontrolle-kongress/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-chip-exportkontrolle-kongress/</guid><pubDate>Mon, 21 Dec 2026 23:30:00 +0100</pubDate><category>Recht &amp; Regulierung</category><dc:creator>Kilian Treß</dc:creator><description>Das Repräsentantenhaus beschließt mit 331 zu 0 Stimmen strengere Exportkontrollen für KI-Chips und Chipfabrik-Ausrüstung, der Senat hatte einstimmig zugestimmt. Was das Paket regelt, warum der Nvidia-Skandal es möglich gemacht hat und welche Konzerne betroffen sind.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-huang-exportkontrolle-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der US-Kongress hat die Exportpolitik für KI-Chips an sich gezogen. Das Repräsentantenhaus stimmte am Montag mit 331 zu 0 Stimmen einem Gesetzespaket zu, das Ausfuhren fortschrittlicher Chips nach China an eine Lizenz bindet, den Handel mit Chipfabrik-Ausrüstung beschränkt und dem Parlament ein Mitspracherecht bei Genehmigungen gibt. Der Senat hatte schon am Sonntagmorgen einstimmig zugestimmt. Jetzt liegt das Paket bei Präsident Donald Trump. Ob er unterschreibt, ist offen, und gegen eine solche Mehrheit wäre ein Veto kaum durchzuhalten.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Abstimmung:</strong> Repräsentantenhaus 331 zu 0, Senat einstimmig, die Unterschrift von Trump fehlt noch</p>
-<p><strong>Inhalt:</strong> Lizenzpflicht für KI-Chips nach China, Nachverfolgbarkeit der Chips, Beschränkungen für Chipfabrik-Ausrüstung</p>
-<p><strong>Auslöser:</strong> Der Skandal um <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> und das Singapurer Unternehmen Megaspeed, das Chips nach China umgeleitet haben soll</p>
-</div>
-<h2 id="was-das-paket-regelt">Was das Paket regelt</h2>
-<p>Das Paket heißt Export Controls Modernization Act und vereint drei Gesetze. Ursprünglich sollten sie Teil des jährlichen Verteidigungshaushalts werden, der aber scheiterte. Der Senat brachte sie deshalb in einer Nachtsitzung einzeln ein.</p>
-<p>Der Chip Security Act verpflichtet Unternehmen, bestimmte Chips nachverfolgbar zu machen. Können sie nicht belegen, dass ein Chip nicht illegal umgeleitet wurde, müssen sie die Behörden informieren. Der AI Overwatch Act schreibt für den Verkauf fortschrittlicher KI-Chips nach China und in weitere Länder, die die USA als Risiko einstufen, darunter Iran, Nordkorea und Russland, eine Lizenz vor. Das Handelsministerium muss den Kongress mindestens 15 Tage vor einer genehmigten Lizenz informieren. Der MATCH Act blockiert Verkauf und Wartung von Chipfertigungsanlagen an Unternehmen in diesen Ländern. Washington soll außerdem Abkommen mit Verbündeten anstreben, die ähnliche Beschränkungen vorsehen.</p>
-<h2 id="warum-der-nvidia-skandal-den-ausschlag-gab">Warum der Nvidia-Skandal den Ausschlag gab</h2>
-<p>Die Zustimmung ohne Gegenstimme ist die Folge der Megaspeed-Affäre. Der Kongress hat in den vergangenen Wochen miterlebt, wie Nvidia-Chips im Wert von Milliarden Dollar trotz der Exportbeschränkungen nach China gelangt sein sollen. Unsere Berichte zeichnen den Weg nach: den <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-huang-ruecktritt-wochenend-analyse/">Rücktritt von Jensen Huang im November</a>, die <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-untersuchung-huang-geheimdienst/">Untersuchung durch den Geheimdienstausschuss</a> und die <a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-10q-huang-gehalt-ermittlungen/">Kürzung seines Gehalts auf einen Dollar</a>. Trump, der Huang stützt und ihn nach elf Tagen wieder ins Amt zurückkehren ließ, hat sich bisher gegen strengere Kontrollen ausgesprochen.</p>
-<p>Huang sagte schriftlich aus, er habe nicht geglaubt, dass Megaspeed Chips nach China umleite. Computer mit Nvidia-Chips seien seiner Einschätzung nach dennoch dorthin geschmuggelt worden, Nvidia und seine direkten Kunden hätten sie aber nicht weitergegeben. Nvidia will künftig das Eigentum an KI-Systemen für Betreiber im Ausland behalten und deren Nutzung überwachen. Der Republikaner Michael McCaul sagte zur Abstimmung, wenn die Regierung ihre Arbeit nicht erledige, müsse der Kongress eingreifen. Handelsminister Howard Lutnick hatte in der Anhörung eingeräumt, dass Schmuggel vorkommt, aber betont, er habe Schlupflöcher geschlossen. China kündigte „entschlossene Maßnahmen" an und wirft den USA vor, den Begriff der nationalen Sicherheit zu überdehnen.</p>
-<h2 id="wen-das-trifft">Wen das trifft</h2>
-<p>Das Paket richtet sich in erster Linie gegen Chipentwickler wie Nvidia, deren Produkte für das Training von KI-Modellen gefragt sind. Auch AMD und Broadcom liefern solche Chips. Die Lizenzpflicht und die Nachverfolgbarkeit bedeuten für sie mehr Aufwand und weniger Planbarkeit im China-Geschäft. Wie viel Umsatz konkret betroffen ist, hängt von der Umsetzung ab, die erst das Handelsministerium festlegt.</p>
-<p>Der MATCH Act trifft eine zweite Gruppe: die Anlagenbauer, die Chipfabriken ausrüsten. ASML, Applied Materials, Lam Research und KLA verkaufen und warten Maschinen auch in China. Sollen die Verbündeten ähnliche Regeln übernehmen, kann das den Niederlanden und anderen Ländern Beschränkungen auferlegen, die über die der USA hinausgehen. Wie streng das am Ende ausfällt und ab wann, ist offenbar noch nicht entschieden.</p>
-<h2 id="die-chipwerte-in-zahlen">Die Chipwerte in Zahlen</h2>
-<p><img alt="Grafik: Kurs von Nvidia in den letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-kurs-vier-wochen.png" /></p>
-<p>Die Nvidia-Aktie verlor in den vier Wochen bis zum 17. Dezember gut 3 Prozent auf 128,60 Euro. Bei den Anlagenbauern ging es in beide Richtungen: Applied Materials und Lam Research gaben je rund 4 bis 5 Prozent nach, KLA und ASML legten je rund 4 bis 5 Prozent zu. Die Abstimmung fand nach US-Börsenschluss statt, die Reaktion der Märkte zeigt sich daher erst am Dienstag. Nvidia zahlt eine Quartalsdividende von 0,25 Dollar je Aktie, die Rendite liegt bei 0,71 Prozent.</p>
-<p><strong>Chipentwickler</strong></p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>KGV</th>
-<th>Dividendenrendite</th>
-<th>Ausschüttung vom Free Cashflow</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/nvda.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nvidia/">Nvidia</a></td>
-<td>15,2</td>
-<td>0,71 %</td>
-<td>8 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/broadcom/">Broadcom</a></td>
-<td>49,9</td>
-<td>0,74 %</td>
-<td>27 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amd.png" alt="" width="24" height="24" loading="lazy">Advanced Micro Devices</td>
-<td>112,0</td>
-<td>–</td>
-<td>–</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Anlagenbauer für Chipfabriken</strong></p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Unternehmen</th>
-<th>KGV</th>
-<th>Dividendenrendite</th>
-<th>Ausschüttung vom Free Cashflow</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/asml.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/asml-holding/">ASML</a></td>
-<td>54,2</td>
-<td>0,49 %</td>
-<td>23 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amat.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/applied-materials/">Applied Materials</a></td>
-<td>25,7</td>
-<td>0,63 %</td>
-<td>25 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/lrcx.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/lam-research/">Lam Research</a></td>
-<td>29,2</td>
-<td>0,57 %</td>
-<td>20 %</td>
-</tr>
-<tr>
-<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/klac.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/kla/">KLA</a></td>
-<td>38,5</td>
-<td>0,60 %</td>
-<td>27 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow, Kursdaten (aggregiert), Stand 18. Dezember 2026.</em></p>
-<h2 id="einordnung">Einordnung</h2>
-<p>Das Gesetz verschiebt die Macht über die Exportpolitik vom Weißen Haus und dem Handelsministerium zum Kongress, und das mit einer Mehrheit, die in Washington selten ist. Für die Konzerne wird die China-Frage damit politischer und besser einsehbar: Lizenzen müssen vorab gemeldet werden, Lieferketten lückenloser belegt. Dem steht gegenüber, dass die Nachfrage nach KI-Chips weltweit hoch bleibt. Nvidia hat im dritten Quartal den Umsatz auf 115,8 Milliarden Dollar verdoppelt, und das Geschäft lief auch während der Affäre weiter. Offen bleibt, ob Trump unterschreibt und wie das Handelsministerium die Vorgaben umsetzt. Davon hängt ab, wie stark das Paket die Umsätze tatsächlich trifft.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>Abstimmung im US-Repräsentantenhaus und im Senat, 20. und 21. Dezember 2026, Medienberichte</li>
-<li>Nvidia: Quartalsbericht für das dritte Quartal des Geschäftsjahres 2027</li>
-<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

@@ -24,10 +24,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (944)
+### Online (945)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 16:00 | Palo Alto Networks kauft Terra Security: KI-Hacker sollen Kunden testen, bevor Angreifer es tun | [manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0003_1600-palo-alto-networks-kauft-terra-security.md) |
 | 23.12.2026 15:11 | TransDigm-Tochter Extant Aerospace schließt Übernahme von Woodward-Produktlinien ab | [79738776_2026-12-23/8488_1511-transdigm-uebernahme-woodward-produktlinien.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8488_1511-transdigm-uebernahme-woodward-produktlinien.md) |
 | 23.12.2026 15:10 | Altria und Japan Tobacco legen für Imperial Brands ihr letztes Angebot vor: mehr Bargeld und mehr Dividende | [manuell_2026-12-23/0002_1510-altria-japan-tobacco-letztes-angebot-imperial-brands.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0002_1510-altria-japan-tobacco-letztes-angebot-imperial-brands.md) |
 | 23.12.2026 14:16 | Labcorp nimmt an J.P. Morgan Healthcare Conference teil | [79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8583_1416-labcorp-teilnahme-jpmorgan-konferenz-2026.md) |
