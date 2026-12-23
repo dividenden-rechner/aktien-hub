@@ -730,11 +730,18 @@
 "sec:0001410636-26-000179": "2026-12-22",
 "sec:0001140361-26-049274": "2026-12-22",
 "sec:0001868275-26-000134": "2026-12-22",
-"feed:https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television": "2026-12-23"
+"feed:https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television": "2026-12-23",
+"sec:0001046179-26-000884": "2026-12-23",
+"sec:0001171843-26-008244": "2026-12-23",
+"nsm:cc6a1d29-2bc2-440a-a707-92e588659d11": "2026-12-23",
+"nsm:c1288176-f4d6-49ef-8816-391e75b5f9c2": "2026-12-23",
+"sec:0001193125-26-507306": "2026-12-23",
+"nsm:c7289bde-11aa-4346-9c94-a5ef2f4c64f4": "2026-12-23",
+"sec:0001564708-26-000288": "2026-12-23"
 },
 "budget": {
-"day": "2026-12-22",
-"n": 11
+"day": "2026-12-23",
+"n": 6
 },
 "fails": {
 "ir:0000804328-26-000127": 1
