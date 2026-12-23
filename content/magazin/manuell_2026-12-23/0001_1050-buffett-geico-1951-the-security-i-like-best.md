@@ -6,6 +6,7 @@ date: 2026-12-23 10:50
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
+vorschau: ja
 foto_fokus: "highway traffic cars road"
 quelle_name: "Warren Buffett: The Security I Like Best (The Commercial and Financial Chronicle, 6. Dezember 1951); Berkshire Hathaway (Aktionärsbriefe, Quartalsbericht 3/2026)"
 logo_symbol: BRK-B
