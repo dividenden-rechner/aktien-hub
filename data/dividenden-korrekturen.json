@@ -104,6 +104,18 @@
    "text": "im Dezember 2026 um 5 % auf 1,71 USD je Quartal erhöht, erstmals gezahlt am 12. Februar 2027",
    "quelle": "https://www.businesswire.com/news/home/20261217903480/en/",
    "stand": "2026-12-18"
+  },
+  "MC.PA": {
+   "regulaer": 6.5,
+   "rhythmus": 2,
+   "text": "13 EUR je Aktie für 2025 (Abschlag 5,50 EUR im Dezember, Rest 7,50 EUR im April), seit drei Jahren unverändert; Abschlag für 2026 erneut 5,50 EUR",
+   "quelle": "https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment",
+   "stand": "2026-12-23",
+   "felder": {
+    "umsatz_wachstum_5j": 7.1,
+    "gewinn_wachstum_5j": 7.2
+   },
+   "felder_text": "Wachstum ab 2019 statt ab dem Corona-Jahr 2020 gerechnet (Umsatz 53,7 auf 80,8 Mrd. EUR, Gewinn 7,17 auf 10,88 Mrd. EUR, je 6 Jahre)"
   }
  }
 }

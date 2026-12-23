@@ -839,6 +839,8 @@ def dividenden_korrektur(out):
         kurs = o.get("kurs_usd") if o.get("waehrung") == "USD" else None
         reg = rh = sonder = None; quelle = None
         ko, cf = KORR.get(t), CFG.get(t)
+        for feld, wert in ((ko or {}).get("felder") or {}).items():   # belegte Einzelkorrekturen, z. B. Wachstum ohne Corona-Basisjahr, auch bei Nicht-USD-Werten
+            o[feld] = wert
         ter = [x for x in TER.get(t, []) if x.get("waehrung", "USD") == "USD"]
         regs = sorted([x for x in ter if x.get("art") == "regulaer"], key=lambda x: x.get("meldung") or x.get("ex_tag") or "")
         sond = [x for x in ter if x.get("art") == "sonder" and alter(x.get("meldung") or x.get("ex_tag")) <= 365]

@@ -70,6 +70,19 @@
    "datum": "2026-12-18",
    "seite": "aktien-hub/accenture/",
    "video": "https://www.youtube.com/watch?v=qKpeYF-0lhE"
+  },
+  {
+   "ticker": "MC.PA",
+   "name": "LVMH",
+   "datum": "2026-12-23",
+   "seite": "aktien-hub/lvmh/",
+   "video": "https://www.youtube.com/watch?v=v0Cu7NOeUno",
+   "punkte_korrektur": {
+    "divwachstum": {
+     "punkte": 2,
+     "text": "seit drei Jahren unverändert bei 13 EUR"
+    }
+   }
   }
  ]
 }

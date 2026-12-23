@@ -86,6 +86,8 @@ def main():
         if not k:
             print("Keine Kennzahlen für", t); continue
         b = bewerte(t, k, e.get("reit", False))
+        for key, kor in (e.get("punkte_korrektur") or {}).items():   # redaktionelle Korrektur mit Begründung, z. B. Dividende seit Jahren eingefroren
+            if key in b: b[key].update({"punkte": kor["punkte"], "text": kor["text"]})
         summe = sum(x["punkte"] or 0 for x in b.values())
         zeilen.append({"ticker": t, "name": e.get("name") or k.get("name"), "datum": e["datum"], "seite": e.get("seite"),
                        "video": e.get("video"), "summe": summe, "kriterien": b, "kurs_eur": k.get("kurs_eur"), "stand": k.get("datum")})
@@ -115,7 +117,9 @@ def schreibe_seite(zeilen, stand):
         for key, titel, feld, einheit, schw, hoch in KRIT:
             c = z["kriterien"][key]
             p = c["punkte"]
-            tds.append(f'<td data-v="{p if p is not None else -1}"><b>{p if p is not None else "–"}</b><small>{fmt(c["wert"], einheit)}</small></td>')
+            hinweis = f' title="{E(c["text"])}"' if c.get("text") else ""
+            stern = "*" if c.get("text") else ""
+            tds.append(f'<td data-v="{p if p is not None else -1}"{hinweis}><b>{p if p is not None else "–"}{stern}</b><small>{fmt(c["wert"], einheit)}</small></td>')
         video = f' · <a href="{E(z["video"])}" rel="noopener" target="_blank">Video</a>' if z.get("video") else ""
         rows.append(f'<tr><td data-v="{i}">{i}</td><td class="n" data-v="{name}"><div>{logo}<span>{link}<small>{E(t)} · geprüft {d_de(z["datum"])}{video}</small></span></div></td>'
                     f'<td class="s" data-v="{z["summe"]}"><b>{z["summe"]}</b><small>von 21</small></td>{"".join(tds)}</tr>')
