@@ -24,11 +24,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (938)
+### Online (940)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 23.12.2026 12:04 | Neuausrichtung der Elektronik-Architektur: Toyota stoppt integrierte Chip-Plattform und verhandelt mit Nissan | [79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-toyota-chip-plattform-nissan-kooperation-2026.md) |
 | 23.12.2026 12:04 | Neuer Fünfjahresvertrag über 660 Mio. SGD: Sembcorp baut Gasgeschäft mit Aster Power aus | [79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-sembcorp-gasvertrag-aster-power-660-mio-sgd.md) |
+| 23.12.2026 12:04 | New World Development: Aktie sinkt um 46 % seit Ankündigung der Kapitalerhöhung um 24,9 Mrd. HKD | [79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/8795_1204-new-world-development-kapitalerhoehung-24-9-mrd-hkd-aktie-minus-46-pro.md) |
 | 23.12.2026 06:50 | Omterra bereitet die Abspaltung vor, und ein Markenname rückt in den Blick | [manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0001_1300-enersted-name-industriesparte-omterra.md) |
 | 23.12.2026 00:00 | Constellation Energy gibt Ergebnisse der PJM-Leistungsauktion bekannt | [79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-constellation-energy-pjm-auktion-2029-2030.md) |
 | 23.12.2026 00:00 | American Water Works informiert über neue Tarife und Hilfsprogramme | [79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738776_2026-12-23/9999_0000-american-water-works-neue-tarife-und-hilfen.md) |
