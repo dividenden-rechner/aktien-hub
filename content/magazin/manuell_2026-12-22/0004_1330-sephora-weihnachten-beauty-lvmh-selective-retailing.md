@@ -19,6 +19,7 @@ logo_file: assets/logos/mc-pa.png
 logo_domain: lvmh.com
 story_chart: assets/magazin/lvmh-kurs-vier-wochen.png
 story_text: "Sephora ist in diesen Wochen der Beauty-Hype zu Weihnachten, mit neuen Läden in München und Stuttgart und einer Eigenmarke, die Glanz zum Drogeriepreis verspricht.\nFür den Mutterkonzern LVMH zählt das. Das Geschäft mit Parfümerien wächst im dritten Quartal um 8 Prozent, die Mode schrumpft um 5 Prozent.\nDie Aktie hat im Dezember Luft verloren, steht aber mit einem KGV von 16,9 und einer Dividendenrendite von gut 3,5 Prozent günstiger da als die meisten Beauty-Konkurrenten."
+youtube: v0Cu7NOeUno
 ---
 Leonard Lauder, lange Jahre Chef des Kosmetikkonzerns Estée Lauder, beobachtete nach den Anschlägen vom 11. September 2001 etwas Auffälliges: Obwohl die Wirtschaft schwächelte, kauften die Kundinnen mehr Lippenstifte. Aus der Beobachtung wurde der „Lipstick-Effekt“, die Faustregel, dass sich Menschen in schwierigen Zeiten kleine Luxusgüter gönnen, wenn große Anschaffungen zu teuer werden. Ein Lippenstift ersetzt keine Handtasche, aber er schenkt ein Stück Glanz für wenig Geld.
 
