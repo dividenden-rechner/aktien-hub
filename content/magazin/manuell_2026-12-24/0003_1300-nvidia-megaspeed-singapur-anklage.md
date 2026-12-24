@@ -14,6 +14,11 @@ logo_symbol: NVDA
 logo_domain: nvidia.com
 logo_file: assets/logos/nvda.png
 story_chart: assets/magazin/nvidia-kurs-megaspeed-singapur.png
+image: https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c2VydmVyJTIwcmFjayUyMGNhYmxlJTIwbWFuYWdlbWVudCUyMGNsb3NldXB8ZW58MXwwfHx8MTc5ODExMzA4OXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Technician inspecting server racks with a handheld diagnostic tool"
+image_credit: "Foto: Valentin Lacoste auf Unsplash"
+image_source: https://unsplash.com/photos/technician-inspecting-server-racks-with-a-handheld-diagnostic-tool-A-b2nPSSK6E?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@valentinlacoste?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Der Fall Megaspeed erreicht ein Gericht. Singapur will das Rechenzentrumsunternehmen am Montag, 28. Dezember, mit zwei Anklagepunkten im Zusammenhang mit Erträgen aus Straftaten vor Gericht bringen. Das ist das erste Strafverfahren in der Affäre um mutmaßlich nach China umgeleitete Nvidia-Chips. Für Nvidia selbst ändert sich zunächst wenig: Der Konzern ist nicht angeklagt, und das Geschäft läuft. Die Belastung kommt aus der Länge der Verfahren, die noch offen sind.
 
