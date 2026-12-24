@@ -405,8 +405,7 @@ def main():
     assert page.count('id="anbieter-bereich"') == 1 and page.count('id="av-data"') == 1 and page.count('id="gut-zu-wissen"') == 1
     assert page.count("<h1") == 1, "genau eine h1"
     title = f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner"
-    desc = (f"Kosten, Sonderangebote und Startstatus von {n_anb_t} Anbietern im Vergleich. Dazu Zulagen für Eltern, Selbstständige und Beamte, "
-            "Eigenheimrente und Steuer auf Mieteinnahmen im Ruhestand. Mit Rechner.")
+    desc = (f"Kosten und Angebote von {n_anb_t} Anbietern, Zulagen für Eltern, Selbstständige und Beamte, Eigenheimrente und Mieteinnahmen im Ruhestand. Mit Rechner.")
     page = re.sub(r"<title>.*?</title>", "<title>" + title + "</title>", page, count=1)
     page = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, page, count=1)
     page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, page, count=1)
