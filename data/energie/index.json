@@ -1,9 +1,19 @@
 {
- "stand": "2026-12-23 19:10 UTC",
+ "stand": "2026-12-24 01:36 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [
+  "strom-de",
   "strom-fr",
-  "strom-es"
+  "strom-es",
+  "strom-it",
+  "strom-nl",
+  "strom-be",
+  "strom-at",
+  "strom-pl",
+  "strom-ch",
+  "strom-dk",
+  "strom-no",
+  "strom-se"
  ],
  "reihen": {
   "rohoel-lager": {
@@ -299,40 +309,40 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-23",
-   "letzter": 156.92,
+   "letzter": 138.68,
    "vorher": 186.59
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 4.1,
-   "vorher": 5.1
+   "stand": "2026-12-23",
+   "letzter": 23.5,
+   "vorher": 4.1
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 2.5,
-   "vorher": 1.7
+   "stand": "2026-12-23",
+   "letzter": 1.1,
+   "vorher": 2.6
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 9.4,
-   "vorher": 9.7
+   "stand": "2026-12-23",
+   "letzter": 8.1,
+   "vorher": 9.4
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-22",
-   "letzter": 13.6,
-   "vorher": 14.7
+   "stand": "2026-12-23",
+   "letzter": 8.0,
+   "vorher": 13.6
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
