@@ -371,7 +371,7 @@ def main():
 <h2>Gut zu wissen</h2>
 {rechts_text(D)}
 <details class="av-acc"><summary>So rechnet der Rechner</summary><div>{ohne_kommentar(open(ERKL, encoding="utf-8").read())}</div></details>
-<details class="av-acc"><summary>Worauf es bei den Kosten der Anbieter ankommt</summary><div>
+<details class="av-acc"><summary>Altersvorsorgedepot 2027 Kosten: Worauf es bei den Anbietern ankommt</summary><div>
 {li_g("Erstattung zum Start, danach laufende Kosten", "befristet")}
 {li_g("Erstattung ohne Enddatum, aber freiwillig und widerruflich", "freiwillig")}
 {li_g("Laufende Kosten ohne Erstattung", "laufend")}
