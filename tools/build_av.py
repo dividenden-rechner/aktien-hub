@@ -144,6 +144,8 @@ CSS = """<style>
 .av-scroll-hint{display:none;font-size:.78rem;color:#8a97a3;margin:6px 0 4px}
 .av-tablewrap{overflow-x:auto;border:1px solid #e3e8ec;border-radius:8px;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
 .av-tablewrap:focus{outline:2px solid #8a97a3;outline-offset:2px}
+.av-status{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;font-size:.86rem;line-height:1.4;color:#33414d}.av-status caption{caption-side:top;text-align:left;font-size:.8rem;color:#6b7782;padding:8px 14px}.av-status th,.av-status td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #eef1f4}.av-status thead th{background:#f6f8fa;font-size:.74rem;font-weight:600;color:#5b6874;text-transform:uppercase;letter-spacing:.03em}.av-status tbody tr:last-child th,.av-status tbody tr:last-child td{border-bottom:0}
+.av-finder{margin:18px 0;padding:14px 16px;border:1px solid #e3e8ec;border-radius:8px}.av-fs{border:0;padding:0;margin:8px 0}.av-fs label{display:block;margin:6px 0}.av-fin-out{min-height:1.4em;font-weight:600}.av-png{margin:10px 0}
 .av-table{line-height:1.4;border-collapse:separate;border-spacing:0;width:100%;min-width:1180px;font-size:.86rem;color:#33414d}
 .av-table caption{caption-side:top;text-align:left;font-size:.8rem;color:#6b7782;padding:8px 14px}
 .av-table th,.av-table td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #eef1f4;background:#fff}
@@ -208,6 +210,23 @@ BILD = "assets/share/altersvorsorgedepot-2027.jpg"  # Aufmacher und Teilen-Bild,
 BILD_ALT = "Familie hält sich bei Sonnenuntergang an den Händen, Silhouetten vor dem Meer"
 BILD_CREDIT = ("Mike Scheid", "https://unsplash.com/@mscheid")
 ICONS = os.path.join(ROOT, "data", "share-icons.json")
+BAUST = os.path.join(ROOT, "tools", "av_bausteine")  # von Hand geschriebene Abschnitte, bei jedem Lauf eingefügt
+BAUST_UNTEN = ["angebote.html", "startstatus.html", "zielgruppen.html", "immobilie.html", "vermietung.html", "weitere-fragen.html"]
+
+
+def baustein(name):
+    return open(os.path.join(BAUST, name), encoding="utf-8").read().strip()
+
+
+def faq_ld(*teile):
+    """FAQPage-Daten aus den <details>-Fragen der Bausteine (Frage = Summary, Antwort = Text ohne Tags)."""
+    items = []
+    for t in teile:
+        for q, a in re.findall(r"<details[^>]*>\s*<summary>(.*?)</summary>(.*?)</details>", t, flags=re.S):
+            antwort = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a))).strip()
+            items.append({"@type": "Question", "name": html.unescape(re.sub(r"<[^>]+>", "", q)).strip(),
+                          "acceptedAnswer": {"@type": "Answer", "text": antwort}})
+    return {"@type": "FAQPage", "mainEntity": items}
 
 
 def sharebar(url, titel, text):
@@ -317,19 +336,26 @@ def main():
     art_opts = "".join(f'<option value="{k}">{v}</option>' for k, v in ART.items())
     stand = dmy(D["stand"])
     li_g = lambda t, k: f"<p><strong>{t}:</strong> {esc(', '.join(gruppen[k]))}.</p>" if gruppen[k] else ""
-    kopf = f"""<h1 class="av-title">Altersvorsorgedepot 2027: {n_anb_t} Anbieter im Vergleich</h1>
+    kopf = f"""<h1 class="av-title">Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner</h1>
 <p class="av-teaser">Ab Januar legt der Staat bis zu 540 Euro im Jahr auf deine Altersvorsorge, für jedes Kind 300 Euro mehr. Wie viel davon bis zur Rente übrig bleibt, entscheiden die Kosten des Anbieters. Hier siehst du, was Banken, Broker und Versicherer verlangen, und rechnest zwei Angebote direkt gegeneinander.</p>
 <figure class="av-cover"><img src="../{BILD}" alt="{esc(BILD_ALT)}" width="1200" height="675" fetchpriority="high"><figcaption>Foto: <a href="{BILD_CREDIT[1]}?utm_source=dividenden-rechner&amp;utm_medium=referral" rel="noopener nofollow" target="_blank">{esc(BILD_CREDIT[0])}</a> auf <a href="https://unsplash.com/?utm_source=dividenden-rechner&amp;utm_medium=referral" rel="noopener nofollow" target="_blank">Unsplash</a></figcaption></figure>
-{sharebar(BASE + "altersvorsorgedepot/", f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter im Vergleich", "Kosten der Anbieter im Vergleich, mit Rechner für Zulagen, Depotwert und Auszahlung.")}
+{sharebar(BASE + "altersvorsorgedepot/", f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner", "Kosten, Sonderangebote, Zulagen und Eigenheimrente im Vergleich, mit Rechner.")}
 <nav class="av-kurz" aria-label="Inhalt"><div class="av-kurz-t">Auf dieser Seite</div><ol>
 <li><a href="#anbieter">Alle Anbieter im Überblick</a><span>{n_prod} Depotmodelle mit bekannten Konditionen, Kosten heute und im zehnten Jahr</span></li>
 <li><a href="#h-altersvorsorgedepot">Dein Rechner</a><span>Zulagen, Depotwert und Auszahlung, zwei Anbieter im direkten Vergleich</span></li>
 <li><a href="#gut-zu-wissen">Gut zu wissen</a><span>Förderung, Kosten, Steuer und Auszahlung kurz erklärt</span></li>
+<li><a href="#angebote">Angebote richtig lesen</a><span>Dauerkosten, Sonderaktionen und wie du sie vergleichst</span></li>
+<li><a href="#start-status">Wer startet am 1. Januar 2027?</a><span>Angekündigte Starts und Wartelisten der Anbieter</span></li>
+<li><a href="#zielgruppen">Selbstständige, Beamte, Eltern</a><span>Förderregeln und Rechenbeispiele für jede Gruppe</span></li>
+<li><a href="#immobilie">Immobilie: Entnahme für Kauf oder Bau</a><span>Wohnförderkonto, Regeln ab 2028 und Wohn-Riester im Vergleich</span></li>
+<li><a href="#vermietung">Mieteinnahmen im Ruhestand</a><span>Wie Vermietung und Auszahlung zusammen versteuert werden</span></li>
+<li><a href="#weitere-fragen">Weitere Fragen: Vererbung und Steuer</a><span>Erbe, Ehegatte, Auszahlung und Riester-Vertrag</span></li>
 <li><a href="#ratgeber">Beispiele und Fragen</a><span>Rechenbeispiele und häufige Fragen</span></li>
 </ol><div class="av-kurz-s">Stand: {stand} · keine Anlageberatung</div></nav>
 """
     body = f"""<h2 id="anbieter">Alle Anbieter im Überblick</h2>
 <p>Verglichen werden alle {n_prod} Depotmodelle von {n_anb_t} Anbietern, für die es schon Konditionen gibt, direkt bei den Anbietern geprüft. Sortiere nach den Kosten heute oder im zehnten Jahr.</p>
+{baustein("finder.html")}
 <div class="av-filter" role="group" aria-label="Filter"><label for="av-f-art">Depotart <select id="av-f-art"><option value="">Alle</option>{art_opts}</select></label><label><input type="checkbox" id="av-f-kosten"> Nur mit bekannten Kosten im 10. Jahr</label><span class="av-count" id="av-count" aria-live="polite"></span></div>
 <div class="av-tabs" id="avt" role="group" aria-label="Sortierung"><button type="button" class="av-tab" data-s="dau" aria-pressed="true">Kosten im 10. Jahr</button><button type="button" class="av-tab" data-s="sta" aria-pressed="false">Kosten zu Beginn</button><button type="button" class="av-tab" data-s="n" aria-pressed="false">A bis Z</button></div>
 <p class="av-scroll-hint">Tabelle seitlich scrollen für alle Spalten →</p>
@@ -358,7 +384,7 @@ def main():
     data = json.dumps(flat, ensure_ascii=False, separators=(",", ":"))
     block = ("<!--av-start-->\n" + '<script type="application/json" id="av-data">' + data.replace("</", "<\\/") + "</script>\n" + CSS
              + kopf + '<section id="anbieter-bereich">' + body + "</section>\n" + JS + "\n<!--av-end-->")
-    block2 = "<!--av2-start-->\n" + unten + "\n<!--av2-end-->"
+    block2 = "<!--av2-start-->\n" + unten + "\n" + "\n".join(baustein(x) for x in BAUST_UNTEN) + "\n" + baustein("skripte.html") + "\n<!--av2-end-->"
     # alten Handblock oberhalb des Rechners entfernen (außerhalb der Markierung), Position merken
     m_old = re.search(r'<section id="anbieter-bereich">.*?</section>\s*(?=<!--calc-start-->)', page, flags=re.S)
     page = re.sub(r"<!--av-start-->.*?<!--av-end-->\n?", "", page, flags=re.S)
@@ -378,9 +404,9 @@ def main():
     page = umbau_ratgeber(page)
     assert page.count('id="anbieter-bereich"') == 1 and page.count('id="av-data"') == 1 and page.count('id="gut-zu-wissen"') == 1
     assert page.count("<h1") == 1, "genau eine h1"
-    title = f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter im Vergleich mit Rechner"
-    desc = (f"Was kostet das Altersvorsorgedepot? {n_prod} Depotmodelle von N26, Trade Republic, Scalable, ING, Deka und weiteren im Vergleich. "
-            "Mit Rechner für Zulagen, Depotwert und Auszahlung, zwei Anbieter direkt gegenübergestellt.")
+    title = f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner"
+    desc = (f"Kosten, Sonderangebote und Startstatus von {n_anb_t} Anbietern im Vergleich. Dazu Zulagen für Eltern, Selbstständige und Beamte, "
+            "Eigenheimrente und Steuer auf Mieteinnahmen im Ruhestand. Mit Rechner.")
     page = re.sub(r"<title>.*?</title>", "<title>" + title + "</title>", page, count=1)
     page = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, page, count=1)
     page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, page, count=1)
@@ -401,6 +427,9 @@ def main():
             if g.get("@type") == "WebApplication":
                 g["image"] = {"@type": "ImageObject", "url": img, "width": 1200, "height": 675, "creditText": BILD_CREDIT[0] + " / Unsplash"}
                 g["name"] = title
+        graf = [g for g in ld.get("@graph", []) if g.get("@type") != "FAQPage"]
+        graf.append(faq_ld(*[baustein(x) for x in BAUST_UNTEN]))
+        ld["@graph"] = graf
         page = page[:m.start()] + m.group(1) + json.dumps(ld, ensure_ascii=False) + m.group(3) + page[m.end():]
     open(PAGE, "w", encoding="utf-8").write(page)
     print("ok", n_anb_t, "Anbieter,", n_prod, "Depotmodelle in der Tabelle,", n_ohne, "ohne Konditionen ausgeblendet,", n_bek, "mit bekannten Kosten im 10. Jahr")
