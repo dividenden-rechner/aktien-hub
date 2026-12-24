@@ -336,10 +336,10 @@ def main():
     art_opts = "".join(f'<option value="{k}">{v}</option>' for k, v in ART.items())
     stand = dmy(D["stand"])
     li_g = lambda t, k: f"<p><strong>{t}:</strong> {esc(', '.join(gruppen[k]))}.</p>" if gruppen[k] else ""
-    kopf = f"""<h1 class="av-title">Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner</h1>
+    kopf = f"""<h1 class="av-title">Altersvorsorgedepot Vergleich 2027: {n_anb_t} Anbieter und Rechner</h1>
 <p class="av-teaser">Ab Januar legt der Staat bis zu 540 Euro im Jahr auf deine Altersvorsorge, für jedes Kind 300 Euro mehr. Wie viel davon bis zur Rente übrig bleibt, entscheiden die Kosten des Anbieters. Hier siehst du, was Banken, Broker und Versicherer verlangen, und rechnest zwei Angebote direkt gegeneinander.</p>
 <figure class="av-cover"><img src="../{BILD}" alt="{esc(BILD_ALT)}" width="1200" height="675" fetchpriority="high"><figcaption>Foto: <a href="{BILD_CREDIT[1]}?utm_source=dividenden-rechner&amp;utm_medium=referral" rel="noopener nofollow" target="_blank">{esc(BILD_CREDIT[0])}</a> auf <a href="https://unsplash.com/?utm_source=dividenden-rechner&amp;utm_medium=referral" rel="noopener nofollow" target="_blank">Unsplash</a></figcaption></figure>
-{sharebar(BASE + "altersvorsorgedepot/", f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner", "Kosten, Sonderangebote, Zulagen und Eigenheimrente im Vergleich, mit Rechner.")}
+{sharebar(BASE + "altersvorsorgedepot/", f"Altersvorsorgedepot Vergleich 2027: {n_anb_t} Anbieter und Rechner", "Kosten, Sonderangebote, Zulagen und Eigenheimrente im Vergleich, mit Rechner.")}
 <nav class="av-kurz" aria-label="Inhalt"><div class="av-kurz-t">Auf dieser Seite</div><ol>
 <li><a href="#anbieter">Alle Anbieter im Überblick</a><span>{n_prod} Depotmodelle mit bekannten Konditionen, Kosten heute und im zehnten Jahr</span></li>
 <li><a href="#h-altersvorsorgedepot">Dein Rechner</a><span>Zulagen, Depotwert und Auszahlung, zwei Anbieter im direkten Vergleich</span></li>
@@ -404,8 +404,8 @@ def main():
     page = umbau_ratgeber(page)
     assert page.count('id="anbieter-bereich"') == 1 and page.count('id="av-data"') == 1 and page.count('id="gut-zu-wissen"') == 1
     assert page.count("<h1") == 1, "genau eine h1"
-    title = f"Altersvorsorgedepot 2027: {n_anb_t} Anbieter, Angebote und Rechner"
-    desc = (f"Kosten und Angebote von {n_anb_t} Anbietern, Zulagen für Eltern, Selbstständige und Beamte, Eigenheimrente und Mieteinnahmen im Ruhestand. Mit Rechner.")
+    title = f"Altersvorsorgedepot Vergleich 2027: {n_anb_t} Anbieter und Rechner"
+    desc = (f"Altersvorsorgedepot Vergleich: Kosten und Angebote von {n_anb_t} Anbietern, Zulagen für Eltern, Selbstständige und Beamte, Eigenheimrente. Mit Rechner.")
     page = re.sub(r"<title>.*?</title>", "<title>" + title + "</title>", page, count=1)
     page = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + desc, page, count=1)
     page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + title, page, count=1)

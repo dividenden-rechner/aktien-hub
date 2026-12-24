@@ -169,7 +169,7 @@ test("Aufmacher, Teilen-Leiste und Open-Graph-Daten", () => {
   assert.match(PAGE, /Foto: <a href="https:\/\/unsplash\.com\/@mscheid[^"]*"[^>]*>Mike Scheid<\/a> auf <a[^>]*>Unsplash<\/a>/);
   for (const k of ['property="og:image"', 'name="twitter:image"']) assert.ok(PAGE.includes(`<meta ${k} content="https://dividenden-rechner.github.io/aktien-hub/${img}">`), k);
   assert.match(PAGE, /<meta property="og:image:alt" content="[^"]+">/);
-  assert.match(PAGE, /<meta name="twitter:title" content="Altersvorsorgedepot 2027/);
+  assert.match(PAGE, /<meta name="twitter:title" content="Altersvorsorgedepot Vergleich 2027/);
   const ld = JSON.parse(PAGE.match(/id="seo-ld">([\s\S]*?)<\/script>/)[1]);
   assert.ok(ld["@graph"].some((g) => g.image && g.image.url.endsWith(img)));
   const bar = PAGE.match(/<div class="sharebar" id="teilen"[\s\S]*?<\/div>/)[0];
