@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24T01:28:50.151949+00:00",
+ "updated": "2026-12-24T10:22:56.575913+00:00",
  "items": [
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Lilly Japan's Announcement Regarding Oral GLP-1 Foundayo® (Orforglipron) (Obtained Regulatory Approval in Japan for the Treatment of Obesity)",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261224173000_1324.html",
+   "date": "2026-12-24T08:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
+   "link": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
+   "date": "2026-12-24T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Chugai Launches a Program Providing Anti-MOG Antibody Testing Free of Charge to Aid in the Diagnosis of MOG Antibody-Associated Disease",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261224153001_1321.html",
+   "date": "2026-12-24T06:30:01+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Enspryng Approved as Japan’s First Treatment for Prevention of Relapse in MOG Antibody-associated Disease",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261224153000_1322.html",
+   "date": "2026-12-24T06:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "SAN.MC",
    "name": "Santander",
@@ -1256,15 +1292,6 @@
    "form": "8-K"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
-   "link": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
-   "date": "2026-12-15T21:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "MSFT",
    "name": "Microsoft",
    "title": "Microsoft joins New Mexico’s push to become a quantum computing hub",
@@ -1727,6 +1754,15 @@
    "link": "https://news.bms.com/news/details/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
    "date": "2026-12-12T13:30:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "AMZN",
+   "name": "Amazon",
+   "title": "How Amazon is protecting air quality in Shelby County, Ohio",
+   "link": "https://press.aboutamazon.com/aws/2026/12/how-amazon-is-protecting-air-quality-in-shelby-county-ohio",
+   "date": "2026-12-11T14:34:11+00:00",
+   "text": "We've applied for an air quality permit from the Ohio Environmental Protection Agency for backup generators. Here's what that means and how we protect local air quality.",
    "quelle": "RSS"
   },
   {
@@ -2508,15 +2544,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "Chugai Awarded Highest A-Ratings by CDP in Climate Change and Water Security",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261203113000_1307.html",
-   "date": "2026-12-03T02:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "005380.KS",
    "name": "Hyundai Motor",
    "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
@@ -2634,15 +2661,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005380.KS",
-   "name": "Hyundai Motor",
-   "title": "Hyundai Motor Group Honored with Inaugural U.S.-Korea Business Alliance Award for Advancing Economic Partnership",
-   "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001314",
-   "date": "2026-12-02T00:00:00+00:00",
-   "text": "Hyundai Motor Group received the inaugural U.S.-Korea Business Alliance Award from the American Chamber of Commerce in Korea\nThe award recognizes the Group’s contribution to U.S.-Korea economic partnership, including its expanded $26 billion U.S. investment for 2025–2028\nThe investment spans mobility, steel and robotics, supporting U.S. manufacturing, jobs and supply chain localization",
-   "quelle": "RSS"
-  },
-  {
    "sym": "NVDA",
    "name": "Nvidia",
    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -2753,15 +2771,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "Chugai Revises “Mid-Term Environmental Goals 2030” Sets new target of Net Zero by 2045 and expands efforts across the entire value chain",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261201153000_1306.html",
-   "date": "2026-12-01T06:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "MSD, Kyoto University Hospital, and NTT Precision Medicine Enter into a Partnership Agreement to Advance the Use of Real-World Data in Oncology",
@@ -2867,15 +2876,6 @@
    "link": "https://www.roche.com/investors/updates/inv-update-2026-11-30b",
    "date": "2026-11-30T09:00:00+00:00",
    "text": "We are pleased to invite investors and analysts to participate in our virtual event on Monday, 14 December 2026, highlighting Roche breast cancer strategy and pipeline with a special focus on Wilserdly (giredestrant) and the data presented at the San Antonio Breast Cancer Symposium 2026, from 8th to 11th December.\n17:00 - 18:15 CET / 16:00 - 17:15 GMT\n11:00 am - 12:15 pm EST / 8:00 - 9:15 am PST\nThe webinar will start with a presentation, followed by a Q&A session (live access to the speakers). The slides will be available for download at 16:00 CET on the day of the event. > click here\nAccess to virtual event (pre-registration required)\nPlease pre-register for our webinar here*.\nShould you be unable to register for the webinar due to your company IT policy, please send an e-mail to investor.relations@roche.com.\nA replay of the webcast will be available via > ir.roche.com\n*privacy notice\nBest regards,\nBruno Eschli\nHead of Investor Relations\nLoren Kalm\nHead of Investor Relations North America\nRoche Investor Relations\nDr. Bruno Eschli\nPhone: +41 61 68-75284\ne-mail: bruno.eschli@roche.com\nDr. Sabine Borngräber\nPhone: +41 61 68-88027\ne-mail: sabine.borngraeber@roche.com\nDr. Birgit Masjost\nPhone: +41 61 68-84814\ne-mail: birgit.masjost@roche.com\nInvestor Relations North America\nLoren Kalm\nPhone: +1 650 225 3217\ne-mail: kalm.loren@gene.com",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "Chugai Files for Additional Indication of PiaSky for Atypical Hemolytic Uremic Syndrome (aHUS) in Japan",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261130153001_1304.html",
-   "date": "2026-11-30T06:30:01+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -4041,7 +4041,7 @@
    "title": "MediaTek and Ericsson Achieve World’s First Successful Multi-vendor Pre-6G Joint Field Trial with T-Mobile US",
    "link": "https://www.mediatek.com/press-room/mediatek-and-ericsson-achieve-worlds-first-successful-multi-vendor-pre-6g-joint-field-trial-with-t-mobile-us",
    "date": "2026-11-03T14:00:01+00:00",
-   "text": "HSINCHU, Taiwan – November 2, 2026 – MediaTek and Ericsson today announced the successful completion of the world’s first multi-vendor pre-6G over-the-air (OTA) connection utilizing 400 MHz channel bandwidth, demonstrating the potential to achieve peak download speeds of more than 5Gbps and upload speeds of more than 2Gbps. Conducted in September at the T-Mobile 6G Innovation Hub in Bellevue, Washington, this historic milestone shows that the 6G vision is transitioning from single-vendor laboratory concepts to an interoperable, multi-vendor 6G ecosystem operating under realworld conditions.",
+   "text": "HSINCHU, Taiwan – November 2, 2026 – MediaTek and Ericsson today announced the successful completion of the world’s first multi-vendor pre-6G over-the-air (OTA) connection utilizing 400 MHz channel bandwidth, demonstrating the potential to achieve peak download speeds of more than 5Gbps and upload speeds of more than 2Gbps. Conducted in September at the T-Mobile 6G Innovation Hub in Bellevue, Washington, this historic milestone shows that the 6G vision is transitioning from single-vendor laboratory concepts to an interoperable, multi-vendor 6G ecosystem operating under real world conditions.",
    "quelle": "RSS"
   },
   {
@@ -4537,15 +4537,6 @@
    "date": "2026-10-26T04:00:00+00:00",
    "text": "",
    "quelle": "RSS"
-  },
-  {
-   "sym": "SUNPHARMA.NS",
-   "name": "Sun Pharma",
-   "title": "At ESMO 2026, Sun Pharma to Present Long-Term Follow-up Data on UNLOXCYT® (cosibelimab-ipdl) from One of the Largest Prospective Studies in Advanced Cutaneous Squamous Cell Carcinoma (aCSCC)",
-   "link": "https://sunpharma.com/blog/at-esmo-2026-sun-pharma-to-present-long-term-follow-up-data-on-unloxcyt-cosibelimab-ipdl-from-one-of-the-largest-prospective-studies-in-advanced-cutaneous-squamous-cell-carcinoma-acscc/",
-   "date": "2026-10-25T03:08:59+00:00",
-   "text": "Read More\nThe post At ESMO 2026, Sun Pharma to Present Long-Term Follow-up Data on UNLOXCYT® (cosibelimab-ipdl) from One of the Largest Prospective Studies in Advanced Cutaneous Squamous Cell Carcinoma (aCSCC) appeared first on Sun Pharmaceutical Industries Ltd..",
-   "quelle": "RSS"
   }
  ],
  "errors": [
@@ -4684,10 +4675,6 @@
   {
    "sym": "SAN.PA",
    "fehler": "HTTP Error 402: Payment Required"
-  },
-  {
-   "sym": "AIR.PA",
-   "fehler": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "sym": "SU.PA",
