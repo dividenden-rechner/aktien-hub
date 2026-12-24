@@ -574,8 +574,6 @@
 },
 "CAG": {
 "isin": "US2058871029",
-"xetra": "",
-"kuerzel": "",
 "quelle": "fest"
 },
 "CAH": {
@@ -708,7 +706,7 @@
 "CI": {
 "isin": "US1255231003",
 "xetra": "CIGNA GROUP, THE     DL 1",
-"kuerzel": "CGN",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "CIEN": {
@@ -732,7 +730,7 @@
 "CLX": {
 "isin": "US1890541097",
 "xetra": "CLOROX CO.           DL 1",
-"kuerzel": "CXX",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "CMCSA": {
@@ -1013,7 +1011,7 @@
 "DG": {
 "isin": "US2566771059",
 "xetra": "DOLLAR GENER.CORP.DL-,875",
-"kuerzel": "7DG",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "DGX": {
@@ -1313,7 +1311,7 @@
 "FAST": {
 "isin": "US3119001044",
 "xetra": "FASTENAL CO.       DL-,01",
-"kuerzel": "FAS",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "FCX": {
@@ -1922,7 +1920,7 @@
 "KEY": {
 "isin": "US4932671088",
 "xetra": "KEYCORP              DL 1",
-"kuerzel": "KEY",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "KEYS": {
@@ -1957,7 +1955,7 @@
 },
 "KMB": {
 "isin": "US4943681035",
-"xetra": "KIMBERLY-CLARK    DL 1,25",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -2636,7 +2634,7 @@
 "PAYX": {
 "isin": "US7043261079",
 "xetra": "PAYCHEX INC.       DL-,01",
-"kuerzel": "PCX",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "PB": {
@@ -2902,7 +2900,7 @@
 "RL": {
 "isin": "US7512121010",
 "xetra": "RALPH LAUREN A     DL-,01",
-"kuerzel": "PRL",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "RLI": {
@@ -3332,7 +3330,7 @@
 "TSCO": {
 "isin": "US8923561067",
 "xetra": "TRACTOR SUPPLY    DL-,008",
-"kuerzel": "TR4",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "TSLA": {
@@ -3479,7 +3477,7 @@
 "URI": {
 "isin": "US9113631090",
 "xetra": "UNITED RENTALS INC.DL-,01",
-"kuerzel": "UR3",
+"kuerzel": "",
 "quelle": "openfigi"
 },
 "USB": {
@@ -4041,5 +4039,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-23"
+"_stand": "2026-12-24"
 }

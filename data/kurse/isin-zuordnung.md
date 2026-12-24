@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2344
-Zugeordnet: **666** von 665. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
+Instrumente nach Filter: 2340
+Zugeordnet: **667** von 666. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
