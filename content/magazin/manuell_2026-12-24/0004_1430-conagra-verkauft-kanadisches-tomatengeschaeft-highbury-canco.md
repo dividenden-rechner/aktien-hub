@@ -14,7 +14,7 @@ logo_symbol: CAG
 logo_file: assets/logos/cag.png
 story_text: "Conagra Brands verkauft sein kanadisches Tomatengeschäft an Highbury Canco: das Werk in Dresden, Ontario, die Marke Aylmer und das Private-Label-Geschäft.\nDie Sparte setzte zuletzt rund 100 Millionen kanadische Dollar um, weniger als ein Prozent des Konzerns. Auf den Gewinn im laufenden Geschäftsjahr hat der Verkauf keinen wesentlichen Einfluss.\nDer Schritt passt zum Umbau: Conagra will sich auf weniger Bereiche konzentrieren und stellt die neue Strategie am 26. Januar 2027 vor."
 image: https://images.unsplash.com/photo-1605595958357-e43e0ad57a1c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8dG9tYXRvJTIwcGFzdGUlMjBjYW5uaW5nJTIwbWFjaGluZXJ5fGVufDF8MHx8fDE3OTgxMTg0MDB8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: tomato paste tin"
+image_alt: "Dose mit Tomatenmark auf hellem Hintergrund"
 image_credit: "Foto: Bekky Bekks auf Unsplash"
 image_source: https://unsplash.com/photos/text-KdnsLUT-a3s?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@bekkybekks?utm_source=dividenden-rechner&utm_medium=referral
