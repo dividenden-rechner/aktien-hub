@@ -1,0 +1,39 @@
+<script>
+(function(){
+  var go=document.getElementById("av-fin-go"),out=document.getElementById("av-fin-out"),fa=document.getElementById("av-f-art");
+  var txt={standard:"Standarddepot: Der Anbieter legt die Fonds fest, du bestimmst vor allem die Sparrate. Die Kosten sind meist am niedrigsten, die Auswahl am kleinsten.",gesteuert:"Gesteuert: Du wählst eine Strategie oder ein Risikoprofil, der Anbieter setzt sie um.",frei:"Frei: Du wählst Fonds und ETFs innerhalb der gesetzlich zugelassenen Auswahl. Mehr Gestaltung bedeutet mehr Verantwortung.",beratung:"Mit Beratung: Ein Berater begleitet die Auswahl. Das kostet meist mehr als ein reines Depot."};
+  if(!go)return;
+  go.addEventListener("click",function(){
+    var c=document.querySelector('input[name="av-fin"]:checked');
+    if(!c){out.textContent="Bitte wähle eine Antwort.";return;}
+    out.textContent=txt[c.value];
+    if(fa){fa.value=c.value;fa.dispatchEvent(new Event("change"));}
+    var t=document.getElementById("anbieter");if(t)t.scrollIntoView({behavior:"smooth"});
+  });
+})();
+(function(){
+  var kp=document.querySelector(".kpis");if(!kp)return;
+  var p=document.createElement("p");p.className="av-png";
+  var b=document.createElement("button");b.type="button";b.className="av-tab";b.textContent="Ergebnis als Bild speichern";
+  p.appendChild(b);kp.insertAdjacentElement("afterend",p);
+  b.addEventListener("click",function(){
+    var c=document.createElement("canvas");c.width=1200;c.height=630;var x=c.getContext("2d");
+    x.fillStyle="#ffffff";x.fillRect(0,0,1200,630);
+    x.fillStyle="#1a7a45";x.fillRect(0,0,1200,12);
+    x.fillStyle="#14202b";x.font="bold 40px Arial";x.fillText("Altersvorsorgedepot: Dein Rechner-Ergebnis",60,88);
+    var k=document.querySelectorAll(".kpis .kpi");
+    for(var i=0;i<Math.min(k.length,8);i++){
+      var col=i%2,row=Math.floor(i/2),X=60+col*560,Y=168+row*96;
+      var v=k[i].querySelector("b"),l=k[i].querySelector("span");
+      x.fillStyle="#1a7a45";x.font="bold 36px Arial";x.fillText(v?v.textContent:"",X,Y);
+      x.fillStyle="#5d6b78";x.font="22px Arial";x.fillText(l?l.textContent.slice(0,64):"",X,Y+30);
+    }
+    x.fillStyle="#5d6b78";x.font="20px Arial";
+    x.fillText("dividenden-rechner.de · Keine Anlageberatung · Stand 24.12.2026",60,596);
+    c.toBlob(function(blob){
+      var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="altersvorsorgedepot-ergebnis.png";
+      document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+    },"image/png");
+  });
+})();
+</script>
