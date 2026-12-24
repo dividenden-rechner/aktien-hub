@@ -1,6 +1,7 @@
 {
  "hinweis": "Recherchierte aktuelle reguläre Dividende je Zahlung für Werte, bei denen die SEC-/Jahreszahlen ein falsches Bild geben (Kürzung, Aussetzung, Sonder- oder Zusatzdividenden). Wird in tools/kennzahlen.py vor allen anderen Quellen verwendet. regulaer = Betrag je Zahlung in Berichtswährung, rhythmus = Zahlungen pro Jahr, sonder_jahr = Sonderzahlungen der letzten zwölf Monate (nicht in der Rendite), ausgesetzt = keine laufende Dividende.",
  "firmen": {
+  ""CAG": {"regulaer": 0.175, "rhythmus": 4, "text": "Quartalsdividende im Juli 2026 von 0,35 auf 0,175 USD halbiert, zuletzt weiter 0,175 USD je Quartal", "quelle": "https://www.prnewswire.com/news/conagra-brands-inc/", "stand": "2026-12-24"},
   "MAIN": {
    "regulaer": 0.265,
    "rhythmus": 12,
