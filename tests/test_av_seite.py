@@ -132,9 +132,9 @@ class Browser(unittest.TestCase):
         ctx, page, errors = self.open(390, 844)
         sw = page.evaluate("document.documentElement.scrollWidth")
         self.assertLessEqual(sw, 391, "Seite darf auf dem Handy nicht seitlich überlaufen")
-        sc = page.evaluate("(()=>{var w=document.querySelector('#anbieter-bereich .av-tablewrap');return [w.scrollWidth,w.clientWidth]})()")
-        self.assertGreater(sc[0], sc[1], "Tabelle ist innerhalb ihres Rahmens seitlich scrollbar")
-        self.assertTrue(page.is_visible(".av-scroll-hint"))
+        self.assertFalse(page.is_visible("#anbieter-bereich .av-tablewrap"), "Auf dem Handy stehen die Anbieter als Karten")
+        sc = page.evaluate("(()=>{var w=document.querySelector('#anbieter-bereich .av-cards');return [w.scrollWidth,w.clientWidth]})()")
+        self.assertGreater(sc[0], sc[1], "Karten lassen sich seitlich durchwischen")
         self.assertEqual(errors, [])
         ctx.close()
 
@@ -148,13 +148,11 @@ class Browser(unittest.TestCase):
         # Inhaltsbox verlinkt auf vorhandene Ziele
         for href in page.evaluate("Array.from(document.querySelectorAll('nav.av-kurz a')).map(a => a.getAttribute('href'))"):
             self.assertTrue(page.evaluate(f"!!document.querySelector('{href}')"), href)
-        # Übersicht zeigt zuerst 8 Modelle, aufklappbar auf alle
-        sichtbar = "Array.from(document.querySelectorAll('#avl tr')).filter(r => r.offsetParent !== null).length"
-        total = page.evaluate("document.querySelectorAll('#avl tr').length")
-        self.assertEqual(page.evaluate(sichtbar), 8)
-        page.click("#av-mehr")
-        self.assertEqual(page.evaluate(sichtbar), total)
-        self.assertEqual(page.get_attribute("#av-mehr", "aria-expanded"), "true")
+        # Handy: alle Anbieter als Karten zum Durchwischen, Tabelle und Mehr-Knopf ausgeblendet
+        kart = "Array.from(document.querySelectorAll('.av-card')).filter(c => c.offsetParent !== null).length"
+        self.assertEqual(page.evaluate(kart), page.evaluate("document.querySelectorAll('.av-card').length"))
+        self.assertGreater(page.evaluate(kart), 0)
+        self.assertFalse(page.is_visible("#av-mehr"))
         # Hinweise stecken in Akkordeons und sind zu
         self.assertGreaterEqual(page.evaluate("document.querySelectorAll('#gut-zu-wissen details.av-acc').length"), 6)
         self.assertEqual(page.evaluate("document.querySelectorAll('#gut-zu-wissen details[open], #ratgeber details[open]').length"), 0)

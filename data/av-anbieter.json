@@ -247,6 +247,13 @@
    "datum": null,
    "abgerufen": "2026-11-21"
   },
+  "dkb-ratgeber": {
+   "titel": "DKB: Riester oder Altersvorsorgedepot (Ratgeber)",
+   "url": "https://www.dkb.de/finanzwissen/riester-oder-altersvorsorgedepot",
+   "typ": "primaer",
+   "datum": null,
+   "abgerufen": "2026-12-24"
+  },
   "dkb": {
    "titel": "DKB: Altersvorsorgedepot 2027",
    "url": "https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot",
@@ -1389,13 +1396,20 @@
      "name": "Altersvorsorgedepot",
      "art": "standard",
      "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen noch nicht veröffentlicht",
-     "depot_text": "noch offen",
-     "auswahl_text": "ETFs",
-     "hinweis": "",
-     "bestandteile": [],
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Laufende ETF-Kosten (TER) 0,19 % p. a. für die zwei vorausgewählten ETFs. Keine Depotgebühr.",
+     "depot_text": "Depotführung, Sparpläne, Änderungen, Sparpausen, Umschichtungen 0 €. Einmalentnahme und Auszahlungsplan ohne Entgelt. Riester-Übertrag ohne DKB-Entgelt.",
+     "auswahl_text": "Zwei vorausgewählte ETFs (ein Aktien-ETF, ein Anleihen-ETF, Namen nicht genannt)",
+     "hinweis": "Keine Angabe zu Einmalzahlungen und Effektivkosten. Kein Startbonus.",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.19,
+       "quelle": "dkb-ratgeber"
+      }
+     ],
      "quellen": [
+      "dkb-ratgeber",
       "dkb"
      ],
      "im_rechner": true
