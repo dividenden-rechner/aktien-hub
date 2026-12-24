@@ -56,6 +56,9 @@ def htaccess_text():
         teile.append(open(ht, encoding="utf-8").read().rstrip())
     csvp = os.path.join(ROOT, "tools", "umzug", "redirects-entwurf.csv")
     zeilen = ["# Weiterleitungen alter Adressen (Google Sites) auf die neue Seite", "RewriteEngine On"]
+    # Newsletter verlinken Artikel zuerst unter /vorschau/<slug>/ (Testseite, nicht auf Strato). Ist der Artikel freigegeben,
+    # fuehrt dieselbe Adresse auf die echte Seite /news/<slug>/ (vor der Freigabe gibt es dort noch nichts)
+    zeilen.append("RewriteRule ^vorschau/([a-z0-9-]+)/?$ /news/$1/ [R=302,L,NE]")
     if os.path.exists(csvp):
         for r in csv.DictReader(open(csvp, encoding="utf-8")):
             alt, neu, st = r["alter_pfad"].strip(), r["neuer_pfad"].strip(), (r.get("status") or "").strip().lower()
