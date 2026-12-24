@@ -168,7 +168,7 @@ CSS = """<style>
 .av-h{color:#8a6d1a;font-size:.78rem;margin-top:4px}
 .av-sum{margin:14px 0}.av-sum li{margin:4px 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-/*Karten für Handy, Tabelle für Desktop*/.av-cards,.av-namen{display:none}@media(max-width:900px){.av-tablewrap,.av-tabs,.av-scroll-hint,.av-mehr{display:none!important}.av-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 10px}.av-namen{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;margin:0}.av-namen a{flex:0 0 auto;border:1px solid #d5dce2;border-radius:14px;padding:4px 10px;font-size:.84rem;color:#1d4d2f;text-decoration:none}.av-card{flex:0 0 84%;scroll-snap-align:start;min-width:0;border:1px solid #d5dce2;border-radius:8px;padding:12px;background:#fff;color:#33414d;font-size:.9rem;line-height:1.45}.av-card h3{margin:0;font-size:1rem}.av-card-kopf{display:flex;gap:10px;align-items:center}.av-card dl.av-kz{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0}.av-card dl.av-kz dd{margin:0;text-align:right}.av-card .av-badge{font-size:.8rem;margin:6px 0}.av-card .av-deckel{font-size:.82rem;font-style:italic}.av-scroll-hint{display:block}.av-table th:first-child{min-width:140px;max-width:160px}.av-table thead th:first-child{white-space:normal}.av-table .num{min-width:84px}}
+/*Karten für Handy, Tabelle für Desktop*/.av-cards,.av-namen{display:none}@media(max-width:900px){.av-tablewrap,.av-tabs,.av-scroll-hint,.av-mehr{display:none!important}.av-cards{display:flex;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 10px}.av-namen{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;margin:0}.av-namen a{flex:0 0 auto;border:1px solid #d5dce2;border-radius:14px;padding:4px 10px;font-size:.84rem;color:#1d4d2f;text-decoration:none}.av-card{display:flex;flex-direction:column;flex:0 0 84%;scroll-snap-align:start;min-width:0;border:1px solid #d5dce2;border-radius:8px;padding:12px;background:#fff;color:#33414d;font-size:.9rem;line-height:1.45}.av-card h3{margin:0;font-size:1rem}.av-card-kopf{display:flex;gap:10px;align-items:center}.av-card dl.av-kz{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0}.av-card dl.av-kz dd{margin:0;text-align:right}.av-card .av-badge{font-size:.8rem;margin:6px 0}.av-card .av-deckel{font-size:.82rem;font-style:italic}.av-card details.av-kd{margin-top:auto;border-top:1px solid #e3e8ec;padding-top:6px}.av-card details.av-kd summary{color:#1d4d2f;cursor:pointer;font-size:.84rem}.av-scroll-hint{display:block}.av-table th:first-child{min-width:140px;max-width:160px}.av-table thead th:first-child{white-space:normal}.av-table .num{min-width:84px}}
 </style>
 """
 
@@ -335,12 +335,13 @@ def main():
             f'<p class="av-badge">{esc(ART.get(p["art"], p["art"]))}</p>'
             f'<dl class="av-kz"><dt>Kosten zu Beginn</dt><dd class="{"offen" if ks is None else ""}"><b>{fig(ks, ksf)}</b></dd>'
             f'<dt>Kosten im 10. Jahr</dt><dd class="{"offen" if kd is None else ""}"><b>{fig(kd, kdf)}</b>{"<small> + " + str(int(eur)) + " € p. a.</small>" if eur else ""}</dd></dl>'
+            f'<details class="av-kd"><summary>Details und Quellen</summary>'
             f'<p class="av-deckel">{esc(deckel)}</p>'
             f'<p><strong>Kosten:</strong> {esc(p["kosten_text"])}</p>'
             + (f'<p class="av-h">{esc(hin)}</p>' if hin else "") +
             f'<p><strong>Depot und Orders:</strong> {esc(p["depot_text"])}</p>'
             f'<p><strong>Auswahl:</strong> {esc(p["auswahl_text"])}</p>'
-            f'<p class="av-q">{qs}</p></article>')
+            f'<p class="av-q">{qs}</p></details></article>')
     namen = "".join(f'<a href="#karte-{i}">{esc(a["name"])}</a>' for a, p, *_r, i in cardsrc)
     karten_html = (f'<nav class="av-namen" aria-label="Anbieter direkt auswählen">{namen}</nav>'
                    f'<div class="av-cards" role="region" aria-label="Anbieter zum Durchwischen" tabindex="0">{"".join(cards)}</div>')
