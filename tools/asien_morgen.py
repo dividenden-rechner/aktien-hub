@@ -127,6 +127,14 @@ def sammeln():
     return items
 
 
+def _logo_keys():
+    try: return list(json.load(open(os.path.join(ia.ROOT, "data", "kennzahlen.json"), encoding="utf-8"))["werte"])
+    except Exception: return []
+
+
+LOGO_KEYS = _logo_keys()
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--anzahl", type=int, default=3); ap.add_argument("--nur-wenn-noetig", action="store_true"); a = ap.parse_args()
     now = datetime.datetime.now(ZoneInfo("Europe/Berlin")); key = ia.api_key()
@@ -168,7 +176,13 @@ def main():
             slug += "-" + now.strftime("%Y%m%d")
         q = lambda t: '"' + str(t).replace('"', "'") + '"'
         head = ["---", f"title: {q(out['title'])}", f"description: {q(out['description'])}", f"date: {now.strftime('%Y-%m-%d %H:%M')}",
-                f'author: "{ia.CFG["author"]}"', f'author_bio: "{ia.CFG["author_bio"]}"', "category: Analyse", "kein_logo: ja", "draft: true"]
+                f'author: "{ia.CFG["author"]}"', f'author_bio: "{ia.CFG["author_bio"]}"', "category: Analyse", "draft: true"]
+        sym = next((k for k in LOGO_KEYS if k.split(".")[0].lower() == re.sub(r"^.*[:\s]", "", str(ticker)).split(".")[0].lower()), None)
+        lf = f"assets/logos/{sym.lower().replace('.', '-')}.png" if sym else ""
+        if sym and os.path.exists(os.path.join(ia.ROOT, lf)):
+            head += [f"logo_name: {q(company)}", f"logo_symbol: {sym}", f"logo_file: {lf}"]
+        else:
+            head.append("kein_logo: ja")
         try:
             ph = ia.pick_photo_topic([company], p["fokus"], out.get("branche", ""), key, only_unsplash=True)
             if ph:

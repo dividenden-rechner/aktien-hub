@@ -5,12 +5,16 @@ date: 2026-12-24 12:05
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
-image: https://images.unsplash.com/photo-1566254488277-aebfe9ebb6a8?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8YmFuayUyMHZhdWx0JTIwZG9vciUyMG9wZW4lMjBzZWN1cml0eXxlbnwxfDB8fHwxNzk4MTEwOTkzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema DBS Group Holdings: gray vault"
-image_credit: "Foto: Alex Duffy auf Unsplash"
-image_source: https://unsplash.com/photos/gray-vault-1AucbckEJWk?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@some_random_guy?utm_source=dividenden-rechner&utm_medium=referral
+image: assets/magazin/dbs-group-vermoegensverwaltung-china-philippinen-2026-foto.jpg
+image_alt: "DBS-Schriftzug an der Spitze eines Hochhauses in Singapur im Abendlicht"
+image_credit: "Foto: K8 auf Unsplash"
+image_source: https://unsplash.com/photos/k2GXME7ynZY?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@k8?utm_source=dividenden-rechner&utm_medium=referral
+image_lizenz: Unsplash
+logo_name: "DBS Group"
+logo_symbol: D05.SI
+logo_domain: dbs.com
+logo_file: assets/logos/d05-si.png
 ---
 <!-- PRÜFEN: Asien-Morgenbriefing, Südostasien. Zahlen und Quellen kurz gegenprüfen, dann Freigabe. Anlass: Nikkei Asia -->
 
