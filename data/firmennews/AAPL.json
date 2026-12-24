@@ -1,9 +1,16 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "Watch the 2026 MLS Cup live on Apple TV",
    "quelle": "Unternehmen",

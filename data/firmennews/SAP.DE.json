@@ -1,7 +1,7 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,6 +10,13 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG1UaldlUUwyRE1MdWtIYjJqT1RxN0htT2JZYVlyUW83VWlVbGdqcC1mNUtzQjZLNnduSklJNG5iNUM3T0JPaUd6eElxYzlYa190QWhtQjRyOXNuZWJQU084YWgzZ25VWWozWjRKVGZlcEhlQ2JhQ3N5aEU0UkpKVncwTmhlWkNydXdXeVNETG51UGFVU2dvTjdzNzhsUVZmMUpCby1FX1JfamE0VWc?oc=5",
    "datum": "2026-12-23",
    "sprache": "de"
+  },
+  {
+   "titel": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
   },
   {
    "titel": "SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion",
@@ -30,13 +37,6 @@
    "titel": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
    "quelle": "DIE ZEIT",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2s4Nmd5ZWVlR3hVdVJVRFBicGRTUUhoSjVfVmRSM19aT0d3MkduRV9vU2I2RUdHNEdWdWtGMzJ6d2pRRWNQMmZNc3ZuY1JTVHBqeXdVSHl6dG5FYVhEeU1WZkEwMnl6cDdsZ08taGV5aUpIb2g3SVlZWkhjVlNHQW41SW5MZG4yeE9reA?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "de"
-  },
-  {
-   "titel": "SAP will Pigment kaufen: Was steckt hinter dem Milliarden-Deal?",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzhJbDk1NnVTUjI2cXBfMEdrTk1CSVh1eW1NRUFqX2dPYUFkZHlPQUlrTTRKN1BTUUNoSGlXMmdHZDloU1RtaU5nNTNGWnZKRl94QjJITzRyU05MREZNSk1GSXZOOTlYX3N5YkFjNlRaUk92LWxJYTF2UWREOFlpUUJId0dUUFViZUN6b0FxSmE4a1RLN3FzWkN5SnpEWHFqWmtDa2FDbDF0TERsblRLVQ?oc=5",
    "datum": "2026-12-22",
    "sprache": "de"
   },

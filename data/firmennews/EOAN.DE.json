@@ -1,22 +1,22 @@
 {
  "hub": "EOAN.DE",
  "name": "E.ON",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "E.ON-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTjZ6cWktX0lFVm1HY0dRTTJPQ3VEUGdHTW5uSHFFdkxkRjNGcmFSS0hVWVhpOEppU0h6TDNBU0pKTkZ2eFlaUEJWcTV3QlpWVVRqWTZ3NW5aX3ZreDR1cDFYd0NNUG1OeTNkNVk0SGg3TS1FQnBBb3ozalJBUW9ERTZlV3BmcEJLZEUzWXNBV0ZpSDZ1RDZMdDhxZEh2MFBiRXpFNG15QUhsN0E?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
   {
    "titel": "Energy firms are the villains of this chilling festive drama",
    "quelle": "The Guardian",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xR2RyWlFxbEFPSVd4eEFpaU9oM2I1ay1iUklPRGJ1cXVGZkV6eEYwVnFGQ3Joc19qT2FaUk95UnNkRjlZYmloaFVrMV9VZGd2bHRuZEtDNllQZEdIQWJ6SnNtWmI3RTN6VWNXNl92NEJaejFkNnRBbVpKbHpMUjQ?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
-  },
-  {
-   "titel": "E.ON-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGRUUWliSEJZM3FOTXFBVV9PZXhMc1FXenYxOEJheDRlS1Q4aG5HalhTdjRFSks4Z0x1OVlyRElwc0FIT1dfWERKejNoWE9nZE80NDhGOGdvdEZLZHI5bGpkZXoya1N4VHpSSU9wVlJYRjhwSTlFc24tUEx5ZnFoallzaU9LVWV4MmtsWUd1Q2xhQUpWYzhQZGF1djBTWVRvNjdkTFNvQTRNX2M?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
   }
  ]
 }

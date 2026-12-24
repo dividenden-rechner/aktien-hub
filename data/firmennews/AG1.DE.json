@@ -1,15 +1,7 @@
 {
  "hub": "AG1.DE",
  "name": "Auto1 Group SE",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2pYbjdGV3Vxd2ZaY3BHaVExUFZDdTdBU2tKN2hGbGxJbk16YXFyZUd3R2ItSG5PY1lWRGI5cUFIb3BzOHQwbVQzT1VocHlJRUhZeDY1MmRheGs4aXNsdVRweWg4TmFwRVU0b1FRaXNmVzBscDU5RXFRMlh5MTVTdFZOd0NZWHZOZ3l5eXEtYnpTODg0eDhQTng2UHdBUlZvVUdHclhR?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

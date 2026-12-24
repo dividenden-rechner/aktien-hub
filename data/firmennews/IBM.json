@@ -1,7 +1,7 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -16,14 +16,6 @@
    "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3099",
-   "datum": "2026-12-10",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3095",
    "datum": "2026-12-10",
    "sprache": "en",
    "typ": "pm"

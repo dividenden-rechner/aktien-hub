@@ -1,9 +1,16 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "University of Virginia Sues Broadcom, AT&T Over Chip Patents",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjY1N21nS3dCclZaYlNDbmN0NkN2Y0k0bEJDdUx2QzI1UjBKcUFRMDZhMXpiM3RjS2dFV0xOOUJyZWlQTlcxbFJSSWFBTW54V19CdWlDdFYtVGVibUd4Qk9vRDRoQVc4UjZ0Rm15TWlmTWFrdHhmaE5tZkZRcklod1ZHWnBHR0lRUmsyZ2o5ZTg5bUdMY2ZzMnBZVW0?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
    "quelle": "Reuters",

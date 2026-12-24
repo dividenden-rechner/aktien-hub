@@ -1,13 +1,48 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYlJGdm0yNWdaVzQ3RTZZeU9jcjkycGtlN0NMTEF3b1V4R1BzcUxiQVBSQkpiajZFeFFOQTB4QXo1NHdoSkxnM1N5bzlYMllEZkMza1FpRVNfWkpoeGpzbFlKYU1WYVRwcHFsdmtLblVkWE5obF9mWHRfM25wUXA2YVNRRDJtSThDUVJ2RzJGQlpsRXBQMWpScjRJeW9vUUpMZXNiZ19pa1dONzZfbmg0aXdJb1VQSzRwMTc3aC13R0VBTzA?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXU3c2s1cEdfRHBSZEJaNTdfR0hOU0MwRDhTVmEtUVZnTXVOQUhDVWRDNVZTTGpnZnlLdDRVRXQ2QXNSLXhTck9EWk5keC1mZ1lYanJ1NVI5UFFJYWozcU0zZHd0c2pScXQybGp6OGhSM2FKbDRYSEtuc1hudVNKN2ZRejJJREdfN1ZiNnd1WmFjdmQzSk9CVlBkUTRNWVAwc2RIdVM3R1l1Sm4z?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
+  {
+   "titel": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1AxQXViMmJKSHFGQnlpak5jWmdOcDNOUWloY3AyampEYzZvZDRWOWVodllldkZnS0JUaDlsd2MwamxIaURESFNmY3ZoSzg3bkJsRHdwdTVpVnRBaEtIX2JYdGN4VWtDazYwZWJ1NlNpclRaSDJnLU0wZGpYdEdLLTRsLW15T1BUdEd4aHpZVzJrQXFUQmc4YlM1N004Y0ZQM1drMHhla1hTS3MxaUItZzdIR3RLZkxxVUQ2SklsYnpYdi1h?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
+  {
+   "titel": "Bayer’s Seed Patents Don’t Provide Antitrust Shield, US Says",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGMzTWZIT1RxX0JQdjZuN1k1X09ReUJ1QmpIM2ZWRHZhVTlJWEZ4NVdDVlpyRi1adm92UGpUTkUyV1Rkal8xZFpzbWVfUkpWWkQ2amYwWGRWeVYtdDZaM2hHMWtfT3oySnd3cHJzeUZDLUY4X1BlNXZIelplWEtobTBQY0VQTTRTemUtMjB6cDNsb2ExTDFjV1V3?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "How to watch Eintracht Frankfurt vs. Bayer Leverkusen in the U.S.: TV channel and streaming options for December 19",
    "quelle": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0NyWHgwNW1CX2tYTXJvNVRWZkVaeU9YUnZQeFo3VkItV1FWN0Y3ck1Cd3o2SS1VdWFGakVDc3pNSkxneFllaDhVT2ZXVTBnQ1dLQTVxMGtHRjAxNXcta0kwS0N6eDdhTEE2M1BUcDR1RS1sWXZCdndXUkFCeWtzM2ZvUXpYaDRqWm0yc3lUYm9hQ0N6c05XaC1vQlpuY0JaV3RmSjdhazNvVXduODFRUUNJcjBCTFdIRTRhRkFLZUwxdk1VZ0N2elRB?oc=5",
+   "datum": "2026-12-19",
+   "sprache": "en"
+  },
+  {
+   "titel": "Leverkusen cruise past 10-man Frankfurt 4-1 to take over Bundesliga lead",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcENlUmJJemMyXzg0Ym1rVFFCbHBYaVo1eFQxbktEUS1PeE9EQmFJYVRJVnVjOTF0aDBzRnNwcVNEaDFrUURRQ0taaHVwMnpHQ1QyYXN6LXJMM0o1X0JVeGxGS01uOXRWb3ViUlRtdTJ6a1lCZ24tY0dPdzVnV2kzZ004d2VaR2RWQzhOY0pyTW9ESkRHRTVfZEJXZWRRbXpoN2gzZVRLYWZsUGh5NEFUbXNyLUZkTmJ2TmJ6SVRITQ?oc=5",
    "datum": "2026-12-19",
    "sprache": "en"
   },
@@ -24,41 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hQZHd0UXlFamZSSTBraEVGZFJ4d08tbXBqTHZqd09QXzMyd3IwRXJwQVdQdzRpSHVMYkFjN2VUQk5iY1MtN2pnVF94c1FXak56UlY4cnA2a0IzYlVyT2cwcWFNek1VQ1B5RHBVRV9CSUpMaGYxXy1zWjV3dmtDclRZcXRtbTUtaVB3c2Nkb0NPeEpnVFlKWEpRM1puWHA4UWNOQg?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
-  },
-  {
-   "titel": "Bayer stärkt Herz-Kreislauf-Pipeline durch Kooperation mit chinesischem Unternehmen",
-   "quelle": "WirtschaftsWoche",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeGpHX0FyNXVIdDUxLWRwX1dfRTJZYUUtd1h3M08wS0ljbTNHMXBmZ3ZOdVREZVgzX1VBSDNSa2d1SFBCZE5KLTRodVVZMVNobUVTSE1YNGxoY3JDRHpMS2xaTUNrcVZ0UDE5YmNkWTBQUnc4RlRuRHlsXzhBZU5nb3VJbENVMEFLX1ZFY0pTa3plalVxMHNOZWlXdG10UW05dXdwUVdSX3k5VWFwT2dvUm1XSnNTQWxrWHBmbHFWZUpRVDJQaE52aXVDR0lSTE4tRV9HOFpidkY?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "de"
-  },
-  {
-   "titel": "China's Suzhou Ribo, Bayer sign $1.1 billion deal for heart-targeted RNA therapy",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEdiMHRHUWxmbmNDZzR4TUtvV3Q1UTJsZnA1TURhdC1zV0JNaHRZcmlpY2hzU0g5WXdLWG40UVZaMzNNaU81YUJKYnJBZ0JYSHI4N2ZlaXUwS3VpZlB3bjVOX2dBenYtRktTajY1eno2bUV0TFNSR09TX0hvZUEyQ0RCcmtnYWl0a1ZDU2NvRVF1dEpDWXgzd09UMVZINTJadTNteFRhV1dnZ19uNF9IcVUtOXJoczFmUzNKVGZCVnVIRUdkYU05NXZJUjNPNl9lUFctTVVqb3FnS3Jq?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer Signs Drug Accord With China’s Ribo for Up to €1 Billion",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzZEa2N5SXB5X1dvaHN4TUgwVUl0MDgtWWpYV3VHanRGR25SWlh5ckc3QWs0bTNtcUkzbHVaTG9DeG5nTWd2cW9sSXM3aHBKd1I3Q1dINTFfX3R1Tmk5OTB4czFnZndtZzlOdUM4c1F1THlnNWllRl82ekRFb1dPUzE5VXFHUTRsV05kQ19FMGNxTTdGNUktcHJHSVk2Z19GUE9yTHdfQ1BOWVBSMS1YbTlB?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Bayer-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVkhPOVBaRndsLUdaWi1HUmgxZXZqazJWWm1Ta28tSnFwa2dyMXRncnBLUXBTdmJEQlFQNHRqSkhvWmtzR1FpcVd6V05iYnVOa014SHh6SFhlWEdhTXhGTTJYR2YwMmFnTVU5Y1R4T2xTTm4tZTRkY2RiYnJ5V1ZDa3BCRnhXOHJmbkdBdkozNDZqQU1LY3lNWTgtQmI5N0dwTXVBdzVtaU1Dcm8w?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "de"
   }
  ]
 }

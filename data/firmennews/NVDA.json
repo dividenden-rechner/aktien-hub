@@ -1,9 +1,37 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Nvidia Beats Investor Lawsuit Seeking Info on Trump Revenue Deal",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXoyQ08tdklkbEhsTUtCakozYm13cERTUHdCYVE2R1RPV3I4a0RZV3dEMFZmUXVsb3htelFGSVRMSWNBb0FjRHo0enJqb1NLQ3E3QmNwQmVBdjVvN1UtM0VjSktlWDY1VERZOTA3NnJUZVhNWFcyYnl3YmJrZERENENUUXBVbWRNemwzamFCdWRHaUlwTHpWMHZOWTI3NzA?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3h0Zk5KZ1c1T21qd0lRSDkweng4WFJsQWd5X1V5cU5nejA3MXFXNFp5WGtuRExpNi1QVWQzSnBxME9NVURKWnRWSUUwM0dMLTRaWXVZaUxsdlgzcW5ySjdRMkxKNXVHelFxN0RPbDZKckZfY3RzU2d3X2N5dHRmWXBfVEdrWHVXWVAyZ1hURXlYTmR2OW42U05ZRXo3TUtXbmF2SUVEcnJuM0ttbTVOMEh5amJqYmJm?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "en"
+  },
   {
    "titel": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
    "quelle": "Reuters",
@@ -12,31 +40,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Ibiden Says US Chip Demand Leaves No Room for Chinese Customers",
+   "titel": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX041SU5NRU8wcUtIWnRBU0xBVjVzVDJXbTQ1ZDBybXVWZUxyeHpFaDJGaEQwWGwyTE5HR1JKQktEM2dfZGE4ZjRVdmt1dzdvWVdLOHNsSXJQTDlheExfTmU3Qk0zNFFTN21JTnNqamd2akJkbnZKX0JCdFhwdWgtZFplMkxpcUdGbDJqYy1lX3hiRllvTkFnMFZpd08xMFl2QU0xWWRUeENvcUFVUmlBaEREaEM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
   },
   {
-   "titel": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+   "titel": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
    "datum": "2026-12-22",
-   "sprache": "en"
-  },
-  {
-   "titel": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
-   "datum": "2026-12-21",
    "sprache": "en"
   },
   {
@@ -44,22 +58,6 @@
    "quelle": "Unternehmen",
    "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
    "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Führungswechsel",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-   "datum": "2026-12-09",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "datum": "2026-12-08",
    "sprache": "en",
    "typ": "pm"
   }

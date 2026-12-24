@@ -1,15 +1,7 @@
 {
  "hub": "INTC",
  "name": "Intel Corporation",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Keith Richards’ Top Picks: Hudbay Minerals, Intel Corporation & Co. & First Solar",
-   "quelle": "BNN Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLU4wOHhTUHhaaXhLV0wyNWVNZTN5dzAteUlPSnlfUXZQWDBET0g1ay01dlQwQ05GQVQ2am5iLTltN3cwekZmTUtmY1l3VF96YmhHLWdjNHFZQUJObndJbWE0UUp3R0xvSmExZ256TlpIaTFwVUtSTVlZX2QxRl9tREpPOGlMeGdacmgwank5RnJ5TnJQb01iMkd1enZtMmMyd0ZCN3Y3aHFnOFlBMzd6VkRzUjRCWW9sbXFIYVlvaXloOXpYdmpvbFlmODRMRmw0Zm5v?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

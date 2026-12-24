@@ -1,7 +1,15 @@
 {
  "hub": "LHA.DE",
  "name": "Deutsche Lufthansa AG",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Boeing Enters 2027 With 777X Jet Debut Clouded in Uncertainty",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzZZLThWcXhlZHl1Z0p3UlZfTUc0NWZEOEZlSXprV1lKYXpnOEU3R1N1TlhXcFI1cVk1RWRfWlM2OW5xMUFManYyd0NuektQRzl4RkkzTU55UU81eUNHM282MXAzSXV3Q0NrR1hZUHgwellUVzkwLVhnZm1wZFQ2eUNnaTZib28xaXItREhvbzdQc09XWTdTTzNDMmg1c21BbkJ1dFBUQTUta29NRVV5c2lB?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "en"
+  }
+ ]
 }

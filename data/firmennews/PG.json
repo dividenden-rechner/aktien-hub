@@ -1,7 +1,15 @@
 {
  "hub": "PG",
  "name": "PROCTER & GAMBLE Co",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "P&G Is Watching Store Shelves to Keep Products in Stock",
+   "quelle": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYlREenlobUxhanNnTE9tazg0SFVnRThrdFhUQ2hXZWZZOEE3UlM2OUFwYUFPOVlRd3RZOXl0UEZtdmVZSk83dkFsYjMyTmJYMERzSFhpRnc0dEdQRWRoVGs1aE4tR0xzSGl4Rnhvc2dXUmVyYjV3MUc3OU93MVVjeWY3N2ZjOGVYcmNuYWlMV3F2eE9PTW0tbVlYems1d0tCWExn?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  }
+ ]
 }

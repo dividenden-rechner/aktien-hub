@@ -1,9 +1,16 @@
 {
  "hub": "IFX.DE",
  "name": "Infineon",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "„Wir sind nicht von der deutschen Autoindustrie abhängig“",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTWxQWURWYnBtM2F1dzJQeW1fcmNOd1hFTEN2aHFhQ1FpRmdFQ1UwWkU4NFM5T1lMcVlubWhfZ3I1QkdtMWF3bkN6R1JKdVVZazh2WVJQams1dUxGOHBja25ia0puTG4yMmMtQnlyYUtFVHR6NUIyQ2lVUFlvUV9hSXNiR0RjSVp6cjhpLTlmWG5qc0VaOTBIb2xLbHFnY25rd3ZFQ1hyNzVfNFR6TFQ1ZEtRTlVGUndOOHh2SWN6TWhKNE5LX1Q0Ui0xbEJRT0pIWE1ha0ZhMFdCdUxoSG92WXVSd3hIX2pmUnV6QlFn?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "de"
+  },
   {
    "titel": "Infineon-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

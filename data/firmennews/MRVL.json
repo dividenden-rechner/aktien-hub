@@ -1,7 +1,15 @@
 {
  "hub": "MRVL",
  "name": "MARVELL TECHNOLOGY, INC",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalQ2c25EenhBdW5fdzByMWtZY2w0YVpIQ2pGU1FHOGp1dlRnVmZPYWNGeWRPRU5BM1Boa2Nta1JRWnZnS3hId0lSdm1DakpXOXNJNkpfUFVQMlJ5aVVOb1NqRGZxbUFDVTJTd01JNC1xeklVcmZ2eTBjZ2w5TlI4ZklSajlWMThVWG5hQmRWZDhFYWxrLXk5Nl9IdklLWHBBaW1wLTZpX200Q09HT1FYT3FkUTM?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  }
+ ]
 }

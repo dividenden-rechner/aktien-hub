@@ -1,9 +1,16 @@
 {
  "hub": "MTX.DE",
  "name": "MTU Aero Engines",
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "MTU Aero Engines-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnZBVUN6dTdKSzVtUU9oQWtLMG4tOFR1dVdVMlVyUjVfUHc2NGcyNkFUazE3ZHRVSkFwdHkyMEdPZ3J4MDN4TE9YaGNyNjcyLUJqYzRjeXpUclFGU3JaUDJ6RWNWcTZZcVk1X0tPVUFJd3RCclRmMnNwZW8yQVRYNVRrMkh4ODZXOGJ4akZiZXk2V1ZsNjFoc3dCZzlpUGRadnlIWHVGNTdSX3d3WTZYZVBwQzdHX21EYTJR?oc=5",
+   "datum": "2026-12-22",
+   "sprache": "de"
+  },
   {
    "titel": "MTU erwägt Angebot für Melrose - Wirtschaft - SZ.de",
    "quelle": "SZ.de",

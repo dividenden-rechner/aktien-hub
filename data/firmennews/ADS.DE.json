@@ -1,9 +1,16 @@
 {
  "hub": "ADS.DE",
  "name": "Adidas",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Adidas-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZG5ObXMycVQzVklTWXRlNHJBa1hkcXlnWFRtT3Fub1kwVzJrUVRYSWFSTWVKam5vZDFJNm9XcHNhY2xWVUcwWDFwbWdlc2hjaUdCNG9Ua2NXZ3k3VmJVVU42UDdTdDR2WFpFWlpOQzNlYnVQejNvSGVwbXBMVFQxbVZWNTlHdmRqdXp4S2F0UEFLbWR5US1RbjFDbEVJUGdjd2oza1pQRDVDX1BpVUE?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
   {
    "titel": "LeBron’s Nike? Ant’s Adidas? Which shoe company has the best roster of stars?",
    "quelle": "The New York Times",

@@ -1,9 +1,16 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Deutsche Bank sees S&P 500 buybacks hitting $1.2 trillion as chipmakers buy",
+   "quelle": "Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT05RSzBBRExjS0Q1Y3czall0anZKN2UxYmdZWXhldDJVdWJMQkdWam9scFA5RmJqbnJXMGhyLTNXM1BacDdYVC05Z3NTQnROX0tKb19rcUEwbEI4Q3NsZ3pqVlJ5Y1FTMnZVbVZIeWdRRVppcnF3aGhpXzJNUWxpbnhrZ3VRZDJUZk9ldXNpTVpybXQ2aWhremowSGhvX2FCU1E?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  },
   {
    "titel": "(m+) Deutsche Bank: Was wirklich hinter dem Vorstandsumbau steckt",
    "quelle": "Manager Magazin",
@@ -13,7 +20,7 @@
   },
   {
    "titel": "Deutsche Bank Plans to Move Some Wealth Staff to Asset Manager",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDdmeVd0QkE3d3dzNWQ3Ui11eFdCSENtdnNvemNSMTR0dFJvYXN3akl4TzFjT3ZFU1Z5ME5mcEJjXzY1TUxzQ3R1aVFRRElFRllhcjVSdHN1VVJ4d21RWFZtbWVSMzdRNTBmamdRb3l6YUd5U0tQMnlFQU1CeWRiUlFKRU1TNEdrdnF0QURyWWZaQUtIV0h0U1pSTF91amlZTXpwM3loUjdQUldYQ0NjWFlEbw?oc=5",
    "datum": "2026-12-21",
    "sprache": "en"
@@ -37,27 +44,6 @@
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkpWQTV5dkFkaXFhMkdNYkZ5VlNmYXVwbktwLWVxdWF1SFRzWDFkbW5FTnVfaTN2UDlpb2p6YlJya0RCMGY0OHVONzJ3VkhzaVBZeWFGQ2wyYmtSX2RLNTN6bDYxamJ6YlhEZWJ1WGg0dk1mamdnby1KOHhiMlBRZmwwVnRMN3JQcDNsWExRQS1oMzBySDVtMkhCVnVmbXJBcGw3bUk2OTZkRHhzZkdPVWx0bTk?oc=5",
    "datum": "2026-12-16",
-   "sprache": "en"
-  },
-  {
-   "titel": "Deutsche Bank: Alexander Wynaendt ist bestbezahlter Dax-Aufsichtsrat",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1R1MUxqVlVqclRjSmVUSjhTRk8yRFotUzhmMmZ2enJtSVotQXRYZm42cE53QThycXVONGxoTXNlaUZYMHUyUHVfRDJTb2pobDd4OTMtRVdnR3ZEaGRsRGlxQll5bVlXMUxXX1Fnc3ZSakRhSlZiRnRLUm9VX0NfSmtXZEpDYzFKanJCaTExckZZN3JvQy0zN0lzNDN3Tl9fSFNYY2hfOThmM2NQaUZWTnNVUWJueU1DNEJaSnVFekZqdFFlOWNZdkhydzE4NVoxZl9rag?oc=5",
-   "datum": "2026-12-15",
-   "sprache": "de"
-  },
-  {
-   "titel": "(m+) Deutsche Bank baut Vorstand aus: Ex-FC-Bayern-Manager wird „Mister Deutschland“",
-   "quelle": "Manager Magazin",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjlVcEFMSkhpcEFRaWhnQTg3WmdNQ2ItV0lQQ3RlMnZJTDlreHFCYzZzWTE5c2s2akRFY2JJNzhDa1VUT1V1ZExMN3pLaGVqXzVHTnJuMTJfYkUyaml0OTd6STZjMVlaSDRmY0xZQUJCSHRhU0FCbmVhZm1QUkI2WXhOWTNjSUkyQ3BiYVVJSllEUld5bkZKX1VfLWx4OHhsc29EOUZpT21Xd1dKUTFkWHFYTVlnXzhwWWZZeTZZWFZmblRWMW1OamduSzh4VUlWaGRnUjRtYWxxMkhBdDRvS3VqSU5aVUlka0E3QllCUF9rX21NcGtYaw?oc=5",
-   "datum": "2026-12-10",
-   "sprache": "de"
-  },
-  {
-   "titel": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW9MaW1BRnNHRGFhdDRqeTZDckZUYnRDT2trQmZldTZ5R19ZZFNKWW43VTdUWldybGprcmxxYjBxYWtQYmcwMzdQdDJPSGhWZGo4WGJWc08tTzBMeEVhcG5hMXhITWo1T0czMTUxd3BXYk1CSmxkYUFYdVduU2REX2hiR3V1VmF1bE5SUTZ1QXF6NEN0eWd3UEQxSFJCNDh4VXpNbEE4STdNSTlCS3kyNmYxNA?oc=5",
-   "datum": "2026-12-10",
    "sprache": "en"
   }
  ]

@@ -1,9 +1,16 @@
 {
  "hub": "SY1.DE",
  "name": "Symrise",
- "stand": "2026-12-22",
+ "stand": "2026-12-24",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Symrise-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0JBU3NydW9lY0VUVktjNWtUNllqRm1TMVdQMzdVQ0lLQnMtcU84OVhFVUtENUZRRm9sdUFQNTZGcDBXUUs2bWxRZUE0dk8zdU9DdGxaWDViUzJfbVZUb2FIZnFxRGtUSjhlUTVIdkJfd2g3ZWhmNzNRZjBvX3JGZDgwNF9KeC1ZZ0VXMXZHNTJHUDNjZjcyMjdickpDSV9uQmoxTkExUGRHdUQ0bWJz?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "de"
+  },
   {
    "titel": "Symrise-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",
