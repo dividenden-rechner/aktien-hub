@@ -168,7 +168,7 @@ CSS = """<style>
 .av-h{color:#8a6d1a;font-size:.78rem;margin-top:4px}
 .av-sum{margin:14px 0}.av-sum li{margin:4px 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:900px){.av-scroll-hint{display:block}.av-table th:first-child{min-width:140px;max-width:160px}.av-table thead th:first-child{white-space:normal}.av-table .num{min-width:84px}}
+/*Karten für Handy, Tabelle für Desktop*/.av-cards,.av-namen{display:none}@media(max-width:900px){.av-tablewrap,.av-tabs,.av-scroll-hint,.av-mehr{display:none!important}.av-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 0 10px}.av-namen{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;margin:0}.av-namen a{flex:0 0 auto;border:1px solid #d5dce2;border-radius:14px;padding:4px 10px;font-size:.84rem;color:#1d4d2f;text-decoration:none}.av-card{flex:0 0 84%;scroll-snap-align:start;min-width:0;border:1px solid #d5dce2;border-radius:8px;padding:12px;background:#fff;color:#33414d;font-size:.9rem;line-height:1.45}.av-card h3{margin:0;font-size:1rem}.av-card-kopf{display:flex;gap:10px;align-items:center}.av-card dl.av-kz{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:8px 0}.av-card dl.av-kz dd{margin:0;text-align:right}.av-card .av-badge{font-size:.8rem;margin:6px 0}.av-card .av-deckel{font-size:.82rem;font-style:italic}.av-scroll-hint{display:block}.av-table th:first-child{min-width:140px;max-width:160px}.av-table thead th:first-child{white-space:normal}.av-table .num{min-width:84px}}
 </style>
 """
 
@@ -289,7 +289,7 @@ def main():
     page = open(PAGE, encoding="utf-8").read()
     D = json.load(open(DATA, encoding="utf-8"))
     Q = D["quellen"]
-    flat, rows = [], []
+    flat, rows, cardsrc = [], [], []
     gruppen = {"befristet": [], "freiwillig": [], "laufend": [], "offen": []}
     n_anb = len(D["anbieter"])
     ohne = {}  # Anbieter -> Modelle ohne veröffentlichte Konditionen (nicht in Tabelle und Rechner)
@@ -324,6 +324,26 @@ def main():
                 f'<td class="w">{esc(p["kosten_text"])}' + (f'<div class="av-h">{esc(hin)}</div>' if hin else "") + '</td>'
                 f'<td class="w">{esc(p["depot_text"])}</td><td>{esc(p["auswahl_text"])}</td>'
                 f'<td class="av-st{" s2" if p["pruefstatus"] != "primary_verified" else ""}">{esc(stl)}</td><td class="av-q">{qs}</td></tr>')
+            cardsrc.append((a, p, ks, ksf, kd, kdf, eur, qs, hin, stl, i))
+    cards = []
+    for a, p, ks, ksf, kd, kdf, eur, qs, hin, stl, i in cardsrc:
+        deckel = ("Gesetzlicher Deckel: 1,0 % Effektivkosten pro Jahr, alle Vertragskosten zusammen."
+                  if p["art"] == "standard" else "Kein gesetzlicher Deckel. Die Zahlen sind nur laufende Produktkosten, keine Effektivkosten.")
+        cards.append(
+            f'<article class="av-card" id="karte-{i}" data-art="{p["art"]}">'
+            f'<header class="av-card-kopf">{logo(a.get("domain"))}<div><h3>{esc(a["name"])}</h3><small>{esc(p["name"])}</small></div></header>'
+            f'<p class="av-badge">{esc(ART.get(p["art"], p["art"]))}</p>'
+            f'<dl class="av-kz"><dt>Kosten zu Beginn</dt><dd class="{"offen" if ks is None else ""}"><b>{fig(ks, ksf)}</b></dd>'
+            f'<dt>Kosten im 10. Jahr</dt><dd class="{"offen" if kd is None else ""}"><b>{fig(kd, kdf)}</b>{"<small> + " + str(int(eur)) + " € p. a.</small>" if eur else ""}</dd></dl>'
+            f'<p class="av-deckel">{esc(deckel)}</p>'
+            f'<p><strong>Kosten:</strong> {esc(p["kosten_text"])}</p>'
+            + (f'<p class="av-h">{esc(hin)}</p>' if hin else "") +
+            f'<p><strong>Depot und Orders:</strong> {esc(p["depot_text"])}</p>'
+            f'<p><strong>Auswahl:</strong> {esc(p["auswahl_text"])}</p>'
+            f'<p class="av-q">{qs}</p></article>')
+    namen = "".join(f'<a href="#karte-{i}">{esc(a["name"])}</a>' for a, p, *_r, i in cardsrc)
+    karten_html = (f'<nav class="av-namen" aria-label="Anbieter direkt auswählen">{namen}</nav>'
+                   f'<div class="av-cards" role="region" aria-label="Anbieter zum Durchwischen" tabindex="0">{"".join(cards)}</div>')
     n_prod = len(flat)
     n_anb_t = len({f["n"] for f in flat})
     ohne_txt = ", ".join(sorted((n for n in ohne if n not in {f["n"] for f in flat}), key=str.lower))
@@ -359,12 +379,13 @@ def main():
 <div class="av-filter" role="group" aria-label="Filter"><label for="av-f-art">Depotart <select id="av-f-art"><option value="">Alle</option>{art_opts}</select></label><label><input type="checkbox" id="av-f-kosten"> Nur mit bekannten Kosten im 10. Jahr</label><span class="av-count" id="av-count" aria-live="polite"></span></div>
 <div class="av-tabs" id="avt" role="group" aria-label="Sortierung"><button type="button" class="av-tab" data-s="dau" aria-pressed="true">Kosten im 10. Jahr</button><button type="button" class="av-tab" data-s="sta" aria-pressed="false">Kosten zu Beginn</button><button type="button" class="av-tab" data-s="n" aria-pressed="false">A bis Z</button></div>
 <p class="av-scroll-hint">Tabelle seitlich scrollen für alle Spalten →</p>
-<div class="av-tablewrap" tabindex="0" role="region" aria-label="Anbietervergleich, seitlich scrollbar"><table class="av-table"><caption>Laufende Kosten in Prozent pro Jahr bei Eröffnung im Januar 2027, ohne Order- und Sparplangebühren und Spreads. „max.“ = Obergrenze laut Anbieter, „ca.“ = ungefährer Wert, * = freiwillige Erstattung ohne Enddatum.</caption><thead><tr><th scope="col">Anbieter und Depotmodell</th><th scope="col" class="num">Kosten zu Beginn</th><th scope="col" class="num">Kosten im 10. Jahr</th><th scope="col">Art</th><th scope="col">Kosten im Detail</th><th scope="col">Depot und Orders</th><th scope="col">Anlage</th><th scope="col">Beleg</th><th scope="col">Quellen</th></tr></thead>
+<div class="av-tablewrap" tabindex="0" role="region" aria-label="Anbietervergleich, seitlich scrollbar"><table class="av-table"><caption>Laufende Kosten in Prozent pro Jahr bei Eröffnung im Januar 2027, ohne Order- und Sparplangebühren und Spreads. „max.“ = Obergrenze laut Anbieter, „ca.“ = ungefährer Wert, * = freiwillige Erstattung ohne Enddatum. Nur das Standarddepot hat einen gesetzlichen Deckel von 1,0 % Effektivkosten. Bei den übrigen Modellen gibt es keinen Deckel.</caption><thead><tr><th scope="col">Anbieter und Depotmodell</th><th scope="col" class="num">Kosten zu Beginn</th><th scope="col" class="num">Kosten im 10. Jahr</th><th scope="col">Art</th><th scope="col">Kosten im Detail</th><th scope="col">Depot und Orders</th><th scope="col">Anlage</th><th scope="col">Beleg</th><th scope="col">Quellen</th></tr></thead>
 <tbody id="avl">
 {chr(10).join(rows)}
 </tbody></table></div>
+{karten_html}
 <button type="button" class="av-mehr" id="av-mehr" aria-expanded="false">Alle {n_prod} Depotmodelle anzeigen</button>
-<p class="av-sub">Noch ohne veröffentlichte Konditionen und deshalb nicht in der Tabelle: {esc(ohne_txt)}. Ebenfalls nicht dabei sind frei gestaltete Depots, deren Kosten erst von den gewählten Fonds abhängen. Sobald Preise feststehen, nehmen wir die Modelle auf.</p>
+<p class="av-sub">Noch ohne veröffentlichte Konditionen und deshalb nicht in der Tabelle: {esc(ohne_txt)}. Frei gestaltete Depots erscheinen nur, wenn ein Kostenwert feststeht. Sobald Preise feststehen, nehmen wir die Modelle auf.</p>
 <p class="av-sub">Die Sortierung ist keine Rangliste: Die Angaben umfassen meist nur Fonds- und Servicekosten. „nur Presse“: Zahlen aus Presseberichten, vom Anbieter online nicht bestätigt, deshalb nicht im Rechner. {esc(D["hinweis"])}</p>
 """
     unten = f"""<section id="gut-zu-wissen" class="av-unten">
