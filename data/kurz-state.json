@@ -755,11 +755,13 @@
 "sec:0001174922-26-000083": "2026-12-24",
 "feed:https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries": "2026-12-24",
 "nsm:dfdc3938-75b4-4d8e-a011-e78f8fc8553c": "2026-12-24",
-"nsm:f9f053f2-6f43-42c8-a3bd-f4b4a48078e0": "2026-12-24"
+"nsm:f9f053f2-6f43-42c8-a3bd-f4b4a48078e0": "2026-12-24",
+"feed:https://www.capgemini.com/insights/expert-perspectives/the-path-to-digital-sovereignty/": "2026-12-24",
+"feed:https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/": "2026-12-24"
 },
 "budget": {
 "day": "2026-12-24",
-"n": 3
+"n": 4
 },
 "fails": {
 "ir:0000804328-26-000127": 1
