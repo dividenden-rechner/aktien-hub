@@ -192,7 +192,7 @@ def rechts_text(D):
     a = lambda k, t: f'<a href="{esc(q[k]["url"])}" target="_blank" rel="noopener nofollow">{esc(t)}</a>'
     acc = lambda t, x: f'<details class="av-acc"><summary>{t}</summary><div>{x}</div></details>'
     return "\n".join([
-        acc("Förderung und Beiträge", f"""<p>Neue Verträge gibt es ab dem 1. Januar 2027, jeder braucht ein Zertifikat des Bundeszentralamts für Steuern. Grundlage ist das Altersvorsorgereformgesetz, verkündet am 29. Mai 2026 ({a("bgbl", "BGBl. 2026 I Nr. 156")}).</p>
+        acc("Altersvorsorgedepot 2027 Förderung: Zulagen und Beiträge",f"""<p>Neue Verträge gibt es ab dem 1. Januar 2027, jeder braucht ein Zertifikat des Bundeszentralamts für Steuern. Grundlage ist das Altersvorsorgereformgesetz, verkündet am 29. Mai 2026 ({a("bgbl", "BGBl. 2026 I Nr. 156")}).</p>
 <p>Auf die ersten 360 Euro Eigenbeitrag im Jahr legt der Staat 50 Prozent drauf, auf alles darüber bis 1.800 Euro noch 25 Prozent, zusammen höchstens 540 Euro. Für jedes Kind kommen bis zu 300 Euro dazu, wer zu Beginn des Jahres jünger als 25 ist, bekommt einmalig 200 Euro extra. Voraussetzung sind mindestens 120 Euro Eigenbeitrag im Jahr. Einzahlen kannst du bis zu 6.840 Euro, gefördert und als Sonderausgabe absetzbar sind 1.800 Euro plus Zulagen, und das für höchstens zwei Verträge.</p>"""),
         acc("Kosten, Standarddepot und Anbieterwechsel", """<p>Im Standarddepot dürfen die Effektivkosten höchstens 1,0 Prozent im Jahr betragen. Für frei gestaltete Depots und Garantieprodukte gibt es keinen Deckel.</p>
 <p>Das Standarddepot besteht aus zwei Fonds: einem sicheren der Risikoklasse 1 oder 2 und einem chancenreicheren der Klassen 3 bis 5. Fünf Jahre vor der Auszahlung liegen höchstens 50 Prozent im chancenreicheren Fonds, zwei Jahre vorher höchstens 30 Prozent, wenn du nichts anderes verlangst.</p>
@@ -257,7 +257,7 @@ def ohne_kommentar(t):
 def umbau_rechner(page):
     """Rechner bekommt eine h2 (die h1 steht jetzt oben), Intro neu, Erklärkasten wandert nach unten."""
     page = re.sub(r'<h[12] id="h-altersvorsorgedepot">.*?</h[12]>',
-                  '<h2 id="h-altersvorsorgedepot">Dein Rechner: Zulagen, Depotwert und zwei Anbieter im Vergleich</h2>', page, count=1, flags=re.S)
+                  '<h2 id="h-altersvorsorgedepot">Altersvorsorgedepot 2027 Rechner: Zulagen, Depotwert und zwei Anbieter im Vergleich</h2>', page, count=1, flags=re.S)
     page = re.sub(r'(<h2 id="h-altersvorsorgedepot">.*?</h2>\n)<p class="intro">.*?</p>\n(?:<p class="av-jump">.*?</p>\n)?',
                   lambda m: m.group(1) + '<p class="intro">Wähle einen oder zwei Anbieter und gib Beitrag, Alter und Rentenbeginn ein. Der Rechner nimmt die heutigen Kosten der Anbieter und zeigt, was bis zur Rente übrig bleibt, mit Zulagen und Steuer.</p>\n',
                   page, count=1, flags=re.S)
@@ -353,7 +353,7 @@ def main():
 <li><a href="#ratgeber">Beispiele und Fragen</a><span>Rechenbeispiele und häufige Fragen</span></li>
 </ol><div class="av-kurz-s">Stand: {stand} · keine Anlageberatung</div></nav>
 """
-    body = f"""<h2 id="anbieter">Alle Anbieter im Überblick</h2>
+    body = f"""<h2 id="anbieter">Altersvorsorgedepot 2027 Anbieter im Überblick</h2>
 <p>Verglichen werden alle {n_prod} Depotmodelle von {n_anb_t} Anbietern, für die es schon Konditionen gibt, direkt bei den Anbietern geprüft. Sortiere nach den Kosten heute oder im zehnten Jahr.</p>
 {baustein("finder.html")}
 <div class="av-filter" role="group" aria-label="Filter"><label for="av-f-art">Depotart <select id="av-f-art"><option value="">Alle</option>{art_opts}</select></label><label><input type="checkbox" id="av-f-kosten"> Nur mit bekannten Kosten im 10. Jahr</label><span class="av-count" id="av-count" aria-live="polite"></span></div>
