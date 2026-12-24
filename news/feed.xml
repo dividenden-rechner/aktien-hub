@@ -1,6 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 24 Dec 2026 11:47:01 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 24 Dec 2026 11:54:27 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Singapur klagt Megaspeed an: Der Nvidia-Skandal bekommt sein erstes Strafverfahren</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-singapur-anklage/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-singapur-anklage/</guid><pubDate>Thu, 24 Dec 2026 13:00:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Singapur will den Rechenzentrumsbetreiber Megaspeed am Montag anklagen. Es ist das erste Strafverfahren im Fall der mutmaßlich nach China umgeleiteten Nvidia-Chips. Nvidia selbst ist nicht angeklagt, die Untersuchungen in den USA laufen weiter.</description><enclosure url="https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c2VydmVyJTIwcmFjayUyMGNhYmxlJTIwbWFuYWdlbWVudCUyMGNsb3NldXB8ZW58MXwwfHx8MTc5ODExMzA4OXww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der Fall Megaspeed erreicht ein Gericht. Singapur will das Rechenzentrumsunternehmen am Montag, 28. Dezember, mit zwei Anklagepunkten im Zusammenhang mit Erträgen aus Straftaten vor Gericht bringen. Das ist das erste Strafverfahren in der Affäre um mutmaßlich nach China umgeleitete Nvidia-Chips. Für <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> selbst ändert sich zunächst wenig: Der Konzern ist nicht angeklagt, und das Geschäft läuft. Die Belastung kommt aus der Länge der Verfahren, die noch offen sind.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Anklage:</strong> Singapur erhebt am 28. Dezember zwei Anklagepunkte gegen Megaspeed nach dem Gesetz zur Einziehung von Erträgen aus schweren Straftaten</p>
+<p><strong>Nvidia:</strong> Nicht angeklagt, aber Gegenstand von Untersuchungen in den USA, darunter Anhörungen im Kongress</p>
+<p><strong>Offen:</strong> Die US-Ermittlungen gegen Megaspeed wegen möglicher Verstöße gegen die Exportkontrollen sind nicht abgeschlossen</p>
+</div>
+<h2 id="was-singapur-vorwirft">Was Singapur vorwirft</h2>
+<p>Die Staatsanwaltschaft stützt die Anklage auf den Umgang mit Erträgen aus Straftaten, ein Schmuggelvorwurf steht nicht in den bekannten Unterlagen. Der Wortlaut der Vorwürfe ist nicht veröffentlicht, Singapurs staatsnahe Medien sprechen vom Umgang mit kriminellen Erträgen. Das Gesetz sieht bei einer Verurteilung eine Geldstrafe von bis zu einer Million Singapur-Dollar oder dem Doppelten der Erträge vor. Das Unternehmen hat sich bislang nicht geäußert, und es ist unklar, wer es am Montag vor Gericht vertreten wird. Die frühere Chefin soll sich in China aufhalten, der Verbleib des Alleinaktionärs ist unbekannt.</p>
+<p>Singapur hatte Megaspeed im Februar 2025 durchsucht, damals im Rahmen von Ermittlungen zu Betrug mit umgeleiteten Nvidia-Servern. Inzwischen hat der Stadtstaat einen Prüfer für die Firma eingesetzt. Das Land will dem Eindruck entgegentreten, eine Drehscheibe für verbotene US-Technik nach China zu sein. Sicherheitsminister K. Shanmugam sagte in einem Fernsehinterview, Singapur habe „nie irgendeine Form von Schmuggel toleriert“.</p>
+<h2 id="was-in-den-usa-offen-ist">Was in den USA offen ist</h2>
+<p>Die US-Behörden ermitteln gegen Megaspeed wegen möglicher Verstöße gegen die Exportkontrollen für moderne Nvidia-Chips. Anfang Dezember haben US-Staatsanwälte einen chinesischen Staatsbürger im Zusammenhang mit der mutmaßlichen Umleitung von Servern angeklagt, das Unternehmen selbst aber nicht. Die Anklage in Singapur setzt damit vor dem amerikanischen Verfahren an. Dazu kommen Anhörungen im Kongress und die Untersuchungen, die Nvidia in seinem jüngsten Quartalsbericht aufgelistet hat, von der Börsenaufsicht SEC bis zu mehreren Ministerien.</p>
+<p>Ein Streitpunkt bleibt, was Megaspeed rechtlich überhaupt gemacht hat. Berichte beschreiben, dass das Unternehmen Chips in Rechenzentren in Südostasien betrieben und chinesischen KI-Firmen den Fernzugriff auf die Rechenleistung ermöglicht habe. Das war bis November über eine Lücke in den amerikanischen Regeln möglich. Ob das ein Verstoß war, ist eine andere Frage als der Verdacht, Chips seien auch physisch nach China gelangt. Welche Handlungen Singapur konkret meint, ist öffentlich nicht bekannt. Singapur hat zudem im November kritisiert, die USA hätten bei den Ermittlungen kaum geholfen.</p>
+<p><img alt="Grafik: Nvidia-Kurs in den letzten vier Wochen, in Euro" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-kurs-megaspeed-singapur.png" /></p>
+<h2 id="was-das-fur-nvidia-heit">Was das für Nvidia heißt</h2>
+<p>Die Anleger haben die Affäre in den vergangenen Wochen unterschiedlich bewertet. Auf Sicht von vier Wochen liegt die Aktie gut 10 Prozent im Minus, nach einer kräftigen Erholung Mitte Dezember. Das Geschäft hat darunter nicht gelitten: Der Umsatz verdoppelte sich im dritten Quartal auf 115,8 Milliarden Dollar, der Konzern stellt für das vierte Quartal 130 Milliarden in Aussicht. Gegen eine schnelle Entwarnung spricht, dass Nvidia selbst mögliche Strafen wegen Verstößen gegen Exportregeln für denkbar hält und Schwächen in den internen Kontrollen eingeräumt hat. Das Verfahren in Singapur richtet sich gegen Megaspeed. Eine Aussage über die Verantwortung von Nvidia enthält es nicht.</p>
+<h2 id="nvidia-im-vergleich-mit-anderen-chipwerten">Nvidia im Vergleich mit anderen Chipwerten</h2>
+<p>Im Aktien-Hub kommt Nvidia auf ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 14,5 und eine <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von 0,7 Prozent. Die Ausschüttung entspricht 8 Prozent des <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflows</a>. Broadcom ist mit einem KGV von 49,4 deutlich teurer, Micron mit 6,9 deutlich günstiger. Alle drei zahlen nur kleine Dividenden.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttung vom Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/nvda.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nvidia/">Nvidia</a></td>
+<td>14,5</td>
+<td>0,74 %</td>
+<td>8 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/avgo.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/broadcom/">Broadcom</a></td>
+<td>49,4</td>
+<td>0,74 %</td>
+<td>27 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mu.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/micron-technology/">Micron Technology</a></td>
+<td>6,9</td>
+<td>0,08 %</td>
+<td>1 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Alle Kennzahlen auf Basis der letzten vier Quartale, Ausschüttung vom Free Cashflow. Kursdaten (aggregiert), Stand 22. Dezember 2026.</em></p>
+<h2 id="mehr-zu-nvidia-und-megaspeed">Mehr zu Nvidia und Megaspeed</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-10q-huang-gehalt-ermittlungen/">Nvidia senkt Huangs Gehalt von 36 Millionen auf einen Dollar</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/">Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nvidia/">Nvidia im Aktien-Hub</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Singapurer Gerichtsunterlagen (Online-Fallverwaltung), Stand 24.12.2026</li>
+<li>Berichte von Reuters, Bloomberg, AFP und New York Times, 24.12.2026</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Imperial Brands stellt sich hinter das Angebot von Altria und Japan Tobacco: Frist bis Mitte Januar verlängert</title><link>https://dividenden-rechner.github.io/aktien-hub/news/altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung/</guid><pubDate>Thu, 24 Dec 2026 12:40:00 +0100</pubDate><category>Übernahme</category><dc:creator>Kilian Treß</dc:creator><description>Der Verwaltungsrat von Imperial Brands will das Bar-Angebot von Altria und Japan Tobacco einstimmig empfehlen, sobald ein festes Angebot vorliegt. Die Frist wurde bis zum 15. Januar verlängert, offen sind noch die Bedingungen der Behördengenehmigung.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/imperial-brands-blu-produkt-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die Übernahme von <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/imperial-brands/">Imperial Brands</a> durch <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/altria/">Altria</a> und Japan Tobacco rückt näher. Der Verwaltungsrat des britischen Tabakkonzerns hat am Heiligabend erklärt, er wolle die finanziellen Bedingungen des Angebots von 40 Pfund je Aktie in bar einstimmig empfehlen, sobald ein festes Angebot vorliegt. Vier frühere Vorschläge zwischen 36,40 und 38,50 Pfund hatte das Gremium noch abgelehnt. Mit Zustimmung des britischen Übernahmegremiums läuft die Frist für ein festes Angebot nun bis zum 15. Januar 2027, 17 Uhr Londoner Zeit, statt bis Donnerstagabend.</p>
 <div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -1491,51 +1552,4 @@
 <li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
 </ul></details>
 <p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>International Paper schließt Delisting an der Londoner Börse ab</title><link>https://dividenden-rechner.github.io/aktien-hub/news/international-paper-delisting-londoner-boerse/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/international-paper-delisting-londoner-boerse/</guid><pubDate>Tue, 22 Dec 2026 12:29:00 +0100</pubDate><category>Geschäft</category><dc:creator>Kilian Treß</dc:creator><description>International Paper hat das Delisting seiner Stammaktien von der Londoner Börse vollzogen und bleibt an der New York Stock Exchange gelistet.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/international-paper-delisting-londoner-boerse.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>International Paper hat den Abschluss der Einstellung des Börsenhandels an der London Stock Exchange bekannt gegeben. Gemäß der Ankündigung vom 23. November 2026 wurden das Zweitlisting der Stammaktien an der Londoner Börse sowie die Zulassung zum Handel im Hauptmarkt mit Wirkung zum 22. Dezember 2026 um 8:00 Uhr Londoner Zeit beendet. Das Unternehmen behält weiterhin die Notierung seiner Stammaktien an der New York Stock Exchange bei. Zur Unterstützung der Aktionäre hat International Paper Antworten auf häufig gestellte Fragen zu diesem Schritt zusammengestellt, die auf der Website des Unternehmens im Bereich für Investoren abrufbar sind und auch Kontaktdaten für Hilfslinien beinhalten.</p>
-<h2 id="ruckzug-aus-london-ordnet-den-handel-neu">Rückzug aus London ordnet den Handel neu</h2>
-<p>Der US-amerikanische Verpackungsriese International Paper richtet seine Kapitalmarktpräsenz nach der jüngsten strategischen Transformation konsequent auf den Heimatmarkt aus. Der Schritt folgt direkt auf die bereits vollzogene <a href="https://dividenden-rechner.github.io/aktien-hub/news/international-paper-abspaltung-ds-smith-dezember-2026/">International Paper spaltet DS Smith ab und zieht sich aus London zurück</a>, wodurch das Unternehmen seine geographische Komplexität deutlich reduziert hat. Mit dem Ende des Zweitlistings an der Londoner Börse konzentriert der Konzern den Handel seiner Stammaktien vollständig auf die New York Stock Exchange, um die Liquidität zu bündeln und administrative Kosten im Zuge der Neuausrichtung zu senken. Die weltweite Nachfrage nach nachhaltigen Verpackungslösungen im Bereich der Wellpappe erfordert eine straffere Struktur, weshalb das Management die organisatorischen Fäden nun in den Vereinigten Staaten zusammenführt. Für europäische Aktionäre bedeutet dies eine Umstellung, da sie Transaktionen künftig über die US-Börse abwickeln oder bestehende Positionen entsprechend anpassen müssen. Das Unternehmen begleitet diesen Übergang mit detaillierten Auskünften, um den reibungslosen Ablauf für die Anteilseigner zu gewährleisten.</p>
-<h2 id="international-paper-in-zahlen">International Paper in Zahlen</h2>
-<p>Bei einem Börsenwert von 16,0 Milliarden Dollar und einem Umsatz von 23,6 Milliarden Dollar steht das Unternehmen vor der Aufgabe, seine Profitabilität zu verbessern, da die Nettomarge zuletzt bei -14,9 Prozent lag. Die Ausschüttung übersteigt den freien Cashflow mit einem Wert von 1.305,0 Prozent massiv, während die <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> bei 5,8 Prozent liegt.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Kennzahl</th>
-<th>Wert</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Börsenwert</td>
-<td>16,0 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Umsatz</td>
-<td>23,6 Mrd. Dollar</td>
-</tr>
-<tr>
-<td>Nettomarge</td>
-<td>-14,9 %</td>
-</tr>
-<tr>
-<td>Dividendenrendite</td>
-<td>5,8 %</td>
-</tr>
-<tr>
-<td>Ausschüttung / freier Cashflow</td>
-<td>1.305,0 %</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale. <a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/international-paper/">International Paper im Aktien-Hub</a></em></p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="International Paper: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/international-paper-delisting-londoner-boerse-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Der Aktienkurs zeigte im letzten Monat einen rückläufigen Verlauf und verlor insgesamt 10,5 Prozent. Nach einem Monatshoch von 31,60 Euro Ende November fiel der Kurs im weiteren Monatsverlauf bis zu einem Tief von 26,80 Euro, wobei es unter anderem im direkten zeitlichen Zusammenhang mit der Meldung <a href="https://dividenden-rechner.github.io/aktien-hub/news/international-paper-abspaltung-ds-smith/">International Paper schließt Abspaltung von DS Smith ab</a> zu spürbaren Ausschlägen kam.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für Privatanleger bedeutet der vollzogene Rückzug aus London vor allem eine Vereinfachung der Handelsstruktur, auch wenn die Verwaltung internationaler Depots dadurch etwas an Flexibilität verlieren kann. Positiv zu werten ist die konsequente Fokussierung des Managements auf den Heimatmarkt nach den jüngsten großen Portfoliobereinigungen. Offen bleibt, wie sich die Liquidität der Aktie für verbliebene europäische Investoren langfristig an der New Yorker Börse entwickelt. Das verbleibende Risiko liegt in der Bewältigung der operativen Herausforderungen in einem wettbewerbsintensiven Marktumfeld für Verpackungslösungen.</p>
-<h2 id="mehr-zu-international-paper">Mehr zu International Paper</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/international-paper-abspaltung-ds-smith/">International Paper schließt Abspaltung von DS Smith ab</a> (11.12.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/international-paper-abspaltung-ds-smith-dezember-2026/">International Paper spaltet DS Smith ab und zieht sich aus London zurück</a> (24.11.2026)</li>
-</ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

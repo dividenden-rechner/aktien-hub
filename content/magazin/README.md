@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (954)
+### Online (955)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 24.12.2026 13:00 | Singapur klagt Megaspeed an: Der Nvidia-Skandal bekommt sein erstes Strafverfahren | [manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md) |
 | 24.12.2026 12:40 | Imperial Brands stellt sich hinter das Angebot von Altria und Japan Tobacco: Frist bis Mitte Januar verlängert | [manuell_2026-12-24/0002_1240-altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0002_1240-altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung.md) |
 | 24.12.2026 12:05 | Wachstum auf 1.000 Mrd. SGD bis 2030: DBS Group forciert Vermögensverwaltung gegen Zinsdruck | [79738775_2026-12-24/8794_1205-dbs-group-vermoegensverwaltung-china-philippinen-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738775_2026-12-24/8794_1205-dbs-group-vermoegensverwaltung-china-philippinen-2026.md) |
 | 24.12.2026 09:25 | Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt | [manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-22/0005_1345-adidas-dfb-trikot-ausverkauf-nike-wechsel.md) |
