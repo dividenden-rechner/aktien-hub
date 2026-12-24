@@ -5,7 +5,10 @@ date: 2026-12-21 12:24
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
+logo_name: "DBS Group"
+logo_symbol: D05.SI
+logo_domain: dbs.com
+logo_file: assets/logos/d05-si.png
 image: https://images.unsplash.com/photo-1724211670622-5892e81a3670?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8U2luZ2Fwb3JlJTIwZmluYW5jaWFsJTIwaHViJTIwd2F0ZXJmcm9udHxlbnwxfDB8fHwxNzk3ODU5MzY5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Abendlicher Blick über die Marina Bay auf das Finanzviertel von Singapur mit beleuchteten Hochhäusern"
 image_credit: "Foto: Zion C auf Unsplash"

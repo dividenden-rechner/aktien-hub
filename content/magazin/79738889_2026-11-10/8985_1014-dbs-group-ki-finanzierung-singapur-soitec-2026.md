@@ -5,7 +5,10 @@ date: 2026-11-10 10:14
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-kein_logo: ja
+logo_name: "DBS Group"
+logo_symbol: D05.SI
+logo_domain: dbs.com
+logo_file: assets/logos/d05-si.png
 image: https://images.unsplash.com/photo-1681825984459-47ee999da245?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8bW9iaWxlJTIwYmFua2luZyUyMGFwcCUyMGludGVyZmFjZXxlbnwxfDB8fHwxNzk0MzAzNzA4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Foto zum Thema DBS Group Holdings: Hands holding a smartphone using a banking app to do an international money transfer."
 image_credit: "Foto: Atlantic Money auf Unsplash"
