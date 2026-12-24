@@ -1,12 +1,11 @@
 ---
 title: "Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts"
 description: "Beauty als Einstieg in die Welt von LVMH: Sephora wächst mit neuen Läden in München und Stuttgart, während die Mode schwächelt. Für den Konzern zählt das. Was dahinter steckt und wie LVMH im Aktien-Hub dasteht."
-date: 2026-12-22 13:30
+date: 2026-12-24 09:20
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
-vorschau: ja
 image: assets/magazin/sephora-weihnachten-aufmacher.jpg
 image_alt: "Weihnachtlich dekorierter Sephora-Stand in einem Einkaufszentrum, von oben fotografiert, mit Christbaumkugeln und Geschenkboxen"
 image_credit: "Foto: Adeel Ahmed auf Unsplash"

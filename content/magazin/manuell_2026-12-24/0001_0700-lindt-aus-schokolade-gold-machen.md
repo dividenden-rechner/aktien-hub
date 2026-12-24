@@ -5,8 +5,6 @@ date: 2026-12-24 07:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-vorschau: ja
-freigabe: 2026-12-24 07:00
 quelle_name: "Lindt & Sprüngli, Geschäftsbericht 2025 und Halbjahresbericht 2026; Destatis; Hershey, Quartalsbericht Q3 2026"
 image: assets/magazin/lindt-gold-aufmacher.jpg
 image_alt: "Lindt-Pralinen in goldener Folie, Lindor-Kugeln und ein goldener Riegel auf einem weißen Schälchen"

@@ -1,12 +1,11 @@
 ---
 title: "Das schwarze DFB-Trikot von Adidas wird zum Sammlerstück, bevor Nike übernimmt"
 description: "Adidas räumt die letzten DFB-Trikots mit hohen Rabatten ab, denn ab 1. Januar 2027 trägt die Nationalmannschaft Nike. Das schwarze Auswärtstrikot mit goldenen Nadelstreifen ist der Hingucker. Was der Abschied für Adidas bedeutet und wie die Aktie im Aktien-Hub dasteht."
-date: 2026-12-22 13:45
+date: 2026-12-24 09:25
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Geschäft
 typ: artikel
-vorschau: ja
 image: assets/magazin/adidas-dfb-trikot-schwarz-aufmacher.jpg
 image_alt: "Junger Mann im schwarzen DFB-Auswärtstrikot von Adidas mit goldenen Nadelstreifen vor grauem Hintergrund"
 image_credit: "Foto: adidas (Pressebild)"
