@@ -6,10 +6,10 @@ date: 2026-12-23 15:10
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Übernahme
-aufmacher: ja
 image: assets/magazin/altria-hauptsitz-2026-11-26-foto.jpg
 image_alt: "Altria-Schild vor dem Firmensitz in Richmond, Virginia"
 image_credit: "Foto: Altria Group"
+image_lizenz: Pressebild
 image_source: https://www.altria.com
 quelle_name: "Altria und Japan Tobacco, „Best and Final Proposal“ für Imperial Brands, 23. Dezember 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Imperial Brands"
