@@ -272,6 +272,7 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 </ol><div class="av-kurz-s">Stand: 21.11.2026 · keine Anlageberatung</div></nav>
 <section id="anbieter-bereich"><h2 id="anbieter">Alle Anbieter im Überblick</h2>
 <p>Verglichen werden alle 18 Depotmodelle von 15 Anbietern, für die es schon Konditionen gibt, direkt bei den Anbietern geprüft. Sortiere nach den Kosten heute oder im zehnten Jahr.</p>
+<div class="av-finder" id="finder"><h3 class="av-h3">Welches Depot passt zu dir?</h3><p class="av-sub">Eine Frage, eine Orientierung. Die Tabelle unten filtert danach nach der Depotart.</p><fieldset class="av-fs"><legend>Was passt am ehesten zu dir?</legend><label><input type="radio" name="av-fin" value="standard"> Ich will sparen und mich kaum kümmern</label><label><input type="radio" name="av-fin" value="gesteuert"> Ich möchte eine Strategie, die der Anbieter umsetzt</label><label><input type="radio" name="av-fin" value="frei"> Ich wähle meine Fonds und ETFs selbst</label><label><input type="radio" name="av-fin" value="beratung"> Ich möchte persönliche Beratung</label></fieldset><p><button type="button" class="av-tab" id="av-fin-go">Passende Depotart zeigen</button></p><p class="av-fin-out" id="av-fin-out" aria-live="polite"></p><p class="hint">Keine Anlageberatung. Die Auswahl ersetzt keine Prüfung der Konditionen und deines Risikos.</p></div>
 <div class="av-filter" role="group" aria-label="Filter"><label for="av-f-art">Depotart <select id="av-f-art"><option value="">Alle</option><option value="standard">Standarddepot</option><option value="gesteuert">Gesteuert</option><option value="frei">Frei</option><option value="beratung">Mit Beratung</option><option value="garantie">Garantieprodukt</option></select></label><label><input type="checkbox" id="av-f-kosten"> Nur mit bekannten Kosten im 10. Jahr</label><span class="av-count" id="av-count" aria-live="polite"></span></div>
 <div class="av-tabs" id="avt" role="group" aria-label="Sortierung"><button type="button" class="av-tab" data-s="dau" aria-pressed="true">Kosten im 10. Jahr</button><button type="button" class="av-tab" data-s="sta" aria-pressed="false">Kosten zu Beginn</button><button type="button" class="av-tab" data-s="n" aria-pressed="false">A bis Z</button></div>
 <p class="av-scroll-hint">Tabelle seitlich scrollen für alle Spalten →</p>
@@ -330,12 +331,25 @@ if(fa)fa.addEventListener("change",filt);if(fk)fk.addEventListener("change",filt
 <div class="form-cap">Annahmen</div>
 <div class="form-container"><div class="form-group"><label for="av-r">Rendite des Depots vor Kosten (% p. a.)</label><input id="av-r" inputmode="decimal" value="6"></div><div class="form-group"><label for="av-cost">Kosten, deine Annahme (% p. a.) <span class="hint">(gilt ohne Anbieter oder bei offenen Kosten; 1,0 = Obergrenze Standarddepot)</span></label><input id="av-cost" inputmode="decimal" value="1,0"></div><div class="form-group"><label for="av-ra">Rendite in der Auszahlphase (% p. a.)</label><input id="av-ra" inputmode="decimal" value="3"></div><div class="form-group"><label for="av-tax">Persönlicher Steuersatz im Alter (%)</label><input id="av-tax" inputmode="decimal" value="20"></div><div class="form-group"><label for="av-ter">ETF-Vergleich: Kosten (TER, % p. a.)</label><input id="av-ter" inputmode="decimal" value="0,2"></div></div>
 <div class="err" id="av-err" role="alert"></div><p class="hint" id="av-basis" aria-live="polite"></p>
-<div class="kpis" aria-live="polite"><div class="kpi blue"><b id="av-k1">–</b><span>Depotwert bei Auszahlungsbeginn</span></div><div class="kpi "><b id="av-k2">–</b><span>Davon Eigenbeiträge</span></div><div class="kpi "><b id="av-k3">–</b><span>Davon Zulagen und Bonus</span></div><div class="kpi "><b id="av-k4">–</b><span>Davon Erträge</span></div><div class="kpi "><b id="av-k5">–</b><span>Zulage pro Jahr (laufend)</span></div><div class="kpi blue"><b id="av-k6">–</b><span>Auszahlung netto (Altersvorsorgedepot)</span></div><div class="kpi "><b id="av-k7">–</b><span>Auszahlung netto (ETF-Vergleich)</span></div><div class="kpi "><b id="av-k8">–</b><span>ETF-Vergleich: Wert nach Steuern</span></div></div><h3 class="av-h3" id="vergleich-rechner">Anbieter für deine Eingaben im Vergleich</h3><p class="av-sub">Gleiche Eingaben, nur die Kosten wechseln. Mit „wählen“ übernimmst du einen Anbieter in den Rechner. <a href="#anbieter">Alle Konditionen und Quellen ↓</a></p><div id="av-rank"></div><p class="av-cmp" id="av-cmp" hidden><strong>Vergleich A und B:</strong> <span id="av-cmp-text"></span></p><div class="chart-wrapper"><canvas id="av-chart" role="img" aria-label="Depotwert im Zeitverlauf, bei zwei Anbietern als Linien im Vergleich"></canvas></div><p class="hint av-chartcap" id="av-chartcap"></p><details class="av-years" id="av-years" hidden open><summary>Jahr für Jahr: Depotwert von A und B</summary><div class="av-tablewrap" id="av-years-body"></div></details>
+<div class="kpis" aria-live="polite"><div class="kpi blue"><b id="av-k1">–</b><span>Depotwert bei Auszahlungsbeginn</span></div><div class="kpi "><b id="av-k2">–</b><span>Davon Eigenbeiträge</span></div><div class="kpi "><b id="av-k3">–</b><span>Davon Zulagen und Bonus</span></div><div class="kpi "><b id="av-k4">–</b><span>Davon Erträge</span></div><div class="kpi "><b id="av-k5">–</b><span>Zulage pro Jahr (laufend)</span></div><div class="kpi blue"><b id="av-k6">–</b><span>Auszahlung netto (Altersvorsorgedepot)</span></div><div class="kpi "><b id="av-k7">–</b><span>Auszahlung netto (ETF-Vergleich)</span></div><div class="kpi "><b id="av-k8">–</b><span>ETF-Vergleich: Wert nach Steuern</span></div></div><p class="av-png"><button type="button" class="av-tab" id="av-png">Ergebnis als Bild speichern</button></p><h3 class="av-h3" id="vergleich-rechner">Anbieter für deine Eingaben im Vergleich</h3><p class="av-sub">Gleiche Eingaben, nur die Kosten wechseln. Mit „wählen“ übernimmst du einen Anbieter in den Rechner. <a href="#anbieter">Alle Konditionen und Quellen ↓</a></p><div id="av-rank"></div><p class="av-cmp" id="av-cmp" hidden><strong>Vergleich A und B:</strong> <span id="av-cmp-text"></span></p><div class="chart-wrapper"><canvas id="av-chart" role="img" aria-label="Depotwert im Zeitverlauf, bei zwei Anbietern als Linien im Vergleich"></canvas></div><p class="hint av-chartcap" id="av-chartcap"></p><details class="av-years" id="av-years" hidden open><summary>Jahr für Jahr: Depotwert von A und B</summary><div class="av-tablewrap" id="av-years-body"></div></details>
 </form>
 </section>
 </div>
 <!--calc-end-->
 <!--av2-start-->
+<section id="start-status"><h2>Wer startet am 1. Januar 2027?</h2>
+<p>Eröffnen lässt sich das Altersvorsorgedepot frühestens am 1. Januar 2027. Viele Anbieter nehmen bereits Vormerkungen an. Eine Vormerkung begründet aber noch keinen Förderanspruch. Die Tabelle zeigt, was Anbieter bis zum Stand 24. Dezember 2026 öffentlich angekündigt haben, nach Angaben der Anbieter und Presseberichten. Wer am 1. Januar tatsächlich Depots eröffnet, sehen wir erst danach. Wir prüfen die Liste am Stichtag und in den ersten Wochen erneut.</p>
+<div class="av-tablewrap" tabindex="0" role="region" aria-label="Startstatus der Anbieter"><table class="av-status"><thead><tr><th scope="col">Anbieter</th><th scope="col">Stand 24.12.2026</th><th scope="col">Was bisher bekannt ist</th></tr></thead><tbody>
+<tr><th scope="row">Trade Republic</th><td>Start zum 1. Januar 2027 angekündigt</td><td>Für ausgewählte ETFs kündigt der Anbieter eine langfristige Kostenübernahme an.</td></tr>
+<tr><th scope="row">ING</th><td>Start zum 1. Januar 2027 angekündigt, Warteliste offen</td><td>Für bestehende Riester-Verträge ist ein digitaler Wechselservice angekündigt.</td></tr>
+<tr><th scope="row">Scalable Capital</th><td>Start zum 1. Januar 2027 angekündigt</td><td>Konditionen sind nach Angaben des Anbieters veröffentlicht.</td></tr>
+<tr><th scope="row">Deka (Sparkassen)</th><td>Start im Januar 2027 angekündigt</td><td>Das Depot soll in den Sparkassen-Apps und in den Filialen erhältlich sein.</td></tr>
+<tr><th scope="row">Deutsche Bank (DWS)</th><td>Standarddepot angekündigt</td><td>Angekündigt sind 0,10 % pro Jahr in den ersten zwei Jahren, danach 0,28 %. Ein Beratungsangebot soll später folgen.</td></tr>
+<tr><th scope="row">Smartbroker+</th><td>Wirbt für den Start 2027</td><td>Im Standarddepot erstattet der Anbieter nach eigenen Angaben die Fondskosten für drei Jahre.</td></tr>
+<tr><th scope="row">DKB und Comdirect</th><td>Angaben uneinheitlich</td><td>Wir nehmen die Anbieter erst auf, wenn Konditionen und ein Starttermin bestätigt sind.</td></tr>
+</tbody></table></div>
+<p class="hint">Stand: 24. Dezember 2026. Angaben der Anbieter, keine Gewähr. Keine Anlageberatung.</p>
+</section>
 <section id="gut-zu-wissen" class="av-unten">
 <h2>Gut zu wissen</h2>
 <details class="av-acc"><summary>Förderung und Beiträge</summary><div><p>Neue Verträge gibt es ab dem 1. Januar 2027, jeder braucht ein Zertifikat des Bundeszentralamts für Steuern. Grundlage ist das Altersvorsorgereformgesetz, verkündet am 29. Mai 2026 (<a href="https://files.vogel.de/infodienste/smfiledata/6/4/9/8/7/1/254489.pdf" target="_blank" rel="noopener nofollow">BGBl. 2026 I Nr. 156</a>).</p>
@@ -369,6 +383,28 @@ if(fa)fa.addEventListener("change",filt);if(fk)fk.addEventListener("change",filt
 </section>
 <!--av2-end-->
 <!--seo-start-->
+<section id="zielgruppen"><h2>Für Selbstständige, Beamte und Eltern</h2>
+<p>Die Förderung hängt am Status. Die drei Gruppen, die am häufigsten fragen, haben jeweils eigene Regeln. Alle Angaben gelten ab 2027 und stehen auf dem Stand vom 24. Dezember 2026.</p>
+<h3 class="av-h3" id="selbststaendige">Selbstständige</h3>
+<p>Selbstständige sind ab 2027 erstmals unabhängig von einer Rentenversicherungspflicht förderberechtigt. Bisher ging das nur über eine Pflichtversicherung, etwa als Handwerker in der Handwerksrolle, oder über einen förderberechtigten Ehepartner.</p>
+<p>Die Zulage hängt an der Steuererklärung. Das Finanzamt prüft für das Beitragsjahr automatisch, ob der Sonderausgabenabzug oder die Zulage für dich günstiger ist. Die Zulage beantragst du über deinen Anbieter, zum Beispiel mit einem Dauerzulagenantrag, und gibst dafür deine Zulagennummer an.</p>
+<p>Die Zulage richtet sich nach deinem eigenen Beitrag und nicht nach dem Gewinn. Bei schwankendem Einkommen bleibt die Förderung also planbar, solange du jedes Jahr mindestens 120 Euro einzahlst.</p>
+<details class="av-acc"><summary>Muss ich für die Zulage Beiträge an die Rentenversicherung zahlen?</summary><div><p>Nein. Selbstständige brauchen dafür keine Pflichtversicherung. Die Förderberechtigung ergibt sich aus dem Altersvorsorgereformgesetz. Auch Pflichtversicherte aus den bisherigen Berufsgruppen bleiben förderberechtigt.</p></div></details>
+<details class="av-acc"><summary>Was ist, wenn ich im Jahr wenig verdiene?</summary><div><p>Die Zulage hängt nicht vom Gewinn ab. Entscheidend ist, wie viel du einzahlst: Ab 120 Euro im Jahr gibt es eine anteilige Grundzulage, für die volle Grundzulage sind 1.800 Euro nötig.</p></div></details>
+<h3 class="av-h3" id="beamte">Beamtinnen und Beamte</h3>
+<p>Beamtinnen und Beamte, Richterinnen und Richter sowie Berufssoldatinnen und -soldaten sind förderberechtigt. Die Zulagen gibt es aber nur mit einer Einwilligung gegenüber deiner Besoldungsstelle. Ohne diese Einwilligung fließt keine Zulage, auch wenn du einzahlst. Sie muss spätestens bis zum Ende des Beitragsjahres vorliegen.</p>
+<p>Die Höhe der Zulage richtet sich bei Beamten nur nach dem eigenen Beitrag, die Besoldung spielt dafür keine Rolle. Mit dem Eintritt in den regulären Ruhestand endet die unmittelbare Förderberechtigung. Eine Ausnahme gilt beim Ruhestand wegen Dienstunfähigkeit.</p>
+<details class="av-acc"><summary>Was passiert, wenn ich die Einwilligung vergesse?</summary><div><p>Dann gibt es für dieses Beitragsjahr keine Zulage. Die Einwilligung muss spätestens bis zum Ende des Beitragsjahres vorliegen. Die Einzahlung ist aber auch ohne Zulage möglich.</p></div></details>
+<h3 class="av-h3" id="eltern">Eltern</h3>
+<p>Für jedes Kind, für das Kindergeld gezahlt wird, gibt es bis zu 300 Euro Kinderzulage im Jahr. Für jeden Euro, den du einzahlst, legt der Staat einen Euro drauf, bis 300 Euro je Kind. Die volle Kinderzulage erreichst du also schon mit 25 Euro im Monat.</p>
+<p>Die Grundzulage kommt zusätzlich dazu. Bei 300 Euro Eigenbeitrag im Jahr sind das 150 Euro, bei 1.800 Euro sind es 540 Euro.</p>
+<table class="av-status"><thead><tr><th scope="col">Eigenbeitrag im Jahr, ein Kind</th><th scope="col">Grundzulage</th><th scope="col">Kinderzulage</th><th scope="col">Staat zusammen</th></tr></thead><tbody>
+<tr><th scope="row">300 Euro</th><td>150 Euro</td><td>300 Euro</td><td>450 Euro</td></tr>
+<tr><th scope="row">1.800 Euro</th><td>540 Euro</td><td>300 Euro</td><td>840 Euro</td></tr>
+</tbody></table>
+<p class="hint">Rechenbeispiel ohne Kosten und ohne Steuervorteil. Die Zulagen gibt es nur bei mindestens 120 Euro Eigenbeitrag im Jahr.</p>
+<details class="av-acc"><summary>Bekommt jedes Kind die Zulage?</summary><div><p>Die Kinderzulage gibt es für jedes kindergeldberechtigte Kind, solange Kindergeld gezahlt wird. Die genauen Voraussetzungen klärst du am besten mit deinem Anbieter.</p></div></details>
+</section>
 <section class="seo" id="ratgeber" data-acc="1">
 <h2>Beispiele und Fragen</h2>
 <details class="av-acc"><summary>Rechenbeispiel mit den Voreinstellungen</summary><div><p>Du bist 30, zahlst 150 Euro im Monat ein, die Auszahlung beginnt mit 67 und läuft bis 85. Das Depot erzielt 6 Prozent vor Kosten, die Kosten liegen bei 1,0 Prozent im Jahr (gesetzliche Obergrenze für das Standarddepot), in der Auszahlphase sind es 3 Prozent, dein Steuersatz im Alter beträgt 20 Prozent.</p>
@@ -402,6 +438,42 @@ if(fa)fa.addEventListener("change",filt);if(fk)fk.addEventListener("change",filt
 <div class="cols"><a href="../" aria-current="page">Rechner</a><a href="../ueber-uns/">Über uns</a><a href="../impressum/">Impressum</a><!--social--><a href="https://www.instagram.com/dividenden.rechner" rel="noopener nofollow me" target="_blank">Instagram</a><a href="https://www.youtube.com/@dividenden-rechner" rel="noopener nofollow me" target="_blank">YouTube</a><!--/social--><a href="../datenschutz/">Datenschutz</a></div>
 <p>Alle Inhalte dienen der allgemeinen Information und sind keine Anlage-, Steuer- oder Rechtsberatung. Kapitalanlagen sind mit Risiken verbunden. Stand der steuerlichen Angaben: Oktober 2026.</p>
 </div></footer>
+<script>
+(function(){
+  var go=document.getElementById("av-fin-go"),out=document.getElementById("av-fin-out"),fa=document.getElementById("av-f-art");
+  var txt={standard:"Standarddepot: Der Anbieter legt die Fonds fest, du bestimmst vor allem die Sparrate. Die Kosten sind meist am niedrigsten, die Auswahl am kleinsten.",gesteuert:"Gesteuert: Du wählst eine Strategie oder ein Risikoprofil, der Anbieter setzt sie um.",frei:"Frei: Du wählst Fonds und ETFs innerhalb der gesetzlich zugelassenen Auswahl. Mehr Gestaltung bedeutet mehr Verantwortung.",beratung:"Mit Beratung: Ein Berater begleitet die Auswahl. Das kostet meist mehr als ein reines Depot."};
+  if(!go)return;
+  go.addEventListener("click",function(){
+    var c=document.querySelector('input[name="av-fin"]:checked');
+    if(!c){out.textContent="Bitte wähle eine Antwort.";return;}
+    out.textContent=txt[c.value];
+    if(fa){fa.value=c.value;fa.dispatchEvent(new Event("change"));}
+    var t=document.getElementById("anbieter");if(t)t.scrollIntoView({behavior:"smooth"});
+  });
+})();
+(function(){
+  var b=document.getElementById("av-png");if(!b)return;
+  b.addEventListener("click",function(){
+    var c=document.createElement("canvas");c.width=1200;c.height=630;var x=c.getContext("2d");
+    x.fillStyle="#ffffff";x.fillRect(0,0,1200,630);
+    x.fillStyle="#1a7a45";x.fillRect(0,0,1200,12);
+    x.fillStyle="#14202b";x.font="bold 40px Arial";x.fillText("Altersvorsorgedepot: Dein Rechner-Ergebnis",60,88);
+    var k=document.querySelectorAll(".kpis .kpi");
+    for(var i=0;i<Math.min(k.length,8);i++){
+      var col=i%2,row=Math.floor(i/2),X=60+col*560,Y=168+row*96;
+      var v=k[i].querySelector("b"),l=k[i].querySelector("span");
+      x.fillStyle="#1a7a45";x.font="bold 36px Arial";x.fillText(v?v.textContent:"",X,Y);
+      x.fillStyle="#5d6b78";x.font="22px Arial";x.fillText(l?l.textContent.slice(0,64):"",X,Y+30);
+    }
+    x.fillStyle="#5d6b78";x.font="20px Arial";
+    x.fillText("dividenden-rechner.de · Keine Anlageberatung · Stand 24.12.2026",60,596);
+    c.toBlob(function(blob){
+      var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="altersvorsorgedepot-ergebnis.png";
+      document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+    },"image/png");
+  });
+})();
+</script>
 <script src="../assets/chart.umd.js"></script>
 <script>window.RECHNER_ID="altersvorsorgedepot";</script>
 <script src="../assets/rechner.js?v=20261121c"></script>
