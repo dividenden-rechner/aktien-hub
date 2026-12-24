@@ -15,7 +15,7 @@ logo_domain: nvidia.com
 logo_file: assets/logos/nvda.png
 story_chart: assets/magazin/nvidia-kurs-megaspeed-singapur.png
 image: https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8c2VydmVyJTIwcmFjayUyMGNhYmxlJTIwbWFuYWdlbWVudCUyMGNsb3NldXB8ZW58MXwwfHx8MTc5ODExMzA4OXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Technician inspecting server racks with a handheld diagnostic tool"
+image_alt: "Techniker prüft Serverschränke in einem Rechenzentrum mit einem Diagnosegerät"
 image_credit: "Foto: Valentin Lacoste auf Unsplash"
 image_source: https://unsplash.com/photos/technician-inspecting-server-racks-with-a-handheld-diagnostic-tool-A-b2nPSSK6E?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@valentinlacoste?utm_source=dividenden-rechner&utm_medium=referral
