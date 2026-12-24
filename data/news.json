@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:59:37.508697+00:00",
+ "updated": "2026-12-24T01:28:50.151949+00:00",
  "items": [
   {
    "sym": "SAN.MC",
@@ -827,10 +827,82 @@
   {
    "sym": "000660.KS",
    "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-10/",
+   "date": "2026-12-17T01:23:33+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
    "title": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
    "link": "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/",
    "date": "2026-12-17T01:23:28+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-9/",
+   "date": "2026-12-17T01:22:16+00:00",
+   "text": "▲ Jungmin Choi of SK hynix and Professor Shimeng Yu of the Georgia Institute of Technology discuss the STCO paper.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-8/",
+   "date": "2026-12-17T01:17:52+00:00",
+   "text": "▲ Jungmin Choi of SK hynix and Professor Shimeng Yu of the Georgia Institute of Technology discuss the STCO paper.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-7/",
+   "date": "2026-12-17T01:16:17+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-6/",
+   "date": "2026-12-17T01:14:12+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-5/",
+   "date": "2026-12-17T01:12:46+00:00",
+   "text": "▲ AOS 3D FeRAM-based HBM delivered the highest energy efficiency in large-scale free-tier services with many concurrent users, while AOS 3D DRAM-based HBM performed best in premium services where fast response was critical. Conventional HBM was unable to increase batch",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-4/",
+   "date": "2026-12-17T01:10:35+00:00",
+   "text": "▲ AOS 3D FeRAM achieved the largest stack capacity by scaling the capacitor length down to 40 nm, although its random access latency was relatively longer.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-3/",
+   "date": "2026-12-17T01:09:17+00:00",
+   "text": "▲ STCO platform framework. When device design parameters are input, analytical models calibrated using TCAD and SPICE estimate HBM performance, which is then fed into an LLM serving simulation to derive system performance metrics such as token throughput and energy",
    "quelle": "RSS"
   },
   {
@@ -1357,83 +1429,11 @@
    "quelle": "RSS"
   },
   {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/",
-   "date": "2026-12-15T05:24:38+00:00",
-   "text": "▲ AI memory platform and future expansion",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-05/",
-   "date": "2026-12-15T05:23:11+00:00",
-   "text": "▲ Benefits of design-technology co-optimization (DTCO)",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-04/",
-   "date": "2026-12-15T05:22:10+00:00",
-   "text": "▲ Evolution of peripheral circuit technology",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-03/",
-   "date": "2026-12-15T05:20:52+00:00",
-   "text": "▲ Separate cell and peripheral fabrication with wafer bonding",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-02/",
-   "date": "2026-12-15T05:18:58+00:00",
-   "text": "▲ SK hynix Vice President Yunik Son delivers the plenary keynote address, “Driving AI Memory Innovation: From Device Technology to AI Memory Platform,” at IEDM 2026",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-01/",
-   "date": "2026-12-15T05:17:51+00:00",
-   "text": "▲ Yunik Son outlines SK hynix’s mid- to long-term technology strategy and vision centered on an integrated AI memory platform during her plenary keynote at IEDM 2026",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
-   "date": "2026-12-15T05:00:05+00:00",
-   "text": "▪ SK hynix Vice President Yunik Son selected as a plenary keynote speaker at IEDM 2026, one of the world’s premier conferences on semiconductor devices ▪ SK hynix presented 12 papers, ranging from the keynote address to technical sessions, outlining",
-   "quelle": "RSS"
-  },
-  {
    "sym": "4519.T",
    "name": "Chugai Pharma",
    "title": "Lilly's Announcement Regarding Oral GLP-1 Foundayo™ (Orforglipron) (U.S. FDA Approval for Type 2 Diabetes)",
    "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261215113000_1317.html",
    "date": "2026-12-15T02:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-   "link": "https://news.skhynix.com/en/sk-hynix-presents-vision-for-integrated-ai-memory-platform-in-iedm-2026-plenary-keynote/",
-   "date": "2026-12-15T01:22:03+00:00",
    "text": "",
    "quelle": "RSS"
   },
