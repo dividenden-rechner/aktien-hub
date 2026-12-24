@@ -572,6 +572,12 @@
 "kuerzel": "TRVC",
 "quelle": "openfigi"
 },
+"CAG": {
+"isin": "US2058871029",
+"xetra": "",
+"kuerzel": "",
+"quelle": "fest"
+},
 "CAH": {
 "isin": "US14149Y1082",
 "xetra": "CARDINAL HEALTH INC.",
