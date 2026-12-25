@@ -1,0 +1,115 @@
+{
+  "n": "NOBA BANK GROUP AB (PUBL)",
+  "isin": "SE0023135298",
+  "land": "SE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SEK",
+  "std": "IFRS",
+  "quelle": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.noba.bank",
+  "k": {
+    "umsatz": [
+      [
+        "2025-12-31",
+        11276000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2025-12-31",
+        4610000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2025-12-31",
+        3412000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2025-12-31",
+        -6056000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2025-12-31",
+        23325000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2025-12-31",
+        6265000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2025-12-31",
+        1550000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2025-12-31",
+        500000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2025-12-31",
+        6.82
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2025-12-31",
+        3.1
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2025-12-31",
+        162909000000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2025-12-31",
+        3888000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2025-12-31",
+        14420000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2025-12-31",
+        999000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}

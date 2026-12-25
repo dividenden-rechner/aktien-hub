@@ -1,0 +1,254 @@
+{
+  "n": "Eniro Group AB",
+  "isin": "SE0029300995",
+  "land": "SE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SEK",
+  "std": "IFRS",
+  "quelle": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.enirogroup.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        882000000
+      ],
+      [
+        "2021-12-31",
+        828000000
+      ],
+      [
+        "2022-12-31",
+        930000000
+      ],
+      [
+        "2023-12-31",
+        960000000
+      ],
+      [
+        "2024-12-31",
+        951000000
+      ],
+      [
+        "2025-12-31",
+        955000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -595000000
+      ],
+      [
+        "2021-12-31",
+        -97000000
+      ],
+      [
+        "2022-12-31",
+        65000000
+      ],
+      [
+        "2023-12-31",
+        4000000
+      ],
+      [
+        "2024-12-31",
+        72000000
+      ],
+      [
+        "2025-12-31",
+        55000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -66000000
+      ],
+      [
+        "2021-12-31",
+        -105000000
+      ],
+      [
+        "2022-12-31",
+        47000000
+      ],
+      [
+        "2023-12-31",
+        -4000000
+      ],
+      [
+        "2024-12-31",
+        68000000
+      ],
+      [
+        "2025-12-31",
+        46000000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2024-12-31",
+        109000000
+      ],
+      [
+        "2025-12-31",
+        90000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2021-12-31",
+        810000000
+      ],
+      [
+        "2022-12-31",
+        305000000
+      ],
+      [
+        "2023-12-31",
+        269000000
+      ],
+      [
+        "2024-12-31",
+        283000000
+      ],
+      [
+        "2025-12-31",
+        344000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2025-12-31",
+        189000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        29000000
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-12-31",
+        755000000
+      ],
+      [
+        "2025-12-31",
+        767000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -0.09
+      ],
+      [
+        "2021-12-31",
+        -0.14
+      ],
+      [
+        "2022-12-31",
+        -0.04
+      ],
+      [
+        "2023-12-31",
+        -0.03
+      ],
+      [
+        "2024-12-31",
+        0.09
+      ],
+      [
+        "2025-12-31",
+        0.06
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0.04
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0.05
+      ]
+    ],
+    "ebitda": [
+      [
+        "2020-12-31",
+        134000000
+      ],
+      [
+        "2021-12-31",
+        133000000
+      ],
+      [
+        "2022-12-31",
+        149000000
+      ],
+      [
+        "2023-12-31",
+        87000000
+      ],
+      [
+        "2024-12-31",
+        143000000
+      ],
+      [
+        "2025-12-31",
+        123000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}

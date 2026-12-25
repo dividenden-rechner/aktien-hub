@@ -1,0 +1,321 @@
+{
+  "n": "Xbrane Biopharma AB",
+  "isin": "SE0026598583",
+  "land": "SE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SEK",
+  "std": "IFRS",
+  "quelle": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.xbrane.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        6800000
+      ],
+      [
+        "2021-12-31",
+        11500000
+      ],
+      [
+        "2022-12-31",
+        57600000
+      ],
+      [
+        "2023-12-31",
+        238700000
+      ],
+      [
+        "2024-12-31",
+        148100000
+      ],
+      [
+        "2025-12-31",
+        152400000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -225300000
+      ],
+      [
+        "2021-12-31",
+        -180600000
+      ],
+      [
+        "2022-12-31",
+        -166200000
+      ],
+      [
+        "2023-12-31",
+        -322200000
+      ],
+      [
+        "2024-12-31",
+        -97200000
+      ],
+      [
+        "2025-12-31",
+        -28200000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -226800000
+      ],
+      [
+        "2021-12-31",
+        -191000000
+      ],
+      [
+        "2022-12-31",
+        -172200000
+      ],
+      [
+        "2023-12-31",
+        -388200000
+      ],
+      [
+        "2024-12-31",
+        -266200000
+      ],
+      [
+        "2025-12-31",
+        127200000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2023-12-31",
+        -406700000
+      ],
+      [
+        "2024-12-31",
+        -133700000
+      ],
+      [
+        "2025-12-31",
+        -250700000
+      ]
+    ],
+    "capex": [
+      [
+        "2024-12-31",
+        52200000
+      ],
+      [
+        "2025-12-31",
+        139600000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2025-12-31",
+        560700000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2024-12-31",
+        124300000
+      ],
+      [
+        "2025-12-31",
+        86600000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2024-12-31",
+        148900000
+      ],
+      [
+        "2025-12-31",
+        58300000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2023-12-31",
+        4930000
+      ],
+      [
+        "2024-12-31",
+        9839000
+      ],
+      [
+        "2025-12-31",
+        12174000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2023-12-31",
+        -78.75
+      ],
+      [
+        "2024-12-31",
+        -27.5
+      ],
+      [
+        "2025-12-31",
+        10.45
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2024-12-31",
+        842400000
+      ],
+      [
+        "2025-12-31",
+        671600000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2024-12-31",
+        605900000
+      ],
+      [
+        "2025-12-31",
+        375100000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-12-31",
+        246900000
+      ],
+      [
+        "2025-12-31",
+        194300000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2024-12-31",
+        537900000
+      ],
+      [
+        "2025-12-31",
+        52700000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2024-12-31",
+        633900000
+      ],
+      [
+        "2025-12-31",
+        111000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2024-12-31",
+        11600000
+      ],
+      [
+        "2025-12-31",
+        2200000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2023-12-31",
+        35400000
+      ],
+      [
+        "2024-12-31",
+        129900000
+      ],
+      [
+        "2025-12-31",
+        89500000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2024-12-31",
+        -77300000
+      ],
+      [
+        "2025-12-31",
+        -13600000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}

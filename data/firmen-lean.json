@@ -10798,6 +10798,23 @@
    "boerse": null,
    "slug": "unilever",
    "quelle": "Muse Großbritannien Top 34 Paket GB-01, manuell"
+  },
+  {
+   "sym": "ERIC-B.ST",
+   "name": "Ericsson",
+   "land": "SE",
+   "waehrung": "SEK",
+   "isin": "SE0000108656",
+   "sektor": "",
+   "kurs": false,
+   "div": 3.0,
+   "rend": null,
+   "umsatz": 236681000000,
+   "gewinn": 28428000000,
+   "kgv": null,
+   "boerse": null,
+   "slug": "ericsson",
+   "quelle": "Muse Schweden Top 27 Paket SE-01, manuell"
   }
  ]
 }

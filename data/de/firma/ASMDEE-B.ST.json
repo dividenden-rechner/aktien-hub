@@ -1,0 +1,294 @@
+{
+  "n": "Asmodee Group AB",
+  "isin": "SE0023615638",
+  "land": "SE",
+  "sektor": "",
+  "gj": "2025-03-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "asmodee.com",
+  "k": {
+    "umsatz": [
+      [
+        "2023-03-31",
+        1215199000
+      ],
+      [
+        "2024-03-31",
+        1287664000
+      ],
+      [
+        "2025-03-31",
+        1368762000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2023-03-31",
+        73586000
+      ],
+      [
+        "2024-03-31",
+        -710311000
+      ],
+      [
+        "2025-03-31",
+        116747000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2023-03-31",
+        108272000
+      ],
+      [
+        "2024-03-31",
+        -541156000
+      ],
+      [
+        "2025-03-31",
+        4699000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2024-03-31",
+        195968000
+      ],
+      [
+        "2025-03-31",
+        185916000
+      ]
+    ],
+    "capex": [
+      [
+        "2024-03-31",
+        25145000
+      ],
+      [
+        "2025-03-31",
+        17714000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-03-31",
+        2294971000
+      ],
+      [
+        "2025-03-31",
+        1884204000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2024-03-31",
+        99441000
+      ],
+      [
+        "2025-03-31",
+        286396000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2024-03-31",
+        29356000
+      ],
+      [
+        "2025-03-31",
+        642652000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-03-31",
+        96399000
+      ],
+      [
+        "2025-03-31",
+        171182000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2023-03-31",
+        1.1232
+      ],
+      [
+        "2024-03-31",
+        -5.6137
+      ],
+      [
+        "2025-03-31",
+        0.0275
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2023-03-31",
+        0
+      ],
+      [
+        "2024-03-31",
+        0
+      ],
+      [
+        "2025-03-31",
+        0.17
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2024-03-31",
+        2988586000
+      ],
+      [
+        "2025-03-31",
+        3187737000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2024-03-31",
+        524348000
+      ],
+      [
+        "2025-03-31",
+        774072000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-03-31",
+        221985000
+      ],
+      [
+        "2025-03-31",
+        225352000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2024-03-31",
+        312918000
+      ],
+      [
+        "2025-03-31",
+        409554000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2024-03-31",
+        693615000
+      ],
+      [
+        "2025-03-31",
+        1303533000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2024-03-31",
+        867485000
+      ],
+      [
+        "2025-03-31",
+        71899000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2024-03-31",
+        62399000
+      ],
+      [
+        "2025-03-31",
+        167385000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2024-03-31",
+        126393000
+      ],
+      [
+        "2025-03-31",
+        75323000
+      ]
+    ],
+    "steuern": [
+      [
+        "2024-03-31",
+        105161000
+      ],
+      [
+        "2025-03-31",
+        -19986000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2024-03-31",
+        529624000
+      ],
+      [
+        "2025-03-31",
+        612035000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2024-03-31",
+        157174000
+      ],
+      [
+        "2025-03-31",
+        188646000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2023-03-31",
+        214074000
+      ],
+      [
+        "2024-03-31",
+        211671000
+      ],
+      [
+        "2025-03-31",
+        228188000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda_ber": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}
