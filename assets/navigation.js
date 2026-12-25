@@ -225,7 +225,9 @@
     var root = new URL(s.getAttribute("src").split("assets/navigation.js")[0] || "./", location.href).href;
     var a = document.createElement("a"); a.href = root + "ranglisten/"; a.textContent = "Ranglisten";
     if (location.pathname.replace(/index\.html$/, "").indexOf("/ranglisten/") >= 0) a.setAttribute("aria-current", "page");
-    var scr = nav.querySelector('a[href$="screener/"]');
-    if (scr && scr.nextSibling) nav.insertBefore(a, scr.nextSibling); else nav.appendChild(a);
+    // Platz: nach dem Screener (intern sichtbar), sonst nach den News (oeffentliche Seite ohne Screener), sonst vor dem Newsletter-Knopf
+    var anker = nav.querySelector('a[href$="screener/"]') || nav.querySelector('a[href$="news/"]');
+    if (anker) nav.insertBefore(a, anker.nextSibling);
+    else { var nl = nav.querySelector(".hub-nl"); if (nl) nav.insertBefore(a, nl); else nav.appendChild(a); }
   } catch (e) {}
 })();
