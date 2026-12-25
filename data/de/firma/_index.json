@@ -47,6 +47,12 @@
   "DE",
   "2025-12-31"
  ],
+ "AJB.L": [
+  "AJ Bell PLC",
+  "GB00BFZNLB60",
+  "GB",
+  "2025-09-30"
+ ],
  "ALC.SW": [
   "Alcon Inc.",
   "CH0432492467",
@@ -65,11 +71,23 @@
   "DE",
   "2025-12-31"
  ],
+ "AZN.L": [
+  "AstraZeneca PLC",
+  "GB0009895292",
+  "GB",
+  "2025-12-31"
+ ],
  "BARN.SW": [
   "Barry Callebaut AG",
   "CH0009002962",
   "CH",
   "2025-08-31"
+ ],
+ "BATS.L": [
+  "British American Tobacco PLC",
+  "GB0002875804",
+  "GB",
+  "2025-12-31"
  ],
  "BAYN.DE": [
   "Bayer",
@@ -77,10 +95,22 @@
   "DE",
   "2025-12-31"
  ],
+ "BBY.L": [
+  "Balfour Beatty PLC",
+  "GB0000961622",
+  "GB",
+  "2025-12-31"
+ ],
  "BEI.DE": [
   "Beiersdorf",
   "DE0005200000",
   "DE",
+  "2025-12-31"
+ ],
+ "BION.SW": [
+  "BB Biotech AG",
+  "CH0038389992",
+  "CH",
   "2025-12-31"
  ],
  "BN.PA": [
@@ -101,11 +131,29 @@
   "DE",
   "2025-12-31"
  ],
+ "BP.L": [
+  "BP PLC",
+  "GB0007980591",
+  "GB",
+  "2025-12-31"
+ ],
+ "BRBY.L": [
+  "Burberry Group PLC",
+  "GB0031743007",
+  "GB",
+  "2025-03-29"
+ ],
  "BVI.PA": [
   "Bureau Veritas",
   "FR0006174348",
   "FR",
   "2025-12-31"
+ ],
+ "BYG.L": [
+  "Big Yellow Group PLC",
+  "GB0002869419",
+  "GB",
+  "2025-03-31"
  ],
  "CA.PA": [
   "Carrefour",
@@ -124,6 +172,12 @@
   "CH0210483332",
   "CH",
   "2025-03-31"
+ ],
+ "COA.L": [
+  "Coats Group PLC",
+  "GB00B4YZN328",
+  "GB",
+  "2025-12-31"
  ],
  "CON.DE": [
   "Continental",
@@ -160,6 +214,12 @@
   "FR0000125486",
   "FR",
   "2025-12-31"
+ ],
+ "DGE.L": [
+  "Diageo plc",
+  "GB0002374006",
+  "GB",
+  "2025-06-30"
  ],
  "DSY.PA": [
   "Dassault Systèmes SE",
@@ -227,6 +287,12 @@
   "FR",
   "2025-12-31"
  ],
+ "FLTR.L": [
+  "Flutter Entertainment plc",
+  "IE00BWT6H894",
+  "IE",
+  "2025-12-31"
+ ],
  "FME.DE": [
   "Fresenius Medical Care",
   "DE0005785802",
@@ -244,6 +310,12 @@
   "DE000A3E5D56",
   "DE",
   "2025-12-31"
+ ],
+ "FRAS.L": [
+  "Frasers Group PLC",
+  "GB00B1QH8P22",
+  "GB",
+  "2025-04-27"
  ],
  "FRE.DE": [
   "Fresenius",
@@ -269,6 +341,12 @@
   "DE",
   "2025-12-31"
  ],
+ "GDWN.L": [
+  "Goodwin PLC",
+  "GB0003781050",
+  "GB",
+  "2025-04-30"
+ ],
  "GEBN.SW": [
   "Geberit AG",
   "CH0030170408",
@@ -293,11 +371,41 @@
   "DE",
   "2025-12-31"
  ],
+ "GROW.L": [
+  "Molten Ventures PLC",
+  "GB00BY7QYJ50",
+  "GB",
+  "2025-03-31"
+ ],
+ "GSK.L": [
+  "GSK plc",
+  "GB00BN7SWP63",
+  "GB",
+  "2025-12-31"
+ ],
  "HABA.DE": [
   "Hamborner REIT AG",
   "DE000A3H2333",
   "DE",
   "2025-12-31"
+ ],
+ "HAS.L": [
+  "Hays PLC",
+  "GB0004161021",
+  "GB",
+  "2025-06-30"
+ ],
+ "HBR.L": [
+  "Harbour Energy PLC",
+  "GB00BMBVGQ36",
+  "GB",
+  "2025-12-31"
+ ],
+ "HBX.MC": [
+  "HBX Group International PLC",
+  "GB00BNXJB679",
+  "GB",
+  "2025-09-30"
  ],
  "HEI.DE": [
   "Heidelberg Materials",
@@ -323,6 +431,12 @@
   "CH",
   "2025-12-31"
  ],
+ "HTWS.L": [
+  "Helios Towers PLC",
+  "GB00BJVQC708",
+  "GB",
+  "2025-12-31"
+ ],
  "HYQ.DE": [
   "Hypoport SE",
   "DE0005493365",
@@ -333,6 +447,12 @@
   "INDUS Holding AG",
   "DE0006200108",
   "DE",
+  "2025-12-31"
+ ],
+ "IPO.L": [
+  "IP Group PLC",
+  "GB00B128J450",
+  "GB",
   "2025-12-31"
  ],
  "JUN3.DE": [
@@ -371,6 +491,12 @@
   "CH",
   "2025-12-31"
  ],
+ "LLOY.L": [
+  "Lloyds Banking Group PLC",
+  "GB0008706128",
+  "GB",
+  "2025-12-31"
+ ],
  "LOGN.SW": [
   "Logitech International SA",
   "CH0025751329",
@@ -388,6 +514,12 @@
   "FR0010307819",
   "FR",
   "2023-12-31"
+ ],
+ "MAB.L": [
+  "Mitchells & Butlers PLC",
+  "GB00B1FP6H53",
+  "GB",
+  "2025-09-27"
  ],
  "MBB.DE": [
   "MBB SE",
@@ -443,6 +575,12 @@
   "CH",
   "2025-12-31"
  ],
+ "OCDO.L": [
+  "Ocado Group PLC",
+  "GB00B3MBS747",
+  "GB",
+  "2025-11-30"
+ ],
  "OR.PA": [
   "L'Oréal SA",
   "FR0000120321",
@@ -461,10 +599,22 @@
   "DE",
   "2025-12-31"
  ],
+ "PFD.L": [
+  "Premier Foods PLC",
+  "GB00B7N0K053",
+  "GB",
+  "2025-03-29"
+ ],
  "PGHN.SW": [
   "Partners Group Holding AG",
   "CH0024608827",
   "CH",
+  "2025-12-31"
+ ],
+ "PHP.L": [
+  "Primary Health Properties PLC",
+  "GB00BYRJ5J14",
+  "GB",
   "2025-12-31"
  ],
  "PNE3.DE": [
@@ -472,6 +622,12 @@
   "DE000A0JBPG2",
   "DE",
   "2025-12-31"
+ ],
+ "PNN.L": [
+  "Pennon Group PLC",
+  "GB00BNNTLN49",
+  "GB",
+  "2025-03-31"
  ],
  "PUB.PA": [
   "Publicis Groupe SA",
@@ -503,6 +659,12 @@
   "FR",
   "2025-06-30"
  ],
+ "RIO.L": [
+  "Rio Tinto PLC",
+  "GB0007188757",
+  "GB",
+  "2025-12-31"
+ ],
  "RMS.PA": [
   "Hermès International",
   "FR0000052292",
@@ -519,6 +681,12 @@
   "Roche Holding AG",
   "CH1499059983",
   "CH",
+  "2025-12-31"
+ ],
+ "RPI.L": [
+  "Raspberry Pi Holdings PLC",
+  "GB00BS3DYQ52",
+  "GB",
   "2025-12-31"
  ],
  "RWE.DE": [
@@ -538,6 +706,12 @@
   "FR0000073272",
   "FR",
   "2025-12-31"
+ ],
+ "SAGA.L": [
+  "Saga PLC",
+  "GB00BMX64W89",
+  "GB",
+  "2025-01-31"
  ],
  "SAN.PA": [
   "Sanofi SA",
@@ -575,10 +749,22 @@
   "FR",
   "2025-12-31"
  ],
+ "SHEL.L": [
+  "Shell PLC",
+  "GB00BP6MXD84",
+  "GB",
+  "2025-12-31"
+ ],
  "SIE.DE": [
   "Siemens",
   "DE0007236101",
   "DE",
+  "2025-12-31"
+ ],
+ "SIGN.SW": [
+  "SIG Group AG",
+  "CH0435377954",
+  "CH",
   "2025-12-31"
  ],
  "SIKA.SW": [
@@ -665,6 +851,12 @@
   "DE",
   "2025-09-30"
  ],
+ "TPK.L": [
+  "Travis Perkins PLC",
+  "GB00BK9RKT01",
+  "GB",
+  "2025-12-31"
+ ],
  "TTE.PA": [
   "TotalEnergies SE",
   "FR0000120271",
@@ -675,6 +867,12 @@
   "UBS Group AG",
   "CH0244767585",
   "CH",
+  "2025-12-31"
+ ],
+ "ULVR.L": [
+  "Unilever PLC",
+  "GB00BVZK7T90",
+  "GB",
   "2025-12-31"
  ],
  "URW.PA": [
@@ -713,6 +911,12 @@
   "DE",
   "2024-12-31"
  ],
+ "VSURE.ST": [
+  "Verisure PLC",
+  "GB00BVMN1558",
+  "GB",
+  "2025-12-31"
+ ],
  "WAC.DE": [
   "Wacker Neuson SE",
   "DE000WACK012",
@@ -723,204 +927,6 @@
   "Wacker Chemie AG",
   "DE000WCH8881",
   "DE",
-  "2025-12-31"
- ],
- "ZURN.SW": [
-  "Zurich Insurance Group AG",
-  "CH0011075394",
-  "CH",
-  "2025-12-31"
- ],
- "AJB.L": [
-  "AJ Bell PLC",
-  "GB00BFZNLB60",
-  "GB",
-  "2025-09-30"
- ],
- "AZN.L": [
-  "AstraZeneca PLC",
-  "GB0009895292",
-  "GB",
-  "2025-12-31"
- ],
- "BATS.L": [
-  "British American Tobacco PLC",
-  "GB0002875804",
-  "GB",
-  "2025-12-31"
- ],
- "BBY.L": [
-  "Balfour Beatty PLC",
-  "GB0000961622",
-  "GB",
-  "2025-12-31"
- ],
- "BP.L": [
-  "BP PLC",
-  "GB0007980591",
-  "GB",
-  "2025-12-31"
- ],
- "BRBY.L": [
-  "Burberry Group PLC",
-  "GB0031743007",
-  "GB",
-  "2025-03-29"
- ],
- "BYG.L": [
-  "Big Yellow Group PLC",
-  "GB0002869419",
-  "GB",
-  "2025-03-31"
- ],
- "COA.L": [
-  "Coats Group PLC",
-  "GB00B4YZN328",
-  "GB",
-  "2025-12-31"
- ],
- "DGE.L": [
-  "Diageo plc",
-  "GB0002374006",
-  "GB",
-  "2025-06-30"
- ],
- "FLTR.L": [
-  "Flutter Entertainment plc",
-  "IE00BWT6H894",
-  "IE",
-  "2025-12-31"
- ],
- "FRAS.L": [
-  "Frasers Group PLC",
-  "GB00B1QH8P22",
-  "GB",
-  "2025-04-27"
- ],
- "GDWN.L": [
-  "Goodwin PLC",
-  "GB0003781050",
-  "GB",
-  "2025-04-30"
- ],
- "GROW.L": [
-  "Molten Ventures PLC",
-  "GB00BY7QYJ50",
-  "GB",
-  "2025-03-31"
- ],
- "GSK.L": [
-  "GSK plc",
-  "GB00BN7SWP63",
-  "GB",
-  "2025-12-31"
- ],
- "HAS.L": [
-  "Hays PLC",
-  "GB0004161021",
-  "GB",
-  "2025-06-30"
- ],
- "HBR.L": [
-  "Harbour Energy PLC",
-  "GB00BMBVGQ36",
-  "GB",
-  "2025-12-31"
- ],
- "HBX.MC": [
-  "HBX Group International PLC",
-  "GB00BNXJB679",
-  "GB",
-  "2025-09-30"
- ],
- "HTWS.L": [
-  "Helios Towers PLC",
-  "GB00BJVQC708",
-  "GB",
-  "2025-12-31"
- ],
- "IPO.L": [
-  "IP Group PLC",
-  "GB00B128J450",
-  "GB",
-  "2025-12-31"
- ],
- "LLOY.L": [
-  "Lloyds Banking Group PLC",
-  "GB0008706128",
-  "GB",
-  "2025-12-31"
- ],
- "MAB.L": [
-  "Mitchells & Butlers PLC",
-  "GB00B1FP6H53",
-  "GB",
-  "2025-09-27"
- ],
- "OCDO.L": [
-  "Ocado Group PLC",
-  "GB00B3MBS747",
-  "GB",
-  "2025-11-30"
- ],
- "PFD.L": [
-  "Premier Foods PLC",
-  "GB00B7N0K053",
-  "GB",
-  "2025-03-29"
- ],
- "PHP.L": [
-  "Primary Health Properties PLC",
-  "GB00BYRJ5J14",
-  "GB",
-  "2025-12-31"
- ],
- "PNN.L": [
-  "Pennon Group PLC",
-  "GB00BNNTLN49",
-  "GB",
-  "2025-03-31"
- ],
- "RIO.L": [
-  "Rio Tinto PLC",
-  "GB0007188757",
-  "GB",
-  "2025-12-31"
- ],
- "RPI.L": [
-  "Raspberry Pi Holdings PLC",
-  "GB00BS3DYQ52",
-  "GB",
-  "2025-12-31"
- ],
- "SAGA.L": [
-  "Saga PLC",
-  "GB00BMX64W89",
-  "GB",
-  "2025-01-31"
- ],
- "SHEL.L": [
-  "Shell PLC",
-  "GB00BP6MXD84",
-  "GB",
-  "2025-12-31"
- ],
- "TPK.L": [
-  "Travis Perkins PLC",
-  "GB00BK9RKT01",
-  "GB",
-  "2025-12-31"
- ],
- "ULVR.L": [
-  "Unilever PLC",
-  "GB00BVZK7T90",
-  "GB",
-  "2025-12-31"
- ],
- "VSURE.ST": [
-  "Verisure PLC",
-  "GB00BVMN1558",
-  "GB",
   "2025-12-31"
  ],
  "WOSG.L": [
@@ -934,5 +940,11 @@
   "GB00BVGBY890",
   "GB",
   "2025-03-31"
+ ],
+ "ZURN.SW": [
+  "Zurich Insurance Group AG",
+  "CH0011075394",
+  "CH",
+  "2025-12-31"
  ]
 }

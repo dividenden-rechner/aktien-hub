@@ -7985,14 +7985,14 @@
    "isin": "CH0435377954",
    "sektor": "Industrials",
    "kurs": true,
-   "div": null,
+   "div": 0,
    "rend": null,
-   "umsatz": 3267788966,
-   "gewinn": -87503121,
+   "umsatz": 3248700000,
+   "gewinn": -87000000,
    "kgv": null,
    "boerse": "Xetra",
    "slug": "sig-group",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Schweiz CH-02 Paket, manuell"
   },
   {
    "sym": "SINCH.ST",
@@ -8369,21 +8369,21 @@
    "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
   },
   {
-   "sym": "BBZA.DE",
-   "name": "BB Biotech AG",
+   "sym": "BION.SW",
+   "name": "BB Biotech",
    "land": "CH",
    "waehrung": "CHF",
    "isin": "CH0038389992",
    "sektor": "",
-   "kurs": true,
-   "div": null,
+   "kurs": false,
+   "div": 2.25,
    "rend": null,
-   "umsatz": null,
-   "gewinn": -359724022,
+   "umsatz": 614143000,
+   "gewinn": 578133000,
    "kgv": null,
-   "boerse": "Xetra",
+   "boerse": null,
    "slug": "bb-biotech",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Schweiz CH-02 Paket, manuell"
   },
   {
    "sym": "BMG2624N1535",
