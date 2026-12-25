@@ -215,3 +215,17 @@
     document.head.appendChild(g);
   } catch (e) {}
 })();
+
+/* Hauptmenü: Punkt „Ranglisten“ nach dem Screener ergänzen (steht in den Seiten-Kopfzeilen noch nicht überall fest im HTML). */
+(function () {
+  try {
+    var s = document.querySelector('script[src*="assets/navigation.js"]'); if (!s) return;
+    var nav = document.querySelector("#hub-global-header .hub-links"); if (!nav) return;
+    if (nav.querySelector('a[href*="ranglisten/"]')) return;
+    var root = new URL(s.getAttribute("src").split("assets/navigation.js")[0] || "./", location.href).href;
+    var a = document.createElement("a"); a.href = root + "ranglisten/"; a.textContent = "Ranglisten";
+    if (location.pathname.replace(/index\.html$/, "").indexOf("/ranglisten/") >= 0) a.setAttribute("aria-current", "page");
+    var scr = nav.querySelector('a[href$="screener/"]');
+    if (scr && scr.nextSibling) nav.insertBefore(a, scr.nextSibling); else nav.appendChild(a);
+  } catch (e) {}
+})();
