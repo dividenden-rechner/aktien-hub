@@ -3,13 +3,12 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (1)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 25.12.2026 07:00 | Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 
 ### Zur Freigabe: Entwürfe (2)
@@ -21,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (956)
+### Online (957)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 25.12.2026 07:00 | Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 24.12.2026 14:30 | Conagra trennt sich von seinem kanadischen Tomatengeschäft: Kleiner Verkauf, der zum Konzernumbau passt | [manuell_2026-12-24/0004_1430-conagra-verkauft-kanadisches-tomatengeschaeft-highbury-canco.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0004_1430-conagra-verkauft-kanadisches-tomatengeschaeft-highbury-canco.md) |
 | 24.12.2026 13:00 | Singapur klagt Megaspeed an: Der Nvidia-Skandal bekommt sein erstes Strafverfahren | [manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md) |
 | 24.12.2026 12:40 | Imperial Brands stellt sich hinter das Angebot von Altria und Japan Tobacco: Frist bis Mitte Januar verlängert | [manuell_2026-12-24/0002_1240-altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0002_1240-altria-japan-tobacco-imperial-brands-verwaltungsrat-empfehlung.md) |
