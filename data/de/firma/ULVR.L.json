@@ -1,0 +1,263 @@
+{
+  "n": "Unilever PLC",
+  "isin": "GB00BVZK7T90",
+  "land": "GB",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.unilever.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        50724000000
+      ],
+      [
+        "2021-12-31",
+        52444000000
+      ],
+      [
+        "2022-12-31",
+        60073000000
+      ],
+      [
+        "2023-12-31",
+        59604000000
+      ],
+      [
+        "2024-12-31",
+        60761000000
+      ],
+      [
+        "2025-12-31",
+        50503000000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        8303000000
+      ],
+      [
+        "2021-12-31",
+        8702000000
+      ],
+      [
+        "2022-12-31",
+        10755000000
+      ],
+      [
+        "2024-12-31",
+        9400000000
+      ],
+      [
+        "2025-12-31",
+        9037000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        5581000000
+      ],
+      [
+        "2021-12-31",
+        6049000000
+      ],
+      [
+        "2022-12-31",
+        7642000000
+      ],
+      [
+        "2023-12-31",
+        6487000000
+      ],
+      [
+        "2024-12-31",
+        5744000000
+      ],
+      [
+        "2025-12-31",
+        9469000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2020-12-31",
+        4300000000
+      ],
+      [
+        "2021-12-31",
+        4500000000
+      ],
+      [
+        "2022-12-31",
+        4300000000
+      ],
+      [
+        "2023-12-31",
+        4400000000
+      ],
+      [
+        "2024-12-31",
+        4300000000
+      ],
+      [
+        "2025-12-31",
+        4500000000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2021-12-31",
+        2311000000
+      ],
+      [
+        "2022-12-31",
+        2265000000
+      ],
+      [
+        "2023-12-31",
+        2236000000
+      ],
+      [
+        "2024-12-31",
+        2216000000
+      ],
+      [
+        "2025-12-31",
+        2184000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        2.12
+      ],
+      [
+        "2021-12-31",
+        2.32
+      ],
+      [
+        "2022-12-31",
+        2.99
+      ],
+      [
+        "2023-12-31",
+        2.89
+      ],
+      [
+        "2024-12-31",
+        2.58
+      ],
+      [
+        "2025-12-31",
+        4.32
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        1.6416
+      ],
+      [
+        "2021-12-31",
+        1.7072
+      ],
+      [
+        "2022-12-31",
+        1.7072
+      ],
+      [
+        "2023-12-31",
+        1.7072
+      ],
+      [
+        "2024-12-31",
+        1.7328
+      ],
+      [
+        "2025-12-31",
+        1.8112
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2022-12-31",
+        1500000000
+      ],
+      [
+        "2023-12-31",
+        1500000000
+      ],
+      [
+        "2024-12-31",
+        1500000000
+      ],
+      [
+        "2025-12-31",
+        1500000000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2021-12-31",
+        1935000000
+      ],
+      [
+        "2022-12-31",
+        2068000000
+      ],
+      [
+        "2023-12-31",
+        2199000000
+      ],
+      [
+        "2024-12-31",
+        2500000000
+      ],
+      [
+        "2025-12-31",
+        2481000000
+      ]
+    ],
+    "steuern": [
+      [
+        "2021-12-31",
+        22185000000
+      ],
+      [
+        "2022-12-31",
+        24167000000
+      ],
+      [
+        "2023-12-31",
+        25175000000
+      ],
+      [
+        "2024-12-31",
+        27370000000
+      ],
+      [
+        "2025-12-31",
+        23709000000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "aktienrueckkauf": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-24",
+  "human_review": "pending"
+}
