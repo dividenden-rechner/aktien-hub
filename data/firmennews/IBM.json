@@ -1,7 +1,7 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,14 +9,6 @@
    "quelle": "Unternehmen",
    "link": "https://newsroom.ibm.com/campaign?item=3101",
    "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
-   "quelle": "Unternehmen",
-   "link": "https://newsroom.ibm.com/campaign?item=3099",
-   "datum": "2026-12-10",
    "sprache": "en",
    "typ": "pm"
   }

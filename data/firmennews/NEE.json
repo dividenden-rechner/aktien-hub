@@ -1,7 +1,15 @@
 {
  "hub": "NEE",
  "name": "NEXTERA ENERGY INC",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  }
+ ]
 }

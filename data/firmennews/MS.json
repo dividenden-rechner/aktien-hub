@@ -1,9 +1,23 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-23",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEFMb0hhTS1WRHpZRUZoQkRxcnpuTzh5NjNBaXJrR2xNY1B6OERQTFNKbHhSM0NjNnJrMngyTC1FLXpaTHN2MU1DRkpKOWduSHVVTjVXdjNZWllnYmt6ei1IeG1sMGdmb1AzbFd1V0FJQU5WRTVmREw4OHhwa0M1YWZySW1KVXQ2ZVpFVU5hVGxoN1BhLTF6c2c3NmpWU3kzNDRkZ1l1OThrSjdQeGZ0RjFzWQ?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  },
+  {
+   "titel": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEtDWm9LVTk4S2pPb3hUT01MaVl1WDFibmJxSnhOQzdNWUktRmEyc2gtZ0h1djJFd296TnVsaW9aNlVsbk1mYnhMaVRUUkdwVjVISWhBMURtUXZ0SENCcEw4OEkzOWhHZ1d2VGRTRzNJWl9OazVXTjZSWVpwa2pqMHF2dUVxMlpBc2pmTk1GcXFtMVJIaGdLM1RXSmZRa0c4OEZ5T2g4YTM?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "Morgan Stanley's Jim Lacamp: Rates will start falling late next year",
    "quelle": "CNBC",
@@ -44,20 +58,6 @@
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNoQm9QMW1MaGRqLXpHZHVmbHNHaWZhOVI5TkZGWC01b2NWbWh6Wlg3dFRZMS1ncTFnTDhuYWpCc29mcnZITktneEV5SUpKQ1lCRnhQckE2WWtnOWVJc29MdmtkVUpscGZ1UDE4eFNCYUJFT0U0b2Frc1dCWlFVb1NWMFg3NXlTZVFSVm83b1gtOEduSkdRR0lwNkVMSE5N?oc=5",
    "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "»Die rasant steigenden Gehälter sind wie goldene Handschellen.«",
-   "quelle": "Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTREbDFMM0RsMnltNzRWaG9ILUdXMDBLdzBFWWRIUml6Zy1udzY1VFlNb2lxNXc1X3BJR2tFUW1zS2FiRGVUMmZVd0xHU0ktaTVDeDVRZTB4SDF0ZXpfcWZIWjZHcXpxMWY1czNaN3hIeTk2ZVQ3RWdlalZKaEVfVDZRUFhJS2xhSGtqZHF1a3psWEp6dnBWalB5cnN6d3pRNzYwNkJJdzlPRHp3bDJQRXNTZzFhV3YwV3VXSXoxTFN4SVZVMUJ0LUF6UEJBM2V4cEY2cml3V3BlaDYzaTBUTldyRjhXQWV1?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "de"
-  },
-  {
-   "titel": "Microsoft Stock Is Morgan Stanley’s Top Software Pick for 2027 and It’s a Bold Choice",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX29mTTZKREtHbGt1ekFaRnhBeDFNbU1aZWc4SjNpVi1mWWRqNUJSSUU1UkZuemFFdThaSjNHRl9CejYwd3NOcVREWWhRQmk3d1YzbnFLSVVlVi1YbUVNczAtSVJHbVBFVTY1OXVKWjFscW9rSHN3Qkl2bFZPLUR6dE9XOEVfWVA5R0hqWko2TlpXeC1Q?oc=5",
-   "datum": "2026-12-17",
    "sprache": "en"
   }
  ]

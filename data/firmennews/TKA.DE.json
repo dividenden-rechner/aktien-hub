@@ -1,16 +1,9 @@
 {
  "hub": "TKA.DE",
  "name": "thyssenkrupp",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Licensable picture: CEO of Thyssenkrupp Hiesinger poses in front of the company's headquarters in Essen",
-   "quelle": "Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLURwWlRkUnVLYWQ0X2VmN204UzA0b3NTRHpUeE9mdlZGU3p4MEtScWdDdF9meHhobXE4Z3dUSnY4RmdSLTR5NW16cGd1LXdSMTkzazRyU2FJdkw3dlZrNDRpeHp6Q0ZRN3MyMnphQUVCU0xTV25uWHhaZnBpRFhTMFBXWVhDLU5WSEhYZG1Zc3hmd3A2bElBbFZxUkRISDRVQ2t1ai1fR0YwVzJ2T0VrdWJKZkRGV2lRTVhmZDVWbUdaRjJmU0NTUk5TSGNIenZDeVlFSXotelZrcE9NeHdJVzBoY1pTQk55Vks1bmNiQTdXYWJRN0lQcG1ldXBWckdRR1dadg?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  },
   {
    "titel": "Licensable picture: ThyssenKrupp steel factory in Duisburg",
    "quelle": "Reuters Connect",
@@ -19,9 +12,23 @@
    "sprache": "en"
   },
   {
+   "titel": "Licensable picture: CEO of Thyssenkrupp Hiesinger poses in front of the company's headquarters in Essen",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPZmNKMkFBamNSeFF3NDc4QWk4aWI1azFfTVlJWHQ4MER6d3hYbWtjMkl2amZmWEx6RHowUTVjMXNhN0ZjOUtvSUZyS0Z0dDZNNTNHQl9wTUJscUtGaHUxR01tdnFIQWNEZmRfRVo2LTB2ZUFOakVHYVE3VDB2d01BNHVBZ0ZLTmk3b2t0NmxLNkZvZFIyanpxUmoxZDNpYTFGTXRQaTNQYlgtQ2ZIUHRYTHZ0SlJIbGE3NTZDVFZBaVM5SlZrRmw5dTlCR0szZXZ0Z3BHVzlPWXhRSDNmc1ZlTm03Y0xJWkNzSkJORzhYdnJJb0I1OWY0Tl9MMklSMFIxLWE1X0lyUW9qcTdFQ29rS21MQXRCTVpUaWZRV3ZNUHAzSHQwME1zUVVraUp0cGhEeW13RjhEbHJsbk5UbEdtT1RrTzJLT2sxZllOQW1qY1RobkNUOEtTcG5ZZDVKLUlKcDlZNVBHX29mNkds?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
    "titel": "Licensable picture: A worker of German steelmaker ThyssenKrupp controls a blast furnace in Duisburg",
    "quelle": "Reuters Connect",
    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOWjZsa0MyeTZxR2tzT0U4QXlBTDN1bUZkRXA1OE9kbmhHQkNWMmQwZm43YURfRW5hWVBSbl9rRTktMEEya0w1M2JSYTkyQnZia0ZNSHlqbnB6ZTJxb190N3A0N1RMUVVHRHNsWW5BMVozWk90ejNwRHZPVVdKVTRCcnBJYWNiRkxtdmJDUXp0akRTR0RhbWd6Yms5ajhoR1dlek93Y3R0RWZvejYtMU9DREN1bkxtRHhpWG5pcHdmQWs2LW1tX0NlNWNHcXNKTk00SUNsTzh2VUw5UTJ0d21XR1hWTEIyX0UtV05DdmN2enV1QXN6Y29YX3dWNG1XeWRCNVFQRFdkUGR0c2dmYVh2NWdCTjhmMXg5bFo5UmRGajJIaUJSWlpkYlB4SURyc1RDTUd4LTJIUnNxMUN5NDltWDJyX2dBdnFSMEpOY1pMUUJQX0QyQmhlLUZkRmh3a1dJRmRhSTFRaw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
+  {
+   "titel": "Licensable picture: ThyssenKrupp AG annual news conference",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPU0F2aURESDFleWNqR0NVR3pMZnBlZ3NGSmVoZFJCUDQzd2U4X3lQMnlOQjRvMmROYTRrY3dqQm1vUVJuRmprYjl3TEZabWNmTkVfUVJlRnIzNDhtRDNZcmFUTWFoTmE4UHpmc01wVUNUQ0ZDX3VOMGUta3laVmVlRFdQNERiektPREtCd0VsWXZyX1hrUGFqRFllMWhRYjFvMmFMV25xM0ZaeUtsM1ROSkZrTXVVWHFiQlV5TG1jS0x0R0lfVk1Pd25CaUdCNHE2b2l1Q1k0ZkM2RzB0bVdRX3J4aVJFa0VSRlF4TzJsZEtPaVJzSmlGOTVMTGxiZy1oQUFHTV9PZU5Fb2NOS2FSTnFsSDV0U1dMVW9vSmZCUUxsYXpvdjRRalpiVGtOWGs?oc=5",
    "datum": "2026-12-17",
    "sprache": "en"
   },

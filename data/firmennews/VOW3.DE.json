@@ -1,7 +1,7 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -25,14 +25,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
    "datum": "2026-12-15",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Volkswagen Group plans to develop tailor-made chips for next-generation vehicles with technology partners",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
-   "datum": "2026-12-11",
    "sprache": "en",
    "typ": "pm"
   }

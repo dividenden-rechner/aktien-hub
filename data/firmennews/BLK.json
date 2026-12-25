@@ -1,22 +1,7 @@
 {
  "hub": "BLK",
  "name": "BlackRock, Inc.",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEpDUk13WWdEd0hfSTJoTG5TNjd1ek5aTmZpeGpQNnBWb3J2YzlLN2JGM05Nd2ZZNGtSaC1CVkV3X08telJVU0FqYWxiYXFUbU9hblhHUElrbGNZWVlDaHA2Q0w1Rmg5SE1hV3BNZ3JxNHZRcjRlME9ORzNRaEZFYzlhN19iSGZjTXoyeA?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "de"
-  },
-  {
-   "titel": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

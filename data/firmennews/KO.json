@@ -1,16 +1,9 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-23",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "How Coca-Cola helped develop the modern image of Santa Claus",
-   "quelle": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkEzZy1aX1JWRTNMTUxkanI1OUprWW5WWXUxYWhxMVA4c0tTWVdjUFZWZmRscHdvOVVRNVR5aWYxY0c5VXhpVnprc0xaZWlDVFlOaTQ3NkstNXdCNWtiV3pCd0lMbU1Wem1wTmlzQUlWU1h1Z1RDWlNkOVQyQngySktieVV1N081enMwTTU1VQ?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
   {
    "titel": "Coca-Cola Co. Company & People | COLA",
    "quelle": "Barron's",
@@ -19,32 +12,10 @@
    "sprache": "en"
   },
   {
-   "titel": "Coca-Cola Co. Research & Ratings | COLA",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3NiZ0FZY1QyWGtaMHNjcVRMaUNhUGhBVHp2bm5IanQ3WFp1d3R5VFdBckJJYXg0Q3owcUhLQWNFWFJVbnlXdDc1QjkyVnVQRWZtMXNZVC1POWNFWEtEbE9Sd3dkOXpkSHRvOTlOM0x6d0lOdzdGbXlRSVQ0YlFuTktBOVdGUDJZSWFwRGJ4dE9ZTHdD?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
-   "titel": "Coca-Cola Co. Financials | COLA",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNTFmV0dvR2dHRTZfMmtwTWgxdlIxY2hwV0dwckstLW5vT3BRSDhqWGl2T2FBT1pITVpWMU80NnhmOUJCRlkwZnhiLWdEZTFLQzNOd3VxSU02Y1YyazBOcTQwa3ZRUDZqOVpmZTMxbnFQbUlRaFNVRzU4STFpX3BYVjBETFQ4ZFRRMFZvdw?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
-  },
-  {
    "titel": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
    "quelle": "SEC-Meldung",
    "link": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
    "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Board of Directors of The Coca-Cola Company Elects New Officer",
-   "quelle": "Unternehmen",
-   "link": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1181/board-of-directors-of-the-coca-cola-company-elects-new-officer",
-   "datum": "2026-12-09",
    "sprache": "en",
    "typ": "pm"
   }

@@ -1,15 +1,7 @@
 {
  "hub": "R3NK.DE",
  "name": "Renk Group",
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR0JNS1B0ZDhlaHduZW95WWlNYi1QbnktNWJ5SXVpZ0d3Sl94djZ2TkJhQlFHS0l4dTVPS00yN1h1RWVuUHRqUEpnR1ViN2JXT3VVRW9wTUZxUWpGXzVTVHR4eGNTVEdQNGxjWl9XVm1PYzFyMFk1MTZpU0QweTN1ellUT1lMa0MzZlFvV1FZM1hTSmdBRUlZUGtNRzZubWJpLUxQZDBBa0JJbXF1RVFPVWhlWFRMX0JwLXJueGFibkhNNnFMRFJ4NlFrZDM0V2ZlU0dHMEJmdmk1N2pIemI3cjRPM3pVb0xIT096N0dPem5Xdw?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }
