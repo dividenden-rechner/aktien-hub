@@ -1,7 +1,15 @@
 {
  "hub": "ELG.DE",
  "name": "Elmos Semiconductor SE",
- "stand": "2026-12-23",
+ "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV09OaGxkTkYwdEhuYXowbVBodldkRzZ5bDRrVWlyeHZock5nV1NLWnRWdEt6dTNsSWFxZ2E2OGVpS0c2a19URm0zVHY3X1k2VjBuaFJMenhFVm9nU3ZXaU8wZ2U0aUFlb25kM2Z2VVBVeU1vRVlPMzcxQ0lOMzUxMElJeUg2QTF0cnhBSGpVTExnSzNsbzR6Vm1QQQ?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  }
+ ]
 }

@@ -3,5 +3,13 @@
  "name": "STRYKER CORP",
  "stand": "2026-12-25",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Stryker Investors Allege Misleading Cyberattack Recovery Claims",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXZYX0VNQ0VJckN0Njg0Sklzc0g4b0FrMWFWV3JHZEY2X3lMZmZuRGRPNUR0eWY4UlJTdDE0TDQyc2RDTk5mb3hINDlNMGxWMHFNNlEwYktOaW5fRHFZYUlGd25BRlN6SEk1aTJzYWRwbHAxNHFmbXd0MmhRZHRLd3Vrbk9LWFIzdkZXaHZaMjZLb0FVdV9LWmlIWGRTcF9md1poaHhJcktBUGll?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  }
+ ]
 }
