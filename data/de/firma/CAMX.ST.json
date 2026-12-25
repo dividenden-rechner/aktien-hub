@@ -1,0 +1,452 @@
+{
+  "n": "Camurus AB",
+  "isin": "SE0007692850",
+  "land": "SE",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "SEK",
+  "std": "IFRS",
+  "quelle": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "camurus.com",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        335997000
+      ],
+      [
+        "2021-12-31",
+        600570000
+      ],
+      [
+        "2022-12-31",
+        956340000
+      ],
+      [
+        "2023-12-31",
+        1716850000
+      ],
+      [
+        "2024-12-31",
+        1867581000
+      ],
+      [
+        "2025-12-31",
+        2265378000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        -205232000
+      ],
+      [
+        "2021-12-31",
+        -110574000
+      ],
+      [
+        "2022-12-31",
+        71956000
+      ],
+      [
+        "2023-12-31",
+        525903000
+      ],
+      [
+        "2024-12-31",
+        469165000
+      ],
+      [
+        "2025-12-31",
+        873928000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        -167265000
+      ],
+      [
+        "2021-12-31",
+        -90446000
+      ],
+      [
+        "2022-12-31",
+        55553000
+      ],
+      [
+        "2023-12-31",
+        431442000
+      ],
+      [
+        "2024-12-31",
+        428394000
+      ],
+      [
+        "2025-12-31",
+        735568000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        -238800000
+      ],
+      [
+        "2021-12-31",
+        -143400000
+      ],
+      [
+        "2022-12-31",
+        101200000
+      ],
+      [
+        "2023-12-31",
+        606900000
+      ],
+      [
+        "2024-12-31",
+        387990000
+      ],
+      [
+        "2025-12-31",
+        869302000
+      ]
+    ],
+    "capex": [
+      [
+        "2024-12-31",
+        29371000
+      ],
+      [
+        "2025-12-31",
+        138524000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        847400000
+      ],
+      [
+        "2021-12-31",
+        848900000
+      ],
+      [
+        "2022-12-31",
+        995000000
+      ],
+      [
+        "2023-12-31",
+        1493001000
+      ],
+      [
+        "2024-12-31",
+        3289681000
+      ],
+      [
+        "2025-12-31",
+        4235415000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-12-31",
+        462000000
+      ],
+      [
+        "2021-12-31",
+        412000000
+      ],
+      [
+        "2022-12-31",
+        566000000
+      ],
+      [
+        "2023-12-31",
+        1189840000
+      ],
+      [
+        "2024-12-31",
+        2852699000
+      ],
+      [
+        "2025-12-31",
+        3725967000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        52678000
+      ],
+      [
+        "2021-12-31",
+        54451000
+      ],
+      [
+        "2022-12-31",
+        55067000
+      ],
+      [
+        "2023-12-31",
+        55477000
+      ],
+      [
+        "2024-12-31",
+        58008000
+      ],
+      [
+        "2025-12-31",
+        59234000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        -3.18
+      ],
+      [
+        "2021-12-31",
+        -1.66
+      ],
+      [
+        "2022-12-31",
+        1.01
+      ],
+      [
+        "2023-12-31",
+        7.78
+      ],
+      [
+        "2024-12-31",
+        7.39
+      ],
+      [
+        "2025-12-31",
+        12.42
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0
+      ],
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        1044000000
+      ],
+      [
+        "2021-12-31",
+        1082000000
+      ],
+      [
+        "2022-12-31",
+        1305000000
+      ],
+      [
+        "2023-12-31",
+        1908000000
+      ],
+      [
+        "2024-12-31",
+        3757012000
+      ],
+      [
+        "2025-12-31",
+        4739976000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2024-12-31",
+        3549116000
+      ],
+      [
+        "2025-12-31",
+        4437974000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-12-31",
+        140223000
+      ],
+      [
+        "2025-12-31",
+        111622000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2024-12-31",
+        438626000
+      ],
+      [
+        "2025-12-31",
+        367174000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2024-12-31",
+        467331000
+      ],
+      [
+        "2025-12-31",
+        504561000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2021-12-31",
+        12681000
+      ],
+      [
+        "2022-12-31",
+        12936000
+      ],
+      [
+        "2023-12-31",
+        13987000
+      ],
+      [
+        "2024-12-31",
+        14637000
+      ],
+      [
+        "2025-12-31",
+        25006000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2024-12-31",
+        1084000
+      ],
+      [
+        "2025-12-31",
+        5758000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2024-12-31",
+        84427000
+      ],
+      [
+        "2025-12-31",
+        64927000
+      ]
+    ],
+    "steuern": [
+      [
+        "2024-12-31",
+        -124128000
+      ],
+      [
+        "2025-12-31",
+        -197524000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        300713000
+      ],
+      [
+        "2021-12-31",
+        515218000
+      ],
+      [
+        "2022-12-31",
+        853075000
+      ],
+      [
+        "2023-12-31",
+        1594502000
+      ],
+      [
+        "2024-12-31",
+        1738074000
+      ],
+      [
+        "2025-12-31",
+        2109242000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Schweden Top 27 Paket SE-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}
