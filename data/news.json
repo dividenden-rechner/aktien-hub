@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T01:20:07.401952+00:00",
+ "updated": "2026-12-25T10:31:53.977188+00:00",
  "items": [
+  {
+   "sym": "4519.T",
+   "name": "Chugai Pharma",
+   "title": "Pharmaceutical Industry Joins Forces Against Cyber Threats with the Establishment of “J-Pharma-ISAC”",
+   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261225153000_1323.html",
+   "date": "2026-12-25T06:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "8766.T",
+   "name": "Tokio Marine",
+   "title": "261225 Economic Value-based Solvency Margin Ratio of Tokio Marine Holdings (Consolidated) as of September 30, 2026",
+   "link": "https://www.tokiomarinehd.com/en/newsroom/topics/2026/pdf/261225_01.pdf",
+   "date": "2026-12-24T15:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "CAP.PA",
    "name": "Capgemini",
@@ -2418,15 +2436,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "4519.T",
-   "name": "Chugai Pharma",
-   "title": "24-Week Data from Japanese Phase I/II Study of ranibizumab (Port Delivery Platform with ranibizumab) Presented at the JRVS Annual Meeting",
-   "link": "https://www.chugai-pharm.co.jp/english/news/detail/20261204153000_1308.html",
-   "date": "2026-12-04T06:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "9432.T",
    "name": "NTT",
    "title": "NTT DATA Recognized as a Leader in IDC MarketScape for Worldwide AI-Driven Digital Strategy and Consulting Services for Oil and Gas Companies 2026",
@@ -4528,24 +4537,6 @@
    "quelle": "SEC",
    "kat": "Quartalszahlen",
    "form": "8-K"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Izalontamab Brengitecan (Iza-Bren) Doubles Median Progression-Free Survival in Patients with Previously-Treated EGFR-Mutated Non-Small Cell Lung Cancer Compared to Chemotherapy in the Phase 3 PANKU-Lung01 Study",
-   "link": "https://news.bms.com/news/details/2026/Izalontamab-Brengitecan-Iza-Bren-Doubles-Median-Progression-Free-Survival-in-Patients-with-Previously-Treated-EGFR-Mutated-Non-Small-Cell-Lung-Cancer-Compared-to-Chemotherapy-in-the-Phase-3-PANKU-Lung01-Study/default.aspx",
-   "date": "2026-10-26T07:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "9983.T",
-   "name": "Fast Retailing",
-   "title": "Announcements and Notices - [Other - Miscellaneous] [PDF:178KB]",
-   "link": "/eng/ir/news/pdf/2610261300_hdr_eng.pdf",
-   "date": "2026-10-26T04:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
   }
  ],
  "errors": [
