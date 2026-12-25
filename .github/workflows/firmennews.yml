@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Bildbibliotheken
+        run: pip install pillow numpy scipy
       - name: Logos speichern
         run: python tools/hub_logos.py
       - name: Firmen-Meldungen abrufen
