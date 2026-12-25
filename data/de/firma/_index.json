@@ -17,6 +17,12 @@
   "FR",
   "2025-12-31"
  ],
+ "ACP.WA": [
+  "Asseco Poland S.A.",
+  "PLASSEC00014",
+  "PL",
+  "2025-12-31"
+ ],
  "ADS.DE": [
   "Adidas",
   "DE000A1EWWW0",
@@ -71,10 +77,22 @@
   "CH",
   "2025-12-31"
  ],
+ "ALE.WA": [
+  "Allegro.eu S.A.",
+  "LU2237380790",
+  "LU",
+  "2025-12-31"
+ ],
  "ALPHA.AT": [
   "Alpha Bank S.A.",
   "GRS830003000",
   "GR",
+  "2025-12-31"
+ ],
+ "ALR.WA": [
+  "Alior Bank S.A.",
+  "PLALIOR00045",
+  "PL",
   "2025-12-31"
  ],
  "AMRZ.SW": [
@@ -93,6 +111,12 @@
   "Apotea AB (publ)",
   "SE0023313762",
   "SE",
+  "2025-12-31"
+ ],
+ "ASB.WA": [
+  "ASBISc Enterprises Plc",
+  "CY1000031710",
+  "CY",
   "2025-12-31"
  ],
  "ASMDEE-B.ST": [
@@ -137,6 +161,12 @@
   "GB",
   "2025-12-31"
  ],
+ "BDX.WA": [
+  "Budimex S.A.",
+  "PLBUDMX00013",
+  "PL",
+  "2025-12-31"
+ ],
  "BEI.DE": [
   "Beiersdorf",
   "DE0005200000",
@@ -148,6 +178,24 @@
   "GRS282183003",
   "GR",
   "2025-12-31"
+ ],
+ "BFT.WA": [
+  "Benefit Systems S.A.",
+  "PLBNFTS00018",
+  "PL",
+  "2025-12-31"
+ ],
+ "BHW.WA": [
+  "Bank Handlowy w Warszawie S.A.",
+  "PLBH00000012",
+  "PL",
+  "2025-12-31"
+ ],
+ "BIO.WA": [
+  "BIOTON S.A.",
+  "PLBIOTN00029",
+  "PL",
+  "2019-12-31"
  ],
  "BIOA-B.ST": [
   "BioArctic AB",
@@ -177,6 +225,12 @@
   "BNP Paribas SA",
   "FR0000131104",
   "FR",
+  "2025-12-31"
+ ],
+ "BNP.WA": [
+  "BNP Paribas Bank Polska S.A.",
+  "PLBGZ0000010",
+  "PL",
   "2025-12-31"
  ],
  "BNR.DE": [
@@ -239,6 +293,12 @@
   "FR",
   "2025-12-31"
  ],
+ "CDR.WA": [
+  "CD PROJEKT S.A.",
+  "PLOPTTC00011",
+  "PL",
+  "2025-12-31"
+ ],
  "CFR.SW": [
   "Compagnie Financière Richemont AG",
   "CH0210483332",
@@ -255,6 +315,12 @@
   "Continental",
   "DE0005439004",
   "DE",
+  "2025-12-31"
+ ],
+ "CPS.WA": [
+  "Cyfrowy Polsat S.A.",
+  "PLCFRPT00013",
+  "PL",
   "2025-12-31"
  ],
  "CREDIA.AT": [
@@ -305,6 +371,12 @@
   "GB",
   "2025-06-30"
  ],
+ "DNP.WA": [
+  "Dino Polska S.A.",
+  "PLDINPL00011",
+  "PL",
+  "2025-12-31"
+ ],
  "DSY.PA": [
   "Dassault Systèmes SE",
   "FR0014003TT8",
@@ -315,6 +387,12 @@
   "Deutsche Telekom",
   "DE0005557508",
   "DE",
+  "2025-12-31"
+ ],
+ "EBP.WA": [
+  "Erste Group Bank AG",
+  "AT0000652011",
+  "AT",
   "2025-12-31"
  ],
  "EL.PA": [
@@ -351,6 +429,12 @@
   "Bouygues",
   "FR0000120503",
   "FR",
+  "2025-12-31"
+ ],
+ "ENA.WA": [
+  "Enea S.A.",
+  "PLENEA000013",
+  "PL",
   "2025-12-31"
  ],
  "ENGI.PA": [
@@ -599,6 +683,12 @@
   "DE",
   "2025-12-31"
  ],
+ "ING.WA": [
+  "ING Bank Śląski S.A.",
+  "PLBSK0000017",
+  "PL",
+  "2025-12-31"
+ ],
  "INH.DE": [
   "INDUS Holding AG",
   "DE0006200108",
@@ -623,6 +713,12 @@
   "GB",
   "2025-12-31"
  ],
+ "JSW.WA": [
+  "Jastrzębska Spółka Węglowa S.A.",
+  "PLJSW0000015",
+  "PL",
+  "2025-12-31"
+ ],
  "JUN3.DE": [
   "Jungheinrich AG",
   "DE0006219934",
@@ -641,6 +737,12 @@
   "FR",
   "2025-12-31"
  ],
+ "KGH.WA": [
+  "KGHM Polska Miedź S.A.",
+  "PLKGHM000017",
+  "PL",
+  "2025-12-31"
+ ],
  "KINV-B.ST": [
   "Kinnevik AB",
   "SE0022060521",
@@ -653,10 +755,22 @@
   "DE",
   "2025-12-31"
  ],
+ "KRU.WA": [
+  "Kruk S.A.",
+  "PLKRK0000010",
+  "PL",
+  "2025-12-31"
+ ],
  "KSB.DE": [
   "KSB SE & Co. KGaA",
   "DE0006292006",
   "DE",
+  "2025-12-31"
+ ],
+ "KTY.WA": [
+  "Grupa Kęty S.A.",
+  "PLKETY000011",
+  "PL",
   "2025-12-31"
  ],
  "LEG.DE": [
@@ -689,6 +803,12 @@
   "CH",
   "2025-12-31"
  ],
+ "LPP.WA": [
+  "LPP S.A.",
+  "PLLPP0000011",
+  "PL",
+  "2026-01-31"
+ ],
  "LR.PA": [
   "Legrand SA",
   "FR0010307819",
@@ -707,10 +827,28 @@
   "DE",
   "2025-12-31"
  ],
+ "MBK.WA": [
+  "mBank S.A.",
+  "PLBRE0000012",
+  "PL",
+  "2025-12-31"
+ ],
  "MC.PA": [
   "LVMH Moët Hennessy Louis Vuitton SE",
   "FR0000121014",
   "FR",
+  "2025-12-31"
+ ],
+ "MDV.WA": [
+  "Modivo S.A.",
+  "PLCCC0000016",
+  "PL",
+  "2026-01-31"
+ ],
+ "MIL.WA": [
+  "Bank Millennium S.A.",
+  "PLBIG0000016",
+  "PL",
   "2025-12-31"
  ],
  "ML.PA": [
@@ -791,6 +929,12 @@
   "GB",
   "2025-11-30"
  ],
+ "OPL.WA": [
+  "Orange Polska S.A.",
+  "PLTLKPL00017",
+  "PL",
+  "2025-12-31"
+ ],
  "OPTIMA.AT": [
   "Optima Bank S.A.",
   "GRS533003000",
@@ -815,11 +959,29 @@
   "DE",
   "2025-12-31"
  ],
+ "PCO.WA": [
+  "Pepco Group N.V.",
+  "NL0015000AU7",
+  "NL",
+  "2025-09-30"
+ ],
+ "PEO.WA": [
+  "Bank Polska Kasa Opieki S.A.",
+  "PLPEKAO00016",
+  "PL",
+  "2025-12-31"
+ ],
  "PFD.L": [
   "Premier Foods PLC",
   "GB00B7N0K053",
   "GB",
   "2025-03-29"
+ ],
+ "PGE.WA": [
+  "PGE Polska Grupa Energetyczna S.A.",
+  "PLPGER000010",
+  "PL",
+  "2025-12-31"
  ],
  "PGHN.SW": [
   "Partners Group Holding AG",
@@ -831,6 +993,18 @@
   "Primary Health Properties PLC",
   "GB00BYRJ5J14",
   "GB",
+  "2025-12-31"
+ ],
+ "PKN.WA": [
+  "ORLEN S.A.",
+  "PLPKN0000018",
+  "PL",
+  "2025-12-31"
+ ],
+ "PKO.WA": [
+  "Powszechna Kasa Oszczędności Bank Polski S.A.",
+  "PLPKO0000016",
+  "PL",
   "2025-12-31"
  ],
  "PNE3.DE": [
@@ -863,10 +1037,22 @@
   "DE",
   "2025-12-31"
  ],
+ "PZU.WA": [
+  "Powszechny Zakład Ubezpieczeń S.A.",
+  "PLPZU0000011",
+  "PL",
+  "2025-12-31"
+ ],
  "R3NK.DE": [
   "Renk Group",
   "DE000RENK730",
   "DE",
+  "2025-12-31"
+ ],
+ "RBW.WA": [
+  "Rainbow Tours S.A.",
+  "PLRNBWT00031",
+  "PL",
   "2025-12-31"
  ],
  "RHM.DE": [
@@ -1013,6 +1199,12 @@
   "CH",
   "2025-12-31"
  ],
+ "SNT.WA": [
+  "Synektik S.A.",
+  "PLSNKTK0001",
+  "PL",
+  "2025-09-30"
+ ],
  "SOBI.ST": [
   "Swedish Orphan Biovitrum AB (publ)",
   "SE0000872095",
@@ -1090,6 +1282,12 @@
   "DE000TKMS001",
   "DE",
   "2025-09-30"
+ ],
+ "TPE.WA": [
+  "Tauron Polska Energia S.A.",
+  "PLTAURN00011",
+  "PL",
+  "2025-12-31"
  ],
  "TPEIR.AT": [
   "Piraeus Bank S.A.",
@@ -1187,10 +1385,22 @@
   "SE",
   "2025-12-31"
  ],
+ "XTB.WA": [
+  "XTB S.A.",
+  "PLXTRDM00011",
+  "PL",
+  "2025-12-31"
+ ],
  "YUBICO.ST": [
   "Yubico AB",
   "SE0015657788",
   "SE",
+  "2025-12-31"
+ ],
+ "ZAB.WA": [
+  "Żabka Group S.A.",
+  "LU2910446546",
+  "LU",
   "2025-12-31"
  ],
  "ZEG.L": [

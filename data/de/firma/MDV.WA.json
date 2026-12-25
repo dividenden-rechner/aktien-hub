@@ -1,0 +1,148 @@
+{
+  "n": "Modivo S.A.",
+  "isin": "PLCCC0000016",
+  "land": "PL",
+  "sektor": "",
+  "gj": "2026-01-31",
+  "w": "PLN",
+  "std": "IFRS",
+  "quelle": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+  "url": "",
+  "k": {
+    "umsatz": [
+      [
+        "2024-01-31",
+        9440000000
+      ],
+      [
+        "2025-01-31",
+        10235000000
+      ],
+      [
+        "2026-01-31",
+        10896000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2024-01-31",
+        -56100000
+      ],
+      [
+        "2025-01-31",
+        925100000
+      ],
+      [
+        "2026-01-31",
+        21800000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2024-01-31",
+        821000000
+      ],
+      [
+        "2025-01-31",
+        1312000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-01-31",
+        841100000
+      ],
+      [
+        "2025-01-31",
+        1800000000
+      ],
+      [
+        "2026-01-31",
+        2200000000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2024-01-31",
+        7346000000
+      ],
+      [
+        "2025-01-31",
+        9052000000
+      ],
+      [
+        "2026-01-31",
+        11000000000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2024-01-31",
+        0
+      ],
+      [
+        "2025-01-31",
+        0
+      ],
+      [
+        "2026-01-31",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-01-31",
+        68900000
+      ],
+      [
+        "2025-01-31",
+        68900000
+      ],
+      [
+        "2026-01-31",
+        77000000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2024-01-31",
+        -0.85
+      ],
+      [
+        "2025-01-31",
+        13.43
+      ],
+      [
+        "2026-01-31",
+        0.29
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2024-01-31",
+        0
+      ],
+      [
+        "2025-01-31",
+        0
+      ],
+      [
+        "2026-01-31",
+        0
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "gewinn": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "operativer_cf": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "eigenkapital": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "bilanzsumme": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "dividenden_gezahlt": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "aktien_verw": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "eps_verw": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)",
+    "dividende_je_aktie": "Muse Polen WIG30 Paket PL-35 (Finanzdaten)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}
