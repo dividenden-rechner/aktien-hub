@@ -1,0 +1,492 @@
+{
+  "n": "Jumbo S.A.",
+  "isin": "GRS282183003",
+  "land": "GR",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.jumbo.gr",
+  "k": {
+    "umsatz": [
+      [
+        "2020-12-31",
+        694030000
+      ],
+      [
+        "2021-12-31",
+        831920000
+      ],
+      [
+        "2022-12-31",
+        949380000
+      ],
+      [
+        "2023-12-31",
+        1081390000
+      ],
+      [
+        "2024-12-31",
+        1149870000
+      ],
+      [
+        "2025-12-31",
+        1232900000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2020-12-31",
+        172120000
+      ],
+      [
+        "2021-12-31",
+        264470000
+      ],
+      [
+        "2022-12-31",
+        301210000
+      ],
+      [
+        "2023-12-31",
+        361210000
+      ],
+      [
+        "2024-12-31",
+        383160000
+      ],
+      [
+        "2025-12-31",
+        392160000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-12-31",
+        138670000
+      ],
+      [
+        "2021-12-31",
+        216590000
+      ],
+      [
+        "2022-12-31",
+        248600000
+      ],
+      [
+        "2023-12-31",
+        303000000
+      ],
+      [
+        "2024-12-31",
+        320100000
+      ],
+      [
+        "2025-12-31",
+        320310000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2020-12-31",
+        184000000
+      ],
+      [
+        "2021-12-31",
+        351460000
+      ],
+      [
+        "2022-12-31",
+        186940000
+      ],
+      [
+        "2023-12-31",
+        323920000
+      ],
+      [
+        "2024-12-31",
+        300690000
+      ],
+      [
+        "2025-12-31",
+        296910000
+      ]
+    ],
+    "capex": [
+      [
+        "2020-12-31",
+        26830000
+      ],
+      [
+        "2021-12-31",
+        60510000
+      ],
+      [
+        "2022-12-31",
+        65050000
+      ],
+      [
+        "2023-12-31",
+        86640000
+      ],
+      [
+        "2024-12-31",
+        66340000
+      ],
+      [
+        "2025-12-31",
+        38380000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2020-12-31",
+        1220000000
+      ],
+      [
+        "2021-12-31",
+        1330000000
+      ],
+      [
+        "2022-12-31",
+        1420000000
+      ],
+      [
+        "2023-12-31",
+        1330000000
+      ],
+      [
+        "2024-12-31",
+        1410000000
+      ],
+      [
+        "2025-12-31",
+        1580000000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2021-12-31",
+        825320000
+      ],
+      [
+        "2022-12-31",
+        793710000
+      ],
+      [
+        "2023-12-31",
+        434000000
+      ],
+      [
+        "2024-12-31",
+        444820000
+      ],
+      [
+        "2025-12-31",
+        536670000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2021-12-31",
+        104800000
+      ],
+      [
+        "2022-12-31",
+        157090000
+      ],
+      [
+        "2023-12-31",
+        400980000
+      ],
+      [
+        "2024-12-31",
+        217700000
+      ],
+      [
+        "2025-12-31",
+        131530000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2020-12-31",
+        136060000
+      ],
+      [
+        "2021-12-31",
+        136060000
+      ],
+      [
+        "2022-12-31",
+        136060000
+      ],
+      [
+        "2023-12-31",
+        136060000
+      ],
+      [
+        "2024-12-31",
+        136060000
+      ],
+      [
+        "2025-12-31",
+        134370000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-12-31",
+        1.02
+      ],
+      [
+        "2021-12-31",
+        1.59
+      ],
+      [
+        "2022-12-31",
+        1.83
+      ],
+      [
+        "2023-12-31",
+        2.23
+      ],
+      [
+        "2024-12-31",
+        2.35
+      ],
+      [
+        "2025-12-31",
+        2.38
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-12-31",
+        0.89
+      ],
+      [
+        "2021-12-31",
+        0.77
+      ],
+      [
+        "2022-12-31",
+        1.16
+      ],
+      [
+        "2023-12-31",
+        2.9499999999999997
+      ],
+      [
+        "2024-12-31",
+        1.6
+      ],
+      [
+        "2025-12-31",
+        0.9726
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2024-12-31",
+        23670000
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-12-31",
+        1670000000
+      ],
+      [
+        "2021-12-31",
+        1800000000
+      ],
+      [
+        "2022-12-31",
+        1900000000
+      ],
+      [
+        "2023-12-31",
+        1620000000
+      ],
+      [
+        "2024-12-31",
+        1710000000
+      ],
+      [
+        "2025-12-31",
+        1870000000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2021-12-31",
+        1080000000
+      ],
+      [
+        "2022-12-31",
+        1160000000
+      ],
+      [
+        "2023-12-31",
+        795230000
+      ],
+      [
+        "2024-12-31",
+        853960000
+      ],
+      [
+        "2025-12-31",
+        1020000000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2021-12-31",
+        168220000
+      ],
+      [
+        "2022-12-31",
+        187290000
+      ],
+      [
+        "2023-12-31",
+        195750000
+      ],
+      [
+        "2024-12-31",
+        197550000
+      ],
+      [
+        "2025-12-31",
+        210280000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2021-12-31",
+        469130000
+      ],
+      [
+        "2022-12-31",
+        477710000
+      ],
+      [
+        "2023-12-31",
+        290540000
+      ],
+      [
+        "2024-12-31",
+        298230000
+      ],
+      [
+        "2025-12-31",
+        296060000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2025-12-31",
+        42810000
+      ]
+    ],
+    "steuern": [
+      [
+        "2020-12-31",
+        29100000
+      ],
+      [
+        "2021-12-31",
+        46500000
+      ],
+      [
+        "2022-12-31",
+        52500000
+      ],
+      [
+        "2023-12-31",
+        66200000
+      ],
+      [
+        "2024-12-31",
+        70200000
+      ],
+      [
+        "2025-12-31",
+        74800000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2020-12-31",
+        359400000
+      ],
+      [
+        "2021-12-31",
+        463050000
+      ],
+      [
+        "2022-12-31",
+        530850000
+      ],
+      [
+        "2023-12-31",
+        603040000
+      ],
+      [
+        "2024-12-31",
+        639480000
+      ],
+      [
+        "2025-12-31",
+        674590000
+      ]
+    ],
+    "ebitda": [
+      [
+        "2023-12-31",
+        398100000
+      ],
+      [
+        "2024-12-31",
+        424550000
+      ],
+      [
+        "2025-12-31",
+        436400000
+      ]
+    ],
+    "ebitda_ber": [
+      [
+        "2024-12-31",
+        413770000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "aktienrueckkauf": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "ebitda_ber": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}

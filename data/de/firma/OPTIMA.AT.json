@@ -1,0 +1,214 @@
+{
+  "n": "Optima Bank S.A.",
+  "isin": "GRS533003000",
+  "land": "GR",
+  "sektor": "",
+  "gj": "2025-12-31",
+  "w": "EUR",
+  "std": "IFRS",
+  "quelle": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.optimabank.gr",
+  "k": {
+    "umsatz": [
+      [
+        "2023-12-31",
+        193000000
+      ],
+      [
+        "2024-12-31",
+        254700000
+      ],
+      [
+        "2025-12-31",
+        297600000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2023-12-31",
+        136000000
+      ],
+      [
+        "2024-12-31",
+        196800000
+      ],
+      [
+        "2025-12-31",
+        231000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2021-12-31",
+        10050000
+      ],
+      [
+        "2022-12-31",
+        42427000
+      ],
+      [
+        "2023-12-31",
+        103000000
+      ],
+      [
+        "2024-12-31",
+        140200000
+      ],
+      [
+        "2025-12-31",
+        170000000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2023-12-31",
+        510100000
+      ],
+      [
+        "2024-12-31",
+        620300000
+      ],
+      [
+        "2025-12-31",
+        747200000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2021-12-31",
+        0
+      ],
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0
+      ],
+      [
+        "2024-12-31",
+        32500000
+      ],
+      [
+        "2025-12-31",
+        42100000
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2022-12-31",
+        117900000
+      ],
+      [
+        "2023-12-31",
+        161000000
+      ],
+      [
+        "2024-12-31",
+        222600000
+      ],
+      [
+        "2025-12-31",
+        221240000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2021-12-31",
+        0.09
+      ],
+      [
+        "2022-12-31",
+        0.36
+      ],
+      [
+        "2023-12-31",
+        0.64
+      ],
+      [
+        "2024-12-31",
+        0.63
+      ],
+      [
+        "2025-12-31",
+        0.77
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2022-12-31",
+        0
+      ],
+      [
+        "2023-12-31",
+        0.1467
+      ],
+      [
+        "2024-12-31",
+        0.19
+      ],
+      [
+        "2025-12-31",
+        0.23
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2023-12-31",
+        3868000000
+      ],
+      [
+        "2024-12-31",
+        5541000000
+      ],
+      [
+        "2025-12-31",
+        7558000000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2023-12-31",
+        3357900000
+      ],
+      [
+        "2024-12-31",
+        4920700000
+      ],
+      [
+        "2025-12-31",
+        6810800000
+      ]
+    ],
+    "steuern": [
+      [
+        "2023-12-31",
+        22900000
+      ],
+      [
+        "2024-12-31",
+        36400000
+      ],
+      [
+        "2025-12-31",
+        35900000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Griechenland Top 17 Paket GR-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-25",
+  "human_review": "pending"
+}

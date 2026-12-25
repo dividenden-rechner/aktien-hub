@@ -9175,14 +9175,14 @@
    "isin": "GRS495003006",
    "sektor": "",
    "kurs": true,
-   "div": 0.8048,
-   "rend": 7.36,
-   "umsatz": 1859685160,
-   "gewinn": 147842680,
-   "kgv": 6.6,
+   "div": 0.9,
+   "rend": null,
+   "umsatz": 1859700000,
+   "gewinn": 147800000,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "aegean-airlines",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "AKTR.AT",
@@ -9192,14 +9192,14 @@
    "isin": "GRS432003028",
    "sektor": "",
    "kurs": true,
-   "div": 0.001,
-   "rend": 0.01,
-   "umsatz": 1394998664,
-   "gewinn": 18038508,
-   "kgv": 91.4,
+   "div": 0,
+   "rend": null,
+   "umsatz": 1395000000,
+   "gewinn": 15100000,
+   "kgv": null,
    "boerse": "Frankfurt",
    "slug": "aktor",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "ALPHA.AT",
@@ -9209,14 +9209,14 @@
    "isin": "GRS830003000",
    "sektor": "",
    "kurs": true,
-   "div": 0.0729,
-   "rend": 1.71,
-   "umsatz": null,
-   "gewinn": 943000000,
-   "kgv": 11.3,
+   "div": 0.1142,
+   "rend": null,
+   "umsatz": 2184000000,
+   "gewinn": 917000000,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "alpha-bank",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "ALR.WA",
@@ -9379,14 +9379,14 @@
    "isin": "GRS001003052",
    "sektor": "",
    "kurs": true,
-   "div": null,
+   "div": 0,
    "rend": null,
-   "umsatz": null,
-   "gewinn": 15215000,
-   "kgv": 100.9,
+   "umsatz": 225900000,
+   "gewinn": 15200000,
+   "kgv": null,
    "boerse": "Frankfurt",
    "slug": "credia-bank",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "DOM.WA",
@@ -9430,14 +9430,14 @@
    "isin": "GRS281003004",
    "sektor": "",
    "kurs": true,
-   "div": 0.11,
-   "rend": 3.54,
+   "div": 0.1102,
+   "rend": null,
    "umsatz": 3614517000,
-   "gewinn": 103437000,
-   "kgv": 11.2,
+   "gewinn": 103400000,
+   "kgv": null,
    "boerse": "Frankfurt",
    "slug": "elvalhalcor",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "ENA.WA",
@@ -9464,14 +9464,14 @@
    "isin": "GRS003003035",
    "sektor": "",
    "kurs": true,
-   "div": 0.6676,
-   "rend": 4.06,
-   "umsatz": 2729000000,
+   "div": 0.5072,
+   "rend": null,
+   "umsatz": 2730000000,
    "gewinn": 1160000000,
-   "kgv": 12.8,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "national-bank-of-greece",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "EUROB.AT",
@@ -9481,14 +9481,14 @@
    "isin": "GRS829003003",
    "sektor": "",
    "kurs": true,
-   "div": 0.151,
-   "rend": 3.07,
+   "div": 0.118,
+   "rend": null,
    "umsatz": 3430000000,
    "gewinn": 1362000000,
-   "kgv": 13.3,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "eurobank",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "EYDAP.AT",
@@ -9498,14 +9498,14 @@
    "isin": "GRS359353000",
    "sektor": "",
    "kurs": true,
-   "div": 0.0704,
-   "rend": 0.57,
-   "umsatz": 364674000,
-   "gewinn": -21358000,
+   "div": 0,
+   "rend": null,
+   "umsatz": 364699000,
+   "gewinn": -21360000,
    "kgv": null,
    "boerse": "Frankfurt",
    "slug": "eydap",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "GEKTERNA.AT",
@@ -9516,13 +9516,13 @@
    "sektor": "",
    "kurs": true,
    "div": 0.4,
-   "rend": 0.9,
+   "rend": null,
    "umsatz": 3855368000,
    "gewinn": 139006000,
-   "kgv": 31.8,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "gek-terna",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "HTO.AT",
@@ -9532,14 +9532,14 @@
    "isin": "GRS260333000",
    "sektor": "",
    "kurs": true,
-   "div": 0.8777,
-   "rend": 4.72,
+   "div": 0.9777,
+   "rend": null,
    "umsatz": 3464300000,
    "gewinn": 501100000,
-   "kgv": 14.9,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "ote-hellenic-telecommunications",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "HU0000167788",
@@ -9600,14 +9600,14 @@
    "isin": "GRS120003009",
    "sektor": "",
    "kurs": true,
-   "div": 13.9972,
-   "rend": 3.15,
-   "umsatz": 1670440000,
-   "gewinn": 103284000,
-   "kgv": 11.9,
+   "div": 14.6,
+   "rend": null,
+   "umsatz": 342663000,
+   "gewinn": 103278000,
+   "kgv": null,
    "boerse": "Frankfurt",
    "slug": "karelia-tobacco",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "KGH.WA",
@@ -9737,13 +9737,13 @@
    "sektor": "",
    "kurs": true,
    "div": 1.75,
-   "rend": 3.24,
+   "rend": null,
    "umsatz": 11482478000,
    "gewinn": 647504000,
    "kgv": null,
    "boerse": "Tradegate",
    "slug": "motor-oil-hellas",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "ONCIN.OL",
@@ -9787,14 +9787,14 @@
    "isin": "GRS533003000",
    "sektor": "",
    "kurs": true,
-   "div": 0.57,
-   "rend": 3.58,
-   "umsatz": null,
-   "gewinn": 170048000,
-   "kgv": 20.7,
+   "div": 0.23,
+   "rend": null,
+   "umsatz": 297600000,
+   "gewinn": 170000000,
+   "kgv": null,
    "boerse": "Frankfurt",
    "slug": "optima-bank",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "PEO.WA",
@@ -9872,14 +9872,14 @@
    "isin": "GRS434003000",
    "sektor": "",
    "kurs": true,
-   "div": 0.479,
-   "rend": 2.15,
-   "umsatz": 9701029000,
-   "gewinn": 295051000,
-   "kgv": 26.2,
+   "div": 0.6,
+   "rend": null,
+   "umsatz": 9701000000,
+   "gewinn": 295000000,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "ppc-public-power",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "PZU.WA",
@@ -9940,14 +9940,14 @@
    "isin": "GRS831003009",
    "sektor": "",
    "kurs": true,
-   "div": 0.3021,
-   "rend": 3.19,
-   "umsatz": null,
-   "gewinn": 1062000000,
-   "kgv": 11.0,
+   "div": 0.4,
+   "rend": null,
+   "umsatz": 2708000000,
+   "gewinn": 1070000000,
+   "kgv": null,
    "boerse": "Tradegate",
    "slug": "piraeus-bank",
-   "quelle": "kennzahlen.json (ESEF/Deutsche Börse), automatisch"
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   },
   {
    "sym": "XTB.WA",
@@ -10815,6 +10815,40 @@
    "boerse": null,
    "slug": "ericsson",
    "quelle": "Muse Schweden Top 27 Paket SE-01, manuell"
+  },
+  {
+   "sym": "BELA.AT",
+   "name": "Jumbo",
+   "land": "GR",
+   "waehrung": "EUR",
+   "isin": "GRS282183003",
+   "sektor": "",
+   "kurs": true,
+   "div": 0.9726,
+   "rend": null,
+   "umsatz": 1232900000,
+   "gewinn": 320310000,
+   "kgv": null,
+   "boerse": "Tradegate",
+   "slug": "jumbo",
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
+  },
+  {
+   "sym": "ELPE.AT",
+   "name": "HELLENiQ Energy",
+   "land": "GR",
+   "waehrung": "EUR",
+   "isin": "GRS298343005",
+   "sektor": "",
+   "kurs": true,
+   "div": 0.6,
+   "rend": null,
+   "umsatz": 11615000000,
+   "gewinn": 173350000,
+   "kgv": null,
+   "boerse": "Tradegate",
+   "slug": "helleniq-energy",
+   "quelle": "Muse Griechenland Top 17 Paket GR-01, manuell"
   }
  ]
 }
