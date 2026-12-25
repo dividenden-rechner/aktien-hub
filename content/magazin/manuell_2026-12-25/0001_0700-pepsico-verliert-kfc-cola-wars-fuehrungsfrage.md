@@ -1,15 +1,13 @@
 ---
-title: "Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher"
-seo_title: "PepsiCo: KFC wechselt zu Coca-Cola, Verwaltungsrat prüft offenbar Nachfolge von CEO Laguarta"
-description: "KFC schenkt in den USA ab 2027 Coca-Cola aus, ein Kultgetränk von Mountain Dew verschwindet mit. Für PepsiCo kommt der Verlust zur Unzeit: Der Verwaltungsrat prüft offenbar die Nachfolge an der Spitze."
+title: "Wie KFC mit dem Wechsel zu Coca-Cola ein Kultgetränk beendet: Das Aus für Sweet Lightning"
+seo_title: "KFC wechselt zu Coca-Cola: Warum Mountain Dew Sweet Lightning verschwindet und was Fans jetzt tun können"
+description: "KFC schenkt in den USA ab 2027 Coca-Cola aus. Das Pfirsich-Honig-Getränk Sweet Lightning, das PepsiCo nur für KFC entwickelt hat, verschwindet mit dem Lieferanten. Was das Getränk war, warum es nicht bleiben kann und welche Hoffnung es für Fans gibt."
 date: 2026-12-25 07:00
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
-vorschau: ja
-freigabe: 2026-12-25 07:00
 foto_fokus: "cola soda cups fast food restaurant"
-quelle_name: "PepsiCo, Coca-Cola und Yum Brands (Unternehmensmitteilungen); Berichte der Wirtschaftspresse zum Verwaltungsrat von PepsiCo"
+quelle_name: "PepsiCo, Coca-Cola und Yum Brands (Unternehmensmitteilungen); Berichte der US-Presse zum KFC-Wechsel und zu Sweet Lightning; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_symbol: PEP
 logo_name: "PepsiCo"
 logo_file: assets/logos/pep.png
@@ -20,36 +18,40 @@ image_credit: "Foto: Josephina Kolpachnikof auf Unsplash"
 image_source: https://unsplash.com/photos/a-close-up-of-a-cup-of-liquid-on-a-table-qCTi6Mv9ZuE?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@jokostudios?utm_source=dividenden-rechner&utm_medium=referral
 ---
-Wer in den USA zum Hähnchen bei KFC ein Getränk bestellt, bekommt vom kommenden Jahr an Coca-Cola. Fast vier Jahrzehnte lang kam die Cola aus dem Hause PepsiCo, jetzt wechselt die Kette in rund 3.700 Restaurants den Lieferanten. Mit dem Wechsel verschwindet auch Sweet Lightning, ein Pfirsich-Honig-Getränk der Marke Mountain Dew, das PepsiCo 2019 eigens für KFC entwickelt hat und das es nur dort gab. Für Fans ist das ein Verlust, für PepsiCo ein weiterer Rückschlag in einem Jahr, in dem der Konzern ohnehin unter Druck steht.
+Wer bei KFC in den USA ein Getränk bestellt, bekommt ab Januar Coca-Cola. Für die Kette ist das ein Lieferantenwechsel, für Fans eines einzelnen Getränks das Ende: Sweet Lightning, ein Pfirsich-Honig-Mountain-Dew, das PepsiCo 2019 eigens für KFC entwickelt hat und das es nirgendwo sonst gab, verschwindet mit der Cola. Die Marke gehört PepsiCo, und PepsiCo liefert KFC nicht mehr. So endet ein Kultgetränk, ohne dass jemand es abschaffen wollte.
 
 !!! kurz "Kurz gesagt"
-    **Der Wechsel:** KFC stellt in den USA ab Januar 2027 auf Coca-Cola um, bis zum Frühjahr soll der Wechsel in allen rund 3.700 Restaurants durch sein. Sweet Lightning soll bis April aus den Restaurants verschwinden, PepsiCo prüft die nächsten Schritte für das Getränk.
-    **Der Trost:** In acht Auslandsmärkten, darunter Deutschland, bleibt PepsiCo Partner von KFC. Auch bei Taco Bell gilt die Partnerschaft weiter.
-    **Die Lage:** Die Aktie ist 2026 leicht im Minus, Coca-Cola liegt rund 35 % im Plus. Der Verwaltungsrat prüft offenbar die Nachfolge von Konzernchef Ramon Laguarta.
-    **Die Dividende:** Die Rendite beträgt 4,31 %, doch die Ausschüttung verschlingt den gesamten freien Cashflow.
+    **Der Wechsel:** KFC stellt in den USA ab Januar 2027 auf Coca-Cola um, bis zum Frühjahr in allen rund 3.700 Restaurants. PepsiCo bleibt Partner von KFC in acht Auslandsmärkten, darunter Deutschland, und von Taco Bell.
+    **Das Getränk:** Sweet Lightning gibt es bei KFC noch bis zum 31. Dezember. Danach will PepsiCo nach eigener Aussage neue Wege für Fans suchen.
+    **Die Hoffnung:** Ein Branchenleaker nennt eine Flaschenversion im Sommer 2027 bei der Ladenkette Casey's. Bestätigt ist das nicht.
+    **Die Aktie:** PepsiCo ist 2026 leicht im Minus, die Dividende frisst den ganzen freien Cashflow.
 
-## Ein Getränk als Symbol
+## Was Sweet Lightning war
 
-Auf den ersten Blick geht es um eine Limonade. Tatsächlich zeigt der Fall, wie hart die Getränkekonzerne um Gastronomieketten kämpfen. Restaurants verkaufen jedes Jahr Getränke im Milliardenwert, und weil das Essen kaum noch wächst, wird die Cola zum Verhandlungsobjekt: Ketten fordern bessere Konditionen, mehr Werbegeld und neue Geschmacksrichtungen. Subway, Culver's und Red Lobster haben ihre Lieferanten in den vergangenen Jahren ebenfalls gewechselt.
+Sweet Lightning kam 2019 als dauerhaftes Exklusivgetränk in die KFC-Restaurants: ein orangegelber Limonaden-Mix mit Pfirsich und Honig, sehr süß, gedacht als Begleiter zu frittiertem Hähnchen. Die Idee stammt vom Vorbild Baja Blast, das PepsiCo für Taco Bell entwickelt hatte und das dort seit 2004 ein Kassenschlager ist. Sweet Lightning blieb kleiner, fand aber eine treue Anhängerschaft. Ein Testbericht lobte, dass es gut zu Hähnchen passe. 2025 kam eine Variante nach dem Muster der „Dirty Sodas“ mit Sahne dazu, Pfirsich-Sahne. In Supermärkten gab es das Getränk nie, wer es wollte, musste zu KFC fahren.
 
-Für PepsiCo hat KFC eine besondere Bedeutung. Der Konzern besaß die Kette einst selbst und gliederte sie 1997 mit Taco Bell und Pizza Hut in das heutige Unternehmen Yum Brands aus. Die Getränkelieferung blieb. Sweet Lightning sollte an den Erfolg von Mountain Dew Baja Blast anknüpfen, das für Taco Bell entstand und zu einer Milliardenmarke wurde. Dieser Plan ging nur halb auf: Das Getränk fand Fans, blieb aber klein. KFC-Betreiber nehmen den Verlust in Kauf, weil Coca-Cola bekanntere Marken und mehr Werbegeld mitbringt.
+## Warum das Getränk nicht bleiben kann
 
-## Die Gewichte verschieben sich
+Der Grund liegt in der Konstruktion. Sweet Lightning ist eine Marke von PepsiCo, und ein Restaurant bekommt sie nur, solange es PepsiCo-Getränke ausschenkt. KFC hat sich entschieden, auf Coca-Cola umzustellen, und welche Coca-Cola-Getränke KFC künftig ausschenkt, hat die Kette noch nicht bekannt gegeben. Dass die Kette dafür ein Getränk opfert, das Kunden gezielt ansteuern, lässt sich nur mit dem Gesamtpaket erklären. Ketten verhandeln mit den Getränkekonzernen über Preise, Werbegeld und Marken, und Coca-Cola hat die bekanntere Marke. Wie die Rechnung am Ende aussieht, wird sich im Umsatz zeigen: Manche Fans kündigen an, KFC nicht mehr zu besuchen, andere wollen die Kette wegen Coca-Cola öfter ansteuern.
 
-Der Marktanteil erklärt, warum Coca-Cola in solchen Verhandlungen stärker auftritt. Pepsi-Cola kam zuletzt auf 8,1 % des US-Absatzes an Erfrischungsgetränken, Coca-Cola auf 18,5 %. Pepsi liegt damit seit 2024 hinter Dr Pepper auf Rang drei. Die Börse bewertet den Abstand ähnlich: PepsiCo ist mit rund 188 Milliarden Dollar weniger als halb so viel wert wie Coca-Cola, obwohl der Umsatz fast doppelt so hoch ausfällt. Der Grund liegt in der Zusammensetzung. Rund 55 Milliarden Dollar Umsatz entfallen bei PepsiCo auf Snacks und Lebensmittel, und dort läuft es in Nordamerika nach den Preiserhöhungen zäh. Im dritten Quartal sank der operative Gewinn von Foods North America um 12 %, im Oktober senkte der Konzern sein Gewinnziel für 2026 auf ein bis zwei Prozent Wachstum.
+## Was Fans jetzt tun können
 
-## Führungsfrage und Druck von Elliott
+In Reddit-Threads und sozialen Netzwerken zeigen sich Fans „am Boden zerstört“, einige schreiben, sie würden nie wieder hingehen. Auf der Petitionsplattform Change.org läuft seit Ende Oktober eine Unterschriftensammlung, die das Getränk in Flaschen und Dosen in die Läden bringen soll, so wie es bei Baja Blast gelungen ist. PepsiCo hat die Tür offen gelassen. Marketingchef Scott Finlow sagte, wenn Fans sagten, dass sie etwas lieben, höre der Konzern zu. Sweet Lightning bleibe bei KFC bis zum 31. Dezember, danach wolle PepsiCo neue Wege suchen, wie Fans das Getränk weiter genießen können.
 
-Dazu kommen Berichte der Wirtschaftspresse von Mitte Dezember, wonach der Verwaltungsrat im November über Nachfolger für Konzernchef Ramon Laguarta gesprochen haben soll. Er führt PepsiCo seit acht Jahren und ist zugleich Vorsitzender des Verwaltungsrats. Offenbar geht es auch um eine Rückkehr zum Franchise-Modell bei Abfüllern, also um den Verkauf eigener Abfüllbetriebe. Diese Idee treibt der Investor Elliott voran, der 2025 mit einem Anteil von rund vier Milliarden Dollar eingestiegen war und im Dezember 2025 eine Einigung mit dem Konzern erzielte, ohne Sitze im Verwaltungsrat. PepsiCo erklärte, der Verwaltungsrat bespreche regelmäßig Strategie und Nachfolge, das gehöre zur üblichen Unternehmensführung. Eine Entscheidung ist nicht bekannt.
+Ob das ein Comeback bedeutet, ist offen. Ein Branchenleaker meldete Mitte Dezember, das Getränk komme im Sommer 2027 für begrenzte Zeit als Flaschenversion exklusiv zu Casey's. Weder PepsiCo noch Casey's haben das bestätigt. Realistisch bleibt für Fans bis Silvester der Gang zu KFC, danach das Warten auf eine Ankündigung. Dass PepsiCo ein Restaurantgetränk in den Handel bringt, gab es bei Baja Blast bereits. Taco Bell ist die deutlich größere Kette, und PepsiCo hat die Partnerschaft im Oktober bis 2036 verlängert.
 
-Die Aktie spiegelt die Unruhe. Gegenüber dem Höchststand vor drei Jahren fehlen etwa 32 %. Im Kursverlauf der vergangenen vier Wochen zeigt sich dagegen eine leichte Erholung um 2,0 %.
+## Was der Verlust für PepsiCo bedeutet
+
+Finanziell fällt ein einzelnes Getränk kaum ins Gewicht. Für PepsiCo ist der Verlust von KFC dennoch ein weiterer Rückschlag in einem schwierigen Jahr. Der Konzern besaß die Kette bis 1997 selbst und lieferte seit Jahrzehnten die Getränke, jetzt gibt er einen Kunden ab, der fast vierzig Jahre lang bei ihm bestellt hat. Das Bild passt zur Lage im Markt: Pepsi-Cola kam zuletzt auf 8,1 % des US-Absatzes an Erfrischungsgetränken, Coca-Cola auf 18,5 %, und seit 2024 liegt Pepsi hinter Dr Pepper auf Rang drei. In der Snacksparte läuft es nach den Preiserhöhungen zäh, im dritten Quartal sank der operative Gewinn von Foods North America um 12 %, im Oktober senkte der Konzern sein Gewinnziel für 2026 auf ein bis zwei Prozent Wachstum.
+
+Dazu kommen Berichte der Wirtschaftspresse von Mitte Dezember, wonach der Verwaltungsrat im November über Nachfolger für Konzernchef Ramon Laguarta gesprochen haben soll. Offenbar geht es auch um den Verkauf eigener Abfüllbetriebe, den der Investor Elliott seit 2025 fordert. PepsiCo erklärte, der Verwaltungsrat bespreche regelmäßig Strategie und Nachfolge. Eine Entscheidung ist nicht bekannt.
 
 ![PepsiCo: Kursverlauf der letzten vier Wochen](/assets/magazin/pepsico-kurs-vier-wochen.png)
 *Kursdaten (aggregiert), Schlusskurse in Euro*
 
 ## PepsiCo im Aktien-Hub
 
-PepsiCo kostet im Aktien-Hub zuletzt 128,40 Euro, das Kurs-Gewinn-Verhältnis liegt bei 17,3 und die Dividendenrendite bei 4,31 %. Der Konzern zahlt nach Planung etwa 7,9 Milliarden Dollar Dividende in diesem Jahr und wirft damit gut 100 % des freien Cashflows an die Aktionäre aus. Ein Spielraum für Rückkäufe oder Zukäufe bleibt kaum. Ein Verkauf von Abfüllbetrieben könnte frisches Geld bringen, entschieden ist darüber nichts.
+PepsiCo kostet im Aktien-Hub zuletzt 128,40 Euro, das Kurs-Gewinn-Verhältnis liegt bei 17,3 und die Dividendenrendite bei 4,31 %. Der Konzern zahlt nach Planung etwa 7,9 Milliarden Dollar Dividende in diesem Jahr und wirft damit gut 100 % des freien Cashflows an die Aktionäre aus. Spielraum für Rückkäufe oder Zukäufe bleibt kaum.
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttung vom Free Cashflow |
 |---|---|---|---|
@@ -62,7 +64,7 @@ PepsiCo kostet im Aktien-Hub zuletzt 128,40 Euro, das Kurs-Gewinn-Verhältnis li
 
 ## Unsere Einordnung
 
-PepsiCo ist die günstigere Aktie mit der höheren Dividende, Coca-Cola die teurere mit dem besseren Lauf. Der KFC-Verlust verändert die Zahlen kaum, denn Sweet Lightning ist klein und die Auslandsmärkte bleiben erhalten. Er zeigt aber, dass PepsiCo bei den großen Ketten an Verhandlungsmacht verliert, während die Snacksparte schwächelt. Ob eine neue Führung oder der Verkauf von Abfüllbetrieben das ändert, wird sich frühestens zu den Jahreszahlen am 10. Februar zeigen. Bis dahin lebt die Dividende davon, dass der freie Cashflow nicht weiter schrumpft. Dies ist keine Anlageberatung.
+PepsiCo ist die günstigere Aktie mit der höheren Dividende, Coca-Cola die teurere mit dem besseren Lauf. Der KFC-Verlust verändert die Zahlen kaum, denn Sweet Lightning ist klein, die Auslandsmärkte bleiben erhalten und Taco Bell ist bis 2036 gesichert. Er zeigt aber, wie abhängig Exklusivgetränke von der Lieferbeziehung sind: Das Produkt gehört dem Getränkekonzern, die Kunden gehören der Kette, und wenn beide auseinandergehen, bleibt die Fangemeinde ohne Getränk. Ob eine neue Führung oder der Verkauf von Abfüllbetrieben die Lage von PepsiCo verbessert, wird sich frühestens zu den Jahreszahlen am 10. Februar zeigen. Bis dahin lebt die Dividende davon, dass der freie Cashflow nicht weiter schrumpft. Dies ist keine Anlageberatung.
 
 ## Mehr zu Getränken und Fast Food
 
