@@ -23,6 +23,12 @@
   "DE",
   "2025-12-31"
  ],
+ "AEGN.AT": [
+  "Aegean Airlines S.A.",
+  "GRS495003006",
+  "GR",
+  "2025-12-31"
+ ],
  "AG1.DE": [
   "Auto1 Group SE",
   "DE000A2LQ884",
@@ -53,10 +59,22 @@
   "GB",
   "2025-09-30"
  ],
+ "AKTR.AT": [
+  "Aktor Group of Companies S.A.",
+  "GRS432003028",
+  "GR",
+  "2025-12-31"
+ ],
  "ALC.SW": [
   "Alcon Inc.",
   "CH0432492467",
   "CH",
+  "2025-12-31"
+ ],
+ "ALPHA.AT": [
+  "Alpha Bank S.A.",
+  "GRS830003000",
+  "GR",
   "2025-12-31"
  ],
  "AMRZ.SW": [
@@ -71,10 +89,28 @@
   "DE",
   "2025-12-31"
  ],
+ "APOTEA.ST": [
+  "Apotea AB (publ)",
+  "SE0023313762",
+  "SE",
+  "2025-12-31"
+ ],
+ "ASMDEE-B.ST": [
+  "Asmodee Group AB",
+  "SE0023615638",
+  "SE",
+  "2025-03-31"
+ ],
  "AZN.L": [
   "AstraZeneca PLC",
   "GB0009895292",
   "GB",
+  "2025-12-31"
+ ],
+ "BALD-B.ST": [
+  "Fastighets AB Balder",
+  "SE0017832488",
+  "SE",
   "2025-12-31"
  ],
  "BARN.SW": [
@@ -107,6 +143,24 @@
   "DE",
   "2025-12-31"
  ],
+ "BELA.AT": [
+  "Jumbo S.A.",
+  "GRS282183003",
+  "GR",
+  "2025-12-31"
+ ],
+ "BIOA-B.ST": [
+  "BioArctic AB",
+  "SE0010323311",
+  "SE",
+  "2025-12-31"
+ ],
+ "BIOG-B.ST": [
+  "BioGaia AB",
+  "SE0017769995",
+  "SE",
+  "2025-12-31"
+ ],
  "BION.SW": [
   "BB Biotech AG",
   "CH0038389992",
@@ -129,6 +183,18 @@
   "Brenntag",
   "DE000A1DAHH0",
   "DE",
+  "2025-12-31"
+ ],
+ "BONEX.ST": [
+  "BONESUPPORT HOLDING AB",
+  "SE0009858152",
+  "SE",
+  "2025-12-31"
+ ],
+ "BOOZT.ST": [
+  "Boozt AB",
+  "SE0009888738",
+  "SE",
   "2025-12-31"
  ],
  "BP.L": [
@@ -161,6 +227,12 @@
   "FR",
   "2025-12-31"
  ],
+ "CAMX.ST": [
+  "Camurus AB",
+  "SE0007692850",
+  "SE",
+  "2025-12-31"
+ ],
  "CAP.PA": [
   "Capgemini SE",
   "FR0000125338",
@@ -185,10 +257,22 @@
   "DE",
   "2025-12-31"
  ],
+ "CREDIA.AT": [
+  "CrediaBank S.A.",
+  "GRS001003052",
+  "GR",
+  "2025-12-31"
+ ],
  "CS.PA": [
   "AXA SA",
   "FR0000120628",
   "FR",
+  "2025-12-31"
+ ],
+ "CYNCA.ST": [
+  "Vestum AB (publ)",
+  "SE0030587176",
+  "SE",
   "2025-12-31"
  ],
  "DB1.DE": [
@@ -239,6 +323,30 @@
   "FR",
   "2023-12-31"
  ],
+ "ELHA.AT": [
+  "ElvalHalcor Hellenic Copper and Aluminium Industry S.A.",
+  "GRS281003004",
+  "GR",
+  "2025-12-31"
+ ],
+ "ELPE.AT": [
+  "HELLENiQ ENERGY Holdings S.A.",
+  "GRS298343005",
+  "GR",
+  "2025-12-31"
+ ],
+ "ELUX-B.ST": [
+  "Electrolux",
+  "SE0016589188",
+  "SE",
+  "2025-12-31"
+ ],
+ "EMBRAC-B.ST": [
+  "Embracer Group AB",
+  "SE0023615885",
+  "SE",
+  "2025-03-31"
+ ],
  "EN.PA": [
   "Bouygues",
   "FR0000120503",
@@ -249,6 +357,12 @@
   "Engie SA",
   "FR0010208488",
   "FR",
+  "2025-12-31"
+ ],
+ "ENRO.ST": [
+  "Eniro Group AB",
+  "SE0029300995",
+  "SE",
   "2025-12-31"
  ],
  "ENX.PA": [
@@ -263,16 +377,46 @@
   "DE",
   "2025-12-31"
  ],
+ "EPRO-B.ST": [
+  "Electrolux Professional AB (publ)",
+  "SE0013747870",
+  "SE",
+  "2025-12-31"
+ ],
  "ERF.PA": [
   "Eurofins Scientific",
   "FR0014000MR3",
   "LU",
   "2025-12-31"
  ],
+ "ERIC-B.ST": [
+  "Ericsson",
+  "SE0000108656",
+  "SE",
+  "2025-12-31"
+ ],
+ "ETE.AT": [
+  "National Bank of Greece S.A.",
+  "GRS003003035",
+  "GR",
+  "2025-12-31"
+ ],
+ "EUROB.AT": [
+  "Eurobank Ergasias Services and Holdings S.A.",
+  "GRS829003003",
+  "GR",
+  "2025-12-31"
+ ],
  "EVD.DE": [
   "CTS Eventim AG & Co. KGaA",
   "DE0005470306",
   "DE",
+  "2025-12-31"
+ ],
+ "EYDAP.AT": [
+  "EYDAP S.A.",
+  "GRS359353000",
+  "GR",
   "2025-12-31"
  ],
  "F3C.DE": [
@@ -353,6 +497,12 @@
   "CH",
   "2025-12-31"
  ],
+ "GEKTERNA.AT": [
+  "GEK TERNA S.A.",
+  "GRS145003000",
+  "GR",
+  "2025-12-31"
+ ],
  "GIVN.SW": [
   "Givaudan SA",
   "CH0010645932",
@@ -431,6 +581,12 @@
   "CH",
   "2025-12-31"
  ],
+ "HTO.AT": [
+  "Hellenic Telecommunications Organization S.A.",
+  "GRS260333000",
+  "GR",
+  "2025-12-31"
+ ],
  "HTWS.L": [
   "Helios Towers PLC",
   "GB00BJVQC708",
@@ -449,6 +605,18 @@
   "DE",
   "2025-12-31"
  ],
+ "INSTAL.ST": [
+  "Instalco AB",
+  "SE0017483506",
+  "SE",
+  "2025-12-31"
+ ],
+ "INVE-B.ST": [
+  "Investor AB",
+  "SE0015811955",
+  "SE",
+  "2025-12-31"
+ ],
  "IPO.L": [
   "IP Group PLC",
   "GB00B128J450",
@@ -461,10 +629,22 @@
   "DE",
   "2025-12-31"
  ],
+ "KARE.AT": [
+  "Karelia Tobacco Company S.A.",
+  "GRS120003009",
+  "GR",
+  "2025-12-31"
+ ],
  "KER.PA": [
   "Kering",
   "FR0000121485",
   "FR",
+  "2025-12-31"
+ ],
+ "KINV-B.ST": [
+  "Kinnevik AB",
+  "SE0022060521",
+  "SE",
   "2025-12-31"
  ],
  "KRN.DE": [
@@ -539,6 +719,12 @@
   "FR",
   "2025-12-31"
  ],
+ "MOH.AT": [
+  "Motor Oil (Hellas) Corinth Refineries S.A.",
+  "GRS426003000",
+  "GR",
+  "2025-12-31"
+ ],
  "MRK.DE": [
   "Merck KGaA",
   "DE0006599905",
@@ -549,6 +735,12 @@
   "ArcelorMittal S.A.",
   "LU1598757687",
   "LU",
+  "2025-12-31"
+ ],
+ "NCAB.ST": [
+  "NCAB Group AB (publ)",
+  "SE0017160773",
+  "SE",
   "2025-12-31"
  ],
  "NDX1.DE": [
@@ -563,10 +755,28 @@
   "CH",
   "2025-12-31"
  ],
+ "NEWA-B.ST": [
+  "New Wave Group AB",
+  "SE0020356970",
+  "SE",
+  "2025-12-31"
+ ],
+ "NOBA.ST": [
+  "NOBA BANK GROUP AB (PUBL)",
+  "SE0023135298",
+  "SE",
+  "2025-12-31"
+ ],
  "NOEJ.DE": [
   "NORMA Group SE",
   "DE000A1H8BV3",
   "DE",
+  "2025-12-31"
+ ],
+ "NORION.ST": [
+  "Norion Bank AB",
+  "SE0017831795",
+  "SE",
   "2025-12-31"
  ],
  "NOVN.SW": [
@@ -580,6 +790,12 @@
   "GB00B3MBS747",
   "GB",
   "2025-11-30"
+ ],
+ "OPTIMA.AT": [
+  "Optima Bank S.A.",
+  "GRS533003000",
+  "GR",
+  "2025-12-31"
  ],
  "OR.PA": [
   "L'Oréal SA",
@@ -629,6 +845,12 @@
   "GB",
   "2025-03-31"
  ],
+ "PPC.AT": [
+  "Public Power Corporation S.A.",
+  "GRS434003000",
+  "GR",
+  "2025-12-31"
+ ],
  "PUB.PA": [
   "Publicis Groupe SA",
   "FR0000130577",
@@ -675,6 +897,12 @@
   "Renault",
   "FR0000131906",
   "FR",
+  "2025-12-31"
+ ],
+ "ROKO-B.ST": [
+  "Röko AB (publ)",
+  "SE0023950795",
+  "SE",
   "2025-12-31"
  ],
  "ROP.SW": [
@@ -773,10 +1001,22 @@
   "CH",
   "2025-12-31"
  ],
+ "SINCH.ST": [
+  "Sinch AB (publ)",
+  "SE0016101844",
+  "SE",
+  "2025-12-31"
+ ],
  "SLHN.SW": [
   "Swiss Life Holding AG",
   "CH0014852781",
   "CH",
+  "2025-12-31"
+ ],
+ "SOBI.ST": [
+  "Swedish Orphan Biovitrum AB (publ)",
+  "SE0000872095",
+  "SE",
   "2025-12-31"
  ],
  "SREN.SW": [
@@ -850,6 +1090,12 @@
   "DE000TKMS001",
   "DE",
   "2025-09-30"
+ ],
+ "TPEIR.AT": [
+  "Piraeus Bank S.A.",
+  "GRS831003009",
+  "GR",
+  "2025-12-31"
  ],
  "TPK.L": [
   "Travis Perkins PLC",
@@ -935,162 +1181,6 @@
   "GB",
   "2025-04-27"
  ],
- "ZEG.L": [
-  "Zegona Communications PLC",
-  "GB00BVGBY890",
-  "GB",
-  "2025-03-31"
- ],
- "ZURN.SW": [
-  "Zurich Insurance Group AG",
-  "CH0011075394",
-  "CH",
-  "2025-12-31"
- ],
- "APOTEA.ST": [
-  "Apotea AB (publ)",
-  "SE0023313762",
-  "SE",
-  "2025-12-31"
- ],
- "ASMDEE-B.ST": [
-  "Asmodee Group AB",
-  "SE0023615638",
-  "SE",
-  "2025-03-31"
- ],
- "BALD-B.ST": [
-  "Fastighets AB Balder",
-  "SE0017832488",
-  "SE",
-  "2025-12-31"
- ],
- "BIOA-B.ST": [
-  "BioArctic AB",
-  "SE0010323311",
-  "SE",
-  "2025-12-31"
- ],
- "BIOG-B.ST": [
-  "BioGaia AB",
-  "SE0017769995",
-  "SE",
-  "2025-12-31"
- ],
- "BONEX.ST": [
-  "BONESUPPORT HOLDING AB",
-  "SE0009858152",
-  "SE",
-  "2025-12-31"
- ],
- "BOOZT.ST": [
-  "Boozt AB",
-  "SE0009888738",
-  "SE",
-  "2025-12-31"
- ],
- "CAMX.ST": [
-  "Camurus AB",
-  "SE0007692850",
-  "SE",
-  "2025-12-31"
- ],
- "CYNCA.ST": [
-  "Vestum AB (publ)",
-  "SE0030587176",
-  "SE",
-  "2025-12-31"
- ],
- "ELUX-B.ST": [
-  "Electrolux",
-  "SE0016589188",
-  "SE",
-  "2025-12-31"
- ],
- "EMBRAC-B.ST": [
-  "Embracer Group AB",
-  "SE0023615885",
-  "SE",
-  "2025-03-31"
- ],
- "ENRO.ST": [
-  "Eniro Group AB",
-  "SE0029300995",
-  "SE",
-  "2025-12-31"
- ],
- "EPRO-B.ST": [
-  "Electrolux Professional AB (publ)",
-  "SE0013747870",
-  "SE",
-  "2025-12-31"
- ],
- "ERIC-B.ST": [
-  "Ericsson",
-  "SE0000108656",
-  "SE",
-  "2025-12-31"
- ],
- "INSTAL.ST": [
-  "Instalco AB",
-  "SE0017483506",
-  "SE",
-  "2025-12-31"
- ],
- "INVE-B.ST": [
-  "Investor AB",
-  "SE0015811955",
-  "SE",
-  "2025-12-31"
- ],
- "KINV-B.ST": [
-  "Kinnevik AB",
-  "SE0022060521",
-  "SE",
-  "2025-12-31"
- ],
- "NCAB.ST": [
-  "NCAB Group AB (publ)",
-  "SE0017160773",
-  "SE",
-  "2025-12-31"
- ],
- "NEWA-B.ST": [
-  "New Wave Group AB",
-  "SE0020356970",
-  "SE",
-  "2025-12-31"
- ],
- "NOBA.ST": [
-  "NOBA BANK GROUP AB (PUBL)",
-  "SE0023135298",
-  "SE",
-  "2025-12-31"
- ],
- "NORION.ST": [
-  "Norion Bank AB",
-  "SE0017831795",
-  "SE",
-  "2025-12-31"
- ],
- "ROKO-B.ST": [
-  "Röko AB (publ)",
-  "SE0023950795",
-  "SE",
-  "2025-12-31"
- ],
- "SINCH.ST": [
-  "Sinch AB (publ)",
-  "SE0016101844",
-  "SE",
-  "2025-12-31"
- ],
- "SOBI.ST": [
-  "Swedish Orphan Biovitrum AB (publ)",
-  "SE0000872095",
-  "SE",
-  "2025-12-31"
- ],
  "XBRANE.ST": [
   "Xbrane Biopharma AB",
   "SE0026598583",
@@ -1101,6 +1191,18 @@
   "Yubico AB",
   "SE0015657788",
   "SE",
+  "2025-12-31"
+ ],
+ "ZEG.L": [
+  "Zegona Communications PLC",
+  "GB00BVGBY890",
+  "GB",
+  "2025-03-31"
+ ],
+ "ZURN.SW": [
+  "Zurich Insurance Group AG",
+  "CH0011075394",
+  "CH",
   "2025-12-31"
  ]
 }
