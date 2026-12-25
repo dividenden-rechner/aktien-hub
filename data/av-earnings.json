@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 02:55 UTC",
+ "updated": "2026-12-25 02:45 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1862,7 +1862,7 @@
    "eps_n": 18,
    "rev_est": 2180966150.0,
    "rev_n": 16,
-   "est_stand": "2026-12-23"
+   "est_stand": "2026-12-25"
   }
  ]
 }
