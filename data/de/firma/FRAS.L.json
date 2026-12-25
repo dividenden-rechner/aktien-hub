@@ -1,0 +1,390 @@
+{
+  "n": "Frasers Group PLC",
+  "isin": "GB00B1QH8P22",
+  "land": "GB",
+  "sektor": "",
+  "gj": "2025-04-27",
+  "w": "GBP",
+  "std": "IFRS",
+  "quelle": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+  "url": "https://www.frasers.group",
+  "k": {
+    "umsatz": [
+      [
+        "2020-04-26",
+        3957000000
+      ],
+      [
+        "2021-04-25",
+        3507000000
+      ],
+      [
+        "2022-04-24",
+        4672900000
+      ],
+      [
+        "2023-04-30",
+        5441300000
+      ],
+      [
+        "2024-04-28",
+        5206000000
+      ],
+      [
+        "2025-04-27",
+        4840300000
+      ]
+    ],
+    "operatives_ergebnis": [
+      [
+        "2021-04-25",
+        -60300000
+      ],
+      [
+        "2022-04-24",
+        301200000
+      ],
+      [
+        "2023-04-30",
+        531600000
+      ],
+      [
+        "2024-04-28",
+        514600000
+      ],
+      [
+        "2025-04-27",
+        557000000
+      ]
+    ],
+    "gewinn": [
+      [
+        "2020-04-26",
+        93800000
+      ],
+      [
+        "2021-04-25",
+        -83000000
+      ],
+      [
+        "2022-04-24",
+        224100000
+      ],
+      [
+        "2023-04-30",
+        461700000
+      ],
+      [
+        "2024-04-28",
+        380800000
+      ],
+      [
+        "2025-04-27",
+        292100000
+      ]
+    ],
+    "operativer_cf": [
+      [
+        "2022-04-24",
+        620800000
+      ],
+      [
+        "2023-04-30",
+        541700000
+      ],
+      [
+        "2024-04-28",
+        682200000
+      ],
+      [
+        "2025-04-27",
+        943400000
+      ]
+    ],
+    "capex": [
+      [
+        "2023-04-30",
+        469400000
+      ],
+      [
+        "2024-04-28",
+        267200000
+      ],
+      [
+        "2025-04-27",
+        411700000
+      ]
+    ],
+    "eigenkapital": [
+      [
+        "2024-04-28",
+        1844800000
+      ],
+      [
+        "2025-04-27",
+        1960100000
+      ]
+    ],
+    "liquide_mittel": [
+      [
+        "2020-04-26",
+        534000000
+      ],
+      [
+        "2021-04-25",
+        457000000
+      ],
+      [
+        "2022-04-24",
+        336800000
+      ],
+      [
+        "2023-04-30",
+        332900000
+      ],
+      [
+        "2024-04-28",
+        358600000
+      ],
+      [
+        "2025-04-27",
+        252200000
+      ]
+    ],
+    "schulden_lang": [
+      [
+        "2024-04-28",
+        806200000
+      ],
+      [
+        "2025-04-27",
+        1193200000
+      ]
+    ],
+    "dividenden_gezahlt": [
+      [
+        "2024-04-28",
+        0
+      ],
+      [
+        "2025-04-27",
+        0
+      ]
+    ],
+    "aktien_verw": [
+      [
+        "2024-04-28",
+        438500000
+      ],
+      [
+        "2025-04-27",
+        432930000
+      ]
+    ],
+    "eps_verw": [
+      [
+        "2020-04-26",
+        0.2
+      ],
+      [
+        "2021-04-25",
+        -0.18
+      ],
+      [
+        "2022-04-24",
+        0.475
+      ],
+      [
+        "2023-04-30",
+        1.004
+      ],
+      [
+        "2024-04-28",
+        0.868
+      ],
+      [
+        "2025-04-27",
+        0.675
+      ]
+    ],
+    "dividende_je_aktie": [
+      [
+        "2020-04-26",
+        0
+      ],
+      [
+        "2021-04-25",
+        0
+      ],
+      [
+        "2022-04-24",
+        0
+      ],
+      [
+        "2023-04-30",
+        0
+      ],
+      [
+        "2024-04-28",
+        0
+      ],
+      [
+        "2025-04-27",
+        0
+      ]
+    ],
+    "aktienrueckkauf": [
+      [
+        "2024-04-28",
+        126400000
+      ],
+      [
+        "2025-04-27",
+        0
+      ]
+    ],
+    "bilanzsumme": [
+      [
+        "2020-04-26",
+        3870000000
+      ],
+      [
+        "2021-04-25",
+        3785100000
+      ],
+      [
+        "2022-04-24",
+        4142700000
+      ],
+      [
+        "2023-04-30",
+        4292700000
+      ],
+      [
+        "2024-04-28",
+        4454900000
+      ],
+      [
+        "2025-04-27",
+        5130700000
+      ]
+    ],
+    "umlaufvermoegen": [
+      [
+        "2024-04-28",
+        2476000000
+      ],
+      [
+        "2025-04-27",
+        2355600000
+      ]
+    ],
+    "vorraete": [
+      [
+        "2024-04-28",
+        1355300000
+      ],
+      [
+        "2025-04-27",
+        1128300000
+      ]
+    ],
+    "kurzfr_verbindl": [
+      [
+        "2024-04-28",
+        964800000
+      ],
+      [
+        "2025-04-27",
+        1236800000
+      ]
+    ],
+    "verbindlichkeiten": [
+      [
+        "2024-04-28",
+        2581900000
+      ],
+      [
+        "2025-04-27",
+        3142600000
+      ]
+    ],
+    "abschreibungen": [
+      [
+        "2024-04-28",
+        284600000
+      ],
+      [
+        "2025-04-27",
+        275400000
+      ]
+    ],
+    "zinsaufwand": [
+      [
+        "2024-04-28",
+        91500000
+      ],
+      [
+        "2025-04-27",
+        182800000
+      ]
+    ],
+    "zinsertrag": [
+      [
+        "2024-04-28",
+        43400000
+      ],
+      [
+        "2025-04-27",
+        29200000
+      ]
+    ],
+    "steuern": [
+      [
+        "2024-04-28",
+        107900000
+      ],
+      [
+        "2025-04-27",
+        92700000
+      ]
+    ],
+    "bruttogewinn": [
+      [
+        "2024-04-28",
+        2409200000
+      ],
+      [
+        "2025-04-27",
+        2306400000
+      ]
+    ]
+  },
+  "belege": {
+    "umsatz": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "operatives_ergebnis": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "gewinn": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "operativer_cf": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "capex": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "eigenkapital": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "liquide_mittel": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "schulden_lang": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "dividenden_gezahlt": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "aktien_verw": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "eps_verw": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "dividende_je_aktie": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "aktienrueckkauf": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "bilanzsumme": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "umlaufvermoegen": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "vorraete": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "kurzfr_verbindl": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "verbindlichkeiten": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "abschreibungen": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsaufwand": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "zinsertrag": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "steuern": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)",
+    "bruttogewinn": "Muse Großbritannien Top 34 Paket GB-01 (Finanzdaten, Bilanz/GuV)"
+  },
+  "abgerufen": "2026-12-24",
+  "human_review": "pending"
+}
