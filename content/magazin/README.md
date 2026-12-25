@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (957)
+### Online (958)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 25.12.2026 12:15 | Nach Kursverlust von 39,1 %: Tencent treibt Hongkongs Rückkäufe über 19 Mrd. USD an | [79738774_2026-12-25/8784_1215-tencent-aktienrueckkaeufe-kursverlust-hongkong-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738774_2026-12-25/8784_1215-tencent-aktienrueckkaeufe-kursverlust-hongkong-dividende.md) |
 | 25.12.2026 07:00 | Cola Wars: PepsiCo verliert KFC an Coca-Cola, und die Führungsfrage rückt näher | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 24.12.2026 14:30 | Conagra trennt sich von seinem kanadischen Tomatengeschäft: Kleiner Verkauf, der zum Konzernumbau passt | [manuell_2026-12-24/0004_1430-conagra-verkauft-kanadisches-tomatengeschaeft-highbury-canco.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0004_1430-conagra-verkauft-kanadisches-tomatengeschaeft-highbury-canco.md) |
 | 24.12.2026 13:00 | Singapur klagt Megaspeed an: Der Nvidia-Skandal bekommt sein erstes Strafverfahren | [manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-24/0003_1300-nvidia-megaspeed-singapur-anklage.md) |
