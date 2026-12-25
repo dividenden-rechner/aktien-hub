@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-24)
+# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-25)
 
 453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
@@ -469,4 +469,5 @@
 - SCATC.OL: URL can't contain control characters. '/5967007LIEEXZXIARK36/2023-12-31/ESEF/NO/0/Scatec Annual Repo
 - HRRIVPRA0000: URL can't contain control characters. '/529900DUWS1DGNEK4C68/2021-12-31/ESEF/HR/0/HRV Godisnje izvje
 - ES0173908015: 'ascii' codec can't encode character '\xed' in position 85: ordinal not in range(128)
+- ES0129743318: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101
 - Zeitbudget erreicht, Rest im nächsten Lauf
