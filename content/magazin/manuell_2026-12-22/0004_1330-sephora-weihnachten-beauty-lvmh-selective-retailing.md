@@ -1,5 +1,5 @@
 ---
-title: "Sephora wird zum Weihnachtsziel der Beauty-Fans, und für LVMH ist es der stabile Teil des Geschäfts"
+title: "Lipstick-Effekt: Sephora holt die Gen Z und stützt LVMH, während die Mode schwächelt"
 description: "Beauty als Einstieg in die Welt von LVMH: Sephora wächst mit neuen Läden in München und Stuttgart, während die Mode schwächelt. Für den Konzern zählt das. Was dahinter steckt und wie LVMH im Aktien-Hub dasteht."
 date: 2026-12-24 09:20
 author: "Kilian Treß"
