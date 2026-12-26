@@ -15,7 +15,7 @@ logo_domain: lvmh.com
 story_chart: assets/magazin/lvmh-kurs-china-schwaeche.png
 story_text: "Chinas Luxuskäufer gibt es weiter, sie geben aber weniger aus. Der Markt auf dem Festland schrumpft 2026 um 1 bis 3 Prozent, im zweiten Halbjahr deutlich stärker als im ersten.\nBei LVMH kippt Asien ohne Japan im dritten Quartal von plus 4 auf minus 5 Prozent, die Mode fällt um 5 Prozent. Schmuck und Beauty wachsen weiter.\nWarum das so ist, und was Steuern, heimische Marken und Preise damit zu tun haben, steht im Artikel."
 image: https://images.unsplash.com/photo-1767974954614-b2b1fc834b84?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8aWxsdW1pbmF0ZWQlMjBnbGFzcyUyMGJvdXRpcXVlJTIwZmFjYWRlJTIwbmlnaHR8ZW58MXwwfHx8MTc5ODMyNDk3Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Luxury brand stores illuminated at night with people walking"
+image_alt: "Beleuchtete Luxusgeschäfte bei Nacht, davor Passanten auf der Einkaufsstraße"
 image_credit: "Foto: tommao wang auf Unsplash"
 image_source: https://unsplash.com/photos/luxury-brand-stores-illuminated-at-night-with-people-walking-psQ9Zy9bZZ4?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@tommaomaoer?utm_source=dividenden-rechner&utm_medium=referral
