@@ -200,6 +200,55 @@
     "licence_note": "Alpha Vantage free tier; check terms before republication"
    },
    {
+    "symbol": "AMGN",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-19",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "AMP",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-20",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "AMT",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-21",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "AMZN",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-22",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "ANET",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-23",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "AON",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-24",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
+    "symbol": "AOS",
+    "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
+    "as_of": "2026-12-25",
+    "adjustment": "unadjusted weekly closes (per source description)",
+    "licence_note": "Alpha Vantage free tier; check terms before republication"
+   },
+   {
     "symbol": "BRBY.L",
     "source": "Alpha Vantage TIME_SERIES_WEEKLY (Wochenschlusskurse, ungeteilt)",
     "as_of": "2026-11-17",
