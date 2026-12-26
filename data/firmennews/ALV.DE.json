@@ -1,7 +1,7 @@
 {
  "hub": "ALV.DE",
  "name": "Allianz",
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -10,6 +10,13 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3lsWVN6UnJQZ1R5Z2s3ZC1EQkRaQkF5UFJzeDE4RmViQ0FQdHFISkhlUndObnlCZmg0Y2dhRXJfclVaNFFMUXBiUGhuT2YzVzVEbUdOcG9xSExRRlhGMmJTN19UcFNyelQ5SGhGRWdkQ2ltUkRQUmgyMEI1WmtFWlY5ZkJ6Y2xIN0daUHVPcm9iVDFPR1Mzc1BLRGxqY1QtWFp3MnVMc290MUw4ajRXVWlmTQ?oc=5",
    "datum": "2026-12-23",
    "sprache": "de"
+  },
+  {
+   "titel": "Allianz Stadium to stage more events to boost revenue",
+   "quelle": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBbm80VU5PQVhGM2RMVWpQTlhid0NBVnpWbG9ZTWl4bktRc3F1M0I3cnlnTDc5TmpCX09XOFdYX2FaXzc0Y2tKWUNBM214OE9FZ2xoZDRHRWw0OVpXeEZfVHJFT1NLOG01b0pHbQ?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
   },
   {
    "titel": "Allianz's Mohamed El-Erian weighs in on AI's risks to the market: 'We have no circuit breakers'",

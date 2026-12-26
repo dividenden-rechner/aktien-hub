@@ -1,35 +1,21 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Hedge funds have halved their chip bet, Morgan Stanley data shows",
+   "quelle": "Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk56cTNPQVRjdmM4ZHBGcE02dVlXemJlZVBjWmlpd2FPZG14LVhZOVJlMHZBTjZnbzdSVnhkMnNPR2FBbXpadzlGQWRDbVo1M2VkRURuXzQ5OUIwY1A3SmJ0YWxRVzhvM1dNRHdQdW9xdzkzZjNWYk13UExVckw1VjNOVXo3dXBUelRzdFhnUzg4QktvdVhn?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "en"
+  },
   {
    "titel": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEFMb0hhTS1WRHpZRUZoQkRxcnpuTzh5NjNBaXJrR2xNY1B6OERQTFNKbHhSM0NjNnJrMngyTC1FLXpaTHN2MU1DRkpKOWduSHVVTjVXdjNZWllnYmt6ei1IeG1sMGdmb1AzbFd1V0FJQU5WRTVmREw4OHhwa0M1YWZySW1KVXQ2ZVpFVU5hVGxoN1BhLTF6c2c3NmpWU3kzNDRkZ1l1OThrSjdQeGZ0RjFzWQ?oc=5",
    "datum": "2026-12-24",
-   "sprache": "en"
-  },
-  {
-   "titel": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEtDWm9LVTk4S2pPb3hUT01MaVl1WDFibmJxSnhOQzdNWUktRmEyc2gtZ0h1djJFd296TnVsaW9aNlVsbk1mYnhMaVRUUkdwVjVISWhBMURtUXZ0SENCcEw4OEkzOWhHZ1d2VGRTRzNJWl9OazVXTjZSWVpwa2pqMHF2dUVxMlpBc2pmTk1GcXFtMVJIaGdLM1RXSmZRa0c4OEZ5T2g4YTM?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley's Jim Lacamp: Rates will start falling late next year",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFUxd0VyQWZRRlJmcVJaNUpNbnd5RVFmbGg3WTc1TVVMZHhQUE9UVHliX2RoTmlFLTg4b1ItZm1RSFk2bGxPYnBWY0ZTVTBqSElPWTd4U24xNWRzSDdWa29QY1cxVkRQTC1UZzlFaXhPc0N4VjVKczllUXBkVTNTNlZiN0lpZmF3UFlDUjhPUzFJUkRMUC1ldFVqM0Jqby01YmJmQjRmWDM5UVdZUWc?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  },
-  {
-   "titel": "2027 is the 'show me the money' year for AI: Morgan Stanley",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXFYd295Q0RxVjZ2Y2ZSbktYY3RDRTZGY1JqSWN6eU5tLWMtb2RpUFROdmdBd21vMXZsWE84cDNuU0NQdzkxMjhjOVJQMzhBRVhRa2NVZWhabllxdldSTEdvUmw2a0RQeVFNMFUxLVVRRzY4VU9wN21DbXZCUG92VzNFdE9mRy1JRTFNeHI4ME9hVzFMOWlZTVJPODVzb2Ja?oc=5",
-   "datum": "2026-12-22",
    "sprache": "en"
   },
   {
@@ -58,6 +44,20 @@
    "quelle": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNoQm9QMW1MaGRqLXpHZHVmbHNHaWZhOVI5TkZGWC01b2NWbWh6Wlg3dFRZMS1ncTFnTDhuYWpCc29mcnZITktneEV5SUpKQ1lCRnhQckE2WWtnOWVJc29MdmtkVUpscGZ1UDE4eFNCYUJFT0U0b2Frc1dCWlFVb1NWMFg3NXlTZVFSVm83b1gtOEduSkdRR0lwNkVMSE5N?oc=5",
    "datum": "2026-12-21",
+   "sprache": "en"
+  },
+  {
+   "titel": "»Die rasant steigenden Gehälter sind wie goldene Handschellen.«",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTREbDFMM0RsMnltNzRWaG9ILUdXMDBLdzBFWWRIUml6Zy1udzY1VFlNb2lxNXc1X3BJR2tFUW1zS2FiRGVUMmZVd0xHU0ktaTVDeDVRZTB4SDF0ZXpfcWZIWjZHcXpxMWY1czNaN3hIeTk2ZVQ3RWdlalZKaEVfVDZRUFhJS2xhSGtqZHF1a3psWEp6dnBWalB5cnN6d3pRNzYwNkJJdzlPRHp3bDJQRXNTZzFhV3YwV3VXSXoxTFN4SVZVMUJ0LUF6UEJBM2V4cEY2cml3V3BlaDYzaTBUTldyRjhXQWV1?oc=5",
+   "datum": "2026-12-18",
+   "sprache": "de"
+  },
+  {
+   "titel": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LaXRXSFhuZlM2RkR6ZW9Md3J0TG9XbEdPdVVpb29VLVB5aE95WmlKUGtoZEVzblRxTGdRb2xhcGhJNmgxYjhKdE1RWXMyOXp6MDczN0FBbzV4S2JCVlNySGo4WUY4bDdhb1A0aU5uaG1BNGk5?oc=5",
+   "datum": "2026-12-13",
    "sprache": "en"
   }
  ]

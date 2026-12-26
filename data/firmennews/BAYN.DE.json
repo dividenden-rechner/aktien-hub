@@ -1,15 +1,22 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Bayer’s Judge-Approved Roundup Settlement to Face Appeal",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0dGNzhlNDNmTFhwdEc5NXRfNGNLdTF1emZ1R3I4eFlBd09zSXpwdFJrMEhsS0pUamlkcWxxVW5JUnU4bURGRXVQQzkzWDBXdmpYNTlRWVQzV09hVGJwbkNwT0FnMGZfZC1rTjd0OFcyU0dBRFdmMkNRZllKUHJ2cHVZRzEtMzdTcVRRb3U3aGF2ZzRleld3SlZQNGxnOHgxYlZQVzFGTy1ma2M?oc=5",
-   "datum": "2026-12-24",
-   "sprache": "en"
+   "titel": "Bayer auf Rekordkurs: Wie der Konzern den Monsanto-Fluch abschüttelte",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0Z1akNoakMzMHR3R2h2OHlhX0owdG9XVjdYMUZ0dXdKR3RNRFhrSllSekhscUtqNGwzMm0zZWRQcVJjRzBBMVZ6UEtacTRPSGg2Vi1Va3ZKWG5jNTRrQVIyWmJDVC1wY19JUU9tdFBMMTJybUczQVVzTnV4RjV6MUhnUzExcWk5MEYxZG80Mk9IT2M2enNfckNqMUdyWlViS1Fueklpb2wzR3RPbmFDRDYzVjBIUGkxTzlqNFRzVldKZURuQTcwc2liTDFpR2drUFNQRzFnOA?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "de"
+  },
+  {
+   "titel": "Unkrautvernichter Roundup: Kläger in den USA gehen gegen Vergleich im Glyphosatstreit vor",
+   "quelle": "DIE ZEIT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWhrMlFGbWZ4T3QzMXBRQzRGMVpwc3J4U3M1XzJPRmFjNjh4WF8tdUZzN252NUltdjBacEtRX3NDX1pHanJKR0xHcTVKYTN6bmlfVTBQSkNhaG5IcGRqelNoSnVTeFZSZkZkbk9DR2JQS1JoSGRjemJ4RXBqZTJFbHl1QTFOSVlzX3EtN01YQzVCeDVTYnUtLTFuZGZxNjk5?oc=5",
+   "datum": "2026-12-25",
+   "sprache": "de"
   },
   {
    "titel": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
@@ -19,10 +26,10 @@
    "sprache": "en"
   },
   {
-   "titel": "German chemical industry faces tough 2027 as structural problems resurface, Ifo says",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYlJGdm0yNWdaVzQ3RTZZeU9jcjkycGtlN0NMTEF3b1V4R1BzcUxiQVBSQkpiajZFeFFOQTB4QXo1NHdoSkxnM1N5bzlYMllEZkMza1FpRVNfWkpoeGpzbFlKYU1WYVRwcHFsdmtLblVkWE5obF9mWHRfM25wUXA2YVNRRDJtSThDUVJ2RzJGQlpsRXBQMWpScjRJeW9vUUpMZXNiZ19pa1dONzZfbmg0aXdJb1VQSzRwMTc3aC13R0VBTzA?oc=5",
-   "datum": "2026-12-23",
+   "titel": "Bayer’s Judge-Approved Roundup Settlement to Face Appeal",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0dGNzhlNDNmTFhwdEc5NXRfNGNLdTF1emZ1R3I4eFlBd09zSXpwdFJrMEhsS0pUamlkcWxxVW5JUnU4bURGRXVQQzkzWDBXdmpYNTlRWVQzV09hVGJwbkNwT0FnMGZfZC1rTjd0OFcyU0dBRFdmMkNRZllKUHJ2cHVZRzEtMzdTcVRRb3U3aGF2ZzRleld3SlZQNGxnOHgxYlZQVzFGTy1ma2M?oc=5",
+   "datum": "2026-12-24",
    "sprache": "en"
   },
   {
@@ -50,13 +57,6 @@
    "titel": "How to watch Eintracht Frankfurt vs. Bayer Leverkusen in the U.S.: TV channel and streaming options for December 19",
    "quelle": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0NyWHgwNW1CX2tYTXJvNVRWZkVaeU9YUnZQeFo3VkItV1FWN0Y3ck1Cd3o2SS1VdWFGakVDc3pNSkxneFllaDhVT2ZXVTBnQ1dLQTVxMGtHRjAxNXcta0kwS0N6eDdhTEE2M1BUcDR1RS1sWXZCdndXUkFCeWtzM2ZvUXpYaDRqWm0yc3lUYm9hQ0N6c05XaC1vQlpuY0JaV3RmSjdhazNvVXduODFRUUNJcjBCTFdIRTRhRkFLZUwxdk1VZ0N2elRB?oc=5",
-   "datum": "2026-12-19",
-   "sprache": "en"
-  },
-  {
-   "titel": "Leverkusen cruise past 10-man Frankfurt 4-1 to take over Bundesliga lead",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcENlUmJJemMyXzg0Ym1rVFFCbHBYaVo1eFQxbktEUS1PeE9EQmFJYVRJVnVjOTF0aDBzRnNwcVNEaDFrUURRQ0taaHVwMnpHQ1QyYXN6LXJMM0o1X0JVeGxGS01uOXRWb3ViUlRtdTJ6a1lCZ24tY0dPdzVnV2kzZ004d2VaR2RWQzhOY0pyTW9ESkRHRTVfZEJXZWRRbXpoN2gzZVRLYWZsUGh5NEFUbXNyLUZkTmJ2TmJ6SVRITQ?oc=5",
    "datum": "2026-12-19",
    "sprache": "en"
   }
