@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 02:45 UTC",
+ "updated": "2026-12-26 02:38 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1854,15 +1854,15 @@
   {
    "sym": "STZ",
    "datum": "2027-01-06",
-   "eps_est": 2.723,
+   "eps_est": 2.7201,
    "name": "CONSTELLATION BRANDS INCORPORATED",
    "fiscal": "2026-11-30",
    "cur": "USD",
    "zeit": "nach",
    "eps_n": 18,
-   "rev_est": 2180966150.0,
+   "rev_est": 2179684300.0,
    "rev_n": 16,
-   "est_stand": "2026-12-25"
+   "est_stand": "2026-12-26"
   }
  ]
 }
