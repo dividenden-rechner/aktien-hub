@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25 18:52 UTC",
+ "stand": "2026-12-26 01:24 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [
   "strom-de",
@@ -309,16 +309,16 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-25",
-   "letzter": 111.79,
+   "letzter": 108.73,
    "vorher": 83.46
   },
   "wind-de": {
    "name": "Stromerzeugung Deutschland: Windkraft an Land",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-24",
-   "letzter": 34.2,
-   "vorher": 23.5
+   "stand": "2026-12-25",
+   "letzter": 11.6,
+   "vorher": 34.2
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
@@ -332,17 +332,17 @@
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-24",
-   "letzter": 4.6,
-   "vorher": 8.1
+   "stand": "2026-12-25",
+   "letzter": 5.5,
+   "vorher": 4.6
   },
   "erdgas-strom-de": {
    "name": "Stromerzeugung Deutschland: Erdgas",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-24",
-   "letzter": 4.0,
-   "vorher": 8.0
+   "stand": "2026-12-25",
+   "letzter": 4.9,
+   "vorher": 4.0
   },
   "haushaltsstrom-de": {
    "name": "Haushaltsstrompreis Deutschland (inkl. Steuern, 2.500 bis 5.000 kWh Jahresverbrauch)",
