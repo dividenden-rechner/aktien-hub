@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26 10:21 UTC",
+ "stand": "2026-12-26 17:45 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [
   "strom-de",
@@ -309,7 +309,7 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 63.58,
+   "letzter": 62.42,
    "vorher": 108.73
   },
   "wind-de": {
