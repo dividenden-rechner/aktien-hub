@@ -107,8 +107,8 @@ def lade_firmen(vorhanden_sym):
         if t not in DE_FIRMA:
             if (v.get("dividende") or 0) > 0 and ((v.get("rendite") or 0) <= 0 or v["rendite"] > 30):
                 continue
-            if not (v.get("dividende") or 0) > 0 and not keine_dividende_belegt(t):
-                continue   # Nichtzahler nur, wenn die Jahreszahlen für 2024 oder später ausdrücklich null Dividende zeigen
+            # Nichtzahler bekommen ebenfalls eine Firmenseite (Kennzahlen, Tabellen, Charts), aber ohne Dividendenprofil
+            # und ohne Dividendenseite; die Seite zeigt dann "kein Dividendenzahler"
         key = v.get("isin") or t
         if key in kand and (kand[key][1].get("umsatz_usd") or 0) >= (v.get("umsatz_usd") or 0):
             continue
