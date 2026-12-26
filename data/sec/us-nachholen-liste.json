@@ -1,0 +1,514 @@
+{
+ "ABNB": [
+  1559720,
+  "Airbnb, Inc."
+ ],
+ "ABR": [
+  1253986,
+  "Arbor Realty Trust, Inc."
+ ],
+ "ADBE": [
+  796343,
+  "ADOBE INC."
+ ],
+ "ADSK": [
+  769397,
+  "AUTODESK, INC."
+ ],
+ "AGNC": [
+  1423689,
+  "AGNC INVESTMENT CORP."
+ ],
+ "AKAM": [
+  1086222,
+  "Akamai Technologies, Inc"
+ ],
+ "AKR": [
+  899629,
+  "ACADIA REALTY TRUST"
+ ],
+ "ALGN": [
+  1097149,
+  "ALIGN TECHNOLOGY, INC."
+ ],
+ "ALX": [
+  3499,
+  "ALEXANDERS INC"
+ ],
+ "AMD": [
+  2488,
+  "ADVANCED MICRO DEVICES INC"
+ ],
+ "AMZN": [
+  1018724,
+  "AMAZON.COM, INC."
+ ],
+ "ANET": [
+  1596532,
+  "Arista Networks, Inc."
+ ],
+ "APLE": [
+  1418121,
+  "APPLE HOSPITALITY REIT, INC."
+ ],
+ "ARR": [
+  1428205,
+  "ARMOUR RESIDENTIAL REIT, INC."
+ ],
+ "AXON": [
+  1069183,
+  "Axon Enterprise, Inc."
+ ],
+ "AZO": [
+  866787,
+  "AUTOZONE INC"
+ ],
+ "BIIB": [
+  875045,
+  "BIOGEN INC."
+ ],
+ "BRK-B": [
+  1067983,
+  "BERKSHIRE HATHAWAY INC"
+ ],
+ "BSX": [
+  885725,
+  "BOSTON SCIENTIFIC CORP"
+ ],
+ "BXMT": [
+  1061630,
+  "Blackstone Mortgage Trust, Inc."
+ ],
+ "CAG": [
+  23217,
+  "CONAGRA BRANDS, INC."
+ ],
+ "CBRE": [
+  1138118,
+  "CBRE GROUP, INC."
+ ],
+ "CDNS": [
+  813672,
+  "Cadence Design Systems, Inc."
+ ],
+ "CDP": [
+  860546,
+  "COPT DEFENSE PROPERTIES"
+ ],
+ "CHCT": [
+  1631569,
+  "COMMUNITY HEALTHCARE TRUST INC"
+ ],
+ "CIEN": [
+  936395,
+  "Ciena Corp"
+ ],
+ "CMG": [
+  1058090,
+  "CHIPOTLE MEXICAN GRILL, INC."
+ ],
+ "COHR": [
+  820318,
+  "Coherent Corp."
+ ],
+ "COIN": [
+  1679788,
+  "Coinbase Global, Inc."
+ ],
+ "CPAY": [
+  1175454,
+  "Corpay, Inc"
+ ],
+ "CPRT": [
+  900075,
+  "COPART, INC."
+ ],
+ "CRL": [
+  1100682,
+  "CHARLES RIVER LABORATORIES INTERNATIONAL, INC."
+ ],
+ "CRWD": [
+  1535527,
+  "CROWDSTRIKE HOLDINGS, INC."
+ ],
+ "CSGP": [
+  1057352,
+  "CoStar Group, Inc."
+ ],
+ "CUZ": [
+  25232,
+  "COUSINS PROPERTIES INC"
+ ],
+ "CVNA": [
+  1690820,
+  "CARVANA CO."
+ ],
+ "DASH": [
+  1792789,
+  "DOORDASH, INC."
+ ],
+ "DDOG": [
+  1561550,
+  "Datadog, Inc."
+ ],
+ "DECK": [
+  910521,
+  "DECKERS OUTDOOR CORP"
+ ],
+ "DEI": [
+  1364250,
+  "Douglas Emmett, Inc."
+ ],
+ "DLTR": [
+  935703,
+  "DOLLAR TREE, INC."
+ ],
+ "DRH": [
+  1298946,
+  "DIAMONDROCK HOSPITALITY CO"
+ ],
+ "DVA": [
+  927066,
+  "DAVITA INC."
+ ],
+ "DX": [
+  826675,
+  "DYNEX CAPITAL, INC."
+ ],
+ "DXCM": [
+  1093557,
+  "DEXCOM, INC."
+ ],
+ "FFIV": [
+  1048695,
+  "F5, Inc."
+ ],
+ "FICO": [
+  814547,
+  "Fair Isaac Corp"
+ ],
+ "FISV": [
+  798354,
+  "FISERV, INC."
+ ],
+ "FOXA": [
+  1754301,
+  "Fox Corp"
+ ],
+ "FSLR": [
+  1274494,
+  "First Solar, Inc."
+ ],
+ "FTNT": [
+  1262039,
+  "FORTINET, INC."
+ ],
+ "GDDY": [
+  1609711,
+  "GoDaddy Inc."
+ ],
+ "GNRC": [
+  1474735,
+  "GENERAC HOLDINGS INC."
+ ],
+ "GOOD": [
+  1234006,
+  "GLADSTONE COMMERCIAL CORP"
+ ],
+ "GOOG": [
+  1652044,
+  "Alphabet Inc."
+ ],
+ "HIMS": [
+  1773751,
+  "HIMS & HERS HEALTH, INC."
+ ],
+ "HIW": [
+  921082,
+  "HIGHWOODS PROPERTIES, INC."
+ ],
+ "HOOD": [
+  1783879,
+  "Robinhood Markets, Inc."
+ ],
+ "HSIC": [
+  1000228,
+  "HENRY SCHEIN, INC."
+ ],
+ "IDXX": [
+  874716,
+  "IDEXX LABORATORIES INC /DE"
+ ],
+ "IIPR": [
+  1677576,
+  "Innovative Industrial Properties, Inc."
+ ],
+ "ILMN": [
+  1110803,
+  "Illumina, Inc."
+ ],
+ "INN": [
+  1497645,
+  "Summit Hotel Properties, Inc."
+ ],
+ "IQV": [
+  1478242,
+  "IQVIA HOLDINGS INC."
+ ],
+ "IRT": [
+  1466085,
+  "INDEPENDENCE REALTY TRUST, INC."
+ ],
+ "ISRG": [
+  1035267,
+  "Intuitive Surgical, Inc."
+ ],
+ "IT": [
+  749251,
+  "Gartner, Inc."
+ ],
+ "JBGS": [
+  1689796,
+  "JBG SMITH PROPERTIES"
+ ],
+ "KEYS": [
+  1601046,
+  "KEYSIGHT TECHNOLOGIES, INC."
+ ],
+ "KRC": [
+  1025996,
+  "KILROY REALTY CORP"
+ ],
+ "KRG": [
+  1286043,
+  "KITE REALTY GROUP TRUST"
+ ],
+ "LADR": [
+  1577670,
+  "Ladder Capital Corp"
+ ],
+ "LEN": [
+  920760,
+  "LENNAR CORP /NEW/"
+ ],
+ "LINE": [
+  1868159,
+  "Lineage, Inc."
+ ],
+ "LITE": [
+  1633978,
+  "Lumentum Holdings Inc."
+ ],
+ "LTC": [
+  887905,
+  "LTC PROPERTIES INC"
+ ],
+ "LULU": [
+  1397187,
+  "lululemon athletica inc."
+ ],
+ "LYV": [
+  1335258,
+  "LIVE NATION ENTERTAINMENT, INC."
+ ],
+ "MGM": [
+  789570,
+  "MGM Resorts International"
+ ],
+ "MNST": [
+  865752,
+  "Monster Beverage Corp"
+ ],
+ "MRNA": [
+  1682852,
+  "Moderna, Inc."
+ ],
+ "MTD": [
+  1037646,
+  "Mettler-Toledo International Inc."
+ ],
+ "NFLX": [
+  1065280,
+  "Netflix, Inc."
+ ],
+ "NHI": [
+  877860,
+  "National Health Investors, Inc."
+ ],
+ "NLY": [
+  1043219,
+  "ANNALY CAPITAL MANAGEMENT INC"
+ ],
+ "NOW": [
+  1373715,
+  "SERVICENOW, INC."
+ ],
+ "NVR": [
+  906163,
+  "NVR, Inc."
+ ],
+ "NXRT": [
+  1620393,
+  "NexPoint Residential Trust, Inc."
+ ],
+ "ON": [
+  1097864,
+  "ON SEMICONDUCTOR CORP"
+ ],
+ "ORLY": [
+  898173,
+  "O Reilly Automotive Inc"
+ ],
+ "OUT": [
+  1579877,
+  "OUTFRONT Media Inc."
+ ],
+ "P": [
+  1474432,
+  "Everpure, Inc."
+ ],
+ "PANW": [
+  1327567,
+  "Palo Alto Networks Inc"
+ ],
+ "PCG": [
+  1004980,
+  "PG&E CORP"
+ ],
+ "PEB": [
+  1474098,
+  "PEBBLEBROOK HOTEL TRUST"
+ ],
+ "PECO": [
+  1476204,
+  "PHILLIPS EDISON & COMPANY, INC."
+ ],
+ "PINE": [
+  1786117,
+  "ALPINE INCOME PROPERTY TRUST, INC."
+ ],
+ "PK": [
+  1617406,
+  "Park Hotels & Resorts Inc."
+ ],
+ "PLTR": [
+  1321655,
+  "Palantir Technologies Inc."
+ ],
+ "PTC": [
+  857005,
+  "PTC Inc."
+ ],
+ "RDDT": [
+  1713445,
+  "Reddit, Inc."
+ ],
+ "RITM": [
+  1556593,
+  "Rithm Capital Corp."
+ ],
+ "RLJ": [
+  1511337,
+  "RLJ LODGING TRUST"
+ ],
+ "RYN": [
+  52827,
+  "RAYONIER INC."
+ ],
+ "SBRA": [
+  1492298,
+  "SABRA HEALTH CARE REIT, INC."
+ ],
+ "SLG": [
+  1040971,
+  "SL GREEN REALTY CORP"
+ ],
+ "SMCI": [
+  1375365,
+  "SUPER MICRO COMPUTER, INC."
+ ],
+ "SNPS": [
+  883241,
+  "SYNOPSYS INC"
+ ],
+ "STWD": [
+  1465128,
+  "Starwood Property Trust, Inc."
+ ],
+ "STZ": [
+  16918,
+  "CONSTELLATION BRANDS, INC."
+ ],
+ "SVC": [
+  945394,
+  "SERVICE PROPERTIES TRUST"
+ ],
+ "TDY": [
+  1094285,
+  "TELEDYNE TECHNOLOGIES INC"
+ ],
+ "TRMB": [
+  864749,
+  "TRIMBLE INC."
+ ],
+ "TRNO": [
+  1476150,
+  "Terreno Realty Corp"
+ ],
+ "TSLA": [
+  1318605,
+  "Tesla, Inc."
+ ],
+ "TTWO": [
+  946581,
+  "TAKE-TWO INTERACTIVE SOFTWARE, INC."
+ ],
+ "TWLO": [
+  1447669,
+  "TWILIO INC."
+ ],
+ "TYL": [
+  860731,
+  "TYLER TECHNOLOGIES, INC."
+ ],
+ "UAL": [
+  100517,
+  "United Airlines Holdings, Inc."
+ ],
+ "UBER": [
+  1543151,
+  "Uber Technologies, Inc"
+ ],
+ "UE": [
+  1611547,
+  "URBAN EDGE PROPERTIES"
+ ],
+ "ULTA": [
+  1403568,
+  "ULTA BEAUTY, INC."
+ ],
+ "UNIT": [
+  2020795,
+  "Uniti Group Inc."
+ ],
+ "VEEV": [
+  1393052,
+  "Veeva Systems Inc."
+ ],
+ "VRTX": [
+  875320,
+  "VERTEX PHARMACEUTICALS INC / MA"
+ ],
+ "WDAY": [
+  1327811,
+  "WORKDAY, INC."
+ ],
+ "XHR": [
+  1616000,
+  "Xenia Hotels & Resorts, Inc."
+ ],
+ "XYZ": [
+  1512673,
+  "Block, Inc."
+ ]
+}
