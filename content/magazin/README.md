@@ -20,10 +20,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (959)
+### Online (960)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 26.12.2026 23:50 | Warum China bei Luxus wankt, und weshalb LVMH es als Erstes spürt | [manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md) |
 | 25.12.2026 12:15 | Rückkaufrahmen um 300 Mrd. JPY erhöht: Toyotas Angebot stößt bei Versicherern auf Rekordinteresse | [79738774_2026-12-25/8784_1215-toyota-aktienrueckkauf-ausweitung-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738774_2026-12-25/8784_1215-toyota-aktienrueckkauf-ausweitung-2026.md) |
 | 25.12.2026 12:15 | Nach Kursverlust von 39,1 %: Tencent treibt Hongkongs Rückkäufe über 19 Mrd. USD an | [79738774_2026-12-25/8784_1215-tencent-aktienrueckkaeufe-kursverlust-hongkong-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738774_2026-12-25/8784_1215-tencent-aktienrueckkaeufe-kursverlust-hongkong-dividende.md) |
 | 25.12.2026 07:00 | Wie KFC mit dem Wechsel zu Coca-Cola ein Kultgetränk beendet: Das Aus für Sweet Lightning | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
