@@ -687,6 +687,8 @@ def bauen(vorhanden, reserviert_slugs, news_by_sym, kl2, k2, f2, stand):
     firmen = lade_firmen(vorhanden)
     vergeben(firmen, reserviert_slugs)
     firmen = [f for f in firmen if not f.get("skip")]
+    import build_schnellsuche   # Suchindex für den Schnellrechner: dieselbe Firmenliste wie die Firmenseiten
+    build_schnellsuche.schreiben(firmen)
     zahler = [f for f in firmen if (f["v"].get("dividende") or 0) > 0]   # Dividendenlisten nur mit Zahlern
     kl3, k3, f3 = kl2, k2, f2
     nach_sektor, nach_land = {}, {}

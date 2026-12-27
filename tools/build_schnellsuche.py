@@ -21,25 +21,34 @@ def _zahl(x):
     return round(float(x), 2) if isinstance(x, (int, float)) else None
 
 
-def schreiben():
+def _eintrag(sym, name, slug, kz):
+    return {
+        "s": sym,
+        "n": name or sym,
+        "u": slug,
+        "r": _zahl(kz.get("rendite")),
+        "g": _zahl(kz.get("div_wachstum_5j")),
+        "k": _zahl(kz.get("kurs_eur")),
+    }
+
+
+def schreiben(firmen=None):
+    """firmen: Liste aus build_firmenseiten.lade_firmen nach vergeben() (mit slug). Ohne Liste nur die Slug-Datei.
+    Nur Firmen, deren Firmenseite im Repo liegt, damit keine Treffer ins Leere führen."""
     werte = _lade("data/kennzahlen.json").get("werte", {})
-    slugs = _lade("data/firmen-slugs.json")
-    eintraege = []
-    for sym, slug in slugs.items():
-        if not slug:
+    eintraege = {}
+    for f in firmen or []:
+        if f.get("skip") or not f.get("slug"):
             continue
-        kz = werte.get(sym)
-        if kz is None:
+        eintraege[f["sym"]] = _eintrag(f["sym"], f.get("name"), f["slug"], f.get("v") or {})
+    belegt = {e["u"] for e in eintraege.values()}   # gleicher Slug = gleiche Firmenseite, z. B. verworfener ADR
+    for sym, slug in _lade("data/firmen-slugs.json").items():
+        if sym in eintraege or not slug or sym not in werte or slug in belegt:
             continue
-        eintraege.append({
-            "s": sym,
-            "n": kz.get("name") or sym,
-            "u": slug,
-            "r": _zahl(kz.get("rendite")),
-            "g": _zahl(kz.get("div_wachstum_5j")),
-            "k": _zahl(kz.get("kurs_eur")),
-        })
-    eintraege.sort(key=lambda e: e["n"].lower())
+        if not os.path.isdir(os.path.join(ROOT, "aktien-hub", slug)):
+            continue
+        eintraege[sym] = _eintrag(sym, werte[sym].get("name"), slug, werte[sym])
+    eintraege = sorted(eintraege.values(), key=lambda e: e["n"].lower())
     ausgabe = {"stand": datetime.date.today().isoformat(), "firmen": eintraege}
     pfad = os.path.join(ROOT, "assets", "schnellsuche.json")
     with open(pfad, "w", encoding="utf-8") as f:
