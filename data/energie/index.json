@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26 22:05 UTC",
+ "stand": "2026-12-27 06:02 UTC",
  "quelle": "U.S. Energy Information Administration (EIA)",
  "fehler": [
   "strom-de",
@@ -309,7 +309,7 @@
    "einheit": "Euro je Megawattstunde (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 56.92,
+   "letzter": 56.1,
    "vorher": 108.73
   },
   "wind-de": {
@@ -317,23 +317,23 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 18.5,
+   "letzter": 20.0,
    "vorher": 11.6
   },
   "solar-de": {
    "name": "Stromerzeugung Deutschland: Photovoltaik",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
-   "stand": "2026-12-24",
+   "stand": "2026-12-25",
    "letzter": 0.9,
-   "vorher": 1.1
+   "vorher": 0.8
   },
   "braunkohle-de": {
    "name": "Stromerzeugung Deutschland: Braunkohle",
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 3.4,
+   "letzter": 3.3,
    "vorher": 5.5
   },
   "erdgas-strom-de": {
@@ -341,7 +341,7 @@
    "einheit": "Gigawatt (Tagesmittel)",
    "frequenz": "daily",
    "stand": "2026-12-26",
-   "letzter": 4.1,
+   "letzter": 4.0,
    "vorher": 4.9
   },
   "haushaltsstrom-de": {
