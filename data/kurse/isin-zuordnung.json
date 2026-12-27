@@ -282,12 +282,6 @@
 "kuerzel": "6RV",
 "quelle": "openfigi"
 },
-"ARCC": {
-"isin": "US04010L1035",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "ARE": {
 "isin": "US0152711091",
 "xetra": "",
@@ -302,12 +296,6 @@
 },
 "AROW": {
 "isin": "US0427441029",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
-"ARR": {
-"isin": "US0423157058",
 "xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
@@ -329,12 +317,6 @@
 "isin": "US0383361039",
 "xetra": "",
 "kuerzel": "",
-"quelle": "openfigi"
-},
-"AVGO": {
-"isin": "US11135F1012",
-"xetra": "BROADCOM INC.     DL-,001",
-"kuerzel": "1YD",
 "quelle": "openfigi"
 },
 "AVY": {
@@ -442,12 +424,6 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"BF-B": {
-"isin": "US1156372096",
-"xetra": "BROWN-FORMAN CORP B DL-15",
-"kuerzel": "BF5B",
-"quelle": "openfigi"
-},
 "BG": {
 "isin": "CH1300646267",
 "xetra": "BUNGE GLOBAL S.A. DL-,01",
@@ -489,12 +465,6 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"BMY": {
-"isin": "US1101221083",
-"xetra": "BRISTOL-MYERS SQUIBBDL-10",
-"kuerzel": "BRM",
-"quelle": "openfigi"
-},
 "BNY": {
 "isin": "US0640581007",
 "xetra": "BK N.Y. MELLON    DL -,01",
@@ -508,12 +478,6 @@
 "quelle": "name",
 "treffer": 1.03
 },
-"BR": {
-"isin": "US11133T1034",
-"xetra": "BROADRIDGE FINL SOL.DL-01",
-"kuerzel": "5B9",
-"quelle": "openfigi"
-},
 "BRC": {
 "isin": "US1046741062",
 "xetra": "",
@@ -524,18 +488,6 @@
 "isin": "US0846707026",
 "xetra": "BERKSH. H.B NEW DL-,00333",
 "kuerzel": "BRYN",
-"quelle": "openfigi"
-},
-"BRO": {
-"isin": "US1152361010",
-"xetra": "BROWN + BROWN      DL-,10",
-"kuerzel": "BTW",
-"quelle": "openfigi"
-},
-"BRX": {
-"isin": "US11120U1051",
-"xetra": "",
-"kuerzel": "",
 "quelle": "openfigi"
 },
 "BSX": {
@@ -613,18 +565,6 @@
 "quelle": "name",
 "treffer": 1.03
 },
-"CBOE": {
-"isin": "US12503M1080",
-"xetra": "CBOE GLOB.MKTS INC.DL-,01",
-"kuerzel": "C67",
-"quelle": "openfigi"
-},
-"CBRE": {
-"isin": "US12504L1098",
-"xetra": "CBRE GROUP INC. A  DL-,01",
-"kuerzel": "RF6",
-"quelle": "openfigi"
-},
 "CBSH": {
 "isin": "US2005251036",
 "xetra": "",
@@ -655,22 +595,10 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"CDW": {
-"isin": "US12514G1085",
-"xetra": "CDW CORP.          DL-,01",
-"kuerzel": "CDW",
-"quelle": "openfigi"
-},
 "CEG": {
 "isin": "US21037T1097",
 "xetra": "CONSTELLATION ENERGY",
 "kuerzel": "E7S",
-"quelle": "openfigi"
-},
-"CF": {
-"isin": "US1252691001",
-"xetra": "CF INDS HLDGS      DL-,01",
-"kuerzel": "C4F",
 "quelle": "openfigi"
 },
 "CFG": {
@@ -691,22 +619,10 @@
 "kuerzel": "CXU",
 "quelle": "openfigi"
 },
-"CHRW": {
-"isin": "US12541W2098",
-"xetra": "C.H. ROB. WORLDWIDE NEW",
-"kuerzel": "CH1A",
-"quelle": "openfigi"
-},
 "CHTR": {
 "isin": "US16119P1084",
 "xetra": "CHARTER COM. CL. A",
 "kuerzel": "CQD",
-"quelle": "openfigi"
-},
-"CI": {
-"isin": "US1255231003",
-"xetra": "CIGNA GROUP, THE     DL 1",
-"kuerzel": "",
 "quelle": "openfigi"
 },
 "CIEN": {
@@ -737,12 +653,6 @@
 "isin": "US20030N1019",
 "xetra": "COMCAST CORP.   A  DL-,01",
 "kuerzel": "CTP2",
-"quelle": "openfigi"
-},
-"CME": {
-"isin": "US12572Q1058",
-"xetra": "CME GROUP INC.     DL-,01",
-"kuerzel": "MX4A",
 "quelle": "openfigi"
 },
 "CMG": {
@@ -1580,12 +1490,6 @@
 "kuerzel": "GWW",
 "quelle": "openfigi"
 },
-"HAL": {
-"isin": "US4062161017",
-"xetra": "HALLIBURTON CO.   DL 2,50",
-"kuerzel": "HAL",
-"quelle": "openfigi"
-},
 "HAS": {
 "isin": "US4180561072",
 "xetra": "",
@@ -1598,22 +1502,10 @@
 "kuerzel": "HU3",
 "quelle": "openfigi"
 },
-"HCA": {
-"isin": "US40412C1018",
-"xetra": "HCA HEALTHCARE INC.DL-,01",
-"kuerzel": "2BH",
-"quelle": "openfigi"
-},
 "HD": {
 "isin": "US4370761029",
 "xetra": "HOME DEPOT INC.    DL-,05",
 "kuerzel": "HDI",
-"quelle": "openfigi"
-},
-"HIG": {
-"isin": "US4165151048",
-"xetra": "HARTFORD INSURANCE GROUP",
-"kuerzel": "HFF",
 "quelle": "openfigi"
 },
 "HII": {
@@ -1660,12 +1552,6 @@
 "isin": "US42824C1099",
 "xetra": "HEWLETT PACKARD ENT.",
 "kuerzel": "2HP",
-"quelle": "openfigi"
-},
-"HPQ": {
-"isin": "US40434L1052",
-"xetra": "HP INC            DL -,01",
-"kuerzel": "7HP",
 "quelle": "openfigi"
 },
 "HR": {
@@ -2429,12 +2315,6 @@
 "kuerzel": "NKE",
 "quelle": "openfigi"
 },
-"NLY": {
-"isin": "US0357108390",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "NNN": {
 "isin": "US6374171063",
 "xetra": "",
@@ -2601,12 +2481,6 @@
 "kuerzel": "OM6",
 "quelle": "openfigi"
 },
-"OTIS": {
-"isin": "US68902V1070",
-"xetra": "OTIS WORLDWID.CORP DL-,01",
-"kuerzel": "4PG",
-"quelle": "openfigi"
-},
 "OUT": {
 "isin": "US69007J3041",
 "xetra": "",
@@ -2647,12 +2521,6 @@
 "isin": "US6937181088",
 "xetra": "PACCAR INC.          DL 1",
 "kuerzel": "PAE",
-"quelle": "openfigi"
-},
-"PCG": {
-"isin": "US69331C1080",
-"xetra": "PG + E CORP.",
-"kuerzel": "PCG",
 "quelle": "openfigi"
 },
 "PEB": {
@@ -2764,12 +2632,6 @@
 "kuerzel": "4I1",
 "quelle": "openfigi"
 },
-"PNC": {
-"isin": "US6934751057",
-"xetra": "PNC FINL SERVICES GRP DL5",
-"kuerzel": "PNP",
-"quelle": "openfigi"
-},
 "PNW": {
 "isin": "US7234841010",
 "xetra": "",
@@ -2788,12 +2650,6 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"PPL": {
-"isin": "US69351T1060",
-"xetra": "PPL CORP.          DL-,01",
-"kuerzel": "PP9",
-"quelle": "openfigi"
-},
 "PRU": {
 "isin": "US7443201022",
 "xetra": "PRUDENTIAL FINL    DL-,01",
@@ -2810,12 +2666,6 @@
 "isin": "US7185461040",
 "xetra": "PHILLIPS 66        DL-,01",
 "kuerzel": "R66",
-"quelle": "openfigi"
-},
-"PTC": {
-"isin": "US69370C1009",
-"xetra": "PTC INC.          DL -,01",
-"kuerzel": "PMTA",
 "quelle": "openfigi"
 },
 "PWR": {
@@ -3013,12 +2863,6 @@
 "kuerzel": "SWG",
 "quelle": "openfigi"
 },
-"SCL": {
-"isin": "US8585861003",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "SEIC": {
 "isin": "US7841171033",
 "xetra": "SEI INVESTMENT     DL-,01",
@@ -3153,12 +2997,6 @@
 "kuerzel": "ZYA",
 "quelle": "openfigi"
 },
-"STWD": {
-"isin": "US85571B1052",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
-},
 "STZ": {
 "isin": "US21036P1084",
 "xetra": "CONST.BRANDS A     DL-,01",
@@ -3183,12 +3021,6 @@
 "kuerzel": "N4U",
 "quelle": "name",
 "treffer": 1.03
-},
-"SWK": {
-"isin": "US8545021011",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi"
 },
 "SWKS": {
 "isin": "US83088M1027",
@@ -3522,12 +3354,6 @@
 "kuerzel": "RZ2",
 "quelle": "openfigi"
 },
-"VMC": {
-"isin": "US9291601097",
-"xetra": "VULCAN MATERIALS CO  DL 1",
-"kuerzel": "VMC",
-"quelle": "openfigi"
-},
 "VMRK": {
 "isin": "US29476L1070",
 "xetra": "",
@@ -3592,22 +3418,10 @@
 "kuerzel": "BAC",
 "quelle": "openfigi"
 },
-"WAB": {
-"isin": "US9297401088",
-"xetra": "WESTINGH.AI.BR.T.  DL-,01",
-"kuerzel": "WB2",
-"quelle": "openfigi"
-},
 "WABC": {
 "isin": "US9570901036",
 "xetra": "",
 "kuerzel": "",
-"quelle": "openfigi"
-},
-"WAT": {
-"isin": "US9418481035",
-"xetra": "WATERS CORP.       DL-,01",
-"kuerzel": "WAZ",
 "quelle": "openfigi"
 },
 "WDAY": {
@@ -3622,22 +3436,10 @@
 "kuerzel": "WDC",
 "quelle": "openfigi"
 },
-"WEC": {
-"isin": "US92939U1060",
-"xetra": "WEC ENERGY GRP      DL 10",
-"kuerzel": "WIC",
-"quelle": "openfigi"
-},
 "WELL": {
 "isin": "US95040Q1040",
 "xetra": "",
 "kuerzel": "",
-"quelle": "openfigi"
-},
-"WFC": {
-"isin": "US9497461015",
-"xetra": "WELLS FARGO + CO.DL 1,666",
-"kuerzel": "NWT",
 "quelle": "openfigi"
 },
 "WLY": {
@@ -3646,22 +3448,10 @@
 "kuerzel": "",
 "quelle": "openfigi"
 },
-"WM": {
-"isin": "US94106L1098",
-"xetra": "WASTE MANAGEMENT",
-"kuerzel": "UWS",
-"quelle": "openfigi"
-},
 "WMB": {
 "isin": "US9694571004",
 "xetra": "WILLIAMS COS INC.    DL 1",
 "kuerzel": "WMB",
-"quelle": "openfigi"
-},
-"WMT": {
-"isin": "US9311421039",
-"xetra": "WALMART DL-,10",
-"kuerzel": "WMT",
 "quelle": "openfigi"
 },
 "WPC": {
@@ -3794,13 +3584,6 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"GBDC": {
-"isin": "US38173M1027",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi",
-"bdc": true
-},
 "HTGC": {
 "isin": "US4270965084",
 "xetra": "",
@@ -3833,20 +3616,6 @@
 "isin": "US1405011073",
 "xetra": "CAPITAL STHWEST CORP.DL 1",
 "kuerzel": "SFW",
-"quelle": "openfigi",
-"bdc": true
-},
-"GSBD": {
-"isin": "US38147U1079",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi",
-"bdc": true
-},
-"MFIC": {
-"isin": "US03761U5020",
-"xetra": "",
-"kuerzel": "",
 "quelle": "openfigi",
 "bdc": true
 },
@@ -3969,13 +3738,6 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"SCM": {
-"isin": "US8585681088",
-"xetra": "",
-"kuerzel": "",
-"quelle": "openfigi",
-"bdc": true
-},
 "LIEN": {
 "isin": "US8281741020",
 "xetra": "",
@@ -4039,5 +3801,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-24"
+"_stand": "2026-12-27"
 }
