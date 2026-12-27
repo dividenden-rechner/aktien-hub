@@ -12,6 +12,16 @@
    "ttm": {"eps_verw": 8.84},
    "quelle": "Hershey 10-K 2018 (Selected Financial Data 2014 bis 2018), 10-K 2020 (2018 bis 2020), 10-K 2021 bis 2025 (jaehrliche Dividendenrate je Stammaktie: 2021 3,410, 2022 3,874, 2023 4,456, 2024 und 2025 5,480), Ergebnismeldung Q4 2025 (EPS 4,34 und 10,92), Ergebnismeldung Q3 2026 (EPS neun Monate 7,27 gegen 2,77: letzte vier Quartale 4,34 + 7,27 - 2,77 = 8,84). Aktien: 148.077.438 Stammaktien + 54.613.514 Class B (12.02.2026, 10-K 2025). Dividende je Aktie gilt fuer Stammaktien, Class B erhaelt 1,320 statt 1,452 je Quartal.",
    "stand": "2026-12-04"
+  },
+  "FIS": {
+   "name": "Fidelity National Information Services, Inc.",
+   "ttm_stand": "2026-09-30",
+   "ttm": {
+    "eps_verw": 6.12,
+    "capex": 1123000000
+   },
+   "quelle": "FIS Ergebnismeldung Q3 2026 (SEC 8-K vom 04.11.2026) und Q4 2025 (8-K vom 24.02.2026): Bereinigter Gewinn je Aktie der letzten vier Quartale = 5,75 (2025) + 4,44 (neun Monate 2026) - 4,08 (neun Monate 2025) = 6,11 bis 6,12 (der GAAP-Wert der letzten vier Quartale enthaelt den Gewinn aus dem Verkauf der Worldpay-Beteiligung). Investitionen der letzten vier Quartale inkl. aktivierter Software: 989 (2025) + 799 (neun Monate 2026) - 665 (neun Monate 2025) = 1.123 Mio. US-Dollar; dadurch Free Cashflow 2.941 - 1.123 = 1.818 Mio. (Firmenangabe 2025: 1.619 Mio. nach 989 Mio. Investitionen). Gilt nur, solange das letzte SEC-Quartal der 30.09.2026 ist.",
+   "stand": "2026-12-27"
   }
  }
 }
