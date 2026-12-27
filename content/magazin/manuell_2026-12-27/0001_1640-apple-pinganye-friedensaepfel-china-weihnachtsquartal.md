@@ -53,8 +53,8 @@ Apple wird an der Börse mit einem Börsenwert von rund 4,7 Billionen Euro bewer
 | Unternehmen | KGV | Nettomarge |
 |---|---|---|
 | {{logo:aapl}}[Apple](/aktien-hub/apple/) | 38,1 | 27,6 % |
-| {{logo:005930-ks}}Samsung Electronics | 27,1 | 11,5 % |
-| {{logo:1810-hk}}Xiaomi | 12,9 | 9,1 % |
+| {{logo:005930-ks}}[Samsung Electronics](/aktien-hub/samsung-electronics/) | 27,1 | 11,5 % |
+| {{logo:1810-hk}}[Xiaomi](/aktien-hub/xiaomi/) | 12,9 | 9,1 % |
 
 *Werte aus dem Aktien-Hub, Stand 23. Dezember 2026, Kennzahlen auf Basis der Geschäftsjahre.*
 
