@@ -1067,8 +1067,6 @@ def main():
     for r in rs:
         zuordnung[r["f"]["sym"].upper()] = r["f"]["slug"]
     json.dump(zuordnung, open(os.path.join(ROOT, "data", "firmen-slugs.json"), "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)
-    import build_schnellsuche
-    build_schnellsuche.schreiben()   # Suchindex für den Schnellrechner auf der Startseite
     sitemap_llms(eintraege, neu)
     weiterleitungen(rs)
     stub_schreiben([u for u, _, _ in eintraege] + [u for u, _, _ in neu])
