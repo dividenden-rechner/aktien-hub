@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-20)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-27)
 
 Firmen mit Daten: **262** von 600. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **160**.
 
@@ -116,8 +116,8 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - PBM (PSYENCE BIOMEDICAL LTD, GJ 2025): umsatz
 - PDS (PRECISION DRILLING CORPORATION, GJ 2019): umsatz, eps_verw, operativer_cf
 - PHOS (First Phosphate Corp., GJ 2024): umsatz
-- PLG (PLATINUM GROUP METALS LTD., GJ 2025): umsatz
-- PMN (PROMIS NEUROSCIENCES INC., GJ 2025): umsatz
+- PLG (PLATINUM GROUP METALS LTD, GJ 2025): umsatz
+- PMN (ProMIS Neurosciences Inc., GJ 2025): umsatz
 - PPTA (Perpetua Resources Corp., GJ 2025): umsatz
 - PSLV (SPROTT PHYSICAL SILVER TRUST, GJ 2025): umsatz
 - QNC (Quantum eMotion Corp, GJ 2025): umsatz
@@ -519,7 +519,7 @@ Nach IFRS (Auslandsfirmen, Beträge in Berichtswährung): 145. Dividende je Akti
 - GUNN: keine Finanzdaten (CIK 1514860)
 - MAKO: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - MDA: keine Finanzdaten (CIK 1857047)
-- MDRN: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
+- MDRN: keine Finanzdaten (CIK 1898722)
 - MINE: keine Finanzdaten (CIK 1823255)
 - NICM: Abruf fehlgeschlagen (HTTP Error 404: Not Found)
 - NSTR: keine Jahreswerte
