@@ -30,6 +30,9 @@ def fundamentals(firmen):
 def ttm(firmen):
     for sym, m in lade().items():
         t = (m.get("ttm") or {})
+        stand = m.get("ttm_stand")      # Handwerte gelten nur fuer dieses SEC-Quartal; danach greifen wieder die automatischen Werte
+        if stand and (firmen.get(sym) or {}).get("letztes_quartal") != stand:
+            continue
         if t and sym in firmen:
             firmen[sym].setdefault("ttm", {}).update({k: v for k, v in t.items() if v is not None})
 
