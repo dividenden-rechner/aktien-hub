@@ -14,6 +14,11 @@ logo_file: assets/logos/aapl.png
 logo_domain: apple.com
 story_chart: assets/magazin/apple-kurs-pinganye-monat.png
 story_text: "In China heißt Heiligabend Ping'an Ye, Nacht des Friedens. Das Wort für Apfel klingt ähnlich wie das für Frieden, also schenkt man sich einzeln verpackte Äpfel, die an diesem Abend deutlich mehr kosten als sonst.\nMit dem Konzern Apple hat das nichts zu tun, die Namensgleichheit ist Zufall. Wichtig ist das Weihnachtsquartal: Im Dezember 2025 erzielte Apple 143,8 Milliarden Dollar Umsatz, rund ein Drittel des Jahres.\nChina liefert gerade das schnellste Wachstum, im Septemberquartal plus 21 Prozent. Für die Weihnachtszeit rechnet Apple mit dem umsatzstärksten Quartal seiner Geschichte."
+image: https://images.unsplash.com/photo-1673603150882-90309ffe6bb7?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8d3JhcHBlZCUyMGFwcGxlJTIwQ2hyaXN0bWFzJTIwZ2lmdHxlbnwxfDB8fHwxNzk4Mzg1MjgzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: a pile of red and white christmas ornaments wrapped in plastic"
+image_credit: "Foto: kaori kubota auf Unsplash"
+image_source: https://unsplash.com/photos/a-pile-of-red-and-white-christmas-ornaments-wrapped-in-plastic-6YhkFnZExJE?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@kuuuudoooo?utm_source=dividenden-rechner&utm_medium=referral
 ---
 In China heißt Heiligabend Ping'an Ye, die Nacht des Friedens, und an diesem Abend schenken sich vor allem junge Chinesen Äpfel. Der Grund ist ein Wortspiel: Das Wort für Apfel, Píngguǒ, beginnt mit derselben Silbe wie Ping'an Ye. Mit dem Konzern Apple hat der Brauch nichts zu tun, die Namensgleichheit ist Zufall. Trotzdem lohnt der Blick, denn kaum ein Börsenwert hängt so stark am Weihnachtsgeschäft und so stark an China wie Apple.
 
