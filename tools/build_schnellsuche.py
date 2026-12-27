@@ -1,0 +1,51 @@
+"""Suchindex für den Schnellrechner auf der Startseite (assets/schnellsuche.json).
+
+Jede Firma mit Slug (data/firmen-slugs.json) und Kennzahlen bekommt einen Eintrag: Name, Slug der Firmenseite,
+Dividendenrendite (%) und Dividendenwachstum über 5 Jahre (%) aus data/kennzahlen.json.
+Fehlt ein Wert, bleibt er leer, und der Rechner zeigt dann einen Hinweis statt einer Zahl.
+Wird vom Dividenden-Build aufgerufen, damit der Index bei jedem Datenlauf aktuell ist.
+"""
+import datetime
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _lade(pfad):
+    with open(os.path.join(ROOT, pfad), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _zahl(x):
+    return round(float(x), 2) if isinstance(x, (int, float)) else None
+
+
+def schreiben():
+    werte = _lade("data/kennzahlen.json").get("werte", {})
+    slugs = _lade("data/firmen-slugs.json")
+    eintraege = []
+    for sym, slug in slugs.items():
+        if not slug:
+            continue
+        kz = werte.get(sym)
+        if kz is None:
+            continue
+        eintraege.append({
+            "s": sym,
+            "n": kz.get("name") or sym,
+            "u": slug,
+            "r": _zahl(kz.get("rendite")),
+            "g": _zahl(kz.get("div_wachstum_5j")),
+            "k": _zahl(kz.get("kurs_eur")),
+        })
+    eintraege.sort(key=lambda e: e["n"].lower())
+    ausgabe = {"stand": datetime.date.today().isoformat(), "firmen": eintraege}
+    pfad = os.path.join(ROOT, "assets", "schnellsuche.json")
+    with open(pfad, "w", encoding="utf-8") as f:
+        json.dump(ausgabe, f, ensure_ascii=False, separators=(",", ":"))
+    return len(eintraege)
+
+
+if __name__ == "__main__":
+    print(schreiben(), "Firmen im Suchindex")
