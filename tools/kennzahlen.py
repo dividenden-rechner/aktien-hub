@@ -70,7 +70,10 @@ def asien_werte(out, rate, tag):
             kurs_ok = True
         else:
             usd_kurs = k.get("kurs")
-            kurs_ok = bool(usd_kurs and usd_je and usd_kurs > 0 and 0.9 <= (heimat * usd_je) / usd_kurs <= 1.1)
+            if w == "KRW" and usd_kurs and usd_kurs == k.get("kurs_heimat"):
+                kurs_ok = True      # Südkorea: das Sheet liefert den Won-Kurs in beiden Spalten, ein USD-Vergleich entfällt
+            else:
+                kurs_ok = bool(usd_kurs and usd_je and usd_kurs > 0 and 0.9 <= (heimat * usd_je) / usd_kurs <= 1.1)
         rendite_asien = r2(dps / heimat * 100) if dps and heimat and kurs_ok else None
         out[t] = {"isin": None, "name": k.get("name") or f.get("name"), "sektor": zuo.get("sektor") or "Asien",
                   "branche": zuo.get("branche"), "land": land,
