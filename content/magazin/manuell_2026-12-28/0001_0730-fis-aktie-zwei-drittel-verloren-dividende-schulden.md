@@ -14,6 +14,11 @@ logo_name: "Fidelity National Information Services"
 logo_file: assets/logos/fis.png
 story_chart: assets/magazin/fis-kurs-monat.png
 story_text: "Viele große Banken arbeiten mit FIS, auch wenn kaum jemand den Namen kennt. Die Aktie hat in einem Jahr zwei Drittel verloren und zahlt jetzt gut sieben Prozent Dividende.\nDer Grund: Die Prognose wurde gesenkt, der Finanzchef ging, und nach einer großen Übernahme liegen die Schulden bei knapp 21 Milliarden Dollar.\nDas Geschäft selbst wirft aber Cash ab: Der Free Cashflow soll 2026 um rund ein Drittel steigen. Das KGV liegt bei etwa vier. Die Frage ist, ob die Schulden die Dividende gefährden."
+image: https://images.unsplash.com/photo-1509017174183-0b7e0278f1ec?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Y29udGFjdGxlc3MlMjBwYXltZW50JTIwdGVybWluYWwlMjBjbG9zZSUyMHVwfGVufDF8MHx8fDE3OTg0MTE3NDJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Mobile Payment using Payment Terminal. Picture taken by Jonas Leupe (www.brandstof.cc) for In The Pocket (www.inthepocket.com)"
+image_credit: "Foto: Jonas Leupe auf Unsplash"
+image_source: https://unsplash.com/photos/woman-holding-android-smartphone-0IVop5v4MMU?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jonasleupe?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Viele große Banken nutzen Software von Fidelity National Information Services, kurz FIS, für Konten, Kartenzahlungen und den Handel mit Wertpapieren. Der Kurs dieser Aktie ist innerhalb eines Jahres von gut 68 auf rund 24 Dollar gefallen, die Dividendenrendite liegt damit bei gut sieben Prozent und das KGV bei etwa vier. Das sieht nach einem Schnäppchen aus. Dagegen stehen eine gesenkte Prognose, ein Wechsel an der Finanzspitze und Schulden von knapp 21 Milliarden Dollar.
 
