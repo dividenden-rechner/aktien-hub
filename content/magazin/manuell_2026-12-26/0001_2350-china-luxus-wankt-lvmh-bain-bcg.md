@@ -7,7 +7,7 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Geschäft
 typ: artikel
 foto_fokus: "luxury shopping street storefronts Shanghai at night"
-quelle_name: "LVMH, Umsatz 2026 nach Quartalen; Bain & Company, Luxury Study 2026 (25. Ausgabe); BCG und Altagamma, True-Luxury Global Consumer Insights 2026; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
+quelle_name: "LVMH, Umsatz 2026 nach Quartalen; Bain & Company, Luxury Study 2026 (25. Ausgabe); BCG und Altagamma, True-Luxury Global Consumer Insights 2026; MDRi, China Luxury Consumer Forecast 2025; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "LVMH"
 logo_symbol: MC.PA
 logo_file: assets/logos/mc-pa.png
@@ -33,7 +33,9 @@ LVMH setzte im dritten Quartal 18,5 Milliarden Euro um, organisch 1 Prozent mehr
 
 ![Grafik: LVMH, organisches Umsatzwachstum in Asien ohne Japan und in der Sparte Mode und Lederwaren](/assets/magazin/lvmh-asien-mode-quartale-2026.png)
 
-Auffällig ist, was gleichzeitig wächst. In den USA legte LVMH im dritten Quartal um 5 Prozent zu, in Europa um 4 und in Japan um 6 Prozent. Die Sparte Uhren und Schmuck wuchs um 6 Prozent, die Parfümerie-Kette Sephora hält die Sparte Selective Retailing mit plus 8 Prozent im Wachstum. Von einer Abkehr vom Westen insgesamt kann also keine Rede sein. Die Schwäche konzentriert sich auf China und trifft vor allem Mode und Taschen.
+Auffällig ist, was gleichzeitig wächst. In den USA legte LVMH im dritten Quartal um 5 Prozent zu, in Europa um 4 und in Japan um 6 Prozent. Die Sparte Uhren und Schmuck wuchs um 6 Prozent, die Parfümerie-Kette Sephora hält die Sparte Selective Retailing mit plus 8 Prozent im Wachstum. Von einer Abkehr vom Westen insgesamt kann also keine Rede sein. Die Schwäche konzentriert sich auf China und trifft vor allem Mode und Taschen. Die Marktzahlen von Bain für 2026 zeigen dasselbe Bild: Amerika wächst um 7 bis 9 Prozent, Asien ohne China und Japan um 5 bis 7, Europa um 1 bis 3 Prozent, das Festland schrumpft um 1 bis 3 Prozent.
+
+![Grafik: Luxusmarkt 2026 nach Regionen, Wachstum der persönlichen Luxusgüter laut Bain-Studie](/assets/magazin/bain-luxus-2026-regionen-wachstum.png)
 
 ## Warum die Käufer zögern
 
@@ -41,9 +43,21 @@ Auffällig ist, was gleichzeitig wächst. In den USA legte LVMH im dritten Quart
 
 **Der Staat greift stärker zu.** Bain führt als Zeitmarke an, dass China die Besteuerung von Offshore-Trusts verschärft hat. Gerade vermögende Familien, die Luxus im großen Stil kaufen, halten solche Konstruktionen. Wie stark das den Konsum bremst, beziffert die Studie nicht, als Teil des Gegenwinds nennt sie es ausdrücklich.
 
-**Heimische Marken holen auf.** Bain beschreibt einen „kulturellen Stolz“, der inländische Marken stärkt. Die Suchanfragen nach chinesischen Luxusmarken liegen demnach beim Sechsfachen des Durchschnitts der Jahre 2022 bis 2025. Bei Luxusautos zeigt sich das im Einstiegssegment, wo lokale Anbieter preisaggressiv auftreten.
+**Heimische Marken holen auf.** Bain beschreibt einen „kulturellen Stolz“, der inländische Marken stärkt. Die Suchanfragen nach chinesischen Luxusmarken liegen demnach beim Sechsfachen des Durchschnitts der Jahre 2022 bis 2025. Die Kaufabsicht für lokale Marken liegt bei chinesischen Luxuskunden sechsmal so hoch wie 2019. Bei Luxusautos zeigt sich das im Einstiegssegment, wo lokale Anbieter preisaggressiv auftreten. Schon die Befragung von MDRi im Frühjahr 2024 zeigte den Trend schon: Von den Käufern auf dem Festland wollten 56 Prozent mehr bei chinesischen Marken ausgeben, bei französischen waren es 45 Prozent. Bei Uhren sagten 73 Prozent, sie würden eine chinesische Marke kaufen.
+
+![Screenshot: MDRi China Luxury Consumer Forecast 2025, Kaufabsicht nach Herkunftsland der Marke](/assets/magazin/mdri-china-luxury-forecast-2025-heimische-marken.jpg)
+*Bereitschaft zu höheren Ausgaben nach Herkunftsland der Marke, Befragte vom Festland, Frühjahr 2024. Quelle: MDRi, China Luxury Consumer Forecast 2025, Abbildung 2 (Seite 57).*
+
 
 **Die Preise haben überzogen.** Die Studie von BCG und Altagamma stützt sich auf eine weltweite Befragung von mehr als 10.000 Luxuskunden in elf Ländern, nicht auf China allein. Rund 70 Prozent haben in den vergangenen zwölf Monaten auf einen Kauf verzichtet, weil ihnen der Preis nicht gerechtfertigt schien. Mehr als die Hälfte blieb allerdings im Luxussegment und wechselte zu einem anderen Produkt derselben Marke oder zu einem Wettbewerber. Der Anteil der gelegentlichen Käufer aus der Mittelschicht am Umsatz der Branche soll von etwa 70 Prozent im Jahr 2016 auf etwa 50 Prozent im kommenden Zyklus sinken. Diese Käufer reagieren am schnellsten, wenn Preise steigen und die Stimmung kippt.
+
+![Screenshot: BCG und Altagamma, True-Luxury Global Consumer Insights 2026, Preisablehnung](/assets/magazin/bcg-altagamma-2026-preis-folie16.jpg)
+*Rund 70 Prozent der Befragten haben schon einmal auf einen Kauf verzichtet, weil der Preis nicht gerechtfertigt schien, mehr als die Hälfte blieb in der Branche. Quelle: BCG und Altagamma, True-Luxury Global Consumer Insights 2026, Folie 16.*
+
+Die Zusammensetzung der Käufer verschiebt sich dabei weltweit: Der Anteil der Aspirational-Kunden am Umsatz der Marken soll von etwa 70 auf etwa 50 Prozent sinken, der Anteil grenzüberschreitender Verkäufe von etwa 50 auf unter 30 Prozent. Reisen als Umsatzquelle verliert damit an Gewicht, das Geschäft verlagert sich zu Käufern, die zu Hause einkaufen.
+
+![Screenshot: BCG und Altagamma, True-Luxury Global Consumer Insights 2026, Wachstumsbasis](/assets/magazin/bcg-altagamma-2026-wachstumsbasis-folie8.jpg)
+*Geschätzte Umsatzanteile aus Sicht der Marken, 2016 gegenüber 2026 und darüber hinaus. Quelle: BCG und Altagamma, True-Luxury Global Consumer Insights 2026, Folie 8.*
 
 Dazu kommt ein Sonderfall: Nach einer Klage gegen die beliebte chinesische Teemarke Molly Tea gab es offenbar Boykottaufrufe gegen Louis Vuitton. LVMH selbst spricht von einem weniger lebhaften Umfeld in China. Ein Boykott westlicher Produkte lässt sich daraus nicht ableiten, ein Reputationsschaden für eine einzelne Marke aber durchaus.
 
@@ -82,6 +96,7 @@ China wankt bei Luxus, weil mehrere Dinge zusammenkommen, und genau das macht di
 - LVMH: Umsatz im dritten Quartal und in den ersten neun Monaten 2026
 - Bain & Company: Luxury Goods Worldwide Market Study, 25. Ausgabe (Herbst 2026)
 - BCG und Altagamma: True-Luxury Global Consumer Insights 2026, 12. Ausgabe
+- MDRi: China Luxury Consumer Forecast 2025 (Befragung April und Mai 2024)
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
