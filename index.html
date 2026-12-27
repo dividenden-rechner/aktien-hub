@@ -208,6 +208,32 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 <header id="hub-global-header"><div class="hub-nav-inner"><a class="hub-brand" href=""><img class="hub-logo" src="assets/logo.png" alt="" width="36" height="36"> <span class="hub-brand-name">Dividenden-Rechner <span>Aktien-Hub</span></span></a><nav class="hub-links" aria-label="Hauptmenü"><a href="rechner/" aria-current="page">Rechner</a><a href="aktien-hub/">Aktien-Hub</a><a href="depot/">Depot</a><a href="news/">News</a><a href="earnings/">Earnings</a><a href="screener/">Screener</a><a href="einfuehrung/">Einführung</a><a href="grundlagen/">Grundlagen</a><a href="fortgeschrittene/">Fortgeschrittene</a><a class="hub-nl" href="#newsletter">Newsletter</a></nav></div></header>
 <script src="assets/navigation.js"></script>
 <script src="assets/logos.js"></script>
+<style id="schnell-css">
+.hh-suche{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px;min-height:40px}
+.hh-gew{display:flex;align-items:center;gap:10px;min-width:0;font-size:14px;color:#14202b}
+.hh-gew img{width:34px;height:34px;object-fit:contain;flex:none}
+.hh-gew small{display:block;color:#5d6b78;font-size:12px;line-height:1.3}
+.hh-sbtn{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border:1px solid #2f9e5b;background:#fff;color:#1a7a45;border-radius:9px;cursor:pointer;white-space:nowrap}
+.hh-sbtn:hover{background:#f0f8f3}
+.hh-sp{display:none;margin-bottom:12px;padding:12px;border:1px solid #dfe5ea;border-radius:10px;background:#f0f8f3}
+.hh-sp.offen{display:block}
+.hh-sp input[type=search]{width:100%;font:inherit;font-size:16px;padding:9px 11px;border:1px solid #cfd6dc;border-radius:9px;background:#fff;color:#14202b}
+.hh-sp input:focus{outline:2px solid #2f9e5b;border-color:#2f9e5b}
+.hh-tr{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:8px 10px;border:1px solid #dfe5ea;border-radius:9px;background:#fff;font:inherit;color:#14202b;text-align:left;cursor:pointer}
+.hh-tr:hover{border-color:#2f9e5b}
+.hh-tr img{width:30px;height:30px;object-fit:contain;flex:none}
+.hh-tr small{display:block;color:#5d6b78;font-size:12px}
+.hh-hint{font-size:12px;color:#5d6b78;margin:8px 0 0}
+.hh-ann{font-size:12.5px;color:#5d6b78;margin:0 0 10px;padding:8px 10px;background:#fff;border-radius:9px;border:1px dashed #cfd6dc}
+.hh-ann:not([hidden]){display:block}
+.hh-f input.auto{background:#f0f8f3;border-color:#9fd0b2}
+.hh-next{margin:12px 0 0;padding:12px 14px;border:1px solid #dfe5ea;border-radius:10px;background:#fff}
+.hh-next b{display:block;font-size:14px;color:#14202b;margin-bottom:4px}
+.hh-next a{display:block;padding:6px 0;font-size:14px;color:#1a7a45;text-decoration:none;font-weight:600}
+.hh-next a:hover{text-decoration:underline}
+.hh-next a small{display:block;font-weight:400;color:#5d6b78;font-size:12px}
+</style>
+
 <section class="hh" id="start"><div class="wrap">
 <div>
 <span class="kick">Ohne Anmeldung · direkt im Browser</span>
@@ -217,18 +243,31 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 </div>
 <div class="hh-mini" role="group" aria-label="Schnellrechner">
 <h2>Schnellrechner Dividendenwachstum</h2>
+<div class="hh-suche">
+  <div class="hh-gew" id="hh-gew"><div><b>Eigene Werte</b><small>Alle Felder von Hand</small></div></div>
+  <button class="hh-sbtn" id="hh-sbtn" type="button" aria-expanded="false" aria-controls="hh-sp">Einzelaktie suchen</button>
+</div>
+<div class="hh-sp" id="hh-sp">
+  <input id="hh-ssuche" type="search" placeholder="Firma oder Kürzel, z. B. Coca-Cola oder KO" aria-label="Einzelaktie suchen" autocomplete="off">
+  <div id="hh-treffer"></div>
+  <p class="hh-hint">Die Suche läuft über alle Firmen im Aktien-Hub.</p>
+</div>
 <div class="hh-f">
 <label>Startkapital (€)<input id="hk0" type="number" inputmode="decimal" value="10000" min="0" step="1000"></label>
 <label>Sparrate pro Monat (€)<input id="hsp" type="number" inputmode="decimal" value="300" min="0" step="50"></label>
 <label>Dividendenrendite (%)<input id="hdy" type="number" inputmode="decimal" value="3.5" min="0" step="0.1"></label>
 <label>Dividendenwachstum (%)<input id="hdg" type="number" inputmode="decimal" value="5" min="0" step="0.5"></label>
+<label>Kurswachstum (%)<input id="hkg" type="number" inputmode="decimal" value="4" min="0" step="0.5"></label>
+<label>Steuer auf Dividende (%)<input id="hst" type="number" inputmode="decimal" value="26.375" min="0" step="0.125"></label>
 <label class="rng">Laufzeit: <b id="hjl">20</b> Jahre<input id="hjy" type="range" min="5" max="40" value="20"></label>
 </div>
-<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> Jahren</small><b id="hrw">–</b></div><div><small>Dividende pro Jahr dann</small><b class="g" id="hrd">–</b></div></div>
+<p class="hh-ann" id="hh-ann" hidden></p>
+<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> Jahren</small><b id="hrw">–</b></div><div><small>Dividende im letzten Jahr (netto)</small><b class="g" id="hrd">–</b></div></div>
 <svg class="hh-ch" id="hch" viewBox="0 0 440 170" role="img" aria-label="Depotwert über die Jahre"></svg>
 <div class="hh-leg"><span><i style="background:#cddcf8"></i>Depotwert</span><span><i style="background:#1f9d55"></i>eingezahlt</span></div>
+<div class="hh-next" id="hh-next" hidden></div>
 <a class="hh-btn" href="#rechner-alle">Alle Rechner und Einstellungen →</a>
-<p class="hh-fine">Szenario auf Basis deiner Annahmen, vor Steuern, keine Prognose. Dividenden werden reinvestiert, der Kurs wächst so schnell wie die Dividende.</p>
+<p class="hh-fine">Szenario auf Basis deiner Annahmen, vor Gebühren. Dividende nach Steuer, mit Reinvestition. Steuer 26,375 % (mit W-8BEN bei US-Aktien). Keine Prognose, keine Anlageberatung.</p>
 </div>
 </div></section>
 <style>.hh-nb{white-space:nowrap}.hh-em{display:inline}.hh .hb-dev{height:clamp(220px,34vw,340px);margin-top:14px}.hh .hb-lap{top:24px}@media(max-width:520px){.hh h1{font-size:30px}.hh-em{display:block}.hh .hb-dev{height:240px}}.hb{background:#fff}.hb-in{max-width:1100px;margin:auto;padding:36px 16px 28px;display:grid;gap:8px}
@@ -245,24 +284,94 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 .hb-lap img,.hb-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
 .hb-ph img{border-radius:19px}@media(min-width:760px){.hb-in{grid-template-columns:1.1fr 1fr;align-items:center;gap:40px;padding-top:60px}.hb-dev{height:420px}}</style>
 <script>
-(function(){var $=function(i){return document.getElementById(i)};if(!$("hk0"))return;
+(function(){
+var $=function(i){return document.getElementById(i)};if(!$("hk0"))return;
+var daten=null,gewaehlt=null;
 function eur(v){return Math.round(v).toLocaleString("de-DE")+" €"}
-function calc(){var k0=+$("hk0").value||0,sp=(+$("hsp").value||0)*12,dy=(+$("hdy").value||0)/100,dg=(+$("hdg").value||0)/100,n=+$("hjy").value;
-$("hjl").textContent=$("hj2").textContent=n;
-var v=k0,ein=k0,pts=[[0,v,ein]];for(var y=1;y<=n;y++){v=(v+sp/2)*(1+dy+dg)+sp/2;ein+=sp;pts.push([y,v,ein])}
-$("hrw").textContent=eur(v);$("hrd").textContent=eur(v*dy);
-var W=440,H=170,pb=22,top=22,mx=Math.max.apply(null,pts.map(function(p){return p[1]}))||1;
-var idx=[],st=Math.max(1,Math.round(n/7));for(var q=0;q<=n;q+=st)idx.push(q);if(idx[idx.length-1]!==n)idx.push(n);
-var cnt=idx.length,gap=(W-20)/cnt,bw=Math.min(40,gap*.62),s="";
-function hy(a){return H-pb-(H-pb-top)*a/mx}
-s+='<line x1="4" x2="'+(W-4)+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="#dfe5ea"/>';
-idx.forEach(function(y,k){var x=10+gap*k+(gap-bw)/2,last=k===cnt-1,p=pts[y];
-s+='<rect x="'+x.toFixed(1)+'" y="'+hy(p[1]).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0,H-pb-hy(p[1])).toFixed(1)+'" rx="3" fill="'+(last?"#2f6fdb":"#cddcf8")+'"/>';
-s+='<rect x="'+(x+bw*.28).toFixed(1)+'" y="'+hy(p[2]).toFixed(1)+'" width="'+(bw*.44).toFixed(1)+'" height="'+Math.max(0,H-pb-hy(p[2])).toFixed(1)+'" rx="2" fill="'+(last?"#1f9d55":"#7cc79b")+'"/>';
-s+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-7)+'" font-size="11" text-anchor="middle" fill="'+(last?"#14202b":"#5d6b78")+'"'+(last?' font-weight="700"':"")+'>'+(y===0?"heute":"J "+y)+'</text>';
-if(last)s+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(hy(p[1])-6).toFixed(1)+'" font-size="11" font-weight="700" text-anchor="middle" fill="#5d6b78">'+Math.round(p[1]/1000)+' Tsd</text>'});
-$("hch").innerHTML=s}
-["hk0","hsp","hdy","hdg","hjy"].forEach(function(i){$(i).addEventListener("input",calc)});calc()})();
+function num(i){return parseFloat(String($(i).value).replace(",","."))||0}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function logo(sym,name){return window.HubLogos?HubLogos.img("",sym,"",name):""}
+function ladeDaten(){
+  if(daten)return Promise.resolve(daten);
+  return fetch("assets/schnellsuche.json").then(function(r){return r.json()}).then(function(j){daten=j.firmen;return daten});
+}
+function treffer(q){
+  q=q.trim().toLowerCase();if(q.length<2)return[];
+  var out=[];for(var i=0;i<daten.length&&out.length<8;i++){var f=daten[i];
+    if(f.n.toLowerCase().indexOf(q)>-1||f.s.toLowerCase()===q||f.s.toLowerCase().indexOf(q)===0)out.push(f)}
+  return out;
+}
+function zeigeTreffer(){
+  var list=treffer($("hh-ssuche").value);
+  $("hh-treffer").innerHTML=list.map(function(f,i){
+    return '<button class="hh-tr" type="button" data-i="'+i+'">'+logo(f.s,f.n)+'<div><b>'+esc(f.n)+'</b><small>'+esc(f.s)+(f.k?' · Kurs '+f.k.toLocaleString("de-DE")+' €':'')+'</small></div></button>';
+  }).join("");
+  $("hh-treffer").querySelectorAll("button").forEach(function(b){
+    b.addEventListener("click",function(){waehle(list[+b.dataset.i])});
+  });
+}
+function waehle(f){
+  gewaehlt=f;
+  var hat=f.r!=null&&f.g!=null;
+  if(hat){$("hdy").value=f.r;$("hdg").value=f.g;["hdy","hdg"].forEach(function(i){$(i).classList.add("auto")})}
+  else{["hdy","hdg"].forEach(function(i){$(i).classList.remove("auto")})}
+  $("hh-gew").innerHTML=logo(f.s,f.n)+'<div><b>'+esc(f.n)+'</b><small>'+(hat?'Rendite und Dividendenwachstum aus dem Aktien-Hub':'Keine Rendite oder Wachstum im Aktien-Hub')+'</small></div>';
+  var ann=$("hh-ann");
+  if(hat){ann.hidden=false;ann.innerHTML='<b>Grün hinterlegt</b> = aus dem Aktien-Hub übernommen. Kurswachstum steht dort nicht und bleibt deine Annahme.'}
+  else{ann.hidden=false;ann.innerHTML='Für '+esc(f.n)+' fehlen Rendite oder Wachstum im Aktien-Hub. Trage die Werte von Hand ein.'}
+  var nx=$("hh-next"),links='<b>'+esc(f.n)+': Dividende und Kennzahlen</b>'
+    +'<a href="aktien-hub/'+f.u+'/">Ist die Dividende gedeckt?<small>Ausschüttungsquote, Bilanz und Verlauf im Aktien-Hub</small></a>'
+    +'<a href="grundlagen/ausschuettungsquote/">Was bedeutet die Ausschüttungsquote?<small>Erklärung in den Grundlagen</small></a>';
+  if(f.r>0)links+='<a href="aktien-hub/'+f.u+'/dividende/">Dividendenhistorie<small>Auszahlungen über die Jahre und Termine</small></a>';
+  nx.innerHTML=links;nx.hidden=false;
+  $("hh-sp").classList.remove("offen");
+  $("hh-sbtn").textContent="Andere Aktie";$("hh-sbtn").setAttribute("aria-expanded","false");
+  calc();
+}
+$("hh-sbtn").addEventListener("click",function(){
+  var offen=$("hh-sp").classList.toggle("offen");
+  this.setAttribute("aria-expanded",offen);
+  this.textContent=offen?"Suche schließen":(gewaehlt?"Andere Aktie":"Einzelaktie suchen");
+  if(offen){ladeDaten().then(function(){$("hh-ssuche").focus()})}
+});
+$("hh-ssuche").addEventListener("input",function(){ladeDaten().then(zeigeTreffer)});
+
+function serie(){
+  var k0=num("hk0"),sp=num("hsp"),D=num("hdy")/100,gd=num("hdg")/100,gp=num("hkg")/100,t=num("hst")/100,n=+$("hjy").value;
+  var shares=k0,paid=k0,pts=[[0,k0,k0]],last=0;
+  for(var y=0;y<n;y++){
+    var price=Math.pow(1+gp,y),dps=D*Math.pow(1+gd,y);
+    shares+=(sp*12)/price;paid+=sp*12;
+    var net=shares*dps*(1-t);last=net;
+    var endp=price*(1+gp);
+    shares+=net/endp;
+    pts.push([y+1,shares*endp,paid]);
+  }
+  return{pts:pts,last:last,n:n};
+}
+function calc(){
+  var r=serie(),n=r.n,pts=r.pts,end=pts[pts.length-1][1];
+  $("hjl").textContent=$("hj2").textContent=n;
+  $("hrw").textContent=eur(end);$("hrd").textContent=eur(r.last);
+  var W=440,H=170,pb=22,top=22,mx=Math.max.apply(null,pts.map(function(p){return p[1]}))||1;
+  var idx=[],st=Math.max(1,Math.round(n/7));for(var q=0;q<=n;q+=st)idx.push(q);if(idx[idx.length-1]!==n)idx.push(n);
+  var cnt=idx.length,gap=(W-20)/cnt,bw=Math.min(40,gap*.62),s="";
+  function hy(a){return H-pb-(H-pb-top)*a/mx}
+  s+='<line x1="4" x2="'+(W-4)+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="#dfe5ea"/>';
+  idx.forEach(function(y,k){
+    var x=10+gap*k+(gap-bw)/2,last=k===cnt-1,p=pts[y];
+    s+='<rect x="'+x.toFixed(1)+'" y="'+hy(p[1]).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0,H-pb-hy(p[1])).toFixed(1)+'" rx="3" fill="'+(last?"#2f6fdb":"#cddcf8")+'"/>';
+    s+='<rect x="'+(x+bw*.28).toFixed(1)+'" y="'+hy(p[2]).toFixed(1)+'" width="'+(bw*.44).toFixed(1)+'" height="'+Math.max(0,H-pb-hy(p[2])).toFixed(1)+'" rx="2" fill="'+(last?"#1f9d55":"#7cc79b")+'"/>';
+    s+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-7)+'" font-size="11" text-anchor="middle" fill="'+(last?"#14202b":"#5d6b78")+'"'+(last?' font-weight="700"':"")+'>'+(y===0?"heute":"J "+y)+'</text>';
+    if(last)s+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(hy(p[1])-6).toFixed(1)+'" font-size="11" font-weight="700" text-anchor="middle" fill="#5d6b78">'+Math.round(p[1]/1000)+' Tsd</text>';
+  });
+  $("hch").innerHTML=s;
+}
+["hk0","hsp","hdy","hdg","hkg","hst","hjy"].forEach(function(i){$(i).addEventListener("input",function(){
+  if(i==="hdy"||i==="hdg"){$(i).classList.remove("auto")}
+  calc()})});
+calc();
+})();
 </script>
 <main class="wrap"><article class="wide">
 <!-- magazin-neu -->
