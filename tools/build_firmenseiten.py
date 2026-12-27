@@ -89,6 +89,19 @@ def mrd(usd_eur):
 DE_FIRMA = set()
 
 
+def _rang(t, v):
+    """Rangfolge bei doppelten Notierungen derselben Firma (höher gewinnt).
+    ADR: keine Börsenendung im Kürzel und nicht in den USA gelistet, obwohl die Firma eine Heimatnotierung hat.
+    Dann verliert der ADR, weil das ADR-Verhältnis zur Heimataktie abweichen kann. Danach zählen die Jahreszahlen
+    und zuletzt der Umsatz."""
+    adr = "." not in t and (v.get("land") or "") not in ("US", "")
+    try:
+        anz = reihen_fuer(t)[1]
+    except Exception:
+        anz = 0
+    return (0 if adr else 1, anz, v.get("umsatz_usd") or 0)
+
+
 def lade_firmen(vorhanden_sym):
     global DE_FIRMA
     import glob as _g
@@ -98,7 +111,19 @@ def lade_firmen(vorhanden_sym):
         bran = B.lade("data/branchen.json").get("branchen", {})
     except Exception:
         bran = {}
+    # Kurse aus Kursdaten (aggregiert), für Firmen ohne Kurs in den Kennzahlen (data/kurse/aggregiert-letzter.json)
+    agg = (B.lade("data/kurse/aggregiert-letzter.json") or {}).get("k") or {}
+    dat_agg = (B.lade("data/kurse/aggregiert-letzter.json") or {}).get("datum")
+    w = dict(w)
+    for t, (eur, _cur, loc) in agg.items():
+        if t in w and not w[t].get("kurs_eur") and eur:
+            neu = dict(w[t], kurs_eur=float(eur), datum=dat_agg, boerse="")
+            # Rendite in derselben Währung wie die Dividende (Landeswährung)
+            if neu.get("rendite") is None and neu.get("dividende") and loc:
+                neu["rendite"] = round(float(neu["dividende"]) / float(loc) * 100, 2)
+            w[t] = neu
     kand = {}
+    protokoll = []   # verworfene Notierungen mit Grund, für die Prüfung
     for t, v in w.items():
         if t in vorhanden_sym or not v.get("name") or not v.get("kurs_eur"):
             continue
@@ -110,7 +135,13 @@ def lade_firmen(vorhanden_sym):
             # Nichtzahler bekommen ebenfalls eine Firmenseite (Kennzahlen, Tabellen, Charts), aber ohne Dividendenprofil
             # und ohne Dividendenseite; die Seite zeigt dann "kein Dividendenzahler"
         key = v.get("isin") or t
-        if key in kand and (kand[key][1].get("umsatz_usd") or 0) >= (v.get("umsatz_usd") or 0):
+        if key in kand:
+            alt_t, alt_v = kand[key]
+            if _rang(t, v) > _rang(alt_t, alt_v):
+                protokoll.append((t, alt_t, "gleiche ISIN, andere Notierung besser belegt"))   # behalten, verworfen
+                kand[key] = (t, v)
+            else:
+                protokoll.append((alt_t, t, "gleiche ISIN, andere Notierung besser belegt"))
             continue
         kand[key] = (t, v)
     # Firmen aus data/de/firma ohne Kurs bekommen trotzdem eine Seite (Kursteile entfallen)
@@ -138,17 +169,25 @@ def lade_firmen(vorhanden_sym):
         key = ff.get("isin") or t
         kand[key] = (t, v0)
     firmen, namen = [], {}
-    for t, v in sorted((x for x in kand.values()), key=lambda x: -(x[1].get("umsatz_usd") or 0)):
+    # Gleiche Firma an mehreren Börsen (gleicher Name): die bessere Notierung bleibt, siehe _rang
+    for t, v in sorted((x for x in kand.values()), key=lambda x: _rang(x[0], x[1]), reverse=True):
         nm = sauber(v["name"])
         import umbenennung as _umb; nm = _umb.name_fuer(t, nm)
         if nm.lower() in namen:      # gleiche Firma an zweiter Boerse
+            protokoll.append((t, namen[nm.lower()], "gleicher Name, andere Notierung besser belegt"))
             continue
-        namen[nm.lower()] = 1
+        namen[nm.lower()] = t
         sek = SEKTOR.get(v.get("sektor") or "", "") or SEKTOR.get(bran.get(t, ""), "") or (bran.get(t) if isinstance(bran.get(t), str) else "")
         _, anzahl = reihen_fuer(t)
         if anzahl == 0:
             continue            # keine Jahreszahlen: vorerst außen vor
         firmen.append({"sym": t, "name": nm, "v": v, "sektor": sek, "land": v.get("land") or "", "teil": anzahl < 8})
+    firmen.sort(key=lambda f: -(f["v"].get("umsatz_usd") or 0))
+    try:
+        with open(os.path.join(B.ROOT, "data", "kurse", "dedupe-protokoll.json"), "w", encoding="utf-8") as f:
+            json.dump([{"behalten": a, "verworfen": b, "grund": g} for a, b, g in protokoll], f, ensure_ascii=False, indent=0)
+    except Exception:
+        pass
     return firmen
 
 
