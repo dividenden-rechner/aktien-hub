@@ -22,16 +22,16 @@ Für den Zahlungsabwickler und Anbieter von Bankensoftware ist eine stabile Fina
 
 ## Fidelity National Information Services in Zahlen
 
-Das Unternehmen erzielt einen Umsatz von 10,7 Milliarden Dollar bei einem Boersenwert von 12,9 Milliarden Dollar und weist eine Nettomarge von 3,6 Prozent aus. Die aktuelle Dividendenrendite liegt bei attraktiven 7,0 Prozent, wobei die Ausschüttung durch den freien Cashflow mit einer Quote von 32,0 Prozent komfortabel gedeckt ist.
+Das Unternehmen erzielt einen Umsatz von 10,7 Milliarden Dollar bei einem Boersenwert von 12,9 Milliarden Dollar und weist eine Nettomarge von 3,6 Prozent aus. Die aktuelle Dividendenrendite liegt bei attraktiven 7,0 Prozent, wobei die Ausschüttung durch den freien Cashflow mit einer Quote von 49,0 Prozent komfortabel gedeckt ist.
 
 | Kennzahl | Wert |
 |---|---|
 | Börsenwert | 12,9 Mrd. Dollar |
 | Umsatz | 10,7 Mrd. Dollar |
 | Nettomarge | 3,6 % |
-| KGV | 3,7 |
+| KGV | 4,0 |
 | Dividendenrendite | 7,0 % |
-| Ausschüttung / freier Cashflow | 32,0 % |
+| Ausschüttung / freier Cashflow | 49,0 % |
 
 *Daten: Aktien-Hub, letztes Geschäftsjahr bzw. letzte vier Quartale. [Fidelity National Information Services im Aktien-Hub](/aktien-hub/fidelity-national-information-services/)*
 
