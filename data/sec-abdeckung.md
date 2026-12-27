@@ -1,4 +1,4 @@
-# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-24)
+# SEC-Fundamentaldaten: Abdeckung (Stand 2026-12-27)
 
 Firmen mit Daten: **666** von 680. Kernkennzahlen (Umsatz, Gewinn, EPS, Dividende je Aktie, operativer Cashflow) vollständig und aktuell: **610**.
 
