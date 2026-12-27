@@ -1,9 +1,16 @@
 {
  "hub": "PEP",
  "name": "PEPSICO INC",
- "stand": "2026-12-26",
+ "stand": "2026-12-27",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Activist investor Elliott ramps up pressure on PepsiCo, WSJ reports",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTlUcjRJSENWa3JqcnJyS1dacUpnRFdRQS0wYXZUQlA1VUVmRlFabGlQMXFaZ21uMkl3a3lSX2Z4NFI0T2xZdEtSSmVIQVhmbUNOR3RqX2s3cnJmSks1NDZlOEFIZnlaR3MxeWZQOGRmYk9tRXltSUFWVGVER3hySV9UWVB2N2ZDOHExVU1mUUpMbVNjbHJDLUUtMFZILV80Nld1akxmMVhZTVFZR2s0NEgtMUJmZGNMbzlWeUdycmJKZw?oc=5",
+   "datum": "2026-12-17",
+   "sprache": "en"
+  },
   {
    "titel": "PepsiCo’s Talent Factory Is Facing a Quality Control Test",
    "quelle": "Bloomberg.com",

@@ -1,7 +1,15 @@
 {
  "hub": "SPG.DE",
  "name": "Springer Nature",
- "stand": "2026-12-26",
+ "stand": "2026-12-27",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Large Research Publisher Offline Due To Cybersecurity Incident",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "en"
+  }
+ ]
 }

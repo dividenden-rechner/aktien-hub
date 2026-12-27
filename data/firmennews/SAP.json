@@ -1,9 +1,16 @@
 {
  "hub": "SAP",
  "name": "SAP SE",
- "stand": "2026-12-26",
+ "stand": "2026-12-27",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
+   "quelle": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "SAP in Exclusive Talks to Buy French Excel Challenger Pigment",
    "quelle": "Bloomberg.com",
@@ -16,13 +23,6 @@
    "quelle": "Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I?oc=5",
    "datum": "2026-12-22",
-   "sprache": "en"
-  },
-  {
-   "titel": "SAP SE CEO McDermott and CFO Mucic thumb up prior to the company's annual meeting in Walldorf",
-   "quelle": "Reuters Connect",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOSmRoeGNpblViSGd3cXQzMFpCWDJOUlZnckJEWjFBQ2xHWTlFQXNmNlJGNmxEamdmeWdUTFI1N0ZvRGlZazFRZ2w3LTR2T3NTQk1lUlNXU2F5YTh2OXR2QnRiZFpSVktkSExtTllncnNxR2d2SjRSYWIyaTFUN2xVZU5qd0c0aVRldHpXbVFuS2pvc01yWnJCMTV6WEtkbmFpZkxlcGpRSFJfSlZIRXVZcl9CUXhLY3h0T05qQzU0ZUtWRTV5cWNDYXI2amdpcWZPMFphVGZVenV1MFBscDNMeTFlWGYxbngxTHJ1UW9IZ1VETHJ3cjM0V29tcnpOeUtrMG1yTzRubXNZYkJnZHJuVS0wZlh6dG5reDdQdlNWNFE0RzVlbEJldUluNGt4RkdqNVNXcXpVYTN3NUVOeTRHUk5TNjM2Z0Z4TXNtOHBwUDlZTkxvcG5pX1U1eUpHeXkzTGpfVjIwZzJhQkExYklCSVg2cVExZFk?oc=5",
-   "datum": "2026-12-16",
    "sprache": "en"
   }
  ]
