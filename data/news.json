@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-26T21:50:01.049613+00:00",
+ "updated": "2026-12-27T05:44:42.935963+00:00",
  "items": [
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "link": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "date": "2026-12-26T23:30:44+00:00",
+   "text": "▪ Early mass production of 8-High HBM4E based on 32Gb DRAM to proactively address shifting customer demand ▪ Delivers industry-leading speeds exceeding 16Gbps per pin and improves power efficiency by more than 20% ▪ Optimal combination of 1c DRAM, 12nm",
+   "quelle": "RSS"
+  },
   {
    "sym": "4519.T",
    "name": "Chugai Pharma",
@@ -966,15 +975,6 @@
    "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-4/",
    "date": "2026-12-17T01:10:35+00:00",
    "text": "▲ AOS 3D FeRAM achieved the largest stack capacity by scaling the capacitor length down to 40 nm, although its random access latency was relatively longer.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-3/",
-   "date": "2026-12-17T01:09:17+00:00",
-   "text": "▲ STCO platform framework. When device design parameters are input, analytical models calibrated using TCAD and SPICE estimate HBM performance, which is then fed into an LLM serving simulation to derive system performance metrics such as token throughput and energy",
    "quelle": "RSS"
   },
   {
@@ -4393,24 +4393,6 @@
    "link": "/newsroom/article/symrise-delivered-strong-volume-driven-organic-sales-growth-in-q3-2026-and-reaffirms-full-year-outlook/",
    "date": "2026-10-28T06:30:00+00:00",
    "text": "– Sustained momentum drove organic sales growth of 5.3% in Q3 2026 (3.0% in 9M 2026)\n– Broad-based volume-driven growth across both segments\n– Progressed portfolio strategy and ONE SYM Transformation initiatives\n– Reaffirmed full year 2026 outlook",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Automated vehicle logistics put to the test: Volkswagen, Telekom, Unikie and BIBA conclude innovation project in Emden",
-   "link": "https://www.volkswagen-group.com/en/press-releases/automated-vehicle-logistics-put-to-the-test-volkswagen-telekom-unikie-and-biba-conclude-innovation-project-in-emden-20796",
-   "date": "2026-10-28T00:00:00+00:00",
-   "text": "How can vehicles be moved automatically within logistics areas and integrated safely into existing processes? Over the past two years, Volkswagen, Deutsche Telekom, the Finnish technology company Unikie and the Bremen Institute for Production and Logistics at the University of Bremen (BIBA) have been investigating this question at the Port of Emden. The aim of the ‘AutoLog’ innovation project, funded by the Federal Ministry of Transport (BMV), was to investigate the potential of automated vehicle movements for more efficient and sustainable port logistics.\nRead on\nConsumption data:\nID.3 Pro S (77 kWh), 150 kW/204 PS - combined power consumption in kWh/100 km (NEDC): 14.1-13.5; CO₂ emissions combined in g/km: 0; efficiency class: A+",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Build, co-develop, partner, source: Volkswagen Group brings Technical Development, Procurement and its supplier ecosystem closer together",
-   "link": "https://www.volkswagen-group.com/en/press-releases/build-co-develop-partner-source-volkswagen-group-brings-technical-development-procurement-and-its-supplier-ecosystem-closer-together-20797",
-   "date": "2026-10-28T00:00:00+00:00",
-   "text": "More than 850 suppliers and technology companies are participating in the 2026 International Suppliers Fair (IZB) in Wolfsburg. For Volkswagen Group, the supplier fair provides an efficient platform for direct dialogue with partners in its home city. Technical Development and Procurement are using the opportunity to discuss future technologies, industrial applications and how innovations can be brought into competitive series production faster.\nRead on",
    "quelle": "RSS"
   }
  ],
