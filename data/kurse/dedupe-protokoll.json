@@ -1,0 +1,477 @@
+[
+{
+"behalten": "HEIA.AS",
+"verworfen": "HEIO.AS",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "SAN.PA",
+"verworfen": "SNY",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ABBN.SW",
+"verworfen": "ABBNY",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "AZN.L",
+"verworfen": "AZN",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BATS.L",
+"verworfen": "BTI",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BP.L",
+"verworfen": "BP",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "DGE.L",
+"verworfen": "DEO",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ENX.PA",
+"verworfen": "ENXP.LS",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ERIC-B.ST",
+"verworfen": "ERIC",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "GSK.L",
+"verworfen": "GSK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "LLOY.L",
+"verworfen": "LYG",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "NOVN.SW",
+"verworfen": "NVS",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "RIO.L",
+"verworfen": "RIO",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "SAP.DE",
+"verworfen": "SAP",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "SHEL.L",
+"verworfen": "SHEL",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "STLAP.PA",
+"verworfen": "STLA",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "TTE.PA",
+"verworfen": "TTE",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "UBSG.SW",
+"verworfen": "UBS",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ULVR.L",
+"verworfen": "UL",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "RPI.L",
+"verworfen": "0IK.DE",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ZEG.L",
+"verworfen": "1ZG.DE",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BION.SW",
+"verworfen": "BBZA.DE",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BBY.L",
+"verworfen": "GB0000961622",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BYG.L",
+"verworfen": "GB0002869419",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "GDWN.L",
+"verworfen": "GB0003781050",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "HAS.L",
+"verworfen": "GB0004161021",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "MAB.L",
+"verworfen": "GB00B1FP6H53",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "FRAS.L",
+"verworfen": "GB00B1QH8P22",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "OCDO.L",
+"verworfen": "GB00B3MBS747",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "COA.L",
+"verworfen": "GB00B4YZN328",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "PFD.L",
+"verworfen": "GB00B7N0K053",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "AJB.L",
+"verworfen": "GB00BFZNLB60",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "WOSG.L",
+"verworfen": "GB00BJDQQ870",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "HTWS.L",
+"verworfen": "GB00BJVQC708",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "TPK.L",
+"verworfen": "GB00BK9RKT01",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "SAGA.L",
+"verworfen": "GB00BMX64W89",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "PNN.L",
+"verworfen": "GB00BNNTLN49",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "HBX.MC",
+"verworfen": "GB00BNXJB679",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "GROW.L",
+"verworfen": "GB00BY7QYJ50",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "PHP.L",
+"verworfen": "GB00BYRJ5J14",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "IOOA.DE",
+"verworfen": "IPO.L",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ALE.WA",
+"verworfen": "LU2237380790",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ZAB.WA",
+"verworfen": "LU2910446546",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "PQQ0.DE",
+"verworfen": "HBR.L",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0005.HK",
+"verworfen": "HSBC",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "6758.T",
+"verworfen": "SONY",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "7203.T",
+"verworfen": "TM",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "7267.T",
+"verworfen": "HMC",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0016.HK",
+"verworfen": "80016.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0175.HK",
+"verworfen": "80175.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0388.HK",
+"verworfen": "80388.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0700.HK",
+"verworfen": "80700.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0737.HK",
+"verworfen": "80737.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "0992.HK",
+"verworfen": "80992.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "1024.HK",
+"verworfen": "81024.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "1299.HK",
+"verworfen": "81299.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "1810.HK",
+"verworfen": "81810.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "2020.HK",
+"verworfen": "82020.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "2318.HK",
+"verworfen": "82318.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "2331.HK",
+"verworfen": "82331.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "2388.HK",
+"verworfen": "82388.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "8306.T",
+"verworfen": "MUFG",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "8316.T",
+"verworfen": "SMFG",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "3690.HK",
+"verworfen": "83690.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "6618.HK",
+"verworfen": "86618.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "9988.HK",
+"verworfen": "89988.HK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BHP.AX",
+"verworfen": "BHP",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "D01.SI",
+"verworfen": "BMG2624N1535",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "JAR.L",
+"verworfen": "J36.SI",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "S32.AX",
+"verworfen": "AU000000S320",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "WDS.AX",
+"verworfen": "AU0000224040",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "1211.HK",
+"verworfen": "002594.SZ",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "DBK.DE",
+"verworfen": "DB",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "BBVA.MC",
+"verworfen": "BBVA",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "SAN.MC",
+"verworfen": "SAN",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "RED.MC",
+"verworfen": "REE.MC",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "STLAP.PA",
+"verworfen": "STLAM.MI",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ENI.MI",
+"verworfen": "E",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "ASML.AS",
+"verworfen": "ASML",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "INGA.AS",
+"verworfen": "ING",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "PHIA.AS",
+"verworfen": "PHG",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "NOVO-B.CO",
+"verworfen": "NVO",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "NOKIA.HE",
+"verworfen": "NOK",
+"grund": "gleiche ISIN, andere Notierung besser belegt"
+},
+{
+"behalten": "RMD.AX",
+"verworfen": "RMD",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "GOOGL",
+"verworfen": "GOOG",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "NEM",
+"verworfen": "NEM.AX",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "FOXA",
+"verworfen": "FOX",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "NWSA",
+"verworfen": "NWS",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "KINV-B.ST",
+"verworfen": "KINV-A.ST",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "601318.SS",
+"verworfen": "2318.HK",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "000333.SZ",
+"verworfen": "0300.HK",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "601601.SS",
+"verworfen": "2601.HK",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "601088.SS",
+"verworfen": "1088.HK",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "601328.SS",
+"verworfen": "3328.HK",
+"grund": "gleicher Name, andere Notierung besser belegt"
+},
+{
+"behalten": "2202.HK",
+"verworfen": "000002.SZ",
+"grund": "gleicher Name, andere Notierung besser belegt"
+}
+]
