@@ -14,6 +14,11 @@ logo_file: assets/logos/jnj.png
 logo_domain: jnj.com
 story_chart: assets/magazin/johnson-johnson-ollin-abschluss-kurs-monat.png
 story_text: "Johnson & Johnson hat den Kauf von Ollin Biosciences abgeschlossen. Für 2,2 Milliarden Dollar vorab holt sich der Konzern OLN324, ein Mittel gegen feuchte Makuladegeneration und diabetische Netzhautschwellung in Phase 3.\nDas Ziel ist klar: OLN324 soll Vabysmo von Roche angreifen. In einer kleinen direkten Vergleichsstudie trocknete es die Netzhaut schneller und stärker aus.\nFür Aktionäre kostet der Kauf zunächst Gewinn: 90 Cent je Aktie weniger in diesem Jahr. Die Aktie hat in vier Wochen gut 4 Prozent verloren."
+image: https://images.unsplash.com/photo-1632054224477-c9cb3aae1b7e?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Nnx8b3BodGhhbG1vc2NvcGUlMjBkaWFnbm9zdGljJTIwbWVkaWNhbCUyMGRldmljZXxlbnwxfDB8fHwxNzk4NDcyODgxfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: An ophthalmologist examining a patient's eye with an ophthalmoscope"
+image_credit: "Foto: CDC auf Unsplash"
+image_source: https://unsplash.com/photos/a-woman-holding-a-cell-phone-up-to-her-face-kSB935wtwEA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@cdc?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Wer im Alter schlechter sieht, kennt die Spritze ins Auge oft aus eigener Erfahrung oder aus der Familie. Gegen die feuchte Makuladegeneration und die diabetische Netzhautschwellung gibt es Medikamente, die alle paar Wochen direkt ins Auge gegeben werden. In diesen Markt will Johnson & Johnson stärker hinein. Am Montag hat der Konzern die Übernahme von Ollin Biosciences abgeschlossen, einem jungen Entwickler von Augenmedikamenten aus den USA. Damit gehört J&J nun OLN324, ein Wirkstoff in der letzten Studienphase vor der Zulassung.
 
