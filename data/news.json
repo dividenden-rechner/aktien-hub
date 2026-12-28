@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:46:40.292227+00:00",
+ "updated": "2026-12-28T01:05:36.543926+00:00",
  "items": [
   {
    "sym": "005380.KS",
@@ -8,6 +8,24 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001329",
    "date": "2026-12-28T13:00:00+00:00",
    "text": "Hyundai Motor Group earns 18 IIHS 2026 Top Safety Awards, up from 16 in March, including both TOP SAFETY PICK+ and TOP SAFETY PICK ratings\nThe Group holds 17 of 61 2026 IIHS TOP SAFETY PICK+ Awards, the most among automaker groups\nAdditional Kia and Genesis announcements expected before year-end",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "link": "https://news.skhynix.com/en/mass-production-hbm4e-2/",
+   "date": "2026-12-27T00:43:15+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "link": "https://news.skhynix.com/en/mass-production-hbm4e-1/",
+   "date": "2026-12-27T00:42:22+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -966,24 +984,6 @@
    "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-6/",
    "date": "2026-12-17T01:14:12+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-5/",
-   "date": "2026-12-17T01:12:46+00:00",
-   "text": "▲ AOS 3D FeRAM-based HBM delivered the highest energy efficiency in large-scale free-tier services with many concurrent users, while AOS 3D DRAM-based HBM performed best in premium services where fast response was critical. Conventional HBM was unable to increase batch",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "000660.KS",
-   "name": "SK Hynix",
-   "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-   "link": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-4/",
-   "date": "2026-12-17T01:10:35+00:00",
-   "text": "▲ AOS 3D FeRAM achieved the largest stack capacity by scaling the capacitor length down to 40 nm, although its random access latency was relatively longer.",
    "quelle": "RSS"
   },
   {
@@ -4314,67 +4314,16 @@
    "date": "2026-10-29T06:58:01+00:00",
    "text": "BBVA reported a net attributable profit of €9.07 billion for the period from January through September 2026, up 13.6 percent year-over-year (up 11.4 percent in constant euros) driven by strong recurring revenue (net interest income and fees and commissions). Earnings per share grew at a faster pace, rising 17.5 percent following the share buybacks carried out over the past 12 months. The Group maintains a distinctive combination of growth and profitability in Europe: lending increased by 20.4 percent year-over-year in constant euros¹, and ROTE reached 22 percent. The bank also boasts an industry-leading efficiency ratio of 37.9 percent and a strong CET1 capital ratio of 12.21 percent.",
    "quelle": "RSS"
-  },
-  {
-   "sym": "6981.T",
-   "name": "Murata",
-   "title": "Murata Launches World’s Smallest RF / Microwave Coaxial Connectors with a Switch, Cutting PCB Mounting Area by Approximately 40%",
-   "link": "https://www.murata.com/en-global/news/connector/switchconnector/2026/1029",
-   "date": "2026-10-29T00:30:00+00:00",
-   "text": "Murata Manufacturing Co., Ltd. has begun mass production of the SWL series MM8330-2600RJ5 and MM8330-2600RK20, the world’s smallest RF / microwave coaxial connectors with a switch.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VOW3.DE",
-   "name": "Volkswagen",
-   "title": "Volkswagen Group: Nine-month results underline urgent need for action",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-nine-month-results-underline-urgent-need-for-action-20799",
-   "date": "2026-10-29T00:00:00+00:00",
-   "text": "The Volkswagen Group has released its results for the first nine months of 2026.\nRead on",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "P2YP5YP3YP1Yhttp://fasb.org/us-gaap/2025#DerivativeAssetshttp://fasb.org/us-gaap/2025#DerivativeAssetshttp://fasb.org/us-gaap/2025#DerivativeLiabilitieshttp://fasb.org/us-gaap/2025#DerivativeLiabilitieshttp://fasb.org/us",
-   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
-   "date": "2026-10-28T20:11:03+00:00",
-   "text": "EX-99.1\nP2YP5YP3YP1Yhttp://fasb.org/us-gaap/2025#DerivativeAssetshttp://fasb.org/us-gaap/2025#DerivativeAssetshttp://fasb.org/us-gaap/2025#DerivativeLiabilitieshttp://fasb.org/us-gaap/2025#DerivativeLiabilitieshttp://fasb.org/us-gaap/2025#ShortTermInvestmentshttp://fasb.org/us-gaap/2025#ShortTermInvestmentshttp://fasb.org/us-gaap/2025#OtherAssetsCurrenthttp://fasb.org/us-gaap/2025#OtherAssetsCurrenthttp://fasb.org/us-gaap/2025#LongTermInvestmentshttp://fasb.org/us-gaap/2025#LongTermInvestmentshttp://fasb.org/us-gaap/2025#OtherAssetsNoncurrenthttp://fasb.org/us-gaap/2025#OtherAssetsNoncurrenthttp://fasb.org/us-gaap/2025#OtherLiabilitiesCurrenthttp://fasb.org/us-gaap/2025#OtherLiabilitiesCurrenthttp://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrenthttp://fasb.org/us-gaap/2025#OtherLiabilitiesNoncurrenthttp://xbrl.sec.gov/country/2025#US2014 2015 2016 20172004 2005 2006 2007 2008 2009 2010 2011 2012 20132021 2022 2023 2024 2025http://fasb.org/srt/2025#ChiefExecutiveOfficerMember\nExhibit 99.1\nPART I\nItem 1\nPART I\nITEM 1. BUSINESS\nGENERAL\nMicrosoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and doing so responsibly. Our mission is to empower every person and every organization on the planet to achieve more.\nWe develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and applications that meet evolving customer needs across AI, cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.\nAI is fundamentally transforming productivity for every individual, organization, and industry. Microsoft's AI offerings span every layer of the technology stack, enabling transformative outcomes across sectors and unlocking opportunity for every country, community, and individual.\nWe believe AI should be as empowering as it is powerful, and we’re committed to designing and deploying AI responsibly with safety and security from the outset.\nWhat We Offer\nFounded in 1975, we develop and support software, services, devices, and solutions that deliver new value for customers and help people and businesses realize their full potential.\nWe offer an array of services, including cloud-based solutions that provide customers with AI, software, services, platforms, and content, and we provide solution support and consulting services. We also deliver relevant online advertising to a global audience.\nOur products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games. We also design and sell devices, including PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories.\nDigital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and in some cases, changes the very core of products and services.\nThe Microsoft Cloud provides integration across the technology stack while offering openness, improving time to value, reducing costs, and increasing agility. Our cloud business benefits from three economies of scale: datacenters that deploy computational resources at significantly lower cost per unit than smaller ones; datacenters that coordinate and aggregate diverse customer, geographic, and application demand patterns, improving the utilization of computing, storage, and network resources; and multi-tenancy locations that lower application maintenance labor costs.\nWe prioritize security above all else and we offer our customers integrated AI-driven products addressing security, compliance, identity, management, and privacy across customers’ multi-cloud, application, and device assets.\nThe Ambitions That Drive Us\nTo achieve our vision, our research and development efforts focus on two interconnected ambitions:\n•\nBuild the leading platform for applications and agents that brings together productivity and developer tools, industry solutions, data, security, and global-scale cloud and AI infrastructure to help organizations and individuals transform how they work and operate.\n•\nCreate compelling devices and consumer experiences that empower people to search, create, play, and interact with technology in more intuitive, engaging, and personalized ways.\n1\nPART I\nItem 1\nAs we build this ecosystem, the layers of our stack are not separate opportunities but reinforce each other. Investing in one strengthens the others and allows us to deliver customer value in a differentiated way.\nOur Future Opportunity\nWe are focused on helping customers use the breadth and depth of the Microsoft Cloud to get the most value out of their digital spend while leading the AI platform wave across our solution areas. We continue to develop complete, intelligent solutions for our customers that empower people to be productive and collaborate, while safeguarding businesses and simplifying IT management. Our goal is to lead the industry in several distinct areas of technology over the long term, which we expect will translate to sustained growth. We are investing significant resources in:\n•\nTackling security from all angles with our integrated, end-to-end solutions spanning security, compliance, identity, and management, across all clouds and platforms.\n•\nTransforming the workplace to deliver new, modern, modular business applications, drive deeper insights, and improve how people communicate, collaborate, learn, work, and interact with one another.\n•\nBuilding and running cloud-based services in ways that utilize ubiquitous computing to unleash new experiences and opportunities for businesses and individuals.\n•\nApplying AI and ambient intelligence to drive insights, revolutioniz",
-   "quelle": "SEC",
-   "kat": "Sonstige Ereignisse",
-   "form": "8-K"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Microsoft Announces First Quarter Results",
-   "link": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
-   "date": "2026-10-28T20:04:44+00:00",
-   "text": "EX-99.1\n2\nmsft-ex99_1.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nMicrosoft Announces First Quarter Results\nREDMOND, Wash. — October 28, 2026 — Microsoft Corp. today announced the following results for the quarter ended September 30, 2026, as compared to the corresponding period of last fiscal year:\n•\nRevenue was $92.3 billion and increased 19%\n•\nOperating income was $45.9 billion and increased 21% (up 22% in constant currency)\n•\nNet income was $36.6 billion and increased 32% on a GAAP basis, and was $36.4 billion and increased 18% (up 19% in constant currency) on a non-GAAP basis\n•\nDiluted earnings per share was $4.92 and increased 32% on a GAAP basis, and was $4.89 and increased 18% (up 19% in constant currency) on a non-GAAP basis\n•\nNon-GAAP results exclude the impact from investments in OpenAI, explained in the Non-GAAP Definition section below\n“We are delivering greater capability, choice, control, and cost efficiency for customers across our entire stack,” said Satya Nadella, chairman and chief executive officer of Microsoft. “By helping organizations build and own their own intelligence, and earning trust through agent safety and security, we are translating our innovation into growing adoption and real-world impact across every industry.”\n“We delivered a strong start to the fiscal year with Microsoft Cloud revenue of $63.9 billion, with growth accelerating to 30% (up 31% in constant currency) year-over-year,” said Amy Hood, executive vice president and chief financial officer of Microsoft. “Results exceeded expectations across revenue, operating income, and earnings per share.”\nThe following table adjusts for the impact from investments in OpenAI and reconciles our financial results reported in accordance with generally accepted accounting principles (GAAP) to non-GAAP financial results. Additional information regarding our non-GAAP definition is provided below. All growth comparisons relate to the corresponding period in the last fiscal year.\nThree Months Ended September 30,\n2026\n2025\nPercentage Change Y/Y\nPercentage Change Y/Y\n($ in millions, except per share amounts)\nAs Reported (GAAP)\nImpact from OpenAI*\nAs Adjusted (non-GAAP)\nAs Reported (GAAP)\nImpact from OpenAI*\nAs Adjusted (non-GAAP)\nGAAP\nConstant Currency\nNet Impact from OpenAI*\nNon-GAAP\nNon-GAAP Constant Currency\nNet income\n$36,629\n$(207)\n$36,422\n$27,747\n$3,086\n$30,833\n32%\n33%\n$(3,293)\n18%\n19%\nDiluted earnings per share\n$4.92\n$(0.03)\n$4.89\n$3.72\n$0.41\n$4.13\n32%\n33%\n$(0.44)\n18%\n19%\n*Impact from OpenAI adjusts for the impact from investments in OpenAI\nBusiness Highlights\nRevenue in Agents and Infra was $76.8 billion and increased 25%, with the following business highlights:\n•\nCommercial remaining performance obligation increased 73% to $677 billion\n•\nMicrosoft Cloud revenue was $63.9 billion and increased 30% (up 31% in constant currency)\n•\nAzure revenue increased 48%\n•\nMicrosoft 365 commercial cloud revenue increased 18% (up 19% in constant currency) on an adjusted basis, normalized for a 1-point benefit from in-period revenue recognition in the prior year, and increased 17% (up 18% in constant currency) on a reported basis\n•\nMicrosoft 365 consumer cloud revenue increased 17% (up 16% in constant currency)\n•\nIndustry solutions cloud revenue increased 10%\nRevenue in Devices and Consumer was $15.5 billion and decreased 3%, with the following business highlights:\n•\nSearch and advertising revenue excluding traffic acquisition costs increased 12%\n•\nXBOX content and services revenue decreased 2% (down 1% in constant currency)\n•\nWindows OEM and Devices revenue decreased 22%\nMicrosoft returned $10.2 billion to shareholders in the form of dividends and share repurchases in the first quarter of fiscal year 2027.\nBusiness Outlook\nMicrosoft will provide forward-looking guidance in connection with this quarterly earnings announcement on its earnings conference call and webcast.\nQuarterly Highlights, Product Releases, and Customer Stories\nEvery quarter Microsoft delivers hundreds of products, services, and enhancements. These releases are driven by years of significant research and development investments, to empower customers with greater productivity, security, and differentiated value.\nThis momentum is reflected in stories that showcase how our technology is shaping industries and driving customer success. We share innovation updates on our product blogs across Azure, Microsoft 365, and more on our Official Microsoft blog.\nWebcast Details\nSatya Nadella, chairman and chief executive officer, Amy Hood, executive vice president and chief financial officer, Alice Jolla, chief accounting officer, Brian DeFoe, deputy general counsel and corporate secretary, and Jonathan Neilson, vice president of investor relations, will host a conference call and webcast at 2:30 p.m. Pacific time (5:30 p.m. Eastern time) today to discuss details of the company’s performance for the quarter and certain forward-looking information. The session may be accessed at http://www.microsoft.com/en-us/investor. Participants can also dial into the conference call at (877) 407-0666 or +1 (201) 689-8023 for international, no password required. The webcast will be available for replay through the close of business on October 28, 2027.\nNon-GAAP Definition\nImpact from investments in OpenAI. In the first quarter of fiscal year 2027, net income and diluted earnings per share were impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted earnings per share of $207 million and $0.03, respectively. In the first quarter of fiscal year 2026, net income and diluted earnings per share were impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted earnings per share of $3.1 billion and $0.41, respectively.\nMicrosoft has provided non-GAAP financial measures related to the impact from investments in OpenAI to aid investors in better understanding our performance. Microsoft believes these non-GAAP me",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
-  },
-  {
-   "sym": "GOOGL",
-   "name": "Alphabet",
-   "title": "Quartalszahlen",
-   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
-   "date": "2026-10-28T20:01:33+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
   }
  ],
  "errors": [
   {
    "sym": "PEP",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "PG",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "LLY",
@@ -4382,19 +4331,19 @@
   },
   {
    "sym": "ABBV",
-   "fehler": "<urlopen error [Errno 101] Network is unreachable>"
+   "fehler": "HTTP Error 403: Forbidden"
   },
   {
    "sym": "PFE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MRK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "O",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "V",
@@ -4402,23 +4351,23 @@
   },
   {
    "sym": "JPM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "CVX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MCD",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HD",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TXN",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AVGO",
@@ -4426,7 +4375,7 @@
   },
   {
    "sym": "CSCO",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MDLZ",
@@ -4438,159 +4387,159 @@
   },
   {
    "sym": "GOOGL",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SIE.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ALV.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MBG.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BMW.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BAS.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MUV2.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DHL.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ADS.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RWE.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "EOAN.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DBK.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ASML.AS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "MC.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "OR.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TTE.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SAN.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SU.PA",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NESN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "UBSG.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "NOVO-B.CO",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ULVR.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "SHEL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AZN.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BP.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ENEL.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "ISP.MI",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "IBE.MC",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TSM",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "9988.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0700.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "7203.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "6758.T",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "BHP.AX",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "0027.HK",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "RELIANCE.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "TATAMOTORS.NS",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEI.DE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "HEN3.DE",
@@ -4606,15 +4555,15 @@
   },
   {
    "sym": "HOLN.SW",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "DGE.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "REL.L",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "AAL.L",
@@ -4622,7 +4571,7 @@
   },
   {
    "sym": "NOKIA.HE",
-   "fehler": "HTTP Error 429: Too Many Requests"
+   "fehler": "HTTP Error 402: Payment Required"
   },
   {
    "sym": "FRE.DE",
@@ -4630,7 +4579,7 @@
   },
   {
    "sym": "8053.T",
-   "fehler": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+   "fehler": "HTTP Error 503: Service Unavailable"
   }
  ]
 }
