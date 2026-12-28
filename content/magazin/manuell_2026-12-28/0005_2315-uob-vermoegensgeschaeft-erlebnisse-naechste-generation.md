@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "The Business Times (28. Dezember 2026), Reuters (4. November 2026), UOB (5. August 2026), The Asian Banker; Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "UOB"
 logo_symbol: U11.SI
@@ -14,9 +13,10 @@ logo_domain: uob.com.sg
 logo_file: assets/logos/u11-si.png
 story_chart: assets/magazin/uob-kurs-monat.png
 story_text: "UOB will sein Vermögensgeschäft bis 2030 verdoppeln. Dafür setzt die Bank auf die zweite und dritte Generation der Unternehmerfamilien in Südostasien.\nSie lockt mit Zugang zu Konzerten, Restaurants und Reisen und baut auf die mehr als acht Millionen Kunden, die sie von der Citibank übernommen hat.\nDie Zahlen laufen gut, die Gebühren im Vermögensgeschäft steigen. Dagegen steht, dass UOB von den drei Singapurer Banken am stärksten von den Zinsen abhängt."
-image: assets/magazin/uob-aufmacher.jpg
-image_alt: "Große Buchstaben „UOB and Art“ in der Eingangshalle eines UOB-Gebäudes in Singapur"
-image_credit: "Foto: Flickr (Urheber und Lizenz noch zu klären)"
+image: assets/magazin/uob-aufmacher-nacht.jpg
+image_alt: "Beleuchtetes Hochhaus der Bank UOB bei Nacht, oben auf dem Gebäude leuchtet der Name UOB mit rotem Logo"
+image_credit: "Foto: Yuliia Martsynkevych auf Unsplash"
+image_source: https://unsplash.com/photos/jRQbo-B-phM?utm_source=dividenden-rechner&utm_medium=referral
 ---
 UOB hat sich ein ungewöhnliches Mittel gegen die Abwanderung reicher Familien ausgesucht: Erlebnisse. Die Singapurer Bank bietet wohlhabenden Kunden bevorzugten Zugang zu Konzerten, Restaurants mit Michelin-Sternen und Reisen. Winston Lim, der bei UOB die Sparte für wohlhabende Privatkunden leitet, sagt: „Wir sind bereit für die nächste Generation von Vermögen.“ Dahinter steht eine Rechnung, die für die Bank aufgehen muss. Sie verdient im Vergleich zu DBS und OCBC wenig an Gebühren und ist dadurch stärker von den Zinsen abhängig. Mehr Geschäft mit Vermögenden soll das ändern.
 
