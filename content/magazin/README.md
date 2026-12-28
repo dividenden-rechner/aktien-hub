@@ -26,7 +26,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 28.12.2026 12:19 | Mitsubishi UFJ Financial Group veröffentlicht Daten zu Kapitalisierung und Schulden | [79738771_2026-12-28/8780_1219-mitsubishi-ufj-kapitalisierung-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8780_1219-mitsubishi-ufj-kapitalisierung-q3-2026.md) |
+| 28.12.2026 12:31 | Mitsubishi UFJ legt Daten zu Kapitalisierung und Verschuldung vor | [79738771_2026-12-28/8768_1231-mitsubishi-ufj-kapitalisierung-verschuldung-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8768_1231-mitsubishi-ufj-kapitalisierung-verschuldung-q3-2026.md) |
 | 28.12.2026 09:00 | Singapur erhebt Anklage gegen Megaspeed wegen Servern mit Nvidia-Chips | [manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md) |
 | 27.12.2026 16:40 | Friedensäpfel und iPhones: Was Heiligabend in China mit Apple zu tun hat | [manuell_2026-12-27/0001_1640-apple-pinganye-friedensaepfel-china-weihnachtsquartal.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-27/0001_1640-apple-pinganye-friedensaepfel-china-weihnachtsquartal.md) |
 | 26.12.2026 23:50 | Warum China bei Luxus wankt, und weshalb LVMH es als Erstes spürt | [manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md) |
