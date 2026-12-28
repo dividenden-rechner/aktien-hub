@@ -1,7 +1,7 @@
 {
  "hub": "SY1.DE",
  "name": "Symrise",
- "stand": "2026-12-26",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -17,14 +17,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXQzN2paZTZ3VmdISWFsSk1IQ1BzaU9qTzVwTGlkWHFqTV9mUUEtVTVuemxHeTE3VW1mV1kyS1dNV25QZURvajZ1MFgxZkJZeXZYa214MlFWTWxSOTU4RmNROHRXOUFldklfZVVQZEItLUpmNlBFT0Q2SmtXQjVhVW5EWi0zX05vcW93TGNzYThuakdCNmE5QmZ3aWVaT2xpbS1NR2lxczRkaWRf?oc=5",
    "datum": "2026-12-17",
    "sprache": "de"
-  },
-  {
-   "titel": "Symrise celebrates 20 years on the stock exchange and rings in its next chapter",
-   "quelle": "Unternehmen",
-   "link": "/newsroom/article/symrise-celebrates-20-years-on-the-stock-exchange-and-rings-in-its-next-chapter/",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

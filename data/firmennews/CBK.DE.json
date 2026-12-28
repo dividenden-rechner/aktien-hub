@@ -1,9 +1,23 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Commerzbank: Aufsichtsrat geht auf Konfrontationskurs zur UniCredit",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeUNUemtGeTRuMktoWndiMWJ4cXJPcnJlTmc4YmdsYXg3QkdtWVNCTUQ4TWFjU0hyRkxwdkJxSnVBdnQtUFF2NFZYT2FXQ21MSTQ5SDBjRHRoZVVjQlVvS2VJSjJwZVNzNkRVelh6YVRJZW91X0w5dXpXNFE2THp4eTZQdnJ4XzN5VHlZRDJCR3JacHpfMEVQWG5sUFkta3YxcDd2aWhIa0lRb0JVRDF2cW1mbS1LMDE0djg3ZGdHLW1IVURXWldTdVJCenFEOW8yNEZvQ1A5cVZ4MEtabTBNWjB1Y3BwRlBLcGhn?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "de"
+  },
+  {
+   "titel": "Commerzbank raises concerns about UniCredit's proposal for new supervisory board",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDR0VGpCM3dLclZna1M0b1ZFZTNmV2xVNGJqM3gxeUpxa2dKcnlpNjJRSFo1ZVV3RGNjSnZCaHJYM0VTSldwblZOcE1HeURTWUFQal9sU1VvQmlSZkRPdUtocURQY0QzVGpsTTAwalFiX1NDb3lvSklwem9aenR1V0w2Mms2RjFNRlJBRGxac2dkN0tfTkE5UWxXMTJTVnZ6ZXJQVUd3dnd5aXFrOXJvRFRmT05xTlN1MUR0TC1mdVNzQ2IxTmww?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "en"
+  },
   {
    "titel": "Commerzbank-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",
@@ -17,13 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeTZhMzdsalgwYWRzTkUyLXB1UDZPcGlkOFc1SjJEbjhRTVotYmV0TW1WNXFraHZoaEZwYUZxc0Rjd25GRTFRbVp2ZzNvMXFpbUtNNlV6NllPY2F1aVV6Q0Rta3NQMGI5NHVaajZsdW9KUjllbzgwelJiM0xNUG9uSHVSQm5JUG5JMldrUDljeWhsUHhiaUNsVDNqdkIwdnJQR180elRaYXo4QzljalVYcWxSaXlOWTVMYnZuNENoeWlZS3RFNEpmSDZB?oc=5",
    "datum": "2026-12-22",
    "sprache": "de"
-  },
-  {
-   "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
   },
   {
    "titel": "Commerzbank CEO Offers to Step Down as UniCredit Takes Control",
@@ -40,24 +47,17 @@
    "sprache": "en"
   },
   {
-   "titel": "Commerzbank CEO Orlopp to Quit After Losing to UniCredit’s Orcel",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWtYZG5CUFJmS3dLVl84TE04REd4ZmxnSExkZGFKSVBENFVqLW1TZkd0cklPUWJXbEpnbE13QUI0bm8wUFJ6MnN2RFBfQWNrR1pvbVl3VGVLeDFZX0YtUlFfZm5HQnQ2NjNSYmNNT3BLZ3JhT1NWM0Z0REZySVZtN0JOUUpXY2tNMzJqTEhJcDFqYWxBek1wU2pSZTRWSG1PVFdpR2pNUDR0OC14ZnB1QUt0UkRWdw?oc=5",
+   "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
   },
   {
-   "titel": "Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGJsaHdqaFZNLW5mZGVDWG5MNVY3Nzlpb1FIcU52WFdmSG5BTVBIV3EwZkdTeThTQzI3X2s1LUZOdEtaRFlZOVlEM0l6SGpySFRhalM5UHBZeGNvX0JNcFhGdmRvbnJUdVV3UUxuZ3M3QlJkRnRqWHpHMWVKOW9HWjhFZ1J3MjRFMkxUcEFzVUt3aV9SNk5NNS1IX2VOR2NMLWU3d3NjV3ZndkdhR2NDRFBVVE1HY1NCQ0FVMXlmQ2UyZw?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
+   "titel": "Commerzbank CEO Orlopp to Quit After Losing to UniCredit’s Orcel",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUE5hQkJzWUpTZnR2TzJROGhqQzBfOURJa1JwdENLS2w0SGxFZXpGbHdRSXlZNlVySkw4YWxHeXFRU0tjMldxZ0JJd0pwU180VTRvaXdENlI2X3VtOENjdUVVdG42QU81MVdVTG9yXzkwaC1SNGlzZVFYdkpCbjJtZlU1R0NhLVdsWGszTWxPdW9aSWJBZl8xdTBWUXRrS2tIS1JmU3FvZVhzaW5JVW4yU2VyX3k1dw?oc=5",
-   "datum": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWtYZG5CUFJmS3dLVl84TE04REd4ZmxnSExkZGFKSVBENFVqLW1TZkd0cklPUWJXbEpnbE13QUI0bm8wUFJ6MnN2RFBfQWNrR1pvbVl3VGVLeDFZX0YtUlFfZm5HQnQ2NjNSYmNNT3BLZ3JhT1NWM0Z0REZySVZtN0JOUUpXY2tNMzJqTEhJcDFqYWxBek1wU2pSZTRWSG1PVFdpR2pNUDR0OC14ZnB1QUt0UkRWdw?oc=5",
+   "datum": "2026-12-22",
    "sprache": "en"
   }
  ]

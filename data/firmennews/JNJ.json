@@ -1,23 +1,9 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "Court limits Texas lawsuit over Tylenol's alleged autism risk",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGZkU0JmajBHOVhRQXc4R3dUY3RuWVduaTg2NGtrSXBKY1dveUs4RXJsdnM0NjA4UTdRdklfVk5aN2YxMmNSZ1NpVy1LcDhsUHlLTTNzaUkza2pQUDR4TU5tZExEU3psSEJCSmlNc2Y4eHZFM1R3bVdEMzZXdC13YzlETGo1Z3NKanFtSVFCZ1NhdmZmTm5Ba2ZnRVVWakVwVnowRw?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  },
   {
    "titel": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
    "quelle": "Unternehmen",
@@ -30,22 +16,6 @@
    "titel": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia",
    "quelle": "Unternehmen",
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-promising-first-data-for-novel-investigational-CALRmutCD3-T-cell-engaging-antibody-in-essential-thrombocythemia/default.aspx",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Führungswechsel",
-   "quelle": "SEC-Meldung",
-   "link": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Announces-Executive-Committee-Retirements-and-Appointments/default.aspx",
    "datum": "2026-12-14",
    "sprache": "en",
    "typ": "pm"

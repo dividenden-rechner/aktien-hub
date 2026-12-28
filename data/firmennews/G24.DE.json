@@ -1,9 +1,16 @@
 {
  "hub": "G24.DE",
  "name": "Scout24",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Scout24-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1dUcVFuVHJtLURScXB2WXNQU3djaVh4V0lWZjBQQkIxMmE1ZWRaVnQ2UnpPb0pNdlJRY2IzZ00wdF83T1ExTUtCODNfd2JRb2NwVDJCQmY3azRJY3JfbmVvYzlLRWV6R1JSby1ESktsbDV0bm1DZWNvN1N4MlBwX2lycno1MUl4VktXTkppeW5MZDVwSU84VE82cVdyQTExbVhzZlMzdnR1cV9T?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "de"
+  },
   {
    "titel": "Scout24-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

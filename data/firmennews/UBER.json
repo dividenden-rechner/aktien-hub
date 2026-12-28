@@ -1,9 +1,16 @@
 {
  "hub": "UBER",
  "name": "Uber Technologies, Inc",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Uber Technologies Inc. Stock Grades | UBER",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKRUlzMndEWEZfYS1zVFhsWF9jdThtOFhldWZkVU41ME5LTGlOYTM4UWdSVTBzalRJeXFKYjREeUdHdkQ4UVBhX1RLVHR6RkI4amduajY3T0lYMnRDU3JZelplX2dseTQzRGVUYg?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  },
   {
    "titel": "China's Pony.ai plans to offer autonomous rides in Berlin with Verne, Uber",
    "quelle": "Reuters",

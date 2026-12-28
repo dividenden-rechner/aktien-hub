@@ -1,16 +1,9 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  },
   {
    "titel": "Watch the 2026 MLS Cup live on Apple TV",
    "quelle": "Unternehmen",
@@ -36,19 +29,19 @@
    "typ": "pm"
   },
   {
+   "titel": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
+  {
    "titel": "Apple Music introduces Selfie Sing",
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
    "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Cramer’s Stop Trading: Apple Inc.",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oanlnc1NIWHFPN0JHT05DMEpaSXRPaTBTQ2ZsMjNNZi1RNkdELUc5eVlwZl9vT2htQkgtMjRDQkZnRlJPLTdrNW5MZzl0TDBYQ3FKMlplaUUxSVI2OThKaVlFeGRTUWs5QWctWm04LU9lekg4c1BnWGdzZWstTEU?oc=5",
-   "datum": "2026-12-14",
-   "sprache": "en"
   }
  ]
 }

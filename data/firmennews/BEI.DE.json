@@ -1,7 +1,22 @@
 {
  "hub": "BEI.DE",
  "name": "Beiersdorf",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Shareholders of German personal-care company Beiersdorf attend the annual shareholders meeting in Hamburg",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQNXFtel9EUU5mQlRtd1ROdXlSRUMwX0piX3JrTk05bHRISXQ2TWp5NUhVMFFoYk9KNi11RnllaGpmQUd3akoxQnBpeUhCZTRlZXhKNWs5THBJTkV2TUFiY1dVQUxFQUVsSGh4ZVJQb2xBOEFTZTk2Y1Y2b01sWlZLRFlsSDREYUpzZWVMZm1xUW50bVZxWll6c19FaWFtNlpVaktWeW04VHNqSTBxZllQUjJmWWc3ZVA0WHBiY0ZIMFBCaDMyLUc3aktwLWVNVFp1LUhDWGpVUXV6MzNxX0VVclYyQ2hHeG1yY2tmY2djUzV4Smoxa0h1ZEZybG9IRm9wZWRsYW90YUtfZ1JnZDMwWk5HcmI4QTJmeTNlWmc3ck1sZjJvNjNhdUxwSXQ5MVpZYWhqVGN1WEIyZ1p6Q0s5WDNRNW1MSWt3ZENqVVZ4VkFaYlpuNGRqcXpwWF9PMWJhRHhGbUZIcXJSZkQyWm9iYzg2Nmpic3hMcllkZWwzc0tObVJJakVndw?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "Licensable picture: Stefan Heidenreich, CEO of German personal-care company Beiersdorf, attends the annual balance news conference in Hamburg",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMmk0eEx2OXN1dWJhWHB6eGZOSDRqZllmdEx6alJ3dGFpbmtxRV9NaWNldWJHRnJwRjR6NjJSMDdKek1XMnBtSU1KVnZ2QzZmVVg1WGVKUDVsemRZZGRPRTQxYmRxRUJta3VXOFBTb2tVQk5GRDNBNXBOcWhfOE44ZUNISktGc0NiWUsxeG00V3laZ3ptMng3Sy1TSksybnVGdW5NQWhwOW9GenJnajlIeEttNnJhRm50Z3BEY2tUTFFXaXVGaFpwZHJoYUNIMktvUk85eVhxQjl3d2NFUzFMWkpNLU5Cdl9sakROMnBnaTFnaUFvUWtqY1NkUV9jZHlLbFIxM05IaHBDMjF1azJvNWV5Szhic1lBME9kcFBrWXJqTENYeVk5TVNfTE9ZaDZWb0tMNQ?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "en"
+  }
+ ]
 }

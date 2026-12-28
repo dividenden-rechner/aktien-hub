@@ -1,20 +1,27 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+   "titel": "Megaspeed Granted Until February to Process Criminal Charges",
    "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUhDVExJY3JLNWdFMGdCN1JTYVRsdnJFcDZWWVNvNzhPcXFLalYzRXlla1kwNF9KMEI3d2pJSTFvSVVSWUZJdXgwUkczelQ4WU9YUEZpa3JlbGxQUnB5bWhZajRVQXVFUW1qVVJBeXV3R084dml2V1ZwTGx6V2t6c2ZJRm4zelhyMmxzV01CVmwyNTMwRHV2TFpkX0Zib01zZU5mZ3RMVWU?oc=5",
-   "datum": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY08xUllwYkdpZDI2dkJNOVhwT29SeFJBOEFvMkNXWTJKQndxQktBSnJQWE5xeVM3bTAtdGlObWVucHU1dVp3b2ppbXA5UnBSeVhfWGN3S2RyVjhhWDZxTGJ6UzRHUWYtSkJraVlLTGdRMXB5aVliSHZ5NkdCakRvYk5SYkdvRnNGcWI0dExuNzRNUXltUXMtU1ZMblA2a3hURTRyMF84Ty1XTDJlanJuWA?oc=5",
+   "datum": "2026-12-28",
    "sprache": "en"
   },
   {
    "titel": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "Nvidia Beats Investor Lawsuit Seeking Info on Trump Revenue Deal",
+   "quelle": "Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXoyQ08tdklkbEhsTUtCakozYm13cERTUHdCYVE2R1RPV3I4a0RZV3dEMFZmUXVsb3htelFGSVRMSWNBb0FjRHo0enJqb1NLQ3E3QmNwQmVBdjVvN1UtM0VjSktlWDY1VERZOTA3NnJUZVhNWFcyYnl3YmJrZERENENUUXBVbWRNemwzamFCdWRHaUlwTHpWMHZOWTI3NzA?oc=5",
    "datum": "2026-12-23",
    "sprache": "en"
   },
@@ -52,14 +59,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
-  },
-  {
-   "titel": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-   "datum": "2026-12-14",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

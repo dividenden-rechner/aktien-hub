@@ -1,16 +1,9 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-26",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Hedge funds have halved their chip bet, Morgan Stanley data shows",
-   "quelle": "Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk56cTNPQVRjdmM4ZHBGcE02dVlXemJlZVBjWmlpd2FPZG14LVhZOVJlMHZBTjZnbzdSVnhkMnNPR2FBbXpadzlGQWRDbVo1M2VkRURuXzQ5OUIwY1A3SmJ0YWxRVzhvM1dNRHdQdW9xdzkzZjNWYk13UExVckw1VjNOVXo3dXBUelRzdFhnUzg4QktvdVhn?oc=5",
-   "datum": "2026-12-26",
-   "sprache": "en"
-  },
   {
    "titel": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
    "quelle": "Bloomberg.com",
@@ -26,23 +19,9 @@
    "sprache": "en"
   },
   {
-   "titel": "Buy Meta’s Bonds Amid AI Spending Boom, Says Morgan Stanley",
+   "titel": "Buy Meta’s Bonds While the AI Spending Is Hot, Says Morgan Stanley",
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOVBSUjF6U0VFd2gxN0NzRHRGZW5hZHUzQjBYSWlPRDc4SXhIc0lpUUMzZkMyLUllNG9lcnFMd3NqclA0TWhtTk9mdFdwbGwyeFFDSFUxME9SM2FxOF9WQUJnZDM4anV0alJBc2paWjJGUDJIMEhvb0czMVotLTkzZVNMYw?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "AI cycle isn't over, 'but opportunity is elsewhere', says Morgan Stanley's Katerina Simonetti",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGZhaGJUdVBWYlZtbzhhY2ppTWNlWTdKYkVCMmZ3S0h1NXNGYTJnSm5kMWJfWlNJNkVvUExHRWtlVW5pblJXSHNWTmI1ZXBGdGlQa0JnaXdZRlk2UU9lcjBRc1AyazktdERyUExfaDFQSGYySmJFMzJMbWxTY2twODdlc3RzY3p4LUNJQS15VTNIczFsbXJGVHpmUEN2UlFBa1hUV3VHRXlodzZCUkZVclpTdk93NjZXd0h2TkdzT3dCcjJuelNyU0ZB?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
-  {
-   "titel": "Morgan Stanley's Sean Diffley on the 2027 media landscape",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNoQm9QMW1MaGRqLXpHZHVmbHNHaWZhOVI5TkZGWC01b2NWbWh6Wlg3dFRZMS1ncTFnTDhuYWpCc29mcnZITktneEV5SUpKQ1lCRnhQckE2WWtnOWVJc29MdmtkVUpscGZ1UDE4eFNCYUJFT0U0b2Frc1dCWlFVb1NWMFg3NXlTZVFSVm83b1gtOEduSkdRR0lwNkVMSE5N?oc=5",
    "datum": "2026-12-21",
    "sprache": "en"
   },
@@ -52,13 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTREbDFMM0RsMnltNzRWaG9ILUdXMDBLdzBFWWRIUml6Zy1udzY1VFlNb2lxNXc1X3BJR2tFUW1zS2FiRGVUMmZVd0xHU0ktaTVDeDVRZTB4SDF0ZXpfcWZIWjZHcXpxMWY1czNaN3hIeTk2ZVQ3RWdlalZKaEVfVDZRUFhJS2xhSGtqZHF1a3psWEp6dnBWalB5cnN6d3pRNzYwNkJJdzlPRHp3bDJQRXNTZzFhV3YwV3VXSXoxTFN4SVZVMUJ0LUF6UEJBM2V4cEY2cml3V3BlaDYzaTBUTldyRjhXQWV1?oc=5",
    "datum": "2026-12-18",
    "sprache": "de"
-  },
-  {
-   "titel": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-   "quelle": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LaXRXSFhuZlM2RkR6ZW9Md3J0TG9XbEdPdVVpb29VLVB5aE95WmlKUGtoZEVzblRxTGdRb2xhcGhJNmgxYjhKdE1RWXMyOXp6MDczN0FBbzV4S2JCVlNySGo4WUY4bDdhb1A0aU5uaG1BNGk5?oc=5",
-   "datum": "2026-12-13",
-   "sprache": "en"
   }
  ]
 }

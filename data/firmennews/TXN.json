@@ -1,9 +1,16 @@
 {
  "hub": "TXN",
  "name": "TEXAS INSTRUMENTS INC",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Texas Instruments Inc. Company & People | TXN",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnVya0xjOGZpRjN4eE1WVFQ1ZEU2dzJuSnE5QkptYzZMRXlDWW90M25uaU03ck16ZFJsOFExNmFCdEdaNlhoMHlwdkFPU2FNeVEzaXhSSTViS1M3ZWt4NndmLW01VnFDQ0RsRDdKanFRcFZuSmJCSGdyRmJaZ1hYQUhR?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  },
   {
    "titel": "Texas Instruments Inc. Research & Ratings | TXN.STR",
    "quelle": "Barron's",
