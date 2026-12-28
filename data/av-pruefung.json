@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-24",
+ "datum": "2026-12-28",
  "abweichungen": [
   {
    "angebot": "N26 – Standarddepot",
@@ -15,7 +15,7 @@
    "gespeichert": 0.0,
    "gefunden": 0.15,
    "url": "https://de.scalable.capital/en/newsroom/fixed-term",
-   "beleg": "Instead of expensive guarantees, Scalable Capital relies on maximum return potential with only 0.15% p.a. TER in the standard account, which is completely waived in the first year, as well as flexible withdrawal plans."
+   "beleg": "As part of the government's private pension reform, the company will offer Retirement accounts (Altersvorsorgedepot) in the future – as a standard account and for self-directed investors – completely without custody or savings plan fees. In"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Aktiv",
@@ -26,46 +26,22 @@
    "beleg": "Beim „Altersvorsorge-Depot Aktiv“ der ING (Selbstentscheider-Depot) hängen die Produktkosten von Ihrer persönlichen Auswahl ab und starten je nach Produkt bei 0,03 % p.a. (zzgl. Transaktionskosten)."
   },
   {
-   "angebot": "comdirect – Altersvorsorgedepot Standard",
+   "angebot": "SMARTBROKER+ – Standarddepot",
    "feld": "kosten_dauer",
    "gespeichert": null,
-   "gefunden": 0.4,
-   "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/",
-   "beleg": "Bei der Online-Tochter comdirect soll es ein güns­tigeres „Alters­vorsorgedepot Stan­dard“ mit ETF geben, die maximal 0,4 Prozent kosten sollen."
-  },
-  {
-   "angebot": "ING – Altersvorsorge-Depot Aktiv",
-   "feld": "kosten_dauer",
-   "gespeichert": null,
-   "gefunden": 0.03,
-   "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/",
-   "beleg": "Im Selbst­entscheider-Depot „Aktiv Depot“ können Kundinnen und Kunden laut ING aus über 1 000 ETF und Fonds wählen. Auch hier müssen Spare­rinnen und Sparer nur die Fonds­kosten zahlen, die bei 0,03 Prozent pro Jahr starten."
-  },
-  {
-   "angebot": "DKB – Altersvorsorgedepot",
-   "feld": "kosten_dauer",
-   "gespeichert": null,
-   "gefunden": 0.19,
-   "url": "https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot",
-   "beleg": "Das Altersvorsorgedepot bei der DKB ist gebührenfrei. Das bedeutet, dass du es kostenlos eröffnen, einmalig einzahlen und Sparpläne anlegen kannst. Für die zwei vorausgewählten ETFs fallen laufende Kosten (TER) von 0,19 % p. a. an."
+   "gefunden": 0.15,
+   "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/",
+   "beleg": "Smartbroker+ wirbt beim Standarddepot in den ersten drei Jahren mit null Euro Depotgebühr, null Euro Sparplankosten und null Euro Orderprovisionen. Selbst die laufenden ETF-Kosten werden in dieser Zeit erstattet. Danach fallen nur noch die "
   }
  ],
  "bestaetigt": [
-  {
-   "angebot": "N26 – Standarddepot",
-   "feld": "kosten_start",
-   "gespeichert": 0.0,
-   "gefunden": 0,
-   "url": "https://n26.com/de-de/presse/pressemitteilung/n26-bringt-vollstaendig-digitales-altersvorsorgedepot-in-partnerschaft-mit-franklin-templeton-auf-den-markt",
-   "beleg": "Bei einer Depoteröffnung ab Juli 2027 fällt eine jährliche N26 Servicegebühr von 0,1 Prozent an."
-  },
   {
    "angebot": "Scalable Capital – Standarddepot",
    "feld": "kosten_start",
    "gespeichert": 0.0,
    "gefunden": 0,
    "url": "https://de.scalable.capital/en/newsroom/fixed-term",
-   "beleg": "Instead of expensive guarantees, Scalable Capital relies on maximum return potential with only 0.15% p.a. TER in the standard account, which is completely waived in the first year, as well as flexible withdrawal plans."
+   "beleg": "As part of the government's private pension reform, the company will offer Retirement accounts (Altersvorsorgedepot) in the future – as a standard account and for self-directed investors – completely without custody or savings plan fees. In"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
@@ -76,12 +52,12 @@
    "beleg": "Beim „Altersvorsorge-Depot Relax“ der ING (Standarddepot) liegen die laufenden ETF-Kosten bei 0,2 % p.a (zzgl. Transaktionskosten)."
   },
   {
-   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
    "feld": "kosten_dauer",
-   "gespeichert": 0.1,
-   "gefunden": 0.1,
-   "url": "https://www.deka.de/privatkunden/aktuelles-themen/informationen/altersvorsorge-reform",
-   "beleg": "Bei der DekaBank betragen diese Kosten 0,1 Prozent p.a. [3]."
+   "gespeichert": 0.2,
+   "gefunden": 0.2,
+   "url": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/ing-altersvorsorge-depot-bietet-orientierung-und-flexibilitat-zu-attraktiven-preisen/",
+   "beleg": "Im Altersvorsorge-Depot Relax wählen Kundinnen und Kunden mittels Aktien-Anleihen-Quote selbst, wie chancenorientiert sie investieren möchten. Die Anlage erfolgt über zwei weltweit breit streuende, aktive ETFs. Die ING managt die Zusammense"
   },
   {
    "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
@@ -89,7 +65,15 @@
    "gespeichert": 0.1,
    "gefunden": 0.1,
    "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/",
-   "beleg": "Die Deka verlangt für ihr Standarddepot 0,1 Prozent Effektivkosten pro Jahr."
+   "beleg": "Das Standarddepot der Deka kostet 0,1 Prozent Effektivkosten pro Jahr, die ausschließlich auf die dahinterliegenden ETFs entfallen."
+  },
+  {
+   "angebot": "SMARTBROKER+ – Standarddepot",
+   "feld": "kosten_start",
+   "gespeichert": 0.0,
+   "gefunden": 0,
+   "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/",
+   "beleg": "Smartbroker+ wirbt beim Standarddepot in den ersten drei Jahren mit null Euro Depotgebühr, null Euro Sparplankosten und null Euro Orderprovisionen. Selbst die laufenden ETF-Kosten werden in dieser Zeit erstattet. Danach fallen nur noch die "
   },
   {
    "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
@@ -108,12 +92,12 @@
    "beleg": "Kosten des DWS Standarddepots über die Deutsche Bank: 0,10 % p.a. für die ersten zwei Jahre nach Abschluss danach 0,28 % p.a."
   },
   {
-   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "angebot": "Deutsche Bank – DWS Altersvorsorgedepot (mit Beratung)",
    "feld": "kosten_dauer",
-   "gespeichert": 0.1,
-   "gefunden": 0.1,
-   "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/",
-   "beleg": "Die Kosten des Stan­dard­depots mit Deka-ETF sollen dabei nur 0,1 Prozent pro Jahr betragen."
+   "gespeichert": 0.99,
+   "gefunden": 0.99,
+   "url": "https://www.db.com/news/detail/20260928-deutsche-bank-startet-mit-breitem-vorsorgeangebot-zum-altersvorsorgedepot?language_id=3",
+   "beleg": "Zu einem späteren Zeitpunkt beabsichtigt die Deutsche Bank, das Angebot um ein von der DWS entwickeltes beratungsbasiertes Vorsorgeangebot mit erweiterter Produktauswahl zu ergänzen. Das Entgelt soll 0,99 Prozent p.a. betragen."
   },
   {
    "angebot": "OSKAR – Standarddepot",
@@ -127,9 +111,7 @@
  "verworfen": [
   {
    "angebot": "N26 – Standarddepot",
-   "feld": "kosten_dauer",
-   "wert": 0.19,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://n26.com/de-de/presse/pressemitteilung/n26-bringt-vollstaendig-digitales-altersvorsorgedepot-in-partnerschaft-mit-franklin-templeton-auf-den-markt"
   },
   {
@@ -140,7 +122,7 @@
   {
    "angebot": "Scalable Capital – Selbst entscheiden",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://help.scalable.capital/altersvorsorgedepot-bad26aed/welche-kosten-fallen-f%C3%BCr-das-altersvorsorgedepot-an-80b882a3"
+   "url": "https://de.scalable.capital/en/newsroom/fixed-term"
   },
   {
    "angebot": "Trade Republic – Standarddepot",
@@ -151,15 +133,8 @@
   },
   {
    "angebot": "Trade Republic – Freies Depot",
-   "feld": "kosten_dauer",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://traderepublic.com/en-de/altersvorsorgedepot"
-  },
-  {
-   "angebot": "ING – Altersvorsorge-Depot Relax (Standarddepot)",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/ing-altersvorsorge-depot-bietet-orientierung-und-flexibilitat-zu-attraktiven-preisen/"
+   "url": "https://traderepublic.com/en-de/altersvorsorgedepot"
   },
   {
    "angebot": "ING – Altersvorsorge-Depot Aktiv",
@@ -168,57 +143,45 @@
   },
   {
    "angebot": "flatex / Degiro – Standarddepot Core",
-   "feld": "kosten_start",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.flatex.de/altersvorsorgedepot/"
-  },
-  {
-   "angebot": "flatex / Degiro – Standarddepot Core",
-   "feld": "kosten_dauer",
-   "wert": 0.07,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.flatex.de/altersvorsorgedepot/"
   },
   {
    "angebot": "flatex / Degiro – Standarddepot Plus",
-   "feld": "kosten_start",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.flatex.de/altersvorsorgedepot/"
-  },
-  {
-   "angebot": "flatex / Degiro – Standarddepot Plus",
-   "feld": "kosten_dauer",
-   "wert": 0.23,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.flatex.de/altersvorsorgedepot/"
   },
   {
    "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
-   "feld": "kosten_start",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.flatex.de/altersvorsorgedepot/"
   },
   {
-   "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
-   "feld": "kosten_dauer",
-   "wert": 0.85,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
-   "url": "https://www.flatex.de/altersvorsorgedepot/"
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.deka.de/privatkunden/aktuelles-themen/informationen/altersvorsorge-reform"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.deka.de/privatkunden/aktuelles-themen/informationen/altersvorsorge-reform"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-VorsorgePlus (aktiv gemanagt)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.biallo.de/altersvorsorge/news/altersvorsorgedepot-deka-0-1-prozent-kosten-im-standard/"
   },
   {
    "angebot": "SMARTBROKER+ – Standarddepot",
    "feld": "kosten_start",
-   "wert": 0.0,
+   "wert": 0,
    "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/"
   },
   {
    "angebot": "SMARTBROKER+ – Standarddepot",
    "feld": "kosten_dauer",
-   "wert": 0.0,
+   "wert": 0,
    "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/"
   },
@@ -231,6 +194,11 @@
    "angebot": "Traders Place – Standarddepot (drei Modelle)",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.mobiflip.de/traders-place-plant-altersvorsorgedepot-mit-kostenvorteil/"
+  },
+  {
+   "angebot": "Traders Place – Standarddepot (drei Modelle)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://reisetopia.de/news/traders-place-konditionen-altersvorsorgedepot/"
   },
   {
    "angebot": "Scalable Capital – Standarddepot",
@@ -250,11 +218,6 @@
    "wert": 0.0,
    "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.bitpanda.com/en/altersvorsorgedepot"
-  },
-  {
-   "angebot": "DWS (Direktvertrieb) – DWS VorsorgeDepot (ETF, aktive ETFs, Fonds, Comfort)",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.deutsche-bank.de/pk/versichern-und-vorsorgen/versicherungen-optimieren/altersvorsorge-reform.html"
   },
   {
    "angebot": "Deutsche Bank – DWS Standarddepot (über die Deutsche Bank)",
@@ -301,14 +264,12 @@
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
   {
-   "angebot": "Trade Republic – Standarddepot",
-   "feld": "kosten_dauer",
-   "wert": 0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "angebot": "ING – Altersvorsorge-Depot Aktiv",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
   {
-   "angebot": "Trade Republic – Freies Depot",
+   "angebot": "flatex / Degiro – Altersvorsorgedepot Flex",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
@@ -329,6 +290,11 @@
   },
   {
    "angebot": "DWS (Direktvertrieb) – DWS VorsorgeDepot (ETF, aktive ETFs, Fonds, Comfort)",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
+  },
+  {
+   "angebot": "Deka (Sparkassen) – Deka-Vorsorge (Standarddepot)",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.test.de/Altersvorsorgedepot-Preiskampf-der-Anbieter-ING-Trade-Republic-Smartbroker-6335719-0/"
   },
@@ -363,16 +329,6 @@
    "url": "https://www.quirion.de/en/retire"
   },
   {
-   "angebot": "Consorsbank – Standarddepot",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot"
-  },
-  {
-   "angebot": "Consorsbank – Standarddepot Fokus",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
-   "url": "https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot"
-  },
-  {
    "angebot": "Raisin (WeltSparen) – Standarddepot",
    "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://www.raisin.com/de-de/altersvorsorgedepot/"
@@ -404,21 +360,21 @@
   },
   {
    "angebot": "UnitPlus – Altersvorsorgedepot",
-   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
+   "feld": "kosten_dauer",
+   "wert": 0.52,
+   "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://unitplus.eu/altersvorsorgedepot"
   },
   {
    "angebot": "Sunrise – Altersvorsorgedepot",
    "feld": "kosten_dauer",
-   "wert": 0,
+   "wert": 0.0,
    "grund": "Zahl nicht im Beleg oder unplausibel",
    "url": "https://www.sunrise.app/de/blog-post/altersvorsorgedepot-was-bekomme-ich-vom-staat"
   },
   {
-   "angebot": "OSKAR – Standarddepot",
-   "feld": "kosten_dauer",
-   "wert": 1.0,
-   "grund": "Zahl nicht im Beleg oder unplausibel",
+   "angebot": "finanzen.net zero – Altersvorsorgedepot",
+   "grund": "Beleg nicht wortgetreu oder ohne Anbietername",
    "url": "https://finanzen.net/ratgeber/?p=18587"
   }
  ],
