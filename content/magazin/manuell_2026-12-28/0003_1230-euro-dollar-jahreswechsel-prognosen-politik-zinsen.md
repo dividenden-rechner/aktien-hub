@@ -9,6 +9,11 @@ category: Analyse
 typ: artikel
 foto_fokus: "euro dollar banknotes currency"
 quelle_name: "Euronews, Börsen-Zeitung, Reuters, Bundesbank, KfW Research, Flossbach von Storch Research Institute, IW Köln, DIW, ZEW, LBBW, McKinsey, SWP; Kursdaten (aggregiert)"
+image: https://images.unsplash.com/photo-1622760274068-a26adafc984f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8ZXVybyUyMGFuZCUyMHVzJTIwZG9sbGFyJTIwYmFua25vdGVzfGVufDF8MHx8fDE3OTg0NTQ1OTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: A pile of 20, 100 Euro (EUR), and 20, 100 Dollar (USD) banknotes."
+image_credit: "Foto: Ibrahim Boran auf Unsplash"
+image_source: https://unsplash.com/photos/100-us-dollar-bill-_aUwE2DnIPg?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@ibrahimboran?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Zum Jahreswechsel kostet ein Euro rund 1,07 Dollar, ein Dollar also etwa 0,93 Euro. Im Januar lag der Kurs noch über 1,20, seitdem hat die Gemeinschaftswährung gut neun Prozent verloren. Es ist das schwächste Euro-Jahr seit 2015. Vor einem Jahr hatten viele Banken genau das Gegenteil erwartet: J.P. Morgan sah den Euro im Sommer 2025 zum Jahresende bei 1,20 und im ersten Halbjahr 2026 bei 1,22, auch die LBBW rechnete noch im Jahresausblick mit 1,22 für Ende 2026. Was ist passiert?
 
