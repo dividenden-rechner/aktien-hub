@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (962)
+### Online (963)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 28.12.2026 12:19 | Mitsubishi UFJ Financial Group veröffentlicht Daten zu Kapitalisierung und Schulden | [79738771_2026-12-28/8780_1219-mitsubishi-ufj-kapitalisierung-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8780_1219-mitsubishi-ufj-kapitalisierung-q3-2026.md) |
 | 28.12.2026 09:00 | Singapur erhebt Anklage gegen Megaspeed wegen Servern mit Nvidia-Chips | [manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md) |
 | 27.12.2026 16:40 | Friedensäpfel und iPhones: Was Heiligabend in China mit Apple zu tun hat | [manuell_2026-12-27/0001_1640-apple-pinganye-friedensaepfel-china-weihnachtsquartal.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-27/0001_1640-apple-pinganye-friedensaepfel-china-weihnachtsquartal.md) |
 | 26.12.2026 23:50 | Warum China bei Luxus wankt, und weshalb LVMH es als Erstes spürt | [manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-26/0001_2350-china-luxus-wankt-lvmh-bain-bcg.md) |
