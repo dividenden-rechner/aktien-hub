@@ -22,11 +22,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (965)
+### Online (966)
 
 | Datum | Titel | Datei |
 |---|---|---|
 | 28.12.2026 13:42 | Toyota verdoppelt geplante Aktionärsrückzahlungen auf bis zu 14 Billionen Yen | [79738771_2026-12-28/8657_1342-toyota-aktienrueckkauf-kapitalallokation-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-toyota-aktienrueckkauf-kapitalallokation-dividende.md) |
+| 28.12.2026 13:42 | Food Empire Holdings: Umsatz steigt in 9M 2026 um 11,7 % auf 476,5 Mio. USD trotz verlangsamtem Q3-Wachstum | [79738771_2026-12-28/8657_1342-food-empire-holdings-umsatz-steigt-um-11-7-prozent-in-den-ersten-neun-.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-food-empire-holdings-umsatz-steigt-um-11-7-prozent-in-den-ersten-neun-.md) |
 | 28.12.2026 13:42 | Software-Update für 3 Mio. Autos: BYD steigert Bestand fahrender Assistenten auf über 4,4 Mio. Einheiten | [79738771_2026-12-28/8657_1342-byd-software-update-autonomes-fahren-4-41-millionen-fahrzeuge.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-byd-software-update-autonomes-fahren-4-41-millionen-fahrzeuge.md) |
 | 28.12.2026 12:31 | Mitsubishi UFJ legt Daten zu Kapitalisierung und Verschuldung vor | [79738771_2026-12-28/8768_1231-mitsubishi-ufj-kapitalisierung-verschuldung-q3-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8768_1231-mitsubishi-ufj-kapitalisierung-verschuldung-q3-2026.md) |
 | 28.12.2026 09:00 | Singapur erhebt Anklage gegen Megaspeed wegen Servern mit Nvidia-Chips | [manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0002_0900-nvidia-megaspeed-anklage-erhoben.md) |
