@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:05:36.543926+00:00",
+ "updated": "2026-12-28T11:29:44.342488+00:00",
  "items": [
   {
    "sym": "005380.KS",
@@ -8,6 +8,33 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001329",
    "date": "2026-12-28T13:00:00+00:00",
    "text": "Hyundai Motor Group earns 18 IIHS 2026 Top Safety Awards, up from 16 in March, including both TOP SAFETY PICK+ and TOP SAFETY PICK ratings\nThe Group holds 17 of 61 2026 IIHS TOP SAFETY PICK+ Awards, the most among automaker groups\nAdditional Kia and Genesis announcements expected before year-end",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+   "date": "2026-12-28T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+   "link": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+   "date": "2026-12-28T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "9983.T",
+   "name": "Fast Retailing",
+   "title": "Fast Retailing Announcements and Notices - [Date of Board Meeting] [PDF: 171KB]",
+   "link": "/eng/ir/news/pdf/202612281300_hdr_eng.pdf",
+   "date": "2026-12-28T04:00:00+00:00",
+   "text": "",
    "quelle": "RSS"
   },
   {
@@ -510,7 +537,7 @@
   {
    "sym": "9432.T",
    "name": "NTT",
-   "title": "NTT, Hokutaku, and JIW Demonstrate World's First Foundational Technology for Non-Stop Inspection of Wind Turbine Blade Interiors (PDF :438 KB)",
+   "title": "NTT, Hokutaku, and JIW Demonstrate World's First Foundational Technology for Non-Stop Inspection of Wind Turbine Blade Interiors Drone-mounted millimeter-wave radar senses internal blade conditions to help streamline wind turbine maintenance",
    "link": "https://group.ntt/en/newsrelease/2026/12/21/261221b.html",
    "date": "2026-12-21T06:00:00+00:00",
    "text": "",
@@ -1124,6 +1151,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Personnel Changes",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21920/21920_en.pdf",
+   "date": "2026-12-16T13:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SAP.DE",
    "name": "SAP",
    "title": "Cracking the Code on HR Service Delivery: Enercon’s Enterprise Service Management Journey",
@@ -1186,24 +1222,6 @@
    "link": "https://www.verizon.com/about/news/verizon-business-modernizes-navy-federal-credit-union-campuses",
    "date": "2026-12-16T08:56:25+00:00",
    "text": "Verizon Business will overhaul indoor cellular infrastructure for Navy Federal Credit Union, the world’s largest credit union. The comprehensive agreement involves 24 buildings across Navy Federal's three primary corporate campuses: its headquarters in Vienna, Virginia, and operational hubs in Winchester, Virginia, and Pensacola, Florida.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
-   "link": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
-   "date": "2026-12-16T08:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-   "link": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
-   "date": "2026-12-16T08:00:00+00:00",
-   "text": "",
    "quelle": "RSS"
   },
   {
@@ -1952,6 +1970,15 @@
    "name": "Bristol-Myers Squibb",
    "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
    "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
+   "date": "2026-12-10T11:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Sumitomo Corporation and TEPCO Renewable Power Launch Hydropower Plant Repowering Project Backed by Long-Term Corporate PPA for Google",
+   "link": "http://localhost/en/jp/news/release/2026/group/21890",
    "date": "2026-12-10T11:00:00+00:00",
    "text": "",
    "quelle": "RSS"
@@ -2753,6 +2780,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Personnel Change",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21850/21850_en.pdf",
+   "date": "2026-12-01T13:30:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "SAN.MC",
    "name": "Santander",
    "title": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector",
@@ -3435,6 +3471,15 @@
    "form": "8-K"
   },
   {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Sale of Summit Capital Leasing, a Motorcycle Finance Company in Thailand",
+   "link": "http://localhost/en/jp/news/release/2026/group/21810",
+   "date": "2026-11-17T10:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "GEV",
    "name": "GE Vernova",
    "title": "GE Vernova launches SF₆-free compact switchgear for space-constrained high-voltage substations",
@@ -3476,6 +3521,15 @@
    "title": "ExxonMobil: Cash tender offers to purchase certain outstanding notes",
    "link": "https://investor.exxonmobil.com/company-information/press-releases/detail/1215/exxonmobil-cash-tender-offers-to-purchase-certain",
    "date": "2026-11-16T14:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Personnel Changes",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21830/21830_en.pdf",
+   "date": "2026-11-16T13:30:00+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -4109,6 +4163,24 @@
    "form": "8-K"
   },
   {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Financial Results for the Six-month Period ended September 30, 2026",
+   "link": "http://localhost/en/jp/ir/report",
+   "date": "2026-11-02T13:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "8053.T",
+   "name": "Sumitomo Corp",
+   "title": "Notice Concerning Revision of Consolidated Earnings Forecasts, Distribution of Interim Dividend and Revision of Dividend Forecast (Dividend Increase) for the Fiscal Year Ending March 31, 2027",
+   "link": "http://localhost/-/media/Files/hq/news/release/2026/21790/21790_en.pdf",
+   "date": "2026-11-02T12:59:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
    "sym": "8001.T",
    "name": "Itochu",
    "title": "[Report] Corporate Governance Report has been posted",
@@ -4253,66 +4325,6 @@
    "link": "https://www.axa.com/en/press/press-releases/9m26-activity-indicators",
    "date": "2026-10-29T16:45:00+00:00",
    "text": "9M26 highlights\nGross written premiums & other revenues1 up +5% vs. 9M25 to Euro 93.0 billion\nProperty & Casualty premiums up +3% to Euro 48.1 billion\nRetail premiums up +7% with +4% from price effects and +3% from volumes\nCommercial2 premiums up +1%, with +4% in Commercial ex-XL and -1% at AXA XL Insurance\nLife & Health premiums up +7% to Euro 44.8 billion, with each of Life and Health up +7%\nLife & Health NB CSM up +1% and net flows of Euro +6.0 billion\nSolvency II ratio3 at 213% as of September 30, 2026, down -5 points vs. June 30, 2026, reflecting resilience in a volatile environment\nOutlook\nFor 2026, the Group reaffirms that it expects underlying earnings of circa Euro 8.6 billion with underlying EPS growth at the top end of the plan target range of 6-8% and underlying return on equity at the top end of the plan target range of 14-16%4.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Reports Third Quarter Financial Results for 2026 and Raises Full-Year Revenue Outlook",
-   "link": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/bmy-20261029.htm",
-   "date": "2026-10-29T11:05:52+00:00",
-   "text": "EX-99.1\n2\na2026q3ex991-filing.htm\nPRESS RELEASE OF BRISTOL-MYERS SQUIBB COMPANY DATED OCTOBER 29, 2026\nDocument\nExhibit 99.1\nBristol Myers Squibb Reports Third Quarter Financial Results for 2026 and Raises Full-Year Revenue Outlook\nGrowth Portfolio Performance and Disciplined Execution Drive Strong Financial Results\nKey Pipeline Milestones Include Regulatory Approvals and Positive Registrational Data Across Multiple Therapeutic Areas\n•Third quarter revenues increased 7% to $13.1 billion\n◦Growth Portfolio revenues increased 12% to $7.7 billion\n•GAAP EPS was $1.05 and non-GAAP EPS was $1.35; Both figures include net impact of $(0.58) due to Acquired IPRD charges and licensing income\n•Raising 2026 revenue guidance to a range of $49.75 billion to $50.25 billion; Updating non-GAAP EPS range to $6.35 to $6.55, inclusive of a $(0.60) per share net impact from Acquired IPRD charges and licensing income\n(PRINCETON, N.J., October 29, 2026) – Bristol Myers Squibb (NYSE: BMY) today reports results for the third quarter of 2026.\n“We delivered another quarter of double-digit growth in our Growth Portfolio, which increased 12% and reflects the continued momentum across our diversified portfolio,\" said Christopher Boerner, Ph.D., board chair and chief executive officer, Bristol Myers Squibb. \"The approval of Zenbexus, the first-in-class CELMoD, brings a new class of treatment to market for patients with multiple myeloma and is one of several recent pipeline milestones. As we look forward to additional late-stage data in the near term, we remain focused on executing with discipline, investing where we see the greatest opportunity and strengthening the foundation for sustainable growth.\"\nThird Quarter Results\n$ in millions, except per share amounts20262025Change\nChange Excl. FX**\nTotal Revenues$13,069 $12,222 7 %7 %\nEarnings/(Loss) Per Share - GAAP*1.05 1.08 (3)%N/A\nEarnings/(Loss) Per Share - Non-GAAP*1.35 1.63 (17)%N/A\nAcquired IPRD Charges and Licensing Income Net Impact on Earnings/(Loss) Per Share (0.58)(0.20)N/AN/A\n*GAAP and Non-GAAP earnings/(loss) per share include the net impact of Acquired IPRD charges and licensing income.\n**See \"Use of Non-GAAP Financial Information\".\n1\nTHIRD QUARTER RESULTS*\n•Growth Portfolio revenues of $7.7 billion increased 12%. Revenue growth was primarily driven by Opdivo Qvantig, Breyanzi, Reblozyl, Camzyos and Opdualag.\n•Legacy Portfolio revenues of $5.4 billion increased 1%. Revenue growth was primarily driven by Eliquis, partially offset by expected continued generic impacts across the remainder of the Legacy Portfolio.\n•Total revenues of $13.1 billion increased 7%.\n◦U.S. revenues of $9.1 billion increased 9%.\n◦International revenues of $4.0 billion increased 3%, or 4% Ex-FX.\n*All comparisons are made versus the same period in 2025 unless otherwise stated.\nTHIRD QUARTER PRODUCT REVENUE HIGHLIGHTS(e)\n($ amounts in millions)Quarter Ended September 30, 2026\n% Change from Quarter Ended September 30, 2025\n% Change from Quarter Ended September 30, 2025 Ex-FX**\nU.S.\nInt'l\nWW(d)\nU.S.\nInt'l\nWW(d)\nInt'l\nWW(d)\nGrowth Portfolio\nOpdivo$1,345 $1,029 $2,374 (8)%(4)%(6)%(4)%(6)%\nOpdivo Qvantig250 84 334 >200%>200%>200%>200%>200%\nOrencia754 230 983 5 %(6)%2 %(4)%2 %\nYervoy482 311 793 6 %10 %7 %10 %8 %\nReblozyl610 140 750 23 %16 %22 %18 %22 %\nBreyanzi359 167 526 43 %53 %46 %57 %48 %\nOpdualag305 62 367 18 %57 %23 %56 %23 %\nCamzyos299 121 420 26 %111 %42 %109 %42 %\nZeposia115 53 168 2 %11 %5 %13 %5 %\nSotyktu63 37 100 25 %27 %26 %26 %25 %\nKrazati54 5 58 11 %(1)%10 %— %10 %\nCobenfy55 2 57 29 %>200%33 %>200%33 %\nOther Growth Products(a)\n261 470 731 6 %16 %12 %17 %13 %\nTotal Growth Portfolio\n4,951 2,711 7,662 12 %12 %12 %13 %12 %\nLegacy Portfolio\nEliquis3,653 1,037 4,690 39 %(7)%25 %(5)%26 %\nRevlimid239 63 303 (51)%(29)%(47)%(28)%(47)%\nPomalyst/Imnovid72 58 130 (88)%(27)%(81)%(23)%(80)%\nSprycel43 30 73 (38)%(39)%(38)%(37)%(38)%\nAbraxane9 56 65 (61)%10 %(13)%11 %(12)%\nOther Legacy Products(b)\n106 49 154 15 %(43)%(13)%(42)%(13)%\nTotal Legacy Portfolio 4,123 1,292 5,415 6 %(12)%1 %(10)%1 %\nOther Revenue(c)\n— (7)(7)N/AN/AN/AN/AN/A\nTotal Revenues$9,074 $3,995 $13,069 9 %3 %7 %4 %7 %\n** See \"Use of Non-GAAP Financial Information\".\n(a) Includes Abecma, Augtyro, Empliciti, Inrebic, Nulojix, Onureg, Zenbexus and royalty revenues, including royalties received from Merck on Winrevair.\n(b) Includes other mature brands.\n(c) Includes revenue hedging activities in 2026.\n(d) Worldwide (WW) includes U.S. and International (Int'l).\n(e) For the above table and all subsequent tables, certain totals may not sum due to rounding. Percentages have been calculated using unrounded amounts.\n2\nTHIRD QUARTER COST & EXPENSES\nThe table below presents selected line-item information.\nGAAPNon-GAAP**\nThree months ended September 30,Three months ended September 30,\n($ amounts in millions)\n2026\n2025\nChange\n2026\n2025\nChange\nCost of products sold\n$4,146 $3,435 21%$4,133 $3,312 25%\nGross margin\n68.3 %71.9 %(360) bps68.4 %72.9 %(450) bps\nSelling, general and administrative\n1,699 1,789 (5)%1,699 1,788 (5)%\nResearch and development\n2,365 2,528 (6)%2,364 2,433 (3)%\nAcquired IPRD(a)\n1,558 633 146%1,558 633 146%\nAmortization of acquired intangible assets\n458 831 (45)%— — N/A\nOther (income)/expense, net\n307 (108)NM93 (206)NM\nEffective tax rate\n14.8 %29.5 %(1,470) bps14.1 %22.3 %(820) bps\n** See \"Use of Non-GAAP Financial Information\" and refer to the Specified Items schedule below for further detail.\nNM Not meaningful.\n(a) Non-GAAP Acquired IPRD does not include adjustments to GAAP Acquired IPRD.\n•Gross margin decreased from 71.9% to 68.3% on a GAAP basis, and from 72.9% to 68.4% on a non-GAAP basis, primarily reflecting a change in product mix and, to a lesser extent, a one-time charge related to a contract termination in 2026.\n•Selling, general and administrative expenses of $1.7 billion decreased 5% on a GAAP and non-GAAP basis.\n•Research and development expenses of $2.4 billion decreased 6% on a GAAP basis, and 3% on a non-GAAP basi",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen, Mitteilung (Reg FD)",
-   "form": "8-K"
-  },
-  {
-   "sym": "LLY",
-   "name": "Eli Lilly",
-   "title": "Quartalszahlen",
-   "link": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm",
-   "date": "2026-10-29T11:03:30+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb",
-   "title": "Bristol Myers Squibb Reports Third Quarter Financial Results for 2026",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Reports-Third-Quarter-Financial-Results-for-2026/default.aspx",
-   "date": "2026-10-29T10:59:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MRK",
-   "name": "Merck & Co.",
-   "title": "Merck & Co., Inc., Rahway, N.J.,",
-   "link": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_8k.htm",
-   "date": "2026-10-29T10:43:01+00:00",
-   "text": "EX-99.1\n2\ntm2628203d1_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\n- 1 -\nNews Release\nMerck & Co., Inc., Rahway, N.J.,\nUSA Announces Third-Quarter 2026 Financial Results; Highlights Multiple Milestones Advancing Broad, Diverse Pipeline\nSales Growth Reflects Continued Strength in\nOncology and Animal Health, Plus Contributions From Other Products in Broader Portfolio, Including WINREVAIR\nFinancial Highlights\n-Total Worldwide Sales Were $18.1 Billion (5% Growth; 4% Growth ex-FX)\noKEYTRUDA/KEYTRUDA QLEX1 Sales Were $8.6 Billion (6% Growth;\n6% Growth ex-FX); Includes KEYTRUDA QLEX Sales of $830 Million\noWINREVAIR Sales Were $694 Million (93% Growth; 94% Growth ex-FX)\noAnimal Health Sales Were $1.7 Billion (4% Growth; 3% Growth ex-FX)\n-GAAP EPS Was $2.04; Non-GAAP EPS Was $2.49; GAAP and Non-GAAP EPS\nInclude a One-Time Charge of $0.12 per Share Related to a Global License Agreement With\nSciBrunch\nPipeline & Portfolio Highlights\n-Presented First-Time Pivotal Data From Phase 3 Trials Across Robust\nOncology Pipeline at ESMO Congress 2026, Including:\noTroFuse-005 Trial Evaluating Sacituzumab Tirumotecan (sac-TMT) in\nCertain Patients With Advanced or Recurrent Endometrial Cancer; U.S. FDA Accepted for Priority\nReview a Biologics License Application Based on These Data\noINTerpath-001 Trial Evaluating Intismeran Autogene Plus KEYTRUDA as\nAdjuvant Treatment for Patients With Resected Stage IIB-IV Melanoma, in Collaboration With\nModerna\n-Announced Positive Phase 2b Results in Moderate to Severe Hidradenitis\nSuppurativa From Clinical Study of Investigational Immunology Candidate Tulisokibart\n-Presented One-Year Results From Phase 2b/3 BRUNELLO Trial Evaluating\nRemigromig in Adults With Diabetic Macular Edema\nFull-Year 2026 Financial Outlook\n-Narrows and Raises the Midpoint of Worldwide Sales Range; Now Expects\nSales To Be Between $66.8 Billion and $67.3 Billion\n1\nAvailable in some markets as KEYTRUDA SC.\n- 2 -\n-Narrows and Raises Expected Non-GAAP EPS Range To Be Between $2.77\nand $2.82; Outlook Now Includes One-Time Charge of $0.12 per Share Related to the Global\nLicense Agreement With SciBrunch\nRAHWAY, N.J., Oct. 29, 2026 – Merck & Co., Inc.,\nRahway, N.J., USA (NYSE: MRK), known as MSD outside the United States and Canada, today announced financial results for the third quarter\nof 2026.\n“Our science-led strategy is transforming\nour business,” said Robert M. Davis, chairman and chief executive officer. “The potentially practice-changing advances in\noncology presented at last weekend’s ESMO meeting, including new data for our antibody-drug conjugate sac-TMT and the first Phase\n3 validation of a therapeutic cancer vaccine, further clinically de-risk the substantial long-term opportunity of our late-phase pipeline.\nWith positive momentum across multiple therapeutic areas, I’m increasingly confident in our ability to deliver long-term value\nfor patients and shareholders.”\nFinancial Summary\nThird Quarter\n$ in millions, except EPS amounts\n2026\n2025\nChange\nChange Ex-\nExchange\nSales\n$18,085\n$17,276\n5%\n4%\nGAAP net income2\n5,065\n5,785\n-12%\n-14%\nNon-GAAP net income that\nexcludes certain items2,3*\n6,159\n6,448\n-4%\n-5%\nGAAP EPS\n2.04\n2.32\n-12%\n-13%\nNon-GAAP EPS that excludes certain\nitems3*\n2.49\n2.58\n-3%\n-5%\n*Refer to table on page 7.\nFor the third quarter of 2026, Generally Accepted\nAccounting Principles (GAAP) earnings per share (EPS) assuming dilution was $2.04 and non-GAAP EPS was $2.49. Both GAAP and non-GAAP\nEPS in the third quarter of 2026 include a one-time charge of $0.12 per share related to a global license agreement with SciBrunch Therapeutics\nCo., Ltd. (SciBrunch). Both GAAP and non-GAAP EPS in the third quarter of 2025 include a charge of $0.10 per share for a milestone\npayment to LaNova Medicines Ltd. (LaNova, acquired by Sino Biopharmaceutical Limited) associated with the technology transfer for MK-2010.\nNon-GAAP EPS excludes acquisition- and divestiture-related\ncosts and costs related to restructuring programs, as well as income and losses from investments in equity securities. Non-GAAP EPS in\nthe third quarter of 2025 also excludes tax expense relating to audit reserve adjustments.\n2\nNet income attributable to the Company.\n3\nThe Company is providing certain 2026 and 2025 non-GAAP information that excludes certain items because of the nature of these items\nand the impact they have on the analysis of underlying business performance and trends. Management believes that providing this information\nenhances investors’ understanding of the Company’s results because management uses non-GAAP results to assess performance.\nManagement uses non-GAAP measures internally for planning and forecasting purposes and to measure the performance of the Company along\nwith other metrics. In addition, annual employee compensation, including senior management’s compensation, is derived in part using\na non-GAAP pretax income metric. This information should be considered in addition to, but not as a substitute for or superior to, information\nprepared in accordance with GAAP. For a description of the non-GAAP adjustments, see Table 2a attached to this release.\n- 3 -\nYear-to-date results can be found in the attached\ntables.\nThird-Quarter Sales Performance\nThe following table reflects sales of the Company’s\ntop products and significant performance drivers.\nThird Quarter\n$ in millions\n2026\n2025\nChange\nChange Ex-\nExchange\nCommentary\nTotal Sales\n$18,085\n$17,276\n5%\n4%\nPharmaceutical\n16,268\n15,611\n4%\n4%\nIncrease primarily driven by growth in\nKEYTRUDA/KEYTRUDA QLEX, WINREVAIR, GARDASIL/GARDASIL 9, WELIREG, ENFLONSIA and the inclusion of OHTUVAYRE sales. Growth benefited\nfrom the timing of purchases by approximately $550 million. Growth was partially offset by declines in BRIDION, JANUVIA/JANUMET\nand LAGEVRIO, as well as lower alliance revenue related to Koselugo.\nKEYTRUDA/\nKEYTRUDA QLEX\n8,601\n8,147\n6%\n6%\nGrowth primarily driven by strong global\nuptake in earlier-stage indications including triple-negative breast cancer, cervical cancer, head ",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
-  },
-  {
-   "sym": "BBVA.MC",
-   "name": "BBVA",
-   "title": "BBVA CIB posts revenues of €6.351 billion through September 2026",
-   "link": "https://www.bbva.com/en/economy-and-finance/bbva-cib-posts-revenues-of-e6-351-billion-through-september-2026/",
-   "date": "2026-10-29T08:24:12+00:00",
-   "text": "The Group’s wholesale banking division closed September with strong performance, driven by a 21% year-on-year increase in revenues (at constant euros, excluding the accounting impact of the hyperinflation adjustment). All business units contributed to this performance, posting double-digit growth: Global Markets (GM), +18%; Global Transaction Banking (GTB), +21%; and Investment Banking & Finance (IB&F), +34%. Loan book increased by 32% compared with December 2025, with significant contributions from Project Finance and Corporate Lending in Asia and the United States, as well as from the transaction banking business. Meanwhile, attributable profit reached €1.044 billion in the third quarter and stood at €3.082 billion at the end of September 2026, representing a year-on-year increase of 19% at constant euros.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BBVA.MC",
-   "name": "BBVA",
-   "title": "Earnings: BBVA Exceeds €9 Billion in Profit in the First Nine Months of 2026 and Increases Lending by 20 Percent Year-on-Year",
-   "link": "https://www.bbva.com/en/economy-and-finance/earnings-3q2026/",
-   "date": "2026-10-29T06:58:01+00:00",
-   "text": "BBVA reported a net attributable profit of €9.07 billion for the period from January through September 2026, up 13.6 percent year-over-year (up 11.4 percent in constant euros) driven by strong recurring revenue (net interest income and fees and commissions). Earnings per share grew at a faster pace, rising 17.5 percent following the share buybacks carried out over the past 12 months. The Group maintains a distinctive combination of growth and profitability in Europe: lending increased by 20.4 percent year-over-year in constant euros¹, and ROTE reached 22 percent. The bank also boasts an industry-leading efficiency ratio of 37.9 percent and a strong CET1 capital ratio of 12.21 percent.",
    "quelle": "RSS"
   }
  ],
@@ -4576,10 +4588,6 @@
   {
    "sym": "FRE.DE",
    "fehler": "XML or text declaration not at start of entity: line 2, column 4"
-  },
-  {
-   "sym": "8053.T",
-   "fehler": "HTTP Error 503: Service Unavailable"
   }
  ]
 }
