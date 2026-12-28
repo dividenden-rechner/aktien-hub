@@ -14,6 +14,11 @@ logo_domain: thecampbellscompany.com
 logo_file: assets/logos/cpb.png
 story_chart: assets/magazin/campbells-kurs-monat-1228.png
 story_text: "Campbell's, Hershey, Kraft Heinz und General Mills legen am Montag um vier bis sieben Prozent zu. Eine Nachricht der Firmen gibt es nicht.\nDie Aktien sind in diesem Jahr tief gefallen. Campbell's hat rund ein Viertel verloren, die Dividendenrenditen sind hoch, und Leerverkäufer müssen zum Teil eindecken.\nDie Sorgen bleiben: schwache Mengen bei Snacks, hohe Schulden und Zinsen, die weiter steigen sollen."
+image: https://images.unsplash.com/photo-1646763925272-990e7000e566?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8Z3JvY2VyeSUyMHN0b3JlJTIwc2hlbHZlcyUyMGNhbm5lZCUyMGZvb2R8ZW58MXwwfHx8MTc5ODQ3MzU0Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Campbell’s Soup"
+image_credit: "Foto: Kelly Common auf Unsplash"
+image_source: https://unsplash.com/photos/cans-of-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-campbell-4N1kpd04Ls0?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@kellycommon?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Die Lebensmittelwerte sind am Montag die Gewinner an der Wall Street. Campbell's legt auf dem Frankfurter Handelsplatz am Nachmittag um mehr als 7 Prozent auf gut 20 Euro zu, Hershey und Kraft Heinz steigen um jeweils rund 4 Prozent, General Mills ebenfalls. Auffällig ist dabei vor allem, dass es keinen Anlass gibt. Kein Konzern hat eine Meldung veröffentlicht, auch am Montag selbst lagen keine Konjunkturdaten vor, die den Sektor bewegen könnten. Die Bewegung ist deshalb eher eine Erholung von sehr niedrigen Kursen als eine Antwort auf Neuigkeiten.
 
