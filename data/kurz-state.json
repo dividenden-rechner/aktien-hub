@@ -639,11 +639,13 @@
 "nsm:f9f053f2-6f43-42c8-a3bd-f4b4a48078e0": "2026-12-24",
 "feed:https://www.capgemini.com/insights/expert-perspectives/the-path-to-digital-sovereignty/": "2026-12-24",
 "feed:https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/": "2026-12-24",
-"feed:https://news.skhynix.com/en/mass-production-hbm4e/": "2026-12-27"
+"feed:https://news.skhynix.com/en/mass-production-hbm4e/": "2026-12-27",
+"feed:https://news.skhynix.com/en/mass-production-hbm4e-2/": "2026-12-28",
+"feed:https://news.skhynix.com/en/mass-production-hbm4e-1/": "2026-12-28"
 },
 "budget": {
 "day": "2026-12-27",
-"n": 0
+"n": 2
 },
 "fails": {
 "ir:0000804328-26-000127": 1
