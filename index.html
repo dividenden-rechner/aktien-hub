@@ -109,9 +109,10 @@ article.wide>:not(.tool):not(.cards){max-width:760px}
 .tool button.outline:hover{background:#f9fafb}
 .tool .main-action-btn{width:100%;padding:1rem;margin-top:1rem;background:var(--success);font-size:1.2rem}
 .tool .main-action-btn:hover{background:var(--success-d)}
-.tool .presetbox{background:#f9fafb;padding:1rem;border:1px solid var(--border);margin-top:.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.tool .presetbox label{margin:0;font-weight:500;display:flex;gap:8px;align-items:center}
+.tool .presetbox{background:#f9fafb;padding:1rem;border:1px solid var(--border);margin-top:.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;align-items:start}
+.tool .presetbox label{margin:0;font-weight:500;display:flex;gap:8px;align-items:flex-start;line-height:1.35;min-height:2.7em}
 .tool .presetbox input{width:auto}
+.tool .presetbox input[type=radio]{width:18px;height:18px;min-width:18px;padding:0;margin:.1em 0 0;border:0;flex:none;accent-color:#2f9e5b}
 .tool .result{margin-top:2rem;padding:1.2rem 0;background:none;border:0;border-top:1px solid #dfe5ea;border-bottom:1px solid #dfe5ea;border-radius:0;text-align:center;font-size:1.2rem;color:#14202b}
 .tool .result strong{color:var(--primary);font-size:1.4em}
 .tool .result .sub{font-size:.9em;margin-top:5px}
@@ -233,6 +234,21 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 .hh-next a{display:block;padding:6px 0;font-size:14px;color:#1a7a45;text-decoration:none;font-weight:600}
 .hh-next a:hover{text-decoration:underline}
 .hh-next a small{display:block;font-weight:400;color:#5d6b78;font-size:12px}
+.tool .hh-sbtn{background:#fff;color:#1a7a45;border:1px solid #2f9e5b;padding:8px 14px;font-size:14px;font-weight:600;border-radius:9px;width:auto;white-space:nowrap}
+.tool .hh-sbtn:hover{background:#f0f8f3}
+.tool .hh-sp{background:#f0f8f3;border:1px solid #dfe5ea;border-radius:10px;padding:12px;margin:0 0 12px}
+.tool .hh-sp.offen{display:block}
+.tool .hh-sp input[type=search]{width:100%;font-size:16px;padding:9px 11px;border:1px solid #cfd6dc;border-radius:9px;background:#fff;color:#14202b}
+.tool .hh-sp input:focus{outline:2px solid #2f9e5b;outline-offset:0;border-color:#2f9e5b}
+.tool .hh-tr{display:flex;align-items:center;gap:10px;width:100%;margin:8px 0 0;padding:8px 10px;border:1px solid #dfe5ea;border-radius:9px;background:#fff;font:inherit;color:#14202b;text-align:left;cursor:pointer;transition:none}
+.tool .hh-tr:hover{background:#fff;border-color:#2f9e5b}
+.tool .hh-tr img{width:30px;height:30px;object-fit:contain;flex:none}
+.tool .hh-tr small{display:block;color:#5d6b78;font-size:12px}
+.tool .hh-tr:hover{color:#14202b}
+.tool #g-sz p{margin:0 0 12px;font-size:12.5px;color:#5d6b78}
+.tool #g-szen{margin-top:1.2rem}
+.tool #g-szen .kpi span{display:block}
+.tool #g-szen .kpi b{font-size:1.2rem}
 </style>
 
 <section class="hh" id="start"><div class="wrap">
@@ -471,6 +487,7 @@ calc();
 <button type="button" class="main-action-btn" id="g-go">JETZT BERECHNEN</button>
 <div class="err" id="g-err" role="alert"></div>
 <div class="result" id="g-out" aria-live="polite">Ergebnis erscheint hier.</div>
+<div class="kpis" id="g-szen" hidden></div>
 <div class="chart-wrapper"><canvas id="g-chart" role="img" aria-label="Diagramm: Kapitalentwicklung und jährliche Netto-Dividenden"></canvas></div>
 <div class="chart-wrapper"><canvas id="g-scen" role="img" aria-label="Diagramm: Szenarien für die jährliche Netto-Dividende"></canvas></div>
 <button type="button" class="outline" id="g-tablebtn" style="margin-top:2rem" aria-expanded="false" aria-controls="g-tablewrap"><span>Detaillierte Tabelle anzeigen</span><span aria-hidden="true">▾</span></button>
@@ -573,14 +590,11 @@ function waehle(f){
   var box=$("g-sz");
   if(f.r!=null)$("g-yield").value=String(f.r).replace(".",",");
   var qs=window.HubSteuer?window.HubSteuer.quellensteuer(f.l):null;if(qs!=null){$("g-qst").value=fm(qs);$("g-qsthint").textContent=f.l==="DE"?"Deutsche Aktie: keine Quellensteuer, der Freibetrag wirkt voll.":"Quellensteuer des Landes "+f.l+" ("+fm(qs)+" %) wird sofort einbehalten. Der Freibetrag mindert nur die deutsche Steuer, die ausländische wird bis 15 % angerechnet."}
-  if(!z){setze(null);box.hidden=true;neu();return}
+  if(!z){setze(null);box.hidden=true;box.innerHTML="";neu();return}
   setze(z);
-  var L=[["opt","Optimistisch"],["mit","Mittel"],["pes","Pessimistisch"]];
-  box.innerHTML='<div class="zl" role="group" aria-label="Szenario für das Dividendenwachstum">'+L.map(function(a){return '<button type="button" data-z="'+a[0]+'" aria-pressed="'+(a[0]==="mit")+'">'+a[1]+" "+fm(z[a[0]])+" %</button>"}).join("")+"</div>"+(z.hinweis?"<p>"+esc(z.hinweis)+"</p>":"");
-  box.hidden=false;
-  box.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){
-    box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
-    $("g-dg").value=fm(z[b.dataset.z]);neu();setze(z)})});
+  /* Alle drei Szenarien werden gleichzeitig gerechnet und unter dem Ergebnis gezeigt (rechner.js, #g-szen). Das Feld zeigt Mittel. */
+  box.innerHTML=z.hinweis?"<p>"+esc(z.hinweis)+"</p>":"";
+  box.hidden=!z.hinweis;
   $("g-dg").value=fm(z.mit);neu();setze(z);
 }
 $("g-sbtn").addEventListener("click",function(){var o=$("g-sp").classList.toggle("offen");this.setAttribute("aria-expanded",o);this.textContent=o?"Suche schließen":(gew?"Andere Aktie":"Einzelaktie suchen");if(o)laden().then(function(){$("g-ssuche").focus()})});

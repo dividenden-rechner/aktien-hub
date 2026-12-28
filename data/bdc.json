@@ -116,6 +116,138 @@
 "name": "Blue Owl Capital Corp",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 15.08,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000156459022017906/owl-ex991_6.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte (Financial Highlights) der Q1-2022-Meldung. Zusatzdividende 0: das Supplemental-Rahmenwerk wurde erst Q3 2022 eingefuehrt. NAV lt. XBRL 10-K identisch (15.08)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 14.88,
+"nii_je_aktie": 0.31,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312523140736/d466140dex991.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte (Financial Highlights) der Q1-2023-Meldung. NAV und NII lt. XBRL 10-Q identisch (14.88 / 0.31)."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.48,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000165588822000026/q322pressrelease.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte (Financial Highlights) der Q3-2022-Meldung; bestaetigt durch Q2-2023-Meldung. NAV lt. XBRL 10-Q identisch (14.48)."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 14.85,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.03,
+"meldung": "2022-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000165588822000026/q322pressrelease.htm",
+"seite": 0,
+"hinweis": "Zusatzdividende 0.03 lt. Meldungstext (auf Basis der Q3-Ergebnisse); Financial-Highlights-Tabelle weist nur die regulaere Dividende 0.31 aus. NAV lt. XBRL 10-Q identisch (14.85)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.99,
+"nii_je_aktie": 0.41,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.04,
+"meldung": "2023-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312523140736/d466140dex991.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte (Financial Highlights) der Q1-2023-Meldung. NAV lt. XBRL 10-K identisch (14.99)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 15.15,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.06,
+"meldung": "2023-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312523140736/d466140dex991.htm",
+"seite": 0,
+"hinweis": "Dividenden gesamt 0.39 lt. Meldung. NAV lt. XBRL 10-Q identisch (15.15)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 15.26,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.07,
+"meldung": "2023-08-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312523207368/d842965dex991.htm",
+"seite": 0,
+"hinweis": "Dividenden gesamt 0.40 lt. Meldung. NAV lt. XBRL 10-Q identisch (15.26)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 15.4,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.08,
+"meldung": "2023-11-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312523273526/d930400dex991.htm",
+"seite": 0,
+"hinweis": "Dividenden gesamt 0.41 lt. Meldung; Q4-2023-Regulardividende auf 0.35 erhoeht (separate Angabe). NAV lt. XBRL 10-K identisch (15.40)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 15.45,
+"nii_je_aktie": 0.51,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.08,
+"meldung": "2024-02-21",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312524041587/d615873dex991.htm",
+"seite": 0,
+"hinweis": "Dividenden gesamt 0.43 lt. Meldung. NAV lt. XBRL 10-K identisch (15.45)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 15.47,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.37,
+"dividende_zusatz": 0.05,
+"meldung": "2025-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312525114945/d945226dex991.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2025-Meldung. NAV und NII lt. XBRL 10-Q identisch (15.47 / 0.47)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 15.36,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.37,
+"dividende_zusatz": 0.06,
+"meldung": "2024-11-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312524252064/d854376dex991.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte (Financial Highlights) der Q3-2024-Meldung. NAV lt. XBRL 10-Q identisch (15.36)."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 15.28,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.37,
+"dividende_zusatz": 0.05,
+"meldung": "2025-11-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1655888/000119312525267192/d83755dex991.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2025-Meldung. NAV lt. XBRL 10-Q identisch (15.28)."
+},
+{
 "periode_ende": "2024-12-31",
 "nav_je_aktie": 15.26,
 "nii_je_aktie": 0.47,
@@ -409,6 +541,149 @@
 "name": "FS KKR Capital Corp",
 "quartale": [
 {
+"dividende_regulaer": 0.6,
+"dividende_zusatz": 0.02,
+"hinweis": "Basis 0,60 USD belegt (Q1-2022-Call: base $0.60; Erhöhung auf 0,61 erst ab Q3 2022). Zusatz 0,02 USD = Rest des im Quartal gezahlten Betrags 0,62 USD; die Mitteilung nennt keinen Basis/Zusatz-Split.",
+"meldung": "2022-02-28",
+"nav_je_aktie": 27.17,
+"nii_je_aktie": 0.66,
+"periode_ende": "2021-12-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312522058325/d312458dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.6,
+"dividende_zusatz": 0.03,
+"hinweis": "Gezahlt 0,63 USD; Mitteilung nennt keinen Basis/Zusatz-Split. Basis 0,60 USD wie Vorquartal.",
+"meldung": "2022-05-09",
+"nav_je_aktie": 27.33,
+"nii_je_aktie": 0.77,
+"periode_ende": "2022-03-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312522145092/d283020dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.6,
+"dividende_zusatz": 0.08,
+"hinweis": "Gezahlt 0,68 USD; Mitteilung nennt keinen Basis/Zusatz-Split. Basis 0,60 USD (Erhöhung auf 0,61 erst ab Q3 2022).",
+"meldung": "2022-08-08",
+"nav_je_aktie": 26.41,
+"nii_je_aktie": 0.71,
+"periode_ende": "2022-06-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312522214957/d343268dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.61,
+"dividende_zusatz": 0.06,
+"hinweis": "Q3-2022-Ausschüttung: Basis 0,61 + Supplemental 0,06 USD.",
+"meldung": "2022-11-07",
+"nav_je_aktie": 25.3,
+"nii_je_aktie": 0.76,
+"periode_ende": "2022-09-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312522279184/d45410dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.61,
+"dividende_zusatz": 0.07,
+"hinweis": "Q4-2022-Ausschüttung: Basis 0,61 + Supplemental 0,07 USD.",
+"meldung": "2023-02-27",
+"nav_je_aktie": 24.89,
+"nii_je_aktie": 0.8,
+"periode_ende": "2022-12-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312523050836/d465187dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.06,
+"hinweis": "Q1-2023-Ausschüttung: Basis 0,64 + Supplemental 0,06 USD.",
+"meldung": "2023-05-05",
+"nav_je_aktie": 24.93,
+"nii_je_aktie": 0.81,
+"periode_ende": "2023-03-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312523136500/d557399dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.11,
+"hinweis": "Zusatz = 0,06 USD Supplemental + 0,05 USD Sonderdividende (Rate 1 von 3, gezahlt 31.05.2023).",
+"meldung": "2023-08-07",
+"nav_je_aktie": 24.69,
+"nii_je_aktie": 0.82,
+"periode_ende": "2023-06-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312523205029/d462596dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.11,
+"hinweis": "Zusatz = 0,06 USD Supplemental + 0,05 USD Sonderdividende (Rate 2 von 3, gezahlt 30.08.2023).",
+"meldung": "2023-11-06",
+"nav_je_aktie": 24.89,
+"nii_je_aktie": 0.84,
+"periode_ende": "2023-09-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312523271400/d567056dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.11,
+"hinweis": "Zusatz = 0,06 USD Supplemental + 0,05 USD Sonderdividende (Rate 3 von 3, gezahlt 29.11.2023).",
+"meldung": "2024-02-26",
+"nav_je_aktie": 24.46,
+"nii_je_aktie": 0.71,
+"periode_ende": "2023-12-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312524046233/d749070dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.11,
+"hinweis": "Zusatz = 0,06 USD Supplemental + 0,05 USD Sonderdividende (gezahlt 28.02.2024, erste von zwei weiteren Raten à 0,05 USD).",
+"meldung": "2024-05-08",
+"nav_je_aktie": 24.32,
+"nii_je_aktie": 0.76,
+"periode_ende": "2024-03-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312524134259/d806549dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.11,
+"hinweis": "Zusatz = 0,06 USD Supplemental + 0,05 USD Sonderdividende (gezahlt 29.05.2024).",
+"meldung": "2024-08-06",
+"nav_je_aktie": 23.95,
+"nii_je_aktie": 0.77,
+"periode_ende": "2024-06-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312524194987/d862028dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.06,
+"hinweis": "Q3-2024-Ausschüttung: Basis 0,64 + Supplemental 0,06 USD. Keine Sonderdividende mehr.",
+"meldung": "2024-11-06",
+"nav_je_aktie": 23.82,
+"nii_je_aktie": 0.77,
+"periode_ende": "2024-09-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000119312524252159/d812314dex991.htm",
+"seite": 0
+},
+{
+"dividende_regulaer": 0.64,
+"dividende_zusatz": 0.06,
+"hinweis": "Q4-2024-Ausschüttung: Basis 0,64 + Supplemental 0,06 USD. Jahres-NII 2024: 2,90 USD.",
+"meldung": "2025-02-26",
+"nav_je_aktie": 23.64,
+"nii_je_aktie": 0.61,
+"periode_ende": "2024-12-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1422183/000110465925017452/tm257589d1_ex99-1.htm",
+"seite": 0
+},
+{
 "periode_ende": "2025-03-31",
 "nav_je_aktie": 23.37,
 "nii_je_aktie": 0.67,
@@ -519,6 +794,182 @@
 "name": "Hercules Capital, Inc.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 11.22,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.15,
+"meldung": "2022-02-22",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-22-048589/0001193125-22-048589.pdf",
+"seite": 18,
+"hinweis": "Zusatzdividende: Quartalsrate 0,15 USD des am 22.02.2022 beschlossenen jährlichen Supplemental von 0,60 USD (4 Raten). NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 10.82,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.15,
+"meldung": "2022-05-05",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-22-142371/0001193125-22-142371.pdf",
+"seite": 16,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 10.43,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.15,
+"meldung": "2022-07-28",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-22-204879/0001193125-22-204879.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 10.47,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.15,
+"meldung": "2022-11-02",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-22-275844/0001193125-22-275844.pdf",
+"seite": 16,
+"hinweis": "Dividende aus separater 8-K vom 18.10.2022 (Accession 0001193125-22-264086); NAV/NII aus 8-K-Pressemitteilung vom 02.11.2022. NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 10.53,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.39,
+"dividende_zusatz": 0.08,
+"meldung": "2023-02-16",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-23-041087/0001193125-23-041087.pdf",
+"seite": 16,
+"hinweis": "Zusatzdividende: Quartalsrate 0,08 USD des am 14.02.2023 beschlossenen jährlichen Supplemental von 0,32 USD (4 Raten). NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 10.82,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.39,
+"dividende_zusatz": 0.08,
+"meldung": "2023-05-04",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-23-135976/0001193125-23-135976.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 10.96,
+"nii_je_aktie": 0.53,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2023-08-03",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-23-202900/0001193125-23-202900.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 10.93,
+"nii_je_aktie": 0.52,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2023-11-02",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-23-269398/0001193125-23-269398.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 11.43,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2024-02-15",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-24-037579/0001193125-24-037579.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 11.63,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2024-05-02",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-24-129411/0001193125-24-129411.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 11.43,
+"nii_je_aktie": 0.51,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2024-08-01",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001193125-24-191542/0001193125-24-191542.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 11.4,
+"nii_je_aktie": 0.51,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.08,
+"meldung": "2024-10-30",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-24-000027/0001280784-24-000027.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 11.66,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2025-02-13",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-25-000008/0001280784-25-000008.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 11.55,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2025-05-01",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-25-000023/0001280784-25-000023.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 11.84,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2025-07-31",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-25-000033/0001280784-25-000033.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 12.05,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2025-10-30",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-25-000042/0001280784-25-000042.pdf",
+"seite": 14,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
 "periode_ende": "2025-12-31",
 "nav_je_aktie": 12.13,
 "nii_je_aktie": 0.48,
@@ -534,6 +985,17 @@
 "quelle": "https://www.sec.gov/Archives/edgar/data/1280784/000119312526034539/d31638d8k.htm"
 },
 {
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 11.9,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2026-05-05",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-26-000028/0001280784-26-000028.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
+},
+{
 "periode_ende": "2026-06-30",
 "nav_je_aktie": 12.15,
 "nii_je_aktie": 0.5,
@@ -546,6 +1008,17 @@
 "verschuldung_netto": 0,
 "meldung": "2026-07-21",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1280784/000128078426000032/htgc-20260721.htm"
+},
+{
+"periode_ende": "2026-09-30",
+"nav_je_aktie": 12.26,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2026-10-29",
+"quelle": "https://investor.htgc.com/sec-filings/all-sec-filings/content/0001280784-26-000055/0001280784-26-000055.pdf",
+"seite": 15,
+"hinweis": "NAV und NII gegen SEC-XBRL-Fakten des 10-Q/10-K geprüft (Übereinstimmung)."
 }
 ],
 "aktien": 189548796,
@@ -554,6 +1027,127 @@
 "TSLX": {
 "name": "Sixth Street Specialty Lending, Inc.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 16.84,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.57,
+"meldung": "2022-02-17",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000156459022005558/tslx-10k_20211231.htm",
+"seite": 0,
+"hinweis": "NAV aus Financial Highlights (XBRL); NII GAAP aus Financial Highlights (Pressemitteilungen nennen zusätzlich Adjusted NII, leicht abweichend). Dividende nach Deklarationsdatum zugeordnet (Basis für das Quartal + Zusatz/Sonder wie im Earnings-Release deklariert); Q4 2021 Zusatz 0,57 = 0,07 Zusatz + 0,50 Sonderdividende. Jahressummen stimmen mit 10-K überein (2022: 1,84; 2023: 2,10; 2024: 2,09; 2025: 2,05)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 16.88,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.11,
+"meldung": "2022-05-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000156459022017420/tslx-10q_20220331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 16.27,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.04,
+"meldung": "2022-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017022013859/tslx-10-q-20220630-non_x.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 16.36,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.42,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017022020830/tslx-20220930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 16.48,
+"nii_je_aktie": 0.66,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017023003042/tslx-20221231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 16.59,
+"nii_je_aktie": 0.53,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.09,
+"meldung": "2023-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017023018777/tslx-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 16.74,
+"nii_je_aktie": 0.58,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.04,
+"meldung": "2023-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017023038066/tslx-20230630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 16.97,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.06,
+"meldung": "2023-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017023058321/tslx-20230930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 17.04,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.07,
+"meldung": "2024-02-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017024015845/tslx-20231231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 17.17,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.08,
+"meldung": "2024-05-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017024051235/tslx-20240331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 17.19,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.06,
+"meldung": "2024-07-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1508655/000095017024088524/tslx-20240630.htm",
+"seite": 0,
+"hinweis": ""
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 17.12,
@@ -696,6 +1290,28 @@
 "MSDL": {
 "name": "Morgan Stanley Direct Lending Fund",
 "quartale": [
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 20.67,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.5,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1782524/000178252424000020/msdlf-20240331.htm",
+"seite": 0,
+"hinweis": "Methode: NAV/NII aus XBRL der 10-Q/10-K; NII je Aktie teils als YTD-Differenz aus kumulierten Werten abgeleitet (Rundung ±0,01 möglich); Dividenden aus Meldungen. Börsengang Januar 2024. Erstes Quartal im Fenster (Börsengang Januar 2024). Basisdividende 0,50."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 20.83,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.5,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1782524/000178252424000029/msdlf-20240630.htm",
+"seite": 0,
+"hinweis": "NII 0,63 aus Quartalsmeldung (XBRL-YTD-Differenz 0,62)."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 20.83,
@@ -840,6 +1456,127 @@
 "OCSL": {
 "name": "Oaktree Specialty Lending Corp",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 22.03,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.465,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312522026325/d304944dex991.htm",
+"seite": 0,
+"hinweis": "NAV 22.03 lt. XBRL 10-K (die Meldungen vor dem Split zeigen 7.34; splitbereinigt 22.02, XBRL 22.03). NII je Aktie 0.54 - in der Q1-FY23-Meldung vom 07.02.2023 bereits splitbereinigt ausgewiesen (vor dem Reverse Split 1:3 vom Januar 2023: 0.18). Dividende: in der Q4-FY21-Meldung vom 16.11.2021 erklaert, vor dem Split 0.155 regulaer; splitbereinigt 0.465, keine Zusatzdividende. Gesamt 0.465 = XBRL-Distribution. Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312521330592/d193945dex991.htm"
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 21.79,
+"nii_je_aktie": 0.66,
+"dividende_regulaer": 0.48,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312522141196/d305295dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.66 (adjusted 0.53 nicht verwendet). Dividende: in der Q1-FY22-Meldung vom 03.02.2022 erklaert, vor dem Split 0.16 regulaer; splitbereinigt 0.48, keine Zusatzdividende. Gesamt 0.48 = XBRL-Distribution. NAV 21.79 lt. XBRL 10-K (die Q2-FY23-Meldung zeigt in der Tabelle 21.78, Rundungsdifferenz 0.01). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312522026325/d304944dex991.htm"
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 20.67,
+"nii_je_aktie": 0.66,
+"dividende_regulaer": 0.5,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312522211733/d389664dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.66 (adjusted 0.51 nicht verwendet). Dividende: in der Q2-FY22-Meldung vom 05.05.2022 erklaert, vor dem Split 0.165 regulaer; splitbereinigt 0.495, XBRL rundet auf 0.50, keine Zusatzdividende. NAV lt. XBRL 10-Q identisch (20.67). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312522141196/d305295dex991.htm"
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 20.38,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312522285196/d360153dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.59 (adjusted 0.55 nicht verwendet; die Meldung von 2022 zeigt vor Split 0.20, splitbereinigt gerundet 0.60 - der splitbereinigte Wert 0.59 stammt aus den spaeteren Meldungen und XBRL). Dividende: in der Q3-FY22-Meldung vom 04.08.2022 erklaert, vor dem Split 0.17 regulaer; splitbereinigt 0.51, keine Zusatzdividende. NAV lt. XBRL 10-K identisch (20.38). XBRL enthaelt fuer dieses Quartal keinen 3-Monats-NII (nur 12 Monate 2.45). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312522211733/d389664dex991.htm"
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 19.63,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.54,
+"dividende_zusatz": 0.42,
+"meldung": "2023-02-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312523026120/d458673dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.63 (adjusted 0.61 nicht verwendet). Dividende: in der Q4-FY22-Meldung vom 15.11.2022 erklaert, vor dem Reverse Split 1:3 (Januar 2023) 0.18 regulaer + 0.14 Sonderdividende; splitbereinigt 0.54 + 0.42. Gesamt 0.96 = XBRL-Distribution. Die Sonderdividende diente dem Ausgleich hoeherer steuerpflichtiger Ertraege (Waeehrungs-Termingeschaefte u. a.). NAV lt. XBRL 10-Q identisch (19.63). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312522285196/d360153dex991.htm"
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 19.66,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312523134995/d262986dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.63 (adjusted 0.62 nicht verwendet). Dividende: in der Q1-FY23-Meldung vom 07.02.2023 erklaert, 0.55 regulaer, zahlbar 31.03.2023 (Anstieg von 0.54 im Vorquartal), keine Zusatzdividende. Gesamt 0.55 = XBRL-Distribution. NAV lt. XBRL 10-Q identisch (19.66). Reverse Split 1:3 im Januar 2023; alle Werte je Aktie splitbereinigt. Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312523026120/d458673dex991.htm"
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 19.58,
+"nii_je_aktie": 0.63,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312523202217/d468520dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.63 (adjusted 0.62 nicht verwendet). Dividende: in der Q2-FY23-Meldung vom 04.05.2023 erklaert, 0.55 regulaer, zahlbar 30.06.2023, keine Zusatzdividende. NAV lt. XBRL 10-Q identisch (19.58). Reverse Split 1:3 im Januar 2023; alle Werte je Aktie splitbereinigt. Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312523134995/d262986dex991.htm"
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 19.63,
+"nii_je_aktie": 0.62,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312523276608/d457515dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.62. Dividende: in der Q3-FY23-Meldung vom 03.08.2023 erklaert, 0.55 regulaer, zahlbar 29.09.2023, keine Zusatzdividende. NAV lt. XBRL 10-K identisch (19.63). Reverse Split 1:3 im Januar 2023; alle Werte je Aktie splitbereinigt. Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312523202217/d468520dex991.htm"
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 19.14,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.07,
+"meldung": "2024-02-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312524021339/d762564dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.57. Dividende: in der Q4-FY23-Meldung vom 14.11.2023 erklaert, 0.55 regulaer + 0.07 Sonderdividende, zahlbar 29.12.2023. Gesamt 0.62 = XBRL-Distribution. NAV lt. XBRL 10-Q identisch (19.14). Reverse Split 1:3 im Januar 2023; alle Werte je Aktie splitbereinigt. Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312523276608/d457515dex991.htm"
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 18.72,
+"nii_je_aktie": 0.52,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.0,
+"meldung": "2024-04-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312524123583/d826156dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.52 (adjusted 0.56 nicht verwendet). Dividende: in der Q1-FY24-Meldung vom 01.02.2024 erklaert, 0.55 regulaer, zahlbar 29.03.2024, keine Zusatzdividende. Gesamt 0.55 = XBRL-Distribution. NAV lt. XBRL 10-Q identisch (18.72). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312524021339/d762564dex991.htm"
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 18.19,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.55,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1414932/000119312524190514/d854919dex991.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.54 (adjusted 0.55 nicht verwendet). Dividende: in der Q2-FY24-Meldung vom 30.04.2024 erklaert, 0.55 regulaer, zahlbar 28.06.2024, keine Zusatzdividende. Gesamt 0.55 = XBRL-Distribution. NAV lt. XBRL 10-Q identisch (18.19). Dividenden-Erklaerung: https://www.sec.gov/Archives/edgar/data/1414932/000119312524123583/d826156dex991.htm"
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 18.09,
@@ -989,6 +1726,127 @@
 "name": "Goldman Sachs BDC, Inc.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 15.86,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-24",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312522052478/d287845dex991.htm",
+"seite": 0,
+"hinweis": "Reguläre Quartalsdividende 0,45 USD (Satz seit 2021); die Mitteilung erklärt die Q1-2022-Dividende von 0,45 USD zum selben Satz."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 15.8,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312522142464/d341362dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 15.53,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312522212573/d317124dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 15.02,
+"nii_je_aktie": 0.6,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312522276937/d383094dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.61,
+"nii_je_aktie": 0.66,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-23",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312523046654/d465676dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 14.44,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312523135990/d188991dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 14.59,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312523202919/d480366dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 14.61,
+"nii_je_aktie": 0.67,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312523272572/d524004dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 14.62,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312524051008/d769692dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 14.55,
+"nii_je_aktie": 0.55,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-07",
+"quelle": "https://www.goldmansachsbdc.com/content/dam/bdc/pdfs/us/en/Press-Releases/GSBD%20Q1_24_Press_Release_vF.pdf",
+"seite": 0,
+"hinweis": "Quelle: IR-PDF (Kopie der SEC-Mitteilung)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.67,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1572694/000119312524197063/d877580dex991.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 13.54,
 "nii_je_aktie": 0.58,
@@ -1126,6 +1984,127 @@
 "name": "MidCap Financial Investment Corp",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 16.08,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.05,
+"meldung": "2022-02-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000127875222000006/ainv2022q38-kex991.htm",
+"seite": 0,
+"hinweis": "Methode: NAV/NII/Dividende aus Quartalsmeldungen (8-K EX-99.1) und 10-Q/10-K; NII je Aktie teils als YTD-Differenz aus kumulierten Werten abgeleitet (Rundung ±0,01 möglich). Bis 2022 als Apollo Investment Corporation (AINV). Dividende 0,31+0,05 aus Meldung vom 03.02.2022."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 15.79,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.31,
+"dividende_zusatz": 0.05,
+"meldung": "2022-05-19",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000127875222000015/ainv2022q48-kex991.htm",
+"seite": 0,
+"hinweis": "NII 0,42 und Dividende 0,31+0,05 aus Meldung vom 19.05.2022."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 15.52,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.32,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000119312522209379/d334976dex991.htm",
+"seite": 0,
+"hinweis": "Basisdividende am 01.08.2022 auf 0,32 erhöht (Meldung vom 02.08.2022); keine Zusatzdividende."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 15.45,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": null,
+"dividende_zusatz": null,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000119312522276905/d418005dex991.htm",
+"seite": 0,
+"hinweis": "Dividende für das Quartal in keiner Meldung bezeichnet: Meldung vom 03.11.2022 erklärt 0,37 USD als Dividende für das Quartal per 31.12.2022 (Wechsel des Deklarationsrhythmus im Zuge des Geschäftsjahreswechsels von 31.03. auf 31.12.); Zahlung 0,37 USD am 05.01.2023. NII 0,35 und NAV 15,45 aus Meldung vom 03.11.2022."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 15.1,
+"nii_je_aktie": 0.43,
+"dividende_regulaer": 0.37,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-21",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000119312523043552/d464108dex991.htm",
+"seite": 0,
+"hinweis": "Basisdividende am 03.11.2022 auf 0,37 erhöht (Meldung vom 03.11.2022, für Quartal per 31.12.2022). NII 0,43 und NAV 15,10 aus Meldung vom 21.02.2023."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 15.18,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017023016653/mfic-20230331.htm",
+"seite": 0,
+"hinweis": "Basisdividende am 21.02.2023 auf 0,38 erhöht (Meldung vom 21.02.2023, für Quartal per 31.03.2023)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 15.2,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017023037117/mfic-20230630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 15.28,
+"nii_je_aktie": 0.43,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017023060325/mfic-20230930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 15.41,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017024020118/mfic-20231231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 15.42,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017024054445/mfic-20240331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 15.38,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.38,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1278752/000095017024092876/mfic-20240630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 15.1,
 "nii_je_aktie": 0.44,
@@ -1262,6 +2241,160 @@
 "TRIN": {
 "name": "Trinity Capital Inc.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 16.4,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000155837022002797/tcpp-20211231x10k.htm",
+"seite": 0,
+"hinweis": "NAV/NII aus Financial Highlights (10-Q/10-K, XBRL); Quartals-NII als Differenz der kumulierten Werte, Rundung +-0,01 möglich (Q2 2023: Earnings-Call nennt 0,61, Financial Highlights 0,62). Dividende: beschlossene reguläre + Zusatzdividende je Quartal; ab Jan 2026 monatlich 0,17 (0,51/Quartal)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 15.15,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.15,
+"meldung": "2022-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000155837022007864/tcpp-20220331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.62,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.42,
+"dividende_zusatz": 0.15,
+"meldung": "2022-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000155837022012209/trin-20220630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 13.74,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.15,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017022021893/trin-20220930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 13.15,
+"nii_je_aktie": 0.62,
+"dividende_regulaer": 0.46,
+"dividende_zusatz": 0.15,
+"meldung": "2023-03-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017023005807/trin-20221231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 13.07,
+"nii_je_aktie": 0.55,
+"dividende_regulaer": 0.47,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017023017817/trin-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 13.15,
+"nii_je_aktie": 0.62,
+"dividende_regulaer": 0.48,
+"dividende_zusatz": 0.05,
+"meldung": "2023-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017023036783/trin-20230630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 13.17,
+"nii_je_aktie": 0.58,
+"dividende_regulaer": 0.49,
+"dividende_zusatz": 0.05,
+"meldung": "2023-11-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017023057140/trin-20230930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 13.19,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.5,
+"dividende_zusatz": 0.0,
+"meldung": "2024-03-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017024026865/trin-20231231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 12.88,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017024050904/trin-20240331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.12,
+"nii_je_aktie": 0.53,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017024092284/trin-20240630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 13.13,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2024-10-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017024118600/trin-20240930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 13.35,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2025-02-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017025027341/trin-20241231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 13.05,
+"nii_je_aktie": 0.52,
+"dividende_regulaer": 0.51,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1786108/000095017025065028/trin-20250331.htm",
+"seite": 0,
+"hinweis": ""
+},
 {
 "periode_ende": "2025-06-30",
 "nav_je_aktie": 13.27,
@@ -1787,6 +2920,127 @@
 "name": "PennantPark Floating Rate Capital Ltd.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 12.7,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.285,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184322000902/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 12.70, NII (GAAP) 0.33 (Q1-FY22-Meldung). Distributions declared 0.285 (Okt/Nov/Dez 2021, 3 x 0.095). NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 12.62,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.285,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184322003225/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 12.62, NII (GAAP) 0.29 (Q2-FY22-Meldung). Distributions declared 0.285 (Jan/Feb/Maer 2022, 3 x 0.095). NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 12.21,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.285,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184322005307/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 12.21, NII (GAAP) 0.29 (Q3-FY22-Meldung). Distributions declared 0.285 (Apr/Mai/Jun 2022, 3 x 0.095); DISTRIBUTIONS-Abschnitt der Q3-FY23-Meldung bestaetigt 9 Monate FY22 0.855 = 3 x 0.285. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 11.62,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.285,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000095017022025299/pflt-ex99_1.htm",
+"seite": 0,
+"hinweis": "NAV 11.62 (GAAP; Adjusted NAV 11.59), NII (GAAP) 0.29 (Q4-FY22-Meldung; Core NII 0.30, GAAP-Wert verwendet). Abweichung im Dokument: Der Meldungstext nennt 0.28, die Highlights-Tabelle und die Q4-FY23-Meldung (Vergleichswert) nennen 0.29 — 0.29 verwendet. Distributions declared 0.285 (Jul/Aug/Sep 2022, 3 x 0.095), Jahr 1.14. NAV lt. XBRL 10-K identisch (11.62)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 11.3,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.285,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000095017023002142/pflt-ex99_1.htm",
+"seite": 0,
+"hinweis": "NAV 11.30, NII (GAAP) 0.30 (Q1-FY23-Meldung). Distributions declared 0.285 (Okt/Nov/Dez 2022, 3 x 0.095). Meldung kuendigt Erhoehung auf 0.10 ab April 2023 an. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 11.15,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000095017023020496/pflt-ex99_1.htm",
+"seite": 0,
+"hinweis": "NAV 11.15, NII (GAAP) 0.35 (Q2-FY23-Meldung; Core NII 0.34, GAAP-Wert verwendet). Distributions declared 0.29 (Jan 0.095 + Feb 0.095 + Maer 0.10 — Monatsrate am 07.02.2023 auf 0.10 erhoeht, zahlbar ab April 2023). Meldung kuendigt Erhoehung auf 0.1025 ab Juli 2023 an. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 10.96,
+"nii_je_aktie": 0.36,
+"dividende_regulaer": 0.3025,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184323005150/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 10.96, NII (GAAP) 0.36 (Q3-FY23-Meldung; Core NII 0.31, GAAP-Wert verwendet — Core schliesst 0.07 Dominion-Voting-Systems-Dividende aus). DISTRIBUTIONS-Abschnitt: exakt 0.3025 (Apr 0.10 + Mai 0.10 + Jun 0.1025), 9 Monate 0.8775. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 11.13,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.3075,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000095017023064197/pflt-ex99_1.htm",
+"seite": 0,
+"hinweis": "NAV 11.13, NII (GAAP) 0.32 (Q4-FY23-Meldung; Core NII ebenfalls 0.32). Distributions declared lt. Highlights 0.31 (gerundet); exakt 0.3075 (Jul/Aug/Sep 2023, 3 x 0.1025 — Monatsrate am 09.05.2023 auf 0.1025 erhoeht, zahlbar ab Juli 2023); 9 Monate 0.8775 + 0.3075 = 1.185, als Jahrestotal 1.19 gerundet. NAV lt. XBRL 10-K identisch (11.13); NII 0.32 aus der Meldung."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 11.2,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.3075,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184324000668/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 11.20, NII (GAAP) 0.33 (Q1-FY24-Meldung; Core NII ebenfalls 0.33). DISTRIBUTIONS-Abschnitt: exakt 0.3075 (Okt/Nov/Dez 2023; Vergleichsquartal Dez 2022: 0.285). NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 11.4,
+"nii_je_aktie": 0.31,
+"dividende_regulaer": 0.3075,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184324002668/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 11.40, NII (GAAP) 0.31 (Q2-FY24-Meldung; Core NII ebenfalls 0.31). DISTRIBUTIONS-Abschnitt: exakt 0.3075 (Jan/Feb/Maer 2024), 6 Monate 0.615. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 11.34,
+"nii_je_aktie": 0.31,
+"dividende_regulaer": 0.3075,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1504619/000117184324004519/exh_991.htm",
+"seite": 0,
+"hinweis": "NAV 11.34, NII (GAAP) 0.31 (Q3-FY24-Meldung; Core NII ebenfalls 0.31). DISTRIBUTIONS-Abschnitt: exakt 0.3075 (Apr/Mai/Jun 2024), 9 Monate 0.9225. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 11.31,
 "nii_je_aktie": 0.24,
@@ -1924,6 +3178,127 @@
 "SLRC": {
 "name": "SLR Investment Corp.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 19.93,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312522061323/d290947d10k.htm",
+"seite": 0,
+"hinweis": "NAV/NII aus Financial Highlights (10-Q/10-K, XBRL); Quartals-NII als Differenz der kumulierten Werte, Rundung +-0,01 möglich. Dividende: beschlossene Dividende (0,41/Quartal bis Q1 2026, danach 0,31; Apr 2022-Sep 2023 monatlich 0,1367). Achtung: Financial-Highlights-Ausschüttungen weichen ab (2021: 0,98; 2022: 1,12; 2026: 0,33/Quartal statt deklariert 0,41/0,31/0,31) - menschliche Prüfung empfohlen."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 19.56,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312522138831/d215818d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 18.53,
+"nii_je_aktie": 0.38,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312522210087/d303686d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 18.37,
+"nii_je_aktie": 0.36,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312522275831/d375653d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 18.33,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312523053980/d437884d10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 18.04,
+"nii_je_aktie": 0.41,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312523140710/d469178d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 17.98,
+"nii_je_aktie": 0.41,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312523206195/d518171d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 18.06,
+"nii_je_aktie": 0.43,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312523272454/d458881d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 18.09,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-27",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312524047930/d772201d10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 18.19,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000119312524134205/d834660d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 18.2,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.41,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1418076/000095017024092748/ck0001418076-20240630.htm",
+"seite": 0,
+"hinweis": ""
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 18.2,
@@ -2206,6 +3581,39 @@
 "name": "MSC INCOME FUND, INC.",
 "quartale": [
 {
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 15.35,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577825000088/msif-20250331.htm",
+"seite": 0,
+"hinweis": "Methode: NAV/NII aus XBRL der 10-Q/10-K; NII je Aktie teils als YTD-Differenz aus kumulierten Werten abgeleitet (Rundung ±0,01 möglich); Dividenden aus Meldungen. Börsengang Januar 2025 (Reverse Split 1:2 beim Listing; Werte ab Q1 2025 auf Split-Basis). Erstes Quartal im Fenster (Börsengang Januar 2025). Quartalsdividende 0,36."
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 15.33,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2025-08-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577825000126/msif-20250630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 15.54,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2025-11-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577825000148/msif-20250930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2025-12-31",
 "nav_je_aktie": 15.85,
 "nii_je_aktie": 0.28,
@@ -2219,6 +3627,39 @@
 "verschuldung_netto": 0,
 "meldung": "2026-01-20",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577826000012/msif-2026120xexx991prexrel.htm"
+},
+{
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 15.87,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2026-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577826000048/msif-20260331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2026-06-30",
+"nav_je_aktie": 16.51,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.03,
+"meldung": "2026-08-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577826000081/msif-20260806.htm",
+"seite": 0,
+"hinweis": "Ab Juli 2026 monatliche Dividenden (0,11/Monat): regulär Q2 2026 = 0,33 (Jul-Sep) + Zusatz 0,03. NII 0,26 aus Meldung vom 06.08.2026 (XBRL-YTD-Differenz 0,27; XBRL-Distribution Q2 2026 0,0 fehlerhaft). GAAP-NII, nicht Adjusted NII."
+},
+{
+"periode_ende": "2026-09-30",
+"nav_je_aktie": 16.56,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.03,
+"meldung": "2026-11-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1535778/000153577826000109/msif-20260930.htm",
+"seite": 0,
+"hinweis": "Monatliche Dividenden: regulär Q3 2026 = 0,33 (Okt-Dez) + Zusatz 0,03. NII 0,32 aus Meldung vom 05.11.2026 (XBRL-YTD-Differenz 0,31)."
 }
 ],
 "aktien": 45112524,
@@ -2227,6 +3668,127 @@
 "GAIN": {
 "name": "GLADSTONE INVESTMENT CORPORATIONDE",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 13.27,
+"nii_je_aktie": 0.25,
+"dividende_regulaer": 0.225,
+"dividende_zusatz": 0.09,
+"meldung": "2022-02-08",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-22-000006/0001321741-22-000006.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,09 USD, gezahlt am 15.12.2021; Monatsdividende 0,075 USD (Quartalstotal 0,315 USD lt. Ausschüttungstabelle)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 13.43,
+"nii_je_aktie": 0.2,
+"dividende_regulaer": 0.225,
+"dividende_zusatz": 0.12,
+"meldung": "2022-05-11",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-22-000013/0001321741-22-000013.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,12 USD, gezahlt am 14.02.2022; Monatsdividende 0,075 USD (Quartalstotal 0,345 USD)."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 13.44,
+"nii_je_aktie": 0.22,
+"dividende_regulaer": 0.225,
+"dividende_zusatz": 0.12,
+"meldung": "2022-08-03",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-22-000017/0001321741-22-000017.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,12 USD, gezahlt am 15.06.2022; Monatsdividende 0,075 USD (Quartalstotal 0,345 USD)."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 13.31,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.225,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-01",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-22-000025/0001321741-22-000025.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,075 USD; keine Sonderdividende im Quartal. Monatsdividende ab Oktober 2022 auf 0,08 USD erhöht."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 13.43,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.12,
+"meldung": "2023-02-01",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-23-000006/0001321741-23-000006.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,12 USD, gezahlt am 15.12.2022; Monatsdividende 0,08 USD (Quartalstotal 0,36 USD)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 13.09,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.24,
+"meldung": "2023-05-10",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-23-000015/0001321741-23-000015.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,24 USD, gezahlt am 15.03.2023; Monatsdividende 0,08 USD (Quartalstotal 0,48 USD)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 12.99,
+"nii_je_aktie": 0.25,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.12,
+"meldung": "2023-08-02",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-23-000022/0001321741-23-000022.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,12 USD, gezahlt am 15.06.2023; Monatsdividende 0,08 USD (Quartalstotal 0,36 USD)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 14.03,
+"nii_je_aktie": -0.05,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.12,
+"meldung": "2023-11-01",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-23-000027/0001321741-23-000027.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,12 USD, gezahlt am 15.09.2023; Monatsdividende 0,08 USD (Quartalstotal 0,36 USD)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 13.01,
+"nii_je_aktie": 0.28,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 1.0,
+"meldung": "2024-02-06",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-24-000006/0001321741-24-000006.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividenden 0,12 USD (17.11.2023) und 0,88 USD (15.12.2023); Monatsdividende 0,08 USD (Quartalstotal 1,24 USD)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 13.43,
+"nii_je_aktie": 0.15,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-24-000010/0001321741-24-000010.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,08 USD; keine Sonderdividende im Quartal."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.01,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.24,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-05",
+"quelle": "https://www.gladstoneinvestment.com/investors/sec-filings/all-sec-filings/content/0001321741-24-000014/0001321741-24-000014.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,08 USD; keine Sonderdividende im Quartal."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 12.49,
@@ -2649,6 +4211,127 @@
 "name": "BlackRock TCP Capital Corp.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 14.36,
+"nii_je_aktie": 0.31,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-24",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000156459022006511/tcpc-10k_20211231.htm",
+"seite": 0,
+"hinweis": "NAV aus Financial Highlights (XBRL); NII je Aktie aus NII-USD / gewichteter Aktienzahl der 10-Q/10-K bzw. Pressemitteilung (Q3 2026: 0,16 statt 0,15 aus XBRL-Differenz). Quartals-NII 2024 summieren sich auf 1,68, Jahreswert laut 10-K 1,65/1,66 (Aktienzahlen stiegen durch BCIC-Fusion im März 2024). Dividende: beschlossene Quartalsdividende, Sonderdividenden separat (Q4 2022 0,05; Q3 2023 0,10; Q4 2023 0,25; Q4 2024 0,10; Q1-Q3 2025 je 0,04)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 14.27,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000156459022017676/tcpc-10q_20220331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 13.97,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000156459022027617/tcpc-10q_20220630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 14.12,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017022021569/tcpc-20220930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 12.93,
+"nii_je_aktie": 0.4,
+"dividende_regulaer": 0.32,
+"dividende_zusatz": 0.05,
+"meldung": "2023-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017023004871/tcpc-20221231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 13,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.32,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017023017481/tcpc-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 12.94,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017023037602/tcpc-20230630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 12.72,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.1,
+"meldung": "2023-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017023057753/tcpc-20230930.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 11.9,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.25,
+"meldung": "2024-02-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017024022655/tcpc-20231231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 11.14,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017024050900/tcpc-20240331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 10.2,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000095017024092283/tcpc-20240630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 10.11,
 "nii_je_aktie": 0.4,
@@ -2754,6 +4437,17 @@
 "quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000119312526210643/tcpc-ex99_1.htm"
 },
 {
+"periode_ende": "2026-06-30",
+"nav_je_aktie": 6.58,
+"nii_je_aktie": 0.22,
+"dividende_regulaer": 0.17,
+"dividende_zusatz": 0.0,
+"meldung": "2026-08-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1370755/000119312526336794/tcpc-20260630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2026-09-30",
 "nav_je_aktie": 5.61,
 "nii_je_aktie": 0.16,
@@ -2775,6 +4469,127 @@
 "GLAD": {
 "name": "GLADSTONE CAPITAL CORP",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 18.88,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.39,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-02",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-22-025732/0001193125-22-025732.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,065 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 18.98,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.39,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-03",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-22-138705/0001193125-22-138705.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,065 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 18.24,
+"nii_je_aktie": 0.405,
+"dividende_regulaer": 0.405,
+"dividende_zusatz": 0.0,
+"meldung": "2022-07-27",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-22-203507/0001193125-22-203507.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,0675 USD (vor Split); NII lt. Mitteilung 0,2025 USD; 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 18.16,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.405,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-14",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-22-284725/0001193125-22-284725.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,0675 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 18.12,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.42,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-06",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-23-025584/0001193125-23-025584.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,07 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 18.38,
+"nii_je_aktie": 0.52,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-02",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-23-132474/0001193125-23-132474.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,075 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 18.54,
+"nii_je_aktie": 0.62,
+"dividende_regulaer": 0.48,
+"dividende_zusatz": 0.0,
+"meldung": "2023-07-26",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-23-194606/0001193125-23-194606.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,08 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 18.78,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.495,
+"dividende_zusatz": 0.04,
+"meldung": "2023-11-13",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-23-276062/0001193125-23-276062.pdf",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,02 USD (vor Split), gezahlt am 15.09.2023; Monatsdividende 0,0825 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 19.22,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.495,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-05",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-24-024095/0001193125-24-024095.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,0825 USD (vor Split); 1:2-Reverse-Split am 04.04.2024, alle Werte splitbereinigt."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 19.8,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.495,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-01",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-24-127533/0001193125-24-127533.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,0825 USD (vor Split); NAV/NII/Dividende lt. Vergleichsspalte der Mitteilung vom 07.08.2024 bereits splitbereinigt (NAV 19,80 USD)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 20.18,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.495,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.gladstonecapital.com/investors/sec-filings/all-sec-filings/content/0001193125-24-195894/0001193125-24-195894.pdf",
+"seite": 0,
+"hinweis": "Monatsdividende 0,165 USD (nach Split)."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 21.18,
@@ -2918,6 +4733,127 @@
 "name": "PENNANTPARK INVESTMENT CORP",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 10.11,
+"nii_je_aktie": 0.19,
+"dividende_regulaer": 0.12,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017022000974/pnnt-10q-20211231-no_xbr.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 10.05,
+"nii_je_aktie": 0.18,
+"dividende_regulaer": 0.14,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095012322004547/pnnt-10q-2022-03-31-no_x.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 9.65,
+"nii_je_aktie": 0.16,
+"dividende_regulaer": 0.14,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017022014227/pnnt-10q-2022-06-30-no_x.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 8.98,
+"nii_je_aktie": 0.14,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017022025303/pnnt-ex99_1.htm",
+"seite": 0,
+"hinweis": "Dividende 0,15 lt. Meldung Q4 FY2022 (XBRL-YTD-Differenz 0,16)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 7.71,
+"nii_je_aktie": 0.16,
+"dividende_regulaer": 0.17,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017023002167/pnnt-20221231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 7.6,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.18,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017023020820/pnnt-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 7.72,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.2,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017023040561/pnnt-20230630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 7.7,
+"nii_je_aktie": 0.24,
+"dividende_regulaer": 0.21,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017023064179/pnnt-ex99_1.htm",
+"seite": 0,
+"hinweis": "NII 0,24 lt. Meldung Q4 FY2023 (XBRL-YTD-Differenz 0,23)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 7.65,
+"nii_je_aktie": 0.24,
+"dividende_regulaer": 0.21,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017024012191/pnnt-20231231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 7.69,
+"nii_je_aktie": 0.22,
+"dividende_regulaer": 0.21,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017024055646/pnnt-20240331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 7.52,
+"nii_je_aktie": 0.24,
+"dividende_regulaer": 0.22,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001383414/000095017024092751/pnnt-20240630.htm",
+"seite": 0,
+"hinweis": "NAV 7,52 lt. Meldung Q2 2024 (2024-08-07); das 10-K FY2025 zeigt die Werte Jun 2024 und Jun 2025 vertauscht (7,36 bzw. 7,52)."
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 7.56,
 "nii_je_aktie": 0.22,
@@ -3060,6 +4996,127 @@
 "name": "Palmer Square Capital BDC Inc.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 20.06,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390022011902/f10k2021_palmersquare.htm",
+"seite": 0,
+"hinweis": "NII 0,34 und Dividende 0,45 als YTD-Differenz aus dem 10-K (FY2021 NII 1,47; 9M 1,13; Ausschüttung FY2021 1,01; 9M 0,56). Nur NII-Anteil der Ausschüttung; die 5-Jahres-Tabelle nennt eine Jahresdividende 1,38 inkl. 0,37 aus realisierten Gewinnen, deren Quartalszuordnung nicht belegt ist."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 19.91,
+"nii_je_aktie": 0.38,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390022026418/f10q0322_palmersquare.htm",
+"seite": 0,
+"hinweis": "NAV 19,91 aus der 10-Q Q1 2022 (Bilanzzeile 'Net Asset Value Per Common Share'; in XBRL nicht getaggt). Im Q1 2022 keine Ausschüttung (10-Q Statement of Changes in Net Assets zeigt keine Distributions-Zeile)."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 16.71,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.37,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-12",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390022047308/f10q0622_palmersquare.htm",
+"seite": 0,
+"hinweis": "NAV 16,71 aus der 10-Q Q2 2022 (in XBRL nicht getaggt). Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 16,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.44,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390022071147/f10q0922_palmersquare.htm",
+"seite": 0,
+"hinweis": "Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.96,
+"nii_je_aktie": 0.53,
+"dividende_regulaer": 1.04,
+"dividende_zusatz": 0.0,
+"meldung": "2023-03-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390023019265/f10k2022_palmersquare.htm",
+"seite": 0,
+"hinweis": "Aufteilung Basis/Zusatz vor dem IPO nicht belegt. Jahresdividende 1,88 lt. 5-Jahres-Tabelle (1,85 NII + 0,03 realisierte Gewinne); Quartalswerte sind die NII-Ausschüttungen."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 16.12,
+"nii_je_aktie": 0.55,
+"dividende_regulaer": 0.52,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390024040238/ea020538601ex99-1_palmer.htm",
+"seite": 0,
+"hinweis": "Dividende 0,52 lt. Meldung Q1 2024 ('Dividends Earned Per Share', Vergleichsspalte Q1 2023); der XBRL-YTD-Fakt für Q1 2023 fehlt. Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 16.55,
+"nii_je_aktie": 0.56,
+"dividende_regulaer": 0.54,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390024066737/ea021083001ex99-1_palmer.htm",
+"seite": 0,
+"hinweis": "Dividende 0,54 lt. Meldung Q2 2024 ('Dividends Earned Per Share', Vergleichsspalte Q2 2023); die XBRL-YTD-Differenz ergäbe 0,00 (6M-YTD 0,52), die Meldungswerte summieren exakt zum Jahrestotal 2,16. Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 16.76,
+"nii_je_aktie": 0.57,
+"dividende_regulaer": 0.56,
+"dividende_zusatz": 0.0,
+"meldung": "2024-11-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000095017024121485/psbd-ex99_1.htm",
+"seite": 0,
+"hinweis": "Dividende 0,56 lt. Meldung Q3 2024 ('Dividends Earned Per Share', Vergleichsspalte Q3 2023); die XBRL-YTD-Differenz ergäbe 1,10, die Meldungswerte summieren exakt zum Jahrestotal 2,16 (9M 1,62 lt. Meldung). Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 17.04,
+"nii_je_aktie": 0.58,
+"dividende_regulaer": 0.54,
+"dividende_zusatz": 0.0,
+"meldung": "2025-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000095017025029493/psbd-ex99_1.htm",
+"seite": 0,
+"hinweis": "Dividende 0,54 lt. Meldung Q4 2024 ('Dividends Earned Per Share', Vergleichsspalte Q4 2023). Aufteilung Basis/Zusatz vor dem IPO nicht belegt."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 17.16,
+"nii_je_aktie": 0.52,
+"dividende_regulaer": 0.42,
+"dividende_zusatz": 0.07,
+"meldung": "2024-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390024040236/ea0204328-10q_palmer.htm",
+"seite": 0,
+"hinweis": "Basis 0,42 lt. Basis-Erklärungen in den Meldungen Q2-Q4 2024 (Q1-Basis nicht separat gelesen, aus dem Muster 2024 übernommen); Zusatz = Gesamt 0,49 minus Basis."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 16.85,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.42,
+"dividende_zusatz": 0.05,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001794776/000121390024066323/ea0209976-10q_palmer.htm",
+"seite": 0,
+"hinweis": "Basis 0,42 lt. Meldung Q1 2024 (Q2-Basis erklärt); Zusatz = Gesamt 0,47 minus Basis."
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 16.61,
 "nii_je_aktie": 0.48,
@@ -3196,6 +5253,138 @@
 "name": "Runway Growth Finance Corp.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 14.65,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.26,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000155837022002804/rgc-20211231x10k.htm",
+"seite": 0,
+"hinweis": "NII 0,26 und Dividende 0,26 als YTD-Differenz aus dem 10-K (FY2021 NII 1,30; 9M 1,04; Ausschüttung FY2021 1,33; 9M 1,07)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 14.45,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.27,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000155837022007385/rgc-20220331x10q.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldungen vor Aug 2023)."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.14,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017022014739/rway-20220630.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldungen vor Aug 2023)."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 14.12,
+"nii_je_aktie": 0.36,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017022021922/rway-20220930.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldungen vor Aug 2023)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.22,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.36,
+"dividende_zusatz": 0.0,
+"meldung": "2023-03-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017023005814/rway-20221231.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldungen vor Aug 2023)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 14.07,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017023019606/rway-20230331.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldungen vor Aug 2023)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 14.17,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017023039764/rway-20230630.htm",
+"seite": 0,
+"hinweis": "Aufteilung regulär/Zusatz nicht belegt (keine Ergebnismeldung Q2 2023 zur Dividende; Q2-Meldung nennt nur die Q3-Dividende)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 14.08,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.05,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017023060207/rway-20230930.htm",
+"seite": 0,
+"hinweis": "Aufteilung lt. Meldung Q2 2023 (Q3-Dividende 0,40 regulär + 0,05 Supplemental)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 13.5,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.06,
+"meldung": "2024-03-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017024027909/rway-ex99_1.htm",
+"seite": 0,
+"hinweis": "Aufteilung lt. Meldung Q3 2023 (Q4-Dividende 0,40 regulär + 0,06 Supplemental)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 13.36,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2024-05-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017024054449/rway-20240331.htm",
+"seite": 0,
+"hinweis": "Aufteilung lt. Meldung Q4 2023 (Q1-2024-Dividende 0,40 regulär + 0,07 Supplemental)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.14,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.07,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017024093857/rway-20240630.htm",
+"seite": 0,
+"hinweis": "Aufteilung lt. Meldung Q1 2024 (Q2-Dividende 0,40 regulär + 0,07 Supplemental)."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 13.39,
+"nii_je_aktie": 0.41,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.05,
+"meldung": "2024-11-12",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001653384/000095017024125299/rway-20240930.htm",
+"seite": 0,
+"hinweis": "Aufteilung lt. Meldung Q2 2024 (Q3-Dividende 0,40 regulär + 0,05 Supplemental)."
+},
+{
 "periode_ende": "2024-12-31",
 "nav_je_aktie": 13.79,
 "nii_je_aktie": 0.39,
@@ -3312,6 +5501,127 @@
 "SAR": {
 "name": "SARATOGA INVESTMENT CORP.",
 "quartale": [
+{
+"periode_ende": "2021-11-30",
+"nav_je_aktie": 29.17,
+"nii_je_aktie": 0.0,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-01-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390022000714/f10q1121_saratogainvest.htm",
+"seite": 0,
+"hinweis": "Q3 FY2022: NII und Dividende nicht quartalsweise ableitbar (nur 9M-YTD in XBRL: NII 1,25; Dividende 1,39). Wert 0 gesetzt, kein Beleg erfunden."
+},
+{
+"periode_ende": "2022-02-28",
+"nav_je_aktie": 29.33,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.54,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390022023967/ea159365ex99-1_saratoga.htm",
+"seite": 0,
+"hinweis": "NII 0,48 lt. Meldung FY2022 (XBRL-Differenz 0,49). Dividende 0,54 lt. XBRL-Differenz (declared); die Meldungszeile 0,53 ist die Run-Rate (3 x Monatsdividende), nicht die Quartalssumme."
+},
+{
+"periode_ende": "2022-05-31",
+"nav_je_aktie": 28.69,
+"nii_je_aktie": 0.66,
+"dividende_regulaer": 0.53,
+"dividende_zusatz": 0.0,
+"meldung": "2022-07-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390022037605/f10q0522_saratoga.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-08-31",
+"nav_je_aktie": 28.27,
+"nii_je_aktie": 0.64,
+"dividende_regulaer": 0.53,
+"dividende_zusatz": 0.0,
+"meldung": "2022-10-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390022061816/f10q0822_saratogainvest.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2022-11-30",
+"nav_je_aktie": 28.25,
+"nii_je_aktie": 0.83,
+"dividende_regulaer": 0.54,
+"dividende_zusatz": 0.0,
+"meldung": "2023-01-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390023002013/f10q1122_saratogainvest.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2023-02-28",
+"nav_je_aktie": 29.18,
+"nii_je_aktie": 0.81,
+"dividende_regulaer": 0.68,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390023035537/ea177866ex99-1_saratoga.htm",
+"seite": 0,
+"hinweis": "Dividende 0,68 lt. XBRL-Differenz (declared); die Meldungszeile 0,69 ist die Run-Rate (3 x Monatsdividende), nicht die Quartalssumme."
+},
+{
+"periode_ende": "2023-05-31",
+"nav_je_aktie": 28.48,
+"nii_je_aktie": 1.35,
+"dividende_regulaer": 0.69,
+"dividende_zusatz": 0.0,
+"meldung": "2023-07-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390023055832/f10q0523_saratogainvest.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-08-31",
+"nav_je_aktie": 28.44,
+"nii_je_aktie": 1.14,
+"dividende_regulaer": 0.7,
+"dividende_zusatz": 0.0,
+"meldung": "2023-10-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390023081272/f10q0823_saratoga.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2023-11-30",
+"nav_je_aktie": 27.42,
+"nii_je_aktie": 1.09,
+"dividende_regulaer": 0.72,
+"dividende_zusatz": 0.0,
+"meldung": "2024-01-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390024002282/f10q1123_saratoga.htm",
+"seite": 0,
+"hinweis": "NII 1,09 lt. Meldung FY2024 (XBRL-Differenz 1,08). Dividende 0,72 lt. Meldung (XBRL-Differenz 0,71)."
+},
+{
+"periode_ende": "2024-02-29",
+"nav_je_aktie": 27.12,
+"nii_je_aktie": 0.94,
+"dividende_regulaer": 0.73,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390024040087/ea020532601ex99-1_saratoga.htm",
+"seite": 0,
+"hinweis": "NII 0,94 lt. Meldung FY2024 (XBRL-Differenz 0,92). Dividende 0,73 lt. Meldung (XBRL-Differenz 0,72)."
+},
+{
+"periode_ende": "2024-05-31",
+"nav_je_aktie": 26.85,
+"nii_je_aktie": 1.05,
+"dividende_regulaer": 0.74,
+"dividende_zusatz": 0.0,
+"meldung": "2024-07-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001377936/000121390024060116/ea0208311-10q_saratoga.htm",
+"seite": 0,
+"hinweis": "Dividende 0,74 lt. Meldung (XBRL-Differenz 0,73)."
+},
 {
 "periode_ende": "2024-08-31",
 "nav_je_aktie": 27.07,
@@ -3455,6 +5765,204 @@
 "name": "Stellus Capital Investment Corp",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 14.61,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465922028798/tm221094-1_10k.htm",
+"seite": 0,
+"hinweis": "NAV/NII aus Financial Highlights (10-Q/10-K, XBRL); Quartals-NII als Differenz der kumulierten Werte, Rundung +-0,01 möglich. Dividende: beschlossene Monatsdividenden (2022: 0,0933 reg. + 0,02 Zusatz je Monat; 2023-2025: 0,1333/Monat; 2026: 0,1133 Jan-Jun, 0,0833 ab Jul). Achtung: Die Financial-Highlights-Ausschüttungen im 10-K weichen davon ab (2022: 1,11 statt 1,36 deklariert) - menschliche Prüfung empfohlen."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 14.59,
+"nii_je_aktie": 0.28,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.06,
+"meldung": "2022-05-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465922058808/tm2211961-1_10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.32,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.06,
+"meldung": "2022-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837022011930/tmb-20220630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 14.18,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.06,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837022016303/scm-20220930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.02,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.06,
+"meldung": "2023-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837023002415/scm-20221231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 13.87,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837023008879/scm-20230331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 13.67,
+"nii_je_aktie": 0.49,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837023014257/scm-20230630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 13.19,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837023018035/scm-20230930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 13.26,
+"nii_je_aktie": 0.5,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2024-03-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837024002368/scm-20231231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 13.41,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837024007593/scm-20240331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.36,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837024011352/scm-20240630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 13.55,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2024-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837024014910/scm-20240930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 13.46,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2025-03-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837025002182/scm-20241231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 13.25,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-12",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837025007374/scm-20250331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 13.21,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2025-08-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000155837025010509/scm-20250630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 13.05,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2025-11-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465925109139/scm-20250930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-12-31",
+"nav_je_aktie": 12.82,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2026-03-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465926026432/scm-20251231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 12.54,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2026-05-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465926058699/scm-20260331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2026-06-30",
 "nav_je_aktie": 12.8,
 "nii_je_aktie": 0.26,
@@ -3468,6 +5976,17 @@
 "verschuldung_netto": 0,
 "meldung": "2026-07-29",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465926088224/tm2621520d1_ex99-1.htm"
+},
+{
+"periode_ende": "2026-09-30",
+"nav_je_aktie": 12.4,
+"nii_je_aktie": 0.25,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.0,
+"meldung": "2026-11-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1551901/000110465926124557/scm-20260930x10q.htm",
+"seite": 0,
+"hinweis": ""
 }
 ],
 "aktien": 28179374,
@@ -3476,6 +5995,204 @@
 "HRZN": {
 "name": "Horizon Technology Finance Corp",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 11.56,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.05,
+"meldung": "2022-03-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000110465922028709/tm228059d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,05 USD, gezahlt im Dezember 2021 (jährliche Dezember-Sonderdividende)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 11.68,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000110465922055296/tm2214376d1_ex99-1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 11.69,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000110465922085219/tm2222370d1_ex99-1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 11.66,
+"nii_je_aktie": 0.43,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774922025377/hrzn20221028_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 11.47,
+"nii_je_aktie": 0.4,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.05,
+"meldung": "2023-02-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774923004915/hrzn20230221b_8k.htm",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,05 USD, gezahlt im Dezember 2022 (drittes Jahr in Folge). Monatsdividende ab Januar 2023 auf 0,11 USD erhöht. Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 11.34,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774923012098/hrzn20230501d_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 11.07,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774923021409/hrzn20230725c_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 10.41,
+"nii_je_aktie": 0.53,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2023-10-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774923029523/hrzn20231030c_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 9.71,
+"nii_je_aktie": 0.45,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.05,
+"meldung": "2024-02-27",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774924005716/hrzn20240222c_8k.htm",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,05 USD, gezahlt im Dezember 2023. Zusätzlich Sonderdividende 0,05 USD im April 2024 (zählt zu Q2 2024). Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 9.64,
+"nii_je_aktie": 0.38,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2024-04-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774924013984/hrzn20240429_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 9.12,
+"nii_je_aktie": 0.36,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.05,
+"meldung": "2024-07-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774924023914/hrzn20240729c_8k.htm",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividende 0,05 USD, gezahlt im April 2024. Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 9.06,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2024-10-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774924032482/hrzn20241028c_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 8.43,
+"nii_je_aktie": 0.27,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2025-03-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774925006110/hrzn20250303_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 7.57,
+"nii_je_aktie": 0.27,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2025-04-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774925013539/hrzn20250429_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 6.75,
+"nii_je_aktie": 0.28,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2025-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774925025489/hrzn20250807d_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 7.12,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2025-10-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774925031987/hrzn20251028c_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2025-12-31",
+"nav_je_aktie": 6.98,
+"nii_je_aktie": 0.18,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2026-03-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926006627/hrzn20260303_8k.htm",
+"seite": 0,
+"hinweis": "Monatsdividende ab April 2026 auf 0,06 USD gesenkt. Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
+{
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 6.98,
+"nii_je_aktie": 0.19,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2026-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926014892/hrzn20260505_8k.htm",
+"seite": 0,
+"hinweis": "Werte aus Anlage EX-99.1 zum verlinkten 8-K."
+},
 {
 "periode_ende": "2026-06-30",
 "nav_je_aktie": 6.23,
@@ -3490,6 +6207,17 @@
 "verschuldung_netto": 0,
 "meldung": "2026-08-04",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926025688/ex_998180.htm"
+},
+{
+"periode_ende": "2026-09-30",
+"nav_je_aktie": 5.56,
+"nii_je_aktie": 0.19,
+"dividende_regulaer": 0.18,
+"dividende_zusatz": 0.09,
+"meldung": "2026-11-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487428/000143774926035294/hrzn20261105c_8k.htm",
+"seite": 0,
+"hinweis": "Zusatz = Sonderdividenden 0,03 USD je Monat (Juli-September 2026) aus Spillover-Einkommen; regulär 0,06 USD je Monat. Werte aus Anlage EX-99.1 zum verlinkten 8-K."
 }
 ],
 "aktien": 65134487,
@@ -3642,6 +6370,127 @@
 "name": "WhiteHorse Finance, Inc.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 15.1,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837022002859/tmb-20211231x10k.htm",
+"seite": 0,
+"hinweis": "NAV/NII aus Financial Highlights (10-Q/10-K, XBRL); Quartals-NII als Differenz der kumulierten Werte, Rundung +-0,01 möglich. Dividende: beschlossene Quartalsdividende (0,355 bis 2023, 0,385 in 2024 bis Q3 2025, 0,25 ab Q4 2025); Sonderdividenden: Q4 2022 0,05; Q1 2023 0,07; Q4 2024 0,245; Q4 2025 0,035; Q1 2026 0,01. Achtung: 10-K nennt für 2021 Ausschüttungen von 1,56 und für 2023 von 1,55 (deklariert 1,42 bzw. 1,49) - menschliche Prüfung empfohlen."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 14.99,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837022008143/tmb-20220331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.95,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837022013103/whf-20220630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 14.76,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837022017576/whf-20220930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 14.3,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.05,
+"meldung": "2023-03-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837023002791/whf-20221231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 14.2,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.07,
+"meldung": "2023-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837023008897/whf-20230331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 14,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837023013751/whf-20230630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 13.87,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837023018420/whf-20230930x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 13.63,
+"nii_je_aktie": 0.46,
+"dividende_regulaer": 0.355,
+"dividende_zusatz": 0.0,
+"meldung": "2024-03-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837024002482/whf-20231231x10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 13.5,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.385,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837024007193/whf-20240331x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 13.45,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.385,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1552198/000155837024011468/whf-20240630x10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 12.77,
 "nii_je_aktie": 0.394,
@@ -3783,6 +6632,127 @@
 "OXSQ": {
 "name": "Oxford Square Capital Corp.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 4.92,
+"nii_je_aktie": 0.09,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390022011007/s135591_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 4.92, NII 0.09 (Q4-2021-Meldung; NII auch in der Q1-2022-Meldung als Vergleichswert 0.09). Monatsdividenden Okt/Nov/Dez 2021 je 0.035, Summe 0.105 (erklaert in der Q2-2021-Meldung vom 27.07.2021; Jahreswert 2021: Distributions from net investment income 0.42 = 4 x 0.105; Apr/Mai/Jun 2022 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV lt. XBRL 10-K identisch (4.92)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 4.65,
+"nii_je_aktie": 0.09,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2022-04-28",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390022022424/s136960_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 4.65, NII 0.09 (Q1-2022-Meldung). Monatsdividenden Jan/Feb/Maer 2022 je 0.035, Summe 0.105 (Statements of Operations: Distributions per share 0.105; Jul/Aug/Sep 2022 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 3.67,
+"nii_je_aktie": 0.09,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2022-07-26",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390022042506/s139887_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 3.67, NII 0.09 (Q2-2022-Meldung). Monatsdividenden Apr/Mai/Jun 2022 je 0.035, Summe 0.105 (erklaert in der Q4-2021-Meldung vom 03.03.2022; Statements of Operations: Distributions per share 0.105; Okt/Nov/Dez 2022 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 3.34,
+"nii_je_aktie": 0.11,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390022070605/s145449_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 3.34, NII 0.11 (Q3-2022-Meldung). Monatsdividenden Jul/Aug/Sep 2022 je 0.035, Summe 0.105 (Statements of Operations: Distributions per share 0.105; Jan/Feb/Maer 2023 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 2.78,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2023-03-21",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390023022427/ea151742_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 2.78, NII 0.13 (Q4-2022-Meldung). Monatsdividenden Okt/Nov/Dez 2022 je 0.035, Summe 0.105 (Jahreswert 2022: Distributions from net investment income 0.42 = 4 x 0.105; Apr/Mai/Jun 2023 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV lt. XBRL 10-K identisch (2.78); NII 0.13 aus der Meldung (Summe der vier Quartals-NII 0.09+0.09+0.11+0.13 = 0.42 = XBRL-Jahreswert). Monatsdividenden Okt/Nov/Dez 2022 je 0.035 erklaert in der Q2-2022-Meldung vom 26.07.2022."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 2.8,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390023036417/ea154423_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 2.80, NII 0.13 (Q1-2023-Meldung). Monatsdividenden Jan/Feb/Maer 2023 je 0.035, Summe 0.105 (erklaert in der Q3-2022-Meldung vom 07.11.2022; Statements of Operations: Distributions per share 0.105). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch. Jul/Aug/Sep 2023 ebenfalls je 0.035 erklaert."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 2.88,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390023084803/ea165171_ex99-1.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2023-Meldung: NII 0.13, NAV 2.88. Monatsdividenden Apr/Mai/Jun 2023 je 0.035, Summe 0.105 (XBRL-3-Monats-Dist 0.105). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch. Monatsdividenden Apr/Mai/Jun 2023 je 0.035 erklaert in der Q4-2022-Meldung vom 21.03.2023. Bestaetigt durch die eigene Q2-2023-Meldung vom 10.08.2023 (NAV 2.88, NII 0.13, SoO-Distributions 0.105; Sonderdividende 0.12 und Okt/Nov/Dez 2023 je 0.035 dort erklaert)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 2.78,
+"nii_je_aktie": 0.11,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.12,
+"meldung": "2023-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390023084803/ea165171_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 2.78, NII 0.11 (Q3-2023-Meldung). Monatsdividenden Jul/Aug/Sep 2023 je 0.035, Summe 0.105 regulaer (erklaert in der Q1-2023-Meldung vom 02.05.2023); zusaetzlich Sonderdividende 0.12 je Aktie, vom Board am 03.08.2023 erklaert, zahlbar 29.09.2023 (Q2-2023-Meldung vom 10.08.2023, https://www.sec.gov/Archives/edgar/data/1259429/000121390023067451/ea159924_ex99-1.htm). Statements of Operations der Q3-2023-Meldung weisen Distributions per share 0.225 aus (0.105 + 0.12); XBRL-3-Monats-Dist ebenfalls 0.225; Jahres-Financial-Highlights 2023: Distributions from net investment income 0.54 = 4 x 0.105 + 0.12."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 2.55,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2024-03-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390024022835/ea0201863_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 2.55, NII 0.13 (Q4-2023-Meldung). Monatsdividenden Okt/Nov/Dez 2023 je 0.035, Summe 0.105 (Jahreswert 2023: Distributions from net investment income 0.54 minus 9M 0.435 = 0.105; Apr/Mai/Jun 2024 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV lt. XBRL 10-K identisch (2.55); NII 0.13 aus der Meldung (Summe der vier Quartals-NII 0.13+0.13+0.11+0.13 = 0.50, XBRL-Jahreswert 0.51, Rundungsdifferenz 0.01). Monatsdividenden Okt/Nov/Dez 2023 je 0.035 erklaert in der Q2-2023-Meldung vom 10.08.2023."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 2.42,
+"nii_je_aktie": 0.11,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390024038771/ea0205124-01_ex991.htm",
+"seite": 0,
+"hinweis": "NAV 2.42, NII 0.11 (Q1-2024-Meldung). Monatsdividenden Jan/Feb/Maer 2024 je 0.035, Summe 0.105 (Statements of Operations: Distributions per share 0.105; Jul/Aug/Sep 2024 ebenfalls je 0.035 erklaert). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 2.43,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.105,
+"dividende_zusatz": 0.0,
+"meldung": "2024-11-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1259429/000121390024094345/ea022000801_ex99-1.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2024-Meldung: NII 0.13, NAV 2.43. Monatsdividenden Apr/Mai/Jun 2024 je 0.035, Summe 0.105 (erklaert in der Q4-2023-Meldung vom 15.03.2024; XBRL-3-Monats-Dist 0.105). Keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 2.35,
@@ -3926,6 +6896,127 @@
 "name": "Great Elm Capital Corp.",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 16.63,
+"nii_je_aktie": 1.58,
+"dividende_regulaer": 0.6,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017022009152/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": "Q4-2021-Werte aus der Vergleichstabelle (Per-Share-Daten Q1/2021-Q1/2022) in der Q1-2022-Mitteilung; die eigene Q4-2021-Mitteilung (8-K vom 10.02.2022) war über die verfügbaren Abrufwege nicht lesbar. Alle Pro-Aktie-Werte sind rückwirkend um den 1:6-Reverse-Split vom 28.02.2022 bereinigt."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 15.06,
+"nii_je_aktie": 1.31,
+"dividende_regulaer": 0.6,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017022009152/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": "NII enthält die Umkehrung von zuvor abgegrenzten, vom Berater erlassenen Incentive Fees von 4,9 Mio. USD (1,06 USD je Aktie). 1:6-Reverse-Split am 28.02.2022; alle Pro-Aktie-Werte rückwirkend bereinigt."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 12.84,
+"nii_je_aktie": 0.23,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017022014484/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 12.56,
+"nii_je_aktie": 0.14,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017022021553/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 11.16,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.45,
+"dividende_zusatz": 0.0,
+"meldung": "2023-03-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017023005688/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 11.88,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017023017450/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 12.21,
+"nii_je_aktie": 0.44,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017023037550/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 12.88,
+"nii_je_aktie": 0.4,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017023057728/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 12.99,
+"nii_je_aktie": 0.43,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-29",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017024022641/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 12.57,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017024052084/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 12.06,
+"nii_je_aktie": 0.32,
+"dividende_regulaer": 0.35,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1675033/000095017024089287/gecc-ex99_1.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 12.04,
 "nii_je_aktie": 0.39,
@@ -4068,6 +7159,193 @@
 "name": "OFS Capital Corp",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 15.18,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791822000040/ofsq122pressrelease5622.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2022-Meldung: GAAP-NII 0.33, NAV 15.18, Distributions paid 0.25. Dividende 0.25 regulaer, keine Zusatzdividende. NAV lt. XBRL 10-K identisch (15.18)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 15.52,
+"nii_je_aktie": 0.22,
+"dividende_regulaer": 0.28,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791822000040/ofsq122pressrelease5622.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.22, NAV 15.52, Distributions paid 0.28 (Q1-2022-Meldung). Dividende 0.28 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch. Adjusted NII (Non-GAAP) war 0.30 - GAAP-Wert verwendet."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 14.57,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791822000073/ofsccq322pressrelease11422.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2022-Meldung: GAAP-NII 0.47, NAV 14.57, Distributions paid 0.29. Dividende 0.29 regulaer (erklaert in der Q1-2022-Meldung vom 06.05.2022, zahlbar 30.06.2022), keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch. Adjusted NII (Non-GAAP) war 0.24 - GAAP-Wert verwendet."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 13.58,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791822000073/ofsccq322pressrelease11422.htm",
+"seite": 0,
+"hinweis": "GAAP-NII 0.33, NAV 13.58, Distributions paid 0.29 (Q3-2022-Meldung). Dividende 0.29 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch. Adjusted NII (Non-GAAP) war im Q3 2022 ebenfalls 0.33."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 13.47,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.3,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791823000056/ofsccq123pressrelease5523.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2023-Meldung: NII 0.35, NAV 13.47, Distributions paid 0.30. Dividende 0.30 regulaer, keine Zusatzdividende. NAV lt. XBRL 10-K identisch (13.47); NII 0.35 aus der Meldung (Summe der vier Quartals-NII 0.22+0.47+0.33+0.35 = Jahreswert 1.37)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 13.42,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791823000056/ofsccq123pressrelease5523.htm",
+"seite": 0,
+"hinweis": "NII 0.37, NAV 13.42, Distributions paid 0.33 (Q1-2023-Meldung). Dividende 0.33 regulaer, am 31.03.2023 gezahlt, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 12.94,
+"nii_je_aktie": 0.38,
+"dividende_regulaer": 0.33,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791823000099/ofsccq323pressrelease11223.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2023-Meldung: NII 0.38, NAV 12.94, Distributions paid 0.33. Dividende 0.33 regulaer (erklaert in der Q1-2023-Meldung vom 04.05.2023, zahlbar 30.06.2023), keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 12.74,
+"nii_je_aktie": 0.4,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791823000099/ofsccq323pressrelease11223.htm",
+"seite": 0,
+"hinweis": "NII 0.40, NAV 12.74, Distributions paid 0.34 (Q3-2023-Meldung). Dividende 0.34 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 12.09,
+"nii_je_aktie": 0.35,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791824000042/ofsccq124pressrelease5224.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2024-Meldung: NII 0.35, NAV 12.09, Distributions paid 0.34. Dividende 0.34 regulaer (erklaert in der Q3-2023-Meldung vom 02.11.2023, zahlbar 29.12.2023), keine Zusatzdividende. NAV lt. XBRL 10-K identisch (12.09); NII 0.35 aus der Meldung (Summe der vier Quartals-NII 0.37+0.38+0.40+0.35 = Jahreswert 1.50)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 11.08,
+"nii_je_aktie": 0.42,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-02",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791824000042/ofsccq124pressrelease5224.htm",
+"seite": 0,
+"hinweis": "NII 0.42, NAV 11.08, Distributions paid 0.34 (Q1-2024-Meldung). Dividende 0.34 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 11.51,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-10-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791824000080/ofsccq324pressrelease103124.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2024-Meldung: NII 0.26, NAV 11.51, Distributions paid 0.34. Dividende 0.34 regulaer (erklaert in der Q1-2024-Meldung vom 02.05.2024, zahlbar 28.06.2024), keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 11.29,
+"nii_je_aktie": 0.27,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2024-10-31",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791824000080/ofsccq324pressrelease103124.htm",
+"seite": 0,
+"hinweis": "NII 0.27, NAV 11.29, Distributions paid 0.34 (Q3-2024-Meldung). Dividende 0.34 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 12.85,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791825000032/ofsccq125pressrelease512025.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2025-Meldung: NII 0.30, NAV 12.85, Distributions paid 0.34. Dividende 0.34 regulaer, keine Zusatzdividende. NAV lt. XBRL 10-K identisch (12.85); NII 0.30 aus der Meldung (Summe der vier Quartals-NII 0.42+0.26+0.27+0.30 = Jahreswert 1.25)."
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 11.97,
+"nii_je_aktie": 0.26,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-01",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791825000032/ofsccq125pressrelease512025.htm",
+"seite": 0,
+"hinweis": "NII 0.26, NAV 11.97, Distributions paid 0.34 (Q1-2025-Meldung). Dividende 0.34 regulaer, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 10.91,
+"nii_je_aktie": 0.25,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2025-10-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791825000105/ofsccq325pressrelease10302.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q3-2025-Meldung: NII 0.25, NAV 10.91, Distributions paid 0.34. Dividende 0.34 regulaer (erklaert in der Q1-2025-Meldung vom 01.05.2025, zahlbar 30.06.2025), keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 10.17,
+"nii_je_aktie": 0.22,
+"dividende_regulaer": 0.34,
+"dividende_zusatz": 0.0,
+"meldung": "2025-10-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791825000105/ofsccq325pressrelease10302.htm",
+"seite": 0,
+"hinweis": "NII 0.22, NAV 10.17, Distributions paid 0.34 (Q3-2025-Meldung). Dividende 0.34 regulaer, zahlbar 30.09.2025, keine Zusatzdividende. NAV/NII lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2025-12-31",
+"nav_je_aktie": 9.19,
+"nii_je_aktie": 0.2,
+"dividende_regulaer": 0.17,
+"dividende_zusatz": 0.0,
+"meldung": "2026-04-30",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1487918/000148791826000053/ofs-ex99_1.htm",
+"seite": 0,
+"hinweis": "Vergleichsspalte der Q1-2026-Meldung: NII 0.20, NAV 9.19, Distributions paid 0.17. Dividende 0.17 regulaer (erklaert in der Q3-2025-Meldung vom 30.10.2025, zahlbar 31.12.2025 - Halbierung von 0.34 auf 0.17), keine Zusatzdividende. NAV lt. XBRL 10-K identisch (9.19). Summe der vier Quartals-NII 2025 = 0.93, XBRL-Jahreswert 0.92 (Rundungsdifferenz, gewichtete Aktienzahl je Quartal)."
+},
+{
 "periode_ende": "2026-03-31",
 "nav_je_aktie": 8.16,
 "nii_je_aktie": 0.18,
@@ -4119,6 +7397,127 @@
 "ICMB": {
 "name": "Investcorp Credit Management BDC, Inc.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 7.09,
+"nii_je_aktie": 0.15,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312522029658/d28835d10q.htm",
+"seite": 0,
+"hinweis": "Methode: NAV/NII aus XBRL der 10-Q/10-K (Financial Highlights); NII je Aktie teils als YTD-Differenz aus kumulierten Werten abgeleitet (Rundung ±0,01 möglich); Dividenden aus Deklarationen in 10-Q/8-K. NII Q4 2021: 3M-Wert nicht separat im 10-Q (Financial Highlights nur 6M: 0,32); aus GuV-Dollarwert 2.102.527 USD abgeleitet, rd. 0,15 (6M 0,32 = Q1 FY22 0,17 + Q4 2021 0,15). Dividende 0,15 (6M-Dividenden 0,30)."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 6.93,
+"nii_je_aktie": 0.13,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312522145020/d42506d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 6.5,
+"nii_je_aktie": 0.17,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-09-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312522243741/d353085d10k.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 6.47,
+"nii_je_aktie": 0.16,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312522284636/d372393d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 6.36,
+"nii_je_aktie": 0.17,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017023002611/icmb-20221231.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 6.13,
+"nii_je_aktie": 0.17,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017023022221/icmb-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 6.09,
+"nii_je_aktie": 0.15,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.03,
+"meldung": "2023-09-21",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017023049175/icmb-20230630.htm",
+"seite": 0,
+"hinweis": "Dividende gesamt 0,18 belegt; Aufteilung Basis 0,15 + Zusatz 0,03 aus Dividendenserie abgeleitet (Basis 0,15 bis Q1 2023 belegt)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 5.83,
+"nii_je_aktie": 0.11,
+"dividende_regulaer": 0.12,
+"dividende_zusatz": 0.03,
+"meldung": "2023-11-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017023062921/icmb-20230930.htm",
+"seite": 0,
+"hinweis": "Basisdividende am 14.09.2023 auf 0,12 gesenkt, Zusatz 0,03 (8-K EX-99.1 vom 18.09.2023)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 5.48,
+"nii_je_aktie": 0.12,
+"dividende_regulaer": 0.12,
+"dividende_zusatz": 0.03,
+"meldung": "2024-02-20",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017024016606/icmb-20231231.htm",
+"seite": 0,
+"hinweis": "Dividende gesamt 0,15 belegt; Aufteilung Basis 0,12 + Zusatz 0,03 aus Dividendenserie abgeleitet (Basis 0,12 seit 14.09.2023 belegt)."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 5.49,
+"nii_je_aktie": 0.14,
+"dividende_regulaer": 0.12,
+"dividende_zusatz": 0.03,
+"meldung": "2024-05-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017024059774/icmb-20240331.htm",
+"seite": 0,
+"hinweis": "Dividende gesamt 0,15 belegt; Aufteilung Basis 0,12 + Zusatz 0,03 aus Dividendenserie abgeleitet (Basis 0,12 seit 14.09.2023 belegt)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 5.21,
+"nii_je_aktie": 0.09,
+"dividende_regulaer": 0.12,
+"dividende_zusatz": 0.03,
+"meldung": "2024-09-25",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000095017024109384/icmb-20240630.htm",
+"seite": 0,
+"hinweis": "Dividende gesamt 0,15 belegt; Aufteilung Basis 0,12 + Zusatz 0,03 aus Dividendenserie abgeleitet (Basis 0,12 seit 14.09.2023 belegt)."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 5.55,
@@ -4225,6 +7624,17 @@
 "quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312526221718/d127978dex991.htm"
 },
 {
+"periode_ende": "2026-06-30",
+"nav_je_aktie": 3.44,
+"nii_je_aktie": -0.02,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2026-08-14",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1578348/000119312526352658/icmb-20260630.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
 "periode_ende": "2026-09-30",
 "nav_je_aktie": 3.02,
 "nii_je_aktie": -0.13,
@@ -4247,6 +7657,215 @@
 "name": "RAND CAPITAL CORP",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 23.54,
+"nii_je_aktie": 0.0,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-03-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312522068729/d201369d10k.htm",
+"seite": 0,
+"hinweis": "Q4 2021: NII und Dividende nicht aus XBRL ableitbar (keine 9M-Fakten; Jahreswerte NII -1,01, Dividende 0,44). Wert 0 gesetzt, kein Beleg erfunden."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 23.23,
+"nii_je_aktie": 0.3,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312522144323/d357747d10q.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 22.34,
+"nii_je_aktie": 0.54,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312522214210/d364559d10q.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 22.62,
+"nii_je_aktie": 0.4,
+"dividende_regulaer": 0.15,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312522278548/d404870d10q.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 22.36,
+"nii_je_aktie": 0.48,
+"dividende_regulaer": 0.2,
+"dividende_zusatz": 0.18,
+"meldung": "2023-03-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315223007169/ex99-1.htm",
+"seite": 0,
+"hinweis": "Dividende lt. Meldung Q4 2022: 0,20 regulär + 0,18 Supplemental (reguläre Dividende im Q4 von 0,15 auf 0,20 erhöht)."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 23,
+"nii_je_aktie": 0.28,
+"dividende_regulaer": 0.2,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017023019153/rand-20230331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 23.79,
+"nii_je_aktie": 0.19,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017023038330/rand-20230630.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 23.77,
+"nii_je_aktie": 0.31,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017023059014/rand-20230930.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 23.56,
+"nii_je_aktie": 0.37,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.38,
+"meldung": "2024-03-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315224008773/ex99-1.htm",
+"seite": 0,
+"hinweis": "Dividende lt. Meldung Q4 2023: 0,25 regulär + 0,38 Sonderdividende."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 23.85,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.25,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315224018794/ex99-1.htm",
+"seite": 0,
+"hinweis": "NII 0,33 lt. Meldung Q1 2024 (XBRL-3M-Fakt 0,32). NAV 23,85 lt. Meldung (der XBRL-Konfliktwert 26,56 gehört zu Jun 2024)."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 26.56,
+"nii_je_aktie": -0.2,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315224030363/ex99-1.htm",
+"seite": 0,
+"hinweis": "NII -0,20 lt. Meldung Q2 2024 (XBRL-Differenz -0,19); Verlust wegen 1,2 Mio. USD Capital-Gains-Incentive-Fee."
+},
+{
+"periode_ende": "2024-09-30",
+"nav_je_aktie": 27.29,
+"nii_je_aktie": 0.34,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2024-11-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017024121811/rand-20240930.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2024-12-31",
+"nav_je_aktie": 25.31,
+"nii_je_aktie": 0.86,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 3.91,
+"meldung": "2025-03-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315225009642/ex99-1.htm",
+"seite": 0,
+"hinweis": "NII 0,86 GAAP lt. Meldung Q4 2024 (Adjusted NII 0,45). Q4-Dividende 4,20 = 0,29 regulär + 0,55 Sonder-Cash + 3,36 Aktiendividende (388.793 Aktien, ausgegeben 24.01.2025); Jahresdividende 2024 5,03 = 1,67 Cash + 3,36 Aktie. XBRL-YTD (1,67) erfasst nur den Cash-Anteil."
+},
+{
+"periode_ende": "2025-03-31",
+"nav_je_aktie": 21.99,
+"nii_je_aktie": 0.41,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2025-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017025063187/rand-20250331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2025-06-30",
+"nav_je_aktie": 19.1,
+"nii_je_aktie": 0.83,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2025-08-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000095017025101643/rand-20250630.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 18.06,
+"nii_je_aktie": 0.33,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2025-11-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315225021190/ex99-1.htm",
+"seite": 0,
+"hinweis": "NII 0,33 lt. Meldung Q3 2025 (XBRL-Differenz 0,34)."
+},
+{
+"periode_ende": "2025-12-31",
+"nav_je_aktie": 17.57,
+"nii_je_aktie": 0.2,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.56,
+"meldung": "2026-03-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000149315226008935/ex99-1.htm",
+"seite": 0,
+"hinweis": "Gesamtdividende 0,85 lt. XBRL-Differenz; Aufteilung 0,29 regulär + 0,56 Zusatz nur aus dem Muster der Jahresend-Sonderdividenden abgeleitet (2022: 0,18; 2023: 0,38; 2024: 0,55 Cash + Aktie), nicht separat belegt. Human Review."
+},
+{
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 17.16,
+"nii_je_aktie": 0.19,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2026-05-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312526207688/rand-20260331.htm",
+"seite": 0,
+"hinweis": ""
+},
+{
+"periode_ende": "2026-06-30",
+"nav_je_aktie": 17.33,
+"nii_je_aktie": 0.23,
+"dividende_regulaer": 0.29,
+"dividende_zusatz": 0.0,
+"meldung": "2026-08-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0000081955/000119312526333983/rand-20260630.htm",
+"seite": 0,
+"hinweis": "NII je Aktie als YTD-Differenz aus XBRL (10-Q/10-K Financial Highlights)."
+},
+{
 "periode_ende": "2026-09-30",
 "nav_je_aktie": 17.36,
 "nii_je_aktie": 0.23,
@@ -4268,6 +7887,17 @@
 "KBDC": {
 "name": "Kayne Anderson BDC, Inc.",
 "quartale": [
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 16.57,
+"nii_je_aktie": 0.51,
+"dividende_regulaer": 0.4,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1747172/000121390024068355/ea0210000-10q_kayne.htm",
+"seite": 0,
+"hinweis": "Methode: NAV/NII aus XBRL der 10-Q/10-K; NII je Aktie teils als YTD-Differenz aus kumulierten Werten abgeleitet (Rundung ±0,01 möglich); Dividenden aus Meldungen. Börsengang Mai 2024. Erstes Quartal im Fenster (Börsengang Mai 2024). Basisdividende 0,40."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 16.7,
@@ -4411,6 +8041,127 @@
 "name": "PhenixFIN Corp",
 "quartale": [
 {
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 58.99,
+"nii_je_aktie": 0.08,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-02-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390022006415/f10q1221_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "FY2022-Jahreswert Ausschüttung 0,12 lt. XBRL (nur Q4 FY2022); Q1 FY2022 damit 0,00."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 62.94,
+"nii_je_aktie": 0.47,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390022024963/f10q0322_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "FY2022-Jahreswert Ausschüttung 0,12 lt. XBRL (nur Q4 FY2022); Q2 FY2022 damit 0,00."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 58.74,
+"nii_je_aktie": 0.11,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390022045998/f10q0622_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "FY2022-Jahreswert Ausschüttung 0,12 lt. XBRL (nur Q4 FY2022); Q3 FY2022 damit 0,00."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 57.49,
+"nii_je_aktie": 0.82,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.12,
+"meldung": "2022-12-16",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390022080281/f10k2022_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "Einzige Ausschüttung FY2022 (YTD 0,12 lt. 10-K FY2022); als Sonderdividende geführt, da PFX keine reguläre Quartalsdividende zahlt."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 59.38,
+"nii_je_aktie": 0.78,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-02-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390023009500/f10q1222_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "Dividende FY2023 nicht direkt belegt (keine Verteilungs-Fakten in XBRL, auch nicht im 10-K FY2023); Meldung Q1 FY2023 nennt keine Dividende."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 62.7,
+"nii_je_aktie": 0.85,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390023038619/f10q0323_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "Dividende FY2023 nicht direkt belegt (keine Verteilungs-Fakten in XBRL)."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 67.01,
+"nii_je_aktie": 0.59,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-11",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390023065797/f10q0623_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "Dividende FY2023 nicht direkt belegt (keine Verteilungs-Fakten in XBRL)."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 70.75,
+"nii_je_aktie": 0.89,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-12-22",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390023098182/f10k2023_phenixfincorp.htm",
+"seite": 0,
+"hinweis": "Dividende FY2023 nicht direkt belegt (keine Verteilungs-Fakten in XBRL, auch nicht im 10-K FY2023); Meldung Q4 FY2023 nennt keine Dividende."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 73.14,
+"nii_je_aktie": 0.82,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2024-02-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390024011611/f10q1223_phenixfin.htm",
+"seite": 0,
+"hinweis": "Kein Verteilungs-Fakt in XBRL; Meldung Q1 FY2024 nennt keine Dividende."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 76.35,
+"nii_je_aktie": 0.29,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-10",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390024041496/ea0205196-10q_phenixfin.htm",
+"seite": 0,
+"hinweis": "Kein Verteilungs-Fakt in der 10-Q Q2 FY2024; YTD-Ausschüttung 1,31 erst in der 10-Q Q3 FY2024 getaggt."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 76.35,
+"nii_je_aktie": 0.97,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 1.31,
+"meldung": "2024-08-06",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390024065749/ea0210151-10q_phenixfin.htm",
+"seite": 0,
+"hinweis": "YTD-Ausschüttung FY2024 1,31 lt. 10-Q; als Quartalswert im Jun-2024-Quartal geführt (erste Nennung in der 10-Q Q3 FY2024). Human Review: Quartalszuordnung prüfen."
+},
+{
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 79.37,
 "nii_je_aktie": 0.25,
@@ -4471,6 +8222,17 @@
 "quelle": "https://www.sec.gov/Archives/edgar/data/1490349/000121390025072560/ea025035501ex99-1_phenixfin.htm"
 },
 {
+"periode_ende": "2025-09-30",
+"nav_je_aktie": 80.24,
+"nii_je_aktie": 0.69,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2025-12-12",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390025120913/ea0264791-10k_phenixfin.htm",
+"seite": 0,
+"hinweis": "YTD-Ausschüttung 1,43 unverändert gegenüber Mär 2025, Quartal damit 0,00."
+},
+{
 "periode_ende": "2025-12-31",
 "nav_je_aktie": 77.92,
 "nii_je_aktie": 1.06,
@@ -4484,6 +8246,17 @@
 "verschuldung_netto": 0,
 "meldung": "2026-02-09",
 "quelle": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026013686/ea027509201ex99-1_phenixfin.htm"
+},
+{
+"periode_ende": "2026-03-31",
+"nav_je_aktie": 79.56,
+"nii_je_aktie": 0.39,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2026-05-05",
+"quelle": "https://www.sec.gov/Archives/edgar/data/0001490349/000121390026052253/ea0287259-10q_phenixfin.htm",
+"seite": 0,
+"hinweis": "Kein Verteilungs-Fakt in der 10-Q Q2 FY2026; FY2026-Ausschüttung 0,07 erst im Jun-2026-Quartal getaggt."
 },
 {
 "periode_ende": "2026-06-30",
@@ -4522,6 +8295,127 @@
 "NSLR": {
 "name": "Neostellar Capital Corp.",
 "quartale": [
+{
+"periode_ende": "2021-12-31",
+"nav_je_aktie": 11.72,
+"nii_je_aktie": -0.09,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 2.75,
+"meldung": "2022-03-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465922032136/tm228855d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 11.72, Net Investment Loss -0.09 (Q4/FY2021-Meldung). Dividenden Q4 2021 2,75 USD je Aktie laut NAV-Bruecke (FY2021 8,00); davon 2,00 USD erklaert 02.11.2021, gezahlt 30.12.2021, teils bar, teils Aktien; weiterer Beschluss 20.12.2021. Keine regulaere Quartalsdividende; SuRo schuettete realisierte Gewinne ad hoc aus. XBRL-NII fuer NSLR nicht verwendet (entspricht realisiertem Gewinn/Verlust, nicht NII); alle NII-Werte aus den Meldungen."
+},
+{
+"periode_ende": "2022-03-31",
+"nav_je_aktie": 12.22,
+"nii_je_aktie": -0.14,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.11,
+"meldung": "2022-05-04",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465922055935/tm2214519d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 12.22, Net Investment Loss -0.14 (Q1-2022-Meldung). Bardividende 0,11 USD je Aktie, erklaert 08.03.2022, gezahlt 15.04.2022, aus realisierten Gewinnen; keine regulaere Quartalsdividende. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-06-30",
+"nav_je_aktie": 9.24,
+"nii_je_aktie": -0.12,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-08-03",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465922085690/tm2222532d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 9.24, Net Investment Loss -0.12 (Q2-2022-Meldung). Keine Dividende. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-09-30",
+"nav_je_aktie": 7.83,
+"nii_je_aktie": -0.13,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2022-11-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465922116334/tm2230042d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.83, Net Investment Loss -0.13 (Q3-2022-Meldung). Keine Dividende. Tender Offer: 2,0 Mio. Aktien zu 6,60 USD am 12.09.2022. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2022-12-31",
+"nav_je_aktie": 7.39,
+"nii_je_aktie": -0.1,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-03-15",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465923032794/tm239694d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.39, Net Investment Loss -0.10 (Q4/FY2022-Meldung). Keine Dividende. FY2022: NII -0,49, Dividenden 0,11 USD je Aktie. NAV lt. XBRL 10-K identisch."
+},
+{
+"periode_ende": "2023-03-31",
+"nav_je_aktie": 7.59,
+"nii_je_aktie": -0.15,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-05-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465923057875/tm2315199d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.59, Net Investment Loss -0.15 (Q1-2023-Meldung). Keine Dividende. Tender Offer: 3,0 Mio. Aktien zu 4,50 USD am 21.04.2023. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-06-30",
+"nav_je_aktie": 7.35,
+"nii_je_aktie": -0.15,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-08-09",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465923089302/tm2323308d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.35, Net Investment Loss -0.15 (Q2-2023-Meldung). Keine Dividende. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-09-30",
+"nav_je_aktie": 8.41,
+"nii_je_aktie": -0.11,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2023-11-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465923115726/tm2330192d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 8.41, Net Investment Loss -0.11 (Q3-2023-Meldung). Keine Dividende. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2023-12-31",
+"nav_je_aktie": 7.99,
+"nii_je_aktie": -0.11,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2024-03-13",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465924033922/tm248765d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.99, Net Investment Loss -0.11 (Q4/FY2023-Meldung). Keine Dividende. FY2023: NII -0,51 lt. Meldung (Quartalssumme -0,52, Rundung), Dividenden 0. NAV lt. XBRL 10-K identisch."
+},
+{
+"periode_ende": "2024-03-31",
+"nav_je_aktie": 7.17,
+"nii_je_aktie": -0.13,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2024-05-08",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465924058668/tm2413777d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 7.17, Net Investment Loss -0.13 (Q1-2024-Meldung). Keine Dividende. Tender Offer: 2,0 Mio. Aktien zu 4,70 USD im Apr 2024. NAV lt. XBRL 10-Q identisch."
+},
+{
+"periode_ende": "2024-06-30",
+"nav_je_aktie": 6.94,
+"nii_je_aktie": -0.16,
+"dividende_regulaer": 0.0,
+"dividende_zusatz": 0.0,
+"meldung": "2024-08-07",
+"quelle": "https://www.sec.gov/Archives/edgar/data/1509470/000110465924086752/tm2421094d1_ex99-1.htm",
+"seite": 0,
+"hinweis": "NAV 6.94, Net Investment Loss -0.16 (Q2-2024-Meldung). Keine Dividende. NAV lt. XBRL 10-Q identisch."
+},
 {
 "periode_ende": "2024-09-30",
 "nav_je_aktie": 6.75,
