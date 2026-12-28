@@ -22,10 +22,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (966)
+### Online (967)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 28.12.2026 17:45 | Lebensmittelaktien erholen sich: Campbell's springt um mehr als 7 Prozent | [manuell_2026-12-28/0004_1745-lebensmittelaktien-erholung-campbells-hershey-kraft-heinz.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0004_1745-lebensmittelaktien-erholung-campbells-hershey-kraft-heinz.md) |
 | 28.12.2026 13:42 | Toyota verdoppelt geplante Aktionärsrückzahlungen auf bis zu 14 Billionen Yen | [79738771_2026-12-28/8657_1342-toyota-aktienrueckkauf-kapitalallokation-dividende.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-toyota-aktienrueckkauf-kapitalallokation-dividende.md) |
 | 28.12.2026 13:42 | Food Empire Holdings: Umsatz steigt in 9M 2026 um 11,7 % auf 476,5 Mio. USD trotz verlangsamtem Q3-Wachstum | [79738771_2026-12-28/8657_1342-food-empire-holdings-umsatz-steigt-um-11-7-prozent-in-den-ersten-neun-.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-food-empire-holdings-umsatz-steigt-um-11-7-prozent-in-den-ersten-neun-.md) |
 | 28.12.2026 13:42 | Software-Update für 3 Mio. Autos: BYD steigert Bestand fahrender Assistenten auf über 4,4 Mio. Einheiten | [79738771_2026-12-28/8657_1342-byd-software-update-autonomes-fahren-4-41-millionen-fahrzeuge.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738771_2026-12-28/8657_1342-byd-software-update-autonomes-fahren-4-41-millionen-fahrzeuge.md) |
