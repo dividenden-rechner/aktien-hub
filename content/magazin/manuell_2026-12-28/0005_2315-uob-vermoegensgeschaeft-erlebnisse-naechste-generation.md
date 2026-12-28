@@ -17,6 +17,7 @@ image: assets/magazin/uob-aufmacher-nacht.jpg
 image_alt: "Beleuchtetes Hochhaus der Bank UOB bei Nacht, oben auf dem Gebäude leuchtet der Name UOB mit rotem Logo"
 image_credit: "Foto: Yuliia Martsynkevych auf Unsplash"
 image_source: https://unsplash.com/photos/jRQbo-B-phM?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@yumartsy?utm_source=dividenden-rechner&utm_medium=referral
 ---
 UOB hat sich ein ungewöhnliches Mittel gegen die Abwanderung reicher Familien ausgesucht: Erlebnisse. Die Singapurer Bank bietet wohlhabenden Kunden bevorzugten Zugang zu Konzerten, Restaurants mit Michelin-Sternen und Reisen. Winston Lim, der bei UOB die Sparte für wohlhabende Privatkunden leitet, sagt: „Wir sind bereit für die nächste Generation von Vermögen.“ Dahinter steht eine Rechnung, die für die Bank aufgehen muss. Sie verdient im Vergleich zu DBS und OCBC wenig an Gebühren und ist dadurch stärker von den Zinsen abhängig. Mehr Geschäft mit Vermögenden soll das ändern.
 
