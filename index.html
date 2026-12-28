@@ -208,6 +208,7 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 <header id="hub-global-header"><div class="hub-nav-inner"><a class="hub-brand" href=""><img class="hub-logo" src="assets/logo.png" alt="" width="36" height="36"> <span class="hub-brand-name">Dividenden-Rechner <span>Aktien-Hub</span></span></a><nav class="hub-links" aria-label="Hauptmenü"><a href="rechner/" aria-current="page">Rechner</a><a href="aktien-hub/">Aktien-Hub</a><a href="depot/">Depot</a><a href="news/">News</a><a href="earnings/">Earnings</a><a href="screener/">Screener</a><a href="einfuehrung/">Einführung</a><a href="grundlagen/">Grundlagen</a><a href="fortgeschrittene/">Fortgeschrittene</a><a class="hub-nl" href="#newsletter">Newsletter</a></nav></div></header>
 <script src="assets/navigation.js"></script>
 <script src="assets/logos.js"></script>
+<script src="assets/szenarien.js"></script>
 <style id="schnell-css">
 .hh-suche{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px;min-height:40px}
 .hh-gew{display:flex;align-items:center;gap:10px;min-width:0;font-size:14px;color:#14202b}
@@ -220,7 +221,7 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 .hh-sp input[type=search]{width:100%;font:inherit;font-size:16px;padding:9px 11px;border:1px solid #cfd6dc;border-radius:9px;background:#fff;color:#14202b}
 .hh-sp input:focus{outline:2px solid #2f9e5b;border-color:#2f9e5b}
 .hh-tr{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:8px 10px;border:1px solid #dfe5ea;border-radius:9px;background:#fff;font:inherit;color:#14202b;text-align:left;cursor:pointer}
-.hh-tr:hover{border-color:#2f9e5b}
+.hh-sz{margin:0 0 12px}.hh-sz .zl{display:flex;gap:6px;flex-wrap:wrap}.hh-sz button{font:inherit;font-size:13px;font-weight:600;padding:7px 11px;border:1px solid #cfd6dc;background:#fff;color:#14202b;border-radius:8px;cursor:pointer}.hh-sz button[aria-pressed=true]{border-color:#2f9e5b;background:#f0f8f3;color:#1a7a45}.hh-sz p{margin:8px 0 0;font-size:12.5px;color:#5d6b78}.hh-tr:hover{border-color:#2f9e5b}
 .hh-tr img{width:30px;height:30px;object-fit:contain;flex:none}
 .hh-tr small{display:block;color:#5d6b78;font-size:12px}
 .hh-hint{font-size:12px;color:#5d6b78;margin:8px 0 0}
@@ -259,10 +260,11 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 <label>Dividendenwachstum (%)<input id="hdg" type="number" inputmode="decimal" value="5" min="0" step="0.5"></label>
 <label>Kurswachstum (%)<input id="hkg" type="number" inputmode="decimal" value="4" min="0" step="0.5"></label>
 <label>Steuer auf Dividende (%)<input id="hst" type="number" inputmode="decimal" value="26.375" min="0" step="0.125"></label>
-<label class="rng">Laufzeit: <b id="hjl">20</b> Jahre<input id="hjy" type="range" min="5" max="40" value="20"></label>
+<label class="rng">Laufzeit: <b id="hjl">20</b> <span id="hjw">Jahre</span><input id="hjy" type="range" min="1" max="40" value="20"></label>
 </div>
 <p class="hh-ann" id="hh-ann" hidden></p>
-<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> Jahren</small><b id="hrw">–</b></div><div><small>Dividende im letzten Jahr (netto)</small><b class="g" id="hrd">–</b></div></div>
+<div class="hh-sz" id="hh-sz" hidden></div>
+<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> <span id="hjw2">Jahren</span></small><b id="hrw">–</b></div><div><small id="hrdl">Dividende im letzten Jahr (netto)</small><b class="g" id="hrd">–</b></div></div>
 <svg class="hh-ch" id="hch" viewBox="0 0 440 170" role="img" aria-label="Depotwert über die Jahre"></svg>
 <div class="hh-leg"><span><i style="background:#cddcf8"></i>Depotwert</span><span><i style="background:#1f9d55"></i>eingezahlt</span></div>
 <div class="hh-next" id="hh-next" hidden></div>
@@ -313,7 +315,7 @@ function zeigeTreffer(){
 function waehle(f){
   gewaehlt=f;
   var hat=f.r!=null&&f.g!=null;
-  if(hat){$("hdy").value=f.r;$("hdg").value=f.g;["hdy","hdg"].forEach(function(i){$(i).classList.add("auto")})}
+  if(hat){$("hdy").value=f.r;$("hdg").value=Math.max(0,f.g);["hdy","hdg"].forEach(function(i){$(i).classList.add("auto")})}
   else{["hdy","hdg"].forEach(function(i){$(i).classList.remove("auto")})}
   $("hh-gew").innerHTML=logo(f.s,f.n)+'<div><b>'+esc(f.n)+'</b><small>'+(hat?'Rendite und Dividendenwachstum aus dem Aktien-Hub':'Keine Rendite oder Wachstum im Aktien-Hub')+'</small></div>';
   var ann=$("hh-ann");
@@ -324,6 +326,7 @@ function waehle(f){
     +'<a href="grundlagen/ausschuettungsquote/">Was bedeutet die Ausschüttungsquote?<small>Erklärung in den Grundlagen</small></a>';
   if(f.r>0)links+='<a href="aktien-hub/'+f.u+'/dividende/">Dividendenhistorie<small>Auszahlungen über die Jahre und Termine</small></a>';
   nx.innerHTML=links;nx.hidden=false;
+  if(hat)szenarioZeile(f);else{$("hh-sz").hidden=true}
   $("hh-sp").classList.remove("offen");
   $("hh-sbtn").textContent="Andere Aktie";$("hh-sbtn").setAttribute("aria-expanded","false");
   calc();
@@ -336,8 +339,20 @@ $("hh-sbtn").addEventListener("click",function(){
 });
 $("hh-ssuche").addEventListener("input",function(){ladeDaten().then(zeigeTreffer)});
 
+function szenarioZeile(f){
+  var z=window.HubSzen&&window.HubSzen.fuer(f),box=$("hh-sz");
+  if(!z){box.hidden=true;box.innerHTML="";return}
+  function fm(x){return String(x).replace(".",",")+" %"}
+  var L=[["opt","Optimistisch"],["mit","Mittel"],["pes","Pessimistisch"]];
+  box.innerHTML='<div class="zl" role="group" aria-label="Szenario für das Dividendenwachstum">'+L.map(function(a){return '<button type="button" data-z="'+a[0]+'" aria-pressed="'+(a[0]==="mit")+'">'+a[1]+' '+fm(z[a[0]])+'</button>'}).join("")+'</div>'+(z.hinweis?'<p>'+esc(z.hinweis)+'</p>':'');
+  box.hidden=false;
+  box.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){
+    box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    $("hdg").value=z[b.dataset.z];calc()})});
+  $("hdg").value=z.mit;
+}
 function serie(){
-  var k0=num("hk0"),sp=num("hsp"),D=num("hdy")/100,gd=num("hdg")/100,gp=num("hkg")/100,t=num("hst")/100,n=+$("hjy").value;
+  var k0=num("hk0"),sp=num("hsp"),D=num("hdy")/100,gd=Math.max(0,num("hdg"))/100,gp=num("hkg")/100,t=num("hst")/100,n=+$("hjy").value;
   var shares=k0,paid=k0,pts=[[0,k0,k0]],last=0;
   for(var y=0;y<n;y++){
     var price=Math.pow(1+gp,y),dps=D*Math.pow(1+gd,y);
@@ -352,6 +367,9 @@ function serie(){
 function calc(){
   var r=serie(),n=r.n,pts=r.pts,end=pts[pts.length-1][1];
   $("hjl").textContent=$("hj2").textContent=n;
+  $("hjw").textContent=$("hjw2").textContent=n===1?"Jahr":"Jahre";
+  if($("hjw2"))$("hjw2").textContent=n===1?"Jahr":"Jahren";
+  $("hrdl").textContent=n===1?"Dividende in einem Jahr (netto)":"Dividende im letzten Jahr (netto)";
   $("hrw").textContent=eur(end);$("hrd").textContent=eur(r.last);
   var W=440,H=170,pb=22,top=22,mx=Math.max.apply(null,pts.map(function(p){return p[1]}))||1;
   var idx=[],st=Math.max(1,Math.round(n/7));for(var q=0;q<=n;q+=st)idx.push(q);if(idx[idx.length-1]!==n)idx.push(n);
@@ -369,6 +387,7 @@ function calc(){
 }
 ["hk0","hsp","hdy","hdg","hkg","hst","hjy"].forEach(function(i){$(i).addEventListener("input",function(){
   if(i==="hdy"||i==="hdg"){$(i).classList.remove("auto")}
+  if(i==="hdg"){var zs=$("hh-sz");if(zs)zs.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")})}
   calc()})});
 calc();
 })();
@@ -416,6 +435,16 @@ calc();
 <p class="note-small">Presets setzen Dividendenrendite, Dividendenwachstum und Kurszuwachs. Es sind Beispielwerte, keine Empfehlung.</p>
 </div>
 <form id="calc-growth" novalidate aria-label="Dividenden-Rechner">
+<div class="hh-suche" style="margin-top:1rem">
+  <div class="hh-gew" id="g-gew"><div><b>Eigene Werte</b><small>Alle Felder von Hand</small></div></div>
+  <button class="hh-sbtn" id="g-sbtn" type="button" aria-expanded="false" aria-controls="g-sp">Einzelaktie suchen</button>
+</div>
+<div class="hh-sp" id="g-sp">
+  <input id="g-ssuche" type="search" placeholder="Firma oder Kürzel, z. B. Coca-Cola oder KO" aria-label="Einzelaktie suchen" autocomplete="off">
+  <div id="g-treffer"></div>
+  <p class="hh-hint">Die Suche läuft über alle Firmen im Aktien-Hub. Rendite und Dividendenwachstum werden übernommen.</p>
+</div>
+<div class="hh-sz" id="g-sz" hidden></div>
 <div class="form-container">
 <div class="form-group"><label for="g-start">Startkapital (<span class="currency-symbol">€</span>)</label><input id="g-start" inputmode="decimal" value="10.000"></div>
 <div class="form-group"><label for="g-rate">Monatliche Sparrate (<span class="currency-symbol">€</span>)</label><input id="g-rate" inputmode="decimal" value="200"></div>
@@ -522,6 +551,41 @@ calc();
 <script src="assets/chart.umd.js"></script>
 <script>window.RECHNER_ID="dividenden-rechner";</script>
 <script src="assets/rechner.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};if(!$("g-sbtn"))return;
+var daten=null,gew=null;
+function esc(t){return String(t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function logo(sym,name){return window.HubLogos?HubLogos.img("",sym,"",name):""}
+function fm(x){return String(x).replace(".",",")}
+function laden(){if(daten)return Promise.resolve(daten);return fetch("assets/schnellsuche.json").then(function(r){return r.json()}).then(function(j){daten=j.firmen;return daten})}
+function neu(){var g=$("g-dg");g.dispatchEvent(new Event("input",{bubbles:true}))}
+function setze(zk){window.HubSzenAktiv=zk;}
+function waehle(f){
+  gew=f;var hat=f.r!=null&&(f.g!=null||f.g1!=null||f.g10!=null),z=hat&&window.HubSzen?window.HubSzen.fuer(f):null;
+  $("g-gew").innerHTML=logo(f.s,f.n)+"<div><b>"+esc(f.n)+"</b><small>"+(hat?"Rendite und Dividendenwachstum aus dem Aktien-Hub":"Keine Rendite oder Wachstum im Aktien-Hub")+"</small></div>";
+  $("g-sp").classList.remove("offen");$("g-sbtn").textContent="Andere Aktie";$("g-sbtn").setAttribute("aria-expanded","false");
+  var box=$("g-sz");
+  if(f.r!=null)$("g-yield").value=String(f.r).replace(".",",");
+  if(!z){setze(null);box.hidden=true;neu();return}
+  setze(z);
+  var L=[["opt","Optimistisch"],["mit","Mittel"],["pes","Pessimistisch"]];
+  box.innerHTML='<div class="zl" role="group" aria-label="Szenario für das Dividendenwachstum">'+L.map(function(a){return '<button type="button" data-z="'+a[0]+'" aria-pressed="'+(a[0]==="mit")+'">'+a[1]+" "+fm(z[a[0]])+" %</button>"}).join("")+"</div>"+(z.hinweis?"<p>"+esc(z.hinweis)+"</p>":"");
+  box.hidden=false;
+  box.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){
+    box.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    $("g-dg").value=fm(z[b.dataset.z]);neu();setze(z)})});
+  $("g-dg").value=fm(z.mit);neu();setze(z);
+}
+$("g-sbtn").addEventListener("click",function(){var o=$("g-sp").classList.toggle("offen");this.setAttribute("aria-expanded",o);this.textContent=o?"Suche schließen":(gew?"Andere Aktie":"Einzelaktie suchen");if(o)laden().then(function(){$("g-ssuche").focus()})});
+$("g-ssuche").addEventListener("input",function(){laden().then(function(){
+  var q=$("g-ssuche").value.trim().toLowerCase(),out=[];if(q.length>=2)for(var i=0;i<daten.length&&out.length<8;i++){var f=daten[i];if(f.n.toLowerCase().indexOf(q)>-1||f.s.toLowerCase()===q||f.s.toLowerCase().indexOf(q)===0)out.push(f)}
+  $("g-treffer").innerHTML=out.map(function(f,i){return '<button class="hh-tr" type="button" data-i="'+i+'">'+logo(f.s,f.n)+"<div><b>"+esc(f.n)+"</b><small>"+esc(f.s)+"</small></div></button>"}).join("");
+  $("g-treffer").querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){waehle(out[+b.dataset.i])})})})});
+$("g-dg").addEventListener("input",function(e){if(e.isTrusted){window.HubSzenAktiv=null;var b=$("g-sz");b.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")})}});
+})();
+</script>
+
 <script src="assets/newsletter.js" defer></script>
 </body>
 </html>

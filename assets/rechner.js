@@ -78,7 +78,10 @@
   }
 
   /** Szenarien: Dividendenwachstum -2 / 0 / +2 Prozentpunkte, Netto-Dividende je Jahr. */
-  function scenarios(o) {
+  function scenarios(o, z) {
+    if (z) return [z.pes, z.mit, z.opt].map(function (g) {
+      return growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: g, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, reinvest: o.reinvest }).rows.map(function (x) { return x.netto; });
+    });
     return [-0.02, 0, 0.02].map(function (mod) {
       var r = growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: Math.max(0, (o.divwachstum / 100 + mod)) * 100, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, reinvest: o.reinvest });
       return r.rows.map(function (x) { return x.netto; });
@@ -160,7 +163,7 @@
       if (!(o.jahre >= 1 && o.jahre <= 60)) { set("g-err", "Anlagedauer: 1 bis 60 Jahre."); return; }
       set("g-err", "");
       var r = growthCalc(o);
-      $("g-out").innerHTML = '<div>Endkapital: <strong>' + money(r.endkapital) + '</strong></div><div class="sub">Summe Netto-Dividenden: ' + money(r.summeNetto) + ' · Eingezahlt: ' + money(r.eingezahlt) + '</div>';
+      $("g-out").innerHTML = '<div>Endkapital: <strong>' + money(r.endkapital) + '</strong></div><div class="sub">Netto-Dividende im ersten Jahr: <strong>' + money(r.rows[0].netto) + '</strong> · Summe Netto-Dividenden: ' + money(r.summeNetto) + ' · Eingezahlt: ' + money(r.eingezahlt) + '</div>';
       var labels = r.rows.map(function (x) { return "Jahr " + x.jahr; });
       draw("g-chart", {
         type: "bar",
@@ -179,14 +182,15 @@
           plugins: { title: { display: true, text: "Kapitalentwicklung und jährliche Dividenden" }, tooltip: { callbacks: { label: tipMoney } } }
         }
       });
-      var sc = scenarios(o), names = ["Pessimistisch (−2 %)", "Neutral", "Optimistisch (+2 %)"], cols = [RED, GREY, GREEN];
+      var z = window.HubSzenAktiv || null, f1 = function (x) { return String(x).replace(".", ",") + " %"; };
+      var sc = scenarios(o, z), names = z ? ["Pessimistisch (" + f1(z.pes) + ")", "Mittel (" + f1(z.mit) + ")", "Optimistisch (" + f1(z.opt) + ")"] : ["Pessimistisch (−2 %)", "Neutral", "Optimistisch (+2 %)"], cols = [RED, GREY, GREEN];
       draw("g-scen", {
         type: "line",
         data: { labels: r.rows.map(function (x) { return x.jahr; }), datasets: sc.map(function (d, i) { return { label: names[i], data: d, borderColor: cols[i], tension: .2, fill: false }; }) },
         options: {
           interaction: { mode: "index", intersect: false },
           scales: { y: { title: { display: true, text: "Dividende (" + cur.sym + ")" }, ticks: { callback: axisMoney } }, x: { title: { display: true, text: "Jahr" } } },
-          plugins: { title: { display: true, text: "Szenarien: jährliche Netto-Dividende bei ±2 Prozentpunkten Dividendenwachstum" }, tooltip: { callbacks: { label: tipMoney } } }
+          plugins: { title: { display: true, text: z ? "Szenarien: jährliche Netto-Dividende je Dividendenwachstum" : "Szenarien: jährliche Netto-Dividende bei ±2 Prozentpunkten Dividendenwachstum" }, tooltip: { callbacks: { label: tipMoney } } }
         }
       });
       var tb = $("g-rows"); tb.innerHTML = "";
