@@ -14,6 +14,11 @@ logo_domain: nvidia.com
 logo_file: assets/logos/nvda.png
 story_chart: assets/magazin/nvidia-kurs-megaspeed-anklage.png
 story_text: "In Singapur ist die Anklage gegen Megaspeed erhoben. Die Firma soll Server mit Nvidia-Chips im Wert von mehr als 160 Millionen Dollar verkauft haben, bezahlt aus Erträgen von Straftaten.\nNvidia selbst ist nicht angeklagt. Es ist das erste Strafverfahren in der Affäre. In den USA laufen die Ermittlungen gegen Megaspeed weiter.\nDas Geschäft von Nvidia läuft bisher ungebremst, der Umsatz hat sich im dritten Quartal verdoppelt. Die Aktie liegt auf vier Wochen aber im Minus."
+image: https://images.unsplash.com/photo-1483600516620-7254872369ae?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y291cnRob3VzZSUyMG5lb2NsYXNzaWNhbCUyMGNvbHVtbnN8ZW58MXwwfHx8MTc5ODQ0NDcxNXww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
+image_alt: "Foto zum Thema: Pillars of the Supreme Court of the United States"
+image_credit: "Foto: Jesse Collins auf Unsplash"
+image_source: https://unsplash.com/photos/gray-stone-columns-worms-eye-view-photo-ICXMkhRdquA?utm_source=dividenden-rechner&utm_medium=referral
+image_artist_url: https://unsplash.com/@jtc?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Singapur hat Ernst gemacht: Die Staatsanwaltschaft hat am Montag Anklage gegen das Rechenzentrumsunternehmen Megaspeed erhoben. Dem Unternehmen wird vorgeworfen, sich verabredet zu haben, Server mit Nvidia-Chips im Wert von mehr als 160 Millionen Dollar zu verkaufen, die aus Erträgen von Straftaten beschafft worden sein sollen. Der Stadtstaat steht unter Druck zu zeigen, dass er keine Drehscheibe für moderne US-Technik ist, die Washington von China fernhalten will. Nvidia selbst ist nicht angeklagt.
 
