@@ -1,8 +1,8 @@
 ---
 title: "Dividendenrendite über 10 % in Europa: Welche Aktien es gibt"
-description: "Dividendenrendite über 10 % in Europa: Die Top 7 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-11 09:00
-updated: 2026-12-11
+description: "Dividendenrendite über 10 % in Europa: Die Top 6 aus Europa mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
+date: 2026-12-28 09:00
+updated: 2026-12-28
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,68 +16,63 @@ image_source: https://unsplash.com/photos/a-person-stacking-coins-on-top-of-a-ta
 image_artist_url: https://unsplash.com/@towfiqu999999?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 11.12.2026.
+Stand: 28.12.2026.
 
 Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien aus Europa, die diese Marke erreichen.
 
 Die Rangfolge richtet sich nach der Dividendenrendite (mindestens 10 Prozent). Berücksichtigt werden Aktien aus Europa mit einem Börsenwert ab 2 Mrd. Euro, Kleinfirmen und Doppellistungen bleiben draußen.
 
-## Die Top 7 im Überblick
+## Die Top 6 im Überblick
 
 | Firma | Rendite | Börsenwert | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/TW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="TW.L" data-ph="T"></span> [Taylor Wimpey](/aktien-hub/taylor-wimpey/) | 13,3 % | 3,0 Mrd. € | -13,0 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/GRS419003009.png" alt="" width="30" height="30" loading="lazy" data-sym="GRS419003009" data-ph="A"></span> Allwyn | 13,2 % | 3,5 Mrd. € | -2,3 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 13,0 % | 7,0 Mrd. € | +10,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/HAUTO.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="HAUTO.OL" data-ph="H"></span> [Höegh Autoliners](/aktien-hub/hoeegh-autoliners/) | 12,8 % | 3,0 Mrd. € | -1,5 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/VRLA.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="VRLA.PA" data-ph="V"></span> [Verallia](/aktien-hub/verallia/) | 11,4 % | 2,2 Mrd. € | +7,4 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/AKER.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="AKER.OL" data-ph="A"></span> [Aker](/aktien-hub/aker/) | 11,0 % | 6,7 Mrd. € | -2,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 10,2 % | 18,3 Mrd. € | -0,8 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/GRS419003009.png" alt="" width="30" height="30" loading="lazy" data-sym="GRS419003009" data-ph="A"></span> [Allwyn](/aktien-hub/allwyn/) | 14,7 % | 3,2 Mrd. € | -7,2 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/WAWI.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="WAWI.OL" data-ph="W"></span> [Wallenius Wilhelmsen](/aktien-hub/wallenius-wilhelmsen/) | 13,6 % | 6,8 Mrd. € | +5,1 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/HAUTO.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="HAUTO.OL" data-ph="H"></span> [Höegh Autoliners](/aktien-hub/hoeegh-autoliners/) | 13,1 % | 3,0 Mrd. € | +2,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/TW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="TW.L" data-ph="T"></span> [Taylor Wimpey](/aktien-hub/taylor-wimpey/) | 12,8 % | 3,1 Mrd. € | -4,2 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/VRLA.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="VRLA.PA" data-ph="V"></span> [Verallia](/aktien-hub/verallia/) | 11,5 % | 2,2 Mrd. € | +10,9 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/AKER.OL.png" alt="" width="30" height="30" loading="lazy" data-sym="AKER.OL" data-ph="A"></span> [Aker](/aktien-hub/aker/) | 10,6 % | 7,0 Mrd. € | -5,0 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 09.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
 
 ## Die Firmen im Einzelnen
 
-### 1. Taylor Wimpey
+### 1. Allwyn
 
-Taylor Wimpey ist einer der größten britischen Wohnungsbauer und baut Häuser und Wohnungen für Eigennutzer. Die Rendite von 13,3 % liegt über der Marke von 10 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,6 % und der Gewinn schrumpfte um 14,3 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,0 %, der Gewinn sank um 54,3 %.
+Allwyn ist ein börsennotierter Konzern aus der Schweiz. 14,7 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 18,7 % und die Dividende wuchs um 15,2 % pro Jahr.
 
-<div class="mehr"><a class="mk" href="/aktien-hub/taylor-wimpey/" title="Kennzahlen und Charts zu Taylor Wimpey"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/taylor-wimpey/" title="Dividendenhistorie von Taylor Wimpey"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+<div class="mehr"><a class="mk" href="/aktien-hub/allwyn/" title="Kennzahlen und Charts zu Allwyn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/allwyn/" title="Dividendenhistorie von Allwyn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 2. Allwyn
+### 2. Wallenius Wilhelmsen
 
-Allwyn ist ein börsennotierter Konzern aus der Schweiz. 13,2 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 18,7 % und die Dividende wuchs um 15,2 % pro Jahr.
-
-### 3. Wallenius Wilhelmsen
-
-Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Rendite von 13,0 % liegt über der Marke von 10 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,1 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %.
+Wallenius Wilhelmsen betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Rendite von 13,6 % liegt über der Marke von 10 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 12,1 % und die Dividende wuchs um 66,2 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Minus von 1,3 % und beim Gewinn ein Plus von 4,5 %.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/wallenius-wilhelmsen/" title="Kennzahlen und Charts zu Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/wallenius-wilhelmsen/" title="Dividendenhistorie von Wallenius Wilhelmsen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
-### 4. Höegh Autoliners
+### 3. Höegh Autoliners
 
-Höegh Autoliners betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Rendite von 12,8 % liegt über der Marke von 10 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,0 % und beim Gewinn ein Minus von 17,1 %.
+Höegh Autoliners betreibt Spezialschiffe für den Transport von Autos, Lastwagen und schwerem Gerät. Die Rendite von 13,1 % liegt über der Marke von 10 %. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 4,0 % und beim Gewinn ein Minus von 17,1 %. Im Fünfjahresschnitt gilt: die Dividende wuchs um 31,6 % jährlich.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/hoeegh-autoliners/" title="Kennzahlen und Charts zu Höegh Autoliners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/hoeegh-autoliners/" title="Dividendenhistorie von Höegh Autoliners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
+### 4. Taylor Wimpey
+
+Taylor Wimpey ist einer der größten britischen Wohnungsbauer und baut Häuser und Wohnungen für Eigennutzer. Die Rendite von 12,8 % liegt über der Marke von 10 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,6 %, der Gewinn schrumpfte um 14,3 % und die Dividende wuchs um 2,8 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 13,0 %, der Gewinn sank um 54,3 %.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/taylor-wimpey/" title="Kennzahlen und Charts zu Taylor Wimpey"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/taylor-wimpey/" title="Dividendenhistorie von Taylor Wimpey"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
 ### 5. Verallia
 
-Verallia ist der größte europäische Hersteller von Glasflaschen für Wein, Spirituosen und Lebensmittel. 11,4 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 2,4 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 11,5 % unter und der Gewinn 49,9 % unter dem Vorjahr.
+Verallia ist der größte europäische Hersteller von Glasflaschen für Wein, Spirituosen und Lebensmittel. 11,5 % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 2,4 % und die Dividende wuchs um 31,5 % pro Jahr. Im Geschäftsjahr 2024 lag der Umsatz 11,5 % unter und der Gewinn 49,9 % unter dem Vorjahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/verallia/" title="Kennzahlen und Charts zu Verallia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/verallia/" title="Dividendenhistorie von Verallia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Aker
 
-Aker ASA ist eine norwegische Industrieholding mit Beteiligungen an Öl, Software und Meeresfrüchten. Die Rendite von 11,0 % liegt über der Marke von 10 %. Im Geschäftsjahr 2025 lag der Umsatz 42,5 % über und der Gewinn 45,4 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 33,2 %, der Gewinn wuchs um 22,5 % und die Dividende wuchs um 30,4 % pro Jahr.
+Aker ASA ist eine norwegische Industrieholding mit Beteiligungen an Öl, Software und Meeresfrüchten. Die Rendite von 10,6 % liegt über der Marke von 10 %. Im Geschäftsjahr 2025 lag der Umsatz 42,5 % über und der Gewinn 45,4 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 33,2 %, der Gewinn wuchs um 22,5 % und die Dividende wuchs um 30,4 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/aker/" title="Kennzahlen und Charts zu Aker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/aker/" title="Dividendenhistorie von Aker"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 7. Telefónica
-
-Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien und Großbritannien. Mit 10,2 % Rendite steht Telefónica auf dieser Liste. Auf fünf Jahre betrachtet gilt: der Umsatz schrumpfte um 4,0 % und die Dividende schrumpfte um 0,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 1,5 % unter dem Vorjahr.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/telefnica/" title="Kennzahlen und Charts zu Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/telefnica/" title="Dividendenhistorie von Telefónica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ## Häufige Fragen
 

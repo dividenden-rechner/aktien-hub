@@ -1,0 +1,36 @@
+name: Ranglisten aktualisieren
+
+# Werktags nach der Kursarchivierung (kurse-tagesschluss.yml um 19:13 Uhr): rechnet die Ranglisten
+# mit den aktuellen Kursen und Kennzahlen neu und schreibt sie in die vorhandenen Dateien.
+# Bilder und Dateinamen bleiben erhalten (tools/ranglisten_aktualisieren.py).
+
+on:
+  schedule:
+    - cron: "40 19 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ranglisten-aktualisieren
+
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ranglisten neu rechnen
+        run: python3 tools/ranglisten_aktualisieren.py
+      - name: Ergebnis committen
+        run: |
+          git config user.name "ranglisten-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/magazin/9200_2026-11-27
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Ranglisten aktualisiert"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done

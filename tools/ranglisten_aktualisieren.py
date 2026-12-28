@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_ranglisten as B
 
 DIR = "content/magazin/9200_2026-11-27"
+NEU_ERLAUBT = {"reits", "bdcs"}
 BILD = ("image", "image_alt", "image_credit", "image_source", "image_artist_url")
 
 
@@ -25,9 +26,16 @@ def main(nur):
         if nur and slug not in nur:
             continue
         res = B.erzeuge(metrik, reg, W, 0)
-        if not res or slug not in vorhanden:
+        if not res:
             print("unveraendert:", slug); alt += 1; continue
         _, text = res
+        if slug not in vorhanden:
+            # Neue Listen (REITs, BDCs) bekommen eine eigene Datei; Bilder kommen über ranglisten-fotos.py dazu
+            if metrik not in NEU_ERLAUBT:
+                print("unveraendert:", slug); alt += 1; continue
+            datei = f"{DIR}/9291_{B.HEUTE.strftime('%m%d')}-{slug}.md"
+            open(datei, "w", encoding="utf-8").write(text)
+            neu += 1; print("neu:", slug); continue
         datei = vorhanden[slug]
         alt_kopf, _ = kopf_split(open(datei, encoding="utf-8").read())
         neu_kopf, rest = kopf_split(text)
