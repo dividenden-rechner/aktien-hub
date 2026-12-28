@@ -817,7 +817,7 @@ def erzeuge(metrik, reg, W, nr):
     fn, _, c2, c3 = M[metrik]
     name, laender, lo, ort_text = REGION[reg]
     if metrik == "bdcs":
-        lo = 0.5e9   # BDCs sind meist kleiner als die Regionsgrenze
+        lo = 0.1e9   # BDCs sind meist kleiner als die Regionsgrenze
     if metrik in ("monat", "ueber10", "halb", "beste") or metrik.startswith("sek_"):
         lo = 2e9
     ks = {s: r for s, r in W.items() if r["land"] in laender and r["boersenwert_eur"] >= lo}
