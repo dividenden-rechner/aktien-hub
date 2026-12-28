@@ -180,7 +180,7 @@ article.wide>.calc-wrap{max-width:none}
 .hh-f input[type=number]{background:#fff;width:100%;font:inherit;font-size:16px;padding:8px 10px;border:1px solid #cfd6dc;border-radius:9px;margin-top:2px}
 .hh-f input:focus{outline:2px solid #2f9e5b;border-color:#2f9e5b}
 .hh-f .rng{grid-column:1/-1;display:block}.hh-f .rng input{width:100%;padding:0;border:0;accent-color:#2f9e5b}
-.hh-big{display:flex;gap:16px;margin:14px 0 4px}.hh-big div{flex:1;min-width:0}.hh-big small{display:block;color:#5d6b78;font-size:13px}
+.hh-big{display:flex;gap:16px;margin:14px 0 4px}.hh-big div{flex:1;min-width:0}.hh-big small{display:block;color:#5d6b78;font-size:13px;line-height:1.3;min-height:2.6em}
 .hh-big b{font-size:clamp(20px,3vw,27px);line-height:1.2;font-variant-numeric:tabular-nums;display:block}.hh-big .g{color:#1a7a45}
 svg.hh-ch{width:100%;height:auto;display:block}
 .hh-leg{display:flex;gap:16px;font-size:12.5px;color:#5d6b78;margin:2px 0 10px}.hh-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
@@ -249,6 +249,14 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 .tool #g-szen{margin-top:1.2rem}
 .tool #g-szen .kpi span{display:block}
 .tool #g-szen .kpi b{font-size:1.2rem}
+.tool .info-i{margin:18px 0 0;font-size:14px;color:#14202b}
+.tool .info-i summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:#1a7a45;font-weight:600}
+.tool .info-i summary::-webkit-details-marker{display:none}
+.tool .info-i summary span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid #2f9e5b;border-radius:50%;font-style:italic;font-weight:700;font-size:13px}
+.tool .info-i-text{margin-top:10px;padding:12px 14px;border:1px solid #dfe5ea;border-radius:10px;background:#f0f8f3;color:#374151}
+.tool .info-i-text p{margin:0 0 8px;font-size:14px;line-height:1.5}
+.tool .info-i-text p:last-child{margin-bottom:0}
+.tool .info-i-links a{color:#1a7a45;font-weight:600}
 </style>
 
 <section class="hh" id="start"><div class="wrap">
@@ -494,6 +502,15 @@ calc();
 <div class="tablewrap" id="g-tablewrap" style="display:none">
 <table><thead><tr><th>Jahr</th><th>Kapitalwert (<span class="currency-symbol">€</span>)</th><th>Netto-Dividende (<span class="currency-symbol">€</span>)</th><th>Steuer (<span class="currency-symbol">€</span>)</th><th>Reinvestiert (<span class="currency-symbol">€</span>)</th></tr></thead>
 <tbody id="g-rows"></tbody></table></div>
+<details class="info-i" id="g-info">
+<summary aria-label="Erklärung der Szenarien und weitere Daten"><span aria-hidden="true">i</span> So liest du die Szenarien</summary>
+<div class="info-i-text">
+<p><b>Mittel</b> rechnet mit der Dividende, die der Aktien-Hub für die Aktie ausweist. <b>Optimistisch</b> nimmt das frühere Wachstum, <b>Pessimistisch</b> die Hälfte davon.</p>
+<p><b>0 % Wachstum</b> heißt: Die Dividende bleibt auf dem heutigen Niveau. Dann wirken nur Kurs, Sparrate und Reinvestition.</p>
+<p>Die Werte stammen aus den Kennzahlen im Aktien-Hub und sind keine Prognose.</p>
+<p class="info-i-links" id="g-info-links" hidden>Mehr Daten zur gewählten Aktie: <a id="g-info-firma" href="#">Firmenseite im Aktien-Hub</a> · <a id="g-info-div" href="#">Dividendenseite</a></p>
+</div>
+</details>
 </form>
 </section>
 <div class="explain">
@@ -584,12 +601,18 @@ function laden(){if(daten)return Promise.resolve(daten);return fetch("assets/sch
 function neu(){var g=$("g-dg");g.dispatchEvent(new Event("input",{bubbles:true}))}
 function setze(zk){window.HubSzenAktiv=zk;}
 function waehle(f){
-  gew=f;var hat=f.r!=null&&(f.g!=null||f.g1!=null||f.g10!=null),z=hat&&window.HubSzen?window.HubSzen.fuer(f):null;
-  $("g-gew").innerHTML=logo(f.s,f.n)+"<div><b>"+esc(f.n)+"</b><small>"+(hat?"Rendite und Dividendenwachstum aus dem Aktien-Hub":"Keine Rendite oder Wachstum im Aktien-Hub")+"</small></div>";
+  gew=f;var hat=f.r!=null&&(f.g!=null||f.g1!=null||f.g10!=null);
+  /* Negatives Wachstum (Dividendenkürzung): kein Vorschlag, der Nutzer trägt einen eigenen Wert ein */
+  var neg=[f.g,f.g1,f.g10].some(function(x){return typeof x==="number"&&x<0});
+  var z=hat&&!neg&&window.HubSzen?window.HubSzen.fuer(f):null;
+  var pc=function(x){return typeof x==="number"?fm(x)+" %":"–"};
+  $("g-gew").innerHTML=logo(f.s,f.n)+"<div><b>"+esc(f.n)+(neg?"*":"")+"</b><small>"+(hat?"Rendite und Dividendenwachstum aus dem Aktien-Hub":"Keine Rendite oder Wachstum im Aktien-Hub")+"</small></div>";
+  if(f.u){$("g-info-firma").href="aktien-hub/"+f.u+"/";$("g-info-div").href="dividende/"+f.u+"/";$("g-info-links").hidden=false}else{$("g-info-links").hidden=true}
   $("g-sp").classList.remove("offen");$("g-sbtn").textContent="Andere Aktie";$("g-sbtn").setAttribute("aria-expanded","false");
   var box=$("g-sz");
   if(f.r!=null)$("g-yield").value=String(f.r).replace(".",",");
   var qs=window.HubSteuer?window.HubSteuer.quellensteuer(f.l):null;if(qs!=null){$("g-qst").value=fm(qs);$("g-qsthint").textContent=f.l==="DE"?"Deutsche Aktie: keine Quellensteuer, der Freibetrag wirkt voll.":"Quellensteuer des Landes "+f.l+" ("+fm(qs)+" %) wird sofort einbehalten. Der Freibetrag mindert nur die deutsche Steuer, die ausländische wird bis 15 % angerechnet."}
+  if(neg){setze(null);box.innerHTML='<p>* Das Dividendenwachstum ist negativ (1 Jahr: '+pc(f.g1)+', 5 Jahre: '+pc(f.g)+') wegen einer Dividendenkürzung. Trage unten bitte einen eigenen Wert für das Dividendenwachstum ein.</p>';box.hidden=false;neu();return}
   if(!z){setze(null);box.hidden=true;box.innerHTML="";neu();return}
   setze(z);
   /* Alle drei Szenarien werden gleichzeitig gerechnet und unter dem Ergebnis gezeigt (rechner.js, #g-szen). Das Feld zeigt Mittel. */
