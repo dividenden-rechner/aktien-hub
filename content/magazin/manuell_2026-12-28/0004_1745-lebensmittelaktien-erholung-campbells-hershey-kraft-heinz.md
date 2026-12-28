@@ -32,7 +32,7 @@ Stattdessen fällt der Blick auf die Börse insgesamt. Die US-Indizes starten sc
 
 ## Warum die Aktien so tief stehen
 
-Die Branche hat ein Jahr hinter sich, in dem Verbraucher zu Eigenmarken griffen und die Mengen sanken. General Mills senkte im Februar die Prognose, die Aktie brach damals um 8 Prozent ein, und auch im Dezember lag die Prognose am unteren Ende der Spanne. Campbell's meldete am 9. Dezember zwar mehr Umsatz als erwartet und bestätigte die Jahresziele, der bereinigte Gewinn je Aktie fiel jedoch von 0,77 auf 0,45 US-Dollar. Bei Snacks sinken die Mengen um mehr als 8 Prozent. Kraft Heinz hatte im November Preiserhöhungen für 2027 angekündigt, was den Sektor damals kurz beflügelte.
+Die Branche hat ein Jahr hinter sich, in dem Verbraucher stärker auf den Preis achteten und die Mengen sanken. General Mills senkte im Februar die Prognose, die Aktie brach damals um 8 Prozent ein, und auch im Dezember lag die Prognose am unteren Ende der Spanne. Campbell's meldete am 9. Dezember zwar mehr Umsatz als erwartet und bestätigte die Jahresziele, der bereinigte Gewinn je Aktie fiel jedoch von 0,77 auf 0,45 US-Dollar. Bei Snacks sinken die Mengen um mehr als 8 Prozent. Kraft Heinz hatte im November Preiserhöhungen für 2027 angekündigt, was den Sektor damals kurz beflügelte.
 
 Hinzu kommt die Geldpolitik. Die Fed hat den Leitzins auf 4,00 bis 4,25 Prozent angehoben, und die Märkte rechnen mit weiteren Schritten im kommenden Jahr. Hohe Zinsen machen Dividendenwerte weniger attraktiv, weil Anleihen eine Alternative bieten. Am Mittwoch erscheint das Protokoll der Dezember-Sitzung, davon hängt viel ab.
 
@@ -45,7 +45,7 @@ Hinzu kommt die Geldpolitik. Die Fed hat den Leitzins auf 4,00 bis 4,25 Prozent 
 | {{logo:khc}}[Kraft Heinz](/aktien-hub/kraft-heinz/) | k. A. | 6,8 % | 54 % |
 | {{logo:gis}}[General Mills](/aktien-hub/general-mills/) | k. A. | 8,0 % | 100 % |
 
-*Werte aus dem Aktien-Hub, Stand vor dem heutigen Handel, Gewinne und Cashflow der letzten vier Quartale. Für Kraft Heinz und General Mills liegt kein KGV vor, weil die Gewinne durch Abschreibungen verzerrt sind.*
+*Werte aus dem Aktien-Hub, Stand vor dem heutigen Handel, Gewinne und Cashflow der letzten vier Quartale. Für Kraft Heinz und General Mills liegt im Aktien-Hub kein KGV vor.*
 
 Auffällig ist General Mills: Die hohe Rendite wird derzeit fast vollständig aus dem Free Cashflow bezahlt, für Rückschläge bleibt kaum Spielraum. Bei Campbell's und Kraft Heinz ist die Dividende besser gedeckt, bei Hershey sogar deutlich. Ob die Erholung hält, hängt vor allem davon ab, ob die Firmen 2027 ihre Preise anheben können, ohne dass die Käufer abwandern.
 
