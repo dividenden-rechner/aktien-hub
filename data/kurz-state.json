@@ -632,8 +632,8 @@
 "sec:0001193125-26-508519": "2026-12-23",
 "sec:0001783879-26-000181": "2026-12-23",
 "sec:0001104659-26-140602": "2026-12-23",
-"sec:0001193125-26-508751": "2026-12-24",
-"sec:0001174922-26-000083": "2026-12-24",
+"sec:0001193125-26-508751": "2026-12-28",
+"sec:0001174922-26-000083": "2026-12-28",
 "feed:https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries": "2026-12-24",
 "nsm:dfdc3938-75b4-4d8e-a011-e78f8fc8553c": "2026-12-24",
 "nsm:f9f053f2-6f43-42c8-a3bd-f4b4a48078e0": "2026-12-24",
@@ -641,14 +641,24 @@
 "feed:https://www.capgemini.com/insights/expert-perspectives/digital-sovereignty-by-design-building-the-autonomous-enterprise/": "2026-12-24",
 "feed:https://news.skhynix.com/en/mass-production-hbm4e/": "2026-12-27",
 "feed:https://news.skhynix.com/en/mass-production-hbm4e-2/": "2026-12-28",
-"feed:https://news.skhynix.com/en/mass-production-hbm4e-1/": "2026-12-28"
+"feed:https://news.skhynix.com/en/mass-production-hbm4e-1/": "2026-12-28",
+"sec:0001564708-26-000289": "2026-12-28",
+"sec:0001104659-26-140715": "2026-12-28",
+"sec:0001193125-26-509120": "2026-12-28",
+"sec:0001628280-26-081201": "2026-12-28",
+"feed:https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027": "2026-12-28",
+"feed:https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai": "2026-12-28",
+"sec:0001104659-26-140881": "2026-12-28",
+"sec:0001628280-26-081208": "2026-12-28",
+"sec:0001171843-26-008268": "2026-12-28",
+"sec:0001193125-26-509126": "2026-12-28"
 },
 "budget": {
-"day": "2026-12-27",
-"n": 2
+"day": "2026-12-28",
+"n": 6
 },
 "fails": {
 "ir:0000804328-26-000127": 1
 },
-"websuche_tag": "2026-12-27"
+"websuche_tag": "2026-12-28"
 }
