@@ -323,10 +323,10 @@ function waehle(f){
   var ann=$("hh-ann");
   if(hat){ann.hidden=false;ann.innerHTML='<b>Grün hinterlegt</b> = aus dem Aktien-Hub übernommen. Kurswachstum steht dort nicht und bleibt deine Annahme.'}
   else{ann.hidden=false;ann.innerHTML='Für '+esc(f.n)+' fehlen Rendite oder Wachstum im Aktien-Hub. Trage die Werte von Hand ein.'}
-  var nx=$("hh-next"),links='<b>'+esc(f.n)+': Dividende und Kennzahlen</b>'
-    +'<a href="aktien-hub/'+f.u+'/">Ist die Dividende gedeckt?<small>Ausschüttungsquote, Bilanz und Verlauf im Aktien-Hub</small></a>'
-    +'<a href="grundlagen/ausschuettungsquote/">Was bedeutet die Ausschüttungsquote?<small>Erklärung in den Grundlagen</small></a>';
-  if(f.r>0)links+='<a href="aktien-hub/'+f.u+'/dividende/">Dividendenhistorie<small>Auszahlungen über die Jahre und Termine</small></a>';
+  var nx=$("hh-next"),links='<b>'+esc(f.n)+': weiter</b>'
+    +'<a href="aktien-hub/'+f.u+'/">Firmenseite<small>Kennzahlen, Bilanz und Charts</small></a>'
+    +'<a href="aktien-hub/vergleich/?s='+encodeURIComponent(f.s)+'">Aktienvergleich<small>Kennzahlen neben ähnlichen Firmen</small></a>';
+  if(f.r>0)links+='<a href="aktien-hub/'+f.u+'/dividende/">Dividendenseite<small>Historie, Termine und Ausschüttungsquote</small></a>';
   nx.innerHTML=links;nx.hidden=false;
   var qs=window.HubSteuer?window.HubSteuer.quellensteuer(f.l):null;if(qs!=null)$("hqs").value=qs;
   if(hat)szenarioZeile(f);else{$("hh-sz").hidden=true}
