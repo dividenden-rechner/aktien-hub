@@ -20,4 +20,19 @@
     return { opt: r1(opt), mit: r1(mit), pes: r1(pes), hinweis: hinweis };
   }
   root.HubSzen = { fuer: szenarien };
+
+  /* Steuer auf die Jahresdividende (deutscher Steuersitz).
+     Quellensteuer wird im Ausland sofort einbehalten, der Sparer-Pauschbetrag wirkt nur auf die deutsche Steuer.
+     Angerechnet wird die ausländische Steuer bis höchstens 15 % der Dividende und höchstens bis zur deutschen Steuer. */
+  var DE_SATZ = 0.26375;
+  function steuer(brutto, satz, freibetrag, quelle) {
+    var t = satz || 0, f = Math.max(0, freibetrag || 0), q = Math.max(0, quelle || 0);
+    if (!(brutto > 0) || Math.abs(t - DE_SATZ) > 0.0001 || (!f && !q)) return { netto: brutto - brutto * t, steuer: brutto * t };
+    var quellen = brutto * q, anr = Math.min(q, 0.15) * brutto;
+    var de = Math.max(0, Math.max(0, brutto - f) * t - anr);
+    return { netto: brutto - quellen - de, steuer: quellen + de };
+  }
+  /* Quellensteuer, die das Land bei Dividenden an deutsche Anleger üblicherweise einbehält (in %) */
+  var QST = { DE: 0, US: 15, GB: 0, HK: 0, SG: 0, NL: 15, CH: 35, FR: 12.8, JP: 15.315, CA: 15, ES: 19, IT: 26, SE: 30, DK: 27, NO: 25, BE: 30, AT: 27.5, FI: 35, IE: 25 };
+  root.HubSteuer = { netto: steuer, quellensteuer: function (land) { return land && QST.hasOwnProperty(land) ? QST[land] : null; } };
 })(window);
