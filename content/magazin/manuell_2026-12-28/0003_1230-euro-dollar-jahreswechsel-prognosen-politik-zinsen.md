@@ -10,7 +10,7 @@ typ: artikel
 foto_fokus: "euro dollar banknotes currency"
 quelle_name: "Euronews, Börsen-Zeitung, Reuters, Bundesbank, KfW Research, Flossbach von Storch Research Institute, IW Köln, DIW, ZEW, LBBW, McKinsey, SWP; Kursdaten (aggregiert)"
 image: https://images.unsplash.com/photo-1622760274068-a26adafc984f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8ZXVybyUyMGFuZCUyMHVzJTIwZG9sbGFyJTIwYmFua25vdGVzfGVufDF8MHx8fDE3OTg0NTQ1OTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: A pile of 20, 100 Euro (EUR), and 20, 100 Dollar (USD) banknotes."
+image_alt: "Euro- und Dollar-Banknoten nebeneinander"
 image_credit: "Foto: Ibrahim Boran auf Unsplash"
 image_source: https://unsplash.com/photos/100-us-dollar-bill-_aUwE2DnIPg?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@ibrahimboran?utm_source=dividenden-rechner&utm_medium=referral
