@@ -193,6 +193,17 @@
           plugins: { title: { display: true, text: z ? "Szenarien: jährliche Netto-Dividende je Dividendenwachstum" : "Szenarien: jährliche Netto-Dividende bei ±2 Prozentpunkten Dividendenwachstum" }, tooltip: { callbacks: { label: tipMoney } } }
         }
       });
+      /* Mit gewählter Aktie: Endkapital und erste Netto-Dividende für alle drei Szenarien gleichzeitig */
+      var szen = $("g-szen");
+      if (szen) {
+        if (z) {
+          szen.innerHTML = [["Pessimistisch", z.pes], ["Mittel", z.mit], ["Optimistisch", z.opt]].map(function (n) {
+            var rr = growthCalc(Object.assign({}, o, { divwachstum: n[1] }));
+            return '<div class="kpi"><b>' + money(rr.endkapital) + '</b><span>Endkapital, ' + n[0] + " (" + f1(n[1]) + " p. a.)</span><span>Netto-Dividende im ersten Jahr: " + money(rr.rows[0].netto) + "</span></div>";
+          }).join("");
+          szen.hidden = false;
+        } else { szen.innerHTML = ""; szen.hidden = true; }
+      }
       var tb = $("g-rows"); tb.innerHTML = "";
       r.rows.forEach(function (x) {
         var tr = document.createElement("tr");

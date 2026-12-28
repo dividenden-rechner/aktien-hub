@@ -77,11 +77,13 @@ def zm_info(s, r):
     return E._zahlmonate_n(s, r) if hasattr(E, "_zahlmonate_n") else (None, [])
 
 
-def lade():
+def lade(mit_bdc=False):
+    """Die Firmen für die Ranglisten. mit_bdc: BDCs ohne Jahresdividende zulassen (nur für die BDC-Liste)."""
     W = json.load(open("data/kennzahlen.json", encoding="utf-8"))["werte"]
+    bdc_daten(W)
     out = {}
     for s, r in W.items():
-        if r.get("name") and (r.get("dividende") or 0) > 0 and r.get("land") in (EUROPA | {"US", "JP"}) and (r.get("rendite") or 0) > 0 \
+        if r.get("name") and ((r.get("dividende") or 0) > 0 or (mit_bdc and r.get("bdc"))) and r.get("land") in (EUROPA | {"US", "JP"}) and (r.get("rendite") or 0) > 0 \
                 and (r.get("boersenwert_eur") or 0) > 0 and r.get("kurs_eur"):
             out[s] = r
     import umbenennung as _umb
@@ -219,6 +221,35 @@ def f_beste(W, ks):
     return {s: 0.30 * se[s] + 0.25 * fc[s] + 0.15 * dw[s] + 0.15 * gw[s] + 0.15 * uw[s] for s in kand}, kand
 
 
+def ist_reit_oder_bdc(r):
+    return bool(r.get("bdc")) or r.get("sektor") in ("Real Estate", "BDC")
+
+
+def bdc_daten(W):
+    """NII-Deckung je BDC aus den letzten vier Quartalen (data/bdc.json). Nur, wenn die Quartale aktuell sind und alle vier Dividenden enthalten."""
+    b = json.load(open("data/bdc.json", encoding="utf-8")).get("firmen") or {}
+    for s, v in b.items():
+        r = W.get(s)
+        if not r:
+            continue
+        r["bdc"] = True
+        if not r.get("land"):
+            r["land"] = "US"   # BDCs in data/bdc.json sind US-Gesellschaften
+        q = sorted(v.get("quartale") or [], key=lambda x: x.get("periode_ende") or "")[-4:]
+        if len(q) < 4:
+            continue
+        ende = datetime.date.fromisoformat(q[-1]["periode_ende"])
+        if (HEUTE - ende).days > 200:
+            continue
+        nii = sum(x.get("nii_je_aktie") or 0 for x in q)
+        div = sum((x.get("dividende_regulaer") or 0) + (x.get("dividende_zusatz") or 0) for x in q)
+        if nii > 0 and div > 0 and all((x.get("dividende_regulaer") or x.get("dividende_zusatz")) for x in q):
+            r["nii_deckung"] = nii / div * 100
+            r["nii_stichtag"] = q[-1]["periode_ende"]
+            if not r.get("rendite") and r.get("kurs_usd"):
+                r["rendite"] = div / r["kurs_usd"] * 100
+
+
 def einfach(feld, lo=None, hi=None, extra=None, absteigend=True):
     def f(W, ks):
         kand = {}
@@ -231,6 +262,15 @@ def einfach(feld, lo=None, hi=None, extra=None, absteigend=True):
             kand[s] = r
         return {s: (r[feld] if absteigend else -r[feld]) for s, r in kand.items()}, kand
     return f
+
+
+def f_reits(W, ks):
+    return einfach("rendite", lo=1.99, hi=15, extra=lambda r: r.get("sektor") == "Real Estate" and not r.get("bdc")
+                   and r.get("ffo_ausschuettung") is not None and r["ffo_ausschuettung"] <= 150)(W, ks)
+
+
+def f_bdcs(W, ks):
+    return einfach("rendite", lo=1.99, hi=20, extra=lambda r: bool(r.get("bdc")) and r.get("nii_deckung") is not None)(W, ks)
 
 
 def f_zahler(W, ks):
@@ -421,7 +461,9 @@ M = {
     "beste": (f_beste, "Beste Dividendenaktien", ("Rendite", pct("rendite")), ("Ausschüttung (FCF)", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
     "banken": (f_banken, "Beste Banken-Aktien", ("Rendite", pct("rendite")), ("Ausschüttung auf Gewinn", lambda r: de(r["ausschuettung"], 0) + " %")),
     **{f"sek_{k}": (f_sektor(v[0]), f"Beste {v[1]}", ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")) for k, v in SEKTOR_LISTEN.items()},
-    "rendite": (einfach("rendite", lo=3, hi=15, extra=lambda r: (r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] <= 100)), "Höchste Dividendenrenditen",
+    "reits": (f_reits, "REITs mit hoher Rendite", ("Rendite", pct("rendite")), ("Payout FFO †", lambda r: de(r["ffo_ausschuettung"], 0) + " %")),
+    "bdcs": (f_bdcs, "BDCs mit hoher Rendite", ("Rendite", pct("rendite")), ("NII-Deckung ‡", lambda r: de(r["nii_deckung"], 0) + " %")),
+    "rendite": (einfach("rendite", lo=3, hi=15, extra=lambda r: (not ist_reit_oder_bdc(r)) and (r.get("fcf_ausschuettung") is None or r["fcf_ausschuettung"] <= 100)), "Höchste Dividendenrenditen",
                 ("Rendite", pct("rendite")), ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–")),
     "dwachstum": (einfach("div_wachstum_5j", lo=3, hi=40, extra=lambda r: r["rendite"] <= 15), "Stärkstes Dividendenwachstum", ("Wachstum 5 J.", pct("div_wachstum_5j")), ("Rendite", pct("rendite"))),
     "umsatz5": (einfach("umsatz_wachstum_5j", lo=3, hi=60, extra=lambda r: r["rendite"] <= 15), "Größtes Umsatzwachstum", ("Umsatz 5 J. p. a.", pct("umsatz_wachstum_5j")), ("Rendite", pct("rendite"))),
@@ -431,7 +473,7 @@ M = {
     "kings": (einfach("dividendenserie", lo=49, hi=98), "Dividend Kings", ("Erhöhungen", lambda r: f"{r['dividendenserie']} Jahre"), ("Rendite", pct("rendite"))),
     "zahler": (f_zahler, "Größte Dividendenzahler", ("Ausschüttung", lambda r: de(r["dividenden_usd"] / 1e9, 1) + " Mrd. $"), ("Rendite", pct("rendite"))),
     "guenstig": (einfach("kgv", lo=3, hi=15, extra=lambda r: r["rendite"] >= 2 and r["rendite"] <= 15, absteigend=False), "Günstige Dividendenaktien", ("KGV", lambda r: de(r["kgv"])), ("Rendite", pct("rendite"))),
-    "sicher": (einfach("fcf_ausschuettung", lo=0, hi=60, extra=lambda r: 2.5 <= r["rendite"] <= 15, absteigend=False), "Dividenden mit viel Luft", ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–"), ("Rendite", pct("rendite"))),
+    "sicher": (einfach("fcf_ausschuettung", lo=0, hi=60, extra=lambda r: 2.5 <= r["rendite"] <= 15 and not ist_reit_oder_bdc(r), absteigend=False), "Dividenden mit viel Luft", ("Deckung", lambda r: (de(r["fcf_ausschuettung"], 0) + " %") if r.get("fcf_ausschuettung") is not None else "–"), ("Rendite", pct("rendite"))),
     "marge": (einfach("nettomarge", lo=10, hi=80, extra=lambda r: 2 <= r["rendite"] <= 15), "Hohe Gewinnmargen", ("Nettomarge", pct("nettomarge")), ("Rendite", pct("rendite"))),
     "fcf": (einfach("fcf_rendite", lo=4, hi=30, extra=lambda r: 2 <= r["rendite"] <= 15), "Hohe Cashflow-Rendite", ("FCF-Rendite", pct("fcf_rendite")), ("Rendite", pct("rendite"))),
     "monat": (f_monat, "Monatszahler", ("Zahlung", lambda r: "jeden Monat"), ("Rendite", pct("rendite"))),
@@ -460,6 +502,7 @@ for reg in ["welt", "usa", "europa", "de", "gb", "jp"]:
     PLAN.append(("guenstig", reg))
 for reg in ["welt", "usa", "europa"]:
     PLAN += [("sicher", reg), ("marge", reg), ("fcf", reg)]
+PLAN += [("reits", "usa"), ("reits", "welt"), ("bdcs", "usa")]
 PLAN += [("monat", "usa"), ("halb", "europa"), ("quartal", "usa"), ("quartal", "europa"), ("ueber10", "europa")]
 PLAN += [("banken", "welt")] + [(f"sek_{k}", "welt") for k in SEKTOR_LISTEN]
 
@@ -494,6 +537,8 @@ def titel_und_slug(metrik, reg):
         "halb": f"Halbjahreszahler {ort}: Dividendenaktien mit zwei Zahlungen im Jahr",
         "quartal": f"Quartalszahler {ort} mit hoher Rendite: Die Top 10",
         "ueber10": f"Dividendenrendite über 10 % in {ort}: Welche Aktien es gibt",
+        "reits": f"REITs mit hoher Rendite {ort}: Die Top 10 mit Payout auf FFO",
+        "bdcs": f"BDCs mit hoher Rendite {ort}: Ranking mit NII-Deckung",
     }[metrik]
     slug = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", (t.split(":")[0].lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")))).strip("-")
     slug = slug[:80].strip("-")
@@ -567,6 +612,8 @@ def satz_metrik(metrik, i, n, r, rg):
         "monat": [f"{n} zahlt in jedem Monat des Jahres eine Dividende.", f"Die Dividende kommt monatlich auf das Konto.", f"Zwölf Zahlungen im Jahr machen {n} zum Monatszahler."],
         "halb": [f"Die Dividende wird zweimal im Jahr gezahlt ({r.get('zahlmonate')}).", f"{n} zahlt halbjährlich, nämlich im {r.get('zahlmonate')}.", f"Zwei Zahlungen pro Jahr ({r.get('zahlmonate')})."],
         "quartal": [f"Die Dividende kommt vierteljährlich ({r.get('zahlmonate')}), die Rendite liegt bei {de(r['rendite'])} %.", f"{n} zahlt jedes Quartal und kommt auf {de(r['rendite'])} % Rendite.", f"Vier Zahlungen im Jahr ({r.get('zahlmonate')}) bei {de(r['rendite'])} % Rendite."],
+        "reits": [f"Die Rendite von {de(r['rendite'])} % steht hier einer Ausschüttung von {de(r['ffo_ausschuettung'], 0)} % des FFO gegenüber.", f"Gemessen am FFO, nicht am Gewinn, zahlt {n} laut dieser Liste {de(r['ffo_ausschuettung'], 0)} % aus.", f"Bei REITs zählt der FFO: {de(r['ffo_ausschuettung'], 0)} % Payout auf FFO stehen auf dieser Liste für {n}."],
+        "bdcs": [f"Die Rendite von {de(r['rendite'])} % liegt bei einem BDC, dessen Nettoertrag aus Zinsen die Dividende zu {de(r['nii_deckung'], 0)} % deckt.", f"Die NII-Deckung von {de(r['nii_deckung'], 0)} % stammt aus den letzten vier Quartalen, Stand {r.get('nii_stichtag', '')}.", f"Bei BDCs zählt der Nettoertrag aus Zinsen, nicht der Gewinn: {n} kommt hier auf {de(r['nii_deckung'], 0)} %."],
         "ueber10": [f"Die Rendite von {de(r['rendite'])} % liegt über der Marke von 10 %.", f"{de(r['rendite'])} % Dividendenrendite sind hier ein Warnsignal und eine Chance zugleich.", f"Mit {de(r['rendite'])} % Rendite steht {n} auf dieser Liste."],
     }[metrik]
     return rg.choice(v)
@@ -724,7 +771,7 @@ def faq(metrik, reg, ort_text, kriterium, lo):
 
 
 def kriterium_text(metrik):
-    return {"beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
+    return {"reits": "der Dividendenrendite, bei REITs mit Ausschüttung auf den FFO unter 150 Prozent", "bdcs": "der Dividendenrendite, bei BDCs mit einer NII-Deckung aus den letzten vier Quartalen", "beste": "keine Kürzung der Dividende, eine Dividendenserie von mindestens 10 Jahren, ein Börsenwert von mindestens 50 Milliarden Euro (bei kleineren Regionen stufenweise weniger), Rendite zwischen 2 und 7 Prozent, Ausschüttung auf den freien Cashflow bis 80 Prozent, wachsender Umsatz und Gewinn über fünf Jahre, Eigenkapitalrendite von mindestens 8 Prozent und Verschuldung bis 3 mal EBITDA . Die Reihenfolge richtet sich nach Dividendenserie, Cashflow-Deckung, Dividendenwachstum sowie Gewinn- und Umsatzwachstum", "rendite": "der Dividendenrendite (3 bis 15 Prozent, Deckung höchstens 100 Prozent des freien Cashflows)",
             "dwachstum": "dem jährlichen Dividendenwachstum der letzten fünf Jahre (zwischen 3 und 40 Prozent)", "umsatz5": "dem durchschnittlichen Umsatzwachstum der letzten fünf Jahre",
             "umsatz1": "dem Umsatzwachstum im letzten Geschäftsjahr", "gewinn5": "dem durchschnittlichen Gewinnwachstum der letzten fünf Jahre",
             "serie": "der Zahl der Jahre mit Dividendenerhöhung in Folge", "kings": "der Zahl der Jahre mit Dividendenerhöhung in Folge (mindestens 50)",
@@ -753,6 +800,8 @@ def intro(metrik, reg, ort_text, lo, n):
          "monat": f"Monatliche Dividenden helfen beim Planen. Diese Liste zeigt Aktien {ort_text}, die in jedem Monat zahlen.",
          "halb": f"Halbjährliche Dividenden sind in Europa verbreitet. Diese Liste zeigt Aktien {ort_text}, die zweimal im Jahr im Abstand von sechs Monaten zahlen.",
          "quartal": f"Vierteljährliche Zahlungen sind in den USA der Standard. Diese Liste zeigt die Quartalszahler {ort_text} mit der höchsten Rendite.",
+         "reits": f"REITs zahlen hohe Renditen, deren Deckung misst man am FFO statt am Gewinn oder Cashflow. Diese Liste zeigt REITs {ort_text} mit hoher Rendite und dem Anteil der Ausschüttung am FFO.",
+         "bdcs": f"BDCs reichen ihre Erträge weitgehend aus. Diese Liste zeigt BDCs {ort_text} mit hoher Rendite und dem Verhältnis von Nettoertrag aus Zinsen (NII) zur Dividende.",
          "ueber10": f"Eine Rendite von mehr als 10 Prozent ist selten. Diese Liste zeigt die Aktien {ort_text}, die diese Marke erreichen.", "banken": f"Banken zahlen oft hohe Dividenden, aber ihr Gewinn schwankt mit Zinsen und Kreditrisiken. Diese Liste zeigt Banken {ort_text}, deren Dividende nicht gekürzt wurde und die nur einen Teil ihres Gewinns ausschütten."}.get(metrik, f"Diese Liste zeigt die besten Dividendenaktien {ort_text} dieser Branche. Rendite, Ausschüttung und Cashflow entscheiden, nicht die Länge der Dividendenserie.")
     if metrik in ("serie", "kings"):   # vollständige Liste ist die Hauptseite zum Thema (13.12.2026)
         a += " Alle Dividend Kings und Dividendenaristokraten stehen in der [vollständigen Liste](/dividende/aristokraten/)."
@@ -767,6 +816,8 @@ def zahlmonate_wert(s, r):
 def erzeuge(metrik, reg, W, nr):
     fn, _, c2, c3 = M[metrik]
     name, laender, lo, ort_text = REGION[reg]
+    if metrik == "bdcs":
+        lo = 0.1e9   # BDCs sind meist kleiner als die Regionsgrenze
     if metrik in ("monat", "ueber10", "halb", "beste") or metrik.startswith("sek_"):
         lo = 2e9
     ks = {s: r for s, r in W.items() if r["land"] in laender and r["boersenwert_eur"] >= lo}
@@ -793,6 +844,10 @@ def erzeuge(metrik, reg, W, nr):
     body += "## Die Top " + str(len(top)) + " im Überblick\n\n" + tabelle(zeilen, kopf_tab) + "\n"
     body += (f"\\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), "
              f"Stand {perf_stand()}.\n\n")
+    if metrik == "reits":
+        body += "† Payout FFO: gezahlte Dividende geteilt durch den FFO je Aktie. FFO ist eine Näherung aus Gewinn plus Abschreibungen oder aus den Angaben des Unternehmens.\n\n"
+    if metrik == "bdcs":
+        body += "‡ NII-Deckung: Nettoertrag aus Zinsen (NII) je Aktie geteilt durch die Dividende je Aktie, Summe der letzten vier Quartale.\n\n"
     body += "## Die Firmen im Einzelnen\n\n"
     for i, s in enumerate(top, 1):
         body += firma_block(slug, metrik, i, s, ok[s])
@@ -801,7 +856,7 @@ def erzeuge(metrik, reg, W, nr):
     beschr = beschr.replace('"', "'")[:300]
     gruppe = {"beste": "Die Besten", "rendite": "Rendite und Sicherheit", "sicher": "Rendite und Sicherheit", "ueber10": "Rendite und Sicherheit", "dwachstum": "Wachstum", "umsatz5": "Wachstum", "umsatz1": "Wachstum",
               "gewinn5": "Wachstum", "serie": "Aristokraten und Kings", "kings": "Aristokraten und Kings", "zahler": "Die Größten", "guenstig": "Günstig und profitabel", "marge": "Günstig und profitabel",
-              "fcf": "Günstig und profitabel", "monat": "Zahlrhythmus", "halb": "Zahlrhythmus", "quartal": "Zahlrhythmus", "banken": "Branchen"}.get(metrik, "Branchen" if metrik.startswith("sek_") else "Die Besten")
+              "fcf": "Günstig und profitabel", "reits": "REITs und BDCs", "bdcs": "REITs und BDCs", "monat": "Zahlrhythmus", "halb": "Zahlrhythmus", "quartal": "Zahlrhythmus", "banken": "Branchen"}.get(metrik, "Branchen" if metrik.startswith("sek_") else "Die Besten")
     kopf = (f'---\ntitle: "{t}"\ndescription: "{beschr}"\ndate: {HEUTE.isoformat()} 09:00\nupdated: {HEUTE.isoformat()}\nauthor: "Kilian Treß"\n'
             f'category: Ratgeber\ntyp: evergreen\nkein_logo: ja\ngruppe: "{gruppe}"\nregion: "{ORT[reg]}"\n---\n')
     return slug, kopf + "\n" + body
@@ -809,6 +864,7 @@ def erzeuge(metrik, reg, W, nr):
 
 def main():
     W = lade()
+    W_bdc = lade(mit_bdc=True)
     # alte Ranglisten (frueherer Lauf) entfernen
     for d in glob.glob("content/magazin/92*_*"):
         shutil.rmtree(d)
@@ -819,7 +875,7 @@ def main():
     os.makedirs(ORDNER, exist_ok=True)
     done, slugs = 0, set()
     for metrik, reg in PLAN:
-        res = erzeuge(metrik, reg, W, done)
+        res = erzeuge(metrik, reg, W_bdc if metrik == "bdcs" else W, done)
         if not res:
             print("übersprungen:", metrik, reg)
             continue
