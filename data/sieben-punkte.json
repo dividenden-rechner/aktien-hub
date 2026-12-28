@@ -289,7 +289,7 @@
    "name": "Altria",
    "datum": "2026-11-26",
    "seite": "dividende/altria/",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=P7Wt-gEfZJQ",
    "summe": 12,
    "kriterien": {
     "umsatz": {
@@ -518,6 +518,54 @@
     }
    },
    "kurs_eur": 28.54,
+   "stand": "2026-12-23"
+  },
+  {
+   "ticker": "KHC",
+   "name": "Kraft Heinz",
+   "datum": "2026-12-28",
+   "seite": "aktien-hub/kraft-heinz/",
+   "video": "https://www.youtube.com/watch?v=uzrTRuAmQSA",
+   "summe": 9,
+   "kriterien": {
+    "umsatz": {
+     "wert": -1.0,
+     "punkte": 0,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": null,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j",
+     "text": "zuletzt Verlust"
+    },
+    "rendite": {
+     "wert": 6.76,
+     "punkte": 3,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 0.0,
+     "punkte": 1,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 54.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 3.0,
+     "punkte": 0,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 12.57,
+     "punkte": 3,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 22.175,
    "stand": "2026-12-23"
   }
  ]

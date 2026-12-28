@@ -20,7 +20,7 @@
    "name": "Altria",
    "datum": "2026-11-26",
    "seite": "dividende/altria/",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=P7Wt-gEfZJQ"
   },
   {
    "ticker": "HSY",
@@ -83,6 +83,13 @@
      "text": "seit drei Jahren unverändert bei 13 EUR"
     }
    }
+  },
+  {
+   "ticker": "KHC",
+   "name": "Kraft Heinz",
+   "datum": "2026-12-28",
+   "seite": "aktien-hub/kraft-heinz/",
+   "video": "https://www.youtube.com/watch?v=uzrTRuAmQSA"
   }
  ]
 }

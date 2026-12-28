@@ -20,6 +20,7 @@ image_alt: "Foto zu The Kraft Heinz Company: A small bottle of Heinz Tomato Ketc
 image_credit: "Foto: Matt Popovich auf Unsplash"
 image_source: https://unsplash.com/photos/heinz-tomato-ketchup-bottle-7cO4Fquqqak?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@mattpopovich?utm_source=dividenden-rechner&utm_medium=referral
+youtube: uzrTRuAmQSA
 ---
 <!-- PRÜFEN: Aufmacherfoto ist das schon vorhandene Heinz-Foto vom Q3-Artikel (Unsplash). Wenn ein anderes gewünscht ist, bitte über die Foto-Anfrage neu suchen lassen. -->
 <!-- PRÜFEN: Kursangabe aus dem Screenshot von Divi (Lang & Schwarz, 12.11.2026 13:37 Uhr): 22,135 € (+1,63 %), in USD 24,541. Kursbild im Hub-Stil ist nachgebaut; die Kurve ist aus dem Screenshot ausgelesen und daher nur ungefähr. -->
