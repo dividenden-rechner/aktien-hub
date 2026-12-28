@@ -67,7 +67,7 @@
     for (var i = 1; i <= years; i++) {
       cap += annual; paid += annual;
       cap *= (1 + gp);
-      var gross = cap * y, tax = gross * t, net = gross - tax;
+      var gross = cap * y, st = root.HubSteuer ? root.HubSteuer.netto(gross, t, o.freibetrag, o.quellensteuer) : { netto: gross - gross * t, steuer: gross * t }, tax = st.steuer, net = st.netto;
       total += net;
       var re = 0;
       if (o.reinvest) { cap += net; re = net; }
@@ -80,10 +80,10 @@
   /** Szenarien: Dividendenwachstum -2 / 0 / +2 Prozentpunkte, Netto-Dividende je Jahr. */
   function scenarios(o, z) {
     if (z) return [z.pes, z.mit, z.opt].map(function (g) {
-      return growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: g, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, reinvest: o.reinvest }).rows.map(function (x) { return x.netto; });
+      return growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: g, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, freibetrag: o.freibetrag, quellensteuer: o.quellensteuer, reinvest: o.reinvest }).rows.map(function (x) { return x.netto; });
     });
     return [-0.02, 0, 0.02].map(function (mod) {
-      var r = growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: Math.max(0, (o.divwachstum / 100 + mod)) * 100, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, reinvest: o.reinvest });
+      var r = growthCalc({ start: o.start, monat: o.monat, rendite: o.rendite, divwachstum: Math.max(0, (o.divwachstum / 100 + mod)) * 100, kurswachstum: o.kurswachstum, jahre: o.jahre, steuer: o.steuer, freibetrag: o.freibetrag, quellensteuer: o.quellensteuer, reinvest: o.reinvest });
       return r.rows.map(function (x) { return x.netto; });
     });
   }
@@ -156,10 +156,10 @@
       updateTax();
       var o = {
         start: num("g-start"), monat: num("g-rate"), rendite: num("g-yield"), divwachstum: num("g-dg"),
-        kurswachstum: num("g-pg"), jahre: num("g-years"), steuer: Number($("g-tax").value), reinvest: $("g-re").value === "1"
+        kurswachstum: num("g-pg"), jahre: num("g-years"), steuer: Number($("g-tax").value), freibetrag: num("g-free") || 0, quellensteuer: (num("g-qst") || 0) / 100, reinvest: $("g-re").value === "1"
       };
       for (var k in o) { if (k !== "reinvest" && isNaN(o[k])) { set("g-err", "Bitte alle Felder mit Zahlen füllen."); return; } }
-      if (o.start < 0 || o.monat < 0 || o.rendite < 0 || o.divwachstum < 0 || o.kurswachstum < 0) { set("g-err", "Bitte nur nicht negative Werte eingeben."); return; }
+      if (o.start < 0 || o.monat < 0 || o.rendite < 0 || o.divwachstum < 0 || o.kurswachstum < 0 || o.freibetrag < 0 || o.quellensteuer < 0) { set("g-err", "Bitte nur nicht negative Werte eingeben."); return; }
       if (!(o.jahre >= 1 && o.jahre <= 60)) { set("g-err", "Anlagedauer: 1 bis 60 Jahre."); return; }
       set("g-err", "");
       var r = growthCalc(o);

@@ -28,6 +28,7 @@ def _eintrag(sym, name, slug, kz):
         "u": slug,
         "r": _zahl(kz.get("rendite")),
         "g": _zahl(kz.get("div_wachstum_5j")),
+        "l": kz.get("land") or None,
         "g1": _zahl(kz.get("div_wachstum_1j")),
         "g10": _zahl(kz.get("div_wachstum_10j")),
         "k": _zahl(kz.get("kurs_eur")),
