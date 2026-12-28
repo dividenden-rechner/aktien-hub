@@ -14,6 +14,7 @@ image_alt: "Euro- und Dollar-Banknoten nebeneinander"
 image_credit: "Foto: Ibrahim Boran auf Unsplash"
 image_source: https://unsplash.com/photos/100-us-dollar-bill-_aUwE2DnIPg?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@ibrahimboran?utm_source=dividenden-rechner&utm_medium=referral
+logo_file: assets/logos/euro.mono.png
 ---
 Zum Jahreswechsel kostet ein Euro rund 1,07 Dollar, ein Dollar also etwa 0,93 Euro. Im Januar lag der Kurs noch über 1,20, seitdem hat die Gemeinschaftswährung gut neun Prozent verloren. Es ist das schwächste Euro-Jahr seit 2015. Vor einem Jahr hatten viele Banken genau das Gegenteil erwartet: J.P. Morgan sah den Euro im Sommer 2025 zum Jahresende bei 1,20 und im ersten Halbjahr 2026 bei 1,22, auch die LBBW rechnete noch im Jahresausblick mit 1,22 für Ende 2026. Was ist passiert?
 
