@@ -25,8 +25,9 @@ HAUPTSTADT = {
  "usa": ("Washington DC", "Washington"),
 }
 
-EXTRA = {"hongkong": ("Hong Kong Legislative Council", "Hong Kong flag government headquarters", "Hong Kong Tamar Central Government Complex"),
+EXTRA = {"hongkong": ("Hong Kong skyline Bauhinia flag", "Hong Kong Central Government Offices", "Hong Kong Golden Bauhinia Square"),
          "indonesien": ("Jakarta National Monument flag", "Jakarta presidential palace", "Jakarta city hall Balai Kota"),
+         "polen": ("Warsaw Sejm parliament", "Warsaw Palace of Culture and Science", "Warsaw Royal Castle Poland flag"),
          "daenemark": ("Copenhagen Christiansborg Palace parliament", "Copenhagen Christiansborg flag"),
          "niederlande": ("Amsterdam city hall Stopera", "Amsterdam Royal Palace Dam Square flag")}
 
