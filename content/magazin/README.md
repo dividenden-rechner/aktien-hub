@@ -3,13 +3,12 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (3)
+### Vorschau auf der Testseite (2)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 29.12.2026 18:30 | Wall-Street-Banken kassieren 55 Prozent mehr Gebühren für Börsengänge, doch im Aktienhandel verdienen sie ein Vielfaches | [manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md) |
 | 28.12.2026 07:30 | FIS: Warum die Aktie um zwei Drittel fiel und was die hohe Rendite wert ist | [manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md) |
 | 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 
@@ -22,11 +21,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (978)
+### Online (980)
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 29.12.2026 15:30 | Alphabet meldet Cyber-Vorfall mit Abfluss von Gemini-Modellcode | [79738770_2026-12-29/8469_1530-alphabet-cyber-vorfall-gemini-code.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8469_1530-alphabet-cyber-vorfall-gemini-code.md) |
+| 29.12.2026 19:10 | Hacker stiehlt den Code von zwei Gemini-Modellen: Der erste bekannte Fall dieser Art trifft Alphabet an einer empfindlichen Stelle | [manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md) |
+| 29.12.2026 18:45 | Moderna gewinnt den Patentstreit um den Corona-Impfstoff, und Pfizer und BioNTech schauen genau hin | [manuell_2026-12-29/0002_1845-moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0002_1845-moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit.md) |
+| 29.12.2026 18:30 | Wall-Street-Banken kassieren 55 Prozent mehr Gebühren für Börsengänge, doch im Aktienhandel verdienen sie ein Vielfaches | [manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md) |
 | 29.12.2026 12:51 | Prognose steigt auf 1,55 bis 1,75 Mt Konzentrat: Tianqi Lithium weitet Abbau nach 1,41 Mt im Vorjahr aus | [79738770_2026-12-29/8748_1251-tianqi-lithium-greenbushes-foerderung-ausbau-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8748_1251-tianqi-lithium-greenbushes-foerderung-ausbau-2026.md) |
 | 29.12.2026 12:51 | Mehr als 1,3 Billionen JPY teuer: Sumitomo Mitsui plant Einstieg bei Yes Bank | [79738770_2026-12-29/8748_1251-sumitomo-mitsui-yes-bank-uebernahme-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8748_1251-sumitomo-mitsui-yes-bank-uebernahme-2026.md) |
 | 29.12.2026 12:51 | Singapore Airlines: Nettoergebnis sinkt um 67,8 % wegen Air-India-Verlusten | [79738770_2026-12-29/8748_1251-singapore-airlines-nettoergebnis-sinkt-um-67-8-prozent-wegen-air-india.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8748_1251-singapore-airlines-nettoergebnis-sinkt-um-67-8-prozent-wegen-air-india.md) |

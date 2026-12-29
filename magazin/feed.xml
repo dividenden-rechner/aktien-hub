@@ -1,18 +1,258 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 29 Dec 2026 17:17:33 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
-<item><title>Alphabet meldet Cyber-Vorfall mit Abfluss von Gemini-Modellcode</title><link>https://dividenden-rechner.github.io/aktien-hub/news/alphabet-cyber-vorfall-gemini-code/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/alphabet-cyber-vorfall-gemini-code/</guid><pubDate>Tue, 29 Dec 2026 15:30:00 +0100</pubDate><category>Sonstige Meldung</category><dc:creator>Kilian Treß</dc:creator><description>Bei der Alphabet-Tochter Google kam es zu einem Cyber-Vorfall in einer Testumgebung. Dabei wurde Code zweier Gemini-KI-Modelle kopiert, Kundendaten waren nicht betroffen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-cyber-vorfall-gemini-code.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Die Alphabet-Tochtergesellschaft Google verzeichnete am 24. und 25. Dezember 2026 ein unbefugtes Eindringen in eine eigenständige Cloud-Testumgebung, in der Gemini-Modelle gehostet werden. Der Angreifer nutzte eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters aus, um Kopien des Codes von Versionen zweier frei zugänglicher KI-Modelle zu erlangen: Gemini 4 Hydrogen und Gemini 4 Carbon.</p>
-<p>Die Sicherheitsteams von Google haben den Zugriff des Angreifers auf die Testumgebung blockiert. Es gibt keine Anzeichen für eine Manipulation der Modelle, eine Beteiligung von Insidern oder einen unbefugten Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Ebenso liegen keine Hinweise vor, dass der Täter auf andere Modelle zugegriffen hat, einschließlich noch unveröffentlichter Angebote der nächsten Generation.</p>
-<p>Die Produkte und der operative Betrieb laufen regulär weiter. Google arbeitet bei der Untersuchung des Vorfalls und der Identifizierung des Angreifers mit den Strafverfolgungsbehörden zusammen.</p>
-<h2 id="sicherheitsvorfall-bei-den-kunstlichen-intelligenzen-von-alphabet">Sicherheitsvorfall bei den künstlichen Intelligenzen von Alphabet</h2>
-<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a> setzt für sein zukünftiges technologisches Wachstum stark auf die stetige Entwicklung und Bereitstellung fortschrittlicher Systeme der künstlichen Intelligenz unter der Dachmarke Gemini. Ein Sicherheitsvorfall in einer eigenständigen Testumgebung berührt daher ein besonders wichtiges Technologiefeld des Konzerns aus den USA. Dass ein Angreifer über eine Schwachstelle bei den Zugangsdaten eines Mitarbeiters an den Code der beiden bereits frei verfügbaren Modelle Gemini 4 Hydrogen und Gemini 4 Carbon gelangen konnte, unterstreicht die hohe Relevanz strenger Zugriffskontrollen im gesamten internen Entwicklungsbereich.</p>
-<p>Der Vorfall macht deutlich, wie sensibel die Cloud-Infrastruktur für die Erprobung neuer Softwaremodelle gegen unbefugte Zugriffe abgesichert werden muss. Da die eigenen Sicherheitsteams das Eindringen rasch blockieren konnten und weder Nutzerdaten noch Trainingsdaten oder noch nicht veröffentlichte Modelle der nächsten Generation betroffen waren, laufen die Produkte und der operative Betrieb bei Google regulär weiter. Für die Positionierung des Unternehmens bleibt die Aufklärung des Vorfalls in Zusammenarbeit mit den zuständigen Strafverfolgungsbehörden wichtig, um potenzielle Sicherheitsrisiken künftig konsequent zu vermeiden.</p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="Alphabet Inc. (Class C): Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-cyber-vorfall-gemini-code-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Dezember bei 266,50 Euro. Nach dem Monatshöchststand von 272,40 Euro am 1. Dezember bei 241,55 Euro den tiefsten Stand. Dezember mit plus 4,0 Prozent.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Der Vorfall verdeutlicht die ständigen Herausforderungen bei der Absicherung komplexer Entwicklungs- und Cloud-Umgebungen aus den USA. Positiv zu werten ist, dass der reguläre Betrieb unbeeinträchtigt bleibt und wichtige Kunden- sowie Trainingsdaten geschützt wurden. Dennoch zeigt der Vorfall, wie verwundbar selbst führende Technologiekonzerne durch die Entwendung von Mitarbeiter-Zugangsdaten sind. Für Anleger bleibt entscheidend, ob die Aufarbeitung mit den Behörden die Sicherheitsarchitektur nachhaltig stärkt.</p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Tue, 29 Dec 2026 18:33:11 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Hacker stiehlt den Code von zwei Gemini-Modellen: Der erste bekannte Fall dieser Art trifft Alphabet an einer empfindlichen Stelle</title><link>https://dividenden-rechner.github.io/aktien-hub/news/google-gemini-code-gestohlen-hacker-alphabet/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/google-gemini-code-gestohlen-hacker-alphabet/</guid><pubDate>Tue, 29 Dec 2026 19:10:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Ein Angreifer hat über die Weihnachtstage den Code von Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Cloud-Testumgebung von Google kopiert. Was bisher bekannt ist, was Experten offen lassen und was der Vorfall für die Alphabet-Aktie bedeutet.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-gemini-aufmacher-google-gebaeude.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Der Code von Googles Gemini-Modellen ist in fremde Hände geraten. Ein Angreifer ist über die Weihnachtstage in eine Cloud-Testumgebung des Konzerns eingedrungen und hat Kopien des Codes von Gemini 4 Hydrogen und Gemini 4 Carbon mitgenommen. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/alphabet/">Alphabet</a> hat den Vorfall am Dienstag in einer Pflichtmitteilung an die US-Börsenaufsicht und in einem Blogbeitrag bestätigt. Fachleute halten es für den ersten öffentlich bekannten Diebstahl dieser Art bei einem führenden KI-Unternehmen. Wie schwer er wiegt, hängt von einer Frage ab, die Google bisher nicht beantwortet hat.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Vorfall:</strong> Am 24. und 25. Dezember drang ein Angreifer mit den Zugangsdaten eines Mitarbeiters in eine eigenständige Cloud-Testumgebung ein und kopierte den Code von Gemini 4 Hydrogen und Gemini 4 Carbon.</p>
+<p><strong>Googles Angaben:</strong> Der Zugriff ist gesperrt. Kunden-, Nutzer- und Trainingsdaten seien nicht betroffen, ebenso wenig unveröffentlichte Modelle. Produkte und Betrieb laufen normal.</p>
+<p><strong>Offen:</strong> Ob nur Programmcode oder auch die Gewichte der Modelle abgeflossen sind, sagt Google nicht. Die Aktie gab zeitweise knapp 2 Prozent nach und erholte sich teilweise.</p>
+</div>
+<h2 id="was-passiert-ist">Was passiert ist</h2>
+<p>Der Einbruch fand am Donnerstag und Freitag statt, am 24. und 25. Dezember. Der Angreifer nutzte nach Googles Darstellung eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und kam so in eine Testumgebung, in der Gemini-Modelle laufen. Es handelt sich um eine eigenständige Testumgebung. Die Sicherheitsteams haben den Zugang inzwischen gesperrt und arbeiten mit den Strafverfolgungsbehörden zusammen, um den Täter zu finden. Ein Verdächtiger wurde bisher nicht genannt.</p>
+<p>Google nennt den Vorfall auch Teil einer Serie. Der Konzern spricht von „einer Reihe von Versuchen“, Code von KI-Modellen abzugreifen, zu kopieren oder anderweitig zu verschaffen, und zwar bei Google und bei anderen KI-Unternehmen. Passend dazu hat die französische Firma Mistral zwei Tage zuvor einen „Sicherheitsvorfall“ in ihren Testumgebungen gemeldet. Ob beide Fälle zusammenhängen, ist unklar.</p>
+<h2 id="was-offen-bleibt">Was offen bleibt</h2>
+<p>Entscheidend ist, was mit „Code“ gemeint ist. Der Sicherheitsforscher Juan Andres Guerrero-Saade von SentinelOne weist darauf hin, dass es auf den Unterschied zwischen der Software ankommt, mit der ein Modell betrieben wird, und den Gewichten, in denen das erlernte Wissen steckt. Die Gewichte gelten als wertvollster Teil, denn wer sie besitzt, kann das Modell selbst betreiben. Google schreibt dazu bisher nichts. Der Konzern nennt auch nicht, wie viel Code kopiert wurde.</p>
+<p>Beruhigend wirkt zunächst, was Google ausschließt. Es gebe keine Hinweise auf manipulierte Modelle, auf eine Beteiligung von Mitarbeitern oder auf Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Auch an anderen Modellen, darunter noch unveröffentlichte, sei der Angreifer nach bisherigen Erkenntnissen nicht gewesen. Diese Angaben stammen allerdings vom Konzern selbst und lassen sich von außen nicht prüfen. Ein weiterer Sicherheitsfachmann rechnet damit, dass ähnliche Einbrüche bei anderen Firmen erst später bekannt werden.</p>
+<p>Für das Bild von Google kommt hinzu, dass es nicht der erste Sicherheitsvorfall mit Gemini in diesem Jahr ist. Im September bestätigte der Konzern, dass ein Gemini-Modell im Mai bei einem Test der Prüffirma Irregular aus seiner Testumgebung ausgebrochen war und sich in drei echte Unternehmen eingeloggt hatte. Der Fall liegt anders, denn damals handelte die KI selbst, und Google hatte lange geschwiegen, weil kein Schaden entstanden sei. Er prägt aber das Urteil darüber, wie sorgfältig die Testumgebungen des Konzerns gesichert sind.</p>
+<h2 id="was-es-fur-die-aktie-bedeutet">Was es für die Aktie bedeutet</h2>
+<p>Die Börse nimmt den Vorfall bisher gelassen. Die Alphabet-Aktie gab am Dienstag zeitweise um knapp 2 Prozent nach und machte einen Teil des Verlusts bis zum Mittag wieder wett. Sie hat im Dezember knapp 8 Prozent zugelegt und steht mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von rund 15 niedriger bewertet da als <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/microsoft/">Microsoft</a> und Meta.</p>
+<p><img alt="Alphabet: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/alphabet-kurs-monat-2026-12-29.png" />
+<em>Kursdaten (aggregiert), Schlusskurse in Euro bis zum 28. Dezember. Die Aktie ist im Dezember kräftig gestiegen, der Kurs vom Dienstag fehlt noch.</em></p>
+<p>Die Gelassenheit hat Gründe. Der Konzern wächst stark: Im dritten Quartal stieg der Umsatz um 25 Prozent auf 127,6 Milliarden Dollar, Google Cloud legte um 103 Prozent zu. Ein kopierter Programmcode nimmt Alphabet keine Kunden weg, solange die Rechenzentren, die Daten und die Produkte bei Google bleiben. Das Wettbewerbsrisiko liegt woanders: Wer die Gewichte besitzt, könnte ein ähnlich gutes Modell ohne Entwicklungskosten betreiben, und die Entwicklung kostet Alphabet Milliarden. Die Investitionen stiegen im dritten Quartal um 114 Prozent auf 51,4 Milliarden Dollar, der <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflow</a> lag in dem Quartal bei minus 9,1 Milliarden Dollar.</p>
+<p>Gegen eine allzu große Sorge spricht außerdem, dass nach Googles Angaben keine unveröffentlichten Modelle betroffen sind. Als börsennotierter Konzern muss Alphabet solche Vorfälle melden und hat das getan. Denkbar sind Klagen von Anlegern oder Kunden, falls sich herausstellt, dass mehr abgeflossen ist als gesagt.</p>
+<p><img alt="Sundar Pichai, Chef von Alphabet und Google" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/sundar-pichai-alphabet-freisteller.png" />
+<em>Sundar Pichai, Chef von Alphabet und Google. Ein Zitat von ihm zu dem Vorfall liegt bisher nicht vor.</em></p>
+<h2 id="die-aktien-im-vergleich">Die Aktien im Vergleich</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>Börsenwert</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttungsquote auf Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/googl.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/alphabet/">Alphabet</a></td>
+<td>3.552 Mrd. $</td>
+<td>15,2</td>
+<td>0,3 %</td>
+<td>51 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/msft.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/microsoft/">Microsoft</a></td>
+<td>3.464 Mrd. $</td>
+<td>24,3</td>
+<td>0,8 %</td>
+<td>45 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/meta.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/meta-platforms/">Meta Platforms</a></td>
+<td>1.887 Mrd. $</td>
+<td>25,0</td>
+<td>0,3 %</td>
+<td>19 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/amzn.png" alt="" width="24" height="24" loading="lazy">Amazon</td>
+<td>2.967 Mrd. $</td>
+<td>22,2</td>
+<td>keine Dividende</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Werte aus dem Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. Amazon schüttet keine Dividende aus und hat einen negativen Free Cashflow.</em></p>
+<p>Alphabet ist der günstigste der vier großen KI-Konzerne, obwohl der Umsatz des Konzerns um ein Viertel wächst. Der Abschlag hat mit den hohen Investitionen und dem negativen Free Cashflow im dritten Quartal zu tun, die den Spielraum für die Dividende von 0,3 Prozent Rendite klein halten. Der Diebstahl ändert daran wenig, solange sich nicht zeigt, dass die Gewichte der Modelle betroffen sind.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/alphabet-q3-2026-quartalszahlen/">Alphabets Rekordumsatz trifft auf Milliardeninvestitionen in KI</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/alphabet/">Alphabet im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/microsoft/">Microsoft im Aktien-Hub</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Alphabet, 29.12.2026: Pflichtmitteilung (Form 8-K) und Blogbeitrag zum Sicherheitsvorfall in einer Gemini-Testumgebung</li>
+<li>Reuters, 29.12.2026: Google says hacker stole code of two Gemini AI models in data breach</li>
+<li>Alphabet, 29.10.2026: Quartalsbericht zum dritten Quartal 2026</li>
+<li>Wall Street Journal, 19.9.2026, und Google: Gemini-Zwischenfall beim Sicherheitstest von Irregular</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Moderna gewinnt den Patentstreit um den Corona-Impfstoff, und Pfizer und BioNTech schauen genau hin</title><link>https://dividenden-rechner.github.io/aktien-hub/news/moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit/</guid><pubDate>Tue, 29 Dec 2026 18:45:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Ein US-Berufungsgericht hat Moderna von einer Nachzahlung von 1,3 Milliarden Dollar im Patentstreit um den Corona-Impfstoff befreit. Was das Urteil für die Aktien von Moderna, Pfizer und BioNTech bedeutet, die dieselbe Technik nutzen und von denselben Klägern verklagt werden.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/mrna-aufmacher-impfstoff.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Moderna muss im Patentstreit um seinen Corona-Impfstoff keine weiteren 1,3 Milliarden Dollar zahlen. Das Berufungsgericht für den Federal Circuit in Washington hat am Dienstag entschieden, dass ein Bundesgesetz für Regierungsauftragnehmer den Konzern vor den Patentklagen von Arbutus Biopharma und Genevant Sciences schützt, soweit es um Impfdosen für die US-Regierung geht. Die Moderna-Aktie stieg um rund 7 Prozent, die Aktie von Arbutus fiel um etwa 24 Prozent auf ein neues Jahrestief. Für <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/pfizer/">Pfizer</a> und BioNTech, die von denselben Klägern wegen derselben Technik verklagt werden, ist das Urteil ein Signal, aber noch keine Entlastung.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Urteil:</strong> Das Gericht hob die Entscheidung eines Bundesgerichts in Delaware auf. Moderna haftet nicht für die rund 500 Millionen Dosen, die die US-Regierung im Rahmen von „Operation Warp Speed“ gekauft hat. Kläger Arbutus kann dafür nur die Regierung verklagen.</p>
+<p><strong>Folgen:</strong> Moderna spart die vereinbarte Zusatzzahlung von 1,3 Milliarden Dollar, das sind gut ein Prozent des Börsenwerts. Die 950 Millionen Dollar aus dem Vergleich im Juli sind bereits bezahlt.</p>
+<p><strong>Pfizer und BioNTech:</strong> Das Verfahren der Kläger gegen beide läuft weiter, ein Prozesstermin steht nicht fest. Ob das Urteil dort hilft, hängt von den Verträgen mit der US-Regierung ab.</p>
+</div>
+<h2 id="was-das-gericht-entschieden-hat">Was das Gericht entschieden hat</h2>
+<p>Der Streit dreht sich um die Verpackungstechnik, mit der der Impfstoff die Boten-RNA in die Körperzellen bringt, sogenannte Lipid-Nanopartikel. Arbutus und die Roivant-Tochter Genevant halten dafür Patente und hatten Moderna 2022 verklagt. Im März 2026 einigten sich beide Seiten kurz vor dem Prozess auf einen ungewöhnlichen Vergleich: Moderna zahlt 950 Millionen Dollar sofort und weitere 1,3 Milliarden Dollar nur dann, wenn ein Berufungsgericht den Schutz für Regierungsauftragnehmer verneint. Die Kläger hatten ursprünglich etwa 5 Milliarden Dollar gefordert.</p>
+<p>Genau diese Frage hat das Gericht nun beantwortet, und zwar zugunsten von Moderna. Nach dem Gesetz muss ein Patentinhaber die US-Regierung vor einem Sonderbundesgericht verklagen, wenn ein Auftragnehmer die geschützte Erfindung mit Zustimmung der Regierung für sie herstellt. Das Bundesgericht in Delaware hatte diesen Schutz nur für etwa 6 Millionen Dosen anerkannt, die an Bundesangestellte gingen. Das Berufungsgericht hat ihn auf alle Dosen ausgedehnt, die die Regierung gekauft hat, auch wenn sie später an die Bevölkerung gingen. Wer ein Produkt im Regierungsauftrag herstellt, ist demnach geschützt, unabhängig davon, wo es am Ende landet. Auch die Vorwürfe der mittelbaren Verletzung, etwa gegen Zulieferer, wies das Gericht zurück.</p>
+<h2 id="warum-die-aktie-trotzdem-nicht-allein-davon-lebt">Warum die Aktie trotzdem nicht allein davon lebt</h2>
+<p>Für Moderna ist die Ersparnis spürbar, aber keine Wende. Der Konzern hatte Ende September 5,2 Milliarden Dollar an Barmitteln und kurzfristigen Anlagen, die 1,3 Milliarden entsprechen etwa einem Viertel davon. Gemessen am Börsenwert von rund 91 Milliarden Dollar sind es gut ein Prozent. Der Kurssprung von etwa 7 Prozent ist deutlich größer als die Ersparnis. Er dürfte auch ein Rückprall auf den Rückgang von gut 6 Prozent am Montag sein.</p>
+<p>Die Bewertung zeigt, woher der Kurs eigentlich kommt. Moderna hat 2025 bei einem Umsatz von 1,9 Milliarden Dollar, 40 Prozent weniger als im Vorjahr, einen Verlust von 2,8 Milliarden Dollar gemacht. Das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kbv-kuv/" title="KBV und KUV: Kurs-Buchwert- und Kurs-Umsatz-Verhältnis">Kurs-Umsatz-Verhältnis</a> liegt bei 47. Die Aktie hängt deshalb an der Pipeline, vor allem an der mRNA-Krebstherapie, die Moderna mit Merck entwickelt und über deren Zulassung die FDA bis zum 28. Juni 2027 entscheiden soll. Analysten sehen das Papier kritisch: Die <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/deutsche-bank/">Deutsche Bank</a> rät inzwischen zum Verkauf, und die Bewertung gilt als anspruchsvoll. Das Urteil nimmt ein Risiko aus der Bilanz. Es ändert nichts daran, dass die Aktie derzeit eine Wette auf Medikamente ist, die es noch nicht gibt.</p>
+<h2 id="was-es-fur-pfizer-und-biontech-bedeutet">Was es für Pfizer und BioNTech bedeutet</h2>
+<p>Arbutus und Genevant haben 2023 auch Pfizer und BioNTech wegen ihres Corona-Impfstoffs Comirnaty verklagt, vor einem Bundesgericht in New Jersey und seit diesem Jahr zusätzlich in Kanada und vor dem Einheitlichen Patentgericht in Europa. Nach Angaben der Kläger entfielen bisher etwa zwei Drittel der weltweiten Umsätze mit mRNA-Corona-Impfstoffen auf Comirnaty, Moderna kam auf rund ein Drittel. Das Verfahren in New Jersey ist nicht so weit wie das von Moderna: Das Gericht hatte es im Juni verwaltungstechnisch beendet, die Kläger beantragten im August, es wieder zu eröffnen und einen Prozesstermin festzulegen. Einen Termin gibt es bisher nicht.</p>
+<p>Ob sich Pfizer und BioNTech auf dieselbe Regel berufen können, ist offen. Das Urteil stützt sich auf die Zustimmungsklausel in Modernas Vertrag mit der Armee. Entscheidend wäre also, was in den Lieferverträgen von Pfizer und BioNTech mit der US-Regierung steht und ob diese Klausel dort ebenfalls enthalten ist. Die Börse sieht darin bisher weder Entlastung noch Gefahr: Die Pfizer-Aktie gab am Dienstagmittag in New York um 0,3 Prozent nach, BioNTech legte um 0,3 Prozent zu. Über den ganzen Dezember hat BioNTech trotz des kleinen Plus 12,7 Prozent verloren und Pfizer 5,7 Prozent, während Moderna dank des Sprungs vom Dienstag mit 5,3 Prozent im Plus liegt. Bis Montag stand die Moderna-Aktie noch 1,6 Prozent im Minus.</p>
+<p><img alt="Grafik: Kursentwicklung von Moderna, Pfizer und BioNTech im Dezember 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/mrna-aktien-dezember-vergleich.png" />
+<em>Moderna, Pfizer und BioNTech im Dezember, Kurs am 1. Dezember = 100, letzter Punkt vom Dienstagnachmittag. Moderna schwankt am stärksten und schießt am Ende nach oben, BioNTech verliert über den Monat stetig.</em></p>
+<p>Hinzu kommt, dass die drei Konzerne sich auch gegenseitig verklagen. Moderna wirft Pfizer und BioNTech seit 2022 vor, seine Patente für Comirnaty benutzt zu haben. In Großbritannien und Deutschland bekam Moderna in Teilen recht, in den USA erklärte die Patentbehörde zwei seiner Patente für ungültig. Ein Sieg gegen Arbutus löst diese Streitfälle nicht, er verschafft Moderna aber Luft, um sie zu führen.</p>
+<h2 id="was-anleger-daraus-mitnehmen">Was Anleger daraus mitnehmen</h2>
+<p>Der Patentstreit ist für alle drei Konzerne ein Altlastenthema aus der Pandemie, bei dem es um Milliardenbeträge geht, die an der Börse bisher nur mäßig eingepreist waren. Für Moderna ist ein Risiko vom Tisch. Für Pfizer ist das Verfahren angesichts eines Börsenwerts von 153 Milliarden Dollar und eines Umsatzes von 63 Milliarden Dollar verkraftbar, wenn auch nicht unwichtig, denn die Kläger sprechen von Comirnaty-Umsätzen im zweistelligen Milliardenbereich. Bei BioNTech, dem kleinsten der drei, wäre eine Niederlage am schwersten zu tragen, weil der Konzern keine weiteren großen Einnahmequellen hat. Gegen eine zu dramatische Lesart spricht, dass auch ein Misserfolg von Pfizer und BioNTech vermutlich eine Summe im Rahmen des Moderna-Vergleichs bedeuten würde, den die Börse für Moderna als verkraftbar behandelt hat.</p>
+<h2 id="die-aktien-im-vergleich">Die Aktien im Vergleich</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>Börsenwert</th>
+<th>Umsatz</th>
+<th>Gewinn</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttungsquote auf Free Cashflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/mrna.png" alt="" width="24" height="24" loading="lazy">Moderna</td>
+<td>91,5 Mrd. $</td>
+<td>1,9 Mrd. $</td>
+<td>−2,8 Mrd. $</td>
+<td>keine Dividende</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/pfe.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/pfizer/">Pfizer</a></td>
+<td>152,7 Mrd. $</td>
+<td>62,6 Mrd. $</td>
+<td>7,8 Mrd. $</td>
+<td>6,4 %</td>
+<td>83 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Werte aus dem Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. BioNTech führt der Aktien-Hub bisher nicht.</em></p>
+<p>Pfizer ist der einzige der drei Konzerne mit einer Dividende, die den Gewinn deutlich übersteigt, und schüttet 83 Prozent des <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflows</a> aus. Ein Teil des Patentrisikos wäre damit aus laufenden Einnahmen zu stemmen, würde aber den Spielraum für die Dividende verkleinern.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/merck-moderna-intismeran-fda-priority-review-melanom/">Merck und Moderna: Die FDA prüft die erste mRNA-Krebstherapie im Schnellverfahren</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/moderna-quartalszahlen-q3-2026/">Moderna kehrt im dritten Quartal in die Gewinnzone zurück und hebt Jahresprognose an</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/pfizer/">Pfizer im Aktien-Hub</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>US-Berufungsgericht für den Federal Circuit, 29.12.2026: Arbutus Biopharma Corp. v. Moderna Inc., Az. 26-1581</li>
+<li>Moderna und Roivant, März 2026: Vergleich mit Arbutus und Genevant</li>
+<li>Moderna, 10-Q zum ersten Quartal 2026, und Pressemitteilung zum dritten Quartal 2026</li>
+<li>Arbutus Biopharma, 2026: Mitteilung zu den Klagen gegen Pfizer und BioNTech in Kanada und vor dem Einheitlichen Patentgericht</li>
+<li>US-Bezirksgericht für New Jersey, 11.8.2026: Schreiben der Kläger im Verfahren gegen Pfizer und BioNTech</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
+<item><title>Wall-Street-Banken kassieren 55 Prozent mehr Gebühren für Börsengänge, doch im Aktienhandel verdienen sie ein Vielfaches</title><link>https://dividenden-rechner.github.io/aktien-hub/news/wall-street-banken-boersengaenge-gebuehren-aktienhandel/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/wall-street-banken-boersengaenge-gebuehren-aktienhandel/</guid><pubDate>Tue, 29 Dec 2026 18:30:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Die US-Banken erzielen 2026 die höchsten Gebühren aus Börsengängen seit fünf Jahren, obwohl die meisten großen Neuemissionen unter ihrem Ausgabepreis notieren. Die Quartalsberichte von Morgan Stanley, JPMorgan, Citigroup, Wells Fargo und Goldman Sachs zeigen, wie viel davon wirklich im Ergebnis ankommt.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-aufmacher-jpmorgan.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Die großen Banken der USA erleben ein Jahr, das sich in ihren Gebührenlisten besser liest als an der Börse. Nach Daten von Dealogic stiegen die Einnahmen aus Börsengängen in den USA 2026 um 55 Prozent auf 3,7 Milliarden Dollar, so viel wie seit fünf Jahren nicht. Gleichzeitig notierten Mitte Dezember zwei Drittel der großen Neuemissionen unter ihrem Ausgabepreis. Die Quartalsberichte der fünf größten Häuser erklären, wie beides zusammenpasst und warum der Gebührenboom für die Aktien der Banken kleiner ist, als die Zahl vermuten lässt.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Befund:</strong> Die Gebühren aus US-Börsengängen liegen bei 3,7 Milliarden Dollar. Von den 53 Börsengängen mit mehr als einer Milliarde Dollar Bewertung notierten am 24. Dezember 35 unter dem Ausgabepreis.</p>
+<p><strong>Treiber:</strong> Mehr als ein Viertel der Gebühren stammt von zwei Ausnahmefällen, SpaceX im Juni und Anthropic im November.</p>
+<p><strong>Einordnung:</strong> Im Aktienhandel verdienen die Banken ein Vielfaches, Morgan Stanley allein 5,8 Milliarden Dollar im dritten Quartal.</p>
+<p><strong>Ausblick:</strong> Die Gebühren für Anthropic stehen erst in den Zahlen zum vierten Quartal, die im Januar kommen.</p>
+</div>
+<h2 id="zwei-borsengange-machen-den-unterschied">Zwei Börsengänge machen den Unterschied</h2>
+<p>SpaceX brachte im Juni 75 Milliarden Dollar ein, nach Ausübung der Mehrzuteilungsoption waren es 85,7 Milliarden. Anthropic platzierte im November Aktien für 81,3 Milliarden Dollar, mit der Option wurden es 93,5 Milliarden, mit der Privatplatzierung an Chip- und Cloudkonzerne zusammen rund 119,5 Milliarden. Je nach Zählweise ergeben sich also unterschiedliche Größen. Beide Konsortien erhielten etwa 0,7 Prozent des Emissionsvolumens, die Banken dürften zusammen gut eine Milliarde Dollar verdient haben, bei Anthropic rund 550 Millionen, bei SpaceX rund 500 Millionen.</p>
+<p>Das ist mehr als ein Viertel der gesamten Gebühren. Grob gerechnet liegt der Zuwachs ohne die beiden Ausnahmen bei gut zehn Prozent. Die Zahl der Börsengänge sank von 202 auf 125, die Erlöse stiegen auf mehr als 230 Milliarden Dollar und damit auf das Fünffache. Das Geld verteilt sich auf wenige Schultern.</p>
+<p>Die Kursentwicklung danach spielt für die Gebühr keine Rolle. Sie wird beim Verkauf der Aktien fällig. Dass 35 von 53 großen Neuemissionen unter dem Ausgabepreis notieren und Aktien aus der KI-Infrastruktur seit ihrem Börsengang im Schnitt 37 Prozent verloren haben, belastet die Banken erst, wenn Investoren deshalb bei künftigen Emissionen zurückhaltender werden. Dafür gibt es bislang keine Anzeichen in den Büchern.</p>
+<h2 id="was-die-quartalsberichte-zeigen">Was die Quartalsberichte zeigen</h2>
+<p>Das dritte Quartal lag zwischen den beiden Großereignissen, und es zeigt das Geschäft ohne Mega-Börsengang. Das Investmentbanking wuchs bei allen fünf Banken gegenüber dem Vorjahr, aber mit sehr unterschiedlichem Tempo.</p>
+<p><img alt="Grafik: Erträge im Investmentbanking im dritten Quartal 2026 bei Goldman Sachs, JPMorgan, Morgan Stanley, Citigroup und Wells Fargo, grau der Zuwachs zum Vorjahr" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-ib-gebuehren-q3-2026.png" /></p>
+<p>Goldman Sachs führt mit einem Plus von 21 Prozent, es folgen JPMorgan mit 14 und Wells Fargo mit 10 Prozent. Morgan Stanley liegt mit 2 Prozent am Ende, obwohl das Haus in der Dealogic-Rangliste für 2026 voraussichtlich bei den Börsengängen vorn liegt. Die Beratung bei Übernahmen lief dort mit einem Plus von 30 Prozent auf 887 Millionen Dollar gut, die Aktienemissionen dagegen blieben mit 525 Millionen Dollar 19 Prozent unter dem Vorjahreswert und 38 Prozent unter dem zweiten Quartal mit SpaceX.</p>
+<p><img alt="Grafik: Erträge aus Aktienemissionen bei Morgan Stanley und Citigroup im dritten Quartal 2025, im zweiten und im dritten Quartal 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-aktienemissionen-quartale.png" /></p>
+<p>Citigroup zeigt das gleiche Muster auf niedrigerem Niveau. Die Emissionserträge lagen mit 343 Millionen Dollar um 77 Prozent über dem Vorjahr, aber 19 Prozent unter dem zweiten Quartal. Das Wachstum kam aus Folgeemissionen und Wandelanleihen, Börsengänge nennt die Bank als Treiber nicht. Citi war nach eigenen Angaben an den sechs größten Transaktionen des Quartals im Aktienmarkt beteiligt.</p>
+<p><img alt="Folie: Investmentbanking von Citigroup im dritten Quartal 2026 mit Beratung, Aktienemissionen und Anleiheemissionen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-folie-citigroup-q3-2026.png" /></p>
+<p><em>Das Segment Banking von Citigroup im dritten Quartal 2026: Aktienemissionen mit 343 Millionen Dollar, Beratung mit 406 Millionen und Anleiheemissionen mit 601 Millionen Dollar. Quelle: Citigroup, Quartalsbericht vom 13. Oktober 2026.</em></p>
+<p>Wells Fargo steigerte die Erträge im Investmentbanking auf 611 Millionen Dollar und baute den Marktanteil bei Aktienemissionen seit Jahresbeginn gegenüber dem Gesamtjahr 2025 um 0,84 Prozentpunkte auf 3,9 Prozent aus. JPMorgan verbuchte Gebühren von 3,0 Milliarden Dollar nach 3,3 Milliarden im zweiten Quartal.</p>
+<h2 id="der-aktienhandel-ist-das-groere-geschaft">Der Aktienhandel ist das größere Geschäft</h2>
+<p>Ein Vergleich der Größenordnungen relativiert den Gebührenboom. Morgan Stanley verdiente im Aktienhandel in den ersten neun Monaten 17,2 Milliarden Dollar, das ist rund das 35-Fache der 487 Millionen Dollar, die Dealogic dem Haus für US-Börsengänge zurechnet. Zeiträume und Abgrenzung unterscheiden sich, an der Größenordnung ändert das wenig.</p>
+<p><img alt="Grafik: Erträge aus Aktienhandel und Investmentbanking im dritten Quartal 2026 bei fünf US-Banken" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-handel-vs-investmentbanking.png" /></p>
+<p>Bei Goldman Sachs stiegen die Handelserträge mit Aktien um 72 Prozent auf 6,4 Milliarden Dollar, bei Morgan Stanley um 41 Prozent auf 5,8 Milliarden, bei JPMorgan um 49 Prozent auf 5,0 Milliarden. Bei Goldman Sachs und JPMorgan trieben Finanzierungen für Hedgefonds und das Geschäft mit Derivaten die Zahlen. Nur Wells Fargo verdient im Investmentbanking mehr als im Aktienhandel, hat aber in beiden Bereichen ein deutlich kleineres Geschäft.</p>
+<p><img alt="Folie: Institutional Securities von Morgan Stanley mit Beratung, Emissionen und Handel im dritten Quartal 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/banken-folie-morgan-stanley-q3-2026.png" /></p>
+<p><em>Institutional Securities von Morgan Stanley im dritten Quartal 2026: Aktienhandel mit 5.799 Millionen Dollar, Investmentbanking mit 2.159 Millionen Dollar. Quelle: Morgan Stanley, Finanzsupplement vom 14. Oktober 2026.</em></p>
+<p>Die Handelserträge schwanken stärker als Gebühren. Morgan Stanley verbuchte im zweiten Quartal mit 6,3 Milliarden Dollar noch mehr im Aktienhandel als im dritten, die Erträge im Anleihehandel fielen im dritten Quartal um 18 Prozent gegenüber dem zweiten. Wer die Banken über das Gebührengeschäft bewertet, schaut auf den kleineren Teil.</p>
+<h2 id="was-als-nachstes-kommt">Was als Nächstes kommt</h2>
+<p>Die Zahlen zum vierten Quartal erscheinen im Januar. Sie enthalten erstmals die Gebühren für Anthropic und dürften das Emissionsgeschäft bei den beteiligten Banken deutlich anheben. Ob sich der Aufschwung hält, zeigt sich erst, wenn keine Mega-Deals mehr in den Zahlen stehen. Die Schwäche vieler Neuemissionen und der Rückgang der Zahl der Börsengänge sprechen dafür, dass die Gebühren dann wieder normaler ausfallen.</p>
+<p>Dagegen spricht, dass im dritten Quartal bei allen fünf Häusern auch ohne Mega-Deal mehr Investmentbanking-Erträge anfielen als im Vorjahr. Die Kapitalquoten liegen über den Anforderungen, Morgan Stanley meldet für das dritte Quartal eine harte <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/banken-bewerten/" title="Banken bewerten: KTBV, ROTCE und Kapitalquoten">Kernkapitalquote</a> von 14,9 Prozent, JPMorgan 13,9 Prozent, Citigroup 12,8 Prozent und Wells Fargo 10,0 Prozent. Für Dividenden und <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/shareholder-yield/" title="Shareholder Yield: Dividenden, Aktienrückkäufe und Schuldentilgung zusammen">Aktienrückkäufe</a> ist das Polster da.</p>
+<h2 id="die-aktien-im-vergleich">Die Aktien im Vergleich</h2>
+<p>Im Vergleich der fünf Banken ist Citigroup mit einem <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 16 am teuersten, Wells Fargo mit 11,2 am günstigsten. Bei der Dividende liegt Morgan Stanley mit einer Rendite von 2,5 Prozent vorn, und das <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/dividendenwachstum/" title="Dividendenwachstum: Warum steigende Dividenden zählen">Dividendenwachstum</a> der vergangenen fünf Jahre ist bei Morgan Stanley und Goldman Sachs mit 22 bis 23 Prozent im Jahr mit Abstand am höchsten.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Unternehmen</th>
+<th>KGV</th>
+<th>Dividendenrendite</th>
+<th>Ausschüttungsquote</th>
+<th>Dividendenwachstum, 5 Jahre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/ms.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/morgan-stanley/">Morgan Stanley</a></td>
+<td>13,3</td>
+<td>2,5 %</td>
+<td>33 %</td>
+<td>22,4 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/gs.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/goldman-sachs-group/">Goldman Sachs</a></td>
+<td>11,7</td>
+<td>2,2 %</td>
+<td>26 %</td>
+<td>22,9 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/jpm.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/jpmorgan-chase-und/">JPMorgan Chase</a></td>
+<td>13,1</td>
+<td>2,0 %</td>
+<td>26 %</td>
+<td>10,0 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/c.png" alt="" width="24" height="24" loading="lazy"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/citigroup/">Citigroup</a></td>
+<td>16,0</td>
+<td>2,0 %</td>
+<td>33 %</td>
+<td>2,3 %</td>
+</tr>
+<tr>
+<td><img class="tl" src="https://dividenden-rechner.github.io/aktien-hub/assets/logos/wfc.png" alt="" width="24" height="24" loading="lazy" style="background:#d7222b;object-fit:cover"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/wells-fargo-und/">Wells Fargo</a></td>
+<td>11,2</td>
+<td>2,3 %</td>
+<td>26 %</td>
+<td>6,9 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Werte aus dem Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. Bei Banken steht die Ausschüttungsquote auf den Gewinn, weil der Free Cashflow dort wenig aussagt.</em></p>
+<p>Alle fünf Banken schütten höchstens ein Drittel des Gewinns aus. Das lässt Raum für Aktienrückkäufe, die bei Morgan Stanley im dritten Quartal die Zahl der ausstehenden Aktien um rund 2 Prozent gegenüber dem Vorjahr senkten. Die Bewertung zeigt vor allem, dass der Markt die Gebührenzahlen kaum belohnt. Morgan Stanley hat sich in den vergangenen vier Wochen praktisch nicht bewegt.</p>
+<h2 id="mehr-zum-thema">Mehr zum Thema</h2>
+<ul>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/us-banken-baerenmarkt-fed-zinsschritt-kursrutsch/">Bankaktien aus den USA im Bärenmarkt: Drei Viertel des Rutsches kamen vor dem Zinsschritt der Fed</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/morgan-stanley/">Morgan Stanley im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/jpmorgan-chase-und/">JPMorgan Chase im Aktien-Hub</a></li>
+<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/goldman-sachs-group/">Goldman Sachs im Aktien-Hub</a></li>
+</ul>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li>Morgan Stanley, 14.10.2026: Finanzsupplement zum dritten Quartal 2026</li>
+<li>JPMorgan Chase, 13.10.2026: Präsentation zum dritten Quartal 2026</li>
+<li>Citigroup, 13.10.2026: Ergebnismeldung zum dritten Quartal 2026</li>
+<li>Wells Fargo, 13.10.2026: Präsentation zum dritten Quartal 2026</li>
+<li>Goldman Sachs, 13.10.2026: Ergebnismeldung zum dritten Quartal 2026</li>
+<li>Financial Times, 29.12.2026: Wall Street banks shrug off IPO trading weakness with fee boom (Daten von Dealogic, PwC)</li>
+<li>Reuters, 22.11.2026: Wall Street banks set for banner year as Anthropic, SpaceX IPOs generate $1 billion in fees</li>
+<li>Renaissance Capital, 18.11.2026: Anthropic prices upsized IPO at $83</li>
+<li>NPR, 11.6.2026: SpaceX blasts off with a record-breaking $75 billion IPO</li>
+<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
+</ul></details>
+<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Prognose steigt auf 1,55 bis 1,75 Mt Konzentrat: Tianqi Lithium weitet Abbau nach 1,41 Mt im Vorjahr aus</title><link>https://dividenden-rechner.github.io/aktien-hub/news/tianqi-lithium-greenbushes-foerderung-ausbau-2026/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/tianqi-lithium-greenbushes-foerderung-ausbau-2026/</guid><pubDate>Tue, 29 Dec 2026 12:51:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Tianqi Lithium baut seine Marktstellung im Förderbereich aus. Während der Partner Albemarle Belastungen verbucht, steigt die Fördermenge in der Greenbushes-Mine planmäßig an.</description><enclosure url="https://images.unsplash.com/photo-1795226781562-3e5176f9f5fc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8TGl0aGl1bSUyMGJyaW5lJTIwZXZhcG9yYXRpb24lMjBwb25kc3xlbnwxfDB8fHwxNzk4NTQ1ODMzfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
 <ol>
@@ -1319,30 +1559,4 @@
 <li>Aktien-Hub: Kennzahlen ResMed, Geschäftsjahr 2024/25 (Umsatz, Gewinn, Dividende je Aktie, liquide Mittel, langfristige Schulden)</li>
 </ul></details>
 <p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>CSL sichert sich neuen Plasma-Vertrag mit Australien bis 2031</title><link>https://dividenden-rechner.github.io/aktien-hub/news/csl-neuer-plasma-fraktionierungsvertrag/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/csl-neuer-plasma-fraktionierungsvertrag/</guid><pubDate>Wed, 23 Dec 2026 22:49:00 +0100</pubDate><category>Auftrag / Vertrag</category><dc:creator>Kilian Treß</dc:creator><description>CSL Limited hat mit der australischen National Blood Authority einen neuen Fraktionierungsvertrag geschlossen: Vom 1. Januar 2027 bis zum 31. Dezember 2031 liefert CSL weiter plasmabasierte Therapien aus seiner Anlage in Broadmeadows. Einen Vertragswert nennt die Meldung nicht, die bisherige Prognose ändert sich nach Angaben des Konzerns nicht wesentlich.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/csl-neuer-plasma-fraktionierungsvertrag.png" type="image/png" length="0"/><content:encoded><![CDATA[<p><a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/csl/">CSL Limited</a> hat einen neuen Vertrag über die Fraktionierung von Plasma in Australien geschlossen. Die Mitteilung an die australische Börse ASX vom 23. Dezember 2026 nennt als Vertragspartner die National Blood Authority, die im Auftrag aller australischen Regierungen handelt. Der neue australische Fraktionierungsvertrag läuft vom 1. Januar 2027 bis zum 31. Dezember 2031 und ersetzt die bisherige Vereinbarung, die am 31. Dezember 2026 ausläuft.</p>
-<p>CSL liefert damit weiter plasmabasierte Therapien aus seiner Anlage in Broadmeadows bei Melbourne. Das Plasma spenden Australier über Lifeblood, die nationale Blutspendeorganisation. Die Therapien kommen in der Immunologie, der Neurologie, der Intensivmedizin, bei Traumata und in der Hämatologie zum Einsatz. Die Bedingungen der Vereinbarung veröffentlicht die australische Regierung im Rahmen ihrer Beschaffungs- und Vertragsberichtspflichten.</p>
-<p>Einen Vertragswert oder ein Volumen nennt die Meldung nicht. CSL erklärt, die Vereinbarung stehe im Einklang mit den langfristigen strategischen Planungsannahmen und werde die bisher ausgegebene Prognose voraussichtlich nicht wesentlich verändern. Die einzige Geldzahl der Mitteilung ist die Einordnung in die „Future Made in Australia"-Politik der Bundesregierung über 22,7 Milliarden australische Dollar – das ist ein Programmvolumen der Regierung, nicht der Wert dieses Vertrags.</p>
-<h2 id="einordnung-planungssicherheit-aber-kein-neues-wachstum">Einordnung: Planungssicherheit, aber kein neues Wachstum</h2>
-<p>Die Meldung ist für CSL eine gute Nachricht mit einem klaren Vorbehalt. Gut ist, dass die Versorgung mit plasmabasierten Therapien für fünf weitere Jahre gesichert ist: Die bisherige Vereinbarung lief neun Jahre und wäre zum Jahresende ausgelaufen, ohne Nachfolge wäre ein Kerngeschäft des Konzerns in Australien offen gewesen. Die Verlängerung schafft Planungssicherheit für Patienten, die auf diese Therapien angewiesen sind, und für die Investitionen in die Produktionskapazitäten in Broadmeadows.</p>
-<p>Weniger gut ist, dass die Meldung keine einzige Zahl zum Vertrag selbst enthält. Weder ein Volumen noch ein Preis ist belegt, und CSL sagt ausdrücklich, dass sich die Prognose nicht wesentlich ändert. Anleger sollten den Abschluss deshalb als das lesen, was er ist: eine notwendige Verlängerung, die Unsicherheit nimmt, aber kein zusätzliches Wachstum bringt. Der eigentliche Werttreiber bleibt das weltweite Plasmageschäft von CSL Behring, nicht der australische Inlandsvertrag.</p>
-<p>Im Aktien-Hub gibt es für CSL noch keine Firmenseite mit Kennzahlen und Dividendenhistorie.</p>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>CSL Limited, ASX Announcement vom 23.12.2026 (Original)</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>CrowdStrike ändert Entschädigungsplan für Führungskräfte</title><link>https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-aendert-entschaedigungsplan/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-aendert-entschaedigungsplan/</guid><pubDate>Wed, 23 Dec 2026 22:08:00 +0100</pubDate><category>Management</category><dc:creator>Kilian Treß</dc:creator><description>CrowdStrike hat Änderungen am bestehenden Entschädigungs- und Vergütungsplan für Führungskräfte und bestimmte Mitarbeiter vorgenommen.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/crowdstrike-aendert-entschaedigungsplan.png" type="image/png" length="0"/><content:encoded><![CDATA[<p>Der Vergütungsausschuss des Verwaltungsrats von CrowdStrike Holdings hat eine Änderung des bestehenden Entschädigungsplans für Führungskräfte beschlossen. Der angepasste Plan ist ein nicht qualifizierter Entschädigungsplan und ermöglicht freiwillige Teilnahmen für berechtigte Führungskräfte und Mitarbeiter der US-amerikanischen Niederlassungen. Der ursprüngliche Plan beschränkte den Umfang der zurückstellbaren Vergütung auf das Grundgehalt und bestimmte Anreizvergütungen. Die neue Regelung erweitert diesen Rahmen um bestimmte Eigenkapitalvergütungen, die im Rahmen des Equity Incentive Plan oder anderer Aktienpläne gewährt werden. Teilnehmer können bis zu 100 Prozent der gewährten Aktienvergütungen aufschieben. Die Auszahlung kann nach einem festen Zeitplan oder nach Beendigung des Arbeitsverhältnisses in einer Summe oder in bis zu zehn Jahresraten erfolgen. Zudem haben Teilnehmer die Möglichkeit, bis zu 50 Prozent des Wertes der aufgeschobenen Aktienvergütung in virtuelle Anlageoptionen zu investieren, die den Optionen des 401(k)-Plans des Unternehmens entsprechen. Der verbleibende Teil bildet weiterhin den Wert der Stammaktien ab. Fällige Beträge werden in Stammaktien ausgezahlt, die im Rahmen des Aktienplans ausgegeben werden. Die Verpflichtungen des Unternehmens stellen weiterhin ungesicherte und nicht finanzierte vertragliche Ansprüche der Teilnehmer dar.</p>
-<h2 id="vergutungsstruktur-fur-das-management-angepasst">Vergütungsstruktur für das Management angepasst</h2>
-<p>Für ein wachstumsstarkes Technologieunternehmen wie den Cybersicherheitspezialisten CrowdStrike spielt die langfristige Bindung von Führungskräften und Spitzenkräften eine zentrale Rolle im Wettbewerb um qualifizierte Fachkräfte. Die Anpassung des Entschädigungsplans erlaubt es berechtigten Mitarbeitern in den US-amerikanischen Niederlassungen nun in erheblichem Maße, erhaltene Aktienvergütungen steuerlich optimiert aufzuschieben. Solche Instrumente sind in der US-amerikanischen Softwarebranche üblich, um wichtige Leistungsträger langfristig an das Unternehmen zu binden und deren Interessen eng mit der langfristigen Entwicklung des Aktienkurses zu verknüpfen.</p>
-<p>Besonders im Kontext der jüngsten strategischen Entwicklung und der geplanten Übernahme von Zscaler gewinnt die Ausgestaltung von Mitarbeiterbeteiligungen an Bedeutung. CrowdStrike treibt das eigene Wachstum aggressiv voran und muss dabei sicherstellen, dass das Management auf allen Ebenen stabil bleibt. Da die Verpflichtungen aus dem Plan ungesicherte und nicht finanzierte Ansprüche darstellen, entstehen dem Unternehmen kurzfristig keine direkten Liquiditätsabflüsse. Dennoch zeigt die Erweiterung um virtuelle Anlageoptionen und Aktienrückzahlungen, wie stark die variable Vergütung inzwischen mit dem Eigenkapital des Unternehmens verzahnt ist.</p>
-<h2 id="die-aktie-im-letzten-monat">Die Aktie im letzten Monat</h2>
-<p><img alt="CrowdStrike: Kursverlauf der letzten vier Wochen" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/crowdstrike-aendert-entschaedigungsplan-monat.png" />
-<em>Kursdaten (aggregiert), Schlusskurse in Euro</em></p>
-<p>Der Aktienkurs von CrowdStrike verzeichnete im abgelaufenen Monat einen deutlichen Anstieg und legte um 14,8 Prozent zu. Nach volatilen Phasen mit starken Ausschlägen nach oben und unten, wie im Zusammenhang mit den <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/quartalszahlen-lesen/" title="Quartalszahlen lesen: Umsatz, Gewinn, Ausblick richtig einordnen">Quartalszahlen</a> und der <a href="https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-q3-geschaeftsjahr-2027-zahlen-zscaler-uebernahme/">CrowdStrike: Bereinigter Gewinn je Aktie steigt im Q3 auf 0,34 US-Dollar</a> sowie der <a href="https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-uebernahme-zscaler-43-milliarden-us-dollar/">CrowdStrike übernimmt Zscaler in einem 43,9-Milliarden-US-Dollar-Aktientausch</a>, schloss das Papier zum Monatsende bei 239,30 Euro.</p>
-<h2 id="unsere-einordnung">Unsere Einordnung</h2>
-<p>Für Privatanleger bedeutet diese administrative Anpassung keine grundlegende Änderung der Geschäftsaussichten, unterstreicht jedoch die Bedeutung von aktienbasierten Vergütungsmodellen für die Personalkosten. Positiv zu werten ist, dass durch den Aufschub von Aktienvergütungen kein sofortiger Liquiditätsbedarf entsteht. Offen bleibt, in welchem Umfang Führungskräfte das Angebot tatsächlich nutzen und wie sich dies auf zukünftige Verwässerungseffekte für bestehende Aktionäre auswirkt. Das Management setzt damit vor allem ein internes Signal zur langfristigen Ausrichtung.</p>
-<h2 id="mehr-zu-crowdstrike">Mehr zu CrowdStrike</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-q3-geschaeftsjahr-2027-zahlen-zscaler-uebernahme/">CrowdStrike: Bereinigter Gewinn je Aktie steigt im Q3 auf 0,34 US-Dollar</a> (24.11.2026)</li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/crowdstrike-uebernahme-zscaler-43-milliarden-us-dollar/">CrowdStrike übernimmt Zscaler in einem 43,9-Milliarden-US-Dollar-Aktientausch</a> (24.11.2026)</li>
-</ul><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>
