@@ -1,0 +1,30 @@
+name: Quellensteuer-Laenderfotos von Unsplash
+on:
+  workflow_dispatch:
+    inputs:
+      modus: {description: "kandidaten oder waehle", required: true, default: "kandidaten"}
+      argument: {description: "kandidaten: Laender (kommagetrennt) oder alle; waehle: slug=nr=Alt-Text;slug=nr=Alt-Text", required: false, default: "alle"}
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install markdown pillow numpy scipy matplotlib openpyxl
+      - name: Fotos suchen oder waehlen
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODUS: ${{ inputs.modus }}
+          ARG: ${{ inputs.argument }}
+        run: python3 tools/quellensteuer_fotos.py "$MODUS" "$ARG"
+      - name: Committen
+        run: |
+          git config user.name "asset-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/quellensteuer_vorschau data/quellensteuer-fotos.json
+          if git diff --cached --quiet; then echo "Keine Aenderung"; exit 0; fi
+          git commit -m "Quellensteuer-Laenderfotos"
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs -q && git push && break; sleep 5; done

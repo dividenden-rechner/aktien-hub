@@ -15,6 +15,9 @@ raw = lambda s: s  # Texte enthalten bereits &amp; wo nötig
 SATZ = 26.375
 
 
+import qs_foto
+
+
 def de(x, d=2):
     t = f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
     return t
@@ -114,7 +117,8 @@ def page(c, by_slug):
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (bc, art, fq))
     s = re.sub(r'(<script type="application/ld\+json">.*?</script>\n){3}', lambda m: ld, s, count=1, flags=re.S)
     s = re.sub(r'<main class="wrap"><article>.*?</article>', lambda m: main_html(c, by_slug), s, count=1, flags=re.S)
-    return s
+    s = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{BASE}assets/og-default.png">', s, count=1)
+    return qs_foto.patch(s, c["slug"])
 
 
 def main():
