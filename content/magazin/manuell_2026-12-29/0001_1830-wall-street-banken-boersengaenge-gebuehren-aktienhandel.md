@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Quartalsberichte 3. Quartal 2026 von Morgan Stanley, JPMorgan Chase, Citigroup, Wells Fargo und Goldman Sachs (13./14. Oktober 2026), Financial Times (29. Dezember 2026) mit Daten von Dealogic, Reuters (22. November 2026), Renaissance Capital (18. November 2026), NPR (11. Juni 2026); Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Morgan Stanley"
 logo_symbol: MS
