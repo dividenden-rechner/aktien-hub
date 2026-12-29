@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 14:48 UTC",
+ "updated": "2026-12-29 04:24 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1912,7 +1912,33 @@
    "eps_n": 18,
    "rev_est": 2179684300.0,
    "rev_n": 16,
-   "est_stand": "2026-12-26"
+   "est_stand": "2026-12-29"
+  },
+  {
+   "sym": "BNY",
+   "datum": "2027-01-12",
+   "eps_est": 2.3492,
+   "name": "THE BANK OF NEW YORK MELLON CORPORATION",
+   "fiscal": "2026-12-31",
+   "cur": "USD",
+   "zeit": "",
+   "eps_n": 13,
+   "rev_est": 5748103890.0,
+   "rev_n": 9,
+   "est_stand": "2026-12-29"
+  },
+  {
+   "sym": "DAL",
+   "datum": "2027-01-12",
+   "eps_est": 1.393,
+   "name": "DELTA AIR LINES INCORPORATED",
+   "fiscal": "2026-12-31",
+   "cur": "USD",
+   "zeit": "",
+   "eps_n": 19,
+   "rev_est": 19607743800.0,
+   "rev_n": 8,
+   "est_stand": "2026-12-29"
   }
  ]
 }
