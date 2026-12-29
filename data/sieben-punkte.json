@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-28",
  "aktien": [
   {
    "ticker": "ACN",
@@ -20,7 +20,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 3.01,
+     "wert": 3.0,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -40,13 +40,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.78,
+     "wert": 7.73,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 212.5,
-   "stand": "2026-12-23"
+   "kurs_eur": 213.8,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "ADP",
@@ -67,7 +67,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.15,
+     "wert": 2.13,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -87,13 +87,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 4.12,
+     "wert": 4.07,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 295.6,
-   "stand": "2026-12-23"
+   "kurs_eur": 299.45,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "MC.PA",
@@ -114,7 +114,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 3.49,
+     "wert": 3.45,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -135,13 +135,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.74,
+     "wert": 7.65,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 372.2,
-   "stand": "2026-12-23"
+   "kurs_eur": 376.7,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "TJX",
@@ -162,7 +162,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 1.35,
+     "wert": 1.32,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -182,13 +182,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.85,
+     "wert": 3.78,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 129.5,
-   "stand": "2026-12-23"
+   "kurs_eur": 132,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "HD",
@@ -209,7 +209,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.82,
+     "wert": 2.8,
      "punkte": 2,
      "feld": "rendite"
     },
@@ -229,60 +229,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 4.6,
+     "wert": 4.57,
      "punkte": 2,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 309.25,
-   "stand": "2026-12-23"
-  },
-  {
-   "ticker": "HSY",
-   "name": "Hershey",
-   "datum": "2026-12-05",
-   "seite": "dividende/hershey/",
-   "video": "https://www.youtube.com/watch?v=zDPtMfHPWr8",
-   "summe": 13,
-   "kriterien": {
-    "umsatz": {
-     "wert": 7.5,
-     "punkte": 2,
-     "feld": "umsatz_wachstum_5j"
-    },
-    "gewinn": {
-     "wert": -7.1,
-     "punkte": 0,
-     "feld": "gewinn_wachstum_5j"
-    },
-    "rendite": {
-     "wert": 3.39,
-     "punkte": 2,
-     "feld": "rendite"
-    },
-    "divwachstum": {
-     "wert": 11.7,
-     "punkte": 3,
-     "feld": "div_wachstum_5j"
-    },
-    "deckung": {
-     "wert": 55.0,
-     "punkte": 2,
-     "feld": "fcf_ausschuettung"
-    },
-    "schulden": {
-     "wert": 2.04,
-     "punkte": 1,
-     "feld": "nettoschulden_ebitda"
-    },
-    "bewertung": {
-     "wert": 6.11,
-     "punkte": 3,
-     "feld": "fcf_rendite"
-    }
-   },
-   "kurs_eur": 160.5,
-   "stand": "2026-12-23"
+   "kurs_eur": 311.2,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "MO",
@@ -303,7 +256,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 5.71,
+     "wert": 5.74,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -323,13 +276,60 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 6.93,
+     "wert": 6.96,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 72.86,
-   "stand": "2026-12-23"
+   "kurs_eur": 72.48,
+   "stand": "2026-12-28"
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey",
+   "datum": "2026-12-05",
+   "seite": "dividende/hershey/",
+   "video": "https://www.youtube.com/watch?v=zDPtMfHPWr8",
+   "summe": 12,
+   "kriterien": {
+    "umsatz": {
+     "wert": 7.5,
+     "punkte": 2,
+     "feld": "umsatz_wachstum_5j"
+    },
+    "gewinn": {
+     "wert": -7.1,
+     "punkte": 0,
+     "feld": "gewinn_wachstum_5j"
+    },
+    "rendite": {
+     "wert": 3.22,
+     "punkte": 2,
+     "feld": "rendite"
+    },
+    "divwachstum": {
+     "wert": 11.7,
+     "punkte": 3,
+     "feld": "div_wachstum_5j"
+    },
+    "deckung": {
+     "wert": 55.0,
+     "punkte": 2,
+     "feld": "fcf_ausschuettung"
+    },
+    "schulden": {
+     "wert": 2.04,
+     "punkte": 1,
+     "feld": "nettoschulden_ebitda"
+    },
+    "bewertung": {
+     "wert": 5.8,
+     "punkte": 2,
+     "feld": "fcf_rendite"
+    }
+   },
+   "kurs_eur": 169.1,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "PFE",
@@ -350,7 +350,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 6.53,
+     "wert": 6.44,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -370,13 +370,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 7.83,
+     "wert": 7.72,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 24.68,
-   "stand": "2026-12-23"
+   "kurs_eur": 25.03,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "PG",
@@ -397,7 +397,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 2.49,
+     "wert": 2.48,
      "punkte": 1,
      "feld": "rendite"
     },
@@ -417,13 +417,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 3.62,
+     "wert": 3.6,
      "punkte": 1,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 164.04,
-   "stand": "2026-12-23"
+   "kurs_eur": 164.66,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "CPB",
@@ -444,7 +444,7 @@
      "feld": "gewinn_wachstum_5j"
     },
     "rendite": {
-     "wert": 4.96,
+     "wert": 4.66,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -464,13 +464,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 10.5,
+     "wert": 9.87,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 18.9,
-   "stand": "2026-12-23"
+   "kurs_eur": 20.11,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "GIS",
@@ -492,7 +492,7 @@
      "text": "zuletzt Verlust"
     },
     "rendite": {
-     "wert": 8.01,
+     "wert": 7.74,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -512,13 +512,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 8.04,
+     "wert": 7.77,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 28.54,
-   "stand": "2026-12-23"
+   "kurs_eur": 29.53,
+   "stand": "2026-12-28"
   },
   {
    "ticker": "KHC",
@@ -540,7 +540,7 @@
      "text": "zuletzt Verlust"
     },
     "rendite": {
-     "wert": 6.76,
+     "wert": 6.47,
      "punkte": 3,
      "feld": "rendite"
     },
@@ -560,13 +560,13 @@
      "feld": "nettoschulden_ebitda"
     },
     "bewertung": {
-     "wert": 12.57,
+     "wert": 12.04,
      "punkte": 3,
      "feld": "fcf_rendite"
     }
    },
-   "kurs_eur": 22.175,
-   "stand": "2026-12-23"
+   "kurs_eur": 23.155,
+   "stand": "2026-12-28"
   }
  ]
 }
