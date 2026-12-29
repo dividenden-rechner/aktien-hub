@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-28T22:28:03.517748+00:00",
+ "updated": "2026-12-29T07:06:20.316245+00:00",
  "items": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung Electronics",
+   "title": "Samsung To Showcase C-Lab Startups at CES 2027",
+   "link": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+   "date": "2026-12-29T08:00:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
   {
    "sym": "JNJ",
    "name": "Johnson & Johnson",
@@ -217,6 +226,15 @@
    "link": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327",
    "date": "2026-12-22T23:30:00+00:00",
    "text": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation\nAtlas discovers an unusual character in the robotaxi’s driver’s seat and waves off the vehicle\nThe encounter showcases the Group’s physical AI ecosystem, spanning robotics and autonomous driving, including the recent launch of Motional driverless robotaxi service in Las Vegas\nMotional aims to build consumer interest and excitement around its driverless robotaxi service",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Simple tools, endless imagination: The creations that surprised game makers",
+   "link": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+   "date": "2026-12-22T21:52:57+00:00",
+   "text": "The post Simple tools, endless imagination: The creations that surprised game makers appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -1142,15 +1160,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "005930.KS",
-   "name": "Samsung Electronics",
-   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
-   "link": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
-   "date": "2026-12-16T14:00:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "AAPL",
    "name": "Apple",
    "title": "Apple Home Collection available starting today",
@@ -1572,15 +1581,6 @@
    "link": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
    "date": "2026-12-14T20:35:04+00:00",
    "text": "The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "A fresh take on a Windows classic: Meet the new wallpaper collections",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
-   "date": "2026-12-14T19:20:58+00:00",
-   "text": "The post A fresh take on a Windows classic: Meet the new wallpaper collections appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -4285,15 +4285,6 @@
    "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/new-number-of-votes-in-ab-volvo.html",
    "date": "2026-10-30T09:00:00+00:00",
    "text": "The number of votes in AB Volvo has changed due to the conversion of a total of 600,007 Series A shares to a total of 600,007 Series B shares. The conversions were implemented with the support of the opportunity for Series A shareholders to request conversion of Series A shares to Series B shares which was entered in the Articles of Association at the 2011 Annual General Meeting.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "8001.T",
-   "name": "Itochu",
-   "title": "[TSE] Notice Regarding Commencement of Tender Offer for Shares in DENTSU SOKEN INC. (Code No. 4812) (PDF 744KB)[PDF]",
-   "link": "https://www.itochu.co.jp/en/ir/news/2026/__icsFiles/afieldfile/2026/10/30/ITC20261030_E.pdf",
-   "date": "2026-10-30T06:30:00+00:00",
-   "text": "",
    "quelle": "RSS"
   }
  ],
