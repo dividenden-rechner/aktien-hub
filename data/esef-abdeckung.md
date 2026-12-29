@@ -1,4 +1,4 @@
-# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-28)
+# ESEF-Jahreszahlen Europa: Abdeckung (Stand 2026-12-29)
 
 453 Firmen in der Liste, mit Jahreszahlen: **400**, davon mit Börsenkurs (ISIN): **365**.
 
@@ -461,8 +461,8 @@
 ## Hinweise
 
 - HU0000153937: URL can't contain control characters. '/213800R83KX5FQFGXS67/2021-12-31/ESEF/HU/0/Mol Group 2021 Fin
-- SOP.PA: URL can't contain control characters. '/96950020QIOHAAK9V551/2020-12-31/ESEF/FR/0/SOPRA STERIA GROUP
-- DIM.PA: URL can't contain control characters. '/52990006IVXY7GCSSR39/2025-12-31/ESEF/FR/0/sartoriusstedimbio
+- SOP.PA: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101
+- DIM.PA: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101
 - DOFG.OL: URL can't contain control characters. '/213800GIV9N2A714T434/2023-12-31/ESEF/NO/0/DOF Group ASA-2023
 - WWI.OL: URL can't contain control characters. '/54930050TPKOLSE1ZZ71/2021-12-31/ESEF/NO/0/Wilhelmsen Holding
 - HRPODRRA0004: URL can't contain control characters. '/549300TMC6BYESPQ7W85/2021-12-31/ESEF/HR/0/FS-101 FS Podravka
