@@ -3,12 +3,13 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (2)
+### Vorschau auf der Testseite (3)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 29.12.2026 18:30 | Wall-Street-Banken kassieren 55 Prozent mehr Gebühren für Börsengänge, doch im Aktienhandel verdienen sie ein Vielfaches | [manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md) |
 | 28.12.2026 07:30 | FIS: Warum die Aktie um zwei Drittel fiel und was die hohe Rendite wert ist | [manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md) |
 | 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 
