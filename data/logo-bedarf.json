@@ -358,5 +358,17 @@
   "sym": "U11.SI",
   "dom": "uob.com.sg",
   "name": "UOB"
+ },
+ {
+  "key": "ms",
+  "sym": "MS",
+  "dom": "morganstanley.com",
+  "name": "Morgan Stanley"
+ },
+ {
+  "key": "gs",
+  "sym": "GS",
+  "dom": "goldmansachs.com",
+  "name": "Goldman Sachs"
  }
 ]
