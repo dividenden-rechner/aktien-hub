@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (975)
+### Online (976)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 29.12.2026 12:51 | Prognose steigt auf 1,55 bis 1,75 Mt Konzentrat: Tianqi Lithium weitet Abbau nach 1,41 Mt im Vorjahr aus | [79738770_2026-12-29/8748_1251-tianqi-lithium-greenbushes-foerderung-ausbau-2026.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8748_1251-tianqi-lithium-greenbushes-foerderung-ausbau-2026.md) |
 | 29.12.2026 12:51 | Singapore Airlines: Nettoergebnis sinkt um 67,8 % wegen Air-India-Verlusten | [79738770_2026-12-29/8748_1251-singapore-airlines-nettoergebnis-sinkt-um-67-8-prozent-wegen-air-india.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8748_1251-singapore-airlines-nettoergebnis-sinkt-um-67-8-prozent-wegen-air-india.md) |
 | 29.12.2026 12:12 | ING Groep meldet Fortschritte beim Aktienrückkaufprogramm | [79738770_2026-12-29/8787_1212-ing-groep-aktienrueckkauf-fortschritt.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/8787_1212-ing-groep-aktienrueckkauf-fortschritt.md) |
 | 28.12.2026 23:15 | UOB lockt wohlhabende Kunden mit Konzerten und Reisen: Vermögensgeschäft soll sich bis 2030 verdoppeln | [manuell_2026-12-28/0005_2315-uob-vermoegensgeschaeft-erlebnisse-naechste-generation.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0005_2315-uob-vermoegensgeschaeft-erlebnisse-naechste-generation.md) |
