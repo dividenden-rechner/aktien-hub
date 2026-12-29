@@ -225,6 +225,9 @@ article p,article li,article td{overflow-wrap:anywhere}
   .post .tablewrap{margin-left:-12px;margin-right:-12px}
   .post .tablewrap table{margin:8px 0 14px}
   .post td:first-child{white-space:normal}
+  /* Firmenlogo und Name bleiben in einer Zeile, damit die Namensspalte nicht umspringt */
+  .post table:has(img.tl) td:first-child,.post table:has(img.tl) td:first-child a{white-space:nowrap}
+  .post table td:first-child img{width:24px;height:24px;max-width:24px;max-height:24px;flex:none;vertical-align:middle;margin:-2px 6px 0 0}
   .post table{font-size:.75rem;table-layout:auto}
   .post table th,.post table td{padding:7px 4px;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:10 4 4}
   .post table th{vertical-align:bottom;line-height:1.2}
