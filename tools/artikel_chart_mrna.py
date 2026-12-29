@@ -21,9 +21,15 @@ ends = []
 for name, k, sym, col, _ in reihen:
     d = {a: b for a, b in S[sym].items() if start <= a <= ende}
     ds = sorted(d); x = [dt.date.fromisoformat(a) for a in ds]; y = [d[a] / d[ds[0]] * 100 for a in ds]
-    ax.plot(x, y, color=col, lw=3 if sym == "MRNA" else 2.4, solid_capstyle="round")
+    import numpy as np
+    from scipy.interpolate import PchipInterpolator
+    import matplotlib.dates as mdd; xn = mdd.date2num(x); xs = np.linspace(xn[0], xn[-1], 400)
+    ys = PchipInterpolator(xn, y)(xs); xd = mdd.num2date(xs)
+    ax.plot(xd, ys, color=col, lw=3.4 if sym == "MRNA" else 2.6, solid_capstyle="round", zorder=3)
+    ax.fill_between(xd, ys, 70, color=col, alpha=.10 if sym == "MRNA" else .06, lw=0, zorder=1)
+    ax.plot([x[-1]], [y[-1]], "o", color=col, ms=8, mec="white", mew=2, zorder=4)
     ends.append((y[-1], name, k, x[-1], col))
-ymin, ymax = ax.get_ylim(); ax.set_ylim(min(ymin, 84), max(ymax, 112))
+ymin, ymax = ax.get_ylim(); ax.set_ylim(84, max(ymax, 112))
 ax.axhline(100, color="#dfe5ea", lw=1.2, zorder=0)
 ax.set_xlim(dt.date(2026, 12, 1), dt.date(2027, 1, 12))
 import matplotlib.dates as md
