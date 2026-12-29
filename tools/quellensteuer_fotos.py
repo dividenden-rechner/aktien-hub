@@ -18,7 +18,8 @@ HAUPTSTADT = {
  "daenemark": ("Copenhagen", "Kopenhagen"), "finnland": ("Helsinki", "Helsinki"), "frankreich": ("Paris", "Paris"),
  "grossbritannien": ("London", "London"), "hongkong": ("Hong Kong", "Hongkong"), "indien": ("New Delhi", "Neu-Delhi"),
  "indonesien": ("Jakarta", "Jakarta"), "irland": ("Dublin", "Dublin"), "italien": ("Rome", "Rom"), "japan": ("Tokyo", "Tokio"),
- "kanada": ("Ottawa", "Ottawa"), "luxemburg": ("Luxembourg City", "Luxemburg"), "niederlande": ("Amsterdam", "Amsterdam"),
+ "kanada": ("Ottawa", "Ottawa"), "luxemburg": ("Luxembourg City", "Luxemburg"), "daenemark": ("Copenhagen Christiansborg Palace parliament", "Copenhagen Christiansborg flag"),
+         "niederlande": ("Amsterdam", "Amsterdam"),
  "norwegen": ("Oslo", "Oslo"), "oesterreich": ("Vienna", "Wien"), "polen": ("Warsaw", "Warschau"), "schweden": ("Stockholm", "Stockholm"),
  "schweiz": ("Bern", "Bern"), "singapur": ("Singapore", "Singapur"), "spanien": ("Madrid", "Madrid"), "suedkorea": ("Seoul", "Seoul"),
  "usa": ("Washington DC", "Washington"),
@@ -26,13 +27,14 @@ HAUPTSTADT = {
 
 EXTRA = {"hongkong": ("Hong Kong Legislative Council", "Hong Kong flag government headquarters", "Hong Kong Tamar Central Government Complex"),
          "indonesien": ("Jakarta National Monument flag", "Jakarta presidential palace", "Jakarta city hall Balai Kota"),
+         "daenemark": ("Copenhagen Christiansborg Palace parliament", "Copenhagen Christiansborg flag"),
          "niederlande": ("Amsterdam city hall Stopera", "Amsterdam Royal Palace Dam Square flag")}
 
 
 def kandidaten(slug, n=8):
     stadt = HAUPTSTADT[slug][0]
     out, seen = [], set()
-    qs = EXTRA.get(slug) or (f"{stadt} city hall", f"{stadt} parliament flag")   # wenige Abfragen: Unsplash erlaubt etwa 50 pro Stunde
+    qs = EXTRA.get(slug) or (f"{stadt} parliament building flag", f"{stadt} government ministry building")   # wenige Abfragen: Unsplash erlaubt etwa 50 pro Stunde
     listen = [ia.unsplash_candidates([q], per=10) for q in qs]
     for i in range(10):
         for l in listen:
