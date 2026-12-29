@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Urteil des US-Berufungsgerichts für den Federal Circuit vom 29. Dezember 2026 (Az. 26-1581), Moderna und Roivant (Mitteilungen zum Vergleich vom März 2026), Arbutus (Mitteilung zu den Klagen gegen Pfizer und BioNTech), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Moderna"
 logo_symbol: MRNA
