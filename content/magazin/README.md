@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (980)
+### Online (981)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 29.12.2026 22:19 | Axon Enterprise baut Beteiligung an Skydio für rund 1,2 Mrd. US-Dollar aus | [79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md) |
 | 29.12.2026 19:10 | Hacker stiehlt den Code von zwei Gemini-Modellen: Der erste bekannte Fall dieser Art trifft Alphabet an einer empfindlichen Stelle | [manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md) |
 | 29.12.2026 18:45 | Moderna gewinnt den Patentstreit um den Corona-Impfstoff, und Pfizer und BioNTech schauen genau hin | [manuell_2026-12-29/0002_1845-moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0002_1845-moderna-berufung-arbutus-pfizer-biontech-mrna-patentstreit.md) |
 | 29.12.2026 18:30 | Wall-Street-Banken kassieren 55 Prozent mehr Gebühren für Börsengänge, doch im Aktienhandel verdienen sie ein Vielfaches | [manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0001_1830-wall-street-banken-boersengaenge-gebuehren-aktienhandel.md) |
