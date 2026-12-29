@@ -1,0 +1,93 @@
+{
+ "australien": {
+  "image": "https://images.unsplash.com/photo-1672264597620-d792bb6de88d?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Q2FuYmVycmElMjBnb3Zlcm5tZW50JTIwYnVpbGRpbmclMjBmbGFnfGVufDF8MHx8fDE3OTg1MzExOTR8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Parlamentsgebäude in Canberra mit australischer Flagge",
+  "credit": "Foto: Marcus Reubenstein auf Unsplash",
+  "source": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-WWVLdFbTiVk?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@reubenstein?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "belgien": {
+  "image": "https://images.unsplash.com/photo-1588023269387-596642593881?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8QnJ1c3NlbHMlMjBjaXR5JTIwaGFsbHxlbnwxfDB8fHwxNzk4NTMxMTk4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Grand-Place in Brüssel mit dem Rathaus",
+  "credit": "Foto: Tomas Tuma auf Unsplash",
+  "source": "https://unsplash.com/photos/people-walking-on-street-near-white-concrete-building-during-daytime-7xMJYm-NxyA?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@tomastuma?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "china": {
+  "image": "https://images.unsplash.com/photo-1719017671454-400cf17267c8?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8QmVpamluZyUyMHBhcmxpYW1lbnQlMjBmbGFnfGVufDF8MHx8fDE3OTg1MzEyMDN8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Große Halle des Volkes in Peking mit roten Flaggen",
+  "credit": "Foto: Dominic Kurniawan Suryaputra auf Unsplash",
+  "source": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-building-2HjI-tmjrvw?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@d_ks11?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "daenemark": {
+  "image": "https://images.unsplash.com/photo-1602603262480-a6b66b8ffe5c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Q29wZW5oYWdlbiUyMGNpdHklMjBoYWxsfGVufDF8MHx8fDE3OTg1MzEyMDh8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Rathaus von Kopenhagen am Rathausplatz",
+  "credit": "Foto: Pascal Bernardon auf Unsplash",
+  "source": "https://unsplash.com/photos/cars-parked-in-front-of-brown-building-during-daytime-lx6uW2UAukc?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@pbernardon?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "finnland": {
+  "image": "https://images.unsplash.com/photo-1704253514080-f652ce7d641a?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8SGVsc2lua2klMjBjaXR5JTIwaGFsbHxlbnwxfDB8fHwxNzk4NTMxMjEzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Blaues Gebäude in Helsinki mit finnischer Flagge unter einem Regenbogen",
+  "credit": "Foto: Zack Yeo auf Unsplash",
+  "source": "https://unsplash.com/photos/a-large-blue-building-with-a-rainbow-in-the-background-2CnRkJrTNvw?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@zackyeo?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "frankreich": {
+  "image": "https://images.unsplash.com/photo-1690603449367-27356f6523ea?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8UGFyaXMlMjBjaXR5JTIwaGFsbHxlbnwxfDB8fHwxNzk4NTMxMjE5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Hôtel de Ville, das Pariser Rathaus",
+  "credit": "Foto: Mehdi Ben auf Unsplash",
+  "source": "https://unsplash.com/photos/a-group-of-people-walking-around-a-large-building-hznXM8NM4xI?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@maytasonmehdi?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "grossbritannien": {
+  "image": "https://images.unsplash.com/photo-1724284835525-f674a1e4085b?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8TG9uZG9uJTIwcGFybGlhbWVudCUyMGZsYWd8ZW58MXwwfHx8MTc5ODUzMTIyNHww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Britische Flagge vor dem Uhrturm Big Ben in London",
+  "credit": "Foto: Oskar Młodziński auf Unsplash",
+  "source": "https://unsplash.com/photos/a-british-flag-flying-in-front-of-the-big-ben-clock-tower-DO-j2d07BYI?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@oscarfoto?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "indien": {
+  "image": "https://images.unsplash.com/photo-1760872645518-8d0ee5ce9098?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwRGVsaGklMjBwYXJsaWFtZW50JTIwZmxhZ3xlbnwxfDB8fHwxNzk4NTMxMjM2fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Regierungsgebäude in Neu-Delhi",
+  "credit": "Foto: Zoshua Colah auf Unsplash",
+  "source": "https://unsplash.com/photos/grand-historic-building-with-dome-and-tower-reflected-in-water-hcE6HEtaQAE?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@zoshuacolah?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "irland": {
+  "image": "https://images.unsplash.com/photo-1790534769003-d397b1faf331?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8RHVibGluJTIwcGFybGlhbWVudCUyMGZsYWd8ZW58MXwwfHx8MTc5ODUzMTI0Nnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Bank of Ireland in Dublin, das frühere Parlamentsgebäude, mit irischen Flaggen",
+  "credit": "Foto: Alessandro Santoro auf Unsplash",
+  "source": "https://unsplash.com/photos/bank-of-ireland-building-in-dublin-w_8hNXwPvsg?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@asantoro90?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "italien": {
+  "image": "https://images.unsplash.com/photo-1596627116752-94ec9536a1fc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8Um9tZSUyMHBhcmxpYW1lbnQlMjBmbGFnfGVufDF8MHx8fDE3OTg1MzEyNTJ8MA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Italienische Flaggen vor dem Nationaldenkmal Vittoriano in Rom",
+  "credit": "Foto: Michele Bitetto auf Unsplash",
+  "source": "https://unsplash.com/photos/white-concrete-building-with-red-flag-on-top-under-blue-sky-during-daytime-dacdEbdqjpk?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@michelebit_?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "japan": {
+  "image": "https://images.unsplash.com/photo-1664579857918-a4d4efdad3b5?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8VG9reW8lMjBjaXR5JTIwaGFsbHxlbnwxfDB8fHwxNzk4NTMxMjU3fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Tokyo Metropolitan Government Building, das Rathaus von Tokio",
+  "credit": "Foto: mos design auf Unsplash",
+  "source": "https://unsplash.com/photos/a-large-building-with-a-glass-front-dThzQuGRda0?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@mosdesign?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "kanada": {
+  "image": "https://images.unsplash.com/photo-1578973615934-8d9cdb0792b4?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8MXx8T3R0YXdhJTIwcGFybGlhbWVudCUyMGZsYWd8ZW58MXwwfHx8MTc5ODUzMTI2M3ww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Kanadische Flagge vor dem Friedensturm des Parlaments in Ottawa",
+  "credit": "Foto: Jason Hafso auf Unsplash",
+  "source": "https://unsplash.com/photos/canadian-flag-on-parliament-hill-ottawa-C2keINMOhIE?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@jasonhafso?utm_source=dividenden-rechner&utm_medium=referral"
+ },
+ "luxemburg": {
+  "image": "https://images.unsplash.com/photo-1748030957904-515f8cb02d4c?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8NHx8THV4ZW1ib3VyZyUyMENpdHklMjBwYXJsaWFtZW50JTIwZmxhZ3xlbnwxfDB8fHwxNzk4NTMxMjY3fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg",
+  "alt": "Rathaus der Stadt Luxemburg mit Flaggen",
+  "credit": "Foto: Pierre Blaché auf Unsplash",
+  "source": "https://unsplash.com/photos/elegant-building-illuminated-at-dusk-Wrt-sABgBgA?utm_source=dividenden-rechner&utm_medium=referral",
+  "artist_url": "https://unsplash.com/@pierre9x6?utm_source=dividenden-rechner&utm_medium=referral"
+ }
+}
