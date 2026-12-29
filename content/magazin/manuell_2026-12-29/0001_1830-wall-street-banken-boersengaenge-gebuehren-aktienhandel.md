@@ -11,13 +11,14 @@ logo_name: "Morgan Stanley"
 logo_symbol: MS
 logo_domain: morganstanley.com
 logo_file: assets/logos/ms.png
-story_chart: assets/magazin/morgan-stanley-kurs-monat.png
 story_text: "Die Wall-Street-Banken verdienen 2026 mit Börsengängen so viel wie seit fünf Jahren nicht, die gesamten Gebühren stiegen um 55 Prozent auf 3,7 Milliarden Dollar.\nDas ist auffällig, weil 35 von 53 Börsengängen über einer Milliarde Dollar Bewertung unter ihrem Ausgabepreis notieren. Die Gebühren fallen beim Verkauf an, egal wie der Kurs später läuft.\nDas größere Geschäft ist der Aktienhandel. Morgan Stanley nahm damit in einem Quartal 5,8 Milliarden Dollar ein, mehr als doppelt so viel wie im Investmentbanking."
 image: assets/magazin/banken-aufmacher-jpmorgan.jpg
 image_alt: "Glasfassade eines Hochhauses mit dem Schriftzug J.P. Morgan in der Abenddämmerung"
 image_credit: "Foto: Precious Madubuike auf Unsplash"
 image_source: https://unsplash.com/photos/t65T28d7x_8?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@preciousm?utm_source=dividenden-rechner&utm_medium=referral
+story_image: assets/magazin/banken-ib-gebuehren-q3-2026.png
+story_kopf: "IPO-Gebühren: +55 %"
 ---
 Die großen Banken der USA erleben ein Jahr, das sich in ihren Gebührenlisten besser liest als an der Börse. Nach Daten von Dealogic stiegen die Einnahmen aus Börsengängen in den USA 2026 um 55 Prozent auf 3,7 Milliarden Dollar, so viel wie seit fünf Jahren nicht. Gleichzeitig notierten Mitte Dezember zwei Drittel der großen Neuemissionen unter ihrem Ausgabepreis. Die Quartalsberichte der fünf größten Häuser erklären, wie beides zusammenpasst und warum der Gebührenboom für die Aktien der Banken kleiner ist, als die Zahl vermuten lässt.
 
