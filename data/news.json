@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-29T07:06:20.316245+00:00",
+ "updated": "2026-12-29T23:38:32.387896+00:00",
  "items": [
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "The people and traditions that give XBOX Studios their personalities",
+   "link": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+   "date": "2026-12-29T20:24:44+00:00",
+   "text": "The post The people and traditions that give XBOX Studios their personalities appeared first on Source.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "GOOGL",
+   "name": "Alphabet",
+   "title": "Item 1.05",
+   "link": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+   "date": "2026-12-29T14:24:27+00:00",
+   "text": "",
+   "quelle": "SEC",
+   "kat": "Item 1.05",
+   "form": "8-K"
+  },
+  {
+   "sym": "MMM",
+   "name": "3M",
+   "title": "3M to showcase the materials science driving advances in AI infrastructure, vehicles, devices and space technology at CES 2027",
+   "link": "https://news.3m.com/2026-12-29-3M-to-showcase-the-materials-science-driving-advances-in-AI-infrastructure,-vehicles,-devices-and-space-technology-at-CES-2027",
+   "date": "2026-12-29T13:35:00+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "Laugh along, ask for more context or step in? Gen Alpha slang explained.",
+   "link": "https://www.verizon.com/about/parenting/gen-alpha-slang",
+   "date": "2026-12-29T11:31:25+00:00",
+   "text": "Discover what Gen Alpha slang means with this guide to teen slang for parents. Learn when to laugh along, ask questions or step in when necessary.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Vier neue ETFs und ETNs",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns",
+   "date": "2026-12-29T09:06:19+00:00",
+   "text": "Diese Anlageschwerpunkte sind neu im Handel: globale Aktien mit begrenztem US-Anteil, währungsgesicherte globale Investment-Grade-Anleihen, US-Dollar-Anleihen aus Schwellenländern sowie ein durch Silber besicherter ETC.",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "VZ",
+   "name": "Verizon",
+   "title": "If your small business can’t take a holiday, take Verizon’s network with you",
+   "link": "https://www.verizon.com/about/news/verizon-business-internet-on-the-go-holiday",
+   "date": "2026-12-29T09:01:25+00:00",
+   "text": "Verizon Business Internet On-the-Go gives mobile small business owners portable, battery-powered connectivity to prevent outages and keep holiday operations moving anywhere.",
+   "quelle": "RSS"
+  },
   {
    "sym": "005930.KS",
    "name": "Samsung Electronics",
@@ -8,6 +64,33 @@
    "link": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
    "date": "2026-12-29T08:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Analytical Testing Services",
+   "link": "https://www.wuxibiologics.com/service-overview/as/flyer-analytical-testing-services/",
+   "date": "2026-12-29T07:00:09+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Microbial Manufacturing",
+   "link": "https://www.wuxibiologics.com/service-overview/mvp/flyer-microbial-manufacturing/",
+   "date": "2026-12-29T06:06:40+00:00",
+   "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "MSFT",
+   "name": "Microsoft",
+   "title": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
+   "link": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+   "date": "2026-12-28T19:51:28+00:00",
+   "text": "The post Microsoft researchers test whether AI coding agents can reject unnecessary advice appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -513,24 +596,6 @@
    "title": "Mitarbeiter Produktionsunterstützung / Production Support Associate",
    "link": "https://www.wuxibiologics.com/join-us-mitarbeiter-produktionsunterstutzung-production-support-associate/",
    "date": "2026-12-21T07:19:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Associate Director, Scientific Advisor – In Vitro Assays",
-   "link": "https://www.wuxibiologics.com/join-us-associate-director-scientific-advisor-in-vitro-assays/",
-   "date": "2026-12-21T07:18:58+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Bioprocessing Associate IlI, Downstream",
-   "link": "https://www.wuxibiologics.com/join-us-bioprocessing-associate-ili-downstream-2/",
-   "date": "2026-12-21T07:18:56+00:00",
    "text": "",
    "quelle": "RSS"
   },
@@ -1234,15 +1299,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "Verizon Business secures multisite wireless infrastructure contract to modernize Navy Federal Credit Union campuses",
-   "link": "https://www.verizon.com/about/news/verizon-business-modernizes-navy-federal-credit-union-campuses",
-   "date": "2026-12-16T08:56:25+00:00",
-   "text": "Verizon Business will overhaul indoor cellular infrastructure for Navy Federal Credit Union, the world’s largest credit union. The comprehensive agreement involves 24 buildings across Navy Federal's three primary corporate campuses: its headquarters in Vienna, Virginia, and operational hubs in Winchester, Virginia, and Pensacola, Florida.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "BT-A.L",
    "name": "BT Group",
    "title": "BT Group welcomes Secretary of State’s approval of TalkTalk and PlatformX acquisition",
@@ -1258,15 +1314,6 @@
    "link": "https://newsroom.bt.com/bt-becomes-the-uks-first-sovereign-partner-cloud-provider-of-servicenow/",
    "date": "2026-12-16T07:11:00+00:00",
    "text": "London, UK, 16 December 2026 - BT has today announced a partnership with ServiceNow (NYSE: NOW) to become the first sovereign provider of its service management platform in the UK.\nBy bringing together BT's sovereign capabilities with ServiceNow’s AI platform, the partnership enables customers to modernise essential services while retaining greater UK control over their data and operations.\nThe announcement expands BT’s longstanding partnership with ServiceNow and will see the telecoms firm add ServiceNow to the UK’s first full suite of dedicated sovereign services for UK businesses.\nServiceNow’s AI-powered technology is used by millions of users worldwide to manage and automate essential services, from IT support and customer service, to internal business processes.\nBT has been selected as ServiceNow's first UK Sovereign Partner Cloud provider because of its combination of British infrastructure, experience managing critical networks and services, and access to secure facilities and security-cleared personnel.\nThe new offering is designed to support organisations with changing UK sovereignty, security and resilience requirements, including those working in regulated sectors like government, financial services, healthcare and critical national infrastructure.\nBT currently uses ServiceNow to improve its own customer services, bringing first-hand experience of the technology to its work with other organisations.\nJon James, BT Business CEO, said: “For decades, BT has built and managed the networks and services that the UK depends on every day.\n“Our sovereign infrastructure, combined with our experience supporting the UK's most critical organisations, makes BT uniquely placed to deliver ServiceNow's technology with UK-based operational control and sovereignty.\n“This agreement builds on our longstanding partnership with ServiceNow, giving customers greater choice over how their technology is managed and the level of sovereignty they need.”\nCathy Mauzaize, President EMEA at ServiceNow, said: “Sovereignty is fast becoming a priority for our UK customers, who want to modernise while keeping greater control over their data and operations. As a long-standing ServiceNow customer and partner, BT is a natural choice as our first UK Sovereign Partner Cloud provider. Together, we can give British organisations across government, financial services, healthcare and critical national infrastructure the confidence to move faster to embrace AI transformation across their business when the offering becomes available to customers next year.”\nAs a Sovereign Partner Cloud provider, BT will be solely responsible for the full end-to-end delivery of ServiceNow to customers, including:\nAssessing customers' sovereignty requirements\nDesigning services around those requirements\nMigrating existing services\nManaging and optimising operations\nThe new sovereign ServiceNow offering will be available for UK business customers next year.\nThe agreement builds on BT's position as the first UK telecoms provider to launch a dedicated suite of sovereign services, including Sovereign Voice, Cloud and AI solutions.\nThe launch follows BT-commissioned research revealing that greater digital sovereignty could deliver an estimated £18 billion in productivity benefits to the economy.\nFor more information about BT’s sovereign services visit: business.bt.com/connectivity/sovereign/\nENDS\nAbout ServiceNow\nServiceNow (NYSE: NOW) is the Super Intelligence Control Tower for business reinvention. The ServiceNow platform integrates with any model, any cloud, and any data source to orchestrate, govern, and secure work across the agentic enterprise. ServiceNow gives customers the enterprise context and control to build and scale confidently. With more than 100 billion workflows running on the platform each year, ServiceNow helps organizations turn fragmented operations into coordinated, autonomous work for IT, CRM, Security, Employee Experience, and more. Learn how ServiceNow puts AI to work for people at www.servicenow.com.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "VZ",
-   "name": "Verizon",
-   "title": "What to do before handing over your child's first phone",
-   "link": "https://www.verizon.com/about/parenting/verizon-insiders-guide-childs-first-phone",
-   "date": "2026-12-16T07:01:24+00:00",
-   "text": "Is your child ready for their first phone? Verizon tech expert Katherine Cruz shares a 3-step safety plan for moving from a Gizmo Watch to a smartphone. When 11-year-old Emma’s busy middle school and dance schedule outgrew her Gizmo Watch, Verizon tech expert Katherine \"Kat\" Cruz teamed up with her sister and her wife to build a stress-free transition to a first smartphone. Using Verizon’s Parenting in a Digital World resources, they share a simple three-step game plan, putting rules in writing, enabling smart parental controls, and keeping communication open—to help parents protect their kids without hovering.",
    "quelle": "RSS"
   },
   {
@@ -1364,30 +1411,12 @@
    "form": "8-K"
   },
   {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Microsoft joins New Mexico’s push to become a quantum computing hub",
-   "link": "https://quantum.microsoft.com/en-us/insights/blogs/new-mexico-chooses-microsoft-as-quantum-software-provider",
-   "date": "2026-12-15T20:38:50+00:00",
-   "text": "The post Microsoft joins New Mexico’s push to become a quantum computing hub appeared first on Source.",
-   "quelle": "RSS"
-  },
-  {
    "sym": "SAN.MC",
    "name": "Santander",
    "title": "2026 Santander Extraordinary General Meeting - Santander expects to exceed €15 billion in underlying profit for 2026",
    "link": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
    "date": "2026-12-15T17:23:00+00:00",
    "text": "Ana Botín, executive chair of Banco Santander, announced to shareholders at extraordinary general meeting that the group expects to exceed €15 billion in underlying profit in 2026.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Trading Charity sammelt 112.000 Euro an Spenden",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/trading-charity-sammelt-112000-euro-an-spenden",
-   "date": "2026-12-15T16:13:00+00:00",
-   "text": "Bei der Trading Charity, die am 4. Dezember an der Deutschen Börse Frankfurt stattfand, sind 112.000 Euro an Entgelten zusammengekommen. Diese werden von der Deutschen Börse und den sieben Wertpapierhandelsbanken an vier gemeinnützige Organisationen übergeben.",
    "quelle": "RSS"
   },
   {
@@ -1572,15 +1601,6 @@
    "link": "https://about.att.com/story/2026/february-stock-dividend-2027.html",
    "date": "2026-12-14T21:30:00+00:00",
    "text": "The board of directors declared a quarterly dividend of $0.2775 per share on the Company’s common shares, payable Feb. 1, 2027.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "MSFT",
-   "name": "Microsoft",
-   "title": "Small AI models sharpen video on Windows PCs, even with limited bandwidth",
-   "link": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
-   "date": "2026-12-14T20:35:04+00:00",
-   "text": "The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source.",
    "quelle": "RSS"
   },
   {
@@ -4041,15 +4061,6 @@
    "quelle": "RSS"
   },
   {
-   "sym": "MMM",
-   "name": "3M",
-   "title": "3M Board Approves New $6 Billion Share Repurchase Authorization, Declares Quarterly Dividend",
-   "link": "https://news.3m.com/2026-11-03-3M-Board-Approves-New-6-Billion-Share-Repurchase-Authorization,-Declares-Quarterly-Dividend",
-   "date": "2026-11-03T21:59:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
    "sym": "PG",
    "name": "Procter & Gamble",
    "title": "Sonstige Ereignisse",
@@ -4196,95 +4207,6 @@
    "link": "https://www.itochu.co.jp/en/ir/news/2026/__icsFiles/afieldfile/2026/11/02/ITC20261102_E.pdf",
    "date": "2026-11-01T23:50:00+00:00",
    "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "PG",
-   "name": "Procter & Gamble",
-   "title": "Sonstige Ereignisse",
-   "link": "https://www.sec.gov/Archives/edgar/data/80424/000162828026068591/pg-20261030.htm",
-   "date": "2026-10-30T20:23:07+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Sonstige Ereignisse",
-   "form": "8-K"
-  },
-  {
-   "sym": "CS.PA",
-   "name": "AXA",
-   "title": "AXA announces the subscription prices for its 2026 employee share offering (Shareplan 2026)",
-   "link": "https://www.axa.com/en/press/press-releases/axa-announces-the-subscription-prices-for-its-2026-employee-share-offering",
-   "date": "2026-10-30T16:45:00+00:00",
-   "text": "The subscription prices for AXA’s 2026 employee share offering (Shareplan 2026) have been set today by the Chief Executive Officer.\nThe subscription prices are based on a reference price of Euro 42.31 (the “Reference Price”), which is equal to the arithmetical average of the daily volume-weighted average price (VWAP1) of AXA’s shares over the course of 20 trading days, from October 2, 2026 (inclusive) to October 29, 2026 (inclusive).\nUnder the Classic offer, the subscription price is equal to 80% of the Reference Price, i.e., Euro 33.86.\nUnder the Guarantee Plus offer, the subscription price is equal to 93.95% of the Reference Price, i.e., Euro 39.75.\nFurther information on each of these offers can be found in the press release relating to Shareplan 2026 dated September 9, 2026, and published on axa.com.\nContact\nFor questions relating to Shareplan 2026, the employees may contact their Human Resources Department.\n1.The VWAP (volume-weighted average price) is the average of the prices at which AXA shares are traded on a given trading day, weighted by the number of AXA shares traded at each price. The VWAP calculation is based on trades executed on Compartment A of Euronext Paris (excluding opening and closing prices).",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "ABBV",
-   "name": "AbbVie",
-   "title": "Quartalszahlen",
-   "link": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20261030.htm",
-   "date": "2026-10-30T11:51:51+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
-  },
-  {
-   "sym": "XOM",
-   "name": "Exxon Mobil",
-   "title": "Quartalszahlen, Mitteilung (Reg FD)",
-   "link": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/xom-20261030.htm",
-   "date": "2026-10-30T10:32:50+00:00",
-   "text": "",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen, Mitteilung (Reg FD)",
-   "form": "8-K"
-  },
-  {
-   "sym": "XOM",
-   "name": "Exxon Mobil",
-   "title": "ExxonMobil Announces Third-Quarter 2026 Results",
-   "link": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results",
-   "date": "2026-10-30T10:30:00+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SUNPHARMA.NS",
-   "name": "Sun Pharma",
-   "title": "Press Release Sun Pharma reports Q2 & half year results for FY27",
-   "link": "https://sunpharma.com/blog/press-release-sun-pharma-reports-q2-half-year-results-for-fy27/",
-   "date": "2026-10-30T10:28:22+00:00",
-   "text": "Read More\nThe post Press Release Sun Pharma reports Q2 & half year results for FY27 appeared first on Sun Pharmaceutical Industries Ltd..",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "SUNPHARMA.NS",
-   "name": "Sun Pharma",
-   "title": "SPIL Q2FY27 Financial Results",
-   "link": "https://sunpharma.com/blog/spil-q2fy27-financial-results/",
-   "date": "2026-10-30T10:25:51+00:00",
-   "text": "Read More\nThe post SPIL Q2FY27 Financial Results appeared first on Sun Pharmaceutical Industries Ltd..",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "CVX",
-   "name": "Chevron",
-   "title": "FOR RELEASE AT 5:15 AM CTEXHIBIT 99.1",
-   "link": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/cvx-20261030.htm",
-   "date": "2026-10-30T10:16:00+00:00",
-   "text": "EX-99.1\n2\na09302026ex9918-k.htm\nEX-99.1\nDocument\nnews release\nFOR RELEASE AT 5:15 AM CTEXHIBIT 99.1\nOCTOBER 30, 2026\nChevron Reports Third Quarter 2026 Results\n•Reported earnings of $9.9 billion; return on capital employed of 18 percent\n•U.S. production up 27 percent from two years ago\n•Record crude throughput at U.S. refineries; crude utilization at 98 percent\n•Expanded acreage in Venezuela and enhancing Bakken competitiveness\nHOUSTON, October 30, 2026 – Chevron Corporation (NYSE: CVX) reported earnings of $9.9 billion ($5.06 per share - diluted) for third quarter 2026. Included in the quarter were a legal reserve of $160 million, an impairment of $110 million, and pension settlement costs of $24 million. Foreign currency effects decreased earnings by $143 million. Adjusted earnings were $10.4 billion ($5.28 per share - diluted) for third quarter 2026. See Attachment 4 for a reconciliation of adjusted earnings.\nEarnings & Cash Flow Summary\nUnit3Q 20262Q 20263Q 2025YTD 2026YTD 2025\nTotal Earnings / (Loss)$ MM$9,924 $12,072 $3,539 $24,206 $9,529\nUpstream$ MM$5,698 $8,182 $3,302 $17,789 $9,787\nDownstream$ MM$4,931 $4,868 $1,137 $8,982 $2,199\nAll Other$ MM$(705)$(978)$(900)$(2,565)$(2,457)\nEarnings Per Share - Diluted$/Share$5.06 $6.11 $1.82 $12.26 $5.27\nAdjusted Earnings (1)\n$ MM$10,361 $11,977 $3,627 $25,131 $10,493\nAdjusted Earnings Per Share - Diluted (1)\n$/Share$5.28 $6.06 $1.85 $12.73 $5.80\nTiming Effects (1)\n$ MM$(1,580)$1,540 $110 $(2,980)$200\nCash Flow From Operations (CFFO)$ B$16.0 $22.6 $9.4 $41.2 $23.2\nCFFO Excluding Working Capital (1)\n$ B$16.6 $19.7 $9.9 $43.4 $25.8\nAvg. Brent Spot Price (Source: Platts)$/BBL$97 $104 $69 $94 $71\n(1) See definitions in “Notice” below and non-GAAP reconciliations in the attachments\n“We delivered strong operational performance and disciplined execution, while continuing to invest to grow energy supply,” said Mike Wirth, Chevron’s chairman and chief executive officer. In the United States, for third quarter 2026, upstream production exceeded 2 million barrels of oil equivalent per day for the fifth consecutive quarter, the company’s refineries achieved record crude throughput, and new production records were achieved for assets in the Eastern Mediterranean, and Australia.\n“We’re reinvesting to bring more energy to a supply-constrained market,” Wirth continued. In Venezuela, Chevron’s joint ventures plan to invest $7 billion over the next five years, with the goal of unlocking low-cost, high-return, long-duration production growth. Also, in the United\n-MORE-\n-2-\nStates, the company signed agreements to reduce Bakken midstream costs by approximately 50 percent, strengthening the asset’s competitiveness. “Building on our performance this quarter, we're focused on delivering the reliable energy the world needs today, while positioning Chevron for the future,” Wirth concluded.\nFinancial and Business Highlights\nUnit3Q 20262Q 20263Q 2025YTD 2026YTD 2025\nReturn on Capital Employed (ROCE)%17.7 %21.4 %7.6 %14.5 %6.7 %\nCapital Expenditures (Capex)\n$ B$4.0 $4.5 $4.4 $12.6 $12.1\nAffiliate Capex$ B$0.4 $0.3 $0.4 $0.9 $1.4\nFree Cash Flow (FCF) (1)\n$ B$12.0 $18.1 $4.9 $28.5 $11.1\nAdjusted Free Cash Flow (1)\n$ B$14.2 $15.4 $7.0 $33.8 $16.0\nDebt-to-CFFORatio0.6x0.8x1.3x0.6x1.3x\nNet debt-to-CFFO (1)\nRatio0.4x0.6x1.1x0.4x1.1x\nNet Oil-Equivalent ProductionMBOED3,980 4,070 4,086 3,970 3,614\n(1) See non-GAAP measure definitions on page 5 and reconciliations in the attachments\nFinancial Highlights\n•Reported earnings increased compared to third quarter 2025 primarily due to reliable operations with higher margins on refined product sales and higher crude oil realizations, partially offset by unfavorable timing effects resulting from the rising price environment.\n•Production in the third quarter of 2026 was lower than a year ago primarily due to lower entitlements from higher prices and impacts from the Middle East conflict, partly offset by record production at operated assets in Australia, higher production in the Gulf of America and the inclusion of one month of Venezuela production following a change to equity accounting in the quarter.\n•U.S. refinery crude unit throughput set a new record of 1.09 million barrels per day, reflecting reliable crude unit capacity utilization of nearly 98 percent.\n•Cash flow from operations in the third quarter of 2026 was higher than a year ago, driven by higher earnings and increased cash distributions from Tengizchevroil LLP (TCO). Adjusted free cash flow benefited from a $1 billion loan repayment from TCO and proceeds from asset sales.\n•Capex in the third quarter of 2026 was lower than last year largely due to lower spend in the Permian Basin.\n•Total debt was reduced by an additional $3.5 billion and net debt was down $7.8 billion in the quarter, further strengthening Chevron’s balance sheet.\n•The company’s Board of Directors declared a quarterly dividend of one dollar and seventy-eight cents ($1.78) per share, payable December 10, 2026, to all holders of common stock as shown on the transfer records of the corporation at the close of business on November 18, 2026.\nBusiness Highlights and Milestones\n•Improved commercial terms and expanded acreage in Venezuela, supporting future investments and the potential to more than double production over the next five years.\n•Announced plans to continue to strengthen the competitiveness of the company’s Bakken upstream operations by reducing midstream costs by approximately 50 percent and increasing operational flexibility.\n•Announced an offshore crude oil and natural gas condensate discovery in Angola’s prolific Lower Congo Basin, demonstrating the potential of the company’s exploration program in sub-Saharan Africa.\n-MORE-\n-3-\n•Signed an exploration agreement with Libya’s National Oil Corporation in the Sirte Basin, advancing Chevron’s North Africa upstream growth strategy and exploration portfolio.\n•Started production at the new Bunge Chevron Ag Renewables LLC oilseed-processing facility in De",
-   "quelle": "SEC",
-   "kat": "Quartalszahlen",
-   "form": "8-K"
-  },
-  {
-   "sym": "VOLV-B.ST",
-   "name": "Volvo",
-   "title": "New number of votes in AB Volvo",
-   "link": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/new-number-of-votes-in-ab-volvo.html",
-   "date": "2026-10-30T09:00:00+00:00",
-   "text": "The number of votes in AB Volvo has changed due to the conversion of a total of 600,007 Series A shares to a total of 600,007 Series B shares. The conversions were implemented with the support of the opportunity for Series A shareholders to request conversion of Series A shares to Series B shares which was entered in the Articles of Association at the 2011 Annual General Meeting.",
    "quelle": "RSS"
   }
  ],
