@@ -2,7 +2,6 @@
 title: "Euro unter Druck: Warum 2026 die Dollar-Prognosen der Banken kippte"
 description: "Der Euro kostet zum Jahreswechsel rund 1,07 Dollar, im Januar waren es noch über 1,20. Zinsen, KI-Boom, Frankreich, Energie und US-Schulden: Was den Kurs bewegt und was Banken und Studien für 2027 erwarten."
 date: 2026-12-28 12:30
-vorschau: ja
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
