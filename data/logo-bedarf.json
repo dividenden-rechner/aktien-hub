@@ -370,5 +370,17 @@
   "sym": "GS",
   "dom": "goldmansachs.com",
   "name": "Goldman Sachs"
+ },
+ {
+  "key": "bntx",
+  "sym": "BNTX",
+  "dom": "biontech.de",
+  "name": "BioNTech"
+ },
+ {
+  "key": "abus",
+  "sym": "ABUS",
+  "dom": "arbutusbio.com",
+  "name": "Arbutus Biopharma"
  }
 ]
