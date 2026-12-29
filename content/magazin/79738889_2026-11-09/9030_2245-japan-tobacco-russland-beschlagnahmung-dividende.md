@@ -18,6 +18,9 @@ story_image: assets/magazin/japan-tobacco-russland-beschlagnahmung-foto.jpg
 story_text: "Tabak war in den letzten Monaten ein Liebling der Anleger: stabile Cashflows, hohe Ausschüttungen und zuletzt sogar wieder mehr Umsatz im alten Geschäft mit Zigaretten. Japan Tobacco hatte im Gegensatz zu vielen Konkurrenten Russland nie verlassen.
 Das rächt sich jetzt. Moskau hat alle Gesellschaften des Konzerns unter vorläufige Verwaltung gestellt. Ein Zehntel des Umsatzes und ein Viertel des operativen Gewinns hängen daran, die Aktie fiel in zwei Tagen um ein Drittel.
 Nestlé, Metro und Auchan hat es dieses Jahr schon getroffen, Philip Morris und andere sind noch im Land. Wer dort bleibt, muss damit rechnen, dass der Staat irgendwann zugreift."
+youtube: "Minpl-yvHj8"
+youtube_vor: "War der Kurssturz übertrieben?"
+youtube_hinweis: "Unser Video: Philip Morris im Sieben-Punkte-Check"
 ---
 <!-- PRÜFEN (Stand 14.11.): Umsatz, Gewinn, Prognose, Dividende, Ausschüttungsquote, FCF, Nettoverschuldung und Eigenkapitalquote stammen aus dem Q3-Bericht vom 29.10.2026 und der Investor-Präsentation 2025. Die Zeile „ohne Russland“ und die Russland-Anteile sind eigene Rechnung auf Basis der Mitteilung vom 9.11. und als grobe Schätzung gekennzeichnet. Kurse: Reuters-Angaben (Donnerstag 7.769, Montag 5.269, Freitag 6.269 Yen) und Kurs 13.11. (5.944 Yen). Aufmacher: Foto Javad Esmaeili, Unsplash. Nicht einzeln geprüft: der Status von Mondelez, PepsiCo und Procter & Gamble in Russland. Offen: die Erholung von rund 7 % am Folgetag, die im Text nicht als Zahl steht, und der Euro-Wert des Umsatzes. -->
 

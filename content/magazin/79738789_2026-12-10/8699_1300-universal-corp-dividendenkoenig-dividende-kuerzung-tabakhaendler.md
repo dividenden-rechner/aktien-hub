@@ -17,6 +17,9 @@ image_credit: "Foto: Trent Haddock auf Unsplash"
 image_source: https://unsplash.com/photos/RtCbbkbhOWU?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@dillumination?utm_source=dividenden-rechner&utm_medium=referral
 logo_file: assets/logos/uvv.png
+youtube: "Minpl-yvHj8"
+youtube_vor: "Wird die Dividende gekappt?"
+youtube_hinweis: "Unser Video: Philip Morris im Sieben-Punkte-Check"
 ---
 <!-- PRÜFEN: Newsletter-Vorschau (vorschau: ja). Aufmacherfoto kommt über die Foto-Anfrage in tools/asset.request (Unsplash). Erst nach Sichtung durch Divi freischalten. -->
 <!-- PRÜFEN: Zahlen zum zweiten Quartal (Umsatz rund 620 Mio. $, -18 %; Halbjahr 1,1 Mrd. $, -15 %; operatives Ergebnis 43 Mio. $ nach 68 Mio. $; Halbjahr 45 Mio. $ nach 102 Mio. $; Nettoergebnis 13 Mio. $ nach 34 Mio. $, Halbjahr 8 Mio. $ nach 43 Mio. $; Tabak 534 Mio. $ -19 %; Zutaten 88 Mio. $ mit Verlust von 2 Mio. $; Nettoverschuldung 1,15 Mrd. $; Liquidität rund 945 Mio. $; unverkaufter Tabak 134 Mio. kg; 19 % ungebunden) stammen aus dem GuruFocus-Bericht zur Telefonkonferenz vom 5.11.2026 und einem Fool-Protokoll. Die Pressemitteilung selbst (Nasdaq) ließ sich nicht abrufen, der Hub nennt für das Quartal 617 Mio. $ Umsatz. Bitte gegen die Mitteilung prüfen. -->
