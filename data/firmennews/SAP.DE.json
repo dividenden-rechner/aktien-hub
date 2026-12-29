@@ -1,14 +1,21 @@
 {
  "hub": "SAP.DE",
  "name": "SAP",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
+   "titel": "Börse: Apple ist wertvollster Konzern der Welt, SAP rutscht ab",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGh6TFZWTXNpSU5fQk92TFpPc2tWVGhQdEYtY3VuWnFzRXpjNzNyR3BTVVNKcElCUkZLRktoWU0tb1pnZHRsd3RfVDZlMHNXWGNGb0N3Uk4wdVNXVHNqSVRuOXdxbV9NSENjb1NwanUtZm1yZGZyM3hFR1BhenN1MTczM1hVVFNDSWhhU0NRSXFsbHVOM01TWXpUbVVreGlHTlpDMjFWeU1NWGZDaE5UWXVyWms5Wmx5WVNudjIxOGhfSDJnTjFVS0NNUXl1aDJ5ZG95M3RFT19iYk0?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
+  {
+   "titel": "Wall Street ends lower as Cuba attack dampens risk appetite",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "sprache": "en"
   },
   {
@@ -24,13 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG1UaldlUUwyRE1MdWtIYjJqT1RxN0htT2JZYVlyUW83VWlVbGdqcC1mNUtzQjZLNnduSklJNG5iNUM3T0JPaUd6eElxYzlYa190QWhtQjRyOXNuZWJQU084YWgzZ25VWWozWjRKVGZlcEhlQ2JhQ3N5aEU0UkpKVncwTmhlWkNydXdXeVNETG51UGFVU2dvTjdzNzhsUVZmMUpCby1FX1JfamE0VWc?oc=5",
    "datum": "2026-12-23",
    "sprache": "de"
-  },
-  {
-   "titel": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
-   "quelle": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "en"
   },
   {
    "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",

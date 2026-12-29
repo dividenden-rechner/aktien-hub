@@ -1,9 +1,16 @@
 {
  "hub": "BAS.DE",
  "name": "BASF",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+   "quelle": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzk0ckZscEJNUDdVSHZGaWxjWUxFYWpuTEszdm96bUlwdEViWGhmQ3RyczVzRF9mVmxoVDRnSWFJdElhT0N3UXhCdWxSb1gxR21oS05fYllmQUQwWTlZTkc0OHcyRkxKcF9YMEZPTE9WUW5ZdkdnRHpHVGRfMW9rRk1TTDF1OHJJaXBmbm9vTUgwNVJGaWxrSlRQbGsySTJvQXg4cVZNRGxUczZxRzdWcnkzU2szZw?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "en"
+  },
   {
    "titel": "Berliner BASF-Beschäftigte demonstrieren gegen Verlagerung ihrer Jobs nach Indien",
    "quelle": "Spiegel",

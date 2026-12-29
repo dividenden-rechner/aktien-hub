@@ -1,9 +1,16 @@
 {
  "hub": "ADS.DE",
  "name": "Adidas",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "How Adidas and Puma divided and defined the small German town of Herzogenaurach",
+   "quelle": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVZranJkczRITTZxeVJzZ3Z6TlhxbVJ6Z0xkV3BXTFVCbUFnTjI5bEMybmg0aW9mLU53M2dZZ1FNekl1RXVhUUFqN3NsQ19pdVhOdWpITVlBeXRjNVBWNEw4NHEwbmh2YjJrVTVBZ25wRlJ2OWhBb1ZseGNhWFNraUdMZjhoWVVGa0Q1OHpfSnNwcW91TUJlOWhfMA?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "en"
+  },
   {
    "titel": "Adidas-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

@@ -1,9 +1,37 @@
 {
  "hub": "TSLA",
  "name": "Tesla, Inc.",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "US Expands Probe of Tesla Door Handles to 3.7 Million Vehicles",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "en"
+  },
+  {
+   "titel": "US judge closes Musk, Tesla fund created through SEC settlement",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxnWXVwQTJMRUtvV2VleU9vaGtPSTRPMGNDNFdWRXROcHI5NHhUenQ4V0NLTWs0Ql8wX3dlUVpTNmd0TEphSkRYRW82TmFsZjloTnJyeEdQU1RBT2kzYXk1WE9ncnRZOVl3Z2ZuNFBKLVk0aXA3amtNbkhrRDZ4RzF5YVlhX25FWkJXS1lBSmppdWZ6UkMxWlJ0YWlkdWJHcE42UnV2X2FxTmItckNpQjhacTdjUQ?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "en"
+  },
+  {
+   "titel": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents",
+   "quelle": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "en"
+  },
+  {
+   "titel": "Tesla Inc. Company & People | TSLA",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wM1N2eS1HOXdWSWFvMVdCeVB4VXNicmx4c051ZHZEVzU5Tm5qZVJFR2QyMFN3d2lsLXhqd3RTQlRkSnZNeWlPRkppbldhMzZzTERGVDZuYzdnVTk1ZlowSzFOLVNrZ3ZPdUM4T2xEZw?oc=5",
+   "datum": "2026-12-24",
+   "sprache": "en"
+  },
   {
    "titel": "Tesla seeks driverless vehicle testing permit in California",
    "quelle": "Reuters",

@@ -1,22 +1,29 @@
 {
  "hub": "JNJ",
  "name": "Johnson & Johnson",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Der US-Koloss Johnson & Johnson will im Geschäft mit Krebsmitteln zur Nummer eins werden",
+   "quelle": "NZZ",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc3Y0RWg2cW1HeWpPcW00SzZOXzF3S2dJUk9nclcydHdvTjRuQ0pCZXAxNUtwN01jWjJpNUJYMVl5Vl9pTENJVzFpN2VuYzA1NW1wWmxybExBSnBlTVJKWkE2T3BTTXZHSWVNVzlBTjNWQUFFaGVBYnBTbWE5NEUzb0NUTDVVMjBYQnFZWm5KOFpudWhYTTUyaHlEY1hLVmpvSXZqVlpvYWhGVjAwTnZVUi11V3Z5dUlhWEFHLUV6NHkzT3ZJWm5xVGR1SUh2eWduMkVKVXVvNnRqc1ItZ2ZN?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
+  {
+   "titel": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+   "quelle": "Unternehmen",
+   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-Completes-Acquisition-of-Ollin-Biosciences-Strengthening-Ophthalmology-Pipeline/default.aspx",
+   "datum": "2026-12-28",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
    "quelle": "Unternehmen",
    "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Investor-Conference-Call-on-Fourth-Quarter-Results/default.aspx",
    "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell engaging antibody in essential thrombocythemia",
-   "quelle": "Unternehmen",
-   "link": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-promising-first-data-for-novel-investigational-CALRmutCD3-T-cell-engaging-antibody-in-essential-thrombocythemia/default.aspx",
-   "datum": "2026-12-14",
    "sprache": "en",
    "typ": "pm"
   }

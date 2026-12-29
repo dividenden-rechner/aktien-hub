@@ -1,7 +1,7 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -17,14 +17,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914",
    "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Second round of collective bargaining talks: Volkswagen AG remains committed to swift, sustainable solutions on costs and working hours",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
-   "datum": "2026-12-15",
    "sprache": "en",
    "typ": "pm"
   }

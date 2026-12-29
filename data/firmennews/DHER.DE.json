@@ -1,7 +1,15 @@
 {
  "hub": "DHER.DE",
  "name": "Delivery Hero SE",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzdpWFFJSmhVNDZSZjlUYXdTOEp2RzFRVS1pT200MFB4OWx1T0hTZ3NKcWRUemstN053VUNweGc2WnpNVHdzR2otYnhBdWhWUjJjS1lsLW8wTXlZV3lQZFVLWENSc0lESGs1WEF4SEJ2VHM5NkVoSWI4bWY0b0pKSWg4b3pWLTVNMXJqUXJRSnVJY0k?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  }
+ ]
 }

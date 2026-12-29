@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Übernahmekampf: Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGw1cGpFUXNnX1dJV0MxVzg3OUI2d21mb1VRLTdFZTd0YjFLaHBBMkRNbTQxNVg0ZGlWV0NXVkNkMTM5Q3lDWmNQZ2J5X1lOV1lURFhJY1lSeWZUTFgtVHJ0ay1PVnZjLVhTMzBHVlVodlNWaXJIVHNCVWtfSXdWeGtvSWFIMk5SNGwyTUNCZ2psN2NBZnY1MUZfVEZjZnJiTG94aE9lem1YSGlXRTAwXzh5ck9HRVhsZGc?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
   {
    "titel": "Commerzbank: Aufsichtsrat geht auf Konfrontationskurs zur UniCredit",
    "quelle": "Manager Magazin",
@@ -50,13 +57,6 @@
    "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
    "quelle": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank CEO Orlopp to Quit After Losing to UniCredit’s Orcel",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWtYZG5CUFJmS3dLVl84TE04REd4ZmxnSExkZGFKSVBENFVqLW1TZkd0cklPUWJXbEpnbE13QUI0bm8wUFJ6MnN2RFBfQWNrR1pvbVl3VGVLeDFZX0YtUlFfZm5HQnQ2NjNSYmNNT3BLZ3JhT1NWM0Z0REZySVZtN0JOUUpXY2tNMzJqTEhJcDFqYWxBek1wU2pSZTRWSG1PVFdpR2pNUDR0OC14ZnB1QUt0UkRWdw?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
   }

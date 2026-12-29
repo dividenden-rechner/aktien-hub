@@ -1,7 +1,15 @@
 {
  "hub": "AVGO",
  "name": "Broadcom Inc.",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Broadcom Inc. Advanced Charts | AVGO.USD",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN19pSTh4YWhpbFgzM1hNc3dnX25yTG5falhET1hNRDJIcEZwR29HUTdMaWRzRDB6Si0tTDd5X1JUN1NYemQ5WmMxcnJfUTFmdXM5SzZWczlWTnRJdE1nVEFsRkh2b1lleDZ2UWpUMjB3TWlPSmw0T0p6QUpwN3dUTy11VTRxdFJWdmU1cA?oc=5",
+   "datum": "2026-12-23",
+   "sprache": "en"
+  }
+ ]
 }

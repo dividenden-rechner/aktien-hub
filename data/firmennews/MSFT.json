@@ -1,9 +1,17 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Simple tools, endless imagination: The creations that surprised game makers",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+   "datum": "2026-12-22",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Meet GPT-Ada, an AI model designed to keep working on tough problems",
    "quelle": "Unternehmen",
@@ -11,13 +19,6 @@
    "datum": "2026-12-21",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-   "datum": "2026-12-20",
-   "sprache": "en"
   },
   {
    "titel": "Strengthening security through modernization",
@@ -37,18 +38,10 @@
   },
   {
    "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-   "quelle": "Bloomberg.com",
+   "quelle": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"
-  },
-  {
-   "titel": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
-   "quelle": "Unternehmen",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
   }
  ]
 }

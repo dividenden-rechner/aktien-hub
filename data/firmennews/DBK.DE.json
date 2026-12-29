@@ -1,15 +1,15 @@
 {
  "hub": "DBK.DE",
  "name": "Deutsche Bank",
- "stand": "2026-12-26",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
-   "titel": "Deutsche Bank sees S&P 500 buybacks hitting $1.2 trillion as chipmakers buy",
-   "quelle": "Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT05RSzBBRExjS0Q1Y3czall0anZKN2UxYmdZWXhldDJVdWJMQkdWam9scFA5RmJqbnJXMGhyLTNXM1BacDdYVC05Z3NTQnROX0tKb19rcUEwbEI4Q3NsZ3pqVlJ5Y1FTMnZVbVZIeWdRRVppcnF3aGhpXzJNUWxpbnhrZ3VRZDJUZk9ldXNpTVpybXQ2aWhremowSGhvX2FCU1E?oc=5",
-   "datum": "2026-12-24",
-   "sprache": "en"
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWnpfcFRxZWJFV1A5MEJuMm5GM1NWSTBIWExXeDl3REJBQ19RNXYzLXNBalJQVTZuRG9kVFJRUmozR0FIZ2V4SHBmSVFFa1hEMUc5Q19Na1hWVU93SFJUYjRVS1hYTU8zSjd1MjJjQjRqN2pQZ1VwX2ZRME1SRlNjVzNaZ05TSzhYb0FiY1JvSk9hd00?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "de"
   },
   {
    "titel": "(m+) Deutsche Bank: Was wirklich hinter dem Vorstandsumbau steckt",
@@ -31,6 +31,20 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORE9XY2s5bDBCZ1YwR1dURlAydXpIT2pRdUJONzd3ZVJpZ1djRmdiaUFYWVg4TVktS084Mk94N2RLR0FnTnNiWlFtOS04TDFWSWg2NTZfcDhGekVIelh5T1ZYTzhNbTJNWjNONWJKQUVoOER4NXJfSzlEcEdKOXJJS0ZlU2gxU2tnS1NGeURNMEtuLWswZklobEJ5eUxmY25oUEI5bHJIbS12SmtrU3NfLTRXRUhPbkk?oc=5",
    "datum": "2026-12-17",
    "sprache": "de"
+  },
+  {
+   "titel": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56NDZ1dWRmYllMUmp4eEhUWlM2UHNHRmtnb2loWkdQOWlwclpVbDdzRGNmN3NUTk5yemEyMGwtc3dhdWZhTGdFcWo1TUF2ck83dndJSEl1Nl93UDAtX0U5b3d6dnR6bXVBR29naHhTZFJYTENhSzM2ajFpalJuZw?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
+  },
+  {
+   "titel": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkpWQTV5dkFkaXFhMkdNYkZ5VlNmYXVwbktwLWVxdWF1SFRzWDFkbW5FTnVfaTN2UDlpb2p6YlJya0RCMGY0OHVONzJ3VkhzaVBZeWFGQ2wyYmtSX2RLNTN6bDYxamJ6YlhEZWJ1WGg0dk1mamdnby1KOHhiMlBRZmwwVnRMN3JQcDNsWExRQS1oMzBySDVtMkhCVnVmbXJBcGw3bUk2OTZkRHhzZkdPVWx0bTk?oc=5",
+   "datum": "2026-12-16",
+   "sprache": "en"
   }
  ]
 }

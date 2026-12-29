@@ -1,7 +1,15 @@
 {
  "hub": "JEN.DE",
  "name": "Jenoptik AG",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Jenoptik ist 2026 die beste deutsche Aktie: Das steckt hinter dem Aufschwung",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQWtWOElGUDlGX1dROUUwajBKTFFGek1hOF9HTGloZVhKY3NZcThHNm90dnViRWk2bU9HS0JFNHJVUWROYU9lLWwtVHBBMkp5YXdKTThOUzFMR1h6ckttdVhZaVFya1lvU00zV1ZoVVZlUDkwemkwbEJEUmdpN2JrQVpUOElaMUgwNEVZTkhIMVlUa3pEVG5TQ1ozempONjhQNVdmemhGcG1JQV9uOGYxY2pxOVIyOEVfWTBJMFpaSi13SldJNXFuM01QTkphRFQyeWM5RExWbXp2MHVv?oc=5",
+   "datum": "2026-12-28",
+   "sprache": "de"
+  }
+ ]
 }
