@@ -43,7 +43,7 @@ Die Kursentwicklung danach spielt für die Gebühr keine Rolle. Sie wird beim Ve
 
 Das dritte Quartal lag zwischen den beiden Großereignissen, und es zeigt das Geschäft ohne Mega-Börsengang. Das Investmentbanking wuchs bei allen fünf Banken gegenüber dem Vorjahr, aber mit sehr unterschiedlichem Tempo.
 
-![Grafik: Investmentbanking im dritten Quartal 2026 bei Goldman Sachs, JPMorgan, Wells Fargo, Citigroup und Morgan Stanley, Veränderung zum Vorjahr](/assets/magazin/banken-ib-gebuehren-q3-2026.png)
+![Grafik: Erträge im Investmentbanking im dritten Quartal 2026 bei Goldman Sachs, JPMorgan, Morgan Stanley, Citigroup und Wells Fargo, grau der Zuwachs zum Vorjahr](/assets/magazin/banken-ib-gebuehren-q3-2026.png)
 
 Goldman Sachs führt mit einem Plus von 21 Prozent, es folgen JPMorgan mit 14 und Wells Fargo mit 10 Prozent. Morgan Stanley liegt mit 2 Prozent am Ende, obwohl das Haus in der Dealogic-Rangliste für 2026 voraussichtlich bei den Börsengängen vorn liegt. Die Beratung bei Übernahmen lief dort mit einem Plus von 30 Prozent auf 887 Millionen Dollar gut, die Aktienemissionen dagegen blieben mit 525 Millionen Dollar 19 Prozent unter dem Vorjahreswert und 38 Prozent unter dem zweiten Quartal mit SpaceX.
 

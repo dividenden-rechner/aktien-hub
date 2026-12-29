@@ -26,16 +26,20 @@ def base(title, sub, foot, left=.07, bot=.12):
     ax.tick_params(length=0, labelsize=13, colors=GR); ax.grid(False)
     fig.subplots_adjust(left=left, right=.96, top=.80, bottom=bot); return fig, ax
 
-# 1) Investmentbanking Q3: Veraenderung zum Vorjahr
-b = [("Goldman Sachs", "gs", 3224, 21), ("JPMorgan", "jpm", 3005, 14), ("Wells Fargo", "wfc", 611, 10.3), ("Citigroup", "c", 1350, 9), ("Morgan Stanley", "ms", 2159, 2)]
-fig, ax = base("Investmentbanking im dritten Quartal 2026", "Gebühren und Erträge aus Beratung und Emissionen, Veränderung zum dritten Quartal 2025",
-               "Quellen: Quartalsberichte der Banken (Goldman Sachs: Ergebnismeldung vom 13. Oktober 2026). Die Abgrenzung der Segmente weicht leicht ab.", bot=.27)
-x = np.arange(5); ax.bar(x, [v[3] for v in b], color=G, width=.58)
-for i, (n, k, v, p) in enumerate(b):
-    ax.text(i, p + .6, f"+{de(p)} %", ha="center", fontsize=17, fontweight="bold", color=T)
-    ax.text(i, p / 2, f"{de(v)} Mio. $", ha="center", va="center", fontsize=13, color="white", fontweight="bold")
-    logo(ax, k, (i, -.02), 58, ("data", "axes fraction"), (.5, 1)); 
-ax.set_xticks(x); ax.set_xticklabels([v[0] for v in b], fontsize=13, color=T); ax.tick_params(axis="x", pad=66); ax.set_ylim(0, 26); ax.set_yticks([])
+# 1) Investmentbanking Q3: Ertraege absolut, Zuwachs zum Vorjahr grau obendrauf
+# (Vorjahr: JPM 2.627, WFC 554, Citi 1.238, MS 2.108 aus den Berichten; Goldman aus +21 % auf 3.224 zurueckgerechnet)
+b = [("Goldman Sachs", "gs", 3224, 2664, 21), ("JPMorgan", "jpm", 3005, 2627, 14), ("Morgan Stanley", "ms", 2159, 2108, 2), ("Citigroup", "c", 1350, 1238, 9), ("Wells Fargo", "wfc", 611, 554, 10)]
+fig, ax = base("Investmentbanking im dritten Quartal 2026", "Erträge in Millionen US-Dollar, grau der Zuwachs gegenüber dem dritten Quartal 2025",
+               "Quellen: Quartalsberichte der Banken (Goldman: Vorjahr aus +21 % zurückgerechnet). Abgrenzung der Segmente weicht leicht ab.", bot=.27)
+x = np.arange(5)
+ax.bar(x, [v[3] for v in b], color=G, width=.58, label="Drittes Quartal 2025")
+ax.bar(x, [v[2] - v[3] for v in b], bottom=[v[3] for v in b], color="#b4bcc4", width=.58, label="Zuwachs bis drittes Quartal 2026")
+for i, (n, k, v, vj, p) in enumerate(b):
+    ax.text(i, v + 330, f"{de(v)} Mio. $", ha="center", fontsize=15, fontweight="bold", color=T)
+    ax.text(i, v + 70, f"+{de(p)} %", ha="center", fontsize=14, fontweight="bold", color=GR)
+    logo(ax, k, (i, -.02), 58, ("data", "axes fraction"), (.5, 1))
+ax.set_xticks(x); ax.set_xticklabels([v[0] for v in b], fontsize=13, color=T); ax.tick_params(axis="x", pad=66); ax.set_ylim(0, 4000); ax.set_yticks([])
+ax.legend(frameon=False, fontsize=13, loc="upper right")
 fertig(fig, "banken-ib-gebuehren-q3-2026.png")
 
 # 2) Aktienemissionen
