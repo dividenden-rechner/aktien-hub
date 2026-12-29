@@ -4,6 +4,7 @@ description: "BYD stattet 3 Millionen Fahrzeuge in China per Over-the-Air-Update
 date: 2026-12-28 13:42
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
+typ: kurz
 category: Analyse
 kein_logo: ja
 image: https://images.unsplash.com/photo-1775687902778-5ad06f975b8f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwRVYlMjBkYXNoYm9hcmQlMjBkaWdpdGFsJTIwY29ja3BpdCUyMGRpc3BsYXl8ZW58MXwwfHx8MTc5ODQ2MzUwNnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
