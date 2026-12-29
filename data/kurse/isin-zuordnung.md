@@ -1,8 +1,8 @@
 # ISIN-Zuordnung (Xetra-Instrumentenliste)
 
 Spalten der Liste: 153
-Instrumente nach Filter: 2336
-Zugeordnet: **667** von 666. Unsicher (zum Prüfen): 34. Ohne Treffer: 37.
+Instrumente nach Filter: 2320
+Zugeordnet: **668** von 666. Unsicher (zum Prüfen): 34. Ohne Treffer: 36.
 
 Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 
@@ -61,7 +61,7 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - EPD (ENTERPRISE PRODUCTS PARTNERS L.P.): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.51)
 - ET (Energy Transfer LP): bester Kandidat ENERGEAN PLC      LS -,01 GB00BG12Y042 (0.64)
 - FLEX (FLEX LTD.): bester Kandidat VOLEX PLC         LS -,25 GB0009390070 (0.70)
-- IVZ (Invesco Ltd.): bester Kandidat IVECO GROUP N.V.  EO 1 NL0015000LU4 (0.86)
+- IVZ (Invesco Ltd.): bester Kandidat TESCO PLC     LS-,0633333 GB00BLGZ9862 (0.70)
 - KSPI (Joint Stock Company Kaspi.kz): bester Kandidat OTTOBOCK SE+CO.KGAA  O.N. DE000BCK2223 (0.58)
 - KVUE (Kenvue Inc.): bester Kandidat ENEL S.P.A.          EO 1 IT0003128367 (0.63)
 - LARK (LANDMARK BANCORP, INC.): bester Kandidat SCAND.TOBACCO GROUP DK 1 DK0060696300 (0.58)
@@ -77,7 +77,6 @@ Korrekturen als {"TICKER": "ISIN"} in data/kurse/isin-fest.json eintragen.
 - SRCE (1st Source Corp): bester Kandidat FIRST SENSOR AG O.N. DE0007201907 (0.58)
 - STE (STERIS plc): bester Kandidat TENARIS S.A. DL 1 LU2598331598 (0.80)
 - STX (Seagate Technology Holdings plc): bester Kandidat SEAGATE TEC.HLD.DL-,00001 IE00BKVD2N49 (0.67)
-- SYY (Sysco Corporation): bester Kandidat SCOR SE      EO 7,8769723 FR0010411983 (0.70)
 - TECH (BIO-TECHNE Corp): bester Kandidat BB BIOTECH NAM.   SF 0,20 CH0038389992 (0.73)
 - TKO (TKO GROUP HOLDINGS, INC.): bester Kandidat KION GROUP AG DE000KGX8881 (0.60)
 - TSM (Taiwan Semiconductor Manufacturing Company Limited): bester Kandidat NXP SEMICONDUCTORS EO-,20 NL0009538784 (0.61)

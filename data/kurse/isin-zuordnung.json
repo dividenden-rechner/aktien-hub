@@ -705,7 +705,7 @@
 },
 "CI": {
 "isin": "US1255231003",
-"xetra": "CIGNA GROUP, THE     DL 1",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -729,7 +729,7 @@
 },
 "CLX": {
 "isin": "US1890541097",
-"xetra": "CLOROX CO.           DL 1",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -1010,7 +1010,7 @@
 },
 "DG": {
 "isin": "US2566771059",
-"xetra": "DOLLAR GENER.CORP.DL-,875",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -1310,7 +1310,7 @@
 },
 "FAST": {
 "isin": "US3119001044",
-"xetra": "FASTENAL CO.       DL-,01",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -1919,7 +1919,7 @@
 },
 "KEY": {
 "isin": "US4932671088",
-"xetra": "KEYCORP              DL 1",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -2633,7 +2633,7 @@
 },
 "PAYX": {
 "isin": "US7043261079",
-"xetra": "PAYCHEX INC.       DL-,01",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -2899,7 +2899,7 @@
 },
 "RL": {
 "isin": "US7512121010",
-"xetra": "RALPH LAUREN A     DL-,01",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -3208,6 +3208,12 @@
 "kuerzel": "SYK",
 "quelle": "openfigi"
 },
+"SYY": {
+"isin": "US87184T1016",
+"xetra": "",
+"kuerzel": "",
+"quelle": "openfigi"
+},
 "T": {
 "isin": "US00206R1023",
 "xetra": "AT + T INC.          DL 1",
@@ -3329,7 +3335,7 @@
 },
 "TSCO": {
 "isin": "US8923561067",
-"xetra": "TRACTOR SUPPLY    DL-,008",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -3476,7 +3482,7 @@
 },
 "URI": {
 "isin": "US9113631090",
-"xetra": "UNITED RENTALS INC.DL-,01",
+"xetra": "",
 "kuerzel": "",
 "quelle": "openfigi"
 },
@@ -4039,5 +4045,5 @@
 "quelle": "openfigi",
 "bdc": true
 },
-"_stand": "2026-12-28"
+"_stand": "2026-12-29"
 }
