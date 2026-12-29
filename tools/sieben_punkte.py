@@ -138,7 +138,7 @@ def schreibe_seite(zeilen, stand):
         else:
             r = (f"ab {n(a)}", f"{n(b)} bis {n(a)}", f"{n(c)} bis {n(b)}", f"unter {n(c)}")
         regeln.append(f"<tr><td>{E(titel)}</td><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td><td>{r[3]}</td></tr>")
-    titel = "Fortgeschrittene Aktien-Checkliste: Der Sieben-Punkte-Check"
+    titel = "YouTube 7-Punkte-Checkliste"
     beschr = "Rangliste der Dividendenaktien aus unserem Sieben-Punkte-Check: Umsatz- und Gewinnwachstum, Dividendenrendite, Dividendenwachstum, Deckung durch den freien Cashflow, Schulden und Bewertung, je 0 bis 3 Punkte."
     url = "https://dividenden-rechner.github.io/aktien-hub/fortgeschrittene/aktien-checkliste/"
     heute = datetime.date.today().strftime("%d.%m.%Y")
@@ -183,7 +183,7 @@ table.rg{{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0}} t
 <script src="../../assets/navigation.js"></script>
 <script src="../../assets/logos.js"></script>
 <main class="wrap"><article>
-<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../../fortgeschrittene/">Fortgeschrittene</a> › <span aria-current="page">Aktien-Checkliste</span></nav>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../../fortgeschrittene/">Fortgeschrittene</a> › <span aria-current="page">YouTube 7-Punkte-Checkliste</span></nav>
 <h1>{E(titel)}</h1>
 <p class="meta">Zuletzt aktualisiert: {heute} · Kennzahlen täglich aus dem Aktien-Hub</p>
 <p class="lead">Sieben Fragen, je 0 bis 3 Punkte, höchstens 21. Jede Aktie, die wir im Sieben-Punkte-Check besprechen, landet in dieser Rangliste. Die Punkte rechnen sich aus den aktuellen Kennzahlen des Aktien-Hubs und können sich mit neuen Quartalszahlen oder Kursen ändern.</p>
