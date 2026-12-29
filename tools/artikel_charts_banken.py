@@ -1,5 +1,5 @@
 """Grafiken fuer den Banken-Artikel (29.12.2026). Regeln fuer alle Artikel-Charts (Divi, 29.12.):
-Hub-Stil im Gruen der Dividendenrechner-Grafiken (#2e7d4f), Zweitfarbe Blau (kein Gold), Seitenlogo oben rechts, Firmenlogos direkt an den Items
+Hub-Stil im hellen Gruen der Story-Vorlage (#99e6b1), Schrift in #2e7d4f, Zweitfarbe Blau (kein Gold), Seitenlogo oben rechts, Firmenlogos direkt an den Items
 (Balken, Zeilen, Legende), damit man die Firma sofort wiedererkennt. Logos aus assets/logos/<kuerzel>.png.
 Aufruf: python3 tools/artikel_charts_banken.py   (schreibt nach assets/magazin/)"""
 import matplotlib; matplotlib.use("Agg")
@@ -8,7 +8,8 @@ from matplotlib.offsetbox import OffsetImage, AnnotationBbox
 from PIL import Image
 sys.path.insert(0, os.path.dirname(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-T, GR, G, BL = "#14202b", "#6a7783", "#2e7d4f", "#3f78b0"
+T, GR, G, BL = "#14202b", "#6a7783", "#99e6b1", "#3f78b0"
+GT = "#2e7d4f"  # dunkles Gruen nur fuer Schrift
 OUT = os.path.join(ROOT, "assets", "magazin") + "/"
 L = lambda k: np.asarray(Image.open(os.path.join(ROOT, "assets", "logos", k + ".png")).convert("RGBA"))
 def de(x, n=0): return f"{x:,.{n}f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -23,7 +24,7 @@ def marke(im, firma=None):
     lg = Image.open(os.path.join(ROOT, "assets", "logo.png")).convert("RGBA").resize((64, 64), Image.LANCZOS)
     x0 = im.width - 22 - 64; im.alpha_composite(lg, (x0, 16))
     t1, t2 = "Dividenden-Rechner", "Aktien-Hub"; w1 = d.textlength(t1, font=fb); w2 = d.textlength(t2, font=fb)
-    d.text((x0 - 10 - w1, 20), t1, font=fb, fill=T); d.text((x0 - 10 - w2, 44), t2, font=fb, fill=G)
+    d.text((x0 - 10 - w1, 20), t1, font=fb, fill=T); d.text((x0 - 10 - w2, 44), t2, font=fb, fill=GT)
     if firma:
         fl = Image.open(os.path.join(ROOT, "assets", "logos", firma + ".png")).convert("RGBA").resize((52, 52), Image.LANCZOS)
         im.alpha_composite(fl, (int(x0 - 10 - w1 - 14 - 52), 22))
