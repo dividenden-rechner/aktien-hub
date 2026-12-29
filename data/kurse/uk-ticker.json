@@ -1,0 +1,702 @@
+{
+ "GB0009895292": {
+  "ticker": "AZN",
+  "name": "ASTRAZENECA PLC"
+ },
+ "GB0031348658": {
+  "ticker": "BARC",
+  "name": "BARCLAYS PLC"
+ },
+ "GB0007980591": {
+  "ticker": "BP/",
+  "name": "BP PLC"
+ },
+ "GB0002875804": {
+  "ticker": "BATS",
+  "name": "BRITISH AMERICAN TOBACCO PLC"
+ },
+ "GB0002374006": {
+  "ticker": "DGE",
+  "name": "DIAGEO PLC"
+ },
+ "GB00BN7SWP63": {
+  "ticker": "GSK",
+  "name": "GSK PLC"
+ },
+ "GB0005405286": {
+  "ticker": "HSBA",
+  "name": "HSBC HOLDINGS PLC"
+ },
+ "GB0008706128": {
+  "ticker": "LLOY",
+  "name": "LLOYDS BANKING GROUP PLC"
+ },
+ "GB0007188757": {
+  "ticker": "RIO",
+  "name": "RIO TINTO PLC"
+ },
+ "GB00BP6MXD84": {
+  "ticker": "SHEL",
+  "name": "SHELL PLC"
+ },
+ "GB00BVZK7T90": {
+  "ticker": "ULVR",
+  "name": "UNILEVER PLC"
+ },
+ "GB00BH4HKS39": {
+  "ticker": "VOD",
+  "name": "VODAFONE GROUP PLC"
+ },
+ "GB0005603997": {
+  "ticker": "LGEN",
+  "name": "LEGAL & GENERAL GROUP PLC"
+ },
+ "GB00BDR05C01": {
+  "ticker": "NG/",
+  "name": "NATIONAL GRID PLC"
+ },
+ "GB0007908733": {
+  "ticker": "SSE",
+  "name": "SSE PLC"
+ },
+ "GB0004544929": {
+  "ticker": "IMB",
+  "name": "IMPERIAL BRANDS PLC"
+ },
+ "GB00BPQY8M80": {
+  "ticker": "AV/",
+  "name": "AVIVA PLC"
+ },
+ "GB00B2B0DG97": {
+  "ticker": "REL",
+  "name": "RELX PLC"
+ },
+ "GB00BLGZ9862": {
+  "ticker": "TSCO",
+  "name": "TESCO PLC"
+ },
+ "GB00BKFB1C65": {
+  "ticker": "MNG",
+  "name": "M&G PLC"
+ },
+ "GB00BSZBP530": {
+  "ticker": "RKT",
+  "name": "RECKITT BENCKISER GROUP PLC"
+ },
+ "GB0002634946": {
+  "ticker": "BA/",
+  "name": "BAE SYSTEMS PLC"
+ },
+ "GB00B39J2M42": {
+  "ticker": "UU/",
+  "name": "UNITED UTILITIES GROUP PLC"
+ },
+ "GB00B1FH8J72": {
+  "ticker": "SVT",
+  "name": "SEVERN TRENT PLC"
+ },
+ "GB00BM8PJY71": {
+  "ticker": "NWG",
+  "name": "NATWEST GROUP PLC"
+ },
+ "GB0030913577": {
+  "ticker": "BT/A",
+  "name": "BT GROUP PLC"
+ },
+ "GB0008782301": {
+  "ticker": "TW/",
+  "name": "TAYLOR WIMPEY PLC"
+ },
+ "GB0006825383": {
+  "ticker": "PSN",
+  "name": "PERSIMMON PLC"
+ },
+ "GB00BFZNLB60": {
+  "ticker": "AJB",
+  "name": "AJ BELL PLC"
+ },
+ "GB0000961622": {
+  "ticker": "BBY",
+  "name": "BALFOUR BEATTY PLC"
+ },
+ "GB0031743007": {
+  "ticker": "BRBY",
+  "name": "BURBERRY GROUP PLC"
+ },
+ "GB0002869419": {
+  "ticker": "BYG",
+  "name": "BIG YELLOW GROUP PLC"
+ },
+ "GB00B4YZN328": {
+  "ticker": "COA",
+  "name": "COATS GROUP PLC"
+ },
+ "GB00B1QH8P22": {
+  "ticker": "FRAS",
+  "name": "FRASERS GROUP PLC"
+ },
+ "GB0003781050": {
+  "ticker": "GDWN",
+  "name": "GOODWIN PLC"
+ },
+ "GB00BY7QYJ50": {
+  "ticker": "GROW",
+  "name": "MOLTEN VENTURES PLC"
+ },
+ "GB0004161021": {
+  "ticker": "HAS",
+  "name": "HAYS PLC"
+ },
+ "GB00BMBVGQ36": {
+  "ticker": "HBR",
+  "name": "HARBOUR ENERGY PLC"
+ },
+ "GB00BJVQC708": {
+  "ticker": "HTWS",
+  "name": "HELIOS TOWERS PLC"
+ },
+ "GB00B128J450": {
+  "ticker": "IPO",
+  "name": "IP GROUP PLC"
+ },
+ "GB00B1FP6H53": {
+  "ticker": "MAB",
+  "name": "MITCHELLS & BUTLERS PLC"
+ },
+ "GB00B3MBS747": {
+  "ticker": "OCDO",
+  "name": "OCADO GROUP PLC"
+ },
+ "GB00B7N0K053": {
+  "ticker": "PFD",
+  "name": "PREMIER FOODS PLC"
+ },
+ "GB00BYRJ5J14": {
+  "ticker": "PHP",
+  "name": "PRIMARY HEALTH PROPERTIES"
+ },
+ "GB00BNNTLN49": {
+  "ticker": "PNN",
+  "name": "PENNON GROUP PLC"
+ },
+ "GB00BS3DYQ52": {
+  "ticker": "RPI",
+  "name": "RASPBERRY PI HOLDINGS PLC"
+ },
+ "GB00BMX64W89": {
+  "ticker": "SAGA",
+  "name": "SAGA PLC"
+ },
+ "GB00BK9RKT01": {
+  "ticker": "TPK",
+  "name": "TRAVIS PERKINS PLC"
+ },
+ "GB00BJDQQ870": {
+  "ticker": "WOSG",
+  "name": "WATCHES OF SWITZERLAND GROUP"
+ },
+ "GB00BVGBY890": {
+  "ticker": "ZEG",
+  "name": "ZEGONA COMMUNICATIONS PLC"
+ },
+ "GB00BG12Y042": {
+  "ticker": "ENOG",
+  "name": "ENERGEAN PLC"
+ },
+ "GB00BNGDN821": {
+  "ticker": "MRO",
+  "name": "MELROSE INDUSTRIES PLC"
+ },
+ "GB00BKDRYJ47": {
+  "ticker": "AAF",
+  "name": "AIRTEL AFRICA PLC"
+ },
+ "GB00BTK05J60": {
+  "ticker": "AAL",
+  "name": "ANGLO AMERICAN PLC"
+ },
+ "GB0006731235": {
+  "ticker": "ABF",
+  "name": "ASSOCIATED BRITISH FOODS PLC"
+ },
+ "GB00B02J6398": {
+  "ticker": "ADM",
+  "name": "ADMIRAL GROUP PLC"
+ },
+ "GB0000456144": {
+  "ticker": "ANTO",
+  "name": "ANTOFAGASTA PLC"
+ },
+ "GB00BVYVFW23": {
+  "ticker": "AUTO",
+  "name": "AUTOTRADER GROUP PLC"
+ },
+ "GB0009697037": {
+  "ticker": "BAB",
+  "name": "BABCOCK INTL GROUP PLC"
+ },
+ "GB00B0744B38": {
+  "ticker": "BNZL",
+  "name": "BUNZL PLC"
+ },
+ "GB0000811801": {
+  "ticker": "BTRW",
+  "name": "BARRATT REDROW PLC"
+ },
+ "GB00BDCPN049": {
+  "ticker": "CCEP",
+  "name": "COCA-COLA EUROPACIFIC PARTNE"
+ },
+ "GB00B033F229": {
+  "ticker": "CNA",
+  "name": "CENTRICA PLC"
+ },
+ "GB00BV9FP302": {
+  "ticker": "CCC",
+  "name": "COMPUTACENTER PLC"
+ },
+ "GB00BD6K4575": {
+  "ticker": "CPG",
+  "name": "COMPASS GROUP PLC"
+ },
+ "GB00BJFFLV09": {
+  "ticker": "CRDA",
+  "name": "CRODA INTERNATIONAL PLC"
+ },
+ "GB00BD3VFW73": {
+  "ticker": "CTEC",
+  "name": "CONVATEC GROUP PLC"
+ },
+ "GB00BL6K5J42": {
+  "ticker": "EDV",
+  "name": "ENDEAVOUR MINING PLC"
+ },
+ "GB00B7KR2P84": {
+  "ticker": "EZJ",
+  "name": "EASYJET PLC"
+ },
+ "GB0000904986": {
+  "ticker": "BWY",
+  "name": "BELLWAY PLC"
+ },
+ "GB0001367019": {
+  "ticker": "BLND",
+  "name": "BRITISH LAND CO PLC"
+ },
+ "GB0001826634": {
+  "ticker": "DPLM",
+  "name": "DIPLOMA PLC"
+ },
+ "GB0002018363": {
+  "ticker": "CKN",
+  "name": "CLARKSON PLC"
+ },
+ "GB0002074580": {
+  "ticker": "GNS",
+  "name": "GENUS PLC"
+ },
+ "GB0002148343": {
+  "ticker": "RAT",
+  "name": "RATHBONES GROUP PLC"
+ },
+ "GB0002318888": {
+  "ticker": "CWK",
+  "name": "CRANSWICK PLC"
+ },
+ "GB0002418548": {
+  "ticker": "ELM",
+  "name": "ELEMENTIS PLC"
+ },
+ "GB0002652740": {
+  "ticker": "DLN",
+  "name": "DERWENT LONDON PLC"
+ },
+ "GB0003096442": {
+  "ticker": "RS1",
+  "name": "RS GROUP PLC"
+ },
+ "GB0003452173": {
+  "ticker": "FGP",
+  "name": "FIRSTGROUP PLC"
+ },
+ "GB0004270301": {
+  "ticker": "HILS",
+  "name": "HILL & SMITH PLC"
+ },
+ "GB0004657408": {
+  "ticker": "MTO",
+  "name": "MITIE GROUP PLC"
+ },
+ "GB0004866223": {
+  "ticker": "KLR",
+  "name": "KELLER GROUP PLC"
+ },
+ "GB0004915632": {
+  "ticker": "KIE",
+  "name": "KIER GROUP PLC"
+ },
+ "GB0005774855": {
+  "ticker": "BRWM",
+  "name": "BLACKROCK WORLD MINING TRUST"
+ },
+ "GB0006640972": {
+  "ticker": "FOUR",
+  "name": "4IMPRINT GROUP PLC"
+ },
+ "GB0006650450": {
+  "ticker": "OXIG",
+  "name": "OXFORD INSTRUMENTS PLC"
+ },
+ "GB0006928617": {
+  "ticker": "UTG",
+  "name": "UNITE GROUP PLC/THE"
+ },
+ "GB0007323586": {
+  "ticker": "RSW",
+  "name": "RENISHAW PLC"
+ },
+ "GB0007366395": {
+  "ticker": "RCP",
+  "name": "RIT CAPITAL PARTNERS PLC"
+ },
+ "GB0007669376": {
+  "ticker": "STJ",
+  "name": "ST JAMES'S PLACE PLC"
+ },
+ "GB0007973794": {
+  "ticker": "SRP",
+  "name": "SERCO GROUP PLC"
+ },
+ "GB0008085614": {
+  "ticker": "MGNS",
+  "name": "MORGAN SINDALL GROUP PLC"
+ },
+ "GB0009292243": {
+  "ticker": "VCT",
+  "name": "VICTREX PLC"
+ },
+ "GB0009465807": {
+  "ticker": "WEIR",
+  "name": "WEIR PLC"
+ },
+ "GB0033986497": {
+  "ticker": "ITV",
+  "name": "ITV PLC"
+ },
+ "GB00B04V1276": {
+  "ticker": "GRI",
+  "name": "GRAINGER PLC"
+ },
+ "GB00B0LCW083": {
+  "ticker": "HIK",
+  "name": "HIKMA PHARMACEUTICALS PLC"
+ },
+ "GB00B0WMWD03": {
+  "ticker": "QQ/",
+  "name": "QINETIQ GROUP PLC"
+ },
+ "GB00B132NW22": {
+  "ticker": "ASHM",
+  "name": "ASHMORE GROUP PLC"
+ },
+ "GB00B135BJ46": {
+  "ticker": "SVS",
+  "name": "SAVILLS PLC"
+ },
+ "GB00B14SKR37": {
+  "ticker": "CMCX",
+  "name": "CMC MARKETS PLC"
+ },
+ "GB00B1CKQ739": {
+  "ticker": "DNLM",
+  "name": "DUNELM GROUP PLC"
+ },
+ "GB00B1N7Z094": {
+  "ticker": "SAFE",
+  "name": "SAFESTORE HOLDINGS PLC"
+ },
+ "GB00B1VNSX38": {
+  "ticker": "DRX",
+  "name": "DRAX GROUP PLC"
+ },
+ "GB00B1ZBKY84": {
+  "ticker": "MONY",
+  "name": "MONY GROUP PLC"
+ },
+ "GB00B2NGPM57": {
+  "ticker": "PAG",
+  "name": "PARAGON BANKING GROUP PLC"
+ },
+ "GB00B3FLWH99": {
+  "ticker": "BOY",
+  "name": "BODYCOTE PLC"
+ },
+ "GB00B41H7391": {
+  "ticker": "ZIG",
+  "name": "ZIGUP PLC"
+ },
+ "GB00B45C9X44": {
+  "ticker": "CHG",
+  "name": "CHEMRING GROUP PLC"
+ },
+ "GB00B4WFW713": {
+  "ticker": "LMP",
+  "name": "LONDONMETRIC PROPERTY PLC"
+ },
+ "GB00B4Y7R145": {
+  "ticker": "CURY",
+  "name": "CURRYS PLC"
+ },
+ "GB00B53P2009": {
+  "ticker": "JUP",
+  "name": "JUPITER FUND MANAGEMENT"
+ },
+ "GB00B61TVQ02": {
+  "ticker": "INCH",
+  "name": "INCHCAPE PLC"
+ },
+ "GB00B62G9D36": {
+  "ticker": "SHC",
+  "name": "SHAFTESBURY CAPITAL PLC"
+ },
+ "GB00B63QSB39": {
+  "ticker": "GRG",
+  "name": "GREGGS PLC"
+ },
+ "GB00B82YXW83": {
+  "ticker": "VSVS",
+  "name": "VESUVIUS PLC"
+ },
+ "GB00B8SC6K54": {
+  "ticker": "UKW",
+  "name": "GREENCOAT UK WIND PLC"
+ },
+ "GB00BD45SH49": {
+  "ticker": "IHP",
+  "name": "INTEGRAFIN HOLDINGS PLC"
+ },
+ "GB00BF345X11": {
+  "ticker": "SUPR",
+  "name": "SUPERMARKET INCOME REIT PLC"
+ },
+ "GB00BF5H9P87": {
+  "ticker": "GPE",
+  "name": "GREAT PORTLAND ESTATES PLC"
+ },
+ "GB00BF8Q6K64": {
+  "ticker": "ABDN",
+  "name": "ABERDEEN GROUP PLC"
+ },
+ "GB00BG49KP99": {
+  "ticker": "BBOX",
+  "name": "TRITAX BIG BOX REIT PLC"
+ },
+ "GB00BGBN7C04": {
+  "ticker": "SSPG",
+  "name": "SSP GROUP PLC"
+ },
+ "GB00BGDT3G23": {
+  "ticker": "RMV",
+  "name": "RIGHTMOVE PLC"
+ },
+ "GB00BGLP8L22": {
+  "ticker": "IMI",
+  "name": "IMI PLC"
+ },
+ "GB00BJ0LT190": {
+  "ticker": "HGT",
+  "name": "HGCAPITAL TRUST PLC"
+ },
+ "GB00BJ62K685": {
+  "ticker": "PETS",
+  "name": "PETS AT HOME GROUP PLC"
+ },
+ "GB00BJHPLV88": {
+  "ticker": "N91",
+  "name": "NINETY ONE PLC"
+ },
+ "GB00BLDRH360": {
+  "ticker": "OSB",
+  "name": "OSB GROUP PLC"
+ },
+ "GB00BLGXWY71": {
+  "ticker": "EWG",
+  "name": "EUROWAG GROUP PLC"
+ },
+ "GB00BMH18Q19": {
+  "ticker": "BYIT",
+  "name": "BYTES TECHNOLOGY GROUP PLC"
+ },
+ "GB00BMJ6DW54": {
+  "ticker": "INF",
+  "name": "INFORMA PLC"
+ },
+ "GB00BN3ZZ526": {
+  "ticker": "FAN",
+  "name": "VOLUTION GROUP PLC"
+ },
+ "GB00BN44P254": {
+  "ticker": "BCG",
+  "name": "BALTIC CLASSIFIEDS GROUP"
+ },
+ "GB00BND88V85": {
+  "ticker": "BPT",
+  "name": "BRIDGEPOINT GROUP"
+ },
+ "GB00BNHSJN34": {
+  "ticker": "QLT",
+  "name": "QUILTER PLC"
+ },
+ "GB00BP92CJ43": {
+  "ticker": "TATE",
+  "name": "TATE & LYLE PLC"
+ },
+ "GB00BQS10J50": {
+  "ticker": "GAMA",
+  "name": "GAMMA COMMUNICATIONS PLC"
+ },
+ "GB00BVFNZH21": {
+  "ticker": "ROR",
+  "name": "ROTORK PLC"
+ },
+ "GB00BYN59130": {
+  "ticker": "DOM",
+  "name": "DOMINO'S PIZZA GROUP PLC"
+ },
+ "GB00BYT1DJ19": {
+  "ticker": "ICG",
+  "name": "ICG PLC"
+ },
+ "GB00BYW0PQ60": {
+  "ticker": "LAND",
+  "name": "LAND SECURITIES GROUP PLC"
+ },
+ "GB00BYZDVK82": {
+  "ticker": "SCT",
+  "name": "SOFTCAT PLC"
+ },
+ "GB00BZ0D6727": {
+  "ticker": "KNOS",
+  "name": "KAINOS GROUP PLC"
+ },
+ "GB00BMX86B70": {
+  "ticker": "HLN",
+  "name": "HALEON PLC"
+ },
+ "GB00BRJQ8J25": {
+  "ticker": "HMSO",
+  "name": "HAMMERSON PLC"
+ },
+ "GB00BHJYC057": {
+  "ticker": "IHG",
+  "name": "INTERCONTINENTAL HOTELS GROU"
+ },
+ "GB00B1YW4409": {
+  "ticker": "III",
+  "name": "3I GROUP PLC"
+ },
+ "GB0031638363": {
+  "ticker": "ITRK",
+  "name": "INTERTEK GROUP PLC"
+ },
+ "GB00BM8Q5M07": {
+  "ticker": "JD/",
+  "name": "JD SPORTS FASHION PLC"
+ },
+ "GB0033195214": {
+  "ticker": "KGF",
+  "name": "KINGFISHER PLC"
+ },
+ "GB00B0SWJX34": {
+  "ticker": "LSEG",
+  "name": "LONDON STOCK EXCHANGE GROUP"
+ },
+ "GB0031274896": {
+  "ticker": "MKS",
+  "name": "MARKS & SPENCER GROUP PLC"
+ },
+ "GB0032089863": {
+  "ticker": "NXT",
+  "name": "NEXT PLC"
+ },
+ "GB00BGXQNP29": {
+  "ticker": "SDLF",
+  "name": "STANDARD LIFE PLC"
+ },
+ "GB0007099541": {
+  "ticker": "PRU",
+  "name": "PRUDENTIAL PLC"
+ },
+ "GB00B63H8491": {
+  "ticker": "RR/",
+  "name": "ROLLS-ROYCE HOLDINGS PLC"
+ },
+ "GB00B082RF11": {
+  "ticker": "RTO",
+  "name": "RENTOKIL INITIAL PLC"
+ },
+ "GB00B019KW72": {
+  "ticker": "SBRY",
+  "name": "SAINSBURY (J) PLC"
+ },
+ "GB00B8C3BL03": {
+  "ticker": "SGE",
+  "name": "SAGE GROUP PLC/THE"
+ },
+ "GB00B1WY2338": {
+  "ticker": "SMIN",
+  "name": "SMITHS GROUP PLC"
+ },
+ "GB0009223206": {
+  "ticker": "SN/",
+  "name": "SMITH & NEPHEW PLC"
+ },
+ "GB00BWFGQN14": {
+  "ticker": "SPX",
+  "name": "SPIRAX GROUP PLC"
+ },
+ "GB0004082847": {
+  "ticker": "STAN",
+  "name": "STANDARD CHARTERED PLC"
+ },
+ "GB00B1KJJ408": {
+  "ticker": "WTB",
+  "name": "WHITBREAD PLC"
+ },
+ "GB00BTQGS779": {
+  "ticker": "MTLN",
+  "name": "METLEN ENERGY & METALS"
+ },
+ "GB00BPJHV584": {
+  "ticker": "ITH",
+  "name": "ITHACA ENERGY PLC"
+ },
+ "GB00B2QPKJ12": {
+  "ticker": "FRES",
+  "name": "FRESNILLO PLC"
+ },
+ "GB0005576813": {
+  "ticker": "HWDN",
+  "name": "HOWDEN JOINERY GROUP PLC"
+ },
+ "GB0006776081": {
+  "ticker": "PSON",
+  "name": "PEARSON PLC"
+ },
+ "GB00B5ZN1N88": {
+  "ticker": "SGRO",
+  "name": "SEGRO PLC"
+ },
+ "GB0003718474": {
+  "ticker": "GAW",
+  "name": "GAMES WORKSHOP GROUP PLC"
+ },
+ "GB00BF4HYT85": {
+  "ticker": "BGEO",
+  "name": "LION FINANCE GROUP PLC"
+ },
+ "GB00BYT18307": {
+  "ticker": "TBCG",
+  "name": "TBC BANK GROUP PLC"
+ }
+}
