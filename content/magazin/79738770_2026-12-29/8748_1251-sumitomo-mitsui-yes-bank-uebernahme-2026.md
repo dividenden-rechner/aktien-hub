@@ -4,6 +4,7 @@ description: "Sumitomo Mitsui erwägt laut Berichten die Übernahme der indische
 date: 2026-12-29 12:51
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
+typ: kurz
 category: Analyse
 kein_logo: ja
 image: https://images.unsplash.com/photo-1681826291722-70bd7e9e6fc3?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8bW9iaWxlJTIwYmFua2luZyUyMGFwcGxpY2F0aW9uJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk4NTQ1NzY5fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

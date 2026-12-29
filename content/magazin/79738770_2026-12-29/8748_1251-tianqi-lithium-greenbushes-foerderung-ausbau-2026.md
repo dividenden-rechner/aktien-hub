@@ -4,6 +4,7 @@ description: "Tianqi Lithium baut seine Marktstellung im Förderbereich aus. Wä
 date: 2026-12-29 12:51
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
+typ: kurz
 category: Analyse
 kein_logo: ja
 image: https://images.unsplash.com/photo-1795226781562-3e5176f9f5fc?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8TGl0aGl1bSUyMGJyaW5lJTIwZXZhcG9yYXRpb24lMjBwb25kc3xlbnwxfDB8fHwxNzk4NTQ1ODMzfDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg

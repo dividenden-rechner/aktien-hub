@@ -4,6 +4,7 @@ description: "Toyota steigert die geplanten Aktionärsrückzahlungen von 7 auf b
 date: 2026-12-28 13:42
 author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
+typ: kurz
 category: Analyse
 logo_name: "Toyota Motor Corporation"
 logo_symbol: 7203.T
