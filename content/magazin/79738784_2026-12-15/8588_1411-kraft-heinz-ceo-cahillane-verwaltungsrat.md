@@ -11,6 +11,7 @@ quelle_name: "Pressemitteilung Kraft Heinz (SEC-Meldung)"
 logo_symbol: KHC
 logo_name: "Kraft Heinz"
 logo_file: assets/logos/khc.png
+youtube: NpLRDb_G_QA
 ---
 Kraft Heinz hat den bisherigen Chief Executive Officer Steve Cahillane mit Wirkung zum 1. Januar 2027 zusätzlich zum Vorsitzenden des Verwaltungsrats ernannt. Cahillane folgt auf John T. Cahill, der den Vorsitz seit Januar 2026 innehatte und künftig als führender unabhängiger Direktor agiert.
 
