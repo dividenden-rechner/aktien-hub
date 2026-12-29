@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Alphabet (Pflichtmitteilung an die US-Börsenaufsicht SEC und Blogbeitrag von Google, 29. Dezember 2026), Reuters (29. Dezember 2026), Quartalsbericht Alphabet zum dritten Quartal 2026, Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Alphabet"
 logo_symbol: GOOGL
