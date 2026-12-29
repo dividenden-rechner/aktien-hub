@@ -282,7 +282,7 @@ body.tools article.wide>section.home-alle,body.tools article.wide>nav.calc-menu,
 </div>
 <p class="hh-ann" id="hh-ann" hidden></p>
 <div class="hh-sz" id="hh-sz" hidden></div>
-<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> <span id="hjw2">Jahren</span></small><b id="hrw">–</b></div><div><small id="hrdl">Dividende im letzten Jahr (netto)</small><b class="g" id="hrd">–</b></div></div>
+<div class="hh-big"><div><small>Depotwert nach <span id="hj2">20</span> <span id="hjw2">Jahren</span></small><b id="hrw">–</b></div><div><small id="hrdl">Dividende (netto)</small><b class="g" id="hrd">–</b></div></div>
 <svg class="hh-ch" id="hch" viewBox="0 0 440 170" role="img" aria-label="Depotwert über die Jahre"></svg>
 <div class="hh-leg"><span><i style="background:#cddcf8"></i>Depotwert</span><span><i style="background:#1f9d55"></i>eingezahlt</span></div>
 <div class="hh-next" id="hh-next" hidden></div>
@@ -388,7 +388,7 @@ function calc(){
   $("hjl").textContent=$("hj2").textContent=n;
   $("hjw").textContent=$("hjw2").textContent=n===1?"Jahr":"Jahre";
   if($("hjw2"))$("hjw2").textContent=n===1?"Jahr":"Jahren";
-  $("hrdl").textContent=n===1?"Dividende in einem Jahr (netto)":"Dividende im letzten Jahr (netto)";
+  $("hrdl").textContent="Dividende (netto)";
   $("hrw").textContent=eur(end);$("hrd").textContent=eur(r.last);
   var W=440,H=170,pb=22,top=22,mx=Math.max.apply(null,pts.map(function(p){return p[1]}))||1;
   var idx=[],st=Math.max(1,Math.round(n/7));for(var q=0;q<=n;q+=st)idx.push(q);if(idx[idx.length-1]!==n)idx.push(n);
