@@ -79,9 +79,7 @@ Dagegen spricht, dass im dritten Quartal bei allen fünf Häusern auch ohne Mega
 
 ## Die Aktien im Vergleich
 
-![Grafik: Fair Value von Morgan Stanley aus Gewinn mal KGV, Kurs der letzten vier Wochen](/assets/magazin/morgan-stanley-fair-value-kgv.png)
-
-Der Kurs von Morgan Stanley liegt mit 167,79 Dollar knapp über dem Wert, den ein KGV von 13 ergibt. Im Vergleich der fünf Banken ist Citigroup mit einem KGV von 16 am teuersten, Wells Fargo mit 11,2 am günstigsten. Bei der Dividende liegt Morgan Stanley mit einer Rendite von 2,5 Prozent vorn, und das Dividendenwachstum der vergangenen fünf Jahre ist bei Morgan Stanley und Goldman Sachs mit 22 bis 23 Prozent im Jahr mit Abstand am höchsten.
+Im Vergleich der fünf Banken ist Citigroup mit einem KGV von 16 am teuersten, Wells Fargo mit 11,2 am günstigsten. Bei der Dividende liegt Morgan Stanley mit einer Rendite von 2,5 Prozent vorn, und das Dividendenwachstum der vergangenen fünf Jahre ist bei Morgan Stanley und Goldman Sachs mit 22 bis 23 Prozent im Jahr mit Abstand am höchsten.
 
 | Unternehmen | KGV | Dividendenrendite | Ausschüttungsquote | Dividendenwachstum, 5 Jahre |
 |---|---|---|---|---|
