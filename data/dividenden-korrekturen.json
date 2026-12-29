@@ -134,6 +134,17 @@
     "nettoschulden_ebitda": 3.0
    },
    "felder_text": "Nettoschulden rund 16 Mrd. USD (Q3 2026); das Management steuert eine Nettoverschuldung von etwa dem Dreifachen des bereinigten EBITDA an"
+  },
+  "PM": {
+   "regulaer": 1.6,
+   "rhythmus": 4,
+   "text": "im September 2026 um 8,8 % auf 1,60 USD je Quartal erhöht",
+   "felder": {
+    "umsatz_wachstum_5j": 7.2
+   },
+   "felder_hinweis": "Umsatz bis 2022 im SEC-Feld mit Tabaksteuern (brutto), ab 2023 netto; Wachstum aus Nettoumsatz 2020 28,694 Mrd. auf 2025 40,648 Mrd. USD (10-K 2025)",
+   "quelle": "https://www.sec.gov/Archives/edgar/data/0001413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+   "stand": "2026-12-12"
   }
  }
 }
