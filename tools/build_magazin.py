@@ -1169,6 +1169,16 @@ def write_ranglisten_index(evs):
     o += f'<nav class="crumbs" aria-label="Brotkrumen"><a href="{pre}">Start</a> › <span aria-current="page">Ranglisten</span></nav>\n<h1>Ranglisten für Dividendenaktien</h1>\n'
     o += (f'<p class="lead">{len(evs)} Top-Listen aus dem Aktien-Hub: Welche Dividendenaktien aus den USA, Europa und Japan haben die höchste Rendite, '
           'das stärkste Dividendenwachstum oder das größte Umsatzwachstum? Jede Firma bekommt eine kurze Einordnung mit Geschäftsmodell, letztem Jahr und den letzten fünf Jahren.</p>\n')
+    # Ganz oben: Sieben-Punkte-Check mit den YouTube-Videos (eigene Seite unter fortgeschrittene/aktien-checkliste/)
+    try:
+        spa = json.load(open("data/sieben-punkte.json", encoding="utf-8"))["aktien"]
+        nv = sum(1 for a in spa if a.get("video"))
+        bild = '<span class="rl-bild"><img src="../assets/magazin/sieben-punkte-check-videos.jpg" alt="" width="160" height="90" loading="lazy"></span>' if os.path.exists("assets/magazin/sieben-punkte-check-videos.jpg") else '<span class="rl-bild rl-ohne" aria-hidden="true"></span>'
+        o += ('<section class="rl-gruppe" aria-labelledby="rl-sieben-punkte-check"><h2 id="rl-sieben-punkte-check">Sieben-Punkte-Check mit Videos</h2>\n<ul class="rl-liste">\n'
+              f'<li><a href="../fortgeschrittene/aktien-checkliste/">{bild}<span class="rl-text"><strong>Sieben-Punkte-Check: Die Rangliste</strong>'
+              f'<span class="rl-desc">{len(spa)} Dividendenaktien nach sieben Kriterien mit je 0 bis 3 Punkten bewertet, {nv} davon mit Video auf YouTube.</span></span></a></li>\n</ul></section>\n')
+    except Exception:
+        pass
     gruppen = {}
     for x in evs: gruppen.setdefault(x.get("gruppe") or "Weitere", []).append(x)
     reihenfolge = ["Die Besten", "Rendite und Sicherheit", "Wachstum", "Aristokraten und Kings", "Die Größten", "Günstig und profitabel", "Zahlrhythmus"]
