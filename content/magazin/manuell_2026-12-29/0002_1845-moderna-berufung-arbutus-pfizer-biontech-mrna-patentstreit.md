@@ -15,8 +15,9 @@ image_alt: "Zwei Fläschchen mit mRNA-Impfstoff gegen COVID-19 auf hellem Stoff"
 image_credit: "Foto: Spencer Davis auf Unsplash"
 image_source: https://unsplash.com/photos/4oKXRdv9x7E?utm_source=dividenden-rechner&utm_medium=referral
 image_artist_url: https://unsplash.com/@spencerbdavis?utm_source=dividenden-rechner&utm_medium=referral
-story_chart: assets/magazin/moderna-kurs-monat-2026-12-29.png
 story_text: "Moderna muss im Patentstreit um den Corona-Impfstoff keine weiteren 1,3 Milliarden Dollar zahlen. Ein US-Berufungsgericht hat entschieden, dass die Regierung als Käufer der Impfdosen die Patentfrage tragen muss, nicht der Hersteller. Die Moderna-Aktie legte um rund 7 Prozent zu, die Aktie des Klägers Arbutus brach um fast ein Viertel ein.\nDas Urteil betrifft auch Pfizer und BioNTech. Dieselben Kläger verklagen die beiden wegen derselben Technik, ein Termin für den Prozess steht noch aus. Ob sie sich auf die gleiche Regel berufen können, hängt von ihren Lieferverträgen mit der US-Regierung ab.\nFür Moderna ist die Ersparnis gut ein Prozent des Börsenwerts. Wichtiger für den Kurs bleibt die Zulassung der Krebstherapie mit Merck, über die die FDA bis Ende Juni 2027 entscheidet."
+story_image: assets/magazin/mrna-aktien-dezember-vergleich.png
+story_kopf: "Moderna: +7 %"
 ---
 Moderna muss im Patentstreit um seinen Corona-Impfstoff keine weiteren 1,3 Milliarden Dollar zahlen. Das Berufungsgericht für den Federal Circuit in Washington hat am Dienstag entschieden, dass ein Bundesgesetz für Regierungsauftragnehmer den Konzern vor den Patentklagen von Arbutus Biopharma und Genevant Sciences schützt, soweit es um Impfdosen für die US-Regierung geht. Die Moderna-Aktie stieg um rund 7 Prozent, die Aktie von Arbutus fiel um etwa 24 Prozent auf ein neues Jahrestief. Für Pfizer und BioNTech, die von denselben Klägern wegen derselben Technik verklagt werden, ist das Urteil ein Signal, aber noch keine Entlastung.
 
