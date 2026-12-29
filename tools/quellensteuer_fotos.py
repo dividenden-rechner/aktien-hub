@@ -24,11 +24,16 @@ HAUPTSTADT = {
  "usa": ("Washington DC", "Washington"),
 }
 
+EXTRA = {"hongkong": ("Hong Kong Legislative Council", "Hong Kong flag government headquarters", "Hong Kong Tamar Central Government Complex"),
+         "indonesien": ("Jakarta National Monument flag", "Jakarta presidential palace", "Jakarta city hall Balai Kota"),
+         "niederlande": ("Amsterdam city hall Stopera", "Amsterdam Royal Palace Dam Square flag")}
+
 
 def kandidaten(slug, n=8):
     stadt = HAUPTSTADT[slug][0]
     out, seen = [], set()
-    listen = [ia.unsplash_candidates([q], per=10) for q in (f"{stadt} city hall", f"{stadt} parliament flag", f"{stadt} government building flag", f"{stadt} town hall")]
+    qs = EXTRA.get(slug) or (f"{stadt} city hall", f"{stadt} parliament flag")   # wenige Abfragen: Unsplash erlaubt etwa 50 pro Stunde
+    listen = [ia.unsplash_candidates([q], per=10) for q in qs]
     for i in range(10):
         for l in listen:
             if i < len(l) and l[i]["title"] not in seen:
