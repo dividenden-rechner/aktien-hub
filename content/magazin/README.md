@@ -21,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (982)
+### Online (983)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -98,6 +98,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 30.12.2026 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2026 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 30.12.2026 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2026 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
 | 30.12.2026 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
+| 30.12.2026 07:10 | Globe Life ernennt Dolores Skarjune zur Chief Operations Officer | [79738769_2026-12-30/9289_0710-globe-life-dolores-skarjune-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/9289_0710-globe-life-dolores-skarjune-coo.md) |
 | 29.12.2026 22:32 | Unilever: Führungskräfte reinvestieren Dividenden in Unternehmensaktien | [79738770_2026-12-29/7767_2232-unilever-aktientransaktionen-fuehrungskraefte.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/7767_2232-unilever-aktientransaktionen-fuehrungskraefte.md) |
 | 29.12.2026 22:19 | Axon Enterprise baut Beteiligung an Skydio für rund 1,2 Mrd. US-Dollar aus | [79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md) |
 | 29.12.2026 19:10 | Hacker stiehlt den Code von zwei Gemini-Modellen: Der erste bekannte Fall dieser Art trifft Alphabet an einer empfindlichen Stelle | [manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-29/0003_1910-google-gemini-code-gestohlen-hacker-alphabet.md) |
