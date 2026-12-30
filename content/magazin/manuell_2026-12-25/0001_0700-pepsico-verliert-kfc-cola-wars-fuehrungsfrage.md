@@ -1,5 +1,5 @@
 ---
-title: "Wie Coca-Cola die Konkurrenz austrocknet: KFC wechselt nach fast 40 Jahren zu Coke, Sweet Lightning verschwindet"
+title: "Wie Coca-Cola die Konkurrenz austrocknet: KFC wechselt zu Coke"
 seo_title: "KFC wechselt zu Coca-Cola: Pepsi verliert Kunden, Mountain Dew Sweet Lightning verschwindet"
 description: "KFC schenkt in den USA ab 2027 Coca-Cola aus. Mountain Dew Sweet Lightning, das PepsiCo nur für KFC entwickelt hat, verschwindet für immer. Was der Wechsel über die Stärke von Coca-Cola sagt und was die Zahlen zeigen."
 date: 2026-12-30 09:45
