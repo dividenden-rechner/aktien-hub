@@ -1109,7 +1109,18 @@
    "name": "DKB",
    "quelle": "https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot",
    "stand": "2026-12-29",
-   "etfs": [],
+   "etfs": [
+    {
+     "anbieter": "DKB",
+     "etf_name": "DKB Globaler Aktienindex UCITS ETF Acc*",
+     "isin": "IE00046T6ME8",
+     "wkn": "DKB100",
+     "depottyp": "Standarddepot (Aktienbaustein)",
+     "quelle": "https://www.justetf.com/en-lu/etf-profile.html?isin=IE00046T6ME8",
+     "stand": "2026-12-30",
+     "anmerkung": "* Wahrscheinlicher Aktienbaustein, nicht bestätigt: Die DKB hat die Namen der ETFs noch nicht öffentlich gemacht. Die Zuordnung beruht auf der Pressemitteilung vom 26.11.2026 (zwei vorausgewählte Module, TER 0,19 %) und einer Übereinstimmung von Index und Kosten."
+    }
+   ],
    "offen": [
     "Quelle nicht erreichbar: https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot am 29.12.2026 (destination_unavailable).",
     "Keine Liste veröffentlicht: Der Anbieter nennt nach eigener Ankündigung (Pressemitteilung 26.11.2026) zwei vorausgewählte ETFs (breit gestreuter Aktien-ETF und Anleihen-ETF), aber keine Namen und keine ISINs.",
