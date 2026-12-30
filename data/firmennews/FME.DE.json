@@ -1,9 +1,16 @@
 {
  "hub": "FME.DE",
  "name": "Fresenius Medical Care",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Fresenius Medical Care-Aktie: Unternehmen gibt nach",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHVVdlp4MUkxV2REd3ZQY2xmUWgyQk5JSUlJYzJhcDZNTHYzX0dwTXExS2VMcFIxc1I2MDdCT3FDb0g0eTJrREdUU1hMd3d1WmZTZjE0NEpZSUtIME9XcVFTdHBzenFlVENRaTVPMVM2YUhjMGVzNEJtWGRkWG1QY1hKRnFmNzJNM2ZlVzdsWjVPV3MwaVdpWFZMci1NcVJOZ2ZQdm4xZ0RaSDdLRXZsSE9zNWdhZzJfNlZja3A2RXE?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
   {
    "titel": "Fresenius Medical Care-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

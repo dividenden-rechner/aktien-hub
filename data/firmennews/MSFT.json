@@ -1,9 +1,25 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "The people and traditions that give XBOX Studios their personalities",
+   "quelle": "Unternehmen",
+   "link": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+   "datum": "2026-12-29",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
+   "quelle": "Unternehmen",
+   "link": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+   "datum": "2026-12-28",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Simple tools, endless imagination: The creations that surprised game makers",
    "quelle": "Unternehmen",
@@ -21,24 +37,15 @@
    "typ": "pm"
   },
   {
-   "titel": "Strengthening security through modernization",
-   "quelle": "Unternehmen",
-   "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-   "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "3.5 ounces of fun: The making of the XBOX Nano Controller",
-   "quelle": "Unternehmen",
-   "link": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-   "datum": "2026-12-18",
-   "sprache": "en",
-   "typ": "pm"
+   "titel": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "quelle": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+   "datum": "2026-12-20",
+   "sprache": "en"
   },
   {
    "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5",
    "datum": "2026-12-18",
    "sprache": "en"

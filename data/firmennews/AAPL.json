@@ -1,7 +1,7 @@
 {
  "hub": "AAPL",
  "name": "Apple Inc.",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -16,22 +16,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
    "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Micron and Apple expand partnership with American-made memory",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "datum": "2026-12-16",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Apple Home Collection available starting today",
-   "quelle": "Unternehmen",
-   "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-   "datum": "2026-12-16",
    "sprache": "en",
    "typ": "pm"
   }

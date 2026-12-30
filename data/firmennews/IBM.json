@@ -1,9 +1,17 @@
 {
  "hub": "IBM",
  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+   "quelle": "Unternehmen",
+   "link": "https://newsroom.ibm.com/campaign?item=3103",
+   "datum": "2026-12-29",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools",
    "quelle": "Unternehmen",

@@ -1,9 +1,16 @@
 {
  "hub": "BAS.DE",
  "name": "BASF",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Patente: Wie deutsche Konzerne gegen China verlieren",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcG9jcGhfNEVGTUJBazdTUE1UbmVzdVVXNjFGRVhkU1AtTkM3Rm9RWTdkUFE2dzVyWTNFNS1ianBqZ2w0QzdZTnhZUV93WjZ6VnV3bExDY0J3dUVrYnE4NTlvd2kxUHJudGVVaElLT3BnYlRlcDgyYmFIZFU2OGFKTjR4WXEwN0VlUEVITEVRV1h3ckNWWEgxbjg3MDFfR2JoQXFlZXRWMlZrXzRm?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
   {
    "titel": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
    "quelle": "The Guardian",

@@ -1,7 +1,15 @@
 {
  "hub": "AIXA.DE",
  "name": "Aixtron SE",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUZGQ3ZGUkp6V3UxUk5UVEp4QWlVbTdRZkRhajJUNG9GdXJqX0ZPVzFPMXRVWU9FTGVTWnJGRzNnc0tXcHF4R0ZnTGpJaEtvQjRxNThNbjNfZlN1cFpXODN4NjAxWDJMcU14MkFCUXVNandZcm9WTldvYlpKNzdaNmpQUm1DMGF4ZWtN?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  }
+ ]
 }

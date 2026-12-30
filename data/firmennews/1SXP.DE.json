@@ -1,7 +1,15 @@
 {
  "hub": "1SXP.DE",
  "name": "Schott Pharma AG & Co. KGaA",
- "stand": "2026-12-27",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Börsennachrichten & Aktienanalysen",
+   "quelle": "Börse Online",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQNUU5RU5XY1V4T1k4aWlXQlFoN1BTQVRVSU9reHJVNGo3S3hoN1N6MGxOMWpaVEx5dmE0b2tIVXhINEFqSE9FU3BPbHpVSUhZUTkxdXlxMnp2NkpJR1RaX3h3R0ZrZ19UaTk1SWl4X3N1XzVPamwxSVU1amJ4UEJBOWFTRzVsSlBNZDJxc2VoYjdkODV0dDRnSS1fdW1KU08wOVNXZzFhTWNCZU44dU8tSEFMTGFYcGw5SjN5MU1KRkR5MWpvN3MxYk4yY3JUbVhuSmFLVDlCRUZJU01HSkdESkF6UV84OU52RDMtWVUtekRUQnNLQXhUUU1aLXlER25tcTcwN2JQT2VNekdOM1RQQV9xQUJzUzU2NFdzTUZMcjRTZ0tlaDdZdmF2WGtLOG56Y2pJRmNLRkd4VG9KcVFIdkpfNmhzSDhpR2hxMUJGZDV3Z0NCd2c?oc=5",
+   "datum": "2026-12-21",
+   "sprache": "de"
+  }
+ ]
 }

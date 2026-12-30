@@ -1,9 +1,16 @@
 {
  "hub": "G24.DE",
  "name": "Scout24",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Scout24-Aktie: Unternehmen schwächelt",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS05ndFYyWlI0XzltNkZqXzdnUFRrUlEydVY0S0JESVU0R2d2RWpHLTdEaHJseWdGdjctWFFzbWsxb3hTdUtiUkVudjhXQ25LelQ4T1dPTWtuN3ZiQ0tVTldURThTSXFaYV9wdU1qR0JrREZ6TlJwNkgxMkNQeTF6T1cxR19RWTBrOHF0S3BvWlV3MF9ZZzRRZm9xdzMwaVFtMmwzOWJ3ZF82TWd1ZEo4?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "de"
+  },
   {
    "titel": "Scout24-Aktie: Unternehmen gibt nach",
    "quelle": "WELT",

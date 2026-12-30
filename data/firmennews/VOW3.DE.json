@@ -1,7 +1,7 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -9,14 +9,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erika-rasch-to-assume-additional-responsibility-for-human-resources-at-the-volkswagen-brand-20915",
    "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Moving Forward Together: Supervisory Board Approves Audi Plant in the US State of Georgia",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914",
-   "datum": "2026-12-16",
    "sprache": "en",
    "typ": "pm"
   }

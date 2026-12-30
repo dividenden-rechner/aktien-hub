@@ -1,9 +1,16 @@
 {
  "hub": "KO",
  "name": "COCA COLA CO",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Coca-Cola Co. Company & People | COLA",
+   "quelle": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlFFSU9sU2thTGhReDNncDh4dS03SzkyMHRLR1IyUzFCQkZ2VE5Ra25QRkNTaWZtWlk1NnczR2hvRzV6WkRFTi1nZzVaOEpsZmVUYUxhcWFON0V3Z1dMemlUaVQ4OWZVTlZnQUFpOTliRHJvM2JOdEM2N21ELTRiOGgyYw?oc=5",
+   "datum": "2026-12-29",
+   "sprache": "en"
+  },
   {
    "titel": "Coca-Cola Co. Advanced Charts | COLA",
    "quelle": "Barron's",
@@ -16,6 +23,13 @@
    "quelle": "Barron's",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xQm05aHhTcHJ5ODduX0VqcjROV0tWb0ZTelAwR2liQld1YkF6V3YyT0VRaTFZc2NLTW9zS0t6Rm9femFVNHNBMEh4eTZBN2ZNVDNrMXhiRGE0Y3NTWUhQRkdielhESE9uMzVQZ2lTSGxCMGVzRTFWWDY2Wl9hZw?oc=5",
    "datum": "2026-12-23",
+   "sprache": "en"
+  },
+  {
+   "titel": "How Coca-Cola helped develop the modern image of Santa Claus",
+   "quelle": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkEzZy1aX1JWRTNMTUxkanI1OUprWW5WWXUxYWhxMVA4c0tTWVdjUFZWZmRscHdvOVVRNVR5aWYxY0c5VXhpVnprc0xaZWlDVFlOaTQ3NkstNXdCNWtiV3pCd0lMbU1Wem1wTmlzQUlWU1h1Z1RDWlNkOVQyQngySktieVV1N081enMwTTU1VQ?oc=5",
+   "datum": "2026-12-21",
    "sprache": "en"
   }
  ]

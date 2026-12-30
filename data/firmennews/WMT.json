@@ -1,15 +1,7 @@
 {
  "hub": "WMT",
  "name": "Walmart Inc.",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "NBA Awards Las Vegas Expansion Team to Walmart Heiress Laurie",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajdwSWlaOUNFUkcxYlZnX25DX3RWcmpHc1JsbW1pWWRYdGFaZ0YzQm53bGdiaS1CM3poaWFTWTJzeHhNOW01cGwwUnFJWnJOcmM5MWxyR3lWbHFodTcxTEswYTFYLTNOMDlHYUxtbG55Y0pIRlphcVg5b0lTbEFVLVNzNjNLVmVMdlhhVXBCX2RYWlotZ2diTjZCc29leGJEWno2N1k5M2VZVGlfSG1yNDdB?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }
