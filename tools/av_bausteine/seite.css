@@ -48,6 +48,10 @@ article.wide details.av-row,article.wide details.av-kap{border:0;border-bottom:1
 .av-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;font:inherit;font-size:15px;line-height:1.3;font-weight:600;color:var(--g);background:var(--gs);border:0;border-radius:10px;cursor:pointer;text-decoration:none}
 .av-btn.p{color:#fff;background:var(--g)}
 .av-mehr{display:block;width:100%;min-height:48px;font:inherit;font-size:15px;font-weight:600;color:var(--g);background:none;border:0;cursor:pointer}
+/* Starttermine */
+.av-starts{list-style:none;margin:0;padding:0 0 12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.av-starts li{margin:0}.av-starts li>*{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:center;min-height:52px;padding:4px 0;color:inherit;text-decoration:none}
+.av-starts .av-wer b{font-size:15px;overflow-wrap:normal;hyphens:auto;-webkit-hyphens:auto}
 /* Depot-Finder */
 .av-fg{border:0;margin:0 0 6px;padding:0;min-width:0}.av-fg legend{font-size:17px;font-weight:600;padding:0;margin:14px 0 2px}
 .av-fg label.r{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 0;border-bottom:1px solid var(--l);font-size:17px;line-height:1.35;cursor:pointer}.av-fg input[type=radio]{width:22px;height:22px;margin:0;accent-color:var(--g);flex:none}
@@ -103,6 +107,7 @@ article.wide :is(a,button,input,select,summary):focus-visible{outline:3px solid 
 @media(prefers-reduced-motion:reduce){.av-row>summary::after,.av-kap>summary::after{transition:none}}
 @media(hover:hover){.av-row>summary:hover{background:#f8fafb}}
 @media(min-width:761px){
+.av-starts{grid-template-columns:repeat(3,minmax(0,1fr))}
 .av-ctl{max-width:560px}
 .av-kopfz,.av-row>summary{grid-template-columns:36px minmax(0,1fr) 130px 110px 110px 12px}
 .av-kopfz{display:grid;gap:0 12px;font-size:13px;color:var(--t2);padding:8px 0;border-top:1px solid var(--l)}.av-kopfz span:nth-child(n+4){text-align:right}

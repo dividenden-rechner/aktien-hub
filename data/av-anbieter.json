@@ -526,6 +526,76 @@
    "typ": "sekundaer",
    "datum": "",
    "abgerufen": "2026-12-30"
+  },
+  "devk-pm": {
+   "titel": "DEVK: Pressemitteilung zum Altersvorsorgedepot",
+   "url": "https://www.presseportal.de/pm/36522/6394101",
+   "typ": "primaer",
+   "datum": "2026-11-19",
+   "abgerufen": "2026-12-30"
+  },
+  "rentenwiki": {
+   "titel": "Rentenwiki: Anbieterübersicht",
+   "url": "https://rentenwiki.de/altersvorsorgedepot-anbieter/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "rentendepot": {
+   "titel": "rentendepot.net: Anbieter und Starttermine",
+   "url": "https://rentendepot.net/vergleich",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "robo": {
+   "titel": "robo-radar: Robo-Advisor im Vergleich",
+   "url": "https://www.robo-radar.com/altersvorsorgedepot",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "zuspa": {
+   "titel": "zukunftssparer: Anbieter im Vergleich",
+   "url": "https://www.zukunftssparer.de/altersvorsorge-depot/anbieter",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "protokoll": {
+   "titel": "Anbieter-Vergleich: Änderungsprotokoll",
+   "url": "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/protokoll/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "huk": {
+   "titel": "HUK-COBURG: Standarddepot",
+   "url": "https://www.huk.de/gesundheit-vorsorge-vermoegen/altersvorsorge/standarddepot.html",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "ffb-start": {
+   "titel": "FondsSuperMarkt: Eröffnung bei der FFB",
+   "url": "https://www.fonds-super-markt.de/neuigkeiten/artikel/altersvorsorgedepots-der-fil-fondsbank-ffb-online-eroeffnen/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "fid-cash": {
+   "titel": "Cash.: Fidelity Altersvorsorgedepot",
+   "url": "https://www.cash-online.de/a/fidelity-bringt-eigenes-altersvorsorgedepot-fuer-privatanleger-und-berater-727642/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "etf-foerder-chronik": {
+   "titel": "ETF-Förderrente: Chronik der Konditionen",
+   "url": "https://www.etf-foerderrente.de/konditionen/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
   }
  },
  "anbieter": [
@@ -611,7 +681,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "n26-presse"
+   }
   },
   {
    "id": "scalable",
@@ -693,7 +768,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "traderepublic",
@@ -757,7 +837,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "ing",
@@ -814,7 +899,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "flatex",
@@ -895,7 +985,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "geplant; Modell Plus im 1. Quartal",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "deka",
@@ -951,7 +1046,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "zuspa"
+   }
   },
   {
    "id": "smartbroker",
@@ -967,7 +1067,7 @@
      "art": "standard",
      "pruefstatus": "primary_verified",
      "konditionen": "teilweise",
-     "kosten_text": "Laufende ETF-Kosten in den ersten drei Jahren zu 100 % erstattet, bis 25.000 € Anlagevolumen. Danach zahlst du die TER der ETFs, deren Höhe der Anbieter nicht nennt. Erstattung läuft weiter, wenn du im Hauptdepot mindestens 15 Trades im Jahr machst.",
+     "kosten_text": "Laufende ETF-Kosten in den ersten drei Jahren zu 100 % erstattet, bis 25.000 € Anlagevolumen. Danach zahlst du die TER der ETFs, laut Marktübersicht 0,14 und 0,08 % in der Vanguard-Variante, 0,12 und 0,25 % bei Xtrackers. Erstattung läuft weiter, wenn du im Hauptdepot mindestens 15 Trades im Jahr machst.",
      "depot_text": "0 € Depotgebühr, Sparpläne und Orders 0 € (zzgl. Spreads und Zuwendungen)",
      "auswahl_text": "Zwei ETFs",
      "hinweis": "",
@@ -989,7 +1089,8 @@
      ],
      "quellen": [
       "sb",
-      "sb-blog"
+      "sb-blog",
+      "etf-foerder-chronik"
      ],
      "im_rechner": true
     },
@@ -1015,13 +1116,18 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "traders-place",
    "name": "Traders Place",
    "typ": "Broker",
-   "domain": "traders-place.de",
+   "domain": "tradersplace.de",
    "herkunft": "bisherige Liste",
    "hinweis": "",
    "produkte": [
@@ -1057,7 +1163,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "bitpanda",
@@ -1125,7 +1236,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "2027, Tag nicht genannt",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "deutsche-bank",
@@ -1187,7 +1303,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "dws",
@@ -1213,7 +1334,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "union",
@@ -1274,7 +1400,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "quirion",
@@ -1346,7 +1477,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "comdirect",
@@ -1396,7 +1532,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "consorsbank",
@@ -1490,7 +1631,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "Anfang 2027",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "dkb",
@@ -1522,7 +1668,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "raisin",
@@ -1587,7 +1738,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "fidelity",
@@ -1626,7 +1782,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "über die FFB ab 4. Januar",
+    "quelle": "fid-cash"
+   }
   },
   {
    "id": "hannoversche",
@@ -1659,7 +1820,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "kein Termin gefunden",
+    "quelle": ""
+   }
   },
   {
    "id": "oskar",
@@ -1699,7 +1865,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "allianz",
@@ -1764,7 +1935,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "wuerttembergische",
@@ -1823,7 +1999,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "Zertifizierung läuft",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "zurich",
@@ -1881,7 +2062,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "Standarddepot über Partner ohne Termin",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "devk",
@@ -1893,18 +2079,24 @@
    "produkte": [
     {
      "id": "devk-standard",
-     "name": "DEVK-DepotRente Standarddepot",
+     "name": "DEVK-DepotRente Basis",
      "art": "standard",
      "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "ETF-basiertes Standarddepot ab 1.1.2027, Kosten noch nicht veröffentlicht",
-     "depot_text": "Online oder mit Beratung",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektivkosten 0,33 % bei 50 Jahren bis 0,46 % bei 20 Jahren Ansparzeit, ETF-Kosten enthalten",
+     "depot_text": "Versicherungsmantel, ab 10 € im Monat",
      "auswahl_text": "ETFs",
-     "hinweis": "",
-     "bestandteile": [],
+     "hinweis": "Gerechnet wird mit 0,46 %, dem höheren Wert.",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.46,
+       "obergrenze": true,
+       "quelle": "devk-pm"
+      }
+     ],
      "quellen": [
-      "devk",
-      "devk-1610"
+      "devk-pm"
      ],
      "im_rechner": true
     },
@@ -1924,7 +2116,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "cosmos",
@@ -1950,7 +2147,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "commerzbank",
@@ -1982,7 +2184,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-04",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "unitplus",
@@ -2022,7 +2229,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "sunrise",
@@ -2033,22 +2245,58 @@
    "hinweis": "",
    "produkte": [
     {
+     "id": "sunrise-basis",
+     "name": "Altersvorsorge Basis",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektivkosten 0,20 % p. a., darin 0,1 % für die Zulagenverwaltung. Zum Start sollen Kosten erlassen werden, die Angaben zur Dauer widersprechen sich.",
+     "depot_text": "noch nicht geprüft",
+     "auswahl_text": "ETFs auf den DAX und auf kurzlaufende Bundesanleihen",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.2,
+       "quelle": "protokoll"
+      }
+     ],
+     "quellen": [
+      "protokoll",
+      "lotse"
+     ],
+     "im_rechner": false
+    },
+    {
      "id": "sunrise-avd",
-     "name": "Altersvorsorgedepot",
+     "name": "Altersvorsorge Plus",
      "art": "frei",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Depot laut Anbieter kostenlos; Fondskosten für das Altersvorsorgedepot nicht genannt",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Fondskosten 0,50 bis 0,89 %, Effektivkosten 0,77 bis 0,88 % p. a. je nach Laufzeit",
      "depot_text": "Kostenloses Depot",
      "auswahl_text": "Eigene Fonds",
      "hinweis": "",
-     "bestandteile": [],
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.88,
+       "obergrenze": true,
+       "quelle": "protokoll"
+      }
+     ],
      "quellen": [
-      "sunrise"
+      "protokoll",
+      "lotse"
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "openbank",
@@ -2075,7 +2323,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "2027, Tag nicht genannt",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "debeka",
@@ -2101,7 +2354,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "kein Termin veröffentlicht",
+    "quelle": "rentendepot"
+   }
   },
   {
    "id": "liqid",
@@ -2127,7 +2385,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "geplant",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "lvm",
@@ -2153,7 +2416,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "in Vorbereitung",
+    "quelle": "lvm"
+   }
   },
   {
    "id": "provinzial",
@@ -2179,7 +2447,12 @@
      ],
      "im_rechner": true
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-05",
+    "text": "geplant",
+    "quelle": "rentendepot"
+   }
   },
   {
    "id": "interrisk",
@@ -2205,7 +2478,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "",
+    "quelle": "interrisk"
+   }
   },
   {
    "id": "whitebox",
@@ -2231,7 +2509,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "voraussichtlich",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "evergreen",
@@ -2245,19 +2528,31 @@
      "id": "evergreen-avd",
      "name": "Altersvorsorgedepot",
      "art": "gesteuert",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Laut Anbieter zahlst du nur die Fondskosten; Höhe für das Altersvorsorgedepot nicht genannt",
-     "depot_text": "Riester-Umzug kostenlos",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Keine Depotgebühr, Fondskosten 0,79 % p. a.",
+     "depot_text": "0 €",
      "auswahl_text": "Eigene Fonds",
      "hinweis": "",
-     "bestandteile": [],
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.79,
+       "quelle": "rentenwiki"
+      }
+     ],
      "quellen": [
+      "rentenwiki",
       "evergreen"
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "voraussichtlich",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "growney",
@@ -2271,19 +2566,25 @@
      "id": "growney-avd",
      "name": "Altersvorsorgedepot (mit Vanguard)",
      "art": "gesteuert",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "ETF-Lösung ab 2027 geplant, Konditionen offen",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "teilweise",
+     "kosten_text": "0,38 % p. a. ab 50.000 € Gesamtvermögen bei growney. Den Satz für kleinere Depots und die Fondskosten nennt der Anbieter bisher nicht.",
      "depot_text": "noch offen",
      "auswahl_text": "Vanguard-ETFs",
      "hinweis": "",
      "bestandteile": [],
      "quellen": [
+      "robo",
       "growney"
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "in den ersten Monaten 2027",
+    "quelle": "robo"
+   }
   },
   {
    "id": "finanzennet",
@@ -2338,7 +2639,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "Community Portfolio ab April",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "targobank",
@@ -2377,7 +2683,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "revolut",
@@ -2415,7 +2726,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "",
+    "text": "kein Termin veröffentlicht",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "justtrade",
@@ -2459,7 +2775,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "geplant",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "ruv",
@@ -2492,7 +2813,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "barmeniagothaer",
@@ -2525,7 +2851,12 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-04",
+    "text": "online",
+    "quelle": "lotse"
+   }
   },
   {
    "id": "ginmon",
@@ -2563,7 +2894,239 @@
      ],
      "im_rechner": false
     }
-   ]
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
+  },
+  {
+   "id": "huk",
+   "name": "HUK-COBURG",
+   "typ": "Versicherer",
+   "domain": "huk.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "huk-avd",
+     "name": "Standarddepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektivkosten rund 0,76 % p. a. im Musterfall",
+     "depot_text": "Online abschließbar",
+     "auswahl_text": "Zwei ETFs",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.76,
+       "quelle": "lotse",
+       "ca": true
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "online",
+    "quelle": "huk"
+   }
+  },
+  {
+   "id": "umweltbank",
+   "name": "UmweltBank",
+   "typ": "Direktbank",
+   "domain": "umweltbank.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "umweltbank-avd",
+     "name": "Standard",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0,42 bis 0,80 % p. a.",
+     "depot_text": "Beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.8,
+       "quelle": "lotse",
+       "obergrenze": true
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "2027-01",
+    "text": "geplant",
+    "quelle": "lotse"
+   }
+  },
+  {
+   "id": "dyno",
+   "name": "DYNO",
+   "typ": "App",
+   "domain": "heydyno.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "dyno-avd",
+     "name": "DYNO Altersvorsorgedepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Nur Fondskosten, rund 0,07 % p. a.",
+     "depot_text": "Beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.07,
+       "quelle": "lotse",
+       "ca": true
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "geplant",
+    "quelle": "lotse"
+   }
+  },
+  {
+   "id": "apobank",
+   "name": "apoBank",
+   "typ": "Bank",
+   "domain": "apobank.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "apobank-avd",
+     "name": "apoBank Altersvorsorgedepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektivkosten 0,35 % p. a. im Musterfall über 40 Jahre",
+     "depot_text": "Beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.35,
+       "quelle": "lotse",
+       "ca": true
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "2027-01-01",
+    "text": "",
+    "quelle": "lotse"
+   }
+  },
+  {
+   "id": "accountable",
+   "name": "Accountable",
+   "typ": "App für Selbstständige",
+   "domain": "accountable.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "accountable-avd",
+     "name": "Altersvorsorgedepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0,28 % Depotführung plus 0,07 % Fondskosten, zusammen 0,35 % p. a.",
+     "depot_text": "Beim Anbieter noch nicht geprüft",
+     "auswahl_text": "Vanguard-Aktien- und Geldmarktfonds",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.35,
+       "quelle": "zuspa"
+      }
+     ],
+     "quellen": [
+      "zuspa"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "",
+    "text": "kein Termin gefunden",
+    "quelle": ""
+   }
+  },
+  {
+   "id": "tomorrow",
+   "name": "Tomorrow",
+   "typ": "Neobank",
+   "domain": "tomorrow.one",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "tomorrow-avd",
+     "name": "Tomorrow Pension",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Höchstens 0,85 % p. a.",
+     "depot_text": "Beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.85,
+       "quelle": "lotse",
+       "obergrenze": true
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ],
+   "start": {
+    "tag": "2027-01-04",
+    "text": "",
+    "quelle": "lotse"
+   }
   }
  ],
  "nicht_bestaetigt": [
@@ -2593,6 +3156,18 @@
   }
  ],
  "aenderungen": [
+  {
+   "datum": "2026-12-30",
+   "text": "Starttermine für alle Anbieter ergänzt."
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "DEVK mit Angaben des Anbieters ergänzt: 0,33 bis 0,46 % Effektivkosten."
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "Sunrise, Evergreen, growney, HUK-COBURG, UmweltBank, DYNO, apoBank, Accountable und Tomorrow aus Marktübersichten ergänzt, nicht im Rechner."
+  },
   {
    "datum": "2026-12-30",
    "text": "comdirect, Finanzen invest (Welt Start) und Traders Place mit Anbieterangaben ergänzt."
