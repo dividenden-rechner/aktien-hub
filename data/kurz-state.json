@@ -667,14 +667,18 @@
 "sec:0001628280-26-081411": "2026-12-29",
 "sec:0001654954-26-010880": "2026-12-29",
 "feed:https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns": "2026-12-30",
-"sec:0000320335-26-000244": "2026-12-30"
+"sec:0000320335-26-000244": "2026-12-30",
+"feed:https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027": "2026-12-30",
+"sec:0001193125-26-513908": "2026-12-30",
+"nsm:75f9869b-7a0c-4297-9a76-83dfbf1acb6b": "2026-12-30",
+"sec:0001564708-26-000291": "2026-12-30"
 },
 "budget": {
-"day": "2026-12-29",
-"n": 4
+"day": "2026-12-30",
+"n": 2
 },
 "fails": {
 "ir:0000804328-26-000127": 1
 },
-"websuche_tag": "2026-12-29"
+"websuche_tag": "2026-12-30"
 }
