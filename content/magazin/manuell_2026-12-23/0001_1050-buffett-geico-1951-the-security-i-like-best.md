@@ -12,7 +12,9 @@ quelle_name: "Warren Buffett: The Security I Like Best (The Commercial and Finan
 logo_symbol: BRK-B
 logo_name: "Berkshire Hathaway"
 logo_file: assets/logos/brk-b.png
-story_chart: assets/magazin/berkshire-kurs-vier-wochen.png
+story_image: assets/magazin/geico-schaden-kosten-quote-2020-2025.png
+story_kopf: "Geico: Quote 84,3 → 91,4 %"
+story_text: "Als Buffett 1951 auf Geico setzte, blieben dem Autoversicherer 27,5 % der Prämien als Gewinn, der Branchenschnitt lag bei 6,7 %. Der Grund war ein Kostenvorteil: Geico verkaufte direkt, ohne Vertreter.\nDen Vorsprung gibt es noch, er schrumpft aber. Die Schaden-Kosten-Quote lag 2024 bei 81,5 %, im dritten Quartal 2026 bei 91,4 %. Unfälle werden teurer, und Geico gibt mehr für Werbung aus.\nBerkshire-Chef Greg Abel sagt, die Wiedergewinnung von Kunden werde Zeit brauchen. Wer so einen Versicherer prüft, schaut auf Marge, Preis und Kostenvorsprung."
 image: https://images.unsplash.com/photo-1795353301630-b369d633df5f?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8OHx8Y2FycyUyMGRyaXZpbmclMjBvbiUyMGhpZ2h3YXklMjBhdCUyMHN1bnNldHxlbnwxfDB8fHwxNzk4MDE5ODU4fDA&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
 image_alt: "Weißes Auto auf einer Autobahn im Abendlicht, umgeben von weiteren Fahrzeugen"
 image_credit: "Foto: Arlind Photography auf Unsplash"
@@ -63,6 +65,28 @@ Die Geschichte von Geico verlief danach nicht geradlinig. Mitte der 1970er Jahre
 
 Der Fall von 1976 gehört zur Lehre dazu. Auch ein Unternehmen mit überlegenem Geschäftsmodell kann in Schieflage geraten. Der Kostenvorteil allein schützt nicht vor Rückschlägen, deshalb prüfte Buffett Geico später noch einmal von Grund auf.
 
+## Geico in Zahlen: vom Verlustjahr zum Rekord und zurück
+
+Wie schwer der Kostenvorteil wiegt, zeigt die Entwicklung seit 2020. Geico erzielte 2020 mit rund 35 Milliarden Dollar Prämien einen Gewinn von 3,4 Milliarden Dollar vor Steuern. Dann folgte der Absturz: 2021 blieben 1,3 Milliarden, 2022 stand ein Verlust von 1,9 Milliarden Dollar. Die Schadenquote stieg 2022 um 10,9 Punkte auf 93,1 Prozent, die Schaden-Kosten-Quote auf 104,8 Prozent, Geico gab also mehr aus, als es an Prämien einnahm.
+
+![Geico: Prämien und Gewinn aus dem Versicherungsgeschäft von 2020 bis 2025](/assets/magazin/geico-praemien-gewinn-2020-2025.png)
+*Prämien 2020, 2024 und 2025 aus den veröffentlichten Wachstumsraten berechnet und gerundet.*
+
+Die Wende kam mit höheren Preisen je Vertrag, selteneren Schäden und geringeren Werbeausgaben. 2023 verdiente Geico wieder 3,6 Milliarden Dollar, 2024 mit 7,8 Milliarden Dollar so viel wie nie zuvor. Die Schaden-Kosten-Quote fiel auf 81,5 Prozent, ein Wert, der deutlich näher an den rechnerischen 72,5 Prozent von 1949 liegt. Die Kostenquote sank auf 9,7 Prozent. Dazu trug ein harter Sparkurs bei: Die Belegschaft schrumpfte 2023 um 20 und 2024 um 8 Prozent, von mehr als 42.000 Beschäftigten im Jahr 2020 auf rund 28.000. Buffett lobte im Aktionärsbrief zum Jahr 2024, Geico sei „ein lange gehaltenes Juwel“ gewesen, das „aufpoliert“ werden musste, und dankte dem damaligen Geico-Chef Todd Combs.
+
+![Geico: Schaden-Kosten-Quote von 2020 bis 2025](/assets/magazin/geico-schaden-kosten-quote-2020-2025.png)
+*Schaden-Kosten-Quote in Prozent der verdienten Prämien, Berkshire Hathaway.*
+
+2025 ging der Gewinn auf 6,8 Milliarden Dollar zurück, die Quote stieg auf 84,7 Prozent. Die Kostenquote sprang um 2,7 Punkte auf 12,4 Prozent, weil Geico mehr für Werbung und neue Kunden ausgab und die Belegschaft erstmals seit 2020 wieder um knapp 5 Prozent auf 29.541 wuchs. Die Prämien stiegen um 5,3 Prozent, getragen von mehr Verträgen. Ein Schwachpunkt bleibt die Schadenseite: Während State Farm, Progressive und Allstate ihre Schadenquoten 2025 um 2 bis fast 10 Punkte verbesserten, verschlechterte sich die von Geico leicht. Beim Wachstum liegt Geico zurück: Progressive hat Geico 2022 bei den gezeichneten Prämien überholt und kam 2024 auf 60 Milliarden Dollar, Geico auf knapp 42 Milliarden Dollar.
+
+### Was der heutige Berkshire-Chef sagt
+
+Greg Abel, seit Jahresbeginn 2026 Konzernchef, hat sich zu Geico klar geäußert. In seinem ersten Aktionärsbrief Ende Februar schrieb er: „Die breiten Preiserhöhungen bei Geico in den vergangenen Jahren haben die Margen wiederhergestellt, aber auf Kosten einer geringeren Kundenbindung.“ Die Preissenkungen der Wettbewerber könnten diesen Druck bis ins Jahr 2026 verlängern. Und weiter: „Die Rückgewinnung der Kundenbindung bei gleichzeitiger Disziplin im Versicherungsgeschäft wird Zeit brauchen.“ Zugleich verwies er darauf, dass Geico bei den Kosten 7 bis 9 Punkte unter den Wettbewerbern liegt und weiter in Technik investiert.
+
+Auf der Hauptversammlung im Mai wurde er konkreter. Die ersten drei Monate 2026 nannte er mit einer Schaden-Kosten-Quote von 87,3 Prozent „außergewöhnlich“, der Gewinn vor Steuern lag aber mit mehr als 1,4 Milliarden Dollar um 35 Prozent unter dem Vorjahr. Die Zahl der Verträge wuchs um 2 Prozent, bei Progressive waren es nach Abels Angaben 11 Prozent. Es werde „nicht einfach sein, den Wachstumsmotor einfach wieder anzuwerfen“, sagte er, und: „Wir wollen jeden Geico-Kunden halten.“ Geico muss demnach drei Ziele ausbalancieren: risikogerechte Preise, Kundenbindung und Wachstum. Die neue Geico-Chefin Nancy Pierce, seit Dezember 2025 im Amt, nennt Kundentreue und Kundenbindung ihren Schwerpunkt. Ihr Vorgänger Todd Combs hat zu JPMorgan Chase gewechselt.
+
+Beide Aussagen stammen aus dem ersten Halbjahr 2026. Seitdem hat sich die Marge weiter verengt: Im dritten Quartal lag die Quote bei 91,4 Prozent nach 84,3 Prozent im Vorjahr.
+
 ## Geico heute: der Kostenvorteil wird teurer
 
 Im dritten Quartal 2026 zeigt sich, dass Buffetts Argument von 1951 Pflege braucht. Geico verdiente vor Steuern mit seinem Versicherungsgeschäft 982 Millionen Dollar, 45 Prozent weniger als ein Jahr zuvor. Die Schaden-Kosten-Quote stieg auf 91,4 Prozent nach 84,3 Prozent. Die Schadenquote legte um 5,1 Punkte auf 76,6 Prozent zu, weil Unfälle häufiger und teurer werden und die Prämie je Police sank. Über neun Monate nahm die Häufigkeit von Personenschäden um 4 bis 6 Prozent zu, die Höhe der Schäden um 9 bis 11 Prozent. Die Kostenquote kletterte von 12,8 auf 14,8 Prozent, vor allem wegen höherer Provisionen und Werbung. Die Prämien sanken leicht um 0,3 Prozent auf 11,7 Milliarden Dollar.
@@ -78,9 +102,9 @@ Buffetts Artikel ist eine Anleitung, die sich auf heutige Versicherer übertrage
 
 **Die Schaden-Kosten-Quote.** Sie setzt Schäden und Kosten in Beziehung zu den Prämien. Unter 100 Prozent verdient der Versicherer mit dem Geschäft selbst Geld. Buffetts 27,5 Prozent Gewinnmarge von 1949 entsprechen rechnerisch einer Quote von etwa 72,5 Prozent. Geico liegt heute bei 91,4 Prozent, ist also weiter profitabel, aber weit entfernt von damals. Wer Versicherer vergleicht, sollte die Quote über mehrere Jahre betrachten.
 
-**Das Kurs-Gewinn-Verhältnis über den Zyklus.** Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Versicherergewinne schwanken mit Naturkatastrophen und Schadenhäufigkeit, ein einzelnes gutes Jahr täuscht. Im Aktien-Hub liegen Allstate beim 5,9-Fachen, Travelers beim 9,9-Fachen, Progressive beim 11,3-Fachen und Chubb beim 12,4-Fachen. Je niedriger der Wert, desto mehr Skepsis steckt im Kurs.
+**Das Kurs-Gewinn-Verhältnis über den Zyklus.** Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Versicherergewinne schwanken mit Naturkatastrophen und Schadenhäufigkeit, ein einzelnes gutes Jahr täuscht. Im Aktien-Hub liegen Allstate beim 6,0-Fachen, Travelers beim 10,2-Fachen, Progressive beim 11,7-Fachen und Chubb beim 12,8-Fachen. Je niedriger der Wert, desto mehr Skepsis steckt im Kurs.
 
-**Das Kurs-Buchwert-Verhältnis.** Grahams Investmentgesellschaft kaufte 1948 die Hälfte von Geico mit zehn Prozent Abschlag auf den Buchwert. Bei Versicherern ist das Eigenkapital der Maßstab. Ein hohes KBV wie bei Progressive mit 4,35 ist nur gerechtfertigt, wenn das Unternehmen dauerhaft hohe Eigenkapitalrenditen erzielt.
+**Das Kurs-Buchwert-Verhältnis.** Grahams Investmentgesellschaft kaufte 1948 die Hälfte von Geico mit zehn Prozent Abschlag auf den Buchwert. Bei Versicherern ist das Eigenkapital der Maßstab. Ein hohes KBV wie bei Progressive mit 4,49 ist nur gerechtfertigt, wenn das Unternehmen dauerhaft hohe Eigenkapitalrenditen erzielt.
 
 **Die Kostenquote.** Sie war 1951 der Kern der Idee und ist es bis heute. Steigt sie, wie bei Geico von 12,8 auf 14,8 Prozent, muss das Wachstum dies rechtfertigen.
 
@@ -90,12 +114,53 @@ Buffetts Artikel ist eine Anleitung, die sich auf heutige Versicherer übertrage
 
 | Unternehmen | KGV | KBV | Dividendenrendite | Ausschüttung vom Free Cashflow |
 |---|---|---|---|---|
-| {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 11,3 | 4,35 | 6,19 % | 54 % |
-| {{logo:all}}[Allstate](/aktien-hub/allstate/) | 5,9 | 2,25 | 1,64 % | 8 % |
-| {{logo:trv}}[Travelers](/aktien-hub/travelers-companies/) | 9,9 | 2,62 | 1,14 % | 9 % |
-| {{logo:cb}}[Chubb](/aktien-hub/chubb/) | 12,4 | 1,93 | 1,12 % | – % |
+| {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 11,7 | 4,49 | 6,00 % | 54 % |
+| {{logo:all}}[Allstate](/aktien-hub/allstate/) | 6,0 | 2,31 | 1,60 % | 8 % |
+| {{logo:trv}}[Travelers](/aktien-hub/travelers-companies/) | 10,2 | 2,68 | 1,11 % | 9 % |
+| {{logo:cb}}[Chubb](/aktien-hub/chubb/) | 12,8 | 1,99 | 1,09 % | – % |
 
-*Kennzahlen aus dem Aktien-Hub auf Basis des letzten Geschäftsjahres, Ausschüttung vom Free Cashflow (operativer Cashflow abzüglich Investitionen). Bei Progressive enthält die Rendite die Sonderdividende vom Januar. Berkshire Hathaway zahlt keine Dividende und taucht deshalb nicht in der Tabelle auf. Kursdaten (aggregiert), Stand 21. Dezember 2026.*
+*Kennzahlen aus dem Aktien-Hub auf Basis des letzten Geschäftsjahres, Ausschüttung vom Free Cashflow (operativer Cashflow abzüglich Investitionen). Bei Progressive enthält die Rendite die Sonderdividende vom Januar. Berkshire Hathaway zahlt keine Dividende und taucht deshalb nicht in der Tabelle auf. Kursdaten (aggregiert), Stand 28. Dezember 2026.*
+
+## Buffetts Rezept: Worauf er 1951 achtete
+
+Aus dem Artikel lässt sich eine Checkliste ablesen, die sechs Punkte umfasst:
+
+1. **Das Geschäft verstehen und selbst nachprüfen.** Buffett fuhr nach Washington und sprach vier Stunden mit dem späteren Geico-Chef Lorimer Davidson, bevor er schrieb.
+2. **Ein dauerhafter Kostenvorteil.** Direktvertrieb ohne Provisionen machte Geico billiger und profitabler als alle anderen. Die Marge von 27,5 gegenüber 6,7 Prozent in der Branche war der Beleg.
+3. **Ein Produkt, das man braucht.** Autoversicherung war Pflicht, die Verträge liefen jedes Jahr neu, die Preise ließen sich anpassen.
+4. **Belegtes Wachstum.** Prämien und Versicherte hatten sich von 1936 bis 1950 vervielfacht.
+5. **Ein Preis, der das Wachstum nicht enthält.** Er zahlte das Achtfache des Gewinns eines schwachen Jahres. Die Branche steckte in einer Flaute, die Stimmung war schlecht.
+6. **Gutes Management mit eigenem Geld im Spiel.** Der Verwaltungsrat hielt etwa ein Drittel der Aktien.
+
+Dazu kommt eine Beobachtung aus der Geschichte: Selbst ein starkes Geschäftsmodell kann ins Wanken geraten, wie 1976 und im Verlustjahr 2022.
+
+## Wie sich das heute überprüfen lässt
+
+Auf Versicherer übertragen, ergibt jeder Punkt eine Kennzahl, die sich filtern lässt:
+
+| Buffetts Punkt | Kennzahl | Richtwert (unser Vorschlag) |
+|---|---|---|
+| Kostenvorteil und Disziplin | Schaden-Kosten-Quote, Kostenquote | Quote über mehrere Jahre unter 95 Prozent, Kostenquote unter dem Branchenschnitt |
+| Gutes Geschäft | Eigenkapitalrendite | dauerhaft über 15 Prozent |
+| Wachstum | Umsatzwachstum, Zahl der Verträge | positiv und nicht über niedrigere Preise erkauft |
+| Preis | KGV über den Zyklus, Kurs-Buchwert-Verhältnis | KGV bis etwa 12, KBV passend zur Eigenkapitalrendite |
+| Solide Bilanz | Verschuldung zum Eigenkapital | unter 0,5 |
+| Management | Anteil der Insider, Aktienrückkäufe | Insider besitzen spürbar Aktien |
+
+Der Aktien-Hub liefert KGV, KBV, Eigenkapitalrendite, Umsatzwachstum und Verschuldung. Die Schaden-Kosten-Quote und die Insider-Anteile stehen nur in den Berichten und müssen dort nachgeschlagen werden. Das Ergebnis eines solchen Filters für US-Sachversicherer im Hub:
+
+| Unternehmen | KGV | Eigenkapitalrendite | Umsatzwachstum | Schulden zu Eigenkapital |
+|---|---|---|---|---|
+| {{logo:all}}[Allstate](/aktien-hub/allstate/) | 6,0 | 33,6 % | 5,6 % | 0,24 |
+| {{logo:hig}}The Hartford | 7,7 | 20,2 % | 6,9 % | 0,23 |
+| {{logo:ori}}Old Republic | 8,9 | 15,8 % | 11,0 % | – |
+| {{logo:trv}}[Travelers](/aktien-hub/travelers-companies/) | 10,2 | 19,1 % | 5,2 % | 0,28 |
+| {{logo:cinf}}Cincinnati Financial | 10,6 | 15,0 % | 11,4 % | 0,05 |
+| {{logo:pgr}}[Progressive](/aktien-hub/progressive/) | 11,7 | 37,3 % | 16,3 % | 0,23 |
+
+*Aktien-Hub, Stand 28. Dezember 2026, Jahreszahlen. Filter: KGV bis 12, Eigenkapitalrendite mindestens 15 Prozent, Umsatzwachstum positiv, Schulden zu Eigenkapital unter 0,5 (Old Republic ohne Angabe). Beispiel, keine Empfehlung.*
+
+Ein niedriges KGV allein ist bei Versicherern kein Kaufgrund. Allstates Gewinn je Aktie ist zuletzt um 159 Prozent gestiegen, und ein sehr gutes Jahr drückt das KGV. Buffett kaufte zum Achtfachen des Gewinns eines schwachen Jahres. Wer ihm folgen will, rechnet daher mit dem durchschnittlichen Gewinn mehrerer Jahre und prüft, ob die Schaden-Kosten-Quote auch in schwierigeren Jahren unter 100 Prozent bleibt. Geico zeigt, dass dies keine Selbstverständlichkeit ist.
 
 ## Unsere Einordnung
 
@@ -112,7 +177,9 @@ Buffetts Zettel von 1951 zeigt eine Methode, die heute so gilt wie damals: ein G
 ## Quellen
 
 - Warren E. Buffett: The Security I Like Best, The Commercial and Financial Chronicle, 6. Dezember 1951
-- Berkshire Hathaway: Aktionärsbriefe und Quartalsbericht für das dritte Quartal 2026
+- Berkshire Hathaway: Aktionärsbriefe, Jahresberichte 2021 bis 2025 und Quartalsbericht für das dritte Quartal 2026
+- Greg Abel: Brief an die Aktionäre vom 28. Februar 2026 und Hauptversammlung im Mai 2026
+- S&P Global Market Intelligence, Dezember 2025: Geico im Vergleich mit Progressive
 - Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*

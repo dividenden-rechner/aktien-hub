@@ -382,5 +382,17 @@
   "sym": "ABUS",
   "dom": "arbutusbio.com",
   "name": "Arbutus Biopharma"
+ },
+ {
+  "key": "hig",
+  "sym": "HIG",
+  "dom": "thehartford.com",
+  "name": "The Hartford Insurance Group"
+ },
+ {
+  "key": "ori",
+  "sym": "ORI",
+  "dom": "oldrepublic.com",
+  "name": "Old Republic International"
  }
 ]
