@@ -53,6 +53,21 @@ Für die Strategie spricht die operative Entwicklung. Im vierten Quartal des Ges
 
 Vorsicht gebieten drei Punkte. Erstens wächst die Zahl der Kunden langsamer, als die Umsätze steigen. Die vergleichbaren Transaktionen in den USA legten im Schlussquartal nur noch um 2,4 Prozent zu, ein Teil des Umsatzplus kommt also von höheren Bons. Zweitens rechnet das Management für Nordamerika im Geschäftsjahr 2027 nur noch mit rund 4 Prozent mehr vergleichbarem Umsatz, deutlich weniger als zuletzt. Drittens ist offen, wie viel zusätzlichen Umsatz das Essen im Nachmittag bringt. Eine Zielgröße dafür ist bisher nicht bekannt, und Essen bedeutet mehr Aufwand in der Küche und in der Lieferkette, was auf die Marge drücken kann.
 
+## Umsatz und Gewinn: Das Geschäft wächst, die Marge erholt sich
+
+Hinter der Karte steht ein Konzern, der groß und gleichzeitig ertragsschwächer geworden ist. Der Umsatz ist von 26,5 Milliarden Dollar im Geschäftsjahr 2019 auf 37,9 Milliarden Dollar im Geschäftsjahr 2026 gestiegen, ein Plus von 43 Prozent. Der Nettogewinn hat dabei nicht Schritt gehalten: Er erreichte 2021 mit 4,2 Milliarden Dollar seinen Höchststand, fiel 2025 auf 1,9 Milliarden Dollar und liegt im Geschäftsjahr 2026 bei 2,5 Milliarden Dollar. Die Nettomarge sank von 14,5 auf 5,0 Prozent und erholt sich jetzt auf 6,7 Prozent. In den 2,5 Milliarden Dollar steckt ein Gewinn von 536 Millionen Dollar aus dem Verkauf der China-Läden, ohne diesen Einmaleffekt wäre die Erholung kleiner.
+
+![Starbucks: Umsatz und Nettogewinn von 2019 bis 2026](/assets/magazin/starbucks-umsatz-gewinn-2019-2026.png)
+*Geschäftsjahre bis September. Nettogewinn nach US-Rechnungslegung, 2026 inklusive 536 Millionen Dollar aus dem Verkauf der China-Läden.*
+
+Der Weg zurück zeigt sich im Schlussquartal, das von Juli bis September 2026 reichte. Die operative Marge stieg im Konzern von 2,9 auf 10,8 Prozent, in Nordamerika von 4,5 auf 12,3 Prozent und im internationalen Geschäft von 10,8 auf 19,7 Prozent. Ein Teil des Sprungs kommt von geringeren Restrukturierungskosten, 273 statt 755 Millionen Dollar im Vorjahresquartal. Bereinigt um solche Posten lag die operative Marge im Quartal bei 14,0 Prozent. Für das Geschäftsjahr 2027 peilt Starbucks 13,5 bis 14,0 Prozent an. Das Essen im Nachmittag muss dazu beitragen, dass die Cafés mit Personal und Umbau ausgelastet bleiben.
+
+![Starbucks: Operative Marge im Schlussquartal 2026 gegenüber dem Vorjahr](/assets/magazin/starbucks-operative-marge-q4-2026.png)
+*Operative Marge nach US-Rechnungslegung, Quartal von Juli bis September.*
+
+![Folie: Zusammenfassung des vierten Quartals und des Geschäftsjahres 2026 von Starbucks](/assets/magazin/starbucks-q4-2026-quartalszahlen-f1.png)
+*Folie: Starbucks, „Earnings at a Glance“ zum vierten Quartal des Geschäftsjahres 2026. Ausschnitt nur zugeschnitten.*
+
 ## Die Aktie ist schon weit gelaufen
 
 An der Börse ist die Wende längst angekommen. Die Aktie hat 2026 um gut ein Viertel zugelegt, der S&P 500 liegt im gleichen Zeitraum rund 8 Prozent im Plus. Dafür gibt es mehrere Gründe: Die Zahlen zum vierten Quartal, der Verkauf der Mehrheit am China-Geschäft und die Erwartung, dass die Sanierung gelingt, haben den Kurs getragen.
@@ -61,6 +76,9 @@ An der Börse ist die Wende längst angekommen. Die Aktie hat 2026 um gut ein Vi
 *Kursdaten (aggregiert), Schlusskurse in Euro bis zum 28. Dezember. Im letzten Monat hat die Aktie moderat zugelegt.*
 
 Dafür verlangt der Markt viel: Das KGV liegt auf Basis des ausgewiesenen Gewinns bei 48,9. Gerechnet mit dem bereinigten Ergebnis je Aktie von 2,72 Dollar im Geschäftsjahr 2026 sind es rund 40. Die Dividende von 2,49 Dollar je Aktie bringt 2,3 Prozent Rendite und ist zu 76 Prozent vom Free Cashflow gedeckt. Auf den ausgewiesenen Gewinn gerechnet übersteigt sie diesen sogar, mit 113 Prozent. Für Dividendenanleger bleibt damit wenig Spielraum, wenn das Wachstum nachlässt. Starbucks hat die Dividende fünf Jahre in Folge erhöht.
+
+![Starbucks: Nettogewinn gegen gezahlte Dividende von 2019 bis 2026](/assets/magazin/starbucks-gewinn-dividende-2019-2026.png)
+*Geschäftsjahre bis September. 2025 und 2026 zahlte Starbucks mehr Dividende, als der Konzern netto verdiente, 2020 war es ebenso. Aktienrückkäufe gab es in beiden Jahren keine, für 2027 hat die Finanzchefin sie wieder angekündigt.*
 
 ## Starbucks im Vergleich
 
@@ -88,6 +106,6 @@ Der Vergleich zeigt, wie hoch die Erwartungen sind: Keine der Restaurantketten w
 
 - Starbucks, 29.10.2026: Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026
 - Wall Street Journal, 30.12.2026: Berichterstattung zum Speisenangebot und zum Umbau der Cafés
-- Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)
+- Aktien-Hub: Kennzahlen, SEC-Jahresdaten und Kursdaten (aggregiert)
 
 *Dieser Beitrag dient der Information und ist keine Anlageberatung.*
