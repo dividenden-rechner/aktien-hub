@@ -1,0 +1,1397 @@
+{
+ "stand": "2026-12-29",
+ "hinweis": "ETF-Angebot je Anbieter fürs Altersvorsorgedepot, recherchiert am 29.12.2026. Quelle je Eintrag ist ausschließlich eine offizielle Seite oder ein offizielles Dokument des Anbieters (Produktseite, Produktinformationsblatt, Konditionenseite, ETF-Liste); Presselisten, Vergleichsseiten und Konkurrenz-Datenbanken wurden nicht als Quelle verwendet. ISIN/WKN stehen nur drin, wenn sie auf der Anbieter-Seite standen; sonst ist das Feld leer und die Lücke unter \"offen\" vermerkt. Anbieter ohne veröffentlichte ETF-Liste haben leere etfs und eine entsprechende Lücke unter \"offen\". Keine Anlageberatung, keine Empfehlung, keine Bewertung. Die Liste der nur notierten Namen unter \"nur_notiert_neue_anbieter\" wurde nicht recherchiert.",
+ "anbieter": [
+  {
+   "id": "n26",
+   "name": "N26",
+   "quelle": "https://n26.com/de-de/presse/pressemitteilung/n26-bringt-vollstaendig-digitales-altersvorsorgedepot-in-partnerschaft-mit-franklin-templeton-auf-den-markt",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "N26-Produktseite https://n26.com/de-de/altersvorsorgedepot direkt nicht erreichbar (destination_unavailable)",
+    "N26-Pressemitteilung nennt keine ETF-Namen und keine ISINs – nur 'Standarddepot mit zwei Anlageklassen' und 'Selbstentscheiderdepot mit über 300 Fonds'",
+    "Keine ETF-Liste für das Selbstentscheiderdepot auf einer N26-Seite gefunden",
+    "Hinweis: Partner Franklin Templeton hat zwei AVD-ETFs veröffentlicht (Franklin MSCI All Country IMI UCITS ETF, Franklin Euro Aggregate Bond UCITS ETF); eine Bestätigung auf einer N26-Seite, dass genau diese beiden im N26-Standarddepot stecken, wurde nicht gefunden – daher nicht als N26-ETFs erfasst"
+   ]
+  },
+  {
+   "id": "scalable",
+   "name": "Scalable Capital",
+   "quelle": "https://help.scalable.capital/altersvorsorge-bad26aed/welche-zwei-etfs-enthält-das-standarddepot-7136b418",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Scalable Capital",
+     "etf_name": "Scalable MSCI AC World Xtrackers UCITS ETF 1D",
+     "isin": "LU3444998531",
+     "wkn": "",
+     "depottyp": "Standarddepot",
+     "quelle": "https://help.scalable.capital/altersvorsorge-bad26aed/welche-zwei-etfs-enthält-das-standarddepot-7136b418",
+     "stand": "2026-12-29",
+     "anmerkung": "Ausschüttende Anteilsklasse; Aktienbaustein des Standarddepots"
+    },
+    {
+     "anbieter": "Scalable Capital",
+     "etf_name": "Scalable EUR Fixed Income Xtrackers II UCITS ETF 1D",
+     "isin": "LU3486736617",
+     "wkn": "",
+     "depottyp": "Standarddepot",
+     "quelle": "https://help.scalable.capital/altersvorsorge-bad26aed/welche-zwei-etfs-enthält-das-standarddepot-7136b418",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihenbaustein des Standarddepots; in der Scalable-Pressemitteilung vom 18.12.2026 auch ohne 1D-Zusatz genannt"
+    },
+    {
+     "anbieter": "Scalable Capital",
+     "etf_name": "Scalable Xtrackers EUR Overnight Enhanced Swap UCITS ETF",
+     "isin": "IE000PFVZU60",
+     "wkn": "",
+     "depottyp": "Selbst entscheiden (Rentenbonus)",
+     "quelle": "https://de.scalable.capital/en/newsroom/scalable-overnight-fixed-income",
+     "stand": "2026-12-29",
+     "anmerkung": "Rentenbonus-ETF; kein Bestandteil des Standarddepots"
+    },
+    {
+     "anbieter": "Scalable Capital",
+     "etf_name": "Scalable MSCI AC World Xtrackers UCITS ETF 1C",
+     "isin": "LU2903252349",
+     "wkn": "",
+     "depottyp": "Selbst entscheiden (Rentenbonus)",
+     "quelle": "https://fr.scalable.capital/assets/kcbf79ije7q7/2UXzBdepNBfXuguThZIScs/d134bf7573aed397ffea4813d8da293d/Kids%C3%A2___ETFs_FR_EN.pdf",
+     "stand": "2026-12-29",
+     "anmerkung": "ISIN aus Scalable-eigenem PDF (Kids-ETFs); Rentenbonus-Zuordnung laut Scalable-Hilfe"
+    }
+   ],
+   "offen": [
+    "Vollständige Rentenbonus-Liste (18 ETFs laut Drittberichten) auf keiner öffentlichen Scalable-Seite gefunden – Scalable verweist für die aktuelle Liste auf App/Web",
+    "Keine vollständige ETF-Liste für das Depot 'Selbst entscheiden' auf einer öffentlichen Scalable-Seite gefunden",
+    "WKNs auf den geprüften Scalable-Seiten nicht angegeben"
+   ]
+  },
+  {
+   "id": "traderepublic",
+   "name": "Trade Republic",
+   "quelle": null,
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Offizielle Seite https://traderepublic.com/en-de/altersvorsorgedepot direkt nicht erreichbar (destination_unavailable)",
+    "Offizielles PDF https://assets.traderepublic.com/assets/files/PressRelease_AVD_DE_DE.pdf direkt nicht erreichbar (destination_unavailable)",
+    "Keine ETF-Namen/ISINs auf einer erreichbaren Trade-Republic-Seite belegt; eine ISIN-Liste liegt nur als Kopie auf einem Fremd-CDN vor und wurde nach Quellenregel nicht verwendet",
+    "Standarddepot-ETFs (Aktien- und Anleihen-ETF) auf Anbieter-Seite nicht namentlich belegt"
+   ]
+  },
+  {
+   "id": "ing",
+   "name": "ING",
+   "quelle": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/varianten_altersvorsorge-depot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "ING",
+     "etf_name": "ING Global Equity ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Altersvorsorge-Depot Relax (Standarddepot)",
+     "quelle": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/varianten_altersvorsorge-depot/",
+     "stand": "2026-12-29",
+     "anmerkung": "ISIN fehlt – auf ING-Seiten nicht genannt; aktiv gesteuert, mit Amundi entwickelt"
+    },
+    {
+     "anbieter": "ING",
+     "etf_name": "ING Global Fixed Income ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Altersvorsorge-Depot Relax (Standarddepot)",
+     "quelle": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/varianten_altersvorsorge-depot/",
+     "stand": "2026-12-29",
+     "anmerkung": "ISIN fehlt – auf ING-Seiten nicht genannt; aktiv gesteuert, mit Amundi entwickelt"
+    }
+   ],
+   "offen": [
+    "Keine ETF-Liste für das Altersvorsorge-Depot Aktiv (über 1.000 ETFs/Fonds) auf einer ING-Seite gefunden",
+    "ISINs der beiden Relax-ETFs auf ING-Seiten nicht veröffentlicht (ISINs nur bei Drittquellen/Börsen, nicht verwendet)"
+   ]
+  },
+  {
+   "id": "flatex",
+   "name": "flatex / Degiro",
+   "quelle": "https://www.flatex.de/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "flatex",
+     "etf_name": "flatex x Xtrackers MSCI World II ETF",
+     "isin": "IE000S4GST40",
+     "wkn": "",
+     "depottyp": "Standarddepot – Core",
+     "quelle": "https://www.flatex.de/altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Eigene flatex-Anteilsklasse; TER 0,06 % p. a.; Seite ordnet die zwei ETFs unter 'Anlageuniversum' nicht eindeutig Core oder Plus zu – Zuordnung zu Core wegen TER-Band 0,06–0,07 %; ETFs noch in Auflage"
+    },
+    {
+     "anbieter": "flatex",
+     "etf_name": "flatex x Xtrackers II Eurozone Gov.Bond 0-1 ETF",
+     "isin": "LU3552802251",
+     "wkn": "",
+     "depottyp": "Standarddepot – Core",
+     "quelle": "https://www.flatex.de/altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Eigene flatex-Anteilsklasse; TER 0,07 % p. a.; Zuordnung wie oben; ETFs noch in Auflage"
+    }
+   ],
+   "offen": [
+    "Standarddepot Plus: Bausteine (Aktien weltweit, defensiver Baustein EUR-Anleihen plus Goldanteil) nur beschrieben, keine ETF-Namen/ISINs genannt",
+    "Altersvorsorgedepot Flex: 'Über 800 ETFs, 9 Emittenten, bis 25 Positionen' – keine ETF-Liste auf der Seite veröffentlicht",
+    "WKNs auf der flatex-Seite nicht angegeben"
+   ]
+  },
+  {
+   "id": "deka",
+   "name": "Deka (Sparkassen)",
+   "quelle": "https://www.deka.de/privatkunden/aktuelles-themen/informationen/altersvorsorge-reform",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Deka",
+     "etf_name": "Deka MSCI World 400 UCITS ETF Acc",
+     "isin": "DE000ETFL672",
+     "wkn": "ETFL67",
+     "depottyp": "Deka-Vorsorge (Standarddepot)",
+     "quelle": "https://www.deka.de/fonds/DE000ETFL672?cmpscreen",
+     "stand": "2026-12-29",
+     "anmerkung": "Deka-Infoseite nennt für Deka-Vorsorge nur 'Aktien-ETF und Renten-ETF' ohne Namen; Fondsseite: 'ausschließlich im Rahmen der Deka-Altersvorsorgedepots'; Auflage 01.12.2026"
+    },
+    {
+     "anbieter": "Deka",
+     "etf_name": "Deka Euro Corporates 0-3 Liquid UCITS ETF Acc",
+     "isin": "DE000ETFL698",
+     "wkn": "ETFL69",
+     "depottyp": "Deka-Vorsorge (Standarddepot)",
+     "quelle": "https://www.deka.de/fonds/DE000ETFL698?cmpscreen",
+     "stand": "2026-12-29",
+     "anmerkung": "Wie oben; Fondsseite: 'ausschließlich im Rahmen der Deka-Altersvorsorgedepots'; Auflage 01.12.2026"
+    }
+   ],
+   "offen": [
+    "Zuordnung der beiden ETF-Namen zu Deka-Vorsorge auf der Deka-Infoseite nicht namentlich bestätigt (nur 'Aktien-ETF und Renten-ETF')",
+    "Deka-VorsorgePlus: bis zu drei aktiv gemanagte Fondsbausteine – keine Namen/ISINs auf der Deka-Infoseite genannt; keine ETFs, daher nicht als ETF erfasst",
+    "Deka-AVD Aktien AV (DE000DK09XY1) und Deka-AVD Renten AV (DE000DK09X07) sind laut Deka-Fondsseiten Aktien-/Rentenfonds, keine ETFs – nicht als ETF erfasst"
+   ]
+  },
+  {
+   "id": "smartbroker",
+   "name": "SMARTBROKER+",
+   "quelle": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "UBS Trend plus MSCI ACWI SF UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot (UBS)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein; ISIN fehlt – auf SMARTBROKER+-Seite nicht genannt"
+    },
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "UBS Global Aggregate Fixed Income Plus UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot (UBS)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihebaustein; ISIN fehlt – auf SMARTBROKER+-Seite nicht genannt"
+    },
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "Xtrackers MSCI World UCITS ETF - 1C USD ACC",
+     "isin": "IE00BJ0KDQ92",
+     "wkn": "A1XB5U",
+     "depottyp": "Standarddepot (Xtrackers)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/xtrackers-standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein; TER 0,12 % p. a."
+    },
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "Xtrackers II Global Government Bond UCITS ETF 1C EUR Hedged",
+     "isin": "LU0378818131",
+     "wkn": "DBX0A8",
+     "depottyp": "Standarddepot (Xtrackers)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/xtrackers-standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihebaustein"
+    },
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "Vanguard FTSE All-World UCITS ETF (USD) Acc",
+     "isin": "IE00BK5BQT80",
+     "wkn": "",
+     "depottyp": "Standarddepot (Vanguard)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/vanguard-standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein; TER 0,14 % p. a."
+    },
+    {
+     "anbieter": "SMARTBROKER+",
+     "etf_name": "Vanguard Global Aggregate Bond UCITS ETF (EUR Hedged)",
+     "isin": "IE00BG47KH54",
+     "wkn": "",
+     "depottyp": "Standarddepot (Vanguard)",
+     "quelle": "https://www.smartbrokerplus.de/de-de/vanguard-standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihebaustein; TER 0,08 % p. a."
+    }
+   ],
+   "offen": [
+    "Freies Altersvorsorgedepot: 'über 14.000 ETFs und Fonds' – keine ETF-Liste auf der Seite veröffentlicht",
+    "WKNs der Vanguard-ETFs auf den geprüften SMARTBROKER+-Seiten nicht angegeben",
+    "Ob der Kunde zwischen den drei Standarddepot-Varianten (UBS/Xtrackers/Vanguard) wählen kann, geht aus der Hauptseite nicht eindeutig hervor"
+   ]
+  },
+  {
+   "id": "traders-place",
+   "name": "Traders Place",
+   "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Franklin MSCI All Country IMI Equity UCITS ETF",
+     "isin": "IE000DV7C2N9",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante IMI)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein der Variante IMI"
+    },
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Franklin Euro IG Corporate UCITS ETF",
+     "isin": "IE0001PY6688",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante IMI)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihenbaustein der Variante IMI"
+    },
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Xtrackers MSCI World ESG UCITS ETF",
+     "isin": "IE00BZ02LR44",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante ESG)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein der Variante ESG"
+    },
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Xtrackers Eurozone Government Bond 3-5 ETF",
+     "isin": "LU0290356954",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante ESG)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihenbaustein der Variante ESG"
+    },
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Vanguard FTSE All-World UCITS ETF",
+     "isin": "IE00BK5BQT80",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante FTSE)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktienbaustein der Variante FTSE"
+    },
+    {
+     "anbieter": "Traders Place",
+     "etf_name": "Vanguard Global Aggregate Bond ETF EUR Hedged Acc",
+     "isin": "IE00BG47KH54",
+     "wkn": "",
+     "depottyp": "Standarddepot (Variante FTSE)",
+     "quelle": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihenbaustein der Variante FTSE (aktuelle Seite; eine frühere Fassung nannte einen anderen Anleihenbaustein)"
+    }
+   ],
+   "offen": [
+    "Flex-Depot: '1.309 ETFs und 98 aktive Fonds zum Start' – keine ETF-Liste auf der Seite veröffentlicht",
+    "WKNs auf der Traders-Place-Seite nicht angegeben",
+    "Seite über Suchergebnis (tradersplace.de) gelesen; kein bestätigtes Zertifikat in der BZSt-Liste zum Stand der Drittberichte – auf Anbieter-Seite nicht geprüft"
+   ]
+  },
+  {
+   "id": "bitpanda",
+   "name": "Bitpanda",
+   "quelle": "https://www.bitpanda.com/en/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Bitpanda Vorsorge Standard: nur Indexbeschreibung (Aktien-ETF auf FTSE All-World, Anleihen-ETF auf Bloomberg Euro Government Bond 1-3 Year) – keine ETF-Namen und keine ISINs auf der Seite",
+    "Bitpanda Vorsorge Flex: keine ETF-Liste auf der Seite veröffentlicht",
+    "Muster-Produktinformationsblatt für Bitpanda Vorsorge Standard erst ab Januar 2027 auf der Seite angekündigt"
+   ]
+  },
+  {
+   "id": "deutsche-bank",
+   "name": "Deutsche Bank",
+   "quelle": "https://www.db.com/news/detail/20260928-deutsche-bank-startet-mit-breitem-vorsorgeangebot-zum-altersvorsorgedepot?language_id=3",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Deutsche Bank / DWS",
+     "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot ETF",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt (Fremdquellen nennen widersprüchliche ISINs, nicht verwendet)"
+    },
+    {
+     "anbieter": "Deutsche Bank / DWS",
+     "etf_name": "Xtrackers Eurozone Government Bond 1-10 UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot ETF",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+    },
+    {
+     "anbieter": "Deutsche Bank / DWS",
+     "etf_name": "Xtrackers World Equity Enhanced Active UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot Aktive ETFs",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktiver Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+    },
+    {
+     "anbieter": "Deutsche Bank / DWS",
+     "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot Aktive ETFs",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktiver Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+    }
+   ],
+   "offen": [
+    "Deutsche-Bank-Pressemitteilung nennt keine ETF-Namen/ISINs – nur 'Depotmodell der DWS' und beratungsbasierte Angebote",
+    "DWS VorsorgeDepot Fonds (konventionelle Fonds, keine ETFs) nicht erfasst; Namen auf DWS-Seite nicht genannt",
+    "Beratungsbasiertes DWS Altersvorsorgedepot (Comfort/Select, Select ab Q2 2027) – keine ETF-Namen veröffentlicht",
+    "Deutsche-Bank-Produktseite (deutsche-bank.de, Altersvorsorge-Reform) nicht geöffnet/ausgewertet"
+   ]
+  },
+  {
+   "id": "dws",
+   "name": "DWS (Direktvertrieb)",
+   "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "DWS",
+     "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot ETF",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-15",
+     "anmerkung": "Aktien-ETF; ISIN auf der DWS-Seite nicht genannt."
+    },
+    {
+     "anbieter": "DWS",
+     "etf_name": "Xtrackers Eurozone Government Bond 1-10 UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot ETF",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-15",
+     "anmerkung": "Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt."
+    },
+    {
+     "anbieter": "DWS",
+     "etf_name": "Xtrackers World Equity Enhanced Active UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot Aktive ETFs",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-15",
+     "anmerkung": "Aktiver Aktien-ETF; ISIN auf der DWS-Seite nicht genannt."
+    },
+    {
+     "anbieter": "DWS",
+     "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "DWS VorsorgeDepot Aktive ETFs",
+     "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
+     "stand": "2026-12-15",
+     "anmerkung": "Aktiver Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt."
+    }
+   ],
+   "offen": [
+    "DWS VorsorgeDepot Fonds enthält keine ETFs, sondern aktiv gemanagte Fonds (Aktienfonds DWS Vorsorgefonds Qi Aktienstrategie Industrieländer; Rentenfonds ohne Namen auf der Seite) — nicht erfasst.",
+    "DWS VorsorgeDepot Comfort (freie Auswahl) und DWS VorsorgeDepot Select (über 100 Fonds und ETFs): keine Liste veröffentlicht.",
+    "Keine ISINs und keine WKNs auf den DWS-Seiten genannt."
+   ]
+  },
+  {
+   "id": "union",
+   "name": "Union Investment (Volks- und Raiffeisenbanken)",
+   "quelle": "https://unternehmen.union-investment.de/presseservice/aktuelles/pressemitteilungenarchiv/alle-pressemitteilungen/2026/univorsorge",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Union Investment",
+     "etf_name": "UniActive Q Vorsorge ETF Aktien Global",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UniVorsorge Basis",
+     "quelle": "https://unternehmen.union-investment.de/presseservice/aktuelles/pressemitteilungenarchiv/alle-pressemitteilungen/2026/univorsorge",
+     "stand": "2026-12-16",
+     "anmerkung": "Aktiver Aktien-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026 (Anbieterseite lieferte am 29.12.2026 keinen Volltext); ISIN nicht genannt."
+    },
+    {
+     "anbieter": "Union Investment",
+     "etf_name": "UniActive Q Vorsorge ETF Renten",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UniVorsorge Basis",
+     "quelle": "https://unternehmen.union-investment.de/presseservice/aktuelles/pressemitteilungenarchiv/alle-pressemitteilungen/2026/univorsorge",
+     "stand": "2026-12-16",
+     "anmerkung": "Aktiver Renten-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026; ISIN nicht genannt."
+    }
+   ],
+   "offen": [
+    "UniVorsorge Pro und UniVorsorge Garantie nutzen aktiv gemanagte Fonds, keine ETFs benannt.",
+    "Vierte Variante UniVorsorge Lite (passive ETFs) angekündigt, keine ETF-Namen veröffentlicht.",
+    "Keine ISINs und keine WKNs veröffentlicht."
+   ]
+  },
+  {
+   "id": "quirion",
+   "name": "quirion",
+   "quelle": "https://www.quirion.de/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "quirion",
+     "etf_name": "Vanguard FTSE Global All-Cap",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standard-Depotvertrag (Altersvorsorgedepot Standard)",
+     "quelle": "https://www.quirion.de/altersvorsorgedepot",
+     "stand": "2026-11-30",
+     "anmerkung": "Aktien-ETF; Name aus quirions Pressemitteilung vom 30.11.2026; Anbieterseite am 29.12.2026 nicht abrufbar (destination_unavailable); ISIN auf Anbieterseite nicht genannt (Vergleichsseiten nennen IE000VAHT5T0, nicht als Quelle übernommen)."
+    },
+    {
+     "anbieter": "quirion",
+     "etf_name": "Vanguard Global Aggregate Bond EUR Hedged",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standard-Depotvertrag (Altersvorsorgedepot Standard)",
+     "quelle": "https://www.quirion.de/altersvorsorgedepot",
+     "stand": "2026-11-30",
+     "anmerkung": "Anleihen-ETF; Name aus quirions Pressemitteilung vom 30.11.2026; Anbieterseite am 29.12.2026 nicht abrufbar; ISIN auf Anbieterseite nicht genannt (Vergleichsseiten nennen IE00BG47KH54, nicht als Quelle übernommen)."
+    }
+   ],
+   "offen": [
+    "Altersvorsorgedepot Pro (Individuelles Depot): gemanagtes ETF-Portfolio mit über 10.800 Aktien und 7.000 Anleihen, keine einzelnen ETF-Namen oder ISINs veröffentlicht.",
+    "Quelle nicht erreichbar: https://www.quirion.de/altersvorsorgedepot am 29.12.2026 (destination_unavailable)."
+   ]
+  },
+  {
+   "id": "comdirect",
+   "name": "comdirect",
+   "quelle": "https://www.commerzbank.de/konzern/newsroom/pressemitteilungen/altersvorsorgedepot-2.html",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "comdirect",
+     "etf_name": "comdirect S&P All World State Street UCITS ETF",
+     "isin": "IE00020O1MD6",
+     "wkn": "",
+     "depottyp": "Altersvorsorgedepot Standard",
+     "quelle": "https://www.ssga.com/de/de/individual/etfs/comdirect-sp-all-world-state-street-ucits-etf-acc-cd1-gy",
+     "stand": "2026-12-29",
+     "anmerkung": "Name aus der offiziellen Commerzbank/comdirect-Pressemitteilung vom 02.12.2026; ISIN belegt über die offizielle Fondsseite des Emittenten State Street (ssga.com), auf der comdirect-Seite selbst nicht ausgewiesen; WKN auf Anbieter-/Emittentenseite nicht genannt."
+    },
+    {
+     "anbieter": "comdirect",
+     "etf_name": "comdirect Euro Zins State Street UCITS ETF",
+     "isin": "IE000VAPFMZ3",
+     "wkn": "",
+     "depottyp": "Altersvorsorgedepot Standard",
+     "quelle": "https://www.ssga.com/de/de/individual/etfs/comdirect-euro-zins-state-street-ucits-etf-acc-geld-gy",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktiv gemanagter Anleihen-ETF; Name aus der offiziellen Commerzbank/comdirect-Pressemitteilung vom 02.12.2026; ISIN belegt über die offizielle Fondsseite des Emittenten State Street (ssga.com), auf der comdirect-Seite selbst nicht ausgewiesen; WKN auf Anbieter-/Emittentenseite nicht genannt."
+    }
+   ],
+   "offen": [
+    "Altersvorsorgedepot Flexibel: freie Auswahl aus über 8.000 ETFs und Fonds, keine Liste veröffentlicht.",
+    "Start-URL https://www.comdirect.de/altersvorsorge/riester-vertrag-wechseln.html?CIF_Check=true ist eine Riester-Wechsel-Seite, keine Produktseite zum Altersvorsorgedepot."
+   ]
+  },
+  {
+   "id": "consorsbank",
+   "name": "Consorsbank",
+   "quelle": "https://www.bnpparibas.de/de/das-consorsbank-altersvorsorgedepot-vermoegen-aufbauen-mit-einem-vertrauensvollen-erfahrenen-und-starken-partner-und-das-kostenlos-1/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Consorsbank",
+     "etf_name": "BNP Paribas Easy MSCI ACWI UCITS ETF",
+     "isin": "LU3243907741",
+     "wkn": "",
+     "depottyp": "Standarddepot",
+     "quelle": "https://www.bnpparibas.de/de/das-consorsbank-altersvorsorgedepot-vermoegen-aufbauen-mit-einem-vertrauensvollen-erfahrenen-und-starken-partner-und-das-kostenlos-1/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktien-ETF; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Consorsbank",
+     "etf_name": "BNP Paribas Easy EUR Overnight UCITS ETF",
+     "isin": "LU3025345516",
+     "wkn": "",
+     "depottyp": "Standarddepot",
+     "quelle": "https://www.bnpparibas.de/de/das-consorsbank-altersvorsorgedepot-vermoegen-aufbauen-mit-einem-vertrauensvollen-erfahrenen-und-starken-partner-und-das-kostenlos-1/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihen-ETF (€STR); WKN nicht genannt."
+    },
+    {
+     "anbieter": "Consorsbank",
+     "etf_name": "BNP Paribas Easy MSCI ACWI Min TE UCITS ETF",
+     "isin": "IE0004HBJKG0",
+     "wkn": "",
+     "depottyp": "Standarddepot Fokus",
+     "quelle": "https://www.bnpparibas.de/de/das-consorsbank-altersvorsorgedepot-vermoegen-aufbauen-mit-einem-vertrauensvollen-erfahrenen-und-starken-partner-und-das-kostenlos-1/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktien-ETF mit ökologisch-sozialen Merkmalen; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Consorsbank",
+     "etf_name": "BNP Paribas Easy EUR Corp Bond SRI Fossil Free Ultrashort Duration UCITS ETF",
+     "isin": "LU2533812058",
+     "wkn": "",
+     "depottyp": "Standarddepot Fokus",
+     "quelle": "https://www.bnpparibas.de/de/das-consorsbank-altersvorsorgedepot-vermoegen-aufbauen-mit-einem-vertrauensvollen-erfahrenen-und-starken-partner-und-das-kostenlos-1/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihen-ETF; WKN nicht genannt."
+    }
+   ],
+   "offen": [
+    "Quelle nicht erreichbar: https://www.consorsbank.de/web/Sparen-Anlegen/Anlegen/Altersvorsorgedepot am 29.12.2026 (destination_unavailable); Angaben daher aus der offiziellen Mitteilung der Muttergesellschaft BNP Paribas.",
+    "Altersvorsorgedepot (flexibel): mehrere hundert Wertpapiere, keine Liste veröffentlicht."
+   ]
+  },
+  {
+   "id": "dkb",
+   "name": "DKB",
+   "quelle": "https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Quelle nicht erreichbar: https://www.dkb.de/privatkunden/investieren/altersvorsorgedepot am 29.12.2026 (destination_unavailable).",
+    "Keine Liste veröffentlicht: Der Anbieter nennt nach eigener Ankündigung (Pressemitteilung 26.11.2026) zwei vorausgewählte ETFs (breit gestreuter Aktien-ETF und Anleihen-ETF), aber keine Namen und keine ISINs.",
+    "Kein freies Depot von der DKB genannt."
+   ]
+  },
+  {
+   "id": "raisin",
+   "name": "Raisin (WeltSparen)",
+   "quelle": "https://www.raisin.com/de-de/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine Liste veröffentlicht: Die Anbieterseite nennt nur die Anzahl — Standarddepot: 1 Aktien-ETF + 1 Anleihen-ETF; Vermögensverwaltung: bis zu 6 Aktien-ETFs + 1 Anleihen-ETF — keine Namen und keine ISINs.",
+    "Kein frei gestaltbares Depot mit eigener ETF-Wahl."
+   ]
+  },
+  {
+   "id": "fidelity",
+   "name": "Fidelity",
+   "quelle": "https://www.fidelity.de/produkte-services/anlageloesungen/fidelity-vorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Fidelity",
+     "etf_name": "Fidelity All Country Equity Research Enhanced UCITS ETF ACC-EUR",
+     "isin": "IE000YY9IYL1",
+     "wkn": "",
+     "depottyp": "Fidelity VorsorgeDepot (Standarddepot)",
+     "quelle": "https://www.fidelity.de/produkte-services/anlageloesungen/fidelity-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Aktien-ETF, Risikoklasse 4, Lebenszyklus-Modell; WKN auf der Anbieterseite nicht genannt."
+    },
+    {
+     "anbieter": "Fidelity",
+     "etf_name": "Fidelity Euro Ultra Short Duration Bond UCITS ETF ACC-EUR",
+     "isin": "IE000CP9R7Y0",
+     "wkn": "",
+     "depottyp": "Fidelity VorsorgeDepot (Standarddepot)",
+     "quelle": "https://www.fidelity.de/produkte-services/anlageloesungen/fidelity-vorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Anleihen-ETF, Risikoklasse 2; WKN auf der Anbieterseite nicht genannt."
+    }
+   ],
+   "offen": [
+    "Fidelity VorsorgeDepot Plus (Vermögensverwaltung): keine ETF-Namen oder ISINs veröffentlicht."
+   ]
+  },
+  {
+   "id": "hannoversche",
+   "name": "Hannoversche",
+   "quelle": "https://Hannoversche-Leben.de/altersvorsorge/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Hannoversche",
+     "etf_name": "Chancenorientierter ETF (weltweite Aktienmärkte) — Fondsname auf der Anbieterseite nicht genannt",
+     "isin": "IE000VAHT5T0",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot Standard",
+     "quelle": "https://Hannoversche-Leben.de/altersvorsorge/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Anbieter nennt nur ISIN und Beschreibung (SRI 4, weltweite Aktienmärkte); der Fondsname (Vanguard FTSE Global All-Cap) steht nur auf Vergleichsseiten und wurde nicht als Quelle übernommen."
+    },
+    {
+     "anbieter": "Hannoversche",
+     "etf_name": "Sicherheitsorientierter ETF (Geldmarktanlagen in Euro) — Fondsname auf der Anbieterseite nicht genannt",
+     "isin": "IE000SOORXS0",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot Standard",
+     "quelle": "https://Hannoversche-Leben.de/altersvorsorge/altersvorsorgedepot",
+     "stand": "2026-12-29",
+     "anmerkung": "Anbieter nennt nur ISIN und Beschreibung (SRI 1, Geldmarktanlagen in Euro); der Fondsname (Vanguard EUR Cash UCITS ETF) steht nur auf Vergleichsseiten und wurde nicht als Quelle übernommen."
+    }
+   ],
+   "offen": [
+    "Keine Fondsnamen und keine WKNs auf der Anbieterseite veröffentlicht."
+   ]
+  },
+  {
+   "id": "oskar",
+   "name": "OSKAR",
+   "quelle": "https://www.oskar.de/altersvorsorgedepot/standarddepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine Liste veröffentlicht: Die Anbieterseite nennt nur zwei vorab definierte Fonds (Aktien und Anleihen, gemeinsam mit der Deutsche Bank AG entwickelt, vier Mischungen AVD 25/50/75/100), keine Namen und keine ISINs.",
+    "Vergleichsseiten nennen Xtrackers MSCI AC World Screened UCITS ETF 1C (IE00BGHQ0G80) und Xtrackers II Global Government Bond UCITS ETF 1C EUR Hedged (LU0378818131) — nicht als Quelle übernommen.",
+    "Freies Altersvorsorgedepot mit eigener ETF-Auswahl bietet OSKAR ausdrücklich nicht an."
+   ]
+  },
+  {
+   "id": "allianz",
+   "name": "Allianz",
+   "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Vanguard FTSE Global All-Cap UCITS ETF USD Acc",
+     "isin": "IE000VAHT5T0",
+     "wkn": "",
+     "depottyp": "Altersvorsorge Standarddepot",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Chancenorientierter ETF im Standarddepot; WKN auf Anbieterseite nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Vanguard EUR Eurozone Government Bond 1-3 Year UCITS ETF EUR Accumulating",
+     "isin": "IE00004S2680",
+     "wkn": "",
+     "depottyp": "Altersvorsorge Standarddepot",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Sicherheitsorientierter ETF im Standarddepot; WKN auf Anbieterseite nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Allianz Euro Bond Active UCITS ETF",
+     "isin": "IE000QH6H0A7",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Allianz World Equity Active UCITS ETF",
+     "isin": "IE000J5KZO06",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Amundi Core Stoxx Europe 600 UCITS ETF Acc EUR",
+     "isin": "LU0908500753",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Amundi MSCI World Climate Paris Aligned UCITS ETF - Acc",
+     "isin": "IE000CL68Z69",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Amundi MSCI World ESG Selection UCITS ETF ACC",
+     "isin": "IE00016PSX47",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "AMUNDI STOXX EUROPE 600 ESG - UCITS ETF DR - EUR (C) EUR",
+     "isin": "LU1681040223",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Franklin FTSE India UCITS ETF EUR",
+     "isin": "IE00BHZRQZ17",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Franklin S&P 500 Paris Aligned Climate UCITS ETF EUR",
+     "isin": "IE00BMDPBZ72",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Franklin STOXX Europe 600 Paris Aligned Climate UCITS ETF",
+     "isin": "IE00BMDPBY65",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "HSBC MSCI China UCITS ETF USD (Acc)",
+     "isin": "IE0007P4PBU1",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "HSBC MSCI EUROPE CLIMATE PARIS ALIGNED UCITS ETF EUR",
+     "isin": "IE00BP2C0316",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Invesco EQQQ NASDAQ-100 UCITS ETF Acc EUR",
+     "isin": "IE00BFZXGZ54",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "JPMorgan ETFs (Ireland) ICAV - US Research Enhanced Index Equity Active UCITS ETF - EUR (acc)",
+     "isin": "IE000W85O7M4",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "L&G Gerd Kommer Multifactor Equity UCITS ETF USD Acc",
+     "isin": "IE0001UQQ933",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Vanguard FTSE Developed Europe ex UK UCITS ETF (EUR) Acc",
+     "isin": "IE00BK5BQY34",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Vanguard FTSE Japan UCITS ETF USD Acc",
+     "isin": "IE00BFMXYX26",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Xtrackers DAX UCITS ETF 1C",
+     "isin": "LU0274211480",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Xtrackers Euro Stoxx 50 UCITS ETF 1C",
+     "isin": "LU0380865021",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Xtrackers Euro Stoxx Quality Dividend UCITS ETF 1D",
+     "isin": "LU0292095535",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    },
+    {
+     "anbieter": "Allianz",
+     "etf_name": "Xtrackers II ESG Global Aggregate Bond UCITS ETF 1D",
+     "isin": "LU0942970103",
+     "wkn": "",
+     "depottyp": "AltersvorsorgeDepot InvestFlex / AltersvorsorgeVertrag InvestFlex80",
+     "quelle": "https://www.allianz.de/service/dokumente/bib-fonds-altersvorsorgedepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "Laut Allianz-BIB-Seite zur Wahl für InvestFlex und InvestFlex80; WKN nicht genannt."
+    }
+   ],
+   "offen": [
+    "WKNs der ETFs auf der Allianz-BIB-Seite nicht genannt.",
+    "Allvest (Allianz-Plattform, allvest.de) nennt für sein Standarddepot abweichend zwei AllianzGI-ETFs (Allianz Euro Bond Active UCITS ETF, Allianz World Equity Active UCITS ETF); Allvest ist nicht Teil dieser Recherche, nur notiert."
+   ]
+  },
+  {
+   "id": "wuerttembergische",
+   "name": "Württembergische",
+   "quelle": "https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/standarddepot/",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "Württembergische",
+     "etf_name": "Invesco MSCI World ETF Acc",
+     "isin": "",
+     "wkn": "A0RGCS",
+     "depottyp": "Standarddepot",
+     "quelle": "https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "ISIN fehlt: Auf der Anbieterseite steht nur die WKN, keine ISIN. Weltweiter Aktien-ETF, Risikoindikator 4."
+    },
+    {
+     "anbieter": "Württembergische",
+     "etf_name": "UBS EUR Overnight Rate SF ETF EUR Acc",
+     "isin": "",
+     "wkn": "A411BY",
+     "depottyp": "Standarddepot",
+     "quelle": "https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/standarddepot/",
+     "stand": "2026-12-29",
+     "anmerkung": "ISIN fehlt: Auf der Anbieterseite steht nur die WKN, keine ISIN. Geldmarkt-ETF, orientiert am kurzfristigen Euro-Zinssatz, Risikoindikator 1."
+    }
+   ],
+   "offen": [
+    "ZukunftsDepot: keine Fonds-/ETF-Liste veröffentlicht; Anbieter nennt nur 'über 60 Fonds', bis zu 10 gleichzeitig wählbar (Quelle: https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/zukunftsdepot/).",
+    "ZukunftsGarant: dieselben über 60 Fonds wie ZukunftsDepot, ebenfalls keine Liste veröffentlicht (Quelle: https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/zukunftsgarant/).",
+    "ISINs der beiden Standarddepot-ETFs auf Anbieterseiten nicht veröffentlicht."
+   ]
+  },
+  {
+   "id": "zurich",
+   "name": "Zurich",
+   "quelle": "https://www.newsroom.zurich.de/pressreleases/neue-altersvorsorge-ab-2027-zurich-setzt-auf-drei-loesungen-3476528",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Weder die Pressemitteilung (06.11.2026) noch die Produktseite https://www.zurich.de/de-de/pk/altersvorsorge/altersvorsorgedepot nennen einzelne ETFs, Fonds oder ISINs.",
+    "Produktnamen auf zurich.de: 'DepotRente flex' (ohne Garantie) und 'DepotRente garant' (80 % Garantie); Standarddepot läuft über einen Kooperationspartner.",
+    "Kooperationspartner für das Standarddepot laut Pressemitteilung noch nicht benannt ('Gespräche in der finalen Phase')."
+   ]
+  },
+  {
+   "id": "devk",
+   "name": "DEVK",
+   "quelle": "https://www.devk.de/unternehmen/presse/pressemitteilungen/altersvorsorgedepot-junge-menschen-16-10-2026",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: DEVK nennt für die DEVK-DepotRente Basis nur 'festes Anlagekonzept mit zwei ETFs (sicherheits- und renditeorientiert)', ohne Namen, ISIN oder WKN (Quellen: https://www.devk.de/av-einsteiger, Pressemitteilungen vom 06.07.2026 und 16.10.2026).",
+    "DEVK-DepotRente Chance und Garantie: freie Fonds-/ETF-Auswahl, keine Liste veröffentlicht; Start laut DEVK voraussichtlich ab April 2027."
+   ]
+  },
+  {
+   "id": "cosmos",
+   "name": "CosmosDirekt",
+   "quelle": "https://www.cosmosdirekt.de/standarddepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Seite nennt nur allgemein einen sicherheitsorientierten Fonds (SRI 1-2) und einen renditeorientierten Fonds (SRI 3-5), ohne Namen, ISIN oder WKN."
+   ]
+  },
+  {
+   "id": "commerzbank",
+   "name": "Commerzbank",
+   "quelle": "https://www.commerzbank.de/privatkunden/investieren/depot/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Commerzbank bietet im Altersvorsorgedepot nach eigener Seite zwei gemanagte Multi-Asset-Fonds an, keine ETFs.",
+    "ISINs der beiden Fonds auf der Anbieterseite nicht genannt (nur WKN).",
+    "Commerzbank bietet im Altersvorsorgedepot zwei gemanagte Multi-Asset-Fonds an, keine ETFs: 'CB Altersvorsorgedepot stabil' (WKN AVD001, Aktienquote 0-40 %, Risikoindikator 2) und 'CB Altersvorsorgedepot entschlossen' (WKN AVD002, Aktienquote 40-100 %, Risikoindikator 3); ISINs auf der Anbieterseite nicht genannt."
+   ]
+  },
+  {
+   "id": "unitplus",
+   "name": "UnitPlus",
+   "quelle": "https://unitplus.eu/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan All Country Research Enhanced Index Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus Comfort (Standarddepot)",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Aktien-Baustein von Comfort; ISIN/WKN im Dokument nicht genannt."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan EUR IG Corporate Bond Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus Comfort (Standarddepot)",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Anleihen-Baustein von Comfort; ISIN/WKN im Dokument nicht genannt."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan US REI Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus ZukunftPlus",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 51,50 %; ISIN/WKN im Dokument nicht genannt. REI = Research Enhanced Index."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan Global REI Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus ZukunftPlus",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 20,00 %; ISIN/WKN im Dokument nicht genannt."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan Global EM REI Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus ZukunftPlus",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 13,00 %; ISIN/WKN im Dokument nicht genannt."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan Europe REI Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus ZukunftPlus",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 11,50 %; ISIN/WKN im Dokument nicht genannt."
+    },
+    {
+     "anbieter": "UnitPlus",
+     "etf_name": "JPMorgan Japan REI Equity Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "UnitPlus ZukunftPlus",
+     "quelle": "https://unitplus.eu/altersvorsorgedepot",
+     "stand": "2026-12",
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 4,00 %; ISIN/WKN im Dokument nicht genannt."
+    }
+   ],
+   "offen": [
+    "ISINs/WKNs der sieben ETFs in keiner Anbieterquelle genannt.",
+    "UnitPlus Comfort ist laut Anbieter-FAQ das Standarddepot von UnitPlus."
+   ]
+  },
+  {
+   "id": "sunrise",
+   "name": "Sunrise",
+   "quelle": "https://www.sunrise.app/de/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Produktnamen/ISINs der beiden Basis-ETFs auf Anbieterseiten nicht veröffentlicht.",
+    "Plus-Depot investiert in zwei aktiv gemanagte Fonds ('Standortfonds Deutschland' und 'Sunrise Dividends and Interest'), keine ETFs; daher keine ETF-Zeilen für das Plus-Depot.",
+    "Zertifizierte Verträge laut Sunrise-Blog (Stand 23.12.2026): 'Sunrise Standarddepot-Vertrag Altersvorsorge Basis' und 'Sunrise Standarddepot-Vertrag Altersvorsorge Plus'.",
+    "Standarddepot-Vertrag 'Altersvorsorge Basis': Die Anbieterseite nennt nur 'ETF auf den DAX' und 'ETF auf kurzlaufende deutsche Staatsanleihen' — keine Produktnamen, keine ISINs/WKNs; daher keine ETF-Zeilen erfasst."
+   ]
+  },
+  {
+   "id": "openbank",
+   "name": "Openbank / Santander",
+   "quelle": "https://www.openbank.de/produkte/vorsorgen/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Openbank-Seite spricht nur allgemein von 'Fonds und ETFs', ohne Namen, ISIN oder WKN.",
+    "Quelle nicht erreichbar: Die Santander-Produktseite https://www.santander.de/privatkunden/vorsorgen-und-versichern/vorsorge/altersvorsorgedepot/ ließ sich nicht laden (destination_unavailable); nicht erneut versucht, nicht umgangen."
+   ]
+  },
+  {
+   "id": "debeka",
+   "name": "Debeka",
+   "quelle": "https://www.debeka.de/privatkunden/vorsorgensparen/zukunftalter/altersvorsorgedepot.html",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Anbieter-Seite kündigt nur ein Standarddepot mit zwei vorausgewählten Fonds sowie ein freies Depot zur Selbstauswahl an; Fonds-/ETF-Namen, ISINs und Kosten sind nicht genannt.",
+    "Produktstart 01.01.2027 laut Anbieter-Seite; nur Info-Service und Webinare angekündigt."
+   ]
+  },
+  {
+   "id": "liqid",
+   "name": "LIQID",
+   "quelle": "https://www.liqid.eu/loesungen/retire/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Anbieter-Seite beschreibt nur ein gesteuertes Multi-Asset-Portfolio mit bis zu 7 Anlageklassen (Aktien, Anleihen, Geldmarkt, Rohstoffe, optional Private Markets) sowie ein Standarddepot mit 2 vom Anbieter festgelegten Fonds; keine Fonds-/ETF-Namen und keine ISINs genannt.",
+    "Anbieter des Depots ist laut Seite die Upvest Securities GmbH; LIQID übernimmt die Vermögensverwaltung. Start am 01.02.2027.",
+    "Hinweis: Die im Auftrag genannte Start-URL liqid.de führt auf die LIQID-Startseite; die Produktseite liegt unter liqid.eu."
+   ]
+  },
+  {
+   "id": "lvm",
+   "name": "LVM",
+   "quelle": "https://www.lvm.de/versicherungen-und-finanzen/vorsorge/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Anbieter-Seite bezeichnet das Produkt als ETF-Standarddepot und nennt nur Förderung und Start 01.01.2027; das Produkt ist laut Seite noch in Entwicklung ('Die LVM arbeitet bereits an einem passenden Produkt'), keine Fonds-/ETF-Namen und keine ISINs genannt.",
+    "Nur Vormerkung möglich."
+   ]
+  },
+  {
+   "id": "provinzial",
+   "name": "Provinzial",
+   "quelle": "https://www.provinzial.de/west/versicherung/leben-und-rente/gefoerderte-rentenversicherung/av-depot.html",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste für das Altersvorsorgedepot veröffentlicht: Die Anbieter-Seite (nur FAQ) nennt die Varianten Altersvorsorge Standard (zwei vorgegebene Fonds), Altersvorsorge Invest (bis zu 10 Fonds aus der Fondsauswahl der Provinzial, frei wählbar) sowie Altersvorsorge Garant 80/100; keine Fonds-/ETF-Namen und keine ISINs genannt.",
+    "Umsetzung laut Anbieter-Seite zum 05.01.2027 geplant.",
+    "Die allgemeine Provinzial-Fondsübersicht (PDF, Stand Februar 2026) gilt für andere Produktfamilien (FlexGarant, FondsRente Vario, GenerationenDepot Invest u. a.), nicht für das Altersvorsorgedepot, und wurde daher nicht als AVD-Liste übernommen."
+   ]
+  },
+  {
+   "id": "interrisk",
+   "name": "InterRisk",
+   "quelle": "https://www.interrisk.de/de/unternehmen/presse/meldungen/2026/20261126_PM-InterRisk-ermoeglicht-Vorregistrierung.php",
+   "stand": "2026-12-29",
+   "etfs": [
+    {
+     "anbieter": "InterRisk",
+     "etf_name": "Vanguard EUR Eurozone Government 1-3 Year Bond UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standard-Depot",
+     "quelle": "https://www.instagram.com/reel/DhC__5UP_mJ/",
+     "stand": "2026-12-17",
+     "anmerkung": "Name nur aus dem Video auf dem offiziellen InterRisk-Kanal vom 17.12.2026; ISIN auf interrisk.de nicht veröffentlicht. Laut Video risikoärmerer Baustein (Risikoklasse 2-3)."
+    },
+    {
+     "anbieter": "InterRisk",
+     "etf_name": "Vanguard FTSE Global All-Cap UCITS ETF USD Acc",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standard-Depot",
+     "quelle": "https://www.instagram.com/reel/DhC__5UP_mJ/",
+     "stand": "2026-12-17",
+     "anmerkung": "Name nur aus dem Video auf dem offiziellen InterRisk-Kanal vom 17.12.2026 (dort geschrieben 'USD Accx'); ISIN auf interrisk.de nicht veröffentlicht. Laut Video chancenorientierter Baustein (Risikoklasse 3-5)."
+    }
+   ],
+   "offen": [
+    "Auf interrisk.de selbst (Pressemitteilungen vom 27.10.2026 und 26.11.2026) werden die beiden ETFs des Standard-Depots nicht namentlich genannt und keine ISINs veröffentlicht; die Namen stammen nur aus dem Anbieter-Video.",
+    "Premium-Depots (Defensiv/Balance/Wachstum) haben laut Anbieter ein 'erweitertes ETF-Angebot', ohne dass einzelne ETFs benannt werden.",
+    "Standard-Depot und Premium-Depots jeweils mit und ohne ESG-Variante laut Anbieter; Produktstart 01.01.2027, Vorregistrierung seit 26.11.2026."
+   ]
+  },
+  {
+   "id": "whitebox",
+   "name": "Whitebox",
+   "quelle": "https://www.whitebox.eu/altersvorsorgedepot",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Die Anbieter-Seite ist eine allgemeine Informations-/FAQ-Seite zur Reform; sie nennt nur, dass im Altersvorsorgedepot in ETFs angelegt wird und das Standarddepot aus zwei Fonds besteht. Keine Fonds-/ETF-Namen, keine ISINs, keine Kosten.",
+    "Nur Warteliste; Start 01.01.2027 laut Anbieter-Ankündigung."
+   ]
+  },
+  {
+   "id": "evergreen",
+   "name": "Evergreen",
+   "quelle": "https://www.evergreen.de/altersvorsorgedepot/",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Laut Anbieter-Seite wird in hauseigene Evergreen-Fonds angelegt (keine frei wählbaren ETFs, keine Fremd-ETFs); einzelne Fonds werden nicht namentlich genannt, keine ISINs.",
+    "Anlageprofil wird zu Beginn gewählt, Aktienanteil sinkt zur Rente hin (Lebenszyklusmodell). Abschluss laut Seite ab 01.01.2027; Seitenstand: Dezember 2026."
+   ]
+  },
+  {
+   "id": "growney",
+   "name": "growney",
+   "quelle": "https://growney.de/altersvorsorgedepot-2027-rente-mit-etfs",
+   "stand": "2026-12-29",
+   "etfs": [],
+   "offen": [
+    "Keine ETF-Liste veröffentlicht: Laut Anbieter-Seiten (Produktseite und Pressemitteilung vom 13.04.2026, https://growney.de/presse/altersvorsorgedepot-growney-plant-l%C3%B6sung-mit-vanguard-etfs) bestehen die Modellportfolios aus Vanguard-ETFs; einzelne ETFs werden nicht namentlich genannt, keine ISINs.",
+    "Standarddepot besteht laut Produktseite nur aus einem Aktien-ETF und einem Anleihen-ETF, beide ohne Namen/ISIN.",
+    "Start im Laufe des Januars 2027 laut Produktseite; nur Vormerkung möglich."
+   ]
+  },
+  {
+   "id": "finanzennet",
+   "name": "finanzen.net zero",
+   "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+   "stand": "2026-12-08",
+   "etfs": [
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Welt Start",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Aktienbaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers II EUR Corporate Bond UCITS ETF 1C",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Welt Start",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Anleihebaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers finanzen.net Community Portfolio UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Community Portfolio",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Aktienbaustein des Standarddepots 'Community Portfolio', Start voraussichtlich 01.04.2027, Kosten folgen laut Anbieter. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Community Portfolio",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Anleihebaustein des Standarddepots 'Community Portfolio', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Morgan Stanley Europe Top Picks UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Research Choice Europa",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Aktienbaustein des Standarddepots 'Research Choice Europa', TER 0,29 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Research Choice Europa",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Anleihebaustein des Standarddepots 'Research Choice Europa', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "WisdomTree Megatrends UCITS ETF USD Acc",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Megatrends",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Aktienbaustein des Standarddepots 'Megatrends', TER 0,50 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Megatrends",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Anleihebaustein des Standarddepots 'Megatrends', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    },
+    {
+     "anbieter": "finanzen.net zero",
+     "etf_name": "Franklin Euro IG Corporate UCITS ETF",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot Fonds aktiv",
+     "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+     "stand": "2026-12-08",
+     "anmerkung": "Anleihebaustein des Standarddepots 'Fonds aktiv', TER 0,15 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+    }
+   ],
+   "offen": [
+    "ISINs stehen auf der Anbieter-Seite nicht; ISIN-Angaben aus Vergleichsseiten wurden nicht übernommen.",
+    "Fondspartner laut Anbieter-Seite: Xtrackers (DWS), WisdomTree, Franklin Templeton, Morgan Stanley. Freies Depot 'Flex' mit freier Fondswahl ist für 2027 angekündigt, ohne Details.",
+    "Die im Auftrag genannte Start-URL https://finanzen.net/ratgeber/?p=18587 war nicht erreichbar (destination_unavailable, nicht erneut versucht); verwendet wurde die offizielle Produktseite unter finanzeninvest.de. Der Broker heißt seit 01.11.2026 Finanzen invest (vorher finanzen.net zero).",
+    "Standarddepot 'Fonds aktiv': Aktienbaustein 'Franklin Core Global Enhanced Equity Fund' ist laut Anbieter ein aktiv gemanagter Fonds, kein ETF — daher nicht als ETF erfasst (TER 0,60 % p. a., ISIN auf der Anbieterseite nicht angegeben)."
+   ]
+  }
+ ],
+ "nur_notiert_neue_anbieter": [
+  {
+   "name": "VGH Versicherungen / Provinzial Lebensversicherung Hannover",
+   "fundstelle": "Suchergebnisse zum Provinzial-Altersvorsorgedepot (29.12.2026)"
+  },
+  {
+   "name": "Upvest Securities GmbH",
+   "fundstelle": "LIQID-Produktseite (Depot-Anbieter, kein eigenständiges AVD-Angebot)"
+  },
+  {
+   "name": "Xaver Asset Management GmbH",
+   "fundstelle": "InterRisk-Pressemitteilung vom 26.11.2026 (Kooperationspartner)"
+  },
+  {
+   "name": "Baader Bank AG",
+   "fundstelle": "Evergreen- und Finanzen-invest-Produktseiten (Depotbank/Zertifikatsinhaber)"
+  },
+  {
+   "name": "Allvest (Allianz Global Investors / Allianz)",
+   "fundstelle": "Suchergebnis zu 'Allianz Altersvorsorge Standarddepot', allvest.de/altersvorsorgedepot"
+  },
+  {
+   "name": "DWS",
+   "fundstelle": "Suchergebnisse, u. a. fondsprofessionell.de-Zertifizierungsliste und branchenbriefing.com"
+  },
+  {
+   "name": "Scalable Capital / quirion",
+   "fundstelle": "Suchergebnis branchenbriefing.com ('Pro' gesteuert von quirion)"
+  },
+  {
+   "name": "WWK",
+   "fundstelle": "Suchergebnis altersvorsorgedepot-zentrum.de (Anbieter-Monitor)"
+  },
+  {
+   "name": "die Bayerische",
+   "fundstelle": "Suchergebnis, Fondsübersicht 'Hallo Zukunft' (diebayerische.de)"
+  },
+  {
+   "name": "Volkswohl Bund",
+   "fundstelle": "Suchergebnis dasmaklermagazin.de (Altersvorsorgedepot-Produkte)"
+  },
+  {
+   "name": "Continentale",
+   "fundstelle": "Suchergebnis dasmaklermagazin.de (Altersvorsorgedepot-Produkte)"
+  },
+  {
+   "name": "Alte Leipziger",
+   "fundstelle": "Suchergebnis dasmaklermagazin.de (Altersvorsorgedepot-Produkte)"
+  },
+  {
+   "name": "Helvetia",
+   "fundstelle": "Suchergebnis dasmaklermagazin.de (Altersvorsorgedepot-Produkte)"
+  },
+  {
+   "name": "R+V",
+   "fundstelle": "vr.de / altersvorsorgedepot-anbieter-vergleich.de — Volksbanken-Seite: 'Bei R+V stehen Ihnen drei Varianten zur Wahl'"
+  },
+  {
+   "name": "flatex",
+   "fundstelle": "boerse-online.de — Altersvorsorgedepot-Vergleich 2026"
+  },
+  {
+   "name": "Finanzguru",
+   "fundstelle": "Franklin-Templeton-Pressemitteilung in den N26-Suchergebnissen – als Partner von Franklin Templeton/N26 genannt"
+  },
+  {
+   "name": "Accountable",
+   "fundstelle": "Altersvorsorgedepot-Vergleich in Suchergebnissen (finanzfacts.de)"
+  }
+ ]
+}
