@@ -8,7 +8,23 @@
     if(!c){out.textContent="Bitte wähle eine Antwort.";return;}
     out.textContent=txt[c.value];
     if(fa){fa.value=c.value;fa.dispatchEvent(new Event("change"));}
-    var t=document.getElementById("anbieter");if(t)t.scrollIntoView({behavior:"smooth"});
+    var lst=document.getElementById("av-fin-liste");
+    if(lst){
+      lst.innerHTML="";
+      var seen={},n=0;
+      document.querySelectorAll("tr.av-row").forEach(function(tr){
+        if(tr.getAttribute("data-art")!==c.value)return;
+        var name=(tr.querySelector(".av-n")||{}).textContent||"";
+        if(!name||seen[name])return;
+        seen[name]=1;n++;
+        var li=document.createElement("li");li.className="av-fin-anb";
+        var img=tr.querySelector("img.av-logo");
+        if(img){var i2=img.cloneNode(true);i2.width=22;i2.height=22;li.appendChild(i2);}
+        var sp=document.createElement("span");sp.textContent=name;li.appendChild(sp);
+        lst.appendChild(li);
+      });
+      if(!n){var li2=document.createElement("li");li2.textContent="In der Tabelle ist für diese Depotart kein Anbieter hinterlegt.";lst.appendChild(li2);}
+    }
   });
 })();
 (function(){

@@ -361,7 +361,7 @@ zeige();
 </ol><div class="av-kurz-s">Stand: 21.11.2026 · keine Anlageberatung</div></nav>
 <section id="anbieter-bereich"><h2 id="anbieter">Altersvorsorgedepot 2027 Anbieter im Überblick</h2>
 <p>Verglichen werden alle 19 Depotmodelle von 16 Anbietern, für die es schon Konditionen gibt, direkt bei den Anbietern geprüft. Sortiere nach den Kosten heute oder im zehnten Jahr.</p>
-<div class="av-finder" id="finder"><h3 class="av-h3">Welches Depot passt zu dir?</h3><p class="av-sub">Eine Frage, eine Orientierung. Danach filtert die Tabelle unten nach der passenden Depotart.</p><fieldset class="av-fs"><legend>Was passt am ehesten zu dir?</legend><label><input type="radio" name="av-fin" value="standard"> Ich will sparen und mich kaum kümmern</label><label><input type="radio" name="av-fin" value="gesteuert"> Ich möchte eine Strategie, die der Anbieter umsetzt</label><label><input type="radio" name="av-fin" value="frei"> Ich wähle meine Fonds und ETFs selbst</label><label><input type="radio" name="av-fin" value="beratung"> Ich möchte persönliche Beratung</label></fieldset><p><button type="button" class="av-tab" id="av-fin-go">Passende Depotart zeigen</button></p><p class="av-fin-out" id="av-fin-out" aria-live="polite"></p><p class="hint">Keine Anlageberatung. Die Auswahl ersetzt keine Prüfung der Konditionen und deines Risikos.</p></div>
+<div class="av-finder" id="finder"><h3 class="av-h3">Welches Depot passt zu dir?</h3><p class="av-sub">Eine Frage, eine Orientierung. Danach siehst du die Anbieter mit dieser Depotart, ohne Rangfolge.</p><fieldset class="av-fs"><legend>Was passt am ehesten zu dir?</legend><label><input type="radio" name="av-fin" value="standard"> Ich will sparen und mich kaum kümmern</label><label><input type="radio" name="av-fin" value="gesteuert"> Ich möchte eine Strategie, die der Anbieter umsetzt</label><label><input type="radio" name="av-fin" value="frei"> Ich wähle meine Fonds und ETFs selbst</label><label><input type="radio" name="av-fin" value="beratung"> Ich möchte persönliche Beratung</label></fieldset><p><button type="button" class="av-tab" id="av-fin-go">Passende Depotart zeigen</button></p><p class="av-fin-out" id="av-fin-out" aria-live="polite"></p><ul class="av-fin-liste" id="av-fin-liste" style="list-style:none;padding:0;margin:8px 0"></ul><style>.av-fin-anb{display:flex;gap:8px;align-items:center;padding:4px 0}</style><p class="hint">Keine Anlageberatung. Die Auswahl ersetzt keine Prüfung der Konditionen und deines Risikos.</p></div>
 <div class="av-filter" role="group" aria-label="Filter"><label for="av-f-art">Depotart <select id="av-f-art"><option value="">Alle</option><option value="standard">Standarddepot</option><option value="gesteuert">Gesteuert</option><option value="frei">Frei</option><option value="beratung">Mit Beratung</option><option value="garantie">Garantieprodukt</option></select></label><label><input type="checkbox" id="av-f-kosten"> Nur mit bekannten Kosten im 10. Jahr</label><span class="av-count" id="av-count" aria-live="polite"></span></div>
 <div class="av-tabs" id="avt" role="group" aria-label="Sortierung"><button type="button" class="av-tab" data-s="dau" aria-pressed="true">Kosten im 10. Jahr</button><button type="button" class="av-tab" data-s="sta" aria-pressed="false">Kosten zu Beginn</button><button type="button" class="av-tab" data-s="n" aria-pressed="false">A bis Z</button></div>
 <p class="av-scroll-hint">Tabelle seitlich scrollen für alle Spalten →</p>
@@ -589,7 +589,23 @@ if(fa)fa.addEventListener("change",filt);if(fk)fk.addEventListener("change",filt
     if(!c){out.textContent="Bitte wähle eine Antwort.";return;}
     out.textContent=txt[c.value];
     if(fa){fa.value=c.value;fa.dispatchEvent(new Event("change"));}
-    var t=document.getElementById("anbieter");if(t)t.scrollIntoView({behavior:"smooth"});
+    var lst=document.getElementById("av-fin-liste");
+    if(lst){
+      lst.innerHTML="";
+      var seen={},n=0;
+      document.querySelectorAll("tr.av-row").forEach(function(tr){
+        if(tr.getAttribute("data-art")!==c.value)return;
+        var name=(tr.querySelector(".av-n")||{}).textContent||"";
+        if(!name||seen[name])return;
+        seen[name]=1;n++;
+        var li=document.createElement("li");li.className="av-fin-anb";
+        var img=tr.querySelector("img.av-logo");
+        if(img){var i2=img.cloneNode(true);i2.width=22;i2.height=22;li.appendChild(i2);}
+        var sp=document.createElement("span");sp.textContent=name;li.appendChild(sp);
+        lst.appendChild(li);
+      });
+      if(!n){var li2=document.createElement("li");li2.textContent="In der Tabelle ist für diese Depotart kein Anbieter hinterlegt.";lst.appendChild(li2);}
+    }
   });
 })();
 (function(){
