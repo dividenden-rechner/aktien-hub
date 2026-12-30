@@ -21,10 +21,13 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (987)
+### Online (990)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 30.12.2026 22:41 | PPL Corporation: Töchter beantragen Einnahmensteigerungen bei Behörde | [79738769_2026-12-30/7758_2241-ppl-corporation-regulatorischer-antrag-kentucky.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-ppl-corporation-regulatorischer-antrag-kentucky.md) |
+| 30.12.2026 22:41 | Fiserv ernennt Andrew Gelb zum Chief Operating Officer | [79738769_2026-12-30/7758_2241-fiserv-ernennung-coo-andrew-gelb.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-fiserv-ernennung-coo-andrew-gelb.md) |
+| 30.12.2026 22:41 | Agree Realty führt neue Mitarbeiterbeteiligung mit LTIP-Einheiten ein | [79738769_2026-12-30/7758_2241-agree-realty-fuehrt-ltip-einheiten-ein.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/7758_2241-agree-realty-fuehrt-ltip-einheiten-ein.md) |
 | 30.12.2026 21:15 | Vom schlechtesten Börsentag zum Vergleich: Reckitt räumt seine größte Baustelle ab | [manuell_2026-12-30/0002_2115-reckitt-nec-vergleich-mead-johnson.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-30/0002_2115-reckitt-nec-vergleich-mead-johnson.md) |
 | 30.12.2026 20:00 | Fed-Protokoll: Was die Notenbanker zur letzten Sitzung festgehalten haben | [79741230_2026-12-30/9600_2000-fed-protokoll-2026-12-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741230_2026-12-30/9600_2000-fed-protokoll-2026-12-30.md) |
 | 30.12.2026 15:30 | NRG Energy schließt Stromabnahmevertrag für neues Gaskraftwerk in Texas | [79738769_2026-12-30/8469_1530-nrg-energy-gaskraftwerk-texas-ppa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/8469_1530-nrg-energy-gaskraftwerk-texas-ppa.md) |
