@@ -3,13 +3,12 @@
 <!-- uebersicht-start -->
 ## Übersicht (wird automatisch erstellt, neueste zuerst)
 
-### Vorschau auf der Testseite (3)
+### Vorschau auf der Testseite (2)
 
 Nur auf der GitHub-Testseite unter vorschau/ sichtbar. Freigeben: Datei anklicken, Stift-Symbol, Zeile `vorschau: ja` löschen und speichern.
 
 | Datum | Titel | Datei |
 |---|---|---|
-| 30.12.2026 08:45 | Starbucks will den Nachmittag erobern: Mehr Essen soll das nächste Wachstum liefern, die Aktie ist dafür schon teuer | [manuell_2026-12-30/0001_0845-starbucks-nachmittag-essen-snacks-niccol.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-30/0001_0845-starbucks-nachmittag-essen-snacks-niccol.md) |
 | 28.12.2026 07:30 | FIS: Warum die Aktie um zwei Drittel fiel und was die hohe Rendite wert ist | [manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-28/0001_0730-fis-aktie-zwei-drittel-verloren-dividende-schulden.md) |
 | 23.12.2026 10:50 | Buffetts erster Volltreffer: Warum der 21-Jährige 1951 auf den Autoversicherer Geico setzte, und was Anleger daraus heute lernen | [manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-23/0001_1050-buffett-geico-1951-the-security-i-like-best.md) |
 
@@ -22,7 +21,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (984)
+### Online (985)
 
 | Datum | Titel | Datei |
 |---|---|---|
@@ -101,6 +100,7 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 30.12.2026 09:00 | Beste Dividendenaktien USA: Die Top 10 für 2026 | [9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9202_1127-beste-dividendenaktien-usa.md) |
 | 30.12.2026 09:00 | Beste Dividendenaktien Europa: Die Top 10 für 2026 | [9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9203_1127-beste-dividendenaktien-europa.md) |
 | 30.12.2026 09:00 | Beste Banken-Aktien weltweit: Die Top 10 für 2026 | [9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9081_1201-beste-banken-aktien-weltweit.md) |
+| 30.12.2026 08:45 | Starbucks will den Nachmittag erobern: Mehr Essen soll das nächste Wachstum liefern, die Aktie ist dafür schon teuer | [manuell_2026-12-30/0001_0845-starbucks-nachmittag-essen-snacks-niccol.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-30/0001_0845-starbucks-nachmittag-essen-snacks-niccol.md) |
 | 30.12.2026 07:10 | Globe Life ernennt Dolores Skarjune zur Chief Operations Officer | [79738769_2026-12-30/9289_0710-globe-life-dolores-skarjune-coo.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/9289_0710-globe-life-dolores-skarjune-coo.md) |
 | 29.12.2026 22:32 | Unilever: Führungskräfte reinvestieren Dividenden in Unternehmensaktien | [79738770_2026-12-29/7767_2232-unilever-aktientransaktionen-fuehrungskraefte.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/7767_2232-unilever-aktientransaktionen-fuehrungskraefte.md) |
 | 29.12.2026 22:19 | Axon Enterprise baut Beteiligung an Skydio für rund 1,2 Mrd. US-Dollar aus | [79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738770_2026-12-29/7780_2219-axon-skydio-beteiligung.md) |
