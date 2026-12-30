@@ -3,6 +3,13 @@
  "stand": "2026-12-30",
  "meldungen": [
   {
+   "quelle": "Pressemitteilungen Geldpolitik",
+   "titel": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "datum": "2026-12-30",
+   "datum_zeit_berlin": "2026-12-30 20:00"
+  },
+  {
    "quelle": "Rede: Michelle W. Bowman",
    "titel": "Bowman, Opening Remarks",
    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
@@ -407,13 +414,6 @@
    "link": "https://www.federalreserve.gov/newsevents/speech/waller20260713a.htm",
    "datum": "2026-07-13",
    "datum_zeit_berlin": "2026-07-13 18:30"
-  },
-  {
-   "quelle": "Pressemitteilungen Geldpolitik",
-   "titel": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-   "datum": "2026-07-09",
-   "datum_zeit_berlin": "2026-07-09 21:00"
   },
   {
    "quelle": "Rede: Christopher J. Waller",
