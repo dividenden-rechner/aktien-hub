@@ -21,10 +21,12 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (985)
+### Online (987)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 30.12.2026 21:15 | Vom schlechtesten Börsentag zum Vergleich: Reckitt räumt seine größte Baustelle ab | [manuell_2026-12-30/0002_2115-reckitt-nec-vergleich-mead-johnson.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-30/0002_2115-reckitt-nec-vergleich-mead-johnson.md) |
+| 30.12.2026 20:00 | Fed-Protokoll: Was die Notenbanker zur letzten Sitzung festgehalten haben | [79741230_2026-12-30/9600_2000-fed-protokoll-2026-12-30.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79741230_2026-12-30/9600_2000-fed-protokoll-2026-12-30.md) |
 | 30.12.2026 15:30 | NRG Energy schließt Stromabnahmevertrag für neues Gaskraftwerk in Texas | [79738769_2026-12-30/8469_1530-nrg-energy-gaskraftwerk-texas-ppa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738769_2026-12-30/8469_1530-nrg-energy-gaskraftwerk-texas-ppa.md) |
 | 30.12.2026 09:45 | Wie Coca-Cola die Konkurrenz austrocknet: KFC wechselt zu Coke | [manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-25/0001_0700-pepsico-verliert-kfc-cola-wars-fuehrungsfrage.md) |
 | 30.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
