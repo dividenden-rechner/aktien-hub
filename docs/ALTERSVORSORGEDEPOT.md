@@ -61,3 +61,11 @@ Rechenregel: Kosten im Monat = aktive Fondskosten × (1 − erstatteter Anteil) 
 5. Abweichungen aus `data/av-pruefung.json` genauso von Hand prüfen.
 
 Zertifizierung: Nur aus der Liste des Bundeszentralamts für Steuern übernehmen, nicht von Drittseiten.
+
+## Regelmäßige Prüfung (geplante Aufgabe)
+
+1. `data/av-pruefung.json` lesen: Abweichungen des Prüf-Bots einzeln nachprüfen, er meldet auch Fehlalarme.
+2. Anbieterseiten prüfen: Ist die Eröffnung möglich? Haben sich Kosten, Erstattungen, ETFs oder Termine geändert? Zuerst Anbieter ohne Preis und mit `secondary_lead`.
+3. Nur belegte Änderungen eintragen. Anbieterquelle: `primary_verified`. Presse oder Marktübersicht: `secondary_lead`, nicht im Rechner. Fehlt ein Wert, bleibt er offen. ETF-Namen nie aus Ähnlichkeit ableiten.
+4. `start.text` auf „eröffnet“ setzen, sobald die Anbieterseite den Abschluss anbietet. Bestätigt das nur die Presse, kommt „laut Presse eröffnet“ hinein.
+5. `stand`, `aenderungen` und Quellen (`abgerufen`) pflegen, dann `python3 tools/build_av.py` und beide Testreihen.
