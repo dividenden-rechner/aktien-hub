@@ -7,33 +7,44 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Analyse
 typ: artikel
 vorschau: ja
-quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026, 29. Oktober 2026), Starbucks (Blogbeitrag vom 29. Dezember 2026), CNBC (29. und 15. Dezember 2026), Wall Street Journal (30. Dezember 2026), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
+quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026, 29. Oktober 2026), Starbucks (Blogbeitrag „Inside Starbucks food strategy“ vom 29. Dezember 2026), CNBC (29. und 15. Dezember 2026), Wall Street Journal (30. Dezember 2026), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Starbucks Corporation"
 logo_symbol: SBUX
 logo_file: assets/logos/sbux.png
-image: assets/magazin/starbucks-nachmittag-aufmacher-vitrine.jpg
-image_alt: "Gast schaut in die Gebäckvitrine eines Starbucks-Cafés, ein Mitarbeiter in grüner Schürze arbeitet am Tresen, links die Menütafel mit Speisen"
+image: assets/magazin/starbucks-food-aufmacher-eggbites-matcha.jpg
+image_alt: "Starbucks-Becher mit Iced Matcha und ein Stapel Egg Bites auf einem Tisch"
 image_credit: "Foto: Starbucks"
 image_source: https://about.starbucks.com/press/
 image_lizenz: "Pressebild von Starbucks, von Divi bereitgestellt"
-story_image: assets/magazin/starbucks-nachmittag-aufmacher-vitrine.jpg
+story_image: assets/magazin/starbucks-food-eggbites-matcha-story.jpg
 story_chart: assets/magazin/starbucks-kurs-monat-2026-12-30.png
 story_portrait: assets/magazin/brian-niccol-starbucks.png
 story_kopf: "Starbucks: Essen im Fokus"
-story_text: "Starbucks will den Nachmittag erobern: Mini-Pizza, Protein-Pfannkuchen, neue Cookies und Sandwiches sollen ab Januar zusätzliche Kunden bringen. Das Essensgeschäft in den USA ist rund 6 Milliarden Dollar groß und hat sich seit 2020 verdoppelt.\nEs steht ein großer Umbau dahinter: Rund 2.000 der 10.000 US-Cafés sollen im nächsten Jahr renoviert werden, mit mehr Personal und Sitzplätzen.\nDie Aktie hat 2026 um gut ein Viertel zugelegt und kostet das 49-Fache des Gewinns. Das Wachstum muss die Bewertung erst noch rechtfertigen."
+story_text: "Starbucks will den Nachmittag erobern: Pizza-Bites, neue Egg Bites, Cookies und Sandwiches sollen ab Januar zusätzliche Kunden bringen. Das Essensgeschäft in den USA ist rund 6 Milliarden Dollar groß und hat sich seit 2020 verdoppelt.\nEs steht ein großer Umbau dahinter: Rund 2.000 der 10.000 US-Cafés sollen im nächsten Jahr renoviert werden, mit mehr Personal und Sitzplätzen.\nDie Aktie hat 2026 um gut ein Viertel zugelegt und kostet das 49-Fache des Gewinns. Das Wachstum muss die Bewertung erst noch rechtfertigen."
 ---
-Starbucks sucht sein nächstes Wachstum im Nachmittag, und das Essen soll es liefern. Die Kaffeekette hat neue Snacks angekündigt, darunter eine Mini-Pizza, mehr Cookies, Muffins und Frühstückssandwiches. Starbucks testet sie im Geschäftsjahr 2027, je nach Test in unterschiedlichen Cafés. Einige Produkte starten schon im Januar, weitere folgen im Lauf des Jahres. Für Anleger ist das mehr als eine neue Speisekarte: Das Essen soll die Auslastung der Filialen jenseits des Morgengeschäfts erhöhen, und das ist ein Hebel, den Konzernchef Brian Niccol seit seinem Amtsantritt im Herbst 2024 bearbeitet. Die Aktie hat vieles davon schon vorweggenommen.
+Starbucks sucht sein nächstes Wachstum im Nachmittag, und das Essen soll es liefern. Die Kaffeekette hat neue Snacks angekündigt, darunter Pizza-Bites, neue Egg-Bites-Sorten, Cookies, Muffins und Frühstückssandwiches. Starbucks testet sie im Geschäftsjahr 2027, je nach Test in unterschiedlichen Cafés. Einige Produkte starten schon im Januar, weitere folgen im Lauf des Jahres. Für Anleger ist das mehr als eine neue Speisekarte: Das Essen soll die Auslastung der Filialen jenseits des Morgengeschäfts erhöhen, und das ist ein Hebel, den Konzernchef Brian Niccol seit seinem Amtsantritt im Herbst 2024 bearbeitet. Die Aktie hat vieles davon schon vorweggenommen.
 
 !!! kurz "Kurz gesagt"
-    **Neues Angebot:** Mini-Pizza, Protein-Pfannkuchen, Dips und herzhafte Snacks sowie neue Varianten von Egg Bites und Frühstückssandwiches. Ein Teil startet im Januar, der Rest später im Jahr.
-    **Zahlen:** Essen macht rund ein Viertel des Umsatzes in den US-Cafés aus. Das US-Geschäft mit Speisen ist rund 6 Milliarden Dollar groß und hat sich seit 2020 verdoppelt.
+    **Neues Angebot:** Pizza-Bites, neue Egg Bites und Pockets, Cookies und Muffins, Dips und Snacks junger Marken sowie neue Frühstückssandwiches. Ein Teil startet im Januar, der Rest später im Jahr.
+    **Zahlen:** Essen macht rund ein Viertel des Umsatzes in den US-Cafés aus und fast 30 % des Morgengeschäfts. Das US-Geschäft mit Speisen ist rund 6 Milliarden Dollar groß und hat sich seit 2020 verdoppelt.
     **Bewertung:** Die Aktie liegt 2026 gut ein Viertel im Plus und kostet das 49-Fache des Gewinns. Die Dividendenrendite beträgt 2,3 Prozent.
 
 ## Warum der Nachmittag zählt
 
 Das Geschäft von Starbucks lebt vom Morgen. Wer um 8 Uhr Kaffee holt, kommt am Nachmittag selten wieder, und genau dort sitzen die Wettbewerber: Kleinere Ketten wie Dutch Bros verkaufen nach dem Mittagessen vor allem Getränke zum Mitnehmen. Starbucks setzt dagegen auf eine Mischung aus Getränken und Snacks. Dahinter steht ein Marktumfeld, in dem viele Amerikaner mehrere kleine Mahlzeiten statt eines großen Essens zu sich nehmen. Der Markt für Snacks in den USA wird auf rund 180 Milliarden Dollar geschätzt, und mehr Restaurants stellen ihre Karte auf kleinere Portionen und eiweißreiche Gerichte um, auch weil Abnehmspritzen wie die GLP-1-Präparate den Appetit senken.
 
-Neu ist die Idee nicht. Schon zu Jahresbeginn hat Starbucks die Nachmittagskarte um Energy-Getränke, Matcha und herzhafte Kleinigkeiten erweitert und die digitalen Menütafeln auf Tageszeiten umgestellt. Das Essen kommt jetzt als nächster Schritt dazu. Dana Pellicano, bei Starbucks für das globale Menü zuständig, nennt es einen der wichtigsten Wachstumstreiber des Konzerns. Es soll tragbar sein, in der Hand gegessen werden können und satt machen, ohne dass ein Café zum Restaurant wird. Die Pizza kommt als kleines Stück zum Mitnehmen, eine Scheibe wie in der Pizzeria soll es ausdrücklich nicht geben. Dazu sollen herzhafte Häppchen, Dips und verpackte Snacks junger Marken kommen, und im frühen Jahr 2027 gibt es mehr Grilled-Cheese-Sorten. Welche Produkte es am Ende in die Karte schaffen, entscheiden die Tests.
+Neu ist die Idee nicht. Schon zu Jahresbeginn hat Starbucks die Nachmittagskarte um Energy-Getränke, Matcha und herzhafte Kleinigkeiten erweitert und die digitalen Menütafeln auf Tageszeiten umgestellt. Das Essen kommt jetzt als nächster Schritt dazu. Dana Pellicano, bei Starbucks für das globale Menü zuständig, nennt es einen der wichtigsten Wachstumstreiber des Konzerns und fast 30 % des Morgengeschäfts in den USA. Es soll tragbar sein, in der Hand gegessen werden können und satt machen, ohne dass ein Café zum Restaurant wird. Die Pizza kommt als kleines Stück zum Mitnehmen, eine Scheibe wie in der Pizzeria soll es ausdrücklich nicht geben. Dazu sollen herzhafte Häppchen, Dips und verpackte Snacks junger Marken kommen, und im frühen Jahr 2027 gibt es mehr Grilled-Cheese-Sorten. Welche Produkte es am Ende in die Karte schaffen, entscheiden die Tests.
+
+![Grilled-Cheese-Sandwich und Iced Matcha an einem Holztisch](/assets/magazin/starbucks-food-grilled-cheese.jpg)
+*Foto: Starbucks. Das Sourdough Grilled Cheese ist ein Kundenliebling, im Frühjahr kommen weitere Sorten.*
+
+Die Neuheiten reichen von herzhaft bis süß. Bei den Backwaren testet Starbucks Chocolate Chunk Cookie, Double Chocolate Brownie Cookie und Cinnamon Coffee Cake Muffin, bei den Snacks die Egg Bites und Pockets in neuen Geschmacksrichtungen. Dazu kommen Kleinigkeiten zum Mitnehmen wie die Mini Maple Protein Pancakes.
+
+![Mini Maple Protein Pancakes in einer Starbucks-Tüte, dazu ein Becher](/assets/magazin/starbucks-food-mini-pancakes.jpg)
+*Foto: Starbucks. Mini Maple Protein Pancakes zum Mitnehmen.*
+
+![Cookie Butter Bite auf einem Teller](/assets/magazin/starbucks-food-cookie-butter-bite.jpg)
+*Foto: Starbucks. Cookie Butter Bite aus der Bäckerei.*
 
 ![Starbucks-Mitarbeiter serviert Kaffee und Gebäck an einem Holztisch](/assets/magazin/starbucks-nachmittag-gebaeck-service.jpg)
 *Foto: Starbucks. Gebäck zum Kaffee: Das Essen macht bereits rund ein Viertel des Umsatzes in den US-Cafés aus.*
@@ -109,7 +120,7 @@ Der Vergleich zeigt, wie hoch die Erwartungen sind: Keine der Restaurantketten w
 ## Quellen
 
 - Starbucks, 29.10.2026: Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026
-- Starbucks, 29.12.2026: Blogbeitrag zu den neuen Speisen im Geschäftsjahr 2027
+- Starbucks, 29.12.2026: Blogbeitrag von Dana Pellicano „Inside Starbucks food strategy: What's coming to the menu in 2027“
 - CNBC, 29.12.2026 und 15.12.2026: Berichte zu den Food-Tests und zum Interview mit Brian Niccol
 - Wall Street Journal, 30.12.2026: Berichterstattung zum Speisenangebot und zum Umbau der Cafés
 - Aktien-Hub: Kennzahlen, SEC-Jahresdaten und Kursdaten (aggregiert)
