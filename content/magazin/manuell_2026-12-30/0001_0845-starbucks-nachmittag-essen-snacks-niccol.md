@@ -7,7 +7,7 @@ author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Divide
 category: Analyse
 typ: artikel
 vorschau: ja
-quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026, 29. Oktober 2026), Wall Street Journal (30. Dezember 2026), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
+quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026, 29. Oktober 2026), Starbucks (Blogbeitrag vom 29. Dezember 2026), CNBC (29. und 15. Dezember 2026), Wall Street Journal (30. Dezember 2026), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Starbucks Corporation"
 logo_symbol: SBUX
 logo_file: assets/logos/sbux.png
@@ -22,7 +22,7 @@ story_portrait: assets/magazin/brian-niccol-starbucks.png
 story_kopf: "Starbucks: Essen im Fokus"
 story_text: "Starbucks will den Nachmittag erobern: Mini-Pizza, Protein-Pfannkuchen, neue Cookies und Sandwiches sollen ab Januar zusätzliche Kunden bringen. Das Essensgeschäft in den USA ist rund 6 Milliarden Dollar groß und hat sich seit 2020 verdoppelt.\nEs steht ein großer Umbau dahinter: Rund 2.000 der 10.000 US-Cafés sollen im nächsten Jahr renoviert werden, mit mehr Personal und Sitzplätzen.\nDie Aktie hat 2026 um gut ein Viertel zugelegt und kostet das 49-Fache des Gewinns. Das Wachstum muss die Bewertung erst noch rechtfertigen."
 ---
-Starbucks sucht sein nächstes Wachstum im Nachmittag, und das Essen soll es liefern. Die Kaffeekette hat neue Snacks angekündigt, darunter eine Mini-Pizza, mehr Cookies, Muffins und Frühstückssandwiches. Einige Produkte kommen im Januar in die Cafés, weitere folgen im Lauf des Jahres 2027. Für Anleger ist das mehr als eine neue Speisekarte: Das Essen soll die Auslastung der Filialen jenseits des Morgengeschäfts erhöhen, und das ist ein Hebel, den Konzernchef Brian Niccol seit seinem Amtsantritt im Herbst 2024 bearbeitet. Die Aktie hat vieles davon schon vorweggenommen.
+Starbucks sucht sein nächstes Wachstum im Nachmittag, und das Essen soll es liefern. Die Kaffeekette hat neue Snacks angekündigt, darunter eine Mini-Pizza, mehr Cookies, Muffins und Frühstückssandwiches. Starbucks testet sie im Geschäftsjahr 2027, je nach Test in unterschiedlichen Cafés. Einige Produkte starten schon im Januar, weitere folgen im Lauf des Jahres. Für Anleger ist das mehr als eine neue Speisekarte: Das Essen soll die Auslastung der Filialen jenseits des Morgengeschäfts erhöhen, und das ist ein Hebel, den Konzernchef Brian Niccol seit seinem Amtsantritt im Herbst 2024 bearbeitet. Die Aktie hat vieles davon schon vorweggenommen.
 
 !!! kurz "Kurz gesagt"
     **Neues Angebot:** Mini-Pizza, Protein-Pfannkuchen, Dips und herzhafte Snacks sowie neue Varianten von Egg Bites und Frühstückssandwiches. Ein Teil startet im Januar, der Rest später im Jahr.
@@ -33,7 +33,7 @@ Starbucks sucht sein nächstes Wachstum im Nachmittag, und das Essen soll es lie
 
 Das Geschäft von Starbucks lebt vom Morgen. Wer um 8 Uhr Kaffee holt, kommt am Nachmittag selten wieder, und genau dort sitzen die Wettbewerber: Kleinere Ketten wie Dutch Bros verkaufen nach dem Mittagessen vor allem Getränke zum Mitnehmen. Starbucks setzt dagegen auf eine Mischung aus Getränken und Snacks. Dahinter steht ein Marktumfeld, in dem viele Amerikaner mehrere kleine Mahlzeiten statt eines großen Essens zu sich nehmen. Der Markt für Snacks in den USA wird auf rund 180 Milliarden Dollar geschätzt, und mehr Restaurants stellen ihre Karte auf kleinere Portionen und eiweißreiche Gerichte um, auch weil Abnehmspritzen wie die GLP-1-Präparate den Appetit senken.
 
-Neu ist die Idee nicht. Schon zu Jahresbeginn hat Starbucks die Nachmittagskarte um Energy-Getränke, Matcha und herzhafte Kleinigkeiten erweitert und die digitalen Menütafeln auf Tageszeiten umgestellt. Das Essen kommt jetzt als nächster Schritt dazu. Es soll tragbar sein, in der Hand gegessen werden können und satt machen, ohne dass ein Café zum Restaurant wird. Die Pizza kommt als kleines Stück zum Mitnehmen, eine Scheibe wie in der Pizzeria soll es ausdrücklich nicht geben.
+Neu ist die Idee nicht. Schon zu Jahresbeginn hat Starbucks die Nachmittagskarte um Energy-Getränke, Matcha und herzhafte Kleinigkeiten erweitert und die digitalen Menütafeln auf Tageszeiten umgestellt. Das Essen kommt jetzt als nächster Schritt dazu. Dana Pellicano, bei Starbucks für das globale Menü zuständig, nennt es einen der wichtigsten Wachstumstreiber des Konzerns. Es soll tragbar sein, in der Hand gegessen werden können und satt machen, ohne dass ein Café zum Restaurant wird. Die Pizza kommt als kleines Stück zum Mitnehmen, eine Scheibe wie in der Pizzeria soll es ausdrücklich nicht geben. Dazu sollen herzhafte Häppchen, Dips und verpackte Snacks junger Marken kommen, und im frühen Jahr 2027 gibt es mehr Grilled-Cheese-Sorten. Welche Produkte es am Ende in die Karte schaffen, entscheiden die Tests.
 
 ![Starbucks-Mitarbeiter serviert Kaffee und Gebäck an einem Holztisch](/assets/magazin/starbucks-nachmittag-gebaeck-service.jpg)
 *Foto: Starbucks. Gebäck zum Kaffee: Das Essen macht bereits rund ein Viertel des Umsatzes in den US-Cafés aus.*
@@ -46,6 +46,10 @@ Parallel investiert Niccol in die Läden selbst. Der Konzern steckt Hunderte Mil
 *Foto: Starbucks. Sitzplätze am Fenster gehören zum neuen Konzept der Cafés.*
 
 Dass nicht jedes Produkt zündet, zeigt das jüngste Beispiel. Das Sandwich mit geschmortem Rind und Käse, das im November in den Cafés debütierte, stieß bei einem Teil der Kunden auf Kritik, es habe zu wenig Fleisch gehabt. Verkauft hat es sich dennoch besser als geplant. Eine erste Bewährungsprobe für die neue Karte ist damit gemacht, auch wenn Zahlen zum Beitrag des Essens zum Gesamtergebnis nicht vorliegen.
+
+## Vom Sanierungs- zum Wachstumsplan
+
+Niccol hat den Kurswechsel Mitte Dezember im US-Börsensender CNBC selbst beschrieben: „Back to Starbucks“ sei als Sanierungsplan gestartet und sei jetzt klar ein Wachstumsplan. Er sieht Platz für 5.000 zusätzliche Filialen und will mehr Kunden am Nachmittag gewinnen. Kalte Getränke haben dort schon geholfen, der Umbau der Cafés soll diesen Schwung ergänzen. Beim Matcha spricht er von einem Geschäft in Milliardengröße. Das sind Absichten und Potenziale, keine Prognosen: Konkrete Zahlen zu Umsatz oder Gewinn aus dem Essen hat Starbucks bisher nicht genannt.
 
 ## Was dafür spricht, was dagegen
 
@@ -105,6 +109,8 @@ Der Vergleich zeigt, wie hoch die Erwartungen sind: Keine der Restaurantketten w
 ## Quellen
 
 - Starbucks, 29.10.2026: Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026
+- Starbucks, 29.12.2026: Blogbeitrag zu den neuen Speisen im Geschäftsjahr 2027
+- CNBC, 29.12.2026 und 15.12.2026: Berichte zu den Food-Tests und zum Interview mit Brian Niccol
 - Wall Street Journal, 30.12.2026: Berichterstattung zum Speisenangebot und zum Umbau der Cafés
 - Aktien-Hub: Kennzahlen, SEC-Jahresdaten und Kursdaten (aggregiert)
 
