@@ -11,16 +11,15 @@ logo_name: "Reckitt"
 logo_symbol: RKT.L
 logo_file: assets/logos/rkt-l.png
 logo_domain: reckitt.com
-foto_fokus: "baby formula, infant nutrition, hospital neonatal, baby bottle, pharmacy shelf"
-foto_branche: "Konsumgüter, Gesundheit"
+image: assets/magazin/reckitt-enfamil-aufmacher.jpg
+image_alt: "Zwei Dosen Enfamil NeuroPro Frühkindernahrung in einem Supermarktregal"
+image_credit: "Foto: Mike Mozart (Flickr, CC BY 2.0)"
+image_source: https://www.flickr.com/photos/jeepersmedia/
+image_artist_url: https://www.flickr.com/photos/jeepersmedia/
+image_lizenz: "Foto von Mike Mozart auf Flickr, von Divi bereitgestellt; Creative-Commons-Lizenz (CC BY 2.0) bitte auf der Flickr-Seite bestätigen"
 story_chart: assets/magazin/reckitt-kurs-monat-2026-12-30.png
 story_kopf: "Reckitt: 80 % der Klagen erledigt"
 story_text: "Reckitt legt den Streit um Frühchennahrung von Mead Johnson bei: Der Vergleich über bis zu 425 Millionen Dollar erledigt mehr als 80 Prozent der eingereichten Klagen in den USA.\nIm März 2024 löste ein erstes Urteil über 60 Millionen Dollar den schlechtesten Börsentag der Firmengeschichte aus, die Aktie fiel über 15 Prozent. Inzwischen wurde das Urteil aufgehoben, und Mead Johnson gewann mehrere Verfahren.\nOffen bleiben rund 600 Fälle, die Aktienrückkäufe ruhen. Die Aktie ist mit einem KGV von 11 günstig, aber China hat die Prognose zuletzt zweimal gedrückt."
-image: https://images.unsplash.com/photo-1745420052527-a75fcc6aba58?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8M3x8aW5mYW50JTIwbnV0cml0aW9uJTIwcGFja2FnaW5nJTIwZmFjaWxpdHklMjBtYWNoaW5lcnl8ZW58MXwwfHx8MTc5ODY2MTU4Mnww&ixlib=rb-4.1.0&w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg
-image_alt: "Foto zum Thema: Bottles being filled on an automated production line"
-image_credit: "Foto: Mina Rad auf Unsplash"
-image_source: https://unsplash.com/photos/bottles-being-filled-on-an-automated-production-line-GiuvVfcNFzY?utm_source=dividenden-rechner&utm_medium=referral
-image_artist_url: https://unsplash.com/@miinrad?utm_source=dividenden-rechner&utm_medium=referral
 ---
 Reckitt hat sich im Streit um Frühchennahrung von Mead Johnson in den USA geeinigt. Der Konzern aus Großbritannien, zu dem Dettol, Durex, Finish, Lysol, Mucinex und Nurofen gehören, zahlt bis zu 425 Millionen Dollar und erledigt damit mehr als 80 Prozent der eingereichten Klagen. Es geht um die Darmerkrankung NEC bei Frühgeborenen, für die Kläger die Spezialnahrung der Tochterfirma verantwortlich machen. Reckitt weist das weiter zurück. Die Aktie legte nach der Mitteilung im Handelsverlauf rund zwei Prozent zu.
 
