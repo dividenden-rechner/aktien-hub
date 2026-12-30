@@ -1009,12 +1009,12 @@
     {
      "anbieter": "UnitPlus",
      "etf_name": "JPMorgan All Country Research Enhanced Index Equity Active UCITS ETF",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000T4LTZ00",
+     "wkn": "A40FFA",
      "depottyp": "UnitPlus Comfort (Standarddepot)",
      "quelle": "https://unitplus.eu/altersvorsorgedepot",
      "stand": "2026-12",
-     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Aktien-Baustein von Comfort; ISIN/WKN im Dokument nicht genannt."
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Aktien-Baustein von Comfort; ISIN/WKN im Dokument nicht genannt. EUR-Variante nach Vorgabe angenommen (USD-Klasse wäre IE000A7N3IV0). Stand 30.12.2026 per Suche."
     },
     {
      "anbieter": "UnitPlus",
@@ -1039,32 +1039,32 @@
     {
      "anbieter": "UnitPlus",
      "etf_name": "JPMorgan Global REI Equity Active UCITS ETF",
-     "isin": "",
+     "isin": "IE0005MWBFR7",
      "wkn": "",
      "depottyp": "UnitPlus ZukunftPlus",
      "quelle": "https://unitplus.eu/altersvorsorgedepot",
      "stand": "2026-12",
-     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 20,00 %; ISIN/WKN im Dokument nicht genannt."
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 20,00 %; ISIN/WKN im Dokument nicht genannt. EUR-Variante nach Vorgabe angenommen; ISIN laut zwei Datenquellen (Eulerpool, Borsa Italiana). Stand 30.12.2026 per Suche."
     },
     {
      "anbieter": "UnitPlus",
      "etf_name": "JPMorgan Global EM REI Equity Active UCITS ETF",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE0006SEWKA2",
+     "wkn": "A40JGB",
      "depottyp": "UnitPlus ZukunftPlus",
      "quelle": "https://unitplus.eu/altersvorsorgedepot",
      "stand": "2026-12",
-     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 13,00 %; ISIN/WKN im Dokument nicht genannt."
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 13,00 %; ISIN/WKN im Dokument nicht genannt. EUR-Variante nach Vorgabe angenommen. Stand 30.12.2026 per Suche."
     },
     {
      "anbieter": "UnitPlus",
      "etf_name": "JPMorgan Europe REI Equity Active UCITS ETF",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE00BF4G7183",
+     "wkn": "A2DWM4",
      "depottyp": "UnitPlus ZukunftPlus",
      "quelle": "https://unitplus.eu/altersvorsorgedepot",
      "stand": "2026-12",
-     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 11,50 %; ISIN/WKN im Dokument nicht genannt."
+     "anmerkung": "ISIN fehlt: Name aus dem Anbieter-PDF 'Das UnitPlus Altersvorsorgedepot im Detail' (Stand: Dezember 2026), Gewichtung 11,50 %; ISIN/WKN im Dokument nicht genannt. EUR-Variante nach Vorgabe angenommen. Stand 30.12.2026 per Suche."
     },
     {
      "anbieter": "UnitPlus",
