@@ -128,8 +128,8 @@ CSS = """<style>
 .av-title{font-size:clamp(1.55rem,4.6vw,2.1rem);line-height:1.2;margin:18px 0 10px}
 .av-teaser{font-size:1.06rem;line-height:1.6;color:#33414d;margin:0 0 16px}
 .av-kurz{background:#f0f8f3;border:1px solid #bfe0cd;border-left:5px solid #1a7f4b;border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 26px}
-.av-kurz-t{font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#1a7f4b;margin-bottom:6px}
-.av-kurz ol{margin:0;padding-left:20px}.av-kurz li{margin:6px 0;line-height:1.4}.av-kurz li a{font-weight:600;color:#14202b}
+.av-kurz-t{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#1a7f4b;margin-bottom:6px}
+.av-kurz ol{margin:0;padding-left:20px}.av-kurz li{margin:6px 0;line-height:1.4;font-size:.86rem}.av-kurz li a{font-weight:600;color:#14202b}
 .av-kurz li span{display:block;font-size:.88rem;color:#5b6874}.av-kurz-s{font-size:.8rem;color:#5b6874;margin-top:8px}
 .tool h2#h-altersvorsorgedepot{font-size:1.45rem;margin-top:6px}.av-x{display:none}.av-mehr{display:block;width:100%;margin:10px 0 4px;padding:10px;border:1px solid #bfe0cd;background:#f0f8f3;color:#1a7f4b;font-weight:600;border-radius:10px;cursor:pointer;font-size:.95rem}
 .av-acc>div{padding:0 0 12px}.av-acc>div p{line-height:1.6;margin:8px 0}.av-unten{margin-top:28px}.av-links{font-size:.92rem;margin-top:16px}
