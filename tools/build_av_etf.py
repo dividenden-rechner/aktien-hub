@@ -62,23 +62,36 @@ def block(d):
     daten = json.dumps({"zeilen": zeilen, "stichworte": STICHWORTE, "stand": stand}, ensure_ascii=False)
     daten = daten.replace("</", "<\\/")  # JSON darf kein </script> enthalten
     chips = "".join(
-        f'<button type="button" class="etf-chip" data-stichwort="{esc(k)}">{esc(k)}</button>' for k in STICHWORTE
+        f'<button type="button" class="etf-chip" data-stichwort="{esc(k)}" aria-pressed="false">{esc(k)}</button>' for k in STICHWORTE
     )
     anbieter_ohne = sum(1 for a in d["anbieter"] if not a.get("etfs"))
     return f"""{START}
-<style>.etf-karten{{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;max-width:100%}}.etf-karte{{border:1px solid #ddd;padding:10px 12px;font-size:14px;line-height:1.4;box-sizing:border-box;min-width:0}}.etf-kopf{{display:flex;gap:10px;align-items:center;margin-bottom:6px}}.etf-logo{{width:32px;height:32px;object-fit:contain;border:1px solid #eef1f4;background:#fff;border-radius:6px;padding:2px;flex:none}}.etf-karte ul{{margin:0;padding:0;list-style:none}}.etf-karte li{{border-top:1px solid #eee;padding:6px 0}}.etf-karte small{{color:#666;display:block}}.etf-chips{{display:flex;flex-wrap:wrap;gap:6px}}.etf-chip{{border:1px solid #2e7d4f;background:#fff;color:#2e7d4f;padding:4px 10px;cursor:pointer;font:inherit}}.etf-chip[aria-pressed="true"]{{background:#99e6b1}}</style>
-<section id="etf-suche"><h2>ETF-Suche: Welcher Anbieter hat meinen ETF im Altersvorsorgedepot?</h2>
-<p>Gib einen Namen, eine ISIN oder eine WKN ein, oder wähle ein Stichwort. Angezeigt werden alle Anbieter, die den ETF laut Quelle im Altersvorsorgedepot anbieten. Eine Rangliste gibt es nicht, und es ist keine Anlageberatung.</p>
+<style>
+.etf-chips{{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 4px;font-size:.84rem}}
+.etf-chip{{border:0;border-bottom:2px solid transparent;background:none;padding:4px 0;cursor:pointer;color:#5b6874;font:inherit}}
+.etf-chip[aria-pressed="true"]{{color:#1a7f4b;border-bottom-color:#1a7f4b;font-weight:600}}
+.etf-t{{width:100%;min-width:600px;border-collapse:separate;border-spacing:0;font-size:.86rem;line-height:1.4;color:#33414d}}
+.etf-t th,.etf-t td{{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #eef1f4}}
+.etf-t thead th{{background:#f6f8fa;font-size:.74rem;font-weight:600;color:#5b6874;text-transform:uppercase;letter-spacing:.03em}}
+.etf-t tbody tr:last-child td{{border-bottom:0}}
+.etf-t .etf-anb{{display:flex;gap:10px;align-items:center}}
+.etf-t .etf-anb small{{display:block;color:#6b7782;font-size:.78rem}}
+.etf-t .etf-logo{{width:24px;height:24px;object-fit:contain;border-radius:6px;border:1px solid #eef1f4;background:#fff;padding:2px;flex:none}}
+.etf-t .etf-hinweis{{font-size:.8rem;color:#5b6874;margin-top:2px}}
+</style>
+<section id="etf-suche" class="av-finder" aria-labelledby="h-etf-suche">
+<h2 id="h-etf-suche">ETF suchen: Wer bietet ihn im Altersvorsorgedepot an?</h2>
+<p class="av-sub">Gib Name, ISIN oder WKN ein oder wähle ein Stichwort. Die Liste zeigt die Anbieter, die den ETF laut Quelle führen. Keine Rangliste, keine Anlageberatung.</p>
 <div class="form-container"><div class="form-group"><label for="etf-q">Name, ISIN oder WKN</label><input id="etf-q" type="search" autocomplete="off" placeholder="z. B. Vanguard FTSE All-World oder IE00BK5BQT80"></div></div>
-<p class="etf-chips">{chips}</p>
-<p id="etf-treffer" aria-live="polite"></p>
-<div id="etf-karten" class="etf-karten" aria-live="polite"></div>
+<div class="etf-chips" role="group" aria-label="Stichworte">{chips}</div>
+<p class="av-count" id="etf-treffer" aria-live="polite"></p>
+<div class="av-tablewrap" id="etf-wrap" hidden><table class="etf-t"><thead><tr><th>Anbieter</th><th>Depot</th><th>ETF</th><th>ISIN / WKN</th><th>Quelle</th></tr></thead><tbody id="etf-zeilen"></tbody></table></div>
 <p class="hint">Stand der Daten: {esc(stand)}. {anbieter_ohne} Anbieter haben keine ETF-Liste veröffentlicht und erscheinen hier nicht. Quellen sind Anbieterseiten und, wo ein Anbieter keine eigene Liste nennt, Presse- und Vergleichsseiten. Keine Anlageberatung, keine Empfehlung.</p>
 <script type="application/json" id="etf-data">{daten}</script>
 <script>
 (function(){{
 var D=JSON.parse(document.getElementById("etf-data").textContent);
-var q=document.getElementById("etf-q"),tb=document.getElementById("etf-karten"),info=document.getElementById("etf-treffer");
+var q=document.getElementById("etf-q"),tb=document.getElementById("etf-zeilen"),info=document.getElementById("etf-treffer"),wrap=document.getElementById("etf-wrap");
 var aktiv=null;
 function norm(s){{return (s||"").toLowerCase().replace(/[^a-z0-9]/g,"");}}
 function treffer(z,s){{
@@ -92,39 +105,30 @@ function stichwortOk(z,k){{
   if(!k) return true;
   return (D.stichworte[k]||[]).some(function(b){{return z.k.indexOf(b)>=0;}});
 }}
+function el(t,txt){{var e=document.createElement(t);if(txt!==undefined)e.textContent=txt;return e;}}
 function zeige(){{
-  var s=q.value, rows=(s||aktiv) ? D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}}) : [];
+  var s=q.value, aktiv_=(s||aktiv);
+  var rows=aktiv_ ? D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}}) : [];
   tb.innerHTML="";
-  var gruppen={{}}, reihe=[];
+  wrap.hidden = !aktiv_;
   rows.forEach(function(z){{
-    if(!gruppen[z.a]){{gruppen[z.a]={{d:z.d,liste:[]}};reihe.push(z.a);}}
-    gruppen[z.a].liste.push(z);
+    var tr=el("tr");
+    var td1=el("td");var box=el("div");box.className="etf-anb";
+    if(z.d){{var img=el("img");img.className="etf-logo";img.alt="";img.width=24;img.height=24;img.loading="lazy";img.src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://"+z.d+"&size=64";img.onerror=function(){{img.style.visibility="hidden";}};box.appendChild(img);}}
+    var nm=el("span",z.a);box.appendChild(nm);td1.appendChild(box);tr.appendChild(td1);
+    tr.appendChild(el("td",z.t||"nicht genannt"));
+    var td3=el("td",z.n);if(z.m){{td3.appendChild(el("div",z.m)).className="etf-hinweis";}}tr.appendChild(td3);
+    tr.appendChild(el("td",[z.i,z.w].filter(Boolean).join(" / ")||"nicht genannt"));
+    var td5=el("td");if(z.q){{var a=el("a","Quelle");a.href=z.q;a.rel="noopener";a.target="_blank";td5.appendChild(a);}}tr.appendChild(td5);
+    tb.appendChild(tr);
   }});
-  reihe.forEach(function(name){{
-    var g=gruppen[name];
-    var k=document.createElement("article");k.className="etf-karte";
-    var kopf=document.createElement("div");kopf.className="etf-kopf";
-    if(g.d){{var img=document.createElement("img");img.className="etf-logo";img.alt="";img.width=32;img.height=32;img.loading="lazy";img.src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://"+g.d+"&size=64";img.onerror=function(){{img.style.visibility="hidden";}};kopf.appendChild(img);}}
-    var h=document.createElement("strong");h.textContent=name;kopf.appendChild(h);k.appendChild(kopf);
-    var ul=document.createElement("ul");
-    g.liste.forEach(function(z){{
-      var li=document.createElement("li");
-      var n=document.createElement("span");n.textContent=z.n;li.appendChild(n);
-      var sm=document.createElement("small");sm.textContent=[z.t,[z.i,z.w].filter(Boolean).join(" / ")].filter(Boolean).join(" · ");li.appendChild(sm);
-      if(z.m){{var m=document.createElement("small");m.textContent=z.m;li.appendChild(m);}}
-      if(z.q){{var a=document.createElement("a");a.href=z.q;a.rel="noopener";a.target="_blank";a.textContent="Quelle";a.style.fontSize="12px";li.appendChild(a);}}
-      ul.appendChild(li);
-    }});
-    k.appendChild(ul);
-    tb.appendChild(k);
-  }});
-  info.textContent = (s||aktiv) ? (rows.length+" ETF-Angebote bei "+reihe.length+" Anbietern") : "Gib einen Suchbegriff ein oder wähle ein Stichwort.";
+  info.textContent = aktiv_ ? (rows.length+" ETF-Angebote bei "+new Set(rows.map(function(z){{return z.a;}})).size+" Anbietern") : "";
 }}
 q.addEventListener("input",zeige);
 document.querySelectorAll(".etf-chip").forEach(function(b){{
   b.addEventListener("click",function(){{
     var k=b.getAttribute("data-stichwort");
-    aktiv = (aktiv===k)? null : k;
+    aktiv=(aktiv===k)?null:k;
     document.querySelectorAll(".etf-chip").forEach(function(x){{x.setAttribute("aria-pressed", x.getAttribute("data-stichwort")===aktiv?"true":"false");}});
     zeige();
   }});
