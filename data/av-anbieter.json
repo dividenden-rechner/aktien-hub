@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "stand": "2026-11-21",
- "geprueft": "2026-12-28",
+ "stand": "2026-12-30",
+ "geprueft": "2026-12-30",
  "hinweis": "Alle Angaben sind Ankündigungen der Anbieter und stehen unter dem Vorbehalt der Zertifizierung durch das Bundeszentralamt für Steuern. Effektivkosten inklusive Spreads, Transaktions-, Abschluss- und Vertriebskosten nennen die wenigsten Anbieter.",
  "zertifizierung": "Die Liste der erteilten Zertifikate des Bundeszentralamts für Steuern konnte bei dieser Prüfung nicht abgerufen werden. Deshalb steht hier bei keinem Angebot ein Zertifizierungsstand. Angaben von Drittseiten wurden nicht übernommen.",
  "marktbenchmark": {
@@ -449,6 +449,83 @@
    "typ": "primaer",
    "datum": null,
    "abgerufen": "2026-11-21"
+  },
+  "comdirect-std": {
+   "titel": "comdirect: Altersvorsorgedepot Standard",
+   "url": "https://www.comdirect.de/altersvorsorge/altersvorsorgedepot-standard.html",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "oskar-avd": {
+   "titel": "OSKAR: Altersvorsorgedepot",
+   "url": "https://www.oskar.de/altersvorsorgedepot/",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "oskar-kosten": {
+   "titel": "OSKAR: Kosten",
+   "url": "https://www.oskar.de/kosten/",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "finvest": {
+   "titel": "Finanzen invest: Altersvorsorgedepot",
+   "url": "https://www.finanzeninvest.de/altersvorsorgedepot/",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "finvest-pm": {
+   "titel": "Finanzen invest: Pressemitteilung zu fünf Standarddepots",
+   "url": "https://www.finanzen.net/presse/red/finanzen-invest-startet-altersvorsorgedepot-mit-fuenf-standarddepots-und-erstattet-bei-welt-start-die-ter-bis-2030-16109637",
+   "typ": "primaer",
+   "datum": "2026-12-08",
+   "abgerufen": "2026-12-30"
+  },
+  "tp-seite": {
+   "titel": "Traders Place: Altersvorsorgedepot und Teilnahmebedingungen",
+   "url": "https://tradersplace.de/angebot/uebersicht/altersvorsorgedepot",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "allianz-kosten": {
+   "titel": "ETF-Förderrente: Allianz legt Kosten offen",
+   "url": "https://www.etf-foerderrente.de/news/allianz-kosten-altersvorsorgedepot/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "allianz-fonds": {
+   "titel": "Allianz: Produktübersicht für Vermittler (PDF)",
+   "url": "https://www.fondsfinanz.de/filepool/unlocked/leben/avd/gesellschaften/allianz_produkt%C3%BCbersicht_avd.pdf",
+   "typ": "primaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "coba-presse": {
+   "titel": "reisetopia: Altersvorsorgedepot Vergleich",
+   "url": "https://reisetopia.de/geldanlage/depot/altersvorsorgedepot-vergleich/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "consors-fokus": {
+   "titel": "finanzen.net: Altersvorsorgedepot-Vergleich",
+   "url": "https://www.finanzen.net/ratgeber/altersvorsorgedepot/altersvorsorgedepot-vergleich/",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
+  },
+  "lotse": {
+   "titel": "Vorsorgedepot-Lotse: Marktübersicht",
+   "url": "https://www.vorsorgedepot-lotse.de/en/altersvorsorgedepot-vergleich",
+   "typ": "sekundaer",
+   "datum": "",
+   "abgerufen": "2026-12-30"
   }
  },
  "anbieter": [
@@ -782,17 +859,25 @@
      "id": "flatex-plus",
      "name": "Standarddepot Plus",
      "art": "standard",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen laut Anbieter „rechtzeitig vor dem Start“",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0 € Depot- und Ordergebühr, Fondskosten höchstens 0,23 % p. a. (Angabe aus einer Marktübersicht)",
      "depot_text": "noch offen",
      "auswahl_text": "Aktien-Baustein, Anleihen plus Goldanteil",
      "hinweis": "",
-     "bestandteile": [],
-     "quellen": [
-      "flatex"
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.23,
+       "obergrenze": true,
+       "quelle": "lotse"
+      }
      ],
-     "im_rechner": true
+     "quellen": [
+      "flatex",
+      "lotse"
+     ],
+     "im_rechner": false
     },
     {
      "id": "flatex-flex",
@@ -944,18 +1029,33 @@
      "id": "tp-standard",
      "name": "Standarddepot (drei Modelle)",
      "art": "standard",
-     "pruefstatus": "secondary_lead",
+     "pruefstatus": "primary_verified",
      "konditionen": "teilweise",
-     "kosten_text": "Laut Presseberichten: ETF-Kosten bis mindestens Ende 2028 erstattet (bis 20.000 €), danach 0,08 bis 0,20 % TER. Vom Anbieter online nicht bestätigt gefunden.",
-     "depot_text": "Laut Presse 0 € Depot und Sparpläne, 0,95 € je Einzelorder unter 500 €",
+     "kosten_text": "ETF-Kosten bis 31.12.2028 zu 100 % erstattet, für bis zu 20.000 € Anlagevolumen. Danach zahlst du die TER der ETFs, laut Presse 0,08 bis 0,20 %.",
+     "depot_text": "0 € für Depot, Sparpläne und Orders im Standarddepot",
      "auswahl_text": "Drei Modelle (z. B. FTSE All-World)",
      "hinweis": "",
-     "bestandteile": [],
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": null,
+       "bedingung": "TER je ETF",
+       "quelle": "tp-seite"
+      },
+      {
+       "art": "ter_erstattung",
+       "voll": true,
+       "max_volumen": 20000,
+       "bis_kalender": "2028-12-31",
+       "quelle": "tp-seite"
+      }
+     ],
      "quellen": [
+      "tp-seite",
       "tp-mobiflip",
       "tp-reisetopia"
      ],
-     "im_rechner": false
+     "im_rechner": true
     }
    ]
   },
@@ -1261,14 +1361,22 @@
      "name": "Altersvorsorgedepot Standard",
      "art": "standard",
      "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen noch nicht veröffentlicht",
-     "depot_text": "noch offen",
-     "auswahl_text": "Vorgegebene Anlagelösung",
-     "hinweis": "",
-     "bestandteile": [],
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "ETF-Kosten 0,25 bis 0,40 % p. a., je nach Aufteilung. Wer E-Mail-Werbung erlaubt, zahlt effektiv 0,1 %; den Rest erstattet comdirect. Die Aktion gilt bis auf Weiteres und kann jederzeit enden.",
+     "depot_text": "0 € für Depot, Sparplan und Einmalzahlungen",
+     "auswahl_text": "comdirect All World ETF und comdirect Zins ETF, Aufteilung wählbar",
+     "hinweis": "Gerechnet wird mit 0,40 %, also ohne Werbeeinwilligung und ganz in Aktien.",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.4,
+       "obergrenze": true,
+       "bedingung": "0,25 bis 0,40 % je nach Aufteilung, ohne Werbeeinwilligung",
+       "quelle": "comdirect-std"
+      }
+     ],
      "quellen": [
-      "comdirect"
+      "comdirect-std"
      ],
      "im_rechner": true
     },
@@ -1277,14 +1385,14 @@
      "name": "Altersvorsorgedepot Flexibel",
      "art": "frei",
      "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen noch nicht veröffentlicht",
-     "depot_text": "noch offen",
-     "auswahl_text": "Mehr eigene Auswahl",
+     "konditionen": "teilweise",
+     "kosten_text": "Kosten je nach ETF oder Fonds",
+     "depot_text": "0 € Depotführung",
+     "auswahl_text": "Über 8.000 ETFs und Fonds",
      "hinweis": "",
      "bestandteile": [],
      "quellen": [
-      "comdirect"
+      "comdirect-std"
      ],
      "im_rechner": false
     }
@@ -1335,16 +1443,16 @@
      "art": "standard",
      "pruefstatus": "primary_verified",
      "konditionen": "veroeffentlicht",
-     "kosten_text": "ETF-Kosten 0,20 % (Aktien-ETF) und 0,10 % (Anleihen-ETF); ETF-Bonus erstattet sie 2027 bis 2030. Danach höchstens 0,20 % p. a.",
+     "kosten_text": "ETF-Kosten 0,22 % (Aktien-ETF) und 0,10 % (Anleihen-ETF); ETF-Bonus erstattet sie 2027 bis 2030. Danach höchstens 0,22 % p. a.",
      "depot_text": "0 € Depot- und Servicepauschale",
      "auswahl_text": "Aktien-ETF und Anleihen-ETF",
      "hinweis": "",
      "bestandteile": [
       {
        "art": "fund_ter",
-       "pct": 0.2,
+       "pct": 0.22,
        "obergrenze": true,
-       "quelle": "consors"
+       "quelle": "consors-fokus"
       },
       {
        "art": "ter_erstattung",
@@ -1355,7 +1463,8 @@
       }
      ],
      "quellen": [
-      "consors"
+      "consors",
+      "consors-fokus"
      ],
      "im_rechner": true
     },
@@ -1566,22 +1675,27 @@
      "art": "standard",
      "pruefstatus": "primary_verified",
      "konditionen": "veroeffentlicht",
-     "kosten_text": "Angestrebte Gesamtkosten rund 0,5 % p. a. inklusive Produkt- und Transaktionskosten und Spreads",
-     "depot_text": "Ab 25 € im Monat; kein freies Depot",
-     "auswahl_text": "ETF-Portfolio mit automatischer Umschichtung",
+     "kosten_text": "2027 nur Fondskosten von rund 0,25 %. Ab 1. Januar 2028 kommt eine Servicegebühr von 0,25 % dazu, zusammen 0,50 % p. a., jeweils zuzüglich Transaktionskosten.",
+     "depot_text": "Keine Servicegebühr im Kalenderjahr 2027. Mindestsparrate: Die Anbieterseite nennt 10 € und an anderer Stelle 25 € im Monat.",
+     "auswahl_text": "Ein weltweiter Aktien-ETF mit Nachhaltigkeitsfilter und ein währungsgesicherter Staatsanleihen-ETF, vier Mischungen",
      "hinweis": "",
      "bestandteile": [
       {
-       "art": "total_cost",
-       "pct": 0.5,
+       "art": "fund_ter",
+       "pct": 0.25,
        "ca": true,
-       "bedingung": "angestrebter Wert",
-       "quelle": "oskar"
+       "quelle": "oskar-avd"
+      },
+      {
+       "art": "service_fee",
+       "pct": 0.25,
+       "ab_kalender": "2028-01-01",
+       "quelle": "oskar-kosten"
       }
      ],
      "quellen": [
-      "oskar",
-      "oskar-std"
+      "oskar-avd",
+      "oskar-kosten"
      ],
      "im_rechner": true
     }
@@ -1599,17 +1713,24 @@
      "id": "allianz-standard",
      "name": "Altersvorsorge Standarddepot",
      "art": "standard",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen noch nicht veröffentlicht",
-     "depot_text": "noch offen",
-     "auswahl_text": "Zwei fest vorgegebene ETFs",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Laut Produktinformationsblatt 0,46 % Effektivkosten im Jahr, ohne Abschlusskosten. Das ist die Gesamtquote und damit nicht direkt mit reinen ETF-Kosten vergleichbar.",
+     "depot_text": "Online abschließbar",
+     "auswahl_text": "Vanguard FTSE Global All-Cap und Vanguard EUR Eurozone Government 1-3 Year Bond",
      "hinweis": "",
-     "bestandteile": [],
-     "quellen": [
-      "allianz-std"
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.46,
+       "quelle": "allianz-kosten"
+      }
      ],
-     "im_rechner": true
+     "quellen": [
+      "allianz-kosten",
+      "allianz-fonds"
+     ],
+     "im_rechner": false
     },
     {
      "id": "allianz-investflex",
@@ -1843,17 +1964,23 @@
      "id": "coba-avd",
      "name": "Altersvorsorgedepot",
      "art": "standard",
-     "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Konditionen noch nicht veröffentlicht",
-     "depot_text": "Online oder mit Beratung",
-     "auswahl_text": "noch offen",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektiv 0,8 % p. a. einschließlich Beratung, laut Presseberichten",
+     "depot_text": "Mit Beratung in der Filiale",
+     "auswahl_text": "Zwei aktiv gemanagte Fonds",
      "hinweis": "",
-     "bestandteile": [],
-     "quellen": [
-      "commerzbank"
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.8,
+       "quelle": "coba-presse"
+      }
      ],
-     "im_rechner": true
+     "quellen": [
+      "coba-presse"
+     ],
+     "im_rechner": false
     }
    ]
   },
@@ -2160,25 +2287,279 @@
   },
   {
    "id": "finanzennet",
-   "name": "finanzen.net zero",
+   "name": "Finanzen invest",
    "typ": "Neobroker",
-   "domain": "finanzen.net",
+   "domain": "finanzeninvest.de",
    "herkunft": "neu geprüft",
-   "hinweis": "",
+   "hinweis": "Früher finanzen.net zero.",
    "produkte": [
     {
-     "id": "fnz-avd",
-     "name": "Altersvorsorgedepot",
-     "art": "frei",
+     "id": "finvest-weltstart",
+     "name": "Standarddepot Welt Start",
+     "art": "standard",
      "pruefstatus": "primary_verified",
-     "konditionen": "offen",
-     "kosten_text": "Warteliste, Konditionen offen",
-     "depot_text": "noch offen",
-     "auswahl_text": "noch offen",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "ETF-Kosten von 0,09 % p. a. bis Ende 2030 vollständig erstattet, mit Sparplan. Danach nur noch bei mindestens zwölf Trades im Jahr im normalen Depot.",
+     "depot_text": "0 € für Depot und Sparplanausführung",
+     "auswahl_text": "Xtrackers MSCI AC World und Xtrackers II EUR Corporate Bond",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.09,
+       "quelle": "finvest"
+      },
+      {
+       "art": "ter_erstattung",
+       "voll": true,
+       "bis_kalender": "2030-12-31",
+       "quelle": "finvest-pm"
+      }
+     ],
+     "quellen": [
+      "finvest",
+      "finvest-pm"
+     ],
+     "im_rechner": true
+    },
+    {
+     "id": "fnz-avd",
+     "name": "Weitere Standarddepots (Megatrends, Research Choice, Fonds aktiv)",
+     "art": "standard",
+     "pruefstatus": "primary_verified",
+     "konditionen": "teilweise",
+     "kosten_text": "ETF- und Fondskosten von 0,12 bis 0,60 % p. a. je Baustein, keine Erstattung",
+     "depot_text": "0 € für Depot und Sparplanausführung",
+     "auswahl_text": "Je ein Aktien- und ein Anleihebaustein",
      "hinweis": "",
      "bestandteile": [],
      "quellen": [
-      "finanzennet"
+      "finvest"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "targobank",
+   "name": "TARGOBANK",
+   "typ": "Filialbank",
+   "domain": "targobank.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "targobank-avd",
+     "name": "Standarddepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "In den ersten zwei Jahren kostenfrei, danach 0,14 bis 0,15 % p. a.",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": 0.15,
+       "obergrenze": true,
+       "quelle": "lotse"
+      },
+      {
+       "art": "ter_erstattung",
+       "voll": true,
+       "bis_vertragsjahr": 2,
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "revolut",
+   "name": "Revolut",
+   "typ": "Neobank",
+   "domain": "revolut.com",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "revolut-avd",
+     "name": "Standarddepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0 % in den ersten sechs Jahren, danach die üblichen Fondskosten (Höhe nicht genannt)",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": null,
+       "quelle": "lotse"
+      },
+      {
+       "art": "ter_erstattung",
+       "voll": true,
+       "bis_vertragsjahr": 6,
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "justtrade",
+   "name": "justTRADE",
+   "typ": "Broker",
+   "domain": "justtrade.com",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "justtrade-avd",
+     "name": "AV-Depot Standard",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Bis Ende 2029 kostenfrei, ab 2030 0,15 % Depotgebühr plus Fondskosten (Höhe nicht genannt)",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "fund_ter",
+       "pct": null,
+       "quelle": "lotse"
+      },
+      {
+       "art": "ter_erstattung",
+       "voll": true,
+       "bis_kalender": "2029-12-31",
+       "quelle": "lotse"
+      },
+      {
+       "art": "custody_fee",
+       "pct": 0.15,
+       "ab_kalender": "2030-01-01",
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "ruv",
+   "name": "R+V",
+   "typ": "Versicherer",
+   "domain": "ruv.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "ruv-avd",
+     "name": "AltersvorsorgeDepot standard",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "Effektivkosten ab 0,73 % p. a., je nach Anlage und Laufzeit",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.73,
+       "ca": true,
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "barmeniagothaer",
+   "name": "BarmeniaGothaer",
+   "typ": "Versicherer",
+   "domain": "barmeniagothaer.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "barmeniagothaer-avd",
+     "name": "Standarddepot",
+     "art": "standard",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0,40 % p. a. auf das Guthaben plus 0,07 bis 0,29 % Fondskosten; 0,52 % Effektivkosten im Musterfall",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "total_cost",
+       "pct": 0.52,
+       "ca": true,
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
+     ],
+     "im_rechner": false
+    }
+   ]
+  },
+  {
+   "id": "ginmon",
+   "name": "Ginmon",
+   "typ": "Robo-Advisor",
+   "domain": "ginmon.de",
+   "herkunft": "Marktübersicht 30.12.2026",
+   "hinweis": "",
+   "produkte": [
+    {
+     "id": "ginmon-avd",
+     "name": "Ginmon AVD",
+     "art": "gesteuert",
+     "pruefstatus": "secondary_lead",
+     "konditionen": "veroeffentlicht",
+     "kosten_text": "0,49 % Verwaltungsgebühr plus 0,09 bis 0,15 % Fondskosten",
+     "depot_text": "Angabe aus einer Marktübersicht, beim Anbieter noch nicht geprüft",
+     "auswahl_text": "noch nicht geprüft",
+     "hinweis": "",
+     "bestandteile": [
+      {
+       "art": "management_fee",
+       "pct": 0.49,
+       "quelle": "lotse"
+      },
+      {
+       "art": "fund_ter",
+       "pct": 0.15,
+       "obergrenze": true,
+       "quelle": "lotse"
+      }
+     ],
+     "quellen": [
+      "lotse"
      ],
      "im_rechner": false
     }
@@ -2212,6 +2593,22 @@
   }
  ],
  "aenderungen": [
+  {
+   "datum": "2026-12-30",
+   "text": "comdirect, Finanzen invest (Welt Start) und Traders Place mit Anbieterangaben ergänzt."
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "OSKAR korrigiert: 2027 rund 0,25 %, ab 2028 zusammen 0,50 %."
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "Consorsbank Standarddepot Fokus: Aktien-ETF jetzt 0,22 % statt 0,20 %."
+  },
+  {
+   "datum": "2026-12-30",
+   "text": "Allianz, Commerzbank, flatex Plus, TARGOBANK, Revolut, justTRADE, R+V, BarmeniaGothaer und Ginmon aus Presse und Marktübersichten ergänzt, nicht im Rechner."
+  },
   {
    "datum": "2026-11-21",
    "text": "Anbieterliste vollständig neu geprüft, jedes Depotmodell einzeln erfasst, Kosten nach Bestandteilen und Zeiträumen getrennt."

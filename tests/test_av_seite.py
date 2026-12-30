@@ -128,34 +128,71 @@ class Browser(unittest.TestCase):
         page.wait_for_function("document.getElementById('av-k6') && document.getElementById('av-k6').textContent.trim() !== '–'")
         return ctx, page, errors
 
-    def test_handy_ohne_seitliches_ueberlaufen_und_tabelle_scrollbar(self):
+    def test_handy_ohne_seitliches_ueberlaufen_und_alles_sichtbar(self):
         ctx, page, errors = self.open(390, 844)
-        sw = page.evaluate("document.documentElement.scrollWidth")
-        self.assertLessEqual(sw, 391, "Seite darf auf dem Handy nicht seitlich überlaufen")
-        self.assertFalse(page.is_visible("#anbieter-bereich .av-tablewrap"), "Auf dem Handy stehen die Anbieter als Karten")
-        sc = page.evaluate("(()=>{var w=document.querySelector('#anbieter-bereich .av-cards');return [w.scrollWidth,w.clientWidth]})()")
-        self.assertGreater(sc[0], sc[1], "Karten lassen sich seitlich durchwischen")
+        self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 391, "Seite darf auf dem Handy nicht seitlich überlaufen")
+        self.assertGreaterEqual(page.evaluate("[...document.querySelectorAll('#avl .av-row')].filter(r=>r.offsetParent).length"), 8)
+        self.assertGreater(page.evaluate("[...document.querySelectorAll('#etf-treffer .av-row')].filter(r=>r.offsetParent).length"), 0, "ETF-Treffer sind auf dem Handy sichtbar")
+        page.click("#vergleich-rechner > summary")
+        self.assertTrue(page.is_visible("#av-rank .av-pick"), "Vergleich im Rechner ist auf dem Handy sichtbar")
+        page.click("#start-status summary")
+        self.assertTrue(page.is_visible("#start-status table"))
+        self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"), 391)
         self.assertEqual(errors, [])
         ctx.close()
 
-    def test_aufbau_kopf_uebersicht_rechner_hinweise(self):
+    def test_aufbau_und_navigation(self):
         ctx, page, errors = self.open(390, 844)
-        reihenfolge = page.evaluate("""() => ['h1.av-title', 'nav.av-kurz', '#anbieter', '#h-altersvorsorgedepot', '#gut-zu-wissen', '#ratgeber']
+        y = page.evaluate("""() => ['h1.av-title', '#anbieter', '#start-status', '#etf-suche', '#finder', '#h-altersvorsorgedepot', '#gut-zu-wissen', '#ratgeber']
             .map(s => { const e = document.querySelector(s); return e ? e.getBoundingClientRect().top + scrollY : -1 })""")
-        self.assertNotIn(-1, reihenfolge)
-        self.assertEqual(reihenfolge, sorted(reihenfolge), "Kopf, Inhalt, Übersicht, Rechner, Hinweise, Fragen in dieser Reihenfolge")
+        self.assertNotIn(-1, y)
+        self.assertEqual(y, sorted(y), "Überschrift zuerst, ETF-Suche unter den Anbietern")
         self.assertEqual(page.evaluate("document.querySelectorAll('h1').length"), 1)
-        # Inhaltsbox verlinkt auf vorhandene Ziele
-        for href in page.evaluate("Array.from(document.querySelectorAll('nav.av-kurz a')).map(a => a.getAttribute('href'))"):
+        for href in page.evaluate("Array.from(document.querySelectorAll('nav.av-nav a')).map(a => a.getAttribute('href'))"):
             self.assertTrue(page.evaluate(f"!!document.querySelector('{href}')"), href)
-        # Handy: alle Anbieter als Karten zum Durchwischen, Tabelle und Mehr-Knopf ausgeblendet
-        kart = "Array.from(document.querySelectorAll('.av-card')).filter(c => c.offsetParent !== null).length"
-        self.assertEqual(page.evaluate(kart), page.evaluate("document.querySelectorAll('.av-card').length"))
-        self.assertGreater(page.evaluate(kart), 0)
-        self.assertFalse(page.is_visible("#av-mehr"))
-        # Hinweise stecken in Akkordeons und sind zu
-        self.assertGreaterEqual(page.evaluate("document.querySelectorAll('#gut-zu-wissen details.av-acc').length"), 6)
         self.assertEqual(page.evaluate("document.querySelectorAll('#gut-zu-wissen details[open], #ratgeber details[open]').length"), 0)
+        self.assertEqual(errors, [])
+        ctx.close()
+
+    def test_bedienung_eingaben_und_tippflaechen(self):
+        ctx, page, _ = self.open(390, 844)
+        klein = page.evaluate("""() => [...document.querySelectorAll('.av-sec button,.av-sec select,.av-sec summary,.av-nav a,.tool button,.tool select,.tool input:not([type=checkbox]),.tool summary,.av-kap>summary')]
+            .filter(e => e.offsetParent && e.getBoundingClientRect().height < 43.5).map(e => e.outerHTML.slice(0, 90))""")
+        self.assertEqual(klein, [])
+        self.assertEqual(page.evaluate("[...document.querySelectorAll('.av-sec input:not([type=radio]),.av-sec select,.tool input:not([type=checkbox]),.tool select')].filter(e=>parseFloat(getComputedStyle(e).fontSize)<16).length"), 0, "unter 16 px zoomt iOS beim Tippen")
+        ctx.close()
+
+    def test_etf_suche_fuehrt_zum_anbieter_und_in_den_rechner(self):
+        ctx, page, errors = self.open(390, 844)
+        page.fill("#etf-q", "IE000X1GW0A7")
+        self.assertIn("Kein Anbieter", page.text_content("#etf-info"))
+        page.fill("#etf-q", "msci ac world")
+        self.assertIn("Finanzen invest", page.text_content("#etf-treffer"))
+        z = page.locator("#etf-treffer .av-row", has_text="Finanzen invest")
+        z.locator("summary").click()
+        z.locator(".av-btn").click()
+        page.wait_for_timeout(200)
+        self.assertTrue(page.evaluate("document.querySelector('#a-finvest-weltstart').open"))
+        page.click("#a-finvest-weltstart .av-btn.p")
+        page.wait_for_timeout(300)
+        self.assertIn("Finanzen invest", page.text_content("#av-basis"))
+        self.assertEqual(errors, [])
+        ctx.close()
+
+    def test_depot_finder_antwortet_auf_jede_auswahl(self):
+        ctx, page, errors = self.open(390, 844)
+        for a in ("standard", "gesteuert", "frei", "beratung"):
+            page.check(f"input[name=fa][value={a}]")
+            self.assertGreater(page.evaluate("document.querySelectorAll('#av-fin-liste .av-row').length"), 0, a)
+        page.check("input[name=fa][value=standard]")
+        page.check("input[name=fk][value=start]")
+        page.select_option("#av-fin-index", "ACWI")
+        t = page.text_content("#av-fin-liste")
+        self.assertIn("Consorsbank", t)
+        self.assertNotIn("ING", t)
+        page.click("#av-fin-akt button")
+        page.wait_for_timeout(300)
+        self.assertTrue(page.is_visible("#av-cmp"))
         self.assertEqual(errors, [])
         ctx.close()
 
@@ -206,23 +243,19 @@ class Browser(unittest.TestCase):
 
     def test_filter_und_sortierung(self):
         ctx, page, errors = self.open(1280, 900)
-        total = page.evaluate("document.querySelectorAll('#avl tr').length")
+        total = page.evaluate("document.querySelectorAll('#avl .av-row').length")
         page.select_option("#av-f-art", "standard")
-        arts = page.evaluate("Array.from(document.querySelectorAll('#avl tr')).filter(r=>!r.hidden).map(r=>r.dataset.art)")
+        page.click("#av-mehr")
+        arts = page.evaluate("Array.from(document.querySelectorAll('#avl .av-row')).filter(r=>!r.hidden).map(r=>r.dataset.art)")
         self.assertTrue(arts and all(a == "standard" for a in arts))
         self.assertIn(f"{len(arts)} von {total}", page.text_content("#av-count"))
-        page.check("#av-f-kosten")
-        dau = page.evaluate("Array.from(document.querySelectorAll('#avl tr')).filter(r=>!r.hidden).map(r=>r.dataset.dau)")
-        self.assertTrue(dau and all(d != "" for d in dau))
-        page.uncheck("#av-f-kosten")
         page.select_option("#av-f-art", "")
-        page.click("#avt .av-tab[data-s='sta']")
-        page.click("#avt .av-tab[data-s='dau']")
-        vals = page.evaluate("Array.from(document.querySelectorAll('#avl tr')).map(r=>r.dataset.dau)")
-        nums = [float(v) for v in vals if v != ""]
-        self.assertEqual(nums, sorted(nums))
-        self.assertTrue(all(v == "" for v in vals[len(nums):]), "offene Kosten stehen am Ende")
-        self.assertEqual(page.get_attribute("#avt .av-tab[data-s='dau']", "aria-pressed"), "true")
+        for s in ("sta", "dau"):
+            page.select_option("#av-sort", s)
+            vals = page.evaluate(f"Array.from(document.querySelectorAll('#avl .av-row')).map(r=>r.dataset.{s})")
+            nums = [float(v) for v in vals if v != ""]
+            self.assertEqual(nums, sorted(nums))
+            self.assertTrue(all(v == "" for v in vals[len(nums):]), "offene Kosten stehen am Ende")
         self.assertEqual(errors, [])
         ctx.close()
 
@@ -233,6 +266,7 @@ class Browser(unittest.TestCase):
         page.wait_for_timeout(300)
         n_jan = page.text_content("#av-k6")
         self.assertIn("N26", page.text_content("#av-basis"))
+        page.click("#av-annahmen > summary")
         page.fill("#av-open", "2027-07")
         page.dispatch_event("#av-open", "change")
         page.wait_for_timeout(300)

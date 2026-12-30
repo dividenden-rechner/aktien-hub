@@ -8,6 +8,10 @@ Seite: `altersvorsorgedepot/index.html` (live: https://www.dividenden-rechner.de
 | --- | --- |
 | `data/av-anbieter.json` | Alle Anbieter, Depotmodelle, Kostenbestandteile und Quellen (Schema 2) |
 | `tools/build_av.py` | Baut den Vergleich zwischen `<!--av-start-->` und `<!--av-end-->` (über dem Rechner) und das JSON `#av-data` für den Rechner |
+| `data/av-etf-angebot.json` | ETFs je Anbieter (ISIN, WKN, Depottyp, Quelle) |
+| `tools/build_av_etf.py` | Liefert den Abschnitt „Welche ETFs gibt es“; eingesetzt wird er von `build_av.py` |
+| `tools/av_bausteine/seite.css`, `seite.js` | Aussehen und Verhalten der ganzen Seite |
+| `tools/av_bausteine/rechner.html`, `finder.html`, `startstatus.html` | Rechnerformular, Depot-Finder, Starttermine |
 | `assets/rechner.js` | Rechner; Kostenmodell `avKostenAm`, `avKostenFn`, `avKennzahlen`, Fördermathematik `avdCalc`, `zulage` |
 | `tools/av_check.py` | Prüf-Bot (montags und donnerstags, `.github/workflows/av-check.yml`): sucht Abweichungen, ändert die Daten aber **nicht** |
 | `data/av-pruefung.json` | Protokoll des Prüf-Bots (`abweichungen`, `bestaetigt`, `verworfen`) |
@@ -15,6 +19,14 @@ Seite: `altersvorsorgedepot/index.html` (live: https://www.dividenden-rechner.de
 | `tests/test_av_seite.py` | Seitenbau, Prüf-Bot, Browser-Tests (Handy 390 px und Desktop) |
 
 Tests: `node --test tests/av.test.js` und `python3 -m unittest tests/test_av_seite.py`
+
+## Aufbau der Seite
+
+Reihenfolge: Überschrift, Anbieterliste, Starttermine, ETF-Suche, Depot-Finder, Rechner, Wissen. `build_av.py` baut alles in einem Lauf, Reihenfolge nie von Hand ändern.
+
+- Jede Zeile der Anbieterliste ist ein Depotmodell. `#av-liste` enthält dieselben Modelle für Finder und ETF-Suche, `#av-data` nur Modelle mit Kostenzahl für den Rechner.
+- ETF-Treffer führen zur Anbieterzeile (`#a-<id>`), Zeile und Finder übergeben Anbieter an den Rechner (`data-calc`).
+- Regeln: Tippflächen ab 44 px, Eingaben ab 16 px, Haarlinien statt Kästen, Tabellen stapeln sich auf dem Handy und werden nie ausgeblendet.
 
 ## Datenmodell (Schema 2)
 
