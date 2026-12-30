@@ -346,22 +346,22 @@
     {
      "anbieter": "Deutsche Bank / DWS",
      "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
-     "isin": "",
+     "isin": "IE0003XN6812",
      "wkn": "",
      "depottyp": "DWS VorsorgeDepot ETF",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-29",
-     "anmerkung": "Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt (Fremdquellen nennen widersprüchliche ISINs, nicht verwendet)"
+     "anmerkung": "Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt (Fremdquellen nennen widersprüchliche ISINs, nicht verwendet) ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "Deutsche Bank / DWS",
      "etf_name": "Xtrackers Eurozone Government Bond 1-10 UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE00064N5UY4",
+     "wkn": "DBX0Y6",
      "depottyp": "DWS VorsorgeDepot ETF",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-29",
-     "anmerkung": "Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+     "anmerkung": "Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "Deutsche Bank / DWS",
@@ -400,22 +400,22 @@
     {
      "anbieter": "DWS",
      "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
-     "isin": "",
+     "isin": "IE0003XN6812",
      "wkn": "",
      "depottyp": "DWS VorsorgeDepot ETF",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-15",
-     "anmerkung": "Aktien-ETF; ISIN auf der DWS-Seite nicht genannt."
+     "anmerkung": "Aktien-ETF; ISIN auf der DWS-Seite nicht genannt. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "DWS",
      "etf_name": "Xtrackers Eurozone Government Bond 1-10 UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE00064N5UY4",
+     "wkn": "DBX0Y6",
      "depottyp": "DWS VorsorgeDepot ETF",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-15",
-     "anmerkung": "Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt."
+     "anmerkung": "Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "DWS",
@@ -453,12 +453,12 @@
     {
      "anbieter": "Union Investment",
      "etf_name": "UniActive Q Vorsorge ETF Aktien Global",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000R6W2FA6",
+     "wkn": "A42N5Q",
      "depottyp": "UniVorsorge Basis",
      "quelle": "https://unternehmen.union-investment.de/presseservice/aktuelles/pressemitteilungenarchiv/alle-pressemitteilungen/2026/univorsorge",
      "stand": "2026-12-16",
-     "anmerkung": "Aktiver Aktien-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026 (Anbieterseite lieferte am 29.12.2026 keinen Volltext); ISIN nicht genannt."
+     "anmerkung": "Aktiver Aktien-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026 (Anbieterseite lieferte am 29.12.2026 keinen Volltext); ISIN nicht genannt. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "Union Investment",
@@ -931,12 +931,12 @@
     {
      "anbieter": "Württembergische",
      "etf_name": "Invesco MSCI World ETF Acc",
-     "isin": "",
+     "isin": "IE00B60SX394",
      "wkn": "A0RGCS",
      "depottyp": "Standarddepot",
      "quelle": "https://www.wuerttembergische.de/vermoegen-vorsorge/altersvorsorgedepot/standarddepot/",
      "stand": "2026-12-29",
-     "anmerkung": "ISIN fehlt: Auf der Anbieterseite steht nur die WKN, keine ISIN. Weltweiter Aktien-ETF, Risikoindikator 4."
+     "anmerkung": "ISIN fehlt: Auf der Anbieterseite steht nur die WKN, keine ISIN. Weltweiter Aktien-ETF, Risikoindikator 4. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "Württembergische",
@@ -1171,12 +1171,12 @@
     {
      "anbieter": "InterRisk",
      "etf_name": "Vanguard FTSE Global All-Cap UCITS ETF USD Acc",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000VAHT5T0",
+     "wkn": "A42B1M",
      "depottyp": "Standard-Depot",
      "quelle": "https://www.instagram.com/reel/DhC__5UP_mJ/",
      "stand": "2026-12-17",
-     "anmerkung": "Name nur aus dem Video auf dem offiziellen InterRisk-Kanal vom 17.12.2026 (dort geschrieben 'USD Accx'); ISIN auf interrisk.de nicht veröffentlicht. Laut Video chancenorientierter Baustein (Risikoklasse 3-5)."
+     "anmerkung": "Name nur aus dem Video auf dem offiziellen InterRisk-Kanal vom 17.12.2026 (dort geschrieben 'USD Accx'); ISIN auf interrisk.de nicht veröffentlicht. Laut Video chancenorientierter Baustein (Risikoklasse 3-5). ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     }
    ],
    "offen": [
@@ -1228,12 +1228,12 @@
     {
      "anbieter": "finanzen.net zero",
      "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
-     "isin": "",
+     "isin": "IE0003XN6812",
      "wkn": "",
      "depottyp": "Standarddepot Welt Start",
      "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
      "stand": "2026-12-08",
-     "anmerkung": "Aktienbaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
+     "anmerkung": "Aktienbaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "finanzen.net zero",
