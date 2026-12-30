@@ -13,7 +13,7 @@ PAGE = os.path.join(ROOT, "altersvorsorgedepot", "index.html")
 DATA = os.path.join(ROOT, "data", "av-etf-angebot.json")
 ANBIETER = os.path.join(ROOT, "data", "av-anbieter.json")
 START, END = "<!--etf-start-->", "<!--etf-end-->"
-ANKER = "<!--av-end-->"
+ANKER = "<!--calc-end-->"
 esc = html.escape
 
 # Stichwort -> Suchbegriffe (nach Normalisierung: nur Kleinbuchstaben und Ziffern)
