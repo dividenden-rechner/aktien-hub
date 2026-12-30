@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 04:24 UTC",
+ "updated": "2026-12-30 02:59 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1912,7 +1912,7 @@
    "eps_n": 18,
    "rev_est": 2179684300.0,
    "rev_n": 16,
-   "est_stand": "2026-12-29"
+   "est_stand": "2026-12-30"
   },
   {
    "sym": "BNY",
@@ -1925,7 +1925,7 @@
    "eps_n": 13,
    "rev_est": 5748103890.0,
    "rev_n": 9,
-   "est_stand": "2026-12-29"
+   "est_stand": "2026-12-30"
   },
   {
    "sym": "DAL",
@@ -1938,7 +1938,7 @@
    "eps_n": 19,
    "rev_est": 19607743800.0,
    "rev_n": 8,
-   "est_stand": "2026-12-29"
+   "est_stand": "2026-12-30"
   }
  ]
 }
