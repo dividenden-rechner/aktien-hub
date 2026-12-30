@@ -366,22 +366,22 @@
     {
      "anbieter": "Deutsche Bank / DWS",
      "etf_name": "Xtrackers World Equity Enhanced Active UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE00094GSCQ4",
+     "wkn": "DBX0WP",
      "depottyp": "DWS VorsorgeDepot Aktive ETFs",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-29",
-     "anmerkung": "Aktiver Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+     "anmerkung": "Aktiver Aktien-ETF; ISIN fehlt – auf DWS-Seite nicht genannt ISIN und WKN per Suche über Börsen- und Fondsdatenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "Deutsche Bank / DWS",
      "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000F04HGE5",
+     "wkn": "DBX0XC",
      "depottyp": "DWS VorsorgeDepot Aktive ETFs",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-29",
-     "anmerkung": "Aktiver Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt"
+     "anmerkung": "Aktiver Anleihen-ETF; ISIN fehlt – auf DWS-Seite nicht genannt ISIN und WKN per Suche über Börsen- und Fondsdatenseiten bestätigt (Stand 30.12.2026)."
     }
    ],
    "offen": [
@@ -420,22 +420,22 @@
     {
      "anbieter": "DWS",
      "etf_name": "Xtrackers World Equity Enhanced Active UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE00094GSCQ4",
+     "wkn": "DBX0WP",
      "depottyp": "DWS VorsorgeDepot Aktive ETFs",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-15",
-     "anmerkung": "Aktiver Aktien-ETF; ISIN auf der DWS-Seite nicht genannt."
+     "anmerkung": "Aktiver Aktien-ETF; ISIN auf der DWS-Seite nicht genannt. ISIN und WKN per Suche über Börsen- und Fondsdatenseiten bestätigt (Stand 30.12.2026)."
     },
     {
      "anbieter": "DWS",
      "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF 1C",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000F04HGE5",
+     "wkn": "DBX0XC",
      "depottyp": "DWS VorsorgeDepot Aktive ETFs",
      "quelle": "https://www.dws.de/investieren/vorsorgeloesungen/dws-vorsorgedepot/",
      "stand": "2026-12-15",
-     "anmerkung": "Aktiver Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt."
+     "anmerkung": "Aktiver Anleihen-ETF; ISIN auf der DWS-Seite nicht genannt. ISIN und WKN per Suche über Börsen- und Fondsdatenseiten bestätigt (Stand 30.12.2026)."
     }
    ],
    "offen": [
@@ -463,12 +463,12 @@
     {
      "anbieter": "Union Investment",
      "etf_name": "UniActive Q Vorsorge ETF Renten",
-     "isin": "",
-     "wkn": "",
+     "isin": "IE000PBYDU26",
+     "wkn": "A42N5P",
      "depottyp": "UniVorsorge Basis",
      "quelle": "https://unternehmen.union-investment.de/presseservice/aktuelles/pressemitteilungenarchiv/alle-pressemitteilungen/2026/univorsorge",
      "stand": "2026-12-16",
-     "anmerkung": "Aktiver Renten-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026; ISIN nicht genannt."
+     "anmerkung": "Aktiver Renten-ETF von Quoniam; Name aus der Union-Pressemitteilung vom 16.12.2026; ISIN nicht genannt. ISIN und WKN per Suche über Börsen- und Fondsdatenseiten bestätigt (Stand 30.12.2026)."
     }
    ],
    "offen": [
