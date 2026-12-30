@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:25:54.784577+00:00",
+ "updated": "2026-12-30T17:00:00.165207+00:00",
  "items": [
   {
    "sym": "005930.KS",
@@ -8,6 +8,15 @@
    "link": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
    "date": "2026-12-30T08:00:00+00:00",
    "text": "",
+   "quelle": "RSS"
+  },
+  {
+   "sym": "2269.HK",
+   "name": "WuXi Biologics",
+   "title": "Antibody Therapeutics: Reconstitution of High-Concentration Lyophilized Biologics",
+   "link": "https://www.wuxibiologics.com/antibody-therapeutics-reconstitution-of-high-concentration-lyophilized-biologics/",
+   "date": "2026-12-30T07:23:28+00:00",
+   "text": "Biologics development is increasingly driven by the need for more convenient treatment options for patients. As more monoclonal antibodies, bispecifics and immunotherapies shift to subcutaneous (SC) administration, doses above 100 mg, and in some cases above 200 mg, have become increasingly common in development over the past two decades. Compared with intravenous infusion, SC injection […]",
    "quelle": "RSS"
   },
   {
@@ -64,15 +73,6 @@
    "link": "https://www.verizon.com/about/parenting/gen-alpha-slang",
    "date": "2026-12-29T11:31:25+00:00",
    "text": "Discover what Gen Alpha slang means with this guide to teen slang for parents. Learn when to laugh along, ask questions or step in when necessary.",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "BFSE",
-   "name": "Börse Frankfurt",
-   "title": "Vier neue ETFs und ETNs",
-   "link": "https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns",
-   "date": "2026-12-29T09:06:19+00:00",
-   "text": "Diese Anlageschwerpunkte sind neu im Handel: globale Aktien mit begrenztem US-Anteil, währungsgesicherte globale Investment-Grade-Anleihen, US-Dollar-Anleihen aus Schwellenländern sowie ein durch Silber besicherter ETC.",
    "quelle": "RSS"
   },
   {
@@ -411,6 +411,15 @@
    "quelle": "RSS"
   },
   {
+   "sym": "BFSE",
+   "name": "Börse Frankfurt",
+   "title": "Vier neue ETFs und ETNs",
+   "link": "https://www.boerse-frankfurt.de/nachrichten/vier-neue-etfs-und-etns",
+   "date": "2026-12-22T09:06:00+00:00",
+   "text": "Diese Anlageschwerpunkte sind neu im Handel: globale Aktien mit begrenztem US-Anteil, währungsgesicherte globale Investment-Grade-Anleihen, US-Dollar-Anleihen aus Schwellenländern sowie ein durch Silber besicherter ETC.",
+   "quelle": "RSS"
+  },
+  {
    "sym": "VZ",
    "name": "Verizon",
    "title": "Start January marketing with what shoppers almost bought in December",
@@ -605,15 +614,6 @@
    "title": "Senior Technician, Process Mechanic",
    "link": "https://www.wuxibiologics.com/join-us-senior-technician-process-mechanic-2/",
    "date": "2026-12-21T07:19:06+00:00",
-   "text": "",
-   "quelle": "RSS"
-  },
-  {
-   "sym": "2269.HK",
-   "name": "WuXi Biologics",
-   "title": "Manufacturing Process Automation Engineer",
-   "link": "https://www.wuxibiologics.com/join-us-manufacturing-process-automation-engineer/",
-   "date": "2026-12-21T07:19:03+00:00",
    "text": "",
    "quelle": "RSS"
   },
