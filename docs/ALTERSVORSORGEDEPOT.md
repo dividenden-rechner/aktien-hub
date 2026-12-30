@@ -32,6 +32,8 @@ Reihenfolge: Überschrift, Anbieterliste, Starttermine, ETF-Suche, Depot-Finder,
 
 Anbieter → Depotmodell (`produkte`) → Kostenbestandteil (`bestandteile`) → Zeitraum/Bedingung → Quelle (`quellen`).
 
+Anbieter: `start` mit `tag` (`2027-01-01`, `2027-01` oder leer), `text` (Zusatz) und `quelle`. Daraus entsteht der Abschnitt „Wann starten die Anbieter?“.
+
 Depotmodell:
 
 - `art`: `standard`, `gesteuert`, `frei`, `beratung`, `garantie`

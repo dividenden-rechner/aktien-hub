@@ -212,6 +212,35 @@ def umbau_ratgeber(page):
     return page[:m.start()] + neu + page[m.end():]
 
 
+def start_text(a):
+    """Angekündigter Start als Text, z. B. "1. Januar 2027, geplant"."""
+    st = a.get("start") or {}
+    tag, zus = st.get("tag", ""), st.get("text", "")
+    t = f"{int(tag[8:10])}. Januar 2027" if len(tag) == 10 else "Januar 2027" if tag else ""
+    return ", ".join(x for x in [t, zus] if x)
+
+
+def startliste(D, zeile_von):
+    """Anbieter nach angekündigtem Starttag, mit Logo und Sprung zur Anbieterzeile."""
+    gruppen = [("Ab 1. Januar 2027", lambda t: t == "2027-01-01"), ("Ab 4. oder 5. Januar", lambda t: len(t) == 10 and t > "2027-01-01"),
+               ("Im Januar oder Anfang 2027, ohne genauen Tag", lambda t: len(t) == 7), ("Noch kein Termin", lambda t: not t)]
+    out = []
+    for n, (titel, passt) in enumerate(gruppen):
+        g = sorted((a for a in D["anbieter"] if passt(a["start"]["tag"])), key=lambda a: a["name"].lower())
+        if not g:
+            continue
+        li = []
+        for a in g:
+            tag, zus = a["start"]["tag"], a["start"]["text"]
+            if n == 1:
+                zus = ", ".join(x for x in [f"{int(tag[8:10])}. Januar", zus] if x)
+            innen = f'{logo(a["name"], a.get("domain"))}<span class="av-wer"><b>{esc(a["name"].split(" (")[0])}</b>{"<small>" + esc(zus) + "</small>" if zus else ""}</span>'
+            ziel = zeile_von.get(a["name"])
+            li.append(f'<li><a href="#a-{ziel}">{innen}</a></li>' if ziel else f"<li><span>{innen}</span></li>")
+        out.append(f'<details class="av-acc"{" open" if n == 0 else ""}><summary>{titel} ({len(g)})</summary><ul class="av-starts">{"".join(li)}</ul></details>')
+    return "\n".join(out)
+
+
 def etfs_zu(p, alle):
     """ETFs eines Depotmodells. Zuordnung über den Depottyp der ETF-Datei; ohne Angabe (Trade Republic) gelten sie für alle Modelle."""
     n = etf.norm(p["name"].split("(")[0])
@@ -250,7 +279,7 @@ def zeile(a, p, i, kz, alle, Q, zeilen, liste):
         f'<span class="av-k s{" offen" if ks is None else ""}"><b>{"" if frei else fig(ks, ksf)}</b></span>'
         f'<span class="av-k l{" offen" if kd is None else ""}"><b>{lang}</b>{eurt}<small class="st">{start}</small></span></summary>'
         f'<div class="av-det"><dl><dt>Kosten</dt><dd>{esc(p["kosten_text"])}</dd><dt>Depot und Orders</dt><dd>{esc(p["depot_text"])}</dd>'
-        f'<dt>Anlage</dt><dd>{esc(p["auswahl_text"])}</dd>' + (f"<dt>ETFs</dt><dd><ul>{li}</ul></dd>" if li else "") + "</dl>"
+        f'<dt>Start</dt><dd>{esc(start_text(a))}</dd><dt>Anlage</dt><dd>{esc(p["auswahl_text"])}</dd>' + (f"<dt>ETFs</dt><dd><ul>{li}</ul></dd>" if li else "") + "</dl>"
         + (f'<p class="av-h">{esc(hin)}</p>' if hin else "") + akt +
         f'<p class="av-sub">{ART.get(p["art"])}. {deckel} {art}{"Zahlen aus Presse oder Marktübersicht, deshalb nicht im Rechner." if presse else ""}</p><p class="av-q">{qs}</p></div></details>')
     liste.append({"id": p["id"], "i": i if rechner else None, "n": a["name"], "p": p["name"], "d": a.get("domain", ""), "art": p["art"], "ks": ks, "kd": kd,
@@ -338,7 +367,10 @@ def main():
 </section>"""
     data = json.dumps(flat, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     ldat = json.dumps(liste, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    start_sec = baustein("startstatus.html").replace('<section id="start-status">', '<section id="start-status" class="av-sec">', 1)
+    zv = {}
+    for x in liste:
+        zv.setdefault(x["n"], x["id"])
+    start_sec = baustein("startstatus.html").replace("{{LISTE}}", startliste(D, zv)).replace("{{STAND}}", stand).replace('<section id="start-status">', '<section id="start-status" class="av-sec">', 1)
     block = ("<!--av-start-->\n" + '<script type="application/json" id="av-data">' + data + "</script>\n"
              + '<script type="application/json" id="av-liste">' + ldat + "</script>\n<style>\n" + baustein("seite.css") + "\n</style>\n"
              + kopf + '<section id="anbieter-bereich" class="av-sec">' + body + "</section>\n" + start_sec + "\n" + etf.block(json.load(open(etf.DATA, encoding="utf-8")))
