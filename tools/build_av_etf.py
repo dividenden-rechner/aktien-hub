@@ -57,19 +57,19 @@ def block(d):
     )
     anbieter_ohne = sum(1 for a in d["anbieter"] if not a.get("etfs"))
     return f"""{START}
-<style>.etf-tabelle{{overflow-x:auto;max-width:100%}}.etf-table{{width:100%;min-width:560px;border-collapse:collapse;font-size:14px}}.etf-table th,.etf-table td{{text-align:left;padding:6px 8px;border-bottom:1px solid #ddd;vertical-align:top}}.etf-chips{{display:flex;flex-wrap:wrap;gap:6px}}.etf-chip{{border:1px solid #2e7d4f;background:#fff;color:#2e7d4f;padding:4px 10px;cursor:pointer;font:inherit}}.etf-chip[aria-pressed="true"]{{background:#99e6b1}}</style>
+<style>.etf-karten{{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;max-width:100%}}.etf-karte{{flex:0 0 min(260px,80%);scroll-snap-align:start;border:1px solid #ddd;padding:10px 12px;font-size:14px;line-height:1.4;box-sizing:border-box}}.etf-karte dt{{font-size:12px;color:#666;margin-top:6px}}.etf-karte dd{{margin:0;word-break:break-word}}.etf-chips{{display:flex;flex-wrap:wrap;gap:6px}}.etf-chip{{border:1px solid #2e7d4f;background:#fff;color:#2e7d4f;padding:4px 10px;cursor:pointer;font:inherit}}.etf-chip[aria-pressed="true"]{{background:#99e6b1}}</style>
 <section id="etf-suche"><h2>ETF-Suche: Welcher Anbieter hat meinen ETF im Altersvorsorgedepot?</h2>
 <p>Gib einen Namen, eine ISIN oder eine WKN ein, oder wähle ein Stichwort. Angezeigt werden alle Anbieter, die den ETF laut Quelle im Altersvorsorgedepot anbieten. Eine Rangliste gibt es nicht, und es ist keine Anlageberatung.</p>
 <div class="form-container"><div class="form-group"><label for="etf-q">Name, ISIN oder WKN</label><input id="etf-q" type="search" autocomplete="off" placeholder="z. B. Vanguard FTSE All-World oder IE00BK5BQT80"></div></div>
 <p class="etf-chips">{chips}</p>
 <p id="etf-treffer" aria-live="polite"></p>
-<div class="etf-tabelle"><table class="etf-table"><thead><tr><th>Anbieter</th><th>Depot</th><th>ETF</th><th>ISIN / WKN</th><th>Hinweis</th><th>Quelle</th></tr></thead><tbody id="etf-zeilen"></tbody></table></div>
+<div id="etf-karten" class="etf-karten" aria-label="Treffer zum Durchwischen"></div>
 <p class="hint">Stand der Daten: {esc(stand)}. {anbieter_ohne} Anbieter haben keine ETF-Liste veröffentlicht und erscheinen hier nicht. Quellen sind Anbieterseiten und, wo ein Anbieter keine eigene Liste nennt, Presse- und Vergleichsseiten. Keine Anlageberatung, keine Empfehlung.</p>
 <script type="application/json" id="etf-data">{daten}</script>
 <script>
 (function(){{
 var D=JSON.parse(document.getElementById("etf-data").textContent);
-var q=document.getElementById("etf-q"),tb=document.getElementById("etf-zeilen"),info=document.getElementById("etf-treffer");
+var q=document.getElementById("etf-q"),tb=document.getElementById("etf-karten"),info=document.getElementById("etf-treffer");
 var aktiv=null;
 function norm(s){{return (s||"").toLowerCase().replace(/[^a-z0-9]/g,"");}}
 function treffer(z,s){{
@@ -84,16 +84,20 @@ function stichwortOk(z,k){{
   return (D.stichworte[k]||[]).some(function(b){{return z.k.indexOf(b)>=0;}});
 }}
 function zeige(){{
-  var s=q.value, rows=D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}});
+  var s=q.value, rows=(s||aktiv) ? D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}}) : [];
   tb.innerHTML="";
   rows.forEach(function(z){{
-    var tr=document.createElement("tr");
-    function td(t){{var c=document.createElement("td");c.textContent=t;tr.appendChild(c);return c;}}
-    td(z.a); td(z.t); td(z.n);
-    td([z.i,z.w].filter(Boolean).join(" / ")||"nicht genannt");
-    td(z.m);
-    var c=td(""); if(z.q){{var a=document.createElement("a");a.href=z.q;a.rel="noopener";a.target="_blank";a.textContent="Quelle";c.appendChild(a);}}
-    tb.appendChild(tr);
+    var k=document.createElement("article");k.className="etf-karte";
+    var h=document.createElement("strong");h.textContent=z.a;k.appendChild(h);
+    var dl=document.createElement("dl");dl.style.margin="0";
+    function feld(name,wert){{var dt=document.createElement("dt");dt.textContent=name;var dd=document.createElement("dd");dd.textContent=wert;dl.appendChild(dt);dl.appendChild(dd);}}
+    feld("Depot", z.t||"nicht genannt");
+    feld("ETF", z.n);
+    feld("ISIN / WKN", [z.i,z.w].filter(Boolean).join(" / ")||"nicht genannt");
+    if(z.m) feld("Hinweis", z.m);
+    k.appendChild(dl);
+    if(z.q){{var a=document.createElement("a");a.href=z.q;a.rel="noopener";a.target="_blank";a.textContent="Quelle";a.style.display="inline-block";a.style.marginTop="6px";k.appendChild(a);}}
+    tb.appendChild(k);
   }});
   info.textContent = (s||aktiv) ? (rows.length+" Treffer") : "Gib einen Suchbegriff ein oder wähle ein Stichwort.";
 }}
