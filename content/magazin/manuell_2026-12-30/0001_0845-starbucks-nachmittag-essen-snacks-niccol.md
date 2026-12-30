@@ -11,12 +11,12 @@ quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr
 logo_name: "Starbucks Corporation"
 logo_symbol: SBUX
 logo_file: assets/logos/sbux.png
-image: assets/magazin/starbucks-nachmittag-aufmacher-cafe.jpg
-image_alt: "Zwei Gäste unterhalten sich an einem Fenstertisch in einem Starbucks-Café mit Kaffeeregalen"
+image: assets/magazin/starbucks-nachmittag-aufmacher-vitrine.jpg
+image_alt: "Gast schaut in die Gebäckvitrine eines Starbucks-Cafés, ein Mitarbeiter in grüner Schürze arbeitet am Tresen, links die Menütafel mit Speisen"
 image_credit: "Foto: Starbucks"
 image_source: https://about.starbucks.com/press/
 image_lizenz: "Pressebild von Starbucks, von Divi bereitgestellt"
-story_image: assets/magazin/starbucks-nachmittag-aufmacher-cafe.jpg
+story_image: assets/magazin/starbucks-nachmittag-aufmacher-vitrine.jpg
 story_chart: assets/magazin/starbucks-kurs-monat-2026-12-30.png
 story_portrait: assets/magazin/brian-niccol-starbucks.png
 story_kopf: "Starbucks: Essen im Fokus"
@@ -41,6 +41,9 @@ Neu ist die Idee nicht. Schon zu Jahresbeginn hat Starbucks die Nachmittagskarte
 ## Der Umbau der Cafés gehört dazu
 
 Parallel investiert Niccol in die Läden selbst. Der Konzern steckt Hunderte Millionen Dollar in mehr Personal und ein neues Aussehen der rund 10.000 US-Cafés. Im kommenden Jahr sollen etwa 2.000 davon umgebaut werden. Die Cafés sollen zu Orten werden, an denen man gerne sitzen bleibt. Das passt zum Essen, denn wer länger bleibt, bestellt eher etwas dazu. Die Wettbewerber gehen denselben Weg: McDonald's und Burger King arbeiten ebenfalls an Atmosphäre und Gestaltung ihrer Restaurants.
+
+![Zwei Gäste unterhalten sich an einem Fenstertisch in einem umgebauten Starbucks-Café](/assets/magazin/starbucks-nachmittag-aufmacher-cafe.jpg)
+*Foto: Starbucks. Sitzplätze am Fenster gehören zum neuen Konzept der Cafés.*
 
 Dass nicht jedes Produkt zündet, zeigt das jüngste Beispiel. Das Sandwich mit geschmortem Rind und Käse, das im November in den Cafés debütierte, stieß bei einem Teil der Kunden auf Kritik, es habe zu wenig Fleisch gehabt. Verkauft hat es sich dennoch besser als geplant. Eine erste Bewährungsprobe für die neue Karte ist damit gemacht, auch wenn Zahlen zum Beitrag des Essens zum Gesamtergebnis nicht vorliegen.
 
