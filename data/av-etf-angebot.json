@@ -1205,7 +1205,28 @@
    "name": "OSKAR",
    "quelle": "https://www.oskar.de/altersvorsorgedepot/standarddepot/",
    "stand": "2026-12-29",
-   "etfs": [],
+   "etfs": [
+    {
+     "anbieter": "OSKAR",
+     "etf_name": "Xtrackers FTSE All-World UCITS ETF 1C*",
+     "isin": "IE000L6ZMMC4",
+     "wkn": "DBX0YG",
+     "depottyp": "Standarddepot",
+     "quelle": "",
+     "stand": "2026-12-30",
+     "anmerkung": "* Wahrscheinlicher Baustein, nicht bestätigt: OSKAR nutzt laut eigener Aussage zwei Xtrackers-ETFs von DWS, nennt die Namen aber nicht. Zuordnung über die DWS-Auswahl bei FondsSuperMarkt (VorsorgeDepot Select)."
+    },
+    {
+     "anbieter": "OSKAR",
+     "etf_name": "Xtrackers MSCI World IMI UCITS ETF 1C*",
+     "isin": "IE000X1GW0A7",
+     "wkn": "DBX0YJ",
+     "depottyp": "Standarddepot",
+     "quelle": "",
+     "stand": "2026-12-30",
+     "anmerkung": "* Wahrscheinlicher Baustein, nicht bestätigt: OSKAR nutzt laut eigener Aussage zwei Xtrackers-ETFs von DWS, nennt die Namen aber nicht. Zuordnung über die DWS-Auswahl bei FondsSuperMarkt (VorsorgeDepot Select)."
+    }
+   ],
    "offen": [
     "Keine Liste veröffentlicht: Die Anbieterseite nennt nur zwei vorab definierte Fonds (Aktien und Anleihen, gemeinsam mit der Deutsche Bank AG entwickelt, vier Mischungen AVD 25/50/75/100), keine Namen und keine ISINs.",
     "Vergleichsseiten nennen Xtrackers MSCI AC World Screened UCITS ETF 1C (IE00BGHQ0G80) und Xtrackers II Global Government Bond UCITS ETF 1C EUR Hedged (LU0378818131) — nicht als Quelle übernommen.",
