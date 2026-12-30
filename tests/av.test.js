@@ -37,7 +37,11 @@ test("Erstattungszeiträume bis Kalenderdatum: N26 bis 12/2028, Consorsbank bis 
   assert.equal(k("n26-standard", "2029-01").pct, 0.09);
   assert.equal(k("consors-standard", "2030-12").pct, 0);
   assert.equal(k("consors-standard", "2031-01").pct, 0.12);
-  assert.equal(k("consors-fokus", "2031-01").pct, 0.20);
+  assert.equal(k("consors-fokus", "2031-01").pct, 0.22);
+  assert.equal(k("finvest-weltstart", "2030-12").pct, 0);
+  assert.equal(k("finvest-weltstart", "2031-01").pct, 0.09);
+  assert.equal(k("oskar-standard", "2027-12").pct, 0.25);
+  assert.equal(k("oskar-standard", "2028-01").pct, 0.5);
 });
 
 test("N26: Servicegebühr hängt vom Eröffnungsmonat ab, 0,09 % sind nicht die Gesamtkosten für alle", () => {
@@ -63,7 +67,9 @@ test("fehlende Kostenangaben ergeben 'offen' statt einer geschätzten Zahl", () 
   assert.equal(k("sb-standard", "2029-12").pct, 0);
   assert.equal(k("sb-standard", "2030-01").offen, true);
   assert.equal(k("raisin-standard", "2027-01").offen, true);
-  assert.equal(k("comdirect-standard", "2027-01").offen, true);
+  assert.equal(k("comdirect-standard", "2027-01").pct, 0.4, "ohne Werbeeinwilligung");
+  assert.equal(k("tp-standard", "2028-12").pct, 0);
+  assert.equal(k("tp-standard", "2029-01").offen, true);
   assert.equal(k("bp-standard", "2030-01").offen, true);
   const r = RM.avdCalc(Object.assign({}, BASE, { kostenFn: RM.avKostenFn(P["sb-standard"], {}) }));
   assert.equal(r.offen, true); assert.equal(r.abJahr, 4);
@@ -108,11 +114,12 @@ test("Tabelle und Rechner zeigen nur Depotmodelle mit veröffentlichten Konditio
     assert.ok(p.ks !== null || p.kd !== null, p.id + " hat keine Kostenzahl");
   }
   for (const id of ["n26-standard", "sc-standard", "ing-relax"]) assert.ok(P[id], id + " fehlt");
-  for (const id of ["allianz-standard", "sc-frei"]) assert.ok(!P[id], id + " sollte ausgeblendet sein");
-  const offen = D.anbieter.filter((a) => a.produkte.every((p) => !P[p.id])).map((a) => a.name);
+  for (const id of ["wuertt-standard", "sc-frei"]) assert.ok(!P[id], id + " sollte ausgeblendet sein");
+  const LISTE = JSON.parse(PAGE.match(/id="av-liste">([\s\S]*?)<\/script>/)[1]).map((x) => x.id);
+  const offen = D.anbieter.filter((a) => a.produkte.every((p) => !LISTE.includes(p.id))).map((a) => a.name);
   const satz = PAGE.match(/Noch ohne veröffentlichte Konditionen[^<]*/)[0];
   for (const n of offen) assert.ok(satz.includes(n.replace(/&/g, "&amp;")), n + " fehlt im Hinweis");
-  assert.match(PAGE, /Verglichen werden alle \d+ Depotmodelle von \d+ Anbietern, für die es schon Konditionen gibt/);
+  assert.match(PAGE, /Verglichen werden \d+ Depotmodelle von \d+ Anbietern/);
 });
 
 test("Quellenzuordnung: jede Aussage hat eine Quelle mit URL und Abrufdatum", () => {
@@ -127,7 +134,7 @@ test("Quellenzuordnung: jede Aussage hat eine Quelle mit URL und Abrufdatum", ()
 
 test("nur mit Anbieterquellen belegte Angebote kommen in den Rechner", () => {
   for (const p of FLAT) if (p.r) assert.equal(p.pr, "primary_verified", p.id);
-  for (const id of ["tp-standard", "dws-vorsorgedepot", "union-basis", "deka-plus"]) assert.ok(!P[id] || P[id].r === false, id);
+  for (const id of ["allianz-standard", "dws-vorsorgedepot", "union-basis", "deka-plus"]) assert.ok(!P[id] || P[id].r === false, id);
 });
 
 test("Python (build_av.py) und JavaScript rechnen gleich", () => {

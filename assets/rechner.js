@@ -780,7 +780,7 @@
     if (!a) return "";
     var opt = avOpt(), k = avKennzahlen(a, opt);
     if (k.start == null) return "Für dieses Angebot sind die Kosten noch offen. Gerechnet wird mit deiner Annahme im Feld „Kosten“.";
-    return avKurz(a, opt) + (k.lang == null ? ". Danach sind die Kosten offen, der Vergleich zeigt deshalb keine Zahl." : ". Angaben des Anbieters, Quellen in der Tabelle.");
+    return avKurz(a, opt) + (k.lang == null ? ". Danach sind die Kosten offen, der Vergleich zeigt deshalb keine Zahl." : ". Angaben des Anbieters, Quellen in der Anbieterliste.");
   }
   function avSetProv(i) {
     var list = avData(), sel = $("av-prov"), hint = $("av-prov-hint");
@@ -796,7 +796,7 @@
     sel.addEventListener("change", function () { avSetProv(sel.value === "" ? null : +sel.value); });
     var selB = $("av-prov2");
     if (selB) {
-      selB.innerHTML = '<option value="">Keiner (nur ein Anbieter)</option>' + opts;
+      selB.innerHTML = '<option value="">Keiner</option>' + opts;
       selB.addEventListener("change", function () { AVSELB = selB.value === "" ? null : +selB.value; var hb = $("av-prov2-hint"); if (hb) hb.textContent = AVSELB == null ? "" : avHint(list[AVSELB]); });
     }
     var cost = $("av-cost"); if (cost) cost.addEventListener("input", function () { if (AVSEL != null) avSetProv(null); });
@@ -878,7 +878,7 @@
     if (bOffen) set("av-cmp-text", "Für " + avLabel(list[AVSELB]) + " sind die Kosten noch offen, deshalb gibt es keinen Vergleich.");
     else if (B) {
       var dm = r.netto - B.r.netto;
-      set("av-cmp-text", nameA + ": " + money(r.netto) + " netto im Monat. " + B.name + ": " + money(B.r.netto) + " netto im Monat. Abstand: " + (dm >= 0 ? "+" : "−") + money(Math.abs(dm)) + " im Monat zugunsten von " + (dm >= 0 ? nameA : B.name) + ".");
+      set("av-cmp-text", nameA + ": " + money(r.netto) + " netto im Monat. " + B.name + ": " + money(B.r.netto) + " netto im Monat. " + (Math.abs(dm) < 0.5 ? "Beide liegen gleichauf." : (dm > 0 ? nameA : B.name) + " bringt " + money(Math.abs(dm)) + " mehr im Monat."));
       var rowsH = r.rows.map(function (x, i) { var g = x.wert - B.r.rows[i].wert; return "<tr><td>" + (o.alter + x.jahr) + "</td><td class=\"num\">" + money(x.wert) + "</td><td class=\"num\">" + money(B.r.rows[i].wert) + "</td><td class=\"num " + (g < -0.5 ? "neg" : "pos") + "\">" + (g >= 0 ? "+" : "−") + money(Math.abs(g)) + "</td></tr>"; }).join("");
       var html = "<table class=\"av-table av-yt\"><thead><tr><th>Alter</th><th class=\"num\">" + esc(nameA) + "</th><th class=\"num\">" + esc(B.name) + "</th><th class=\"num\">Abstand</th></tr></thead><tbody>" + rowsH + "</tbody></table>";
       var yb = $("av-years-body"); if (yb && yb.dataset.h !== html) { yb.dataset.h = html; yb.innerHTML = html; }

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "hinweis": "ETF-Angebot je Anbieter fürs Altersvorsorgedepot, recherchiert am 29.12.2026. Quelle je Eintrag ist ausschließlich eine offizielle Seite oder ein offizielles Dokument des Anbieters (Produktseite, Produktinformationsblatt, Konditionenseite, ETF-Liste); Presselisten, Vergleichsseiten und Konkurrenz-Datenbanken wurden nicht als Quelle verwendet. ISIN/WKN stehen nur drin, wenn sie auf der Anbieter-Seite standen; sonst ist das Feld leer und die Lücke unter \"offen\" vermerkt. Anbieter ohne veröffentlichte ETF-Liste haben leere etfs und eine entsprechende Lücke unter \"offen\". Keine Anlageberatung, keine Empfehlung, keine Bewertung. Die Liste der nur notierten Namen unter \"nur_notiert_neue_anbieter\" wurde nicht recherchiert.",
  "anbieter": [
   {
@@ -1118,7 +1118,17 @@
      "depottyp": "Standarddepot (Aktienbaustein)",
      "quelle": "https://www.justetf.com/en-lu/etf-profile.html?isin=IE00046T6ME8",
      "stand": "2026-12-30",
-     "anmerkung": "* Wahrscheinlicher Aktienbaustein, nicht bestätigt: Die DKB hat die Namen der ETFs noch nicht öffentlich gemacht. Die Zuordnung beruht auf der Pressemitteilung vom 26.11.2026 (zwei vorausgewählte Module, TER 0,19 %) und einer Übereinstimmung von Index und Kosten."
+     "anmerkung": "* Laut Presse der Aktienbaustein: DKB-Eigenmarke von Amundi. In der DKB-Mitteilung vom 26.11.2026 stehen die Namen noch nicht."
+    },
+    {
+     "anbieter": "DKB",
+     "etf_name": "DKB Globaler Anleihenindex UCITS ETF*",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "Standarddepot (Anleihenbaustein)",
+     "quelle": "https://live.deutsche-boerse.com/nachrichten/vier-neue-etfs-und-etns",
+     "stand": "2026-12-30",
+     "anmerkung": "* Laut Presse der Anleihenbaustein: DKB-Eigenmarke von Amundi. Von der DKB selbst noch nicht genannt."
     }
    ],
    "offen": [
@@ -1205,33 +1215,13 @@
    "name": "OSKAR",
    "quelle": "https://www.oskar.de/altersvorsorgedepot/standarddepot/",
    "stand": "2026-12-29",
-   "etfs": [
-    {
-     "anbieter": "OSKAR",
-     "etf_name": "Xtrackers FTSE All-World UCITS ETF 1C*",
-     "isin": "IE000L6ZMMC4",
-     "wkn": "DBX0YG",
-     "depottyp": "Standarddepot",
-     "quelle": "",
-     "stand": "2026-12-30",
-     "anmerkung": "* Wahrscheinlicher Baustein, nicht bestätigt: OSKAR nutzt laut eigener Aussage zwei Xtrackers-ETFs von DWS, nennt die Namen aber nicht. Zuordnung über die DWS-Auswahl bei FondsSuperMarkt (VorsorgeDepot Select)."
-    },
-    {
-     "anbieter": "OSKAR",
-     "etf_name": "Xtrackers MSCI World IMI UCITS ETF 1C*",
-     "isin": "IE000X1GW0A7",
-     "wkn": "DBX0YJ",
-     "depottyp": "Standarddepot",
-     "quelle": "",
-     "stand": "2026-12-30",
-     "anmerkung": "* Wahrscheinlicher Baustein, nicht bestätigt: OSKAR nutzt laut eigener Aussage zwei Xtrackers-ETFs von DWS, nennt die Namen aber nicht. Zuordnung über die DWS-Auswahl bei FondsSuperMarkt (VorsorgeDepot Select)."
-    }
-   ],
+   "etfs": [],
    "offen": [
     "Keine Liste veröffentlicht: Die Anbieterseite nennt nur zwei vorab definierte Fonds (Aktien und Anleihen, gemeinsam mit der Deutsche Bank AG entwickelt, vier Mischungen AVD 25/50/75/100), keine Namen und keine ISINs.",
     "Vergleichsseiten nennen Xtrackers MSCI AC World Screened UCITS ETF 1C (IE00BGHQ0G80) und Xtrackers II Global Government Bond UCITS ETF 1C EUR Hedged (LU0378818131) — nicht als Quelle übernommen.",
     "Freies Altersvorsorgedepot mit eigener ETF-Auswahl bietet OSKAR ausdrücklich nicht an."
-   ]
+   ],
+   "anmerkung": "Zwei ETFs der DWS: Aktien weltweit mit Nachhaltigkeitsfilter (rund 1.700 Firmen) und Staatsanleihen, währungsgesichert. Namen nennt die Produktseite nicht (30.12.2026)."
   },
   {
    "id": "allianz",
@@ -1764,12 +1754,12 @@
   },
   {
    "id": "finanzennet",
-   "name": "finanzen.net zero",
+   "name": "Finanzen invest",
    "quelle": "https://www.finanzeninvest.de/altersvorsorgedepot/",
    "stand": "2026-12-08",
    "etfs": [
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers MSCI AC World UCITS ETF 1C",
      "isin": "IE0003XN6812",
      "wkn": "",
@@ -1779,7 +1769,7 @@
      "anmerkung": "Aktienbaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben. ISIN per Suche über mehrere Fonds-Datenseiten bestätigt (Stand 30.12.2026)."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers II EUR Corporate Bond UCITS ETF 1C",
      "isin": "",
      "wkn": "",
@@ -1789,7 +1779,7 @@
      "anmerkung": "Anleihebaustein des Standarddepots 'Welt Start', TER 0,09 % p. a. (laut Anbieter bis Ende 2030 erstattet, unter Bedingungen). ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers finanzen.net Community Portfolio UCITS ETF",
      "isin": "",
      "wkn": "",
@@ -1799,7 +1789,7 @@
      "anmerkung": "Aktienbaustein des Standarddepots 'Community Portfolio', Start voraussichtlich 01.04.2027, Kosten folgen laut Anbieter. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
      "isin": "",
      "wkn": "",
@@ -1809,7 +1799,7 @@
      "anmerkung": "Anleihebaustein des Standarddepots 'Community Portfolio', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Morgan Stanley Europe Top Picks UCITS ETF",
      "isin": "",
      "wkn": "",
@@ -1819,7 +1809,7 @@
      "anmerkung": "Aktienbaustein des Standarddepots 'Research Choice Europa', TER 0,29 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
      "isin": "",
      "wkn": "",
@@ -1829,7 +1819,7 @@
      "anmerkung": "Anleihebaustein des Standarddepots 'Research Choice Europa', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "WisdomTree Megatrends UCITS ETF USD Acc",
      "isin": "",
      "wkn": "",
@@ -1839,7 +1829,7 @@
      "anmerkung": "Aktienbaustein des Standarddepots 'Megatrends', TER 0,50 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Xtrackers Floating Rate Notes Active UCITS ETF",
      "isin": "",
      "wkn": "",
@@ -1849,7 +1839,7 @@
      "anmerkung": "Anleihebaustein des Standarddepots 'Megatrends', TER 0,12 % p. a. ISIN fehlt: Auf der Anbieter-Seite nicht angegeben."
     },
     {
-     "anbieter": "finanzen.net zero",
+     "anbieter": "Finanzen invest",
      "etf_name": "Franklin Euro IG Corporate UCITS ETF",
      "isin": "",
      "wkn": "",

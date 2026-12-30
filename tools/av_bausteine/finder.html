@@ -1,1 +1,15 @@
-<div class="av-finder" id="finder"><h3 class="av-h3">Welches Depot passt zu dir?</h3><p class="av-sub">Eine Frage, eine Orientierung. Danach siehst du die Anbieter mit dieser Depotart, ohne Rangfolge.</p><fieldset class="av-fs"><legend>Was passt am ehesten zu dir?</legend><label><input type="radio" name="av-fin" value="standard"> Ich will sparen und mich kaum kümmern</label><label><input type="radio" name="av-fin" value="gesteuert"> Ich möchte eine Strategie, die der Anbieter umsetzt</label><label><input type="radio" name="av-fin" value="frei"> Ich wähle meine Fonds und ETFs selbst</label><label><input type="radio" name="av-fin" value="beratung"> Ich möchte persönliche Beratung</label></fieldset><p><button type="button" class="av-tab" id="av-fin-go">Passende Depotart zeigen</button></p><p class="av-fin-out" id="av-fin-out" aria-live="polite"></p><ul class="av-fin-liste" id="av-fin-liste" style="list-style:none;padding:0;margin:8px 0"></ul><style>.av-fin-anb{display:flex;gap:8px;align-items:center;padding:4px 0}</style><p class="hint">Keine Anlageberatung. Die Auswahl ersetzt keine Prüfung der Konditionen und deines Risikos.</p></div>
+<section class="av-sec" id="finder"><h2>Welches Depot passt zu dir?</h2>
+<p class="av-lead">Drei Antworten, dann stehen unten die Anbieter, die dazu passen.</p>
+<form id="av-finder" onsubmit="return false">
+<fieldset class="av-fg"><legend>Wer soll die ETFs aussuchen?</legend>
+<label class="r"><input type="radio" name="fa" value="standard" checked><span>Der Anbieter<small>Zwei feste Fonds, wenig Aufwand</small></span></label>
+<label class="r"><input type="radio" name="fa" value="gesteuert"><span>Der Anbieter, nach meinem Risikoprofil<small>Gesteuertes Portfolio</small></span></label>
+<label class="r"><input type="radio" name="fa" value="frei"><span>Ich selbst<small>Freie Auswahl aus ETFs und Fonds</small></span></label>
+<label class="r"><input type="radio" name="fa" value="beratung"><span>Ich mit einem Berater</span></label></fieldset>
+<fieldset class="av-fg"><legend>Was ist dir bei den Kosten wichtiger?</legend>
+<label class="r"><input type="radio" name="fk" value="dauer" checked><span>Auf Dauer niedrig</span></label>
+<label class="r"><input type="radio" name="fk" value="start"><span>Zum Start kostenlos<small>Nur Modelle mit 0 % im ersten Jahr</small></span></label></fieldset>
+<fieldset class="av-fg"><legend>Willst du einen bestimmten Index?</legend><label class="k" for="av-fin-index"><span class="sr">Index</span><select id="av-fin-index"><option value="">Egal</option><option>All-World</option><option>ACWI</option><option>MSCI World</option><option>S&amp;P 500</option><option>Europe 600</option></select></label></fieldset>
+</form>
+<div class="av-erg"><p class="av-lead" id="av-fin-out" aria-live="polite"></p><div class="av-list av-kurzl" id="av-fin-liste"></div><div class="av-akt" id="av-fin-akt"></div>
+<p class="av-sub">Die Liste filtert nur veröffentlichte Angaben nach deinen Antworten. Sie ist keine Anlageberatung und keine Empfehlung.</p></div></section>
