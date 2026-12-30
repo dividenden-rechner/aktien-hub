@@ -1,5 +1,5 @@
 ---
-title: "Erst Matcha, jetzt Pizza-Bites: Starbucks greift mit Essen an"
+title: "Kaffee ist nicht genug: Wie Starbucks mit Food angreift"
 description: "Starbucks baut das Essensangebot aus, mit Mini-Pizza, Protein-Pfannkuchen und neuen Snacks. Das Geschäft mit Speisen ist in den USA rund 6 Milliarden Dollar groß und die Aktie 2026 um gut ein Viertel gestiegen. Was die neue Strategie bringen kann und was bereits im Kurs steckt."
 date: 2026-12-30 08:45
 author: "Kilian Treß"
