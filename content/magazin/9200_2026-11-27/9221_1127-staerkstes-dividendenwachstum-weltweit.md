@@ -1,8 +1,8 @@
 ---
 title: "Stärkstes Dividendenwachstum weltweit: Die Top 10 der letzten fünf Jahre"
 description: "Stärkstes Dividendenwachstum weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-view-of-a-city-at-night-from-the-top
 image_artist_url: https://unsplash.com/@tokyoluv?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Eine Dividende, die Jahr für Jahr wächst, schlägt auf Dauer oft eine hohe Anfangsrendite. Diese Liste zeigt die Dividendenaktien aus den USA, Europa und Japan, die ihre Ausschüttung in den letzten fünf Jahren am stärksten erhöht haben.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem jährlichen Dividendenwachstum der letzten f
 
 | Firma | Wachstum 5 J. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 39,7 % | 1,4 % | -0,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/mu.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 39,6 % | 0,1 % | +10,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,4 % | -5,0 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,6 % | +0,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/f.png" alt="" width="30" height="30" loading="lazy" data-sym="F" data-ph="F"></span> [Ford Motor Co](/aktien-hub/ford-motor/) | 38,0 % | 4,8 % | +10,6 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,3 % | +2,4 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/4519.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4519.T" data-ph="C"></span> [Chugai Pharmaceutical](/aktien-hub/chugai-pharmaceutical/) | 37,7 % | 3,7 % | +2,1 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ITX.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="ITX.MC" data-ph="I"></span> [Inditex](/aktien-hub/inditex/) | 36,9 % | 2,8 % | +1,5 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 36,6 % | 6,9 % | +1,2 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/VER.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="VER.VI" data-ph="V"></span> [Verbund](/aktien-hub/verbund/) | 36,1 % | 4,8 % | -3,6 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/EQT.png" alt="" width="30" height="30" loading="lazy" data-sym="EQT" data-ph="E"></span> [EQT](/aktien-hub/eqt/) | 39,7 % | 1,4 % | -5,8 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/mu.png" alt="" width="30" height="30" loading="lazy" data-sym="MU" data-ph="M"></span> [Micron Technology](/aktien-hub/micron-technology/) | 39,6 % | 0,1 % | +19,5 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/NWG.L.png" alt="" width="30" height="30" loading="lazy" data-sym="NWG.L" data-ph="N"></span> [NatWest](/aktien-hub/natwest/) | 38,2 % | 4,6 % | -0,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/STD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="STD.DE" data-ph="S"></span> [Standard Chartered](/aktien-hub/standard-chartered/) | 38,2 % | 1,5 % | -1,3 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/f.png" alt="" width="30" height="30" loading="lazy" data-sym="F" data-ph="F"></span> [Ford Motor Co](/aktien-hub/ford-motor/) | 38,0 % | 4,8 % | +4,2 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 37,8 % | 4,3 % | +0,4 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/4519.T.png" alt="" width="30" height="30" loading="lazy" data-sym="4519.T" data-ph="C"></span> [Chugai Pharmaceutical](/aktien-hub/chugai-pharmaceutical/) | 37,7 % | 3,7 % | +0,6 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ITX.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="ITX.MC" data-ph="I"></span> [Inditex](/aktien-hub/inditex/) | 36,9 % | 2,8 % | -0,1 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hst.png" alt="" width="30" height="30" loading="lazy" data-sym="HST" data-ph="H"></span> [Host Hotels & Resorts](/aktien-hub/host-hotels-und-resorts/) | 36,6 % | 7,0 % | -0,1 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/VER.VI.png" alt="" width="30" height="30" loading="lazy" data-sym="VER.VI" data-ph="V"></span> [Verbund](/aktien-hub/verbund/) | 36,1 % | 4,6 % | -2,5 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -50,25 +50,25 @@ EQT Corporation ist einer der größten Erdgasproduzenten der USA im Appalachen-
 
 ### 2. Micron Technology
 
-Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 39,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 36,9 % und der Gewinn wuchs um 70,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Im Aktien-Hub stehen KGV 6,9, Rendite 0,1 %, Börsenwert 824,1 Mrd. €.
+Micron stellt Arbeitsspeicher und Datenspeicher her und beliefert KI-Rechenzentren mit Hochleistungsspeicher. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 39,6 % pro Jahr gestiegen. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 36,9 % und der Gewinn wuchs um 70,7 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 256,3 % über dem Vorjahr. Im Aktien-Hub stehen KGV 6,8, Rendite 0,1 %, Börsenwert 806,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/micron-technology/" title="Kennzahlen und Charts zu Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/micron-technology/" title="Dividendenhistorie von Micron Technology"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/micron-technology-q1-2027-zahlen/" title="Micron Technology meldet Rekordergebnisse für das erste Quartal 2027"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
-### 3. Standard Chartered
+### 3. NatWest
 
-Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und Nahost. Das Geschäft umfasst Firmenkunden, Handel und Privatkunden. Jahr für Jahr hob Standard Chartered die Dividende zuletzt im Schnitt um 38,2 % an. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 47,7 % pro Jahr. Im Aktien-Hub stehen KGV 13,1, Rendite 1,4 %, Börsenwert 62,2 Mrd. €.
-
-<div class="mehr"><a class="mk" href="/aktien-hub/standard-chartered/" title="Kennzahlen und Charts zu Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/standard-chartered/" title="Dividendenhistorie von Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
-
-### 4. NatWest
-
-NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,2 % pro Jahr gestiegen. Die Hub-Kennzahlen: KGV 8,8, Rendite 4,6 %, Börsenwert 61,7 Mrd. €.
+NatWest ist eine britische Großbank, die mehrheitlich dem Staat gehörte, mit Privat- und Firmenkunden. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,2 % pro Jahr gestiegen. Die Hub-Kennzahlen: KGV 8,9, Rendite 4,6 %, Börsenwert 61,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/natwest/" title="Kennzahlen und Charts zu NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/natwest/" title="Dividendenhistorie von NatWest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
+### 4. Standard Chartered
+
+Standard Chartered ist eine britische Bank mit Schwerpunkt auf Asien, Afrika und Nahost. Das Geschäft umfasst Firmenkunden, Handel und Privatkunden. Jahr für Jahr hob Standard Chartered die Dividende zuletzt im Schnitt um 38,2 % an. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 47,7 % pro Jahr. Im Aktien-Hub stehen KGV 12,8, Rendite 1,5 %, Börsenwert 60,9 Mrd. €.
+
+<div class="mehr"><a class="mk" href="/aktien-hub/standard-chartered/" title="Kennzahlen und Charts zu Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/standard-chartered/" title="Dividendenhistorie von Standard Chartered"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
+
 ### 5. Ford Motor Co
 
-Ford baut Autos und Lieferwagen wie den F-150 und Elektrofahrzeuge und betreibt eine eigene Finanzierung. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,0 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Die Hub-Kennzahlen: Rendite 4,8 %, Börsenwert 46,9 Mrd. €.
+Ford baut Autos und Lieferwagen wie den F-150 und Elektrofahrzeuge und betreibt eine eigene Finanzierung. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 38,0 % pro Jahr gestiegen. Im Geschäftsjahr 2025 stieg der Umsatz um 1,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 8,1 % jährlich. Die Hub-Kennzahlen: Rendite 4,8 %, Börsenwert 46,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/ford-motor/" title="Kennzahlen und Charts zu Ford Motor Co"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/ford-motor/" title="Dividendenhistorie von Ford Motor Co"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/ford-beendet-fahrzeugproduktion-in-koeln-niehl-2028/" title="Ford Motor Company stoppt Fahrzeugproduktion in Köln-Niehl im Juni 2028"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -80,13 +80,13 @@ Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Beim Dividen
 
 ### 7. Chugai Pharmaceutical
 
-Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Chugai Pharmaceutical die Dividende zuletzt im Schnitt um 37,7 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 7,5 %, der Gewinn stieg um 12,1 %. Die Hub-Kennzahlen: KGV 28,0, Rendite 3,7 %, Börsenwert 70,3 Mrd. €.
+Chugai Pharmaceutical ist ein börsennotierter Konzern aus Japan. Jahr für Jahr hob Chugai Pharmaceutical die Dividende zuletzt im Schnitt um 37,7 % an. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,8 % und der Gewinn wuchs um 15,1 % pro Jahr. Im Geschäftsjahr 2025 stieg der Umsatz um 7,5 %, der Gewinn stieg um 12,1 %. Die Hub-Kennzahlen: KGV 28,0, Rendite 3,7 %, Börsenwert 69,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/chugai-pharmaceutical/" title="Kennzahlen und Charts zu Chugai Pharmaceutical"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/chugai-pharmaceutical/" title="Dividendenhistorie von Chugai Pharmaceutical"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 8. Inditex
 
-Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % jährlich. Inditex steigerte im Geschäftsjahr 2026 den Umsatz um 3,2 % und den Gewinn um 6,0 %. Die Hub-Kennzahlen: KGV 29,8, Rendite 2,8 %, Börsenwert 185,6 Mrd. €.
+Inditex ist der Mutterkonzern von Zara, Massimo Dutti und Bershka und der größte Modehändler der Welt. Die Dividende ist in den vergangenen fünf Jahren im Schnitt um 36,9 % pro Jahr gestiegen. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 14,3 % und der Gewinn wuchs um 41,3 % jährlich. Inditex steigerte im Geschäftsjahr 2026 den Umsatz um 3,2 % und den Gewinn um 6,0 %. Die Hub-Kennzahlen: KGV 29,9, Rendite 2,8 %, Börsenwert 186,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/inditex/" title="Kennzahlen und Charts zu Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inditex/" title="Dividendenhistorie von Inditex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Host Hotels & Resorts ist ein US-Immobilienkonzern, der Luxus- und Konferenzhote
 
 ### 10. Verbund
 
-Verbund (Österreich) gehört zur Branche Stromversorger. Jahr für Jahr hob Verbund die Dividende zuletzt im Schnitt um 36,1 % an. Im Geschäftsjahr 2025 sank der Umsatz um 2,8 %, der Gewinn sank um 20,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 18,4 % und der Gewinn wuchs um 18,7 % pro Jahr. Im Aktien-Hub stehen KGV 15,4, Rendite 4,8 %, Börsenwert 22,9 Mrd. €.
+Verbund (Österreich) gehört zur Branche Stromversorger. Jahr für Jahr hob Verbund die Dividende zuletzt im Schnitt um 36,1 % an. Im Geschäftsjahr 2025 sank der Umsatz um 2,8 %, der Gewinn sank um 20,6 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 18,4 % und der Gewinn wuchs um 18,7 % pro Jahr. Im Aktien-Hub stehen KGV 15,8, Rendite 4,6 %, Börsenwert 23,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/verbund/" title="Kennzahlen und Charts zu Verbund"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/verbund/" title="Dividendenhistorie von Verbund"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

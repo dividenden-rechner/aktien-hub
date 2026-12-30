@@ -1,8 +1,8 @@
 ---
 title: "Größtes Gewinnwachstum Japan: Top 10 Dividendenaktien über fünf Jahre"
 description: "Größtes Gewinnwachstum Japan: Die Top 10 aus Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/woman-standing-walking-beside-red-buil
 image_artist_url: https://unsplash.com/@guusbaggermans?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Wachsende Gewinne tragen wachsende Dividenden. Diese Liste zeigt die Dividendenaktien aus Japan mit dem stärksten Gewinnwachstum der letzten fünf Jahre.
 
@@ -26,25 +26,25 @@ Die Rangfolge richtet sich nach dem durchschnittlichen Gewinnwachstum der letzte
 
 | Firma | Gewinn 5 J. p. a. | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/7011.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7011.T" data-ph="M"></span> [Mitsubishi Heavy Industries](/aktien-hub/mitsubishi-heavy-industries/) | 52,2 % | 0,7 % | +26,3 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/5802.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5802.T" data-ph="S"></span> Sumitomo Electric Industries | 45,7 % | 9,9 % | +19,5 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/7735.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7735.T" data-ph="S"></span> [SCREEN](/aktien-hub/screen-holdings/) | 43,4 % | 4,0 % | -2,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 40,0 % | 0,2 % | +4,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/7733.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7733.T" data-ph="O"></span> [Olympus](/aktien-hub/olympus/) | 39,5 % | 1,5 % | +13,3 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/9531.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9531.T" data-ph="T"></span> [Tokyo GAS](/aktien-hub/tokyo-gas/) | 35,6 % | 1,6 % | +12,6 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/8630.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8630.T" data-ph="S"></span> [Sompo](/aktien-hub/sompo-holdings/) | 35,1 % | 2,1 % | +2,2 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/7912.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7912.T" data-ph="D"></span> [Dai Nippon Printing](/aktien-hub/dai-nippon-printing/) | 32,9 % | 1,5 % | +7,0 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/5101.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5101.T" data-ph="T"></span> [The Yokohama Rubber](/aktien-hub/yokohama-rubber/) | 32,0 % | 1,8 % | +17,7 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/7751.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7751.T" data-ph="C"></span> [Canon](/aktien-hub/canon/) | 31,9 % | 3,2 % | +5,5 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/7011.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7011.T" data-ph="M"></span> [Mitsubishi Heavy Industries](/aktien-hub/mitsubishi-heavy-industries/) | 52,2 % | 0,7 % | +25,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/5802.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5802.T" data-ph="S"></span> Sumitomo Electric Industries | 45,7 % | 9,9 % | +12,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/7735.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7735.T" data-ph="S"></span> [SCREEN](/aktien-hub/screen-holdings/) | 43,4 % | 4,0 % | -3,4 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/6857.T.png" alt="" width="30" height="30" loading="lazy" data-sym="6857.T" data-ph="A"></span> [Advantest](/aktien-hub/advantest/) | 40,0 % | 0,2 % | +1,4 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/7733.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7733.T" data-ph="O"></span> [Olympus](/aktien-hub/olympus/) | 39,5 % | 1,5 % | +2,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/9531.T.png" alt="" width="30" height="30" loading="lazy" data-sym="9531.T" data-ph="T"></span> [Tokyo GAS](/aktien-hub/tokyo-gas/) | 35,6 % | 1,5 % | +7,7 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/8630.T.png" alt="" width="30" height="30" loading="lazy" data-sym="8630.T" data-ph="S"></span> [Sompo](/aktien-hub/sompo-holdings/) | 35,1 % | 2,0 % | +1,5 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/7912.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7912.T" data-ph="D"></span> [Dai Nippon Printing](/aktien-hub/dai-nippon-printing/) | 32,9 % | 1,5 % | +2,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/5101.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5101.T" data-ph="T"></span> [The Yokohama Rubber](/aktien-hub/yokohama-rubber/) | 32,0 % | 1,8 % | +4,8 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/7751.T.png" alt="" width="30" height="30" loading="lazy" data-sym="7751.T" data-ph="C"></span> [Canon](/aktien-hub/canon/) | 31,9 % | 3,2 % | -0,2 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. Mitsubishi Heavy Industries
 
-Mitsubishi Heavy Industries baut Kraftwerke, Schiffe, Flugzeugteile und Raketen und ist Japans größter Rüstungslieferant. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,2 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende schrumpfte um 19,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 14,1 %, der Gewinn stieg um 35,3 %. Im Aktien-Hub stehen KGV 35,3, Rendite 0,7 %, Börsenwert 67,9 Mrd. €.
+Mitsubishi Heavy Industries baut Kraftwerke, Schiffe, Flugzeugteile und Raketen und ist Japans größter Rüstungslieferant. Der Gewinn wuchs über fünf Jahre im Schnitt um 52,2 % pro Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 6,1 % und die Dividende schrumpfte um 19,7 % pro Jahr. Im Geschäftsjahr 2026 stieg der Umsatz um 14,1 %, der Gewinn stieg um 35,3 %. Im Aktien-Hub stehen KGV 35,1, Rendite 0,7 %, Börsenwert 67,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/mitsubishi-heavy-industries/" title="Kennzahlen und Charts zu Mitsubishi Heavy Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/mitsubishi-heavy-industries/" title="Dividendenhistorie von Mitsubishi Heavy Industries"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/mitsubishi-heavy-industries-halbjahr-fy2026-gasturbinen/" title="Mitsubishi Heavy: Gasturbinen und Kernkraft treiben den Halbjahresgewinn um 45 %, Prognose und Rückkauf folgen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -54,7 +54,7 @@ Sumitomo Electric Industries ist ein börsennotierter Konzern aus Japan. Jährli
 
 ### 3. SCREEN
 
-SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung und Drucktechnik. Der Gewinn wuchs über fünf Jahre im Schnitt um 43,4 % pro Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,6 % und die Dividende wuchs um 26,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 3,1 % unter und der Gewinn 7,5 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 15,0, Rendite 4,0 %, Börsenwert 8,0 Mrd. €.
+SCREEN Holdings baut Reinigungs- und Beschichtungsanlagen für die Chipfertigung und Drucktechnik. Der Gewinn wuchs über fünf Jahre im Schnitt um 43,4 % pro Jahr. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 13,6 % und die Dividende wuchs um 26,6 % jährlich. Im Geschäftsjahr 2026 lag der Umsatz 3,1 % unter und der Gewinn 7,5 % unter dem Vorjahr. Im Aktien-Hub stehen KGV 15,2, Rendite 4,0 %, Börsenwert 8,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/screen-holdings/" title="Kennzahlen und Charts zu SCREEN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/screen-holdings/" title="Dividendenhistorie von SCREEN"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -66,19 +66,19 @@ Advantest baut Testsysteme, mit denen Chiphersteller ihre Halbleiter prüfen, un
 
 ### 5. Olympus
 
-Olympus stellt Endoskope und medizinische Geräte her und hat bei Magen- und Darmspiegelungen einen sehr hohen Marktanteil. Der Gewinn wuchs über fünf Jahre im Schnitt um 39,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Minus von 42,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 % und die Dividende wuchs um 20,1 % jährlich. Im Aktien-Hub stehen KGV 32,1, Rendite 1,5 %, Börsenwert 12,7 Mrd. €.
+Olympus stellt Endoskope und medizinische Geräte her und hat bei Magen- und Darmspiegelungen einen sehr hohen Marktanteil. Der Gewinn wuchs über fünf Jahre im Schnitt um 39,5 % pro Jahr. Das letzte Jahr (2026) brachte beim Umsatz ein Plus von 1,3 % und beim Gewinn ein Minus von 42,2 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 6,7 % und die Dividende wuchs um 20,1 % jährlich. Im Aktien-Hub stehen KGV 32,7, Rendite 1,5 %, Börsenwert 12,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/olympus/" title="Kennzahlen und Charts zu Olympus"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/olympus/" title="Dividendenhistorie von Olympus"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Tokyo GAS
 
-Tokyo Gas ist Japans größter Gasversorger und liefert Gas, Strom und Energiedienste im Großraum Tokio. Jährlich 35,6 % mehr Gewinn über fünf Jahre bringen Tokyo GAS auf diesen Platz. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,9 % und die Dividende wuchs um 12,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 7,5 % über dem Vorjahr. Zur Bewertung: KGV 10,8, Rendite 1,6 %, Börsenwert 14,2 Mrd. €.
+Tokyo Gas ist Japans größter Gasversorger und liefert Gas, Strom und Energiedienste im Großraum Tokio. Jährlich 35,6 % mehr Gewinn über fünf Jahre bringen Tokyo GAS auf diesen Platz. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,9 % und die Dividende wuchs um 12,9 % pro Jahr. Der Umsatz lag im letzten Jahr (2026) 7,5 % über dem Vorjahr. Zur Bewertung: KGV 11,1, Rendite 1,5 %, Börsenwert 14,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/tokyo-gas/" title="Kennzahlen und Charts zu Tokyo GAS"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/tokyo-gas/" title="Dividendenhistorie von Tokyo GAS"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 7. Sompo
 
-Sompo (Japan) gehört zur Branche Versicherer. Jährlich 35,1 % mehr Gewinn über fünf Jahre bringen Sompo auf diesen Platz. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 2,5 % jährlich. Die Hub-Kennzahlen: KGV 10,2, Rendite 2,1 %, Börsenwert 37,9 Mrd. €.
+Sompo (Japan) gehört zur Branche Versicherer. Jährlich 35,1 % mehr Gewinn über fünf Jahre bringen Sompo auf diesen Platz. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 2,5 % jährlich. Die Hub-Kennzahlen: KGV 10,5, Rendite 2,0 %, Börsenwert 38,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/sompo-holdings/" title="Kennzahlen und Charts zu Sompo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/sompo-holdings/" title="Dividendenhistorie von Sompo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -96,7 +96,7 @@ Yokohama Rubber stellt Autoreifen unter der Marke Yokohama und Spezialreifen fü
 
 ### 10. Canon
 
-Canon ist ein börsennotierter Konzern aus Japan. Jährlich 31,9 % mehr Gewinn über fünf Jahre bringen Canon auf diesen Platz. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 107,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und die Dividende wuchs um 14,9 % jährlich. Die Hub-Kennzahlen: KGV 13,6, Rendite 3,2 %, Börsenwert 26,2 Mrd. €.
+Canon ist ein börsennotierter Konzern aus Japan. Jährlich 31,9 % mehr Gewinn über fünf Jahre bringen Canon auf diesen Platz. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 107,5 %. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 7,9 % und die Dividende wuchs um 14,9 % jährlich. Die Hub-Kennzahlen: KGV 13,7, Rendite 3,2 %, Börsenwert 26,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/canon/" title="Kennzahlen und Charts zu Canon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/canon/" title="Dividendenhistorie von Canon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

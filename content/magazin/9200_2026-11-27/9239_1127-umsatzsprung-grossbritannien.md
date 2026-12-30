@@ -1,8 +1,8 @@
 ---
 title: "Umsatzsprung Großbritannien: Dividendenaktien mit dem größten Plus im letzten Jahr"
 description: "Umsatzsprung Großbritannien: Die Top 10 aus Großbritannien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/a-river-with-a-bridge-and-buildings-ET
 image_artist_url: https://unsplash.com/@jamesfrewin?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Manche Firmen drehen im Jahr kräftig auf. Diese Liste zeigt die Dividendenaktien aus Großbritannien mit dem größten Umsatzplus im letzten Geschäftsjahr.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach dem Umsatzwachstum im letzten Geschäftsjahr. Be
 
 | Firma | Umsatz | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> [Quilter](/aktien-hub/quilter/) | 71,8 % | 3,1 % | +7,5 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 63,9 % | 7,8 % | +2,7 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYZDVK82.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYZDVK82" data-ph="S"></span> [Softcat](/aktien-hub/softcat/) | 51,5 % | 2,3 % | +29,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> [Ithaca Energy](/aktien-hub/ithaca-energy/) | 46,3 % | 9,6 % | +6,6 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB0007366395.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007366395" data-ph="R"></span> [RIT Capital Partners](/aktien-hub/rit-capital-partners/) | 41,6 % | 1,8 % | +2,9 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 6,2 % | -6,0 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,1 % | +0,9 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> [Computacenter](/aktien-hub/computacenter/) | 32,0 % | 1,4 % | +12,7 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,3 % | +2,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 30,3 % | 1,1 % | +3,1 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/GB00BNHSJN34.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BNHSJN34" data-ph="Q"></span> [Quilter](/aktien-hub/quilter/) | 71,8 % | 3,1 % | +4,5 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/HBR.L.png" alt="" width="30" height="30" loading="lazy" data-sym="HBR.L" data-ph="H"></span> [Harbour Energy](/aktien-hub/harbour-energy/) | 63,9 % | 7,7 % | +0,8 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/GB00BYZDVK82.png" alt="" width="30" height="30" loading="lazy" data-sym="GB00BYZDVK82" data-ph="S"></span> [Softcat](/aktien-hub/softcat/) | 51,5 % | 2,3 % | +29,1 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/XE3.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="XE3.DE" data-ph="I"></span> [Ithaca Energy](/aktien-hub/ithaca-energy/) | 46,3 % | 9,5 % | +3,2 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/GB0007366395.png" alt="" width="30" height="30" loading="lazy" data-sym="GB0007366395" data-ph="R"></span> [RIT Capital Partners](/aktien-hub/rit-capital-partners/) | 41,6 % | 1,8 % | +2,8 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/BTRW.L.png" alt="" width="30" height="30" loading="lazy" data-sym="BTRW.L" data-ph="B"></span> [Barratt Redrow](/aktien-hub/barratt-redrow/) | 33,8 % | 6,0 % | -3,3 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/LGEN.L.png" alt="" width="30" height="30" loading="lazy" data-sym="LGEN.L" data-ph="L"></span> [Legal & General](/aktien-hub/legal-und-general/) | 33,2 % | 7,0 % | -1,1 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/COUD.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="COUD.DE" data-ph="C"></span> [Computacenter](/aktien-hub/computacenter/) | 32,0 % | 1,4 % | +16,0 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/FRES.L.png" alt="" width="30" height="30" loading="lazy" data-sym="FRES.L" data-ph="F"></span> [Fresnillo](/aktien-hub/fresnillo/) | 30,5 % | 4,3 % | +0,4 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/ANTO.L.png" alt="" width="30" height="30" loading="lazy" data-sym="ANTO.L" data-ph="A"></span> [Antofagasta](/aktien-hub/antofagasta/) | 30,3 % | 1,1 % | +1,3 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -62,19 +62,19 @@ Softcat ist ein britischer IT-Händler, der Software, Hardware und Cloud-Lizenze
 
 ### 4. Ithaca Energy
 
-Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 7,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,6 %, Börsenwert 4,9 Mrd. €.
+Ithaca Energy fördert Öl und Gas in der Nordsee und ist an Projekten in Großbritannien und Australien beteiligt. Der Umsatz legte im letzten Geschäftsjahr um 46,3 % zu. Über die vergangenen fünf Jahre gerechnet: die Dividende wuchs um 7,6 % pro Jahr. Der Umsatz lag im letzten Jahr (2025) 46,3 % über dem Vorjahr. Die Hub-Kennzahlen: Rendite 9,5 %, Börsenwert 4,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/ithaca-energy/" title="Kennzahlen und Charts zu Ithaca Energy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/ithaca-energy/" title="Dividendenhistorie von Ithaca Energy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 5. RIT Capital Partners
 
-RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 %, der Gewinn schrumpfte um 1,8 % und die Dividende wuchs um 4,3 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,4, Rendite 1,8 %, Börsenwert 4,0 Mrd. €.
+RIT Capital Partners ist ein britischer Investmentfonds, der in Aktien, Anleihen und Beteiligungen weltweit investiert. Die Erträge hängen von der Wertentwicklung des Portfolios ab. Ein Umsatzplus von 41,6 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Über die vergangenen fünf Jahre gerechnet: der Umsatz schrumpfte um 1,1 %, der Gewinn schrumpfte um 1,8 % und die Dividende wuchs um 4,3 % pro Jahr. RIT Capital Partners steigerte im Geschäftsjahr 2025 den Umsatz um 41,6 % und den Gewinn um 50,6 %. Zur Bewertung: KGV 7,4, Rendite 1,8 %, Börsenwert 4,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/rit-capital-partners/" title="Kennzahlen und Charts zu RIT Capital Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/rit-capital-partners/" title="Dividendenhistorie von RIT Capital Partners"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
 ### 6. Barratt Redrow
 
-Barratt Redrow ist Großbritanniens größter Wohnungsbauer und entstand aus der Fusion von Barratt und Redrow. Mit 33,8 % mehr Umsatz im Jahresvergleich steht Barratt Redrow weit oben. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 18,3 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 33,8 % und beim Gewinn ein Plus von 63,4 %. Die Hub-Kennzahlen: KGV 21,8, Rendite 6,2 %, Börsenwert 4,8 Mrd. €.
+Barratt Redrow ist Großbritanniens größter Wohnungsbauer und entstand aus der Fusion von Barratt und Redrow. Mit 33,8 % mehr Umsatz im Jahresvergleich steht Barratt Redrow weit oben. Im Fünfjahresschnitt gilt: die Dividende schrumpfte um 18,3 % jährlich. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 33,8 % und beim Gewinn ein Plus von 63,4 %. Die Hub-Kennzahlen: KGV 22,4, Rendite 6,0 %, Börsenwert 5,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/barratt-redrow/" title="Kennzahlen und Charts zu Barratt Redrow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/barratt-redrow/" title="Dividendenhistorie von Barratt Redrow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -98,7 +98,7 @@ Fresnillo ist der weltgrößte Silberförderer mit Minen in Mexiko. Der Umsatz l
 
 ### 10. Antofagasta
 
-Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 21,3 % und die Dividende wuchs um 24,7 % pro Jahr. Im Aktien-Hub stehen KGV 27,6, Rendite 1,1 %, Börsenwert 34,3 Mrd. €.
+Antofagasta fördert Kupfer in Chile und ist an der Londoner Börse notiert. Ein Umsatzplus von 30,3 % machte das Geschäftsjahr 2025 zum Sprung nach vorn. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 30,3 % und beim Gewinn ein Plus von 60,2 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 10,9 %, der Gewinn wuchs um 21,3 % und die Dividende wuchs um 24,7 % pro Jahr. Im Aktien-Hub stehen KGV 27,3, Rendite 1,1 %, Börsenwert 34,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/antofagasta/" title="Kennzahlen und Charts zu Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/antofagasta/" title="Dividendenhistorie von Antofagasta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

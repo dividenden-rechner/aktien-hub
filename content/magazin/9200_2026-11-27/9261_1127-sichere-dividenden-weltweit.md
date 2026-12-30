@@ -1,8 +1,8 @@
 ---
 title: "Sichere Dividenden weltweit: Aktien mit viel Luft beim Cashflow"
 description: "Sichere Dividenden weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/city-skyline-across-body-of-water-duri
 image_artist_url: https://unsplash.com/@siegfriedpoepperl?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Eine sichere Dividende erkennt man am Spielraum. Diese Liste zeigt Aktien aus den USA, Europa und Japan, die nur einen kleinen Teil ihres freien Cashflows ausschütten.
 
@@ -26,25 +26,25 @@ Die Rangfolge richtet sich nach dem Anteil der Ausschüttung am freien Cashflow 
 
 | Firma | Deckung | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/met.png" alt="" width="30" height="30" loading="lazy" data-sym="MET" data-ph="M"></span> [MetLife](/aktien-hub/metlife/) | 9 % | 2,5 % | -6,9 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/BIRG.IR.png" alt="" width="30" height="30" loading="lazy" data-sym="BIRG.IR" data-ph="B"></span> [Bank OF Ireland](/aktien-hub/bank-of-ireland-group/) | 13 % | 2,7 % | -2,9 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/BCP.LS.png" alt="" width="30" height="30" loading="lazy" data-sym="BCP.LS" data-ph="B"></span> [Banco Comercial Português](/aktien-hub/banco-comercial-portugus-s-a/) | 13 % | 3,2 % | +0,3 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/smfg.png" alt="" width="30" height="30" loading="lazy" data-sym="SMFG" data-ph="S"></span> Sumitomo Mitsui Financial | 14 % | 3,6 % | -2,4 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/vod.png" alt="" width="30" height="30" loading="lazy" data-sym="VOD" data-ph="V"></span> [Vodafone Group Public LTD CO](/aktien-hub/vodafone-group-public/) | 16 % | 4,5 % | +23,5 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/1605.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1605.T" data-ph="I"></span> [Inpex](/aktien-hub/inpex/) | 16 % | 3,0 % | +5,5 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/pfg.png" alt="" width="30" height="30" loading="lazy" data-sym="PFG" data-ph="P"></span> [Principal Financial](/aktien-hub/principal-financial-group/) | 16 % | 3,3 % | -8,0 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/hub/ALV.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ALV.DE" data-ph="A"></span> [Allianz](/aktien-hub/allianz/) | 19 % | 3,5 % | +5,3 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/hub/FGR.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FGR.PA" data-ph="E"></span> [Eiffage](/aktien-hub/eiffage/) | 20 % | 4,2 % | +5,4 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/hub/5020.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5020.T" data-ph="E"></span> [ENEOS](/aktien-hub/eneos-holdings/) | 21 % | 2,7 % | +9,9 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/met.png" alt="" width="30" height="30" loading="lazy" data-sym="MET" data-ph="M"></span> [MetLife](/aktien-hub/metlife/) | 9 % | 2,5 % | -6,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/BIRG.IR.png" alt="" width="30" height="30" loading="lazy" data-sym="BIRG.IR" data-ph="B"></span> [Bank OF Ireland](/aktien-hub/bank-of-ireland-group/) | 13 % | 2,7 % | -4,2 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/BCP.LS.png" alt="" width="30" height="30" loading="lazy" data-sym="BCP.LS" data-ph="B"></span> [Banco Comercial Português](/aktien-hub/banco-comercial-portugus-s-a/) | 13 % | 3,2 % | +2,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/smfg.png" alt="" width="30" height="30" loading="lazy" data-sym="SMFG" data-ph="S"></span> Sumitomo Mitsui Financial | 14 % | 3,5 % | -3,0 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/vod.png" alt="" width="30" height="30" loading="lazy" data-sym="VOD" data-ph="V"></span> [Vodafone Group Public LTD CO](/aktien-hub/vodafone-group-public/) | 16 % | 4,7 % | +16,6 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/1605.T.png" alt="" width="30" height="30" loading="lazy" data-sym="1605.T" data-ph="I"></span> [Inpex](/aktien-hub/inpex/) | 16 % | 3,0 % | +2,8 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/pfg.png" alt="" width="30" height="30" loading="lazy" data-sym="PFG" data-ph="P"></span> [Principal Financial](/aktien-hub/principal-financial-group/) | 16 % | 3,3 % | -8,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/hub/ALV.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="ALV.DE" data-ph="A"></span> [Allianz](/aktien-hub/allianz/) | 19 % | 3,5 % | +4,7 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/hub/FGR.PA.png" alt="" width="30" height="30" loading="lazy" data-sym="FGR.PA" data-ph="E"></span> [Eiffage](/aktien-hub/eiffage/) | 20 % | 4,3 % | +3,9 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/hub/5020.T.png" alt="" width="30" height="30" loading="lazy" data-sym="5020.T" data-ph="E"></span> [ENEOS](/aktien-hub/eneos-holdings/) | 21 % | 2,8 % | +4,4 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
 ### 1. MetLife
 
-MetLife verkauft Lebensversicherungen und Betriebsrenten in den USA und weltweit. Die Ausschüttung beansprucht nur 9 % des freien Cashflows, die Rendite beträgt 2,5 %. Im Geschäftsjahr 2025 stieg der Umsatz um 8,6 %, der Gewinn sank um 23,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,6 %, der Gewinn schrumpfte um 9,0 % und die Dividende wuchs um 4,3 % pro Jahr. Zur Bewertung: KGV 11,8, Rendite 2,5 %, Börsenwert 57,3 Mrd. €.
+MetLife verkauft Lebensversicherungen und Betriebsrenten in den USA und weltweit. Die Ausschüttung beansprucht nur 9 % des freien Cashflows, die Rendite beträgt 2,5 %. Im Geschäftsjahr 2025 stieg der Umsatz um 8,6 %, der Gewinn sank um 23,7 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,6 %, der Gewinn schrumpfte um 9,0 % und die Dividende wuchs um 4,3 % pro Jahr. Zur Bewertung: KGV 12,1, Rendite 2,5 %, Börsenwert 58,4 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/metlife/" title="Kennzahlen und Charts zu MetLife"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/metlife/" title="Dividendenhistorie von MetLife"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/metlife-variable-anlagen-q4-2026/" title="MetLife beziffert Erträge aus variablen Anlagen vorab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -74,7 +74,7 @@ Vodafone betreibt Mobilfunk- und Festnetznetze in Europa und Afrika. Das Geschä
 
 ### 6. Inpex
 
-INPEX ist Japans größter Öl- und Gasförderer und betreibt unter anderem das Ichthys-Flüssiggasprojekt in Australien. Die Ausschüttung beansprucht nur 16 % des freien Cashflows, die Rendite beträgt 3,0 %. Im Geschäftsjahr 2025 lag der Umsatz 11,2 % unter und der Gewinn 7,8 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,1 % und die Dividende wuchs um 33,0 % pro Jahr. Im Aktien-Hub stehen KGV 10,1, Rendite 3,0 %, Börsenwert 23,0 Mrd. €.
+INPEX ist Japans größter Öl- und Gasförderer und betreibt unter anderem das Ichthys-Flüssiggasprojekt in Australien. Die Ausschüttung beansprucht nur 16 % des freien Cashflows, die Rendite beträgt 3,0 %. Im Geschäftsjahr 2025 lag der Umsatz 11,2 % unter und der Gewinn 7,8 % unter dem Vorjahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 21,1 % und die Dividende wuchs um 33,0 % pro Jahr. Im Aktien-Hub stehen KGV 10,2, Rendite 3,0 %, Börsenwert 23,2 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/inpex/" title="Kennzahlen und Charts zu Inpex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/inpex/" title="Dividendenhistorie von Inpex"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -86,7 +86,7 @@ Principal Financial Group bietet Altersvorsorge, Vermögensverwaltung und Versic
 
 ### 8. Allianz
 
-Allianz ist einer der größten Versicherer der Welt mit Schaden-, Unfall-, Lebensversicherung und der Vermögensverwaltung PIMCO. Mit einer Cashflow-Deckung von 19 % bleibt viel Spielraum für Investitionen und Erhöhungen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 8,5 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 9,6 % und die Dividende wuchs um 12,2 % pro Jahr. Die Hub-Kennzahlen: KGV 17,0, Rendite 3,5 %, Börsenwert 183,4 Mrd. €.
+Allianz ist einer der größten Versicherer der Welt mit Schaden-, Unfall-, Lebensversicherung und der Vermögensverwaltung PIMCO. Mit einer Cashflow-Deckung von 19 % bleibt viel Spielraum für Investitionen und Erhöhungen. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 2,5 % und beim Gewinn ein Plus von 8,5 %. Auf fünf Jahre betrachtet gilt: der Gewinn wuchs um 9,6 % und die Dividende wuchs um 12,2 % pro Jahr. Die Hub-Kennzahlen: KGV 17,2, Rendite 3,5 %, Börsenwert 184,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/allianz/" title="Kennzahlen und Charts zu Allianz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/allianz/" title="Dividendenhistorie von Allianz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/allianz-q3-2026-operatives-ergebnis-prognose-angehoben/" title="Allianz übertrifft die Erwartungen um 10 % und hebt das Gewinnziel für 2026 an"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -98,7 +98,7 @@ Eiffage ist ein börsennotierter Konzern aus Frankreich. Mit einer Cashflow-Deck
 
 ### 10. ENEOS
 
-ENEOS ist Japans größter Mineralölkonzern mit Raffinerien, Tankstellen und einem wachsenden Geschäft mit Wasserstoff und Strom. Die Ausschüttung beansprucht nur 21 % des freien Cashflows, die Rendite beträgt 2,7 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,0 %, der Gewinn wuchs um 17,8 % und die Dividende wuchs um 9,1 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 4,5 %, der Gewinn stieg um 14,4 %. Im Aktien-Hub stehen KGV 13,0, Rendite 2,7 %, Börsenwert 19,4 Mrd. €.
+ENEOS ist Japans größter Mineralölkonzern mit Raffinerien, Tankstellen und einem wachsenden Geschäft mit Wasserstoff und Strom. Die Ausschüttung beansprucht nur 21 % des freien Cashflows, die Rendite beträgt 2,8 %. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 9,0 %, der Gewinn wuchs um 17,8 % und die Dividende wuchs um 9,1 % pro Jahr. Im Geschäftsjahr 2026 sank der Umsatz um 4,5 %, der Gewinn stieg um 14,4 %. Im Aktien-Hub stehen KGV 12,8, Rendite 2,8 %, Börsenwert 19,1 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/eneos-holdings/" title="Kennzahlen und Charts zu ENEOS"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/eneos-holdings/" title="Dividendenhistorie von ENEOS"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 

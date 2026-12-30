@@ -1,8 +1,8 @@
 ---
 title: "Höchste Dividendenrenditen Spanien: Die Top 10 mit Deckung"
 description: "Höchste Dividendenrenditen Spanien: Die Top 8 aus Spanien mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/metropolis-building-and-gran-via-madri
 image_artist_url: https://unsplash.com/@florianwehde?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Hohe Renditen locken, sind aber oft ein Warnsignal. Diese Liste zeigt die zehn Aktien aus Spanien mit den höchsten Dividendenrenditen, deren Ausschüttung aus dem freien Cashflow gedeckt ist.
 
@@ -26,17 +26,17 @@ Die Rangfolge richtet sich nach der Dividendenrendite (3 bis 15 Prozent, Deckung
 
 | Firma | Rendite | Deckung | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 9,4 % | – | +12,7 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,1 % | 99 % | -4,6 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/hub/5CI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="5CI.DE" data-ph="L"></span> [Logista Integral](/aktien-hub/logista-integral/) | 5,6 % | 60 % | +3,2 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/hub/RED.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="RED.MC" data-ph="R"></span> [Redeia](/aktien-hub/redeia/) | 4,7 % | – | +6,2 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hub/ES0122060314.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0122060314" data-ph="F"></span> [Fomento DE Construcciones Y Contratas](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) | 4,5 % | 27 % | +3,8 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/hub/AENA.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AENA.MC" data-ph="A"></span> [Aena](/aktien-hub/aena/) | 3,5 % | 72 % | +0,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,5 % | 39 % | +2,3 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 3,4 % | 30 % | -3,2 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/hub/TEF.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="TEF.MC" data-ph="T"></span> [Telefónica](/aktien-hub/telefnica/) | 9,4 % | – | +7,4 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/hub/SAB.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="SAB.MC" data-ph="B"></span> [Banco DE Sabadell](/aktien-hub/banco-de-sabadell-s-a/) | 7,3 % | 99 % | -3,9 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/hub/5CI.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="5CI.DE" data-ph="L"></span> [Logista Integral](/aktien-hub/logista-integral/) | 5,6 % | 60 % | -2,2 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/hub/RED.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="RED.MC" data-ph="R"></span> [Redeia](/aktien-hub/redeia/) | 4,7 % | – | -0,2 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hub/ES0122060314.png" alt="" width="30" height="30" loading="lazy" data-sym="ES0122060314" data-ph="F"></span> [Fomento DE Construcciones Y Contratas](/aktien-hub/fomento-de-construcciones-y-contratas-s-a/) | 4,5 % | 27 % | +1,7 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/hub/AENA.MC.png" alt="" width="30" height="30" loading="lazy" data-sym="AENA.MC" data-ph="A"></span> [Aena](/aktien-hub/aena/) | 3,5 % | 72 % | -0,2 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/hub/4F1.DE.png" alt="" width="30" height="30" loading="lazy" data-sym="4F1.DE" data-ph="F"></span> [Fluidra](/aktien-hub/fluidra-s-a/) | 3,5 % | 39 % | +0,3 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/bbva.png" alt="" width="30" height="30" loading="lazy" data-sym="BBVA" data-ph="B"></span> [Banco Bilbao Vizcaya Argentaria](/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/) | 3,3 % | 30 % | -1,8 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -48,7 +48,7 @@ Telefónica betreibt Mobilfunk und Festnetz in Spanien, Deutschland, Brasilien u
 
 ### 2. Banco DE Sabadell
 
-Banco Sabadell ist eine spanische Bank mit Privat- und Firmenkunden und der britischen Tochter TSB. Mit 7,1 % Rendite gehört Banco DE Sabadell zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 99 %. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 23,5 % pro Jahr.
+Banco Sabadell ist eine spanische Bank mit Privat- und Firmenkunden und der britischen Tochter TSB. Mit 7,3 % Rendite gehört Banco DE Sabadell zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 99 %. Über die vergangenen fünf Jahre gerechnet: die Dividende schrumpfte um 23,5 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-de-sabadell-s-a/" title="Kennzahlen und Charts zu Banco DE Sabadell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-de-sabadell-s-a/" title="Dividendenhistorie von Banco DE Sabadell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -84,7 +84,7 @@ Fluidra aus Spanien stellt Ausrüstung für Schwimmbäder her, von Pumpen und Fi
 
 ### 8. Banco Bilbao Vizcaya Argentaria
 
-Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Mit 3,4 % Rendite gehört Banco Bilbao Vizcaya Argentaria zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 30 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 51,8 % pro Jahr.
+Banco Bilbao Vizcaya Argentaria (Spanien) gehört zur Branche Banken. Mit 3,3 % Rendite gehört Banco Bilbao Vizcaya Argentaria zu den ertragsstärksten Werten dieser Liste, bei einer Cashflow-Deckung von 30 %. Über die vergangenen fünf Jahre gerechnet: der Gewinn wuchs um 51,8 % pro Jahr.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/banco-bilbao-vizcaya-argentaria-s-a/" title="Kennzahlen und Charts zu Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/banco-bilbao-vizcaya-argentaria-s-a/" title="Dividendenhistorie von Banco Bilbao Vizcaya Argentaria"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/bbva-kapitalherabsetzung-dezember-2026/" title="Banco Bilbao Vizcaya Argentaria, S.A. zieht 40,2 Millionen eigene Aktien ein"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 

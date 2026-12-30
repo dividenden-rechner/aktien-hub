@@ -1,8 +1,8 @@
 ---
 title: "Größte Dividendenzahler weltweit: Wer am meisten ausschüttet"
 description: "Größte Dividendenzahler weltweit: Die Top 10 aus den USA, Europa und Japan mit Kennzahlen, Geschäftsmodell und Entwicklung der letzten Jahre. Stand Dezember 2026."
-date: 2026-12-28 09:00
-updated: 2026-12-28
+date: 2026-12-30 09:00
+updated: 2026-12-30
 author: "Kilian Treß"
 category: Ratgeber
 typ: evergreen
@@ -16,7 +16,7 @@ image_source: https://unsplash.com/photos/aerial-view-of-city-buildings-during-d
 image_artist_url: https://unsplash.com/@stefankst?utm_source=dividenden-rechner&utm_medium=referral
 ---
 
-Stand: 28.12.2026.
+Stand: 30.12.2026.
 
 Wer zahlt am meisten? Diese Liste zeigt die Konzerne aus den USA, Europa und Japan, die zuletzt die höchste Summe an ihre Aktionäre ausgeschüttet haben.
 
@@ -26,19 +26,19 @@ Die Rangfolge richtet sich nach der Summe der zuletzt ausgeschütteten Dividende
 
 | Firma | Ausschüttung | Rendite | 30 Tage* |
 |---|---|---|---|
-| 1. <span class="arlogo"><img src="../../assets/logos/msft.png" alt="" width="30" height="30" loading="lazy" data-sym="MSFT" data-ph="M"></span> [Microsoft](/aktien-hub/microsoft/) | 27,0 Mrd. $ | 0,8 % | -4,8 % |
-| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 2,0 % | -1,2 % |
-| 3. <span class="arlogo"><img src="../../assets/logos/aapl.png" alt="" width="30" height="30" loading="lazy" data-sym="AAPL" data-ph="A"></span> [Apple](/aktien-hub/apple/) | 15,7 Mrd. $ | 0,3 % | -0,5 % |
-| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 13,9 Mrd. $ | 3,4 % | +2,9 % |
-| 5. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,9 % | -4,4 % |
-| 6. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 12,7 Mrd. $ | 2,1 % | -3,9 % |
-| 7. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 12,5 Mrd. $ | 0,7 % | -13,5 % |
-| 8. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 12,4 Mrd. $ | 0,7 % | +29,9 % |
-| 9. <span class="arlogo"><img src="../../assets/logos/abbv.png" alt="" width="30" height="30" loading="lazy" data-sym="ABBV" data-ph="A"></span> [AbbVie](/aktien-hub/abbvie/) | 12,1 Mrd. $ | 2,4 % | +2,8 % |
-| 10. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 11,5 Mrd. $ | 5,6 % | +12,0 % |
+| 1. <span class="arlogo"><img src="../../assets/logos/msft.png" alt="" width="30" height="30" loading="lazy" data-sym="MSFT" data-ph="M"></span> [Microsoft](/aktien-hub/microsoft/) | 27,0 Mrd. $ | 0,8 % | -3,6 % |
+| 2. <span class="arlogo"><img src="../../assets/logos/jpm.png" alt="" width="30" height="30" loading="lazy" data-sym="JPM" data-ph="J"></span> [Jpmorgan Chase & CO](/aktien-hub/jpmorgan-chase-und/) | 16,6 Mrd. $ | 2,0 % | -1,6 % |
+| 3. <span class="arlogo"><img src="../../assets/logos/aapl.png" alt="" width="30" height="30" loading="lazy" data-sym="AAPL" data-ph="A"></span> [Apple](/aktien-hub/apple/) | 15,7 Mrd. $ | 0,3 % | -1,5 % |
+| 4. <span class="arlogo"><img src="../../assets/logos/cvx.png" alt="" width="30" height="30" loading="lazy" data-sym="CVX" data-ph="C"></span> [Chevron](/aktien-hub/chevron/) | 13,9 Mrd. $ | 3,4 % | +1,9 % |
+| 5. <span class="arlogo"><img src="../../assets/logos/hsbc.png" alt="" width="30" height="30" loading="lazy" data-sym="HSBC" data-ph="H"></span> [Hsbc](/aktien-hub/hsbc-holdings/) | 13,5 Mrd. $ | 4,9 % | -3,4 % |
+| 6. <span class="arlogo"><img src="../../assets/logos/jnj.png" alt="" width="30" height="30" loading="lazy" data-sym="JNJ" data-ph="J"></span> [Johnson & Johnson](/aktien-hub/johnson-johnson/) | 12,7 Mrd. $ | 2,1 % | -3,6 % |
+| 7. <span class="arlogo"><img src="../../assets/logos/nvda.png" alt="" width="30" height="30" loading="lazy" data-sym="NVDA" data-ph="N"></span> [Nvidia](/aktien-hub/nvidia/) | 12,5 Mrd. $ | 0,7 % | -3,0 % |
+| 8. <span class="arlogo"><img src="../../assets/logos/avgo.png" alt="" width="30" height="30" loading="lazy" data-sym="AVGO" data-ph="B"></span> [Broadcom](/aktien-hub/broadcom/) | 12,4 Mrd. $ | 0,7 % | +32,6 % |
+| 9. <span class="arlogo"><img src="../../assets/logos/abbv.png" alt="" width="30" height="30" loading="lazy" data-sym="ABBV" data-ph="A"></span> [AbbVie](/aktien-hub/abbvie/) | 12,1 Mrd. $ | 2,4 % | +3,0 % |
+| 10. <span class="arlogo"><img src="../../assets/logos/vz.png" alt="" width="30" height="30" loading="lazy" data-sym="VZ" data-ph="V"></span> [Verizon Communications](/aktien-hub/verizon/) | 11,5 Mrd. $ | 5,5 % | +10,3 % |
 
 
-\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 23.12.2026.
+\* Kursveränderung der letzten 30 Tage aus den Schlusskursen (Kursdaten aggregiert, in Euro, ohne Dividenden), Stand 28.12.2026.
 
 ## Die Firmen im Einzelnen
 
@@ -50,7 +50,7 @@ Microsoft verkauft Software wie Windows und Office, die Cloud Azure und betreibt
 
 ### 2. Jpmorgan Chase & CO
 
-JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Die Ausschüttung summiert sich auf rund 16,6 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % über und der Gewinn 2,4 % unter dem Vorjahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 12,9, Rendite 2,0 %, Börsenwert 802,6 Mrd. €.
+JPMorgan Chase ist die größte US-Bank mit Privatkunden, Kreditkarten, Investmentbanking und Vermögensverwaltung. Die Ausschüttung summiert sich auf rund 16,6 Mrd. US-Dollar im Jahr. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 8,7 %, der Gewinn wuchs um 14,4 % und die Dividende wuchs um 10,0 % pro Jahr. Im Geschäftsjahr 2025 lag der Umsatz 2,8 % über und der Gewinn 2,4 % unter dem Vorjahr. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Die Hub-Kennzahlen: KGV 13,1, Rendite 2,0 %, Börsenwert 811,9 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/jpmorgan-chase-und/" title="Kennzahlen und Charts zu Jpmorgan Chase & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/jpmorgan-chase-und/" title="Dividendenhistorie von Jpmorgan Chase & CO"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a></div>
 
@@ -74,7 +74,7 @@ Hsbc (Großbritannien) gehört zur Branche Banken. Zuletzt flossen rund 13,5 Mrd
 
 ### 6. Johnson & Johnson
 
-Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Die Ausschüttung summiert sich auf rund 12,7 Mrd. US-Dollar im Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,0 % und beim Gewinn ein Plus von 90,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Die Dividende wurde 64 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 38,9, Rendite 2,1 %, Börsenwert 582,3 Mrd. €.
+Johnson & Johnson ist ein US-Konzern mit Medikamenten und Medizintechnik, seit der Abspaltung der Konsumsparte als reiner Gesundheitskonzern. Die Ausschüttung summiert sich auf rund 12,7 Mrd. US-Dollar im Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 6,0 % und beim Gewinn ein Plus von 90,6 %. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 2,7 %, der Gewinn wuchs um 12,7 % und die Dividende wuchs um 5,2 % pro Jahr. Die Dividende wurde 64 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 39,5, Rendite 2,1 %, Börsenwert 590,8 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/johnson-johnson/" title="Kennzahlen und Charts zu Johnson & Johnson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/johnson-johnson/" title="Dividendenhistorie von Johnson & Johnson"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/johnson-and-johnson-studiendaten-jnj-9968-thrombozythaemie/" title="Johnson & Johnson: Phase-1-Daten zu Antikörper gegen Blutkrebs zeigen 99 Prozent Reduktion"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
@@ -86,19 +86,19 @@ Nvidia entwickelt Grafikprozessoren und KI-Chips, die die meisten KI-Rechenzentr
 
 ### 8. Broadcom
 
-Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Die Ausschüttung summiert sich auf rund 12,4 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 31,2 %, der Gewinn wuchs um 47,8 % und die Dividende wuchs um 12,5 % pro Jahr. Broadcom steigerte im Geschäftsjahr 2026 den Umsatz um 66,7 % und den Gewinn um 96,6 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 42,9, Rendite 0,7 %, Börsenwert 1.826,2 Mrd. €.
+Broadcom stellt Chips für Netzwerke und KI-Rechenzentren her und besitzt dazu das Softwaregeschäft von VMware. Die Ausschüttung summiert sich auf rund 12,4 Mrd. US-Dollar im Jahr. Über die vergangenen fünf Jahre gerechnet: der Umsatz wuchs um 31,2 %, der Gewinn wuchs um 47,8 % und die Dividende wuchs um 12,5 % pro Jahr. Broadcom steigerte im Geschäftsjahr 2026 den Umsatz um 66,7 % und den Gewinn um 96,6 %. Die Dividende steigt seit mindestens zehn Jahren Jahr für Jahr. Im Aktien-Hub stehen KGV 43,3, Rendite 0,7 %, Börsenwert 1.845,5 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/broadcom/" title="Kennzahlen und Charts zu Broadcom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/broadcom/" title="Dividendenhistorie von Broadcom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/broadcom-q4-2026-ki-umsatz-dividende/" title="Broadcom verdoppelt fast den Umsatz und erhöht die Dividende"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 9. AbbVie
 
-AbbVie ist ein US-Pharmakonzern mit Immunologie-Medikamenten wie Skyrizi und Rinvoq und Botox in der Ästhetik. Zuletzt flossen rund 12,1 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 %, der Gewinn schrumpfte um 1,7 % und die Dividende wuchs um 6,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,6 % und beim Gewinn ein Minus von 1,2 %. Im Aktien-Hub stehen KGV 40,2, Rendite 2,4 %, Börsenwert 482,6 Mrd. €.
+AbbVie ist ein US-Pharmakonzern mit Immunologie-Medikamenten wie Skyrizi und Rinvoq und Botox in der Ästhetik. Zuletzt flossen rund 12,1 Mrd. US-Dollar an die Aktionäre. Auf fünf Jahre betrachtet gilt: der Umsatz wuchs um 6,0 %, der Gewinn schrumpfte um 1,7 % und die Dividende wuchs um 6,6 % pro Jahr. Das letzte Jahr (2025) brachte beim Umsatz ein Plus von 8,6 % und beim Gewinn ein Minus von 1,2 %. Im Aktien-Hub stehen KGV 40,7, Rendite 2,4 %, Börsenwert 488,6 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/abbvie/" title="Kennzahlen und Charts zu AbbVie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/abbvie/" title="Dividendenhistorie von AbbVie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/abbvie-raynovent-lizenz-abnehmmittel/" title="AbbVie holt sich ein zweites Abnehmmittel aus China"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
 ### 10. Verizon Communications
 
-Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Zuletzt flossen rund 11,5 Mrd. US-Dollar an die Aktionäre. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,5 %, der Gewinn schrumpfte um 0,7 % und die Dividende wuchs um 1,9 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % über und der Gewinn 1,9 % unter dem Vorjahr. Die Dividende wurde 20 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 12,9, Rendite 5,6 %, Börsenwert 201,6 Mrd. €.
+Verizon betreibt Mobilfunk und Glasfasernetze in den USA. Zuletzt flossen rund 11,5 Mrd. US-Dollar an die Aktionäre. Im Fünfjahresschnitt gilt: der Umsatz wuchs um 1,5 %, der Gewinn schrumpfte um 0,7 % und die Dividende wuchs um 1,9 % jährlich. Im Geschäftsjahr 2025 lag der Umsatz 2,5 % über und der Gewinn 1,9 % unter dem Vorjahr. Die Dividende wurde 20 Jahre in Folge erhöht. Die Hub-Kennzahlen: KGV 13,1, Rendite 5,5 %, Börsenwert 204,0 Mrd. €.
 
 <div class="mehr"><a class="mk" href="/aktien-hub/verizon/" title="Kennzahlen und Charts zu Verizon Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><path d="M5 18.2C10.2 17.4 13 14 15 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16.3 4.6l1.4 4.5-5.1-1.9z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg><span>Aktien-Hub</span></a><a class="mk" href="/dividende/verizon/" title="Dividendenhistorie von Verizon Communications"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2f9e5b"/><rect x="5.2" y="13.5" width="3.4" height="5" rx=".8" fill="#fff"/><rect x="10.3" y="10" width="3.4" height="8.5" rx=".8" fill="#fff"/><rect x="15.4" y="5.8" width="3.4" height="12.7" rx=".8" fill="#fff"/></svg><span>Dividende</span></a><a class="mk" href="/news/verizon-fidium-array-spektrum-8-milliarden-dollar/" title="Verizon kauft Fidium für 6,5 Milliarden Dollar und Spektrum für 1,5 Milliarden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2.5" fill="none" stroke="#5d6b78" stroke-width="1.8"/><path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="#5d6b78" stroke-width="1.8" stroke-linecap="round"/></svg><span>Letzter Artikel</span></a></div>
 
