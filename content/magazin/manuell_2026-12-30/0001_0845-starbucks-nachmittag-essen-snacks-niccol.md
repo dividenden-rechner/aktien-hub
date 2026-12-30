@@ -10,11 +10,11 @@ quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr
 logo_name: "Starbucks Corporation"
 logo_symbol: SBUX
 logo_file: assets/logos/sbux.png
-image: assets/magazin/starbucks-food-aufmacher-bond-illustration.jpg
-image_alt: "Illustration: Starbucks-Becher mit Iced Matcha und Egg Bites vor einem Gewehrlauf-Motiv mit Rauch und Flammen"
-image_credit: "Illustration auf Basis eines Starbucks-Fotos"
+image: assets/magazin/starbucks-food-aufmacher-eggbites-matcha.jpg
+image_alt: "Starbucks-Becher mit Iced Matcha und ein Stapel Egg Bites auf einem Tisch"
+image_credit: "Foto: Starbucks"
 image_source: https://about.starbucks.com/press/
-image_lizenz: "Bearbeitetes Pressebild von Starbucks (von Divi bereitgestellt), Illustration von Divi"
+image_lizenz: "Pressebild von Starbucks, von Divi bereitgestellt"
 story_image: assets/magazin/starbucks-food-eggbites-matcha-story.jpg
 story_chart: assets/magazin/starbucks-kurs-monat-2026-12-30.png
 story_portrait: assets/magazin/brian-niccol-starbucks.png
