@@ -68,6 +68,7 @@ def block(d):
     return f"""{START}
 <style>
 .etf-suche{{margin:18px 0 8px}}
+.etf-alle{{margin:14px 0}}.etf-alle summary{{cursor:pointer;color:#1a7f4b;font-weight:600;padding:6px 0}}
 .etf-suche .sr-only{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .etf-feld{{display:block;width:100%;max-width:560px;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 22px;border:1px solid #cfd6dc;border-radius:999px;background:#fff;color:#14202b;outline:none}}
 .etf-feld:focus{{border-color:#1a7f4b;box-shadow:0 0 0 3px #99e6b1}}
@@ -90,14 +91,14 @@ def block(d):
 <input id="etf-q" class="etf-feld" type="search" autocomplete="off" placeholder="ETF suchen: Name, ISIN oder WKN" aria-label="ETF suchen: Name, ISIN oder WKN">
 <div class="etf-chips" role="group" aria-label="Stichworte">{chips}</div>
 <p class="av-count" id="etf-treffer" aria-live="polite"></p>
-<div class="av-tablewrap" id="etf-wrap" hidden><table class="etf-t"><thead><tr><th>Anbieter</th><th>Depot</th><th>ETF</th><th>ISIN / WKN</th><th>Quelle</th></tr></thead><tbody id="etf-zeilen"></tbody></table></div>
+<details class="etf-alle" id="etf-details"><summary>Alle ETF-Angebote anzeigen ({len(zeilen)} Einträge)</summary><div class="av-tablewrap" id="etf-wrap"><table class="etf-t"><thead><tr><th>Anbieter</th><th>Depot</th><th>ETF</th><th>ISIN / WKN</th><th>Quelle</th></tr></thead><tbody id="etf-zeilen"></tbody></table></div></details>
 <p class="hint">Stand der Daten: {esc(stand)}. {anbieter_ohne} Anbieter haben keine ETF-Liste veröffentlicht und erscheinen hier nicht. Quellen sind Anbieterseiten und, wo ein Anbieter keine eigene Liste nennt, Presse- und Vergleichsseiten. Keine Anlageberatung, keine Empfehlung.</p>
 <script type="application/json" id="etf-data">{daten}</script>
 <script>
 (function(){{
 var D=JSON.parse(document.getElementById("etf-data").textContent);
 var q=document.getElementById("etf-q"),tb=document.getElementById("etf-zeilen"),info=document.getElementById("etf-treffer"),wrap=document.getElementById("etf-wrap");
-var aktiv=null;
+var aktiv=null;var det=document.getElementById("etf-details");
 function norm(s){{return (s||"").toLowerCase().replace(/[^a-z0-9]/g,"");}}
 function treffer(z,s){{
   if(!s) return true;
@@ -113,9 +114,9 @@ function stichwortOk(z,k){{
 function el(t,txt){{var e=document.createElement(t);if(txt!==undefined)e.textContent=txt;return e;}}
 function zeige(){{
   var s=q.value, aktiv_=(s||aktiv);
-  var rows=aktiv_ ? D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}}) : [];
+  var rows=D.zeilen.filter(function(z){{return treffer(z,s)&&stichwortOk(z,aktiv);}});
   tb.innerHTML="";
-  wrap.hidden = !aktiv_;
+  if(aktiv_) det.open=true;
   rows.forEach(function(z){{
     var tr=el("tr");
     var td1=el("td");var box=el("div");box.className="etf-anb";
@@ -127,7 +128,7 @@ function zeige(){{
     var td5=el("td");if(z.q){{var a=el("a","Quelle");a.href=z.q;a.rel="noopener";a.target="_blank";td5.appendChild(a);}}tr.appendChild(td5);
     tb.appendChild(tr);
   }});
-  info.textContent = aktiv_ ? (rows.length+" ETF-Angebote bei "+new Set(rows.map(function(z){{return z.a;}})).size+" Anbietern") : "";
+  info.textContent = (rows.length+" ETF-Angebote bei "+new Set(rows.map(function(z){{return z.a;}})).size+" Anbietern"+(aktiv_?"":" (alle)"));
 }}
 q.addEventListener("input",zeige);
 document.querySelectorAll(".etf-chip").forEach(function(b){{
