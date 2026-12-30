@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Starbucks (Pressemitteilung zum vierten Quartal und Geschäftsjahr 2026, 29. Oktober 2026), Starbucks (Blogbeitrag „Inside Starbucks food strategy“ vom 29. Dezember 2026), CNBC (29. und 15. Dezember 2026), Wall Street Journal (30. Dezember 2026), Aktien-Hub (Kennzahlen), Kursdaten (aggregiert)"
 logo_name: "Starbucks Corporation"
 logo_symbol: SBUX
