@@ -73,7 +73,518 @@
    "name": "Trade Republic",
    "quelle": null,
    "stand": "2026-12-29",
-   "etfs": [],
+   "etfs": [
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares FTSE All-World",
+     "isin": "IE00097WZHZ9",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core MSCI World",
+     "isin": "IE00B4L5Y983",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares MSCI ACWI Screened",
+     "isin": "IE000SNWS0L0",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares S&P 500 Swap",
+     "isin": "IE00BMTX1Y45",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares STOXX Europe 600",
+     "isin": "IE000XSFZL82",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core DAX",
+     "isin": "DE0005933931",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core MSCI EM IMI",
+     "isin": "IE00BKM4GZ66",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core MSCI Pacific ex Japan",
+     "isin": "IE00B52MJY50",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core MSCI Japan IMI",
+     "isin": "IE00B4L5YX21",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers FTSE All-World",
+     "isin": "IE000L6ZMMC4",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI AC World Screened",
+     "isin": "IE00BGHQ0G80",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI World",
+     "isin": "IE00BJ0KDQ92",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers S&P 500 Swap II",
+     "isin": "IE000HY30YW6",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers S&P 500 Equal Weight",
+     "isin": "IE00BLNMYC90",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers STOXX Europe 600 II",
+     "isin": "IE00003M6Z62",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers DAX",
+     "isin": "LU0274211480",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI Emerging Markets",
+     "isin": "IE00BTJRMP35",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI Pacific ex Japan",
+     "isin": "LU0322252338",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI Japan",
+     "isin": "LU0274209740",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI World Small Cap",
+     "isin": "IE000F354Q61",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI World Value",
+     "isin": "IE00BL25JM42",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI World Momentum",
+     "isin": "IE00BL25JP72",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers Artificial Intelligence & Big Data",
+     "isin": "IE00BGV5VN51",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers MSCI World Information Technology",
+     "isin": "IE00BM67HT60",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Global All-Cap",
+     "isin": "IE000VAHT5T0",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard ESG Global All Cap",
+     "isin": "IE00BNG8L278",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE All-World",
+     "isin": "IE00BK5BQT80",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE All-World ex-U.S.",
+     "isin": "IE0009A5ADV9",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard S&P 500",
+     "isin": "IE00BFMXXD54",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE North America",
+     "isin": "IE00BK5BQW10",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Developed World",
+     "isin": "IE00BK5BQV03",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Developed Europe",
+     "isin": "IE00BK5BQX27",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Developed Europe ex UK",
+     "isin": "IE00BK5BQY34",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard Germany All Cap",
+     "isin": "IE00BG143G97",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Emerging Markets",
+     "isin": "IE00BK5BR733",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Developed Asia Pacific ex Japan",
+     "isin": "IE00BK5BQZ41",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Japan",
+     "isin": "IE00BFMXYX26",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE Global Small-Cap",
+     "isin": "IE0007TPRF31",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard FTSE All-World High Dividend Yield",
+     "isin": "IE00BK5BR626",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core Global Aggregate Bond EUR Hedged",
+     "isin": "IE00BDBRDM35",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Global Aggregate Bond ESG SRI EUR Hedged",
+     "isin": "IE000APK27S2",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core € Corp Bond",
+     "isin": "IE00BF11F565",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "iShares Core € Govt Bond",
+     "isin": "IE0008U15456",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers II Global Government Bond EUR Hedged",
+     "isin": "LU0378818131",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers II EUR Corporate Bond",
+     "isin": "LU0478205379",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers II ESG Global Aggregate Bond EUR Hedged",
+     "isin": "LU0942970798",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Xtrackers II Eurozone Government Bond",
+     "isin": "LU0290355717",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard Global Aggregate Bond EUR Hedged",
+     "isin": "IE00BG47KH54",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard Global Government Bond EUR Hedged",
+     "isin": "IE000B1A2798",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard EUR Corporate Bond",
+     "isin": "IE00BGYWT403",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft"
+    },
+    {
+     "anbieter": "Trade Republic",
+     "etf_name": "Vanguard EUR Eurozone Government Bond",
+     "isin": "",
+     "wkn": "",
+     "depottyp": "",
+     "quelle": "",
+     "stand": "2026-10-14",
+     "anmerkung": "Liste laut Börse Online (14.10.2026), übernommen aus einem Reddit-Beitrag; Presse-Quelle, Anbieter-Liste nicht selbst geprüft. ISIN nicht in der Quelle genannt"
+    }
+   ],
    "offen": [
     "Offizielle Seite https://traderepublic.com/en-de/altersvorsorgedepot direkt nicht erreichbar (destination_unavailable)",
     "Offizielles PDF https://assets.traderepublic.com/assets/files/PressRelease_AVD_DE_DE.pdf direkt nicht erreichbar (destination_unavailable)",
