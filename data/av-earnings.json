@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 02:59 UTC",
+ "updated": "2026-12-31 03:03 UTC",
  "quelle": "Alpha Vantage",
  "items": [
   {
@@ -1912,7 +1912,7 @@
    "eps_n": 18,
    "rev_est": 2179684300.0,
    "rev_n": 16,
-   "est_stand": "2026-12-30"
+   "est_stand": "2026-12-31"
   },
   {
    "sym": "BNY",
@@ -1925,7 +1925,7 @@
    "eps_n": 13,
    "rev_est": 5748103890.0,
    "rev_n": 9,
-   "est_stand": "2026-12-30"
+   "est_stand": "2026-12-31"
   },
   {
    "sym": "DAL",
@@ -1938,7 +1938,46 @@
    "eps_n": 19,
    "rev_est": 19607743800.0,
    "rev_n": 8,
-   "est_stand": "2026-12-30"
+   "est_stand": "2026-12-31"
+  },
+  {
+   "sym": "C",
+   "datum": "2027-01-14",
+   "eps_est": 2.2263,
+   "name": "CITIGROUP INCORPORATED",
+   "fiscal": "2026-12-31",
+   "cur": "USD",
+   "zeit": "vor",
+   "eps_n": 8,
+   "rev_est": 22611572020.0,
+   "rev_n": 13,
+   "est_stand": "2026-12-31"
+  },
+  {
+   "sym": "JPM",
+   "datum": "2027-01-14",
+   "eps_est": 5.8147,
+   "name": "J P MORGAN CHASE & COMPANY",
+   "fiscal": "2026-12-31",
+   "cur": "USD",
+   "zeit": "vor",
+   "eps_n": 12,
+   "rev_est": 50963147590.0,
+   "rev_n": 11,
+   "est_stand": "2026-12-31"
+  },
+  {
+   "sym": "WFC",
+   "datum": "2027-01-14",
+   "eps_est": 1.8532,
+   "name": "WELLS FARGO & COMPANY",
+   "fiscal": "2026-12-31",
+   "cur": "USD",
+   "zeit": "vor",
+   "eps_n": 18,
+   "rev_est": 22342714290.0,
+   "rev_n": 7,
+   "est_stand": "2026-12-31"
   }
  ]
 }
