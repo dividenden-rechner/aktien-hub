@@ -29,7 +29,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60   # nur Notbremse; das eigentliche Limit (15, bei grossen Umbauten 45 Minuten) setzt tools/deploy_strato.py
     steps:
       - uses: actions/checkout@v4
       - id: cfg
@@ -39,17 +39,23 @@ jobs:
         with:
           python-version: "3.12"
       - if: steps.cfg.outputs.an == 'true'
+        timeout-minutes: 5
         run: pip install paramiko pillow
       - if: steps.cfg.outputs.an == 'true'
         continue-on-error: true
+        timeout-minutes: 5
         run: python3 tools/build_dividendenseiten.py
       - if: steps.cfg.outputs.an == 'true'
+        timeout-minutes: 5
         run: python3 tools/live_filter.py _site
       - if: steps.cfg.outputs.an == 'true'
+        timeout-minutes: 5
         run: python3 tools/analytics_einbauen.py _site
       - if: steps.cfg.outputs.an == 'true'
+        timeout-minutes: 5
         run: python3 tools/adsense_einbauen.py _site
       - if: steps.cfg.outputs.an == 'true'
+        timeout-minutes: 5
         run: python3 tools/social_links.py _site
       - if: steps.cfg.outputs.an == 'true'
         env:
@@ -57,8 +63,9 @@ jobs:
           STRATO_SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
           STRATO_SFTP_PASS: ${{ secrets.STRATO_SFTP_PASS }}
           STRATO_SFTP_DIR: seite
-        timeout-minutes: 75
+        timeout-minutes: 47
         run: python3 tools/deploy_strato.py _site
       - if: steps.cfg.outputs.an == 'true'
         continue-on-error: true
+        timeout-minutes: 5
         run: python3 tools/indexnow.py
