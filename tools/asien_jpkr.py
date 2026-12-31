@@ -22,6 +22,7 @@ import argparse, datetime as dt, io, json, os, re, sys, time, urllib.error, urll
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import je_aktie_pruefung  # noqa: E402
+import jp_splits  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EDINET_KEY = os.environ.get("EDINET_API_KEY", "")
@@ -389,7 +390,7 @@ def firma(e, reihen, w, quelle, isin):
           "k": k}
     if quelle == "EDINET":
         fa["hinweis"] = ("Dividende je Aktie wie im jeweiligen Jahresbericht gemeldet (Einzelabschluss der Muttergesellschaft), "
-                         "nicht rückwirkend an Aktiensplits angepasst; Gewinn je Aktie ist laut Bericht angepasst.")
+                         "Dividende und Gewinn je Aktie sind an spätere Aktiensplits angeglichen (tools/jp_splits.py).")
     return fa
 
 
@@ -505,6 +506,7 @@ def main():
                 for feld, werte in r.items():
                     reihen.setdefault(feld, {}).update(werte)
             quelle = "EDINET"
+            splits, split_hin = jp_splits.anpassen(roh["dok"].values(), reihen)
         else:
             reihen, w = kr_reihen(roh)
             quelle = "DART"
@@ -513,6 +515,10 @@ def main():
         if not fa:
             zeilen.append(f"| {t} | {e.get('requested_name')} | – | keine Jahreswerte | |"); continue
         if quelle == "EDINET":
+            if splits:
+                fa["splits"] = [[neu, round(f, 4)] for _, neu, f in splits]
+            if split_hin:
+                fa["pruefhinweise"] = ["Aktiensplit: " + h for h in split_hin]
             je_aktie_pruefung.pruefe(fa, t, **je_aktie_pruefung.ASIEN)
         schreibe(os.path.join(OUT, f"{t}.json"), fa)
         index[t] = [fa["n"], isin, fa["land"], fa["gj"]]
