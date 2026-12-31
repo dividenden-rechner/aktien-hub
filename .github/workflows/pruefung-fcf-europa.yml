@@ -1,0 +1,20 @@
+name: Pruefung FCF Europa (nur Zweig)
+on:
+  push:
+    branches: ["pruefung-fcf-europa"]
+    paths: ["tools/pruefung_fcf_europa.py"]
+permissions:
+  contents: write
+jobs:
+  lauf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/pruefung_fcf_europa.py
+      - run: |
+          git config user.name "esef-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/pruefung && git commit -m "Pruefdaten FCF Europa" && git push
