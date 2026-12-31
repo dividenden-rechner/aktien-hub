@@ -1,6 +1,20 @@
 {
  "hinweis": "Handgepflegte Werte fuer Firmen, bei denen die SEC-Abfrage (XBRL companyfacts) Gewinn und Dividende je Aktie nicht liefert, z.B. weil zwei Aktiengattungen getrennt ausgewiesen werden. k = Reihen wie in fundamentals.json (ersetzen die automatischen), entfernen = Reihen, die verworfen werden, ttm = Werte der letzten vier Quartale. Jeder Eintrag braucht eine Quelle.",
  "firmen": {
+  "PLD": {
+   "name": "Prologis, Inc.",
+   "k": {"dividende_je_aktie": [["2016-12-31", 1.68], ["2017-12-31", 1.76], ["2018-12-31", 1.92], ["2019-12-31", 2.12], ["2020-12-31", 2.32], ["2021-12-31", 2.52], ["2022-12-31", 3.16], ["2023-12-31", 3.48], ["2024-12-31", 3.84], ["2025-12-31", 4.04]]},
+   "quelle": "https://www.suredividend.com/wp-content/uploads/2026/01/PLD-2026-01-21.pdf",
+   "stand": "2026-12-31",
+   "hinweis": "XBRL meldet nur Rundungsreste (0,01 bis 0,03 USD); Gegenprobe: gezahlte Dividenden / Aktien"
+  },
+  "LTC": {
+   "name": "LTC Properties, Inc.",
+   "k": {"dividende_je_aktie": [["2016-12-31", 2.19], ["2017-12-31", 2.28], ["2018-12-31", 2.28], ["2019-12-31", 2.28], ["2020-12-31", 2.28], ["2021-12-31", 2.28], ["2022-12-31", 2.28], ["2023-12-31", 2.28], ["2024-12-31", 2.28], ["2025-12-31", 2.28]]},
+   "quelle": "https://chartrow.com/quote/ltc/dividends",
+   "stand": "2026-12-31",
+   "hinweis": "XBRL meldet ab 2022 die Monatsrate 0,19 USD statt der Jahressumme"
+  },
   "HSY": {
    "name": "The Hershey Company",
    "k": {

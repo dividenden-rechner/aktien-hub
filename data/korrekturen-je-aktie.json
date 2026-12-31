@@ -164,5 +164,11 @@
    "2023": null,
    "2024": null
   }
+ },
+ "TEMN.SW": {
+  "grund": "Hundertstel gemeldet (0,014 statt 1,40 Franken); Gegenprobe: 1,766 USD in der zweiten Datenquelle",
+  "dividende_je_aktie": {
+   "2025": 1.4
+  }
  }
 }
