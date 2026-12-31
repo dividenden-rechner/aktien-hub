@@ -12,6 +12,29 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = ".deploy-manifest.json"
 
 
+# Zeitlimit in Minuten: normal 15 (ein Lauf dauert etwa 3), nur bei grossen Umbauten 45. Ein haengender Lauf blockiert sonst alles.
+LIMIT_NORMAL, LIMIT_GROSS, GROSS_AB = 15, 45, 3000
+
+
+def zeitlimit(anzahl):
+    return LIMIT_GROSS if anzahl >= GROSS_AB else LIMIT_NORMAL
+
+
+class Waechter:
+    """Beendet das Skript hart, wenn das Zeitlimit erreicht ist (auch bei haengender Verbindung). Der Fortschritt ist
+    durch die Zwischenstaende gesichert, der naechste Lauf macht dort weiter."""
+
+    def __init__(self, minuten):
+        self.start, self.minuten = time.monotonic(), minuten
+        threading.Thread(target=self._lauf, daemon=True).start()
+
+    def _lauf(self):
+        while time.monotonic() - self.start < self.minuten * 60:
+            time.sleep(1)
+        print(f"Zeitlimit von {self.minuten} Minuten erreicht, Abbruch. Der naechste Lauf macht weiter.", flush=True)
+        os._exit(1)
+
+
 def sha(path):
     h = hashlib.sha1()
     with open(path, "rb") as f:
@@ -128,6 +151,7 @@ def upload_manifest(c, remote_path, data):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("--trocken", action="store_true"); a = ap.parse_args()
     base = os.environ.get("STRATO_SFTP_DIR", "").rstrip("/")
+    waechter = Waechter(LIMIT_NORMAL)
     files = {}
     for dp, dn, fn in os.walk(a.src):
         dn[:] = [d for d in dn if not (dp == a.src and d in SKIP_DIRS)]
@@ -166,6 +190,8 @@ def main():
     todo = [k for k, s in sums.items() if old.get(k) != s]
     gone = [k for k in old if k not in sums]
     print(f"Hochladen: {len(todo)}, loeschen: {len(gone)}, unveraendert: {len(sums) - len(todo)}")
+    waechter.minuten = zeitlimit(len(todo))
+    print(f"Zeitlimit: {waechter.minuten} Minuten", flush=True)
     # Fuer IndexNow: geaenderte Seiten (nur oeffentliche HTML-Seiten) als Adressliste ablegen
     try:
         seiten = []
