@@ -1,15 +1,7 @@
 {
  "hub": "SAX.DE",
  "name": "Ströer SE & Co. KGaA",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkFKRFQ1WFFmWnpVYUFxV1FudDV1d1Z1Y0wzd2lrY2xhVUJXMWJpRFg3Rzl6WE5tUEtIY19wRmYwZF90Yi1adWhBcTN3ZEpkMlJ1VFJKb29IWjExRUJRd1VhQ0d5OXNScy1KTjdLeEFRR19RdlhNeUhkZExPVTJINkgwNjNUZmJXM3Exd0JnSTNkamJTQWc?oc=5",
-   "datum": "2026-12-19",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }

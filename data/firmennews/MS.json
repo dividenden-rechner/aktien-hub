@@ -1,16 +1,9 @@
 {
  "hub": "MS",
  "name": "MORGAN STANLEY",
- "stand": "2026-12-29",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
-   "quelle": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5",
-   "datum": "2026-12-21",
-   "sprache": "en"
-  },
   {
    "titel": "»Die rasant steigenden Gehälter sind wie goldene Handschellen.«",
    "quelle": "Spiegel",

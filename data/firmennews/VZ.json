@@ -1,9 +1,25 @@
 {
  "hub": "VZ",
  "name": "Verizon Communications Inc.",
- "stand": "2026-12-29",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Laugh along, ask for more context or step in? Gen Alpha slang explained.",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/parenting/gen-alpha-slang",
+   "datum": "2026-12-29",
+   "sprache": "en",
+   "typ": "pm"
+  },
+  {
+   "titel": "If your small business can’t take a holiday, take Verizon’s network with you",
+   "quelle": "Unternehmen",
+   "link": "https://www.verizon.com/about/news/verizon-business-internet-on-the-go-holiday",
+   "datum": "2026-12-29",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Start January marketing with what shoppers almost bought in December",
    "quelle": "Unternehmen",
@@ -17,22 +33,6 @@
    "quelle": "Unternehmen",
    "link": "https://www.verizon.com/about/news/ai-skills-career-development",
    "datum": "2026-12-21",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "AT&T, T-Mobile and Verizon JV selects AST SpaceMobile as its first direct-to-device satellite partner to help end dead zones",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner",
-   "datum": "2026-12-21",
-   "sprache": "en",
-   "typ": "pm"
-  },
-  {
-   "titel": "Why does a telecom company have a hazmat team? Inside the hot-zone missions",
-   "quelle": "Unternehmen",
-   "link": "https://www.verizon.com/about/news/why-telecom-company-has-hazmat-team-verizon-merit",
-   "datum": "2026-12-18",
    "sprache": "en",
    "typ": "pm"
   }

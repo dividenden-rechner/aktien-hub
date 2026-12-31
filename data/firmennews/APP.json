@@ -1,15 +1,7 @@
 {
  "hub": "APP",
  "name": "AppLovin Corporation",
- "stand": "2026-12-29",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "AppLovin offers about $1.5 billion for French adtech firm Criteo",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDhOdHUwUkFpbjRBTUlmUFRfdW5kUDRfV25zSldQWWZweDNDaGQ0SGhLNlZNMW1jSnV0SUdlTHdUTUlmeU1vMTM5eFRxRXNQbi1xTDlBUnIxbEJYSklYVjFwMmpLcjBHcjRpdmxBbWdVUTNiWUhvc0ktUDZCWmhiX2oxQ2VzQlp1MVNteEY0amVkNExPMW1ZZkYwUlhVZVNCR0NFX2dURWxyazJIUVlNQ2dZSzg?oc=5",
-   "datum": "2026-12-16",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

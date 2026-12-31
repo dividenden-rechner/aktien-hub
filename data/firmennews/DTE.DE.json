@@ -1,9 +1,17 @@
 {
  "hub": "DTE.DE",
  "name": "Deutsche Telekom",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Together for sovereign AI infrastructure in Germany",
+   "quelle": "Unternehmen",
+   "link": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+   "datum": "2026-12-21",
+   "sprache": "en",
+   "typ": "pm"
+  },
   {
    "titel": "Deutsche Telekom-Aktie: Unternehmen erholt sich",
    "quelle": "WELT",

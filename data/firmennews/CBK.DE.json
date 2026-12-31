@@ -1,9 +1,16 @@
 {
  "hub": "CBK.DE",
  "name": "Commerzbank",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bund und Commerzbank geben Widerstand gegen Unicredit auf",
+   "quelle": "Börsen-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdQTnVlWUNIdkxGQmlkYy1UNWJUR2RNamp0QThsRFlaeU5rcTZNNnhJc2s1bTltWTZ0cGI4dGUtTlMxX25aOXMzLVozZVVHd1VMMWpEYUl1N3NTVDlPb2hGQWxuS1NXdGxnYWM4NEhhWG01aEZVVGo5ajNSTDRDNTRJLXRiNjNyX0tzZ05FSnhoMTI3bnc?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "de"
+  },
   {
    "titel": "Übernahmekampf: Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
    "quelle": "WirtschaftsWoche",
@@ -43,13 +50,6 @@
    "titel": "Commerzbank CEO Offers to Step Down as UniCredit Takes Control",
    "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUM5MU1xSGROMGt2NzRJbDFkdHA2bVdhcWczUmQycDFfN3RIb0lHM0lEU1ZkdFZwMkNQVmVjaVotQXVQRHFyZzBEQ2Z4V20xWGFURG80NkFNMzBEMUc5eDVaMHcyMTlTeVY4cW5LczdsNUZlT3JNNFB2OTVhbTh6dEJBeGx0dGl3TlR3X2lnVU1uVElBSXFGNnFtaEpPWTA3SzQ0di1WeHYxd0Zwb3FnQ05hcw?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "en"
-  },
-  {
-   "titel": "Commerzbank CEO and three board members agree to step down as UniCredit takes control",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN051dDBMTW9QaHk1V1NMYU56cFBjQzN4TzhrLXR5SDBZdlhBVDU4aE1nbll5eHRBWjFuakIwRTZ0TzJQXzJkbEplSW03elo2bmNDN2dtTVFmUHlON1VDbjlDcDRDc2RVcEd1MHd5Ynd4Ukd0cDRNSmhDbmlid1VrRksyNVJMbDZOcDFoOGFWaUQ2eDRqbzcxOG5WVF9WU2NkbEl6NVlDYi1raVdUaUJXWEIzY2VpUWthMXk1NFVnTHlYZzJFOVU4?oc=5",
    "datum": "2026-12-22",
    "sprache": "en"
   },

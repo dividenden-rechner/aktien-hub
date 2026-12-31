@@ -1,7 +1,7 @@
 {
  "hub": "T",
  "name": "AT&T INC.",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -42,13 +42,6 @@
    "datum": "2026-12-17",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "AT&T pays $59 million to settle state lawsuits over data breaches",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDF3RDV0dldaR1ZrSUR0VFNzRVk2cWZwMk44Tmt5ZUFobnZOMlZXVUNnWDhYcmJuM1RzRnJ5N2s3cTdKb0NnQmtFQ1FDRW5TSXlvS29Mc2liVy1NcTMycElhekVLR3hBTmVWaGtXbEZ0MWZvSElRNjVzSGNmTEdBMGZBTC1UUDc2bFdvUmNCdi1fZlBfSlRIV001SkR5RVg5ZlNRSA?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "en"
   }
  ]
 }

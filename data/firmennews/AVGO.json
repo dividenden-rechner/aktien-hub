@@ -1,9 +1,16 @@
 {
  "hub": "AVGO",
  "name": "Broadcom Inc.",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "quelle": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "en"
+  },
   {
    "titel": "Broadcom Inc. Advanced Charts | AVGO.USD",
    "quelle": "Barron's",

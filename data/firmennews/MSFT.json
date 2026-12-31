@@ -1,7 +1,7 @@
 {
  "hub": "MSFT",
  "name": "MICROSOFT CORP",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
   {
@@ -35,13 +35,6 @@
    "datum": "2026-12-21",
    "sprache": "en",
    "typ": "pm"
-  },
-  {
-   "titel": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-   "datum": "2026-12-20",
-   "sprache": "en"
   },
   {
    "titel": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",

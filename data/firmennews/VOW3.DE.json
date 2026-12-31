@@ -1,16 +1,7 @@
 {
  "hub": "VOW3.DE",
  "name": "Volkswagen Vz",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Volkswagen Group: Erika Rasch to assume additional responsibility for Human Resources at the Volkswagen brand",
-   "quelle": "Unternehmen",
-   "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erika-rasch-to-assume-additional-responsibility-for-human-resources-at-the-volkswagen-brand-20915",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  }
- ]
+ "meldungen": []
 }

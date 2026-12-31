@@ -1,29 +1,7 @@
 {
  "hub": "TXN",
  "name": "TEXAS INSTRUMENTS INC",
- "stand": "2026-12-28",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Texas Instruments Inc. Company & People | TXN",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnVya0xjOGZpRjN4eE1WVFQ1ZEU2dzJuSnE5QkptYzZMRXlDWW90M25uaU03ck16ZFJsOFExNmFCdEdaNlhoMHlwdkFPU2FNeVEzaXhSSTViS1M3ZWt4NndmLW01VnFDQ0RsRDdKanFRcFZuSmJCSGdyRmJaZ1hYQUhR?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "en"
-  },
-  {
-   "titel": "Texas Instruments Inc. Research & Ratings | TXN.STR",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3l4aEVpQ2NCb09LbzVTV3IySG5VbVkwUnFVWjdmY1Y4enVZUE1fNDd0bjZhWmNCSWc0MkRWdWcxQmxOamlrbUFBTGIyTnh2emhic3ZxMVZMVXhwa3pISm5TdWwxSzhEYjlJdVhOWHhzN3NtQjM1TkxGVWhNVmRtVEhoajhBTk1YZVE?oc=5",
-   "datum": "2026-12-19",
-   "sprache": "en"
-  },
-  {
-   "titel": "Texas Instruments Inc. Financials | TXN.STR",
-   "quelle": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR090dWNhNW9BTF9rT1dZT04zQkNKaUJLVmt6YkVwYW1GeUt1bWFVYndmczdjSDFDVUxhV09pTFNqTDhzVDNIQU1fT1dtNXZaZ0l4elBibDNwUTJjM2wwRnFKTXdpQWFyWThKSVMwQUFnNHdENWpGS2xSY01ZRktoY1ZR?oc=5",
-   "datum": "2026-12-18",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

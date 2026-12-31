@@ -1,15 +1,7 @@
 {
  "hub": "NVDA",
  "name": "NVIDIA CORP",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Megaspeed Granted Until February to Process Criminal Charges",
-   "quelle": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY08xUllwYkdpZDI2dkJNOVhwT29SeFJBOEFvMkNXWTJKQndxQktBSnJQWE5xeVM3bTAtdGlObWVucHU1dVp3b2ppbXA5UnBSeVhfWGN3S2RyVjhhWDZxTGJ6UzRHUWYtSkJraVlLTGdRMXB5aVliSHZ5NkdCakRvYk5SYkdvRnNGcWI0dExuNzRNUXltUXMtU1ZMblA2a3hURTRyMF84Ty1XTDJlanJuWA?oc=5",
-   "datum": "2026-12-28",
-   "sprache": "en"
-  }
- ]
+ "meldungen": []
 }

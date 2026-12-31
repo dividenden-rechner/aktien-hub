@@ -1,16 +1,7 @@
 {
  "hub": "BMY",
  "name": "BRISTOL-MYERS SQUIBB COMPANY",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
-   "quelle": "Unternehmen",
-   "link": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-to-Report-Results-for-Fourth-Quarter-2026-on-February-2-2027/default.aspx",
-   "datum": "2026-12-17",
-   "sprache": "en",
-   "typ": "pm"
-  }
- ]
+ "meldungen": []
 }

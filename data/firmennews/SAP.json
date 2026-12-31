@@ -1,16 +1,9 @@
 {
  "hub": "SAP",
  "name": "SAP SE",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
-  {
-   "titel": "SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning",
-   "quelle": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTZuQ3c0NzVNNzBBTW5TdGRPVzlMUGFDX2lzVE94amp3aG1UWDB5N2NiVmlSd0xpTzZUQm03Wjd0UU82UXR2amlEWDBSZXlvTWlqT1dERURZRGN1UG1TV0ZyNE53dl8wV19IMU9zQzN4dkxTbVoxcjNoVXdRb1VFdXE4Ukd1bjhiVDM3Q2VESEEySnRHUDhLMUlGdFhrdGxKa3NxY29UZkJJYWpNdV9Ea3RXbU5Nbzgx?oc=5",
-   "datum": "2026-12-23",
-   "sprache": "en"
-  },
   {
    "titel": "SAP in Exclusive Talks to Buy French Excel Challenger Pigment",
    "quelle": "Bloomberg.com",

@@ -1,7 +1,15 @@
 {
  "hub": "BA",
  "name": "THE BOEING COMPANY",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": []
+ "meldungen": [
+  {
+   "titel": "Licensable picture: Ceremonies marking the centennial of The Boeing Company in Seattle",
+   "quelle": "Reuters Connect",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNY2lScXpicU9lNWhvaVUtUjlURmEtZWRBdkpUSVRORFg2ZkNLOHM0ZVlhUjVUUDJfR1lTcnZSb2h6ekhub2Nad3psZkFYeUFxWWhmanlUUkhZbmFGR1A2REFEbDJDSUhOQmtLVEZXbVlCN1JCZDMzYmRMbURyRVJSNTFCZ3c0QnJHZVc5VDVzTFlaV2F5VzVfSEVURnN0Z0xIRTFiMjFmNlViYk93X0w4aUhFYUhnV1c0S1JtZ25HZHZTYklEbmRqR2pVWDFXYl9KZXgtQTBrcUYwbmRiSFdsQWNaSkhxWDBpNHltUDQwM1MycUptR3FfTERTNUI4WWRmSHlROVl1a1VqY3ZNZTIyZEo4THctdUNJUmJHazM4XzVxS04zbWJBQml0cVUxMUtsVVB3NW9ieUVRenlwNWNDV3MwN1hON1JBd1FfemNpMVc0NG04?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "en"
+  }
+ ]
 }

@@ -1,9 +1,16 @@
 {
  "hub": "BAYN.DE",
  "name": "Bayer",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
  "meldungen": [
+  {
+   "titel": "Bayer-Aktie: Unternehmen erholt sich",
+   "quelle": "WELT",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmEyRXhTREVsejh2TTlkTGhkX1BabmQ1aUpCM1ZXTlNkbm04ZG5IdVYwNWhEVUxtdHhmN0lldjF3Wkp3eDhOdHpIa05laVZhdWZWZVRzNUZaU09MV25GQ1RpVVdWV29JZlFJSEpGMVFsTTI4R3lrYzZJOGV0X1pXa2FkN2VJQUpxY2luYktUS0JOUmhWVERkLWROWE1Ma2FJMko3SE80Vm54WlRm?oc=5",
+   "datum": "2026-12-30",
+   "sprache": "de"
+  },
   {
    "titel": "Bayer: Glyphosat-Sammelvergleich in den USA wird angefochten",
    "quelle": "Manager Magazin",
@@ -33,11 +40,11 @@
    "sprache": "de"
   },
   {
-   "titel": "Unkrautvernichter Roundup: Kläger in den USA gehen gegen Vergleich im Glyphosatstreit vor",
-   "quelle": "DIE ZEIT",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWhrMlFGbWZ4T3QzMXBRQzRGMVpwc3J4U3M1XzJPRmFjNjh4WF8tdUZzN252NUltdjBacEtRX3NDX1pHanJKR0xHcTVKYTN6bmlfVTBQSkNhaG5IcGRqelNoSnVTeFZSZkZkbk9DR2JQS1JoSGRjemJ4RXBqZTJFbHl1QTFOSVlzX3EtN01YQzVCeDVTYnUtLTFuZGZxNjk5?oc=5",
-   "datum": "2026-12-25",
-   "sprache": "de"
+   "titel": "Bayer's CEO on AI: Empowering people, accelerating discovery",
+   "quelle": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE?oc=5",
+   "datum": "2026-12-26",
+   "sprache": "en"
   },
   {
    "titel": "Bayer's $7.25 billion Roundup settlement faces appeals from US cancer patients",
@@ -45,13 +52,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObm5pYy1ydTFMR013UDh4YlVCcmI0eXpJZEpQbGtYZHhpOUdlbDJGRHZtdDVTTU9wNjZKdnJSc2E4cGJnUFZkc2tjMjFsWWlBbkRya3NOdUExQlctNWJHZ0FGdURJcHRYOElyM19TVkNKWXZ4Tjl2aXRTamVjSEVIQ3NSbk4wMmhMcTNyZWdyb0JRTXZ6OFd5Ykp1VURPa0kwMkRxUFdXQ1JyTzIxdlhUX09TRGdSS3ZFZWJsZ2RVd2Q?oc=5",
    "datum": "2026-12-24",
    "sprache": "en"
-  },
-  {
-   "titel": "Bayer-Aktie: Unternehmen erholt sich",
-   "quelle": "WELT",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXU3c2s1cEdfRHBSZEJaNTdfR0hOU0MwRDhTVmEtUVZnTXVOQUhDVWRDNVZTTGpnZnlLdDRVRXQ2QXNSLXhTck9EWk5keC1mZ1lYanJ1NVI5UFFJYWozcU0zZHd0c2pScXQybGp6OGhSM2FKbDRYSEtuc1hudVNKN2ZRejJJREdfN1ZiNnd1WmFjdmQzSk9CVlBkUTRNWVAwc2RIdVM3R1l1Sm4z?oc=5",
-   "datum": "2026-12-22",
-   "sprache": "de"
   },
   {
    "titel": "Trump administration backs antitrust challenge to Bayer's corn seed practices",

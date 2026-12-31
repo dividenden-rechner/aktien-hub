@@ -1,15 +1,7 @@
 {
  "hub": "BLK",
  "name": "BlackRock, Inc.",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "quelle": "Google News (Wirtschaftsmedien, deutsch und englisch)",
- "meldungen": [
-  {
-   "titel": "Börsennachrichten & Aktienanalysen",
-   "quelle": "Börse Online",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX3g0THJWYU9pMUhoWjBMS0dqWndRc1FRLW91SzZ0eXUwVkgzUDJJc0NNNnVwZjdoYVJvYjdfNXhlYXZFWFdHNWtidExZdkkyLUpsTncyam1Vel9RdnFkLVZkdUJKWUd4ZDlUd0ZqbkVoN2Z2RFBjSnRUYzlTWEs2ODFMLUYycXhldmVBZ3NfbFBxNF95eS15OTFoSi11Q0xHWGxDTG5R?oc=5",
-   "datum": "2026-12-17",
-   "sprache": "de"
-  }
- ]
+ "meldungen": []
 }
