@@ -1,6 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 31 Dec 2026 09:52:51 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>Dividenden-Rechner Aktien-Hub: News</title><link>https://dividenden-rechner.github.io/aktien-hub/news/</link><description>Dividenden, Kennzahlen und Steuern erklärt</description><language>de-DE</language><lastBuildDate>Thu, 31 Dec 2026 10:32:55 +0000</lastBuildDate><atom:link href="https://dividenden-rechner.github.io/aktien-hub/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Der Zoll, mit dem niemand mehr rechnete: Trump lenkt das Kupfer zurück in die USA</title><link>https://dividenden-rechner.github.io/aktien-hub/news/kupferzoll-trump-usa-arbitrage-china/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/kupferzoll-trump-usa-arbitrage-china/</guid><pubDate>Thu, 31 Dec 2026 12:35:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Ab Neujahr verlangen die USA 15 % Zoll auf raffiniertes Kupfer, 2028 das Doppelte. Der Preis in New York springt, und die Arbitrage nach China steht auf dem Kopf. Wer gewinnt und wer sich verrechnet hat.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupferzoll-chuquicamata-panorama-foto.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Vor vier Wochen haben wir hier beschrieben, wie Händler ihr Kupfer aus den USA <a href="https://dividenden-rechner.github.io/aktien-hub/news/kupfer-arbitrage-dreht-usa-china-praemie-yangshan/">wieder nach China verschiffen</a>. Zwei Jahre lang hatten sie es wegen eines drohenden Zolls in amerikanischen Lagerhallen gehortet, dann glaubte kaum noch jemand an diesen Zoll. Am Mittwochabend hat Donald Trump ihn unterschrieben. Damit steht die Wette, die der Markt gerade erst aufgegeben hatte, plötzlich wieder im Geld.</p>
+<div class="admonition kurz">
+<p class="admonition-title">Kurz gesagt</p>
+<p><strong>Der Beschluss:</strong> Ab 1. Januar 2027 kosten Einfuhren von raffiniertem Kupfer in die USA 15 % Zoll, ab 2028 dann 30 %.</p>
+<p><strong>Die Reaktion:</strong> Kupfer verteuerte sich in New York zeitweise um fast 19 %, in London um rund 9 %.</p>
+<p><strong>Die Arbitrage:</strong> New York zahlt wieder mehr als London. Metall in amerikanischen Lagern ist wertvoller als anderswo, der Weg nach China lohnt sich vorerst kaum noch.</p>
+<p><strong>Der Zweifel:</strong> Etwa die Hälfte des Zolls steckt bisher im Preis. Volle Lager und mögliche Ausnahmen bremsen.</p>
+</div>
+<h2 id="ein-zoll-den-der-markt-abgeschrieben-hatte">Ein Zoll, den der Markt abgeschrieben hatte</h2>
+<p>Der Plan lag seit Sommer 2025 auf dem Tisch. Damals belegte Trump Rohre, Drähte und andere Halbzeuge mit 50 % und ließ die Kathoden aus, also jene Platten aus reinem Kupfer, die an den Börsen gehandelt werden. Eine Entscheidung darüber zog sich hin. Nach dem Wahlsieg der Demokraten im November und mit fallenden Preisen verlor die Drohung ihre Kraft: Mitte Dezember preisten die Terminmärkte für Januar eine Wahrscheinlichkeit von null ein.</p>
+<p>Umso heftiger fiel der Sprung aus. In New York stieg das Pfund Kupfer in der Nacht von 5,48 auf bis zu 6,50 Dollar. Am Vormittag gab der Preis einen Teil wieder her und lag gegen 11.20 Uhr bei 6,03 Dollar, noch immer 10 % im Plus. In Shanghai lief der Handel ans Tageslimit.</p>
+<p>Betroffen sind Kathoden, Drahtbarren und Legierungen. Erz, Konzentrat und Schrott bleiben frei. Kein Land ist ausgenommen, Staaten mit einem Handelsabkommen können aber bis Anfang 2028 auf Erleichterungen hoffen.</p>
+<h2 id="die-arbitrage-dreht-zum-zweiten-mal">Die Arbitrage dreht zum zweiten Mal</h2>
+<p>Arbitrage lebt vom Preisunterschied zwischen zwei Orten. Im Sommer war Kupfer in New York teurer als in London, also floss das Metall nach Amerika. Im November kehrte sich das um, und die ersten Schiffe fuhren Richtung China. Jetzt liegt New York wieder vorn, und zwar deutlicher als im ganzen Sommer.</p>
+<p><img alt="Aufschlag des New Yorker Kupferpreises auf den Londoner Preis: im Juli 2,7 Prozent, im November minus 0,9 Prozent, nach dem Zollbeschluss 7 bis 10 Prozent" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupferzoll-aufschlag-new-york-london.png" />
+<em>Der Aufschlag in New York im Vergleich zum vollen Zollsatz. Quelle: Comex, LME, eigene Berechnung.</em></p>
+<p>Eine Tonne ist in den USA rund 900 Dollar mehr wert als in London. Wer sein Kupfer im Land gelassen hat, dem fällt dieser Aufschlag ohne eigenes Zutun zu, denn bereits verzollte Ware trifft die neue Abgabe nicht. Rechnet man ihn auf die geschätzten 1,7 Millionen Tonnen hoch, die in den USA lagern, kommen etwa 1,5 Milliarden Dollar zusammen. Verrechnet haben sich jene, die im November verladen haben. Ende des Monats zahlten Käufer in China rund 340 Dollar Aufschlag je Tonne. Das galt damals als ausgezeichnetes Geschäft.</p>
+<p>Genau vor dieser Wendung hatten Beobachter gewarnt: Fließe das gehortete Metall ab, könne Washington die Zollfrage wieder aufgreifen. Ob das der Auslöser war, ist offen. Das Weiße Haus begründet den Schritt mit der nationalen Sicherheit und der geschrumpften heimischen Hüttenindustrie.</p>
+<h2 id="warum-new-york-nicht-den-ganzen-zoll-einpreist">Warum New York nicht den ganzen Zoll einpreist</h2>
+<p>Bei einem Zoll von 15 % müsste amerikanisches Kupfer theoretisch um etwa diesen Satz teurer sein als der Rest. Am Vormittag waren es rund 7 %. Dafür gibt es gute Gründe. Der wichtigste liegt in den Hallen: Die Vorräte entsprechen ungefähr einem Jahresverbrauch, so schnell braucht niemand verzollte Ware. Dazu kommt die Politik. Chile, der größte Lieferant, dürfte ebenso wie andere Länder eine Ausnahme aushandeln wollen.</p>
+<p><img alt="Importe der USA von raffiniertem Kupfer: 0,9 Millionen Tonnen 2024, 1,6 Millionen 2025 und 1,8 Millionen von Januar bis Oktober 2026" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupferzoll-us-importe.png" />
+<em>Die Einfuhren haben sich seit 2024 fast verdoppelt, ein großer Teil liegt auf Halde. Quelle: USGS, US-Handelsdaten.</em></p>
+<p>Die zweite Stufe setzt zugleich den nächsten Anreiz. Wer 2027 einführt, zahlt halb so viel wie 2028. Der Analyst Craig Lang vom Marktforscher CRU erwartet deshalb, dass weiter viel Metall in die USA fließt und es im Rest der Welt knapp bleibt. Das erklärt, warum auch London und Shanghai zulegten, obwohl der Zoll dort gar nicht gilt.</p>
+<p><img alt="Terrassen im Kupfertagebau Chuquicamata in Chile, auf der Zufahrt fahren schwere Muldenkipper" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kupferzoll-chuquicamata-innen-foto.jpg" />
+<em>Muldenkipper im Tagebau Chuquicamata: Chile lieferte im Oktober knapp 40 % der amerikanischen Kupferimporte. Foto: Diego Delso / <a href="https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_121.JPG" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0 (Ausschnitt).</em></p>
+<h2 id="wer-vom-zoll-etwas-hat">Wer vom Zoll etwas hat</h2>
+<p>Am klarsten profitiert Freeport-McMoRan. Der Konzern fördert in Arizona und New Mexico, betreibt eine der beiden verbliebenen Primärhütten in den USA und rechnet seinen dortigen Absatz zum New Yorker Preis ab. Bei etwa 1,4 Milliarden Pfund im Jahr bringt jeder Aufschlag von 10 Cent rund 140 Millionen Dollar zusätzlich, vor Steuern. Die Aktie sprang vorbörslich zweistellig. Die zweite Hütte gehört Rio Tinto, das gerade erst <a href="https://dividenden-rechner.github.io/aktien-hub/news/rio-tinto-kennecott-apex-investition/">2,9 Milliarden Dollar in seine Mine Kennecott</a> in Utah steckt. Kupfer ist für Rio allerdings nur ein Geschäft neben dem Eisenerz.</p>
+<p><img alt="Kurs der Freeport-McMoRan-Aktie vom 30. November bis 29. Dezember 2026 in Euro, plus 2,6 Prozent" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/freeport-kurs-monat-2026-12-30.png" />
+<em>Die Freeport-Aktie im Monat vor dem Zollbeschluss, Schlusskurse in Euro. Quelle: Kursdaten (aggregiert).</em></p>
+<p>BHP, Antofagasta und Anglo American fördern vor allem in Chile, Peru und Australien. Ihnen hilft der höhere Weltmarktpreis, der Zoll selbst kann ihnen Absatz in den USA kosten. Glencore lebt zu einem guten Teil <a href="https://dividenden-rechner.github.io/aktien-hub/news/glencore-handel-rekord-kupfer-wachstum-dividende-investor-update-2026/">vom Handel mit genau solchen Verwerfungen</a>. Der deutsche Hüttenkonzern Aurubis betreibt in Georgia ein neues Recyclingwerk, dessen Hochlauf sich bis in die zweite Jahreshälfte 2028 zieht. An der Frankfurter Börse wird die Aktie wegen des Feiertags erst am 4. Januar wieder gehandelt.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Aktie</th>
+<th>Kurs 29.12.</th>
+<th>Seit 30.11.</th>
+<th>Rendite</th>
+<th>KGV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/FCX.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fcx.com&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/freeport-mcmoran/">Freeport-McMoRan</a></td>
+<td>47,80&nbsp;€</td>
+<td>+2,6 %</td>
+<td>1,2 %</td>
+<td>33,3</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/RIO.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://riotinto.com&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/rio-tinto/">Rio Tinto</a></td>
+<td>73,04&nbsp;€</td>
+<td>+2,5 %</td>
+<td>4,9 %</td>
+<td>12,7</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/BHP.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bhp.com&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/bhp-group/">BHP</a></td>
+<td>35,55&nbsp;€</td>
+<td>+5,0 %</td>
+<td>3,4 %</td>
+<td>21,0</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/AAL.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://angloamerican.com&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/anglo-american/">Anglo American</a></td>
+<td>37,75&nbsp;€</td>
+<td>−7,3 %</td>
+<td>0,8 %</td>
+<td>–</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/ANTO.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://antofagasta.co.uk&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/antofagasta/">Antofagasta</a></td>
+<td>34,92&nbsp;€</td>
+<td>+2,6 %</td>
+<td>1,1 %</td>
+<td>27,8</td>
+</tr>
+<tr>
+<td><img class="tlogo" src="https://images.financialmodelingprep.com/symbol/GLEN.L.png" width="20" height="20" alt="" onerror="this.onerror=null;this.src='https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://glencore.com&size=64'"><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/glencore/">Glencore</a></td>
+<td>5,85&nbsp;€</td>
+<td>+3,7 %</td>
+<td>1,6 %</td>
+<td>206,6</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Schlusskurse vom 29. Dezember, also vor dem Zollbeschluss. Kennzahlen auf Basis des Geschäftsjahres 2025. Das hohe KGV von Glencore folgt aus dem sehr niedrigen Gewinn 2025.</em></p>
+<h2 id="teurer-schutz">Teurer Schutz</h2>
+<p>Der Zoll soll Hütten zurück in die USA holen. Bis dort neue Anlagen stehen, vergehen Jahre, und die heimische Produktion deckt nur etwa die Hälfte des Bedarfs. So lange zahlen Kabelwerke, Autobauer und die Betreiber von Rechenzentren den Aufschlag mit. Fällt deren Nachfrage schwächer aus, etwa weil der Ausbau der KI-Infrastruktur stockt, trägt der Zoll den Preis allein nicht. Diese Sorge hatte Kupfer seit dem Rekord im September um mehr als ein Fünftel gedrückt.</p>
+<p>Hinzu kommt ein Problem, das kein Zoll löst: <a href="https://dividenden-rechner.github.io/aktien-hub/news/bhp-erzgehalt-sinkt-kupfer-olympic-dam-block-caving/">Der Kupfergehalt im Erz sinkt weltweit</a>, neue Minen werden teurer. Das stützt den Preis auf lange Sicht. Kurzfristig entscheidet Washington, wohin das Metall fährt. Die Händler haben in den vergangenen acht Wochen erlebt, wie schnell sich diese Richtung ändern kann.</p>
+<p><em>Dieser Beitrag ist keine Anlageberatung.</em></p>
+<details class="quellen"><summary>Quellen</summary><ul>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/" rel="noopener">Weißes Haus, Proklamation zu Kupferimporten, 30.12.2026</a></li>
+<li><a href="https://www.investing.com/news/stock-market-news/factboxwhat-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us-5108501" rel="noopener">Reuters, Factbox zu den neuen Kupferzöllen, 31.12.2026</a></li>
+<li><a href="https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html" rel="noopener">Reuters, Analystenstimmen zum Kupferzoll, 31.12.2026</a></li>
+<li>Financial Times, Copper surges after Trump imposes new tariff, 31.12.2026</li>
+<li><a href="https://news.metal.com/newscontent/BFCGXSZ6OPWEEIOQLHM4ZY3LJ77ILLZCYONNK5Y-copper-prices-fall-to-a-one-year-low-823000-mt-of-inventory-piles-up-in-us-warehousesis-the-tariff-trade-about-to-collapse" rel="noopener">SMM, Bericht zu Preisen und US-Lagern, 17.12.2026</a></li>
+<li><a href="https://aktiencheck.de/artikel/us-kupferzoll-2027-kupferpreis-freeport-aktie" rel="noopener">aktiencheck.de, US-Kupferzoll und Preisabstand, 31.12.2026</a></li>
+<li><a href="https://s22.q4cdn.com/529358580/files/doc_financials/annual/AR_2025.pdf" rel="noopener">Freeport-McMoRan, Geschäftsbericht 2025</a></li>
+<li><a href="https://resource-recycling.com/e-scrap/2026/12/14/aurubis-pushes-georgia-smelter-ramp-up-into-2028/" rel="noopener">Resource Recycling, Aurubis verschiebt Hochlauf in Georgia, 14.12.2026</a></li>
+<li><a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf" rel="noopener">USGS, Mineral Commodity Summaries 2026, Kupfer</a></li>
+<li>Comex und LME, Kupferpreise bis 31.12.2026, 11.22 Uhr</li>
+<li>Aktien-Hub, Kursdaten (aggregiert) und Kennzahlen, Geschäftsjahr 2025</li>
+</ul></details><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 <item><title>Kühe, die man melkt: Kering-Chef de Meo bringt Gucci-Kunden gegen sich auf</title><link>https://dividenden-rechner.github.io/aktien-hub/news/kering-de-meo-gucci-kunden-kuehe/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/kering-de-meo-gucci-kunden-kuehe/</guid><pubDate>Thu, 31 Dec 2026 04:00:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Kering-Chef Luca de Meo nannte Gucci-Topkunden „Verrückte“, die man „melkt wie Kühe“, und entschuldigte sich am Mittwoch per Video. Was die Aufnahmen für den Sanierungsplan, die Zahlen und die Aktie bedeuten.</description><enclosure url="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/kering-gucci-aufmacher.jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Luca de Meo sollte Kering retten. Nun muss sich der Chef des Luxuskonzerns hinter Gucci erst einmal entschuldigen. Auf einer Betriebsversammlung hatte er die wichtigsten Kunden der Marke als „Verrückte“ bezeichnet, die „irgendeine Krankheit“ haben müssten, wenn sie 20.000 bis 100.000 Euro im Jahr ausgeben. Man mag sie sehr, sagte er, und „melke sie wie Kühe“. Am Mittwoch folgte ein Video auf LinkedIn: Einige Worte über Kunden und Teams seien falsch gewesen, es tue ihm „wirklich leid“.</p>
 <div class="admonition kurz">
 <p class="admonition-title">Kurz gesagt</p>
@@ -1472,33 +1575,6 @@
 <li>LBBW: Jahresausblick Währungen 2026 und Halbjahresausblick vom 7.7.2026</li>
 <li>SWP: Wahlfieber und Schuldenlast, Frankreich als Stresstest für den Euro</li>
 <li>Kursdaten (aggregiert), Wochenschlusskurse bis 25.12.2026</li>
-</ul></details>
-<p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
-<item><title>Singapur erhebt Anklage gegen Megaspeed wegen Servern mit Nvidia-Chips</title><link>https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-anklage-erhoben/</link><guid isPermaLink="true">https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-anklage-erhoben/</guid><pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate><category>Analyse</category><dc:creator>Kilian Treß</dc:creator><description>Singapurs Staatsanwaltschaft hat Megaspeed angeklagt. Es geht um Server mit Nvidia-Chips im Wert von mehr als 160 Millionen Dollar, die aus Erträgen von Straftaten stammen sollen. Nvidia selbst ist nicht angeklagt.</description><enclosure url="https://images.unsplash.com/photo-1483600516620-7254872369ae?ixid=M3wxMTE3OTgzfDB8MXxzZWFyY2h8Mnx8Y291cnRob3VzZSUyMG5lb2NsYXNzaWNhbCUyMGNvbHVtbnN8ZW58MXwwfHx8MTc5ODQ0NDcxNXww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;q=80&amp;fm=jpg" type="image/jpeg" length="0"/><content:encoded><![CDATA[<p>Singapur hat Ernst gemacht: Die Staatsanwaltschaft hat am Montag Anklage gegen das Rechenzentrumsunternehmen Megaspeed erhoben. Dem Unternehmen wird vorgeworfen, sich verabredet zu haben, Server mit Nvidia-Chips im Wert von mehr als 160 Millionen Dollar zu verkaufen, die aus Erträgen von Straftaten beschafft worden sein sollen. Der Stadtstaat steht unter Druck zu zeigen, dass er keine Drehscheibe für moderne US-Technik ist, die Washington von China fernhalten will. <a class="firmlink" href="https://dividenden-rechner.github.io/aktien-hub/dividende/nvidia/">Nvidia</a> selbst ist nicht angeklagt.</p>
-<div class="admonition kurz">
-<p class="admonition-title">Kurz gesagt</p>
-<p><strong>Anklage:</strong> Megaspeed soll Server mit Nvidia-Chips verkauft haben, die aus Erträgen von Straftaten stammen. Der Streitwert liegt bei mehr als 160 Millionen Dollar.</p>
-<p><strong>Nvidia:</strong> Nicht angeklagt, das Verfahren richtet sich gegen Megaspeed.</p>
-<p><strong>Offen:</strong> Die Ermittlungen in den USA wegen möglicher Verstöße gegen die Exportregeln laufen weiter.</p>
-</div>
-<h2 id="was-bekannt-ist">Was bekannt ist</h2>
-<p>Es ist das erste Strafverfahren in der Affäre. Schon am 24. Dezember hatten Gerichtsunterlagen gezeigt, dass zwei Anklagepunkte nach dem Singapurer Gesetz über die Einziehung von Erträgen aus schweren Straftaten bevorstehen. Bei einer Verurteilung droht dem Unternehmen eine Geldstrafe von bis zu einer Million Singapur-Dollar oder dem Doppelten der Erträge, je nachdem, was höher ist. Die Anklage richtet sich gegen die Firma, nicht gegen einzelne Manager. Megaspeed hat die Vorwürfe zur Umleitung von Chips früher zurückgewiesen. Zu den neuen Anklagepunkten lag zunächst keine Stellungnahme vor.</p>
-<p>Hintergrund ist der Verdacht, dass moderne Nvidia-Chips über Megaspeed zu chinesischen Firmen gelangt sind, obwohl die USA den Export solcher Chips nach China beschränken. Die frühere Chefin Alice Huang soll nach Angaben amerikanischer Geheimdienstvertreter Informationen an Chinas Ministerium für Staatssicherheit weitergegeben haben. Peking bestreitet das. Singapur hatte ihr im Februar die Wiedereinreise verweigert, für eine Anklage reichten die Beweise offenbar nicht aus.</p>
-<h2 id="was-das-fur-nvidia-heit">Was das für Nvidia heißt</h2>
-<p>Für das Geschäft von Nvidia ändert die Anklage zunächst wenig. Der Umsatz hat sich im dritten Quartal auf 115,8 Milliarden Dollar verdoppelt, für das vierte Quartal stellt der Konzern 130 Milliarden in Aussicht. Die Aktie hat in den vergangenen vier Wochen dennoch knapp vier Prozent verloren, die Affäre belastet den Kurs seit Wochen immer wieder. Mehr Gewicht haben die Verfahren in den USA, denn dort geht es um mögliche Verstöße gegen die Exportkontrollen und um die Frage, wie gut Nvidia seine Kunden prüft. Der Konzern hat im Quartalsbericht mögliche Strafen und Schwächen in den internen Kontrollen eingeräumt.</p>
-<p><img alt="Grafik: Nvidia-Kurs in den letzten vier Wochen, in Euro" src="https://dividenden-rechner.github.io/aktien-hub/assets/magazin/nvidia-kurs-megaspeed-anklage.png" /></p>
-<p>Im Aktien-Hub kommt Nvidia auf ein <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/kgv/" title="KGV: Was das Kurs-Gewinn-Verhältnis wirklich aussagt">KGV</a> von 15,0 und eine <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/dividendenrendite/" title="Dividendenrendite: Formel, Beispiel und Fallstricke">Dividendenrendite</a> von 0,7 Prozent. Die Ausschüttung entspricht 8 Prozent des <a class="glossar-link" href="https://dividenden-rechner.github.io/aktien-hub/grundlagen/free-cashflow/" title="Free Cashflow: Wie viel Geld bleibt wirklich übrig?">Free Cashflows</a>. Die Dividende spielt für die Aktie kaum eine Rolle, entscheidend ist, ob das Wachstum bei den KI-Chips trotz der Ermittlungen anhält.</p>
-<h2 id="mehr-zu-nvidia-und-megaspeed">Mehr zu Nvidia und Megaspeed</h2>
-<ul>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-singapur-anklage/">Singapur klagt Megaspeed an: Der Nvidia-Skandal bekommt sein erstes Strafverfahren</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-megaspeed-zwischenhaendler-alibaba-financiert/">Megaspeed: Interne Unterlagen nennen Nvidia-Verträge über 13,3 Milliarden Dollar</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/news/nvidia-10q-huang-gehalt-ermittlungen/">Nvidia senkt Huangs Gehalt von 36 Millionen auf einen Dollar</a></li>
-<li><a href="https://dividenden-rechner.github.io/aktien-hub/aktien-hub/nvidia/">Nvidia im Aktien-Hub</a></li>
-</ul>
-<details class="quellen"><summary>Quellen</summary><ul>
-<li>New York Times, 28.12.2026: Singapore Charges Megaspeed in Nvidia Chip Diversion Case</li>
-<li>Reuters, CNA und CNN, 24. und 25.12.2026</li>
-<li>Aktien-Hub: Kennzahlen und Kursdaten (aggregiert)</li>
 </ul></details>
 <p><em>Dieser Beitrag dient der Information und ist keine Anlageberatung.</em></p><p class="google-quelle"><a href="https://www.google.com/preferences/source?q=dividenden-rechner.de" rel="noopener" target="_blank">Bei Google als bevorzugte Quelle hinzufügen</a></p>]]></content:encoded></item>
 </channel></rss>

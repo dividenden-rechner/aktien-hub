@@ -21,10 +21,11 @@ Datei anklicken, dann Stift-Symbol: Zeile `draft: true` löschen und speichern, 
 | 18.12.2026 22:31 | DoorDash ändert Status von Keith Yandell als Führungskraft | [79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738781_2026-12-18/7768_2231-doordash-keith-yandell-fuehrungskraft.md) |
 | 08.12.2026 05:37 | PNW-Refinerien decken 27 % der Westküstenkapazität | [79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/79738791_2026-12-08/9462_0537-pnw-refinerien-27-prozent-westkueste.md) |
 
-### Online (992)
+### Online (993)
 
 | Datum | Titel | Datei |
 |---|---|---|
+| 31.12.2026 12:35 | Der Zoll, mit dem niemand mehr rechnete: Trump lenkt das Kupfer zurück in die USA | [manuell_2026-12-31/0002_1235-kupferzoll-trump-usa-arbitrage-china.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/manuell_2026-12-31/0002_1235-kupferzoll-trump-usa-arbitrage-china.md) |
 | 31.12.2026 09:00 | Umsatzsprung weltweit: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9235_1127-umsatzsprung-weltweit.md) |
 | 31.12.2026 09:00 | Umsatzsprung USA: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9236_1127-umsatzsprung-usa.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9236_1127-umsatzsprung-usa.md) |
 | 31.12.2026 09:00 | Umsatzsprung Japan: Dividendenaktien mit dem größten Plus im letzten Jahr | [9200_2026-11-27/9240_1127-umsatzsprung-japan.md](https://github.com/dividenden-rechner/aktien-hub/edit/main/content/magazin/9200_2026-11-27/9240_1127-umsatzsprung-japan.md) |
