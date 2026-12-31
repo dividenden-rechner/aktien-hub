@@ -6,7 +6,6 @@ author: "Kilian Treß"
 author_bio: "Das Redaktions-Team von Dividenden-Rechner.de schreibt über Dividendenaktien, Kennzahlen und Steuerthemen für Privatanleger. Die Rechner und Auswertungen auf der Seite entstehen im eigenen Haus."
 category: Analyse
 typ: artikel
-vorschau: ja
 quelle_name: "Kering (Quartalsumsatz vom 22. Oktober 2026, Video von Luca de Meo vom 30. Dezember 2026), Presseberichte zur Betriebsversammlung bei Gucci, Aktien-Hub (Kennzahlen, Geschäftsjahr 2025), Kursdaten (aggregiert)"
 logo_name: "Kering"
 logo_symbol: KER.PA
@@ -15,7 +14,7 @@ image: assets/magazin/kering-gucci-aufmacher.jpg
 image_alt: "Gucci-Geschäft mit goldenem Schriftzug an einer Steinfassade in Rom, davor Passanten mit Einkaufstüten"
 image_credit: "Foto: rawpixel (gemeinfrei)"
 image_source: https://www.rawpixel.com/
-image_lizenz: "rawpixel, Public-Domain-Sammlung (CC0), von Divi bereitgestellt; Lizenz auf der rawpixel-Seite bitte bestätigen"
+image_lizenz: "rawpixel, laut Seite „Free for Personal and Business use“ (kostenlos für private und gewerbliche Nutzung), von Divi bereitgestellt"
 story_chart: assets/magazin/kering-kurs-monat-2026-12-31.png
 story_portrait: assets/magazin/luca-de-meo-kering.png
 story_kopf: "Kering: Aktie −13 % im Monat"
