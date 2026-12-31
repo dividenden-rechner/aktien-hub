@@ -85,8 +85,7 @@ def main():
     base = os.environ.get("STRATO_SFTP_DIR", "").rstrip("/")
     rp = lambda k: posixpath.join(base, k) if base else k
     c = ds.connect()
-    try: old = json.load(c.open(rp(ds.MANIFEST)))
-    except Exception: old = {}
+    old = ds.lies_manifest(c, rp(ds.MANIFEST))
     todo = [p for p in liste if old.get(p) != sums[p]]
     print(f"Hochladen: {len(todo)}, unveraendert: {len(liste) - len(todo)}")
     made = set(); ds.mkdirs(c, base, made)
@@ -100,12 +99,11 @@ def main():
         except Exception as e:
             try: c = ds.connect(); ds.mkdirs(c, posixpath.dirname(rp(p)), made); c.put(os.path.join(TMP, p), rp(p))
             except Exception as e2: fehler.append((p, str(e2)[:100]))
-    try: neu = json.load(c.open(rp(ds.MANIFEST)))     # frisch lesen, falls der volle Deploy inzwischen schrieb
-    except Exception: neu = old
+    neu = ds.lies_manifest(c, rp(ds.MANIFEST)) or old     # frisch lesen, falls der volle Deploy inzwischen schrieb
     ausgelassen = {f for f, _ in fehler} | set(offen)
     if offen: print(f"Zeitlimit erreicht, {len(offen)} Dateien bleiben dem vollen Deploy")
     neu.update({p: s for p, s in sums.items() if p not in ausgelassen})
-    c.putfo(io.BytesIO(json.dumps(neu).encode()), rp(ds.MANIFEST)); c.close()
+    ds.upload_manifest(c, rp(ds.MANIFEST), json.dumps(neu).encode()); c.close()     # atomar ersetzen
     seiten = [p[: -len("index.html")] for p in todo if p.endswith("index.html")]
     open(os.path.join(ROOT, "_geaendert.txt"), "w", encoding="utf-8").write("\n".join(seiten))
     print(f"Fertig: {len(todo) - len(fehler)} hochgeladen, {len(fehler)} Fehler")

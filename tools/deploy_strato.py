@@ -108,6 +108,24 @@ def htaccess_text():
     return "\n\n".join(teile) + "\n"
 
 
+def lies_manifest(c, remote_path, versuche=5, pause=4):
+    """Liest die Liste der hochgeladenen Dateien. Fehlt sie wirklich, gilt sie als leer (erster Lauf). Ist sie nur gerade unlesbar
+    (z. B. weil die Schnellspur sie im selben Moment ersetzt), wird erneut gelesen und notfalls abgebrochen. Frueher galt sie dann
+    als leer, und am 31.12.2026 wurde deshalb die ganze Seite (37.000 Dateien) neu hochgeladen."""
+    fehler = None
+    for n in range(versuche):
+        if n: time.sleep(pause)
+        try:
+            with c.open(remote_path) as f:
+                return json.loads(f.read().decode("utf-8"))
+        except Exception as e:
+            fehler = e
+            print(f"Manifest nicht lesbar (Versuch {n + 1}/{versuche}): {type(e).__name__} {str(e)[:80]}", flush=True)
+    if isinstance(fehler, FileNotFoundError):
+        return {}
+    raise RuntimeError("Manifest vorhanden, aber unlesbar. Abbruch, damit nicht die ganze Seite neu hochgeladen wird.")
+
+
 def upload_manifest(c, remote_path, data):
     """Laedt das Manifest erst temporaer hoch und ersetzt das alte erst nach Groessenpruefung."""
     temp_path = remote_path + ".tmp"
@@ -163,10 +181,7 @@ def main():
     print(f"{len(files)} Dateien lokal")
     sums = {k: sha(p) for k, p in files.items()}
     c = connect()
-    try:
-        old = json.load(c.open(posixpath.join(base, MANIFEST) if base else MANIFEST))
-    except Exception:
-        old = {}
+    old = lies_manifest(c, posixpath.join(base, MANIFEST) if base else MANIFEST)
     if base:
         # Frueher lag die Seite im Hauptverzeichnis: diese (von uns hochgeladenen) Dateien entfernen
         try:
@@ -188,6 +203,7 @@ def main():
             try: c.remove(MANIFEST)
             except IOError: pass
     todo = [k for k, s in sums.items() if old.get(k) != s]
+    todo.sort(key=lambda k: 0 if "/" not in k or k.startswith(("news/", "assets/magazin/", "magazin/")) else 1)   # Artikel und Startseite zuerst
     gone = [k for k in old if k not in sums]
     print(f"Hochladen: {len(todo)}, loeschen: {len(gone)}, unveraendert: {len(sums) - len(todo)}")
     waechter.minuten = zeitlimit(len(todo))
